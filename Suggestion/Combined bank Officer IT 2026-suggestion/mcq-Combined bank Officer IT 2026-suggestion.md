@@ -46,6 +46,36 @@
 
 ---
 
+## ২০২৬-এর পরীক্ষাগুলো থেকে শিক্ষা (হালনাগাদ: ১৬ ডিসেম্বর ২০২৬)
+
+এই সাজেশন বানানোর পর `Bangladesh Bank Assistant Director (ICT) 2026`-এর ১০০টি MCQ ভাণ্ডারে যোগ হয়েছে। ওই পদের সাজেশনের সাথে মিলিয়ে দেখা গেছে: ICT-র ৭৩টি প্রশ্নের ৬০টির subtopic সাজেশনের তালিকায় ছিল, কিন্তু prediction হুবহু এসেছে মাত্র ১০টি। ★★ দেওয়া AI & ML থেকে ৮টি প্রশ্ন এসেছে, আর ★★★★★ দেওয়া DLD থেকে একটিও আসেনি। অর্থাৎ topic-এর তালিকা ঠিক ছিল, ভুল ছিল অগ্রাধিকারে — পুরোনো পত্রে যা বেশি এসেছে তাকেই বেশি স্টার দেওয়া হয়েছিল, অথচ ২০২৬-এর পরীক্ষকরা নতুন ও ব্যবহারিক বিষয়ে প্রশ্ন করছেন। এই সাজেশনও একই পদ্ধতিতে বানানো, তাই একই সংশোধন এখানেও লাগছে।
+
+তাই ভাণ্ডারের ২০২৬-এর সব IT পরীক্ষা একসাথে গোনা হয়েছে — `Bangladesh Bank Assistant Director (ICT) 2026` (AD'26), `Assistant Maintenance Engineer 28-11-2026` (AME'26), `BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026` (BPSC'26), `Combined Bank Assistant Programmer 31.10.2026` (AP'26), `Combined Bank Senior Officer (ANE/ANSE) 16.10.2026` (ANE'26), `Combined Bank Officer (IT) 27.07.2026` (OFF'26), `Officer (IT) 2026 Preliminary Exam` (OFF-P'26), `Combined Bank Senior Officer (IT) 22.05.2026` (SO-মে'26) ও `Combined Bank Senior Officer (IT) 25.07.2026` (SO-জু'26)। যে subtopic-গুলোর প্রশ্নের বড় অংশ ২০২৬-এই এসেছে:
+
+| Subtopic | ২০২৬-এর প্রশ্ন / ভাণ্ডারে মোট | ২০২৬-এ যা এসেছে |
+|---|---|---|
+| AI & ML — Machine Learning & AI Concepts | **৩১ / ৬৬** · ৯টি পত্রের প্রতিটিতে | Transformer, token, temperature, hallucination, prompt injection, MCP, vector database, F1-score, ReLU, supervised বনাম unsupervised |
+| Security Principles (CIA Triad) | **১৫ / ১৯** · ৯টি পত্রের ৮টিতে | authentication বনাম authorization, least privilege, non-repudiation, "something you are" |
+| Linux Commands & Administration | **১০ / ১৮** · AME'26 একাই ৭টি | chmod 640/741, top, df -h, blkid, /var/log, /etc/hosts |
+| Security Devices & Firewalls | **৯ / ১৫** | firewall-এর কাজ, IDS, Snort, DMZ, proxy firewall-এর layer, default deny |
+| Software Engineering — Design & Metrics + Fundamentals + Quality | **১৬ / ৩১** | microservices, database per service, cyclomatic complexity, code smell, Git, maintenance-এর ধরন, MTBF/MTTR |
+| Cloud — Fundamentals + Service Models + Containers | **১৫ / ৩৭** · Containers-এর ৭টির ৫টি | IaaS/PaaS/SaaS, rehosting, CDN, scalability, Kubernetes, hypervisor, Docker volume |
+| HTTP & Status Codes + REST APIs | **১০ / ২১** | PUT, 201, 202, 404, 429, cURL |
+
+উল্টো দিকে Number Systems (১০ / ৭১), Subnetting (১৬ / ৫১), Memory Hierarchy (১১ / ৫১), Application Layer Protocols (৩১ / ৯৫)-এর মতো পুরোনো বড় subtopic ২০২৬-এও নিয়মিত এসেছে — এগুলো বাদ দেওয়ার কোনো কারণ নেই। তবে AD'26 দেখিয়েছে, একটা পত্রে পুরোনো "নিশ্চিত" topic পুরোপুরি বাদও পড়তে পারে।
+
+**এই হালনাগাদে যা বদলানো হলো:**
+1. নিচের Important topic টেবিলে যেসব সারিতে **২০২৬ ধারা** লেখা, সেগুলো নতুন যোগ হয়েছে; যে টপিকের স্টার বদলানো হয়েছে, তার **২০২৬ ধারা** সারিতে আগের স্টার লেখা আছে।
+2. Prediction অংশের শেষে **২০২৬-এর ধারা থেকে অতিরিক্ত Prediction** টেবিল যোগ হয়েছে।
+3. পুরোনো সারি, স্টার ও প্রমাণ যেমন ছিল তেমনই আছে।
+
+**কীভাবে পড়বেন:**
+- স্টার মানে কোনটা **আগে** পড়বেন — কোনটা **বাদ** দেবেন তা নয়। ★★ টপিকও অন্তত একবার পড়ে নিন; AD'26-এ ★★ দেওয়া AI & ML থেকেই ৮টি প্রশ্ন এসেছিল।
+- ২০২৬-এর অনেক প্রশ্ন দৃশ্যপট-নির্ভর: ব্যাংক phishing email আলাদা করতে চায় → supervised classification; সাইট IP দিয়ে খোলে, নাম দিয়ে খোলে না → DNS; লগইন করা "viewer" admin পাতায় 403 পায় → authorization। সংজ্ঞার সাথে "কেন" বুঝে পড়ুন।
+- GK-তে সাম্প্রতিক ঘটনা (Oxford Word of the Year, বাংলাদেশের GI পণ্য, চলমান সরকারি প্রকল্প) আলাদা করে পড়ুন — পুরোনো প্রশ্ন দিয়ে এগুলো কাভার হয় না।
+
+---
+
 ## Important topic
 
 | Topic | ★ | Subtopic | ★ | প্রমাণ |
@@ -59,6 +89,7 @@
 | | | Wireless & Mobile Communication — Wi-Fi/Bluetooth/5G | ★★★★ | ×৫ · (২৮) |
 | | | IPv6 Addressing · Networking Fundamentals | ★★★★ | ×৩+×৬ · (১৮)+(৭৮) |
 | | | Multiplexing & Data Rate · Data Transmission & Modes · Error Detection · Switching | ★★★ | (২৭)+(১৯)+(৫)+(৪) |
+| | | **২০২৬ ধারা:** Troubleshooting দৃশ্যপট — নামে খোলে না → DNS, ping চলে service না → port, LED বন্ধ → Physical layer · ARP/NDP · reverse proxy, load balancing | ★★★ | AD'26-এ ৮টি |
 | **বাংলা (১০ নম্বর)** | ★★★★★ | বাংলা ব্যাকরণ — সন্ধি, সমাস, কারক, শুদ্ধ-অশুদ্ধ, প্রকৃতি-প্রত্যয় | ★★★★★ | **OFF'24-এ ১০ নম্বরের বড় অংশ** · ×১৪ · **(১৯২) সর্ববৃহৎ** |
 | | | বাংলা সাহিত্য — কবি-সাহিত্যিক, গ্রন্থ, চরিত্র | ★★★★★ | ×৪ · (১৪০) |
 | | | বাগধারা ও প্রবাদ · এক কথায় প্রকাশ | ★★★★ | (২২)+(১১) |
@@ -78,6 +109,8 @@
 | | | Security Protocols — SSL/TLS, HTTPS, IPsec | ★★★★★ | ×৮ · (১৭) |
 | | | Cryptography — symmetric vs asymmetric, hashing, digital signature | ★★★★ | ×২ · (২৫) |
 | | | Malware · Cyber Ethics & Cyber Law · CIA Triad · Web Vulnerabilities · Email Security | ★★★ | CIA Triad ×৭ · (১১)+(৬)+(১৭)+(৭)+(২) |
+| | | **২০২৬ ধারা:** Security Principles — authentication বনাম authorization, least privilege, non-repudiation, CIA | ★★★★★ | ২০২৬-এ ১৫টি (১৯) · ৯টি পত্রের ৮টিতে |
+| | | **২০২৬ ধারা:** Security Devices & Firewalls — firewall-এর ধরন ও OSI layer, IDS (Snort), DMZ, default deny | ★★★★ | ২০২৬-এ ৯টি (১৫) |
 | **Computer Fundamental** | ★★★★ | Hardware Components & Peripherals — input/output device, port, motherboard | ★★★★★ | ×১০ · **(৭২) সর্ববৃহৎ** |
 | | | Software Types & Classification — system vs application, firmware, utility | ★★★★★ | ×৫ · (৪৮) |
 | | | Acronyms & Abbreviations — পূর্ণরূপ | ★★★★ | ×৫ · (২১) |
@@ -93,10 +126,12 @@
 | | | Stack & Queue — postfix, circular queue | ★★★★ | ×৪ · **(৪৮) সর্ববৃহৎ** |
 | | | Linked List · Priority Queue & Heap | ★★★★ | (১৩)+(৫) |
 | **AI & ML** | ★★★★ | Machine Learning & AI Concepts — supervised vs unsupervised, GPT/LLM, neural network | ★★★★★ | **OFF'24-এ ৫টি** · ×১০ · (৫৮) |
+| | | **২০২৬ ধারা:** LLM (Transformer, token, temperature, hallucination, prompt injection) · MCP, vector database · ML মৌলিক (supervised/unsupervised, F1-score, ReLU, CNN) | ★★★★★ | ২০২৬-এর ৯টি IT পত্রের প্রতিটিতে · ২০২৬-এ ৩১টি (৬৬) |
 | **Operating System** | ★★★★ | OS Concepts & Multiprogramming — kernel, multitasking vs multiprocessing | ★★★★★ | ×৬ · (২৯) |
 | | | Process Synchronization — semaphore, critical section | ★★★★ | ×৩ · (৪) |
 | | | Process Management & Scheduling · Virtual Memory & Paging · Linux Commands | ★★★★ | (৪৫)+(২৫)+(২০) |
 | | | Deadlock · File Systems & Disk Management | ★★★ | (১৩)+(১২) |
+| | | **২০২৬ ধারা:** Linux Commands — chmod-এর সংখ্যা (640, 741), top, df -h, /var/log, /etc/hosts | ★★★★ | ২০২৬-এ ১০টি (১৮) · AME'26 একাই ৭টি |
 | **C Programming** | ★★★★ | Output Tracing — pointer, loop, operator precedence-এর আউটপুট | ★★★★★ | **OFF'24-এ ৭-র বড় অংশ** · ×৭ · **(৪৭) সর্ববৃহৎ** |
 | | | Control Statements & Loops · Arrays & Functions · Data Types & Variables | ★★★★ | (২৯)+(১৮)+(২০) |
 | | | Operators & Expressions · Pointers & Memory Allocation · Recursion · Storage Classes | ★★★ | (১৭)+(১১)+(৭)+(৪) |
@@ -104,6 +139,7 @@
 | | | Software Testing — unit/integration/system, black-box vs white-box | ★★★★★ | **OFF'24-এ ২টি** · ×৩ · **(২৭) সর্ববৃহৎ (SDLC Models-এর সমান)** |
 | | | Software Design & Metrics — coupling, cohesion, LOC | ★★★★ | **OFF'24-এ ২টি** · ×৩ · (১৫) |
 | | | Design Patterns · Requirements Engineering | ★★★ | (৫)+(২) |
+| | | **২০২৬ ধারা:** Microservices (independent deployment, database per service) · Git · maintenance-এর ধরন · cyclomatic complexity · MTBF/MTTR | ★★★★★ | ২০২৬-এ ১৬টি — Design & Metrics ৮ + Fundamentals ৭ + Quality ১ |
 | **DLD** | ★★★★ | Combinational Circuits (MUX, Decoder) — MUX vs DEMUX, encoder | ★★★★★ | **OFF'24-এ ৬-এর ৩টি** · ×৪ · (৭) |
 | | | Number Systems & Binary Arithmetic — বেস রূপান্তর, 2's complement | ★★★★★ | ×৩ · **(৭১) সর্ববৃহৎ** |
 | | | Logic Gates & Universal Gates — NAND/NOR universality, truth table | ★★★★ | ×৬ · (২৪) |
@@ -118,9 +154,11 @@
 | **Web Technology** | ★★★ | HTML, XML & Web Fundamentals — tag, list, form | ★★★★ | ×৫ · **(২৮) সর্ববৃহৎ** |
 | | | Full Stack & Web Servers — three-tier, Apache/Nginx | ★★★★ | ×৪ · (৮) |
 | | | PHP & Server-Side · Scripting & JavaScript · Web Services & APIs · HTTP Status Code · CSS | ★★★ | (১১)+(১১)+(১০)+(৯)+(২) |
+| | | **২০২৬ ধারা:** HTTP method ও status code (PUT, 201, 202, 403, 404, 429) · REST, cURL | ★★★★ | ২০২৬-এ ১০টি — HTTP ৬ + REST ৪ |
 | **Algorithm** | ★★★ | Sorting Algorithms · Searching Algorithms · Graph Algorithms | ★★★ | ×৫+×১+×১ · (২৭)+(২২)+(২৩) |
 | | | Algorithm Design Paradigms · DP & Greedy · Complexity & Analysis | ★★★ | (৮)+(১৪)+(৯) |
 | **Cloud Computing** | ★★★ | Cloud Computing Fundamentals · Cloud Service Models · Containers & Virtualization | ★★★ | (১৯)+(৯)+(৪) |
+| | | **২০২৬ ধারা:** Containers & Virtualization (Kubernetes, hypervisor Type 1, Docker volume) · migration (rehosting), CDN, scalability | ★★★★ | ২০২৬-এ ১৫টি — Fundamentals ৬ + Service Models ৪ + Containers ৫ |
 | **MS Office** | ★★ | MS Excel · MS Word · MS PowerPoint · MS Access | ★★ | (১২)+(৫)+(৩)+(২) |
 | **Programming Languages** | ★★ | Python · Mobile & Android · Visual Basic & .NET | ★★ | Python ×৬ · (১৫)+(৮)+(৭) |
 | **Electrical & Electronics** | ★★ | Circuits & Components · Power Systems · Signals & Systems | ★★ | (৯৮)+(১৬)+(১৭) |
@@ -161,6 +199,25 @@
 | ২৬ | **কম্পিউটার সংক্ষিপ্ত রূপ (acronym) — RAM, ROM, RAID, VIRUS, LASER** | ×৫; (২১) | ★★★★ |
 | ২৭ | **Multitasking vs multiprocessing vs multithreading; kernel-এর কাজ** | ×৬; (২৯) | ★★★★ |
 | ২৮ | **HTML tag ও three-tier ওয়েব আর্কিটেকচার** | ×৫+×৪ | ★★★ |
+
+### ২০২৬-এর ধারা থেকে অতিরিক্ত Prediction (হালনাগাদ: ১৬ ডিসেম্বর ২০২৬)
+
+*(২০২৬-এর ৯টি IT পত্র থেকে গোনা; সংক্ষেপগুলোর অর্থ উপরের "২০২৬" অংশে। প্রতিটা তথ্যের ব্যাখ্যাসহ উত্তর `1. All-previous-year-answer/mcq-answers/`-এ আছে।)*
+
+| # | যা আসতে পারে | ২০২৬-এ কোথায় এসেছে | ★ |
+|---|---|---|---|
+| ক | **LLM-এর মৌলিক** — ভিত্তি Transformer; token = মডেল যে টেক্সট-একক প্রক্রিয়া করে; temperature randomness নিয়ন্ত্রণ করে (0 = সবচেয়ে deterministic); আত্মবিশ্বাসী ভুল উত্তর = hallucination; external tool জুড়লে বড় ঝুঁকি = prompt injection | AD'26 ×৩ · AME'26 ×৩ · AP'26 · OFF-P'26 | ★★★★★ |
+| খ | **ML মৌলিক** — supervised = labelled data (phishing/safe email), unsupervised = K-means; F1 = precision ও recall-এর harmonic mean; hidden layer-এ ReLU; deep learning = CNN; ensemble = AdaBoost; neural network-এ backpropagation; train ৫৬% / test ৪৮% → high bias | BPSC'26 ×৬ · AD'26 ×২ · AME'26 · AP'26 · ANE'26 · OFF'26 · SO-জু'26 | ★★★★★ |
+| গ | **AI tooling** — MCP: server tool/resource/prompt দেয়, বার্তা JSON-RPC 2.0; vector database = Pinecone; cosine similarity হিসাব; ChatGPT = OpenAI, Qwen = Alibaba | AP'26 ×২ · AD'26 ×৩ · BPSC'26 | ★★★★ |
+| ঘ | **Authentication বনাম authorization** (লগইন করা "viewer" 403 পেলে → authorization); least privilege; non-repudiation; "something you are" = fingerprint; eavesdropping → confidentiality; CIA-র A = Availability | ২০২৬-এ ১৫টি, ৯টি পত্রের ৮টিতে | ★★★★★ |
+| ঙ | **Firewall ও IDS** — firewall-এর কাজ; IDS নিষ্ক্রিয়ভাবে traffic দেখে ও সতর্ক করে (উদাহরণ Snort); DMZ-এ public-facing server; proxy firewall = Application layer (L7); default deny | AD'26 ×৩ · ANE'26 ×২ · OFF-P'26 ×২ · SO-মে'26 · SO-জু'26 | ★★★★★ |
+| চ | **Linux** — chmod সংখ্যা পড়া (640 = owner rw, group r, others কিছু না; 741 = owner rwx, group r, others x); top, df -h, blkid; লগ `/var/log`, auth লগ `/var/log/auth.log`; host-IP ম্যাপিং `/etc/hosts` | AME'26 ×৭ · ANE'26 · OFF-P'26 · AD'26 | ★★★★ |
+| ছ | **Cloud ও container** — IaaS/PaaS/SaaS (Microsoft 365 = SaaS); কম পরিবর্তনে migration = rehosting; portability; CDN; scalability; Kubernetes = container orchestration; hypervisor = VM manager, Type 1 = bare-metal; Docker volume = স্থায়ী ডেটা; Puppet = configuration management | AME'26 ×৫ · AD'26 ×৫ · ANE'26 ×২ · AP'26 · OFF'26 · OFF-P'26 | ★★★★ |
+| জ | **Microservices ও SE-র মৌলিক** — স্বাধীনভাবে deploy ও scale; database per service; cyclomatic complexity = E − N + 2 (১৪ edge, ১১ node → ৫); Git (`git init`); corrective বনাম adaptive maintenance; reengineering; availability = MTBF ÷ (MTBF + MTTR) | AD'26 ×৫ · AP'26 ×৪ · OFF-P'26 ×২ · OFF'26 ×২ · AME'26 · ANE'26 · SO-জু'26 | ★★★★★ |
+| ঝ | **Testing, SDLC ও Design Pattern-এর নতুন ধাঁচ** — validation = "right product?"; stub = নিচের module-এর নকল; beta = আসল ব্যবহারকারী, আসল পরিবেশ; load testing = JMeter; DRE = release-এর আগে পাওয়া defect ÷ মোট defect; spiral = risk-driven; Observer = behavioral | ২০২৬-এ ২০টি · AD'26 একাই ৮টি | ★★★★ |
+| ঞ | **HTTP ও API** — PUT = update; POST-এ নতুন resource → 201; 202 = accepted; 403 = forbidden; 404 = not found; 429 = rate limiting; API পরীক্ষায় cURL | AD'26 ×৩ · ANE'26 ×৩ · AP'26 · AME'26 · OFF'26 · SO-মে'26 | ★★★★ |
+| ট | **Network troubleshooting দৃশ্যপট** — IP দিয়ে খোলে, নাম দিয়ে খোলে না → DNS; ping চলে কিন্তু service চলে না → port পরীক্ষা (Telnet); link LED বন্ধ → Physical layer; IP থেকে MAC = ARP, IPv6-এ NDP; reverse proxy; capacity মেনে load balancing = weighted round robin; contactless payment = NFC | AD'26 ×৮ | ★★★ |
+| ঠ | **DR ও backup** — hot site তাৎক্ষণিক চালু হয়; পরের backup-এ সবচেয়ে কম সময় ও জায়গা = incremental; RAID 6 একসাথে দুটি disk নষ্ট হলেও চলে | AME'26 ×৩ · AD'26 ×৩ · AP'26 · SO-মে'26 | ★★★ |
 
 ---
 

@@ -84,6 +84,44 @@
 
 ---
 
+## ২০২৬-এর লিখিত পরীক্ষাগুলো থেকে শিক্ষা (হালনাগাদ: ১৬ ডিসেম্বর ২০২৬)
+
+BB AD(ICT) 2026-এর লিখিত প্রশ্ন এখনো ভাণ্ডারে আসেনি, তাই এই শিট সরাসরি মিলিয়ে দেখা যায়নি। তবে একই পরীক্ষার MCQ মিলিয়ে দেখা গেছে, পুরোনো পত্রের ওপর ভর করে দেওয়া স্টার নতুন বিষয়গুলোকে কম গুরুত্ব দিয়েছিল (বিস্তারিত MCQ সাজেশনের "পরীক্ষার পরে মিলিয়ে দেখা" অংশে)। লিখিত অংশেও একই ঝুঁকি আছে কিনা দেখতে ভাণ্ডারের ২০২৬-এর ১০টি ব্যাংক ও আর্থিক প্রতিষ্ঠানের লিখিত পত্র (মোট ১৭১টি প্রশ্ন) একসাথে গোনা হয়েছে:
+
+`AE'26` = `Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)` · `ANE'26` = `Combined Bank Assistant Network Engineer 16-10-2026` · `AP'26` = `Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026` · `OFF-জা'26` = `Combined Bank Officer (IT) 03.01.2026` · `OFF-মে'26` = `Combined Bank Officer (IT) 09.05.2026` · `OFF-জু'26` = `Officer (IT) 31 Jul 2026` · `SO-মে'26` = `Senior Officer (IT) (Job ID: 10225) 22.05.2026` · `SO-জু'26` = `SO IT 25-07-2026` · `RAKUB'26` = `RAKUB Assistant Network Engineer 05-06-2026` · `ICB'26` = `ICB Securities Trading Company Limited Assistant Programmer 27.06.2026`
+
+| ধারা | ২০২৬-এর প্রশ্ন | কয়টি পত্রে | যেমন এসেছে |
+|---|---|---|---|
+| Computer / Network Security | **২২** | **১০টির প্রতিটিতে** | ransomware হলে ব্যাংকের করণীয়, banking-এ MITM, firewall বনাম IDS বনাম IPS, proxy firewall বনাম NGFW, SQL injection ও XSS, PKI, MFA, VPN, hashing বনাম encryption |
+| Subnetting ও VLSM | **৮** | ৭ | /24-কে সমান ৪ ভাগ, host-চাহিদা অনুযায়ী VLSM |
+| Cloud Computing | **৯** | ৭ | ব্যাংকে service model-এর ব্যবহার, PaaS-এর উদাহরণ, Type 1 বনাম Type 2 hypervisor, storage ও VM-সংখ্যার হিসাব |
+| Generative AI ও AI | **৮** | ৫ | LLM কীভাবে কাজ করে, RAG ও vector database, Agentic AI ও MCP, NLP, ব্যাংকে AI-এর প্রভাব |
+| Capacity ও performance-এর হিসাব | **৮** | ৫ | দৈনিক storage, web app-এর server সংখ্যা, AMAT, Amdahl's law, satellite link-এর efficiency, 16-QAM-এর bit rate |
+| Software Engineering | **৮** | ৫ | maintenance-এর ৪ ধরন, online banking-এর use case diagram, class diagram, Waterfall বনাম Agile |
+| Linux ও system administration | **৬** | ৩ | chmod 750/755, chown, Active Directory |
+| Network troubleshooting দৃশ্যপট | **৫** | ৩ | শাখা থেকে central server-এ যাওয়া যায় না, 8.8.8.8 ping হয় কিন্তু নাম দিয়ে সাইট খোলে না, DHCP pool শেষ, broadcast storm ও STP |
+| Backup, RAID ও storage | **৪** | ৩ | ব্যাংকের backup কৌশল, RAID 0/1/5/10, HDD বনাম SSD, ACID-এর ব্যাংক দৃশ্যপট |
+| C প্রোগ্রাম লেখা | **৩** | ৩ | AP'26-এর লিখিত অংশে একটিও C প্রোগ্রাম আসেনি |
+
+*(কিছু প্রশ্ন একাধিক সারিতে পড়ে — যেমন cloud storage-এর হিসাব Cloud ও Capacity দুই সারিতেই গোনা।)*
+
+**যা দেখা গেল:**
+- **পুরোনো ভিত্তি টিকে আছে।** Subnetting/VLSM, OSI-র ৭ layer (৪টি পত্রে), SQL query (GROUP BY, বিভাগের গড়ের চেয়ে বেশি বেতন), ACID, OOP (overloading বনাম overriding), compiler বনাম interpreter (৩টি পত্রে) — পুরোনো ★★★★★ subtopic-গুলো লিখিতেও এসেছে। MCQ-র মতো "বড় topic পুরোপুরি বাদ" লিখিতে দেখা যায়নি।
+- **নতুন যা বাড়ছে:** ব্যাংকের বাস্তব দৃশ্যপট ("একটি ব্যাংকের শাখায় ... হলে কী করবেন"), security-র গভীর প্রশ্ন, Generative AI, cloud আর সংখ্যা দিয়ে capacity হিসাব।
+- **যা কমছে:** C প্রোগ্রাম লেখা — ১০টি পত্রে মাত্র ৩টি। ইতিহাসে এটা সবচেয়ে বড় subtopic, তাই বাদ দেবেন না; কিন্তু শুধু এর ভরসায় থাকাও ঠিক নয়।
+
+**এই হালনাগাদে যা বদলানো হলো:**
+1. নিচের Important topic টেবিলে যেসব সারিতে **২০২৬ ধারা** লেখা, সেগুলো নতুন যোগ হয়েছে; যে টপিকের স্টার বদলানো হয়েছে, তার **২০২৬ ধারা** সারিতে আগের স্টার লেখা আছে।
+2. Prediction অংশের শেষে **২০২৬-এর লিখিত ধারা থেকে অতিরিক্ত Prediction** টেবিল যোগ হয়েছে।
+3. পুরোনো সারি, স্টার ও প্রমাণ যেমন ছিল তেমনই আছে।
+
+**উত্তর কীভাবে লিখবেন:**
+- দৃশ্যপটের প্রশ্নে ধাপে ধাপে লিখুন: সমস্যা চিহ্নিত করা → সম্ভাব্য কারণ → সমাধান → ভবিষ্যতে প্রতিরোধ।
+- "পার্থক্য লিখুন" প্রশ্নে টেবিল দিন; হিসাবের প্রশ্নে আগে সূত্র লিখে তারপর ধাপগুলো দেখান।
+- সম্ভব হলে ব্যাংকের উদাহরণ টানুন (core banking, শাখা, ATM, online banking) — ২০২৬-এর প্রশ্নকর্তারা নিজেরাই প্রশ্নে এই প্রেক্ষাপট দিচ্ছেন।
+
+---
+
 ## Important topic
 
 | Topic | ★ | Subtopic | ★ | প্রমাণ |
@@ -112,6 +150,8 @@
 | | | PCM & Signal Processing | ★★ | (৬) |
 | | | Well-Known Port Numbers | ★★ | (৬) · ৩ পরীক্ষায় হুবহু |
 | | | Switching (circuit vs packet) · WAN (SONET/ATM/WDM) · Fragmentation · Satellite · CDMA · Line coding · ARP · VLAN · VRRP | ★★ | প্রত্যেকটি (১)–(৫) |
+| | | **২০২৬ ধারা:** Network troubleshooting দৃশ্যপট — শাখা থেকে central server-এ যাওয়া যায় না, 8.8.8.8 ping হয় কিন্তু নাম দিয়ে খোলে না, DHCP pool শেষ, broadcast storm ও STP | ★★★★ | AE'26 · ANE'26 ×২ · RAKUB'26 ×২ |
+| | | **২০২৬ ধারা:** Routing ও addressing-এর গভীর প্রশ্ন — OSPF LSA, BGP best path, longest prefix match, PAT, IPv6-এ NDP | ★★★ | ANE'26 ×৪ · RAKUB'26 ×২ |
 | **Database** | ★★★★★ | SQL Queries — GROUP BY aggregation, join, গড়ের বেশি, n-তম সর্বোচ্চ | ★★★★★ | **(৯৯)** · **SO'24 → '২৬** · **CTI'21** (leave count, HAVING ≥ ৫) · BB AP'23 |
 | | | Normalization & Database Design — ব্যাংক schema, 1NF→BCNF | ★★★★★ | **AD'25** · (২৩) |
 | | | Keys in DBMS — primary/candidate/super/foreign | ★★★★★ | (৩৪) · BB AP'16 |
@@ -126,6 +166,7 @@
 | | | PL/SQL & Database Triggers | ★★ | (৭) |
 | | | SQL Joins — left/right/full outer | ★★ | (৭) |
 | | | Distributed & Parallel DB · NoSQL · JDBC · Data types | ★★ | প্রত্যেকটি (২)–(৫) · BB AME'19 |
+| | | **২০২৬ ধারা:** ব্যাংকের দৃশ্যপটে ACID (debit হলো, credit হলো না) · full/incremental/differential backup ও ব্যাংকের কৌশল · WHERE বনাম HAVING | ★★★★ | AE'26 · AP'26 ×২ · RAKUB'26 |
 | **C Programming** | ★★★★★ | Basic Programs — prime, factorial, Fibonacci, series, pattern, array max | ★★★★★ | **(১৩৫) লিখিত অংশের সর্ববৃহৎ** · BB AP'23 · BB AP'16 · BB AP'19 · BB'20 · BB AD(ICT) 2025 (habib collection) |
 | | | Output Tracing & Control Flow | ★★★★ | (৫৭) · ২ পরীক্ষায় হুবহু |
 | | | Recursion & Functions — factorial, digit sum, call by value/reference | ★★★★ | (৩৯) · **BB Recruitment Test'20** · ২ পরীক্ষায় হুবহু |
@@ -145,6 +186,7 @@
 | | | Process Synchronization — semaphore, race condition, critical section | ★★★ | (৪) |
 | | | File Systems & Disk — inode, NTFS, I/O utilization | ★★ | (৭) |
 | | | Windows & System Administration — Active Directory, booting | ★★ | (৬) · BB AP'16 |
+| | | **২০২৬ ধারা:** Linux permission (chmod 750/755, chown) · "too many open files" · Active Directory · process বনাম thread | ★★★★ | ANE'26 ×৩ · RAKUB'26 ×৩ · AE'26 |
 | **Computer / Network Security** | ★★★★★ | Firewalls & Network Defense — **ব্যাংক সার্ভারের DMZ ডায়াগ্রাম** | ★★★★★ | **AD'25 + BB AP'19 — একই কাজ দুইবার** · (২২) |
 | | | Cryptography — hashing vs encryption, symmetric vs asymmetric, RSA, Caesar | ★★★★★ | **SO'24 → '২৬** · (৩১) |
 | | | Security Principles (CIA Triad) — আক্রমণের সাথে ম্যাপিং | ★★★★ | (৯) · **BB AP'23** |
@@ -156,6 +198,8 @@
 | | | Cyber Crime & Security — সাইবার আইন, threat/vulnerability/risk | ★★★ | (১০) |
 | | | VPN & Tunneling — site-to-site vs remote access, IPsec | ★★★ | (৭) |
 | | | Cryptography Scenarios · CII · Email security · Buffer overflow | ★★ | প্রত্যেকটি (১)–(৩) |
+| | | **২০২৬ ধারা:** ব্যাংকের নিরাপত্তা ঘটনা ও প্রতিরক্ষা — ransomware incident response, banking-এ MITM, ARP spoofing ও DAI, firewall বনাম IDS বনাম IPS, proxy firewall বনাম NGFW, VPN | ★★★★★ | AE'26 ×২ · ANE'26 ×৪ |
+| | | **২০২৬ ধারা:** SQL injection ও XSS প্রতিরোধসহ · hashing বনাম encryption · PKI ও digital certificate · MFA · authentication বনাম authorization | ★★★★★ | ২০২৬-এর ১০টি ব্যাংক লিখিত পত্রের প্রতিটিতে security এসেছে (মোট ২২টি) |
 | **Software Engineering** | ★★★★ | Software Testing & Evaluation — unit vs integration, black-box vs white-box, V&V | ★★★★★ | **SO'24 → '২৬** · (৪২) · **৫ পরীক্ষায় হুবহু** · BB AME'23 · BB AME'19 · BB'20 |
 | | | SDLC Phases & Models — waterfall vs agile, কোন মডেল কখন | ★★★★ | **(৪৮) সর্ববৃহৎ** |
 | | | UML Diagrams — class diagram, use case diagram | ★★★★ | (১৪) · **BB AP'23** |
@@ -165,6 +209,7 @@
 | | | Software Design Principles — coupling & cohesion | ★★★ | (৫) |
 | | | Software Project Management · Cost estimation (build vs buy) | ★★ | (১০)+(৪) |
 | | | DFD · Code smells · Open source · CI/CD · UI/UX | ★★ | প্রত্যেকটি (১)–(২) |
+| | | **২০২৬ ধারা:** Software maintenance-এর ৪ ধরন · online banking-এর use case diagram · class diagram · Waterfall-এর সীমাবদ্ধতা ও Agile · functional বনাম non-functional | ★★★★ | ২০২৬-এর ব্যাংক লিখিতে ৮টি, ৫টি পত্রে |
 | **DLD (ডিজিটাল লজিক)** | ★★★★ | Logic Gates & Universal Gates — **expression → truth table**, NAND/NOR universality | ★★★★★ | **AD'25** · **(৩৪) সর্ববৃহৎ** · BB AME'19 · BB AME'11 |
 | | | Karnaugh Map (K-Map) — minimal SOP, loop এঁকে | ★★★★★ | **SO'24 → '২৬** · (২৪) · ২টা instance ২ পরীক্ষায় |
 | | | Boolean Algebra & De Morgan's Theorem | ★★★★ | (১৯) |
@@ -183,6 +228,7 @@
 | | | Secondary Storage (HDD vs SSD) — disk capacity, transfer rate math | ★★★★ | (১০) · **CTI'21** (disk pack: capacity, formatted space, transfer rate) |
 | | | CPU Performance — clock cycle, MIPS, execution time | ★★★ | (৮) |
 | | | RISC vs CISC · Multi-core & hyper-threading | ★★★ | (৪)+(৫) |
+| | | **২০২৬ ধারা:** RAID 0/1/5/10 · core banking বনাম archive-এ HDD বনাম SSD · AMAT ও Amdahl's law-এর হিসাব · cache miss-এর ধরন | ★★★★ | ২০২৬-এর ব্যাংক লিখিতে ৮টি, ৬টি পত্রে |
 | **Algorithm** | ★★★★ | Heap & Priority Queue — **min/max heap নির্মাণ, heapify** | ★★★★★ | **AD'25** · (২)+(৮ data-structure-এ) |
 | | | Sorting Algorithms & Complexity — trace + best/worst টেবিল | ★★★★ | **(৪০) সর্ববৃহৎ** · **BB Recruitment Test'20** |
 | | | Searching Algorithms — binary search, কোনটা কখন | ★★★★ | (১৪) · **SO'24 → '২৬** |
@@ -213,6 +259,7 @@
 | | | Virtualization & Containers — VM vs container, hypervisor type 1/2, Docker/Kubernetes | ★★★★★ | (৯) · **BB AME'23** · অফিশিয়াল ২০২৬ সিলেবাসে স্বতন্ত্র টপিক |
 | | | Cloud Fundamentals — সংজ্ঞা, সুবিধা-অসুবিধা | ★★★ | (৭) |
 | | | Cluster/Grid/Distributed · Scalability · Edge computing · Cloud security | ★★ | প্রত্যেকটি (১)–(৪) |
+| | | **২০২৬ ধারা:** Cloud-এর সংজ্ঞা ও service model ব্যাংকের প্রেক্ষাপটে · PaaS-এর উদাহরণ · Type 1 বনাম Type 2 hypervisor · storage ও VM-সংখ্যার হিসাব · scalability | ★★★★★ | ২০২৬-এর ব্যাংক লিখিতে ৯টি, ৭টি পত্রে |
 | **Fintech, Payment Systems & CBDC** *(২০২৬ সিলেবাস)* | ★★★★★ | Central Bank Digital Currency (CBDC) — Retail vs Wholesale, Digital Taka, DLT vs centralized, প্রভাব | ★★★★★ | **অফিশিয়াল ২০২৬ সিলেবাসে সরাসরি যুক্ত** |
 | | | Payment Systems — RTGS, BEFTN, NPSB, Binimoy, SWIFT, ISO 20022, card & QR settlement | ★★★★★ | **অফিশিয়াল ২০২৬ সিলেবাসে সরাসরি যুক্ত** · SO'24 → '২৬ (NPSB) |
 | | | Fintech & Digital Banking — MFS, Open Banking, RegTech, API banking | ★★★★ | **অফিশিয়াল ২০২৬ সিলেবাসে সরাসরি যুক্ত** |
@@ -235,11 +282,12 @@
 | | | JavaScript & jQuery — validation, DOM, `$.ajax()` vs `$.get()` | ★★ | (১৬) |
 | | | Full Stack & Backend — three-tier architecture, framework | ★★ | (৮) · BB AME'19 |
 | | | CSS & Styling · Same-origin / CORS | ★★ | (৪)+(২) |
-| **AI & ML** | ★★★ | ML Paradigms — supervised vs unsupervised vs reinforcement | ★★★★ | (৬) · **৩ পরীক্ষায় হুবহু** |
+| **AI & ML** | ★★★★ | ML Paradigms — supervised vs unsupervised vs reinforcement | ★★★★ | (৬) · **৩ পরীক্ষায় হুবহু** |
 | | | Generative AI & LLM — ব্যাংকিংয়ে প্রয়োগ | ★★★★ | (৯) · **AD'25-এর ইংরেজি রচনার টপিকই ছিল ব্যাংকিং সাইবার-আক্রমণে AI** |
 | | | Deep Learning & Neural Networks — ANN/CNN/RNN, activation function | ★★★ | (৮) |
 | | | Model Evaluation — accuracy/precision/recall/F1, confusion matrix | ★★★ | (৬) · সমগোত্রীয় BPSC AD(ICT)'25 |
 | | | AI & Expert Systems · Decision tree · Search algorithms · Clustering | ★★ | প্রত্যেকটি (১)–(৯) |
+| | | **২০২৬ ধারা:** Generative AI ও LLM কীভাবে কাজ করে · RAG pipeline ও vector database · Agentic AI ও MCP · NLP · precision বনাম recall · ব্যাংকে AI-এর প্রভাব | ★★★★★ | ২০২৬-এর ব্যাংক লিখিতে ৮টি, ৫টি পত্রে · AP'26-এই ৪টি · টপিকের স্টার ★★★ থেকে ★★★★ করা হলো |
 | **Electrical & Electronics** | ★★★ | Transistors (BJT & FET) — cut-off/saturation/active region, JFET | ★★★★ | (৯) · **BB AME'23** |
 | | | Electrical Circuits & Protection — fuse/MCB/relay, Norton/Thevenin | ★★★ | (১৪) · **BB AME'17** (battery vs capacitor) |
 | | | Electrical Machines — alternator, induction motor, slip | ★★★ | (১) · **BB AME'19** |
@@ -391,6 +439,28 @@
 | ৭২ | **Data Centre ও Virtualization** — Tier I–IV (uptime/redundancy N+1, 2N), PUE, RPO vs RTO, DR/BCP; Type-1 vs Type-2 Hypervisor, VM vs Container (Docker/K8s) | অফিশিয়াল সিলেবাস (**Data Centre, Cloud Computing & Virtualization**) | ★★★★★ |
 | ৭৩ | **Client-Server Architecture & Web Programming** — 2-tier/3-tier/N-tier, Monolith vs Microservices, Load Balancer, Reverse Proxy, Stateless JWT vs Session | অফিশিয়াল সিলেবাস (**Client Server Architecture and Web Programming**) | ★★★★ |
 | ৭৪ | **Fundamentals of Statistics (১০ নম্বর)** — Mean/Median/Mode, Variance & SD, Correlation & Regression, Bayes' Theorem, Binomial/Normal Distribution, Hypothesis Testing | অফিশিয়াল সিলেবাসে **স্বতন্ত্র ১০ নম্বরের সেকশন** | ★★★★★ |
+
+### ২০২৬-এর লিখিত ধারা থেকে অতিরিক্ত Prediction (হালনাগাদ: ১৬ ডিসেম্বর ২০২৬)
+
+*(ভাণ্ডারের ২০২৬-এর ১০টি ব্যাংক ও আর্থিক প্রতিষ্ঠানের লিখিত পত্র থেকে; সংক্ষেপগুলোর অর্থ উপরের "২০২৬-এর লিখিত পরীক্ষাগুলো থেকে শিক্ষা" অংশে। আসল প্রশ্ন ও উত্তর `1. All-previous-year-answer/written-answers/`-এ আছে।)*
+
+| # | যা আসতে পারে | ২০২৬-এ কোথায় এসেছে | ★ |
+|---|---|---|---|
+| ন১ | **ব্যাংকে নিরাপত্তা ঘটনা সামলানো** — শাখায় ransomware হলে ধাপে ধাপে করণীয়; online banking-এ MITM কীভাবে হয় ও কীভাবে ঠেকাবেন; ARP spoofing ও Dynamic ARP Inspection | ANE'26 ×৩ | ★★★★★ |
+| ন২ | **Firewall বনাম IDS বনাম IPS; proxy firewall বনাম NGFW; VPN (site-to-site বনাম remote access)** | AE'26 ×২ · ANE'26 | ★★★★★ |
+| ন৩ | **SQL injection (লগইন query-তে input জোড়া লাগানো) ও XSS (reflected বনাম stored) — প্রতিরোধসহ** | AP'26 · OFF-জু'26 · RAKUB'26 · OFF-মে'26 | ★★★★★ |
+| ন৪ | **Hashing বনাম encryption বনাম digital signature; PKI, digital certificate ও CA-র কাজ** | SO-জু'26 · OFF-জা'26 · SO-মে'26 · OFF-মে'26 · AE'26 | ★★★★★ |
+| ন৫ | **MFA-র তিন ধরনের factor; authentication বনাম authorization; CIA triad; phishing-এর ধরন ও প্রতিরোধ** | OFF-মে'26 ×৩ · OFF-জা'26 | ★★★★ |
+| ন৬ | **Subnetting ও VLSM** — /24-কে সমান ৪ ভাগ করে network, broadcast, mask ও usable range; host-চাহিদা ধরে VLSM | ৭টি পত্রে ৮টি | ★★★★★ |
+| ন৭ | **Network troubleshooting দৃশ্যপট** — শাখা থেকে central server-এ যাওয়া যায় না; 8.8.8.8 ping হয় কিন্তু নাম দিয়ে সাইট খোলে না; অতিথি device-এ DHCP pool শেষ; LAN-এ broadcast storm ও STP | AE'26 · ANE'26 ×২ · RAKUB'26 ×২ | ★★★★ |
+| ন৮ | **Generative AI** — LLM কীভাবে কাজ করে; RAG pipeline ও vector database; Agentic AI, MCP ও chatbot-এর পার্থক্য; NLP; ব্যাংকে AI-এর প্রভাব | AP'26 ×৪ · AE'26 · SO-জু'26 | ★★★★★ |
+| ন৯ | **Cloud** — সংজ্ঞা ও service model ব্যাংকের প্রেক্ষাপটে; কোড-ই শুধু লিখবে এমন startup-এর জন্য PaaS; Type 1 বনাম Type 2 hypervisor; traffic বাড়লে cloud ছাড়া কী সমস্যা | AE'26 ×২ · SO-জু'26 · ICB'26 · OFF-মে'26 · SO-মে'26 · OFF-জা'26 | ★★★★ |
+| ন১০ | **Capacity ও performance-এর হিসাব** — দৈনিক request থেকে storage; একটি server-এ কয়টি VM; peak-এ কয়টি app server; AMAT; Amdahl's law; satellite link-এর efficiency; 16-QAM-এর bit rate | AE'26 · OFF-জু'26 · AP'26 ×২ · RAKUB'26 ×৩ | ★★★★ |
+| ন১১ | **Linux permission ও admin** — chmod 750 / 755-এর অর্থ; rwx r-x --- দেওয়ার কমান্ড; chown root:admin; "too many open files"-এর কারণ; Active Directory ব্যাংকে কীভাবে কাজ করে | ANE'26 ×৩ · RAKUB'26 ×২ · AE'26 | ★★★★ |
+| ন১২ | **Backup ও storage** — full/incremental/differential ও ব্যাংকের জন্য কৌশল; RAID 0/1/5/10; core banking বনাম ১০ বছরের archive-এ HDD বনাম SSD; debit হলো কিন্তু credit হলো না → কোন ACID ভাঙল | AP'26 · AE'26 ×২ · OFF-মে'26 | ★★★★ |
+| ন১৩ | **Software Engineering** — maintenance-এর ৪ ধরন (corrective, adaptive, perfective, preventive); online banking-এর use case diagram; e-commerce-এর class diagram; Waterfall-এর সীমাবদ্ধতা ও Agile; functional বনাম non-functional requirement; unit বনাম integration testing | AE'26 · OFF-মে'26 ×২ · SO-জু'26 ×২ · OFF-জা'26 ×২ · OFF-জু'26 | ★★★★ |
+| ন১৪ | **Routing ও addressing (network পদে বেশি)** — OSPF-এ LSA ও Dijkstra; BGP best path; longest prefix match; PAT; IPv4 বনাম IPv6 ও NDP | ANE'26 ×৪ · RAKUB'26 ×২ | ★★★ |
+| ন১৫ | **BIOS বনাম UEFI ও কম্পিউটার boot না হলে troubleshooting** | AE'26 | ★★★ |
 
 ---
 
