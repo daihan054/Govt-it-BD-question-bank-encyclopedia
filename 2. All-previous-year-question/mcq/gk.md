@@ -2281,10 +2281,10 @@
    ঘ. উপরের সবগুলি
 
 6. **পরম শূন্য তাপমাত্রা কোনটি?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 48 (ET: BUET)]*
-   ক. ২৭৩° সেন্টিগ্রেড
-   খ. -২৭৩° ফারেনহাইট
-   গ. ০° সেন্টিগ্রেড
-   ঘ. ০ কেলভিন
+   ক. ২৭৩± সেন্টিগ্রেড
+   খ. -২৭৩± ফারেনহাইট
+   গ. ০± সেন্টিগ্রেড
+   ঘ. ০± কেলভিন
 
 7. **বাতাসের আর্দ্রতা মাপার যন্ত্রের নাম কী?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 48 (ET: BUET)]*
    ক. মাইক্রোমিটার
@@ -2898,10 +2898,10 @@
    ঘ. Only
 
 **পরম শূন্য তাপমাত্রা কোনটি?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 48 (ET: BUET)]*
-   ক. ২৭৩° সেন্টিগ্রেড
-   খ. -২৭৩° ফারেনহাইট
-   গ. ০° সেন্টিগ্রেড
-   ঘ. ০ কেলভিন
+   ক. ২৭৩± সেন্টিগ্রেড
+   খ. -২৭৩± ফারেনহাইট
+   গ. ০± সেন্টিগ্রেড
+   ঘ. ০± কেলভিন
 
 **বাতাসের আর্দ্রতা মাপার যন্ত্রের নাম কী?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 48 (ET: BUET)]*
    ক. মাইক্রোমিটার
