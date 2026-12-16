@@ -1,3 +1,10 @@
+# MAIN PRINCIPLE (overrides every other rule): MCQ questions and options are never changed
+MCQ question and option text stays exactly as it is. This covers the question line, every option line and the `answer:` line, in `1. All-previous-year-answer`, `2. All-previous-year-question` and every other folder.
+- Never edit, retype, reformat, translate, renumber, re-digit or "fix" them, even when they hold an obvious misprint (for example `০± কেলভিন`, broken LaTeX, wrong digits, odd spacing). They must stay byte-identical to how they were printed.
+- Only the explanation body (the lines between `<blockquote>` and `</blockquote>` inside `<details><summary><b>Explanation</b></summary>`) may be edited. If a question or option has a misprint, mention it inside the explanation and leave the question and options untouched.
+- Before every commit, diff everything outside the explanation bodies against the previous version. If any question, option or `answer:` line changed, restore it before committing.
+- An AI agent that changes MCQ questions or options has failed the task, whatever the reason.
+
 # Rule 1 (formatting)
 written-answer er md file e formatting nicher rules follow korbe:
 1) md file er topic hobe heading1 (#) , topic er niche subtopic hobe heading2 (##), subtopic er niche question hobe heading 3 (###). Question er leading and traling e bold korar jonno j asterick (**) ase shegula shorate hobe. Question er style hobe heading style jeta bollam.
