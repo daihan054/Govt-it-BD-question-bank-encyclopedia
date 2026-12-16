@@ -7001,35 +7001,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 5001.** 201 trees on 2 km leave 200 equal gaps of 10 m each. A 50 km road at 10 m gaps has 5000 gaps, which need 5000 + 1 = **5001** trees.
+   **সঠিক উত্তর: (d) ৫০০১।** ২ কিমি রাস্তায় ২০১টি গাছ মানে ২০০টি সমান ফাঁক, প্রতিটি ১০ মিটারের। ৫০ কিমি রাস্তায় ১০ মিটার পরপর ফাঁক হবে ৫০০০টি, আর গাছ লাগবে ফাঁকের চেয়ে একটি বেশি, অর্থাৎ 5000 + 1 = **৫০০১**টি।
 
-   **Why it is right:** When trees are planted along a straight road with a tree at **both ends**, the number of trees is always one more than the number of gaps (think of fence posts).
+   **কেন এটিই সঠিক:** সোজা রাস্তার **দুই মাথাতেই** গাছ থাকলে গাছের সংখ্যা সবসময় ফাঁকের সংখ্যার চেয়ে ১ বেশি হয় (বেড়ার খুঁটির কথা ভাবুন)।
 
-   **Working:**
+   **সমাধান:**
 
-   - 2 km = 2000 m.
-   - Trees = 201 → gaps = 201 − 1 = 200.
-   - Distance between two trees = 2000 ÷ 200 = 10 m.
-   - 50 km = 50,000 m → gaps = 50,000 ÷ 10 = 5000.
-   - Trees = 5000 + 1 = **5001**.
+   - ২ কিমি = 2000 মিটার।
+   - গাছ ২০১টি → ফাঁক = 201 − 1 = ২০০টি।
+   - পাশাপাশি দুটি গাছের দূরত্ব = 2000 ÷ 200 = ১০ মিটার।
+   - ৫০ কিমি = 50,000 মিটার → ফাঁক = 50,000 ÷ 10 = ৫০০০টি।
+   - গাছ = 5000 + 1 = **৫০০১**টি।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) 501 → this would be a 5 km road.
-   - (b) 1000 → no meaning here; it ignores the 10 m gap.
-   - (c) 5000 → counts only the gaps and forgets the extra tree at the end.
+   - (a) ৫০১ → এতগুলো গাছ লাগে মাত্র ৫ কিমি রাস্তায়।
+   - (b) ১০০০ → এর কোনো যৌক্তিক ভিত্তি নেই; ১০ মিটার ফাঁকের হিসাবটাই এখানে উপেক্ষা করা হয়েছে।
+   - (c) ৫০০০ → এটি কেবল ফাঁকের সংখ্যা; শেষ মাথার বাড়তি গাছটি বাদ পড়ে গেছে।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Situation | Number of objects |
+   | পরিস্থিতি | বস্তুর সংখ্যা |
    |---|---|
-   | Straight line, objects at both ends | gaps + 1 |
-   | Straight line, object at one end only | gaps |
-   | Straight line, no object at the ends | gaps − 1 |
-   | Closed loop (circle, boundary of a field) | gaps |
+   | সোজা রেখা, দুই মাথাতেই বস্তু আছে | ফাঁক + 1 |
+   | সোজা রেখা, কেবল এক মাথায় বস্তু আছে | ফাঁক |
+   | সোজা রেখা, কোনো মাথাতেই বস্তু নেই | ফাঁক − 1 |
+   | বদ্ধ পথ (বৃত্ত, মাঠের চারপাশের সীমানা) | ফাঁক |
 
-   - Gap length = total length ÷ (number of objects − 1) for a straight line with both ends planted.
-   - If trees are on **both sides** of the road, double the one-side count.
+   - সোজা রাস্তার দুই মাথাতেই গাছ থাকলে প্রতিটি ফাঁকের দৈর্ঘ্য = মোট দৈর্ঘ্য ÷ (বস্তুর সংখ্যা − 1)।
+   - রাস্তার **দুই পাশেই** গাছ লাগানো হলে এক পাশের হিসাবকে দ্বিগুণ করুন।
 
    </blockquote>
    </details>
@@ -7046,25 +7046,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 99.** 99 = 9 × 11 (= $3^2 \times 11$), so it has divisors other than 1 and itself; it is a *composite* number, not a prime.
+   **সঠিক উত্তর: (c) ৯৯।** 99 = 9 × 11 (= $3^2 \times 11$), অর্থাৎ ১ ও ৯৯ ছাড়াও এর আরও উৎপাদক আছে। তাই এটি মৌলিক নয়, একটি *যৌগিক* সংখ্যা।
 
-   **Why it is right:** A *prime number* has exactly two divisors: 1 and itself. To test a number, try dividing it by the primes up to its square root.
+   **কেন এটিই সঠিক:** *মৌলিক সংখ্যার* ঠিক দুটি উৎপাদক থাকে: ১ এবং সংখ্যাটি নিজে। কোনো সংখ্যা মৌলিক কি না তা যাচাই করতে তার বর্গমূল পর্যন্ত মৌলিক সংখ্যাগুলো দিয়ে ভাগ করে দেখুন।
 
-   - 99: digit sum 9 + 9 = 18 is divisible by 3 (and 9), so 99 is divisible by 3. Not prime.
+   - ৯৯: অঙ্কগুলোর যোগফল 9 + 9 = 18, যা ৩ (এবং ৯) দিয়ে বিভাজ্য। তাই ৯৯ সংখ্যাটিও ৩ দিয়ে বিভাজ্য, মৌলিক নয়।
 
-   **Why the other options are wrong (they are prime):**
+   **বাকি অপশনগুলো কেন ভুল (এগুলো মৌলিক):**
 
-   - (a) 2 — the only even prime number.
-   - (b) 7 — divisible only by 1 and 7.
-   - (d) 181 — $\sqrt{181} \approx 13.4$; it is not divisible by 2, 3, 5, 7, 11 or 13, so it is prime.
+   - (a) ২ — একমাত্র জোড় মৌলিক সংখ্যা।
+   - (b) ৭ — কেবল ১ ও ৭ দিয়েই বিভাজ্য।
+   - (d) ১৮১ — $\sqrt{181} \approx 13.4$; ২, ৩, ৫, ৭, ১১ বা ১৩ কোনোটি দিয়েই এটি বিভাজ্য নয়, তাই এটি মৌলিক।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - 1 is neither prime nor composite.
-   - 2 is the smallest prime and the only even prime.
-   - There are 25 primes below 100 (4 below 10).
-   - Divisibility tests: by 3 → digit sum divisible by 3; by 9 → digit sum divisible by 9; by 11 → difference of alternate digit sums is 0 or a multiple of 11.
-   - Common "looks prime but is not": 51 (3 × 17), 57 (3 × 19), 91 (7 × 13), 87 (3 × 29).
+   - ১ মৌলিকও নয়, যৌগিকও নয়।
+   - ২ হলো ক্ষুদ্রতম এবং একমাত্র জোড় মৌলিক সংখ্যা।
+   - ১০০-এর নিচে মৌলিক সংখ্যা ২৫টি (১০-এর নিচে ৪টি)।
+   - বিভাজ্যতার নিয়ম: ৩ দিয়ে → অঙ্কগুলোর যোগফল ৩ দিয়ে বিভাজ্য; ৯ দিয়ে → অঙ্কগুলোর যোগফল ৯ দিয়ে বিভাজ্য; ১১ দিয়ে → একান্তর অঙ্কগুলোর যোগফলের পার্থক্য ০ অথবা ১১-এর গুণিতক।
+   - দেখতে মৌলিক মনে হয় কিন্তু আসলে মৌলিক নয়: 51 (3 × 17), 57 (3 × 19), 91 (7 × 13), 87 (3 × 29)।
 
    </blockquote>
    </details>
@@ -7081,26 +7081,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 23.** From the second sentence $b = 3 \times 2 + 1 = 7$, and from the first $a = 3 \times 7 + 2 = 23$.
+   **সঠিক উত্তর: (c) ২৩।** দ্বিতীয় বাক্য থেকে পাই $b = 3 \times 2 + 1 = 7$, আর প্রথম বাক্য থেকে $a = 3 \times 7 + 2 = 23$।
 
-   **Why it is right:** Division rule: **Dividend = Divisor × Quotient + Remainder.** Here "result" means the quotient.
+   **কেন এটিই সঠিক:** ভাগের মূল সূত্র: **ভাজ্য = ভাজক × ভাগফল + ভাগশেষ।** প্রশ্নে "result" বলতে ভাগফল বোঝানো হয়েছে।
 
-   - "3 divides $b$ with a result of 2 and a remainder of 1" → $b = 3 \times 2 + 1 = 7$.
-   - "3 divides $a$ with a result of $b$ and a remainder of 2" → $a = 3 \times b + 2 = 3 \times 7 + 2 = 23$.
-   - Check: 23 ÷ 3 = 7 remainder 2, and 7 ÷ 3 = 2 remainder 1. Both match.
+   - "৩ দিয়ে $b$-কে ভাগ করলে ভাগফল ২, ভাগশেষ ১" → $b = 3 \times 2 + 1 = 7$।
+   - "৩ দিয়ে $a$-কে ভাগ করলে ভাগফল $b$, ভাগশেষ ২" → $a = 3 \times b + 2 = 3 \times 7 + 2 = 23$।
+   - যাচাই: 23 ÷ 3 করলে ভাগফল ৭, ভাগশেষ ২; আবার 7 ÷ 3 করলে ভাগফল ২, ভাগশেষ ১। দুটিই মিলে যায়।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) 13 → 13 ÷ 3 = 4 remainder 1 (remainder must be 2).
-   - (b) 17 → 17 ÷ 3 = 5 remainder 2, but then $b = 5$, and 5 ÷ 3 = 1 remainder 2, not 2 remainder 1.
-   - (d) 21 → divisible by 3, remainder 0.
+   - (a) ১৩ → 13 ÷ 3 করলে ভাগফল ৪, ভাগশেষ ১ (অথচ ভাগশেষ ২ হওয়ার কথা)।
+   - (b) ১৭ → 17 ÷ 3 করলে ভাগফল ৫, ভাগশেষ ২; কিন্তু তাহলে $b = 5$, আর 5 ÷ 3 করলে ভাগফল ১, ভাগশেষ ২ — ভাগফল ২ ও ভাগশেষ ১ নয়।
+   - (d) ২১ → ৩ দিয়ে নিঃশেষে বিভাজ্য, ভাগশেষ ০।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - Dividend = Divisor × Quotient + Remainder.
-   - The remainder is always smaller than the divisor.
-   - For chained divisions, solve from the **last** (innermost) step backwards.
-   - Shortcut: $a = 3(3 \times 2 + 1) + 2 = 9 \times 2 + 3 \times 1 + 2 = 23$.
+   - ভাজ্য = ভাজক × ভাগফল + ভাগশেষ।
+   - ভাগশেষ সবসময় ভাজকের চেয়ে ছোট হয়।
+   - পরপর কয়েকটি ভাগের প্রশ্নে **শেষ** (সবচেয়ে ভেতরের) ধাপ থেকে পেছনের দিকে সমাধান করুন।
+   - শর্টকাট: $a = 3(3 \times 2 + 1) + 2 = 9 \times 2 + 3 \times 1 + 2 = 23$।
 
    </blockquote>
    </details>
@@ -7117,29 +7117,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) 82.** The integers from −40 to 40 cancel out to a sum of 0, so we need one more integer, 41, to make the sum 41. That is −40 to 41, which is 82 numbers.
+   **সঠিক উত্তর: (ঘ) ৮২।** −৪০ থেকে ৪০ পর্যন্ত পূর্ণসংখ্যাগুলো পরস্পর কাটাকাটি হয়ে যোগফল দাঁড়ায় ০। যোগফল ৪১ করতে হলে আরও একটি পূর্ণসংখ্যা, ৪১, লাগবে। অর্থাৎ সংখ্যাগুলো −৪০ থেকে ৪১ পর্যন্ত, মোট ৮২টি।
 
-   **Why it is right:** *Consecutive integers* are integers that follow one after another, like −2, −1, 0, 1, 2. Here the smallest is −40.
+   **কেন এটিই সঠিক:** *ক্রমিক পূর্ণসংখ্যা* হলো একটির পর একটি আসা পূর্ণসংখ্যা, যেমন −2, −1, 0, 1, 2। এখানে সবচেয়ে ছোটটি −৪০।
 
-   - Pair them up: (−40 + 40) = 0, (−39 + 39) = 0, …, (−1 + 1) = 0, and 0 itself. So −40 + … + 40 = 0.
-   - Adding the next integer, 41, makes the sum exactly 41.
-   - So the list is −40, −39, …, 40, 41.
-   - Number of terms = last − first + 1 = 41 − (−40) + 1 = 82.
+   - জোড়ায় জোড়ায় সাজান: (−40 + 40) = 0, (−39 + 39) = 0, …, (−1 + 1) = 0, আর মাঝখানে ০ নিজে। তাই −40 + … + 40 = 0।
+   - এর পরের পূর্ণসংখ্যা ৪১ যোগ করলে যোগফল ঠিক ৪১ হয়।
+   - সুতরাং তালিকাটি হলো −40, −39, …, 40, 41।
+   - পদসংখ্যা = শেষ পদ − প্রথম পদ + 1 = 41 − (−40) + 1 = ৮২।
 
-   Check with the AP sum formula: $S = \frac{n}{2}(\text{first} + \text{last}) = \frac{82}{2}(-40 + 41) = 41 \times 1 = 41$. Correct.
+   সমান্তর ধারার যোগফলের সূত্রে যাচাই: $S = \frac{n}{2}(\text{প্রথম পদ} + \text{শেষ পদ}) = \frac{82}{2}(-40 + 41) = 41 \times 1 = 41$। মিলে গেছে।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (ক) 40 → −40 to −1, sum = −820.
-   - (খ) 41 → −40 to 0, sum = −820.
-   - (গ) 81 → −40 to 40, sum = 0 (forgets the term 41).
+   - (ক) ৪০ → −৪০ থেকে −১ পর্যন্ত, যোগফল = −৮২০।
+   - (খ) ৪১ → −৪০ থেকে ০ পর্যন্ত, যোগফল = −৮২০।
+   - (গ) ৮১ → −৪০ থেকে ৪০ পর্যন্ত, যোগফল = ০ (৪১ পদটি বাদ পড়েছে)।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - Number of integers from $a$ to $b$ (both included) = $b - a + 1$.
-   - Sum of consecutive integers = $\frac{n}{2}(\text{first} + \text{last})$.
-   - Symmetric negative and positive numbers cancel: $-k + \dots + k = 0$.
-   - Common trap: forgetting to count 0 when the range crosses zero.
+   - $a$ থেকে $b$ পর্যন্ত (দুটিসহ) পূর্ণসংখ্যা আছে $b - a + 1$টি।
+   - ক্রমিক পূর্ণসংখ্যার যোগফল = $\frac{n}{2}(\text{প্রথম পদ} + \text{শেষ পদ})$।
+   - সমান মানের ঋণাত্মক ও ধনাত্মক সংখ্যা পরস্পর কাটাকাটি যায়: $-k + \dots + k = 0$।
+   - সাধারণ ফাঁদ: সীমাটি শূন্য পার হলে ০-কে গুনতে ভুলে যাওয়া।
 
    </blockquote>
    </details>
@@ -7156,31 +7156,31 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 141.** The gaps between the terms are 4, 9, 16, 25, 36 — the perfect squares $2^2, 3^2, 4^2, 5^2, 6^2$. The next gap is $7^2 = 49$, so the next term is 92 + 49 = **141**.
+   **সঠিক উত্তর: (c) ১৪১।** পদগুলোর পার্থক্য ৪, ৯, ১৬, ২৫, ৩৬ — এগুলো পূর্ণবর্গ সংখ্যা $2^2, 3^2, 4^2, 5^2, 6^2$। পরের পার্থক্য $7^2 = 49$, তাই পরের পদ 92 + 49 = **১৪১**।
 
-   **Working:**
+   **সমাধান:**
 
-   | Step | Difference |
+   | ধাপ | পার্থক্য |
    |---|---|
    | 6 − 2 | 4 = $2^2$ |
    | 15 − 6 | 9 = $3^2$ |
    | 31 − 15 | 16 = $4^2$ |
    | 56 − 31 | 25 = $5^2$ |
    | 92 − 56 | 36 = $6^2$ |
-   | next − 92 | 49 = $7^2$ → next = 141 |
+   | পরের পদ − 92 | 49 = $7^2$ → পরের পদ = 141 |
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) 128 → gap 36 again; the gaps must keep growing.
-   - (b) 135 → gap 43, not a square.
-   - (d) 148 → gap 56, not a square.
+   - (a) ১২৮ → পার্থক্য আবার ৩৬; অথচ পার্থক্য ক্রমাগত বাড়ার কথা।
+   - (b) ১৩৫ → পার্থক্য ৪৩, যা পূর্ণবর্গ নয়।
+   - (d) ১৪৮ → পার্থক্য ৫৬, যা পূর্ণবর্গ নয়।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - First step for any number series: **write the differences**. If they are not constant, look at the differences of the differences, or check for squares, cubes, primes or doubling.
-   - Squares to know: 1, 4, 9, 16, 25, 36, 49, 64, 81, 100.
-   - Cubes to know: 1, 8, 27, 64, 125, 216.
-   - Gaps of squares → second differences are odd numbers 5, 7, 9, 11, 13 (here 9−4 = 5, 16−9 = 7, …), a quick double check.
+   - যেকোনো সংখ্যা-ধারার প্রথম কাজ: **পার্থক্যগুলো লিখে ফেলুন**। পার্থক্য ধ্রুব না হলে পার্থক্যের পার্থক্য দেখুন, অথবা বর্গ, ঘন, মৌলিক সংখ্যা বা দ্বিগুণ হওয়ার ধরন খুঁজুন।
+   - যে বর্গগুলো মুখস্থ রাখবেন: ১, ৪, ৯, ১৬, ২৫, ৩৬, ৪৯, ৬৪, ৮১, ১০০।
+   - যে ঘনগুলো মুখস্থ রাখবেন: ১, ৮, ২৭, ৬৪, ১২৫, ২১৬।
+   - পার্থক্যগুলো বর্গ সংখ্যা হলে দ্বিতীয় পার্থক্যগুলো হয় বিজোড় সংখ্যা ৫, ৭, ৯, ১১, ১৩ (এখানে 9 − 4 = 5, 16 − 9 = 7, …) — দ্রুত দ্বিতীয়বার যাচাইয়ের ভালো উপায়।
 
    </blockquote>
    </details>
@@ -7197,33 +7197,33 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 121.** 1, 3, 5, …, 21 are the first 11 odd numbers, and the sum of the first $n$ odd numbers is $n^2$, so the sum is $11^2 = 121$.
+   **সঠিক উত্তর: (d) ১২১।** 1, 3, 5, …, 21 হলো প্রথম ১১টি বিজোড় সংখ্যা। প্রথম $n$টি বিজোড় সংখ্যার যোগফল $n^2$, তাই যোগফল $11^2 = 121$।
 
-   **Why it is right:**
+   **কেন এটিই সঠিক:**
 
-   - Count the terms: $n = \frac{21 + 1}{2} = 11$ (or $\frac{21 - 1}{2} + 1 = 11$, since the common difference is 2).
-   - Sum of the first $n$ odd numbers = $n^2$ → $11^2 = 121$.
-   - Check with the AP formula: $S = \frac{n}{2}(\text{first} + \text{last}) = \frac{11}{2}(1 + 21) = 11 \times 11 = 121$.
+   - পদসংখ্যা গুনুন: $n = \frac{21 + 1}{2} = 11$ (অথবা সাধারণ অন্তর ২ বলে $\frac{21 - 1}{2} + 1 = 11$)।
+   - প্রথম $n$টি বিজোড় সংখ্যার যোগফল = $n^2$ → $11^2 = 121$।
+   - সমান্তর ধারার সূত্রে যাচাই: $S = \frac{n}{2}(\text{প্রথম পদ} + \text{শেষ পদ}) = \frac{11}{2}(1 + 21) = 11 \times 11 = 121$।
 
-   Why $n^2$? 1 = 1, 1 + 3 = 4, 1 + 3 + 5 = 9, 1 + 3 + 5 + 7 = 16 — each new odd number turns one square into the next bigger square.
+   $n^2$ কেন? 1 = 1, 1 + 3 = 4, 1 + 3 + 5 = 9, 1 + 3 + 5 + 7 = 16 — প্রতিবার একটি নতুন বিজোড় সংখ্যা যোগ করলে একটি বর্গ সংখ্যা তার পরের বড় বর্গ সংখ্যায় পরিণত হয়।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) 81 = $9^2$ → only up to 17.
-   - (b) 100 = $10^2$ → only up to 19.
-   - (c) 110 → this is the sum of the first 10 **even** numbers (2 + 4 + … + 20 = $10 \times 11$).
+   - (a) 81 = $9^2$ → কেবল ১৭ পর্যন্ত যোগ করলে এটি আসে।
+   - (b) 100 = $10^2$ → কেবল ১৯ পর্যন্ত যোগ করলে এটি আসে।
+   - (c) ১১০ → এটি প্রথম ১০টি **জোড়** সংখ্যার যোগফল (2 + 4 + … + 20 = $10 \times 11$)।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Series | Sum |
+   | ধারা | যোগফল |
    |---|---|
    | 1 + 2 + … + n | $\frac{n(n+1)}{2}$ |
-   | 1 + 3 + 5 + … (n odd terms) | $n^2$ |
-   | 2 + 4 + 6 + … (n even terms) | $n(n+1)$ |
+   | 1 + 3 + 5 + … (nটি বিজোড় পদ) | $n^2$ |
+   | 2 + 4 + 6 + … (nটি জোড় পদ) | $n(n+1)$ |
    | $1^2 + 2^2 + … + n^2$ | $\frac{n(n+1)(2n+1)}{6}$ |
    | $1^3 + 2^3 + … + n^3$ | $\left[\frac{n(n+1)}{2}\right]^2$ |
 
-   - Number of odd numbers from 1 to an odd number $L$ = $\frac{L + 1}{2}$.
+   - ১ থেকে কোনো বিজোড় সংখ্যা $L$ পর্যন্ত বিজোড় সংখ্যা আছে $\frac{L + 1}{2}$টি।
 
    </blockquote>
    </details>
@@ -7240,28 +7240,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 95.** Each term is the previous term doubled plus 1: 47 × 2 + 1 = **95**.
+   **সঠিক উত্তর: (c) ৯৫।** প্রতিটি পদ আগের পদের দ্বিগুণের চেয়ে ১ বেশি: 47 × 2 + 1 = **৯৫**।
 
-   **Working:**
+   **সমাধান:**
 
    - 5 × 2 + 1 = 11
    - 11 × 2 + 1 = 23
    - 23 × 2 + 1 = 47
    - 47 × 2 + 1 = 95
 
-   Another way to see it: the differences are 6, 12, 24 — each one doubles — so the next difference is 48, and 47 + 48 = 95. Both methods give the same answer, which is a good check.
+   অন্যভাবেও দেখা যায়: পার্থক্যগুলো ৬, ১২, ২৪ — প্রতিবার দ্বিগুণ হচ্ছে। তাই পরের পার্থক্য ৪৮, আর 47 + 48 = 95। দুই পদ্ধতিতেই একই উত্তর আসছে, যা নিজেই একটি ভালো যাচাই।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) 91 → difference 44, does not continue 6, 12, 24.
-   - (b) 93 → 47 × 2 − 1; uses the wrong sign.
-   - (d) 97 → 47 × 2 + 3; adds the wrong number.
+   - (a) ৯১ → পার্থক্য ৪৪, যা ৬, ১২, ২৪-এর ধারা মেনে চলে না।
+   - (b) ৯৩ → 47 × 2 − 1; চিহ্ন ভুল।
+   - (d) ৯৭ → 47 × 2 + 3; ভুল সংখ্যা যোগ করা হয়েছে।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - If the terms roughly double each time, test the pattern $\times 2 \pm k$.
-   - If the differences themselves form a doubling series (6, 12, 24, 48), the rule is "× 2 + constant".
-   - Related patterns: × 2 − 1 (3, 5, 9, 17, 33), × 3 + 1 (1, 4, 13, 40), $n^2 + 1$ (2, 5, 10, 17).
+   - পদগুলো মোটামুটি প্রতিবার দ্বিগুণ হলে $\times 2 \pm k$ ধরনটি পরীক্ষা করুন।
+   - পার্থক্যগুলো নিজেরাই দ্বিগুণ হতে থাকলে (৬, ১২, ২৪, ৪৮) নিয়মটি হলো "× 2 + ধ্রুবক"।
+   - কাছাকাছি ধরনের আরও কিছু নিয়ম: × 2 − 1 (3, 5, 9, 17, 33), × 3 + 1 (1, 4, 13, 40), $n^2 + 1$ (2, 5, 10, 17)।
 
    </blockquote>
    </details>
@@ -7278,33 +7278,33 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 15.** In a 3 × 3 magic square that uses the numbers 1 to 9, every row, every column and both diagonals add up to the same number, called the *magic constant*, and it equals 15.
+   **সঠিক উত্তর: (b) ১৫।** ১ থেকে ৯ পর্যন্ত সংখ্যা দিয়ে তৈরি ৩ × ৩ ম্যাজিক বর্গে প্রতিটি সারি, প্রতিটি কলাম এবং দুটি কর্ণের যোগফল একই হয়। এই সংখ্যাটিকে বলে *ম্যাজিক সংখ্যা* (magic constant), আর এর মান ১৫।
 
-   **Why it is right:** A *magic square* of order $n$ is an $n \times n$ grid filled with the numbers 1 to $n^2$ so that every row, column and main diagonal has the same sum.
+   **কেন এটিই সঠিক:** $n$ ক্রমের *ম্যাজিক বর্গ* হলো একটি $n \times n$ ছক, যা ১ থেকে $n^2$ পর্যন্ত সংখ্যা দিয়ে এমনভাবে পূরণ করা হয় যে প্রতিটি সারি, কলাম ও প্রধান কর্ণের যোগফল সমান হয়।
 
-   - Total of all numbers 1 to 9 = $\frac{9 \times 10}{2} = 45$.
-   - These 45 are split equally over 3 rows, so each row sums to $45 \div 3 = 15$.
-   - General formula: $M = \frac{n(n^2 + 1)}{2}$ → for $n = 3$: $\frac{3 \times 10}{2} = 15$.
+   - ১ থেকে ৯ পর্যন্ত সব সংখ্যার যোগফল = $\frac{9 \times 10}{2} = 45$।
+   - এই ৪৫ তিনটি সারিতে সমানভাবে ভাগ হয়, তাই প্রতিটি সারির যোগফল $45 \div 3 = 15$।
+   - সাধারণ সূত্র: $M = \frac{n(n^2 + 1)}{2}$ → $n = 3$ হলে $\frac{3 \times 10}{2} = 15$।
 
    ![A 3 by 3 magic square with rows 2 7 6, 9 5 1 and 4 3 8, where every row, column and diagonal adds up to 15](images/math-magic-square-3x3-constant-15.svg)
-   *Figure: The 3×3 magic square (Lo Shu square) with magic constant 15. Source: Wikimedia Commons.*
+   *চিত্র: ম্যাজিক সংখ্যা ১৫ বিশিষ্ট ৩×৩ ম্যাজিক বর্গ (Lo Shu square)। সূত্র: Wikimedia Commons।*
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) 12 — too small; 3 rows × 12 = 36, not 45.
-   - (c) 16 — 3 × 16 = 48, more than 45.
-   - (d) 34 — this is the magic constant of a **4 × 4** magic square.
+   - (a) ১২ — খুব ছোট; ৩টি সারি × ১২ = ৩৬, ৪৫ নয়।
+   - (c) ১৬ — 3 × 16 = 48, যা ৪৫-এর চেয়ে বেশি।
+   - (d) ৩৪ — এটি **৪ × ৪** ম্যাজিক বর্গের ম্যাজিক সংখ্যা।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Order $n$ | Magic constant $\frac{n(n^2+1)}{2}$ |
+   | ক্রম $n$ | ম্যাজিক সংখ্যা $\frac{n(n^2+1)}{2}$ |
    |---|---|
    | 3 | 15 |
    | 4 | 34 |
    | 5 | 65 |
    | 6 | 111 |
 
-   - In the 3 × 3 square the centre is always 5 (the middle number of 1–9).
+   - ৩ × ৩ বর্গের কেন্দ্রে সবসময় ৫ থাকে (১–৯-এর ঠিক মাঝের সংখ্যা)।
 
    </blockquote>
    </details>
@@ -7321,31 +7321,31 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) $n^2$.** The sum of the first $n$ odd natural numbers $1 + 3 + 5 + \dots + (2n - 1)$ is always $n^2$.
+   **সঠিক উত্তর: (b) $n^2$।** প্রথম $n$টি বিজোড় স্বাভাবিক সংখ্যার যোগফল $1 + 3 + 5 + \dots + (2n - 1)$ সবসময় $n^2$।
 
-   **Why it is right:** The odd numbers form an *arithmetic progression* (AP: a list where each term increases by the same amount) with first term 1 and common difference 2. The $n$-th odd number is $2n - 1$. Using the AP sum formula:
+   **কেন এটিই সঠিক:** বিজোড় সংখ্যাগুলো একটি *সমান্তর ধারা* (arithmetic progression বা AP: যে তালিকায় প্রতিটি পদ একই পরিমাণ করে বাড়ে) তৈরি করে, যার প্রথম পদ ১ এবং সাধারণ অন্তর ২। $n$-তম বিজোড় সংখ্যা হলো $2n - 1$। সমান্তর ধারার যোগফলের সূত্র ব্যবহার করে পাই:
 
-   $S = \frac{n}{2}(\text{first} + \text{last}) = \frac{n}{2}(1 + 2n - 1) = \frac{n}{2} \times 2n = n^2$
+   $S = \frac{n}{2}(\text{প্রথম পদ} + \text{শেষ পদ}) = \frac{n}{2}(1 + 2n - 1) = \frac{n}{2} \times 2n = n^2$
 
-   Quick check: 1 = $1^2$, 1 + 3 = 4 = $2^2$, 1 + 3 + 5 = 9 = $3^2$, 1 + 3 + 5 + 7 = 16 = $4^2$.
+   দ্রুত যাচাই: 1 = $1^2$, 1 + 3 = 4 = $2^2$, 1 + 3 + 5 = 9 = $3^2$, 1 + 3 + 5 + 7 = 16 = $4^2$।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) $2n$ — this is the $n$-th **even** number, not a sum.
-   - (c) $n^3$ — too large (for $n = 2$ it gives 8, but 1 + 3 = 4).
-   - (d) $\frac{n^2}{2}$ — for $n = 2$ it gives 2, not 4.
+   - (a) $2n$ — এটি $n$-তম **জোড়** সংখ্যা, কোনো যোগফল নয়।
+   - (c) $n^3$ — অনেক বড় ($n = 2$ হলে ৮ আসে, অথচ 1 + 3 = 4)।
+   - (d) $\frac{n^2}{2}$ — $n = 2$ হলে ২ আসে, ৪ নয়।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Series | Sum |
+   | ধারা | যোগফল |
    |---|---|
-   | First $n$ natural numbers | $\frac{n(n+1)}{2}$ |
-   | First $n$ odd numbers | $n^2$ |
-   | First $n$ even numbers | $n(n+1)$ |
-   | Squares $1^2 + … + n^2$ | $\frac{n(n+1)(2n+1)}{6}$ |
-   | Cubes $1^3 + … + n^3$ | $\left[\frac{n(n+1)}{2}\right]^2$ |
+   | প্রথম $n$টি স্বাভাবিক সংখ্যা | $\frac{n(n+1)}{2}$ |
+   | প্রথম $n$টি বিজোড় সংখ্যা | $n^2$ |
+   | প্রথম $n$টি জোড় সংখ্যা | $n(n+1)$ |
+   | বর্গের যোগফল $1^2 + … + n^2$ | $\frac{n(n+1)(2n+1)}{6}$ |
+   | ঘনের যোগফল $1^3 + … + n^3$ | $\left[\frac{n(n+1)}{2}\right]^2$ |
 
-   - $n$-th odd number = $2n - 1$; $n$-th even number = $2n$.
+   - $n$-তম বিজোড় সংখ্যা = $2n - 1$; $n$-তম জোড় সংখ্যা = $2n$।
 
    </blockquote>
    </details>
@@ -7362,33 +7362,33 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) $\frac{n(n+1)(2n+1)}{6}$.** This is the formula for the sum of squares $1^2 + 2^2 + \dots + n^2$. With $n = 7$ it gives $\frac{7 \times 8 \times 15}{6} = 140$.
+   **সঠিক উত্তর: (d) $\frac{n(n+1)(2n+1)}{6}$।** এটি বর্গের যোগফল $1^2 + 2^2 + \dots + n^2$-এর সূত্র। $n = 7$ বসালে পাই $\frac{7 \times 8 \times 15}{6} = 140$।
 
-   **Why it is right:** The question asks for the sum of the squares of 1 to 7, but the options are formulas, so we choose the formula that gives that sum.
+   **কেন এটিই সঠিক:** প্রশ্নে ১ থেকে ৭ পর্যন্ত সংখ্যাগুলোর বর্গের যোগফল চাওয়া হয়েছে, কিন্তু অপশনে দেওয়া আছে সূত্র। তাই যে সূত্রটি এই যোগফল দেয়, সেটিই বেছে নিতে হবে।
 
-   **Working with $n = 7$:**
+   **$n = 7$ বসিয়ে হিসাব:**
 
    - $n + 1 = 8$, $2n + 1 = 15$
    - $7 \times 8 \times 15 = 840$
    - $840 \div 6 = 140$
-   - Direct check: 1 + 4 + 9 + 16 + 25 + 36 + 49 = 140. Correct.
+   - সরাসরি যাচাই: 1 + 4 + 9 + 16 + 25 + 36 + 49 = 140। মিলে গেছে।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) $\frac{n(n+1)}{2}$ — sum of $1 + 2 + \dots + n$ (not squared): gives 28.
-   - (b) $\left\{\frac{n(n+1)}{2}\right\}$ — as printed, the same as (a); its **square** $\left[\frac{n(n+1)}{2}\right]^2$ is the sum of cubes (784 for $n = 7$).
-   - (c) $\frac{n(n+1)(n+2)}{6}$ — sum of triangular numbers (tetrahedral number): gives 84.
+   - (a) $\frac{n(n+1)}{2}$ — এটি $1 + 2 + \dots + n$-এর (বর্গ ছাড়া) যোগফল: মান আসে ২৮।
+   - (b) $\left\{\frac{n(n+1)}{2}\right\}$ — যেভাবে ছাপা হয়েছে তাতে এটি (a)-এর মতোই; এর **বর্গ** $\left[\frac{n(n+1)}{2}\right]^2$ হলো ঘনের যোগফল ($n = 7$ হলে ৭৮৪)।
+   - (c) $\frac{n(n+1)(n+2)}{6}$ — এটি ত্রিভুজ সংখ্যাগুলোর যোগফল (tetrahedral number): মান আসে ৮৪।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Series | Formula | $n = 7$ |
+   | ধারা | সূত্র | $n = 7$ |
    |---|---|---|
    | $1 + 2 + … + n$ | $\frac{n(n+1)}{2}$ | 28 |
    | $1^2 + 2^2 + … + n^2$ | $\frac{n(n+1)(2n+1)}{6}$ | 140 |
    | $1^3 + 2^3 + … + n^3$ | $\left[\frac{n(n+1)}{2}\right]^2$ | 784 |
-   | $1 + 3 + 5 + …$ ($n$ terms) | $n^2$ | 49 |
+   | $1 + 3 + 5 + …$ ($n$টি পদ) | $n^2$ | 49 |
 
-   - Sum of cubes = (sum of numbers)² — a favourite exam fact.
+   - ঘনের যোগফল = (সংখ্যাগুলোর যোগফল)² — পরীক্ষায় খুব প্রিয় একটি তথ্য।
 
    </blockquote>
    </details>
@@ -7405,34 +7405,34 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) 465.** The sum of the first $n$ natural numbers is $\frac{n(n+1)}{2}$, so $1 + 2 + \dots + 30 = \frac{30 \times 31}{2} = 465$.
+   **সঠিক উত্তর: (খ) ৪৬৫।** প্রথম $n$টি স্বাভাবিক সংখ্যার যোগফল $\frac{n(n+1)}{2}$, তাই $1 + 2 + \dots + 30 = \frac{30 \times 31}{2} = 465$।
 
-   **Why it is right:** Write the numbers forwards and backwards and add them in pairs: 1 + 30 = 31, 2 + 29 = 31, 3 + 28 = 31, and so on. There are 30 numbers, so 15 pairs, each adding to 31. Total = 15 × 31 = **465**. This is exactly what the formula $\frac{n(n+1)}{2}$ does.
+   **কেন এটিই সঠিক:** সংখ্যাগুলোকে সামনে থেকে ও পেছন থেকে জোড়ায় জোড়ায় যোগ করুন: 1 + 30 = 31, 2 + 29 = 31, 3 + 28 = 31, এভাবে চলতে থাকে। মোট ৩০টি সংখ্যা মানে ১৫টি জোড়া, প্রতিটির যোগফল ৩১। মোট = 15 × 31 = **৪৬৫**। $\frac{n(n+1)}{2}$ সূত্রটি ঠিক এই কাজটিই করে।
 
-   **Working:**
+   **সমাধান:**
 
    - $n = 30$, $n + 1 = 31$
    - $30 \times 31 = 930$
    - $930 \div 2 = 465$
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (ক) 355 — no matching formula; too small.
-   - (গ) 525 — this is the sum from 1 to about 32 (528), not 30.
-   - (ঘ) 675 — far too large.
+   - (ক) ৩৫৫ — কোনো সূত্রের সঙ্গে মেলে না; অনেক ছোট।
+   - (গ) ৫২৫ — এটি মোটামুটি ১ থেকে ৩২ পর্যন্ত যোগফলের (৫২৮) কাছাকাছি, ৩০ পর্যন্ত নয়।
+   - (ঘ) ৬৭৫ — অনেক বড়।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Sum | Value |
+   | যোগফল | মান |
    |---|---|
-   | 1 to 10 | 55 |
-   | 1 to 20 | 210 |
-   | 1 to 30 | 465 |
-   | 1 to 50 | 1275 |
-   | 1 to 100 | 5050 |
+   | ১ থেকে ১০ | ৫৫ |
+   | ১ থেকে ২০ | ২১০ |
+   | ১ থেকে ৩০ | ৪৬৫ |
+   | ১ থেকে ৫০ | ১২৭৫ |
+   | ১ থেকে ১০০ | ৫০৫০ |
 
-   - Sum of an AP = $\frac{n}{2}(\text{first} + \text{last})$.
-   - Sum from $a$ to $b$ = (sum 1 to $b$) − (sum 1 to $a - 1$).
+   - সমান্তর ধারার যোগফল = $\frac{n}{2}(\text{প্রথম পদ} + \text{শেষ পদ})$।
+   - $a$ থেকে $b$ পর্যন্ত যোগফল = (১ থেকে $b$ পর্যন্ত যোগফল) − (১ থেকে $a - 1$ পর্যন্ত যোগফল)।
 
    </blockquote>
    </details>
@@ -7444,28 +7444,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: 18.** The smallest prime between 60 and 80 is 61 and the largest is 79, so the difference is 79 − 61 = **18**.
+   **সঠিক উত্তর: ১৮।** ৬০ ও ৮০-এর মধ্যে ক্ষুদ্রতম মৌলিক সংখ্যা ৬১ এবং বৃহত্তম ৭৯, তাই অন্তর 79 − 61 = **১৮**।
 
-   **Why it is right:** A *prime number* has exactly two divisors, 1 and itself. Check the numbers between 60 and 80 (to test a number below 81, dividing by 2, 3, 5 and 7 is enough, because $\sqrt{80} < 9$):
+   **কেন এটিই সঠিক:** *মৌলিক সংখ্যার* ঠিক দুটি উৎপাদক থাকে: ১ এবং সংখ্যাটি নিজে। ৬০ থেকে ৮০-এর মধ্যের সংখ্যাগুলো যাচাই করুন (৮১-এর ছোট কোনো সংখ্যা পরীক্ষা করতে ২, ৩, ৫ ও ৭ দিয়ে ভাগ করাই যথেষ্ট, কারণ $\sqrt{80} < 9$):
 
-   | Number | Prime? |
+   | সংখ্যা | মৌলিক? |
    |---|---|
-   | 61 | yes |
-   | 63 | no (7 × 9) |
-   | 67 | yes |
-   | 69 | no (3 × 23) |
-   | 71 | yes |
-   | 73 | yes |
-   | 77 | no (7 × 11) |
-   | 79 | yes |
+   | 61 | হ্যাঁ |
+   | 63 | না (7 × 9) |
+   | 67 | হ্যাঁ |
+   | 69 | না (3 × 23) |
+   | 71 | হ্যাঁ |
+   | 73 | হ্যাঁ |
+   | 77 | না (7 × 11) |
+   | 79 | হ্যাঁ |
 
-   So the primes are 61, 67, 71, 73, 79. Largest − smallest = 79 − 61 = 18.
+   তাই মৌলিক সংখ্যাগুলো হলো ৬১, ৬৭, ৭১, ৭৩ ও ৭৯। বৃহত্তম − ক্ষুদ্রতম = 79 − 61 = ১৮।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - Primes from 1 to 100 (25 in total): 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97.
-   - Count by range: 1–10 → 4, 11–20 → 4, 21–30 → 2, 31–40 → 2, 41–50 → 3, 51–60 → 2, 61–70 → 2, 71–80 → 3, 81–90 → 2, 91–100 → 1.
-   - To test if $n$ is prime, divide only by primes up to $\sqrt{n}$.
+   - ১ থেকে ১০০ পর্যন্ত মৌলিক সংখ্যা (মোট ২৫টি): ২, ৩, ৫, ৭, ১১, ১৩, ১৭, ১৯, ২৩, ২৯, ৩১, ৩৭, ৪১, ৪৩, ৪৭, ৫৩, ৫৯, ৬১, ৬৭, ৭১, ৭৩, ৭৯, ৮৩, ৮৯, ৯৭।
+   - পরিসর অনুযায়ী সংখ্যা: ১–১০ → ৪টি, ১১–২০ → ৪টি, ২১–৩০ → ২টি, ৩১–৪০ → ২টি, ৪১–৫০ → ৩টি, ৫১–৬০ → ২টি, ৬১–৭০ → ২টি, ৭১–৮০ → ৩টি, ৮১–৯০ → ২টি, ৯১–১০০ → ১টি।
+   - $n$ মৌলিক কি না যাচাই করতে কেবল $\sqrt{n}$ পর্যন্ত মৌলিক সংখ্যাগুলো দিয়ে ভাগ করুন।
 
    </blockquote>
    </details>
@@ -7483,32 +7483,32 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) $10^{-6}$ m³.** 1 m = 100 cm, so 1 cm = $10^{-2}$ m and 1 cm³ = $(10^{-2})^3$ m³ = $10^{-6}$ m³.
+   **সঠিক উত্তর: (ক) $10^{-6}$ m³।** 1 m = 100 cm, তাই 1 cm = $10^{-2}$ m এবং 1 cm³ = $(10^{-2})^3$ m³ = $10^{-6}$ m³।
 
-   **Why it is right:** Volume has **three** length dimensions (length × width × height), so a length conversion factor must be **cubed** for volume.
+   **কেন এটিই সঠিক:** আয়তনে দৈর্ঘ্যের **তিনটি** মাত্রা থাকে (দৈর্ঘ্য × প্রস্থ × উচ্চতা), তাই আয়তনের একক রূপান্তরের সময় দৈর্ঘ্যের রূপান্তর-গুণককে **ঘন** করতে হয়।
 
    - 1 cm = 0.01 m = $10^{-2}$ m
    - 1 cm³ = $10^{-2} \times 10^{-2} \times 10^{-2}$ m³ = $10^{-6}$ m³
-   - In the other direction: 1 m³ = $100^3$ cm³ = $10^6$ cm³ (one million).
+   - উল্টো দিক থেকে: 1 m³ = $100^3$ cm³ = $10^6$ cm³ (দশ লক্ষ)।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (খ) $10^{-3}$ m³ — this is 1 litre (1000 cm³), not 1 cm³.
-   - (গ) $10^{-2}$ m³ — this is the length factor, not cubed.
-   - (ঘ) 0.1 m³ — far too large (100,000 cm³).
+   - (খ) $10^{-3}$ m³ — এটি ১ লিটার (১০০০ cm³), ১ cm³ নয়।
+   - (গ) $10^{-2}$ m³ — এটি দৈর্ঘ্যের গুণক, ঘন করা হয়নি।
+   - (ঘ) 0.1 m³ — অনেক বড় (১,০০,০০০ cm³)।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Conversion | Value |
+   | রূপান্তর | মান |
    |---|---|
    | 1 cm | $10^{-2}$ m |
    | 1 cm² | $10^{-4}$ m² |
    | 1 cm³ | $10^{-6}$ m³ |
-   | 1 litre | 1000 cm³ = $10^{-3}$ m³ |
+   | 1 লিটার | 1000 cm³ = $10^{-3}$ m³ |
    | 1 mL | 1 cm³ |
-   | 1 m³ | 1000 litres |
+   | 1 m³ | 1000 লিটার |
 
-   - Rule: square the factor for area, cube it for volume.
+   - নিয়ম: ক্ষেত্রফলের জন্য গুণককে বর্গ করুন, আয়তনের জন্য ঘন করুন।
 
    </blockquote>
    </details>
@@ -7525,35 +7525,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 127th.** The series is an AP with first term $a = 5$ and common difference $d = 3$. From $383 = 5 + (n - 1) \times 3$ we get $n = 127$.
+   **সঠিক উত্তর: (b) ১২৭তম।** ধারাটি একটি সমান্তর ধারা, যার প্রথম পদ $a = 5$ এবং সাধারণ অন্তর $d = 3$। $383 = 5 + (n - 1) \times 3$ থেকে পাই $n = 127$।
 
-   **Why it is right:** An *arithmetic progression* (AP) is a list where each term grows by the same amount $d$. Its $n$-th term is $T_n = a + (n - 1)d$.
+   **কেন এটিই সঠিক:** *সমান্তর ধারা* (AP) হলো এমন তালিকা, যার প্রতিটি পদ একই পরিমাণ $d$ করে বাড়ে। এর $n$-তম পদ $T_n = a + (n - 1)d$।
 
-   **Working:**
+   **সমাধান:**
 
    - $a = 5$, $d = 8 - 5 = 3$, $T_n = 383$
    - $383 = 5 + (n - 1) \times 3$
    - $378 = (n - 1) \times 3$
    - $n - 1 = 126$
    - $n = 127$
-   - Check: $5 + 126 \times 3 = 5 + 378 = 383$. Correct.
+   - যাচাই: $5 + 126 \times 3 = 5 + 378 = 383$। মিলে গেছে।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) 122nd → $5 + 121 \times 3 = 368$.
-   - (c) 136th → $5 + 135 \times 3 = 410$.
-   - (d) 144th → $5 + 143 \times 3 = 434$.
+   - (a) ১২২তম → $5 + 121 \times 3 = 368$।
+   - (c) ১৩৬তম → $5 + 135 \times 3 = 410$।
+   - (d) ১৪৪তম → $5 + 143 \times 3 = 434$।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Need | Formula |
+   | যা দরকার | সূত্র |
    |---|---|
-   | $n$-th term | $T_n = a + (n - 1)d$ |
-   | Position of a term $L$ | $n = \frac{L - a}{d} + 1$ |
-   | Sum of $n$ terms | $S_n = \frac{n}{2}[2a + (n - 1)d]$ |
-   | Sum (first and last known) | $S_n = \frac{n}{2}(a + L)$ |
+   | $n$-তম পদ | $T_n = a + (n - 1)d$ |
+   | কোনো পদ $L$-এর অবস্থান | $n = \frac{L - a}{d} + 1$ |
+   | $n$টি পদের যোগফল | $S_n = \frac{n}{2}[2a + (n - 1)d]$ |
+   | যোগফল (প্রথম ও শেষ পদ জানা থাকলে) | $S_n = \frac{n}{2}(a + L)$ |
 
-   - Quick test: $(L - a)$ must divide exactly by $d$; otherwise $L$ is not a term of the series.
+   - দ্রুত যাচাই: $(L - a)$ অবশ্যই $d$ দিয়ে নিঃশেষে বিভাজ্য হতে হবে; না হলে $L$ ধারাটির কোনো পদই নয়।
 
    </blockquote>
    </details>
@@ -7570,28 +7570,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 138.** A number that is a multiple of both 8 and 18 is a multiple of their LCM, 72. Multiples of 72 below 10,000: $\lfloor 9999 \div 72 \rfloor = 138$.
+   **সঠিক উত্তর: (c) ১৩৮।** যে সংখ্যা ৮ ও ১৮ দুটিরই গুণিতক, সেটি এদের LCM ৭২-এরও গুণিতক। ১০,০০০-এর নিচে ৭২-এর গুণিতক আছে $\lfloor 9999 \div 72 \rfloor = 138$টি।
 
-   **Why it is right:** The *LCM* (Least Common Multiple) of two numbers is the smallest number divisible by both. Every common multiple is a multiple of the LCM.
+   **কেন এটিই সঠিক:** দুটি সংখ্যার *LCM* (লসাগু, Least Common Multiple) হলো সবচেয়ে ছোট সংখ্যা, যা দুটি সংখ্যা দিয়েই বিভাজ্য। প্রতিটি সাধারণ গুণিতকই LCM-এর গুণিতক।
 
-   **Working:**
+   **সমাধান:**
 
    - $8 = 2^3$, $18 = 2 \times 3^2$
-   - LCM = $2^3 \times 3^2 = 72$ (highest power of each prime)
-   - "Less than ten thousand" means up to 9999.
-   - $9999 \div 72 = 138.875$ → take the whole part: **138**.
-   - Check: $138 \times 72 = 9936 < 10000$, and $139 \times 72 = 10008 > 10000$.
+   - LCM = $2^3 \times 3^2 = 72$ (প্রতিটি মৌলিক উৎপাদকের সর্বোচ্চ ঘাত নিয়ে)
+   - "দশ হাজারের কম" মানে ৯৯৯৯ পর্যন্ত।
+   - $9999 \div 72 = 138.875$ → পূর্ণ অংশটুকু নিন: **১৩৮**।
+   - যাচাই: $138 \times 72 = 9936 < 10000$, আর $139 \times 72 = 10008 > 10000$।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) 70 and (b) 72 — 72 is the LCM itself, not the count of its multiples; 70 has no meaning here.
-   - (d) 139 — counts 10,008, which is not less than 10,000.
+   - (a) ৭০ ও (b) ৭২ — ৭২ হলো LCM নিজে, এর গুণিতকের সংখ্যা নয়; আর ৭০-এর এখানে কোনো অর্থই নেই।
+   - (d) ১৩৯ — এটি ১০,০০৮-কেও গুনে ফেলে, যা ১০,০০০-এর কম নয়।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - Common multiples of $a$ and $b$ = multiples of LCM($a$, $b$). **Do not** use $a \times b$ (8 × 18 = 144 would give only 69).
-   - Number of multiples of $k$ from 1 to $N$ = $\lfloor N / k \rfloor$; for "less than $N$" use $N - 1$.
-   - Multiples of $a$ **or** $b$ up to $N$ = $\lfloor N/a \rfloor + \lfloor N/b \rfloor - \lfloor N/\text{LCM} \rfloor$ (inclusion–exclusion).
+   - $a$ ও $b$-এর সাধারণ গুণিতক = LCM($a$, $b$)-এর গুণিতক। $a \times b$ **ব্যবহার করবেন না** (8 × 18 = 144 ধরলে পাওয়া যেত মাত্র ৬৯টি)।
+   - ১ থেকে $N$ পর্যন্ত $k$-এর গুণিতকের সংখ্যা = $\lfloor N / k \rfloor$; "$N$-এর কম" বললে $N - 1$ নিন।
+   - $N$ পর্যন্ত $a$ **অথবা** $b$-এর গুণিতকের সংখ্যা = $\lfloor N/a \rfloor + \lfloor N/b \rfloor - \lfloor N/\text{LCM} \rfloor$ (অন্তর্ভুক্তি–বর্জন নীতি)।
 
    </blockquote>
    </details>
@@ -7608,28 +7608,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 36.** For any two numbers, HCF × LCM = product of the numbers. So $12 \times 288 = 96 \times x$, which gives $x = 36$.
+   **সঠিক উত্তর: (b) ৩৬।** যেকোনো দুটি সংখ্যার ক্ষেত্রে HCF × LCM = সংখ্যা দুটির গুণফল। তাই $12 \times 288 = 96 \times x$, যা থেকে পাই $x = 36$।
 
-   **Why it is right:** The *HCF* (Highest Common Factor, also called GCD) is the biggest number that divides both; the *LCM* is the smallest number both divide into. For two numbers $a$ and $b$, always $\text{HCF} \times \text{LCM} = a \times b$.
+   **কেন এটিই সঠিক:** *HCF* (গসাগু, Highest Common Factor; একে GCD-ও বলে) হলো সবচেয়ে বড় সংখ্যা, যা দুটি সংখ্যাকেই নিঃশেষে ভাগ করে; আর *LCM* হলো সবচেয়ে ছোট সংখ্যা, যাকে দুটি সংখ্যাই নিঃশেষে ভাগ করে। দুটি সংখ্যা $a$ ও $b$-এর জন্য সবসময় $\text{HCF} \times \text{LCM} = a \times b$।
 
-   **Working:**
+   **সমাধান:**
 
    - $12 \times 288 = 3456$
    - $3456 \div 96 = 36$
-   - Check: HCF(96, 36) = 12 and LCM(96, 36) = 288. Both match.
+   - যাচাই: HCF(96, 36) = 12 এবং LCM(96, 36) = 288। দুটিই মিলে যায়।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) 34 → HCF(96, 34) = 2, not 12.
-   - (c) 38 → HCF(96, 38) = 2.
-   - (d) 40 → HCF(96, 40) = 8.
+   - (a) ৩৪ → HCF(96, 34) = 2, ১২ নয়।
+   - (c) ৩৮ → HCF(96, 38) = 2।
+   - (d) ৪০ → HCF(96, 40) = 8।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - Other number = $\frac{\text{HCF} \times \text{LCM}}{\text{given number}}$.
-   - The HCF always divides the LCM exactly (288 ÷ 12 = 24); if it does not, no such numbers exist.
-   - Both numbers must be multiples of the HCF — a quick way to cancel options (34, 38 and 40 are not multiples of 12).
-   - The product rule holds for **two** numbers only, not three.
+   - অপর সংখ্যা = $\frac{\text{HCF} \times \text{LCM}}{\text{প্রদত্ত সংখ্যা}}$।
+   - HCF সবসময় LCM-কে নিঃশেষে ভাগ করে (288 ÷ 12 = 24); না করলে এমন সংখ্যা-জোড়ার অস্তিত্বই নেই।
+   - দুটি সংখ্যাই HCF-এর গুণিতক হতে হবে — অপশন বাদ দেওয়ার দ্রুত উপায় (৩৪, ৩৮ ও ৪০ কোনোটিই ১২-এর গুণিতক নয়)।
+   - গুণফলের এই নিয়ম কেবল **দুটি** সংখ্যার জন্য খাটে, তিনটির জন্য নয়।
 
    </blockquote>
    </details>
@@ -7646,35 +7646,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) 4.** The prime numbers from 1 to 10 are 2, 3, 5 and 7 — four of them.
+   **সঠিক উত্তর: (গ) ৪।** ১ থেকে ১০ পর্যন্ত মৌলিক সংখ্যা হলো ২, ৩, ৫ ও ৭ — মোট চারটি।
 
-   **Why it is right:** A *prime number* is a number greater than 1 with exactly two divisors, 1 and itself.
+   **কেন এটিই সঠিক:** *মৌলিক সংখ্যা* হলো ১-এর চেয়ে বড় এমন সংখ্যা, যার ঠিক দুটি উৎপাদক আছে: ১ এবং সংখ্যাটি নিজে।
 
-   | Number | Prime? | Reason |
+   | সংখ্যা | মৌলিক? | কারণ |
    |---|---|---|
-   | 1 | no | only one divisor |
-   | 2 | yes | |
-   | 3 | yes | |
-   | 4 | no | 2 × 2 |
-   | 5 | yes | |
-   | 6 | no | 2 × 3 |
-   | 7 | yes | |
-   | 8 | no | 2 × 4 |
-   | 9 | no | 3 × 3 |
-   | 10 | no | 2 × 5 |
+   | 1 | না | উৎপাদক মাত্র একটি |
+   | 2 | হ্যাঁ | |
+   | 3 | হ্যাঁ | |
+   | 4 | না | 2 × 2 |
+   | 5 | হ্যাঁ | |
+   | 6 | না | 2 × 3 |
+   | 7 | হ্যাঁ | |
+   | 8 | না | 2 × 4 |
+   | 9 | না | 3 × 3 |
+   | 10 | না | 2 × 5 |
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (ক) 10 — counts every number; most are composite.
-   - (খ) 5 — wrongly counts 1 (or 9) as a prime.
-   - (ঘ) 3 — wrongly leaves out 2, the even prime.
+   - (ক) ১০ — সব সংখ্যাকেই গুনে ফেলে; অথচ এদের বেশিরভাগই যৌগিক।
+   - (খ) ৫ — ভুল করে ১ (বা ৯)-কে মৌলিক ধরে।
+   - (ঘ) ৩ — একমাত্র জোড় মৌলিক সংখ্যা ২-কে ভুল করে বাদ দেয়।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - 1 is neither prime nor composite.
-   - 2 is the only even prime.
-   - Primes up to 20: 8; up to 50: 15; up to 100: 25.
-   - Sum of primes from 1 to 10 = 2 + 3 + 5 + 7 = 17.
+   - ১ মৌলিকও নয়, যৌগিকও নয়।
+   - ২ একমাত্র জোড় মৌলিক সংখ্যা।
+   - ২০ পর্যন্ত মৌলিক সংখ্যা ৮টি; ৫০ পর্যন্ত ১৫টি; ১০০ পর্যন্ত ২৫টি।
+   - ১ থেকে ১০ পর্যন্ত মৌলিক সংখ্যাগুলোর যোগফল = 2 + 3 + 5 + 7 = ১৭।
 
    </blockquote>
    </details>
@@ -7691,24 +7691,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer (as keyed): (ক) 216.** The question is incomplete as printed. The most likely intended reading is that each of the 6 members gives 6 taka to each of the 6 members (an amount equal to the family size), so the total is $6 \times 6 \times 6 = 6^3 = 216$.
+   **সঠিক উত্তর (উত্তরপত্র অনুযায়ী): (ক) ২১৬।** প্রশ্নটি যেভাবে ছাপা হয়েছে তা অসম্পূর্ণ। সবচেয়ে সম্ভাব্য অর্থ হলো: ৬ জন সদস্যের প্রত্যেকে ৬ জন সদস্যের প্রত্যেককে ৬ টাকা করে দেয় (অর্থাৎ পরিবারের সদস্যসংখ্যার সমান টাকা), তাই মোট $6 \times 6 \times 6 = 6^3 = 216$।
 
-   **Why this reading:** All four options are cubes or close to cubes ($216 = 6^3$, $125 = 5^3$, $64 = 4^3$), which shows the setter built the answer as (number of members)³. With 6 members, only 216 fits.
+   **কেন এই অর্থটি ধরা হলো:** অপশনগুলোর বেশিরভাগই ঘন সংখ্যা বা ঘনের সঙ্গে সম্পর্কিত ($216 = 6^3$, $125 = 5^3$, $64 = 4^3$), যা থেকে বোঝা যায় প্রশ্নকর্তা উত্তরটি (সদস্যসংখ্যা)³ হিসেবে সাজিয়েছেন। ৬ জন সদস্যের জন্য কেবল ২১৬-ই মেলে।
 
-   **The literal reading does not match any option:** if member 1 gives 1 taka, member 2 gives 2 taka, …, member 6 gives 6 taka, the total is $1 + 2 + 3 + 4 + 5 + 6 = \frac{6 \times 7}{2} = 21$, which is not printed. So the question must have lost some words.
+   **আক্ষরিক অর্থে ধরলে কোনো অপশনই মেলে না:** সদস্য ১ দেয় ১ টাকা, সদস্য ২ দেয় ২ টাকা, …, সদস্য ৬ দেয় ৬ টাকা — এভাবে ধরলে মোট হয় $1 + 2 + 3 + 4 + 5 + 6 = \frac{6 \times 7}{2} = 21$, যা অপশনে নেই। তাই বোঝা যায়, প্রশ্ন থেকে কিছু শব্দ বাদ পড়ে গেছে।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (খ) 125 = $5^3$ — fits a family of 5, not 6.
-   - (গ) 100 = $1^3 + 2^3 + 3^3 + 4^3$ — a sum of cubes up to 4 only.
-   - (ঘ) 64 = $4^3$ — fits a family of 4.
+   - (খ) 125 = $5^3$ — ৫ সদস্যের পরিবারের জন্য মেলে, ৬ জনের জন্য নয়।
+   - (গ) 100 = $1^3 + 2^3 + 3^3 + 4^3$ — কেবল ৪ পর্যন্ত ঘনগুলোর যোগফল।
+   - (ঘ) 64 = $4^3$ — ৪ সদস্যের পরিবারের জন্য মেলে।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - "Each of $n$ people gives $n$ taka" → $n \times n = n^2$.
-   - "Each of $n$ people gives $n$ taka to each of $n$ people" → $n^3$.
-   - Sum $1 + 2 + \dots + n = \frac{n(n+1)}{2}$; for $n = 6$ it is 21.
-   - Cubes to know: $4^3 = 64$, $5^3 = 125$, $6^3 = 216$, $7^3 = 343$.
+   - "$n$ জনের প্রত্যেকে $n$ টাকা দেয়" → $n \times n = n^2$।
+   - "$n$ জনের প্রত্যেকে $n$ জনের প্রত্যেককে $n$ টাকা দেয়" → $n^3$।
+   - যোগফল $1 + 2 + \dots + n = \frac{n(n+1)}{2}$; $n = 6$ হলে ২১।
+   - যে ঘনগুলো মুখস্থ রাখবেন: $4^3 = 64$, $5^3 = 125$, $6^3 = 216$, $7^3 = 343$।
 
    </blockquote>
    </details>
@@ -7725,29 +7725,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) 1/100.** $\frac{1}{100} = 0.01$, which is smaller than 0.02 and 10.
+   **সঠিক উত্তর: (খ) 1/100।** $\frac{1}{100} = 0.01$, যা ০.০২ ও ১০ দুটির চেয়েই ছোট।
 
-   **Why it is right:** To compare fractions and decimals, convert them all to decimals:
+   **কেন এটিই সঠিক:** ভগ্নাংশ ও দশমিক তুলনা করতে হলে সবগুলোকে দশমিকে রূপান্তর করে নিন:
 
-   | Option | Decimal |
+   | অপশন | দশমিক রূপ |
    |---|---|
    | 0.02 | 0.02 |
    | 1/100 | 0.01 |
    | 10 | 10.00 |
 
-   0.01 < 0.02 < 10, so 1/100 is the smallest.
+   0.01 < 0.02 < 10, তাই 1/100-ই সবচেয়ে ছোট।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (ক) 0.02 = 2/100, which is twice 1/100.
-   - (গ) 10 is the largest.
-   - (ঘ) None — wrong, because one value (1/100) is clearly the smallest.
+   - (ক) 0.02 = 2/100, যা 1/100-এর দ্বিগুণ।
+   - (গ) ১০ সবচেয়ে বড়।
+   - (ঘ) None (কোনোটিই নয়) — ভুল, কারণ একটি মান (1/100) স্পষ্টতই সবচেয়ে ছোট।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - To compare decimals, give them the same number of decimal places: 0.02 vs 0.01 → 2 hundredths vs 1 hundredth.
-   - Common fractions: 1/2 = 0.5, 1/4 = 0.25, 1/5 = 0.2, 1/8 = 0.125, 1/10 = 0.1, 1/100 = 0.01.
-   - To compare fractions with different denominators, cross-multiply: for $\frac{a}{b}$ vs $\frac{c}{d}$, compare $ad$ with $bc$.
+   - দশমিক তুলনা করার সময় দশমিক বিন্দুর পরের অঙ্কসংখ্যা সমান করে নিন: 0.02 বনাম 0.01 → ১০০ ভাগের ২ ভাগ বনাম ১০০ ভাগের ১ ভাগ।
+   - পরিচিত ভগ্নাংশ: 1/2 = 0.5, 1/4 = 0.25, 1/5 = 0.2, 1/8 = 0.125, 1/10 = 0.1, 1/100 = 0.01।
+   - ভিন্ন হরবিশিষ্ট ভগ্নাংশ তুলনা করতে আড়গুণন করুন: $\frac{a}{b}$ বনাম $\frac{c}{d}$ হলে $ad$ ও $bc$ তুলনা করুন।
 
    </blockquote>
    </details>
@@ -7764,30 +7764,30 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (D) 16.** The series is an AP with $a = 5$, $d = 3$ and last term 50. Number of terms $n = \frac{50 - 5}{3} + 1 = 15 + 1 = 16$.
+   **সঠিক উত্তর: D) ১৬।** ধারাটি একটি সমান্তর ধারা, যেখানে $a = 5$, $d = 3$ এবং শেষ পদ ৫০। পদসংখ্যা $n = \frac{50 - 5}{3} + 1 = 15 + 1 = 16$।
 
-   **Why it is right:** In an *arithmetic progression* (AP), the $n$-th term is $T_n = a + (n - 1)d$. Put the last term in place of $T_n$ and solve for $n$.
+   **কেন এটিই সঠিক:** *সমান্তর ধারায়* (AP) $n$-তম পদ $T_n = a + (n - 1)d$। $T_n$-এর জায়গায় শেষ পদ বসিয়ে $n$-এর মান বের করুন।
 
-   **Working:**
+   **সমাধান:**
 
-   - $a = 5$, $d = 8 - 5 = 3$, last term $L = 50$
+   - $a = 5$, $d = 8 - 5 = 3$, শেষ পদ $L = 50$
    - $50 = 5 + (n - 1) \times 3$
    - $45 = (n - 1) \times 3$
    - $n - 1 = 15$
    - $n = 16$
-   - The terms: 5, 8, 11, 14, 17, 20, 23, 26, 29, 32, 35, 38, 41, 44, 47, 50 — sixteen terms.
+   - পদগুলো: 5, 8, 11, 14, 17, 20, 23, 26, 29, 32, 35, 38, 41, 44, 47, 50 — মোট ষোলোটি পদ।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (A) 11 → the 11th term is $5 + 10 \times 3 = 35$.
-   - (B) 13 → the 13th term is 41.
-   - (C) 15 → this is only the number of **gaps** $(50 - 5) \div 3$; it forgets to add 1.
+   - A) ১১ → ১১তম পদ হলো $5 + 10 \times 3 = 35$।
+   - B) ১৩ → ১৩তম পদ হলো ৪১।
+   - C) ১৫ → এটি কেবল **ফাঁকের** সংখ্যা $(50 - 5) \div 3$; ১ যোগ করতে ভুলে গেছে।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - Number of terms = $\frac{\text{last} - \text{first}}{d} + 1$.
-   - Sum of these 16 terms = $\frac{16}{2}(5 + 50) = 8 \times 55 = 440$.
-   - Common trap: dividing (last − first) by $d$ gives the gaps, not the terms — always add 1.
+   - পদসংখ্যা = $\frac{\text{শেষ পদ} - \text{প্রথম পদ}}{d} + 1$।
+   - এই ১৬টি পদের যোগফল = $\frac{16}{2}(5 + 50) = 8 \times 55 = 440$।
+   - সাধারণ ফাঁদ: (শেষ পদ − প্রথম পদ)-কে $d$ দিয়ে ভাগ করলে পাওয়া যায় ফাঁকের সংখ্যা, পদসংখ্যা নয় — সবসময় ১ যোগ করুন।
 
    </blockquote>
    </details>
@@ -7806,34 +7806,34 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (A) 16.** People who speak at least one language = 60 − 8 = 52. By inclusion–exclusion, both = 38 + 30 − 52 = **16**.
+   **সঠিক উত্তর: A) ১৬।** অন্তত একটি ভাষা বলেন এমন কর্মী = 60 − 8 = ৫২ জন। অন্তর্ভুক্তি–বর্জন নীতি অনুযায়ী দুটি ভাষাই বলেন = 38 + 30 − 52 = **১৬** জন।
 
-   **Why it is right:** Let $E$ = English speakers and $A$ = Arabic speakers. The *inclusion–exclusion principle* says $|E \cup A| = |E| + |A| - |E \cap A|$. When we add 38 and 30, the people who speak both are counted twice, so we subtract them once.
+   **কেন এটিই সঠিক:** ধরুন $E$ = ইংরেজিভাষী এবং $A$ = আরবিভাষী। *অন্তর্ভুক্তি–বর্জন নীতি* (inclusion–exclusion principle) বলে $|E \cup A| = |E| + |A| - |E \cap A|$। ৩৮ ও ৩০ যোগ করলে যাঁরা দুটি ভাষাই বলেন তাঁরা দুবার গোনা হয়ে যান, তাই তাঁদের একবার বিয়োগ করতে হয়।
 
-   The 8 people who speak neither language are outside both circles (the shaded region in the figure). They must be removed from the total first.
+   যে ৮ জন কোনো ভাষাই বলেন না, তাঁরা দুটি বৃত্তেরই বাইরে (চিত্রের ছায়াযুক্ত অংশ)। তাই প্রথমেই মোট থেকে তাঁদের বাদ দিতে হবে।
 
    ![Venn diagram of two overlapping circles in a rectangle, with only the region outside both circles shaded](images/math-venn-neither-region-complement-of-union.png)
-   *Figure: The shaded part is "neither" — total minus the union. Source: Wikimedia Commons.*
+   *চিত্র: ছায়াযুক্ত অংশটি হলো "কোনোটিই নয়" — অর্থাৎ মোট থেকে সংযোগ বাদ দিলে যা থাকে। সূত্র: Wikimedia Commons।*
 
-   **Working:**
+   **সমাধান:**
 
    - $|E \cup A| = 60 - 8 = 52$
    - $52 = 38 + 30 - |E \cap A|$
    - $|E \cap A| = 68 - 52 = 16$
-   - Only English = 38 − 16 = 22; only Arabic = 30 − 16 = 14. Check: 22 + 14 + 16 + 8 = 60.
+   - শুধু ইংরেজি = 38 − 16 = ২২; শুধু আরবি = 30 − 16 = ১৪। যাচাই: 22 + 14 + 16 + 8 = 60।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (B) 8 — this is the "neither" count, not "both".
-   - (C) 14 — this is "only Arabic".
-   - (D) 22 — this is "only English".
+   - B) ৮ — এটি "কোনোটিই নয়"-এর সংখ্যা, "দুটিই"-এর নয়।
+   - C) ১৪ — এটি "শুধু আরবি"।
+   - D) ২২ — এটি "শুধু ইংরেজি"।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - Both = $|A| + |B| - (\text{Total} - \text{Neither})$.
-   - Neither = Total − $|A \cup B|$.
-   - Only A = $|A| - |A \cap B|$.
-   - Three sets: $|A \cup B \cup C| = |A| + |B| + |C| - |A \cap B| - |B \cap C| - |A \cap C| + |A \cap B \cap C|$.
+   - দুটিই = $|A| + |B| - (\text{মোট} - \text{কোনোটিই নয়})$।
+   - কোনোটিই নয় = মোট − $|A \cup B|$।
+   - শুধু A = $|A| - |A \cap B|$।
+   - তিনটি সেট: $|A \cup B \cup C| = |A| + |B| + |C| - |A \cap B| - |B \cap C| - |A \cap C| + |A \cap B \cap C|$।
 
    </blockquote>
    </details>
@@ -7850,29 +7850,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 16.** 6 students failed both, so 50 − 6 = 44 passed in at least one subject. Both = 32 + 28 − 44 = **16**.
+   **সঠিক উত্তর: (c) ১৬।** ৬ জন দুটি বিষয়েই ফেল করেছে, তাই অন্তত একটি বিষয়ে পাস করেছে 50 − 6 = ৪৪ জন। দুটিতেই পাস = 32 + 28 − 44 = **১৬** জন।
 
-   **Why it is right:** Let $B$ = passed in Bangla and $E$ = passed in English. The *inclusion–exclusion principle* says $|B \cup E| = |B| + |E| - |B \cap E|$. Adding 32 and 28 counts the students who passed both subjects twice, so we subtract them once. "Failed in both" means the student is in neither set, so they are removed from the total first.
+   **কেন এটিই সঠিক:** ধরুন $B$ = বাংলায় পাস এবং $E$ = ইংরেজিতে পাস। *অন্তর্ভুক্তি–বর্জন নীতি* অনুযায়ী $|B \cup E| = |B| + |E| - |B \cap E|$। ৩২ ও ২৮ যোগ করলে দুটি বিষয়ে পাস করা শিক্ষার্থীরা দুবার গোনা হয়, তাই তাদের একবার বিয়োগ করতে হয়। "দুটিতেই ফেল" মানে শিক্ষার্থীটি কোনো সেটেই নেই, তাই প্রথমেই মোট থেকে তাদের বাদ দিতে হবে।
 
-   **Working:**
+   **সমাধান:**
 
-   - Passed at least one: $|B \cup E| = 50 - 6 = 44$
+   - অন্তত একটিতে পাস: $|B \cup E| = 50 - 6 = 44$
    - $44 = 32 + 28 - |B \cap E|$
    - $|B \cap E| = 60 - 44 = 16$
-   - Only Bangla = 32 − 16 = 16; only English = 28 − 16 = 12. Check: 16 + 12 + 16 + 6 = 50.
+   - শুধু বাংলা = 32 − 16 = ১৬; শুধু ইংরেজি = 28 − 16 = ১২। যাচাই: 16 + 12 + 16 + 6 = 50।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) 14 → would make the union 46, so only 4 failed both.
-   - (b) 18 → union 42, so 8 failed both.
-   - (d) 20 → union 40, so 10 failed both.
+   - (a) ১৪ → সংযোগ হতো ৪৬, অর্থাৎ দুটিতে ফেল মাত্র ৪ জন।
+   - (b) ১৮ → সংযোগ ৪২, অর্থাৎ দুটিতে ফেল ৮ জন।
+   - (d) ২০ → সংযোগ ৪০, অর্থাৎ দুটিতে ফেল ১০ জন।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - Passed both = Passed A + Passed B − (Total − Failed both).
-   - Failed in A = Total − Passed A (here 18 failed Bangla, 22 failed English).
-   - Same method in percentages: if 70% pass A, 60% pass B and 10% fail both, both = 70 + 60 − 90 = 40%.
-   - "Only one subject" = union − both = 44 − 16 = 28.
+   - দুটিতেই পাস = A-তে পাস + B-তে পাস − (মোট − দুটিতেই ফেল)।
+   - A-তে ফেল = মোট − A-তে পাস (এখানে বাংলায় ফেল ১৮ জন, ইংরেজিতে ২২ জন)।
+   - শতাংশেও একই পদ্ধতি: ৭০% A-তে পাস, ৬০% B-তে পাস এবং ১০% দুটিতেই ফেল করলে দুটিতেই পাস = 70 + 60 − 90 = ৪০%।
+   - "কেবল একটি বিষয়ে পাস" = সংযোগ − দুটিতেই পাস = 44 − 16 = ২৮ জন।
 
    </blockquote>
    </details>
@@ -7889,27 +7889,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) $|A \cup B| = |A| + |B| - |A \cap B|$.** When two sets overlap, adding $|A|$ and $|B|$ counts the common elements twice, so we subtract $|A \cap B|$ once.
+   **সঠিক উত্তর: (ক) $|A \cup B| = |A| + |B| - |A \cap B|$।** দুটি সেট পরস্পরকে ছেদ করলে $|A|$ ও $|B|$ যোগ করার সময় সাধারণ উপাদানগুলো দুবার গোনা হয়, তাই $|A \cap B|$ একবার বিয়োগ করতে হয়।
 
-   **Why it is right:** $|A|$ means the number of elements in set $A$. The *union* $A \cup B$ holds elements in A **or** B (or both). The *intersection* $A \cap B$ holds elements in **both**. In $|A| + |B|$, every element of the overlap is counted once inside $A$ and once inside $B$ — that is *inclusion*. Removing the overlap once — *exclusion* — leaves each element counted exactly once.
+   **কেন এটিই সঠিক:** $|A|$ মানে সেট $A$-এর উপাদানসংখ্যা। *সংযোগ* $A \cup B$-তে থাকে সেসব উপাদান, যেগুলো A **অথবা** B-তে (বা দুটিতেই) আছে। *ছেদ* $A \cap B$-তে থাকে কেবল সেসব উপাদান, যেগুলো **দুটিতেই** আছে। $|A| + |B|$ হিসাবে ছেদের প্রতিটি উপাদান একবার $A$-এর ভেতরে এবং আরেকবার $B$-এর ভেতরে গোনা হয় — এটিই *অন্তর্ভুক্তি* (inclusion)। ছেদ অংশটি একবার বাদ দিলে — অর্থাৎ *বর্জন* (exclusion) — প্রতিটি উপাদান ঠিক একবার করে গোনা হয়।
 
    ![Venn diagram of two overlapping circles with the overlapping middle region shaded](images/gk-two-set-venn-intersection.png)
-   *Figure: The shaded overlap is $A \cap B$, the part counted twice in $|A| + |B|$. Source: Wikimedia Commons.*
+   *চিত্র: ছায়াযুক্ত ছেদ অংশটিই $A \cap B$, যা $|A| + |B|$ হিসাবে দুবার গোনা হয়। সূত্র: Wikimedia Commons।*
 
-   Example: $A = \{1, 2, 3\}$, $B = \{3, 4\}$. $|A \cup B| = 3 + 2 - 1 = 4$, and indeed $A \cup B = \{1, 2, 3, 4\}$.
+   উদাহরণ: $A = \{1, 2, 3\}$, $B = \{3, 4\}$। $|A \cup B| = 3 + 2 - 1 = 4$, আর সত্যিই $A \cup B = \{1, 2, 3, 4\}$।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (খ) $|A \cup B| = |A| + |B|$ — true only for *disjoint* sets (no common element); for intersecting sets it double-counts.
-   - (গ) $|A \cap B| = |A| + |B|$ — the overlap can never be bigger than either set.
-   - (ঘ) $|A \cap B| = |A| - |B| + |A \cup B|$ — wrong sign; the correct rearrangement is $|A \cap B| = |A| + |B| - |A \cup B|$.
+   - (খ) $|A \cup B| = |A| + |B|$ — কেবল *নিশ্ছেদ* (disjoint, কোনো সাধারণ উপাদান নেই) সেটের জন্য সত্য; ছেদযুক্ত সেটে এটি সাধারণ উপাদানগুলো দুবার গোনে।
+   - (গ) $|A \cap B| = |A| + |B|$ — ছেদ কখনোই কোনো একটি সেটের চেয়ে বড় হতে পারে না।
+   - (ঘ) $|A \cap B| = |A| - |B| + |A \cup B|$ — চিহ্ন ভুল; সঠিকভাবে সাজালে হয় $|A \cap B| = |A| + |B| - |A \cup B|$।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - Two sets: $|A \cup B| = |A| + |B| - |A \cap B|$.
-   - Three sets: $|A \cup B \cup C| = |A| + |B| + |C| - |A \cap B| - |B \cap C| - |C \cap A| + |A \cap B \cap C|$.
-   - Disjoint sets: $|A \cup B| = |A| + |B|$ (the *sum rule*).
-   - With a universal set: neither = $|U| - |A \cup B|$.
+   - দুটি সেট: $|A \cup B| = |A| + |B| - |A \cap B|$।
+   - তিনটি সেট: $|A \cup B \cup C| = |A| + |B| + |C| - |A \cap B| - |B \cap C| - |C \cap A| + |A \cap B \cap C|$।
+   - নিশ্ছেদ সেট: $|A \cup B| = |A| + |B|$ (*যোগের নিয়ম*, sum rule)।
+   - সার্বিক সেট থাকলে: কোনোটিই নয় = $|U| - |A \cup B|$।
 
    </blockquote>
    </details>
@@ -7926,29 +7926,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 12.** 5 candidates failed both, so 40 − 5 = 35 passed at least one subject. Both = 25 + 22 − 35 = **12**.
+   **সঠিক উত্তর: (c) ১২।** ৫ জন দুটি বিষয়েই ফেল করেছে, তাই অন্তত একটি বিষয়ে পাস করেছে 40 − 5 = ৩৫ জন। দুটিতেই পাস = 25 + 22 − 35 = **১২** জন।
 
-   **Why it is right:** Let $E$ = passed English and $M$ = passed Mathematics. The *inclusion–exclusion principle* says $|E \cup M| = |E| + |M| - |E \cap M|$. When we add 25 and 22, anyone who passed both subjects is counted twice, so the overlap is subtracted once. The 5 who failed both are outside both sets, so they are taken away from the total first.
+   **কেন এটিই সঠিক:** ধরুন $E$ = ইংরেজিতে পাস এবং $M$ = গণিতে পাস। *অন্তর্ভুক্তি–বর্জন নীতি* বলে $|E \cup M| = |E| + |M| - |E \cap M|$। ২৫ ও ২২ যোগ করলে যারা দুটিতেই পাস করেছে তারা দুবার গোনা হয়, তাই ছেদ অংশটি একবার বিয়োগ করা হয়। দুটিতেই ফেল করা ৫ জন কোনো সেটেই নেই, তাই প্রথমেই মোট থেকে তাদের বাদ দেওয়া হয়।
 
-   **Working:**
+   **সমাধান:**
 
-   - Passed at least one: $|E \cup M| = 40 - 5 = 35$
+   - অন্তত একটিতে পাস: $|E \cup M| = 40 - 5 = 35$
    - $35 = 25 + 22 - |E \cap M|$
    - $|E \cap M| = 47 - 35 = 12$
-   - Only English = 25 − 12 = 13; only Maths = 22 − 12 = 10. Check: 13 + 10 + 12 + 5 = 40.
+   - শুধু ইংরেজি = 25 − 12 = ১৩; শুধু গণিত = 22 − 12 = ১০। যাচাই: 13 + 10 + 12 + 5 = 40।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) 7 → union would be 40, leaving nobody who failed both.
-   - (b) 10 → union 37, so only 3 failed both.
-   - (d) 15 → union 32, so 8 failed both.
+   - (a) ৭ → সংযোগ হতো ৪০, ফলে দুটিতে ফেল করা কেউই থাকত না।
+   - (b) ১০ → সংযোগ ৩৭, অর্থাৎ দুটিতে ফেল মাত্র ৩ জন।
+   - (d) ১৫ → সংযোগ ৩২, অর্থাৎ দুটিতে ফেল ৮ জন।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - Passed both = Passed A + Passed B + Failed both − Total (here 25 + 22 + 5 − 40 = 12) — a one-line shortcut.
-   - Neither = Total − (A + B − Both).
-   - "Exactly one subject" = (A + B) − 2 × Both = 47 − 24 = 23.
-   - The answer can never exceed the smaller set (22 here).
+   - দুটিতেই পাস = A-তে পাস + B-তে পাস + দুটিতেই ফেল − মোট (এখানে 25 + 22 + 5 − 40 = 12) — এক লাইনের শর্টকাট।
+   - কোনোটিতেই পাস নয় = মোট − (A + B − দুটিতেই পাস)।
+   - "ঠিক একটি বিষয়ে পাস" = (A + B) − 2 × দুটিতেই পাস = 47 − 24 = ২৩।
+   - উত্তর কখনোই ছোট সেটটির (এখানে ২২) চেয়ে বেশি হতে পারে না।
 
    </blockquote>
    </details>
@@ -7965,30 +7965,30 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) A.** If $A \subseteq B$, every element of $A$ is already in $B$, so the elements common to both are exactly the elements of $A$. Hence $A \cap B = A$.
+   **সঠিক উত্তর: (a) A।** $A \subseteq B$ হলে $A$-এর প্রতিটি উপাদান আগে থেকেই $B$-তে আছে, তাই দুটি সেটের সাধারণ উপাদান ঠিক $A$-এর উপাদানগুলোই। সুতরাং $A \cap B = A$।
 
-   **Why it is right:** $A \subseteq B$ (*A is a subset of B*) means every element of $A$ also belongs to $B$. The *intersection* $A \cap B$ is the set of elements that are in both $A$ and $B$. Since all of $A$ is inside $B$, nothing of $A$ is lost, and nothing outside $A$ can be added.
+   **কেন এটিই সঠিক:** $A \subseteq B$ (*A হলো B-এর উপসেট*) মানে $A$-এর প্রতিটি উপাদান $B$-তেও আছে। *ছেদ* $A \cap B$ হলো সেসব উপাদানের সেট, যেগুলো $A$ ও $B$ দুটিতেই আছে। যেহেতু পুরো $A$-ই $B$-এর ভেতরে, তাই $A$-এর কোনো উপাদান বাদ পড়ে না, আবার $A$-এর বাইরের কোনো উপাদানও যুক্ত হতে পারে না।
 
-   Example: $A = \{1, 2\}$, $B = \{1, 2, 3\}$. Then $A \cap B = \{1, 2\} = A$.
+   উদাহরণ: $A = \{1, 2\}$, $B = \{1, 2, 3\}$। তাহলে $A \cap B = \{1, 2\} = A$।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (b) B — only true when $A = B$; in the example $A \cap B = \{1, 2\} \neq \{1, 2, 3\}$.
-   - (c) $A \cup B$ — when $A \subseteq B$, the union equals $B$, not the intersection.
-   - (d) $\Phi$ (empty set) — only true for *disjoint* sets; here $A$ and $B$ share all of $A$'s elements (unless $A$ itself is empty).
+   - (b) B — কেবল $A = B$ হলেই সত্য; উদাহরণে $A \cap B = \{1, 2\} \neq \{1, 2, 3\}$।
+   - (c) $A \cup B$ — $A \subseteq B$ হলে সংযোগটি $B$-এর সমান হয়, ছেদটি নয়।
+   - (d) $\Phi$ (ফাঁকা সেট) — কেবল *নিশ্ছেদ* সেটের জন্য সত্য; এখানে $A$-এর সব উপাদানই $A$ ও $B$-এর সাধারণ উপাদান (যদি না $A$ নিজেই ফাঁকা সেট হয়)।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | If $A \subseteq B$ | Result |
+   | যদি $A \subseteq B$ হয় | ফলাফল |
    |---|---|
    | $A \cap B$ | $A$ |
    | $A \cup B$ | $B$ |
    | $A - B$ | $\Phi$ |
-   | $B' \subseteq A'$ | true (complements reverse the order) |
+   | $B' \subseteq A'$ | সত্য (পূরক নিলে ক্রম উল্টে যায়) |
 
-   - $A \subseteq B$ allows $A = B$; a *proper subset* $A \subset B$ means $A$ is strictly smaller.
-   - Every set is a subset of itself, and $\Phi$ is a subset of every set.
-   - A set with $n$ elements has $2^n$ subsets.
+   - $A \subseteq B$-তে $A = B$ হওয়াও চলে; আর *প্রকৃত উপসেট* $A \subset B$ মানে $A$ কঠোরভাবে $B$-এর চেয়ে ছোট।
+   - প্রতিটি সেট নিজেরই উপসেট, এবং $\Phi$ প্রতিটি সেটের উপসেট।
+   - $n$টি উপাদানবিশিষ্ট সেটের উপসেট আছে $2^n$টি।
 
    </blockquote>
    </details>
