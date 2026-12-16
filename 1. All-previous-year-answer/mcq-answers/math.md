@@ -8919,35 +8919,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 41.8°C.** The first 4 days and the last 4 days together count 8 days, but a week has 7 — so the 4th day is counted twice: (160.8 + 165.2) − 284.2 = 41.8°C.
+   **সঠিক উত্তর: (b) ৪১.৮°C।** প্রথম ৪ দিন আর শেষ ৪ দিন মিলিয়ে ৮ দিন হয়, অথচ সপ্তাহে দিন ৭টি — অর্থাৎ ৪র্থ দিনটি দুবার গোনা হয়েছে: (160.8 + 165.2) − 284.2 = 41.8°C।
 
-   **Working**
+   **ধাপে ধাপে সমাধান**
 
-   Use **Sum = Average × Count**.
+   সূত্র: **সমষ্টি = গড় × সংখ্যা**।
 
-   - First 4 days (day 1–4): 4 × 40.2 = 160.8
-   - Last 4 days (day 4–7): 4 × 41.3 = 165.2
-   - Whole week (7 days): 7 × 40.6 = 284.2
+   - প্রথম ৪ দিন (১ম–৪র্থ দিন): 4 × 40.2 = 160.8
+   - শেষ ৪ দিন (৪র্থ–৭ম দিন): 4 × 41.3 = 165.2
+   - পুরো সপ্তাহ (৭ দিন): 7 × 40.6 = 284.2
 
-   Day 4 is in both groups, so:
+   ৪র্থ দিনটি দুই দলেই আছে, তাই:
 
-   160.8 + 165.2 = 284.2 + (day 4)
+   160.8 + 165.2 = 284.2 + (৪র্থ দিন)
 
-   326.0 = 284.2 + (day 4)
+   326.0 = 284.2 + (৪র্থ দিন)
 
-   Day 4 = 326.0 − 284.2 = **41.8°C**
+   ৪র্থ দিন = 326.0 − 284.2 = **41.8°C**
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) 38.5°C, (c) 41.3°C, (d) 40.8°C — none of them makes the two 4-day sums add up to the weekly sum plus the common day; only 41.8 does.
-   - (c) 41.3 is the average of the last 4 days, a common trap.
+   - (a) ৩৮.৫°C, (c) ৪১.৩°C, (d) ৪০.৮°C — এদের কোনোটি বসালেই দুই দলের সমষ্টি (৩২৬.০) সাপ্তাহিক সমষ্টি আর সাধারণ দিনের যোগফলের সমান হয় না; কেবল ৪১.৮ বসালেই মেলে।
+   - (c) ৪১.৩ আসলে শেষ ৪ দিনের গড় — এটি একটি পরিচিত ফাঁদ।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Common item = (sum of first group + sum of second group) − total.
-   - 7-day week split as "first 4 + last 4" → the **4th day** is common.
-   - "First 6 + last 6" of 11 numbers → the **6th number** is common.
-   - Always turn averages into sums before adding or subtracting.
+   - সাধারণ (কমন) পদ = (প্রথম দলের সমষ্টি + দ্বিতীয় দলের সমষ্টি) − মোট সমষ্টি।
+   - ৭ দিনের সপ্তাহকে “প্রথম ৪ + শেষ ৪” ভাগ করলে **৪র্থ দিনটি** কমন।
+   - ১১টি সংখ্যার “প্রথম ৬ + শেষ ৬” হলে **৬ষ্ঠ সংখ্যাটি** কমন।
+   - যোগ-বিয়োগের আগে সবসময় গড়কে সমষ্টিতে রূপান্তর করে নিন।
 
    </blockquote>
    </details>
@@ -8964,39 +8964,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) 10 years.** If the daughter is 10, the father is 40. Five years ago they were 5 and 35, and 35 = 7 × 5 ✓.
+   **সঠিক উত্তর: (ঘ) ১০ বছর।** কন্যার বয়স ১০ হলে বাবার বয়স ৪০। পাঁচ বছর আগে তাদের বয়স ছিল ৫ ও ৩৫, এবং ৩৫ = ৭ × ৫ ✓।
 
-   **Working**
+   **ধাপে ধাপে সমাধান**
 
-   Let the daughter's present age be $x$. The father is four times as old, so he is $4x$.
+   ধরি, কন্যার বর্তমান বয়স $x$। বাবার বয়স তার চারগুণ, অর্থাৎ $4x$।
 
-   Five years ago, **both** were 5 years younger:
+   পাঁচ বছর আগে **দুজনেরই** বয়স ৫ বছর কম ছিল:
 
-   - Daughter: $x - 5$
-   - Father: $4x - 5$
+   - কন্যা: $x - 5$
+   - বাবা: $4x - 5$
 
-   At that time the father was seven times the daughter:
+   তখন বাবার বয়স ছিল কন্যার সাতগুণ:
 
    $4x - 5 = 7(x - 5)$
 
-   Step 1: $4x - 5 = 7x - 35$
+   ধাপ ১: $4x - 5 = 7x - 35$
 
-   Step 2: $35 - 5 = 7x - 4x \Rightarrow 30 = 3x$
+   ধাপ ২: $35 - 5 = 7x - 4x \Rightarrow 30 = 3x$
 
-   Step 3: $x = 10$
+   ধাপ ৩: $x = 10$
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (ক) 18: father 72; five years ago 13 and 67 — 67 is not 7 × 13.
-   - (খ) 14: father 56; five years ago 9 and 51 — not 7 times.
-   - (গ) 12: father 48; five years ago 7 and 43 — not 7 times.
+   - (ক) ১৮: বাবা ৭২; পাঁচ বছর আগে ১৩ ও ৬৭ — ৬৭, ১৩-এর ৭ গুণ নয়।
+   - (খ) ১৪: বাবা ৫৬; পাঁচ বছর আগে ৯ ও ৫১ — ৭ গুণ নয়।
+   - (গ) ১২: বাবা ৪৮; পাঁচ বছর আগে ৭ ও ৪৩ — ৭ গুণ নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Present age $x$ → $n$ years ago $x - n$, after $n$ years $x + n$.
-   - Always shift **both** people's ages by the same number of years.
-   - The age **difference** never changes (here 40 − 10 = 30 now and 35 − 5 = 30 then).
-   - Quick check in an MCQ: plug each option back into both conditions.
+   - বর্তমান বয়স $x$ হলে $n$ বছর আগে $x - n$, আর $n$ বছর পরে $x + n$।
+   - দুজনের বয়সই সবসময় একই সংখ্যক বছর সরাতে হবে।
+   - বয়সের **পার্থক্য** কখনো বদলায় না (এখানে এখন 40 − 10 = 30, তখনও 35 − 5 = 30)।
+   - MCQ-তে দ্রুত যাচাই: প্রতিটি অপশন দুটি শর্তেই বসিয়ে দেখুন।
 
    </blockquote>
    </details>
@@ -9013,35 +9013,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 12 years.** The son is 12 and the father is 36; after 12 years they will be 24 and 48, and 48 = 2 × 24 ✓.
+   **সঠিক উত্তর: (b) ১২ বছর।** ছেলের বয়স ১২ আর বাবার ৩৬; ১২ বছর পর তারা হবে ২৪ ও ৪৮, এবং ৪৮ = ২ × ২৪ ✓।
 
-   **Working**
+   **ধাপে ধাপে সমাধান**
 
-   Let the son's present age be $s$. The father is three times as old, so he is $3s$.
+   ধরি, ছেলের বর্তমান বয়স $s$। বাবা তার তিনগুণ, অর্থাৎ $3s$।
 
-   After 12 years:
+   ১২ বছর পর:
 
-   - Son: $s + 12$
-   - Father: $3s + 12$
+   - ছেলে: $s + 12$
+   - বাবা: $3s + 12$
 
-   Then the father will be twice the son:
+   তখন বাবার বয়স হবে ছেলের দ্বিগুণ:
 
    $3s + 12 = 2(s + 12)$
 
-   Step 1: $3s + 12 = 2s + 24$
+   ধাপ ১: $3s + 12 = 2s + 24$
 
-   Step 2: $s = 12$
+   ধাপ ২: $s = 12$
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) 10: ages 10 and 30 → after 12 years 22 and 42; 42 ≠ 44.
-   - (c) 14: ages 14 and 42 → 26 and 54; 54 ≠ 52.
-   - (d) 16: ages 16 and 48 → 28 and 60; 60 ≠ 56.
+   - (a) ১০: বয়স ১০ ও ৩০ → ১২ বছর পর ২২ ও ৪২; কিন্তু 42 ≠ 44।
+   - (c) ১৪: বয়স ১৪ ও ৪২ → ২৬ ও ৫৪; কিন্তু 54 ≠ 52।
+   - (d) ১৬: বয়স ১৬ ও ৪৮ → ২৮ ও ৬০; কিন্তু 60 ≠ 56।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Age difference is fixed: father − son = 3s − s = 2s. When the father becomes twice the son, the son's age equals that difference. So son then = 2s = 24, which means 24 − 12 = 12 now — a one-line shortcut.
-   - Ratio form: if present ratio is a : b, write ages as $ak$ and $bk$, then shift both by the same years.
+   - বয়সের পার্থক্য স্থির থাকে: বাবা − ছেলে = 3s − s = 2s। যখন বাবা ছেলের দ্বিগুণ হবেন, তখন ছেলের বয়স ঠিক এই পার্থক্যের সমান হবে। অর্থাৎ তখন ছেলের বয়স = 2s = 24, তাই এখন 24 − 12 = 12 — এক লাইনেই সমাধান।
+   - অনুপাতের প্রশ্নে: বর্তমান অনুপাত a : b হলে বয়স দুটি $ak$ ও $bk$ ধরুন, তারপর দুজনের বয়সই একই বছর সরান।
 
    </blockquote>
    </details>
@@ -9058,32 +9058,32 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 25.** The first four and the last three together cover seven places, but there are only six numbers — so the 4th number is counted twice: 100 + 105 − 180 = 25.
+   **সঠিক উত্তর: (c) ২৫।** প্রথম চারটি আর শেষ তিনটি মিলিয়ে সাতটি স্থান হয়, অথচ সংখ্যা মাত্র ছয়টি — তাই ৪র্থ সংখ্যাটি দুবার গোনা হয়েছে: 100 + 105 − 180 = 25।
 
-   **Working**
+   **ধাপে ধাপে সমাধান**
 
-   Key rule: **Sum = Average × Count.**
+   মূল নিয়ম: **সমষ্টি = গড় × সংখ্যা।**
 
-   - All six numbers: 6 × 30 = 180
-   - First four (1st, 2nd, 3rd, 4th): 4 × 25 = 100
-   - Last three (4th, 5th, 6th): 3 × 35 = 105
+   - ছয়টি সংখ্যার সমষ্টি: 6 × 30 = 180
+   - প্রথম চারটি (১ম, ২য়, ৩য়, ৪র্থ): 4 × 25 = 100
+   - শেষ তিনটি (৪র্থ, ৫ম, ৬ষ্ঠ): 3 × 35 = 105
 
-   The two groups overlap only at the 4th number. Adding the groups gives the full total **plus the 4th number once more**:
+   দুই দলের মধ্যে কেবল ৪র্থ সংখ্যাটিই কমন। তাই দল দুটির সমষ্টি যোগ করলে মোট সমষ্টির সঙ্গে **৪র্থ সংখ্যাটি আরেকবার** যুক্ত হয়:
 
-   100 + 105 = 180 + (4th number)
+   100 + 105 = 180 + (৪র্থ সংখ্যা)
 
-   4th number = 205 − 180 = **25**
+   ৪র্থ সংখ্যা = 205 − 180 = **25**
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) 23, (b) 24, (d) 26 — each would make the group sums 100 + 105 differ from 180 by something other than 205 − 180 = 25, so they do not fit the data.
+   - (a) ২৩, (b) ২৪, (d) ২৬ — দুই দলের সমষ্টি ২০৫ থেকে মোট ১৮০ বাদ দিলে ঠিক ২৫-ই থাকে; অন্য কোনো মান এই তথ্যের সঙ্গে মেলে না।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Average = Sum ÷ Count, so Sum = Average × Count.
-   - Overlap problems: **common item = (sum of group A + sum of group B) − total sum**.
-   - The same idea works for "first 4 days and last 4 days of a week" (the 4th day is common).
-   - Average of consecutive integers = the middle number (or the mean of the first and last).
+   - গড় = সমষ্টি ÷ সংখ্যা, তাই সমষ্টি = গড় × সংখ্যা।
+   - ওভারল্যাপের প্রশ্নে: **কমন পদ = (দল A-এর সমষ্টি + দল B-এর সমষ্টি) − মোট সমষ্টি**।
+   - “সপ্তাহের প্রথম ৪ দিন ও শেষ ৪ দিন” ধরনের প্রশ্নেও একই কৌশল খাটে (৪র্থ দিনটি কমন)।
+   - ক্রমিক পূর্ণসংখ্যার গড় = মাঝের সংখ্যাটি (বা প্রথম ও শেষ সংখ্যার গড়)।
 
    </blockquote>
    </details>
@@ -9100,38 +9100,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 10 years.** If the son is 10 and the father 40 (ratio 4 : 1), after 5 years they are 15 and 45, a ratio of 3 : 1 ✓.
+   **সঠিক উত্তর: (a) ১০ বছর।** ছেলের বয়স ১০ আর বাবার ৪০ হলে (অনুপাত ৪ : ১), ৫ বছর পর তারা হবে ১৫ ও ৪৫, অর্থাৎ অনুপাত ৩ : ১ ✓।
 
-   **Working**
+   **ধাপে ধাপে সমাধান**
 
-   Present ratio 4 : 1, so let the son be $x$ and the father $4x$.
+   বর্তমান অনুপাত ৪ : ১, তাই ধরি ছেলের বয়স $x$ আর বাবার $4x$।
 
-   After 5 years:
+   ৫ বছর পর:
 
-   - Son: $x + 5$
-   - Father: $4x + 5$
+   - ছেলে: $x + 5$
+   - বাবা: $4x + 5$
 
-   New ratio 3 : 1 means father = 3 × son:
+   নতুন অনুপাত ৩ : ১ মানে বাবা = ৩ × ছেলে:
 
    $4x + 5 = 3(x + 5)$
 
-   Step 1: $4x + 5 = 3x + 15$
+   ধাপ ১: $4x + 5 = 3x + 15$
 
-   Step 2: $x = 10$
+   ধাপ ২: $x = 10$
 
-   So the son is 10 years old and the father is 40.
+   অতএব ছেলের বয়স ১০ বছর, বাবার ৪০ বছর।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (b) 12: ages 12 and 48 → 17 and 53; 53 ÷ 17 is not 3.
-   - (c) 15: ages 15 and 60 → 20 and 65; ratio 3.25.
-   - (d) 20: ages 20 and 80 → 25 and 85; ratio 3.4.
+   - (b) ১২: বয়স ১২ ও ৪৮ → ১৭ ও ৫৩; 53 ÷ 17 মোটেই ৩ নয়।
+   - (c) ১৫: বয়স ১৫ ও ৬০ → ২০ ও ৬৫; অনুপাত ৩.২৫।
+   - (d) ২০: বয়স ২০ ও ৮০ → ২৫ ও ৮৫; অনুপাত ৩.৪।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Ratio a : b → take ages $ak$ and $bk$, then add or subtract the same years to both.
-   - Cross-multiply the new ratio: $\frac{4x+5}{x+5} = \frac{3}{1}$.
-   - Fixed difference trick: difference = 3x = 30 now, and it stays 30. When the ratio is 3 : 1 the difference is 2 parts, so 1 part = 15 = son's age after 5 years → son now 10.
+   - অনুপাত a : b হলে বয়স $ak$ ও $bk$ ধরুন, তারপর দুজনের বয়সেই একই বছর যোগ বা বিয়োগ করুন।
+   - নতুন অনুপাতে আড়গুণন করুন: $\frac{4x+5}{x+5} = \frac{3}{1}$।
+   - স্থির পার্থক্যের কৌশল: এখন পার্থক্য = 3x = 30, এবং এটি সবসময় ৩০-ই থাকবে। অনুপাত ৩ : ১ হলে পার্থক্য ২ অংশ, তাই ১ অংশ = ১৫ = ৫ বছর পর ছেলের বয়স → এখন ছেলের বয়স ১০।
 
    </blockquote>
    </details>
@@ -9148,35 +9148,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 6 years ago.** Six years ago the father was 30 and the son was 10, and 30 = 3 × 10 ✓.
+   **সঠিক উত্তর: (a) ৬ বছর আগে।** ছয় বছর আগে বাবার বয়স ছিল ৩০ আর ছেলের ১০, এবং ৩০ = ৩ × ১০ ✓।
 
-   **Working**
+   **ধাপে ধাপে সমাধান**
 
-   Let the answer be $x$ years ago. Then:
+   ধরি, উত্তরটি $x$ বছর আগে। তখন:
 
-   - Father: $36 - x$
-   - Son: $16 - x$
+   - বাবা: $36 - x$
+   - ছেলে: $16 - x$
 
-   The father was three times the son:
+   তখন বাবার বয়স ছিল ছেলের তিনগুণ:
 
    $36 - x = 3(16 - x)$
 
-   Step 1: $36 - x = 48 - 3x$
+   ধাপ ১: $36 - x = 48 - 3x$
 
-   Step 2: $2x = 12$
+   ধাপ ২: $2x = 12$
 
-   Step 3: $x = 6$
+   ধাপ ৩: $x = 6$
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (b) 36 years ago: the son was not even born (16 − 36 is negative).
-   - (c) 12 years ago: ages 24 and 4 — that is 6 times, not 3 times.
-   - (d) 4 years ago: ages 32 and 12 — not 3 times.
+   - (b) ৩৬ বছর আগে: তখন ছেলের জন্মই হয়নি (16 − 36 ঋণাত্মক)।
+   - (c) ১২ বছর আগে: বয়স ২৪ ও ৪ — এটি ৬ গুণ, ৩ গুণ নয়।
+   - (d) ৪ বছর আগে: বয়স ৩২ ও ১২ — ৩ গুণ নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Difference trick: the age gap is always 36 − 16 = 20 years. When the father is 3 times the son, the gap is 2 "parts", so 1 part = 10 = son's age then. Son was 10 → that was 16 − 10 = 6 years ago.
-   - "$x$ years ago" → subtract $x$ from both; "after $x$ years" → add $x$ to both.
+   - পার্থক্যের কৌশল: বয়সের ব্যবধান সবসময় 36 − 16 = 20 বছর। বাবা যখন ছেলের ৩ গুণ, তখন ব্যবধান ২ “অংশ”, তাই ১ অংশ = ১০ = তখন ছেলের বয়স। ছেলের বয়স ১০ ছিল → সেটি 16 − 10 = 6 বছর আগের কথা।
+   - “$x$ বছর আগে” → দুজনের বয়স থেকেই $x$ বিয়োগ; “$x$ বছর পরে” → দুজনের বয়সেই $x$ যোগ।
 
    </blockquote>
    </details>
@@ -9193,28 +9193,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) n < m < o.** M is older than N, so n < m. M is younger than O, so m < o. Joining them: n < m < o.
+   **সঠিক উত্তর: (a) n < m < o।** M, N-এর চেয়ে বড়, তাই n < m। আবার M, O-এর চেয়ে ছোট, তাই m < o। দুটি জোড়া দিলে: n < m < o।
 
-   **Working**
+   **ধাপে ধাপে সমাধান**
 
-   Turn each sentence into an inequality, where a bigger number means older:
+   প্রতিটি বাক্যকে অসমতায় রূপ দিন; যার বয়স বেশি, তার মান বড়:
 
-   - "M is older than N" → $m > n$, i.e. $n < m$
-   - "M is younger than O" → $m < o$
+   - “M, N-এর চেয়ে বয়সে বড়” → $m > n$, অর্থাৎ $n < m$
+   - “M, O-এর চেয়ে বয়সে ছোট” → $m < o$
 
-   Put them in one chain: $n < m < o$. So N is the youngest, M is in the middle and O is the oldest.
+   দুটিকে এক শিকলে সাজালে: $n < m < o$। অর্থাৎ N সবার ছোট, M মাঝখানে আর O সবার বড়।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (b) m < n < o says M is younger than N — the opposite of the question.
-   - (c) o < n < m says O is the youngest — but O is older than M.
-   - (d) o < m < n reverses both facts.
+   - (b) m < n < o বলছে M, N-এর চেয়ে ছোট — যা প্রশ্নের ঠিক উল্টো।
+   - (c) o < n < m বলছে O সবার ছোট — অথচ O, M-এর চেয়েও বড়।
+   - (d) o < m < n দুটি তথ্যকেই উল্টে দিয়েছে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - "A is older than B" → a > b. "A is younger than B" → a < b.
-   - Combine two inequalities through the common person (here M) to make a chain.
-   - In ordering questions, write the youngest on the left and the oldest on the right, then match the option.
+   - “A, B-এর চেয়ে বড়” → a > b। “A, B-এর চেয়ে ছোট” → a < b।
+   - কমন ব্যক্তির (এখানে M) মাধ্যমে দুটি অসমতা জোড়া দিয়ে শিকল বানান।
+   - ক্রম সাজানোর প্রশ্নে সবচেয়ে ছোটকে বাঁয়ে আর সবচেয়ে বড়কে ডানে লিখে তারপর অপশনের সঙ্গে মেলান।
 
    </blockquote>
    </details>
@@ -9231,36 +9231,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) 40 years.** Both groups have the same three sons and the same size (4 people). So a 2.5-year gap in the averages means the father is 2.5 × 4 = 10 years older than the mother: 50 − 10 = 40.
+   **সঠিক উত্তর: (খ) ৪০ বছর।** দুই দলেই একই তিন পুত্র আছে এবং দুই দলের সদস্যসংখ্যাও সমান (৪ জন)। তাই গড়ে ২.৫ বছরের পার্থক্য মানে পিতা মাতার চেয়ে 2.5 × 4 = 10 বছরের বড়: 50 − 10 = 40।
 
-   **Working**
+   **ধাপে ধাপে সমাধান**
 
-   Let the three sons' total age be $S$ and the mother's age be $M$.
+   ধরি, তিন পুত্রের বয়সের সমষ্টি $S$ এবং মাতার বয়স $M$।
 
-   - Average of mother + 3 sons $= \frac{M + S}{4}$
-   - Average of father + 3 sons $= \frac{50 + S}{4}$
+   - মাতা + ৩ পুত্রের গড় $= \frac{M + S}{4}$
+   - পিতা + ৩ পুত্রের গড় $= \frac{50 + S}{4}$
 
-   The second is 2.5 more:
+   দ্বিতীয় গড়টি ২.৫ বেশি:
 
    $\frac{50 + S}{4} - \frac{M + S}{4} = 2.5$
 
-   Step 1: The $S$ cancels: $\frac{50 - M}{4} = 2.5$
+   ধাপ ১: $S$ কেটে যায়: $\frac{50 - M}{4} = 2.5$
 
-   Step 2: $50 - M = 10$
+   ধাপ ২: $50 - M = 10$
 
-   Step 3: $M = 40$
+   ধাপ ৩: $M = 40$
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (ক) 45: difference 5 → averages differ by 5/4 = 1.25, not 2.5.
-   - (গ) 35: difference 15 → 3.75.
-   - (ঘ) 30: difference 20 → 5.
+   - (ক) ৪৫: পার্থক্য ৫ → গড়ের পার্থক্য 5/4 = 1.25, ২.৫ নয়।
+   - (গ) ৩৫: পার্থক্য ১৫ → গড়ের পার্থক্য ৩.৭৫।
+   - (ঘ) ৩০: পার্থক্য ২০ → গড়ের পার্থক্য ৫।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - When one member of a group of $n$ is replaced, **change in average = (new − old) ÷ n**.
-   - So: difference of the two people = change in average × group size (here 2.5 × 4 = 10).
-   - The same trick solves "a new student replaces one, and the average rises by…" questions.
+   - $n$ জনের দলে একজন সদস্য বদলালে **গড়ের পরিবর্তন = (নতুন − পুরোনো) ÷ n**।
+   - তাই দুই ব্যক্তির বয়সের পার্থক্য = গড়ের পরিবর্তন × দলের সদস্যসংখ্যা (এখানে 2.5 × 4 = 10)।
+   - “একজন নতুন ছাত্র আরেকজনের জায়গায় এলে গড় এত বাড়ে…” ধরনের প্রশ্নও এই কৌশলে মেলে।
 
    </blockquote>
    </details>
@@ -9278,32 +9278,32 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 11p + 6** — reading the garbled question as: "y's age is p times x's age. After 6 years, x's age will be 17. Find y's age after 6 years in terms of p."
+   **সঠিক উত্তর: (b) 11p + 6** — প্রশ্নের এলোমেলো বাক্যটিকে এভাবে পড়তে হবে: “y-এর বয়স x-এর বয়সের p গুণ। ৬ বছর পর x-এর বয়স হবে ১৭। ৬ বছর পর y-এর বয়স p-এর মাধ্যমে প্রকাশ করুন।”
 
-   **Working**
+   **ধাপে ধাপে সমাধান**
 
-   The printed sentence is broken, but option (b) and the given key match this reading:
+   ছাপা বাক্যটি ভাঙাচোরা, তবে অপশন (b) ও প্রদত্ত উত্তর এই ব্যাখ্যার সঙ্গেই মেলে:
 
-   Step 1: After 6 years x will be 17, so x now = 17 − 6 = **11**.
+   ধাপ ১: ৬ বছর পর x-এর বয়স হবে ১৭, তাই এখন x = 17 − 6 = **11**।
 
-   Step 2: y is p times x, so y now = **11p**.
+   ধাপ ২: y-এর বয়স x-এর p গুণ, তাই এখন y = **11p**।
 
-   Step 3: After 6 years y will be 11p + 6.
+   ধাপ ৩: ৬ বছর পর y-এর বয়স হবে 11p + 6।
 
-   So y's age (after 6 years), expressed through p, is **11p + 6**.
+   অতএব p-এর মাধ্যমে প্রকাশ করলে y-এর বয়স (৬ বছর পর) **11p + 6**।
 
-   If the question only wanted y's **present** age, the answer would be 11p, which is not among the options — that is why (b) fits best.
+   প্রশ্নটি যদি y-এর কেবল **বর্তমান** বয়স চাইত, উত্তর হতো 11p — কিন্তু সেটি “৬ বছর পর” অংশটি বাদ দেয়; তাই (b)-ই সবচেয়ে মানানসই।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) 11p — this is y's present age; it forgets the "after 6 years" part.
-   - (c) p + 6 and (d) p + 11 — these add instead of multiply; "p times" means multiplication.
+   - (a) 11p — এটি y-এর বর্তমান বয়স; “৬ বছর পর” অংশটি ভুলে যাওয়া হয়েছে।
+   - (c) p + 6 ও (d) p + 11 — এগুলো গুণের বদলে যোগ করেছে; অথচ “p গুণ” মানে গুণ।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Present age = future age − years ahead (17 − 6 = 11).
-   - "y is p times x" → $y = p \times x$, never $x + p$.
-   - When an age shifts, add the years to the **whole** expression: $11p \to 11p + 6$, not $11(p + 6)$.
+   - বর্তমান বয়স = ভবিষ্যতের বয়স − যত বছর পরের কথা (17 − 6 = 11)।
+   - “y, x-এর p গুণ” → $y = p \times x$, কখনোই $x + p$ নয়।
+   - বয়স সরালে পুরো রাশির সঙ্গে বছর যোগ করুন: $11p \to 11p + 6$, $11(p + 6)$ নয়।
 
    </blockquote>
    </details>
@@ -9320,43 +9320,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 10 : 3.** The present ages are 40 and 12, and 40 : 12 = 10 : 3.
+   **সঠিক উত্তর: (c) ১০ : ৩।** বর্তমান বয়স ৪০ ও ১২, আর 40 : 12 = 10 : 3।
 
-   **Working**
+   **ধাপে ধাপে সমাধান**
 
-   Five years ago the ratio was 5 : 1, so let the ages then be $5x$ (father) and $x$ (son).
+   ৫ বছর আগে অনুপাত ছিল ৫ : ১, তাই ধরি তখন বাবার বয়স $5x$ আর ছেলের $x$।
 
-   "2 years later" means 2 years after **now**, which is 5 + 2 = 7 years after that past time:
+   “২ বছর পরে” মানে **এখন** থেকে ২ বছর পরে, অর্থাৎ সেই অতীত সময় থেকে 5 + 2 = 7 বছর পরে:
 
-   - Father: $5x + 7$
-   - Son: $x + 7$
+   - বাবা: $5x + 7$
+   - ছেলে: $x + 7$
 
-   Then the father is 3 times the son:
+   তখন বাবার বয়স ছেলের ৩ গুণ:
 
    $5x + 7 = 3(x + 7)$
 
-   Step 1: $5x + 7 = 3x + 21$
+   ধাপ ১: $5x + 7 = 3x + 21$
 
-   Step 2: $2x = 14 \Rightarrow x = 7$
+   ধাপ ২: $2x = 14 \Rightarrow x = 7$
 
-   Present ages (add 5 years to the past ages):
+   বর্তমান বয়স (অতীতের বয়সে ৫ বছর যোগ করে):
 
-   - Father: 5 × 7 + 5 = **40**
-   - Son: 7 + 5 = **12**
+   - বাবা: 5 × 7 + 5 = **40**
+   - ছেলে: 7 + 5 = **12**
 
-   Ratio 40 : 12 = **10 : 3** (divide both by 4).
+   অনুপাত 40 : 12 = **10 : 3** (দুটিকেই ৪ দিয়ে ভাগ করে)।
 
-   Check: 2 years later they are 42 and 14, and 42 = 3 × 14 ✓
+   যাচাই: ২ বছর পর তাদের বয়স ৪২ ও ১৪, এবং 42 = 3 × 14 ✓
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) 5 : 2, (b) 7 : 3, (d) 11 : 7 — none of these is 40 : 12 in lowest terms.
+   - (a) ৫ : ২, (b) ৭ : ৩, (d) ১১ : ৭ — এদের কোনোটিই 40 : 12-এর লঘিষ্ঠ রূপ নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Fix one reference point (here "5 years ago") and measure every other time from it: "now" = +5, "2 years later" = +7.
-   - Reduce the final ratio by the HCF (40 and 12 → HCF 4).
-   - Always do a final check with both conditions.
+   - একটি সময়কে ভিত্তি ধরুন (এখানে “৫ বছর আগে”) এবং বাকি সব সময় সেখান থেকে মাপুন: “এখন” = +৫, “২ বছর পরে” = +৭।
+   - শেষ অনুপাতকে গসাগু (HCF) দিয়ে ভাগ করে ছোট করুন (৪০ ও ১২ → HCF ৪)।
+   - শেষে দুটি শর্তেই উত্তর বসিয়ে যাচাই করে নিন।
 
    </blockquote>
    </details>
@@ -9373,34 +9373,34 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 14.** The daughter is 19 now (mother 38 = 19 + 19), so five years back she was 14.
+   **সঠিক উত্তর: (c) ১৪।** কন্যার বর্তমান বয়স ১৯ (মায়ের ৩৮ = ১৯ + ১৯), তাই পাঁচ বছর আগে তার বয়স ছিল ১৪।
 
-   **Working**
+   **ধাপে ধাপে সমাধান**
 
-   "I was as old as you are now at the time of your birth" means: the mother's age **at the daughter's birth** = the daughter's age **now**.
+   “তোমার জন্মের সময় আমার বয়স ছিল তোমার এখনকার বয়সের সমান” — এর মানে: **কন্যার জন্মের সময়** মায়ের বয়স = কন্যার **বর্তমান** বয়স।
 
-   Let the daughter's present age be $x$.
+   ধরি, কন্যার বর্তমান বয়স $x$।
 
-   - The daughter was born $x$ years ago.
-   - So the mother's age at her birth = $38 - x$.
+   - কন্যার জন্ম হয়েছে $x$ বছর আগে।
+   - তাই তার জন্মের সময় মায়ের বয়স = $38 - x$।
 
-   Set them equal:
+   দুটিকে সমান ধরে:
 
    $38 - x = x \Rightarrow 2x = 38 \Rightarrow x = 19$
 
-   Five years back: 19 − 5 = **14**.
+   পাঁচ বছর আগে: 19 − 5 = **14**।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) 19 — this is the daughter's **present** age, not her age five years ago.
-   - (b) 15 — no correct step gives this.
-   - (d) 33 — this is the mother's age five years ago (38 − 5).
+   - (a) ১৯ — এটি কন্যার **বর্তমান** বয়স, পাঁচ বছর আগের নয়।
+   - (b) ১৫ — কোনো সঠিক ধাপ থেকে এটি আসে না।
+   - (d) ৩৩ — এটি পাঁচ বছর আগে মায়ের বয়স (38 − 5)।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Mother's age at the child's birth = the **age difference** between them, and it never changes.
-   - If "difference = child's present age", then the parent is exactly **twice** the child now.
-   - Read the last line carefully: "five years back", "after 3 years" — answer the exact time asked.
+   - সন্তানের জন্মের সময় মা-বাবার বয়স = তাদের **বয়সের পার্থক্য**, যা কখনো বদলায় না।
+   - “পার্থক্য = সন্তানের বর্তমান বয়স” হলে মা/বাবার বয়স এখন সন্তানের ঠিক **দ্বিগুণ**।
+   - শেষ লাইনটি মন দিয়ে পড়ুন: “পাঁচ বছর আগে”, “৩ বছর পরে” — ঠিক যে সময়ের কথা চাওয়া হয়েছে, সেটিরই উত্তর দিন।
 
    </blockquote>
    </details>
@@ -9417,31 +9417,31 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) m + 2.** The five numbers are m, m+1, m+2, m+3, m+4; their average is the middle one, m + 2.
+   **সঠিক উত্তর: (c) m + 2।** পাঁচটি সংখ্যা হলো m, m+1, m+2, m+3, m+4; এদের গড় মাঝের সংখ্যাটি, অর্থাৎ m + 2।
 
-   **Working**
+   **ধাপে ধাপে সমাধান**
 
-   Consecutive integers go up by 1 each time. Starting from $m$:
+   ক্রমিক পূর্ণসংখ্যা প্রতিবার ১ করে বাড়ে। $m$ থেকে শুরু করলে:
 
    $m,\; m+1,\; m+2,\; m+3,\; m+4$
 
-   Sum $= 5m + (0 + 1 + 2 + 3 + 4) = 5m + 10$
+   সমষ্টি $= 5m + (0 + 1 + 2 + 3 + 4) = 5m + 10$
 
-   Average $n = \frac{5m + 10}{5} = m + 2$
+   গড় $n = \frac{5m + 10}{5} = m + 2$
 
-   Quick check with numbers: m = 3 → 3, 4, 5, 6, 7 → average 25 ÷ 5 = 5 = 3 + 2 ✓
+   সংখ্যা বসিয়ে দ্রুত যাচাই: m = 3 → 3, 4, 5, 6, 7 → গড় 25 ÷ 5 = 5 = 3 + 2 ✓
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) 5m — this is roughly the sum's first part, not the average.
-   - (b) m + 3 — this is the 4th number, not the middle one.
-   - (d) nm + 2 — this mixes the answer $n$ into its own formula; it makes no sense.
+   - (a) 5m — এটি মোটামুটি সমষ্টির প্রথম অংশ, গড় নয়।
+   - (b) m + 3 — এটি ৪র্থ সংখ্যা, মাঝের সংখ্যা নয়।
+   - (d) nm + 2 — উত্তর $n$-কেই তার নিজের সূত্রে ঢুকিয়ে দেওয়া হয়েছে; এর কোনো অর্থ হয় না।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - For numbers in **arithmetic progression** (equal steps), the average = middle term = (first + last) ÷ 2.
-   - For an even count (say 6 consecutive integers from m), the average = $m + 2.5$.
-   - Average of first n natural numbers = $\frac{n+1}{2}$; of first n odd numbers = $n$; of first n even numbers = $n + 1$.
+   - **সমান্তর ধারার** (সমান ব্যবধানের) সংখ্যার গড় = মাঝের পদ = (প্রথম পদ + শেষ পদ) ÷ ২।
+   - সংখ্যা জোড় হলে (যেমন m থেকে শুরু ৬টি ক্রমিক পূর্ণসংখ্যা) গড় = $m + 2.5$।
+   - প্রথম n টি স্বাভাবিক সংখ্যার গড় = $\frac{n+1}{2}$; প্রথম n টি বিজোড় সংখ্যার গড় = $n$; প্রথম n টি জোড় সংখ্যার গড় = $n + 1$।
 
    </blockquote>
    </details>
@@ -9460,31 +9460,31 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) 9.** With $n$ people, the number of handshakes is $\frac{n(n-1)}{2}$. Setting it to 36 gives $n(n-1) = 72 = 9 \times 8$, so $n = 9$.
+   **সঠিক উত্তর: (খ) ৯।** $n$ জন থাকলে মোট করমর্দন $\frac{n(n-1)}{2}$। একে ৩৬-এর সমান ধরলে $n(n-1) = 72 = 9 \times 8$, তাই $n = 9$।
 
-   **Working**
+   **ধাপে ধাপে সমাধান**
 
-   Each handshake joins **two** people, and the order does not matter (A shaking B is the same as B shaking A). So we count ways to choose 2 people out of $n$:
+   প্রতিটি করমর্দনে **দুজন** মানুষ লাগে, আর এখানে ক্রমের কোনো গুরুত্ব নেই (A-র সঙ্গে B-র করমর্দন আর B-র সঙ্গে A-র করমর্দন একই)। তাই $n$ জন থেকে ২ জন বাছাইয়ের উপায় গুনতে হবে:
 
    $\binom{n}{2} = \frac{n(n-1)}{2} = 36$
 
-   Step 1: $n(n-1) = 72$
+   ধাপ ১: $n(n-1) = 72$
 
-   Step 2: Find two consecutive numbers whose product is 72: 9 × 8 = 72.
+   ধাপ ২: এমন দুটি পরপর সংখ্যা খুঁজুন যাদের গুণফল ৭২: 9 × 8 = 72।
 
-   Step 3: $n = 9$ (the other root, −8, is impossible).
+   ধাপ ৩: $n = 9$ (অন্য মূল −৮ অসম্ভব, কারণ মানুষের সংখ্যা ঋণাত্মক হয় না)।
 
-   Check: $\frac{9 \times 8}{2} = 36$ ✓
+   যাচাই: $\frac{9 \times 8}{2} = 36$ ✓
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (ক) 8 → $\frac{8 \times 7}{2} = 28$ handshakes.
-   - (গ) 10 → 45 handshakes.
-   - (ঘ) 12 → 66 handshakes.
+   - (ক) ৮ → $\frac{8 \times 7}{2} = 28$টি করমর্দন।
+   - (গ) ১০ → ৪৫টি করমর্দন।
+   - (ঘ) ১২ → ৬৬টি করমর্দন।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | People n | Handshakes n(n−1)/2 |
+   | মানুষ n | করমর্দন n(n−1)/2 |
    |---|---|
    | 5 | 10 |
    | 8 | 28 |
@@ -9492,8 +9492,8 @@
    | 10 | 45 |
    | 12 | 66 |
 
-   - Same formula: number of matches in a round-robin tournament, lines through n points, edges in a complete graph $K_n$, diagonals + sides of an n-gon.
-   - Diagonals of an n-sided polygon = $\frac{n(n-3)}{2}$.
+   - একই সূত্রে মেলে: round-robin টুর্নামেন্টে মোট ম্যাচ, n টি বিন্দু দিয়ে আঁকা রেখা, পূর্ণ গ্রাফ $K_n$-এর edge সংখ্যা, n-ভুজের কর্ণ + বাহুর সংখ্যা।
+   - n বাহুবিশিষ্ট বহুভুজের কর্ণের সংখ্যা = $\frac{n(n-3)}{2}$।
 
    </blockquote>
    </details>
@@ -9504,26 +9504,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer (proof):** Split A into four pairs that each add up to 9: {1, 8}, {2, 7}, {3, 6}, {4, 5}. Choosing 5 numbers from only 4 pairs forces two of them into the same pair, and that pair sums to 9.
+   **উত্তর (প্রমাণ):** A-কে এমন চারটি জোড়ায় ভাগ করুন, যাদের প্রতিটির যোগফল ৯: {1, 8}, {2, 7}, {3, 6}, {4, 5}। মাত্র ৪টি জোড়া থেকে ৫টি সংখ্যা নিলে দুটি সংখ্যা অবশ্যই একই জোড়া থেকে আসবে, আর সেই জোড়ার যোগফল ৯।
 
-   The **Pigeonhole Principle** says: if you put more than *n* items (pigeons) into *n* boxes (pigeonholes), at least one box must hold two or more items.
+   **Pigeonhole Principle** (কবুতরের খোপ নীতি) বলে: *n* টি খোপে (pigeonhole) *n*-এর বেশি জিনিস (কবুতর) রাখলে অন্তত একটি খোপে দুই বা ততোধিক জিনিস থাকবেই।
 
-   Proof step by step:
+   ধাপে ধাপে প্রমাণ:
 
-   - Step 1: Every number in A = {1, 2, …, 8} has exactly one partner that makes 9: 1+8, 2+7, 3+6, 4+5.
-   - Step 2: These give 4 disjoint pairs, and together they cover all 8 numbers. Treat each pair as a *pigeonhole*, so there are 4 holes.
-   - Step 3: The 5 selected integers are the *pigeons*. Each one falls into the hole (pair) it belongs to.
-   - Step 4: 5 pigeons into 4 holes means at least one hole gets 2 pigeons (because 5 > 4).
-   - Step 5: The only two numbers in a hole are partners, so those two selected numbers add up to 9. ∎
+   - ধাপ ১: A = {1, 2, …, 8}-এর প্রতিটি সংখ্যার ঠিক একটি করে সঙ্গী আছে, যার সঙ্গে যোগ করলে ৯ হয়: 1+8, 2+7, 3+6, 4+5।
+   - ধাপ ২: এতে ৪টি আলাদা (পরস্পর বিচ্ছিন্ন) জোড়া পাওয়া যায়, যারা মিলে ৮টি সংখ্যাই ঢেকে ফেলে। প্রতিটি জোড়াকে একটি *খোপ* ধরুন — তাহলে খোপ ৪টি।
+   - ধাপ ৩: বাছাই করা ৫টি পূর্ণসংখ্যা হলো *কবুতর*। প্রতিটি সংখ্যা তার নিজের জোড়ার খোপে যাবে।
+   - ধাপ ৪: ৪টি খোপে ৫টি কবুতর মানে অন্তত একটি খোপে ২টি কবুতর থাকবেই (কারণ 5 > 4)।
+   - ধাপ ৫: একটি খোপে যে দুটি সংখ্যা থাকতে পারে, তারা পরস্পরের সঙ্গী — তাই বাছাই করা ওই দুটি সংখ্যার যোগফল ৯। ∎
 
-   Why 5 is needed: choosing 4 numbers, one from each pair (e.g. 1, 2, 3, 4), gives no pair summing to 9. So 5 is the smallest number that guarantees it.
+   ৫টিই কেন লাগবে: প্রতিটি জোড়া থেকে একটি করে ৪টি সংখ্যা নিলে (যেমন 1, 2, 3, 4) কোনো জোড়ার যোগফল ৯ হয় না। তাই নিশ্চয়তা দেওয়ার জন্য ন্যূনতম সংখ্যা ৫।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Basic form: n + 1 pigeons in n holes → some hole has ≥ 2.
-   - Generalised form: N items in k boxes → some box has at least ⌈N/k⌉ items.
-   - Classic examples: among 13 people, two share a birth month; among 367 people, two share a birthday.
-   - The hard part is always **choosing the right pigeonholes** (here, the pairs that sum to 9).
+   - মূল রূপ: n টি খোপে n + 1 টি কবুতর → কোনো খোপে ≥ ২টি।
+   - সাধারণ রূপ: k টি বাক্সে N টি জিনিস → কোনো বাক্সে অন্তত ⌈N/k⌉ টি জিনিস।
+   - পরিচিত উদাহরণ: ১৩ জনের মধ্যে অন্তত দুজনের জন্মমাস এক; ৩৬৭ জনের মধ্যে অন্তত দুজনের জন্মদিন এক।
+   - আসল কঠিন কাজ হলো **ঠিক খোপগুলো বেছে নেওয়া** (এখানে যোগফল ৯ হয় এমন জোড়াগুলো)।
 
    </blockquote>
    </details>
@@ -9540,39 +9540,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) P(n, m).** An injective (one-to-one) function sends different elements of A to different elements of B, so we are arranging m distinct images out of n: $P(n, m) = \frac{n!}{(n-m)!}$.
+   **সঠিক উত্তর: (a) P(n, m)।** Injective (one-to-one) ফাংশন A-এর ভিন্ন ভিন্ন উপাদানকে B-এর ভিন্ন ভিন্ন উপাদানে পাঠায়, তাই এখানে n টি থেকে m টি আলাদা প্রতিচ্ছবি সাজানো হচ্ছে: $P(n, m) = \frac{n!}{(n-m)!}$।
 
-   **Working**
+   **ধাপে ধাপে সমাধান**
 
-   A function $f: A \to B$ is *injective* (one-to-one) if no two elements of A go to the same element of B.
+   একটি ফাংশন $f: A \to B$-কে *injective* (one-to-one) বলা হয়, যদি A-এর কোনো দুটি উপাদান B-এর একই উপাদানে না যায়।
 
-   Count the choices element by element. Let $A = \{a_1, a_2, \dots, a_m\}$:
+   প্রতিটি উপাদানের জন্য কয়টি পছন্দ আছে, একে একে গুনুন। ধরি $A = \{a_1, a_2, \dots, a_m\}$:
 
-   - $a_1$ can go to any of the $n$ elements of B.
-   - $a_2$ must avoid $f(a_1)$: $n - 1$ choices.
-   - $a_3$: $n - 2$ choices.
+   - $a_1$ যেতে পারে B-এর $n$ টি উপাদানের যেকোনোটিতে।
+   - $a_2$-কে $f(a_1)$ বাদ দিতে হবে: $n - 1$ টি পছন্দ।
+   - $a_3$: $n - 2$ টি পছন্দ।
    - …
-   - $a_m$: $n - m + 1$ choices.
+   - $a_m$: $n - m + 1$ টি পছন্দ।
 
-   Total $= n(n-1)(n-2)\cdots(n-m+1) = \frac{n!}{(n-m)!} = P(n, m)$.
+   মোট $= n(n-1)(n-2)\cdots(n-m+1) = \frac{n!}{(n-m)!} = P(n, m)$।
 
-   Example: m = 3, n = 5 → 5 × 4 × 3 = 60 injective functions.
+   উদাহরণ: m = 3, n = 5 → 5 × 4 × 3 = 60 টি injective ফাংশন।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (b) C(n, m) — only **chooses** which m elements of B are used; it ignores which element of A goes to which. It is smaller by a factor of m!.
-   - (c) nm — this (n × m) is not a counting formula for functions at all. (The number of **all** functions is $n^m$.)
-   - (d) m — far too small.
+   - (b) C(n, m) — এটি কেবল B-এর কোন m টি উপাদান ব্যবহার হবে তা **বাছাই** করে; A-এর কোন উপাদান কোথায় যাবে, সেটি গোনে না। তাই এটি সঠিক উত্তরের চেয়ে m! গুণ ছোট।
+   - (c) nm — এই (n × m) ফাংশন গোনার কোনো সূত্রই নয়। (**সব** ফাংশনের সংখ্যা হলো $n^m$।)
+   - (d) m — অনেক বেশি ছোট।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | From A (m elements) to B (n elements) | Count |
+   | A (m টি উপাদান) থেকে B (n টি উপাদান) | সংখ্যা |
    |---|---|
-   | All functions | $n^m$ |
+   | সব ফাংশন | $n^m$ |
    | Injective (one-to-one), m ≤ n | $P(n, m) = \frac{n!}{(n-m)!}$ |
-   | Bijective (one-to-one and onto), m = n | $n!$ |
-   | Relations | $2^{mn}$ |
-   | Injective when m > n | 0 |
+   | Bijective (one-to-one ও onto), m = n | $n!$ |
+   | সম্পর্ক (relation) | $2^{mn}$ |
+   | m > n হলে injective | 0 |
 
    </blockquote>
    </details>
@@ -9589,30 +9589,30 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 63.** Choose 5 of the 7 men in C(7, 5) = 21 ways and 2 of the 3 women in C(3, 2) = 3 ways; together 21 × 3 = 63 ways.
+   **সঠিক উত্তর: (c) ৬৩।** ৭ জন পুরুষ থেকে ৫ জন বাছাই করা যায় C(7, 5) = 21 উপায়ে, আর ৩ জন মহিলা থেকে ২ জন C(3, 2) = 3 উপায়ে; একসঙ্গে 21 × 3 = 63 উপায়।
 
-   **Working**
+   **ধাপে ধাপে সমাধান**
 
-   A group (committee) does not care about order, so we use *combinations*: $C(n, r) = \frac{n!}{r!\,(n-r)!}$.
+   দল (কমিটি) গঠনে ক্রমের গুরুত্ব নেই, তাই *combination* ব্যবহার করব: $C(n, r) = \frac{n!}{r!\,(n-r)!}$।
 
-   Step 1: Men: $C(7, 5) = C(7, 2) = \frac{7 \times 6}{2} = 21$
+   ধাপ ১: পুরুষ: $C(7, 5) = C(7, 2) = \frac{7 \times 6}{2} = 21$
 
-   Step 2: Women: $C(3, 2) = 3$
+   ধাপ ২: মহিলা: $C(3, 2) = 3$
 
-   Step 3: The two choices are independent, so multiply (*multiplication principle*): 21 × 3 = **63**.
+   ধাপ ৩: দুটি বাছাই একে অপরের ওপর নির্ভরশীল নয়, তাই গুণ করুন (*গুণন নীতি*): 21 × 3 = **63**।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) 45 — this is C(10, 2), which ignores the men/women split.
-   - (b) 90 — no correct step gives this.
-   - (d) 126 — no correct step gives this; it is twice the right count.
+   - (a) ৪৫ — এটি C(10, 2), যা পুরুষ-মহিলার ভাগাভাগি উপেক্ষা করে।
+   - (b) ৯০ — কোনো সঠিক ধাপ থেকে এটি আসে না।
+   - (d) ১২৬ — কোনো সঠিক ধাপ থেকে আসে না; এটি সঠিক সংখ্যার দ্বিগুণ।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Order does **not** matter (group, committee, team, handshake) → combination C(n, r).
-   - Order **does** matter (arrangement, ranking, password, seating) → permutation P(n, r).
-   - "AND" between two choices → **multiply**; "OR" between two cases → **add**.
-   - $C(n, r) = C(n, n-r)$, so C(7, 5) = C(7, 2) — always compute the smaller one.
+   - ক্রমের গুরুত্ব **নেই** (দল, কমিটি, টিম, করমর্দন) → combination C(n, r)।
+   - ক্রমের গুরুত্ব **আছে** (সাজানো, র‍্যাংকিং, পাসওয়ার্ড, আসনবিন্যাস) → permutation P(n, r)।
+   - দুটি বাছাইয়ের মাঝে “এবং” → **গুণ**; দুটি ক্ষেত্রের মাঝে “অথবা” → **যোগ**।
+   - $C(n, r) = C(n, n-r)$, তাই C(7, 5) = C(7, 2) — সবসময় ছোটটি হিসাব করুন।
    - $P(n, r) = C(n, r) \times r!$
 
    </blockquote>
@@ -9631,28 +9631,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 3/14.** We pick 2 students out of 8, and we want both of them to be girls. So we count "ways to pick 2 girls" and divide by "ways to pick any 2 students".
+   **সঠিক উত্তর: (d) ৩/১৪।** ৮ জন ছাত্রছাত্রী থেকে ২ জন বাছাই করা হচ্ছে, আর আমরা চাই দুজনই মেয়ে হোক। তাই “২ জন মেয়ে বাছাইয়ের উপায়”-কে “যেকোনো ২ জন বাছাইয়ের উপায়” দিয়ে ভাগ করতে হবে।
 
-   A *combination* $^nC_r$ is the number of ways to choose r things from n things when the order does not matter. Choosing students is a combination problem, because picking (Rina, Mina) is the same as picking (Mina, Rina).
+   *Combination* $^nC_r$ হলো n টি জিনিস থেকে r টি বাছাইয়ের উপায়ের সংখ্যা, যখন ক্রমের গুরুত্ব নেই। ছাত্রছাত্রী বাছাই combination-এর প্রশ্ন, কারণ (রিনা, মিনা) বাছাই করা আর (মিনা, রিনা) বাছাই করা একই কথা।
 
-   Step 1: Total ways to pick 2 students from 8 = $^8C_2 = \frac{8 \times 7}{2} = 28$.
+   ধাপ ১: ৮ জন থেকে ২ জন বাছাইয়ের মোট উপায় = $^8C_2 = \frac{8 \times 7}{2} = 28$।
 
-   Step 2: Ways to pick 2 girls from the 4 girls = $^4C_2 = \frac{4 \times 3}{2} = 6$.
+   ধাপ ২: ৪ জন মেয়ে থেকে ২ জন মেয়ে বাছাইয়ের উপায় = $^4C_2 = \frac{4 \times 3}{2} = 6$।
 
-   Step 3: Probability = $\frac{6}{28} = \frac{3}{14}$.
+   ধাপ ৩: সম্ভাবনা = $\frac{6}{28} = \frac{3}{14}$।
 
-   Check another way: first pick is a girl with chance 4/8, second pick is a girl with chance 3/7 (one girl is gone). $\frac{4}{8} \times \frac{3}{7} = \frac{12}{56} = \frac{3}{14}$.
+   অন্যভাবে যাচাই: প্রথমজন মেয়ে হওয়ার সম্ভাবনা ৪/৮, দ্বিতীয়জন মেয়ে হওয়ার সম্ভাবনা ৩/৭ (কারণ একজন মেয়ে আগেই বাছাই হয়ে গেছে)। $\frac{4}{8} \times \frac{3}{7} = \frac{12}{56} = \frac{3}{14}$।
 
-   Why the other options are wrong:
-   - (a) 1/2 is the chance that the *first* student alone is a girl, not both.
-   - (b) 3/7 is only the chance for the second pick, given the first was a girl.
-   - (c) 3/4 is not linked to any correct step.
+   বাকি অপশনগুলো কেন ভুল:
+   - (a) ১/২ হলো কেবল *প্রথম* জন মেয়ে হওয়ার সম্ভাবনা, দুজনের নয়।
+   - (b) ৩/৭ হলো প্রথমজন মেয়ে হলে কেবল দ্বিতীয়জন মেয়ে হওয়ার সম্ভাবনা।
+   - (c) ৩/৪ কোনো সঠিক ধাপের সঙ্গে যুক্ত নয়।
 
-   **Remember for the exam**
-   - Probability = favourable cases ÷ total cases.
-   - "Select / choose" → use $^nC_r$; "arrange" → use $^nP_r$.
-   - Same class, both boys = $^4C_2/^8C_2$ = 3/14; one boy and one girl = $\frac{4 \times 4}{28}$ = 4/7.
-   - The three answers (both girls, both boys, one of each) add up to 1: 3/14 + 3/14 + 8/14 = 1.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - সম্ভাবনা = অনুকূল ফলাফল ÷ মোট ফলাফল।
+   - “বাছাই / নির্বাচন” → $^nC_r$; “সাজানো” → $^nP_r$।
+   - একই ক্লাসে দুজনই ছেলে = $^4C_2/^8C_2$ = 3/14; একজন ছেলে ও একজন মেয়ে = $\frac{4 \times 4}{28}$ = 4/7।
+   - তিনটি সম্ভাবনা (দুজনই মেয়ে, দুজনই ছেলে, একজন করে) যোগ করলে ১ হয়: 3/14 + 3/14 + 8/14 = 1।
 
    </blockquote>
    </details>
@@ -9669,30 +9669,30 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B. 70.** If 2 particular books must always be left out, we choose all 4 books from the remaining 8 books, which gives $^8C_4 = 70$ ways.
+   **সঠিক উত্তর: B. ৭০।** নির্দিষ্ট ২টি বই সবসময় বাদ রাখতে হলে বাকি ৮টি বই থেকেই ৪টি বাছাই করতে হবে, যা করা যায় $^8C_4 = 70$ উপায়ে।
 
-   A *combination* $^nC_r$ counts the ways to choose r items from n items when order does not matter. Choosing books for a set is a combination problem.
+   *Combination* $^nC_r$ দিয়ে n টি জিনিস থেকে r টি বাছাইয়ের উপায় গোনা হয়, যখন ক্রমের গুরুত্ব নেই। একগুচ্ছ বই বেছে নেওয়া তাই combination-এর প্রশ্ন।
 
-   Step 1: Remove the 2 books that must never be picked. Books left = 10 − 2 = 8.
+   ধাপ ১: যে ২টি বই কখনোই নেওয়া যাবে না, সেগুলো সরিয়ে রাখুন। বাকি বই = 10 − 2 = 8।
 
-   Step 2: Choose 4 from these 8:
+   ধাপ ২: এই ৮টি থেকে ৪টি বাছাই:
 
-   $^8C_4 = \frac{8 \times 7 \times 6 \times 5}{4 \times 3 \times 2 \times 1} = \frac{1680}{24} = 70$.
+   $^8C_4 = \frac{8 \times 7 \times 6 \times 5}{4 \times 3 \times 2 \times 1} = \frac{1680}{24} = 70$।
 
-   Why the other options are wrong:
-   - A. 210 is $^{10}C_4$, the answer with no restriction at all.
-   - C. 45 and D. 360 do not come from any correct step.
+   বাকি অপশনগুলো কেন ভুল:
+   - A. ২১০ হলো $^{10}C_4$, অর্থাৎ কোনো শর্ত না থাকলে যে উত্তর হতো।
+   - C. ৪৫ ও D. ৩৬০ কোনো সঠিক ধাপ থেকে আসে না।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Condition | Formula |
+   | শর্ত | সূত্র |
    |---|---|
-   | k particular items always **excluded** | $^{n-k}C_r$ |
-   | k particular items always **included** | $^{n-k}C_{r-k}$ |
-   | no condition | $^nC_r$ |
+   | নির্দিষ্ট k টি জিনিস সবসময় **বাদ** | $^{n-k}C_r$ |
+   | নির্দিষ্ট k টি জিনিস সবসময় **অন্তর্ভুক্ত** | $^{n-k}C_{r-k}$ |
+   | কোনো শর্ত নেই | $^nC_r$ |
 
-   - Example: 10 books, choose 4, 2 fixed books always included → $^8C_2$ = 28.
-   - $^nC_r = {}^nC_{n-r}$, so $^8C_4$ is the largest value in its row (70).
+   - উদাহরণ: ১০টি বই থেকে ৪টি বাছাই, যেখানে নির্দিষ্ট ২টি বই সবসময় থাকবে → $^8C_2$ = 28।
+   - $^nC_r = {}^nC_{n-r}$, তাই $^8C_4$ তার সারির সবচেয়ে বড় মান (৭০)।
 
    </blockquote>
    </details>
@@ -9709,26 +9709,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D. 360.** Tie the three vowels together as one block, arrange the block with the 4 consonants, then arrange the vowels inside the block.
+   **সঠিক উত্তর: D. ৩৬০।** তিনটি স্বরবর্ণকে একসঙ্গে বেঁধে একটি ব্লক ধরুন, ব্লকটিকে ৪টি ব্যঞ্জনবর্ণের সঙ্গে সাজান, তারপর ব্লকের ভেতরে স্বরবর্ণগুলো সাজান।
 
-   The word DIGITAL has 7 letters: D, I, G, I, T, A, L.
-   - Vowels: I, I, A (3 vowels, and I comes twice).
-   - Consonants: D, G, T, L (4 consonants).
+   DIGITAL শব্দে ৭টি বর্ণ: D, I, G, I, T, A, L।
+   - স্বরবর্ণ: I, I, A (৩টি, যার মধ্যে I দুবার)।
+   - ব্যঞ্জনবর্ণ: D, G, T, L (৪টি)।
 
-   Step 1: Treat (I I A) as one unit. Now we have 5 units: [IIA], D, G, T, L. They can be arranged in $5! = 120$ ways.
+   ধাপ ১: (I I A)-কে একটি একক ধরুন। তাহলে একক হলো ৫টি: [IIA], D, G, T, L। এগুলো সাজানো যায় $5! = 120$ উপায়ে।
 
-   Step 2: Inside the block, I, I, A can be arranged in $\frac{3!}{2!} = 3$ ways (IIA, IAI, AII). We divide by 2! because the two I's are the same letter.
+   ধাপ ২: ব্লকের ভেতরে I, I, A সাজানো যায় $\frac{3!}{2!} = 3$ উপায়ে (IIA, IAI, AII)। দুটি I একই বর্ণ, তাই 2! দিয়ে ভাগ করা হয়েছে।
 
-   Step 3: Total = 120 × 3 = **360**.
+   ধাপ ৩: মোট = 120 × 3 = **360**।
 
-   Why the other options are wrong:
-   - A. 320, B. 430 and C. 210 do not come from this method. If you forget to divide by 2! inside the block you get 720, which is also not printed.
+   বাকি অপশনগুলো কেন ভুল:
+   - A. ৩২০, B. ৪৩০ ও C. ২১০ এই পদ্ধতিতে আসে না। ব্লকের ভেতরে 2! দিয়ে ভাগ করতে ভুলে গেলে আসে ৭২০, সেটিও অপশনে নেই।
 
-   **Remember for the exam**
-   - "Vowels together" → glue them into one block, then multiply by the arrangements inside the block.
-   - Repeated letters → divide by (count)! for each repeated letter.
-   - All arrangements of DIGITAL = $\frac{7!}{2!}$ = 2520.
-   - "Vowels never together" = total − together = 2520 − 360 = 2160.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - “স্বরবর্ণগুলো একত্রে” → এদের একটি ব্লকে জুড়ে দিন, তারপর ব্লকের ভেতরের বিন্যাস দিয়ে গুণ করুন।
+   - পুনরাবৃত্ত বর্ণ থাকলে → প্রতিটি পুনরাবৃত্ত বর্ণের জন্য (যতবার আছে)! দিয়ে ভাগ করুন।
+   - DIGITAL-এর সব বিন্যাস = $\frac{7!}{2!}$ = 2520।
+   - “স্বরবর্ণগুলো কখনো একত্রে নয়” = মোট − একত্রে = 2520 − 360 = 2160।
 
    </blockquote>
    </details>
@@ -9745,26 +9745,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 68.** Count the 1-digit, 2-digit and 3-digit numbers separately, because every number below 500 has at most 3 digits.
+   **সঠিক উত্তর: (d) ৬৮।** ৫০০-এর ছোট প্রতিটি সংখ্যায় সর্বোচ্চ ৩টি অঙ্ক থাকে, তাই ১-অঙ্কের, ২-অঙ্কের ও ৩-অঙ্কের সংখ্যা আলাদা করে গুনুন।
 
-   The *multiplication rule* says: if one step can be done in m ways and the next step in n ways, both steps together can be done in m × n ways. Here each place of the number is one step, and digits may repeat, so every place has 4 choices (1, 2, 3, 5).
+   *গুণন নীতি* বলে: একটি কাজ m উপায়ে আর পরের কাজটি n উপায়ে করা গেলে দুটি কাজ একসঙ্গে করা যায় m × n উপায়ে। এখানে সংখ্যার প্রতিটি ঘর একেকটি কাজ, আর অঙ্কের পুনরাবৃত্তি চলে, তাই প্রতিটি ঘরে ৪টি করে পছন্দ (1, 2, 3, 5)।
 
-   Step 1: 1-digit numbers: 4 (1, 2, 3, 5).
+   ধাপ ১: ১-অঙ্কের সংখ্যা: ৪টি (1, 2, 3, 5)।
 
-   Step 2: 2-digit numbers: 4 × 4 = 16.
+   ধাপ ২: ২-অঙ্কের সংখ্যা: 4 × 4 = 16।
 
-   Step 3: 3-digit numbers below 500: the hundreds digit can be only 1, 2 or 3. If it is 5, the number is 5xx, which is 500 or more. So 3 × 4 × 4 = 48.
+   ধাপ ৩: ৫০০-এর ছোট ৩-অঙ্কের সংখ্যা: শতকের ঘরে কেবল 1, 2 বা 3 বসতে পারে। 5 বসালে সংখ্যাটি হবে 5xx, যা ৫০০ বা তার বেশি। তাই 3 × 4 × 4 = 48।
 
-   Step 4: Total = 4 + 16 + 48 = **68**.
+   ধাপ ৪: মোট = 4 + 16 + 48 = **68**।
 
-   Why the other options are wrong:
-   - (a) 48 counts only the 3-digit numbers.
-   - (b) 56 and (c) 62 do not come from a correct split.
+   বাকি অপশনগুলো কেন ভুল:
+   - (a) ৪৮ কেবল ৩-অঙ্কের সংখ্যাগুলো গোনে।
+   - (b) ৫৬ ও (c) ৬২ কোনো সঠিক ভাগ থেকে আসে না।
 
-   **Remember for the exam**
-   - "Less than N" → count by number of digits; restrict only the first digit of the longest group.
-   - With repetition, each place has the full number of choices; without repetition, the choices drop by 1 at each place.
-   - Same digits, no repetition, below 500: 4 + (4 × 3) + (3 × 3 × 2) = 4 + 12 + 18 = 34.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - “N-এর ছোট” → অঙ্কসংখ্যা অনুযায়ী আলাদা করে গুনুন; শর্ত কেবল সবচেয়ে বড় দলের প্রথম অঙ্কে বসান।
+   - পুনরাবৃত্তি চললে প্রতিটি ঘরে সব কটি পছন্দই থাকে; পুনরাবৃত্তি না চললে প্রতি ঘরে পছন্দ ১টি করে কমে।
+   - একই অঙ্ক দিয়ে, পুনরাবৃত্তি ছাড়া, ৫০০-এর ছোট: 4 + (4 × 3) + (3 × 3 × 2) = 4 + 12 + 18 = 34।
 
    </blockquote>
    </details>
@@ -9781,28 +9781,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 38.** The exact minimum is 37 by the pigeonhole principle, but 37 is not printed. Among the printed choices, 38 is the smallest number that still guarantees it.
+   **সঠিক উত্তর: (a) ৩৮।** Pigeonhole principle অনুযায়ী প্রকৃত ন্যূনতম সংখ্যা ৩৭, কিন্তু ৩৭ অপশনে নেই। প্রদত্ত অপশনগুলোর মধ্যে ৩৮-ই সবচেয়ে ছোট সংখ্যা, যা শর্তটি নিশ্চিত করে।
 
-   The *pigeonhole principle* says: if you put more items than there are boxes, some box must hold more than one item. The general form: to make sure some box holds at least m items when there are k boxes, you need $k(m-1) + 1$ items.
+   *Pigeonhole principle* (কবুতরের খোপ নীতি) বলে: বাক্সের চেয়ে বেশি জিনিস রাখলে কোনো একটি বাক্সে একাধিক জিনিস থাকবেই। সাধারণ রূপ: k টি বাক্সের কোনো একটিতে অন্তত m টি জিনিস নিশ্চিত করতে $k(m-1) + 1$ টি জিনিস লাগে।
 
-   Here the boxes are the 12 months, and we want at least m = 4 people in one month.
+   এখানে বাক্স হলো ১২টি মাস, আর আমরা চাই কোনো এক মাসে অন্তত m = 4 জন।
 
-   Step 1: Worst case — spread people as evenly as possible. Each month gets 3 people: 12 × 3 = 36 people, and no month has 4.
+   ধাপ ১: সবচেয়ে খারাপ ক্ষেত্র — মানুষগুলোকে যতটা সম্ভব সমানভাবে ছড়িয়ে দিন। প্রতি মাসে ৩ জন করে: 12 × 3 = 36 জন, অথচ কোনো মাসে ৪ জন নেই।
 
-   Step 2: Add one more person. Whatever month that person was born in already has 3, so it now has 4.
+   ধাপ ২: আরও একজন যোগ করুন। সে যে মাসেই জন্মাক, সেই মাসে আগে থেকেই ৩ জন আছে, তাই এখন হবে ৪ জন।
 
-   Step 3: Minimum = 12 × (4 − 1) + 1 = **37**.
+   ধাপ ৩: ন্যূনতম = 12 × (4 − 1) + 1 = **37**।
 
-   Since 37 is missing, the best printed choice is 38 (any number of people from 37 upward guarantees it). The 100 people in the hall do not matter; they only make sure we have enough people to choose from.
+   যেহেতু ৩৭ অপশনে নেই, তাই প্রদত্ত অপশনের মধ্যে সেরা উত্তর ৩৮ (৩৭ বা তার বেশি যেকোনো সংখ্যক মানুষ নিলেই শর্তটি নিশ্চিত হয়)। হলরুমের ১০০ জন মানুষের সংখ্যাটি এখানে গুরুত্বপূর্ণ নয়; এটি কেবল নিশ্চিত করে যে বাছাই করার মতো যথেষ্ট মানুষ আছে।
 
-   Why the other options are wrong:
-   - (b) 48 also guarantees it, but it is not the minimum among the choices.
-   - (c) 5 and (d) 13 are too small: 13 people could be born in 12 different months with only one month having 2.
+   বাকি অপশনগুলো কেন ভুল:
+   - (b) ৪৮-ও শর্তটি নিশ্চিত করে, কিন্তু অপশনগুলোর মধ্যে এটি ন্যূনতম নয়।
+   - (c) ৫ ও (d) ১৩ খুবই কম: ১৩ জন এমনভাবে জন্মাতে পারে যে ১২টি মাসই ব্যবহৃত হয় আর কেবল একটি মাসে ২ জন থাকে।
 
-   **Remember for the exam**
-   - Formula: $k(m-1) + 1$ items guarantee at least m in some box.
-   - At least 2 born in the same month → 13; at least 3 → 25; at least 4 → 37.
-   - Same birthday (day of year, 366 days) → 367 people.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - সূত্র: $k(m-1) + 1$ টি জিনিস থাকলে কোনো একটি বাক্সে অন্তত m টি থাকবেই।
+   - একই মাসে অন্তত ২ জন → ১৩; অন্তত ৩ জন → ২৫; অন্তত ৪ জন → ৩৭।
+   - একই জন্মদিন (বছরের দিন, ৩৬৬ দিন ধরে) → ৩৬৭ জন।
 
    </blockquote>
    </details>
@@ -9819,25 +9819,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) 6.** A 4-bit string with two 1s and two 0s is fixed once we choose which 2 of the 4 positions hold the 1s, so the count is $^4C_2 = 6$.
+   **সঠিক উত্তর: D) ৬।** দুটি 1 ও দুটি 0 দিয়ে গঠিত ৪-বিটের স্ট্রিং পুরোপুরি ঠিক হয়ে যায়, যখন ৪টি অবস্থানের কোন ২টিতে 1 বসবে তা বেছে নেওয়া হয়; তাই সংখ্যাটি $^4C_2 = 6$।
 
-   A *bit string* is a sequence of 0s and 1s. Its *length* is the number of bits in it.
+   *Bit string* হলো 0 ও 1-এর একটি ধারা। এতে যতগুলো বিট থাকে, সেটিই তার *দৈর্ঘ্য* (length)।
 
-   Step 1: There are 4 positions. We choose 2 of them for the 1s; the other 2 get 0s automatically.
+   ধাপ ১: অবস্থান ৪টি। এর মধ্যে ২টি 1-এর জন্য বেছে নিন; বাকি ২টিতে আপনাআপনি 0 বসবে।
 
-   Step 2: $^4C_2 = \frac{4!}{2! \times 2!} = \frac{24}{4} = 6$.
+   ধাপ ২: $^4C_2 = \frac{4!}{2! \times 2!} = \frac{24}{4} = 6$।
 
-   The six strings: 0011, 0101, 0110, 1001, 1010, 1100.
+   ছয়টি স্ট্রিং: 0011, 0101, 0110, 1001, 1010, 1100।
 
-   Why the other options are wrong:
-   - A) 4 is $^4C_1$ (strings with exactly one 1).
-   - B) 2 and C) 5 miss some of the six strings listed above.
+   বাকি অপশনগুলো কেন ভুল:
+   - A) ৪ হলো $^4C_1$ (ঠিক একটি 1 আছে এমন স্ট্রিং)।
+   - B) ২ ও C) ৫ ওপরের ছয়টি স্ট্রিংয়ের কয়েকটি বাদ দিয়ে ফেলে।
 
-   **Remember for the exam**
-   - Strings of length n with exactly k ones = $^nC_k$.
-   - All strings of length n = $2^n$ (length 4 → 16).
-   - Length 4 counts by number of 1s: 1, 4, 6, 4, 1 (sum 16) — this is a row of Pascal's triangle.
-   - At least one 1 = $2^n - 1$.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - n দৈর্ঘ্যের স্ট্রিংয়ে ঠিক k টি 1 থাকলে সংখ্যা = $^nC_k$।
+   - n দৈর্ঘ্যের সব স্ট্রিং = $2^n$ (দৈর্ঘ্য ৪ → ১৬)।
+   - দৈর্ঘ্য ৪-এ 1-এর সংখ্যা অনুযায়ী গণনা: 1, 4, 6, 4, 1 (যোগফল ১৬) — এটি প্যাসকেলের ত্রিভুজের একটি সারি।
+   - অন্তত একটি 1 আছে = $2^n - 1$।
 
    </blockquote>
    </details>
@@ -9854,24 +9854,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 6.** Pick which 2 of the 4 positions get the 1s: $^4C_2 = 6$ ways. The other 2 positions get 0s automatically.
+   **সঠিক উত্তর: (d) ৬।** ৪টি অবস্থানের কোন ২টিতে 1 বসবে তা বেছে নিন: $^4C_2 = 6$ উপায়। বাকি ২টি অবস্থানে আপনাআপনি 0 বসবে।
 
-   A *bit string* is a row of 0s and 1s, and its *length* is how many bits it has. Once you decide where the 1s go, the whole string is fixed. So "how many strings" is the same as "how many ways to choose positions for the 1s".
+   *Bit string* হলো 0 ও 1-এর একটি সারি, আর এতে কয়টি বিট আছে সেটিই এর *দৈর্ঘ্য*। 1 গুলো কোথায় বসবে তা ঠিক করলেই পুরো স্ট্রিংটি নির্ধারিত হয়ে যায়। তাই “কয়টি স্ট্রিং” আর “1-এর জন্য অবস্থান বাছাইয়ের কয়টি উপায়” — একই প্রশ্ন।
 
-   Step 1: Positions = 4, ones needed = 2.
+   ধাপ ১: অবস্থান = ৪, দরকারি 1 = ২টি।
 
-   Step 2: $^4C_2 = \frac{4!}{2! \times 2!} = \frac{24}{4} = 6$.
+   ধাপ ২: $^4C_2 = \frac{4!}{2! \times 2!} = \frac{24}{4} = 6$।
 
-   The six strings are 0011, 0101, 0110, 1001, 1010, 1100.
+   ছয়টি স্ট্রিং হলো 0011, 0101, 0110, 1001, 1010, 1100।
 
-   Why the other options are wrong:
-   - (a) 4 is $^4C_1$, the count for exactly one 1.
-   - (b) 2 and (c) 5 leave out some valid strings.
+   বাকি অপশনগুলো কেন ভুল:
+   - (a) ৪ হলো $^4C_1$, অর্থাৎ ঠিক একটি 1 থাকলে যত স্ট্রিং হয়।
+   - (b) ২ ও (c) ৫ কয়েকটি বৈধ স্ট্রিং বাদ দিয়ে ফেলে।
 
-   **Remember for the exam**
-   - Exactly k ones in length n → $^nC_k$; total strings → $2^n$.
-   - Example: length 5 with exactly two 1s → $^5C_2$ = 10; length 8 with exactly three 1s → $^8C_3$ = 56.
-   - Exactly k zeros is the same as exactly (n − k) ones, and $^nC_k = {}^nC_{n-k}$.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - n দৈর্ঘ্যে ঠিক k টি 1 → $^nC_k$; মোট স্ট্রিং → $2^n$।
+   - উদাহরণ: দৈর্ঘ্য ৫-এ ঠিক দুটি 1 → $^5C_2$ = 10; দৈর্ঘ্য ৮-এ ঠিক তিনটি 1 → $^8C_3$ = 56।
+   - ঠিক k টি 0 থাকা আর ঠিক (n − k) টি 1 থাকা একই কথা, এবং $^nC_k = {}^nC_{n-k}$।
 
    </blockquote>
    </details>
@@ -9888,26 +9888,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 32.** Each of the 5 positions can be 0 or 1, so the number of binary strings is $2^5 = 32$.
+   **সঠিক উত্তর: (c) ৩২।** ৫টি অবস্থানের প্রতিটিতে 0 অথবা 1 বসতে পারে, তাই বাইনারি স্ট্রিংয়ের সংখ্যা $2^5 = 32$।
 
-   A *binary string* is a sequence made only of the digits 0 and 1. By the *multiplication rule*, if position 1 has 2 choices, position 2 has 2 choices, and so on, the total is 2 × 2 × 2 × 2 × 2.
+   *Binary string* হলো কেবল 0 ও 1 অঙ্ক দিয়ে গঠিত একটি ধারা। *গুণন নীতি* অনুযায়ী, ১ম অবস্থানে ২টি পছন্দ, ২য় অবস্থানে ২টি পছন্দ — এভাবে চললে মোট হয় 2 × 2 × 2 × 2 × 2।
 
-   Step 1: Choices per position = 2.
+   ধাপ ১: প্রতি অবস্থানে পছন্দ = ২টি।
 
-   Step 2: Positions = 5.
+   ধাপ ২: অবস্থান = ৫টি।
 
-   Step 3: Total = $2^5 = 32$ (from 00000 to 11111, which is 0 to 31 in decimal).
+   ধাপ ৩: মোট = $2^5 = 32$ (00000 থেকে 11111 পর্যন্ত, দশমিকে যা 0 থেকে 31)।
 
-   Why the other options are wrong:
-   - (a) 10 is $^5C_2$ — strings with exactly two 1s, not all strings.
-   - (b) 25 is $5^2$; the base and the power are swapped.
-   - (d) 64 is $2^6$, the count for length 6.
+   বাকি অপশনগুলো কেন ভুল:
+   - (a) ১০ হলো $^5C_2$ — ঠিক দুটি 1 আছে এমন স্ট্রিং, সব স্ট্রিং নয়।
+   - (b) ২৫ হলো $5^2$; এখানে ভিত্তি আর ঘাত উল্টে গেছে।
+   - (d) ৬৪ হলো $2^6$, দৈর্ঘ্য ৬ হলে যত স্ট্রিং হয়।
 
-   **Remember for the exam**
-   - Binary strings of length n = $2^n$; strings over an alphabet of size k = $k^n$.
-   - n bits can store numbers from 0 to $2^n - 1$.
-   - Strings of length n with exactly r ones = $^nC_r$.
-   - Binary palindromes of length n = $2^{\lceil n/2 \rceil}$ (length 5 → 8).
+   **পরীক্ষার জন্য মনে রাখুন**
+   - n দৈর্ঘ্যের বাইনারি স্ট্রিং = $2^n$; k আকারের বর্ণমালায় n দৈর্ঘ্যের স্ট্রিং = $k^n$।
+   - n বিট দিয়ে 0 থেকে $2^n - 1$ পর্যন্ত সংখ্যা রাখা যায়।
+   - n দৈর্ঘ্যে ঠিক r টি 1 আছে এমন স্ট্রিং = $^nC_r$।
+   - n দৈর্ঘ্যের বাইনারি palindrome = $2^{\lceil n/2 \rceil}$ (দৈর্ঘ্য ৫ → ৮)।
 
    </blockquote>
    </details>
@@ -9926,35 +9926,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 2.4 hours.** Together the pipes fill $\frac{1}{4} + \frac{1}{6} = \frac{5}{12}$ of the tank per hour, so the full tank takes $\frac{12}{5} = 2.4$ hours (2 hours 24 minutes).
+   **সঠিক উত্তর: (c) ২.৪ ঘণ্টা।** দুটি নল একসঙ্গে প্রতি ঘণ্টায় ট্যাংকের $\frac{1}{4} + \frac{1}{6} = \frac{5}{12}$ অংশ পূর্ণ করে, তাই পুরো ট্যাংক ভরতে লাগে $\frac{12}{5} = 2.4$ ঘণ্টা (২ ঘণ্টা ২৪ মিনিট)।
 
-   **Working**
+   **ধাপে ধাপে সমাধান**
 
-   If a pipe fills a tank in $n$ hours, it fills $\frac{1}{n}$ of the tank in one hour. Rates of pipes that fill together are **added**.
+   কোনো নল $n$ ঘণ্টায় ট্যাংক পূর্ণ করলে এক ঘণ্টায় করে $\frac{1}{n}$ অংশ। যেসব নল একসঙ্গে পানি ভরে, তাদের হার **যোগ** হয়।
 
-   - Pipe A: $\frac{1}{4}$ per hour
-   - Pipe B: $\frac{1}{6}$ per hour
-   - Together: $\frac{1}{4} + \frac{1}{6} = \frac{3 + 2}{12} = \frac{5}{12}$ per hour
+   - নল A: প্রতি ঘণ্টায় $\frac{1}{4}$ অংশ
+   - নল B: প্রতি ঘণ্টায় $\frac{1}{6}$ অংশ
+   - একসঙ্গে: প্রতি ঘণ্টায় $\frac{1}{4} + \frac{1}{6} = \frac{3 + 2}{12} = \frac{5}{12}$ অংশ
 
-   Time $= \frac{1}{5/12} = \frac{12}{5} = 2.4$ hours.
+   সময় $= \frac{1}{5/12} = \frac{12}{5} = 2.4$ ঘণ্টা।
 
-   Shortcut: $\frac{A \times B}{A + B} = \frac{4 \times 6}{4 + 6} = \frac{24}{10} = 2.4$ hours.
+   সংক্ষিপ্ত সূত্র: $\frac{A \times B}{A + B} = \frac{4 \times 6}{4 + 6} = \frac{24}{10} = 2.4$ ঘণ্টা।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) 40 hours — far too long; two pipes together must be **faster** than the faster pipe alone (4 h).
-   - (b) 4.5 hours and (d) 5 hours — both are slower than one pipe alone, which is impossible.
+   - (a) ৪০ ঘণ্টা — অনেক বেশি; দুটি নল একসঙ্গে দ্রুততর নলটির একার সময়ের (৪ ঘণ্টা) চেয়েও **কম** সময় নেবে।
+   - (b) ৪.৫ ঘণ্টা ও (d) ৫ ঘণ্টা — দুটিই একটি নলের একার সময়ের চেয়ে বেশি, যা অসম্ভব।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Situation | Time |
+   | পরিস্থিতি | সময় |
    |---|---|
-   | Two fillers, A and B hours | AB / (A + B) |
-   | Filler A, emptier C (A < C) | AC / (C − A) |
-   | Three fillers | 1 ÷ (1/A + 1/B + 1/C) |
+   | দুটি পূরণকারী নল, A ও B ঘণ্টা | AB / (A + B) |
+   | পূরণকারী A, নিষ্কাশনকারী C (A < C) | AC / (C − A) |
+   | তিনটি পূরণকারী নল | 1 ÷ (1/A + 1/B + 1/C) |
 
-   - Emptying (outlet) pipes get a **minus** sign.
-   - Answer together is always less than the faster pipe's time.
+   - নিষ্কাশন (outlet) নলের হারের আগে **বিয়োগ** চিহ্ন বসে।
+   - একসঙ্গে লাগা সময় সবসময় দ্রুততর নলটির একার সময়ের চেয়ে কম।
 
    </blockquote>
    </details>
