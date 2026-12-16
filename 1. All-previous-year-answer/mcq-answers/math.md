@@ -10979,19 +10979,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) ঠোঁট.** This is the Bengali form of the classic analogy "Cup : Lip :: Bird : Beak". In Bengali both "lip" and "beak" are ঠোঁট.
+   **সঠিক উত্তর: (গ) ঠোঁট।** এটি ইংরেজির পরিচিত সাদৃশ্য "Cup : Lip :: Bird : Beak"-এর বাংলা রূপ; বাংলায় মানুষের lip আর পাখির beak — দুটোকেই ঠোঁট বলা হয়।
 
-   **Why:** An analogy (সাদৃশ্য) asks you to find the same relationship in the second pair. We drink from a cup using our lips (ঠোঁট), so the lip is the body part that works with a cup. A bird picks up and eats food with its beak, which in Bengali is also called ঠোঁট. So the matching word for পাখি is ঠোঁট.
+   **কেন এটিই সঠিক:** সাদৃশ্য (analogy) প্রশ্নে প্রথম জোড়ার মধ্যে যে সম্পর্ক আছে, দ্বিতীয় জোড়াতেও ঠিক সেই সম্পর্কটি খুঁজে বের করতে হয়। কাপে আমরা ঠোঁট লাগিয়ে পান করি, অর্থাৎ কাপের সঙ্গে যে অঙ্গটি কাজ করে তা হলো ঠোঁট। পাখি খাবার তোলে আর খায় তার চঞ্চু দিয়ে, আর বাংলায় চঞ্চুকেও ঠোঁট বলা হয়। তাই পাখির সঙ্গে মিলে যাওয়া শব্দটি হলো ঠোঁট।
 
-   **Why the others are wrong:**
-   - (ক) ঘাস (grass) — something some animals eat, not a body part.
-   - (খ) বন (forest) — a place where a bird lives.
-   - (ঘ) ঝোপঝাড় (bushes) — also a place, not a body part.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) ঘাস — কিছু প্রাণীর খাবার, শরীরের কোনো অঙ্গ নয়।
+   - (খ) বন — পাখি যেখানে বাস করে সেই জায়গা।
+   - (ঘ) ঝোপঝাড় — এটিও একটি জায়গা, শরীরের অঙ্গ নয়।
 
-   **Remember for the exam — how to solve analogies:**
-   - Step 1: say the first pair as a sentence ("a cup is used with the lips").
-   - Step 2: use the same sentence for the second pair ("a bird is used with its ___").
-   - Common relation types: part–whole (wheel : car), worker–tool (carpenter : saw), animal–home (bird : nest, lion : den), animal–young (cow : calf, dog : puppy), synonym (big : large), antonym (hot : cold).
+   **পরীক্ষার জন্য মনে রাখুন — সাদৃশ্য প্রশ্ন সমাধানের কৌশল:**
+   - ধাপ ১: প্রথম জোড়াটিকে একটি বাক্যে বলুন ("কাপ ব্যবহার করা হয় ঠোঁট দিয়ে")।
+   - ধাপ ২: একই বাক্য দ্বিতীয় জোড়ায় বসান ("পাখি কাজ করে তার ___ দিয়ে")।
+   - সম্পর্কের সাধারণ ধরন: অংশ–সমগ্র (চাকা : গাড়ি), কারিগর–যন্ত্র (ছুতার : করাত), প্রাণী–বাসস্থান (পাখি : বাসা, সিংহ : গুহা), প্রাণী–শাবক (গরু : বাছুর, কুকুর : কুকুরছানা), সমার্থক (বড় : বৃহৎ), বিপরীতার্থক (গরম : ঠান্ডা)।
 
    </blockquote>
    </details>
@@ -11008,24 +11008,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) বিড়াল.** দ্বিপদ (two-footed) : চতুষ্পদ (four-footed) :: উটপাখি (ostrich, two-footed) : বিড়াল (cat, four-footed).
+   **সঠিক উত্তর: (ক) বিড়াল।** দ্বিপদ (দুই পায়ে চলে) : চতুষ্পদ (চার পায়ে চলে) :: উটপাখি (দুই পায়ে চলে) : বিড়াল (চার পায়ে চলে)।
 
-   **Why:** The first pair compares an animal with **two legs** (biped) to one with **four legs** (quadruped). The ostrich is a bird that walks on two legs, so it stands for "দ্বিপদ". The blank needs an animal that walks on four legs. The cat is a clear quadruped.
+   **কেন এটিই সঠিক:** প্রথম জোড়ায় **দুই পায়ের** প্রাণীর সঙ্গে **চার পায়ের** প্রাণীর তুলনা করা হয়েছে। উটপাখি একটি পাখি, সে দুই পায়ে হাঁটে — তাই সে "দ্বিপদ"-এর জায়গায় বসে। ফলে ফাঁকা ঘরে এমন একটি প্রাণী দরকার যে চার পায়ে চলে। বিড়াল স্পষ্টভাবেই চতুষ্পদ প্রাণী।
 
-   **Why the others are wrong:**
-   - (খ) ক্যাঙ্গারু — it hops on its two strong back legs, so it is usually counted as a biped mover, not a clear quadruped.
-   - (গ) পেঙ্গুইন — a bird; it walks on two legs.
-   - (ঘ) হাঁস — a bird; it walks on two legs.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (খ) ক্যাঙ্গারু — পেছনের দুটি শক্তিশালী পায়ে লাফিয়ে চলে, তাই একে সাধারণত দুই পায়ে চলা প্রাণী হিসেবে ধরা হয়, স্পষ্ট চতুষ্পদ নয়।
+   - (গ) পেঙ্গুইন — পাখি; দুই পায়ে হাঁটে।
+   - (ঘ) হাঁস — পাখি; দুই পায়ে হাঁটে।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Term | Meaning | Examples |
+   | শব্দ | অর্থ | উদাহরণ |
    |---|---|---|
-   | দ্বিপদ (biped) | walks on two legs | human, all birds, kangaroo (hopping) |
-   | চতুষ্পদ (quadruped) | walks on four legs | cat, dog, cow, horse, elephant |
-   | ষট্পদ (hexapod) | six legs | insects (e.g. bee — ষট্পদ is also a Bengali word for bee) |
-   | অষ্টপদ | eight legs | spider |
-   | অপদ | no legs | snake |
+   | দ্বিপদ (biped) | দুই পায়ে চলে | মানুষ, সব পাখি, ক্যাঙ্গারু (লাফিয়ে) |
+   | চতুষ্পদ (quadruped) | চার পায়ে চলে | বিড়াল, কুকুর, গরু, ঘোড়া, হাতি |
+   | ষট্পদ (hexapod) | ছয় পা | কীটপতঙ্গ (যেমন মৌমাছি — বাংলায় ষট্পদ শব্দটি মৌমাছিকেও বোঝায়) |
+   | অষ্টপদ | আট পা | মাকড়সা |
+   | অপদ | পা নেই | সাপ |
 
    </blockquote>
    </details>
@@ -11042,29 +11042,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 4.24 meters.** After cancelling the south walk, A is 3 m north and 3 m east of the start, so the straight-line distance is $\sqrt{3^2 + 3^2} = \sqrt{18} \approx 4.24$ m.
+   **সঠিক উত্তর: (a) 4.24 meters।** উত্তর আর দক্ষিণের হাঁটা কাটাকাটি করলে A শুরুর জায়গা থেকে ৩ মিটার উত্তরে ও ৩ মিটার পূর্বে থাকে, তাই সরলরেখায় দূরত্ব $\sqrt{3^2 + 3^2} = \sqrt{18} \approx 4.24$ মিটার।
 
-   **Step 1 (north–south):** 5 m north, then 2 m south → net $5 - 2 = 3$ m north.
+   **ধাপ ১ (উত্তর–দক্ষিণ):** ৫ মিটার উত্তরে, তারপর ২ মিটার দক্ষিণে → নিট $5 - 2 = 3$ মিটার উত্তরে।
 
-   **Step 2 (east–west):** 3 m east → net 3 m east.
+   **ধাপ ২ (পূর্ব–পশ্চিম):** ৩ মিটার পূর্বে → নিট ৩ মিটার পূর্বে।
 
-   **Step 3 (Pythagoras):** The net north move and the net east move form the two short sides of a right triangle. The distance from the start is the long side (hypotenuse):
+   **ধাপ ৩ (পিথাগোরাসের উপপাদ্য):** নিট উত্তরমুখী সরণ আর নিট পূর্বমুখী সরণ একটি সমকোণী ত্রিভুজের ছোট দুই বাহু তৈরি করে। শুরুর বিন্দু থেকে দূরত্ব হলো এই ত্রিভুজের অতিভুজ (সবচেয়ে বড় বাহু):
 
    $d = \sqrt{3^2 + 3^2} = \sqrt{9 + 9} = \sqrt{18} = 3\sqrt{2} \approx 4.24$ m
 
-   The final position is to the **north-east** of the start (equal north and east parts).
+   উত্তর ও পূর্বের অংশ সমান বলে শেষ অবস্থানটি শুরুর বিন্দুর ঠিক **উত্তর-পূর্ব** দিকে।
 
-   Why the other options are wrong:
+   বাকি অপশনগুলো কেন ভুল:
 
-   - **(b) 5.24 m** and **(c) 3.24 m** — not equal to $\sqrt{18}$.
-   - **(d) 4 m** — would need the sides to give $\sqrt{16}$; it rounds the answer wrongly.
+   - **(b) 5.24 m** ও **(c) 3.24 m** — কোনোটিই $\sqrt{18}$-এর সমান নয়।
+   - **(d) 4 m** — এটি হতে হলে বাহু দুটি থেকে $\sqrt{16}$ পাওয়া যেত; আসলে এটি উত্তরকে ভুলভাবে রাউন্ড করা মান।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Net movement: add moves in the same direction, subtract opposite ones (N − S, E − W).
-   - Distance = $\sqrt{(\text{net N–S})^2 + (\text{net E–W})^2}$
-   - $\sqrt{2} \approx 1.414$, so $3\sqrt{2} \approx 4.24$, $5\sqrt{2} \approx 7.07$
-   - Common triples: 3-4-5, 5-12-13, 6-8-10, 8-15-17
+   - নিট সরণ বের করতে একই দিকের চলাচল যোগ করুন, বিপরীত দিকেরটা বিয়োগ করুন (উত্তর − দক্ষিণ, পূর্ব − পশ্চিম)।
+   - দূরত্ব = $\sqrt{(\text{নিট উত্তর–দক্ষিণ})^2 + (\text{নিট পূর্ব–পশ্চিম})^2}$
+   - $\sqrt{2} \approx 1.414$, তাই $3\sqrt{2} \approx 4.24$, $5\sqrt{2} \approx 7.07$
+   - পরিচিত পিথাগোরীয় ত্রয়ী: 3-4-5, 5-12-13, 6-8-10, 8-15-17
 
    </blockquote>
    </details>
@@ -11081,34 +11081,34 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 2.** Split the 8 balls into groups of 3, 3 and 2. One weighing cuts the suspects to at most 3, and a second weighing finds the heavy ball.
+   **সঠিক উত্তর: (b) 2।** ৮টি বলকে ৩, ৩ ও ২ — এই তিন ভাগে ভাগ করুন। প্রথম ওজনেই সন্দেহের তালিকা সর্বোচ্চ ৩টিতে নেমে আসে, আর দ্বিতীয় ওজনে ভারী বলটি ধরা পড়ে।
 
-   A *balance* (two-pan scale) has three outcomes: left side heavier, right side heavier, or both equal. So each weighing can split the suspects into **three** groups, not two.
+   দাঁড়িপাল্লায় (দুই পাল্লার নিক্তি) তিন রকম ফল হতে পারে: বাম পাল্লা ভারী, ডান পাল্লা ভারী, অথবা দুই পাল্লা সমান। তাই প্রতিবার ওজন করে সন্দেহভাজন বলগুলোকে দুই ভাগে নয়, **তিন** ভাগে ভাগ করা যায়।
 
-   **Weighing 1:** Put 3 balls on each pan, keep 2 aside.
+   **প্রথম ওজন:** দুই পাল্লায় ৩টি করে বল রাখুন, ২টি বাইরে রাখুন।
 
-   - If one side is heavier, the heavy ball is among those 3.
-   - If they balance, the heavy ball is among the 2 kept aside.
+   - কোনো এক পাল্লা ভারী হলে ভারী বলটি সেই ৩টির মধ্যেই আছে।
+   - দুই পাল্লা সমান হলে ভারী বলটি বাইরে রাখা ২টির মধ্যে আছে।
 
-   **Weighing 2:**
+   **দ্বিতীয় ওজন:**
 
-   - If 3 suspects remain: put 1 against 1. The heavier pan shows the ball; if they balance, it is the third ball.
-   - If 2 suspects remain: put 1 against 1; the heavier pan shows the ball.
+   - সন্দেহভাজন ৩টি থাকলে: ১টির বিপরীতে ১টি রাখুন। যে পাল্লা ভারী, সেটিতেই বলটি; সমান হলে বাকি তৃতীয় বলটিই ভারী।
+   - সন্দেহভাজন ২টি থাকলে: ১টির বিপরীতে ১টি রাখুন; ভারী পাল্লাতেই বলটি।
 
-   So 2 weighings always find it.
+   অর্থাৎ ২ বার ওজন করলেই ভারী বলটি নিশ্চিতভাবে পাওয়া যায়।
 
-   Why the other options are wrong:
+   বাকি অপশনগুলো কেন ভুল:
 
-   - **(a) 1** — one weighing can separate at most 3 groups, but 8 balls need more.
-   - **(c) 3** — this is what you get by halving (4 vs 4, then 2 vs 2, then 1 vs 1); it works but is not the minimum.
-   - **(d) 4** — more than needed.
+   - **(a) 1** — এক ওজনে সর্বোচ্চ ৩টি দল আলাদা করা যায়, কিন্তু ৮টি বলের জন্য তা যথেষ্ট নয়।
+   - **(c) 3** — অর্ধেক করে ভাগ করলে (৪ বনাম ৪, তারপর ২ বনাম ২, তারপর ১ বনাম ১) এই সংখ্যা আসে; পদ্ধতিটি কাজ করে, কিন্তু এটি সর্বনিম্ন নয়।
+   - **(d) 4** — প্রয়োজনের চেয়ে বেশি।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - With one known heavier (or lighter) ball, k weighings can handle up to $3^k$ balls.
-   - Minimum weighings = smallest k with $3^k \geq n$: 3 balls → 1, 4–9 balls → 2, 10–27 balls → 3.
-   - Here $3^1 = 3 < 8 \leq 9 = 3^2$, so k = 2.
-   - 12 balls with one odd ball (heavier **or** lighter, unknown) need 3 weighings.
+   - একটি বল ভারী (বা হালকা) — এটা জানা থাকলে k বার ওজন করে সর্বোচ্চ $3^k$টি বলের মধ্য থেকে সেটি খুঁজে বের করা যায়।
+   - সর্বনিম্ন ওজনসংখ্যা = সবচেয়ে ছোট k, যেখানে $3^k \geq n$: ৩টি বল → ১ বার, ৪–৯টি বল → ২ বার, ১০–২৭টি বল → ৩ বার।
+   - এখানে $3^1 = 3 < 8 \leq 9 = 3^2$, তাই k = 2।
+   - ১২টি বলের মধ্যে একটি আলাদা ওজনের হলে (ভারী **না** হালকা, তা অজানা) ৩ বার ওজন করতে হয়।
 
    </blockquote>
    </details>
@@ -11127,26 +11127,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: ক — "২য়" (the Second Industrial Revolution).** The use of electricity as a power source is the main mark of the Second Industrial Revolution, which began in the late 19th century (around 1870).
+   **সঠিক উত্তর: ক — "২য়" (দ্বিতীয় শিল্প বিপ্লব)।** শক্তির উৎস হিসেবে বিদ্যুতের ব্যবহারই দ্বিতীয় শিল্প বিপ্লবের প্রধান বৈশিষ্ট্য, যা উনিশ শতকের শেষভাগে (মোটামুটি ১৮৭০ সালের দিকে) শুরু হয়।
 
-   **Why it is right:** Historians split modern industrial history into "revolutions", each started by a new source of power or technology. The first one ran on steam. The second one came when electricity began to power factories and mass production (assembly lines), along with steel, oil and the telephone. So electricity belongs to the second revolution.
+   **কেন এটিই সঠিক:** ইতিহাসবিদরা আধুনিক শিল্পের ইতিহাসকে কয়েকটি "বিপ্লবে" ভাগ করেন, আর প্রতিটির সূচনা হয়েছে নতুন কোনো শক্তির উৎস বা প্রযুক্তির হাত ধরে। প্রথম শিল্প বিপ্লব চলেছিল বাষ্পশক্তিতে। দ্বিতীয়টি আসে যখন বিদ্যুৎ দিয়ে কারখানা ও ব্যাপক উৎপাদন (অ্যাসেম্বলি লাইন) চলতে শুরু করে; সঙ্গে ছিল ইস্পাত, তেল ও টেলিফোন। তাই বিদ্যুৎ দ্বিতীয় শিল্প বিপ্লবের অংশ।
 
-   **Why the other options are wrong:**
-   - খ "৩য়" (third) — the Third Industrial Revolution is the digital one: computers, semiconductors and the internet (from about the 1960s–70s).
-   - গ "৬ষ্ঠ" (sixth) — no sixth industrial revolution is recognised.
-   - ঘ "৪র্থ" (fourth) — the Fourth Industrial Revolution is the present age of cyber-physical systems, AI, IoT and robotics (the term "Industry 4.0" dates from 2011).
+   **বাকি অপশনগুলো কেন ভুল:**
+   - খ "৩য়" — তৃতীয় শিল্প বিপ্লব হলো ডিজিটাল বিপ্লব: কম্পিউটার, সেমিকন্ডাক্টর ও ইন্টারনেট (মোটামুটি ১৯৬০–৭০-এর দশক থেকে)।
+   - গ "৬ষ্ঠ" — ষষ্ঠ শিল্প বিপ্লব বলে স্বীকৃত কিছু নেই।
+   - ঘ "৪র্থ" — চতুর্থ শিল্প বিপ্লব হলো বর্তমান যুগ, যার ভিত্তি সাইবার-ফিজিক্যাল সিস্টেম, AI, IoT ও রোবোটিক্স ("Industry 4.0" কথাটি ২০১১ সাল থেকে চালু)।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Revolution | Roughly when | Driving technology |
+   | বিপ্লব | মোটামুটি সময় | চালিকা প্রযুক্তি |
    |---|---|---|
-   | First | 1760s–1840 | Steam engine, mechanisation |
-   | Second | about 1870 onward | Electricity, mass production |
-   | Third | about 1960s–70s | Computers, electronics, internet |
-   | Fourth | 2010s onward | AI, IoT, robotics, cyber-physical systems |
+   | প্রথম | ১৭৬০-এর দশক–১৮৪০ | বাষ্পীয় ইঞ্জিন, যন্ত্রায়ন |
+   | দ্বিতীয় | ১৮৭০-এর দিক থেকে | বিদ্যুৎ, ব্যাপক উৎপাদন |
+   | তৃতীয় | ১৯৬০–৭০-এর দশক থেকে | কম্পিউটার, ইলেকট্রনিক্স, ইন্টারনেট |
+   | চতুর্থ | ২০১০-এর দশক থেকে | AI, IoT, রোবোটিক্স, সাইবার-ফিজিক্যাল সিস্টেম |
 
-   - The phrase "Fourth Industrial Revolution" was made popular by Klaus Schwab of the World Economic Forum (2016).
-   - This block also holds the syllogism item (answered at its end) and several other RPCL 2025 questions, each with its own answer line.
+   - "Fourth Industrial Revolution" কথাটি জনপ্রিয় করেন ওয়ার্ল্ড ইকোনমিক ফোরামের ক্লাউস শোয়াব (২০১৬)।
+   - এই ব্লকে syllogism প্রশ্নটিও আছে (যার উত্তর একদম শেষে) এবং RPCL ২০২৫-এর আরও কয়েকটি প্রশ্ন আছে, প্রতিটির নিজস্ব উত্তর-লাইনসহ।
 
    </blockquote>
    </details>
@@ -11237,7 +11237,7 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   Two premises leading to a necessary conclusion about the subject is the classic form of a syllogism.
+   দুটি আশ্রয়বাক্য (premise) থেকে বিষয়টি সম্পর্কে একটি অনিবার্য সিদ্ধান্তে পৌঁছানো — এটাই syllogism (ন্যায়বাক্য বা অনুমান-যুক্তি)-এর ক্লাসিক রূপ। এখানে "সব পাখির ঠোঁট আছে" আর "সব চড়ুই পাখি" — এই দুই আশ্রয়বাক্য থেকে অবধারিতভাবে আসে "সব চড়ুইয়ের ঠোঁট আছে"।
 
    </blockquote>
    </details>
@@ -11254,19 +11254,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) শহর.** Rearranging the letters R-A-P-I-S gives **PARIS**, the capital city of France.
+   **সঠিক উত্তর: (খ) শহর।** R-A-P-I-S অক্ষরগুলো সাজালে হয় **PARIS**, যা ফ্রান্সের রাজধানী শহর।
 
-   **Why:** This is an anagram question. An *anagram* is a word made by reordering all the letters of another word. Try putting the letters into a familiar name: P-A-R-I-S. Paris is a city, so the answer is শহর (city).
+   **কেন এটিই সঠিক:** এটি একটি anagram প্রশ্ন। Anagram মানে একটি শব্দের সব অক্ষর নতুন ক্রমে সাজিয়ে আরেকটি শব্দ তৈরি করা। অক্ষরগুলোকে পরিচিত কোনো নামে বসানোর চেষ্টা করুন: P-A-R-I-S। প্যারিস একটি শহর, তাই উত্তর শহর।
 
-   **Why the others are wrong:**
-   - (ক) মহাসাগর (ocean) — no ocean name can be made from these five letters.
-   - (গ) দেশ (country) — Paris is a city, not a country; France is the country.
-   - (ঘ) কোনটি নয় — wrong, because a valid city name can be made.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) মহাসাগর — এই পাঁচটি অক্ষর দিয়ে কোনো মহাসাগরের নাম তৈরি হয় না।
+   - (গ) দেশ — প্যারিস শহর, দেশ নয়; দেশটি হলো ফ্রান্স।
+   - (ঘ) কোনটি নয় — ভুল, কারণ অক্ষরগুলো দিয়ে একটি বৈধ শহরের নাম তৈরি হয়।
 
-   **Remember for the exam — how to solve jumbled-word questions:**
-   - Look at the category options first (city, country, river, animal), then try names from that group.
-   - Try common starting letters: a consonant followed by a vowel usually starts the word (P-A…).
-   - Practice examples: NIAPS → SPAIN (country); LIEN → NILE (river); DNOLON → LONDON (city); AIDNI → INDIA (country); KADHA → DHAKA (city).
+   **পরীক্ষার জন্য মনে রাখুন — এলোমেলো অক্ষরের শব্দ সাজানোর কৌশল:**
+   - আগে অপশনের শ্রেণিগুলো দেখুন (শহর, দেশ, নদী, প্রাণী), তারপর সেই শ্রেণির নামগুলো মিলিয়ে দেখুন।
+   - সাধারণত একটি ব্যঞ্জনবর্ণের পরে একটি স্বরবর্ণ দিয়ে শব্দ শুরু হয় (P-A…) — এভাবে শুরুটা আন্দাজ করুন।
+   - অনুশীলনের উদাহরণ: NIAPS → SPAIN (দেশ); LIEN → NILE (নদী); DNOLON → LONDON (শহর); AIDNI → INDIA (দেশ); KADHA → DHAKA (শহর)।
 
    </blockquote>
    </details>
@@ -11285,27 +11285,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: ক — ২৪ সেকেন্ড (24 seconds).** To cross a platform, the train must cover its own length plus the platform length.
+   **সঠিক উত্তর: ক — ২৪ সেকেন্ড।** প্ল্যাটফর্ম পার হতে হলে ট্রেনকে নিজের দৈর্ঘ্য আর প্ল্যাটফর্মের দৈর্ঘ্য — দুটো মিলিয়ে পথ অতিক্রম করতে হয়।
 
-   **Step-by-step working:**
-   - Distance to cover = train length + platform length = 100 m + 300 m = 400 m.
-   - Speed = 60 km/h. To change km/h into m/s, multiply by 5/18: 60 × 5/18 = 50/3 m/s (about 16.67 m/s).
-   - Time = distance ÷ speed = 400 ÷ (50/3) = 400 × 3/50 = **24 seconds**.
+   **ধাপে ধাপে সমাধান:**
+   - অতিক্রান্ত দূরত্ব = ট্রেনের দৈর্ঘ্য + প্ল্যাটফর্মের দৈর্ঘ্য = 100 m + 300 m = 400 m।
+   - গতিবেগ = 60 km/h। km/h-কে m/s-এ নিতে 5/18 দিয়ে গুণ করুন: 60 × 5/18 = 50/3 m/s (প্রায় 16.67 m/s)।
+   - সময় = দূরত্ব ÷ গতিবেগ = 400 ÷ (50/3) = 400 × 3/50 = **২৪ সেকেন্ড**।
 
-   **Why the other options are wrong:**
-   - খ ২৬, গ ২৮ and ঘ ৩০ seconds would need a slower train or a longer distance. For example, 30 s would mean a speed of 400/30 ≈ 13.3 m/s = 48 km/h.
-   - If you forget the train's own length (use only 300 m), you get 18 s — also not an option, but a common trap.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - খ ২৬, গ ২৮ ও ঘ ৩০ সেকেন্ড পেতে হলে ট্রেনকে আরও ধীরে চলতে হতো অথবা দূরত্ব বেশি হতে হতো। যেমন ৩০ সেকেন্ড মানে গতিবেগ 400/30 ≈ 13.3 m/s = 48 km/h।
+   - ট্রেনের নিজের দৈর্ঘ্য ভুলে গিয়ে শুধু 300 m ধরলে আসে ১৮ সেকেন্ড — এটি অপশনে নেই, তবে এটি একটি সাধারণ ফাঁদ।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Train passes… | Distance to cover |
+   | ট্রেন যা অতিক্রম করে… | যে দূরত্ব পার হতে হয় |
    |---|---|
-   | A pole, a man, a signal post | Length of the train |
-   | A platform, bridge or tunnel | Train length + platform length |
-   | Another train | Sum of both train lengths |
+   | খুঁটি, মানুষ, সিগন্যাল পোস্ট | শুধু ট্রেনের দৈর্ঘ্য |
+   | প্ল্যাটফর্ম, সেতু বা সুড়ঙ্গ | ট্রেনের দৈর্ঘ্য + প্ল্যাটফর্মের দৈর্ঘ্য |
+   | আরেকটি ট্রেন | দুই ট্রেনের দৈর্ঘ্যের যোগফল |
 
-   - km/h → m/s: × 5/18. m/s → km/h: × 18/5.
-   - Same direction: relative speed = difference. Opposite direction: relative speed = sum.
+   - km/h → m/s: × 5/18। m/s → km/h: × 18/5।
+   - একই দিকে চললে আপেক্ষিক বেগ = বেগের পার্থক্য; বিপরীত দিকে চললে আপেক্ষিক বেগ = বেগের যোগফল।
 
    </blockquote>
    </details>
@@ -11322,23 +11322,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) 200 m.** The person sits in the slower train, so the faster train passes him at the **relative speed** (the difference of the speeds, since both go the same way). The distance covered is only the length of the faster train.
+   **সঠিক উত্তর: A) 200 m।** লোকটি ধীরগতির ট্রেনে বসে আছেন, তাই দ্রুতগতির ট্রেনটি তাঁকে অতিক্রম করে **আপেক্ষিক বেগে** (দুটি ট্রেন একই দিকে চলায় বেগের পার্থক্য)। আর এখানে অতিক্রান্ত দূরত্ব শুধু দ্রুতগতির ট্রেনের দৈর্ঘ্য।
 
-   **Step-by-step working:**
-   - Relative speed = 72 − 54 = 18 km/h (same direction → subtract).
-   - In m/s: 18 × 5/18 = 5 m/s.
-   - The faster train must move its own full length past the person (a person is treated as a point).
-   - Length = speed × time = 5 × 40 = **200 m**.
+   **ধাপে ধাপে সমাধান:**
+   - আপেক্ষিক বেগ = 72 − 54 = 18 km/h (একই দিক → বিয়োগ)।
+   - m/s-এ: 18 × 5/18 = 5 m/s।
+   - লোকটিকে একটি বিন্দু ধরা হয়, তাই দ্রুতগতির ট্রেনকে তাঁর পাশ দিয়ে নিজের পুরো দৈর্ঘ্য পার করতে হয়।
+   - দৈর্ঘ্য = বেগ × সময় = 5 × 40 = **২০০ মিটার**।
 
-   **Why the other options are wrong:**
-   - B) 150 m → would need 30 s. C) 180 m → 36 s. D) 250 m → 50 s. None matches 40 s at 5 m/s.
-   - If you wrongly add the speeds (126 km/h = 35 m/s), you get 1400 m — not an option, a common trap.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - B) 150 m হলে লাগত ৩০ সেকেন্ড, C) 180 m হলে ৩৬ সেকেন্ড, D) 250 m হলে ৫০ সেকেন্ড। 5 m/s বেগে কোনোটিই ৪০ সেকেন্ডের সঙ্গে মেলে না।
+   - ভুল করে বেগ যোগ করলে (126 km/h = 35 m/s) পাওয়া যায় ১৪০০ মিটার — অপশনে নেই, কিন্তু এটি একটি সাধারণ ফাঁদ।
 
-   **Remember for the exam:**
-   - Same direction → relative speed = u − v; opposite direction → u + v.
-   - Passing a person / pole → distance = length of the moving train only.
-   - Passing a whole train → distance = sum of both lengths.
-   - 18 km/h = 5 m/s and 36 km/h = 10 m/s — handy pairs to remember.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - একই দিকে → আপেক্ষিক বেগ = u − v; বিপরীত দিকে → u + v।
+   - মানুষ / খুঁটি অতিক্রম → দূরত্ব = শুধু চলন্ত ট্রেনের দৈর্ঘ্য।
+   - পুরো একটি ট্রেন অতিক্রম → দূরত্ব = দুই ট্রেনের দৈর্ঘ্যের যোগফল।
+   - 18 km/h = 5 m/s এবং 36 km/h = 10 m/s — এই জোড়াগুলো মনে রাখলে কাজ দ্রুত হয়।
 
    </blockquote>
    </details>
@@ -11355,24 +11355,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 13 km/h.** Find the downstream and upstream speeds, then take their average to get the boat's speed in still water.
+   **সঠিক উত্তর: (d) 13 km/h।** ভাটির দিকে ও উজানের দিকে বেগ বের করে তাদের গড় নিলেই স্থির পানিতে ট্রলারের বেগ পাওয়া যায়।
 
-   **Step-by-step working:**
-   - Downstream speed (with the current) = 72 ÷ 4 = 18 km/h.
-   - Upstream speed (against the current) = 48 ÷ 6 = 8 km/h.
-   - Speed in still water = (18 + 8) ÷ 2 = **13 km/h**.
-   - Speed of the current = (18 − 8) ÷ 2 = 5 km/h.
+   **ধাপে ধাপে সমাধান:**
+   - ভাটিতে বেগ (স্রোতের অনুকূলে) = 72 ÷ 4 = 18 km/h।
+   - উজানে বেগ (স্রোতের প্রতিকূলে) = 48 ÷ 6 = 8 km/h।
+   - স্থির পানিতে বেগ = (18 + 8) ÷ 2 = **১৩ কিমি/ঘণ্টা**।
+   - স্রোতের বেগ = (18 − 8) ÷ 2 = ৫ কিমি/ঘণ্টা।
 
-   **Why it works:** Downstream, the current helps: D = B + S. Upstream, it slows the boat: U = B − S. Adding the two gives D + U = 2B, so B = (D + U)/2.
+   **কেন এই নিয়ম কাজ করে:** ভাটিতে স্রোত সাহায্য করে: D = B + S। উজানে স্রোত বাধা দেয়: U = B − S। দুটি যোগ করলে D + U = 2B, অর্থাৎ B = (D + U)/2।
 
-   **Why the other options are wrong:**
-   - (a) 10 km/h, (b) 12 km/h and (c) 15 km/h do not equal (18 + 8)/2.
-   - The current's speed (5 km/h) is a common trap value; it is not the boat's speed.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) 10 km/h, (b) 12 km/h ও (c) 15 km/h — কোনোটিই (18 + 8)/2-এর সমান নয়।
+   - স্রোতের বেগ (৫ কিমি/ঘণ্টা) একটি সাধারণ ফাঁদ; এটি নৌকার বেগ নয়।
 
-   **Remember for the exam:**
-   - B (still water) = (Downstream + Upstream)/2.
-   - S (stream) = (Downstream − Upstream)/2.
-   - Downstream = B + S; Upstream = B − S.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - B (স্থির পানিতে নৌকার বেগ) = (ভাটির বেগ + উজানের বেগ)/2।
+   - S (স্রোতের বেগ) = (ভাটির বেগ − উজানের বেগ)/2।
+   - ভাটির বেগ = B + S; উজানের বেগ = B − S।
 
    </blockquote>
    </details>
@@ -11389,22 +11389,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 9.5 km/h.** Work out the two speeds, then average them.
+   **সঠিক উত্তর: (c) 9.5 km/h।** দুই দিকের বেগ আলাদাভাবে বের করে তাদের গড় নিন।
 
-   **Step-by-step working:**
-   - Downstream speed = 60 ÷ 5 = 12 km/h.
-   - Upstream speed = 42 ÷ 6 = 7 km/h.
-   - Boat in still water = (12 + 7) ÷ 2 = **9.5 km/h**.
-   - Stream speed = (12 − 7) ÷ 2 = 2.5 km/h.
+   **ধাপে ধাপে সমাধান:**
+   - ভাটিতে বেগ = 60 ÷ 5 = 12 km/h।
+   - উজানে বেগ = 42 ÷ 6 = 7 km/h।
+   - স্থির পানিতে নৌকার বেগ = (12 + 7) ÷ 2 = **৯.৫ কিমি/ঘণ্টা**।
+   - স্রোতের বেগ = (12 − 7) ÷ 2 = ২.৫ কিমি/ঘণ্টা।
 
-   **Why the other options are wrong:**
-   - (a) 5.2 km/h and (b) 2.9 km/h — no rule gives these values.
-   - (d) 2.5 km is the speed of the **stream** (and is even written in the wrong unit, km instead of km/h). It is a trap option.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) 5.2 km/h ও (b) 2.9 km/h — কোনো নিয়মেই এই মানগুলো আসে না।
+   - (d) 2.5 km হলো **স্রোতের** বেগ (তার ওপর এককও ভুল লেখা — km/h-এর বদলে km)। এটি একটি ফাঁদ অপশন।
 
-   **Remember for the exam:**
-   - B = (D + U)/2 (boat), S = (D − U)/2 (stream).
-   - Speed = distance ÷ time for each leg separately — never average the distances or the times.
-   - If an option equals (D − U)/2, it is the stream's speed, not the boat's.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - B = (D + U)/2 (নৌকা), S = (D − U)/2 (স্রোত)।
+   - প্রতিটি যাত্রার বেগ আলাদাভাবে দূরত্ব ÷ সময় দিয়ে বের করুন — কখনো দূরত্ব বা সময়ের গড় নেবেন না।
+   - কোনো অপশন যদি (D − U)/2-এর সমান হয়, তবে সেটি স্রোতের বেগ, নৌকার নয়।
 
    </blockquote>
    </details>
@@ -11421,25 +11421,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: ক — 7 hours 5 minutes 27 seconds** (more exactly, $5\frac{5}{11}$ minutes past 7). The hands point in opposite directions when they are 180° apart.
+   **সঠিক উত্তর: ক — 7 hours 5 minutes 27 seconds** (আরও নিখুঁতভাবে, ৭টা বেজে $5\frac{5}{11}$ মিনিট)। কাঁটা দুটি পরস্পরের ঠিক বিপরীত দিকে থাকে যখন তাদের মধ্যে কোণ হয় 180°।
 
-   **Step-by-step working:**
-   - Minute hand moves 6° per minute; hour hand moves 0.5° per minute. So the minute hand gains 5.5° (= 11/2°) per minute.
-   - At exactly 7:00 the hour hand is at 7 × 30° = 210°, and the minute hand is at 0°. The gap is 210°.
-   - We need a gap of 180°, so the minute hand must gain 210° − 180° = 30°.
-   - Time = 30 ÷ (11/2) = 60/11 = $5\frac{5}{11}$ minutes.
-   - $\frac{5}{11}$ minute = 5/11 × 60 ≈ 27.3 seconds. So the time is about **7:05:27**.
+   **ধাপে ধাপে সমাধান:**
+   - মিনিটের কাঁটা প্রতি মিনিটে 6° ঘোরে, ঘণ্টার কাঁটা প্রতি মিনিটে 0.5°। তাই প্রতি মিনিটে মিনিটের কাঁটা 5.5° (= 11/2°) এগিয়ে যায়।
+   - ঠিক ৭টায় ঘণ্টার কাঁটা থাকে 7 × 30° = 210°-তে, আর মিনিটের কাঁটা 0°-তে। ব্যবধান 210°।
+   - আমাদের দরকার 180° ব্যবধান, তাই মিনিটের কাঁটাকে 210° − 180° = 30° এগিয়ে আসতে হবে।
+   - সময় = 30 ÷ (11/2) = 60/11 = $5\frac{5}{11}$ মিনিট।
+   - $\frac{5}{11}$ মিনিট = 5/11 × 60 ≈ 27.3 সেকেন্ড। অর্থাৎ সময়টি প্রায় **৭:০৫:২৭**।
 
-   **Why the other options are wrong:**
-   - খ 7:10:55 ($10\frac{10}{11}$ min) gives a gap of 150°, not 180°.
-   - গ 7:16:22 ($16\frac{4}{11}$ min) gives a gap of 120°.
-   - ঘ 7:21:49 ($21\frac{9}{11}$ min) gives a gap of 90° — the hands are at right angles.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - খ 7:10:55 ($10\frac{10}{11}$ মিনিট)-এ ব্যবধান 150°, 180° নয়।
+   - গ 7:16:22 ($16\frac{4}{11}$ মিনিট)-এ ব্যবধান 120°।
+   - ঘ 7:21:49 ($21\frac{9}{11}$ মিনিট)-এ ব্যবধান 90° — তখন কাঁটা দুটি সমকোণে থাকে।
 
-   **Remember for the exam:**
-   - Angle between hands at H:M = |30H − 5.5M| degrees.
-   - Hands coincide once in every $65\frac{5}{11}$ minutes; 11 times in 12 hours, 22 times a day.
-   - Opposite (180°): 11 times in 12 hours, 22 times a day. Right angle (90°): 22 times in 12 hours, 44 times a day.
-   - Minutes gained per minute = 11/12 of a minute space (that is, 5.5°).
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - H:M সময়ে দুই কাঁটার মধ্যবর্তী কোণ = |30H − 5.5M| ডিগ্রি।
+   - কাঁটা দুটি প্রতি $65\frac{5}{11}$ মিনিটে একবার মিলিত হয়; ১২ ঘণ্টায় ১১ বার, দিনে ২২ বার।
+   - বিপরীত অবস্থান (180°): ১২ ঘণ্টায় ১১ বার, দিনে ২২ বার। সমকোণ (90°): ১২ ঘণ্টায় ২২ বার, দিনে ৪৪ বার।
+   - প্রতি মিনিটে মিনিটের কাঁটা ঘণ্টার কাঁটার চেয়ে 11/12 মিনিট-ঘর এগিয়ে যায় (অর্থাৎ 5.5°)।
 
    </blockquote>
    </details>
@@ -11456,23 +11456,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 1250 meters.** Distance = speed × time. Change the time into hours (or the speed into metres per minute) first.
+   **সঠিক উত্তর: (b) 1250 meters।** দূরত্ব = গতিবেগ × সময়। তবে আগে সময়কে ঘণ্টায় (অথবা বেগকে মিটার/মিনিটে) রূপান্তর করে নিতে হবে।
 
-   **Step-by-step working:**
-   - Speed = 5 km/h = 5000 m per 60 minutes.
-   - Time = 15 minutes = 15/60 hour = 1/4 hour.
-   - Length of bridge = 5 km × 1/4 = 1.25 km = **1250 m**.
-   - Another way: 5000 ÷ 60 = 83.33 m per minute; × 15 = 1250 m.
+   **ধাপে ধাপে সমাধান:**
+   - গতিবেগ = 5 km/h = 60 মিনিটে 5000 m।
+   - সময় = 15 মিনিট = 15/60 ঘণ্টা = 1/4 ঘণ্টা।
+   - সেতুর দৈর্ঘ্য = 5 km × 1/4 = 1.25 km = **১২৫০ মিটার**।
+   - অন্য উপায়ে: 5000 ÷ 60 = 83.33 m প্রতি মিনিটে; × 15 = 1250 m।
 
-   **Why the other options are wrong:**
-   - (a) 1000 m → would take 12 minutes.
-   - (c) 1500 m → would take 18 minutes.
-   - (d) 1750 m → would take 21 minutes.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) 1000 m পার হতে লাগত ১২ মিনিট।
+   - (c) 1500 m পার হতে লাগত ১৮ মিনিট।
+   - (d) 1750 m পার হতে লাগত ২১ মিনিট।
 
-   **Remember for the exam:**
-   - Distance = Speed × Time; always put both in matching units (km and hours, or m and seconds).
-   - 15 min = 1/4 h, 20 min = 1/3 h, 45 min = 3/4 h.
-   - A man is a point, so the distance is just the bridge length (for a train, add the train's length).
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - দূরত্ব = গতিবেগ × সময়; দুটিকে সবসময় মিলিয়ে নেওয়া এককে রাখুন (km ও ঘণ্টা, অথবা m ও সেকেন্ড)।
+   - ১৫ মিনিট = 1/4 ঘণ্টা, ২০ মিনিট = 1/3 ঘণ্টা, ৪৫ মিনিট = 3/4 ঘণ্টা।
+   - মানুষকে একটি বিন্দু ধরা হয়, তাই দূরত্ব শুধু সেতুর দৈর্ঘ্য (ট্রেন হলে ট্রেনের দৈর্ঘ্যও যোগ করতে হতো)।
 
    </blockquote>
    </details>
@@ -11489,29 +11489,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: none of the printed options, as the question is printed.** With both trips taking 6 hours, the boat's speed in still water works out to $8\frac{2}{3}$ km/h, which is not listed. The well-known source problem says the second trip takes **6½ hours**, and then the answer is **10 km/h** — also not listed.
+   **সঠিক উত্তর: প্রশ্নটি যেভাবে ছাপা হয়েছে, সেভাবে কোনো অপশনই সঠিক নয়।** দুই যাত্রাতেই ৬ ঘণ্টা ধরলে স্থির পানিতে নৌকার বেগ দাঁড়ায় $8\frac{2}{3}$ km/h, যা অপশনে নেই। প্রশ্নটির পরিচিত মূল উৎসে দ্বিতীয় যাত্রার সময় **৬½ ঘণ্টা**, আর তখন উত্তর হয় **১০ কিমি/ঘণ্টা** — এটিও অপশনে নেই।
 
-   **Step-by-step working (as printed):**
-   - Let x = 1/(upstream speed) and y = 1/(downstream speed). Time = distance ÷ speed, so:
+   **ধাপে ধাপে সমাধান (ছাপা প্রশ্ন অনুযায়ী):**
+   - ধরি x = 1/(উজানের বেগ) এবং y = 1/(ভাটির বেগ)। সময় = দূরত্ব ÷ বেগ, তাই:
      - 24x + 28y = 6 … (i)
      - 30x + 21y = 6 … (ii)
-   - (i) × 3: 72x + 84y = 18. (ii) × 4: 120x + 84y = 24. Subtract: 48x = 6 → x = 1/8.
-   - Upstream speed = 8 km/h. From (i): 3 + 28y = 6 → y = 3/28 → downstream speed = 28/3 ≈ 9.33 km/h.
-   - Boat in still water = (8 + 9.33)/2 = 26/3 ≈ **8.67 km/h**; stream = 0.67 km/h.
+   - (i) × 3: 72x + 84y = 18। (ii) × 4: 120x + 84y = 24। বিয়োগ করে: 48x = 6 → x = 1/8।
+   - উজানের বেগ = ৮ কিমি/ঘণ্টা। (i) থেকে: 3 + 28y = 6 → y = 3/28 → ভাটির বেগ = 28/3 ≈ 9.33 km/h।
+   - স্থির পানিতে নৌকার বেগ = (8 + 9.33)/2 = 26/3 ≈ **৮.৬৭ কিমি/ঘণ্টা**; স্রোতের বেগ = ০.৬৭ কিমি/ঘণ্টা।
 
-   **The original textbook version (second trip 6½ h):**
-   - 24x + 28y = 6 and 30x + 21y = 6.5 → x = 1/6, y = 1/14.
-   - Upstream = 6 km/h, downstream = 14 km/h → boat = **10 km/h**, stream = 4 km/h.
+   **মূল পাঠ্যবইয়ের সংস্করণ (দ্বিতীয় যাত্রা ৬½ ঘণ্টা):**
+   - 24x + 28y = 6 এবং 30x + 21y = 6.5 → x = 1/6, y = 1/14।
+   - উজানের বেগ = ৬ কিমি/ঘণ্টা, ভাটির বেগ = ১৪ কিমি/ঘণ্টা → নৌকা = **১০ কিমি/ঘণ্টা**, স্রোত = ৪ কিমি/ঘণ্টা।
 
-   **Why the printed options do not fit:**
-   - (c) 8 km/h is the *upstream* speed in the printed version, not the still-water speed.
-   - (b) 4 km/h and (d) 6 km/h are the stream speed and upstream speed of the 6½-hour version.
-   - (a) 5 km/h fits neither version.
+   **ছাপা অপশনগুলো কেন মেলে না:**
+   - (c) 8 km/h হলো ছাপা সংস্করণে *উজানের* বেগ, স্থির পানির বেগ নয়।
+   - (b) 4 km/h ও (d) 6 km/h হলো ৬½ ঘণ্টার সংস্করণে যথাক্রমে স্রোতের বেগ ও উজানের বেগ।
+   - (a) 5 km/h কোনো সংস্করণেই মেলে না।
 
-   **Remember for the exam:**
-   - When two trips each mix upstream and downstream distances, use x = 1/U and y = 1/D to make the equations linear.
-   - Then B = (U + D)/2 and S = (D − U)/2.
-   - Read the options carefully: exam setters often list U, D or S as traps.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - দুটি যাত্রার প্রতিটিতে উজান ও ভাটির দূরত্ব মেশানো থাকলে x = 1/U এবং y = 1/D ধরে নিন, তাহলে সমীকরণগুলো রৈখিক হয়ে যায়।
+   - এরপর B = (U + D)/2 এবং S = (D − U)/2।
+   - অপশনগুলো মন দিয়ে পড়ুন: প্রশ্নকর্তারা প্রায়ই U, D বা S-কে ফাঁদ হিসেবে অপশনে রাখেন।
 
    </blockquote>
    </details>
@@ -11544,23 +11544,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **This block holds two questions.** The answer line above belongs to the first one (viscosity); the second one (the journey) is answered below.
+   **এই ব্লকে দুটি প্রশ্ন আছে।** ওপরের উত্তর-লাইনটি প্রথম প্রশ্নের (সান্দ্রতা); দ্বিতীয় প্রশ্নের (যাত্রা) উত্তর নিচে দেওয়া হলো।
 
-   **Question 1 — Correct answer: গ "তরলের প্রবাহে বাধা দেওয়ার ধর্ম" (the property of a fluid that resists flow).** *Viscosity* is the internal friction of a fluid: it is the resistance that one layer of fluid gives when another layer slides over it. Honey has high viscosity and flows slowly; water has low viscosity and flows easily.
-   - ক "smoothness of flow" — describes how a fluid flows, not the property that resists flow.
-   - খ "relative speed of flow" — viscosity opposes the relative motion of layers; it is not the speed itself.
-   - ঘ "all of these" — wrong, because ক and খ are wrong.
+   **প্রশ্ন ১ — সঠিক উত্তর: গ "তরলের প্রবাহে বাধা দেওয়ার ধর্ম"।** সান্দ্রতা (viscosity) হলো প্রবাহীর অভ্যন্তরীণ ঘর্ষণ: প্রবাহীর একটি স্তর আরেকটি স্তরের ওপর দিয়ে সরে যেতে চাইলে যে বাধা তৈরি হয়, সেটাই সান্দ্রতা। মধুর সান্দ্রতা বেশি, তাই এটি ধীরে গড়ায়; পানির সান্দ্রতা কম, তাই সহজে বয়ে যায়।
+   - ক "প্রবাহের মসৃণতা" — প্রবাহী কেমনভাবে বইছে তার বর্ণনা, প্রবাহে বাধা দেওয়ার ধর্ম নয়।
+   - খ "প্রবাহের আপেক্ষিক গতি" — সান্দ্রতা স্তরগুলোর আপেক্ষিক গতিকে বাধা দেয়; এটি নিজে গতি নয়।
+   - ঘ "সবকটি" — ভুল, কারণ ক ও খ ভুল।
 
-   **Question 2 — Correct answer: খ "২২৪ কি.মি." (224 km).**
-   - Let the full distance be D. Each half is D/2.
-   - Time = (D/2)/21 + (D/2)/24 = D/42 + D/48 = 10.
-   - LCM of 42 and 48 is 336: 8D/336 + 7D/336 = 15D/336 = 10 → D = 3360/15 = **224 km**.
-   - Check: 112/21 + 112/24 = 5.33 + 4.67 = 10 h ✓.
+   **প্রশ্ন ২ — সঠিক উত্তর: খ "২২৪ কি.মি."।**
+   - ধরি মোট দূরত্ব D। প্রতিটি অর্ধেক D/2।
+   - সময় = (D/2)/21 + (D/2)/24 = D/42 + D/48 = 10।
+   - 42 ও 48-এর LCM (ল.সা.গু.) 336: 8D/336 + 7D/336 = 15D/336 = 10 → D = 3360/15 = **২২৪ কিমি**।
+   - যাচাই: 112/21 + 112/24 = 5.33 + 4.67 = 10 ঘণ্টা ✓।
 
-   **Remember for the exam:**
-   - Viscosity falls when a liquid is heated (hot oil flows faster); for gases it rises with temperature. SI unit: pascal-second (Pa·s); CGS unit: poise.
-   - Equal *distances* at speeds u and v → average speed = 2uv/(u + v) (here 2 × 21 × 24 / 45 = 22.4 km/h, and 22.4 × 10 = 224 km).
-   - Equal *times* at speeds u and v → average speed = (u + v)/2.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - তরলকে গরম করলে সান্দ্রতা কমে (গরম তেল দ্রুত গড়ায়); গ্যাসের ক্ষেত্রে তাপমাত্রা বাড়লে সান্দ্রতা বাড়ে। SI একক: পাস্কাল-সেকেন্ড (Pa·s); CGS একক: পয়েজ (poise)।
+   - সমান *দূরত্ব* u ও v বেগে গেলে গড় বেগ = 2uv/(u + v) (এখানে 2 × 21 × 24 / 45 = 22.4 km/h, আর 22.4 × 10 = 224 km)।
+   - সমান *সময়* u ও v বেগে চললে গড় বেগ = (u + v)/2।
 
    </blockquote>
    </details>
@@ -11577,41 +11577,41 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 4 km/h.** At 4 km/h the 32 km trip takes 8 hours; at 4 + 4 = 8 km/h it takes 4 hours, which is exactly 4 hours less.
+   **সঠিক উত্তর: (b) 4 km/h।** ৪ কিমি/ঘণ্টা বেগে ৩২ কিমি যেতে লাগে ৮ ঘণ্টা; 4 + 4 = 8 km/h বেগে লাগে ৪ ঘণ্টা — অর্থাৎ ঠিক ৪ ঘণ্টা কম।
 
-   **Working**
+   **সমাধান**
 
-   Basic rule: $\text{Time} = \frac{\text{Distance}}{\text{Speed}}$.
+   মূল নিয়ম: $\text{সময়} = \frac{\text{দূরত্ব}}{\text{গতিবেগ}}$।
 
-   Let the old (previous) speed be $v$ km/h. The new speed is $v + 4$ km/h.
+   ধরি আগের গতিবেগ $v$ km/h। তাহলে নতুন গতিবেগ $v + 4$ km/h।
 
-   - Old time $= \frac{32}{v}$, new time $= \frac{32}{v+4}$
-   - Old time − new time = 4 hours
+   - আগের সময় $= \frac{32}{v}$, নতুন সময় $= \frac{32}{v+4}$
+   - আগের সময় − নতুন সময় = ৪ ঘণ্টা
 
    $\frac{32}{v} - \frac{32}{v+4} = 4$
 
-   Step 1: Combine the left side: $\frac{32(v+4) - 32v}{v(v+4)} = \frac{128}{v(v+4)}$.
+   ধাপ ১: বাম পক্ষকে এক ভগ্নাংশে আনি: $\frac{32(v+4) - 32v}{v(v+4)} = \frac{128}{v(v+4)}$।
 
-   Step 2: So $\frac{128}{v(v+4)} = 4$, which gives $v(v+4) = 32$.
+   ধাপ ২: তাহলে $\frac{128}{v(v+4)} = 4$, অর্থাৎ $v(v+4) = 32$।
 
-   Step 3: $v^2 + 4v - 32 = 0 \Rightarrow (v+8)(v-4) = 0$.
+   ধাপ ৩: $v^2 + 4v - 32 = 0 \Rightarrow (v+8)(v-4) = 0$।
 
-   Step 4: Speed cannot be negative, so $v = 4$ km/h.
+   ধাপ ৪: গতিবেগ ঋণাত্মক হতে পারে না, তাই $v = 4$ km/h।
 
-   Check: 32 ÷ 4 = 8 h and 32 ÷ 8 = 4 h. Difference = 4 h ✓
+   যাচাই: 32 ÷ 4 = 8 ঘণ্টা এবং 32 ÷ 8 = 4 ঘণ্টা। পার্থক্য = ৪ ঘণ্টা ✓
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) 8 km/h: 32/8 = 4 h, 32/12 ≈ 2.67 h — difference only 1.33 h.
-   - (c) 12 km/h: 32/12 − 32/16 ≈ 0.67 h.
-   - (d) 2 km/h: 32/2 − 32/6 ≈ 10.67 h.
+   - (a) 8 km/h: 32/8 = 4 ঘণ্টা, 32/12 ≈ 2.67 ঘণ্টা — পার্থক্য মাত্র ১.৩৩ ঘণ্টা।
+   - (c) 12 km/h: 32/12 − 32/16 ≈ 0.67 ঘণ্টা।
+   - (d) 2 km/h: 32/2 − 32/6 ≈ 10.67 ঘণ্টা।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Fastest MCQ trick: **test the options**. Put each option into "old time − new time" and pick the one that gives the stated difference.
-   - Speed ↑ → time ↓ (they are inversely proportional when distance is fixed).
-   - Equation pattern: $\frac{D}{v} - \frac{D}{v+k} = t$ simplifies to $v(v+k) = \frac{Dk}{t}$. Here $\frac{32 \times 4}{4} = 32$.
-   - km/h → m/s: multiply by 5/18; m/s → km/h: multiply by 18/5.
+   - MCQ-তে সবচেয়ে দ্রুত কৌশল: **অপশন বসিয়ে দেখা**। প্রতিটি অপশন "আগের সময় − নতুন সময়"-এ বসান, যেটিতে প্রশ্নের দেওয়া পার্থক্য আসে সেটিই উত্তর।
+   - দূরত্ব স্থির থাকলে গতিবেগ ↑ হলে সময় ↓ (এরা ব্যস্তানুপাতিক)।
+   - সমীকরণের ধরন: $\frac{D}{v} - \frac{D}{v+k} = t$ সরল করলে হয় $v(v+k) = \frac{Dk}{t}$। এখানে $\frac{32 \times 4}{4} = 32$।
+   - km/h → m/s: 5/18 দিয়ে গুণ; m/s → km/h: 18/5 দিয়ে গুণ।
 
    </blockquote>
    </details>
@@ -11628,37 +11628,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 54 km/h.** To cross a platform, the train must cover its own length plus the platform's length: (150 + 450) m in 40 s = 15 m/s = 54 km/h.
+   **সঠিক উত্তর: (b) 54 km/h।** প্লাটফর্ম পার হতে ট্রেনকে নিজের দৈর্ঘ্য আর প্লাটফর্মের দৈর্ঘ্য মিলিয়ে পথ চলতে হয়: 40 সেকেন্ডে (150 + 450) m = 15 m/s = ৫৪ কিমি/ঘণ্টা।
 
-   **Working**
+   **সমাধান**
 
-   A train has length. It has "crossed" the platform only when its **last coach** leaves the far end. So the front of the train travels:
+   ট্রেনের নিজস্ব দৈর্ঘ্য আছে। এর **শেষ বগিটি** প্লাটফর্মের অপর প্রান্ত পেরিয়ে গেলে তবেই ট্রেনটি প্লাটফর্ম "অতিক্রম" করেছে বলা যায়। তাই ট্রেনের সামনের অংশকে চলতে হয়:
 
-   - Distance = train length + platform length = 150 + 450 = 600 m
-   - Time = 40 s
-   - Speed = 600 ÷ 40 = 15 m/s
+   - দূরত্ব = ট্রেনের দৈর্ঘ্য + প্লাটফর্মের দৈর্ঘ্য = 150 + 450 = 600 m
+   - সময় = 40 s
+   - গতিবেগ = 600 ÷ 40 = 15 m/s
 
-   Convert to km/h by multiplying by 18/5:
+   km/h-এ নিতে 18/5 দিয়ে গুণ করুন:
 
    $15 \times \frac{18}{5} = 54$ km/h
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) 25 — no correct step gives this.
-   - (c) 45 — no correct step gives this. Using only the platform length (450 ÷ 40 × 18/5 = 40.5) is the classic mistake, and it is also wrong.
-   - (d) 75 — not reachable from the given numbers.
+   - (a) 25 — কোনো সঠিক ধাপে এই মান আসে না।
+   - (c) 45 — কোনো সঠিক ধাপে এটিও আসে না। শুধু প্লাটফর্মের দৈর্ঘ্য ধরা (450 ÷ 40 × 18/5 = 40.5) হলো প্রচলিত ভুল, আর সেটিও ভুল উত্তর দেয়।
+   - (d) 75 — প্রদত্ত সংখ্যাগুলো থেকে এই মানে পৌঁছানো যায় না।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Train crosses… | Distance to cover |
+   | ট্রেন যা অতিক্রম করে… | যে দূরত্ব পার হতে হয় |
    |---|---|
-   | a pole, a man, a tree, a signal post | train length only |
-   | a platform, a bridge, a tunnel | train length + object length |
-   | another train (opposite direction) | sum of both lengths, at speed₁ + speed₂ |
-   | another train (same direction) | sum of both lengths, at speed₁ − speed₂ |
+   | খুঁটি, মানুষ, গাছ, সিগন্যাল পোস্ট | শুধু ট্রেনের দৈর্ঘ্য |
+   | প্লাটফর্ম, সেতু, সুড়ঙ্গ | ট্রেনের দৈর্ঘ্য + বস্তুর দৈর্ঘ্য |
+   | আরেকটি ট্রেন (বিপরীত দিকে) | দুই ট্রেনের দৈর্ঘ্যের যোগফল, বেগ₁ + বেগ₂ আপেক্ষিক বেগে |
+   | আরেকটি ট্রেন (একই দিকে) | দুই ট্রেনের দৈর্ঘ্যের যোগফল, বেগ₁ − বেগ₂ আপেক্ষিক বেগে |
 
-   - km/h → m/s: × 5/18 (e.g. 36 km/h = 10 m/s, 54 km/h = 15 m/s, 72 km/h = 20 m/s).
-   - m/s → km/h: × 18/5.
+   - km/h → m/s: × 5/18 (যেমন 36 km/h = 10 m/s, 54 km/h = 15 m/s, 72 km/h = 20 m/s)।
+   - m/s → km/h: × 18/5।
 
    </blockquote>
    </details>
@@ -11677,28 +11677,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) 6 hours.** Add the work done by each pipe in one hour: 1/10 + 1/15 = 1/6 of the cistern, so the full cistern takes 6 hours.
+   **সঠিক উত্তর: (গ) ৬ ঘণ্টায়।** প্রতিটি নল এক ঘণ্টায় যতটুকু ভরে তা যোগ করুন: 1/10 + 1/15 = চৌবাচ্চার 1/6 অংশ, তাই পুরো চৌবাচ্চা ভরতে লাগবে ৬ ঘণ্টা।
 
-   The idea: if a pipe fills a tank in n hours, it fills $\dfrac{1}{n}$ of the tank every hour. This is called its *rate of work*. When pipes run together, their rates add up.
+   মূল ধারণা: কোনো নল n ঘণ্টায় চৌবাচ্চা পূর্ণ করলে প্রতি ঘণ্টায় এটি চৌবাচ্চার $\dfrac{1}{n}$ অংশ পূর্ণ করে। একে বলে নলটির *কাজের হার*। একাধিক নল একসঙ্গে চললে তাদের হারগুলো যোগ হয়।
 
-   **Step 1:** First pipe fills $\dfrac{1}{10}$ per hour; second pipe fills $\dfrac{1}{15}$ per hour.
+   **ধাপ ১:** প্রথম নল প্রতি ঘণ্টায় ভরে $\dfrac{1}{10}$ অংশ; দ্বিতীয় নল প্রতি ঘণ্টায় ভরে $\dfrac{1}{15}$ অংশ।
 
-   **Step 2:** Together: $\dfrac{1}{10} + \dfrac{1}{15} = \dfrac{3}{30} + \dfrac{2}{30} = \dfrac{5}{30} = \dfrac{1}{6}$ per hour.
+   **ধাপ ২:** একসঙ্গে: $\dfrac{1}{10} + \dfrac{1}{15} = \dfrac{3}{30} + \dfrac{2}{30} = \dfrac{5}{30} = \dfrac{1}{6}$ অংশ প্রতি ঘণ্টায়।
 
-   **Step 3:** Time = $1 \div \dfrac{1}{6} = 6$ hours.
+   **ধাপ ৩:** সময় = $1 \div \dfrac{1}{6} = 6$ ঘণ্টা।
 
-   Shortcut: $\dfrac{a \times b}{a + b} = \dfrac{10 \times 15}{10 + 15} = \dfrac{150}{25} = 6$ hours.
+   শর্টকাট: $\dfrac{a \times b}{a + b} = \dfrac{10 \times 15}{10 + 15} = \dfrac{150}{25} = 6$ ঘণ্টা।
 
-   Why the other options are wrong:
+   বাকি অপশনগুলো কেন ভুল:
 
-   - **(ক) 4 hours, (খ) 5 hours, (ঘ) 7 hours** — none of them gives a combined rate of 1/6; a quick check is that the answer must be less than the faster pipe's 10 hours, and only the formula gives exactly 6.
+   - **(ক) ৪ ঘণ্টা, (খ) ৫ ঘণ্টা, (ঘ) ৭ ঘণ্টা** — কোনোটিতেই মিলিত হার 1/6 হয় না। দ্রুত যাচাইয়ের উপায়: উত্তর অবশ্যই দ্রুততর নলের একার সময় ১০ ঘণ্টার চেয়ে কম হবে, আর সূত্র থেকে ঠিক ৬-ই আসে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Two filling pipes: $T = \dfrac{ab}{a+b}$
-   - One fills in a, one empties in b (b > a): $T = \dfrac{ab}{b-a}$
-   - Three filling pipes: $T = \dfrac{abc}{ab + bc + ca}$
-   - Together time is always less than the faster pipe's time alone.
+   - দুটি ভরার নল: $T = \dfrac{ab}{a+b}$
+   - একটি a ঘণ্টায় ভরে, আরেকটি b ঘণ্টায় খালি করে (b > a): $T = \dfrac{ab}{b-a}$
+   - তিনটি ভরার নল: $T = \dfrac{abc}{ab + bc + ca}$
+   - একসঙ্গে চালালে সময় সবসময় দ্রুততর নলের একার সময়ের চেয়ে কম হয়।
 
    </blockquote>
    </details>
@@ -11715,29 +11715,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) 21 days.** A does 2 units of work per day and B does 1, so A does 2/3 of the joint work; A alone needs 14 × 3/2 = 21 days.
+   **সঠিক উত্তর: D) 21 days।** A দিনে ২ একক কাজ করে আর B করে ১ একক, তাই মিলিত কাজের 2/3 অংশ A-র; A একা করলে লাগবে 14 × 3/2 = ২১ দিন।
 
-   *Efficiency* means how much work a person does in one day. "A is twice as efficient as B" means A does 2 units a day while B does 1 unit a day.
+   *দক্ষতা* মানে একজন এক দিনে কতটুকু কাজ করে। "A, B-এর দ্বিগুণ দক্ষ" মানে B দিনে ১ একক কাজ করলে A করে ২ একক।
 
-   **Step 1:** Together they do 2 + 1 = 3 units per day.
+   **ধাপ ১:** দুজনে মিলে দিনে করে 2 + 1 = 3 একক।
 
-   **Step 2:** They finish in 14 days, so total work = 3 × 14 = 42 units.
+   **ধাপ ২:** তারা ১৪ দিনে কাজ শেষ করে, তাই মোট কাজ = 3 × 14 = 42 একক।
 
-   **Step 3:** A alone, at 2 units per day, needs $42 \div 2 = 21$ days. (B alone would need $42 \div 1 = 42$ days.)
+   **ধাপ ৩:** A একা দিনে ২ একক হারে করলে লাগবে $42 \div 2 = 21$ দিন। (B একা করলে লাগত $42 \div 1 = 42$ দিন।)
 
-   Check with rates: $\dfrac{1}{21} + \dfrac{1}{42} = \dfrac{2}{42} + \dfrac{1}{42} = \dfrac{3}{42} = \dfrac{1}{14}$ ✓
+   হার দিয়ে যাচাই: $\dfrac{1}{21} + \dfrac{1}{42} = \dfrac{2}{42} + \dfrac{1}{42} = \dfrac{3}{42} = \dfrac{1}{14}$ ✓
 
-   Why the other options are wrong:
+   বাকি অপশনগুলো কেন ভুল:
 
-   - **A) 18 days** — gives no whole-number match with a rate of 1/14.
-   - **B) 28 days** — this is 14 × 2, which wrongly assumes A does all the work at the speed of both.
-   - **C) 42 days** — this is B's time alone, not A's.
+   - **A) 18 days** — A ১৮ দিন নিলে B নিত ৩৬ দিন, আর দুজনের মিলিত হার হতো 1/18 + 1/36 = 3/36 = 1/12, অর্থাৎ একসঙ্গে ১২ দিন, ১৪ দিন নয়।
+   - **B) 28 days** — এটি 14 × 2; A ও B সমান দক্ষ হলে প্রত্যেকের একার সময় এটাই হতো, কিন্তু এখানে A দ্বিগুণ দক্ষ।
+   - **C) 42 days** — এটি B-এর একার সময়, A-র নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Time is inversely proportional to efficiency: twice the efficiency → half the time.
-   - If A is k times as efficient as B and together they take T days: A alone = $T \cdot \dfrac{k+1}{k}$, B alone = $T(k+1)$.
-   - "Total work = LCM" method: pick total work as a convenient number (here 42) and work in units per day.
+   - সময় দক্ষতার ব্যস্তানুপাতিক: দক্ষতা দ্বিগুণ → সময় অর্ধেক।
+   - A যদি B-এর k গুণ দক্ষ হয় এবং দুজনে মিলে T দিনে কাজ শেষ করে: A একা = $T \cdot \dfrac{k+1}{k}$, B একা = $T(k+1)$।
+   - "মোট কাজ = LCM" পদ্ধতি: মোট কাজকে সুবিধাজনক একটি সংখ্যা ধরে নিন (এখানে ৪২) এবং দিনে কত একক — সেই হিসাবে কাজ করুন।
 
    </blockquote>
    </details>
