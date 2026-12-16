@@ -10010,40 +10010,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) 13 minutes.** The monkey gains 3 ft net every 2 minutes. After 12 minutes it is at 18 ft, and in the 13th minute it climbs 4 ft and reaches the 22 ft top — it does not slip back after reaching the top.
+   **সঠিক উত্তর: (গ) ১৩ মিনিট।** প্রতি ২ মিনিটে বানরটি নিট ৩ ফুট ওঠে। ১২ মিনিট শেষে সে থাকে ১৮ ফুট উচ্চতায়, আর ১৩তম মিনিটে ৪ ফুট উঠে ২২ ফুট লম্বা বাঁশের শীর্ষে পৌঁছে যায় — শীর্ষে পৌঁছানোর পর আর পিছলে নামার প্রশ্ন ওঠে না।
 
-   **Working**
+   **ধাপে ধাপে সমাধান**
 
-   One cycle = 2 minutes: climb 4 ft, slip 1 ft → net gain 3 ft.
+   এক চক্র = ২ মিনিট: ৪ ফুট ওঠা, ১ ফুট নামা → নিট লাভ ৩ ফুট।
 
-   The trap is the **last climb**. Once the monkey touches the top, it is done; there is no slip. So first find the height from which one 4 ft climb is enough:
+   এই অঙ্কের আসল ফাঁদ হলো **শেষবারের ওঠা**। বানর একবার শীর্ষ ছুঁয়ে ফেললেই কাজ শেষ, তারপর আর নামে না। তাই আগে বের করতে হবে, কোন উচ্চতা থেকে একবার ৪ ফুট উঠলেই শীর্ষে পৌঁছানো যায়:
 
-   Step 1: The last climb covers 4 ft, so the monkey must first reach 22 − 4 = 18 ft.
+   ধাপ ১: শেষবারের ওঠায় ৪ ফুট পার হয়, তাই বানরকে আগে 22 − 4 = 18 ফুটে পৌঁছাতে হবে।
 
-   Step 2: Reaching 18 ft at 3 ft per cycle takes 18 ÷ 3 = 6 cycles = 12 minutes.
+   ধাপ ২: প্রতি চক্রে ৩ ফুট হারে ১৮ ফুটে উঠতে লাগে 18 ÷ 3 = 6 চক্র = 12 মিনিট।
 
-   Step 3: In the 13th minute it climbs 4 ft: 18 + 4 = 22 ft — the top.
+   ধাপ ৩: ১৩তম মিনিটে সে ৪ ফুট ওঠে: 18 + 4 = 22 ফুট — অর্থাৎ শীর্ষ।
 
-   Total = 12 + 1 = **13 minutes**.
+   মোট সময় = 12 + 1 = **১৩ মিনিট**।
 
-   | Minute | Height (ft) |
+   | মিনিট | উচ্চতা (ফুট) |
    |---|---|
    | 1 / 2 | 4 / 3 |
    | 3 / 4 | 7 / 6 |
    | 11 / 12 | 19 / 18 |
-   | 13 | 22 ✓ top |
+   | 13 | 22 ✓ শীর্ষ |
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (ক) 15 minutes — too long; the monkey already reached 22 ft at minute 13. This kind of answer comes from ignoring the last-climb rule.
-   - (খ) 11 minutes — at 11 minutes the monkey is only at 19 ft.
-   - (ঘ) 14 minutes — the monkey has already reached the top at minute 13.
+   - (ক) ১৫ মিনিট — অনেক বেশি; ১৩ মিনিটেই বানর ২২ ফুটে পৌঁছে গেছে। শেষবারের ওঠার নিয়মটি খেয়াল না করলে এ ধরনের উত্তর আসে।
+   - (খ) ১১ মিনিট — ১১ মিনিট শেষে বানর মাত্র ১৯ ফুট উচ্চতায় থাকে।
+   - (ঘ) ১৪ মিনিট — ১৩ মিনিটেই বানর শীর্ষে পৌঁছে গেছে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Formula: time = $\frac{H - \text{up}}{\text{up} - \text{down}} \times 2 + 1$ minutes (when each climb and slip take one minute each).
-   - Here: $\frac{22 - 4}{4 - 1} \times 2 + 1 = 6 \times 2 + 1 = 13$.
-   - The same logic solves "frog in a well" and "snail on a wall" questions.
+   - সূত্র: সময় = $\frac{H - \text{ওঠা}}{\text{ওঠা} - \text{নামা}} \times 2 + 1$ মিনিট (যখন প্রতিবার ওঠা ও নামা দুটোতেই ১ মিনিট করে লাগে)।
+   - এখানে: $\frac{22 - 4}{4 - 1} \times 2 + 1 = 6 \times 2 + 1 = 13$।
+   - একই যুক্তিতে "কুয়োর ব্যাঙ" বা "দেয়ালে শামুক" ধরনের প্রশ্নও সমাধান করা যায়।
 
    </blockquote>
    </details>
@@ -10060,38 +10060,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 6.5 km/h.** Upstream speed = boat − stream, so the stream is 5 − 3.5 = 1.5 km/h; downstream speed = 5 + 1.5 = 6.5 km/h.
+   **সঠিক উত্তর: (d) ৬.৫ km/h।** উজানে বেগ = নৌকার বেগ − স্রোতের বেগ, তাই স্রোতের বেগ = 5 − 3.5 = 1.5 km/h; ভাটিতে বেগ = 5 + 1.5 = 6.5 km/h।
 
-   **Working**
+   **ধাপে ধাপে সমাধান**
 
-   Terms:
+   পরিভাষা:
 
-   - *Still water speed* (B) — the boat's own speed with no current.
-   - *Upstream* — rowing **against** the current; the current slows the boat: U = B − S.
-   - *Downstream* — rowing **along** the current; the current helps: D = B + S.
+   - *স্থির পানিতে বেগ* (B) — স্রোত না থাকলে নৌকার নিজস্ব বেগ।
+   - *উজান* (upstream) — স্রোতের **বিপরীতে** চলা; স্রোত নৌকাকে ধীর করে দেয়: U = B − S।
+   - *ভাটি* (downstream) — স্রোতের **অনুকূলে** চলা; স্রোত নৌকাকে এগিয়ে দেয়: D = B + S।
 
-   Given B = 5 km/h and U = 3.5 km/h.
+   দেওয়া আছে B = 5 km/h এবং U = 3.5 km/h।
 
-   Step 1: S = B − U = 5 − 3.5 = 1.5 km/h
+   ধাপ ১: S = B − U = 5 − 3.5 = 1.5 km/h
 
-   Step 2: D = B + S = 5 + 1.5 = **6.5 km/h**
+   ধাপ ২: D = B + S = 5 + 1.5 = **6.5 km/h**
 
-   Shortcut: D = 2B − U = 10 − 3.5 = 6.5.
+   সংক্ষিপ্ত কৌশল: D = 2B − U = 10 − 3.5 = 6.5।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) 4.25 — this is the average of 5 and 3.5; it is not a boat-and-stream formula.
-   - (b) 4.5 — slower than still water; going with the current must be faster than 5.
-   - (c) 6 — would need a 1 km/h stream, but the stream is 1.5 km/h.
+   - (a) ৪.২৫ — এটি ৫ ও ৩.৫-এর সাধারণ গড়; নৌকা-স্রোতের কোনো সূত্র থেকে এই মান আসে না।
+   - (b) ৪.৫ — এটি স্থির পানির বেগের চেয়েও কম; অথচ স্রোতের অনুকূলে গেলে বেগ ৫-এর বেশি হতেই হবে।
+   - (c) ৬ — এর জন্য স্রোতের বেগ ১ km/h হতে হতো, কিন্তু আসল স্রোতের বেগ ১.৫ km/h।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Want | Formula |
+   | যা চাই | সূত্র |
    |---|---|
-   | Downstream speed | B + S |
-   | Upstream speed | B − S |
-   | Boat speed in still water | (D + U) / 2 |
-   | Stream speed | (D − U) / 2 |
+   | ভাটিতে বেগ | B + S |
+   | উজানে বেগ | B − S |
+   | স্থির পানিতে নৌকার বেগ | (D + U) / 2 |
+   | স্রোতের বেগ | (D − U) / 2 |
 
    </blockquote>
    </details>
@@ -10108,35 +10108,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 4 hours.** Net rate = $\frac{1}{5} + \frac{1}{10} - \frac{1}{20} = \frac{1}{4}$ of the container per hour, so it fills in 4 hours.
+   **সঠিক উত্তর: (b) ৪ ঘণ্টা।** নিট হার = $\frac{1}{5} + \frac{1}{10} - \frac{1}{20} = \frac{1}{4}$, অর্থাৎ প্রতি ঘণ্টায় পাত্রের এক-চতুর্থাংশ ভরে, তাই পুরো পাত্র ভরতে ৪ ঘণ্টা লাগে।
 
-   **Working**
+   **ধাপে ধাপে সমাধান**
 
-   (The printed "in 20 containers" is a typo for "in 20 hours".)
+   (প্রশ্নে ছাপা "in 20 containers" আসলে "in 20 hours"-এর মুদ্রণ ভুল।)
 
-   A machine that fills in $n$ hours does $\frac{1}{n}$ per hour. A machine that **empties** gets a minus sign.
+   যে মেশিন $n$ ঘণ্টায় পাত্র ভরে, সে প্রতি ঘণ্টায় করে $\frac{1}{n}$ অংশ। আর যে মেশিন পাত্র **খালি** করে, তার হারের আগে বিয়োগ চিহ্ন বসে।
 
-   - A fills: $+\frac{1}{5}$
-   - B fills: $+\frac{1}{10}$
-   - C empties: $-\frac{1}{20}$
+   - A ভরে: $+\frac{1}{5}$
+   - B ভরে: $+\frac{1}{10}$
+   - C খালি করে: $-\frac{1}{20}$
 
-   Net rate $= \frac{4}{20} + \frac{2}{20} - \frac{1}{20} = \frac{5}{20} = \frac{1}{4}$ per hour.
+   নিট হার $= \frac{4}{20} + \frac{2}{20} - \frac{1}{20} = \frac{5}{20} = \frac{1}{4}$ প্রতি ঘণ্টায়।
 
-   Time $= 1 \div \frac{1}{4} = 4$ hours.
+   সময় $= 1 \div \frac{1}{4} = 4$ ঘণ্টা।
 
-   Unit (LCM) method: take the container as 20 units. A = 4 units/h, B = 2 units/h, C = −1 unit/h. Net 5 units/h → 20 ÷ 5 = 4 hours.
+   একক (LCM) পদ্ধতি: পাত্রটিকে ২০ একক ধরুন। A = 4 একক/ঘণ্টা, B = 2 একক/ঘণ্টা, C = −1 একক/ঘণ্টা। নিট 5 একক/ঘণ্টা → 20 ÷ 5 = 4 ঘণ্টা।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) 1/4 hours — this is the rate (part per hour), not the time.
-   - (c) 2 hours — would need a net rate of 1/2; that is more than A and B together.
-   - (d) 15 hours — far too slow; even B alone (with C) is faster.
+   - (a) ১/৪ ঘণ্টা — এটি হার (প্রতি ঘণ্টায় কত অংশ ভরে), সময় নয়।
+   - (c) ২ ঘণ্টা — এর জন্য নিট হার ১/২ হতে হতো, যা A ও B-এর মিলিত হারের (৩/১০) চেয়েও বেশি — C খালি করতে থাকলে তা অসম্ভব।
+   - (d) ১৫ ঘণ্টা — অনেক ধীর; C চালু রেখে শুধু A একাই পাত্রটি 20/3 ≈ 6.67 ঘণ্টায় ভরে ফেলতে পারে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Fillers add (+), emptiers subtract (−).
-   - LCM method: capacity = LCM of all times, efficiency = capacity ÷ time.
-   - Time = 1 ÷ (net rate). If the net rate is negative, the tank empties instead.
+   - যে ভরে তার হার যোগ (+), যে খালি করে তার হার বিয়োগ (−)।
+   - LCM পদ্ধতি: মোট কাজ (ধারণক্ষমতা) = সব সময়ের LCM, কর্মদক্ষতা = ধারণক্ষমতা ÷ সময়।
+   - সময় = 1 ÷ (নিট হার)। নিট হার ঋণাত্মক হলে পাত্র ভরার বদলে খালি হয়ে যায়।
 
    </blockquote>
    </details>
@@ -10153,33 +10153,33 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 3 hours** — assuming truck B also runs at 50 km/h, which is what "a constant speed" for both trucks implies. They close the gap at 50 + 50 = 100 km/h, so 300 ÷ 100 = 3 hours.
+   **সঠিক উত্তর: (b) ৩ ঘণ্টা** — এখানে ধরে নিতে হবে B ট্রাকটিও ৫০ km/h বেগে চলছে; দুই ট্রাকের "constant speed" কথাটি এটাই ইঙ্গিত করে। দুই ট্রাক মিলে প্রতি ঘণ্টায় 50 + 50 = 100 km দূরত্ব কমায়, তাই সময় লাগে 300 ÷ 100 = 3 ঘণ্টা।
 
-   **Working**
+   **ধাপে ধাপে সমাধান**
 
-   When two objects move **towards each other**, the gap shrinks by both speeds at once. This combined speed is the *relative speed*:
+   দুটি বস্তু যখন **পরস্পরের দিকে** চলে, তখন দুজনের বেগ একসঙ্গে মিলে মাঝের দূরত্ব কমাতে থাকে। এই মিলিত বেগকে বলে *আপেক্ষিক বেগ* (relative speed):
 
-   Relative speed = speed of A + speed of B = 50 + 50 = 100 km/h
+   আপেক্ষিক বেগ = A-এর বেগ + B-এর বেগ = 50 + 50 = 100 km/h
 
-   Time to meet = gap ÷ relative speed = 300 ÷ 100 = **3 hours**
+   মিলিত হওয়ার সময় = দূরত্ব ÷ আপেক্ষিক বেগ = 300 ÷ 100 = **3 ঘণ্টা**
 
-   Note: the question does not print truck B's speed. The keyed answer only works if both trucks have the same speed (50 km/h).
+   লক্ষ করুন: প্রশ্নে B ট্রাকের বেগ ছাপা হয়নি। দুই ট্রাকের বেগ সমান (৫০ km/h) ধরলেই কেবল উত্তরমালার উত্তরটি মেলে।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) 5 hours — would need a relative speed of 60 km/h (B at only 10 km/h).
-   - (c) 2.5 hours — would need 120 km/h (B at 70 km/h).
-   - (d) 6 hours — that is truck A alone covering 300 km (300 ÷ 50), as if B stood still.
+   - (a) ৫ ঘণ্টা — এর জন্য আপেক্ষিক বেগ ৬০ km/h হতে হতো (অর্থাৎ B-এর বেগ মাত্র ১০ km/h)।
+   - (c) ২.৫ ঘণ্টা — এর জন্য আপেক্ষিক বেগ লাগত ১২০ km/h (B-এর বেগ ৭০ km/h)।
+   - (d) ৬ ঘণ্টা — এটি A ট্রাকের একা ৩০০ km যাওয়ার সময় (300 ÷ 50), যেন B দাঁড়িয়ে আছে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Direction | Relative speed |
+   | চলার দিক | আপেক্ষিক বেগ |
    |---|---|
-   | Towards each other / opposite | S₁ + S₂ |
-   | Same direction (one chasing the other) | S₁ − S₂ |
+   | পরস্পরের দিকে / বিপরীত দিকে | S₁ + S₂ |
+   | একই দিকে (একটি অন্যটিকে ধাওয়া করছে) | S₁ − S₂ |
 
-   - Meeting time = initial gap ÷ relative speed.
-   - The same rule gives the crossing time of two trains (gap = sum of their lengths).
+   - মিলিত হওয়ার সময় = শুরুর দূরত্ব ÷ আপেক্ষিক বেগ।
+   - দুটি ট্রেনের পরস্পরকে অতিক্রম করার সময়ও একই নিয়মে বের হয় (দূরত্ব = দুই ট্রেনের দৈর্ঘ্যের যোগফল)।
 
    </blockquote>
    </details>
@@ -10196,32 +10196,32 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 8 days.** 12 men do $\frac{1}{24}$ of the task per day and 12 women do $\frac{1}{12}$; together that is $\frac{1}{8}$ per day, so 8 days.
+   **সঠিক উত্তর: (c) ৮ দিন।** ১২ জন পুরুষ দিনে কাজের $\frac{1}{24}$ অংশ এবং ১২ জন মহিলা $\frac{1}{12}$ অংশ করেন; একসঙ্গে দিনে হয় $\frac{1}{8}$ অংশ, তাই পুরো কাজে ৮ দিন লাগে।
 
-   **Working**
+   **ধাপে ধাপে সমাধান**
 
-   Treat each team as one unit.
+   প্রতিটি দলকে একটি করে একক হিসেবে ধরুন।
 
-   - 12 men finish in 24 days → rate $\frac{1}{24}$ per day
-   - 12 women finish in 12 days → rate $\frac{1}{12}$ per day
+   - ১২ জন পুরুষ ২৪ দিনে কাজ শেষ করেন → দৈনিক হার $\frac{1}{24}$
+   - ১২ জন মহিলা ১২ দিনে কাজ শেষ করেন → দৈনিক হার $\frac{1}{12}$
 
-   Together: $\frac{1}{24} + \frac{1}{12} = \frac{1}{24} + \frac{2}{24} = \frac{3}{24} = \frac{1}{8}$ per day.
+   একসঙ্গে: $\frac{1}{24} + \frac{1}{12} = \frac{1}{24} + \frac{2}{24} = \frac{3}{24} = \frac{1}{8}$ প্রতি দিনে।
 
-   Time = 8 days.
+   সময় = ৮ দিন।
 
-   Shortcut: $\frac{24 \times 12}{24 + 12} = \frac{288}{36} = 8$ days.
+   সংক্ষিপ্ত কৌশল: $\frac{24 \times 12}{24 + 12} = \frac{288}{36} = 8$ দিন।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) 5 days and (b) 6 days — too fast; that would need a rate of 1/5 or 1/6.
-   - (d) 16 days — slower than the women alone (12 days); adding workers cannot make it slower.
+   - (a) ৫ দিন ও (b) ৬ দিন — অতিরিক্ত দ্রুত; এর জন্য দৈনিক হার ১/৫ বা ১/৬ হতে হতো।
+   - (d) ১৬ দিন — এটি মহিলাদের একা লাগা সময়ের (১২ দিন) চেয়েও বেশি; কর্মী বাড়ালে সময় কখনো বাড়ে না।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Work in $n$ days → one day's work = $\frac{1}{n}$.
-   - Two groups together: $\frac{A \times B}{A + B}$ days.
-   - Man-days rule: $M_1 D_1 = M_2 D_2$ (for the same work). Full form: $\frac{M_1 D_1 H_1}{W_1} = \frac{M_2 D_2 H_2}{W_2}$.
-   - Here one woman works twice as fast as one man (12 days vs 24 days for the same number).
+   - $n$ দিনে কাজ শেষ হলে → এক দিনের কাজ = $\frac{1}{n}$।
+   - দুই দল একসঙ্গে: $\frac{A \times B}{A + B}$ দিন।
+   - জন-দিবস নিয়ম (একই কাজের জন্য): $M_1 D_1 = M_2 D_2$। পূর্ণ রূপ: $\frac{M_1 D_1 H_1}{W_1} = \frac{M_2 D_2 H_2}{W_2}$।
+   - এখানে একজন মহিলা একজন পুরুষের দ্বিগুণ দ্রুত কাজ করেন (সমান সংখ্যক কর্মীর জন্য ১২ দিন বনাম ২৪ দিন)।
 
    </blockquote>
    </details>
@@ -10238,34 +10238,34 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 38 sec.** The train must cover 220 + 260 = 480 m at 45 km/h = 12.5 m/s, which takes 480 ÷ 12.5 = 38.4 s — about 38 seconds.
+   **সঠিক উত্তর: (c) ৩৮ সেকেন্ড।** ট্রেনটিকে 220 + 260 = 480 m পথ যেতে হবে 45 km/h = 12.5 m/s বেগে, যাতে সময় লাগে 480 ÷ 12.5 = 38.4 s — প্রায় ৩৮ সেকেন্ড।
 
-   **Working**
+   **ধাপে ধাপে সমাধান**
 
-   Step 1: Distance. To pass fully through the tunnel, the train's tail must leave the tunnel, so it covers its own length plus the tunnel's length:
+   ধাপ ১: দূরত্ব। সুড়ঙ্গ পুরোপুরি পার হতে হলে ট্রেনের শেষ প্রান্তকেও সুড়ঙ্গ থেকে বেরিয়ে আসতে হবে, তাই ট্রেনকে নিজের দৈর্ঘ্য আর সুড়ঙ্গের দৈর্ঘ্য দুটোই অতিক্রম করতে হয়:
 
    220 + 260 = 480 m
 
-   Step 2: Speed in m/s:
+   ধাপ ২: বেগকে m/s-এ রূপান্তর:
 
    $45 \times \frac{5}{18} = 12.5$ m/s
 
-   Step 3: Time:
+   ধাপ ৩: সময়:
 
    $\frac{480}{12.5} = 38.4$ s ≈ **38 s**
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) 25 sec — not reachable from the numbers.
-   - (b) 35 sec — would need a 437.5 m distance.
-   - (d) 40 sec — would need 500 m, or a speed of 12 m/s; it is close but not the exact value.
+   - (a) ২৫ সেকেন্ড — প্রদত্ত সংখ্যাগুলো থেকে এই মান কোনোভাবেই আসে না।
+   - (b) ৩৫ সেকেন্ড — এর জন্য দূরত্ব ৪৩৭.৫ m হতে হতো।
+   - (d) ৪০ সেকেন্ড — এর জন্য দূরত্ব ৫০০ m অথবা বেগ ১২ m/s হতে হতো; কাছাকাছি হলেও এটি সঠিক মান নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Pole / man / signal: distance = train length.
-   - Platform / bridge / tunnel: distance = train length + its length.
-   - km/h → m/s: × 5/18 (45 → 12.5, 54 → 15, 72 → 20, 90 → 25).
-   - If the exact answer is not printed, pick the nearest option (here 38.4 → 38).
+   - খুঁটি / মানুষ / সিগন্যাল অতিক্রম: দূরত্ব = ট্রেনের দৈর্ঘ্য।
+   - প্ল্যাটফর্ম / সেতু / সুড়ঙ্গ অতিক্রম: দূরত্ব = ট্রেনের দৈর্ঘ্য + ওই বস্তুর দৈর্ঘ্য।
+   - km/h → m/s: × 5/18 (45 → 12.5, 54 → 15, 72 → 20, 90 → 25)।
+   - হুবহু উত্তর অপশনে না থাকলে সবচেয়ে কাছের অপশনটি বেছে নিন (এখানে 38.4 → 38)।
 
    </blockquote>
    </details>
@@ -10282,32 +10282,32 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 1 hr.** Two workers taking 2.5 hours means the job is 2 × 2.5 = 5 worker-hours. With 2 + 3 = 5 workers, it takes 5 ÷ 5 = 1 hour.
+   **সঠিক উত্তর: (a) ১ ঘণ্টা।** দুজন কর্মীর ২.৫ ঘণ্টা লাগা মানে মোট কাজ 2 × 2.5 = 5 কর্মী-ঘণ্টা। 2 + 3 = 5 জন কর্মী থাকলে সময় লাগবে 5 ÷ 5 = 1 ঘণ্টা।
 
-   **Working**
+   **ধাপে ধাপে সমাধান**
 
-   A *worker-hour* is the work one worker does in one hour. The total work stays the same, so:
+   একজন কর্মী এক ঘণ্টায় যতটুকু কাজ করেন, তাকে বলে এক *কর্মী-ঘণ্টা* (worker-hour)। মোট কাজের পরিমাণ একই থাকে, তাই:
 
-   Step 1: Total work = 2 workers × 2.5 hours = 5 worker-hours.
+   ধাপ ১: মোট কাজ = 2 জন × 2.5 ঘণ্টা = 5 কর্মী-ঘণ্টা।
 
-   Step 2: New team = 2 + 3 = 5 workers of the same ability.
+   ধাপ ২: নতুন দল = 2 + 3 = 5 জন, সবার দক্ষতা সমান।
 
-   Step 3: Time = 5 worker-hours ÷ 5 workers = **1 hour**.
+   ধাপ ৩: সময় = 5 কর্মী-ঘণ্টা ÷ 5 জন = **1 ঘণ্টা**।
 
-   The floor size (20 ft × 35 ft) does not matter, because the job is the same in both cases.
+   মেঝের মাপ (২০ ft × ৩৫ ft) এখানে কোনো ভূমিকা রাখে না, কারণ দুই ক্ষেত্রেই কাজটা একই।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (b) 1.25 hr — that would be 4 workers (5 ÷ 4).
-   - (c) 1.5 hr — no correct step gives this.
-   - (d) 1.75 hr — slower; more workers must finish sooner.
+   - (b) ১.২৫ ঘণ্টা — এটি ৪ জন কর্মী হলে লাগত (5 ÷ 4)।
+   - (c) ১.৫ ঘণ্টা — কোনো সঠিক ধাপ থেকে এই মান আসে না।
+   - (d) ১.৭৫ ঘণ্টা — এত সময় লাগার কথা নয়; ৫ জন কর্মী ৫ কর্মী-ঘণ্টার কাজ ১ ঘণ্টাতেই শেষ করেন। কর্মী বাড়লে কাজ আরও আগে শেষ হয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Same work → $M_1 \times T_1 = M_2 \times T_2$ (workers × time stays constant).
-   - More workers → less time (inverse proportion).
-   - Convert minutes to hours first: 2 hours 30 minutes = 2.5 hours.
-   - Extra data (like the floor size) is often a distractor.
+   - একই কাজ → $M_1 \times T_1 = M_2 \times T_2$ (কর্মী × সময় ধ্রুব থাকে)।
+   - কর্মী বেশি → সময় কম (ব্যস্ত অনুপাত)।
+   - আগে মিনিটকে ঘণ্টায় রূপান্তর করুন: ২ ঘণ্টা ৩০ মিনিট = ২.৫ ঘণ্টা।
+   - অতিরিক্ত তথ্য (যেমন মেঝের মাপ) প্রায়ই বিভ্রান্ত করার জন্য দেওয়া হয়।
 
    </blockquote>
    </details>
@@ -10324,35 +10324,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 150 km/h.** The whole 600 km at an average of 120 km/h takes 5 hours. The trip out took 300 ÷ 100 = 3 hours, so the return took 2 hours: 300 ÷ 2 = 150 km/h.
+   **সঠিক উত্তর: (d) ১৫০ km/h।** গড়ে ১২০ km/h বেগে পুরো ৬০০ km যেতে লাগে ৫ ঘণ্টা। যাওয়ার পথে লেগেছে 300 ÷ 100 = 3 ঘণ্টা, তাই ফেরার পথে লেগেছে ২ ঘণ্টা: 300 ÷ 2 = 150 km/h।
 
-   **Working**
+   **ধাপে ধাপে সমাধান**
 
-   *Average speed* = total distance ÷ total time (not the simple average of the two speeds).
+   *গড় বেগ* = মোট দূরত্ব ÷ মোট সময় (দুই বেগের সাধারণ গড় নয়)।
 
-   Step 1: Total distance = 300 + 300 = 600 km.
+   ধাপ ১: মোট দূরত্ব = 300 + 300 = 600 km।
 
-   Step 2: Total time = 600 ÷ 120 = 5 hours.
+   ধাপ ২: মোট সময় = 600 ÷ 120 = 5 ঘণ্টা।
 
-   Step 3: Time out = 300 ÷ 100 = 3 hours.
+   ধাপ ৩: যাওয়ার সময় = 300 ÷ 100 = 3 ঘণ্টা।
 
-   Step 4: Time back = 5 − 3 = 2 hours.
+   ধাপ ৪: ফেরার সময় = 5 − 3 = 2 ঘণ্টা।
 
-   Step 5: Speed back = 300 ÷ 2 = **150 km/h**.
+   ধাপ ৫: ফেরার বেগ = 300 ÷ 2 = **150 km/h**।
 
-   Check with the round-trip formula: $\frac{2xy}{x+y} = \frac{2 \times 100 \times 150}{250} = 120$ ✓
+   যাওয়া-আসার সূত্রে যাচাই: $\frac{2xy}{x+y} = \frac{2 \times 100 \times 150}{250} = 120$ ✓
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) 120 km/h — then the average would be $\frac{2 \times 100 \times 120}{220} \approx 109$, not 120.
-   - (b) 125 km/h — average ≈ 111.
-   - (c) 130 km/h — average ≈ 113. (The simple-average trap 2 × 120 − 100 = 140 is not even an option.)
+   - (a) ১২০ km/h — তাহলে গড় বেগ হতো $\frac{2 \times 100 \times 120}{220} \approx 109$, ১২০ নয়।
+   - (b) ১২৫ km/h — গড় বেগ ≈ ১১১।
+   - (c) ১৩০ km/h — গড় বেগ ≈ ১১৩। (সাধারণ গড়ের ফাঁদে পড়লে আসে 2 × 120 − 100 = 140, যা অপশনেই নেই।)
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Same distance both ways at $x$ and $y$: average speed = $\frac{2xy}{x+y}$ (the harmonic mean).
-   - Same **time** at each speed: average speed = $\frac{x+y}{2}$.
-   - The round-trip average is always **less** than the simple average of the two speeds.
+   - একই দূরত্ব যাওয়া-আসা $x$ ও $y$ বেগে হলে: গড় বেগ = $\frac{2xy}{x+y}$ (হারমোনিক গড়)।
+   - প্রতিটি বেগে সমান **সময়** চললে: গড় বেগ = $\frac{x+y}{2}$।
+   - বেগ দুটি ভিন্ন হলে যাওয়া-আসার গড় বেগ সবসময় দুই বেগের সাধারণ গড়ের চেয়ে **কম** হয়।
 
    </blockquote>
    </details>
@@ -10369,39 +10369,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 1 km/hr.** Upstream speed = 24 ÷ 6 = 4 km/h, downstream speed = 24 ÷ 4 = 6 km/h, so the stream is (6 − 4) ÷ 2 = 1 km/h.
+   **সঠিক উত্তর: (c) ১ km/hr।** উজানে বেগ = 24 ÷ 6 = 4 km/h, ভাটিতে বেগ = 24 ÷ 4 = 6 km/h, তাই স্রোতের বেগ = (6 − 4) ÷ 2 = 1 km/h।
 
-   **Working**
+   **ধাপে ধাপে সমাধান**
 
-   - *Against the stream* (upstream) the current slows the boat: U = B − S.
-   - *With the stream* (downstream) the current helps: D = B + S.
+   - *স্রোতের বিপরীতে* (উজানে) স্রোত নৌকাকে ধীর করে দেয়: U = B − S।
+   - *স্রোতের অনুকূলে* (ভাটিতে) স্রোত নৌকাকে এগিয়ে দেয়: D = B + S।
 
-   Step 1: U = 24 ÷ 6 = 4 km/h
+   ধাপ ১: U = 24 ÷ 6 = 4 km/h
 
-   Step 2: D = 24 ÷ 4 = 6 km/h
+   ধাপ ২: D = 24 ÷ 4 = 6 km/h
 
-   Step 3: Subtract the two equations: D − U = (B + S) − (B − S) = 2S.
+   ধাপ ৩: সমীকরণ দুটি বিয়োগ করুন: D − U = (B + S) − (B − S) = 2S।
 
-   So S = (6 − 4) ÷ 2 = **1 km/h**.
+   সুতরাং S = (6 − 4) ÷ 2 = **1 km/h**।
 
-   Bonus: the boat's still-water speed B = (6 + 4) ÷ 2 = 5 km/h.
+   বাড়তি তথ্য: স্থির পানিতে নৌকার বেগ B = (6 + 4) ÷ 2 = 5 km/h।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) 2.5 km/h — no step gives this.
-   - (b) 1.5 km/h — would need D − U = 3.
-   - (d) 0.5 km/h — would need D − U = 1.
+   - (a) ২.৫ km/h — কোনো ধাপ থেকেই এই মান আসে না।
+   - (b) ১.৫ km/h — এর জন্য D − U = ৩ হতে হতো।
+   - (d) ০.৫ km/h — এর জন্য D − U = ১ হতে হতো।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Want | Formula |
+   | যা চাই | সূত্র |
    |---|---|
-   | Stream speed | (D − U) / 2 |
-   | Boat in still water | (D + U) / 2 |
-   | Downstream | B + S |
-   | Upstream | B − S |
+   | স্রোতের বেগ | (D − U) / 2 |
+   | স্থির পানিতে নৌকার বেগ | (D + U) / 2 |
+   | ভাটিতে বেগ | B + S |
+   | উজানে বেগ | B − S |
 
-   - Common trap: forgetting to divide by 2 (that would give 2 km/h).
+   - সাধারণ ফাঁদ: ২ দিয়ে ভাগ করতে ভুলে যাওয়া (তাহলে উত্তর আসে ২ km/h)।
 
    </blockquote>
    </details>
@@ -10418,28 +10418,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 355 m.** At 63 km/h = 17.5 m/s, the train covers 17.5 × 30 = 525 m in 30 s. That distance is train + bridge, so the bridge = 525 − 170 = 355 m.
+   **সঠিক উত্তর: (a) ৩৫৫ m।** 63 km/h = 17.5 m/s বেগে ট্রেনটি ৩০ সেকেন্ডে যায় 17.5 × 30 = 525 m। এই দূরত্ব হলো ট্রেনের দৈর্ঘ্য + সেতুর দৈর্ঘ্য, তাই সেতু = 525 − 170 = 355 m।
 
-   **Working**
+   **ধাপে ধাপে সমাধান**
 
-   Step 1: Convert speed: $63 \times \frac{5}{18} = 17.5$ m/s.
+   ধাপ ১: বেগ রূপান্তর: $63 \times \frac{5}{18} = 17.5$ m/s।
 
-   Step 2: Distance in 30 s: 17.5 × 30 = 525 m.
+   ধাপ ২: ৩০ সেকেন্ডে অতিক্রান্ত দূরত্ব: 17.5 × 30 = 525 m।
 
-   Step 3: To pass a bridge, the train covers its own length plus the bridge's length:
+   ধাপ ৩: সেতু পার হতে ট্রেনকে নিজের দৈর্ঘ্য আর সেতুর দৈর্ঘ্য দুটোই যেতে হয়:
 
-   170 + bridge = 525 → bridge = **355 m**
+   170 + সেতু = 525 → সেতু = **355 m**
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (b) 325 m, (c) 365 m, (d) 312 m — with any of these, 170 + bridge would not equal 525 m, so the train would not take exactly 30 s.
+   - (b) ৩২৫ m, (c) ৩৬৫ m, (d) ৩১২ m — এগুলোর যেকোনোটি নিলে 170 + সেতু = 525 m হয় না, ফলে ট্রেনের ঠিক ৩০ সেকেন্ড লাগত না।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Train crossing a bridge/platform/tunnel: speed × time = train length + object length.
-   - Train crossing a pole/man: speed × time = train length only.
-   - km/h → m/s: × 5/18 (63 → 17.5, 36 → 10, 72 → 20).
-   - Unknown length = (speed × time) − known length.
+   - সেতু/প্ল্যাটফর্ম/সুড়ঙ্গ পার হওয়া: বেগ × সময় = ট্রেনের দৈর্ঘ্য + বস্তুর দৈর্ঘ্য।
+   - খুঁটি/মানুষ পার হওয়া: বেগ × সময় = শুধু ট্রেনের দৈর্ঘ্য।
+   - km/h → m/s: × 5/18 (63 → 17.5, 36 → 10, 72 → 20)।
+   - অজানা দৈর্ঘ্য = (বেগ × সময়) − জানা দৈর্ঘ্য।
 
    </blockquote>
    </details>
@@ -10458,28 +10458,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) 22.** The data has 6 values, an even number, so the median is the average of the two middle values: (19 + 25) ÷ 2 = 22.
+   **সঠিক উত্তর: (ঘ) ২২।** উপাত্তে মান আছে ৬টি, অর্থাৎ জোড় সংখ্যক; তাই মধ্যক হলো মাঝের দুটি মানের গড়: (19 + 25) ÷ 2 = 22।
 
-   The median (মধ্যক) is the middle value when the data is arranged in order. If the number of values n is odd, the median is the value at position $(n+1)/2$. If n is even, it is the average of the values at positions $n/2$ and $n/2 + 1$.
+   উপাত্তগুলোকে মানের ক্রমে সাজালে মাঝখানে যে মান পড়ে, সেটিই মধ্যক (median)। মানের সংখ্যা n বিজোড় হলে মধ্যক হলো $(n+1)/2$-তম মান। আর n জোড় হলে মধ্যক হলো $n/2$-তম ও $n/2 + 1$-তম মানের গড়।
 
-   - Step 1: Arrange in order: 10, 17, 19, 25, 30, 32 (already sorted).
-   - Step 2: n = 6, so the middle positions are the 3rd and 4th.
-   - Step 3: The 3rd value is 19 and the 4th is 25.
-   - Step 4: Median $= (19 + 25) / 2 = 44 / 2 = 22$.
+   - ধাপ ১: মানগুলো ক্রমানুসারে সাজাই: 10, 17, 19, 25, 30, 32 (আগে থেকেই সাজানো আছে)।
+   - ধাপ ২: n = 6, তাই মাঝের অবস্থান দুটি হলো ৩য় ও ৪র্থ।
+   - ধাপ ৩: ৩য় মান ১৯ এবং ৪র্থ মান ২৫।
+   - ধাপ ৪: মধ্যক $= (19 + 25) / 2 = 44 / 2 = 22$।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (ক) 19 is only the 3rd value, not the average of the two middle values.
-   - (খ) 20 and (গ) 21 come from wrong averaging.
+   - (ক) ১৯ — এটি কেবল ৩য় মান, মাঝের দুটি মানের গড় নয়।
+   - (খ) ২০ ও (গ) ২১ — ভুলভাবে গড় করলে এগুলো আসে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Measure | How to find it | For this data |
+   | পরিমাপ | কীভাবে বের করবেন | এই উপাত্তে |
    |---|---|---|
-   | Mean (গড়) | sum ÷ count | 133 ÷ 6 ≈ 22.17 |
-   | Median (মধ্যক) | middle value(s) of sorted data | 22 |
-   | Mode (প্রচুরক) | the value that appears most often | none (all appear once) |
-   | Range (পরিসর) | largest − smallest | 32 − 10 = 22 |
+   | গড় (Mean) | যোগফল ÷ মানের সংখ্যা | 133 ÷ 6 ≈ 22.17 |
+   | মধ্যক (Median) | সাজানো উপাত্তের মাঝের মান (বা মান দুটির গড়) | 22 |
+   | প্রচুরক (Mode) | যে মান সবচেয়ে বেশিবার আসে | নেই (প্রতিটি মান একবার করে আছে) |
+   | পরিসর (Range) | বৃহত্তম − ক্ষুদ্রতম | 32 − 10 = 22 |
 
    </blockquote>
    </details>
@@ -10496,26 +10496,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) 7/8.** The only outcome with no head is TTT, so P(at least one head) = 1 − 1/8 = 7/8.
+   **সঠিক উত্তর: (ঘ) ৭/৮।** একটিও হেড না পড়ার একমাত্র ফল হলো TTT, তাই P(কমপক্ষে একটি হেড) = 1 − 1/8 = 7/8।
 
-   When 3 coins are tossed, each coin has 2 results (H or T), so the *sample space* (the list of all possible outcomes) has $2^3 = 8$ outcomes:
-   HHH, HHT, HTH, THH, HTT, THT, TTH, TTT.
+   তিনটি মুদ্রা নিক্ষেপ করলে প্রতিটির ফল ২ রকম (H বা T) হতে পারে, তাই *নমুনা ক্ষেত্রে* (সম্ভাব্য সব ফলের তালিকা) মোট $2^3 = 8$টি ফল থাকে:
+   HHH, HHT, HTH, THH, HTT, THT, TTH, TTT।
 
-   "At least one head" means 1, 2 or 3 heads. Counting these directly is slow, so use the *complement rule*: P(event) = 1 − P(event does not happen).
+   "কমপক্ষে একটি হেড" মানে ১, ২ বা ৩টি হেড। এগুলো আলাদা আলাদা গোনা সময়সাপেক্ষ, তাই *পূরক নিয়ম* (complement rule) কাজে লাগাই: P(ঘটনা) = 1 − P(ঘটনাটি না ঘটা)।
 
-   Step 1: "No head at all" happens only for TTT → probability 1/8.
+   ধাপ ১: "একটিও হেড নেই" কেবল TTT-তে ঘটে → সম্ভাবনা 1/8।
 
-   Step 2: P(at least one head) = 1 − 1/8 = **7/8**.
+   ধাপ ২: P(কমপক্ষে একটি হেড) = 1 − 1/8 = **7/8**।
 
-   Why the other options are wrong:
-   - (ক) 3/8 is P(exactly one head) or P(exactly two heads).
-   - (খ) 1/2 is P(at least 2 heads) = 4/8.
-   - (গ) 2/3 cannot happen, because the denominator must divide into 8 outcomes.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (ক) ৩/৮ হলো P(ঠিক একটি হেড) বা P(ঠিক দুটি হেড)।
+   - (খ) ১/২ হলো P(কমপক্ষে ২টি হেড) = 4/8।
+   - (গ) ২/৩ হতেই পারে না, কারণ ৮টি সমসম্ভাব্য ফল থেকে পাওয়া যেকোনো সম্ভাবনা ১/৮-এর গুণিতক হবে।
 
-   **Remember for the exam**
-   - n coins → $2^n$ outcomes.
-   - P(at least one head with n coins) = $1 - \frac{1}{2^n}$: 2 coins → 3/4, 3 coins → 7/8, 4 coins → 15/16.
-   - P(exactly k heads with n coins) = $\frac{^nC_k}{2^n}$; for 3 coins: 1/8, 3/8, 3/8, 1/8.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - n টি মুদ্রা → $2^n$টি ফল।
+   - n টি মুদ্রায় P(কমপক্ষে একটি হেড) = $1 - \frac{1}{2^n}$: ২টি মুদ্রা → ৩/৪, ৩টি মুদ্রা → ৭/৮, ৪টি মুদ্রা → ১৫/১৬।
+   - n টি মুদ্রায় P(ঠিক kটি হেড) = $\frac{^nC_k}{2^n}$; ৩টি মুদ্রার ক্ষেত্রে ০, ১, ২ ও ৩টি হেডের সম্ভাবনা যথাক্রমে 1/8, 3/8, 3/8, 1/8।
 
    </blockquote>
    </details>
@@ -10532,27 +10532,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Pie Chart.** A pie chart shows how a whole (100%) is split into parts, so it is the best choice for a percentage distribution.
+   **সঠিক উত্তর: (c) Pie Chart।** পাই চার্ট দেখায় একটি সম্পূর্ণ (১০০%) কীভাবে বিভিন্ন অংশে ভাগ হয়েছে, তাই শতকরা বণ্টন দেখানোর জন্য এটিই সবচেয়ে উপযুক্ত।
 
-   In a *pie chart* the full circle stands for the whole data (100%, or 360°). Each slice is one category, and the size of the slice matches that category's share. For example, if 25% of a budget goes to salary, the salary slice is one quarter of the circle (90°). So one look tells you which part is big and which is small.
+   *পাই চার্টে* পুরো বৃত্তটি সম্পূর্ণ উপাত্ত (১০০%, বা ৩৬০°) নির্দেশ করে। প্রতিটি টুকরা (slice) একেকটি শ্রেণি, আর টুকরার আকার সেই শ্রেণির অংশের সমানুপাতিক। যেমন, বাজেটের ২৫% বেতনে খরচ হলে বেতনের টুকরাটি হবে বৃত্তের এক-চতুর্থাংশ (৯০°)। তাই এক নজরেই বোঝা যায় কোন অংশ বড়, কোনটি ছোট।
 
-   Why the other options are wrong:
-   - (a) Line Chart shows how a value changes over time (trend), e.g. monthly sales.
-   - (b) Bar Chart compares values across separate categories, e.g. sales of 5 branches. It can show percentages, but it does not show "parts of one whole" as clearly.
-   - (d) Scatter Chart shows the relationship (correlation) between two numeric variables, e.g. height vs weight.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (a) Line Chart সময়ের সঙ্গে কোনো মানের পরিবর্তন (প্রবণতা বা trend) দেখায়, যেমন মাসিক বিক্রি।
+   - (b) Bar Chart আলাদা আলাদা শ্রেণির মান তুলনা করে, যেমন ৫টি শাখার বিক্রি। এতে শতাংশ দেখানো যায় ঠিকই, কিন্তু "একটি সম্পূর্ণের অংশ" ব্যাপারটি এত স্পষ্টভাবে ফোটে না।
+   - (d) Scatter Chart দুটি সংখ্যাবাচক চলকের মধ্যে সম্পর্ক (correlation) দেখায়, যেমন উচ্চতা বনাম ওজন।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Chart | Best for |
+   | চার্ট | সবচেয়ে উপযোগী |
    |---|---|
-   | Pie | parts of a whole / percentage share |
-   | Bar / Column | comparing categories |
-   | Line | trend over time |
-   | Scatter | relationship between two variables |
-   | Histogram | frequency distribution of continuous data |
+   | Pie | সম্পূর্ণের অংশ / শতকরা ভাগ |
+   | Bar / Column | শ্রেণিগুলোর মধ্যে তুলনা |
+   | Line | সময়ের সঙ্গে প্রবণতা |
+   | Scatter | দুটি চলকের মধ্যে সম্পর্ক |
+   | Histogram | অবিচ্ছিন্ন উপাত্তের গণসংখ্যা বণ্টন |
 
-   - Slice angle = (value ÷ total) × 360°.
-   - A pie chart works best with a few categories that add up to 100%.
+   - টুকরার কোণ = (মান ÷ মোট) × 360°।
+   - অল্প কয়েকটি শ্রেণি, যাদের যোগফল ১০০% — এমন ক্ষেত্রে পাই চার্ট সবচেয়ে ভালো কাজ করে।
 
    </blockquote>
    </details>
@@ -10569,25 +10569,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 1/2.** Out of the 4 equally likely outcomes, exactly one head appears in 2 of them (HT and TH), so the probability is 2/4 = 1/2.
+   **সঠিক উত্তর: (c) ১/২।** ৪টি সমসম্ভাব্য ফলের মধ্যে ২টিতে (HT ও TH) ঠিক একটি হেড আসে, তাই সম্ভাবনা 2/4 = 1/2।
 
-   When two coins are tossed, the *sample space* (all possible outcomes) is HH, HT, TH, TT — that is $2^2 = 4$ outcomes, each equally likely.
+   দুটি মুদ্রা নিক্ষেপ করলে *নমুনা ক্ষেত্র* (সব সম্ভাব্য ফল) হলো HH, HT, TH, TT — মোট $2^2 = 4$টি ফল, প্রতিটির সম্ভাবনা সমান।
 
-   Step 1: Favourable outcomes for "exactly one head": HT, TH → 2.
+   ধাপ ১: "ঠিক একটি হেড"-এর অনুকূল ফল: HT, TH → ২টি।
 
-   Step 2: Probability = favourable ÷ total = 2/4 = **1/2**.
+   ধাপ ২: সম্ভাবনা = অনুকূল ফল ÷ মোট ফল = 2/4 = **1/2**।
 
-   Shortcut with the binomial formula: P(exactly k heads in n tosses) = $\frac{^nC_k}{2^n}$ = $\frac{^2C_1}{4} = \frac{2}{4} = \frac{1}{2}$.
+   দ্বিপদী (binomial) সূত্রে সংক্ষেপে: n বার নিক্ষেপে P(ঠিক kটি হেড) = $\frac{^nC_k}{2^n}$ = $\frac{^2C_1}{4} = \frac{2}{4} = \frac{1}{2}$।
 
-   Why the other options are wrong:
-   - (a) 1/4 is P(two heads) or P(no head) — only one outcome each.
-   - (b) 1/3 comes from wrongly treating HT and TH as one outcome (only 3 cases).
-   - (d) 3/4 is P(at least one head) = HH, HT, TH.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (a) ১/৪ হলো P(দুটিই হেড) বা P(একটিও হেড নয়) — প্রতিটির জন্য মাত্র একটি করে ফল।
+   - (b) ১/৩ আসে HT ও TH-কে ভুল করে একই ফল ধরলে (তখন মাত্র ৩টি ক্ষেত্র থাকে)।
+   - (d) ৩/৪ হলো P(কমপক্ষে একটি হেড) = HH, HT, TH।
 
-   **Remember for the exam**
-   - "Exactly one" ≠ "at least one". Exactly one head (2 coins) = 1/2; at least one head = 3/4.
-   - HT and TH are two different outcomes — never merge them.
-   - 2 coins: P(0 H) = 1/4, P(1 H) = 1/2, P(2 H) = 1/4.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - "ঠিক একটি" ≠ "কমপক্ষে একটি"। ২টি মুদ্রায় ঠিক একটি হেড = ১/২; কমপক্ষে একটি হেড = ৩/৪।
+   - HT ও TH দুটি আলাদা ফল — কখনো এক করে ফেলবেন না।
+   - ২টি মুদ্রা: P(0 H) = 1/4, P(1 H) = 1/2, P(2 H) = 1/4।
 
    </blockquote>
    </details>
@@ -10604,25 +10604,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 5/16.** "At least three heads" means exactly 3 heads or exactly 4 heads; that is 4 + 1 = 5 outcomes out of 16.
+   **সঠিক উত্তর: (b) ৫/১৬।** "কমপক্ষে তিনটি হেড" মানে ঠিক ৩টি অথবা ঠিক ৪টি হেড; মোট ১৬টি ফলের মধ্যে এমন ফল 4 + 1 = 5টি।
 
-   Four coins give $2^4 = 16$ equally likely outcomes. The number of outcomes with exactly k heads is $^4C_k$ (choose which k coins show heads).
+   চারটি মুদ্রায় মোট $2^4 = 16$টি সমসম্ভাব্য ফল। ঠিক kটি হেড আসে এমন ফলের সংখ্যা $^4C_k$ (কোন kটি মুদ্রায় হেড পড়বে, সেটি বাছাই করার উপায়)।
 
-   Step 1: Exactly 3 heads: $^4C_3 = 4$ (HHHT, HHTH, HTHH, THHH).
+   ধাপ ১: ঠিক ৩টি হেড: $^4C_3 = 4$ (HHHT, HHTH, HTHH, THHH)।
 
-   Step 2: Exactly 4 heads: $^4C_4 = 1$ (HHHH).
+   ধাপ ২: ঠিক ৪টি হেড: $^4C_4 = 1$ (HHHH)।
 
-   Step 3: Favourable = 4 + 1 = 5, so probability = **5/16**.
+   ধাপ ৩: অনুকূল ফল = 4 + 1 = 5, তাই সম্ভাবনা = **5/16**।
 
-   Why the other options are wrong:
-   - (a) 1/4 = 4/16 counts only "exactly 3 heads".
-   - (c) 3/8 = 6/16 is P(exactly 2 heads).
-   - (d) 5/8 is not a valid count here (it would need 10 of 16 outcomes).
+   **বাকি অপশনগুলো কেন ভুল**
+   - (a) ১/৪ = 4/16 কেবল "ঠিক ৩টি হেড" গোনে।
+   - (c) ৩/৮ = 6/16 হলো P(ঠিক ২টি হেড)।
+   - (d) ৫/৮ কোনো সঠিক গণনা থেকে আসে না (এর জন্য ১৬টির মধ্যে ১০টি অনুকূল ফল লাগত)।
 
-   **Remember for the exam**
-   - 4 coins, count of outcomes by number of heads: 1, 4, 6, 4, 1 (total 16).
-   - P(at least 1 head) = 15/16; P(at most 1 head) = 5/16; P(exactly 2) = 6/16 = 3/8.
-   - "At least k" = add the counts from k up to n; or use 1 − (counts below k).
+   **পরীক্ষার জন্য মনে রাখুন**
+   - ৪টি মুদ্রায় হেডের সংখ্যা অনুযায়ী ফলের সংখ্যা: 1, 4, 6, 4, 1 (মোট 16)।
+   - P(কমপক্ষে ১টি হেড) = 15/16; P(সর্বোচ্চ ১টি হেড) = 5/16; P(ঠিক ২টি হেড) = 6/16 = 3/8।
+   - "কমপক্ষে kটি" = k থেকে n পর্যন্ত সংখ্যাগুলো যোগ করুন; অথবা 1 − (kটির কম হেডের সম্ভাবনা)।
 
    </blockquote>
    </details>
@@ -10645,26 +10645,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 1/10.** C is 0 only when A equals B. Out of 100 equally likely (A, B) pairs, exactly 10 have A = B, so the probability is 10/100 = 1/10.
+   **সঠিক উত্তর: (c) ১/১০।** C শূন্য হয় কেবল তখনই, যখন A ও B সমান। ১০০টি সমসম্ভাব্য (A, B) জোড়ার মধ্যে ঠিক ১০টিতে A = B, তাই সম্ভাবনা 10/100 = 1/10।
 
-   Random(10) returns one of the 10 integers 0, 1, 2, …, 9, each with the same chance. This is called a *uniform* distribution.
+   Random(10) ফাংশনটি 0, 1, 2, …, 9 — এই ১০টি পূর্ণসংখ্যার যেকোনো একটি সমান সম্ভাবনায় ফেরত দেয়। একে বলে *সুষম* (uniform) বণ্টন।
 
-   Step 1: A and B are picked separately (independently), so there are 10 × 10 = 100 equally likely pairs (A, B).
+   ধাপ ১: A ও B আলাদাভাবে (স্বাধীনভাবে) বাছাই হয়, তাই মোট 10 × 10 = 100টি সমসম্ভাব্য (A, B) জোড়া পাওয়া যায়।
 
-   Step 2: C = A − B = 0 means A = B. The pairs are (0,0), (1,1), …, (9,9) → 10 pairs.
+   ধাপ ২: C = A − B = 0 মানে A = B। এমন জোড়া হলো (0,0), (1,1), …, (9,9) → ১০টি।
 
-   Step 3: Probability = 10/100 = **1/10**.
+   ধাপ ৩: সম্ভাবনা = 10/100 = **1/10**।
 
-   Easy way to think: whatever value A takes, B must match it. B matches a fixed value with chance 1/10.
+   সহজভাবে ভাবুন: A যে মানই নিক না কেন, B-কে ঠিক সেই মানটিই নিতে হবে। একটি নির্দিষ্ট মান পাওয়ার সম্ভাবনা B-এর জন্য ১/১০।
 
-   Why the other options are wrong:
-   - (a) 1/100 is the chance of one particular pair, e.g. A = 3 and B = 3.
-   - (b) 1/20 and (d) 1/5 do not come from any correct count.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (a) ১/১০০ হলো একটি নির্দিষ্ট জোড়ার সম্ভাবনা, যেমন A = 3 এবং B = 3।
+   - (b) ১/২০ ও (d) ১/৫ কোনো সঠিক গণনা থেকে আসে না।
 
-   **Remember for the exam**
-   - Two independent uniform picks from n values: P(equal) = 1/n, P(different) = (n − 1)/n.
-   - Here P(C ≠ 0) = 9/10; P(C > 0) = P(C < 0) = 45/100 = 9/20 (by symmetry).
-   - Random(n) giving values 0 to n − 1 has n values, not n + 1.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - n টি মান থেকে দুটি স্বাধীন সুষম বাছাই হলে: P(সমান) = 1/n, P(ভিন্ন) = (n − 1)/n।
+   - এখানে P(C ≠ 0) = 9/10; প্রতিসাম্যের কারণে P(C > 0) = P(C < 0) = 45/100 = 9/20।
+   - Random(n) 0 থেকে n − 1 পর্যন্ত মান দেয়, অর্থাৎ মোট n টি মান — n + 1 টি নয়।
 
    </blockquote>
    </details>
@@ -10681,22 +10681,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 3.** The even numbers on a six-sided die are 2, 4 and 6, so there are 3 favourable outcomes.
+   **সঠিক উত্তর: (b) ৩।** ছক্কার জোড় সংখ্যাগুলো হলো ২, ৪ ও ৬, তাই অনুকূল ফল ৩টি।
 
-   A *favourable outcome* is an outcome that makes the event happen. A fair die has 6 faces: 1, 2, 3, 4, 5, 6. An even number is a number divisible by 2.
+   যে ফল পড়লে ঘটনাটি ঘটে, তাকে বলে *অনুকূল ফল*। একটি নিরপেক্ষ ছক্কার ৬টি তল: ১, ২, ৩, ৪, ৫, ৬। যে সংখ্যা ২ দিয়ে নিঃশেষে বিভাজ্য, সেটিই জোড় সংখ্যা।
 
-   Step 1: Even faces: 2, 4, 6 → **3** outcomes.
+   ধাপ ১: জোড় তল: 2, 4, 6 → **৩টি** ফল।
 
-   Step 2 (often asked next): P(even) = 3/6 = 1/2.
+   ধাপ ২ (প্রায়ই পরের প্রশ্ন হিসেবে আসে): P(জোড়) = 3/6 = 1/2।
 
-   Why the other options are wrong:
-   - (a) 2 forgets one even face.
-   - (c) 4 and (d) 5 count odd faces as well.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (a) ২ — একটি জোড় তল বাদ পড়ে গেছে।
+   - (c) ৪ ও (d) ৫ — বিজোড় তলও গোনায় ঢুকে গেছে।
 
-   **Remember for the exam**
-   - One die: 6 outcomes; two dice: 36 outcomes.
-   - Even = {2, 4, 6}, odd = {1, 3, 5}, prime = {2, 3, 5}, multiple of 3 = {3, 6}.
-   - P(even) = P(odd) = 1/2; P(prime) = 1/2; P(number > 4) = 2/6 = 1/3.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - একটি ছক্কা: ৬টি ফল; দুটি ছক্কা: ৩৬টি ফল।
+   - জোড় = {2, 4, 6}, বিজোড় = {1, 3, 5}, মৌলিক = {2, 3, 5}, ৩-এর গুণিতক = {3, 6}।
+   - P(জোড়) = P(বিজোড়) = 1/2; P(মৌলিক) = 1/2; P(৪-এর চেয়ে বড় সংখ্যা) = 2/6 = 1/3।
 
    </blockquote>
    </details>
@@ -10713,27 +10713,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) 23/3.** Use the empirical relation Mode = 3 Median − 2 Mean: 7 = 3 × Median − 16, so Median = 23/3.
+   **সঠিক উত্তর: (গ) ২৩/৩।** অভিজ্ঞতালব্ধ সম্পর্ক প্রচুরক = ৩ × মধ্যক − ২ × গড় ব্যবহার করুন: 7 = 3 × মধ্যক − 16, তাই মধ্যক = 23/3।
 
-   *Mean* is the average, *median* is the middle value after sorting, and *mode* is the value that occurs most often. For a moderately skewed distribution (data that leans a little to one side), Karl Pearson found an approximate link between them:
+   *গড়* (mean) হলো সাধারণ গড়, *মধ্যক* (median) হলো সাজানোর পর মাঝের মান, আর *প্রচুরক* (mode) হলো যে মান সবচেয়ে বেশিবার আসে। মাঝারি বিষম বণ্টনের (যে উপাত্ত একদিকে সামান্য হেলে থাকে) ক্ষেত্রে কার্ল পিয়ারসন এই তিনটির মধ্যে একটি আনুমানিক সম্পর্ক খুঁজে পান:
 
    $\text{Mode} = 3\,\text{Median} - 2\,\text{Mean}$
 
-   Step 1: Put Mode = 7 and Mean = 8: $7 = 3M - 2 \times 8 = 3M - 16$.
+   ধাপ ১: প্রচুরক = 7 ও গড় = 8 বসাই: $7 = 3M - 2 \times 8 = 3M - 16$।
 
-   Step 2: $3M = 23$, so $M = \frac{23}{3} \approx 7.67$.
+   ধাপ ২: $3M = 23$, তাই $M = \frac{23}{3} \approx 7.67$।
 
-   Check: the median should lie between the mode (7) and the mean (8), and 7.67 does.
+   যাচাই: মধ্যক থাকার কথা প্রচুরক (৭) ও গড়ের (৮) মাঝামাঝি, আর ৭.৬৭ ঠিক সেখানেই আছে।
 
-   Why the other options are wrong:
-   - (ক) 1/13 and (খ) 13/3 are far below both the mode and the mean.
-   - (ঘ) 33 is far above both.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (ক) ১/১৩ ও (খ) ১৩/৩ প্রচুরক ও গড় দুটোর চেয়েই অনেক ছোট।
+   - (ঘ) ৩৩ দুটোর চেয়েই অনেক বড়।
 
-   **Remember for the exam**
-   - Mode = 3 Median − 2 Mean (same as Mean − Mode = 3 (Mean − Median)).
-   - Median = (Mode + 2 Mean) ÷ 3; Mean = (3 Median − Mode) ÷ 2.
-   - Symmetric data: Mean = Median = Mode.
-   - Positive skew: Mean > Median > Mode; negative skew: Mean < Median < Mode.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - প্রচুরক = ৩ × মধ্যক − ২ × গড় (একই কথা অন্যভাবে: গড় − প্রচুরক = ৩ × (গড় − মধ্যক))।
+   - মধ্যক = (প্রচুরক + ২ × গড়) ÷ ৩; গড় = (৩ × মধ্যক − প্রচুরক) ÷ ২।
+   - প্রতিসম উপাত্তে: গড় = মধ্যক = প্রচুরক।
+   - ধনাত্মক বিষমতায়: গড় > মধ্যক > প্রচুরক; ঋণাত্মক বিষমতায়: গড় < মধ্যক < প্রচুরক।
 
    </blockquote>
    </details>
@@ -10750,27 +10750,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) 0.88.** First find P(A ∩ B) from the conditional probability, then use the addition rule: 0.6 + 0.4 − 0.12 = 0.88.
+   **সঠিক উত্তর: (খ) ০.৮৮।** প্রথমে শর্তাধীন সম্ভাবনা থেকে P(A ∩ B) বের করুন, তারপর যোগের নিয়ম খাটান: 0.6 + 0.4 − 0.12 = 0.88।
 
-   *Conditional probability* P(B|A) means "the chance of B, given that A has already happened". It is defined as $P(B|A) = \frac{P(A \cap B)}{P(A)}$, so $P(A \cap B) = P(B|A) \times P(A)$.
+   *শর্তাধীন সম্ভাবনা* P(B|A) মানে "A ইতিমধ্যে ঘটেছে — এই শর্তে B ঘটার সম্ভাবনা"। এর সংজ্ঞা $P(B|A) = \frac{P(A \cap B)}{P(A)}$, তাই $P(A \cap B) = P(B|A) \times P(A)$।
 
-   The *addition rule* gives the chance that A or B (or both) happens. We subtract the overlap once, because it was counted in both P(A) and P(B):
+   *যোগের নিয়ম* থেকে পাই A অথবা B (বা দুটোই) ঘটার সম্ভাবনা। সাধারণ অংশটি P(A) ও P(B) দুটোর মধ্যেই একবার করে গোনা হয়ে গেছে, তাই সেটি একবার বিয়োগ করতে হয়:
 
    $P(A \cup B) = P(A) + P(B) - P(A \cap B)$
 
-   Step 1: $P(A \cap B) = 0.2 \times 0.6 = 0.12$.
+   ধাপ ১: $P(A \cap B) = 0.2 \times 0.6 = 0.12$।
 
-   Step 2: $P(A \cup B) = 0.6 + 0.4 - 0.12 = 0.88$.
+   ধাপ ২: $P(A \cup B) = 0.6 + 0.4 - 0.12 = 0.88$।
 
-   Why the other options are wrong:
-   - (ক) 0.76 subtracts 0.24 ($P(A) \times P(B)$), which is only right for independent events — but here P(B|A) = 0.2 ≠ P(B) = 0.4, so A and B are not independent.
-   - (গ) 0.56 and (ঘ) 0.69 do not follow from the formulas.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (ক) ০.৭৬ পেতে বিয়োগ করা হয়েছে 0.24 ($P(A) \times P(B)$), যা কেবল স্বাধীন ঘটনার ক্ষেত্রে ঠিক — কিন্তু এখানে P(B|A) = 0.2 ≠ P(B) = 0.4, তাই A ও B স্বাধীন নয়।
+   - (গ) ০.৫৬ ও (ঘ) ০.৬৯ সূত্রগুলো থেকে আসে না।
 
-   **Remember for the exam**
-   - $P(A \cup B) = P(A) + P(B) - P(A \cap B)$.
-   - $P(A \cap B) = P(A)\,P(B|A) = P(B)\,P(A|B)$.
-   - Independent events: $P(A \cap B) = P(A)P(B)$; mutually exclusive: $P(A \cap B) = 0$.
-   - From this question: $P(A|B) = 0.12/0.4 = 0.3$.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - $P(A \cup B) = P(A) + P(B) - P(A \cap B)$।
+   - $P(A \cap B) = P(A)\,P(B|A) = P(B)\,P(A|B)$।
+   - স্বাধীন ঘটনা: $P(A \cap B) = P(A)P(B)$; পরস্পর বর্জনশীল ঘটনা: $P(A \cap B) = 0$।
+   - এই প্রশ্ন থেকেই পাওয়া যায়: $P(A|B) = 0.12/0.4 = 0.3$।
 
    </blockquote>
    </details>
@@ -10787,27 +10787,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a. 5/36.** Two dice give 36 equal outcomes, and 5 of them add up to 6.
+   **সঠিক উত্তর: a. ৫/৩৬।** দুটি ছক্কায় ৩৬টি সমসম্ভাব্য ফল হয়, যার ৫টিতে যোগফল ৬।
 
-   When two dice are thrown, each die has 6 faces, so there are 6 × 6 = 36 ordered outcomes. (2, 4) and (4, 2) are different outcomes, because the dice are different.
+   দুটি ছক্কা নিক্ষেপ করলে প্রতিটির ৬টি তল, তাই মোট 6 × 6 = 36টি ক্রমযুক্ত ফল। (2, 4) ও (4, 2) আলাদা ফল, কারণ ছক্কা দুটি আলাদা।
 
-   Step 1: Pairs with sum 6: (1,5), (2,4), (3,3), (4,2), (5,1) → 5 pairs.
+   ধাপ ১: যোগফল ৬ হয় এমন জোড়া: (1,5), (2,4), (3,3), (4,2), (5,1) → ৫টি।
 
-   Step 2: Probability = 5/36.
+   ধাপ ২: সম্ভাবনা = 5/36।
 
-   Why the other options are wrong:
-   - b. 7/36 is not the count for any sum (sum 7 has 6 ways, i.e. 6/36).
-   - c. 2/26 uses a wrong total; two dice always give 36 outcomes.
-   - d. 1/36 is the chance of one specific pair, such as (3,3) or sum 2.
+   **বাকি অপশনগুলো কেন ভুল**
+   - b. ৭/৩৬ কোনো যোগফলের গণনার সঙ্গেই মেলে না (যোগফল ৭ হয় ৬ উপায়ে, অর্থাৎ 6/36)।
+   - c. ২/২৬ ভুল মোট সংখ্যা ব্যবহার করেছে; দুটি ছক্কায় সবসময় ৩৬টি ফল।
+   - d. ১/৩৬ হলো একটি নির্দিষ্ট জোড়ার সম্ভাবনা, যেমন (3,3), কিংবা যোগফল ২ হওয়ার সম্ভাবনা।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Sum | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
+   | যোগফল | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
    |---|---|---|---|---|---|---|---|---|---|---|---|
-   | Ways | 1 | 2 | 3 | 4 | 5 | 6 | 5 | 4 | 3 | 2 | 1 |
+   | উপায় | 1 | 2 | 3 | 4 | 5 | 6 | 5 | 4 | 3 | 2 | 1 |
 
-   - Shortcut: for sum s from 2 to 7, ways = s − 1; for s from 7 to 12, ways = 13 − s.
-   - Sum 7 is the most likely (6/36 = 1/6). A doublet (same number on both) = 6/36 = 1/6.
+   - সংক্ষিপ্ত কৌশল: যোগফল s যদি ২ থেকে ৭-এর মধ্যে হয়, উপায় = s − 1; আর s যদি ৭ থেকে ১২-এর মধ্যে হয়, উপায় = 13 − s।
+   - যোগফল ৭ হওয়ার সম্ভাবনাই সবচেয়ে বেশি (6/36 = 1/6)। দুই ছক্কায় একই সংখ্যা (doublet) পড়ার সম্ভাবনা = 6/36 = 1/6।
 
    </blockquote>
    </details>
@@ -10824,31 +10824,31 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a. 2/3.** "Odd or less than 4" covers the faces {1, 2, 3, 5}, which is 4 of the 6 faces, so the probability is 4/6 = 2/3.
+   **সঠিক উত্তর: a. ২/৩।** "বিজোড় অথবা ৪-এর কম" শর্তে পড়ে {1, 2, 3, 5} তলগুলো, অর্থাৎ ৬টির মধ্যে ৪টি, তাই সম্ভাবনা 4/6 = 2/3।
 
-   The word "or" means the *union* of two events: at least one of them happens. When events overlap, use the addition rule and subtract the overlap once:
+   "অথবা" শব্দটি দুটি ঘটনার *সংযোগ* (union) বোঝায়: অন্তত একটি ঘটনা ঘটবে। ঘটনা দুটির মধ্যে সাধারণ অংশ থাকলে যোগের নিয়ম খাটিয়ে সাধারণ অংশটি একবার বিয়োগ করতে হয়:
 
    $P(A \cup B) = P(A) + P(B) - P(A \cap B)$
 
-   Step 1: A = odd = {1, 3, 5} → P(A) = 3/6.
+   ধাপ ১: A = বিজোড় = {1, 3, 5} → P(A) = 3/6।
 
-   Step 2: B = less than 4 = {1, 2, 3} → P(B) = 3/6.
+   ধাপ ২: B = ৪-এর কম = {1, 2, 3} → P(B) = 3/6।
 
-   Step 3: Overlap A ∩ B = {1, 3} → 2/6.
+   ধাপ ৩: সাধারণ অংশ A ∩ B = {1, 3} → 2/6।
 
-   Step 4: $P(A \cup B) = \frac{3}{6} + \frac{3}{6} - \frac{2}{6} = \frac{4}{6} = \frac{2}{3}$.
+   ধাপ ৪: $P(A \cup B) = \frac{3}{6} + \frac{3}{6} - \frac{2}{6} = \frac{4}{6} = \frac{2}{3}$।
 
-   Check by listing: {1, 3, 5} ∪ {1, 2, 3} = {1, 2, 3, 5} → 4 faces.
+   তালিকা করে যাচাই: {1, 3, 5} ∪ {1, 2, 3} = {1, 2, 3, 5} → ৪টি তল।
 
-   Why the other options are wrong:
-   - b. 2/4 uses a wrong total; a die has 6 faces.
-   - c. 5/6 counts 5 faces, but the union {1, 2, 3, 5} has only 4 (face 4 and face 6 are neither odd nor less than 4).
-   - d. 1/6 is the chance of a single face.
+   **বাকি অপশনগুলো কেন ভুল**
+   - b. ২/৪ ভুল মোট সংখ্যা ব্যবহার করেছে; ছক্কার তল ৬টি।
+   - c. ৫/৬ গুনেছে ৫টি তল, কিন্তু সংযোগ {1, 2, 3, 5}-এ তল মাত্র ৪টি (৪ ও ৬ নম্বর তল বিজোড়ও নয়, ৪-এর কমও নয়)।
+   - d. ১/৬ হলো কেবল একটি নির্দিষ্ট তল পড়ার সম্ভাবনা।
 
-   **Remember for the exam**
-   - "or" → union → add, then subtract the overlap. "and" → intersection → the overlap only.
-   - Here P(odd and less than 4) = 2/6 = 1/3.
-   - If two events cannot happen together (mutually exclusive), just add.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - "অথবা" → সংযোগ → যোগ করে সাধারণ অংশ বিয়োগ। "এবং" → ছেদ (intersection) → শুধু সাধারণ অংশ।
+   - এখানে P(বিজোড় এবং ৪-এর কম) = 2/6 = 1/3।
+   - দুটি ঘটনা একসঙ্গে ঘটতে না পারলে (পরস্পর বর্জনশীল), সরাসরি যোগ করলেই হয়।
 
    </blockquote>
    </details>
@@ -10867,29 +10867,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) East.** X and Y are both 40 m from Z and equally far south, so they are on the same horizontal line; X is to the west and Y to the east, so Y is due **east** of X.
+   **সঠিক উত্তর: (গ) East।** X ও Y দুজনেই Z থেকে ৪০ m দূরে এবং সমান পরিমাণ দক্ষিণে, তাই তারা একই অনুভূমিক রেখায় আছে; X পশ্চিম পাশে আর Y পূর্ব পাশে, তাই X থেকে Y ঠিক **পূর্ব** দিকে।
 
-   Put Z at the centre (0, 0) with north up and east to the right.
+   Z-কে কেন্দ্র (0, 0) ধরুন; উত্তর ওপরের দিকে, পূর্ব ডান দিকে।
 
-   **Step 1:** Southwest means equal amounts south and west. 40 m southwest gives X at $\left(-\dfrac{40}{\sqrt{2}}, -\dfrac{40}{\sqrt{2}}\right) \approx (-28.28, -28.28)$.
+   **ধাপ ১:** দক্ষিণ-পশ্চিম মানে সমান পরিমাণ দক্ষিণে ও পশ্চিমে। ৪০ m দক্ষিণ-পশ্চিমে থাকায় X-এর অবস্থান $\left(-\dfrac{40}{\sqrt{2}}, -\dfrac{40}{\sqrt{2}}\right) \approx (-28.28, -28.28)$।
 
-   **Step 2:** Southeast means equal amounts south and east. Y is at $\left(+\dfrac{40}{\sqrt{2}}, -\dfrac{40}{\sqrt{2}}\right) \approx (28.28, -28.28)$.
+   **ধাপ ২:** দক্ষিণ-পূর্ব মানে সমান পরিমাণ দক্ষিণে ও পূর্বে। তাই Y-এর অবস্থান $\left(+\dfrac{40}{\sqrt{2}}, -\dfrac{40}{\sqrt{2}}\right) \approx (28.28, -28.28)$।
 
-   **Step 3:** Both have the same y-value (−28.28), so the line from X to Y is horizontal. Y's x-value is larger, so Y is to the east of X. The distance XY = $2 \times 28.28 \approx 56.57$ m.
+   **ধাপ ৩:** দুজনের y-মান একই (−28.28), তাই X থেকে Y পর্যন্ত রেখাটি অনুভূমিক। Y-এর x-মান বড়, তাই Y আছে X-এর পূর্বে। দূরত্ব XY = $2 \times 28.28 \approx 56.57$ m।
 
-   A quick picture: the angle between southwest and southeast at Z is 90°, and Z is straight north of the middle of XY.
+   এক নজরে ছবিটা এমন: Z বিন্দুতে দক্ষিণ-পশ্চিম ও দক্ষিণ-পূর্ব দিকের মধ্যবর্তী কোণ ৯০°, আর Z আছে XY-এর মধ্যবিন্দুর ঠিক উত্তরে।
 
-   Why the other options are wrong:
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **(ক) North** and **(খ) South** — X and Y are at the same "south" level, so neither is north or south of the other.
-   - **(ঘ) West** — that is the direction of X from Y, the reverse of what is asked.
+   - **(ক) North** ও **(খ) South** — X ও Y দুজনেই সমান দক্ষিণে আছে, তাই কেউ কারও উত্তরে বা দক্ষিণে নয়।
+   - **(ঘ) West** — এটি Y থেকে X-এর দিক, অর্থাৎ যা জিজ্ঞেস করা হয়েছে তার ঠিক উল্টো।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - "Direction of Y from X" → stand at X and look toward Y.
-   - SW and SE at equal distances → same latitude → East–West line.
-   - NE and NW at equal distances → also an East–West line.
-   - Opposite directions: N ↔ S, E ↔ W, NE ↔ SW, NW ↔ SE.
+   - "X থেকে Y কোন দিকে" → X-এ দাঁড়িয়ে Y-এর দিকে তাকান।
+   - সমান দূরত্বে SW ও SE → দুজনেই সমান দক্ষিণে → পূর্ব–পশ্চিম রেখা।
+   - সমান দূরত্বে NE ও NW → এটিও পূর্ব–পশ্চিম রেখা।
+   - বিপরীত দিক: N ↔ S, E ↔ W, NE ↔ SW, NW ↔ SE।
 
    </blockquote>
    </details>
@@ -10906,28 +10906,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) Mother.** A's father's wife is A's mother; her mother is A's grandmother; the grandmother has only one child, so that child C must be A's mother.
+   **সঠিক উত্তর: (খ) Mother।** A-এর বাবার স্ত্রী হলেন A-এর মা; তাঁর মা হলেন A-এর নানি; নানির একমাত্র সন্তান C, তাই C অবশ্যই A-এর মা।
 
-   Break the chain one step at a time:
+   সম্পর্কের শিকলটি এক ধাপ এক ধাপ করে ভাঙুন:
 
-   - **A's father's wife** = A's mother.
-   - **A's mother's mother** = A's maternal grandmother.
-   - The grandmother's **only child** is C. But A's mother is already a child of this grandmother. Since there is only one child, C and A's mother must be the same person.
+   - **A-এর বাবার স্ত্রী** = A-এর মা।
+   - **A-এর মায়ের মা** = A-এর নানি (মাতামহী)।
+   - নানির **একমাত্র সন্তান** C। কিন্তু A-এর মা তো আগে থেকেই এই নানির সন্তান। সন্তান যেহেতু একজনই, তাই C আর A-এর মা একই ব্যক্তি।
 
-   So **C is A's mother**.
+   সুতরাং **C হলেন A-এর মা**।
 
-   Why the other options are wrong:
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **(ক) Father** — C is the child of A's maternal grandmother, so C is on the mother's side; the father is not her child.
-   - **(গ) Grandmother** — the grandmother is C's mother, not C.
-   - **(ঘ) Aunt** — an aunt would be a second child of the grandmother, but she has only one child.
+   - **(ক) Father** — C হলেন A-এর নানির সন্তান, অর্থাৎ মায়ের দিকের মানুষ; A-এর বাবা নানির সন্তান নন।
+   - **(গ) Grandmother** — নানি হলেন C-এর মা, C নিজে নন।
+   - **(ঘ) Aunt** — খালা হতে হলে নানির দ্বিতীয় আরেকজন সন্তান থাকতে হতো, কিন্তু তাঁর সন্তান মাত্র একজন।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - "Father's wife" = mother (unless stepmother is stated).
-   - "Only child" clues force the person to be the parent already in the chain.
-   - Mother's mother = maternal grandmother; father's mother = paternal grandmother.
-   - Mother's brother = maternal uncle (mama); father's brother = paternal uncle (chacha).
+   - "বাবার স্ত্রী" = মা (সৎমা উল্লেখ না থাকলে)।
+   - "একমাত্র সন্তান" ধরনের সূত্র থাকলে ওই ব্যক্তি আসলে শিকলে আগে থেকেই থাকা বাবা বা মা।
+   - মায়ের মা = নানি (মাতামহী); বাবার মা = দাদি (পিতামহী)।
+   - মায়ের ভাই = মামা; বাবার ভাই = চাচা।
 
    </blockquote>
    </details>
@@ -10944,27 +10944,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) Son** (as keyed). B is A's mother, so A is B's child; the question does not state A's gender, so "Son" or "Daughter" would both fit — the key takes A as male.
+   **সঠিক উত্তর: (ক) Son** (উত্তরমালা অনুযায়ী)। B হলেন A-এর মা, তাই A হলো B-এর সন্তান; প্রশ্নে A-এর লিঙ্গ বলা নেই, ফলে "Son" বা "Daughter" দুটোই খাটে — উত্তরমালা A-কে ছেলে ধরে নিয়েছে।
 
-   Follow the chain:
+   শিকলটি অনুসরণ করুন:
 
-   - **A's father's wife** = A's mother.
-   - **A's mother's father** = A's maternal grandfather.
-   - The grandfather has **only one child**, B. A's mother is already his child, so B is A's mother.
+   - **A-এর বাবার স্ত্রী** = A-এর মা।
+   - **A-এর মায়ের বাবা** = A-এর নানা (মাতামহ)।
+   - নানার **একমাত্র সন্তান** B। A-এর মা আগে থেকেই তাঁর সন্তান, তাই B-ই হলেন A-এর মা।
 
-   So B is A's mother, and A is B's **child**. Since the exam key gives "Son", A is taken to be male. Note the ambiguity: if A were female, the answer would be "Daughter".
+   সুতরাং B হলেন A-এর মা, আর A হলো B-এর **সন্তান**। উত্তরমালায় "Son" দেওয়া আছে বলে A-কে ছেলে ধরা হয়েছে। অস্পষ্টতাটি খেয়াল রাখুন: A মেয়ে হলে উত্তর হতো "Daughter"।
 
-   Why the other options are wrong:
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **(খ) Daughter** — possible only if A is female; the question does not say so, and the key uses "Son".
-   - **(গ) Nephew/Niece** — A would be a nephew or niece only if B were a sibling of A's mother, but the grandfather has only one child.
-   - **(ঘ) Cousin** — cousins are children of siblings of a parent; there is no such sibling here.
+   - **(খ) Daughter** — কেবল A মেয়ে হলেই সম্ভব; প্রশ্নে তা বলা নেই, আর উত্তরমালায় "Son" দেওয়া আছে।
+   - **(গ) Nephew/Niece** — B যদি A-এর মায়ের ভাই বা বোন হতেন, তবেই A তাঁর ভাগ্নে/ভাগ্নি হতো; কিন্তু নানার সন্তান মাত্র একজন।
+   - **(ঘ) Cousin** — cousin হলো বাবা বা মায়ের ভাইবোনের সন্তান; এখানে তেমন কোনো ভাইবোনই নেই।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Read who is "A's relation to B" versus "B's relation to A" — the answer flips (mother ↔ son/daughter).
-   - "Only child" means the person is the parent already in the chain.
-   - When gender is not given, choose the option that fits the generation; note that the key may assume male.
+   - "B-এর সঙ্গে A-এর সম্পর্ক" জিজ্ঞেস করা হয়েছে, নাকি "A-এর সঙ্গে B-এর সম্পর্ক" — ভালো করে পড়ুন; প্রশ্ন উল্টালে উত্তরও উল্টে যায় (মা ↔ ছেলে/মেয়ে)।
+   - "একমাত্র সন্তান" মানে ওই ব্যক্তি শিকলে আগে থেকেই থাকা বাবা বা মা।
+   - লিঙ্গ দেওয়া না থাকলে প্রজন্মের সঙ্গে মেলে এমন অপশনটি বেছে নিন; মনে রাখবেন, উত্তরমালা অনেক সময় ছেলে ধরে নেয়।
 
    </blockquote>
    </details>
@@ -10981,19 +10981,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) গোলক.** A গোলক (sphere) is a three-dimensional (3D) solid; the other three are flat, two-dimensional (2D) shapes.
+   **সঠিক উত্তর: (ঘ) গোলক।** গোলক একটি ত্রিমাত্রিক (3D) ঘনবস্তু; বাকি তিনটি সমতল, দ্বিমাত্রিক (2D) আকৃতি।
 
-   **Why:** A **2D shape** lies on a flat surface. It has only length and width, so it has an area but no volume. A **3D solid** also has height or depth, so it takes up space and has a volume.
-   - ত্রিভুজ (triangle) — flat, 2D.
-   - বৃত্ত (circle) — flat, 2D.
-   - ডিম্বাকার (oval / ellipse) — flat, 2D.
-   - গোলক (sphere, like a ball) — solid, 3D.
+   **কারণ:** **দ্বিমাত্রিক আকৃতি** একটি সমতলের ওপর আঁকা যায়। এর শুধু দৈর্ঘ্য ও প্রস্থ আছে, তাই ক্ষেত্রফল আছে কিন্তু আয়তন নেই। **ত্রিমাত্রিক ঘনবস্তুর** উচ্চতা বা গভীরতাও থাকে, তাই এটি জায়গা দখল করে এবং এর আয়তন থাকে।
+   - ত্রিভুজ (triangle) — সমতল, 2D।
+   - বৃত্ত (circle) — সমতল, 2D।
+   - ডিম্বাকার (oval / ellipse) — সমতল, 2D।
+   - গোলক (sphere, বলের মতো) — ঘনবস্তু, 3D।
 
-   So গোলক is the odd one out.
+   তাই গোলকই দলছাড়া।
 
-   **Remember for the exam — 2D shape vs its 3D partner:**
+   **পরীক্ষার জন্য মনে রাখুন — 2D আকৃতি ও তার 3D জুটি:**
 
-   | 2D (flat) | 3D (solid) |
+   | 2D (সমতল) | 3D (ঘনবস্তু) |
    |---|---|
    | বৃত্ত (circle) | গোলক (sphere), সিলিন্ডার (cylinder), কোণক (cone) |
    | বর্গ (square) | ঘনক (cube) |
@@ -11001,7 +11001,7 @@
    | ত্রিভুজ (triangle) | পিরামিড (pyramid) |
    | উপবৃত্ত / ডিম্বাকার (ellipse) | ডিম্বাকার ঘনবস্তু (ellipsoid) |
 
-   - Odd-one-out questions usually hide one rule (2D vs 3D, living vs non-living, synonym vs antonym). Find the rule that three options share.
+   - দলছাড়া খোঁজার প্রশ্নে সাধারণত একটি নিয়ম লুকানো থাকে (2D বনাম 3D, জীব বনাম জড়, সমার্থক বনাম বিপরীতার্থক)। যে নিয়মটি তিনটি অপশনে মিলে যায়, সেটি খুঁজে বের করুন।
 
    </blockquote>
    </details>
