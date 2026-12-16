@@ -1,18 +1,18 @@
 <!-- TOC START -->
-**Table of Contents** — 13 subtopics · 454 questions
+**Table of Contents** — 13 subtopics · 463 questions
 
-- [Application Layer Protocols (94)](#application-layer-protocols-94)
-- [Networking Fundamentals & Terminology (78)](#networking-fundamentals--terminology-78)
-  - [Core Networking Concepts & Protocols (66)](#core-networking-concepts--protocols-66)
+- [Application Layer Protocols (95)](#application-layer-protocols-95)
+- [Networking Fundamentals & Terminology (79)](#networking-fundamentals--terminology-79)
+  - [Core Networking Concepts & Protocols (67)](#core-networking-concepts--protocols-67)
   - [Network Types & Topology (12)](#network-types--topology-12)
-- [Network Devices & Configuration (57)](#network-devices--configuration-57)
+- [Network Devices & Configuration (60)](#network-devices--configuration-60)
 - [Subnetting & IP Addressing (51)](#subnetting--ip-addressing-51)
-- [OSI & TCP-IP Model (31)](#osi--tcp-ip-model-31)
-- [Wireless & Mobile Communication (28)](#wireless--mobile-communication-28)
+- [OSI & TCP-IP Model (32)](#osi--tcp-ip-model-32)
+- [Wireless & Mobile Communication (29)](#wireless--mobile-communication-29)
 - [Multiplexing & Data Rate (27)](#multiplexing--data-rate-27)
-- [Physical Layer & Transmission Media (25)](#physical-layer--transmission-media-25)
+- [Physical Layer & Transmission Media (26)](#physical-layer--transmission-media-26)
 - [Data Transmission & Modes (19)](#data-transmission--modes-19)
-- [IPv6 Addressing (18)](#ipv6-addressing-18)
+- [IPv6 Addressing (19)](#ipv6-addressing-19)
 - [Routing Protocols (17)](#routing-protocols-17)
 - [Error Detection & Correction (5)](#error-detection--correction-5)
 - [Switching Techniques (4)](#switching-techniques-4)
@@ -21,7 +21,7 @@
 
 ---
 
-## Application Layer Protocols (94)
+## Application Layer Protocols (95)
 
 1. **What is the default port number of HTTPS?** *[Assistant Maintenance Engineer 28-11-2026], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    A) 22  
@@ -583,9 +583,15 @@
    (c) Caching  
    (d) ARP resolution
 
-## Networking Fundamentals & Terminology (78)
+95. **A site opens by IP address but not by domain name. What is the problem?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. DNS  
+   B. DHCP  
+   C. NAT  
+   D. ARP
 
-### Core Networking Concepts & Protocols (66)
+## Networking Fundamentals & Terminology (79)
+
+### Core Networking Concepts & Protocols (67)
 
 1. **Which command is commonly used to test network connectivity between two hosts?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) format  
@@ -996,6 +1002,12 @@
    c. Why is NAND called a universal gate?  
    d. What is the private IP address range for Class B? e. Which protocol is used to send mail?
 
+67. **Which protocol is used to find the MAC address from a given IP address?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. DHCP  
+   B. ARP  
+   C. DNS  
+   D. RARP
+
 ### Network Types & Topology (12)
 
 1. **Which network topology connects all nodes to a central device (such as a switch or hub), where a single cable failure affects only that node?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 783]*  
@@ -1070,7 +1082,7 @@
    (c) VLAN tag can distinguish traffic  
    (d) Increases network management complexity
 
-## Network Devices & Configuration (57)
+## Network Devices & Configuration (60)
 
 1. **Which device regenerates network signals to extend a transmission distance?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Router  
@@ -1439,6 +1451,24 @@
    (c) Router  
    (d) Repeater
 
+58. **The server responds to ping but the service/database is not working. How do you find which port has the problem?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Ping  
+   B. Telnet  
+   C. Ipconfig  
+   D. Nslookup
+
+59. **Which type of proxy keeps a website available when one of its back-end servers goes down?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Reverse proxy  
+   B. Transparent proxy  
+   C. Anonymous proxy  
+   D. Forward proxy
+
+60. **Which load-balancing algorithm takes server capacity into account?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Least Connections  
+   B. IP Hash  
+   C. Weighted Round Robin  
+   D. Round Robin
+
 ## Subnetting & IP Addressing (51)
 
 1. **How many usable host addresses are available in a conventional IPv4 /27 subnet?** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -1758,7 +1788,7 @@
    (c) 2048  
    (d) 65536
 
-## OSI & TCP-IP Model (31)
+## OSI & TCP-IP Model (32)
 
 1. **Which OSI layer is responsible for logical addressing and routing?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Data Link layer  
@@ -1946,7 +1976,13 @@
    (c) End-to-end communication  
    (d) Data encryption
 
-## Wireless & Mobile Communication (28)
+32. **If the link LED on an Ethernet port is off, which layer should be checked first?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Transport layer  
+   B. Data link layer  
+   C. Network layer  
+   D. Physical layer
+
+## Wireless & Mobile Communication (29)
 
 1. **____ is the modulation technique used in the GSM system.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 856]*  
    (a) MSK  
@@ -2114,6 +2150,12 @@
    c. LED source  
    d. Radio waves
 
+29. **Which technology is used for contactless payment?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Bluetooth  
+   B. Wi-Fi  
+   C. NFC  
+   D. Zigbee
+
 ## Multiplexing & Data Rate (27)
 
 1. **An analog speech signal has a maximum frequency component of 3.4 kHz. If the signal is sampled at 8 kHz and quantized using 8 bits per ample, what is the resulting PCM bit rate?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 795]*  
@@ -2273,7 +2315,7 @@
    (c) WDM  
    (d) SDM
 
-## Physical Layer & Transmission Media (25)
+## Physical Layer & Transmission Media (26)
 
 1. **Which small-form-factor fiber connector is commonly used in SFP/SFP+ transceivers?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) ST  
@@ -2420,6 +2462,12 @@
    (c) Coaxial Cable  
    (d) Infrared
 
+26. **Which type of cable is most commonly used to connect computers in an Ethernet LAN?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Fiber-optic cable  
+   B. Shielded twisted pair (STP)  
+   C. Unshielded twisted pair (UTP)  
+   D. Coaxial cable
+
 ## Data Transmission & Modes (19)
 
 1. **For the symbol times of QPSK (TQ) and BPSK (TB), we have:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 858]*  
@@ -2536,7 +2584,7 @@
    (c) Half-duplex  
    (d) Multiplex
 
-## IPv6 Addressing (18)
+## IPv6 Addressing (19)
 
 1. **Which IPv6 address type is equivalent to the IPv4 private addresses defined in RFC 1918?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 794]*  
    (a) Global Unicast (2000::/3)  
@@ -2638,6 +2686,12 @@
    b. 32  
    c. 64  
    d. 256
+
+19. **Which protocol performs the function of ARP in IPv6?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. DHCPv6 (DHCP for IPv6)  
+   B. NDP (Neighbor Discovery Protocol)  
+   C. RARP (Reverse Address Resolution Protocol)  
+   D. MLD (Multicast Listener Discovery)
 
 ## Routing Protocols (17)
 

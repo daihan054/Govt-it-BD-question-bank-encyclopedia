@@ -1,14 +1,14 @@
 <!-- TOC START -->
-**Table of Contents** — 14 subtopics · 262 questions
+**Table of Contents** — 14 subtopics · 265 questions
 
-- [SQL Commands & Queries (72)](#sql-commands--queries-72)
-  - [SQL Commands & Query Writing (62)](#sql-commands--query-writing-62)
+- [SQL Commands & Queries (73)](#sql-commands--queries-73)
+  - [SQL Commands & Query Writing (63)](#sql-commands--query-writing-63)
   - [SQL Query Output Analysis & Tracing (10)](#sql-query-output-analysis--tracing-10)
 - [DBMS Concepts & Architecture (39)](#dbms-concepts--architecture-39)
   - [DBMS Concepts, Architecture & Administration (33)](#dbms-concepts-architecture--administration-33)
   - [File Processing & Data Organization (6)](#file-processing--data-organization-6)
-- [Normalization (27)](#normalization-27)
-- [Transaction Management & ACID (25)](#transaction-management--acid-25)
+- [Normalization (28)](#normalization-28)
+- [Transaction Management & ACID (26)](#transaction-management--acid-26)
 - [Keys in DBMS (19)](#keys-in-dbms-19)
 - [ER Diagram & Data Modeling (14)](#er-diagram--data-modeling-14)
 - [Relational Model & Terminology (13)](#relational-model--terminology-13)
@@ -24,9 +24,9 @@
 
 ---
 
-## SQL Commands & Queries (72)
+## SQL Commands & Queries (73)
 
-### SQL Commands & Query Writing (62)
+### SQL Commands & Query Writing (63)
 
 1. **Which SQL command removes records from a table?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) ALTER  
@@ -2400,6 +2400,60 @@
    </blockquote>
    </details>
 
+63. **Which DDL command deletes all rows but preserves the table structure?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. ALTER  
+   B. TRUNCATE  
+   C. DELETE  
+   D. DROP
+
+   answer: B — TRUNCATE  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: B) TRUNCATE.** `TRUNCATE TABLE` is a DDL command that removes every row in one go but keeps the table itself, with its columns, constraints and indexes, ready for new data.
+
+   SQL commands are grouped by job. **DDL** (Data Definition Language) changes the *structure* (schema) of database objects: CREATE, ALTER, DROP, TRUNCATE, RENAME. **DML** (Data Manipulation Language) changes the *data* inside tables: INSERT, UPDATE, DELETE. Think of a table as an exercise book: DELETE erases chosen lines one by one, TRUNCATE tears out all the written pages but keeps the empty book, DROP throws the whole book away.
+
+   TRUNCATE is fast because it does not delete row by row; it deallocates the data pages and logs very little. MySQL's manual describes it as logically like DROP TABLE followed by CREATE TABLE. It also resets an AUTO_INCREMENT / IDENTITY counter back to the start.
+
+   ```sql
+   DELETE FROM student WHERE dept = 'CSE';  -- DML, chosen rows, can roll back
+   TRUNCATE TABLE student;                  -- DDL, all rows, structure stays
+   DROP TABLE student;                      -- DDL, table and structure gone
+   ```
+
+   ![Tree chart of SQL command types: DDL (CREATE, DROP, ALTER, TRUNCATE), DML (INSERT, UPDATE, DELETE), TCL (COMMIT, SAVEPOINT, ROLLBACK), DQL (SELECT) and DCL (GRANT, REVOKE)](images/database-sql-command-types.webp)
+   *Notice that TRUNCATE sits under DDL while DELETE sits under DML.*
+   *Image: GeeksforGeeks*
+
+   Why the other options are wrong:
+   - **A) ALTER** – DDL that changes a table's structure: add, drop or modify a column, add a constraint. It does not remove rows.
+   - **C) DELETE** – removes rows, but it is **DML**, not DDL. It can use a WHERE clause, removes rows one at a time, fires DELETE triggers and can be rolled back.
+   - **D) DROP** – DDL that removes the whole table: data, structure, indexes and constraints.
+
+   **Remember for the exam**
+
+   | Feature | DELETE | TRUNCATE | DROP |
+   |---|---|---|---|
+   | Language | DML | DDL | DDL |
+   | Removes | Selected or all rows | All rows | Whole table |
+   | WHERE clause | Yes | No | No |
+   | Structure kept | Yes | Yes | No |
+   | Speed | Slowest (row by row, fully logged) | Fast | Fast |
+   | Triggers fire | Yes | No | No |
+   | Resets identity/auto-increment | No | Yes | (table gone) |
+   | Rollback | Yes | In SQL Server/PostgreSQL inside a transaction; not in MySQL/Oracle (auto-commit) | Usually no |
+
+   - SQL groups: DDL (CREATE, ALTER, DROP, TRUNCATE, RENAME, COMMENT), DML (INSERT, UPDATE, DELETE, MERGE), DQL (SELECT), DCL (GRANT, REVOKE), TCL (COMMIT, ROLLBACK, SAVEPOINT).
+   - In Oracle and MySQL every DDL statement does an implicit COMMIT.
+   - TRUNCATE fails on a table referenced by a foreign key (SQL Server, MySQL InnoDB) unless the constraint is removed or disabled.
+   - Trap: the exam often asks "which is DML?" – DELETE, not TRUNCATE.
+
+   </blockquote>
+   </details>
+
 ### SQL Query Output Analysis & Tracing (10)
 
 1. **Table employee has 10 records. It has a non-NULL SALARY column which is also UNIQUE. The SQL statement:** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 27 (ET: BIBM)]*
@@ -4476,7 +4530,7 @@
    </blockquote>
    </details>
 
-## Normalization (27)
+## Normalization (28)
 
 1. **Which normal form is used to remove partial dependency?** *[Senior Officer (IT) 2026 nipu bhai mcq 340], [Senior Officer (IT) 2026 nipu bhai mcq 363], [nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One], [Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 778], [Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 820]*  
    (a) First Normal Form (1NF)  
@@ -5461,7 +5515,55 @@
    </blockquote>
    </details>
 
-## Transaction Management & ACID (25)
+28. **Multivalued dependency is related to which normal form?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. 3NF  
+   B. 5NF  
+   C. 4NF  
+   D. BCNF
+
+   answer: C — 4NF  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: C) 4NF.** Fourth Normal Form (4NF) is defined using multivalued dependencies: a table is in 4NF when it is in BCNF and has no non-trivial multivalued dependency except on a superkey.
+
+   **Normalization** is the process of splitting tables to remove repeated data and update problems (anomalies). Each normal form removes one kind of bad dependency. A **functional dependency** X → Y means one X value gives exactly one Y value (one student ID → one name). A **multivalued dependency (MVD)**, written X →→ Y, means one X value is linked to a *set* of Y values, and that set has nothing to do with the other columns.
+
+   Example: a table `(Student, Course, Hobby)`. A student takes many courses and has many hobbies, but courses and hobbies are unrelated. So Student →→ Course and Student →→ Hobby. To store "Rahim takes DBMS and OS, likes chess and cricket", we need 4 rows (every course paired with every hobby). Add one new hobby and you must add 2 rows. This waste is what 4NF removes. The fix is to split into `(Student, Course)` and `(Student, Hobby)`. Ronald Fagin introduced 4NF in 1977.
+
+   ![Nested circles showing 1NF as the largest set, then 2NF, 3NF, BCNF, 4NF and 5NF as smaller sets inside each other](images/database-normal-forms-venn-diagram.webp)
+   *Each higher normal form sits inside the lower one: every 4NF table is also in BCNF, 3NF, 2NF and 1NF.*
+   *Image: GeeksforGeeks*
+
+   Why the other options are wrong:
+   - **A) 3NF** – removes transitive functional dependencies (a non-key column depending on another non-key column). It deals with ordinary FDs, not MVDs.
+   - **B) 5NF** – also called Project-Join Normal Form (PJNF). It deals with **join dependencies**, where a table can be rebuilt only by joining three or more smaller tables.
+   - **D) BCNF** – Boyce-Codd Normal Form says every determinant of a functional dependency must be a candidate key. It is a stricter 3NF but still about FDs.
+
+   **Remember for the exam**
+
+   | Normal form | Removes / condition |
+   |---|---|
+   | 1NF | Atomic (single) values, no repeating groups |
+   | 2NF | 1NF + no partial dependency (non-key column depends on part of a composite key) |
+   | 3NF | 2NF + no transitive dependency |
+   | BCNF | Every determinant is a candidate key |
+   | 4NF | BCNF + no non-trivial multivalued dependency |
+   | 5NF (PJNF) | 4NF + no join dependency not implied by candidate keys |
+
+   - Dependency keyword to normal form: partial → 2NF, transitive → 3NF, determinant/candidate key → BCNF, multivalued → 4NF, join → 5NF.
+   - Every MVD needs at least three attributes in the table.
+   - Every FD is also an MVD (if X → Y, then X →→ Y), but not the other way round.
+   - An MVD X →→ Y is "trivial" if Y is a subset of X or X ∪ Y is the whole table.
+   - Decomposition to 4NF and 5NF is always lossless; BCNF decomposition may not preserve all dependencies, while 3NF always can.
+   - Denormalization is the reverse: adding redundancy on purpose to speed up reads.
+
+   </blockquote>
+   </details>
+
+## Transaction Management & ACID (26)
 
 1. **A bank transfer crashes after debiting one account but before crediting the other the system rolls back the debit. Which ACID property ensures this?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 771]*  
    (a) Isolation  
@@ -6380,6 +6482,53 @@
    | "persist", "survive system failure" | Durability |
 
    - Atomicity and Durability are ensured by the **recovery manager**; Isolation by the **concurrency-control manager**.
+
+   </blockquote>
+   </details>
+
+26. **Which transaction property ensures 'all or nothing'?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Atomicity  
+   B. Isolation  
+   C. Durability  
+   D. Consistency
+
+   answer: A — Atomicity  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: A) Atomicity.** Atomicity guarantees that a transaction is treated as one single unit: either all of its operations take effect (commit), or none of them do (rollback) – "all or nothing".
+
+   A **transaction** is a group of database operations that together do one logical job. The classic example is a bank transfer of 100 taka from account X to account Y. It has two steps: subtract 100 from X, add 100 to Y. If the power fails after step one, 100 taka would simply vanish. Atomicity prevents this: if any step fails, the DBMS undoes the steps already done, so the database looks as if the transaction never started. The word comes from Greek *atomos*, "cannot be split".
+
+   The DBMS uses a **transaction log** (undo log) to roll back unfinished work, and the **recovery manager** (or transaction manager) is the component responsible for atomicity.
+
+   ![Bank transfer transaction: X goes from 500 to 400 in T1 and Y goes from 200 to 300 in T2; both steps must happen together](images/database-atomicity-bank-transfer.webp)
+   *The debit (T1) and the credit (T2) are one transaction: atomicity makes both happen or neither.*
+   *Image: GeeksforGeeks*
+
+   Why the other options are wrong:
+   - **B) Isolation** – transactions running at the same time must not see each other's half-finished changes; the result is as if they ran one after another (serially).
+   - **C) Durability** – once a transaction commits, its changes stay permanent even if the system crashes immediately afterwards (ensured by logs written to stable storage).
+   - **D) Consistency** – a transaction moves the database from one valid state to another valid state, keeping all rules (constraints, totals). In the transfer, X + Y must be 700 before and after.
+
+   **Remember for the exam**
+
+   | Property | Key phrase | Ensured by (DBMS component) |
+   |---|---|---|
+   | Atomicity | All or nothing | Transaction/recovery manager (undo log, rollback) |
+   | Consistency | Valid state → valid state, integrity constraints | Application programmer + integrity constraints |
+   | Isolation | Concurrent transactions don't interfere | Concurrency control manager (locks, 2PL, timestamps) |
+   | Durability | Committed changes survive crashes | Recovery manager (redo log, write-ahead logging) |
+
+   - ACID term coined by Andreas Reuter and Theo Härder (1983), building on Jim Gray's work.
+   - Transaction states: Active → Partially Committed → Committed; or Active → Failed → Aborted; then Terminated.
+   - TCL commands: `COMMIT` (make permanent), `ROLLBACK` (undo), `SAVEPOINT` (partial rollback point).
+   - Problems that weak isolation allows: dirty read, non-repeatable read, phantom read, lost update.
+   - SQL isolation levels (weakest to strongest): Read Uncommitted, Read Committed, Repeatable Read, Serializable.
+   - **BASE** (Basically Available, Soft state, Eventual consistency) is the relaxed model used by many NoSQL systems, the opposite style to ACID.
+   - Write-Ahead Logging (WAL): write the log record to disk before the data change; it supports both atomicity and durability.
 
    </blockquote>
    </details>

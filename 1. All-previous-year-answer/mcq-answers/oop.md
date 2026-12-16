@@ -1,16 +1,16 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 144 questions
+**Table of Contents** — 7 subtopics · 150 questions
 
 - [Java Programming (59)](#java-programming-59)
-- [Polymorphism & Overloading (24)](#polymorphism--overloading-24)
-  - [Polymorphism & Overloading (16)](#polymorphism--overloading-16)
+- [Polymorphism & Overloading (25)](#polymorphism--overloading-25)
+  - [Polymorphism & Overloading (17)](#polymorphism--overloading-17)
   - [Abstract Classes (3)](#abstract-classes-3)
   - [Destructors (2)](#destructors-2)
-- [OOP Concepts & Principles (22)](#oop-concepts--principles-22)
-- [Inheritance (13)](#inheritance-13)
-- [Encapsulation & Access Modifiers (12)](#encapsulation--access-modifiers-12)
+- [OOP Concepts & Principles (23)](#oop-concepts--principles-23)
+- [Inheritance (15)](#inheritance-15)
+- [Encapsulation & Access Modifiers (13)](#encapsulation--access-modifiers-13)
 - [Constructors & Destructors (8)](#constructors--destructors-8)
-- [Exception Handling (6)](#exception-handling-6)
+- [Exception Handling (7)](#exception-handling-7)
 
 <!-- TOC END -->
 
@@ -2513,7 +2513,7 @@
    </blockquote>
    </details>
 
-## Polymorphism & Overloading (24)
+## Polymorphism & Overloading (25)
 
 1. **Defining multiple methods within the same class containing identical names but different parameter structures is a validation of:** *[Combined Bank Officer (IT) 2026 nipu bhai mcq 303], [Combined Bank Officer (IT) 2026 nipu bhai mcq 313], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 806]*  
    (a) Method Overriding  
@@ -2679,7 +2679,7 @@
    </blockquote>
    </details>
 
-### Polymorphism & Overloading (16)
+### Polymorphism & Overloading (17)
 
 1. **Which OOP concept allows the same interface or method call to exhibit different behavior depending on the actual object?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 789]*  
    (a) Encapsulation only  
@@ -3421,6 +3421,67 @@
    </blockquote>
    </details>
 
+17. **Function overloading is which type of polymorphism?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Run-time (dynamic) polymorphism  
+   B. Subtype polymorphism  
+   C. Parametric polymorphism  
+   D. Compile-time (static) polymorphism
+
+   answer: D — Compile-time (static) polymorphism  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: D) Compile-time (static) polymorphism.** With function overloading the compiler decides which version to call by looking at the number and types of arguments, so the choice is fixed at compile time (static or early binding).
+
+   **Polymorphism** means "many forms": one name can behave differently in different situations. Think of the word "open": open a door, open a file, open a bank account – same word, different action. In OOP it comes in two main kinds:
+   - **Compile-time (static) polymorphism** – the compiler picks the function before the program runs. Achieved by **function (method) overloading** and **operator overloading**.
+   - **Run-time (dynamic) polymorphism** – the decision is made while the program runs, based on the actual object. Achieved by **method overriding** with virtual functions (C++) or ordinary instance methods (Java).
+
+   **Function overloading** means several functions in the same scope share one name but have different parameter lists (different number, types, or order of parameters).
+
+   ```cpp
+   int    add(int a, int b)          { return a + b; }
+   double add(double a, double b)    { return a + b; }
+   int    add(int a, int b, int c)   { return a + b + c; }
+
+   add(2, 3);        // compiler picks add(int, int)
+   add(2.5, 1.5);    // compiler picks add(double, double)
+   add(1, 2, 3);     // compiler picks the 3-parameter version
+   ```
+
+   ![Tree diagram: Polymorphism splits into compile time (function overloading and operator overloading) and run time (function overriding, implemented using virtual functions)](images/oop-polymorphism-compile-time-vs-runtime.webp)
+   *Overloading sits on the compile-time branch; overriding with virtual functions sits on the run-time branch.*
+   *Image: GeeksforGeeks*
+
+   Why the other options are wrong:
+   - **A) Run-time (dynamic) polymorphism** – achieved by method **overriding**: a subclass redefines a parent method with the same signature, and the call is resolved at run time through a parent reference (dynamic dispatch, using a vtable in C++).
+   - **B) Subtype polymorphism** – another name for inclusion polymorphism: a child object can be used where a parent type is expected. It is the basis of run-time polymorphism, not overloading.
+   - **C) Parametric polymorphism** – code written once that works with any type, using type parameters: C++ templates, Java/C# generics (`List<T>`).
+
+   **Remember for the exam**
+
+   | Feature | Overloading | Overriding |
+   |---|---|---|
+   | Polymorphism type | Compile-time / static | Run-time / dynamic |
+   | Binding | Early (static) | Late (dynamic) |
+   | Where | Same class (or scope) | Parent and child classes |
+   | Method signature | Must differ in parameters | Must be the same |
+   | Return type alone different | Not allowed (compile error) | Same or covariant |
+   | Inheritance needed | No | Yes |
+   | C++ keyword | None | `virtual` in base class |
+
+   - Overloading cannot be based on return type alone: `int f(int)` and `double f(int)` cannot coexist.
+   - Operators that cannot be overloaded in C++: `::`, `.`, `.*`, `?:`, `sizeof`, `typeid`.
+   - Java does not support user-defined operator overloading (only built-in `+` for strings).
+   - `static`, `private` and `final` methods cannot be overridden in Java (static methods are hidden, not overridden).
+   - Constructors can be overloaded but not overridden.
+   - Ad-hoc polymorphism = overloading; coercion polymorphism = implicit type conversion.
+
+   </blockquote>
+   </details>
+
 ### Abstract Classes (3)
 
 1. **Which one describes a pure virtual function in C++ ?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 855]*  
@@ -3628,7 +3689,7 @@
    </blockquote>
    </details>
 
-## OOP Concepts & Principles (22)
+## OOP Concepts & Principles (23)
 
 1. **"A class should have only one reason to change" describes:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 774]*  
    (a) Single Responsibility Principle  
@@ -4521,7 +4582,49 @@
    </blockquote>
    </details>
 
-## Inheritance (13)
+23. **Replacing a superclass object with a subclass object without breaking the program follows which principle?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Liskov Substitution Principle  
+   B. Dependency Inversion Principle  
+   C. Interface Segregation Principle  
+   D. Open/Closed Principle
+
+   answer: A — Liskov Substitution Principle  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: A) Liskov Substitution Principle.** LSP says objects of a subclass must be usable anywhere an object of its superclass is expected, without breaking the program's correct behaviour.
+
+   LSP is the **"L" in SOLID**, a set of five design rules made popular by Robert C. Martin ("Uncle Bob"). Barbara Liskov introduced the idea in a 1987 keynote, and she and Jeannette Wing stated it formally in 1994: if a property is true for objects of type T, it must also be true for objects of any subtype S of T. In plain words: a child class must keep the promises of its parent. If code works with a `Bird`, it must still work when you hand it a `Sparrow`.
+
+   The classic violation is **Square extends Rectangle**. A `Rectangle` lets you set width and height separately. A `Square` must keep both equal, so `setWidth(5)` also changes the height. Code that does `r.setWidth(5); r.setHeight(4);` expects area 20, but gets 16 with a Square. The subclass broke the parent's behaviour, so it fails LSP. Another example: a `Penguin` class that inherits `fly()` from `Bird` and throws an exception. LSP is about *behaviour*, not just matching method names.
+
+   Why the other options are wrong:
+   - **B) Dependency Inversion Principle (D)** – high-level modules should not depend on low-level modules; both should depend on abstractions (interfaces). Example: a `ReportService` depends on a `Database` interface, not on `MySQLDatabase` directly.
+   - **C) Interface Segregation Principle (I)** – clients should not be forced to depend on methods they do not use. Split one "fat" interface into small, focused ones.
+   - **D) Open/Closed Principle (O)** – software entities should be open for extension but closed for modification. Add new behaviour by adding new classes, not by editing tested code.
+
+   **Remember for the exam**
+
+   | Letter | Principle | One-line meaning |
+   |---|---|---|
+   | S | Single Responsibility | A class should have only one reason to change |
+   | O | Open/Closed | Open for extension, closed for modification (Bertrand Meyer, 1988) |
+   | L | Liskov Substitution | Subtypes must be substitutable for their base types |
+   | I | Interface Segregation | Many small interfaces are better than one big one |
+   | D | Dependency Inversion | Depend on abstractions, not concrete classes |
+
+   - Keyword triggers: "replace parent with child" → LSP; "add feature without changing code" → OCP; "fat interface" → ISP; "depend on interface, not class" → DIP; "one job per class" → SRP.
+   - Signs of an LSP violation: a subclass method throws `UnsupportedOperationException`, does nothing, or needs `instanceof` checks in the calling code.
+   - LSP rules: a subclass may not strengthen preconditions or weaken postconditions of the parent's methods.
+   - Dependency Injection is a technique that helps achieve DIP; it is not the principle itself.
+   - Related principles: DRY (Don't Repeat Yourself), KISS (Keep It Simple), YAGNI (You Aren't Gonna Need It), "favour composition over inheritance".
+
+   </blockquote>
+   </details>
+
+## Inheritance (15)
 
 1. **Which OOP concept allows a subclass to provide its own implementation of a method inherited from a superclass?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 776]*  
    (a) Encapsulation  
@@ -5129,7 +5232,107 @@
    </blockquote>
    </details>
 
-## Encapsulation & Access Modifiers (12)
+14. **Which type of inheritance is not supported by Java through classes?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Single inheritance  
+   B. Multilevel inheritance  
+   C. Hierarchical inheritance  
+   D. Multiple inheritance
+
+   answer: D — Multiple inheritance  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: D) Multiple inheritance.** In Java a class can `extend` only one class, so one class inheriting from two or more parent classes (multiple inheritance) is not allowed through classes.
+
+   **Inheritance** lets a new class (child, subclass) take the fields and methods of an existing class (parent, superclass) using the `extends` keyword. **Multiple inheritance** means one child has two or more direct parents, for example `class C extends A, B` – this line is a compile error in Java.
+
+   Java's designers left it out mainly to avoid the **diamond problem**. Suppose classes B and C both inherit from A and both override a method `show()`. If D inherited from both B and C, then `d.show()` would be ambiguous: should it run B's version or C's? C++ allows multiple inheritance and needs extra tools (virtual inheritance, scope resolution `B::show()`) to handle this. Java keeps it simple.
+
+   Java still gives you most of the benefit through **interfaces**: a class can implement many interfaces at once, for example `class Duck implements Flyable, Swimmable`. Since Java 8, interfaces can have `default` methods with a body; if two interfaces give the same default method, the class must override it and choose, so the ambiguity is resolved by the programmer.
+
+   ![Multiple inheritance: Base Class 1 and Base Class 2 both point to one Derived Class](images/oop-multiple-inheritance-two-base-classes.webp)
+   *One derived class with two base classes: this shape is not allowed for classes in Java.*
+   *Image: GeeksforGeeks*
+
+   Why the other options are wrong:
+   - **A) Single inheritance** – one child, one parent (`class Dog extends Animal`). Supported.
+   - **B) Multilevel inheritance** – a chain: `C extends B`, `B extends A`. Supported.
+   - **C) Hierarchical inheritance** – one parent, many children (`Car extends Vehicle`, `Bus extends Vehicle`). Supported.
+
+   **Remember for the exam**
+
+   | Type | Shape | Java classes | Java interfaces | C++ |
+   |---|---|---|---|---|
+   | Single | A → B | Yes | Yes | Yes |
+   | Multilevel | A → B → C | Yes | Yes | Yes |
+   | Hierarchical | A → B, A → C | Yes | Yes | Yes |
+   | Multiple | A, B → C | No | Yes (`implements A, B`) | Yes |
+   | Hybrid | Mix including multiple | No | Yes (via interfaces) | Yes |
+
+   - `extends` = class from class (only one); `implements` = class from interface(s) (many); an interface can `extends` many interfaces.
+   - Every Java class silently extends `java.lang.Object` if it extends nothing else.
+   - C# and Kotlin follow the same rule as Java (one base class, many interfaces). C++ and Python support multiple inheritance.
+   - Constructors and private members are not inherited; `super` calls the parent's constructor or method.
+   - A `final` class cannot be extended (for example `String`); a `final` method cannot be overridden.
+
+   </blockquote>
+   </details>
+
+15. **Which OOP feature is mainly used for code reusability?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Polymorphism  
+   B. Encapsulation  
+   C. Inheritance  
+   D. Abstraction
+
+   answer: C — Inheritance  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: C) Inheritance.** Inheritance lets a new class reuse the fields and methods of an existing class instead of writing them again, so it is the OOP feature mainly used for code reusability.
+
+   **Inheritance** creates an "is-a" relationship: a `Car` *is a* `Vehicle`, a `Dog` *is an* `Animal`. The existing class is called the **superclass** (parent, base class) and the new class the **subclass** (child, derived class). The child automatically gets the parent's non-private members and can add new ones or **override** (redefine) inherited methods. Analogy: a child inherits family property and does not need to build a house from scratch, but may add a new room.
+
+   ```java
+   class Vehicle {
+       int speed;
+       void start() { System.out.println("Starting"); }
+   }
+   class Car extends Vehicle {          // reuses speed and start()
+       void openTrunk() { System.out.println("Trunk open"); }
+   }
+   ```
+
+   `Car` never rewrites `speed` or `start()`, yet it has them. If you fix a bug in `Vehicle.start()`, every subclass gets the fix too, which makes maintenance easier.
+
+   Why the other options are wrong:
+   - **A) Polymorphism** – "many forms": one interface, different behaviours (overloading, overriding). Its main goal is flexibility and extensibility, not reuse.
+   - **B) Encapsulation** – bundles data and methods in one unit (class) and hides data with access modifiers. Main goal: data hiding and protection.
+   - **D) Abstraction** – shows only essential features and hides implementation details (abstract classes, interfaces). Main goal: reducing complexity.
+
+   **Remember for the exam**
+
+   | OOP pillar | Main purpose | How it is done (Java/C++) |
+   |---|---|---|
+   | Inheritance | Code reusability, "is-a" hierarchy | `extends`, `: public Base` |
+   | Encapsulation | Data hiding, security | `private` fields + getters/setters |
+   | Abstraction | Hide complexity, show essentials | Abstract class, interface |
+   | Polymorphism | One name, many forms; flexibility | Overloading (compile time), overriding (run time) |
+
+   - Types of inheritance: single, multilevel, hierarchical, multiple, hybrid. Java classes do not support multiple (or hybrid) inheritance; interfaces do.
+   - Constructors are not inherited; the child constructor calls the parent's with `super(...)` (Java) or an initializer list (C++). Parent constructor runs first, destructors run in reverse order.
+   - Composition ("has-a": a `Car` has an `Engine`) is the other main reuse technique; design advice says "favour composition over inheritance" to avoid tight coupling.
+   - Generalization = moving common features up to a parent; specialization = creating a more specific child.
+   - Every Java class inherits from `java.lang.Object` (methods like `toString()`, `equals()`, `hashCode()`).
+   - UML shows inheritance with a solid line and a hollow triangle arrow pointing to the parent.
+
+   </blockquote>
+   </details>
+
+## Encapsulation & Access Modifiers (13)
 
 1. **Wrapping data and its related functionality into a single entity is known as** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 868]*  
    (a) Abstraction  
@@ -5602,6 +5805,69 @@
    </blockquote>
    </details>
 
+13. **Which members of a superclass cannot be accessed directly by its subclass?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Protected members  
+   B. Private members  
+   C. Public members  
+   D. Final members
+
+   answer: B — Private members  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: B) Private members.** A `private` member is visible only inside the class that declares it, so a subclass cannot use it directly; it can reach that data only through public or protected methods (getters/setters) of the superclass.
+
+   **Access modifiers** (access specifiers) control who can see a class member (field or method). They are the main tool for **encapsulation**: hiding the internal data of a class and exposing only a safe interface. Analogy: your bank account balance is private; even your children (subclasses) cannot open the vault directly, they must go through the bank teller (a public method).
+
+   ```java
+   class Parent {
+       private int secret = 1;
+       protected int shared = 2;
+       public int open = 3;
+       public int getSecret() { return secret; }
+   }
+
+   class Child extends Parent {
+       void test() {
+           // System.out.println(secret);   // compile error: secret has private access
+           System.out.println(shared);      // OK
+           System.out.println(open);        // OK
+           System.out.println(getSecret()); // OK, indirect access
+       }
+   }
+   ```
+
+   The child object still *contains* the private field in memory, but the compiler does not let child code name it. Java's tutorial and Tutorialspoint state that private members are not inherited in the sense of being accessible.
+
+   Why the other options are wrong:
+   - **A) Protected members** – designed for subclasses: accessible in the class, its subclasses (even in another package in Java), and (in Java) the same package.
+   - **C) Public members** – accessible from everywhere, including subclasses.
+   - **D) Final members** – `final` is not an access modifier. A final field is a constant and a final method cannot be overridden, but a subclass can still read the field and call the method directly (if it is not private).
+
+   **Remember for the exam**
+
+   Java access table:
+
+   | Modifier | Same class | Same package | Subclass (other package) | Everywhere |
+   |---|---|---|---|---|
+   | `private` | Yes | No | No | No |
+   | default (no keyword) | Yes | Yes | No | No |
+   | `protected` | Yes | Yes | Yes | No |
+   | `public` | Yes | Yes | Yes | Yes |
+
+   - Order from most to least restrictive: private → default → protected → public.
+   - C++ has only three: `private`, `protected`, `public`. Class members are private by default; struct members are public by default. A `friend` function/class can access private members.
+   - C++ inheritance mode matters: with `public` inheritance, public stays public and protected stays protected; with `private` inheritance both become private in the child; private members of the base are never accessible.
+   - A top-level Java class can be only `public` or default (not private/protected).
+   - When overriding, you cannot reduce visibility (a public method cannot become protected in the child).
+   - `final` class: cannot be extended; `final` method: cannot be overridden; `final` variable: cannot be reassigned.
+   - Encapsulation = private data + public getters/setters. It gives data hiding.
+
+   </blockquote>
+   </details>
+
 ## Constructors & Destructors (8)
 
 1. **Which of the following is true regarding a constructor in Object Oriented Programming?** *[NPCBL Executive Trainee (Software) 2023 compact it 40 (ET: N/A)], [NPCBL (Software) 2023 nipu bhai mcq 297], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 912]*  
@@ -5913,7 +6179,7 @@
    </blockquote>
    </details>
 
-## Exception Handling (6)
+## Exception Handling (7)
 
 1. **The statements that allows you to define a block of code to be tested for exceptions while it is being executed.** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)], [BCC Assistant Programmer 11.11.2023 nipu bhai mcq 910]*  
    **Ans:** Try-catch
@@ -6148,6 +6414,61 @@
    - An exception that no `catch` matches makes the program call `terminate()`.
    - While searching for a handler, C++ destroys local objects automatically — this is called *stack unwinding*.
    - Any type can be thrown in C++: `int`, string, or a class object (usually derived from `std::exception`).
+
+   </blockquote>
+   </details>
+
+7. **In which block is the code that may throw an exception placed?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. try block  
+   B. throw block  
+   C. finally block  
+   D. catch block
+
+   answer: A — try block  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: A) try block.** You place the "risky" code, the code that might throw an exception, inside a `try` block, so that if something goes wrong the control can jump to a matching `catch` block instead of crashing the program.
+
+   An **exception** is an unusual event at run time that breaks the normal flow of a program, for example dividing by zero, opening a file that does not exist, or reading past the end of an array. **Exception handling** lets the program react to the problem in a controlled way. Oracle's Java tutorial says the first step in building an exception handler is to "enclose the code that might throw an exception within a try block". Think of `try` as "attempt this", `catch` as "plan B if it fails", and `finally` as "clean up no matter what".
+
+   ```java
+   try {
+       int x = 10 / 0;              // risky code
+   } catch (ArithmeticException e) {
+       System.out.println("Cannot divide by zero");
+   } finally {
+       System.out.println("Always runs");   // close files, release resources
+   }
+   ```
+
+   ![Flowchart: execute try block; if an exception occurs, run the matching catch block; either way, continue program execution](images/oop-exception-handling-try-catch-flow.webp)
+   *Notice that the catch block runs only when the try block throws an exception.*
+   *Image: GeeksforGeeks*
+
+   Why the other options are wrong:
+   - **B) throw block** – there is no "throw block". `throw` is a statement (keyword) used to raise an exception yourself, for example `throw new IllegalArgumentException();`.
+   - **C) finally block** – holds cleanup code (closing files, database connections). It runs whether or not an exception occurred. It is not where risky code goes.
+   - **D) catch block** – holds the code that *handles* the exception after it is thrown. It follows the try block.
+
+   **Remember for the exam**
+
+   | Keyword | Job |
+   |---|---|
+   | `try` | Encloses code that may throw an exception |
+   | `catch` | Handles a specific exception type |
+   | `finally` | Always executes (cleanup), except when the JVM exits, e.g. `System.exit()` |
+   | `throw` | Throws one exception object explicitly, used inside a method body |
+   | `throws` | Declares in a method signature which exceptions it may throw |
+
+   - A `try` must be followed by at least one `catch` or a `finally` (or be a try-with-resources).
+   - One try can have many catch blocks; put the more specific exception (child class) before the general one (`Exception`), otherwise compile error.
+   - Java 7 added multi-catch: `catch (IOException | SQLException e)` and try-with-resources: `try (FileReader f = new FileReader("a.txt"))`.
+   - Checked exceptions (`IOException`, `SQLException`) are checked at compile time and must be handled or declared. Unchecked exceptions (`ArithmeticException`, `NullPointerException`, `ArrayIndexOutOfBoundsException`) are subclasses of `RuntimeException`.
+   - Root class of all exceptions and errors in Java: `Throwable`. Its two children: `Exception` and `Error`.
+   - In C++ the same idea uses `try`, `catch` and `throw`; C++ has no `finally`.
 
    </blockquote>
    </details>

@@ -130,7 +130,7 @@
    </blockquote>
    </details>
 
-4. **Which sentence is incorrect?** *[CAAB Assistant Programmer 03-12-26]*  
+4. **Which sentence is incorrect?** *[CAAB Assistant programmer 04-12-26]*  
    ক) I feel unwell.  
    খ) I have a headache.  
    গ) Open page 50.  
@@ -144,25 +144,44 @@
 
    **Correct answer: (গ) Open page 50.** A page is not opened by itself; we open a **book** at a page. The natural English is *"Open your book at page 50"* or *"Turn to page 50."*
 
-   The other three sentences are normal, correct English:
+   **Why it is the incorrect sentence**
 
-   - **(ক) I feel unwell.** — *feel* is a linking verb and is followed by an adjective (*unwell, ill, tired*). Correct.
-   - **(খ) I have a headache.** — the standard way to talk about pain: *have a headache / a toothache / a cold / a fever*. Correct.
-   - **(ঘ) I wish I could fly.** — after *wish*, we use a past form for an unreal present wish: *I wish I could fly / I wish I were rich.* Correct.
+   The verb *open* needs a thing that can be opened: a door, a box, a book, a file. A page is only one sheet inside the book, so you do not "open a page". You open the **book**, and the page number tells *where* you open it. That place is shown with a preposition:
 
-   So the only incorrect sentence is (গ).
+   - *Open your book **at** page 50.* (common in British English)
+   - *Open your book **to** page 50.* (common in American English)
+   - *Turn **to** page 50.* (used when the books are already open)
+
+   A teacher may say "Page 50, please" in a busy classroom, but that is a short spoken form. As a full written sentence, *Open page 50* is incomplete and unnatural. The other three options are normal, correct English, so (গ) is the one the examiner wants.
+
+   **Why the other options are correct sentences**
+
+   - **(ক) I feel unwell.** *Feel* here is a **linking verb** (a verb that joins the subject to a word describing it, like *be, seem, look, become*). A linking verb is followed by an **adjective**, not an adverb: *feel unwell, feel ill, feel tired, feel happy*. *Unwell* is an adjective meaning "ill" (অসুস্থ). Correct.
+   - **(খ) I have a headache.** English uses *have* for most illnesses and pains: *have a headache / a toothache / a cold / a fever / a stomach ache*. Notice the article *a*. Correct.
+   - **(ঘ) I wish I could fly.** After *wish*, we use a **past form** to talk about an unreal wish in the present. Flying is impossible for a person, so the past modal *could* is used. Correct.
 
    **Remember for the exam**
 
-   - *Open the book **at** page 50* (British) / *Open the book **to** page 50* (American) / *Turn **to** page 50*.
-   - Pain with *have*: *I have a headache* (not "I am headache" / "My head is paining").
-   - *Feel* + adjective: *feel well, feel bad, feel sorry* (not *feel badly* for emotions).
-   - *wish* + past: *I wish I knew* (now); *I wish I had known* (past); *I wish you would stop* (complaint about the future).
+   | Wrong / unnatural | Correct |
+   |---|---|
+   | Open page 50. | Open your book at (to) page 50. / Turn to page 50. |
+   | I am headache. / My head is paining. | I have a headache. / My head hurts (aches). |
+   | I feel badly (about my health). | I feel bad / I feel unwell. |
+   | I wish I can fly. | I wish I could fly. |
+   | I wish I was there yesterday. | I wish I had been there yesterday. |
+
+   - *wish* + past simple = unreal **present**: *I wish I knew the answer* (I do not know it now).
+   - *wish* + past perfect = regret about the **past**: *I wish I had known* (I did not know then).
+   - *wish* + *would* = complaint or desire about another person's action: *I wish you would stop talking.*
+   - *wish* + *were* for all persons in formal English: *I wish I were rich.*
+   - Linking verbs + adjective: *look tired, seem happy, sound strange, taste sweet, smell bad, become famous.*
+   - Health with *have*: *have a cough, have a sore throat, have flu (have the flu), have a backache.*
+   - Common classroom English: *Turn to page 10*, *Open your books*, *Close your books*, *Look at the board*.
 
    </blockquote>
    </details>
 
-5. **Translate in English: “শোঁ শোঁ করে বাতাস বইছে।”** *[CAAB Assistant Programmer 03-12-26]*  
+5. **Translate in English: “শোঁ শোঁ করে বাতাস বইছে।”** *[CAAB Assistant programmer 04-12-26]*  
    ক) The wind is blowing.  
    খ) The wind is making sound.  
    গ) It is windy.  
@@ -174,31 +193,44 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) The wind is howling.** The Bengali sentence describes wind blowing with a loud, long, whistling-roaring sound. In English, the verb **howl** is used exactly for this: wind *howls* when it blows hard and makes a loud crying noise.
+   **Correct answer: (ঘ) The wind is howling.** The Bengali sentence describes wind blowing hard with a loud, long, whistling-roaring sound. In English, the verb **howl** is used exactly for this: wind *howls* when it blows hard and makes a long, loud noise.
 
-   *Howl* first means the long loud cry of a wolf or a dog. By extension it is used for strong wind: *The wind howled all night.* So "The wind is howling" carries both ideas of the question — the wind is blowing **and** it is making that special sound.
+   **Why it is right**
 
-   Why the other options are wrong:
+   The Bengali sentence has two ideas: the wind is **blowing** (বাতাস বইছে) and it is making a special **sound** (শোঁ শোঁ). The word *শোঁ শোঁ* is an **onomatopoeic** word (ধ্বন্যাত্মক শব্দ), that is, a word that copies a real sound. A good translation must keep both ideas.
 
-   - **(ক) The wind is blowing.** — correct English, but it loses the sound; it only says the wind is moving.
-   - **(খ) The wind is making sound.** — grammatically weak ("making a sound") and too general; it does not say what kind of sound.
-   - **(গ) It is windy.** — only describes the weather; no sound at all.
+   *Howl* first means the long, loud cry of a wolf or a dog. Dictionaries such as Oxford Learner's give a second meaning: (of the wind) to blow hard and make a long loud noise. Example: *The wind was howling around the house.* So "The wind is howling" carries both ideas of the question: the wind is moving strongly **and** it is making that loud sound. A one-word verb does the whole job, which is why it is the best translation.
 
-   **Remember for the exam** — sound words for wind and weather:
+   Note that *howl* is used for wind, not for rain. We say *the wind howled*, but *the rain pattered* or *the rain lashed against the window*.
 
-   | Verb | Meaning |
-   |---|---|
-   | howl | loud, long, crying sound of strong wind |
-   | whistle | high, thin sound |
-   | moan / sigh | low, sad sound of wind |
-   | rustle | soft sound of leaves in a breeze |
-   | roar | very loud, deep sound (storm, sea) |
-   | patter | light tapping of rain |
+   **Why the other options are wrong**
+
+   - **(ক) The wind is blowing.** Correct English, but it loses the sound. It only says the air is moving (বাতাস বইছে) and drops *শোঁ শোঁ*.
+   - **(খ) The wind is making sound.** Grammatically weak (it should be "making **a** sound") and too general. It does not say what kind of sound, and it loses the idea of blowing.
+   - **(গ) It is windy.** Only describes the weather (আজ বাতাস আছে). There is no sound and no action.
+
+   **Remember for the exam: sound words (verbs) in English**
+
+   | Verb | Sound of | Example |
+   |---|---|---|
+   | howl | strong wind; wolf, dog | The wind howled all night. |
+   | whistle | wind through a gap (high, thin) | The wind whistled through the window. |
+   | moan / sigh | wind (low, sad) | The wind moaned in the trees. |
+   | roar | storm, sea, lion, engine (very loud, deep) | The sea roared. |
+   | rustle | dry leaves, paper (soft) | Leaves rustled in the breeze. |
+   | patter | light rain, small feet | Rain pattered on the roof. |
+   | murmur | stream, low voices | The brook murmured. |
+   | rumble | thunder, heavy traffic | Thunder rumbled far away. |
+   | crackle | fire | The fire crackled. |
+   | clatter | dishes, hooves | Plates clattered in the kitchen. |
+
+   - Animal sounds often asked: dogs *bark*, wolves *howl*, lions *roar*, cats *mew*, horses *neigh*, cows *low / moo*, sheep *bleat*, snakes *hiss*, bees *hum / buzz*, owls *hoot*, ducks *quack*, frogs *croak*.
+   - Translation tip: when a Bengali sentence has a sound word (ঝমঝম, টাপুর টুপুর, শোঁ শোঁ, কলকল), look for an English verb that holds the sound inside it: *The rain is pouring down*, *The rain is pattering*, *The river is gurgling*.
 
    </blockquote>
    </details>
 
-6. **Which one is the correct transformation: “Move and die” (Simple)?** *[CAAB Assistant Programmer 03-12-26]*  
+6. **Which one is the correct transformation: “Move and die” (Simple)?** *[CAAB Assistant programmer 04-12-26]*  
    ক) If you move, you will die.  
    খ) By moving you will die.  
    গ) Without moving you will die.  
@@ -212,7 +244,15 @@
 
    **Correct answer: (খ) By moving you will die.** *Move and die* means "if you move, you will die". A **simple sentence** has only one finite verb (one clause), so the conditional idea must be put into a phrase: **By + verb-ing**.
 
-   A sentence of the form *Imperative + and + verb* hides a condition. Grammar books turn it into the three sentence types like this:
+   **Why it is right**
+
+   First, three terms:
+
+   - A **finite verb** is a verb that shows tense and has a subject: *will die, moves, went*. Forms like *moving* (gerund) or *to move* (infinitive) are **non-finite**.
+   - A **simple sentence** has one clause, so only one finite verb.
+   - A **compound sentence** has two independent clauses joined by *and, or, but, so*. A **complex sentence** has one main clause plus a dependent clause (with *if, when, because, unless*...).
+
+   *Move and die* is a short form of *Move, and you will die*. It looks like an order, but it really hides a **condition**: the first part is the "if" part and the second part is the result. Grammar books turn it into the three sentence types like this:
 
    | Type | Sentence | Clauses |
    |---|---|---|
@@ -220,19 +260,27 @@
    | Complex | If you move, you will die. | one main + one *if*-clause |
    | Simple | By moving you will die. | one clause; *by moving* is a phrase |
 
-   In *By moving you will die* there is only one finite verb (*will die*). *Moving* is a gerund, not a finite verb, so the sentence is simple.
+   In *By moving you will die* there is only one finite verb (*will die*). *Moving* is a gerund after the preposition *by*, not a finite verb, so the sentence is simple. The meaning stays the same: the action of moving will cause your death.
 
-   Why the other options are wrong:
+   **Why the other options are wrong**
 
-   - **(ক) If you move, you will die.** — correct meaning, but it has two clauses, so it is **complex**, not simple.
-   - **(গ) Without moving you will die.** — means "if you do not move, you will die"; the opposite meaning.
-   - **(ঘ) If you do not move, you will die.** — also the opposite meaning, and complex.
+   - **(ক) If you move, you will die.** Correct meaning, but it has two clauses (*if you move* + *you will die*), so it is **complex**, not simple.
+   - **(গ) Without moving you will die.** This means "if you do not move, you will die". It is the opposite meaning. It is the simple form of *Move or you will die*.
+   - **(ঘ) If you do not move, you will die.** Also the opposite meaning, and it is complex.
 
    **Remember for the exam**
 
-   - Imperative + *and* → Simple: *By + V-ing*. *Work hard and you will succeed* → *By working hard you will succeed.*
-   - Imperative + *or* → Simple: *Without + V-ing* / *In case of not ...*. *Work hard or you will fail* → *Without working hard you will fail.*
-   - Complex form of both uses *If* / *Unless*: *Unless you work hard, you will fail.*
+   | Given (compound) | Simple | Complex |
+   |---|---|---|
+   | Work hard and you will succeed. | By working hard you will succeed. | If you work hard, you will succeed. |
+   | Work hard or you will fail. | Without working hard you will fail. | Unless you work hard, you will fail. / If you do not work hard, you will fail. |
+   | Speak the truth and you will be trusted. | By speaking the truth you will be trusted. | If you speak the truth, you will be trusted. |
+   | Hurry up or you will miss the train. | Without hurrying up you will miss the train. | Unless you hurry up, you will miss the train. |
+
+   - Imperative + **and** → Simple with **By + V-ing**.
+   - Imperative + **or / otherwise** → Simple with **Without + V-ing** (or *In case of not ...*).
+   - Complex form: *and* → **If**; *or* → **Unless** / **If ... not**. Never use *not* after *unless* (*Unless you do not work* is wrong).
+   - Other simple-sentence tools: participle (*Seeing the police, the thief ran away*), infinitive (*He works hard to pass*), *in spite of + noun* (for *though*), *because of + noun* (for *because*), *too ... to* (for *so ... that ... not*).
 
    </blockquote>
    </details>
@@ -1509,7 +1557,7 @@
    </blockquote>
    </details>
 
-4. **He turned ______ my proposal.** *[CAAB Assistant Programmer 03-12-26]*  
+4. **He turned ______ my proposal.** *[CAAB Assistant programmer 04-12-26]*  
    ক) down  
    খ) up  
    গ) into  
@@ -1521,31 +1569,50 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: down.** "Turn down" is a phrasal verb that means *to reject or refuse* an offer, request or proposal, so "He turned down my proposal" means he said no to it.
+   **Correct answer: (ক) down.** "Turn down" is a phrasal verb that means *to reject or refuse* an offer, request or proposal, so "He turned down my proposal" means he said no to it (প্রত্যাখ্যান করল).
 
-   A *phrasal verb* is a verb plus a small word (a particle such as *down*, *up*, *off*) that together have a new meaning. You cannot guess the meaning from the two words separately; you have to learn it. "Turn down" has two common meanings: to reject something, and to lower the volume or heat ("turn down the TV").
+   **Why it is right**
+
+   A **phrasal verb** is a verb plus a small word (a **particle** such as *down, up, off, out, over*) that together have a new meaning. You cannot guess the meaning from the two words separately; you have to learn it.
+
+   "Turn down" has two common meanings:
+
+   - to **reject** an offer, a request, a proposal or a person: *She was offered the job but turned it down.* Oxford Learner's gives the example *He asked her to marry him but she turned him down.*
+   - to **lower** the volume, heat or light of a machine: *Please turn the TV down.*
+
+   *Turn down* is **separable**: the object can go between the verb and the particle (*turned my proposal down*) or after it (*turned down my proposal*). When the object is a pronoun, it must go in the middle: *turned it down*, never *turned down it*.
 
    **Why the other options are wrong**
 
-   - **up**: "turn up" means to arrive or appear ("He turned up late"), or to raise the volume. It does not mean reject.
-   - **into**: "turn into" means to change or become something ("Water turns into ice").
-   - **by**: "turn by" is not a phrasal verb in English.
+   - **(খ) up**: "turn up" means to arrive or appear (*He turned up late*), to be found (*My lost key turned up*), or to raise the volume. It does not mean reject.
+   - **(গ) into**: "turn into" means to change or become something (*Water turns into ice*).
+   - **(ঘ) by**: "turn by" is not a phrasal verb in English.
 
-   **Remember for the exam**
+   **Remember for the exam: phrasal verbs with *turn***
 
    | Phrasal verb | Meaning | Example |
    |---|---|---|
-   | turn down | reject; lower | turned down the offer |
-   | turn up | appear, arrive; raise | He turned up at 9. |
-   | turn out | prove to be | It turned out true. |
+   | turn down | reject; lower (volume/heat) | turned down the offer |
+   | turn up | appear, arrive; raise (volume) | He turned up at 9. |
+   | turn out | prove to be; produce; switch off | It turned out true. |
    | turn into | change into | turned into a frog |
    | turn off / on | stop / start a device | turn off the light |
-   | turn over | hand over; flip | turned over the thief |
+   | turn over | hand over (to police); flip | turned over the thief to the police |
+   | turn away | refuse to let someone in | They were turned away at the gate. |
+   | turn back | return; go back | We turned back because of the rain. |
+   | turn to | go to someone for help | She turned to her father for advice. |
+   | turn in | go to bed; hand in | I turned in early. / Turn in your papers. |
+
+   **Other "reject" phrasal verbs and words**
+
+   - *turn down, refuse, decline, reject, rebuff, spurn* = say no.
+   - *give up* = stop doing something; *put off* = postpone; *call off* = cancel; *put up with* = tolerate; *look down on* = despise; *bring up* = raise a child or mention a topic.
+   - Antonyms of *turn down* (reject): *accept, take up, agree to, approve*.
 
    </blockquote>
    </details>
 
-5. **Choose the correct preposition: “He lives ______ honest means.”** *[CAAB Assistant Programmer 03-12-26]*  
+5. **Choose the correct preposition: “He lives ______ honest means.”** *[CAAB Assistant programmer 04-12-26]*  
    ক) on  
    খ) within  
    গ) for  
@@ -1557,25 +1624,43 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: by.** "Live by" something means to get your living *by means of* it, so "He lives by honest means" means he earns his living in an honest way.
+   **Correct answer: (ঘ) by.** "Live by" something means to get your living *by means of* it, so "He lives by honest means" means he earns his living in an honest way (সৎ উপায়ে জীবিকা নির্বাহ করে).
 
-   The preposition *by* often shows the **means or method** of doing something ("travel by bus", "pay by card"). With *live*, it shows how a person supports their life: "Man shall not live by bread alone." "Live by" can also mean to follow a rule or principle in daily life ("She lives by her principles").
+   **Why it is right**
+
+   The preposition *by* often shows the **means or method** of doing something: *travel by bus*, *pay by card*, *send by post*, *earn by teaching*. With *live*, it shows *how* a person supports their life. Merriam-Webster gives a sense of *live by* as "to survive by doing something", and the old saying is *Man shall not live by bread alone.* The well-known idiom *live by one's wits* (survive by being clever rather than by a steady job) uses the same pattern.
+
+   "Live by" has a second common meaning: to follow a rule or principle in daily life. *She lives by her principles.* *He lives by the rule "never tell a lie".* Both meanings fit the idea of *by* = "through, by means of".
+
+   So *honest means* is the **method** of living, and *by* is the preposition for a method.
 
    **Why the other options are wrong**
 
-   - **on**: "live on" names the food or money you survive on ("live on rice", "live on a small salary"), not the *method*. "Live on honest means" is not the idiom.
-   - **within**: "live within one's means" means to spend no more than you earn — a different idea, and it needs *one's means*, not *honest means*.
-   - **for**: "live for" names your purpose ("He lives for music").
+   - **(ক) on**: "live on" names the food or money you survive on (*live on rice*, *live on a small salary*, *live on a pension*). It names the *supply*, not the *method*. "Live on honest means" is not the idiom.
+   - **(খ) within**: "live within one's means" means to spend no more than you earn. It is a different idea, and it needs *one's means* (*his means, her means*), not *honest means*. Its opposite is *live beyond one's means*.
+   - **(গ) for**: "live for" names your purpose or what you care about most (*He lives for music*, *She lives for her children*).
 
    **Remember for the exam**
 
-   | Phrase | Meaning |
-   |---|---|
-   | live by | earn a living by a method; follow a rule |
-   | live on | survive on food or money |
-   | live within one's means | spend no more than you earn |
-   | live up to | reach an expected standard |
-   | live for | have something as one's purpose |
+   | Phrase | Meaning | Example |
+   |---|---|---|
+   | live by | earn a living by a method; follow a rule | He lives by fishing. |
+   | live on | survive on food or money | They live on rice and fish. |
+   | live within one's means | spend no more than you earn | Wise people live within their means. |
+   | live beyond one's means | spend more than you earn | He is in debt because he lives beyond his means. |
+   | live up to | reach an expected standard | He lived up to his father's name. |
+   | live for | have something as one's purpose | She lives for her work. |
+   | live off | get money or food from someone/something | He lives off his parents. |
+   | live through | survive a hard time | They lived through the war. |
+   | live with | accept something unpleasant; share a home | You must learn to live with it. |
+
+   **More *by* for means and method**
+
+   - *by hook or by crook* = by any means, fair or unfair.
+   - *by heart* = from memory; *by chance / by accident* = not planned; *by mistake* = in error.
+   - *by fair means or foul* = by any method, honest or dishonest.
+   - *by means of* = with the help of: *He climbed by means of a rope.*
+   - But: *on foot* (not *by foot*), *in my car* (not *by my car*).
 
    </blockquote>
    </details>
@@ -4889,7 +4974,7 @@
 
 ### Parts of Speech & Sentence Elements (24)
 
-1. **“Children have no respect for their elders nowadays.” Here “elders” is used as a/an–** *[CAAB Assistant Programmer 03-12-26]*  
+1. **“Children have no respect for their elders nowadays.” Here “elders” is used as a/an–** *[CAAB Assistant programmer 04-12-26]*  
    ক) verb  
    খ) noun  
    গ) pronoun  
@@ -4903,21 +4988,45 @@
 
    **Correct answer: (খ) noun.** In this sentence *elders* means "people who are older than us", and it is the object of the preposition *for*, so it works as a **noun**.
 
-   A **noun** is a word that names a person, place, thing or idea. The word *elder* can be an adjective (*my elder brother*), but here it has the plural ending *-s* and comes after the possessive *their*. Only nouns take a plural *-s* and stand after *their* like this. The phrase *respect for their elders* means respect for older people, so *elders* names people.
+   **Why it is right**
 
-   **Why the other options are wrong:**
+   A **noun** is a word that names a person, place, thing or idea. The word *elder* can be an adjective (*my elder brother*), but in this sentence three clues show it is a noun:
 
-   - **(ক) verb** — *elders* shows no action; the verb of the sentence is *have*.
-   - **(গ) pronoun** — a pronoun stands in place of a noun (*he, they, them*); *elders* is a naming word itself.
-   - **(ঘ) adjective** — an adjective describes a noun (*elder sister*); here there is no noun after *elders* for it to describe.
+   - It has the **plural ending -s**. Adjectives in English never take a plural *-s* (we say *good boys*, not *goods boys*).
+   - It comes after the **possessive** *their*. A possessive (*my, your, their*) is followed by a noun: *their house, their elders*.
+   - It is the **object of the preposition** *for*. The object of a preposition is always a noun or a pronoun: *respect for teachers*, *respect for them*, *respect for their elders*.
 
-   **Remember for the exam:**
+   The meaning also helps: *respect for their elders* = respect for older people. *Elders* names people, so it is a noun. Dictionaries list this exact use: *elders* (usually plural, with a possessive) = people older than oneself, as in *Respect your elders.*
 
-   - *elder* (adj.) is used only before a noun and only for family members: *my elder son*. It is never used with *than*.
-   - *older* (adj.) is the normal comparative: *He is older than me.*
-   - *elders* (noun) = older people or senior members of a group: *the village elders*.
-   - *eldest / oldest* are the superlatives: *my eldest daughter*.
-   - The same word can be different parts of speech — always check its job in the sentence.
+   **Why the other options are wrong**
+
+   - **(ক) verb**: *elders* shows no action or state. The verb of the sentence is *have*.
+   - **(গ) pronoun**: a pronoun stands in place of a noun (*he, they, them, their*). *Their* in this sentence is the pronoun (possessive); *elders* is the naming word itself.
+   - **(ঘ) adjective**: an adjective describes a noun (*elder sister*). Here there is no noun after *elders* for it to describe, and adjectives cannot take *-s*.
+
+   **Remember for the exam: elder vs older**
+
+   | Word | Part of speech | Use | Example |
+   |---|---|---|---|
+   | elder | adjective | only before a noun, mostly for family | my elder son |
+   | older | adjective | normal comparative, can take *than* | He is older than me. |
+   | elder(s) | noun | older people; senior members of a group | the village elders, respect your elders |
+   | eldest | adjective | superlative, family members | my eldest daughter |
+   | oldest | adjective | normal superlative | the oldest building in Dhaka |
+
+   - *Elder* is never followed by *than*: *He is elder than me* is wrong; *He is older than me* is right.
+   - *Elder* is not used after *be*: *My brother is elder* is wrong; *My brother is older* is right.
+   - *Elder statesman* = an old, respected politician whose advice is valued.
+
+   **Same word, different parts of speech**
+
+   Always check the word's **job** in the sentence, not its look:
+
+   - *Light* : *Switch on the **light*** (noun) / *a **light** bag* (adjective) / ***Light** the lamp* (verb).
+   - *Fast* : *He runs **fast*** (adverb) / *a **fast** train* (adjective) / *Muslims **fast** in Ramadan* (verb) / *a long **fast*** (noun).
+   - *Down* : *Come **down*** (adverb) / ***down** the hill* (preposition) / *to **down** a plane* (verb).
+   - *The* + adjective = plural noun for a group: *the poor, the rich, the old, the young, the elderly.* *The rich should help the poor.*
+   - *Round* can be noun, adjective, verb, adverb and preposition.
 
    </blockquote>
    </details>
@@ -5728,7 +5837,7 @@
 
 ### Active & Passive Voice (16)
 
-1. **“We shall be taking tea” বাক্যটির passive form হবে–** *[CAAB Assistant Programmer 03-12-26]*  
+1. **“We shall be taking tea” বাক্যটির passive form হবে–** *[CAAB Assistant programmer 04-12-26]*  
    ক) Tea shall have been taken by us.  
    খ) Tea should be taken by us.  
    গ) Tea will be being taken by us.  
@@ -5744,28 +5853,41 @@
 
    **Step by step**
 
-   - Step 1: The object *tea* becomes the new subject.
-   - Step 2: The verb *shall be taking* becomes *shall/will be being taken* (add *being*, change *taking* to the past participle *taken*).
-   - Step 3: The old subject *we* becomes the agent *by us*.
+   - Step 1: Find the tense. *Shall be taking* = shall + be + verb-ing, so it is **future continuous** (an action that will be in progress at a future time).
+   - Step 2: The object *tea* becomes the new subject.
+   - Step 3: The verb *shall be taking* becomes *shall/will be being taken*. Add *being* (the sign of a continuous passive), and change *taking* to the **past participle** (V3) *taken*.
+   - Step 4: The old subject *we* becomes the agent *by us* (subjective *we* → objective *us*).
 
-   Strictly, the auxiliary *shall* would be kept (*Tea shall be being taken by us*), but no option has that, and (গ) is the only option in the future continuous passive form. Modern grammar books also note that this passive is very rare in real English and is usually avoided; exam keys still use the pattern.
+   Strictly, the auxiliary *shall* would be kept (*Tea shall be being taken by us*), but no option has that, and (গ) is the only option in the future continuous passive form. In modern English *will* is used for all persons, so many exam keys write *will*. The exam-prep site Satt Academy, which lists this CAAB question, gives the same answer, *Tea will be being taken by us*.
+
+   Modern grammar sources also note that this passive is very rare in real English. The British Council's LearnEnglish team says the passive of *will be pulling* is *will be being pulled*, but it is seldom used because it is so long; people usually keep the active voice. Exam keys still use the pattern.
 
    **Why the other options are wrong**
 
-   - (ক) shall have been taken — this is the *future perfect* passive (from *We shall have taken tea*), a different tense.
-   - (খ) should be taken — a modal passive; it changes the meaning to duty or advice.
-   - (ঘ) should be being taken — *should* changes the tense and meaning.
+   - **(ক) Tea shall have been taken by us.** This is the *future perfect* passive (from *We shall have taken tea*), a different tense.
+   - **(খ) Tea should be taken by us.** A modal passive with *should*; it changes the meaning to duty or advice ("we ought to take tea"), and it loses the continuous idea.
+   - **(ঘ) Tea should be being taken by us.** *Should* changes the tense and the meaning; the active sentence has *shall*, not *should*.
 
-   **Remember for the exam**
+   **Remember for the exam: passive forms by tense**
 
    | Tense | Active | Passive |
    |---|---|---|
+   | Present simple | takes | is taken |
    | Present continuous | is taking | is being taken |
+   | Present perfect | has taken | has been taken |
+   | Past simple | took | was taken |
    | Past continuous | was taking | was being taken |
+   | Past perfect | had taken | had been taken |
    | Future simple | will take | will be taken |
    | Future continuous | will be taking | will be being taken (rare) |
    | Future perfect | will have taken | will have been taken |
    | Perfect continuous tenses | has/had/will have been taking | normally no passive |
+
+   - Continuous passive sign: **being**. Perfect passive sign: **been**.
+   - Pronoun change for the agent: *I → me, we → us, you → you, he → him, she → her, they → them*.
+   - Modal passive: modal + *be* + V3: *can be done, must be done, should be taken*.
+   - Imperative passive: *Shut the door* → *Let the door be shut*. *Do it* → *Let it be done*.
+   - Intransitive verbs (no object), like *sleep, go, die*, have no passive.
 
    </blockquote>
    </details>
@@ -6367,7 +6489,7 @@
 
 ### Number, Plural & Gender (15)
 
-1. **Identify the correct plural form.** *[CAAB Assistant Programmer 03-12-26]*  
+1. **Identify the correct plural form.** *[CAAB Assistant programmer 04-12-26]*  
    ক) Phenomenous  
    খ) Phenomenones  
    গ) Phenomenon  
@@ -6381,15 +6503,21 @@
 
    **Correct answer: (ঘ) Phenomena.** *Phenomenon* is a Greek word, and Greek nouns ending in *-on* form the plural with *-a*: one *phenomenon*, many *phenomena*.
 
-   A *phenomenon* is a fact or event that can be observed (for example, a rainbow is a natural phenomenon). English kept the classical Greek plural for this word, just like *criterion → criteria*. The form *phenomenons* exists only as a rare, non-standard plural.
+   **Why it is right**
+
+   A *phenomenon* is a fact or event that can be observed, especially one that is unusual or interesting. For example, a rainbow is a natural phenomenon, and an eclipse is an astronomical phenomenon. The word came into English through Late Latin *phaenomenon* from Greek *phainomenon*, "thing appearing to view", from *phainein* "to show".
+
+   English kept the classical Greek plural for this word, just like *criterion → criteria*. Wiktionary records *phenomenons* as a rare Anglicised plural that most usage guides reject ("proscribed"). So in an exam, the only safe plural is *phenomena*.
+
+   A common mistake is to use *phenomena* as a singular: *This phenomena is strange* is wrong; say *This phenomenon is strange* or *These phenomena are strange.*
 
    **Why the other options are wrong**
 
-   - (ক) Phenomenous — not an English word; *-ous* makes adjectives (*famous*).
-   - (খ) Phenomenones — not a real plural form.
-   - (গ) Phenomenon — this is the singular, not the plural.
+   - **(ক) Phenomenous**: not an English word. The ending *-ous* makes adjectives (*famous, dangerous*).
+   - **(খ) Phenomenones**: not a real plural form; it mixes the Greek word with a wrong *-es*.
+   - **(গ) Phenomenon**: this is the singular, not the plural.
 
-   **Remember for the exam**
+   **Remember for the exam: foreign (classical) plurals**
 
    | Singular | Plural | Pattern |
    |---|---|---|
@@ -6397,16 +6525,31 @@
    | criterion | criteria | Greek -on → -a |
    | datum | data | Latin -um → -a |
    | medium | media | Latin -um → -a |
+   | memorandum | memoranda | Latin -um → -a |
    | ovum | ova | Latin -um → -a |
    | bacterium | bacteria | Latin -um → -a |
    | curriculum | curricula | Latin -um → -a |
+   | stratum | strata | Latin -um → -a |
    | radius | radii | Latin -us → -i |
    | fungus | fungi | Latin -us → -i |
+   | alumnus | alumni | Latin -us → -i |
+   | stimulus | stimuli | Latin -us → -i |
+   | nucleus | nuclei | Latin -us → -i |
    | formula | formulae / formulas | Latin -a → -ae |
+   | larva | larvae | Latin -a → -ae |
    | analysis | analyses | Greek -is → -es |
    | crisis | crises | Greek -is → -es |
+   | thesis | theses | Greek -is → -es |
+   | hypothesis | hypotheses | Greek -is → -es |
+   | oasis | oases | Greek -is → -es |
    | index | indices / indexes | Latin -ex → -ices |
    | appendix | appendices / appendixes | Latin -ix → -ices |
+   | matrix | matrices | Latin -ix → -ices |
+
+   - Words with no change: *sheep, deer, swine, series, species* (same in singular and plural).
+   - Plural-looking but singular: *news, mathematics, physics, economics*. *The news is good.*
+   - Always plural: *scissors, trousers, spectacles, cattle, police*. *The police are coming.*
+   - Compound nouns: *mother-in-law → mothers-in-law*, *passer-by → passers-by*, *commander-in-chief → commanders-in-chief*.
 
    </blockquote>
    </details>
@@ -7603,7 +7746,7 @@
    </blockquote>
    </details>
 
-5. **Which is the correct indirect speech? The man said, “No, I refused to confer guilt.”** *[CAAB Assistant Programmer 03-12-26]*  
+5. **Which is the correct indirect speech? The man said, “No, I refused to confer guilt.”** *[CAAB Assistant programmer 04-12-26]*  
    ক) The man emphatically refused to confer guilt.  
    খ) The man was stubborn enough to confer.  
    গ) The man refused to confers his guilt.  
@@ -7617,17 +7760,39 @@
 
    **Correct answer: (ক) The man emphatically refused to confer guilt.** It is the only option that is grammatical and keeps the meaning of the direct speech.
 
-   In indirect (reported) speech, short words like **Yes** and **No** are not copied. Instead, their meaning is expressed through the reporting verb or an adverb. Here *No* adds strong denial to *I refused*, so it is reported with the adverb **emphatically** (forcefully). The reporting verb *said* plus the speaker's own verb *refused* combine into one clause: *The man emphatically refused to confer guilt.* After *to*, the verb stays in its base form (*to confer*).
+   **Why it is right**
+
+   **Direct speech** gives the speaker's exact words inside quotation marks. **Indirect (reported) speech** gives the same idea in the reporter's words, without quotation marks.
+
+   In indirect speech, short words like **Yes** and **No** are not copied. Instead, their meaning is expressed through the reporting verb or an adverb. Here *No* adds strong denial to *I refused*, so it is reported with the adverb **emphatically** (forcefully, জোর দিয়ে). The reporting verb *said* plus the speaker's own verb *refused* combine into one clause: *The man emphatically refused to confer guilt.* After *to*, the verb stays in its base form (*to confer*).
+
+   A fully "rule-by-rule" version would be *The man said that he had refused to confer guilt*, with *I → he* and past simple → past perfect. That option is not given, and exam keys accept the shorter form in (ক), where *refused* itself acts as the reporting verb.
+
+   A note on wording: *confer* normally means "to give" (an honour, a degree, a right): *The university conferred a degree on him.* "Confer guilt" is an unusual phrase; the setter probably had in mind *confess guilt* (admit that one is guilty). This does not change the answer, because (ক) is still the only correct reported form of the given sentence.
 
    **Why the other options are wrong**
-   - (খ) *was stubborn enough to confer* changes the meaning (it says he did confer) and drops *guilt*.
-   - (গ) *to confers* is wrong: after *to* we use the base form, *to confer*.
-   - (ঘ) *did not confers* is wrong: after *did* we use the base form, *did not confer*. *Told that* also needs an object (*told me that*).
+
+   - **(খ) The man was stubborn enough to confer.** Changes the meaning (it says he *did* confer) and drops *guilt* and the refusal.
+   - **(গ) The man refused to confers his guilt.** *To confers* is wrong: after *to* we use the base form, *to confer*.
+   - **(ঘ) The man told that he did not confers guilt.** *Did not confers* is wrong: after *did* we use the base form, *did not confer*. *Told that* also needs a listener as object (*told me that*); without an object we use *said that*.
 
    **Remember for the exam**
-   - *Yes* is reported as *replied in the affirmative* or *agreed*; *No* as *replied in the negative*, *refused* or *denied*.
+
+   | Direct | Indirect |
+   |---|---|
+   | He said, "Yes, I will go." | He replied in the affirmative and said that he would go. / He agreed to go. |
+   | She said, "No, I won't help." | She replied in the negative. / She refused to help. |
+   | He said, "No, I did not steal it." | He denied stealing it. / He denied that he had stolen it. |
+   | He said, "Alas! I am ruined." | He exclaimed with sorrow that he was ruined. |
+   | She said, "Thank you." | She thanked me. |
+   | He said, "Good morning, sir." | He wished me good morning respectfully. |
+
+   - *Yes* → *replied in the affirmative* / *agreed*; *No* → *replied in the negative* / *refused* / *denied*. The British Council notes these "affirmative / negative" phrases are correct but formal.
    - Infinitive and do-support always take the base verb: *to go*, *did not go* (never *to goes*, *did not goes*).
-   - Adverbs like *emphatically, angrily, politely* can carry the tone of the direct speech.
+   - *Say* vs *tell*: *said that* (no object) but *told me that* (object needed). *Said to me* → *told me*.
+   - Adverbs like *emphatically, angrily, politely, sadly* can carry the tone of the direct speech.
+   - Tense back-shift after a past reporting verb: *am/is → was*, *will → would*, *can → could*, past simple → past perfect.
+   - Pronoun change follows the reporter: *I → he/she*, *my → his/her*, *we → they*.
 
    </blockquote>
    </details>
@@ -7830,7 +7995,7 @@
 
 ### Word Formation (Noun, Verb & Adjective Derivatives) (9)
 
-1. **Which of the following words has been formed with a prefix?** *[CAAB Assistant Programmer 03-12-26]*  
+1. **Which of the following words has been formed with a prefix?** *[CAAB Assistant programmer 04-12-26]*  
    ক) Amoral  
    খ) Authentic  
    গ) Amnesia  
@@ -7844,25 +8009,45 @@
 
    **Correct answer: (ক) Amoral.** *Amoral* is made of the prefix **a-** (meaning "not" or "without") + the word **moral**, so it means "not concerned with right or wrong".
 
-   A **prefix** is a small part added to the *front* of a word to change its meaning, like *un-* in *unhappy* or *re-* in *rewrite*. To test for a prefix, remove it and see if a real English word is left. From *amoral* we get *moral* — a real word. So *amoral* is clearly formed with a prefix.
+   **Why it is right**
 
-   **Why the other options are wrong:**
-   - **Authentic** — came into English as one whole word from Greek *authentikos*. Removing "a" leaves "uthentic", which is not a word.
-   - **Amnesia** — the "a-" was added in ancient Greek (*a-* + *mnesis*, memory), not in English. In English, "mnesia" is not a word on its own, so it is not an English prefix formation.
-   - **Aspersions** — from Latin *aspersio* (sprinkling). "Spersion" is not a word.
+   A **prefix** is a small part added to the *front* of a word to change its meaning, like *un-* in *unhappy* or *re-* in *rewrite*. A **suffix** is added to the *end* (*-ness* in *kindness*). The word the prefix joins is called the **root** or **base**.
 
-   **Remember for the exam:**
+   To test for a prefix, remove it and see if a real English word is left. From *amoral* we get *moral*, a real word. Wiktionary analyses *amoral* as *a-* ("not") + *moral*; the prefix comes from Greek *a-* (the "alpha privative", which means "not, without"). So *amoral* is clearly formed with a prefix inside English.
 
-   | Prefix | Meaning | Example |
+   *Amoral* describes a person or act that does not care about morality at all: *a cold, amoral businessman*. Compare *immoral*, which means knowingly doing what is wrong.
+
+   **Why the other options are wrong**
+
+   - **(খ) Authentic**: came into English as one whole word from Greek *authentikos* (genuine) through Latin and Old French. Removing "a" leaves "uthentic", which is not a word.
+   - **(গ) Amnesia**: the "a-" was added in ancient Greek (*a-* "not" + *mnesis* "memory", so "forgetfulness"), not in English. In English, "mnesia" is not a word on its own, so it is not an English prefix formation.
+   - **(ঘ) Aspersions**: from Latin *aspersio* (sprinkling). "Spersion" is not a word. Today *cast aspersions on someone* means to attack their good name.
+
+   **Remember for the exam: negative prefixes**
+
+   | Prefix | Meaning | Examples |
    |---|---|---|
-   | a- / an- | not, without | amoral, atypical, anarchy |
-   | im- / in- | not | immoral, incorrect |
-   | un- | not | unfair |
-   | dis- | opposite / not | dishonest |
-   | mis- | wrongly | misuse |
-   | non- | not | non-violent |
+   | a- / an- | not, without | amoral, atypical, asymmetric, apolitical, anarchy, anonymous |
+   | in- | not | incorrect, inactive, indirect |
+   | im- (before b, m, p) | not | immoral, impossible, imbalance |
+   | il- (before l) | not | illegal, illiterate, illogical |
+   | ir- (before r) | not | irregular, irresponsible, irrelevant |
+   | un- | not | unfair, unhappy, unable |
+   | dis- | opposite / not | dishonest, disagree, dislike |
+   | mis- | wrongly | misuse, misunderstand, misprint |
+   | non- | not | non-violent, non-stop |
+   | anti- | against | antibiotic, antisocial |
+   | de- | remove, reverse | deforest, decode |
 
-   - *Amoral* = without morals (does not care about right/wrong); *immoral* = knowingly wrong. Exams often ask this difference.
+   **Amoral vs immoral (very common in exams)**
+
+   - *Amoral* = without any sense of morals; does not care about right or wrong.
+   - *Immoral* = against accepted morals; knowingly wrong.
+   - *Unmoral / non-moral* = outside the area of morals (a machine is non-moral).
+
+   **Other useful prefixes**
+
+   - *pre-* (before): *preview*; *post-* (after): *postwar*; *re-* (again): *rewrite*; *over-* (too much): *overload*; *sub-* (under): *subway*; *inter-* (between): *international*; *trans-* (across): *transport*; *mono-* (one): *monologue*; *bi-* (two): *bicycle*; *auto-* (self): *autobiography*.
 
    </blockquote>
    </details>
@@ -8380,7 +8565,7 @@
    </blockquote>
    </details>
 
-7. **The word “obligatory” means–** *[CAAB Assistant Programmer 03-12-26]*  
+7. **The word “obligatory” means–** *[CAAB Assistant programmer 04-12-26]*  
    ক) preference  
    খ) mandatory  
    গ) optional  
@@ -8392,27 +8577,52 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) mandatory.** *Obligatory* means something you **must** do because a rule or law requires it, so its synonym is *mandatory*.
+   **Correct answer: (খ) mandatory.** *Obligatory* means something you **must** do because a rule or law requires it, so its synonym is *mandatory* (বাধ্যতামূলক).
 
-   A **synonym** is a word with the same or nearly the same meaning. *Obligatory* comes from *obligation* (a duty). Example: *Wearing a seat belt is obligatory* = *Wearing a seat belt is mandatory.* Other synonyms: *compulsory, required, binding*.
+   **Why it is right**
 
-   **Why the other options are wrong:**
-   - **preference** — a noun meaning "liking one thing more than another".
-   - **optional** — the *opposite* (antonym): you can choose to do it or not.
-   - **choiceable** — not a standard English word.
+   A **synonym** is a word with the same or nearly the same meaning. *Obligatory* comes from *obligation* (a duty). Its root is Latin *obligare*, "to bind" (*ob-* + *ligare*, "to tie"), so something obligatory "ties" you: you have no choice. Wiktionary defines it as "binding; mandatory" and gives *optional* as its antonym.
 
-   **Remember for the exam:**
+   *Mandatory* comes from *mandate* (an official order). Both words describe a rule that cannot be ignored.
+
+   - *Wearing a seat belt is obligatory* = *Wearing a seat belt is mandatory.*
+   - *Attendance at the meeting is obligatory for all staff.*
+   - *Voting is mandatory in some countries.*
+
+   Other synonyms: *compulsory, required, binding, necessary, requisite, imperative*.
+
+   A second, informal meaning: *obligatory* can describe something that always happens because people expect it, as in *the obligatory photo with the minister*. This still carries the idea of "must happen".
+
+   **Why the other options are wrong**
+
+   - **(ক) preference**: a noun meaning "liking one thing more than another". It is not even an adjective, and the idea is free choice, not duty.
+   - **(গ) optional**: the *opposite* (antonym). It means you can choose to do it or not.
+   - **(ঘ) choiceable**: not a standard English word. (The adjective for "able to be chosen" is *selectable* or *eligible*, depending on the meaning.)
+
+   **Remember for the exam**
 
    | Word | Synonyms | Antonyms |
    |---|---|---|
    | obligatory | mandatory, compulsory, required, binding | optional, voluntary |
    | mandatory | obligatory, compulsory | optional, discretionary |
+   | compulsory | obligatory, mandatory | optional, elective |
    | voluntary | optional, willing | compulsory, forced |
+   | optional | voluntary, elective | obligatory, compulsory |
+   | imperative | essential, vital, urgent | unimportant, trivial |
+   | indispensable | essential, vital | dispensable, unnecessary |
+
+   **Related words often confused**
+
+   - *Obligatory* (must be done) vs *obliging* (willing to help): *an obliging neighbour*.
+   - *Oblige* (verb): *be obliged to do* = be forced to; *I am much obliged* = thank you very much.
+   - *Mandate* (noun) = an official order, or the authority given to a government by voters.
+   - *Discretionary* = left to someone's own judgement; the opposite of *mandatory*.
+   - *Elective* = chosen, not required: *an elective course* (optional subject).
 
    </blockquote>
    </details>
 
-8. **Bibliography means–** *[CAAB Assistant Programmer 03-12-26]*  
+8. **Bibliography means–** *[CAAB Assistant programmer 04-12-26]*  
    ক) Collection of books  
    খ) History of books  
    গ) Worshipper of books  
@@ -8424,36 +8634,52 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) History of books.** Among the options, *History of books* fits one real meaning of *bibliography*: the study of books — their history, printing, publishing and classification.
+   **Correct answer: (খ) History of books.** Among the options, *History of books* fits one real meaning of *bibliography*: the study of books, their history, printing, publishing and classification.
+
+   **Why it is right**
 
    The word comes from Greek *biblion* (book) + *graphia* (writing). Dictionaries give *bibliography* three meanings:
 
-   - a **list of books and sources** used in a piece of writing (the list at the end of a thesis),
-   - a **list of books on one subject or by one author**,
-   - the **study of the history of books** — how they were printed, published and classified.
+   - a **list of books and sources** used in a piece of writing (the list at the end of a thesis or article),
+   - a **list of books on one subject or by one author** (a catalogue of works),
+   - the **study of the history of books**: how they were printed, published, described and classified. Dictionary.com calls this "a branch of library science dealing with the history, physical description, comparison, and classification of books", and Merriam-Webster also lists "the history, identification, or description of writings or publications".
 
-   In everyday academic use, the first meaning (a list of references) is the most common, but that meaning is not among the options. The third meaning matches option (খ), and this is the answer given for this exam.
+   In everyday academic use, the first meaning (a list of references) is the most common, but that meaning is not among the options. The third meaning matches option (খ), and this is the answer given for this exam. The exam-prep site Satt Academy lists this CAAB 2026 question with the same answer, *History of books*.
 
-   **Why the other options are wrong:**
-   - **Collection of books** — that is a *library*; a bibliography is a list or a study, not the books themselves.
-   - **Worshipper of books** — that would be a *bibliolater*; a book lover is a *bibliophile*.
-   - **Book on biology** — has no connection; *biblio-* means book, not life (*bio-*).
+   A note on other keys: some older Bangladeshi quiz pages mark *Collection of books* for a similar question, reading "a list of books" loosely as "a collection". Strictly, a bibliography is a **list** or a **study**, not the books themselves, so (খ) is the more accurate choice among these options.
 
-   **Remember for the exam — biblio- words:**
+   **Why the other options are wrong**
+
+   - **(ক) Collection of books**: that is a *library*. A bibliography is a list or a study, not the physical books.
+   - **(গ) Worshipper of books**: that would be a *bibliolater*; a book lover is a *bibliophile*.
+   - **(ঘ) Book on biology**: no connection. *Biblio-* means book, not life (*bio-*).
+
+   **Remember for the exam: biblio- and -graphy words**
 
    | Word | Meaning |
    |---|---|
    | bibliophile | lover of books |
    | bibliomania | extreme passion for collecting books |
-   | bibliolatry | excessive respect for books |
-   | bibliography | list of sources / study of books |
+   | bibliolatry | excessive respect (worship) for books |
+   | bibliolater | a person who worships books |
+   | bibliography | list of sources / study of the history of books |
+   | bibliotheca | a library or a book collection (rare) |
+   | Bible | "the book" (from the same Greek root) |
    | biography | life story written by someone else |
    | autobiography | life story written by oneself |
+   | calligraphy | art of beautiful handwriting |
+   | geography | description of the earth |
+   | orthography | correct spelling system |
+
+   **Useful roots**
+
+   - *biblio* = book; *bio* = life; *graph* = write; *phile* = lover; *mania* = madness, craze; *latry* = worship; *logy* = study of.
+   - *Philately* = stamp collecting; *numismatics* = coin collecting; *lexicography* = dictionary writing; *philology* = study of language history.
 
    </blockquote>
    </details>
 
-9. **The antonym of the word “Imitate” is–** *[CAAB Assistant Programmer 03-12-26]*  
+9. **The antonym of the word “Imitate” is–** *[CAAB Assistant programmer 04-12-26]*  
    ক) emulate  
    খ) copy  
    গ) simulate  
@@ -8467,22 +8693,42 @@
 
    **Correct answer: (ঘ) alter.** *Imitate* means "to copy someone or something"; of the given words only *alter* (to change) moves away from copying, so it is the intended antonym.
 
-   An **antonym** is a word with the opposite meaning. When you *imitate*, you keep the same pattern as a model. When you *alter* something, you change it so it is no longer the same. Dictionaries give *create* or *originate* as the closest true antonyms of *imitate*, but those are not among the options, so *alter* is the best choice here.
+   **Why it is right**
 
-   **Why the other options are wrong:**
-   - **emulate** — to copy someone you admire, trying to match them; a synonym.
-   - **copy** — a direct synonym of *imitate*.
-   - **simulate** — to imitate the appearance or conditions of something (*a flight simulator*); a synonym.
+   An **antonym** is a word with the opposite meaning. When you *imitate* (অনুকরণ করা), you follow a model and keep the same pattern. When you *alter* (পরিবর্তন করা), you change something so that it is no longer the same. So in this set, *alter* is the only word that points in the other direction.
 
-   **Remember for the exam:**
+   Reference sites give *originate*, *create* or *innovate* as the closest true antonyms of *imitate*: making something new instead of copying. Those words are not among the options. The other three options (*emulate, copy, simulate*) are all synonyms of *imitate*, so by elimination *alter* is the best choice here.
+
+   Exam tip: in antonym questions, first cross out every option that means the **same** as the given word. The one left is usually the answer, even if it is not a perfect dictionary opposite.
+
+   **Why the other options are wrong**
+
+   - **(ক) emulate**: to copy someone you admire, trying to match or beat them (*He emulated his father*). A synonym.
+   - **(খ) copy**: a direct synonym of *imitate*.
+   - **(গ) simulate**: to imitate the appearance or conditions of something (*a flight simulator*, *simulate an earthquake*). A synonym.
+
+   **Remember for the exam: imitate and its family**
 
    | Word | Meaning |
    |---|---|
    | imitate | copy the way someone does something |
    | emulate | copy someone in order to equal or beat them |
-   | simulate | make something that behaves like the real thing |
+   | simulate | make something that behaves like the real thing; pretend |
    | mimic | copy someone's voice or actions, often to make fun |
-   | originate / create / invent | make something new — antonyms of *imitate* |
+   | ape | copy in a silly or clumsy way |
+   | mock | copy someone to laugh at them |
+   | impersonate | pretend to be another person |
+   | counterfeit / forge | copy money or documents illegally |
+   | originate / create / invent / innovate | make something new; antonyms of *imitate* |
+   | alter / modify / vary | change; opposite in idea to copying |
+
+   **Related word pairs often asked**
+
+   - *original* (noun/adjective) vs *imitation* (noun): *This is an imitation, not the original.*
+   - *genuine / authentic* ↔ *fake / counterfeit / spurious*.
+   - *imitative* (adj.) = copying; *innovative* (adj.) = new and creative.
+   - *Emulate* vs *imitate*: *emulate* has the extra idea of competing to be equal or better.
+   - *Alter* vs *altar*: *alter* (verb) = change; *altar* (noun) = holy table in a church or temple.
 
    </blockquote>
    </details>
@@ -11195,7 +11441,7 @@
    </blockquote>
    </details>
 
-2. **The phrase “To embrace a habit” means–** *[CAAB Assistant Programmer 03-12-26]*  
+2. **The phrase “To embrace a habit” means–** *[CAAB Assistant programmer 04-12-26]*  
    ক) to reject it  
    খ) to eliminate it  
    গ) to eagerly engage in it  
@@ -11211,25 +11457,52 @@
 
    **Why it is right**
 
-   The basic meaning of *embrace* is "to hug". From this comes a figurative (non-literal) meaning: to welcome an idea, a change or a habit gladly and willingly. So "to embrace a habit" means to adopt the habit happily and actively practise it — exactly "to eagerly engage in it". Example: *She embraced the habit of reading every night.*
+   The basic (literal) meaning of *embrace* is "to hug", that is, to hold someone in your arms with love. The word comes from Old French *embracer*, from Latin *in-* (in) + *bracchium* (arm): "to take into the arms".
+
+   From this comes a **figurative** (non-literal) meaning. Wiktionary describes it as "to eagerly take up something; to welcome it warmly". In other words, you "hug" an idea, a change or a habit by accepting it gladly and willingly. So "to embrace a habit" means to adopt the habit happily and actively practise it, which is exactly "to eagerly engage in it".
+
+   - *She embraced the habit of reading every night.*
+   - *The farmers embraced the new method of farming.*
+   - *Young people quickly embrace new technology.*
+
+   *Embrace* has a third meaning too: to include or contain (*The course embraces many subjects*). But with a habit, an idea or a change, it always means "accept eagerly".
 
    **Why the other options are wrong**
 
-   - **(ক) to reject it** is the opposite of embrace.
-   - **(খ) to eliminate it** means to remove it completely — again the opposite.
-   - **(ঘ) be curious about it** only means to want to know about it; it does not mean accepting or practising it.
+   - **(ক) to reject it**: the opposite of embrace.
+   - **(খ) to eliminate it**: means to remove it completely, again the opposite.
+   - **(ঘ) be curious about it**: only means to want to know about it. It does not mean accepting or practising it.
 
    **Remember for the exam**
 
-   - *Embrace* (figurative) = accept gladly, adopt, welcome. Synonyms: *adopt, welcome, take up, espouse*.
-   - Antonyms: *reject, shun, spurn, renounce*.
-   - "Embrace a change / an idea / a religion / an opportunity" all use the same sense.
+   - *Embrace* (figurative) = accept gladly, adopt, welcome. Synonyms: *adopt, welcome, take up, espouse, accept*.
+   - Antonyms: *reject, shun, spurn, renounce, discard, abandon*.
+   - "Embrace a change / an idea / a religion / an opportunity / a cause" all use the same sense.
+   - *Embrace death* = face death bravely; *embrace Islam* = accept Islam as one's religion.
    - Do not confuse *embrace* with *embarrass* (make someone feel shy or ashamed).
+
+   **Related phrases about habits**
+
+   | Phrase | Meaning |
+   |---|---|
+   | embrace / adopt / take up a habit | start a habit willingly |
+   | form / develop / get into a habit | start a habit (often slowly) |
+   | break / kick / give up a habit | stop a habit |
+   | be in the habit of (doing) | usually do something |
+   | out of habit / from force of habit | because you always do it |
+   | a creature of habit | a person who always does the same things |
+   | old habits die hard | it is hard to change long habits |
+
+   **Similar verbs often asked**
+
+   - *espouse* = support a cause or belief (*espouse a cause*).
+   - *adopt* = take and use as your own (*adopt a policy, adopt a child*).
+   - *shun* = avoid deliberately; *spurn* = reject with contempt; *renounce* = formally give up (*renounce a claim*).
 
    </blockquote>
    </details>
 
-3. **Which is the correct meaning of the idiom “Out and out”?** *[CAAB Assistant Programmer 03-12-26]*  
+3. **Which is the correct meaning of the idiom “Out and out”?** *[CAAB Assistant programmer 04-12-26]*  
    ক) not at all  
    খ) Whole heartedly  
    গ) thoroughly  
@@ -11241,27 +11514,47 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) thoroughly.** "Out and out" means complete, total or utter — something done or being so *thoroughly*.
+   **Correct answer: (গ) thoroughly.** "Out and out" means complete, total or utter, or (as an adverb) completely and *thoroughly* (পুরোপুরি).
 
    **Why it is right**
 
-   *Out and out* (often written *out-and-out* before a noun) describes a person or thing that is fully and in every way what you say it is. "He is an out-and-out liar" means he is a liar in every sense, completely. Dictionaries give the synonyms *complete, utter, downright, outright*. The option that carries this idea of "completely / in every way" is "thoroughly".
+   *Out and out* (often written *out-and-out* before a noun) describes a person or thing that is fully, and in every way, what you say it is. Merriam-Webster explains it as "being such completely at all times, in every way, or from every point of view". Dictionaries give the synonyms *complete, utter, downright, outright, all-out*.
+
+   - *He is an out-and-out liar.* = He is a liar in every sense, completely.
+   - *It was an out-and-out lie.* = a total lie.
+   - *He is an out and out gentleman.* = He is a gentleman thoroughly.
+
+   Grammarist notes that the hyphens are used when the phrase comes before a noun (*an out-and-out disaster*), but are not needed when it works as an adverb. As an adverb, it means *thoroughly, completely, openly*. The option that carries this idea of "completely, in every way" is *thoroughly*. Bangladeshi exam keys (for example Satt Academy's many pages on this idiom) also give *thoroughly* as the answer.
 
    **Why the other options are wrong**
 
-   - **(ক) not at all** is the opposite idea (no degree at all).
-   - **(খ) Whole heartedly** means with full feeling or sincere enthusiasm. It is about emotion, not about something being complete in kind, so it is close but not the standard meaning.
-   - **(ঘ) brave** has nothing to do with the phrase.
+   - **(ক) not at all**: the opposite idea (zero degree, কখনোই না).
+   - **(খ) Whole heartedly**: means with full feeling or sincere enthusiasm (সর্বান্তকরণে). It is about emotion, not about something being complete in kind, so it is close but not the standard meaning.
+   - **(ঘ) brave**: means courageous (সাহসী); it has nothing to do with the phrase.
 
-   **Remember for the exam**
+   **Remember for the exam: idioms with *out***
 
    | Phrase | Meaning |
    |---|---|
-   | Out and out | Complete, utter, thoroughly |
-   | Out of the question | Impossible |
-   | Out of sorts | Slightly unwell or in a bad mood |
-   | Out of the blue | Suddenly, unexpectedly |
-   | Out and away | By far |
+   | out and out | complete, utter; thoroughly |
+   | out of the question | impossible |
+   | out of sorts | slightly unwell or in a bad mood |
+   | out of the blue | suddenly, unexpectedly |
+   | out and away | by far |
+   | out of order | not working; not acceptable |
+   | out of date | old-fashioned, no longer valid |
+   | out of pocket | having lost money |
+   | out of the wood(s) | out of danger |
+   | out of one's wits | mad with fear or worry |
+   | out of hand | out of control; at once |
+   | out of touch | without recent news or contact |
+
+   **Similar "completely" idioms**
+
+   - *through and through* = completely (*He is a soldier through and through*).
+   - *head over heels* = completely (in love); *hook, line and sinker* = completely (believe a trick).
+   - *root and branch* = completely (destroy); *heart and soul* = with all one's energy.
+   - *to the core* = completely (*honest to the core*); *from top to toe* = from head to foot.
 
    </blockquote>
    </details>
@@ -12465,7 +12758,7 @@
    </blockquote>
    </details>
 
-4. **What is an epic?** *[CAAB Assistant Programmer 03-12-26]*  
+4. **What is an epic?** *[CAAB Assistant programmer 04-12-26]*  
    ক) A heroic depiction  
    খ) A historical fiction  
    গ) A long narrative poem  
@@ -12481,20 +12774,28 @@
 
    **Why it is right**
 
-   A *narrative* poem is a poem that tells a story with events and characters. An epic is the biggest kind of narrative poem. It usually has:
+   A **narrative poem** is a poem that tells a story with events and characters. An epic is the biggest kind of narrative poem. Wikipedia defines epic poetry as "a lengthy narrative poem" about the extraordinary deeds of extraordinary characters who deal with gods or superhuman forces. An epic usually has:
 
    - a hero of national or legendary importance,
    - great deeds such as wars and long journeys,
    - gods or supernatural forces taking part,
+   - a vast setting (many lands, heaven, hell, the underworld),
    - a grand, serious style.
 
-   Famous examples are Homer's *Iliad* and *Odyssey*, the Old English *Beowulf*, and John Milton's *Paradise Lost*. In Bengali, Michael Madhusudan Dutt's *Meghnad Badh Kabya* is an epic.
+   Epics also follow some fixed **conventions** (traditional features):
+
+   - **Invocation to the Muse**: the poet asks a goddess of poetry for help at the start (*"Sing, goddess, the wrath of Achilles"* in the *Iliad*).
+   - **In medias res**: the story begins "in the middle of things", and earlier events come later as flashbacks.
+   - **Epic (Homeric) simile**: a long, detailed comparison.
+   - **Catalogue**: long lists of warriors, ships or places (the *Catalogue of Ships* in the *Iliad*).
+
+   Famous examples are Homer's *Iliad* and *Odyssey*, the Old English *Beowulf*, and John Milton's *Paradise Lost*. In Bengali, Michael Madhusudan Dutt's *Meghnad Badh Kabya* (1861) is an epic. It was written in Bengali blank verse (অমিত্রাক্ষর ছন্দ) and drew inspiration from Milton's *Paradise Lost*.
 
    **Why the other options are wrong**
 
-   - (ক) *A heroic depiction* — an epic does show heroes, but this option is too vague; it does not say it is a long poem that tells a story.
-   - (খ) *A historical fiction* — that is a prose novel set in the past, not a poem.
-   - (ঘ) *A collection of poems* — that is an anthology; an epic is one single long poem.
+   - **(ক) A heroic depiction**: an epic does show heroes, but this option is too vague. It does not say that an epic is a long poem that tells a story; a painting or a short song can also be a heroic depiction.
+   - **(খ) A historical fiction**: that is a prose novel set in the past (for example, Walter Scott's *Ivanhoe*), not a poem.
+   - **(ঘ) A collection of poems**: that is an *anthology*. An epic is one single long poem.
 
    **Remember for the exam**
 
@@ -12506,15 +12807,34 @@
    | Ode | serious lyric poem that praises something | *To Autumn* (Keats) |
    | Sonnet | 14-line poem | Shakespeare's 154 sonnets |
    | Elegy | poem of mourning for the dead | *Lycidas* (Milton) |
+   | Lyric | short poem expressing personal feeling | Wordsworth's *Daffodils* |
+   | Anthology | a collection of poems or stories | *The Golden Treasury* (Palgrave) |
+
+   **Famous epics and their authors**
+
+   | Epic | Author / origin |
+   |---|---|
+   | *Epic of Gilgamesh* | ancient Mesopotamia (one of the oldest known) |
+   | *Iliad*, *Odyssey* | Homer (Greek) |
+   | *Aeneid* | Virgil (Latin) |
+   | *Mahabharata* | Vyasa (Sanskrit) |
+   | *Ramayana* | Valmiki (Sanskrit) |
+   | *Shahnameh* | Ferdowsi (Persian) |
+   | *Divine Comedy* | Dante (Italian) |
+   | *Beowulf* | anonymous (Old English) |
+   | *The Faerie Queene* | Edmund Spenser |
+   | *Paradise Lost* (1667), *Paradise Regained* | John Milton |
+   | *Meghnad Badh Kabya* (1861) | Michael Madhusudan Dutt (Bengali) |
 
    - *Beowulf* is the oldest English epic (Old English).
-   - *Paradise Lost* (1667) by John Milton is the greatest epic in English.
+   - *Paradise Lost* (1667) by John Milton is the greatest epic in English; it tells the fall of Adam and Eve, with Satan as a powerful character.
    - *The Faerie Queene* is Edmund Spenser's epic.
+   - **Primary (folk) epic** grows from oral tradition (*Iliad*, *Beowulf*); **secondary (literary) epic** is written by one known poet copying the old style (*Aeneid*, *Paradise Lost*).
 
    </blockquote>
    </details>
 
-5. **“The Merchant of Venice” is written by–** *[CAAB Assistant Programmer 03-12-26]*  
+5. **“The Merchant of Venice” is written by–** *[CAAB Assistant programmer 04-12-26]*  
    ক) Milton  
    খ) John Webster  
    গ) John Kyd  
@@ -12526,40 +12846,56 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) Shakespeare.** *The Merchant of Venice* is a comedy written by William Shakespeare, around 1596–1598.
+   **Correct answer: (ঘ) Shakespeare.** *The Merchant of Venice* is a comedy written by William Shakespeare, around 1596–1598. It was first printed in a quarto edition in 1600.
 
    **Why it is right**
 
-   The play is set in Venice and Belmont. Its main characters are:
+   The play is set in Venice and Belmont (Portia's home). Its main characters are:
 
-   - **Antonio** — the merchant of Venice, who borrows money for his friend,
-   - **Bassanio** — Antonio's friend, who wants to marry Portia,
-   - **Shylock** — the Jewish moneylender who demands a "pound of flesh",
-   - **Portia** — a rich lady who disguises herself as a lawyer and saves Antonio in court.
+   - **Antonio**: the merchant of Venice, who borrows money for his friend,
+   - **Bassanio**: Antonio's friend, who wants to marry Portia,
+   - **Shylock**: the Jewish moneylender who lends the money on the condition of a "pound of flesh" if it is not repaid on time,
+   - **Portia**: a rich, clever lady who disguises herself as a young lawyer and saves Antonio in court,
+   - **Jessica**: Shylock's daughter, who runs away with Lorenzo.
 
-   It is classed as a comedy because it ends happily with marriages. The famous "quality of mercy" speech and the line "All that glisters is not gold" both come from this play.
+   Two plots run together. In the **bond plot**, Antonio cannot repay, and Shylock demands his pound of flesh. In the **casket plot**, Portia's suitors must choose between gold, silver and lead caskets; Bassanio chooses lead and wins her. In the trial, Portia says Shylock may take flesh but not one drop of blood, and so Antonio is saved.
+
+   It is classed as a comedy because it ends happily with marriages. Famous lines include Portia's "The quality of mercy is not strained" speech, Shylock's "Hath not a Jew eyes?" speech, and "All that glisters is not gold" (from the scroll in the gold casket, Act 2, Scene 7). Shakespeare took parts of the story from the Italian tale *Il Pecorone* by Giovanni Fiorentino.
 
    **Why the other options are wrong**
 
-   - (ক) *Milton* — John Milton wrote the epic *Paradise Lost*, not plays like this.
-   - (খ) *John Webster* — a Jacobean playwright who wrote tragedies such as *The Duchess of Malfi*.
-   - (গ) *John Kyd* — wrote *The Spanish Tragedy*, an early revenge tragedy.
+   - **(ক) Milton**: John Milton wrote the epic *Paradise Lost*, not stage comedies like this.
+   - **(খ) John Webster**: a Jacobean playwright who wrote dark tragedies such as *The Duchess of Malfi* and *The White Devil*.
+   - **(গ) John Kyd**: wrote *The Spanish Tragedy*, an early revenge tragedy.
 
    **Remember for the exam**
 
    | Shakespeare type | Examples |
    |---|---|
-   | Comedy | *The Merchant of Venice*, *As You Like It*, *Twelfth Night*, *A Midsummer Night's Dream* |
-   | Tragedy | *Hamlet*, *Macbeth*, *Othello*, *King Lear*, *Romeo and Juliet* |
-   | History | *Henry IV*, *Henry V*, *Richard III* |
-   | Romance | *The Tempest*, *The Winter's Tale* |
+   | Comedy | *The Merchant of Venice*, *As You Like It*, *Twelfth Night*, *A Midsummer Night's Dream*, *Much Ado About Nothing* |
+   | Tragedy | *Hamlet*, *Macbeth*, *Othello*, *King Lear*, *Romeo and Juliet*, *Julius Caesar* |
+   | History | *Henry IV*, *Henry V*, *Richard III*, *Richard II* |
+   | Romance | *The Tempest*, *The Winter's Tale*, *Cymbeline* |
 
    - Shakespeare: born 1564, died 1616, Stratford-upon-Avon; 37–39 plays and 154 sonnets; called "the Bard of Avon".
+   - The four great tragedies: *Hamlet*, *Othello*, *King Lear*, *Macbeth*.
+   - *The Tempest* is often called his last complete play.
+
+   **Other playwrights of the same age (often used as distractors)**
+
+   | Playwright | Famous work |
+   |---|---|
+   | Christopher Marlowe | *Doctor Faustus*, *The Jew of Malta*, *Tamburlaine* |
+   | Thomas Kyd | *The Spanish Tragedy* |
+   | John Webster | *The Duchess of Malfi*, *The White Devil* |
+   | Ben Jonson | *Volpone*, *Every Man in His Humour* |
+
+   - Do not mix up *The Merchant of Venice* (Shakespeare) with *The Jew of Malta* (Marlowe): both have a Jewish moneylender character.
 
    </blockquote>
    </details>
 
-6. **“Uneasy lies the head–”** *[CAAB Assistant Programmer 03-12-26]*  
+6. **“Uneasy lies the head–”** *[CAAB Assistant programmer 04-12-26]*  
    ক) when wears a crown  
    খ) which wears a crown  
    গ) that wears a crown  
@@ -12575,28 +12911,48 @@
 
    **Why it is right**
 
-   King Henry IV says this line when he cannot sleep. He means that a person with great power and responsibility (a king) is always worried, so he can never rest in peace. Today people use it to say that leaders carry heavy worries.
+   King Henry IV says this line at night, in his nightgown, when he cannot sleep. In the same speech he wonders why sleep comes easily to his poorest subjects but not to him. He means that a person with great power and responsibility (a king) is always worried, so he can never rest in peace. Today people use the line to say that leaders carry heavy worries: power brings anxiety, not comfort.
 
-   Grammar point: *head* is a thing, not a person, so we need the relative pronoun *that* (or *which*). The quotation as Shakespeare wrote it uses **that**, so (গ) is the exact quote.
+   The sentence uses **inversion** (the normal word order is turned around for effect). The normal order would be: *The head that wears a crown lies uneasy.* Shakespeare moved *uneasy lies* to the front for emphasis.
+
+   Grammar point: *head* is a thing, not a person, so we need the relative pronoun *that* (or *which*). The quotation as Shakespeare wrote it uses **that**, so (গ) is the exact quote. A modern version, "Heavy is the head that wears the crown", is common in speeches and songs, but it is not Shakespeare's original wording.
 
    **Why the other options are wrong**
 
-   - (ক) *when wears a crown* — *when* is for time; the sentence also loses its subject, so it is ungrammatical.
-   - (খ) *which wears a crown* — grammatically possible, but it is not the actual line of the quotation.
-   - (ঘ) *who wears a crown* — *who* is used for people; *head* is not a person, and the quote does not use it.
+   - **(ক) when wears a crown**: *when* is for time; the clause also has no subject, so it is ungrammatical.
+   - **(খ) which wears a crown**: grammatically possible, but it is not the actual line of the quotation.
+   - **(ঘ) who wears a crown**: *who* is used for people; *head* is not a person, and the quote does not use it.
 
-   **Remember for the exam**
+   **Remember for the exam: relative pronouns**
+
+   | Pronoun | Used for | Example |
+   |---|---|---|
+   | who | people (subject) | the man who came |
+   | whom | people (object) | the man whom I met |
+   | whose | possession | the boy whose bag is lost |
+   | which | things, animals | the book which I bought |
+   | that | people or things (defining clauses) | the head that wears a crown |
+
+   - *That* is preferred after superlatives and words like *all, only, any, nothing*: *the best film that I have seen*, *all that glitters*.
+
+   **Famous Shakespeare lines**
 
    | Famous line | Play |
    |---|---|
    | Uneasy lies the head that wears a crown | *Henry IV, Part 2* |
-   | To be, or not to be | *Hamlet* |
+   | To be, or not to be: that is the question | *Hamlet* |
    | Frailty, thy name is woman | *Hamlet* |
+   | Brevity is the soul of wit | *Hamlet* |
    | All that glisters is not gold | *The Merchant of Venice* |
+   | The quality of mercy is not strained | *The Merchant of Venice* |
    | Et tu, Brute? | *Julius Caesar* |
-   | What's in a name? | *Romeo and Juliet* |
+   | Cowards die many times before their deaths | *Julius Caesar* |
+   | What's in a name? That which we call a rose by any other name would smell as sweet | *Romeo and Juliet* |
    | All the world's a stage | *As You Like It* |
    | Fair is foul, and foul is fair | *Macbeth* |
+   | Life's but a walking shadow | *Macbeth* |
+   | The course of true love never did run smooth | *A Midsummer Night's Dream* |
+   | Some are born great, some achieve greatness, and some have greatness thrust upon 'em | *Twelfth Night* |
 
    </blockquote>
    </details>
@@ -13360,7 +13716,7 @@
    </blockquote>
    </details>
 
-2. **Which of the following is correctly spelt?** *[CAAB Assistant Programmer 03-12-26]*  
+2. **Which of the following is correctly spelt?** *[CAAB Assistant programmer 04-12-26]*  
    ক) maintinance  
    খ) maintenance  
    গ) maintainnence  
@@ -13376,15 +13732,21 @@
 
    **Why it is right**
 
-   *Maintenance* means the work of keeping a machine, building or system in good condition. It is linked to the verb *maintain*, but the spelling changes: the verb has **-tain-**, while the noun keeps the older form **-ten-** (from Old French *maintenance*). A simple trick: "main" + "ten" + "ance".
+   *Maintenance* means the work of keeping a machine, building or system in good condition (রক্ষণাবেক্ষণ): *car maintenance*, *software maintenance*, *a maintenance engineer*. In law it can also mean money paid to support a husband, wife or child after a divorce.
+
+   It is linked to the verb *maintain*, but the spelling changes: the verb has **-tain-**, while the noun keeps the older form **-ten-**. The noun came from Old French *maintenance*, from *maintenir* ("to maintain"), from Latin *manu tenere*, "to hold in the hand". The sound and spelling of *maintain* changed over time, but *maintenance* kept *-ten-*. That is why people often write the wrong form *maintainance*.
+
+   A simple trick: **"main" + "ten" + "ance"**. Think: "the **main** job is to keep **ten** machines working".
+
+   The same pattern appears in other *-tain* verbs: *sustain → sustenance*, *abstain → abstinence*, *detain → detention*, *retain → retention*, *contain → content*.
 
    **Why the other options are wrong**
 
-   - (ক) *maintinance* — uses **i** instead of **e** after "maint".
-   - (গ) *maintainnence* — copies "maintain" and adds an extra **n** and a wrong **e**.
-   - (ঘ) *maintaince* — letters are missing; it is not a word.
+   - **(ক) maintinance**: uses **i** instead of **e** after "maint".
+   - **(গ) maintainnence**: copies "maintain", adds an extra **n**, and uses a wrong **e** in the ending (*-ence* instead of *-ance*).
+   - **(ঘ) maintaince**: letters are missing; it is not a word.
 
-   **Remember for the exam** — commonly misspelt words
+   **Remember for the exam: commonly misspelt words**
 
    | Correct | Common mistake |
    |---|---|
@@ -13400,11 +13762,24 @@
    | questionnaire | questionaire |
    | privilege | priviledge |
    | receive | recieve |
+   | definitely | definately |
+   | government | goverment |
+   | pronunciation | pronounciation |
+   | conscience | concience |
+   | lieutenant | leiutenant |
+   | guarantee | garantee |
+
+   **Spelling rules that help**
+
+   - *i before e except after c*: *believe, achieve* but *receive, ceiling, deceive*.
+   - Verbs ending in *-ounce* drop the *o* in the noun: *pronounce → pronunciation*, *denounce → denunciation*.
+   - Double the final consonant when a short stressed syllable takes a vowel suffix: *occur → occurred, occurrence*; *begin → beginning*.
+   - Words with double letters twice: *committee, accommodation, embarrass, possession, address, success*.
 
    </blockquote>
    </details>
 
-3. **What is the correct spelling?** *[CAAB Assistant Programmer 03-12-26]*  
+3. **What is the correct spelling?** *[CAAB Assistant programmer 04-12-26]*  
    ক) Masclaneous  
    খ) Misscellaneous  
    গ) Miscellaneous  
@@ -13420,15 +13795,25 @@
 
    **Why it is right**
 
-   *Miscellaneous* means "of many different kinds" or "mixed" — for example, *miscellaneous expenses*. It comes from the Latin *miscellus* ("mixed"), from *miscere* ("to mix"). Break it up to remember: **mis-cel-la-ne-ous** — one **s**, then **c**, double **l**, and **-eous** at the end.
+   *Miscellaneous* means "of many different kinds" or "mixed" (বিবিধ, নানা ধরনের). Dictionaries give three senses: made of many different parts, having different qualities, and "not in any other category". Examples: *miscellaneous expenses* (small costs of many kinds), *a miscellaneous collection of old coins*, *Miscellaneous* as the last heading of a list.
+
+   It comes from the Latin *miscellaneus*, from *miscellus* ("mixed"), from *miscere* ("to mix"). The same root gives *mix*, *mixture*, *miscible* (able to mix) and *miscellany* (a collection of different writings or things).
+
+   Break it up to remember: **mis-cel-la-ne-ous**.
+
+   - one **s** (*mis*), then **c** (*cel*),
+   - double **l** (*cel-la*),
+   - then **-eous** at the end (*ne-ous*), like *simultaneous*, *spontaneous*, *instantaneous*.
+
+   The letters **sc** together come from Latin *misc-*; do not write *miss-* (the English prefix "mis-" meaning "wrongly" has nothing to do with this word).
 
    **Why the other options are wrong**
 
-   - (ক) *Masclaneous* — wrong vowel (**a**) and missing letters.
-   - (খ) *Misscellaneous* — has an extra **s**.
-   - (ঘ) *Miscellanous* — missing the **e** in **-eous**.
+   - **(ক) Masclaneous**: wrong vowel (**a** instead of **i**), and the letters *-cel-* and one **l** are missing.
+   - **(খ) Misscellaneous**: has an extra **s**.
+   - **(ঘ) Miscellanous**: missing the **e** in **-eous**.
 
-   **Remember for the exam** — commonly misspelt words
+   **Remember for the exam: commonly misspelt words**
 
    | Correct | Common mistake |
    |---|---|
@@ -13444,6 +13829,25 @@
    | questionnaire | questionaire |
    | privilege | priviledge |
    | receive | recieve |
+   | simultaneous | simultanious |
+   | spontaneous | spontanious |
+   | courageous | couragious |
+   | conscientious | consciencious |
+
+   **Words ending in -eous vs -ious (often tested)**
+
+   | -eous | -ious |
+   |---|---|
+   | miscellaneous | various |
+   | simultaneous | anxious |
+   | spontaneous | obvious |
+   | courageous | delicious |
+   | gorgeous | conscious |
+   | outrageous | ambitious |
+   | righteous | religious |
+
+   - After a soft *g*, *-eous* keeps the *g* soft: *courage → courageous*, *outrage → outrageous*.
+   - Related words from the same root: *miscellany* (noun), *miscible* (adj.), *immiscible* (cannot mix, like oil and water).
 
    </blockquote>
    </details>

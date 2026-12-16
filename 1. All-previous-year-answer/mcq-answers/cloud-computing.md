@@ -1,15 +1,15 @@
 <!-- TOC START -->
-**Table of Contents** — 3 subtopics · 32 questions
+**Table of Contents** — 3 subtopics · 37 questions
 
-- [Cloud Computing Fundamentals (19)](#cloud-computing-fundamentals-19)
+- [Cloud Computing Fundamentals (21)](#cloud-computing-fundamentals-21)
 - [Cloud Service Models (9)](#cloud-service-models-9)
-- [Containers & Virtualization (4)](#containers--virtualization-4)
+- [Containers & Virtualization (7)](#containers--virtualization-7)
 
 <!-- TOC END -->
 
 ---
 
-## Cloud Computing Fundamentals (19)
+## Cloud Computing Fundamentals (21)
 
 1. **Which concept refers to the ability to move applications between cloud environments with minimal modification?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Scalability  
@@ -650,6 +650,124 @@
    </blockquote>
    </details>
 
+20. **Which tool is used for configuration management?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Nagios  
+   B. Jenkins  
+   C. Docker  
+   D. Puppet
+
+   answer: D — Puppet  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: D) Puppet.** Puppet is a configuration management tool: you describe in code how every server should be set up (packages, users, files, services), and Puppet automatically brings all servers to that state and keeps them there.
+
+   *Configuration management (CM)* in DevOps means keeping hundreds or thousands of servers in a known, consistent, correct state automatically, instead of logging into each machine by hand. It is part of **Infrastructure as Code (IaC)**: the server setup is written as code, stored in Git, reviewed and reused.
+
+   **How Puppet works:** Puppet was created by **Luke Kanies** in 2005. You write *manifests* (files ending in `.pp`) in Puppet's own declarative language. *Declarative* means you say **what** the end result should be ("nginx must be installed and running"), not the step-by-step commands. Puppet uses a **master–agent (pull)** model: a Puppet agent on each server regularly asks the Puppet server for its *catalog* and fixes any drift. Running the same manifest again changes nothing if the server is already correct; this property is called *idempotency*.
+
+   ```
+   package { 'nginx':
+     ensure => installed,
+   }
+   service { 'nginx':
+     ensure => running,
+     enable => true,
+   }
+   ```
+
+   Why the other options are wrong:
+   - **A) Nagios** – a monitoring and alerting tool (first released in 1999 as NetSaint, by Ethan Galstad). It checks if servers, services and networks are up and sends alerts when something fails. It watches systems; it does not configure them.
+   - **B) Jenkins** – an open-source automation server for **CI/CD** (Continuous Integration / Continuous Delivery). It automatically builds, tests and deploys code whenever developers push changes. Written in Java; started as Hudson.
+   - **C) Docker** – a **containerization** platform. It packs an application with its libraries into a container image that runs the same everywhere. It packages apps; it does not manage server configuration.
+
+   **Remember for the exam**
+
+   | DevOps job | Popular tools |
+   |---|---|
+   | Configuration management | **Puppet**, **Chef**, **Ansible**, **SaltStack**, CFEngine |
+   | Infrastructure provisioning (IaC) | Terraform, AWS CloudFormation, Pulumi |
+   | CI/CD | Jenkins, GitLab CI, GitHub Actions, CircleCI, Travis CI, Bamboo |
+   | Containerization | Docker, Podman |
+   | Container orchestration | Kubernetes, Docker Swarm, OpenShift, Nomad |
+   | Monitoring | Nagios, Prometheus, Zabbix, Datadog |
+   | Visualization / dashboards | Grafana, Kibana |
+   | Logging | ELK stack (Elasticsearch, Logstash, Kibana), Splunk |
+   | Version control | Git, GitHub, GitLab, Bitbucket |
+   | Build tools | Maven, Gradle, Ant |
+
+   | CM tool | Language / format | Agent? | Model |
+   |---|---|---|---|
+   | Puppet | Puppet DSL (Ruby-based), manifests `.pp` | Yes (agent) | Pull |
+   | Chef | Ruby, "recipes" and "cookbooks" | Yes (chef-client) | Pull |
+   | Ansible | YAML "playbooks" | **Agentless** (uses SSH) | Push |
+   | SaltStack | YAML "states", Python | Agent (minion) or agentless | Push and pull |
+
+   - Ansible is owned by Red Hat; Puppet is now owned by Perforce; Chef by Progress; SaltStack was bought by VMware (2020).
+   - CM tools *configure* existing servers; Terraform mainly *creates* infrastructure (VMs, networks). Many teams use both.
+   - Trap: Docker and Kubernetes appear in "DevOps tool" questions, but they are container tools, not configuration management tools.
+
+   </blockquote>
+   </details>
+
+21. **The ability of a system to handle an increasing number of clients is called?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Fault tolerance  
+   B. Availability  
+   C. Reliability  
+   D. Scalability
+
+   answer: D — Scalability  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: D) Scalability.** Scalability is the ability of a system to handle a growing amount of work, such as more clients, users, requests or data, by adding resources, while keeping good performance.
+
+   Imagine a small restaurant with one cook. On Eid day, ten times more customers come. The restaurant can either give the cook a bigger stove and more helpers in the same kitchen, or open more branches. If it can serve the extra customers without long waits, it is *scalable*. A software system is the same: a scalable bank website keeps working smoothly when users grow from 1,000 to 1,000,000.
+
+   There are two ways to scale:
+   - **Vertical scaling (scale up)** – make one machine more powerful: more CPU, RAM or faster disk. Simple, but there is a hardware limit, it can need downtime, and the single machine is still a single point of failure.
+   - **Horizontal scaling (scale out)** – add more machines and share the load among them, usually with a *load balancer*. Almost unlimited growth and better fault tolerance, but the application must be designed for it (stateless services, data sharding).
+
+   In cloud computing, *elasticity* is closely related: the system scales out and in **automatically** as demand rises and falls (auto-scaling), and you pay only for what you use.
+
+   Why the other options are wrong:
+   - **A) Fault tolerance** – the ability to keep working correctly even when some part fails (a disk, server or network link), usually through redundancy such as RAID, replicas or backup servers.
+   - **B) Availability** – the share of time a system is up and usable, often written as "nines" (99.9%). Formula: MTBF / (MTBF + MTTR).
+   - **C) Reliability** – the probability that a system works without failure for a given period under stated conditions. Measured by MTBF or failure rate.
+
+   **Remember for the exam**
+
+   | Term | Simple meaning | Typical measure or tool |
+   |---|---|---|
+   | Scalability | Handles more load by adding resources | Users, requests per second, horizontal/vertical scaling |
+   | Elasticity | Grows and shrinks automatically with demand | Auto Scaling groups (AWS), HPA (Kubernetes) |
+   | Availability | Fraction of time the system is up | 99.9% = about 8.76 hours down per year |
+   | Reliability | Works without failure over time | MTBF, failure rate λ |
+   | Fault tolerance | Continues working despite failures | Redundancy, RAID, failover |
+   | High availability (HA) | Designed to minimise downtime | Clustering, load balancing, no single point of failure |
+   | Resilience | Recovers quickly from failure | Self-healing, backups, disaster recovery |
+   | Durability | Data is not lost once saved | Amazon S3: 99.999999999% (11 nines) durability |
+
+   | Point | Vertical scaling | Horizontal scaling |
+   |---|---|---|
+   | Also called | Scale up | Scale out |
+   | How | Bigger machine | More machines |
+   | Limit | Hardware ceiling | Practically unlimited |
+   | Downtime | Often needed | Usually none |
+   | Fault tolerance | Single point of failure | Better (other nodes keep serving) |
+   | Example | Upgrade a DB server from 32 GB to 128 GB RAM | Add 5 more web servers behind a load balancer |
+
+   - Scalability vs elasticity: scalability is the *capacity* to grow; elasticity is growing and shrinking *automatically* on demand.
+   - **CAP theorem:** a distributed system can fully guarantee only two of Consistency, Availability and Partition tolerance at the same time.
+   - Trap: "number of clients/users increases" points to scalability; "keeps running after a component fails" points to fault tolerance.
+
+   </blockquote>
+   </details>
+
 ## Cloud Service Models (9)
 
 1. **Which of the following is an example of Software as a Service (SaaS)?** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -935,7 +1053,7 @@
    </blockquote>
    </details>
 
-## Containers & Virtualization (4)
+## Containers & Virtualization (7)
 
 1. **What is the primary purpose of Kubernetes?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Database normalization  
@@ -1095,6 +1213,184 @@
    - Hypervisor = Virtual Machine Monitor (VMM).
    - Type 1 is faster and more secure; it is used in data centers and cloud servers.
    - Containers (Docker) are lighter than VMs because they share the host OS kernel.
+
+   </blockquote>
+   </details>
+
+5. **What is a Type 1 (Level 1) hypervisor also known as?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Nested hypervisor  
+   B. Process virtual machine  
+   C. Hosted hypervisor  
+   D. Bare-metal hypervisor
+
+   answer: D — Bare-metal hypervisor  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: D) Bare-metal hypervisor.** A Type 1 hypervisor is installed directly on the physical hardware ("bare metal"), with no host operating system underneath. That is why it is called a bare-metal or native hypervisor.
+
+   A *hypervisor*, also called a **VMM (Virtual Machine Monitor)**, is software that creates and runs *virtual machines (VMs)*. A VM is a software copy of a whole computer with its own operating system (the *guest OS*). The hypervisor divides the real CPU, memory, disk and network among the VMs and keeps them isolated from each other. The split into Type 1 and Type 2 comes from Robert P. Goldberg's 1973 thesis on virtual computer systems.
+
+   - **Type 1 (bare-metal / native):** the hypervisor itself sits on the hardware and acts like a small operating system. Fast, secure and efficient, so it is used in data centres and clouds. Examples: VMware ESXi, Microsoft Hyper-V, Citrix/Xen Server (Xen), KVM (built into the Linux kernel), Oracle VM Server, Nutanix AHV. AWS EC2 runs on Nitro, which is based on KVM.
+   - **Type 2 (hosted):** the hypervisor runs as an ordinary application on top of a normal host OS such as Windows, macOS or Linux. Easy to install, good for testing and learning, but slower because every request passes through the host OS. Examples: Oracle VirtualBox, VMware Workstation, VMware Fusion, Parallels Desktop, QEMU (pure emulation mode).
+
+   Analogy: a Type 1 hypervisor is like a building owner who rents flats directly; a Type 2 hypervisor is like a tenant who sublets rooms, so every request goes through the main tenant first.
+
+   ![Two stacks side by side: Type 1 bare-metal virtualization with apps and guest OSes on a hypervisor directly on hardware, and Type 2 hosted virtualization with an extra host operating system layer between the hypervisor and the hardware](images/cloud-computing-hypervisor-types.webp)
+   *Notice the extra "Operating System" layer in Type 2; Type 1 has none, which is why it is faster.*
+   *Image: GeeksforGeeks*
+
+   Why the other options are wrong:
+   - **A) Nested hypervisor** – *nested virtualization* means running a hypervisor *inside* a virtual machine (a VM inside a VM). Useful for labs and testing, but it is a setup, not another name for Type 1.
+   - **B) Process virtual machine** – a VM that runs a single program or process, not a whole OS, for example the Java Virtual Machine (JVM) or .NET CLR. It gives platform independence, and it ends when the program ends. A hypervisor creates *system* virtual machines instead.
+   - **C) Hosted hypervisor** – that is the other name for **Type 2**, which runs on top of a host OS.
+
+   **Remember for the exam**
+
+   | Point | Type 1 | Type 2 |
+   |---|---|---|
+   | Other names | Bare-metal, native | Hosted |
+   | Runs on | Directly on hardware | On a host operating system |
+   | Performance | High (less overhead) | Lower (extra OS layer) |
+   | Security | Stronger (smaller attack surface) | Weaker (host OS can be attacked) |
+   | Typical use | Servers, data centres, cloud | Desktops, developers, students |
+   | Examples | VMware ESXi, Hyper-V, Xen, KVM | VirtualBox, VMware Workstation, Parallels |
+
+   - **Full virtualization** – guest OS runs unchanged; the hypervisor fully simulates hardware.
+   - **Paravirtualization** – guest OS is modified to talk to the hypervisor directly (classic Xen); faster.
+   - **Hardware-assisted virtualization** – CPU features help the hypervisor: **Intel VT-x** and **AMD-V**.
+   - **Containers** (Docker) are *OS-level virtualization*: they share the host kernel and do not need a hypervisor, so they are lighter than VMs.
+   - KVM turns Linux itself into a Type 1 hypervisor; some books still list it as Type 2, but the accepted answer is Type 1.
+   - Hyper-V is Type 1 even when enabled on Windows, because it slides underneath the Windows OS.
+
+   </blockquote>
+   </details>
+
+6. **Which one is a container orchestrator?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Prometheus  
+   B. Kubernetes  
+   C. Jenkins  
+   D. Terraform
+
+   answer: B — Kubernetes  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: B) Kubernetes.** Kubernetes (K8s) is an open-source container orchestrator: it automatically deploys, scales, heals and load-balances containers across a cluster of machines.
+
+   A *container* (for example a Docker container) packs an application with all its libraries so it runs the same on any machine. One container is easy to run by hand. But a real banking system may have hundreds of microservices and thousands of containers on many servers. *Container orchestration* means managing all of them automatically: deciding where each container runs, restarting failed ones, adding copies when traffic grows, and updating them without downtime.
+
+   Kubernetes was designed at **Google** (based on its internal system **Borg**), released in **2014**, and donated to the **CNCF (Cloud Native Computing Foundation)**, where it was the first project to graduate (2018). The name is Greek for "helmsman" or "pilot", which is why its logo is a ship's wheel. "K8s" means K + 8 letters + s. It is written in Go.
+
+   What Kubernetes does:
+   - **Scheduling** – places each Pod on a suitable node.
+   - **Self-healing** – restarts or replaces failed containers.
+   - **Horizontal scaling** – adds or removes copies (manually or with the Horizontal Pod Autoscaler).
+   - **Service discovery and load balancing** – gives a stable address and spreads traffic.
+   - **Rolling updates and rollbacks** – updates step by step and can undo a bad release.
+   - **Secret and configuration management** – stores passwords and settings (Secrets, ConfigMaps).
+
+   Why the other options are wrong:
+   - **A) Prometheus** – an open-source **monitoring and alerting** tool (also a CNCF graduated project). It collects metrics as time series and is often paired with Grafana dashboards. It watches containers; it does not run them.
+   - **C) Jenkins** – an automation server for **CI/CD**: builds, tests and deploys code automatically.
+   - **D) Terraform** – an **Infrastructure as Code (IaC)** tool by HashiCorp. You write `.tf` files in HCL to create cloud resources such as VMs, networks and even Kubernetes clusters, but it does not orchestrate containers at run time.
+
+   **Remember for the exam**
+
+   | Kubernetes term | Meaning |
+   |---|---|
+   | Pod | Smallest deployable unit; one or more containers sharing network and storage |
+   | Node | A worker machine (physical or VM) that runs Pods |
+   | Cluster | A set of nodes managed together |
+   | Control plane | The "brain": kube-apiserver, etcd (key-value store), kube-scheduler, controller-manager |
+   | kubelet | Agent on each node that makes sure Pods are running |
+   | kube-proxy | Handles networking rules on each node |
+   | Deployment | Describes the desired state (for example 3 replicas) and manages rolling updates |
+   | ReplicaSet | Keeps the required number of Pod copies running |
+   | Service | Stable network address and load balancer for a group of Pods |
+   | Namespace | Virtual cluster for separating teams or projects |
+   | kubectl | Command-line tool to control Kubernetes |
+   | Helm | Package manager for Kubernetes ("charts") |
+
+   | Container orchestrators | Notes |
+   |---|---|
+   | Kubernetes | Industry standard, by Google/CNCF |
+   | Docker Swarm | Docker's built-in, simpler orchestrator |
+   | Apache Mesos (with Marathon) | Older cluster manager |
+   | HashiCorp Nomad | Lightweight; also runs non-container jobs |
+   | Red Hat OpenShift | Enterprise Kubernetes distribution |
+   | Amazon ECS, EKS; Azure AKS; Google GKE | Managed cloud services (EKS, AKS, GKE are managed Kubernetes) |
+
+   - Docker builds and runs containers; Kubernetes manages many containers across many machines.
+   - Kubernetes uses a **declarative** model: you describe the desired state in YAML, and controllers keep the actual state equal to it.
+
+   </blockquote>
+   </details>
+
+7. **What is the primary role of Docker volumes?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Publishing container ports  
+   B. Persistent data storage  
+   C. Limiting CPU and memory  
+   D. Building container images
+
+   answer: B — Persistent data storage  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: B) Persistent data storage.** A Docker volume is storage created and managed by Docker, kept outside the container's own writable layer, so data survives when the container is stopped, deleted or replaced.
+
+   A *container* is a running copy of an *image*. When the container runs, anything it writes goes into a thin, temporary **writable layer** on top of the read-only image layers. If you delete the container, that layer and all its data are gone. That is fine for stateless apps, but terrible for a database: you would lose every customer record each time you update the MySQL container.
+
+   A **volume** solves this. Docker keeps it in its own area on the host (on Linux usually `/var/lib/docker/volumes/`), and the container sees it as a normal folder. Volumes are the method Docker recommends for persistent data because they:
+   - survive container removal,
+   - can be shared safely by several containers,
+   - are easy to back up and move,
+   - work the same on Linux and Windows hosts,
+   - can use *volume drivers* to store data on remote or cloud storage.
+
+   Think of a container as a hotel room and a volume as a bank locker. When you check out, the room is cleaned, but what you put in the locker is still there for your next visit.
+
+   ```
+   docker volume create dbdata
+   docker run -d --name mydb -v dbdata:/var/lib/mysql mysql:8
+   docker volume ls
+   docker volume inspect dbdata
+   docker volume rm dbdata
+   ```
+
+   Why the other options are wrong:
+   - **A) Publishing container ports** – done with the `-p` (or `--publish`) option, for example `-p 8080:80`, which maps a host port to a container port. That is networking, not storage.
+   - **C) Limiting CPU and memory** – done with resource limit options such as `--cpus` and `--memory` (`-m`), which use Linux control groups (cgroups).
+   - **D) Building container images** – done with `docker build` and a `Dockerfile`, which lists the steps (FROM, RUN, COPY, CMD) to create an image.
+
+   **Remember for the exam**
+
+   | Storage type | Where data lives | Persists after container removal? | Best for |
+   |---|---|---|---|
+   | Volume | Docker-managed area on the host | Yes | Databases, app data (recommended) |
+   | Bind mount | Any folder path on the host you choose | Yes (it is the host's folder) | Sharing source code or config with the container during development |
+   | tmpfs mount | Host memory (RAM) only, Linux only | No, removed when the container stops | Temporary or sensitive data that must not be written to disk |
+   | Container writable layer | Inside the container | No | Temporary scratch files |
+
+   | Docker term | Meaning |
+   |---|---|
+   | Image | Read-only template made of layers |
+   | Container | A running instance of an image |
+   | Dockerfile | Text file with instructions to build an image |
+   | Docker Hub | Public registry to store and share images |
+   | Docker Compose | Runs multi-container apps from a `docker-compose.yml` file |
+   | Docker Engine / daemon (`dockerd`) | Background service that builds and runs containers |
+
+   - `-v name:/path` = named volume; `-v /host/path:/path` = bind mount; `--mount type=volume,...` is the newer, more explicit syntax.
+   - An **anonymous volume** has no name and gets a random ID; `docker run --rm` removes anonymous volumes with the container.
+   - Volumes are not deleted automatically when a container is deleted; use `docker volume prune` to clean unused ones.
+   - Docker isolation relies on Linux **namespaces** (isolation) and **cgroups** (resource limits).
 
    </blockquote>
    </details>

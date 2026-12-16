@@ -1,20 +1,20 @@
 <!-- TOC START -->
-**Table of Contents** — 8 subtopics · 91 questions
+**Table of Contents** — 8 subtopics · 105 questions
 
-- [Software Testing (27)](#software-testing-27)
-- [SDLC Models (27)](#sdlc-models-27)
-- [Software Design & Metrics (15)](#software-design--metrics-15)
-- [Software Engineering Fundamentals (8)](#software-engineering-fundamentals-8)
-- [Design Patterns (5)](#design-patterns-5)
+- [Software Testing (32)](#software-testing-32)
+- [SDLC Models (29)](#sdlc-models-29)
+- [Software Design & Metrics (17)](#software-design--metrics-17)
+- [Software Engineering Fundamentals (10)](#software-engineering-fundamentals-10)
+- [Design Patterns (6)](#design-patterns-6)
 - [Cost Estimation & COCOMO (4)](#cost-estimation--cocomo-4)
-- [Software Quality & Reliability (3)](#software-quality--reliability-3)
-- [Software Requirements Engineering (2)](#software-requirements-engineering-2)
+- [Software Quality & Reliability (4)](#software-quality--reliability-4)
+- [Software Requirements Engineering (3)](#software-requirements-engineering-3)
 
 <!-- TOC END -->
 
 ---
 
-## Software Testing (27)
+## Software Testing (32)
 
 1. **Testing performed to decide whether a system meets the customer's requirements and can be accepted is:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 773]*  
    (a) Unit testing  
@@ -182,7 +182,37 @@
    (c) Unit  
    (d) Integration
 
-## SDLC Models (27)
+28. **24 defects were found before release and 6 after release. What is the DRE (Defect Removal Efficiency)?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. 80%  
+   B. 25%  
+   C. 75%  
+   D. 20%
+
+29. **'Are we building the right product?' refers to which activity?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Debugging  
+   B. Validation  
+   C. Inspection  
+   D. Verification
+
+30. **What is a temporary module that imitates a lower-level module during integration testing called?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Prototype  
+   B. Driver  
+   C. Stub  
+   D. Test oracle
+
+31. **Which testing is done by real users in a real-world environment?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Beta testing  
+   B. Regression testing  
+   C. Alpha testing  
+   D. System testing
+
+32. **Which tool is used for load testing?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. SonarQube  
+   B. Apache JMeter  
+   C. JUnit  
+   D. Selenium
+
+## SDLC Models (29)
 
 1. **Which document records IT incidents and their resolutions?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Purchase requisition  
@@ -338,7 +368,19 @@
    (c) after complete documentation  
    (d) only when all features have been implemented
 
-## Software Design & Metrics (15)
+28. **Which SDLC model is risk-driven?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Spiral model  
+   B. RAD model  
+   C. Waterfall model  
+   D. V-model
+
+29. **Which software development methodology follows a linear sequential model rather than an Agile iterative approach?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Scrum  
+   B. Kanban  
+   C. Extreme Programming (XP)  
+   D. Waterfall
+
+## Software Design & Metrics (17)
 
 1. **Which architecture allows application components to scale independently?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Monolithic architecture  
@@ -430,7 +472,19 @@
    C) disk flat database  
    D) disk file database
 
-## Software Engineering Fundamentals (8)
+16. **What is a code smell?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. A syntax error in the source code that stops it from compiling  
+   B. Hidden malicious code that triggers when a condition is met  
+   C. A run-time bug that crashes the program on certain inputs  
+   D. A surface sign in working code that hints at a deeper problem
+
+17. **Which database structure is preferred in microservices?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Centralized data warehouse  
+   B. Shared database  
+   C. Database per service  
+   D. Federated database
+
+## Software Engineering Fundamentals (10)
 
 1. **What does ACT stands for in In Boehm model for software maintenance?** *[nipu bhai mcq 424], [Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 779]*  
    (a) Actual change track  
@@ -480,7 +534,19 @@
    (c) documentation is missing  
    (d) the environment such as OS, hardware changes
 
-## Design Patterns (5)
+9. **Software is modified after release to fix bugs reported by its users. Which type of maintenance is this?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Preventive maintenance  
+   B. Perfective maintenance  
+   C. Adaptive maintenance  
+   D. Corrective maintenance
+
+10. **Which type of maintenance deals with changes in the software's environment?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Perfective maintenance  
+   B. Corrective maintenance  
+   C. Adaptive maintenance  
+   D. Preventive maintenance
+
+## Design Patterns (6)
 
 1. **Which pattern ensures a class has only one instance with a global access point?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 774]*  
    (a) Factory Method  
@@ -512,6 +578,12 @@
    C) Factory  
    D) All of above
 
+6. **Which one is a behavioral design pattern?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Singleton  
+   B. Factory Method  
+   C. Observer  
+   D. Adapter
+
 ## Cost Estimation & COCOMO (4)
 
 1. **Which of the following is an appropriate definition of earned value in project management?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 883]*  
@@ -538,7 +610,7 @@
    (c) 14  
    (d) 21
 
-## Software Quality & Reliability (3)
+## Software Quality & Reliability (4)
 
 1. **Which of the following is the appropriate description of a hot site in a backup configuration?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 875]*  
    (a) A shared site prepared for loading backup data and programs after failure  
@@ -558,7 +630,13 @@
    (c) The system can perform rollback recovery after transaction failure.  
    (d) The system stops safely to avoid further damage.
 
-## Software Requirements Engineering (2)
+4. **MTBF = 90 and MTTR = 10. What is the availability?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. 90%  
+   B. 10%  
+   C. 11.1%  
+   D. 80%
+
+## Software Requirements Engineering (3)
 
 1. **Which one is an example of non-functional properties of a software system?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) Coding  
@@ -571,3 +649,9 @@
    (b) Traceable  
    (c) Verifiable  
    (d) Modifiable
+
+3. **A specification stating 'The system should have availability of 99% and process 1,000 requests in 10 seconds' represents which type of requirement?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Functional requirement  
+   B. Non-functional requirement  
+   C. Domain constraint  
+   D. Business rule

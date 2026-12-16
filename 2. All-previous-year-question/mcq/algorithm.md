@@ -1,11 +1,11 @@
 <!-- TOC START -->
-**Table of Contents** — 6 subtopics · 103 questions
+**Table of Contents** — 6 subtopics · 106 questions
 
 - [Sorting Algorithms (27)](#sorting-algorithms-27)
-- [Graph Algorithms (23)](#graph-algorithms-23)
+- [Graph Algorithms (25)](#graph-algorithms-25)
 - [Searching Algorithms (22)](#searching-algorithms-22)
 - [Dynamic Programming & Greedy (14)](#dynamic-programming--greedy-14)
-- [Complexity & Analysis (9)](#complexity--analysis-9)
+- [Complexity & Analysis (10)](#complexity--analysis-10)
 - [Algorithm Design Paradigms (8)](#algorithm-design-paradigms-8)
   - [Algorithm Design Paradigms (5)](#algorithm-design-paradigms-5)
   - [Algorithm Fundamentals & Definition (3)](#algorithm-fundamentals--definition-3)
@@ -178,7 +178,7 @@
    (c) Bubble  
    (d) Selection
 
-## Graph Algorithms (23)
+## Graph Algorithms (25)
 
 1. **Which algorithm explores a graph level by level?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) DFS  
@@ -320,6 +320,18 @@
    (b) Kruskal’s  
    (c) Dijkstra’s  
    (d) DFS
+
+24. **Which is an MST (Minimum Spanning Tree) algorithm?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Bellman-Ford algorithm  
+   B. Kruskal's algorithm  
+   C. Floyd-Warshall algorithm  
+   D. Dijkstra's algorithm
+
+25. **In DFS on a directed graph, what indicates a cycle?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. A forward edge  
+   B. A tree edge  
+   C. A cross edge  
+   D. A back edge
 
 ## Searching Algorithms (22)
 
@@ -540,7 +552,7 @@
    (b) problems have optimal substructure and greedy choice property  
    (c) divide and conquer can be applied
 
-## Complexity & Analysis (9)
+## Complexity & Analysis (10)
 
 1. **Which sorting algorithm has an average time complexity of O(nlog n)?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 776]*  
    (a) Bubble sort  
@@ -600,6 +612,12 @@
    (b) O(log n)  
    (c) O(n²)  
    (d) O(n log n)
+
+10. **A quadratic (O(n²)) algorithm processes 1,000 elements in 30 seconds. How many elements can it process in 2 minutes?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. 2,000  
+   B. 4,000  
+   C. 16,000  
+   D. 1,414
 
 ## Algorithm Design Paradigms (8)
 

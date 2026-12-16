@@ -1,15 +1,15 @@
 <!-- TOC START -->
-**Table of Contents** — 3 subtopics · 32 questions
+**Table of Contents** — 3 subtopics · 37 questions
 
-- [Cloud Computing Fundamentals (19)](#cloud-computing-fundamentals-19)
+- [Cloud Computing Fundamentals (21)](#cloud-computing-fundamentals-21)
 - [Cloud Service Models (9)](#cloud-service-models-9)
-- [Containers & Virtualization (4)](#containers--virtualization-4)
+- [Containers & Virtualization (7)](#containers--virtualization-7)
 
 <!-- TOC END -->
 
 ---
 
-## Cloud Computing Fundamentals (19)
+## Cloud Computing Fundamentals (21)
 
 1. **Which concept refers to the ability to move applications between cloud environments with minimal modification?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Scalability  
@@ -125,6 +125,18 @@
    C) Virtualization  
    D) All of the above
 
+20. **Which tool is used for configuration management?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Nagios  
+   B. Jenkins  
+   C. Docker  
+   D. Puppet
+
+21. **The ability of a system to handle an increasing number of clients is called?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Fault tolerance  
+   B. Availability  
+   C. Reliability  
+   D. Scalability
+
 ## Cloud Service Models (9)
 
 1. **Which of the following is an example of Software as a Service (SaaS)?** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -177,7 +189,7 @@
    C) cloudera  
    D) Openstack
 
-## Containers & Virtualization (4)
+## Containers & Virtualization (7)
 
 1. **What is the primary purpose of Kubernetes?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Database normalization  
@@ -202,3 +214,21 @@
    B) Oracle DBMS  
    C) Windows XP  
    D) Linux
+
+5. **What is a Type 1 (Level 1) hypervisor also known as?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Nested hypervisor  
+   B. Process virtual machine  
+   C. Hosted hypervisor  
+   D. Bare-metal hypervisor
+
+6. **Which one is a container orchestrator?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Prometheus  
+   B. Kubernetes  
+   C. Jenkins  
+   D. Terraform
+
+7. **What is the primary role of Docker volumes?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Publishing container ports  
+   B. Persistent data storage  
+   C. Limiting CPU and memory  
+   D. Building container images

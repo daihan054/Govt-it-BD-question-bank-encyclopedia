@@ -1,14 +1,14 @@
 <!-- TOC START -->
-**Table of Contents** — 14 subtopics · 262 questions
+**Table of Contents** — 14 subtopics · 265 questions
 
-- [SQL Commands & Queries (72)](#sql-commands--queries-72)
-  - [SQL Commands & Query Writing (62)](#sql-commands--query-writing-62)
+- [SQL Commands & Queries (73)](#sql-commands--queries-73)
+  - [SQL Commands & Query Writing (63)](#sql-commands--query-writing-63)
   - [SQL Query Output Analysis & Tracing (10)](#sql-query-output-analysis--tracing-10)
 - [DBMS Concepts & Architecture (39)](#dbms-concepts--architecture-39)
   - [DBMS Concepts, Architecture & Administration (33)](#dbms-concepts-architecture--administration-33)
   - [File Processing & Data Organization (6)](#file-processing--data-organization-6)
-- [Normalization (27)](#normalization-27)
-- [Transaction Management & ACID (25)](#transaction-management--acid-25)
+- [Normalization (28)](#normalization-28)
+- [Transaction Management & ACID (26)](#transaction-management--acid-26)
 - [Keys in DBMS (19)](#keys-in-dbms-19)
 - [ER Diagram & Data Modeling (14)](#er-diagram--data-modeling-14)
 - [Relational Model & Terminology (13)](#relational-model--terminology-13)
@@ -24,9 +24,9 @@
 
 ---
 
-## SQL Commands & Queries (72)
+## SQL Commands & Queries (73)
 
-### SQL Commands & Query Writing (62)
+### SQL Commands & Query Writing (63)
 
 1. **Which SQL command removes records from a table?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) ALTER  
@@ -418,6 +418,12 @@
    (c) DROP  
    (d) TRUNCATE
 
+63. **Which DDL command deletes all rows but preserves the table structure?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. ALTER  
+   B. TRUNCATE  
+   C. DELETE  
+   D. DROP
+
 ### SQL Query Output Analysis & Tracing (10)
 
 1. **Table employee has 10 records. It has a non-NULL SALARY column which is also UNIQUE. The SQL statement:** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 27 (ET: BIBM)]*
@@ -760,7 +766,7 @@
    C) file learning  
    D) searching
 
-## Normalization (27)
+## Normalization (28)
 
 1. **Which normal form is used to remove partial dependency?** *[Senior Officer (IT) 2026 nipu bhai mcq 340], [Senior Officer (IT) 2026 nipu bhai mcq 363], [nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One], [Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 778], [Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 820]*  
    (a) First Normal Form (1NF)  
@@ -928,7 +934,13 @@
    (c) Denormalization  
    (d) Partitioning
 
-## Transaction Management & ACID (25)
+28. **Multivalued dependency is related to which normal form?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. 3NF  
+   B. 5NF  
+   C. 4NF  
+   D. BCNF
+
+## Transaction Management & ACID (26)
 
 1. **A bank transfer crashes after debiting one account but before crediting the other the system rolls back the debit. Which ACID property ensures this?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 771]*  
    (a) Isolation  
@@ -1072,6 +1084,12 @@
    (b) Isolation  
    (c) Atomicity  
    (d) Durability
+
+26. **Which transaction property ensures 'all or nothing'?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Atomicity  
+   B. Isolation  
+   C. Durability  
+   D. Consistency
 
 ## Keys in DBMS (19)
 

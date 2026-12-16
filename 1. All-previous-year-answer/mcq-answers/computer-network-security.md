@@ -1,24 +1,24 @@
 <!-- TOC START -->
-**Table of Contents** — 8 subtopics · 123 questions
+**Table of Contents** — 8 subtopics · 132 questions
 
-- [Cyber Attacks & Threats (38)](#cyber-attacks--threats-38)
-  - [Cyber Attacks & Threats (26)](#cyber-attacks--threats-26)
-  - [Security Devices & Firewalls (12)](#security-devices--firewalls-12)
-- [Cryptography (25)](#cryptography-25)
-- [Security Protocols (17)](#security-protocols-17)
-- [Security Principles (CIA Triad) (17)](#security-principles-cia-triad-17)
+- [Cyber Attacks & Threats (42)](#cyber-attacks--threats-42)
+  - [Cyber Attacks & Threats (27)](#cyber-attacks--threats-27)
+  - [Security Devices & Firewalls (15)](#security-devices--firewalls-15)
+- [Cryptography (26)](#cryptography-26)
+- [Security Principles (CIA Triad) (19)](#security-principles-cia-triad-19)
+- [Security Protocols (18)](#security-protocols-18)
 - [Malware & Security Threats (11)](#malware--security-threats-11)
 - [Web Security Vulnerabilities (7)](#web-security-vulnerabilities-7)
-- [Cyber Ethics & Cyber Law (6)](#cyber-ethics--cyber-law-6)
+- [Cyber Ethics & Cyber Law (7)](#cyber-ethics--cyber-law-7)
 - [Email Security & Spam (2)](#email-security--spam-2)
 
 <!-- TOC END -->
 
 ---
 
-## Cyber Attacks & Threats (38)
+## Cyber Attacks & Threats (42)
 
-### Cyber Attacks & Threats (26)
+### Cyber Attacks & Threats (27)
 
 1. **Which mechanism protects against repeated password guessing?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Disable logging  
@@ -954,7 +954,49 @@
    </blockquote>
    </details>
 
-### Security Devices & Firewalls (12)
+27. **An attacker or insider changes data as it is entered, processed or transmitted, sometimes changing it back afterwards. What is this called?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Eavesdropping  
+   B. Salami attack  
+   C. Data diddling  
+   D. Logic bomb
+
+   answer: C — Data diddling  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: C) Data diddling.** Data diddling means illegally changing data just before or while it is entered into a computer (or while it is processed or sent), so that processing gives a fraudulent result. Often the data is changed back afterwards to hide the fraud.
+
+   The word "diddle" means to cheat. Data diddling is usually done by an **insider**: a data-entry clerk, cashier or programmer who already has access. Because the computer processes whatever it is given, the system works normally and the output looks correct, which is why the attack is hard to catch. Example: a payroll clerk raises his own salary figure while typing the monthly sheet, the salary is paid, and then he restores the original value. Other examples: changing exam marks before they are entered, editing invoice amounts, or a virus that quietly alters spreadsheet numbers. It attacks **integrity**, the "I" in the CIA triad. Defences include input validation, separation of duties (one person enters, another checks), audit trails and logs, checksums or hashes, and regular reconciliation.
+
+   **Why the other options are wrong:**
+   - **A) Eavesdropping** – secretly listening to or capturing data in transit (a passive attack). It reads data but does not change it; it breaks confidentiality.
+   - **B) Salami attack** – stealing many tiny amounts (a "slice" at a time), for example a fraction of a taka from thousands of bank accounts, so each loss is too small to notice but the total is big. The key idea is *many small thefts*, not changing data during entry. (Its money version is called *penny shaving*.)
+   - **D) Logic bomb** – malicious code hidden inside a program that "explodes" (deletes files, crashes systems) when a condition is met, such as a date or an employee's name being removed from payroll. A logic bomb triggered by a date is called a *time bomb*.
+
+   **Remember for the exam**
+
+   | Attack | Key idea | Usually done by | CIA element hit |
+   |---|---|---|---|
+   | Data diddling | Change data at input/processing, maybe restore later | Insider (clerk) | Integrity |
+   | Salami attack / penny shaving | Many very small thefts that add up | Insider programmer | Integrity |
+   | Logic bomb | Hidden code runs when a condition becomes true | Disgruntled insider | Integrity / Availability |
+   | Time bomb | Logic bomb triggered by date/time | Insider | Integrity / Availability |
+   | Trojan horse | Useful-looking program with a hidden harmful part | Outsider | All |
+   | Trapdoor / backdoor | Secret way to bypass login | Programmer | Confidentiality |
+   | Eavesdropping / sniffing | Secretly capture traffic | Outsider | Confidentiality |
+   | Email bombing | Flood a mailbox with mail | Outsider | Availability |
+   | Web jacking | Take control of a website | Outsider | Integrity / Availability |
+   | Phishing | Fake message to steal credentials | Outsider | Confidentiality |
+
+   - Data diddling and salami attacks are classic **cyber crimes against property/finance** often listed in Indian and Bangladeshi cyber-law textbooks.
+   - Inside threats are dangerous because the attacker already has legal access; the best control is **separation of duties** plus **auditing**.
+
+   </blockquote>
+   </details>
+
+### Security Devices & Firewalls (15)
 
 1. **Firewall examines each ______ that are entering or leaving the internal network.** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 792], [nipu bhai mcq 523]*  
    (a) emails users  
@@ -1348,7 +1390,160 @@
    </blockquote>
    </details>
 
-## Cryptography (25)
+13. **Which tool inspects network packets in real time and detects intrusions?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Nessus  
+   B. Snort  
+   C. Nmap  
+   D. Wireshark
+
+   answer: B — Snort  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: B) Snort.** Snort is a free, open-source Network Intrusion Detection and Prevention System (NIDS/IPS). It inspects packets in real time, compares them against a set of rules, and raises an alert (or blocks the traffic) when it sees an attack.
+
+   An *intrusion* is any unauthorised attempt to get into or misuse a system. An **IDS** (Intrusion Detection System) is like a CCTV camera with an alarm: it watches traffic and warns you. An **IPS** (Intrusion Prevention System) is like a security guard: it sits *inline* (in the path of traffic) and can stop the bad packets itself. Snort can work as both. Martin Roesch created Snort in 1998; his company Sourcefire was bought by Cisco in 2013, and Cisco (through its Talos team) still develops it. The current version is Snort 3.
+
+   Snort runs in three modes:
+   - **Sniffer mode** (`snort -v`) – prints packets to the screen.
+   - **Packet logger mode** (`snort -l LOGDIR`) – saves packets to disk.
+   - **NIDS mode** (`snort -c snort.conf`) – checks traffic against rules and raises alerts.
+
+   A Snort rule looks like this:
+
+   ```
+   alert tcp any any -> 192.168.1.0/24 23 (msg:"Telnet attempt"; sid:1000001;)
+   ```
+
+   It means: raise an alert for any TCP traffic going to port 23 (Telnet) on the 192.168.1.0/24 network.
+
+   ![IDS placement: traffic from the internet passes through the firewall into the LAN, and the IDS is attached to the LAN to monitor traffic heading to the workstations](images/computer-network-security-ids-placement.webp)
+   *Notice the IDS sits behind the firewall and watches a copy of the traffic going to the LAN.*
+   *Image: GeeksforGeeks*
+
+   **Why the other options are wrong:**
+   - **A) Nessus** – a *vulnerability scanner* by Tenable. It scans hosts for known weaknesses (missing patches, bad settings) and gives a report. It does not watch live traffic for intrusions.
+   - **C) Nmap** – a *port scanner* ("Network Mapper"). It actively probes hosts to find which are up, which ports are open, and which OS and services they run.
+   - **D) Wireshark** – a *packet analyzer* (sniffer). It captures and shows packets in detail so a human can study them, but it has no detection rules and raises no intrusion alerts.
+
+   **Remember for the exam**
+
+   | Tool | Category | Main job |
+   |---|---|---|
+   | Snort | NIDS / NIPS | Real-time, rule (signature) based intrusion detection |
+   | Suricata | NIDS / NIPS | Multi-threaded Snort alternative |
+   | Zeek (formerly Bro) | Network security monitor | Detailed traffic logs, behaviour analysis |
+   | OSSEC, Wazuh | HIDS | Host-based intrusion detection (logs, file changes) |
+   | Wireshark, tcpdump | Packet analyzer | Capture and inspect packets |
+   | Nmap | Port scanner | Find hosts, open ports, services, OS |
+   | Nessus, OpenVAS | Vulnerability scanner | Find known weaknesses |
+   | Metasploit | Exploitation framework | Penetration testing |
+   | Aircrack-ng | Wi-Fi tool | Crack WEP/WPA keys |
+   | John the Ripper, Hashcat | Password cracker | Crack password hashes |
+
+   - **NIDS** watches the network; **HIDS** watches one host (server or PC).
+   - **Signature-based** detection matches known attack patterns (fast, misses new attacks). **Anomaly-based** detection flags unusual behaviour (can catch zero-day attacks, more false alarms).
+   - **False positive** = alarm with no real attack. **False negative** = real attack missed (more dangerous).
+   - IDS is *passive* (out-of-band, alerts only); IPS is *active* (inline, blocks).
+
+   </blockquote>
+   </details>
+
+14. **A proxy firewall works at which OSI layer?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Data link layer (Layer 2)  
+   B. Physical layer (Layer 1)  
+   C. Application layer (Layer 7)  
+   D. Network layer (Layer 3)
+
+   answer: C — Application layer (Layer 7)  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: C) Application layer (Layer 7).** A proxy firewall, also called an **application-level gateway (ALG)**, understands application protocols such as HTTP, FTP, SMTP and DNS. It reads the actual content of the traffic, so it works at the top layer of the OSI model.
+
+   A proxy firewall stands *between* the user and the outside server and never lets them talk directly. The client connects to the proxy, the proxy checks the request (which website, which command, which file type), and if it is allowed, the proxy opens a **separate new connection** to the real server on the client's behalf. The reply comes back the same way and is checked again. Because it understands the application, it can block things like a specific URL, an FTP `PUT` command, a dangerous file attachment, or SQL injection inside a web request. Think of a post-office clerk who opens every parcel, checks what is inside, and then re-packs it in a new box before sending it on. The cost: this deep checking is slower than a simple packet filter, and you need a separate proxy for each protocol.
+
+   **Why the other options are wrong:**
+   - **A) Data link layer (Layer 2)** – deals with MAC addresses and frames. Filtering here is done by switches (MAC filtering, port security), not by proxy firewalls.
+   - **B) Physical layer (Layer 1)** – deals with bits, cables and signals. No firewall decides anything at this layer.
+   - **D) Network layer (Layer 3)** – where a **packet-filtering firewall** works, looking only at IP addresses (and usually ports and protocol). It cannot see what is inside the application data.
+
+   **Remember for the exam**
+
+   | Firewall type | OSI layer(s) | What it checks | Speed | Security |
+   |---|---|---|---|---|
+   | Packet filtering (stateless) | 3 (and 4) | Source/destination IP, port, protocol, one packet at a time | Fastest | Lowest |
+   | Circuit-level gateway | 5 (Session) | TCP handshake / session is valid (e.g. SOCKS) | Fast | Medium |
+   | Stateful inspection | 3-4 | Packet + connection state table | Fast | Medium-high |
+   | Application-level gateway (proxy firewall) | **7** | Full application content | Slowest | High |
+   | Next-Generation Firewall (NGFW) | 3-7 | Stateful + deep packet inspection + IPS + app awareness | Varies | Highest |
+   | Web Application Firewall (WAF) | 7 | HTTP/HTTPS only (SQLi, XSS) | Varies | High for web apps |
+
+   - Proxy firewall = **application gateway** = **application-level gateway (ALG)**. It often runs on a hardened server called a **bastion host**.
+   - **Deep Packet Inspection (DPI)** means reading the payload, not just the header.
+   - A proxy firewall hides internal IP addresses because the outside server sees only the proxy's address.
+   - Circuit-level gateway works at the **session layer**; it does not look inside the data.
+   - Firewall architectures: screening router, dual-homed host, screened host, screened subnet (**DMZ**).
+
+   </blockquote>
+   </details>
+
+15. **Which type of firewall policy denies all traffic by default except explicitly permitted requests?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Implicit Allow (Permissive)  
+   B. Deny All (Default Deny / Whitelist)  
+   C. Stateless Packet Filtering  
+   D. Port Forwarding
+
+   answer: B — Deny All (Default Deny / Whitelist)  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: B) Deny All (Default Deny / Whitelist).** A default-deny policy blocks every connection unless a rule clearly allows it. This is the recommended, most secure way to set up a firewall.
+
+   A firewall checks traffic against a list of rules from top to bottom. The first rule that matches decides what happens. But what if **no** rule matches? That is decided by the *default policy*:
+   - **Default deny** – "If I did not say yes, the answer is no." Only listed services (for example HTTPS on port 443 to the web server) get through. Everything else is dropped. This is also called **whitelisting** or **allow-listing**, and many firewalls put an invisible **implicit deny** rule at the end of the list (Cisco ACLs end with an implicit `deny any`; FortiGate has "implicit deny policy 0").
+   - **Default allow** – "If I did not say no, the answer is yes." Everything passes except what is blocked. It is easier but dangerous, because any new or forgotten service is exposed.
+
+   Think of a guest list at a wedding: only people whose names are on the list may enter (default deny), versus letting everyone in except a few people on a "banned" list (default allow). The first is safer. Default deny follows the **principle of least privilege**: give only the access that is truly needed.
+
+   ```
+   iptables -P INPUT DROP                       # default policy: drop everything
+   iptables -A INPUT -p tcp --dport 443 -j ACCEPT   # explicitly allow HTTPS
+   iptables -A INPUT -p tcp --dport 22 -s 10.0.0.0/8 -j ACCEPT  # allow SSH only from inside
+   ```
+
+   **Why the other options are wrong:**
+   - **A) Implicit Allow (Permissive)** – the opposite: everything is allowed unless blocked (a blacklist). Easy but insecure.
+   - **C) Stateless Packet Filtering** – a *type* of firewall that checks each packet alone (IP, port, protocol) without remembering connections. It is a technique, not a default policy; it can be set to default allow or default deny.
+   - **D) Port Forwarding** – a NAT feature that sends traffic arriving on a public port to a specific internal device (for example public port 8080 to 192.168.1.10:80). It opens a path; it is not a deny-by-default policy.
+
+   **Remember for the exam**
+
+   | Term | Meaning |
+   |---|---|
+   | Default deny / whitelist / allow-list | Block all, allow only listed items (most secure) |
+   | Default allow / blacklist / deny-list | Allow all, block only listed items (less secure) |
+   | Implicit deny | Hidden final rule that drops anything not matched |
+   | Explicit deny | A rule you write yourself to block something (often to log it) |
+   | Least privilege | Give users/systems only the minimum access needed |
+   | Fail-secure (fail-closed) | If the firewall fails, it blocks traffic |
+   | Fail-open | If the device fails, it lets traffic pass (favours availability) |
+
+   - Firewall rules are processed **top to bottom, first match wins**, so put specific rules above general ones.
+   - Firewall actions: **allow/accept**, **deny/reject** (sends an error back), **drop/discard** (silently ignores).
+   - Ingress filtering = checks incoming traffic; egress filtering = checks outgoing traffic.
+   - Whitelisting is also used for applications (**application whitelisting**) and email senders.
+
+   </blockquote>
+   </details>
+
+## Cryptography (26)
 
 1. **Which technique protects password hashes against rainbow-table attacks?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Plain-text storage  
@@ -2197,607 +2392,57 @@
    </blockquote>
    </details>
 
-## Security Protocols (17)
+26. **What is the advantage of a digital signature?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Confidentiality  
+   B. Availability  
+   C. Anonymity  
+   D. Non-repudiation
 
-1. **Which VPN protocol uses UDP-based tunneling and modern cryptography with a relatively small codebase?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) PPTP  
-   B) WireGuard  
-   C) Telnet  
-   D) FTP
-
-   answer: B — WireGuard  
+   answer: D — Non-repudiation  
 
    <details>
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) WireGuard.** WireGuard is a modern VPN protocol that sends its tunnel traffic over UDP, uses modern cryptography and has a very small codebase.
+   **Correct answer: D) Non-repudiation.** A digital signature is made with the signer's private key, which only the signer has. So the signer cannot later deny ("repudiate") that they signed the message.
 
-   **Why it is right:** A *VPN (Virtual Private Network)* builds an encrypted "tunnel" over the public Internet. WireGuard was designed to be simpler and faster than older VPN protocols such as IPsec and OpenVPN. Key points:
-   - It uses **only UDP** (default port **51820**), which avoids the slowdown of running TCP inside TCP.
-   - It uses fixed, modern algorithms: **Curve25519** for key exchange, **ChaCha20** for encryption, **Poly1305** for message authentication and **BLAKE2s** for hashing, built on the Noise protocol framework.
-   - Its code is small (a few thousand lines), so it is easier to review and has a small *attack surface* (fewer places for bugs). It became part of the Linux kernel in version 5.6 (2020).
+   A digital signature works in two steps. The sender first runs the message through a **hash function** (such as SHA-256) to get a short fixed-size "fingerprint" called a *message digest*. Then the sender encrypts that digest with their **private key**. The result is the signature. The receiver decrypts the signature with the sender's **public key** and hashes the received message again. If the two digests match, the receiver knows:
+   - **Authentication** – the message really came from the owner of that private key.
+   - **Integrity** – the message was not changed on the way (any change would change the hash).
+   - **Non-repudiation** – the sender cannot deny it later, because nobody else could have produced that signature.
+
+   Think of it as signing a cheque with a unique pen that only you own: anyone can check the signature, but only you could have made it.
+
+   Important trap: a digital signature does **not** give confidentiality. The message itself is usually sent in plain form; only the hash is encrypted. To keep the message secret, you must also encrypt it with the *receiver's* public key (or a session key).
 
    **Why the other options are wrong:**
-   - **PPTP** – an old VPN protocol with weak, broken encryption (MS-CHAPv2/MPPE); it uses TCP 1723 plus GRE.
-   - **Telnet** – a remote-login protocol, not a VPN, and it sends everything in plain text.
-   - **FTP** – a file transfer protocol, not a VPN, and also unencrypted.
+   - **A) Confidentiality** – keeping data secret. It comes from encryption, not from signing. A signed message can still be read by anyone.
+   - **B) Availability** – keeping systems and data accessible. It comes from redundancy, backups and DDoS protection, not from signatures.
+   - **C) Anonymity** – hiding who you are. A digital signature does the opposite: it proves exactly who signed.
 
-   **Remember for the exam:**
+   **Remember for the exam**
 
-   | VPN protocol | Transport | Note |
+   | Goal | Encrypt with | Decrypt with |
    |---|---|---|
-   | PPTP | TCP 1723 + GRE | Oldest, insecure |
-   | L2TP/IPsec | UDP 500/4500/1701 | L2TP gives tunnel, IPsec gives encryption |
-   | IPsec (IKEv2) | UDP 500/4500 | Network layer, site-to-site VPNs |
-   | OpenVPN | UDP or TCP (1194) | Uses SSL/TLS |
-   | WireGuard | UDP 51820 | Small code, modern crypto |
+   | Confidentiality (secret message) | Receiver's public key | Receiver's private key |
+   | Digital signature (prove sender) | Sender's private key | Sender's public key |
+
+   | Tool | Confidentiality | Integrity | Authentication | Non-repudiation |
+   |---|---|---|---|---|
+   | Symmetric encryption (AES) | Yes | No | No | No |
+   | Hash (SHA-256) | No | Yes | No | No |
+   | MAC / HMAC (shared key) | No | Yes | Yes | **No** (both sides share the key) |
+   | Digital signature | No | Yes | Yes | **Yes** |
+
+   - Signature algorithms: **RSA**, **DSA** (Digital Signature Algorithm), **ECDSA** (elliptic curve), **EdDSA/Ed25519**. Standard: **DSS** (Digital Signature Standard, FIPS 186).
+   - A **digital certificate** (X.509) binds a public key to a person or website and is signed by a **CA** (Certificate Authority). The system of CAs and keys is called **PKI** (Public Key Infrastructure).
+   - In Bangladesh, digital signatures are legally valid under the **ICT Act 2006**; the **Controller of Certifying Authorities (CCA)** licenses CAs.
+   - Hash functions: MD5 (128-bit, broken), SHA-1 (160-bit, broken), SHA-256 (256-bit, safe).
 
    </blockquote>
    </details>
 
-2. **Which protocol is commonly used for secure site-to-site VPN connectivity?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) DHCP  
-   B) HTTP  
-   C) IPsec  
-   D) ARP
-
-   answer: C — IPsec  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-   <blockquote>
-
-   **Correct answer: C) IPsec.** IPsec (Internet Protocol Security) protects IP packets at the network layer, so it is the standard choice for building a secure tunnel between two office networks (a *site-to-site VPN*).
-
-   **Why it is right:** In a site-to-site VPN, there is a router or firewall (a *gateway*) at each office. The two gateways build an encrypted IPsec tunnel across the Internet. Every packet going from one office to the other is encrypted by the first gateway and decrypted by the second one. The computers inside the offices need no VPN software. IPsec does this in **tunnel mode**, where the whole original packet (header + data) is encrypted and a new outer IP header is added.
-
-   ![Two devices connected through routers R1 and R2 with an encrypted IPsec tunnel across the Internet](images/computer-network-security-ipsec-site-to-site-tunnel.webp)
-   *Figure: IPsec encrypted tunnel between two routers (site-to-site VPN). Source: GeeksforGeeks.*
-
-   **Why the other options are wrong:**
-   - **DHCP** – automatically gives IP addresses to hosts; no tunnelling or encryption.
-   - **HTTP** – web page transfer protocol; plain text.
-   - **ARP** – finds a MAC address from an IP address on a LAN.
-
-   **Remember for the exam:**
-   - IPsec works at the **network layer (Layer 3)**.
-   - **AH (Authentication Header)** – authentication and integrity only, **no encryption** (IP protocol 51).
-   - **ESP (Encapsulating Security Payload)** – encryption + integrity + authentication (IP protocol 50).
-   - **IKE (Internet Key Exchange)** sets up the keys, over UDP 500 (UDP 4500 with NAT).
-   - **Tunnel mode** – whole packet protected, used gateway-to-gateway (site-to-site).
-   - **Transport mode** – only the payload protected, used host-to-host.
-
-   </blockquote>
-   </details>
-
-3. **Which one is an example of strong authentication process?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
-    ক) AES  
-    খ) RSA  
-    গ) Blockchain  
-    ঘ) 2FA
-
-   answer: ঘ — 2FA  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-   <blockquote>
-
-   **Correct answer: ঘ) 2FA.** 2FA (Two-Factor Authentication) is a strong authentication process because the user must prove identity with two different kinds of proof, not just a password.
-
-   **Why it is right:** *Authentication* means checking that a user really is who they claim to be. A password alone is weak: it can be guessed, stolen or phished. 2FA adds a second, different factor. For example, after the password (something you know), the bank sends an OTP to your phone (something you have). An attacker who steals only the password still cannot log in, because they do not have your phone.
-
-   **Why the other options are wrong:**
-   - **AES** – a symmetric *encryption* algorithm. It hides data; it is not a login process.
-   - **RSA** – an asymmetric (public-key) *encryption* and digital-signature algorithm, not an authentication process by itself.
-   - **Blockchain** – a distributed, tamper-resistant ledger technology, not a user authentication method.
-
-   **Remember for the exam:**
-
-   | Factor type | Meaning | Examples |
-   |---|---|---|
-   | Knowledge | Something you **know** | Password, PIN, security question |
-   | Possession | Something you **have** | Phone (OTP), smart card, hardware token |
-   | Inherence | Something you **are** | Fingerprint, face, iris, voice |
-   | Location | Somewhere you **are** | GPS / IP location |
-
-   - 2FA = exactly two **different** factors. MFA = two or more.
-   - Password + PIN is **not** true 2FA, because both are "something you know".
-
-   </blockquote>
-   </details>
-
-4. **Which Wireless LAN (WLAN) security standard introduced Counter Mode CBC-MAC Protocol (CCMP) with AES encryption?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 794]*  
-   (a) WEP  
-   (b) WPA  
-   (c) WPA2  
-   (d) WPS
-
-   answer: c — WPA2  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-   <blockquote>
-
-   **Correct answer: (c) WPA2.** WPA2 (Wi-Fi Protected Access 2) made CCMP mandatory, and CCMP uses AES encryption.
-
-   **Why it is right:** WLAN security improved in steps. WEP was broken, WPA was a quick fix, and WPA2 (based on IEEE 802.11i, 2004) brought real strong security. WPA2 uses **CCMP** – *Counter Mode with Cipher Block Chaining Message Authentication Code Protocol*. Inside CCMP:
-   - **AES** in *counter mode* encrypts the data (confidentiality).
-   - **CBC-MAC** builds a check value so that changed frames are detected (integrity).
-
-   **Why the other options are wrong:**
-   - **(a) WEP** – Wired Equivalent Privacy uses the **RC4** stream cipher with a short 24-bit IV and a static key. It can be cracked in minutes.
-   - **(b) WPA** – used **TKIP** (Temporal Key Integrity Protocol), still built on RC4, to fix WEP quickly on old hardware. AES/CCMP was optional, not its defining feature.
-   - **(d) WPS** – Wi-Fi Protected Setup is only an easy "push button / PIN" way to join a network; it is not an encryption standard, and its PIN method is weak.
-
-   **Remember for the exam:**
-
-   | Standard | Year | Encryption | Integrity / key method |
-   |---|---|---|---|
-   | WEP | 1997 | RC4 | CRC-32 |
-   | WPA | 2003 | RC4 with TKIP | MIC "Michael" |
-   | WPA2 | 2004 | AES with CCMP | CBC-MAC |
-   | WPA3 | 2018 | AES (GCMP-256 in enterprise) | SAE handshake replaces PSK |
-
-   - Enterprise mode of WPA2/WPA3 uses **802.1X** with a RADIUS server; Personal mode uses a pre-shared password.
-
-   </blockquote>
-   </details>
-
-5. **Which of the following is the most secure method for remote administration of a Linux server?** *[Officer (IT) 2026 nipu bhai mcq 582], [Officer (IT) 2026 Preliminary Exam nipu bhai mcq 865]*  
-   (a) Telnet using root account  
-   (b) SSH using password authentication  
-   (c) SSH using key-based authentication  
-   (d) VNC without encryption
-
-   answer: c — SSH using key-based authentication  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-   <blockquote>
-
-   **Correct answer: (c) SSH using key-based authentication.** SSH encrypts the whole session, and key-based login removes the password that attackers could guess, steal or phish.
-
-   **Why it is right:** *SSH (Secure Shell)* gives an encrypted remote command line on TCP port 22. It can log users in two main ways:
-   - **Password** – the user types a password. It is sent inside the encrypted tunnel, but it can still be guessed by brute force or stolen.
-   - **Public key** – the user has a *key pair*. The **public key** is stored on the server in `~/.ssh/authorized_keys`. The **private key** stays on the user's computer and is never sent. The server sends a random challenge; the client signs it with the private key; the server checks the signature with the public key.
-
-   Because no secret travels over the network, key-based SSH is the safest of the four options.
-
-   **Why the other options are wrong:**
-   - **(a) Telnet using root account** – Telnet (port 23) sends everything, even the root password, in plain text. Logging in directly as root makes it worse.
-   - **(b) SSH using password authentication** – encrypted, but the password is open to guessing and brute-force attacks.
-   - **(d) VNC without encryption** – a remote desktop tool; without encryption, screen data and keystrokes can be sniffed.
-
-   **Remember for the exam:**
-   - SSH = port **22**, Telnet = **23**, RDP = **3389**, VNC = **5900**.
-   - Good hardening: disable root login (`PermitRootLogin no`), disable password login (`PasswordAuthentication no`), protect the private key with a passphrase.
-   - SFTP and SCP both run on top of SSH.
-
-   </blockquote>
-   </details>
-
-6. **HTTPS is more secure than HTTP because it uses:** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 861]*  
-   (a) IP  
-   (b) Encryption  
-   (c) Cookies  
-   (d) Proxy
-
-   answer: b — Encryption  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-   <blockquote>
-
-   **Correct answer: (b) Encryption.** HTTPS sends HTTP data through an encrypted TLS (Transport Layer Security) connection, so nobody in the middle can read or change it.
-
-   **Why it is right:** With plain HTTP, the browser and the web server exchange data as *plain text*. Anyone on the path (for example on public Wi-Fi) can read usernames and passwords. HTTPS adds TLS (older name: SSL) under HTTP. TLS gives three things:
-   - **Encryption** – data is scrambled, so it is unreadable to eavesdroppers.
-   - **Authentication** – the server shows a *digital certificate*, so the browser knows it is the real website.
-   - **Integrity** – any change made to the data on the way is detected.
-
-   ![HTTP sends username and password as plain text while HTTPS sends them as encrypted text to the web server](images/computer-network-security-http-vs-https-encryption.png)
-   *Figure: HTTP sends plain text; HTTPS sends encrypted data. Source: GeeksforGeeks.*
-
-   **Why the other options are wrong:**
-   - **(a) IP** – Internet Protocol only gives addresses and routes packets; both HTTP and HTTPS use it.
-   - **(c) Cookies** – small data files the browser stores for sessions; they add no security, and they can even be stolen.
-   - **(d) Proxy** – a middle server that forwards requests; it is not what makes HTTPS secure.
-
-   **Remember for the exam:**
-   - HTTP port **80**, HTTPS port **443**.
-   - HTTPS = HTTP + TLS (SSL is the deprecated older version).
-   - TLS uses **asymmetric** keys (RSA/ECDHE) in the handshake and **symmetric** keys (AES) for the actual data.
-   - The padlock icon in the browser shows a valid TLS connection.
-
-   </blockquote>
-   </details>
-
-7. **Which of the items listed below is the least strong security protocol?** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)], [nipu bhai mcq clouditorg exam], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 503 (ET: ANZA)], [Combined Bank Officer (IT) 2024 nipu bhai mcq 482], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 898]*  
-   (a) SFTP  
-   (b) SMTP  
-   (c) SSL  
-   (d) HTTP
-
-   answer: d — HTTP  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-   <blockquote>
-
-   **Correct answer: (d) HTTP.** HTTP has no security of its own: no encryption, no server authentication and no integrity check, so it is the least secure item in the list.
-
-   **Why it is right:** HTTP (HyperText Transfer Protocol) was built only to move web pages. Everything – page content, form data, passwords, cookies – travels as plain text. Anyone who captures the traffic can read or change it. To make it safe, HTTP must be wrapped in TLS, which gives HTTPS.
-
-   Note: SMTP in its original form is also plain text. But SMTP is a mail transfer protocol with standard security add-ons (STARTTLS, SMTP-AUTH), while the question's other options (SFTP, SSL) are security protocols. Most answer keys pick **HTTP** as the weakest here.
-
-   **Why the other options are wrong:**
-   - **(a) SFTP** – SSH File Transfer Protocol; runs inside an encrypted SSH session.
-   - **(b) SMTP** – plain text by default, but commonly secured with STARTTLS; not the usual intended answer here.
-   - **(c) SSL** – Secure Sockets Layer; it *is* an encryption protocol (old, now replaced by TLS).
-
-   **Remember for the exam:**
-
-   | Insecure (plain text) | Secure replacement | Port |
-   |---|---|---|
-   | HTTP (80) | HTTPS | 443 |
-   | FTP (20/21) | SFTP (over SSH) / FTPS | 22 / 990 |
-   | Telnet (23) | SSH | 22 |
-   | SMTP (25) | SMTP + STARTTLS / SMTPS | 587 / 465 |
-   | POP3 (110) | POP3S | 995 |
-   | IMAP (143) | IMAPS | 993 |
-
-   </blockquote>
-   </details>
-
-8. **In which layer IPsec works?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
-   **Ans:** Network Layer
-
-   <details>
-   <summary><b>Explanation</b></summary>
-   <blockquote>
-
-   **Correct answer: Network layer (Layer 3).** IPsec (Internet Protocol Security) secures the IP packets themselves, so it works at the network layer of the OSI model.
-
-   **Why it is right:** The network layer is where IP lives: it adds IP addresses and routes packets. IPsec adds its own security headers right at this IP level. Because it protects the IP packet, everything carried inside it (TCP, UDP, ICMP and all applications) is protected too, and the applications do not need to change. This is why IPsec is the main protocol for VPNs.
-
-   IPsec has two core protocols:
-   - **AH (Authentication Header)** – proves who sent the packet and that it was not changed (authentication + integrity). It does **not** encrypt.
-   - **ESP (Encapsulating Security Payload)** – encrypts the data and also gives integrity and authentication.
-
-   **Remember for the exam:**
-
-   | Security protocol | OSI layer |
-   |---|---|
-   | WEP / WPA / WPA2, 802.1X | Data link (Layer 2) |
-   | L2TP, PPTP | Data link (Layer 2) tunnelling |
-   | **IPsec** | **Network (Layer 3)** |
-   | SSL / TLS | Between transport and application (often called Layer 4–6) |
-   | HTTPS, SSH, SFTP, S/MIME, PGP | Application (Layer 7) |
-
-   - IPsec modes: **tunnel** (whole packet, gateway to gateway) and **transport** (payload only, host to host).
-   - Keys are set up by **IKE** on UDP port 500.
-
-   </blockquote>
-   </details>
-
-9. **In which layer does IPsec work?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 910]*  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-   <blockquote>
-
-   **Correct answer: Network layer (Layer 3).** IPsec (Internet Protocol Security) protects data at the IP level, which is the network layer of the OSI model.
-
-   **Why it is right:** IPsec is a group of protocols that adds security to each IP packet. It works below TCP and UDP, so it can protect any traffic above it without changing the applications. It provides:
-   - **Confidentiality** – encryption of the packet data (by ESP).
-   - **Integrity** – detecting any change to the packet (AH and ESP).
-   - **Authentication** – proving which host sent the packet (AH and ESP).
-   - **Anti-replay** – stopping old captured packets from being sent again.
-
-   **AH vs ESP:**
-   - **AH (Authentication Header)** – IP protocol number 51; authentication and integrity, **no encryption**.
-   - **ESP (Encapsulating Security Payload)** – IP protocol number 50; encryption **plus** integrity and authentication.
-
-   **Remember for the exam:**
-   - **Tunnel mode** encrypts the whole original packet and adds a new IP header – used for site-to-site VPNs between gateways.
-   - **Transport mode** protects only the payload and keeps the original header – used host-to-host.
-   - **IKE (Internet Key Exchange)** negotiates keys and *Security Associations (SAs)* on UDP 500 (UDP 4500 with NAT traversal).
-   - Compare: **TLS/SSL** sits just above the transport layer, **WPA2/802.1X** work at the data link layer, **IPsec** at the network layer.
-
-   </blockquote>
-   </details>
-
-10. **Which protocol in data encryption of Network level?** *[BREB Assistant Programmer 2023 compact it 31 (ET: N/A)]*  
-   (a) HTTPs  
-   (b) DNS  
-   (c) SMTP  
-   (d) FTP
-
-   answer: a — HTTPs  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-   <blockquote>
-
-   **Correct answer: (a) HTTPs.** Of the four options, HTTPS is the only protocol that encrypts data while it moves across the network, so it is the intended answer.
-
-   **Why it is right:** HTTPS is HTTP running inside a TLS (Transport Layer Security) connection. TLS encrypts the data, checks the server's certificate and detects any change in transit. The other three options send their data in plain text by default.
-
-   A note on the wording: strictly, the encryption protocol of the **network layer** (Layer 3) is **IPsec**. TLS (used by HTTPS) sits above the transport layer. IPsec is not among the options, so the question means "which protocol encrypts data on the network", and the answer is HTTPS.
-
-   **Why the other options are wrong:**
-   - **(b) DNS** – turns domain names into IP addresses; classic DNS on port 53 is not encrypted (DNS over HTTPS/TLS are later add-ons).
-   - **(c) SMTP** – sends e-mail; plain text unless STARTTLS is added.
-   - **(d) FTP** – transfers files; user name, password and data all go in plain text.
-
-   **Remember for the exam:**
-
-   | Layer | Encryption protocol |
-   |---|---|
-   | Application | HTTPS, SSH, SFTP, PGP, S/MIME |
-   | Transport (just above) | SSL / TLS |
-   | Network | **IPsec** |
-   | Data link | WPA2/WPA3, MACsec (802.1AE) |
-
-   - HTTPS uses port **443**; HTTP uses **80**.
-
-   </blockquote>
-   </details>
-
-11. **What does https mean?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 258 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1050]*  
-   A) Hypertext Transfer Protocol Secure  
-   B) Hypertext Transfer Protocol System  
-   C) Hypertext Transfer Protocol Service  
-   D) Hypertext Transfer Protocol Sense
-
-   answer: A — Hypertext Transfer Protocol Secure  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-   <blockquote>
-
-   **Correct answer: A) Hypertext Transfer Protocol Secure.** HTTPS is the secure version of HTTP: the same web protocol, but sent through an encrypted TLS connection.
-
-   **Why it is right:** *HTTP (Hypertext Transfer Protocol)* is the rule set a browser and a web server use to exchange web pages. The **S** stands for **Secure**. In HTTPS, the HTTP messages are carried inside **TLS (Transport Layer Security)**, earlier called **SSL (Secure Sockets Layer)**. TLS:
-   - encrypts the data so eavesdroppers cannot read it,
-   - checks the website's digital certificate so you know the server is real,
-   - detects if anyone changes the data on the way.
-
-   **Why the other options are wrong:**
-   - **System, Service, Sense** – these are made-up expansions. The "S" in HTTPS only means **Secure**.
-
-   **Remember for the exam:**
-   - HTTP port **80**; HTTPS port **443**.
-   - HTTPS = HTTP + TLS/SSL.
-   - The certificate is issued by a **Certificate Authority (CA)**, and the browser shows a padlock.
-   - Related "S" protocols: **SFTP** (SSH File Transfer Protocol), **FTPS** (FTP over SSL/TLS), **SMTPS** (SMTP over TLS, port 465), **S/MIME** (Secure/Multipurpose Internet Mail Extensions).
-   - HTTP was created by Tim Berners-Lee; it is a **stateless** application-layer protocol.
-
-   </blockquote>
-   </details>
-
-12. **Which of the following is a secure way to transfer files from one device to another?** *[Pubali Bank Limited Officer (IT) 2012 compact it 262 (ET: N/A)]*  
-   a. SFTP  
-   b. SNMPv3  
-   c. TFTP  
-   d. FTP
-
-   answer: a — SFTP  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-   <blockquote>
-
-   **Correct answer: a. SFTP.** SFTP (SSH File Transfer Protocol) moves files inside an encrypted SSH session, so both the login details and the file data are protected.
-
-   **Why it is right:** SFTP runs on top of **SSH (Secure Shell)**, normally on TCP port 22. SSH first builds an encrypted channel and authenticates the user (by password or key). Then SFTP sends files and file commands (list, rename, delete) through that channel. Nobody on the network can read or change the files on the way.
-
-   **Why the other options are wrong:**
-   - **b. SNMPv3** – SNMP version 3 does add authentication and encryption, but SNMP is a *network management* protocol for monitoring devices, not a file transfer protocol.
-   - **c. TFTP** – Trivial File Transfer Protocol uses UDP port 69, with no login and no encryption at all.
-   - **d. FTP** – File Transfer Protocol (ports 20/21) sends the user name, password and file data in plain text.
-
-   **Remember for the exam:**
-
-   | Protocol | Transport / port | Secure? |
-   |---|---|---|
-   | FTP | TCP 20 (data), 21 (control) | No |
-   | TFTP | UDP 69 | No (no login either) |
-   | SFTP | TCP 22, over SSH | Yes |
-   | SCP | TCP 22, over SSH | Yes |
-   | FTPS | FTP + SSL/TLS (990 implicit) | Yes |
-
-   - **SFTP is not "FTP over SSH"**; it is a separate protocol built for SSH. FTPS is the one that adds TLS to FTP.
-   - SNMP v1/v2c use plain community strings; only **SNMPv3** is secure.
-
-   </blockquote>
-   </details>
-
-13. **Which of the following standards provides port authentication?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
-   a. 802.1x  
-   b. 802.11  
-   c. 802.19  
-   d. 802.2
-
-   answer: a — 802.1x  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-   <blockquote>
-
-   **Correct answer: a. 802.1x.** IEEE 802.1X is the standard for *port-based network access control*: a device must authenticate before the switch port or Wi-Fi access point lets its traffic through.
-
-   **Why it is right:** 802.1X has three parties:
-   - **Supplicant** – the client device (laptop, phone) that wants to join the network.
-   - **Authenticator** – the switch or wireless access point. It keeps the port "unauthorized" (blocked) at first.
-   - **Authentication server** – usually a **RADIUS** server that checks the credentials.
-
-   The supplicant talks to the authenticator using **EAP over LAN (EAPOL)**. The authenticator passes the EAP messages to the RADIUS server. If the server accepts, the authenticator opens the port and normal traffic flows.
-
-   ![802.1X: supplicant sends EAPOL to the authenticator switch, which talks RADIUS to the authentication server, then the port opens to LAN resources](images/computer-network-security-ieee-802-1x-port-authentication.png)
-   *Figure: IEEE 802.1X supplicant, authenticator and authentication server. Source: Wikimedia Commons.*
-
-   **Why the other options are wrong:**
-   - **b. 802.11** – the wireless LAN (Wi-Fi) standard itself.
-   - **c. 802.19** – the wireless coexistence working group (how different wireless systems share spectrum).
-   - **d. 802.2** – Logical Link Control (LLC), the upper half of the data link layer.
-
-   **Remember for the exam:**
-
-   | IEEE standard | Topic |
-   |---|---|
-   | 802.1X | Port-based authentication |
-   | 802.1Q | VLAN tagging |
-   | 802.1D | Spanning Tree Protocol |
-   | 802.2 | LLC |
-   | 802.3 | Ethernet |
-   | 802.11 | Wi-Fi (802.11i = WPA2 security) |
-   | 802.15 | Wireless PAN (Bluetooth) |
-   | 802.16 | WiMAX |
-
-   </blockquote>
-   </details>
-
-14. **Which of the following protocols has similar functionality to Telnet but operates more securely than Telnet?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
-   a. TFTP  
-   b. SSH  
-   c. SNAT  
-   d. RSH
-
-   answer: b — SSH  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-   <blockquote>
-
-   **Correct answer: b. SSH.** SSH (Secure Shell) gives the same remote command-line login as Telnet, but it encrypts the whole session, including the password.
-
-   **Why it is right:** Telnet (TCP port 23) lets you log in to a remote computer and type commands, but everything – user name, password and every command – travels in plain text. A packet sniffer can read it all. SSH (TCP port 22) was designed to replace Telnet, rlogin and rsh. It first creates an encrypted channel, then authenticates the user by password or by public key, and keeps all later data encrypted and integrity-checked.
-
-   **Why the other options are wrong:**
-   - **a. TFTP** – Trivial File Transfer Protocol (UDP 69); used to copy files, not for remote shell, and has no security.
-   - **c. SNAT** – Source Network Address Translation; it changes source IP addresses, it is not a login protocol.
-   - **d. RSH** – Remote Shell; gives remote command execution like Telnet but is just as insecure (trust based on host names, plain text). SSH replaced it too.
-
-   **Remember for the exam:**
-
-   | Insecure | Secure replacement |
-   |---|---|
-   | Telnet (23) | SSH (22) |
-   | rlogin / rsh / rexec | SSH |
-   | RCP | SCP (over SSH) |
-   | FTP (20/21) | SFTP (over SSH) |
-
-   - SSH was created by **Tatu Ylönen** in 1995; SSH-2 is the current version.
-   - SSH supports **port forwarding (tunnelling)** and file transfer through SCP/SFTP.
-
-   </blockquote>
-   </details>
-
-15. **Which of the following protocols is the MOST secure for transferring network device configurations?** *[Pubali Bank Limited Officer (IT) 2012 compact it 265 (ET: N/A)]*  
-   a. TFTP  
-   b. FTP  
-   c. SCP  
-   d. RCP
-
-   answer: c — SCP  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-   <blockquote>
-
-   **Correct answer: c. SCP.** SCP (Secure Copy Protocol) copies files through an encrypted SSH connection, so device configurations (which often contain passwords) are protected in transit.
-
-   **Why it is right:** Network device configuration files hold sensitive data: passwords, SNMP strings, IP plans. If they are copied in plain text, an attacker on the network can read them. SCP is based on the old RCP command but runs over **SSH (TCP port 22)**. SSH authenticates the user and encrypts the data, so the copy is confidential and cannot be changed without detection. Routers and switches (for example Cisco IOS) support SCP for backing up and restoring configs.
-
-   **Why the other options are wrong:**
-   - **a. TFTP** – Trivial FTP (UDP 69); very common for configs and firmware, but has no login and no encryption.
-   - **b. FTP** – sends user name, password and file in plain text (ports 20/21).
-   - **d. RCP** – Remote Copy Protocol; the old Unix copy command with no encryption. SCP is its secure version.
-
-   **Remember for the exam:**
-   - SCP and SFTP both run over SSH on port **22**.
-   - **SCP** only copies files; **SFTP** can also list, rename and delete files (full file management).
-   - Newer OpenSSH (9.0+) uses the SFTP protocol inside the `scp` command by default, because the old SCP protocol is outdated.
-   - TFTP uses **UDP**; FTP, SFTP and SCP use **TCP**.
-
-   </blockquote>
-   </details>
-
-16. **Which of the following connections methods is considered secure?** *[Pubali Bank Limited Officer (IT) 2012 compact it 266 (ET: N/A)]*  
-   a. HTTP  
-   b. RCP  
-   c. HTTPS  
-   d. TELNET
-
-   answer: c — HTTPS  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-   <blockquote>
-
-   **Correct answer: c. HTTPS.** HTTPS encrypts the connection with TLS (Transport Layer Security), so it is the only secure method in the list.
-
-   **Why it is right:** HTTPS is HTTP sent through a TLS tunnel. Before any web data is sent, the browser and server do a *TLS handshake*: the server shows its digital certificate, both sides agree on a secret session key, and then all data is encrypted. This gives confidentiality (no one can read it), integrity (no one can change it unnoticed) and server authentication (you know which site you are talking to).
-
-   **Why the other options are wrong:**
-   - **a. HTTP** – web traffic in plain text on port 80.
-   - **b. RCP** – Remote Copy Protocol; copies files with no encryption. Its secure version is SCP.
-   - **d. TELNET** – remote login in plain text on port 23; even the password can be sniffed. Its secure version is SSH.
-
-   **Remember for the exam:**
-
-   | Plain-text method | Secure version |
-   |---|---|
-   | HTTP (80) | HTTPS (443) |
-   | Telnet (23) | SSH (22) |
-   | RCP | SCP |
-   | FTP (20/21) | SFTP (22) / FTPS (990) |
-   | SNMP v1/v2c | SNMPv3 |
-   | LDAP (389) | LDAPS (636) |
-
-   - A simple rule: a protocol name ending or starting with **S** (Secure) or built on **SSH/TLS** is usually the secure one.
-
-   </blockquote>
-   </details>
-
-17. **Which of the following protocols is used together with HTTP in HTTPS?** *[49th Special BCS (Computer Science) nipu bhai mcq 844]*  
-   (a) SHA  
-   (b) SSH  
-   (c) TLS  
-   (d) VPN
-
-   answer: c — TLS  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-   <blockquote>
-
-   **Correct answer: (c) TLS.** HTTPS = HTTP + TLS. TLS (Transport Layer Security) is the protocol that wraps HTTP messages and encrypts them.
-
-   **Why it is right:** When you open an `https://` site, the browser first runs a **TLS handshake** with the server:
-   - the server sends its **digital certificate**, signed by a Certificate Authority, to prove its identity;
-   - both sides use asymmetric cryptography (RSA or ECDHE) to agree on a shared **session key**;
-   - after that, every HTTP request and response is encrypted with a fast symmetric cipher such as AES, and each record carries an integrity check.
-
-   So TLS gives **encryption** (privacy), **authentication** (real server) and **integrity** (no changes in transit). TLS replaced the older **SSL**, which is now deprecated.
-
-   **Why the other options are wrong:**
-   - **(a) SHA** – Secure Hash Algorithm; a hashing algorithm that TLS may *use* inside, but it is not a protocol paired with HTTP.
-   - **(b) SSH** – Secure Shell; used for secure remote login and file transfer (port 22), not for web pages.
-   - **(d) VPN** – a private, encrypted tunnel over a public network; a separate technology, not part of HTTPS.
-
-   **Remember for the exam:**
-   - HTTPS port **443**; HTTP port **80**.
-   - Versions: SSL 2.0/3.0 (broken) → TLS 1.0, 1.1 (deprecated) → **TLS 1.2, TLS 1.3** (current).
-   - TLS 1.3 handshake needs only **1 round trip** (1-RTT).
-   - Other protocols secured by TLS: FTPS, SMTPS, IMAPS, POP3S, LDAPS.
-
-   </blockquote>
-   </details>
-
-## Security Principles (CIA Triad) (17)
+## Security Principles (CIA Triad) (19)
 
 1. **Which mechanism determines what an authenticated user is allowed to do?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Authentication  
@@ -3424,6 +3069,743 @@
    - Using two different factors is **two-factor authentication (2FA)**.
    - A **PIN** is a short numeric password, used with ATM cards.
    - Systems store a salted **hash** of the password, not the password itself.
+
+   </blockquote>
+   </details>
+
+18. **A fully equipped backup facility, ready for immediate failover, is called?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Mobile site  
+   B. Hot site  
+   C. Cold site  
+   D. Warm site
+
+   answer: B — Hot site  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: B) Hot site.** A hot site is a fully equipped backup data centre with hardware, software, network links and (almost) up-to-date copies of data, so the organisation can switch over within minutes to a few hours.
+
+   A *backup site* (or *disaster recovery site*) is a second location where an organisation can keep working if its main site is hit by fire, flood, power failure or a cyber attack. The words hot, warm and cold do not refer to temperature. They describe **how ready** the site is, and so how quickly you can start work there. More readiness means faster recovery but higher cost, because you are paying for a second copy of everything that sits waiting. Think of a spare car: a hot site is a second car parked outside with fuel and the engine warm; a cold site is an empty garage where you must first buy the car.
+
+   Two numbers decide which site a company needs:
+   - **RTO (Recovery Time Objective)** – the maximum time systems may be down. Short RTO → hot site.
+   - **RPO (Recovery Point Objective)** – the maximum amount of data (measured in time) you can afford to lose. Near-zero RPO needs real-time replication, which hot sites use.
+
+   A bank such as Bangladesh Bank, which cannot stop payments for long, usually keeps a hot or near-hot DR (disaster recovery) site.
+
+   **Why the other options are wrong:**
+   - **A) Mobile site** – a trailer or truck fitted with computers that is driven to a chosen place after a disaster. It is a way of delivering a backup site, not a ready-and-waiting facility, and it takes time to arrive and set up.
+   - **C) Cold site** – only the building, power, cooling and maybe network cabling. No computers or data. Bringing it online can take days to weeks. Cheapest option.
+   - **D) Warm site** – has some hardware and network connections, but data must be restored from backups and systems configured. Recovery usually takes hours to a day or more. Middle cost.
+
+   **Remember for the exam**
+
+   | Site | Hardware | Data | Recovery time | Cost |
+   |---|---|---|---|---|
+   | Hot site | Full, running | Real-time or near real-time copy | Minutes to hours | Highest |
+   | Warm site | Partial / some | Restore from recent backup | Hours to days | Medium |
+   | Cold site | None (only space, power, cooling) | None | Days to weeks | Lowest |
+   | Mobile site | In a trailer, brought to you | Must be loaded | Depends on travel and setup | Varies |
+   | Mirrored site | Exact duplicate, active-active | Fully synchronised | Near zero | Very high |
+
+   - **BCP** (Business Continuity Plan) = how the whole business keeps running. **DRP** (Disaster Recovery Plan) = how IT systems are restored. DRP is a part of BCP.
+   - Backup types: **full** (everything), **incremental** (changes since the last backup of any kind; fastest backup, slowest restore), **differential** (changes since the last full backup).
+   - The **3-2-1 rule**: 3 copies of data, on 2 different media, 1 copy off-site.
+   - Hot sites support **Availability**, the "A" of the CIA triad.
+   - Other terms: *reciprocal agreement* (two companies agree to host each other), *MTD* (Maximum Tolerable Downtime), *MTTR* (Mean Time To Repair).
+
+   </blockquote>
+   </details>
+
+19. **Eavesdropping threatens which element of the CIA triad?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Confidentiality  
+   B. Availability  
+   C. Non-repudiation  
+   D. Integrity
+
+   answer: A — Confidentiality  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: A) Confidentiality.** Eavesdropping means secretly listening to or capturing data while it travels. The attacker learns information they should not see, which breaks confidentiality.
+
+   The **CIA triad** is the basic model of information security. It has three goals:
+   - **Confidentiality** – only authorised people can read the data. (Keep secrets secret.)
+   - **Integrity** – data is not changed without permission. (Keep data correct.)
+   - **Availability** – data and services work when authorised users need them. (Keep systems up.)
+
+   Eavesdropping (also called *sniffing* or *snooping*) is a **passive attack**: the attacker only watches. Examples are capturing packets on open Wi-Fi with a sniffer such as Wireshark, tapping a phone line, or reading unencrypted emails or Telnet passwords as they cross the network. Nothing is changed, so integrity and availability are not directly harmed, but the secret is out. Because the attacker sends nothing, passive attacks are very hard to detect, so the main defence is to **prevent** them with **encryption** (HTTPS/TLS, VPN, SSH, WPA3). Think of it as someone overhearing a private phone call: the call still works and the words are unchanged, but privacy is lost.
+
+   ![CIA triad drawn as a triangle with Confidentiality, Integrity and Availability on its three sides](images/computer-network-security-cia-triad.webp)
+   *Notice the three goals; eavesdropping attacks the Confidentiality side.*
+   *Image: GeeksforGeeks*
+
+   **Why the other options are wrong:**
+   - **B) Availability** – is hit by attacks that stop a service, such as DoS/DDoS, ransomware or cutting a cable. Listening does not stop the service.
+   - **C) Non-repudiation** – means a sender cannot later deny sending a message (provided by digital signatures). It is not one of the three CIA elements; it belongs to extended models like the Parkerian hexad or the "CIA + AAA" lists.
+   - **D) Integrity** – is hit when data is altered, for example in man-in-the-middle modification, data diddling or tampering. Pure eavesdropping changes nothing. (If the eavesdropper also modifies data, it becomes an active attack that hits integrity too.)
+
+   **Remember for the exam**
+
+   | CIA element | Attack that breaks it | Protection |
+   |---|---|---|
+   | Confidentiality | Eavesdropping, sniffing, shoulder surfing, data leak, traffic analysis | Encryption, access control, MFA |
+   | Integrity | Modification, data diddling, MITM tampering, salami attack | Hashing (SHA-256), digital signatures, MAC/HMAC, checksums |
+   | Availability | DoS/DDoS, ransomware, hardware failure, natural disaster | Redundancy, backups, hot site, load balancing, RAID |
+
+   - **Passive attacks** (only read): eavesdropping, traffic analysis, release of message contents. Hard to detect; prevent with encryption.
+   - **Active attacks** (change or disrupt): masquerade, replay, modification, DoS. Easier to detect, harder to prevent.
+   - Opposite of CIA is **DAD**: Disclosure, Alteration, Destruction (or Denial).
+   - Extra security goals: **authentication** (who are you?), **authorization** (what may you do?), **accountability/auditing**, **non-repudiation**.
+
+   </blockquote>
+   </details>
+
+## Security Protocols (18)
+
+1. **Which VPN protocol uses UDP-based tunneling and modern cryptography with a relatively small codebase?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) PPTP  
+   B) WireGuard  
+   C) Telnet  
+   D) FTP
+
+   answer: B — WireGuard  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: B) WireGuard.** WireGuard is a modern VPN protocol that sends its tunnel traffic over UDP, uses modern cryptography and has a very small codebase.
+
+   **Why it is right:** A *VPN (Virtual Private Network)* builds an encrypted "tunnel" over the public Internet. WireGuard was designed to be simpler and faster than older VPN protocols such as IPsec and OpenVPN. Key points:
+   - It uses **only UDP** (default port **51820**), which avoids the slowdown of running TCP inside TCP.
+   - It uses fixed, modern algorithms: **Curve25519** for key exchange, **ChaCha20** for encryption, **Poly1305** for message authentication and **BLAKE2s** for hashing, built on the Noise protocol framework.
+   - Its code is small (a few thousand lines), so it is easier to review and has a small *attack surface* (fewer places for bugs). It became part of the Linux kernel in version 5.6 (2020).
+
+   **Why the other options are wrong:**
+   - **PPTP** – an old VPN protocol with weak, broken encryption (MS-CHAPv2/MPPE); it uses TCP 1723 plus GRE.
+   - **Telnet** – a remote-login protocol, not a VPN, and it sends everything in plain text.
+   - **FTP** – a file transfer protocol, not a VPN, and also unencrypted.
+
+   **Remember for the exam:**
+
+   | VPN protocol | Transport | Note |
+   |---|---|---|
+   | PPTP | TCP 1723 + GRE | Oldest, insecure |
+   | L2TP/IPsec | UDP 500/4500/1701 | L2TP gives tunnel, IPsec gives encryption |
+   | IPsec (IKEv2) | UDP 500/4500 | Network layer, site-to-site VPNs |
+   | OpenVPN | UDP or TCP (1194) | Uses SSL/TLS |
+   | WireGuard | UDP 51820 | Small code, modern crypto |
+
+   </blockquote>
+   </details>
+
+2. **Which protocol is commonly used for secure site-to-site VPN connectivity?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) DHCP  
+   B) HTTP  
+   C) IPsec  
+   D) ARP
+
+   answer: C — IPsec  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: C) IPsec.** IPsec (Internet Protocol Security) protects IP packets at the network layer, so it is the standard choice for building a secure tunnel between two office networks (a *site-to-site VPN*).
+
+   **Why it is right:** In a site-to-site VPN, there is a router or firewall (a *gateway*) at each office. The two gateways build an encrypted IPsec tunnel across the Internet. Every packet going from one office to the other is encrypted by the first gateway and decrypted by the second one. The computers inside the offices need no VPN software. IPsec does this in **tunnel mode**, where the whole original packet (header + data) is encrypted and a new outer IP header is added.
+
+   ![Two devices connected through routers R1 and R2 with an encrypted IPsec tunnel across the Internet](images/computer-network-security-ipsec-site-to-site-tunnel.webp)
+   *Figure: IPsec encrypted tunnel between two routers (site-to-site VPN). Source: GeeksforGeeks.*
+
+   **Why the other options are wrong:**
+   - **DHCP** – automatically gives IP addresses to hosts; no tunnelling or encryption.
+   - **HTTP** – web page transfer protocol; plain text.
+   - **ARP** – finds a MAC address from an IP address on a LAN.
+
+   **Remember for the exam:**
+   - IPsec works at the **network layer (Layer 3)**.
+   - **AH (Authentication Header)** – authentication and integrity only, **no encryption** (IP protocol 51).
+   - **ESP (Encapsulating Security Payload)** – encryption + integrity + authentication (IP protocol 50).
+   - **IKE (Internet Key Exchange)** sets up the keys, over UDP 500 (UDP 4500 with NAT).
+   - **Tunnel mode** – whole packet protected, used gateway-to-gateway (site-to-site).
+   - **Transport mode** – only the payload protected, used host-to-host.
+
+   </blockquote>
+   </details>
+
+3. **Which one is an example of strong authentication process?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+    ক) AES  
+    খ) RSA  
+    গ) Blockchain  
+    ঘ) 2FA
+
+   answer: ঘ — 2FA  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: ঘ) 2FA.** 2FA (Two-Factor Authentication) is a strong authentication process because the user must prove identity with two different kinds of proof, not just a password.
+
+   **Why it is right:** *Authentication* means checking that a user really is who they claim to be. A password alone is weak: it can be guessed, stolen or phished. 2FA adds a second, different factor. For example, after the password (something you know), the bank sends an OTP to your phone (something you have). An attacker who steals only the password still cannot log in, because they do not have your phone.
+
+   **Why the other options are wrong:**
+   - **AES** – a symmetric *encryption* algorithm. It hides data; it is not a login process.
+   - **RSA** – an asymmetric (public-key) *encryption* and digital-signature algorithm, not an authentication process by itself.
+   - **Blockchain** – a distributed, tamper-resistant ledger technology, not a user authentication method.
+
+   **Remember for the exam:**
+
+   | Factor type | Meaning | Examples |
+   |---|---|---|
+   | Knowledge | Something you **know** | Password, PIN, security question |
+   | Possession | Something you **have** | Phone (OTP), smart card, hardware token |
+   | Inherence | Something you **are** | Fingerprint, face, iris, voice |
+   | Location | Somewhere you **are** | GPS / IP location |
+
+   - 2FA = exactly two **different** factors. MFA = two or more.
+   - Password + PIN is **not** true 2FA, because both are "something you know".
+
+   </blockquote>
+   </details>
+
+4. **Which Wireless LAN (WLAN) security standard introduced Counter Mode CBC-MAC Protocol (CCMP) with AES encryption?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 794]*  
+   (a) WEP  
+   (b) WPA  
+   (c) WPA2  
+   (d) WPS
+
+   answer: c — WPA2  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: (c) WPA2.** WPA2 (Wi-Fi Protected Access 2) made CCMP mandatory, and CCMP uses AES encryption.
+
+   **Why it is right:** WLAN security improved in steps. WEP was broken, WPA was a quick fix, and WPA2 (based on IEEE 802.11i, 2004) brought real strong security. WPA2 uses **CCMP** – *Counter Mode with Cipher Block Chaining Message Authentication Code Protocol*. Inside CCMP:
+   - **AES** in *counter mode* encrypts the data (confidentiality).
+   - **CBC-MAC** builds a check value so that changed frames are detected (integrity).
+
+   **Why the other options are wrong:**
+   - **(a) WEP** – Wired Equivalent Privacy uses the **RC4** stream cipher with a short 24-bit IV and a static key. It can be cracked in minutes.
+   - **(b) WPA** – used **TKIP** (Temporal Key Integrity Protocol), still built on RC4, to fix WEP quickly on old hardware. AES/CCMP was optional, not its defining feature.
+   - **(d) WPS** – Wi-Fi Protected Setup is only an easy "push button / PIN" way to join a network; it is not an encryption standard, and its PIN method is weak.
+
+   **Remember for the exam:**
+
+   | Standard | Year | Encryption | Integrity / key method |
+   |---|---|---|---|
+   | WEP | 1997 | RC4 | CRC-32 |
+   | WPA | 2003 | RC4 with TKIP | MIC "Michael" |
+   | WPA2 | 2004 | AES with CCMP | CBC-MAC |
+   | WPA3 | 2018 | AES (GCMP-256 in enterprise) | SAE handshake replaces PSK |
+
+   - Enterprise mode of WPA2/WPA3 uses **802.1X** with a RADIUS server; Personal mode uses a pre-shared password.
+
+   </blockquote>
+   </details>
+
+5. **Which of the following is the most secure method for remote administration of a Linux server?** *[Officer (IT) 2026 nipu bhai mcq 582], [Officer (IT) 2026 Preliminary Exam nipu bhai mcq 865]*  
+   (a) Telnet using root account  
+   (b) SSH using password authentication  
+   (c) SSH using key-based authentication  
+   (d) VNC without encryption
+
+   answer: c — SSH using key-based authentication  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: (c) SSH using key-based authentication.** SSH encrypts the whole session, and key-based login removes the password that attackers could guess, steal or phish.
+
+   **Why it is right:** *SSH (Secure Shell)* gives an encrypted remote command line on TCP port 22. It can log users in two main ways:
+   - **Password** – the user types a password. It is sent inside the encrypted tunnel, but it can still be guessed by brute force or stolen.
+   - **Public key** – the user has a *key pair*. The **public key** is stored on the server in `~/.ssh/authorized_keys`. The **private key** stays on the user's computer and is never sent. The server sends a random challenge; the client signs it with the private key; the server checks the signature with the public key.
+
+   Because no secret travels over the network, key-based SSH is the safest of the four options.
+
+   **Why the other options are wrong:**
+   - **(a) Telnet using root account** – Telnet (port 23) sends everything, even the root password, in plain text. Logging in directly as root makes it worse.
+   - **(b) SSH using password authentication** – encrypted, but the password is open to guessing and brute-force attacks.
+   - **(d) VNC without encryption** – a remote desktop tool; without encryption, screen data and keystrokes can be sniffed.
+
+   **Remember for the exam:**
+   - SSH = port **22**, Telnet = **23**, RDP = **3389**, VNC = **5900**.
+   - Good hardening: disable root login (`PermitRootLogin no`), disable password login (`PasswordAuthentication no`), protect the private key with a passphrase.
+   - SFTP and SCP both run on top of SSH.
+
+   </blockquote>
+   </details>
+
+6. **HTTPS is more secure than HTTP because it uses:** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 861]*  
+   (a) IP  
+   (b) Encryption  
+   (c) Cookies  
+   (d) Proxy
+
+   answer: b — Encryption  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: (b) Encryption.** HTTPS sends HTTP data through an encrypted TLS (Transport Layer Security) connection, so nobody in the middle can read or change it.
+
+   **Why it is right:** With plain HTTP, the browser and the web server exchange data as *plain text*. Anyone on the path (for example on public Wi-Fi) can read usernames and passwords. HTTPS adds TLS (older name: SSL) under HTTP. TLS gives three things:
+   - **Encryption** – data is scrambled, so it is unreadable to eavesdroppers.
+   - **Authentication** – the server shows a *digital certificate*, so the browser knows it is the real website.
+   - **Integrity** – any change made to the data on the way is detected.
+
+   ![HTTP sends username and password as plain text while HTTPS sends them as encrypted text to the web server](images/computer-network-security-http-vs-https-encryption.png)
+   *Figure: HTTP sends plain text; HTTPS sends encrypted data. Source: GeeksforGeeks.*
+
+   **Why the other options are wrong:**
+   - **(a) IP** – Internet Protocol only gives addresses and routes packets; both HTTP and HTTPS use it.
+   - **(c) Cookies** – small data files the browser stores for sessions; they add no security, and they can even be stolen.
+   - **(d) Proxy** – a middle server that forwards requests; it is not what makes HTTPS secure.
+
+   **Remember for the exam:**
+   - HTTP port **80**, HTTPS port **443**.
+   - HTTPS = HTTP + TLS (SSL is the deprecated older version).
+   - TLS uses **asymmetric** keys (RSA/ECDHE) in the handshake and **symmetric** keys (AES) for the actual data.
+   - The padlock icon in the browser shows a valid TLS connection.
+
+   </blockquote>
+   </details>
+
+7. **Which of the items listed below is the least strong security protocol?** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)], [nipu bhai mcq clouditorg exam], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 503 (ET: ANZA)], [Combined Bank Officer (IT) 2024 nipu bhai mcq 482], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 898]*  
+   (a) SFTP  
+   (b) SMTP  
+   (c) SSL  
+   (d) HTTP
+
+   answer: d — HTTP  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: (d) HTTP.** HTTP has no security of its own: no encryption, no server authentication and no integrity check, so it is the least secure item in the list.
+
+   **Why it is right:** HTTP (HyperText Transfer Protocol) was built only to move web pages. Everything – page content, form data, passwords, cookies – travels as plain text. Anyone who captures the traffic can read or change it. To make it safe, HTTP must be wrapped in TLS, which gives HTTPS.
+
+   Note: SMTP in its original form is also plain text. But SMTP is a mail transfer protocol with standard security add-ons (STARTTLS, SMTP-AUTH), while the question's other options (SFTP, SSL) are security protocols. Most answer keys pick **HTTP** as the weakest here.
+
+   **Why the other options are wrong:**
+   - **(a) SFTP** – SSH File Transfer Protocol; runs inside an encrypted SSH session.
+   - **(b) SMTP** – plain text by default, but commonly secured with STARTTLS; not the usual intended answer here.
+   - **(c) SSL** – Secure Sockets Layer; it *is* an encryption protocol (old, now replaced by TLS).
+
+   **Remember for the exam:**
+
+   | Insecure (plain text) | Secure replacement | Port |
+   |---|---|---|
+   | HTTP (80) | HTTPS | 443 |
+   | FTP (20/21) | SFTP (over SSH) / FTPS | 22 / 990 |
+   | Telnet (23) | SSH | 22 |
+   | SMTP (25) | SMTP + STARTTLS / SMTPS | 587 / 465 |
+   | POP3 (110) | POP3S | 995 |
+   | IMAP (143) | IMAPS | 993 |
+
+   </blockquote>
+   </details>
+
+8. **In which layer IPsec works?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
+   **Ans:** Network Layer
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: Network layer (Layer 3).** IPsec (Internet Protocol Security) secures the IP packets themselves, so it works at the network layer of the OSI model.
+
+   **Why it is right:** The network layer is where IP lives: it adds IP addresses and routes packets. IPsec adds its own security headers right at this IP level. Because it protects the IP packet, everything carried inside it (TCP, UDP, ICMP and all applications) is protected too, and the applications do not need to change. This is why IPsec is the main protocol for VPNs.
+
+   IPsec has two core protocols:
+   - **AH (Authentication Header)** – proves who sent the packet and that it was not changed (authentication + integrity). It does **not** encrypt.
+   - **ESP (Encapsulating Security Payload)** – encrypts the data and also gives integrity and authentication.
+
+   **Remember for the exam:**
+
+   | Security protocol | OSI layer |
+   |---|---|
+   | WEP / WPA / WPA2, 802.1X | Data link (Layer 2) |
+   | L2TP, PPTP | Data link (Layer 2) tunnelling |
+   | **IPsec** | **Network (Layer 3)** |
+   | SSL / TLS | Between transport and application (often called Layer 4–6) |
+   | HTTPS, SSH, SFTP, S/MIME, PGP | Application (Layer 7) |
+
+   - IPsec modes: **tunnel** (whole packet, gateway to gateway) and **transport** (payload only, host to host).
+   - Keys are set up by **IKE** on UDP port 500.
+
+   </blockquote>
+   </details>
+
+9. **In which layer does IPsec work?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 910]*  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: Network layer (Layer 3).** IPsec (Internet Protocol Security) protects data at the IP level, which is the network layer of the OSI model.
+
+   **Why it is right:** IPsec is a group of protocols that adds security to each IP packet. It works below TCP and UDP, so it can protect any traffic above it without changing the applications. It provides:
+   - **Confidentiality** – encryption of the packet data (by ESP).
+   - **Integrity** – detecting any change to the packet (AH and ESP).
+   - **Authentication** – proving which host sent the packet (AH and ESP).
+   - **Anti-replay** – stopping old captured packets from being sent again.
+
+   **AH vs ESP:**
+   - **AH (Authentication Header)** – IP protocol number 51; authentication and integrity, **no encryption**.
+   - **ESP (Encapsulating Security Payload)** – IP protocol number 50; encryption **plus** integrity and authentication.
+
+   **Remember for the exam:**
+   - **Tunnel mode** encrypts the whole original packet and adds a new IP header – used for site-to-site VPNs between gateways.
+   - **Transport mode** protects only the payload and keeps the original header – used host-to-host.
+   - **IKE (Internet Key Exchange)** negotiates keys and *Security Associations (SAs)* on UDP 500 (UDP 4500 with NAT traversal).
+   - Compare: **TLS/SSL** sits just above the transport layer, **WPA2/802.1X** work at the data link layer, **IPsec** at the network layer.
+
+   </blockquote>
+   </details>
+
+10. **Which protocol in data encryption of Network level?** *[BREB Assistant Programmer 2023 compact it 31 (ET: N/A)]*  
+   (a) HTTPs  
+   (b) DNS  
+   (c) SMTP  
+   (d) FTP
+
+   answer: a — HTTPs  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: (a) HTTPs.** Of the four options, HTTPS is the only protocol that encrypts data while it moves across the network, so it is the intended answer.
+
+   **Why it is right:** HTTPS is HTTP running inside a TLS (Transport Layer Security) connection. TLS encrypts the data, checks the server's certificate and detects any change in transit. The other three options send their data in plain text by default.
+
+   A note on the wording: strictly, the encryption protocol of the **network layer** (Layer 3) is **IPsec**. TLS (used by HTTPS) sits above the transport layer. IPsec is not among the options, so the question means "which protocol encrypts data on the network", and the answer is HTTPS.
+
+   **Why the other options are wrong:**
+   - **(b) DNS** – turns domain names into IP addresses; classic DNS on port 53 is not encrypted (DNS over HTTPS/TLS are later add-ons).
+   - **(c) SMTP** – sends e-mail; plain text unless STARTTLS is added.
+   - **(d) FTP** – transfers files; user name, password and data all go in plain text.
+
+   **Remember for the exam:**
+
+   | Layer | Encryption protocol |
+   |---|---|
+   | Application | HTTPS, SSH, SFTP, PGP, S/MIME |
+   | Transport (just above) | SSL / TLS |
+   | Network | **IPsec** |
+   | Data link | WPA2/WPA3, MACsec (802.1AE) |
+
+   - HTTPS uses port **443**; HTTP uses **80**.
+
+   </blockquote>
+   </details>
+
+11. **What does https mean?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 258 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1050]*  
+   A) Hypertext Transfer Protocol Secure  
+   B) Hypertext Transfer Protocol System  
+   C) Hypertext Transfer Protocol Service  
+   D) Hypertext Transfer Protocol Sense
+
+   answer: A — Hypertext Transfer Protocol Secure  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: A) Hypertext Transfer Protocol Secure.** HTTPS is the secure version of HTTP: the same web protocol, but sent through an encrypted TLS connection.
+
+   **Why it is right:** *HTTP (Hypertext Transfer Protocol)* is the rule set a browser and a web server use to exchange web pages. The **S** stands for **Secure**. In HTTPS, the HTTP messages are carried inside **TLS (Transport Layer Security)**, earlier called **SSL (Secure Sockets Layer)**. TLS:
+   - encrypts the data so eavesdroppers cannot read it,
+   - checks the website's digital certificate so you know the server is real,
+   - detects if anyone changes the data on the way.
+
+   **Why the other options are wrong:**
+   - **System, Service, Sense** – these are made-up expansions. The "S" in HTTPS only means **Secure**.
+
+   **Remember for the exam:**
+   - HTTP port **80**; HTTPS port **443**.
+   - HTTPS = HTTP + TLS/SSL.
+   - The certificate is issued by a **Certificate Authority (CA)**, and the browser shows a padlock.
+   - Related "S" protocols: **SFTP** (SSH File Transfer Protocol), **FTPS** (FTP over SSL/TLS), **SMTPS** (SMTP over TLS, port 465), **S/MIME** (Secure/Multipurpose Internet Mail Extensions).
+   - HTTP was created by Tim Berners-Lee; it is a **stateless** application-layer protocol.
+
+   </blockquote>
+   </details>
+
+12. **Which of the following is a secure way to transfer files from one device to another?** *[Pubali Bank Limited Officer (IT) 2012 compact it 262 (ET: N/A)]*  
+   a. SFTP  
+   b. SNMPv3  
+   c. TFTP  
+   d. FTP
+
+   answer: a — SFTP  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: a. SFTP.** SFTP (SSH File Transfer Protocol) moves files inside an encrypted SSH session, so both the login details and the file data are protected.
+
+   **Why it is right:** SFTP runs on top of **SSH (Secure Shell)**, normally on TCP port 22. SSH first builds an encrypted channel and authenticates the user (by password or key). Then SFTP sends files and file commands (list, rename, delete) through that channel. Nobody on the network can read or change the files on the way.
+
+   **Why the other options are wrong:**
+   - **b. SNMPv3** – SNMP version 3 does add authentication and encryption, but SNMP is a *network management* protocol for monitoring devices, not a file transfer protocol.
+   - **c. TFTP** – Trivial File Transfer Protocol uses UDP port 69, with no login and no encryption at all.
+   - **d. FTP** – File Transfer Protocol (ports 20/21) sends the user name, password and file data in plain text.
+
+   **Remember for the exam:**
+
+   | Protocol | Transport / port | Secure? |
+   |---|---|---|
+   | FTP | TCP 20 (data), 21 (control) | No |
+   | TFTP | UDP 69 | No (no login either) |
+   | SFTP | TCP 22, over SSH | Yes |
+   | SCP | TCP 22, over SSH | Yes |
+   | FTPS | FTP + SSL/TLS (990 implicit) | Yes |
+
+   - **SFTP is not "FTP over SSH"**; it is a separate protocol built for SSH. FTPS is the one that adds TLS to FTP.
+   - SNMP v1/v2c use plain community strings; only **SNMPv3** is secure.
+
+   </blockquote>
+   </details>
+
+13. **Which of the following standards provides port authentication?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
+   a. 802.1x  
+   b. 802.11  
+   c. 802.19  
+   d. 802.2
+
+   answer: a — 802.1x  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: a. 802.1x.** IEEE 802.1X is the standard for *port-based network access control*: a device must authenticate before the switch port or Wi-Fi access point lets its traffic through.
+
+   **Why it is right:** 802.1X has three parties:
+   - **Supplicant** – the client device (laptop, phone) that wants to join the network.
+   - **Authenticator** – the switch or wireless access point. It keeps the port "unauthorized" (blocked) at first.
+   - **Authentication server** – usually a **RADIUS** server that checks the credentials.
+
+   The supplicant talks to the authenticator using **EAP over LAN (EAPOL)**. The authenticator passes the EAP messages to the RADIUS server. If the server accepts, the authenticator opens the port and normal traffic flows.
+
+   ![802.1X: supplicant sends EAPOL to the authenticator switch, which talks RADIUS to the authentication server, then the port opens to LAN resources](images/computer-network-security-ieee-802-1x-port-authentication.png)
+   *Figure: IEEE 802.1X supplicant, authenticator and authentication server. Source: Wikimedia Commons.*
+
+   **Why the other options are wrong:**
+   - **b. 802.11** – the wireless LAN (Wi-Fi) standard itself.
+   - **c. 802.19** – the wireless coexistence working group (how different wireless systems share spectrum).
+   - **d. 802.2** – Logical Link Control (LLC), the upper half of the data link layer.
+
+   **Remember for the exam:**
+
+   | IEEE standard | Topic |
+   |---|---|
+   | 802.1X | Port-based authentication |
+   | 802.1Q | VLAN tagging |
+   | 802.1D | Spanning Tree Protocol |
+   | 802.2 | LLC |
+   | 802.3 | Ethernet |
+   | 802.11 | Wi-Fi (802.11i = WPA2 security) |
+   | 802.15 | Wireless PAN (Bluetooth) |
+   | 802.16 | WiMAX |
+
+   </blockquote>
+   </details>
+
+14. **Which of the following protocols has similar functionality to Telnet but operates more securely than Telnet?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
+   a. TFTP  
+   b. SSH  
+   c. SNAT  
+   d. RSH
+
+   answer: b — SSH  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: b. SSH.** SSH (Secure Shell) gives the same remote command-line login as Telnet, but it encrypts the whole session, including the password.
+
+   **Why it is right:** Telnet (TCP port 23) lets you log in to a remote computer and type commands, but everything – user name, password and every command – travels in plain text. A packet sniffer can read it all. SSH (TCP port 22) was designed to replace Telnet, rlogin and rsh. It first creates an encrypted channel, then authenticates the user by password or by public key, and keeps all later data encrypted and integrity-checked.
+
+   **Why the other options are wrong:**
+   - **a. TFTP** – Trivial File Transfer Protocol (UDP 69); used to copy files, not for remote shell, and has no security.
+   - **c. SNAT** – Source Network Address Translation; it changes source IP addresses, it is not a login protocol.
+   - **d. RSH** – Remote Shell; gives remote command execution like Telnet but is just as insecure (trust based on host names, plain text). SSH replaced it too.
+
+   **Remember for the exam:**
+
+   | Insecure | Secure replacement |
+   |---|---|
+   | Telnet (23) | SSH (22) |
+   | rlogin / rsh / rexec | SSH |
+   | RCP | SCP (over SSH) |
+   | FTP (20/21) | SFTP (over SSH) |
+
+   - SSH was created by **Tatu Ylönen** in 1995; SSH-2 is the current version.
+   - SSH supports **port forwarding (tunnelling)** and file transfer through SCP/SFTP.
+
+   </blockquote>
+   </details>
+
+15. **Which of the following protocols is the MOST secure for transferring network device configurations?** *[Pubali Bank Limited Officer (IT) 2012 compact it 265 (ET: N/A)]*  
+   a. TFTP  
+   b. FTP  
+   c. SCP  
+   d. RCP
+
+   answer: c — SCP  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: c. SCP.** SCP (Secure Copy Protocol) copies files through an encrypted SSH connection, so device configurations (which often contain passwords) are protected in transit.
+
+   **Why it is right:** Network device configuration files hold sensitive data: passwords, SNMP strings, IP plans. If they are copied in plain text, an attacker on the network can read them. SCP is based on the old RCP command but runs over **SSH (TCP port 22)**. SSH authenticates the user and encrypts the data, so the copy is confidential and cannot be changed without detection. Routers and switches (for example Cisco IOS) support SCP for backing up and restoring configs.
+
+   **Why the other options are wrong:**
+   - **a. TFTP** – Trivial FTP (UDP 69); very common for configs and firmware, but has no login and no encryption.
+   - **b. FTP** – sends user name, password and file in plain text (ports 20/21).
+   - **d. RCP** – Remote Copy Protocol; the old Unix copy command with no encryption. SCP is its secure version.
+
+   **Remember for the exam:**
+   - SCP and SFTP both run over SSH on port **22**.
+   - **SCP** only copies files; **SFTP** can also list, rename and delete files (full file management).
+   - Newer OpenSSH (9.0+) uses the SFTP protocol inside the `scp` command by default, because the old SCP protocol is outdated.
+   - TFTP uses **UDP**; FTP, SFTP and SCP use **TCP**.
+
+   </blockquote>
+   </details>
+
+16. **Which of the following connections methods is considered secure?** *[Pubali Bank Limited Officer (IT) 2012 compact it 266 (ET: N/A)]*  
+   a. HTTP  
+   b. RCP  
+   c. HTTPS  
+   d. TELNET
+
+   answer: c — HTTPS  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: c. HTTPS.** HTTPS encrypts the connection with TLS (Transport Layer Security), so it is the only secure method in the list.
+
+   **Why it is right:** HTTPS is HTTP sent through a TLS tunnel. Before any web data is sent, the browser and server do a *TLS handshake*: the server shows its digital certificate, both sides agree on a secret session key, and then all data is encrypted. This gives confidentiality (no one can read it), integrity (no one can change it unnoticed) and server authentication (you know which site you are talking to).
+
+   **Why the other options are wrong:**
+   - **a. HTTP** – web traffic in plain text on port 80.
+   - **b. RCP** – Remote Copy Protocol; copies files with no encryption. Its secure version is SCP.
+   - **d. TELNET** – remote login in plain text on port 23; even the password can be sniffed. Its secure version is SSH.
+
+   **Remember for the exam:**
+
+   | Plain-text method | Secure version |
+   |---|---|
+   | HTTP (80) | HTTPS (443) |
+   | Telnet (23) | SSH (22) |
+   | RCP | SCP |
+   | FTP (20/21) | SFTP (22) / FTPS (990) |
+   | SNMP v1/v2c | SNMPv3 |
+   | LDAP (389) | LDAPS (636) |
+
+   - A simple rule: a protocol name ending or starting with **S** (Secure) or built on **SSH/TLS** is usually the secure one.
+
+   </blockquote>
+   </details>
+
+17. **Which of the following protocols is used together with HTTP in HTTPS?** *[49th Special BCS (Computer Science) nipu bhai mcq 844]*  
+   (a) SHA  
+   (b) SSH  
+   (c) TLS  
+   (d) VPN
+
+   answer: c — TLS  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: (c) TLS.** HTTPS = HTTP + TLS. TLS (Transport Layer Security) is the protocol that wraps HTTP messages and encrypts them.
+
+   **Why it is right:** When you open an `https://` site, the browser first runs a **TLS handshake** with the server:
+   - the server sends its **digital certificate**, signed by a Certificate Authority, to prove its identity;
+   - both sides use asymmetric cryptography (RSA or ECDHE) to agree on a shared **session key**;
+   - after that, every HTTP request and response is encrypted with a fast symmetric cipher such as AES, and each record carries an integrity check.
+
+   So TLS gives **encryption** (privacy), **authentication** (real server) and **integrity** (no changes in transit). TLS replaced the older **SSL**, which is now deprecated.
+
+   **Why the other options are wrong:**
+   - **(a) SHA** – Secure Hash Algorithm; a hashing algorithm that TLS may *use* inside, but it is not a protocol paired with HTTP.
+   - **(b) SSH** – Secure Shell; used for secure remote login and file transfer (port 22), not for web pages.
+   - **(d) VPN** – a private, encrypted tunnel over a public network; a separate technology, not part of HTTPS.
+
+   **Remember for the exam:**
+   - HTTPS port **443**; HTTP port **80**.
+   - Versions: SSL 2.0/3.0 (broken) → TLS 1.0, 1.1 (deprecated) → **TLS 1.2, TLS 1.3** (current).
+   - TLS 1.3 handshake needs only **1 round trip** (1-RTT).
+   - Other protocols secured by TLS: FTPS, SMTPS, IMAPS, POP3S, LDAPS.
+
+   </blockquote>
+   </details>
+
+18. **Which Wi-Fi security standard is the least protected?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. WPA  
+   B. WPA2  
+   C. WPA3  
+   D. WEP
+
+   answer: D — WEP  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: D) WEP.** WEP (Wired Equivalent Privacy, 1997) is the oldest and weakest Wi-Fi security standard. Its key can be cracked in a few minutes with free tools such as Aircrack-ng, so it should never be used.
+
+   Wi-Fi sends data through the air, so anyone nearby can capture it. Wi-Fi security standards encrypt that data and control who may join. WEP was the first attempt, but it was badly designed:
+   - It uses the **RC4** stream cipher with a **24-bit IV** (Initialization Vector, a small random value added to the key). 24 bits gives only about 16.7 million values, so on a busy network IVs repeat quickly, and repeated IVs leak the key.
+   - The same **static key** is shared by all users and rarely changed.
+   - Its integrity check, **CRC-32**, is not a real cryptographic check, so attackers can change packets without being noticed.
+
+   The Wi-Fi Alliance replaced it with **WPA** (2003) as a quick fix, **WPA2** (2004) as the long-term solution, and **WPA3** (2018) as the current, strongest standard. Think of WEP as a door lock whose key is printed on the door.
+
+   **Why the other options are wrong:**
+   - **A) WPA** – Wi-Fi Protected Access. It uses **TKIP** (Temporal Key Integrity Protocol), which still uses RC4 but changes the key for every packet and adds a message integrity check called "Michael". Better than WEP, but now deprecated.
+   - **B) WPA2** – uses **AES-CCMP** (Advanced Encryption Standard with Counter Mode CBC-MAC Protocol). Strong and still very common, though its handshake is open to the **KRACK** attack (2017) and offline password guessing.
+   - **C) WPA3** – the most secure. It uses **SAE** (Simultaneous Authentication of Equals, also called "Dragonfly") instead of a pre-shared key handshake, which blocks offline dictionary attacks and gives *forward secrecy*.
+
+   **Remember for the exam**
+
+   | Standard | Year | Cipher | Integrity / handshake | Security |
+   |---|---|---|---|---|
+   | WEP | 1997 | RC4, 24-bit IV, 40/104-bit key | CRC-32 | Broken, least secure |
+   | WPA | 2003 | RC4 with TKIP | Michael MIC | Weak, deprecated |
+   | WPA2 | 2004 | AES-CCMP (128-bit) | CBC-MAC, 4-way handshake (PSK) | Strong, common |
+   | WPA3 | 2018 | AES-CCMP / GCMP (192-bit in Enterprise) | SAE (Dragonfly) | Strongest |
+
+   - Order from **least** to **most** secure: **WEP < WPA < WPA2 < WPA3**.
+   - **Personal** mode uses a shared password (PSK/SAE). **Enterprise** mode uses **802.1X** with a **RADIUS** server so each user logs in separately.
+   - WPA2 is based on the IEEE **802.11i** standard.
+   - **WPS** (Wi-Fi Protected Setup, the PIN/button method) has a weak 8-digit PIN; disable it.
+   - WPA3 adds **OWE** (Opportunistic Wireless Encryption, "Enhanced Open") to encrypt open café Wi-Fi without a password.
+   - Hiding the SSID or MAC filtering is not real security; they are easily bypassed.
 
    </blockquote>
    </details>
@@ -4107,7 +4489,7 @@
    </blockquote>
    </details>
 
-## Cyber Ethics & Cyber Law (6)
+## Cyber Ethics & Cyber Law (7)
 
 1. **What are computer crimes conducted using the Internet called?** *[nipu bhai mcq clouditorg exam], [Senior Officer (IT) 2026 nipu bhai mcq 526], [Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 824]*  
    (a) Cyber Crimes  
@@ -4315,6 +4697,48 @@
 
    - Copyright protects the **expression**, not the **idea** itself.
    - Facts, short phrases and titles are not protected by copyright.
+
+   </blockquote>
+   </details>
+
+7. **BGD e-GOV CIRT, Bangladesh's e-Government Computer Incident Response Team, works under which organization?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Bangladesh Hi-Tech Park Authority (BHTPA)  
+   B. Aspire to Innovate (a2i)  
+   C. Bangladesh Computer Council (BCC)  
+   D. Bangladesh Telecommunication Regulatory Commission (BTRC)
+
+   answer: C — Bangladesh Computer Council (BCC)  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: C) Bangladesh Computer Council (BCC).** BGD e-GOV CIRT (Bangladesh e-Government Computer Incident Response Team) was set up in 2016 at the Bangladesh Computer Council and works under the supervision of BCC's Executive Director. BCC itself is a statutory body under the ICT Division of the Ministry of Posts, Telecommunications and Information Technology.
+
+   A **CIRT** (Computer Incident Response Team), also called a **CERT** (Computer Emergency Response Team) or **CSIRT** (Computer Security Incident Response Team), is a group of security experts who act like a cyber fire brigade. When a hacking incident, malware outbreak or data leak happens, they help detect it, stop it, recover systems and warn others. BGD e-GOV CIRT was created with funding from the government and the World Bank (under the LICT project) after the **February 2016 Bangladesh Bank heist**, when hackers used fake SWIFT payment messages to steal about **US$81 million** from Bangladesh Bank's account at the Federal Reserve Bank of New York. The ICT Division issued its government mandate on 28 June 2016. Its website is `cirt.gov.bd`, and it now describes itself as the designated **National CERT (N-CERT)** of Bangladesh, governed by the **Cyber Security (Cyber Suraksha) Ordinance 2025**.
+
+   Main services of BGD e-GOV CIRT: incident handling, vulnerability alerts and advisories, digital forensics, malware analysis, penetration testing/security audits of government systems, and cyber-security awareness and training.
+
+   **Why the other options are wrong:**
+   - **A) Bangladesh Hi-Tech Park Authority (BHTPA)** – builds and manages hi-tech parks and software technology parks (for example the hi-tech park at Kaliakair, Gazipur). It is also under the ICT Division but does not run the CIRT.
+   - **B) Aspire to Innovate (a2i)** – a government digital-transformation programme (Cabinet Division and ICT Division, with UNDP support) known for Union Digital Centres, the National Portal and e-services like ekShop. It does not run the CIRT.
+   - **D) Bangladesh Telecommunication Regulatory Commission (BTRC)** – the telecom regulator (set up in 2002 under the Bangladesh Telecommunication Act 2001). It licenses mobile operators and ISPs and manages spectrum, but it is not the parent of BGD e-GOV CIRT.
+
+   **Remember for the exam**
+
+   | Body | Role | Works under |
+   |---|---|---|
+   | BGD e-GOV CIRT | National CERT, government cyber incident response | Bangladesh Computer Council (BCC) |
+   | BCC | ICT infrastructure, National Data Centre, e-government network, CIRT | ICT Division |
+   | National Cyber Security Agency (formerly Digital Security Agency) | Implements the cyber-security law, critical infrastructure policy | Created by the 2025 ordinance (earlier by the Digital Security Act 2018 / Cyber Security Act 2023) |
+   | Controller of Certifying Authorities (CCA) | Licenses digital-signature CAs (ICT Act 2006) | ICT Division |
+   | BTRC | Telecom regulator | Ministry of Posts, Telecom and IT |
+   | BHTPA | Hi-tech parks | ICT Division |
+   | Bangladesh Bank | Financial-sector cyber rules; has its own CSIRT for banks | Central bank |
+
+   - BGD e-GOV CIRT is a member of **FIRST** (Forum of Incident Response and Security Teams), **APCERT** (Asia Pacific CERT) and **OIC-CERT** (Organisation of Islamic Cooperation CERT).
+   - Other famous CERTs: **US-CERT / CISA** (USA), **CERT-In** (India), **CERT/CC** at Carnegie Mellon University (the first CERT, set up in 1988 after the Morris worm).
+   - Bangladesh cyber laws timeline: ICT Act 2006 → Digital Security Act 2018 → Cyber Security Act 2023 → Cyber Security Ordinance 2025.
 
    </blockquote>
    </details>

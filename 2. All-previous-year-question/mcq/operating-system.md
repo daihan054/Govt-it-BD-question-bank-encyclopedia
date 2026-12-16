@@ -1,29 +1,29 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 148 questions
+**Table of Contents** — 7 subtopics · 153 questions
 
-- [Process Management & Scheduling (45)](#process-management--scheduling-45)
-  - [Process States & Scheduling (41)](#process-states--scheduling-41)
+- [Process Management & Scheduling (47)](#process-management--scheduling-47)
+  - [Process States & Scheduling (43)](#process-states--scheduling-43)
   - [Digital Logic Circuits (1)](#digital-logic-circuits-1)
   - [Virtual Memory & Paging (1)](#virtual-memory--paging-1)
   - [File System Mounting (1)](#file-system-mounting-1)
   - [OS Kernel Concept (1)](#os-kernel-concept-1)
 - [OS Concepts & Multiprogramming (29)](#os-concepts--multiprogramming-29)
 - [Virtual Memory & Paging (25)](#virtual-memory--paging-25)
-- [Linux Commands & Administration (20)](#linux-commands--administration-20)
-  - [Linux/UNIX Commands & Administration (17)](#linuxunix-commands--administration-17)
+- [Linux Commands & Administration (21)](#linux-commands--administration-21)
+  - [Linux/UNIX Commands & Administration (18)](#linuxunix-commands--administration-18)
   - [Windows Networking Utilities (2)](#windows-networking-utilities-2)
   - [Database Roles & Privileges (1)](#database-roles--privileges-1)
-- [Deadlock (13)](#deadlock-13)
-- [File Systems & Disk Management (12)](#file-systems--disk-management-12)
+- [Deadlock (14)](#deadlock-14)
+- [File Systems & Disk Management (13)](#file-systems--disk-management-13)
 - [Process Synchronization (4)](#process-synchronization-4)
 
 <!-- TOC END -->
 
 ---
 
-## Process Management & Scheduling (45)
+## Process Management & Scheduling (47)
 
-### Process States & Scheduling (41)
+### Process States & Scheduling (43)
 
 1. **Which technique helps prevent starvation in priority scheduling?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Thrashing  
@@ -274,6 +274,18 @@
    (b) Turnaround time of P3 is 9 ms  
    (c) Waiting time of P2 is 6 ms  
    (d) Turnaround time of P1 is 8 ms
+
+42. **What can be done to avoid starvation?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Aging  
+   B. Spooling  
+   C. Paging  
+   D. Thrashing
+
+43. **Which one is a non-preemptive scheduling algorithm?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Round Robin (RR)  
+   B. First-Come, First-Served (FCFS)  
+   C. Shortest Remaining Time First (SRTF)  
+   D. Multilevel Feedback Queue (MLFQ)
 
 ### Digital Logic Circuits (1)
 
@@ -647,9 +659,9 @@
    (c) handle cache misses  
    (d) translate virtual address to physical address quickly
 
-## Linux Commands & Administration (20)
+## Linux Commands & Administration (21)
 
-### Linux/UNIX Commands & Administration (17)
+### Linux/UNIX Commands & Administration (18)
 
 1. **Which Linux command displays running processes in real time?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) mkdir  
@@ -749,6 +761,12 @@
    C) date and time  
    D) schedule
 
+18. **Which command gives User: read, write, execute; Group: read; Others: execute?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. chmod 714  
+   B. chmod 751  
+   C. chmod 147  
+   D. chmod 741
+
 ### Windows Networking Utilities (2)
 
 1. **Which utility command on a Windows operating system displays the current NetBIOS over TCP/IP statistics and table?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 794]*  
@@ -783,7 +801,7 @@
    c) Functions  
    d) Stord Procedures
 
-## Deadlock (13)
+## Deadlock (14)
 
 1. **Which condition is necessary for deadlock?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Preemption  
@@ -872,7 +890,13 @@
    (c) 2 units (1 of R1 & 1 of R2)  
    (d) Not enough information
 
-## File Systems & Disk Management (12)
+14. **Which of these is NOT a condition for deadlock?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Race condition  
+   B. Circular wait  
+   C. Hold and wait  
+   D. Mutual exclusion
+
+## File Systems & Disk Management (13)
 
 1. **Which data structure is most suitable for representing a hierarchical file system?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 768]*  
    (a) Stack  
@@ -945,6 +969,12 @@
    b. System file  
    c. Hypertext file  
    d. Image Color Matching Profile file
+
+13. **Which backup type takes less time and needs the least storage space for subsequent backups?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Full backup  
+   B. Incremental backup  
+   C. Differential backup  
+   D. Copy backup
 
 ## Process Synchronization (4)
 

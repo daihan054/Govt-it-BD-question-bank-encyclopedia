@@ -1,18 +1,18 @@
 <!-- TOC START -->
-**Table of Contents** — 13 subtopics · 454 questions
+**Table of Contents** — 13 subtopics · 463 questions
 
-- [Application Layer Protocols (94)](#application-layer-protocols-94)
-- [Networking Fundamentals & Terminology (78)](#networking-fundamentals--terminology-78)
-  - [Core Networking Concepts & Protocols (66)](#core-networking-concepts--protocols-66)
+- [Application Layer Protocols (95)](#application-layer-protocols-95)
+- [Networking Fundamentals & Terminology (79)](#networking-fundamentals--terminology-79)
+  - [Core Networking Concepts & Protocols (67)](#core-networking-concepts--protocols-67)
   - [Network Types & Topology (12)](#network-types--topology-12)
-- [Network Devices & Configuration (57)](#network-devices--configuration-57)
+- [Network Devices & Configuration (60)](#network-devices--configuration-60)
 - [Subnetting & IP Addressing (51)](#subnetting--ip-addressing-51)
-- [OSI & TCP-IP Model (31)](#osi--tcp-ip-model-31)
-- [Wireless & Mobile Communication (28)](#wireless--mobile-communication-28)
+- [OSI & TCP-IP Model (32)](#osi--tcp-ip-model-32)
+- [Wireless & Mobile Communication (29)](#wireless--mobile-communication-29)
 - [Multiplexing & Data Rate (27)](#multiplexing--data-rate-27)
-- [Physical Layer & Transmission Media (25)](#physical-layer--transmission-media-25)
+- [Physical Layer & Transmission Media (26)](#physical-layer--transmission-media-26)
 - [Data Transmission & Modes (19)](#data-transmission--modes-19)
-- [IPv6 Addressing (18)](#ipv6-addressing-18)
+- [IPv6 Addressing (19)](#ipv6-addressing-19)
 - [Routing Protocols (17)](#routing-protocols-17)
 - [Error Detection & Correction (5)](#error-detection--correction-5)
 - [Switching Techniques (4)](#switching-techniques-4)
@@ -21,7 +21,7 @@
 
 ---
 
-## Application Layer Protocols (94)
+## Application Layer Protocols (95)
 
 1. **What is the default port number of HTTPS?** *[Assistant Maintenance Engineer 28-11-2026], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    A) 22  
@@ -3139,9 +3139,61 @@
    </blockquote>
    </details>
 
-## Networking Fundamentals & Terminology (78)
+95. **A site opens by IP address but not by domain name. What is the problem?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. DNS  
+   B. DHCP  
+   C. NAT  
+   D. ARP
 
-### Core Networking Concepts & Protocols (66)
+   answer: A — DNS  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: A) DNS.** If the site opens when you type its IP address, the network path, routing and web server are all fine. The only step that fails is turning the name into an IP address, which is the job of DNS (Domain Name System).
+
+   Computers find each other by IP address, but people remember names like `www.bb.org.bd`. DNS is the internet's phone book: you give it a name, it gives back an IP address. When you type a name, the browser first checks the local DNS cache, then the `hosts` file, then asks the configured DNS server (resolver). If that server is wrong, down, blocked, or the domain's record is missing or wrong, the name never becomes an IP, and you see errors like `DNS_PROBE_FINISHED_NXDOMAIN` or "server not found". Typing the IP skips DNS completely, which is why it still works.
+
+   How to troubleshoot:
+
+   ```
+   nslookup example.com            # ask your normal DNS server
+   nslookup example.com 8.8.8.8    # ask a public DNS server (Google)
+   ipconfig /flushdns              # clear the Windows DNS cache
+   ipconfig /all                   # see which DNS server your PC uses
+   ```
+
+   If the second lookup works but the first does not, your DNS server is the problem; change it (for example to 8.8.8.8 or 1.1.1.1) or fix it.
+
+   **Why the other options are wrong:**
+   - **B) DHCP** – gives your PC its IP address, gateway and DNS server. If DHCP had failed, you would get no valid IP (often a `169.254.x.x` APIPA address) and could not open the site even by IP.
+   - **C) NAT** – Network Address Translation lets many private IPs share one public IP. If NAT failed, you could not reach the internet at all, by IP or by name.
+   - **D) ARP** – finds the MAC address for an IP on the local network. If ARP failed, you could not even reach your gateway, so opening by IP would fail too.
+
+   **Remember for the exam**
+
+   | Symptom | Likely cause |
+   |---|---|
+   | Opens by IP, not by name | **DNS** |
+   | IP is `169.254.x.x` | DHCP server not reachable (APIPA) |
+   | Can ping gateway, not internet | Routing, NAT or ISP problem |
+   | Link light off | Physical layer (cable/port) |
+   | Can ping server, service not working | Port/service problem; test with `telnet host port` |
+
+   - DNS uses **port 53**: UDP for normal queries, TCP for zone transfers and big replies.
+   - Record types: **A** (name → IPv4), **AAAA** (name → IPv6), **CNAME** (alias), **MX** (mail server), **NS** (name server), **PTR** (IP → name, reverse lookup), **TXT**, **SOA** (start of authority).
+   - Lookup order: browser cache → OS cache → `hosts` file → recursive resolver → root → TLD (`.com`, `.bd`) → authoritative server.
+   - **TTL** (Time To Live) says how long a DNS answer may stay in cache. After changing a record, the delay until everyone sees it is called *propagation*.
+   - Attacks: **DNS spoofing / cache poisoning** sends users to a fake IP. Defence: **DNSSEC** (signed DNS records).
+   - Hosts file path: Windows `C:\Windows\System32\drivers\etc\hosts`, Linux `/etc/hosts`.
+
+   </blockquote>
+   </details>
+
+## Networking Fundamentals & Terminology (79)
+
+### Core Networking Concepts & Protocols (67)
 
 1. **Which command is commonly used to test network connectivity between two hosts?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) format  
@@ -5539,6 +5591,56 @@
    </blockquote>
    </details>
 
+67. **Which protocol is used to find the MAC address from a given IP address?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. DHCP  
+   B. ARP  
+   C. DNS  
+   D. RARP
+
+   answer: B — ARP  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: B) ARP.** ARP (Address Resolution Protocol, RFC 826) finds the MAC address of a device when you already know its IPv4 address.
+
+   Every device has two addresses. The *IP address* is a logical address used to route data across networks, like a postal address. The *MAC address* (Media Access Control) is a 48-bit hardware address burned into the network card, like a person's national ID number. On a local network, Ethernet frames are delivered by MAC address, so before a PC can send a packet to 192.168.1.20 it must learn that machine's MAC. ARP does this in two steps:
+   - **ARP request** – broadcast to everyone on the LAN (destination MAC `FF:FF:FF:FF:FF:FF`): "Who has 192.168.1.20? Tell 192.168.1.10."
+   - **ARP reply** – sent as unicast by the owner only: "192.168.1.20 is at `AA:BB:CC:11:22:33`."
+
+   The answer is saved in the **ARP cache** (a short-term table) so the question is not asked again for every packet. You can see it with `arp -a`.
+
+   ![ARP request and ARP reply packets between Host A and Host B, showing sender and target MAC and IP fields](images/computer-networks-arp-request-reply-packets.webp)
+   *Notice that the target MAC in the request is all zeros (unknown), and the reply fills it in.*
+   *Image: GeeksforGeeks*
+
+   **Why the other options are wrong:**
+   - **A) DHCP** – Dynamic Host Configuration Protocol automatically gives a device its IP address, subnet mask, gateway and DNS server (UDP ports 67/68).
+   - **C) DNS** – Domain Name System turns a domain name into an IP address (port 53). Name → IP, not IP → MAC.
+   - **D) RARP** – Reverse ARP does the opposite: MAC → IP. It was used by diskless computers and is now obsolete, replaced by BOOTP and DHCP.
+
+   **Remember for the exam**
+
+   | Protocol | Converts | Notes |
+   |---|---|---|
+   | ARP | IP → MAC | Request broadcast, reply unicast |
+   | RARP | MAC → IP | Obsolete (RFC 903) |
+   | InARP (Inverse ARP) | DLCI → IP | Used in Frame Relay |
+   | Proxy ARP | Router answers for hosts on another network | |
+   | Gratuitous ARP | Host announces its own IP-MAC | Detects IP conflicts, updates caches |
+   | DNS | Name → IP | Port 53 |
+   | NDP | IPv6 → MAC | Replaces ARP in IPv6 |
+
+   - ARP works between Layer 2 and Layer 3; most books place it at the **network layer** (some say data link layer). In TCP/IP it is part of the Internet/Link layer.
+   - ARP is only used inside one LAN. To reach another network, the PC asks ARP for the **default gateway's** MAC.
+   - ARP has no authentication, which allows **ARP spoofing/poisoning** (a man-in-the-middle attack). Defence: Dynamic ARP Inspection (DAI), static ARP entries.
+   - MAC address = 48 bits (6 bytes), written in hex; first 24 bits = OUI (manufacturer ID).
+   - Ethernet type value for ARP: `0x0806` (IPv4 is `0x0800`).
+
+   </blockquote>
+   </details>
+
 ### Network Types & Topology (12)
 
 1. **Which network topology connects all nodes to a central device (such as a switch or hub), where a single cable failure affects only that node?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 783]*  
@@ -5947,7 +6049,7 @@
    </blockquote>
    </details>
 
-## Network Devices & Configuration (57)
+## Network Devices & Configuration (60)
 
 1. **Which device regenerates network signals to extend a transmission distance?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Router  
@@ -7999,6 +8101,153 @@
    </blockquote>
    </details>
 
+58. **The server responds to ping but the service/database is not working. How do you find which port has the problem?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Ping  
+   B. Telnet  
+   C. Ipconfig  
+   D. Nslookup
+
+   answer: B — Telnet  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: B) Telnet.** `telnet SERVER PORT` tries to open a TCP connection to one exact port. If it connects, the port is open and a service is listening. If it says "connection refused" or times out, that port (or the service behind it) is the problem.
+
+   `ping` only checks whether the machine answers ICMP echo messages. ICMP (Internet Control Message Protocol) works at the network layer and has no ports. So a successful ping only proves "the building exists"; it does not prove that the "shop inside" (the database or web service) is open. To test a shop, you knock on its own door: that door is the port number. Telnet is an old remote-login protocol (port 23), but the `telnet` client can connect to any TCP port, so admins use it as a quick port tester.
+
+   Example: a MySQL database listens on port 3306.
+
+   ```
+   telnet 192.168.1.10 3306
+   Connected to 192.168.1.10.          -> port open, service listening
+   telnet: Unable to connect: Connection refused   -> nothing listening on that port
+   (no reply, timeout)                 -> a firewall is probably dropping the traffic
+   ```
+
+   On the server you can confirm with `netstat -an` or `ss -tlnp`, which list the ports that are listening.
+
+   **Why the other options are wrong:**
+   - **A) Ping** – sends ICMP echo request/reply. It tests basic reachability, not ports. It already works in this scenario, so it cannot find the faulty port.
+   - **C) Ipconfig** – a Windows command that shows your own computer's IP address, subnet mask, gateway and DNS settings. It says nothing about a remote server's ports.
+   - **D) Nslookup** – queries DNS to turn a name into an IP address (or the reverse). It helps with name problems, not port problems.
+
+   **Remember for the exam**
+
+   | Tool | What it checks | Layer |
+   |---|---|---|
+   | `ping` | Is the host reachable? (ICMP echo) | 3 |
+   | `tracert` / `traceroute` | Path (list of routers/hops) to the host | 3 |
+   | `telnet host port` | Is one TCP port open? | 4/7 |
+   | `nc -zv host port` (netcat) | Same port test, also UDP | 4 |
+   | `nmap` | Scans many ports and finds open services | 4 |
+   | `netstat` / `ss` | Ports listening and connections on this machine | 4 |
+   | `ipconfig` (Windows) / `ifconfig`, `ip addr` (Linux) | Local IP settings | 3 |
+   | `nslookup` / `dig` | DNS name lookups | 7 |
+   | `arp -a` | IP to MAC table (ARP cache) | 2/3 |
+
+   - Common ports to know: FTP 21, SSH 22, Telnet 23, SMTP 25, DNS 53, HTTP 80, POP3 110, IMAP 143, HTTPS 443, SQL Server 1433, MySQL 3306, RDP 3389, PostgreSQL 5432.
+   - Telnet sends everything, even passwords, in plain text. For real remote login use **SSH (port 22)**.
+   - "Connection refused" usually means nothing is listening; a timeout usually means a firewall is dropping packets.
+   - Modern Windows hides the telnet client by default; PowerShell's `Test-NetConnection host -Port 3306` does the same job.
+
+   </blockquote>
+   </details>
+
+59. **Which type of proxy keeps a website available when one of its back-end servers goes down?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Reverse proxy  
+   B. Transparent proxy  
+   C. Anonymous proxy  
+   D. Forward proxy
+
+   answer: A — Reverse proxy  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: A) Reverse proxy.** A reverse proxy sits in front of a group of back-end web servers. It checks their health and sends each visitor only to servers that are working, so if one server goes down, the website stays up.
+
+   A *proxy* is a middleman that forwards requests on someone else's behalf. The key question is: *whose* middleman is it? A **forward proxy** works for the *clients* (users) inside a network and hides them from the internet. A **reverse proxy** works for the *servers* and hides them from the clients. Visitors only see the reverse proxy's address; they never know how many real servers are behind it. It is like a restaurant receptionist: guests talk only to the receptionist, who sends each order to whichever chef is free. If one chef goes home sick, the receptionist simply stops sending orders to him.
+
+   ![Forward proxy beside the clients and reverse proxy in front of the servers, with the internet between them](images/computer-network-security-forward-vs-reverse-proxy.webp)
+   *Notice the forward proxy is on the client side, while the reverse proxy guards the server side.*
+   *Image: GeeksforGeeks*
+
+   The reverse proxy keeps the site available by doing **load balancing** plus **health checks**. An *active* health check sends a small request (for example `GET /health`) to every back-end server every few seconds. A *passive* check watches real traffic for errors or timeouts. A server that fails is removed from the pool until it recovers. Popular reverse proxies: NGINX, HAProxy, Apache `mod_proxy`, Cloudflare, AWS Elastic Load Balancer.
+
+   **Why the other options are wrong:**
+   - **B) Transparent proxy** – intercepts client traffic without any setting on the client (the user does not know it is there). Used by ISPs, schools and offices for caching or filtering. It does not hide the client's IP and does not protect server availability.
+   - **C) Anonymous proxy** – a forward proxy that says it is a proxy but hides the user's real IP address, for privacy. It works for users, not for servers.
+   - **D) Forward proxy** – sits in front of clients to control or cache their outgoing internet access. It does nothing to keep a website's back-end servers available.
+
+   **Remember for the exam**
+
+   | Feature | Forward proxy | Reverse proxy |
+   |---|---|---|
+   | Works on behalf of | Clients | Servers |
+   | Placed | Near users (client side) | In front of web servers |
+   | Hides | Client identity | Server identity and count |
+   | Main uses | Content filtering, caching, bypassing blocks, privacy | Load balancing, failover, SSL/TLS termination, caching, WAF, DDoS protection |
+   | Example | Squid in an office | NGINX, HAProxy, Cloudflare |
+
+   - **SSL termination**: the reverse proxy decrypts HTTPS, so back-end servers do less work.
+   - A **CDN** (Content Delivery Network) is a large, worldwide reverse proxy network.
+   - A **WAF** (Web Application Firewall) is often built into a reverse proxy.
+   - Transparent proxy = user does not know it exists. Anonymous proxy = hides user IP but admits it is a proxy. *High-anonymity (elite)* proxy = hides IP and hides that it is a proxy.
+   - High availability terms: *failover* (switch to a backup), *redundancy* (spare servers), *health check*.
+
+   </blockquote>
+   </details>
+
+60. **Which load-balancing algorithm takes server capacity into account?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Least Connections  
+   B. IP Hash  
+   C. Weighted Round Robin  
+   D. Round Robin
+
+   answer: C — Weighted Round Robin  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: C) Weighted Round Robin.** Weighted Round Robin gives each server a *weight* that matches its capacity (CPU, RAM, speed). A server with weight 3 gets three requests for every one request sent to a server with weight 1.
+
+   A *load balancer* is a device or program that spreads incoming requests across several servers so no single server is overloaded. The rule it uses to choose a server is called the *load-balancing algorithm*. Plain **Round Robin** takes turns: server 1, server 2, server 3, then back to server 1. That is fair only when all servers are equally strong. In real life one server may be a powerful new machine and another an old one. **Weighted** Round Robin fixes this: the administrator assigns bigger weights to stronger servers, and the rotation sends them a bigger share. Think of a teacher handing out exam scripts to checkers: a fast checker gets 3 scripts per round, a slow one gets 1.
+
+   Worked example: servers A (weight 3), B (weight 2), C (weight 1). In every cycle of 6 requests the order could be:
+
+   ```
+   A, A, B, A, B, C   ->  A = 3/6 = 50%,  B = 2/6 = 33%,  C = 1/6 = 17%
+   ```
+
+   **Why the other options are wrong:**
+   - **A) Least Connections** – sends each new request to the server that currently has the fewest active connections. It looks at current load, not at the server's built-in capacity. (Its variant *Weighted Least Connections* adds weights, but that is not the option given.)
+   - **B) IP Hash** – runs a hash (a fixed mathematical mix) on the client's IP address to pick a server, so the same client always lands on the same server (*session persistence* or *sticky sessions*). Weights play no part.
+   - **D) Round Robin** – simple turn-taking that treats every server as equal. It ignores capacity.
+
+   **Remember for the exam**
+
+   | Algorithm | Type | How it picks | Considers capacity? | Best for |
+   |---|---|---|---|---|
+   | Round Robin | Static | Next server in turn | No | Identical servers, similar requests |
+   | Weighted Round Robin | Static | Turns, in proportion to weight | **Yes** | Servers of different power |
+   | Least Connections | Dynamic | Fewest active connections | No | Long sessions of mixed length |
+   | Weighted Least Connections | Dynamic | Lowest connections / weight | Yes | Mixed servers and mixed sessions |
+   | Least Response Time | Dynamic | Fastest reply + fewest connections | Indirectly | Speed-sensitive apps |
+   | IP Hash | Static | Hash of client IP | No | Keeping a user on one server |
+   | Random | Static | Random choice | No | Simple setups |
+
+   - *Static* algorithms use fixed rules; *dynamic* ones look at the live state of servers.
+   - Layer 4 load balancers decide using IP and port; Layer 7 load balancers can read HTTP content (URL, cookies).
+   - Load balancers use **health checks** to stop sending traffic to dead servers (high availability).
+   - Common products: NGINX, HAProxy, F5 BIG-IP, AWS ELB, Linux Virtual Server (LVS).
+
+   </blockquote>
+   </details>
+
 ## Subnetting & IP Addressing (51)
 
 1. **How many usable host addresses are available in a conventional IPv4 /27 subnet?** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -9892,7 +10141,7 @@
    </blockquote>
    </details>
 
-## OSI & TCP-IP Model (31)
+## OSI & TCP-IP Model (32)
 
 1. **Which OSI layer is responsible for logical addressing and routing?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Data Link layer  
@@ -10942,7 +11191,59 @@
    </blockquote>
    </details>
 
-## Wireless & Mobile Communication (28)
+32. **If the link LED on an Ethernet port is off, which layer should be checked first?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Transport layer  
+   B. Data link layer  
+   C. Network layer  
+   D. Physical layer
+
+   answer: D — Physical layer  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: D) Physical layer.** The link LED shows whether there is a physical electrical (or light) connection on the port. If it is off, the problem is at Layer 1: cable, connector, port, power or the NIC (network interface card) itself.
+
+   The OSI (Open Systems Interconnection) model splits networking into 7 layers. Each layer depends on the one below it. When a network fails, technicians often use the **bottom-up approach**: start at Layer 1 and move up. If Layer 1 is broken, nothing above it can work, so it makes no sense to check IP addresses or routing first. The link light is the quickest Layer 1 test you have. Think of it like a lamp: if the lamp does not glow, you check whether it is plugged in before you blame the bulb or the switch.
+
+   ![OSI model's seven layers shown beside the TCP/IP model and the protocols that work at each layer](images/computer-networks-osi-vs-tcp-ip-model.webp)
+   *Notice that the Physical layer is the bottom of the stack, so every other layer depends on it.*
+   *Image: GeeksforGeeks*
+
+   Typical Layer 1 checks when the link LED is off:
+   - Re-seat (unplug and plug back) the cable on both ends.
+   - Swap in a known-good cable, or try another switch port.
+   - Check that the switch or PoE (Power over Ethernet) injector has power.
+   - Check that the NIC is enabled. On Linux, `ip link` shows `NO-CARRIER` when no physical link is detected.
+
+   **Why the other options are wrong:**
+   - **A) Transport layer** – Layer 4 (TCP/UDP, ports). Problems here look like "connection refused" or blocked ports, which only matter after the link is up.
+   - **B) Data link layer** – Layer 2 (MAC addresses, frames, switches, VLANs). You check it after the link light is on but frames still do not pass, for example a wrong VLAN.
+   - **C) Network layer** – Layer 3 (IP addresses, routing). You check it when the link is up but you cannot ping another network.
+
+   **Remember for the exam**
+
+   | Layer | Name | Data unit | Devices / examples | Typical fault |
+   |---|---|---|---|---|
+   | 7 | Application | Data | HTTP, DNS, FTP | Wrong URL, service down |
+   | 6 | Presentation | Data | Encryption, JPEG, ASCII | Format/encoding mismatch |
+   | 5 | Session | Data | Session setup, NetBIOS | Session drops |
+   | 4 | Transport | Segment | TCP, UDP | Port blocked |
+   | 3 | Network | Packet | Router, IP | Wrong IP or gateway |
+   | 2 | Data link | Frame | Switch, bridge, MAC | Wrong VLAN, MAC issue |
+   | 1 | Physical | Bit | Cable, hub, repeater, NIC port | No link light, bad cable |
+
+   - Memory trick (top to bottom): **All People Seem To Need Data Processing**.
+   - Troubleshooting approaches: **bottom-up** (start at Physical), **top-down** (start at Application), **divide-and-conquer** (start in the middle, often with `ping`).
+   - Link LED off = Layer 1. Link LED on but no IP = check DHCP (Layer 7/3). Can ping IP but not name = DNS.
+   - Hub and repeater are Layer 1 devices. Switch and bridge are Layer 2. Router is Layer 3.
+   - Tools for Layer 1: cable tester, TDR (time-domain reflectometer), link lights.
+
+   </blockquote>
+   </details>
+
+## Wireless & Mobile Communication (29)
 
 1. **____ is the modulation technique used in the GSM system.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 856]*  
    (a) MSK  
@@ -11889,6 +12190,52 @@
    - Wired (guided) media: twisted pair, coaxial cable, optical fibre.
    - Optical fibre uses an **LED** or **laser** as its light source; laser is used for long-distance single-mode fibre.
    - A mobile network is called **cellular** because the area is divided into **cells**, usually drawn as hexagons, and frequencies are reused in cells far apart.
+
+   </blockquote>
+   </details>
+
+29. **Which technology is used for contactless payment?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Bluetooth  
+   B. Wi-Fi  
+   C. NFC  
+   D. Zigbee
+
+   answer: C — NFC  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: C) NFC.** NFC (Near Field Communication) is the short-range wireless technology behind "tap to pay": contactless bank cards, Google Pay, Apple Pay and Samsung Wallet all use it.
+
+   NFC works at **13.56 MHz** and only over a very short distance, about **4 cm (practically up to 10 cm)**. The card or phone and the payment terminal talk through *magnetic induction*: the reader's coil makes a small magnetic field, and the card's coil picks up both power and data from it. That is why a plastic contactless card needs no battery. The tiny range is a safety feature: a thief cannot easily read your card from across the room, and you must deliberately bring it close to the terminal. NFC grew out of RFID (Radio Frequency Identification) and is based on the smart-card standard **ISO/IEC 14443** (plus FeliCa in Japan). Card payments are also protected by the **EMV** chip standard and *tokenization*, where the phone sends a one-time token instead of the real card number.
+
+   NFC devices can work in three modes:
+   - **Card emulation** – the phone acts like a contactless card (payments, metro cards, office ID).
+   - **Reader/writer** – the phone reads an NFC tag (posters, smart labels).
+   - **Peer-to-peer** – two phones exchange small data (old Android Beam).
+
+   **Why the other options are wrong:**
+   - **A) Bluetooth** – short-range radio at 2.4 GHz with about 10 m range (Class 2). Used for headphones, keyboards and file sharing. Too long-range and slow to pair for tap payments.
+   - **B) Wi-Fi** – wireless LAN (IEEE 802.11) for internet access over tens of metres. Not designed for contactless payment.
+   - **D) Zigbee** – low-power, low-data-rate mesh network based on IEEE 802.15.4, used in smart homes and sensors (2.4 GHz, 868/915 MHz).
+
+   **Remember for the exam**
+
+   | Technology | Standard | Frequency | Typical range | Common use |
+   |---|---|---|---|---|
+   | NFC | ISO/IEC 14443, 18092 | 13.56 MHz | ≤ 4-10 cm | Contactless payment, e-passport, metro card |
+   | RFID | ISO 14443/15693 etc. | LF 125 kHz, HF 13.56 MHz, UHF 860-960 MHz | cm to several metres | Inventory, toll tags, access cards |
+   | Bluetooth | IEEE 802.15.1 (originally) | 2.4 GHz | ~10 m (Class 2) | Headsets, wearables |
+   | Bluetooth LE | Bluetooth 4.0+ | 2.4 GHz | ~10-50 m | Fitness bands, beacons |
+   | Zigbee | IEEE 802.15.4 | 2.4 GHz / 868 / 915 MHz | 10-100 m | Smart home, IoT mesh |
+   | Wi-Fi | IEEE 802.11 | 2.4 / 5 / 6 GHz | ~50 m indoors | Wireless LAN |
+   | Infrared (IrDA) | IrDA | Infrared light | ~1 m, line of sight | TV remotes |
+
+   - NFC maximum data rate: **424 kbps** (slow, but enough for a payment).
+   - NFC is a type of **WPAN**-range (personal area) technology, but even shorter than Bluetooth.
+   - Bangladesh examples: contactless debit/credit cards, and the **Rapid Pass** and **MRT Pass** cards used on Dhaka Metro Rail, which are NFC-based contactless smart cards.
+   - QR-code payment (bKash, Bangla QR) uses the camera, not NFC.
 
    </blockquote>
    </details>
@@ -13000,7 +13347,7 @@
    </blockquote>
    </details>
 
-## Physical Layer & Transmission Media (25)
+## Physical Layer & Transmission Media (26)
 
 1. **Which small-form-factor fiber connector is commonly used in SFP/SFP+ transceivers?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) ST  
@@ -13960,6 +14307,54 @@
    </blockquote>
    </details>
 
+26. **Which type of cable is most commonly used to connect computers in an Ethernet LAN?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Fiber-optic cable  
+   B. Shielded twisted pair (STP)  
+   C. Unshielded twisted pair (UTP)  
+   D. Coaxial cable
+
+   answer: C — Unshielded twisted pair (UTP)  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: C) Unshielded twisted pair (UTP).** Almost every office and home Ethernet LAN uses UTP cable (Cat5e, Cat6, Cat6a) with RJ-45 plugs, because it is cheap, thin, flexible and easy to install.
+
+   A *twisted pair* cable has 4 pairs of thin copper wires. The two wires in each pair are twisted around each other. The twist matters: noise from outside hits both wires almost equally, and the receiver cancels it out. This also reduces *crosstalk* (signal from one pair leaking into the next pair). "Unshielded" means there is no metal foil or braid around the pairs, only a plastic jacket. That keeps the cable cheap and light. Think of it as the "default road" of wired networking: good enough for almost every building.
+
+   ![Unshielded twisted pair showing two copper wires twisted around each other with no outer shield](images/computer-networks-unshielded-twisted-pair.jpg)
+   *Notice the twisting of the wire pairs and the absence of any metal shield.*
+   *Image: GeeksforGeeks*
+
+   The Ethernet standards that run on UTP are named like `100BASE-TX` and `1000BASE-T`. The "T" stands for twisted pair. A copper Ethernet run can be at most **100 metres** (90 m fixed cable + 10 m patch cords). For longer distances you add a switch or use fibre.
+
+   **Why the other options are wrong:**
+   - **A) Fiber-optic cable** – carries light through glass. It is fast and immune to electrical noise, but costly and harder to terminate. It is used for backbones, long runs and between buildings, not usually to each desk.
+   - **B) Shielded twisted pair (STP)** – the same twisted pairs plus a metal shield. It is used only in electrically noisy places (factories, near motors) because it is more expensive and stiffer.
+   - **D) Coaxial cable** – used by old Ethernet (10BASE5 "thicknet", 10BASE2 "thinnet") in bus topology. Today it is used mainly for cable TV and cable internet, not LANs.
+
+   **Remember for the exam**
+
+   | Category | Typical max speed | Bandwidth | Note |
+   |---|---|---|---|
+   | Cat5 | 100 Mbps | 100 MHz | Fast Ethernet, now old |
+   | Cat5e | 1 Gbps | 100 MHz | "e" = enhanced, less crosstalk |
+   | Cat6 | 1 Gbps (10 Gbps up to about 55 m) | 250 MHz | Common in new offices |
+   | Cat6a | 10 Gbps at 100 m | 500 MHz | "a" = augmented |
+   | Cat7 / Cat8 | 10 / 25-40 Gbps | 600 / 2000 MHz | Shielded, data centres |
+
+   - UTP connector: **RJ-45** (8 pins). Telephone connector: RJ-11.
+   - Max length of a UTP Ethernet segment: **100 m**.
+   - Wiring standards: **T568A** and **T568B**. Same standard on both ends = *straight-through* cable (PC to switch). Different standards on the two ends = *crossover* cable (PC to PC, switch to switch). Most modern ports have *Auto-MDIX*, so either works.
+   - Guided (wired) media: twisted pair, coaxial, fibre. Unguided media: radio, microwave, infrared.
+   - Fibre types: *single-mode* (thin core, laser, long distance, km range) and *multi-mode* (thicker core, LED, short distance).
+   - Coax connectors: BNC (old LANs), F-type (cable TV).
+   - Least noise immunity among the options: UTP. Best noise immunity: fibre (it carries light, not electricity).
+
+   </blockquote>
+   </details>
+
 ## Data Transmission & Modes (19)
 
 1. **For the symbol times of QPSK (TQ) and BPSK (TB), we have:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 858]*  
@@ -14659,7 +15054,7 @@
    </blockquote>
    </details>
 
-## IPv6 Addressing (18)
+## IPv6 Addressing (19)
 
 1. **Which IPv6 address type is equivalent to the IPv4 private addresses defined in RFC 1918?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 794]*  
    (a) Global Unicast (2000::/3)  
@@ -15307,6 +15702,60 @@
 
    - Each hex digit = 4 bits, so one group = 16 bits, and 8 groups × 16 = 128 bits.
    - `::` can replace one run of all-zero groups, e.g. `2001:db8::1`. It may be used only once in an address.
+
+   </blockquote>
+   </details>
+
+19. **Which protocol performs the function of ARP in IPv6?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. DHCPv6 (DHCP for IPv6)  
+   B. NDP (Neighbor Discovery Protocol)  
+   C. RARP (Reverse Address Resolution Protocol)  
+   D. MLD (Multicast Listener Discovery)
+
+   answer: B — NDP (Neighbor Discovery Protocol)  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: B) NDP (Neighbor Discovery Protocol).** In IPv6 there is no ARP. NDP, defined in RFC 4861, finds the MAC (link-layer) address of a neighbour using ICMPv6 Neighbor Solicitation and Neighbor Advertisement messages.
+
+   In IPv4, ARP (Address Resolution Protocol) asks "Who has IP 192.168.1.5? Tell me your MAC address" by *broadcasting* to every device on the LAN. IPv6 has no broadcast at all. Instead, NDP sends a **Neighbor Solicitation** (ICMPv6 type 135) to a special *solicited-node multicast* address, so only the device that may own that IP pays attention. The owner answers with a **Neighbor Advertisement** (ICMPv6 type 136) that carries its MAC address. Think of it as calling one person by name in a hall instead of shouting at the whole crowd.
+
+   NDP does more than ARP. It also replaces IPv4's router discovery and ICMP redirect, and adds new jobs:
+   - **Router discovery** – hosts find routers on the link.
+   - **Prefix discovery** – hosts learn the network prefix, needed for SLAAC (Stateless Address Autoconfiguration, where a device builds its own IPv6 address).
+   - **Duplicate Address Detection (DAD)** – checks that no one else already uses an address.
+   - **Neighbor Unreachability Detection (NUD)** – checks that a cached neighbour is still reachable.
+   - **Redirect** – a router tells a host about a better next hop.
+
+   **Why the other options are wrong:**
+   - **A) DHCPv6 (DHCP for IPv6)** – hands out IPv6 addresses and settings (DNS server etc.). It uses UDP port 546 (client) and 547 (server). It does not map IP to MAC.
+   - **C) RARP (Reverse Address Resolution Protocol)** – an old IPv4 protocol (RFC 903) that did the opposite: MAC to IP. It is obsolete, replaced by BOOTP and DHCP.
+   - **D) MLD (Multicast Listener Discovery)** – lets IPv6 hosts tell routers which multicast groups they want to join. It is the IPv6 version of IGMP, not of ARP.
+
+   **Remember for the exam**
+
+   | ICMPv6 type | NDP message | Sent by | IPv4 equivalent |
+   |---|---|---|---|
+   | 133 | Router Solicitation (RS) | Host | ICMP router discovery |
+   | 134 | Router Advertisement (RA) | Router | ICMP router discovery |
+   | 135 | Neighbor Solicitation (NS) | Any node | ARP request |
+   | 136 | Neighbor Advertisement (NA) | Any node | ARP reply |
+   | 137 | Redirect | Router | ICMP redirect |
+
+   | IPv4 | IPv6 replacement |
+   |---|---|
+   | ARP | NDP (NS/NA) |
+   | IGMP | MLD |
+   | ICMP | ICMPv6 (next header 58) |
+   | DHCP | DHCPv6 or SLAAC |
+   | Broadcast | Multicast (IPv6 has no broadcast) |
+
+   - NDP works over **ICMPv6**, so it sits at the network layer.
+   - The IPv6 "ARP cache" is called the **neighbor cache** (`ip -6 neigh` on Linux, `netsh interface ipv6 show neighbors` on Windows).
+   - Solicited-node multicast address prefix: `ff02::1:ff00:0/104`.
+   - Security add-on for NDP: **SEND** (Secure Neighbor Discovery, RFC 3971).
 
    </blockquote>
    </details>

@@ -1,13 +1,13 @@
 <!-- TOC START -->
-**Table of Contents** — 1 subtopics · 58 questions
+**Table of Contents** — 1 subtopics · 66 questions
 
-- [Machine Learning & AI Concepts (58)](#machine-learning--ai-concepts-58)
+- [Machine Learning & AI Concepts (66)](#machine-learning--ai-concepts-66)
 
 <!-- TOC END -->
 
 ---
 
-## Machine Learning & AI Concepts (58)
+## Machine Learning & AI Concepts (66)
 
 1. **Which metric is the harmonic mean of precision and recall?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) ROC  
@@ -2296,6 +2296,419 @@
    - **Consistent (monotonic)** heuristic: h(n) ≤ cost(n, n') + h(n'). Every consistent heuristic is admissible.
    - If h(n) = 0 for all nodes, A* becomes Uniform Cost Search (Dijkstra).
    - A* main drawback: high memory use (keeps all generated nodes).
+
+   </blockquote>
+   </details>
+
+59. **What is a confidently false answer produced by an AI model called?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Hallucination  
+   B. Overfitting  
+   C. Prompt injection  
+   D. Model drift
+
+   answer: A — Hallucination  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: A) Hallucination.** When an AI model gives an answer that sounds confident and fluent but is false or made up, it is called a hallucination.
+
+   A large language model (LLM), such as ChatGPT, Gemini or Claude, writes text by predicting the next most likely word (token) again and again. It learns patterns from huge amounts of text, but it does not "look up" facts in a database. So when it lacks the right information, it can still produce a smooth, believable answer, for example a fake book title, a wrong date, a court case that never happened, or a research paper with an invented author. The model is not lying on purpose; it is simply producing text that *looks* right. IBM describes a hallucination as an LLM giving an answer that is incorrect, often while sounding completely sure.
+
+   Think of a student who did not study but writes a long, confident exam answer anyway. The style is perfect, the facts are wrong. That is a hallucination.
+
+   Common causes are gaps or errors in the training data, questions about very recent events (after the model's knowledge cutoff), vague prompts, and high temperature (more random sampling). Common fixes are **RAG** (Retrieval-Augmented Generation: the model first fetches real documents and answers from them), asking for sources, lower temperature, fine-tuning, and human review.
+
+   **Why the other options are wrong:**
+
+   - **B) Overfitting** is a *training* problem: the model memorises the training data (including noise) so well that it performs badly on new, unseen data. High training accuracy, low test accuracy.
+   - **C) Prompt injection** is a *security attack*: someone hides instructions in the input (for example in a web page or email the AI reads) to make the model ignore its original rules. It is number one (LLM01) in the OWASP Top 10 for LLM applications.
+   - **D) Model drift** means a deployed model's accuracy slowly drops over time because real-world data changes (for example, fraud patterns change after a new payment app launches).
+
+   **Remember for the exam**
+
+   | Term | One-line meaning |
+   |---|---|
+   | Hallucination | Confident but false or invented output |
+   | Overfitting | Learns training data too well, fails on new data |
+   | Underfitting | Too simple, fails even on training data |
+   | Prompt injection | Malicious instructions hidden in input to hijack the model |
+   | Jailbreak | Tricking a model into breaking its safety rules |
+   | Model drift / data drift | Accuracy falls as real-world data changes after deployment |
+   | Concept drift | The relationship between input and output itself changes |
+   | Bias | Unfair or skewed output learned from skewed data |
+   | RAG | Retrieve real documents first, then generate; reduces hallucination |
+   | Grounding | Tying the answer to a trusted source |
+
+   - Hallucination is a problem of **generative AI** (text, image, code generators), not a hardware fault.
+   - Lower **temperature** reduces randomness but does **not** fully remove hallucination.
+   - "Confabulation" is another word some researchers use for hallucination.
+   - Typical trap: "AI gives a wrong answer because the attacker changed its instructions" is **prompt injection**, not hallucination.
+
+   </blockquote>
+   </details>
+
+60. **Which architecture does the ChatGPT model mainly use?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. LSTM (RNN)  
+   B. GAN  
+   C. Autoencoder  
+   D. Transformer
+
+   answer: D — Transformer  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: D) Transformer.** ChatGPT runs on OpenAI's GPT models, and GPT stands for **Generative Pre-trained Transformer**. It uses the decoder part of the Transformer architecture.
+
+   The Transformer was introduced by Google researchers in the 2017 paper *"Attention Is All You Need"* (Vaswani and others). Its key idea is **self-attention**: for every word (token) in a sentence, the model works out how much it should "pay attention" to every other token. In "The cat sat on the mat because **it** was tired", attention helps the model link "it" to "cat". Because a Transformer looks at the whole sequence at once instead of one word at a time, training can run in parallel on GPUs, which made today's very large models possible.
+
+   The original Transformer has two halves: an **encoder** (reads and understands the input) and a **decoder** (generates output). GPT keeps only the **decoder stack**. It is *autoregressive*: it predicts one next token, adds it to the text, then predicts the next, like typing with a very smart autocomplete. Its attention is "masked" (causal), so each token can only look at earlier tokens, never future ones.
+
+   ChatGPT is made in three stages: **pre-training** on huge text (learn to predict the next token), **supervised fine-tuning** on example conversations, and **RLHF** (Reinforcement Learning from Human Feedback), where human ratings teach it which answers are more helpful and safe.
+
+   ![Transformer architecture with an encoder stack on the left and a decoder stack on the right, each using multi-head attention, feed-forward layers, add and norm, and positional encoding](images/ai-and-ml-transformer-architecture.webp)
+   *Notice the decoder stack on the right: GPT models use only that part.*
+   *Image: GeeksforGeeks*
+
+   **Why the other options are wrong:**
+
+   - **A) LSTM (RNN)**: Long Short-Term Memory is a type of Recurrent Neural Network. It reads text one word at a time and keeps a memory cell. It was popular for translation and speech before 2017, but it is slow to train and struggles with very long text. Transformers replaced it.
+   - **B) GAN**: a Generative Adversarial Network has two networks, a *generator* that makes fake samples and a *discriminator* that tries to catch them. Used mainly for realistic images, not chatbots.
+   - **C) Autoencoder**: compresses input into a small code (encoder) and rebuilds it (decoder). Used for dimensionality reduction, denoising and anomaly detection.
+
+   **Remember for the exam**
+
+   | Model | Transformer part used | Made by |
+   |---|---|---|
+   | GPT series (ChatGPT) | Decoder only | OpenAI |
+   | BERT | Encoder only | Google |
+   | T5, BART | Encoder + decoder | Google, Meta |
+   | Gemini, Claude, LLaMA, Qwen, DeepSeek | Mostly decoder-style Transformers | Google, Anthropic, Meta, Alibaba, DeepSeek |
+
+   - GPT = **G**enerative **P**re-trained **T**ransformer; ChatGPT was launched in **November 2022**.
+   - Self-attention formula: Attention(Q, K, V) = softmax(QK^T / sqrt(d_k)) V, where Q = query, K = key, V = value.
+   - **Multi-head attention**: several attention calculations run in parallel to catch different relationships.
+   - **Positional encoding** gives word-order information, because attention alone has no sense of order.
+   - Images: CNN; old sequence models: RNN/LSTM/GRU; image generation: GAN and diffusion models; language: Transformer.
+   - BERT is bidirectional (reads both sides of a word); GPT is unidirectional (left to right).
+
+   </blockquote>
+   </details>
+
+61. **Which activation function is commonly used in hidden layers?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Step  
+   B. Softmax  
+   C. Linear  
+   D. ReLU
+
+   answer: D — ReLU  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: D) ReLU.** ReLU (Rectified Linear Unit) is the default activation function for hidden layers in modern neural networks because it is simple, fast and avoids the vanishing gradient problem for positive inputs.
+
+   An **activation function** decides what a neuron passes on to the next layer. Without it, every layer would only do multiply-and-add, and a stack of such layers is still just one straight-line (linear) function. The activation adds **non-linearity**, so the network can learn curves, shapes and complex patterns.
+
+   ReLU is defined as **f(x) = max(0, x)**. If the input is negative, the output is 0; if it is positive, the output is the input itself. Think of a one-way valve: water (signal) flows through only in one direction. Its slope (gradient) is 1 for positive inputs, so during training (backpropagation) the error signal does not shrink layer after layer. With sigmoid or tanh, the slope becomes almost zero for large inputs, and in a deep network the gradient "vanishes", so early layers stop learning. That is why ReLU made deep learning practical.
+
+   ![Graph of the ReLU function, flat at zero for negative inputs and a straight rising line for positive inputs](images/ai-and-ml-relu-activation-function.png)
+   *Notice the output is 0 for every negative input and rises in a straight line for positive input.*
+   *Image: GeeksforGeeks*
+
+   One weakness: if a neuron's input stays negative, its output and gradient stay 0 forever. This is the **dying ReLU** problem. Variants like **Leaky ReLU** (small slope such as 0.01x for negative x), **PReLU**, **ELU** and **GELU** fix it. GELU is used in Transformers such as BERT and GPT.
+
+   **Why the other options are wrong:**
+
+   - **A) Step**: outputs only 0 or 1 (used in the old perceptron). Its gradient is zero everywhere (and undefined at 0), so it cannot be trained with gradient descent.
+   - **B) Softmax**: turns a list of scores into probabilities that add up to 1. It is used in the **output layer** for multi-class classification, not in hidden layers.
+   - **C) Linear**: f(x) = x adds no non-linearity, so many layers collapse into one. It is used in the output layer for **regression** (predicting a number).
+
+   **Remember for the exam**
+
+   | Function | Formula | Output range | Typical use |
+   |---|---|---|---|
+   | ReLU | max(0, x) | 0 to infinity | Hidden layers (default) |
+   | Leaky ReLU | x if x > 0, else 0.01x | minus infinity to infinity | Hidden layers, fixes dying ReLU |
+   | Sigmoid | 1 / (1 + e^-x) | 0 to 1 | Output for binary classification |
+   | Tanh | (e^x - e^-x) / (e^x + e^-x) | -1 to 1 | Older hidden layers, RNN/LSTM gates; zero-centred |
+   | Softmax | e^xi / sum of e^xj | 0 to 1, sums to 1 | Output for multi-class classification |
+   | Linear | x | any real number | Output for regression |
+   | GELU | x times Phi(x) | about -0.17 to infinity | Transformers (BERT, GPT) |
+
+   - Vanishing gradient: mostly a sigmoid/tanh problem; exploding gradient is fixed by gradient clipping.
+   - Sigmoid's maximum derivative is only 0.25, which is why it shrinks gradients.
+   - Binary output: sigmoid + binary cross-entropy. Multi-class output: softmax + categorical cross-entropy.
+   - ReLU is not differentiable exactly at 0; in practice the gradient there is taken as 0.
+
+   </blockquote>
+   </details>
+
+62. **Which of the following is a well-known vector database?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Memcached  
+   B. Microsoft Access  
+   C. Apache Kafka  
+   D. Pinecone
+
+   answer: D — Pinecone  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: D) Pinecone.** Pinecone is a fully managed, cloud-based vector database built to store embeddings and find the most similar ones quickly.
+
+   A **vector** (or **embedding**) is a long list of numbers that captures the *meaning* of a piece of data. An AI embedding model turns a sentence, image or song into, say, 768 or 1,536 numbers. Items with similar meaning end up close to each other in this number space: "car" sits near "automobile", far from "banana".
+
+   A **vector database** stores millions of these vectors and answers one main question very fast: "Which stored vectors are closest to this query vector?" This is called **similarity search** or **nearest-neighbour search**. Closeness is measured with **cosine similarity** (angle between vectors), **Euclidean distance** (straight-line distance) or **dot product**. Checking every vector one by one is too slow, so these databases use **ANN** (Approximate Nearest Neighbour) indexes such as **HNSW** (Hierarchical Navigable Small World graph) or IVF, trading a tiny bit of accuracy for huge speed.
+
+   Vector databases are the "memory" behind **RAG** (Retrieval-Augmented Generation): a chatbot turns your question into a vector, fetches the closest document chunks from the vector database, and gives them to the LLM so it can answer from real data instead of hallucinating. Other uses: semantic search, recommendations, image search, duplicate and fraud detection.
+
+   **Why the other options are wrong:**
+
+   - **A) Memcached**: an in-memory **key-value cache**. It stores simple key-value pairs in RAM to speed up websites. No similarity search.
+   - **B) Microsoft Access**: a desktop **relational database** (tables, SQL) that is part of Microsoft Office. Good for small office databases, not for embeddings.
+   - **C) Apache Kafka**: a distributed **event streaming platform** (publish-subscribe message log). It moves streams of data between systems; it is not a database for similarity search.
+
+   **Remember for the exam**
+
+   | Tool | What it is |
+   |---|---|
+   | Pinecone | Fully managed, cloud-only vector database |
+   | Milvus / Zilliz | Open-source vector database for very large scale |
+   | Weaviate | Open-source vector DB, strong hybrid (keyword + vector) search |
+   | Qdrant | Open-source vector DB written in Rust |
+   | Chroma (ChromaDB) | Lightweight open-source vector DB, popular for prototypes |
+   | pgvector | Extension that adds vector search to PostgreSQL |
+   | FAISS | Facebook/Meta **library** for similarity search (not a full database) |
+   | Redis, Memcached | In-memory key-value stores / caches |
+   | MongoDB, Cassandra | NoSQL document / wide-column databases |
+   | Kafka, RabbitMQ | Message / event streaming systems |
+   | Neo4j | Graph database |
+
+   - Embedding = numeric vector that represents meaning.
+   - Cosine similarity = 1 means same direction (very similar), 0 means unrelated.
+   - HNSW is the most common ANN index in vector databases.
+   - Typical trap: FAISS is a library, pgvector is an extension; Pinecone, Milvus, Weaviate, Qdrant and Chroma are vector databases.
+
+   </blockquote>
+   </details>
+
+63. **What does the Model Context Protocol (MCP) use for its messages?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. SOAP 1.2 envelopes  
+   B. JSON-RPC 2.0 messages  
+   C. XML-RPC messages  
+   D. GraphQL queries and mutations
+
+   answer: B — JSON-RPC 2.0 messages  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: B) JSON-RPC 2.0 messages.** The MCP specification says that all messages between MCP clients and servers MUST follow the JSON-RPC 2.0 specification, encoded in UTF-8.
+
+   **MCP (Model Context Protocol)** is an open standard, introduced by Anthropic in November 2024, that lets AI applications connect to outside tools and data in one common way. Think of it as a "USB-C port for AI": instead of writing a custom connector for every pair of AI app and tool, any MCP **client** (inside an AI app such as Claude Desktop, an IDE or ChatGPT) can talk to any MCP **server** (a small program that exposes, say, GitHub, a database, Google Drive or a file system). In December 2025 Anthropic donated MCP to the **Agentic AI Foundation (AAIF)** under the Linux Foundation.
+
+   **JSON-RPC 2.0** is a lightweight *remote procedure call* format: one program asks another to run a named method, and everything is written as plain JSON text. MCP uses three message types:
+
+   - **Request**: has `jsonrpc: "2.0"`, an `id`, a `method` and optional `params`. In MCP the `id` must be a string or number, never `null`, and must not be reused in the same session.
+   - **Response**: has the same `id` plus either a `result` or an `error` (with an integer `code` and a `message`).
+   - **Notification**: a one-way message with a `method` but **no** `id`; the receiver must not reply.
+
+   ```json
+   {"jsonrpc": "2.0", "id": 1, "method": "tools/call",
+    "params": {"name": "get_weather", "arguments": {"city": "Dhaka"}}}
+   ```
+
+   These messages travel over a **transport**. The spec defines two standard ones: **stdio** (the client starts the server as a subprocess and they exchange newline-separated JSON-RPC messages over standard input/output) and **Streamable HTTP** (HTTP POST/GET to a single endpoint, optionally with Server-Sent Events for streaming). Streamable HTTP replaced the older HTTP+SSE transport from the 2024-11-05 version.
+
+   **Why the other options are wrong:**
+
+   - **A) SOAP 1.2 envelopes**: SOAP is an older, heavy XML-based web-service protocol with an Envelope, Header and Body, often described by WSDL. MCP does not use XML or SOAP.
+   - **C) XML-RPC messages**: XML-RPC is the ancestor of JSON-RPC; it does the same job but encodes calls in XML. MCP chose JSON.
+   - **D) GraphQL queries and mutations**: GraphQL is a query language for APIs (from Facebook/Meta) where the client asks for exactly the fields it wants. It is not MCP's message format.
+
+   **Remember for the exam**
+
+   | MCP item | Fact |
+   |---|---|
+   | Created by | Anthropic, November 2024 |
+   | Now governed by | Agentic AI Foundation (Linux Foundation), since December 2025 |
+   | Message format | JSON-RPC 2.0, UTF-8 |
+   | Architecture | Host, client, server |
+   | Standard transports | stdio, Streamable HTTP |
+   | Server features | Tools, Resources, Prompts |
+   | Client features | Sampling, Roots, Elicitation |
+   | Spec versions | Date-named, e.g. 2024-11-05, 2025-03-26, 2025-06-18, 2025-11-25 |
+
+   - **Tools** = functions the model can call; **Resources** = data the app can read; **Prompts** = reusable templates.
+   - Each session starts with an `initialize` request for version and capability negotiation.
+   - Related standards: **A2A** (Agent2Agent, Google) for agent-to-agent talk; **REST** uses HTTP verbs; **gRPC** uses Protocol Buffers over HTTP/2.
+   - Typical trap: JSON-RPC is not REST; it calls named methods, not URL resources.
+
+   </blockquote>
+   </details>
+
+64. **A bank wants to classify incoming emails as phishing or safe. Which learning method applies?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Reinforcement learning  
+   B. Supervised classification  
+   C. Unsupervised clustering  
+   D. Supervised regression
+
+   answer: B — Supervised classification  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: B) Supervised classification.** The bank has past emails already labelled "phishing" or "safe", and it wants to put each new email into one of these two fixed groups. Learning from labelled examples is *supervised*, and predicting a category is *classification*.
+
+   **Supervised learning** is like studying with a teacher who gives you questions *and* the answer key. The model sees thousands of emails, each with a correct label, and learns which patterns go with which label: suspicious links, fake sender domains, urgent words like "your account will be blocked", spelling mistakes, mismatched URLs, unusual attachments. After training, it predicts the label for emails it has never seen.
+
+   Supervised learning has two kinds of output:
+
+   - **Classification**: the answer is a **category** (a class). Phishing or safe, spam or not spam, fraud or genuine, cat or dog. Two classes is called **binary classification**; more than two is **multi-class**.
+   - **Regression**: the answer is a **number** on a continuous scale. House price, tomorrow's temperature, a customer's credit limit.
+
+   Phishing vs safe is two categories, so it is **binary classification**. Common algorithms: Logistic Regression (despite the name, it classifies), Naive Bayes (classic for spam filters), Decision Tree, Random Forest, SVM, and neural networks or fine-tuned LLMs.
+
+   **Why the other options are wrong:**
+
+   - **A) Reinforcement learning**: an *agent* learns by trial and error, getting rewards or penalties from an environment (game playing, robots, self-driving). There is no reward loop here; we have labelled examples.
+   - **C) Unsupervised clustering**: groups data that has **no labels** by similarity (for example K-means grouping customers). It could find "groups of similar emails" but cannot tell you which group is phishing without labels.
+   - **D) Supervised regression**: is supervised, but it predicts a **continuous number**, not a category. It would fit "predict the loss amount from a fraud", not "phishing or safe".
+
+   **Remember for the exam**
+
+   | Task | Learning type |
+   |---|---|
+   | Spam / phishing / fraud detection | Supervised classification |
+   | Loan approve or reject | Supervised classification |
+   | House price, sales forecast | Supervised regression |
+   | Customer segmentation | Unsupervised clustering |
+   | Market basket analysis ("bread with butter") | Unsupervised association rules (Apriori) |
+   | Reducing features | Unsupervised dimensionality reduction (PCA) |
+   | Unusual transactions with no labels | Unsupervised anomaly detection |
+   | Game AI, robot walking, chess engine | Reinforcement learning |
+   | Few labels + many unlabelled emails | Semi-supervised learning |
+
+   Key metrics for classifiers (using the confusion matrix of TP, FP, TN, FN):
+
+   - **Accuracy** = (TP + TN) / total. Misleading when phishing is rare.
+   - **Precision** = TP / (TP + FP): of emails flagged as phishing, how many really are.
+   - **Recall** = TP / (TP + FN): of all phishing emails, how many were caught. A bank usually cares most about recall.
+   - **F1 score** = harmonic mean of precision and recall.
+   - K-means is unsupervised clustering; KNN (K-Nearest Neighbours) is supervised classification. A common trap.
+
+   </blockquote>
+   </details>
+
+65. **What temperature setting gives the most consistent (deterministic) output from an AI model?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. 0  
+   B. 0.5  
+   C. 2  
+   D. 1
+
+   answer: A — 0  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: A) 0.** Temperature 0 makes the model always pick the most likely next token (greedy decoding), so the same prompt gives the same or nearly the same answer every time.
+
+   An LLM writes one token (a word or part of a word) at a time. For each step it gives every possible next token a score, called a **logit**. The **softmax** function turns those scores into probabilities. **Temperature (T)** divides the logits before softmax:
+
+   `probability of token i = e^(z_i / T) / sum of e^(z_j / T)`
+
+   - **T close to 0**: the biggest score dominates completely, so the top token gets almost 100% probability. The output is focused and repeatable. At exactly 0, APIs simply pick the top token (greedy decoding).
+   - **T = 1**: the model's original probabilities are used, unchanged.
+   - **T above 1 (up to 2 in OpenAI's API)**: probabilities become flatter, so unlikely tokens get picked more often. The text becomes more creative and varied, but also more random and error-prone.
+
+   Analogy: low temperature is a student who always gives the textbook answer; high temperature is a student who brainstorms wild ideas.
+
+   In practice, temperature 0 is "almost" deterministic, not perfectly so. Tiny floating-point differences on GPUs, batching and hardware changes can occasionally flip the top token, so two runs may differ slightly. Among the options, 0 still gives the most consistent output.
+
+   **Why the other options are wrong:**
+
+   - **B) 0.5**: less random than 1 but still samples from several tokens, so outputs can change between runs.
+   - **C) 2**: the maximum in OpenAI's API; output is highly random and can become incoherent.
+   - **D) 1**: the default, neutral setting. Balanced, but answers vary between runs.
+
+   **Remember for the exam**
+
+   | Setting | Effect | Good for |
+   |---|---|---|
+   | Temperature 0 to 0.3 | Focused, repeatable | Code, maths, facts, data extraction, classification |
+   | Temperature 0.7 to 1 | Balanced | General chat |
+   | Temperature above 1 | Creative, random | Brainstorming, poems, stories |
+   | Top-k | Sample only from the k most likely tokens | Limit odd words |
+   | Top-p (nucleus) | Sample from the smallest token set whose probabilities add to p (e.g. 0.9) | Adaptive randomness |
+   | Greedy decoding | Always take the top token | Same as temperature 0 |
+   | Beam search | Keep several best partial sentences | Translation |
+   | Seed | Fixes the random number generator | Reproducible sampling |
+   | Max tokens | Caps output length | Cost control |
+
+   - Temperature is a **decoding (inference)** setting, not a training setting like learning rate, epoch or batch size.
+   - Low temperature reduces randomness but does **not** guarantee the answer is true; a model can still hallucinate.
+   - OpenAI temperature range: 0 to 2 (default 1). Many other APIs use 0 to 1.
+
+   </blockquote>
+   </details>
+
+66. **Which of the following is Alibaba's AI model?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. ERNIE  
+   B. Qwen  
+   C. Doubao  
+   D. Hunyuan
+
+   answer: B — Qwen  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: B) Qwen.** Qwen (Chinese name *Tongyi Qianwen*) is the family of large language models made by Alibaba Cloud, the cloud computing arm of China's Alibaba Group.
+
+   Alibaba first released Qwen in 2023. Since then it has become one of the most widely used **open-weight** model families in the world. "Open-weight" means the trained model files (weights) are published, so anyone can download and run them on their own computer, usually under the Apache 2.0 licence. The family has text, coding (Qwen-Coder), vision (Qwen-VL), audio and maths models in many sizes, from small models that run on a laptop to huge flagship "Max" models. Recent releases in 2026 include **Qwen3.5** (February 2026), **Qwen3.6** (April 2026) and the **Qwen3.8** series (August 2026). Many big Qwen models use **MoE (Mixture of Experts)**, where only a small part of the network is active for each token, which makes them cheaper to run.
+
+   China's AI race has several big players, and each tech giant has its own model. Exam setters like to mix them up, so learn the company behind each name.
+
+   **Why the other options are wrong:**
+
+   - **A) ERNIE** (Chinese name *Wenxin Yiyan*): made by **Baidu**, China's biggest search engine company. Its chatbot was launched in 2023 as "ERNIE Bot".
+   - **C) Doubao**: made by **ByteDance**, the owner of TikTok and Douyin. Doubao is China's most popular consumer AI chatbot app.
+   - **D) Hunyuan**: made by **Tencent**, the owner of WeChat and QQ. It powers AI features across Tencent's products.
+
+   **Remember for the exam**
+
+   | AI model | Company | Country |
+   |---|---|---|
+   | Qwen (Tongyi Qianwen) | Alibaba Cloud | China |
+   | ERNIE (Wenxin) | Baidu | China |
+   | Doubao | ByteDance | China |
+   | Hunyuan | Tencent | China |
+   | DeepSeek (V3, R1, V4) | DeepSeek (Hangzhou) | China |
+   | Kimi | Moonshot AI | China |
+   | GLM / ChatGLM | Zhipu AI | China |
+   | Spark (Xinghuo) | iFlytek | China |
+   | MiniMax, Hailuo | MiniMax | China |
+   | GPT, ChatGPT | OpenAI | USA |
+   | Gemini (formerly Bard) | Google | USA |
+   | Claude | Anthropic | USA |
+   | LLaMA | Meta | USA |
+   | Grok | xAI (Elon Musk) | USA |
+   | Copilot | Microsoft | USA |
+   | Mistral, Le Chat | Mistral AI | France |
+
+   - Alibaba's AI chatbot app is also called **Qwen** (earlier "Tongyi").
+   - **DeepSeek-R1** (January 2025) shocked the market by matching top US models at a much lower training cost.
+   - Typical trap: Doubao is ByteDance, not Alibaba; Hunyuan is Tencent, not Huawei. Huawei's model family is **Pangu**.
 
    </blockquote>
    </details>

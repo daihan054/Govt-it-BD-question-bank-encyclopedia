@@ -1,12 +1,12 @@
 <!-- TOC START -->
-**Table of Contents** — 10 subtopics · 162 questions
+**Table of Contents** — 10 subtopics · 163 questions
 
 - [Output Tracing (47)](#output-tracing-47)
 - [Control Statements & Loops (29)](#control-statements--loops-29)
 - [Data Types & Variables (20)](#data-types--variables-20)
 - [Arrays & Functions (18)](#arrays--functions-18)
 - [Operators & Expressions (17)](#operators--expressions-17)
-- [Pointers & Memory Allocation (11)](#pointers--memory-allocation-11)
+- [Pointers & Memory Allocation (12)](#pointers--memory-allocation-12)
 - [Programming Concepts (7)](#programming-concepts-7)
   - [Programming & OOP Concepts (6)](#programming--oop-concepts-6)
 - [Recursion (7)](#recursion-7)
@@ -5867,7 +5867,7 @@
    </blockquote>
    </details>
 
-## Pointers & Memory Allocation (11)
+## Pointers & Memory Allocation (12)
 
 1. **Which C function releases dynamically allocated memory?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 776]*  
    (a) malloc()  
@@ -6365,6 +6365,59 @@
    | `<conio.h>` | `getch`, `clrscr` (Turbo C only) |
 
    - Old Turbo C also had `<alloc.h>` / `<malloc.h>`, but `<stdlib.h>` is the standard answer.
+
+   </blockquote>
+   </details>
+
+12. **In C/C++, which expression increments the pointer rather than the value it points to?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. (*p)++  
+   B. *p++  
+   C. *p += 1  
+   D. ++*p
+
+   answer: B — *p++  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: B) `*p++`.** Postfix `++` binds tighter than the unary `*`, so `*p++` is read as `*(p++)`: it gives the value at the old address and then moves the pointer to the next element; the value itself is not changed.
+
+   A **pointer** stores a memory address. `*p` (dereference) means "the value stored at the address in p". When you increment a pointer, it moves forward by the size of the type it points to (for an `int*` with 4-byte ints, `p++` adds 4 to the address). So the question is: does `++` act on `p` (the address) or on `*p` (the value)? Two C rules decide this:
+   - **Postfix** `++` and `--` have **higher** precedence than prefix operators like unary `*`.
+   - Prefix `++` and unary `*` have the **same** precedence and group **right to left**.
+
+   | Expression | Read as | What changes | Value of the expression |
+   |---|---|---|---|
+   | `*p++` | `*(p++)` | Pointer moves to next element | Old value at old address |
+   | `(*p)++` | `(*p)++` | Value at address +1 | Old value |
+   | `++*p` | `++(*p)` | Value at address +1 | New value |
+   | `*++p` | `*(++p)` | Pointer moves first | Value at the new address |
+   | `*p += 1` | `*p = *p + 1` | Value at address +1 | New value |
+
+   ```c
+   int a[] = {10, 20, 30};
+   int *p = a;
+   int x = *p++;   // x = 10, p now points to a[1] (20), a unchanged
+   int y = (*p)++; // y = 20, a[1] becomes 21, p still at a[1]
+   int z = ++*p;   // z = 22, a[1] becomes 22
+   ```
+
+   The GNU C manual says `*p++` "dereferences the entering value of p, then increments p afterwards". This idiom is used in loops such as `while (*dst++ = *src++);` (copy a string).
+
+   Why the other options are wrong:
+   - **A) `(*p)++`** – the brackets force dereference first, so the *value* is increased by 1 (post-increment). The pointer stays put.
+   - **C) `*p += 1`** – adds 1 to the value at the address. The pointer is unchanged.
+   - **D) `++*p`** – same precedence, right-to-left, so it is `++(*p)`: pre-increments the value.
+
+   **Remember for the exam**
+   - Only `*p++` and `*++p` move the pointer; `(*p)++`, `++*p`, `++(*p)` and `*p += 1` change the value.
+   - Pointer arithmetic: `p + n` moves `n × sizeof(type)` bytes. Subtracting two pointers into the same array gives the number of elements between them.
+   - `a[i]` is the same as `*(a + i)` and even `i[a]`.
+   - Array name = constant pointer to the first element, so `a++` is a compile error, but `p++` is fine.
+   - Not allowed: adding two pointers, multiplying or dividing pointers.
+   - `void*` cannot be dereferenced or used in arithmetic in standard C without a cast.
+   - `NULL` pointer = points nowhere; dangling pointer = points to freed memory; wild pointer = uninitialised pointer.
 
    </blockquote>
    </details>

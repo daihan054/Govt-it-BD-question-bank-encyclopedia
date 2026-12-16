@@ -1,13 +1,13 @@
 <!-- TOC START -->
-**Table of Contents** — 1 subtopics · 58 questions
+**Table of Contents** — 1 subtopics · 66 questions
 
-- [Machine Learning & AI Concepts (58)](#machine-learning--ai-concepts-58)
+- [Machine Learning & AI Concepts (66)](#machine-learning--ai-concepts-66)
 
 <!-- TOC END -->
 
 ---
 
-## Machine Learning & AI Concepts (58)
+## Machine Learning & AI Concepts (66)
 
 1. **Which metric is the harmonic mean of precision and recall?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) ROC  
@@ -344,3 +344,51 @@
    (b) only optimal but not complete  
    (c) complete and optimal if the heuristic is admissible  
    (d) neither optimal nor complete
+
+59. **What is a confidently false answer produced by an AI model called?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Hallucination  
+   B. Overfitting  
+   C. Prompt injection  
+   D. Model drift
+
+60. **Which architecture does the ChatGPT model mainly use?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. LSTM (RNN)  
+   B. GAN  
+   C. Autoencoder  
+   D. Transformer
+
+61. **Which activation function is commonly used in hidden layers?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Step  
+   B. Softmax  
+   C. Linear  
+   D. ReLU
+
+62. **Which of the following is a well-known vector database?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Memcached  
+   B. Microsoft Access  
+   C. Apache Kafka  
+   D. Pinecone
+
+63. **What does the Model Context Protocol (MCP) use for its messages?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. SOAP 1.2 envelopes  
+   B. JSON-RPC 2.0 messages  
+   C. XML-RPC messages  
+   D. GraphQL queries and mutations
+
+64. **A bank wants to classify incoming emails as phishing or safe. Which learning method applies?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Reinforcement learning  
+   B. Supervised classification  
+   C. Unsupervised clustering  
+   D. Supervised regression
+
+65. **What temperature setting gives the most consistent (deterministic) output from an AI model?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. 0  
+   B. 0.5  
+   C. 2  
+   D. 1
+
+66. **Which of the following is Alibaba's AI model?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. ERNIE  
+   B. Qwen  
+   C. Doubao  
+   D. Hunyuan

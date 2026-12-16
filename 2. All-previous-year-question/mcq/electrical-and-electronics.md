@@ -1,10 +1,10 @@
 <!-- TOC START -->
-**Table of Contents** — 4 subtopics · 136 questions
+**Table of Contents** — 4 subtopics · 137 questions
 
-- [Circuits & Components (98)](#circuits--components-98)
+- [Circuits & Components (99)](#circuits--components-99)
   - [Power Systems, Transformers, Machines & Protection (25)](#power-systems-transformers-machines--protection-25)
   - [Circuit Analysis & Network Theorems (25)](#circuit-analysis--network-theorems-25)
-  - [Transistors, Op-Amps & Amplifier Circuits (22)](#transistors-op-amps--amplifier-circuits-22)
+  - [Transistors, Op-Amps & Amplifier Circuits (23)](#transistors-op-amps--amplifier-circuits-23)
   - [Semiconductor Devices & Diodes (15)](#semiconductor-devices--diodes-15)
   - [Passive Components & Materials (11)](#passive-components--materials-11)
 - [Signals & Systems (17)](#signals--systems-17)
@@ -15,7 +15,7 @@
 
 ---
 
-## Circuits & Components (98)
+## Circuits & Components (99)
 
 ### Power Systems, Transformers, Machines & Protection (25)
 
@@ -318,7 +318,7 @@
    c. 5517 w  
    d. 11831 w
 
-### Transistors, Op-Amps & Amplifier Circuits (22)
+### Transistors, Op-Amps & Amplifier Circuits (23)
 
 1. **What are the correct names of the three terminal connections over a Bipolar Junction Transistor?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 804]*  
    (a) Anode, Cathode, Gate  
@@ -449,6 +449,12 @@
    খ. অতি ক্ষুদ্র
    গ. শূন্য
    ঘ. অনেক বড়
+
+23. **Which component works as both an amplifier and a switch?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Transformer  
+   B. Diode  
+   C. Transistor  
+   D. Capacitor
 
 ### Semiconductor Devices & Diodes (15)
 

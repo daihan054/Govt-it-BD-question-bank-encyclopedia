@@ -1,19 +1,19 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 562 questions
+**Table of Contents** — 7 subtopics · 569 questions
 
-- [Bangladesh Affairs (219)](#bangladesh-affairs-219)
-- [International Affairs (155)](#international-affairs-155)
-- [Everyday Science (98)](#everyday-science-98)
-- [Geography & Environment (34)](#geography--environment-34)
+- [Bangladesh Affairs (222)](#bangladesh-affairs-222)
+- [International Affairs (156)](#international-affairs-156)
+- [Everyday Science (99)](#everyday-science-99)
+- [Geography & Environment (35)](#geography--environment-35)
 - [Power Sector & Energy (Bangladesh) (28)](#power-sector--energy-bangladesh-28)
-- [Sports (27)](#sports-27)
+- [Sports (28)](#sports-28)
 - [Economics & Banking (1)](#economics--banking-1)
 
 <!-- TOC END -->
 
 ---
 
-## Bangladesh Affairs (219)
+## Bangladesh Affairs (222)
 
 1. **In 1997, UNESCO declared the 'Sundarbans' as the-** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 498 (ET: ANZA)]*  
    (a) 798th World Heritage Site  
@@ -65,61 +65,61 @@
    (c) 26th March  
    (d) 14th December
 
-9. **বাংলাদেশ ও ভারতের মধ্যে সম্পাদিত গঙ্গার পানি বণ্টন চুক্তি কখন শেষ হবে?** *[CAAB Assistant Programmer 03-12-26]*  
+9. **বাংলাদেশ ও ভারতের মধ্যে সম্পাদিত গঙ্গার পানি বণ্টন চুক্তি কখন শেষ হবে?** *[CAAB Assistant programmer 04-12-26]*  
    ক) ২০২৬  
    খ) ২০২৮  
    গ) ২০৩০  
    ঘ) ২০৪০
 
-10. **বাংলা একাডেমি কত সালে প্রতিষ্ঠিত হয়?** *[CAAB Assistant Programmer 03-12-26]*  
+10. **বাংলা একাডেমি কত সালে প্রতিষ্ঠিত হয়?** *[CAAB Assistant programmer 04-12-26]*  
    ক) ১৯৫৫  
    খ) ১৯৫৬  
    গ) ১৯৫৭  
    ঘ) ১৯৫৮
 
-11. **অতুলপ্রসাদ সেন কী জন্য বিখ্যাত ছিলেন?** *[CAAB Assistant Programmer 03-12-26]*  
+11. **অতুলপ্রসাদ সেন কী জন্য বিখ্যাত ছিলেন?** *[CAAB Assistant programmer 04-12-26]*  
    ক) কবিতা  
    খ) প্রবন্ধ  
    গ) গান  
    ঘ) নাটক
 
-12. **“আমার সন্তান যেন থাকে দুধে ভাতে”—এটি কার রচনা?** *[CAAB Assistant Programmer 03-12-26]*  
+12. **“আমার সন্তান যেন থাকে দুধে ভাতে”—এটি কার রচনা?** *[CAAB Assistant programmer 04-12-26]*  
    ক) ভারতচন্দ্র রায় গুণাকর  
    খ) ঈশ্বরচন্দ্র বিদ্যাসাগর  
    গ) হরিপদ দাস  
    ঘ) কালিদাস
 
-13. **মুক্তিযুদ্ধের সর্বোচ্চ সম্মাননা কোনটি?** *[CAAB Assistant Programmer 03-12-26]*  
+13. **মুক্তিযুদ্ধের সর্বোচ্চ সম্মাননা কোনটি?** *[CAAB Assistant programmer 04-12-26]*  
    ক) বীর উত্তম  
    খ) বীরশ্রেষ্ঠ  
    গ) বীরপ্রতীক  
    ঘ) বীরবিক্রম
 
-14. **বাংলা ভাষাকে কোন দেশ তাদের অন্যতম রাষ্ট্রভাষা হিসেবে স্বীকৃতি দিয়েছে?** *[CAAB Assistant Programmer 03-12-26]*  
+14. **বাংলা ভাষাকে কোন দেশ তাদের অন্যতম রাষ্ট্রভাষা হিসেবে স্বীকৃতি দিয়েছে?** *[CAAB Assistant programmer 04-12-26]*  
    ক) মালি  
    খ) লাইবেরিয়া  
    গ) আইভরিকোস্ট  
    ঘ) সিয়েরালিওন
 
-15. **বাংলাদেশের রণসংগীতের রচয়িতা কে?** *[CAAB Assistant Programmer 03-12-26]*  
+15. **বাংলাদেশের রণসংগীতের রচয়িতা কে?** *[CAAB Assistant programmer 04-12-26]*  
    ক) জসীম উদ্দীন  
    খ) রবীন্দ্রনাথ ঠাকুর  
    গ) কাজী নজরুল ইসলাম  
    ঘ) আহসান হাবীব
 
-16. **পদ্মা ব্যারেজ নির্মাণ করার পরিকল্পনা কোন জেলায়?** *[CAAB Assistant Programmer 03-12-26]*  
+16. **পদ্মা ব্যারেজ নির্মাণ করার পরিকল্পনা কোন জেলায়?** *[CAAB Assistant programmer 04-12-26]*  
    ক) কুষ্টিয়া  
    খ) রাজবাড়ী  
    গ) ফরিদপুর  
    ঘ) পাবনা
 
-17. **ঐতিহাসিক কাগমারী সম্মেলনে নেতৃত্ব দেন কে?** *[CAAB Assistant Programmer 03-12-26]*  
+17. **ঐতিহাসিক কাগমারী সম্মেলনে নেতৃত্ব দেন কে?** *[CAAB Assistant programmer 04-12-26]*  
    ক) শেরে বাংলা এ কে ফজলুল হক  
    খ) শহীদ সোহরাওয়ার্দী  
    গ) শেখ মুজিবুর রহমান  
    ঘ) মাওলানা ভাসানী
 
-18. **ঐতিহাসিক লাহোর প্রস্তাব গৃহীত হয় কোন সালে?** *[CAAB Assistant Programmer 03-12-26]*  
+18. **ঐতিহাসিক লাহোর প্রস্তাব গৃহীত হয় কোন সালে?** *[CAAB Assistant programmer 04-12-26]*  
    ক) ১৯৪৭  
    খ) ১৯৫২  
    গ) ১৯৪০  
@@ -1278,7 +1278,25 @@
    ix. What is the hardest substance available on earth?  
    x. As per the declaration of the government, Bangladesh will turn into ‘Smart Bangladesh’ by which year?
 
-## International Affairs (155)
+220. **Khirsapat (Khirshapat) mango, a GI product of Bangladesh, belongs to which district?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Rangpur  
+   B. Naogaon  
+   C. Dinajpur  
+   D. Chapainawabganj
+
+221. **What was the old name of Barishal?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Nasirabad  
+   B. Jalalabad  
+   C. Chandradwip  
+   D. Jahangirnagar
+
+222. **Bangladesh's 'One Citizen, One ID' project is being done with whose assistance?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. India  
+   B. Singapore  
+   C. Estonia  
+   D. Japan
+
+## International Affairs (156)
 
 1. **** *[BREB Assistant Programmer 21.12.2025 bitbox it book 316]*  
    (ক) হাওয়াই দ্বীপপুঞ্জ কোন রাষ্ট্রের অংশ?  
@@ -1335,55 +1353,55 @@
    (c) Chandrayaan-3  
    (d) Luna-25
 
-10. **১৯৪৭ সালে প্যালেস্টাইনকে বিভাজনের পরিকল্পনা জাতিসংঘের কোন প্রস্তাবের মাধ্যমে গৃহীত হয়?** *[CAAB Assistant Programmer 03-12-26]*  
+10. **১৯৪৭ সালে প্যালেস্টাইনকে বিভাজনের পরিকল্পনা জাতিসংঘের কোন প্রস্তাবের মাধ্যমে গৃহীত হয়?** *[CAAB Assistant programmer 04-12-26]*  
    ক) ১৮০ নং প্রস্তাব  
    খ) ১৮১ নং প্রস্তাব  
    গ) ১৬০ নং প্রস্তাব  
    ঘ) ১৬১ নং প্রস্তাব
 
-11. **COP-28 সম্মেলনটি কী সম্পর্কিত?** *[CAAB Assistant Programmer 03-12-26]*  
+11. **COP-28 সম্মেলনটি কী সম্পর্কিত?** *[CAAB Assistant programmer 04-12-26]*  
    ক) শরণার্থীর অধিকার  
    খ) জ্বালানি নিরাপত্তা  
    গ) সমুদ্রসীমানা  
    ঘ) জলবায়ু পরিবর্তন
 
-12. **ফেসবুকের সদর দপ্তর কোথায় অবস্থিত?** *[CAAB Assistant Programmer 03-12-26]*  
+12. **ফেসবুকের সদর দপ্তর কোথায় অবস্থিত?** *[CAAB Assistant programmer 04-12-26]*  
    ক) সিয়াটল  
    খ) ক্যালিফোর্নিয়া  
    গ) ওয়াশিংটন  
    ঘ) নিউইয়র্ক
 
-13. **“আন্তর্জাতিক গণতন্ত্র দিবস” কোন তারিখে পালিত হয়?** *[CAAB Assistant Programmer 03-12-26]*  
+13. **“আন্তর্জাতিক গণতন্ত্র দিবস” কোন তারিখে পালিত হয়?** *[CAAB Assistant programmer 04-12-26]*  
    ক) ১৫ সেপ্টেম্বর  
    খ) ১৫ অক্টোবর  
    গ) ১৫ নভেম্বর  
    ঘ) ১৫ ডিসেম্বর
 
-14. **সাফটা (SAFTA) চুক্তি কত সালে সম্পাদিত হয়?** *[CAAB Assistant Programmer 03-12-26]*  
+14. **সাফটা (SAFTA) চুক্তি কত সালে সম্পাদিত হয়?** *[CAAB Assistant programmer 04-12-26]*  
    ক) ১৯৯৮  
    খ) ২০০২  
    গ) ২০০৪  
    ঘ) ২০০৯
 
-15. **কোথায় ঐতিহাসিক ট্রয় নগর অবস্থিত?** *[CAAB Assistant Programmer 03-12-26]*  
+15. **কোথায় ঐতিহাসিক ট্রয় নগর অবস্থিত?** *[CAAB Assistant programmer 04-12-26]*  
    ক) ইতালি  
    খ) গ্রিস  
    গ) তুরস্ক  
    ঘ) ফ্রান্স
 
-16. **WIPO-এর সদর দপ্তর কোথায় অবস্থিত?** *[CAAB Assistant Programmer 03-12-26]*  
+16. **WIPO-এর সদর দপ্তর কোথায় অবস্থিত?** *[CAAB Assistant programmer 04-12-26]*  
    ক) রোম  
    খ) জেনেভা  
    গ) নিউইয়র্ক  
    ঘ) প্যারিস
 
-17. **নিচের কোন মুসলিম দেশ NATO-এর সদস্য?** *[CAAB Assistant Programmer 03-12-26]*  
+17. **নিচের কোন মুসলিম দেশ NATO-এর সদস্য?** *[CAAB Assistant programmer 04-12-26]*  
    ক) সৌদি আরব  
    খ) মালয়েশিয়া  
    গ) পাকিস্তান  
    ঘ) তুরস্ক
 
-18. **কোন দেশ থেকে “আরব বসন্ত”-এর সূচনা হয়?** *[CAAB Assistant Programmer 03-12-26]*  
+18. **কোন দেশ থেকে “আরব বসন্ত”-এর সূচনা হয়?** *[CAAB Assistant programmer 04-12-26]*  
    ক) মিশর  
    খ) তিউনিসিয়া  
    গ) লিবিয়া  
@@ -2248,7 +2266,13 @@
    (c) October 8  
    (d) August 8
 
-## Everyday Science (98)
+156. **What is the Oxford Word of the Year 2026?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Slopaganda  
+   B. Doomerism  
+   C. Rage bait  
+   D. Postliterate
+
+## Everyday Science (99)
 
 1. **কোন গ্রহকে লাল গ্রহ বলা হয়?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) মঙ্গল  
@@ -2933,7 +2957,13 @@
    গ. বর্ষাকালে
    ঘ. বসন্তকালে
 
-## Geography & Environment (34)
+99. **Which planet has the maximum number of moons?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Uranus  
+   B. Saturn  
+   C. Jupiter  
+   D. Neptune
+
+## Geography & Environment (35)
 
 1. **** *[BREB Assistant Programmer 21.12.2025 bitbox it book 316]*  
    (ক) হাওয়াই দ্বীপপুঞ্জ কোন রাষ্ট্রের অংশ?  
@@ -2953,7 +2983,7 @@
    (c) Monaco  
    (d) Indonesia
 
-4. **চট্টগ্রামের হালদা নদী কিসের জন্য বিখ্যাত?** *[CAAB Assistant Programmer 03-12-26]*  
+4. **চট্টগ্রামের হালদা নদী কিসের জন্য বিখ্যাত?** *[CAAB Assistant programmer 04-12-26]*  
    ক) নদীবন্দর  
    খ) মৎস্য প্রজনন  
    গ) ইলিশ মাছ  
@@ -3140,6 +3170,12 @@
    (c) Paris  
    (d) New York
 
+35. **Which country has the most time zones?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. United States  
+   B. United Kingdom  
+   C. Russia  
+   D. France
+
 ## Power Sector & Energy (Bangladesh) (28)
 
 1. **মজুদ বিবেচনায় বাংলাদেশের সবচেয়ে বড় গ্যাসক্ষেত্র কোনটি?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
@@ -3303,7 +3339,7 @@
    গ. বিইআরসি
    ঘ. বিপিএমআই
 
-## Sports (27)
+## Sports (28)
 
 1. **The first Bangladeshi to play 100 Tests is-** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 781]*  
    (a) Tamim Iqbal  
@@ -3453,6 +3489,12 @@
    (b) China  
    (c) Japan  
    (d) Russia
+
+28. **Who is the youngest Woman Grandmaster (WGM) in chess history?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Aleksandra Goryachkina  
+   B. Vaishali Rameshbabu  
+   C. Bodhana Sivanandan  
+   D. Ju Wenjun
 
 ## Economics & Banking (1)
 

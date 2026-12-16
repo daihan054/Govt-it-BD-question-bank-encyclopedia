@@ -1,20 +1,20 @@
 <!-- TOC START -->
-**Table of Contents** — 18 subtopics · 316 questions
+**Table of Contents** — 18 subtopics · 336 questions
 
-- [Algebra (72)](#algebra-72)
-- [Percentage, Profit & Loss (41)](#percentage-profit--loss-41)
+- [Algebra (75)](#algebra-75)
+- [Percentage, Profit & Loss (45)](#percentage-profit--loss-45)
 - [Geometry (39)](#geometry-39)
-- [Basic Arithmetic (23)](#basic-arithmetic-23)
-- [Arithmetic & Number Series (20)](#arithmetic--number-series-20)
+- [Basic Arithmetic (25)](#basic-arithmetic-25)
+- [Arithmetic & Number Series (21)](#arithmetic--number-series-21)
 - [Set Theory (17)](#set-theory-17)
+- [Analytical Reasoning (17)](#analytical-reasoning-17)
 - [Ratio & Proportion (13)](#ratio--proportion-13)
-- [Average & Age Problems (12)](#average--age-problems-12)
+- [Average & Age Problems (13)](#average--age-problems-13)
 - [Permutation & Combination (12)](#permutation--combination-12)
+- [Probability & Statistics (12)](#probability--statistics-12)
 - [Time, Work & Distance (11)](#time-work--distance-11)
-- [Probability & Statistics (11)](#probability--statistics-11)
-- [Analytical Reasoning (10)](#analytical-reasoning-10)
 - [Speed, Time & Distance (10)](#speed-time--distance-10)
-- [Time & Work (8)](#time--work-8)
+- [Time & Work (9)](#time--work-9)
 - [Trigonometry (6)](#trigonometry-6)
 - [Numerical Methods (6)](#numerical-methods-6)
 - [Mathematical Logic (3)](#mathematical-logic-3)
@@ -24,7 +24,7 @@
 
 ---
 
-## Algebra (72)
+## Algebra (75)
 
 1. **If x = 2 and y = 3, what is the value of 2x^2 + 3y^2? [ যদি x = 2 এবং y = 3, তাহলে 2x^2 + 3y^2 কত হবে?]** *[Combined Bank Senior Officer (IT) 17.10.2025 bitbox it book 219]*  
    (a) 25  
@@ -50,31 +50,31 @@
    গ) a - 1  
    ঘ) a + 1
 
-5. **x² + x + 1 = 0 হলে, x²¹ + 1/x²¹ এর মান কত?** *[CAAB Assistant Programmer 03-12-26]*  
+5. **x² + x + 1 = 0 হলে, x²¹ + 1/x²¹ এর মান কত?** *[CAAB Assistant programmer 04-12-26]*  
    ক) ১  
    খ) ২  
    গ) ৪  
    ঘ) ৮
 
-6. **a + b = √3 এবং b = a − 2√3 হলে, a/b এর মান কত?** *[CAAB Assistant Programmer 03-12-26]*  
+6. **a + b = √3 এবং b = a − 2√3 হলে, a/b এর মান কত?** *[CAAB Assistant programmer 04-12-26]*  
    ক) −৩  
    খ) ৩  
    গ) √3/2  
    ঘ) −৩√3
 
-7. **16x² + px + 25 রাশিটি পূর্ণবর্গ হতে হলে p-এর ধনাত্মক মান কত?** *[CAAB Assistant Programmer 03-12-26]*  
+7. **16x² + px + 25 রাশিটি পূর্ণবর্গ হতে হলে p-এর ধনাত্মক মান কত?** *[CAAB Assistant programmer 04-12-26]*  
    ক) ২০  
    খ) ১০  
    গ) ৪০  
    ঘ) ১৫
 
-8. **logₐ √2 = 1/6 হলে a-এর মান কত?** *[CAAB Assistant Programmer 03-12-26]*  
+8. **logₐ √2 = 1/6 হলে a-এর মান কত?** *[CAAB Assistant programmer 04-12-26]*  
    ক) 3√2  
    খ) ১  
    গ) ৮  
    ঘ) 4√3
 
-9. **যদি x³ − 1 = 0 হয়, তবে x-এর মান কত?** *[CAAB Assistant Programmer 03-12-26]*  
+9. **যদি x³ − 1 = 0 হয়, তবে x-এর মান কত?** *[CAAB Assistant programmer 04-12-26]*  
    ক) ১  
    খ) ০  
    গ) ২  
@@ -466,7 +466,25 @@
    C) Null Matrix  
    D) Identity matrix
 
-## Percentage, Profit & Loss (41)
+73. **If x + 1/x = 3, what is x⁵ + 1/x⁵?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. 123  
+   B. 126  
+   C. 243  
+   D. 129
+
+74. **Given f(x) = (x−4)/3, find f⁻¹(5).** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. 3  
+   B. 11  
+   C. 19  
+   D. 1/3
+
+75. **How many digits does 2⁶⁴ have?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. 21  
+   B. 20  
+   C. 18  
+   D. 19
+
+## Percentage, Profit & Loss (45)
 
 1. **A man bought some eggs of which 10% are rotten. He gives 80% of the remainder to his neighbors. Now he is left with 36 eggs. How many eggs he bought?[ একজন ব্যক্তি কিছু ডিম কিনেছে, যার মধ্যে ১০% নষ্ট। অবশিষ্ট ডিমের ৮০% তিনি প্রতিবেশীদের দেয়। শেষপর্যন্ত তার কাছে ৩৬ ডিম রয়ে যায়। মোট কত ডিম তিনি কিনেছিলেন? ]** *[Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 496 (ET: ANZA)], [Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
    (a) 40  
@@ -474,13 +492,13 @@
    (c) 200  
    (d) 72
 
-2. **কোন সংখ্যার ৬% বেড়ে ৩৭১ হয়?** *[CAAB Assistant Programmer 03-12-26]*  
+2. **কোন সংখ্যার ৬% বেড়ে ৩৭১ হয়?** *[CAAB Assistant programmer 04-12-26]*  
    ক) ২৮০  
    খ) ৩১৯  
    গ) ৩৫০  
    ঘ) ৩৬১
 
-3. **২০ টাকায় ১ ডজন কলা কিনে প্রতিটি ২ টাকা দরে বিক্রি করলে শতকরা কত লাভ হবে?** *[CAAB Assistant Programmer 03-12-26]*  
+3. **২০ টাকায় ১ ডজন কলা কিনে প্রতিটি ২ টাকা দরে বিক্রি করলে শতকরা কত লাভ হবে?** *[CAAB Assistant programmer 04-12-26]*  
    ক) ২০%  
    খ) ১২.৫%  
    গ) ১৫%  
@@ -715,6 +733,30 @@
    (c) 40  
    (d) 60
 
+42. **A model's accuracy rises from 80% to 92%. By how much does its failure rate decrease?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. 40%  
+   B. 150%  
+   C. 60%  
+   D. 15%
+
+43. **If the selling price increases from Tk 655 to Tk 675, the profit percentage increases by 8 percentage points. What is the cost price?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Tk 2,500  
+   B. Tk 405  
+   C. Tk 160  
+   D. Tk 250
+
+44. **A population rises by 10% in the 1st quarter, falls by 10% in the 2nd quarter and rises by 20% in the 3rd quarter. It is now 59,400. What was the starting population?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. 50,000  
+   B. 60,000  
+   C. 47,520  
+   D. 49,500
+
+45. **Simple interest on a principal for 10 years at 12.5% per annum is Tk 1000. What is the principal?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Tk 80  
+   B. Tk 8000  
+   C. Tk 800  
+   D. Tk 1250
+
 ## Geometry (39)
 
 1. **The area of a rectangle R with width 4 feet is equal to the area of a square S, which has a perimeter of 24 feet. The perimeter of the rectangle R is-** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 497 (ET: ANZA)]*  
@@ -738,19 +780,19 @@
 4. **ঘড়িতে এখন ৪ টা বাজে, ঘণ্টার কাঁটা ও মিনিটের কাঁটার মধ্যকার কোণ কত?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)], [BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
    **Ans:** ১২০ ডিগ্রি
 
-5. **কোনো বৃত্তের ১২ মিটার দীর্ঘ একটি জ্যা কেন্দ্র থেকে ৮ মিটার দূরে অবস্থিত হলে বৃত্তটির ব্যাস কত?** *[CAAB Assistant Programmer 03-12-26]*  
+5. **কোনো বৃত্তের ১২ মিটার দীর্ঘ একটি জ্যা কেন্দ্র থেকে ৮ মিটার দূরে অবস্থিত হলে বৃত্তটির ব্যাস কত?** *[CAAB Assistant programmer 04-12-26]*  
    ক) ১০  
    খ) ১২  
    গ) ১৮  
    ঘ) ২০
 
-6. **একটি বর্গের এক বাহুর দৈর্ঘ্য ৫ ইঞ্চি হলে বর্গটির পরিসীমা কত?** *[CAAB Assistant Programmer 03-12-26]*  
+6. **একটি বর্গের এক বাহুর দৈর্ঘ্য ৫ ইঞ্চি হলে বর্গটির পরিসীমা কত?** *[CAAB Assistant programmer 04-12-26]*  
    ক) ২০  
    খ) ২৫  
    গ) ২৪  
    ঘ) ২৬
 
-7. **সমকোণী ত্রিভুজের একটি কোণ ৩০° হলে সমকোণ ব্যতীত অপর কোণটি কত?** *[CAAB Assistant Programmer 03-12-26]*  
+7. **সমকোণী ত্রিভুজের একটি কোণ ৩০° হলে সমকোণ ব্যতীত অপর কোণটি কত?** *[CAAB Assistant programmer 04-12-26]*  
    ক) ১২০°  
    খ) ৬০°  
    গ) ৯০°  
@@ -951,7 +993,7 @@
    (c) 22  
    (d) 21
 
-## Basic Arithmetic (23)
+## Basic Arithmetic (25)
 
 1. **গ) কোনো বিক্রেতাকে ৩.২৫ টাকা, ৪.৭৫ টাকা এবং ১১.৫০ টাকা একই ধরনের মুদ্রা দ্বারা পরিশোধ করতে গেলে সবচেয়ে বড় কত পয়সার মুদ্রার প্রয়োজন?** *[BARC Programmer 04.10.2025 bitbox it book 162 (ET: BARC)]*  
    ঘ) নদী ও স্রোতের ম্যাথ। __(BARC Post: Programmer Exam Taker: BARC Time: 1 Hour; Date: 4 Oct, 2025 Full Marks:  
@@ -1001,19 +1043,19 @@
 ১০। War & Peace কার লেখা? __(BARC Post: Programmer Exam Taker: BARC Time: 1 Hour; Date: 4 Oct, 2025 Full Marks:
    40) [bitbox it book 163]__
 
-2. **এক মাইলে কত ফুট?** *[CAAB Assistant Programmer 03-12-26]*  
+2. **এক মাইলে কত ফুট?** *[CAAB Assistant programmer 04-12-26]*  
    ক) ১,৫৭০  
    খ) ১,৬৮০  
    গ) ১,৭৬০  
    ঘ) ৫,২৮০
 
-3. **0.1 × 0.1 × 0.1 = কত?** *[CAAB Assistant Programmer 03-12-26]*  
+3. **0.1 × 0.1 × 0.1 = কত?** *[CAAB Assistant programmer 04-12-26]*  
    ক) 0.1  
    খ) 0.001  
    গ) 0.0001  
    ঘ) 1.0
 
-4. **৫, ৬ ও ৮-এর ল.সা.গু কত?** *[CAAB Assistant Programmer 03-12-26]*  
+4. **৫, ৬ ও ৮-এর ল.সা.গু কত?** *[CAAB Assistant programmer 04-12-26]*  
    ক) ৮০  
    খ) ১০০  
    গ) ১২০  
@@ -1133,7 +1175,19 @@
    (c) $2^3 \times 3^1 \times 5^0$  
    (d) $2^2 \times 3^2 \times 5^0$
 
-## Arithmetic & Number Series (20)
+24. **Which of the following numbers leaves remainder 1 when divided by 8, 10, 12 and 15, and is exactly divisible by 7?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. 3240  
+   B. 3241  
+   C. 3248  
+   D. 3121
+
+25. **Three clocks ring every 8, 10 and 15 minutes respectively. They rang together at 10:00 AM. When will they next ring together?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. 10:40 AM  
+   B. 12:00 PM  
+   C. 10:30 AM  
+   D. 11:00 AM
+
+## Arithmetic & Number Series (21)
 
 1. **On a2 km road, a total of 201 trees are planted on the side of the road at equal distances. How many such trees will be planted on a 50 km road such that the distance between two consecutive trees is the same as that of the consecutive trees on the 2 km road?** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 495 (ET: ANZA)]*  
    (a) 501  
@@ -1153,7 +1207,7 @@
    (c) 23  
    (d) 21
 
-4. **K সংখ্যক ক্রমিক পূর্ণসংখ্যার যোগফল ৪১। সবচেয়ে ছোট সংখ্যাটি −৪০ হলে K-এর মান কত?** *[CAAB Assistant Programmer 03-12-26]*  
+4. **K সংখ্যক ক্রমিক পূর্ণসংখ্যার যোগফল ৪১। সবচেয়ে ছোট সংখ্যাটি −৪০ হলে K-এর মান কত?** *[CAAB Assistant programmer 04-12-26]*  
    ক) ৪০  
    খ) ৪১  
    গ) ৮১  
@@ -1252,6 +1306,12 @@
    B) 13  
    C) 15  
    D) 16
+
+21. **Find the next term: 1, 2, 6, 15, 31, 56, ?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. 105  
+   B. 87  
+   C. 92  
+   D. 81
 
 ## Set Theory (17)
 
@@ -1356,375 +1416,7 @@
    (c) Symmetric and transitive  
    (d) Reflexive, symmetric and transitive
 
-## Ratio & Proportion (13)
-
-1. **সুমনের বেতন রহিমের বেতনের ২১০%। লিটনের বেতন লিজার বেতনের ৭০%। লিজার বেতন রহিমের বেতনের দ্বিগুণ। সুমন ও লিটনের বেতনের অনুপাত কত?** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) ৩:২  
-   খ) ২:১  
-   গ) ৭:২  
-   ঘ) ৫:২
-
-2. **The incomes of A and B are in the ratio 5:4 and their expenses are in the ratio 3:2. Each saves Tk 4,000. What is A's income?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) Tk 10,000  
-   B) Tk 8,000  
-   C) Tk 12,000  
-   D) Tk 15,000
-
-3. **The ratio of milk to water in a mixture is 7:4. If 18 liters of water are added, the ratio becomes 7:10. The original quantity of milk was:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 780]*  
-   (a) 21 liters  
-   (b) 28 liters  
-   (c) 35 liters  
-   (d) 42 liters
-
-4. **In an office, the ratio of male to female employees is 5:3. After 12 female employees join, the ratio becomes 5:4. How many employees were there originally?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
-   (a) 72  
-   (b) 84  
-   (c) 96  
-   (d) 108
-
-5. **The ratio of milk and water in 64 liters of a mixture is 5:3. What amount of water is added to make the ratio 3:5?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
-   a) 42\frac{2}{3}  
-   b) 50\frac{5}{2}  
-   c) 35\frac{2}{3}  
-   d) 40\frac{5}{3}
-
-6. **The ratio of male students to female students in a class is 13 to 19. If there are 224 people in the class, including one teacher, one administrator, and thirty evaluators, how many people in the class are male students?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
-   a. 78  
-   b. 80  
-   c. 91  
-   d. 114
-
-7. **Three boys have marbles in the ration of 19:5:3. If the boy with the least number has 9 marbles, how many marbles does the boy with the highest number have?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
-   a) 23  
-   b) 37  
-   c) 45  
-   d) 57
-
-8. **In distributing milk at a summer camp, it is found that a quart of milk will fill wither 3 large glass tumblers or 5 small glass tumblers. How many small glass tumblers can be filled with one large glass tumbler?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
-   a) 11/5  
-   b) 7/5  
-   c) 5/3  
-   d) 7/3
-
-9. **A jar contains white, red and green marbles in the ratios 2:3:5 Six more green marbles are added to the jars, and then the ratio becomes 2:3:7. How many white marbles are there in the jar?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
-   (a) 2  
-   (b) 4  
-   (c) 6  
-   (d) 8
-
-10. **Equal amounts of water were poured into two empty jars of different capacities, which made one jar 1/4 full and the other jar 1/3 full. If the water in the jar with the lesser capacity is then poured into the jar with the greater capacity, what fraction of the larger jar will be filled with water?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
-   (a) 1/3  
-   (b) 1/4  
-   (c) 1/5  
-   (d) 1/2
-
-11. **The ratio of two numbers is 3:4 and their L.C.M. is 84. Find one of the numbers.** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
-   (a) 28  
-   (b) 34  
-   (c) 82  
-   (d) 54
-
-12. **If a/b = 4/5 and b/c = 15/16, then $\frac{c^2-a^2}{c^2+a^2}$ = ?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959]*  
-   (a) 1/7  
-   (b) 7/25  
-   (c) 3/4  
-   (d) None of these
-
-13. **If x : y = 5 : 3, then (8x − 5y) : (8x + 5y) = ?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
-   (a) 3:12  
-   (b) 8:12  
-   (c) 5:11  
-   (d) 5:15
-
-## Average & Age Problems (12)
-
-1. **The average temperature for the first 4-days of a week is 40.2° C and that of the last 4-days is 41.3° C. If the average temperature for the whole week is 40.6° C, then temperature on the fourth day is-** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 497 (ET: ANZA)]*  
-   (a) 38.5°C  
-   (b) 41.8°C  
-   (c) 41.3°C  
-   (d) 40.8°
-
-2. **বাবার বয়স কন্যার বয়সের চারগুণ। পাঁচ বছর পূর্বে বাবার বয়স কন্যার বয়সের সাতগুণ হলে কন্যার বর্তমান বয়স কত?** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) ১৮  
-   খ) ১৪  
-   গ) ১২  
-   ঘ) ১০
-
-3. **A father is three times as old as his son. After 12 years, he will be twice as old as his son. What is the son's present age?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 780], [Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 796]*  
-   (a) 10 years  
-   (b) 12 years  
-   (c) 14 years  
-   (d) 16 years
-
-4. **The average of six numbers is 30. The average of the first four numbers is 25, and the average of the last three numbers is 35. What is the fourth number?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 796]*  
-   (a) 23  
-   (b) 24  
-   (c) 25  
-   (d) 26
-
-5. **The present ages of a father and son are in the ratio of 4:1. After 5 years, their ages will be in the ratio of 3:1. What is the present age of the son?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 800]*  
-   (a) 10 years  
-   (b) 12 years  
-   (c) 15 years  
-   (d) 20 years
-
-6. **The father's age is 36 and the son's age is 16. How many years ago was the father's age three times the son's age?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
-   (a) 6 years ago  
-   (b) 36 years ago  
-   (c) 12 years ago  
-   (d) 4 years ago
-
-7. **M is older than N but younger than O. If m, n and o are the ages of M, N and O respectively, then which of the following is true?** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*  
-   (a) n<m<o  
-   (b) m<n<o  
-   (c) o<n<m  
-   (d) o<m<n
-
-8. **মাতা ও তিন পুত্রের বয়সের গড় অপেক্ষা পিতা ও তিন পুত্রের বয়সের গড় ২.৫ বছর বেশি। পিতার বয়স ৫০ বছর হলে মাতার বয়স কত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
-   ক. ৪৫ বছর  
-   খ. ৪০ বছর  
-   গ. ৩৫ বছর  
-   ঘ. ৩০ বছর
-
-9. **If age is P times then y after 6 years x age is 17 then find the age of y with respect to p.** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 73 (ET: N/A)]*  
-   (a) 11p  
-   (b) 11p+6  
-   (c) P+6  
-   (d) P+11  
-   **Ans: b**
-
-10. **5 years ago the ration of father's age to son's age was 5:1 and 2 years later father's age will be 3 times his son's age. What is the ration of their present age?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
-   a. 5:2  
-   b. 7:3  
-   c. 10:3  
-   d. 11:7
-
-11. **A mother said to her daughter, "I was as old as you are at present at the time of your birth." If the mother's age is 38 years now, the daughter's age five years back was-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
-   (a) 19  
-   (b) 15  
-   (c) 14  
-   (d) 33
-
-12. **The average of 5 consecutive integers starting with m as the first integer is n. Then n = ?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
-   (a) 5m  
-   (b) m+3  
-   (c) m+2  
-   (d) nm+2
-
-## Permutation & Combination (12)
-
-1. **A meeting is attended by several people, and everyone shakes hands with everyone else exactly once. If the total number of handshakes is 36, how many people attended the meeting?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
-   ক. 8  
-   খ. 9  
-   গ. 10  
-   ঘ. 12
-
-2. **(a) Let A= \{1,2,3,4,5,6,7,8\}. If five integers are selected from A, prove that at least one pair of the selected integers has a sum of 9. Use the Pigeonhole Principle.** *[DPDC Assistant Engineer (ICT) 17.10.2025 bitbox it book 231]*
-
-3. **If |A| = m, |B| = n then the number of injective functions A → B (m \<= n) is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 848]*  
-   (a) P(n, m)  
-   (b) C(n, m)  
-   (c) nm  
-   (d) m
-
-4. **In how many ways can a group of 5 men and 2 women be made out of a total of 7 men and 3 women?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 345 (ET: ANZA)]*  
-   (a) 45  
-   (b) 90  
-   (c) 63  
-   (d) 126
-
-5. **In a class there are 4 boys and 4 girls. Two students are selected at random, what is the probability that both will be girls?** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 73 (ET: N/A)]*  
-   (a) \frac{1}{2}  
-   (b) \frac{3}{7}  
-   (c) \frac{3}{4}  
-   (d) \frac{3}{14}  
-   **Ans: d**
-
-6. **১০ টি বইয়ের মধ্যে ৪টি বই কত প্রকারে বাছাই করা যায়, যাতে নির্দিষ্ট দুইটি বই সর্বদা বাদ থাকে?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
-   A. 210  
-   B. 70  
-   C. 45  
-   D. 360
-
-7. **DIGITAL শব্দটি বর্ণগুলিকে কত প্রকারে সাজানো যায় যাতে স্বরবর্ণগুলি একত্রে থাকে?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
-   A. 320  
-   B. 430  
-   C. 210  
-   D. 360
-
-8. **How many positive integers less than 500 can be formed using the digits 1, 2, 3 and 5 (digits may repeat)?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959]*  
-   (a) 48  
-   (b) 56  
-   (c) 62  
-   (d) 68
-
-9. **There is a group of 100 people sitting in a hall room. Among the following choices, what is the minimum number of people that must be selected to guarantee that at least 4 of the selected persons were born in the same month?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 978], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1008]*  
-   (a) 38  
-   (b) 48  
-   (c) 5  
-   (d) 13
-
-10. **How many bits string of length 4 bit possible such that they contain 2 ones and 2 zeros?** *[Combined 3 Bank Assistant Programmer 2018 compact it 229 (ET: N/A)]*  
-   A) 4  
-   B) 2  
-   C) 5  
-   D) 6
-
-11. **How many bit strings of length 4 are possible such that they contain two 1s and two 0s?** *[Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1018]*  
-   (a) 4  
-   (b) 2  
-   (c) 5  
-   (d) 6
-
-12. **The number of binary strings of length 5 is:** *[49th Special BCS (Computer Science) nipu bhai mcq 842]*  
-   (a) 10  
-   (b) 25  
-   (c) 32  
-   (d) 64
-
-## Time, Work & Distance (11)
-
-1. **A pipe can fill a tank in 4 hours, and another pipe can fill it in 6 hours. How much time will they take to fill the tank together?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
-   (a) 40 hours  
-   (b) 4.5 hours  
-   (c) 2.4 hours  
-   (d) 5 hours
-
-2. **একটি বানর তৈলাক্ত বাঁশ বেয়ে ১ মিনিটে ৪ ফুট উঠে, পরের মিনিটে ১ ফুট নামে। এক ক্ষেত্রে ২২ ফুট লম্বা বাঁশের শীর্ষে পৌঁছাতে কত সময় লাগবে?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
-   ক. ১৫ মিনিট  
-   খ. ১১ মিনিট  
-   গ. ১৩ মিনিট  
-   ঘ. ১৪ মিনিট
-
-3. **If a man rows at 5km/hr in still water and 3.5 km/hr against the current, find his rate along the current.** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
-   a) 4 .25 km  
-   b) 4.5 km  
-   c) 6 km  
-   d) 6.5km
-
-4. **It takes 5 hours to fill a container using machine A. The same container can be filled suing Machin B in 10 hours. When the container is full, Machine C can fully empty the container in 20 containers how long will it take for the container to be completely filled?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
-   a. 1/4 hours  
-   b. 4 hours  
-   c. 2 hours  
-   d. 15 hours
-
-5. **Two trucks 300 km away are travelling towards each other with a constant speed. Truck A is moving at a constant speed of 50 km/h. How long does it take for them to meet?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
-   a. 5 hours  
-   b. 3 hours  
-   c. 2.5 hours  
-   d. 6 hours
-
-6. **If 12 men work on a particular task. it takes them 24 days to complete it. On the other hand, 12 women can complete the same task in 12 days. How many days it takes if the 12 men and 12 women cooperated with each other to finish to finish the same task?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
-   a. 5 days  
-   b. 6 days  
-   c. 8 days  
-   d. 16 days
-
-7. **A train 220 m long is moving at 45km/h. The time taken by the train to cross a tunnel 260m long. Is** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
-   a. 25 sec  
-   b. 35 sec  
-   c. 38 sec  
-   d. 40 sec
-
-8. **A floor with dimension of 20 feet to 35 feet is needed to be tiled. Two workers can tile that floor in 2 hours and 30 minutes. If they are joined by three other workers of similar ability. How many hours will it take to tile the floor?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
-   a) 1 hr  
-   b) 1.25 hr  
-   c) 1.5 hr  
-   d) 1.75 hr
-
-9. **A train went 300 km from city X to city Y at an average speed of 100 km/h. At what speed did it travel on the way back if its average speed for the whole trip was 120 km/h.** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
-   a) 120 km/h  
-   b) 125 km/h  
-   c) 130 km/h  
-   d) 150 km/h
-
-10. **A boat sailing against a stream of river takes 6 hours to travel 24 kms, while sailing with the stream it takes 4 hours to travel the same distance. What is the speed of the stream?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
-   a) 2.5 km/hr  
-   b) 1.5 km/hr  
-   c) 1 km/hr  
-   d) 0.5 km / hr
-
-11. **Length of a train is 170 meters and speed of train is 63 km/hour. This train can pass a bridge in 30 seconds, then find the length of the bridge.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
-   (a) 355 m  
-   (b) 325 m  
-   (c) 365 m  
-   (d) 312 m
-
-## Probability & Statistics (11)
-
-1. **10, 17, 19, 25, 30, 32 এর মধ্যক কত?** *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 448 (ET: BUET)]*  
-   ক) ১৯  
-   খ) ২০  
-   গ) ২১  
-   ঘ) ২২
-
-2. **তিনটি মুদ্রা একত্রে নিক্ষেপ করা হলো। কমপক্ষে একটি হেড হওয়ার সম্ভাবনা কত?** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) ৩/৮  
-   খ) ১/২  
-   গ) ২/৩  
-   ঘ) ৭/৮
-
-3. **Which chart is most suitable for showing the percentage distribution of data?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 802]*  
-   (a) Line Chart  
-   (b) Bar Chart  
-   (c) Pie Chart  
-   (d) Scatter Chart
-
-4. **Two fair coins are tossed simultaneously. What is the probability of getting exactly one head?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 799]*  
-   (a) 1/4  
-   (b) 1/3  
-   (c) 1/2  
-   (d) 3/4
-
-5. **What is the probability that at least three coins land heads up when four unbiased coins are tossed simultaneously?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 871]*  
-   (a) $\frac{1}{4}$  
-   (b) $\frac{5}{16}$  
-   (c) $\frac{3}{8}$  
-   (d) $\frac{5}{8}$
-
-6. **Random(n) is a function that returns an integer ≥ 0 and < n with uniform probability. When the following procedure is run on integer variables A, B and C, what is the probability that C will be 0?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 871]*
-   ```
-   A = Random(10)
-   B = Random(10)
-   C = A - B
-   ```
-
-   (a) $\frac{1}{100}$  
-   (b) $\frac{1}{20}$  
-   (c) $\frac{1}{10}$  
-   (d) $\frac{1}{5}$
-
-7. **In a single roll of a fair six-sided die, how many outcomes are favorable for getting an even number?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 874]*  
-   (a) 2  
-   (b) 3  
-   (c) 4  
-   (d) 5
-
-8. **The mode and mean is given by 7 and 8 respectively. Then the median is:** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
-   (ক) 1/13  
-   (খ) 13/3  
-   (গ) 23/3  
-   (ঘ) 33
-
-9. **If P(A) = 0.6, P(B) = 0.4, P(B/A) = 0.2 then find P(A \cup B) = ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
-   (ক) 0.76  
-   (খ) 0.88  
-   (গ) 0.56  
-   (ঘ) 0.69
-
-10. **What is the probability of getting a sum of six if two dices are thrown at one?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
-   a. 5/36  
-   b. 7/36  
-   c. 2/26  
-   d. 1/36
-
-11. **A fair six-sided die is rolled. Find the probability of getting an odd number or a number less than 4.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
-   a. 2/3  
-   b. 2/4  
-   c. 5/6  
-   d. 1/6
-
-## Analytical Reasoning (10)
+## Analytical Reasoning (17)
 
 1. **X is 40 meters to the southwest of Z. Y is 40 meters to the southeast of Z. In which direction is Y from X?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
    ক. North  
@@ -1818,9 +1510,431 @@
    গ. দেশ  
    ঘ. কোনটি নয়
 
+11. **A girl is 13th from the front and 17th from the back of a queue. How many people are in the queue?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. 30  
+   B. 28  
+   C. 31  
+   D. 29
+
+12. **Statement I: All servers are machines. Statement II: Some machines are faulty. Which conclusion logically follows?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Some servers are faulty  
+   B. No server is faulty  
+   C. All servers are faulty  
+   D. Some faulty things are machines
+
+13. **A cube is coloured on all faces and cut into 64 equal small cubes. How many small cubes have three coloured faces?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. 24  
+   B. 4  
+   C. 8  
+   D. 12
+
+14. **x is a positive integer. Statement I: x² = 16. Statement II: x is even. Which statement is sufficient to determine x?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Both together, but neither alone  
+   B. Either statement alone  
+   C. Statement I alone  
+   D. Statement II alone
+
+15. **At 8:00 AM, a person's shadow falls to their right. Which direction is the person facing?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. North  
+   B. South  
+   C. East  
+   D. West
+
+16. **If 1st January of a non-leap year is a Monday, what day of the week is 1st March?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Thursday  
+   B. Friday  
+   C. Monday  
+   D. Wednesday
+
+17. **Complete the analogy: Island : Water :: Oasis : ?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Desert  
+   B. Spring  
+   C. Camel  
+   D. Mirage
+
+## Ratio & Proportion (13)
+
+1. **সুমনের বেতন রহিমের বেতনের ২১০%। লিটনের বেতন লিজার বেতনের ৭০%। লিজার বেতন রহিমের বেতনের দ্বিগুণ। সুমন ও লিটনের বেতনের অনুপাত কত?** *[CAAB Assistant programmer 04-12-26]*  
+   ক) ৩:২  
+   খ) ২:১  
+   গ) ৭:২  
+   ঘ) ৫:২
+
+2. **The incomes of A and B are in the ratio 5:4 and their expenses are in the ratio 3:2. Each saves Tk 4,000. What is A's income?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) Tk 10,000  
+   B) Tk 8,000  
+   C) Tk 12,000  
+   D) Tk 15,000
+
+3. **The ratio of milk to water in a mixture is 7:4. If 18 liters of water are added, the ratio becomes 7:10. The original quantity of milk was:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 780]*  
+   (a) 21 liters  
+   (b) 28 liters  
+   (c) 35 liters  
+   (d) 42 liters
+
+4. **In an office, the ratio of male to female employees is 5:3. After 12 female employees join, the ratio becomes 5:4. How many employees were there originally?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
+   (a) 72  
+   (b) 84  
+   (c) 96  
+   (d) 108
+
+5. **The ratio of milk and water in 64 liters of a mixture is 5:3. What amount of water is added to make the ratio 3:5?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
+   a) 42\frac{2}{3}  
+   b) 50\frac{5}{2}  
+   c) 35\frac{2}{3}  
+   d) 40\frac{5}{3}
+
+6. **The ratio of male students to female students in a class is 13 to 19. If there are 224 people in the class, including one teacher, one administrator, and thirty evaluators, how many people in the class are male students?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
+   a. 78  
+   b. 80  
+   c. 91  
+   d. 114
+
+7. **Three boys have marbles in the ration of 19:5:3. If the boy with the least number has 9 marbles, how many marbles does the boy with the highest number have?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
+   a) 23  
+   b) 37  
+   c) 45  
+   d) 57
+
+8. **In distributing milk at a summer camp, it is found that a quart of milk will fill wither 3 large glass tumblers or 5 small glass tumblers. How many small glass tumblers can be filled with one large glass tumbler?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
+   a) 11/5  
+   b) 7/5  
+   c) 5/3  
+   d) 7/3
+
+9. **A jar contains white, red and green marbles in the ratios 2:3:5 Six more green marbles are added to the jars, and then the ratio becomes 2:3:7. How many white marbles are there in the jar?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
+   (a) 2  
+   (b) 4  
+   (c) 6  
+   (d) 8
+
+10. **Equal amounts of water were poured into two empty jars of different capacities, which made one jar 1/4 full and the other jar 1/3 full. If the water in the jar with the lesser capacity is then poured into the jar with the greater capacity, what fraction of the larger jar will be filled with water?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
+   (a) 1/3  
+   (b) 1/4  
+   (c) 1/5  
+   (d) 1/2
+
+11. **The ratio of two numbers is 3:4 and their L.C.M. is 84. Find one of the numbers.** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
+   (a) 28  
+   (b) 34  
+   (c) 82  
+   (d) 54
+
+12. **If a/b = 4/5 and b/c = 15/16, then $\frac{c^2-a^2}{c^2+a^2}$ = ?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959]*  
+   (a) 1/7  
+   (b) 7/25  
+   (c) 3/4  
+   (d) None of these
+
+13. **If x : y = 5 : 3, then (8x − 5y) : (8x + 5y) = ?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
+   (a) 3:12  
+   (b) 8:12  
+   (c) 5:11  
+   (d) 5:15
+
+## Average & Age Problems (13)
+
+1. **The average temperature for the first 4-days of a week is 40.2° C and that of the last 4-days is 41.3° C. If the average temperature for the whole week is 40.6° C, then temperature on the fourth day is-** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 497 (ET: ANZA)]*  
+   (a) 38.5°C  
+   (b) 41.8°C  
+   (c) 41.3°C  
+   (d) 40.8°
+
+2. **বাবার বয়স কন্যার বয়সের চারগুণ। পাঁচ বছর পূর্বে বাবার বয়স কন্যার বয়সের সাতগুণ হলে কন্যার বর্তমান বয়স কত?** *[CAAB Assistant programmer 04-12-26]*  
+   ক) ১৮  
+   খ) ১৪  
+   গ) ১২  
+   ঘ) ১০
+
+3. **A father is three times as old as his son. After 12 years, he will be twice as old as his son. What is the son's present age?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 780], [Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 796]*  
+   (a) 10 years  
+   (b) 12 years  
+   (c) 14 years  
+   (d) 16 years
+
+4. **The average of six numbers is 30. The average of the first four numbers is 25, and the average of the last three numbers is 35. What is the fourth number?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 796]*  
+   (a) 23  
+   (b) 24  
+   (c) 25  
+   (d) 26
+
+5. **The present ages of a father and son are in the ratio of 4:1. After 5 years, their ages will be in the ratio of 3:1. What is the present age of the son?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 800]*  
+   (a) 10 years  
+   (b) 12 years  
+   (c) 15 years  
+   (d) 20 years
+
+6. **The father's age is 36 and the son's age is 16. How many years ago was the father's age three times the son's age?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
+   (a) 6 years ago  
+   (b) 36 years ago  
+   (c) 12 years ago  
+   (d) 4 years ago
+
+7. **M is older than N but younger than O. If m, n and o are the ages of M, N and O respectively, then which of the following is true?** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*  
+   (a) n<m<o  
+   (b) m<n<o  
+   (c) o<n<m  
+   (d) o<m<n
+
+8. **মাতা ও তিন পুত্রের বয়সের গড় অপেক্ষা পিতা ও তিন পুত্রের বয়সের গড় ২.৫ বছর বেশি। পিতার বয়স ৫০ বছর হলে মাতার বয়স কত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
+   ক. ৪৫ বছর  
+   খ. ৪০ বছর  
+   গ. ৩৫ বছর  
+   ঘ. ৩০ বছর
+
+9. **If age is P times then y after 6 years x age is 17 then find the age of y with respect to p.** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 73 (ET: N/A)]*  
+   (a) 11p  
+   (b) 11p+6  
+   (c) P+6  
+   (d) P+11  
+   **Ans: b**
+
+10. **5 years ago the ration of father's age to son's age was 5:1 and 2 years later father's age will be 3 times his son's age. What is the ration of their present age?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
+   a. 5:2  
+   b. 7:3  
+   c. 10:3  
+   d. 11:7
+
+11. **A mother said to her daughter, "I was as old as you are at present at the time of your birth." If the mother's age is 38 years now, the daughter's age five years back was-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
+   (a) 19  
+   (b) 15  
+   (c) 14  
+   (d) 33
+
+12. **The average of 5 consecutive integers starting with m as the first integer is n. Then n = ?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
+   (a) 5m  
+   (b) m+3  
+   (c) m+2  
+   (d) nm+2
+
+13. **A's age is twice B's age. Three years ago, A's age was three times B's age. What is B's present age?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. 6 years  
+   B. 12 years  
+   C. 3 years  
+   D. 9 years
+
+## Permutation & Combination (12)
+
+1. **A meeting is attended by several people, and everyone shakes hands with everyone else exactly once. If the total number of handshakes is 36, how many people attended the meeting?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
+   ক. 8  
+   খ. 9  
+   গ. 10  
+   ঘ. 12
+
+2. **(a) Let A= \{1,2,3,4,5,6,7,8\}. If five integers are selected from A, prove that at least one pair of the selected integers has a sum of 9. Use the Pigeonhole Principle.** *[DPDC Assistant Engineer (ICT) 17.10.2025 bitbox it book 231]*
+
+3. **If |A| = m, |B| = n then the number of injective functions A → B (m \<= n) is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 848]*  
+   (a) P(n, m)  
+   (b) C(n, m)  
+   (c) nm  
+   (d) m
+
+4. **In how many ways can a group of 5 men and 2 women be made out of a total of 7 men and 3 women?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 345 (ET: ANZA)]*  
+   (a) 45  
+   (b) 90  
+   (c) 63  
+   (d) 126
+
+5. **In a class there are 4 boys and 4 girls. Two students are selected at random, what is the probability that both will be girls?** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 73 (ET: N/A)]*  
+   (a) \frac{1}{2}  
+   (b) \frac{3}{7}  
+   (c) \frac{3}{4}  
+   (d) \frac{3}{14}  
+   **Ans: d**
+
+6. **১০ টি বইয়ের মধ্যে ৪টি বই কত প্রকারে বাছাই করা যায়, যাতে নির্দিষ্ট দুইটি বই সর্বদা বাদ থাকে?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
+   A. 210  
+   B. 70  
+   C. 45  
+   D. 360
+
+7. **DIGITAL শব্দটি বর্ণগুলিকে কত প্রকারে সাজানো যায় যাতে স্বরবর্ণগুলি একত্রে থাকে?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
+   A. 320  
+   B. 430  
+   C. 210  
+   D. 360
+
+8. **How many positive integers less than 500 can be formed using the digits 1, 2, 3 and 5 (digits may repeat)?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959]*  
+   (a) 48  
+   (b) 56  
+   (c) 62  
+   (d) 68
+
+9. **There is a group of 100 people sitting in a hall room. Among the following choices, what is the minimum number of people that must be selected to guarantee that at least 4 of the selected persons were born in the same month?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 978], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1008]*  
+   (a) 38  
+   (b) 48  
+   (c) 5  
+   (d) 13
+
+10. **How many bits string of length 4 bit possible such that they contain 2 ones and 2 zeros?** *[Combined 3 Bank Assistant Programmer 2018 compact it 229 (ET: N/A)]*  
+   A) 4  
+   B) 2  
+   C) 5  
+   D) 6
+
+11. **How many bit strings of length 4 are possible such that they contain two 1s and two 0s?** *[Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1018]*  
+   (a) 4  
+   (b) 2  
+   (c) 5  
+   (d) 6
+
+12. **The number of binary strings of length 5 is:** *[49th Special BCS (Computer Science) nipu bhai mcq 842]*  
+   (a) 10  
+   (b) 25  
+   (c) 32  
+   (d) 64
+
+## Probability & Statistics (12)
+
+1. **10, 17, 19, 25, 30, 32 এর মধ্যক কত?** *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 448 (ET: BUET)]*  
+   ক) ১৯  
+   খ) ২০  
+   গ) ২১  
+   ঘ) ২২
+
+2. **তিনটি মুদ্রা একত্রে নিক্ষেপ করা হলো। কমপক্ষে একটি হেড হওয়ার সম্ভাবনা কত?** *[CAAB Assistant programmer 04-12-26]*  
+   ক) ৩/৮  
+   খ) ১/২  
+   গ) ২/৩  
+   ঘ) ৭/৮
+
+3. **Which chart is most suitable for showing the percentage distribution of data?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 802]*  
+   (a) Line Chart  
+   (b) Bar Chart  
+   (c) Pie Chart  
+   (d) Scatter Chart
+
+4. **Two fair coins are tossed simultaneously. What is the probability of getting exactly one head?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 799]*  
+   (a) 1/4  
+   (b) 1/3  
+   (c) 1/2  
+   (d) 3/4
+
+5. **What is the probability that at least three coins land heads up when four unbiased coins are tossed simultaneously?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 871]*  
+   (a) $\frac{1}{4}$  
+   (b) $\frac{5}{16}$  
+   (c) $\frac{3}{8}$  
+   (d) $\frac{5}{8}$
+
+6. **Random(n) is a function that returns an integer ≥ 0 and < n with uniform probability. When the following procedure is run on integer variables A, B and C, what is the probability that C will be 0?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 871]*
+   ```
+   A = Random(10)
+   B = Random(10)
+   C = A - B
+   ```
+
+   (a) $\frac{1}{100}$  
+   (b) $\frac{1}{20}$  
+   (c) $\frac{1}{10}$  
+   (d) $\frac{1}{5}$
+
+7. **In a single roll of a fair six-sided die, how many outcomes are favorable for getting an even number?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 874]*  
+   (a) 2  
+   (b) 3  
+   (c) 4  
+   (d) 5
+
+8. **The mode and mean is given by 7 and 8 respectively. Then the median is:** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+   (ক) 1/13  
+   (খ) 13/3  
+   (গ) 23/3  
+   (ঘ) 33
+
+9. **If P(A) = 0.6, P(B) = 0.4, P(B/A) = 0.2 then find P(A \cup B) = ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+   (ক) 0.76  
+   (খ) 0.88  
+   (গ) 0.56  
+   (ঘ) 0.69
+
+10. **What is the probability of getting a sum of six if two dices are thrown at one?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
+   a. 5/36  
+   b. 7/36  
+   c. 2/26  
+   d. 1/36
+
+11. **A fair six-sided die is rolled. Find the probability of getting an odd number or a number less than 4.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
+   a. 2/3  
+   b. 2/4  
+   c. 5/6  
+   d. 1/6
+
+12. **A number is chosen at random from 1 to 50. What is the probability that it is divisible by both 3 and 4?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. 1/12  
+   B. 12/25  
+   C. 6/25  
+   D. 2/25
+
+## Time, Work & Distance (11)
+
+1. **A pipe can fill a tank in 4 hours, and another pipe can fill it in 6 hours. How much time will they take to fill the tank together?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
+   (a) 40 hours  
+   (b) 4.5 hours  
+   (c) 2.4 hours  
+   (d) 5 hours
+
+2. **একটি বানর তৈলাক্ত বাঁশ বেয়ে ১ মিনিটে ৪ ফুট উঠে, পরের মিনিটে ১ ফুট নামে। এক ক্ষেত্রে ২২ ফুট লম্বা বাঁশের শীর্ষে পৌঁছাতে কত সময় লাগবে?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
+   ক. ১৫ মিনিট  
+   খ. ১১ মিনিট  
+   গ. ১৩ মিনিট  
+   ঘ. ১৪ মিনিট
+
+3. **If a man rows at 5km/hr in still water and 3.5 km/hr against the current, find his rate along the current.** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
+   a) 4 .25 km  
+   b) 4.5 km  
+   c) 6 km  
+   d) 6.5km
+
+4. **It takes 5 hours to fill a container using machine A. The same container can be filled suing Machin B in 10 hours. When the container is full, Machine C can fully empty the container in 20 containers how long will it take for the container to be completely filled?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
+   a. 1/4 hours  
+   b. 4 hours  
+   c. 2 hours  
+   d. 15 hours
+
+5. **Two trucks 300 km away are travelling towards each other with a constant speed. Truck A is moving at a constant speed of 50 km/h. How long does it take for them to meet?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
+   a. 5 hours  
+   b. 3 hours  
+   c. 2.5 hours  
+   d. 6 hours
+
+6. **If 12 men work on a particular task. it takes them 24 days to complete it. On the other hand, 12 women can complete the same task in 12 days. How many days it takes if the 12 men and 12 women cooperated with each other to finish to finish the same task?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
+   a. 5 days  
+   b. 6 days  
+   c. 8 days  
+   d. 16 days
+
+7. **A train 220 m long is moving at 45km/h. The time taken by the train to cross a tunnel 260m long. Is** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
+   a. 25 sec  
+   b. 35 sec  
+   c. 38 sec  
+   d. 40 sec
+
+8. **A floor with dimension of 20 feet to 35 feet is needed to be tiled. Two workers can tile that floor in 2 hours and 30 minutes. If they are joined by three other workers of similar ability. How many hours will it take to tile the floor?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
+   a) 1 hr  
+   b) 1.25 hr  
+   c) 1.5 hr  
+   d) 1.75 hr
+
+9. **A train went 300 km from city X to city Y at an average speed of 100 km/h. At what speed did it travel on the way back if its average speed for the whole trip was 120 km/h.** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
+   a) 120 km/h  
+   b) 125 km/h  
+   c) 130 km/h  
+   d) 150 km/h
+
+10. **A boat sailing against a stream of river takes 6 hours to travel 24 kms, while sailing with the stream it takes 4 hours to travel the same distance. What is the speed of the stream?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
+   a) 2.5 km/hr  
+   b) 1.5 km/hr  
+   c) 1 km/hr  
+   d) 0.5 km / hr
+
+11. **Length of a train is 170 meters and speed of train is 63 km/hour. This train can pass a bridge in 30 seconds, then find the length of the bridge.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
+   (a) 355 m  
+   (b) 325 m  
+   (c) 365 m  
+   (d) 312 m
+
 ## Speed, Time & Distance (10)
 
-1. **ঘণ্টায় ৬০ কিলোমিটার বেগে ১০০ মিটার দীর্ঘ একটি ট্রেন ৩০০ মিটার দীর্ঘ একটি প্ল্যাটফর্ম অতিক্রম করতে কত সময় লাগবে?** *[CAAB Assistant Programmer 03-12-26]*  
+1. **ঘণ্টায় ৬০ কিলোমিটার বেগে ১০০ মিটার দীর্ঘ একটি ট্রেন ৩০০ মিটার দীর্ঘ একটি প্ল্যাটফর্ম অতিক্রম করতে কত সময় লাগবে?** *[CAAB Assistant programmer 04-12-26]*  
    ক) ২৪ সেকেন্ড  
    খ) ২৬ সেকেন্ড  
    গ) ২৮ সেকেন্ড  
@@ -1886,9 +2000,9 @@
    (c) 45  
    (d) 75
 
-## Time & Work (8)
+## Time & Work (9)
 
-1. **দুটি নল একটি চৌবাচ্চা যথাক্রমে ১০ ও ১৫ ঘণ্টায় পূর্ণ করে। নল দুটি একত্রে খোলা রাখলে কত সময়ে পূর্ণ হবে?** *[CAAB Assistant Programmer 03-12-26]*  
+1. **দুটি নল একটি চৌবাচ্চা যথাক্রমে ১০ ও ১৫ ঘণ্টায় পূর্ণ করে। নল দুটি একত্রে খোলা রাখলে কত সময়ে পূর্ণ হবে?** *[CAAB Assistant programmer 04-12-26]*  
    ক) ৪ ঘণ্টায়  
    খ) ৫ ঘণ্টায়  
    গ) ৬ ঘণ্টায়  
@@ -1942,9 +2056,15 @@
    (c) 45 days  
    (d) 60 days
 
+9. **One pipe fills a tank in 6 hours and another fills it in 12 hours. How long will they take to fill it together?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. 4 hours  
+   B. 18 hours  
+   C. 3 hours  
+   D. 9 hours
+
 ## Trigonometry (6)
 
-1. **cosec θ + cot θ = a হলে cosec θ − cot θ-এর মান কত?** *[CAAB Assistant Programmer 03-12-26]*  
+1. **cosec θ + cot θ = a হলে cosec θ − cot θ-এর মান কত?** *[CAAB Assistant programmer 04-12-26]*  
    ক) a²  
    খ) −a  
    গ) 1/a  

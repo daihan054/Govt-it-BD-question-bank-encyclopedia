@@ -1,13 +1,13 @@
 <!-- TOC START -->
-**Table of Contents** — 9 subtopics · 156 questions
+**Table of Contents** — 9 subtopics · 157 questions
 
 - [CPU & Registers (59)](#cpu--registers-59)
   - [CPU Architecture, ALU & Registers (35)](#cpu-architecture-alu--registers-35)
   - [Bus Architecture & Interfaces (14)](#bus-architecture--interfaces-14)
   - [Processor Generations & RISC vs CISC (10)](#processor-generations--risc-vs-cisc-10)
 - [Memory Hierarchy (51)](#memory-hierarchy-51)
+- [RAID & Storage Architecture (15)](#raid--storage-architecture-15)
 - [Secondary Storage (HDD & Disk Organization) (14)](#secondary-storage-hdd--disk-organization-14)
-- [RAID & Storage Architecture (14)](#raid--storage-architecture-14)
 - [Assembly Language & Machine Code (6)](#assembly-language--machine-code-6)
 - [Interrupts & I/O (6)](#interrupts--io-6)
 - [Intel 8085 & 8086 Microprocessors (3)](#intel-8085--8086-microprocessors-3)
@@ -3993,6 +3993,565 @@
    </blockquote>
    </details>
 
+## RAID & Storage Architecture (15)
+
+1. **Which RAID level provides fault tolerance through disk mirroring without parity?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) RAID 0  
+   B) RAID 1  
+   C) RAID 5  
+   D) RAID 10
+
+   answer: B — RAID 1  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: B) RAID 1.** RAID 1 writes exactly the same data to two (or more) disks. This copying is called *mirroring*, and it gives fault tolerance without any parity calculation.
+
+   *RAID* (Redundant Array of Independent Disks) joins several disks so they act as one. *Fault tolerance* means the data survives when a disk fails. *Parity* is extra calculated data (usually an XOR) that lets a lost disk be rebuilt. RAID 1 does not need parity: if one disk dies, the other disk already holds a full copy, so the system keeps running.
+
+   ![RAID 1 showing the same blocks written to two disks](images/microprocessor-and-computer-architecture-raid-1-mirroring.png)
+   *Figure: RAID 1 mirroring. Source: GeeksforGeeks.*
+
+   Why the other options are wrong:
+   - **RAID 0**: only striping (splitting data across disks). No mirroring, no parity, no fault tolerance.
+   - **RAID 5**: uses distributed parity, not mirroring.
+   - **RAID 10**: it does mirror without parity too, but it is a *nested* level (mirroring + striping). The basic level that is defined by mirroring is RAID 1, so RAID 1 is the expected answer.
+
+   **Remember for the exam**
+
+   | RAID level | How it works | Survives | Usable space (N disks) |
+   |---|---|---|---|
+   | RAID 0 | Block striping, no parity | 0 disk failures | 100% |
+   | RAID 1 | Mirroring (exact copy) | 1 disk of each pair | 50% |
+   | RAID 5 | Block striping + distributed parity | 1 disk | (N-1) disks |
+   | RAID 6 | Block striping + double distributed parity | 2 disks | (N-2) disks |
+   | RAID 10 | Mirror first, then stripe (1+0) | 1 disk per mirror pair | 50% |
+
+   </blockquote>
+   </details>
+
+2. **A server has four 2 TB disks configured in RAID 10. What is the approximate usable capacity?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) 8 TB  
+   B) 4 TB  
+   C) 6 TB  
+   D) 2 TB
+
+   answer: B — 4 TB  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: B) 4 TB.** RAID 10 keeps two copies of every block, so only half of the raw space is usable: (4 × 2 TB) / 2 = 4 TB.
+
+   *RAID 10* (also written RAID 1+0) first pairs the disks into *mirrors* (RAID 1, each disk in a pair holds the same data) and then *stripes* (RAID 0, splits data in blocks) across those pairs.
+
+   - Step 1: Raw capacity = 4 disks × 2 TB = 8 TB.
+   - Step 2: Every block is stored twice (mirroring), so usable = 8 TB / 2 = **4 TB**.
+   - Step 3: Think of it as 2 mirror pairs; each pair gives 2 TB of usable space; 2 pairs × 2 TB = 4 TB.
+
+   ![RAID 1+0: two RAID 1 mirror pairs with RAID 0 striping across them, four disks](images/microprocessor-and-computer-architecture-raid-10-stripe-of-mirrors.svg)
+   *Figure: RAID 10 = a stripe of mirrors. Source: Wikimedia Commons.*
+
+   Why the other options are wrong:
+   - **8 TB**: that is the raw total; it would be true only for RAID 0 (no redundancy).
+   - **6 TB**: that is (N-1) × 2 TB, the RAID 5 capacity.
+   - **2 TB**: that is only one disk's worth, as if all four disks were mirrors of each other.
+
+   **Remember for the exam** (N disks, each of size B)
+   - RAID 0: N × B
+   - RAID 1 and RAID 10: (N × B) / 2
+   - RAID 5: (N - 1) × B, needs at least 3 disks
+   - RAID 6: (N - 2) × B, needs at least 4 disks
+   - RAID 10 needs at least 4 disks and survives one failed disk in each mirror pair.
+
+   </blockquote>
+   </details>
+
+3. **Which RAID level uses block-level striping with distributed parity and can tolerate one disk failure?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 767]*  
+   (a) RAID 0  
+   (b) RAID 1  
+   (c) RAID 5  
+   (d) RAID 6
+
+   answer: c — RAID 5  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: (c) RAID 5.** RAID 5 splits data into blocks across the disks (block-level striping) and spreads the parity blocks over all disks (distributed parity). It can survive the failure of any one disk.
+
+   *Parity* is a value calculated with XOR from the data blocks of one stripe. If one disk fails, its missing block can be rebuilt by XOR-ing the remaining blocks and the parity. Because the parity blocks are spread over all disks, no single disk becomes a bottleneck for writes (that was the weakness of RAID 4, which kept all parity on one dedicated disk).
+
+   ![RAID 5 with data blocks and parity blocks spread across all disks](images/gk-raid-5-distributed-parity.png)
+   *Figure: RAID 5 block striping with distributed parity. Source: GeeksforGeeks.*
+
+   Why the other options are wrong:
+   - **RAID 0**: striping only, no parity, no fault tolerance.
+   - **RAID 1**: mirroring, no striping and no parity.
+   - **RAID 6**: also block striping with distributed parity, but it stores *two* parity blocks per stripe and survives *two* disk failures. The question says one failure, which fits RAID 5.
+
+   **Remember for the exam**
+
+   | RAID level | How it works | Survives | Usable space (N disks) |
+   |---|---|---|---|
+   | RAID 0 | Block striping, no parity | 0 disk failures | 100% |
+   | RAID 1 | Mirroring (exact copy) | 1 disk of each pair | 50% |
+   | RAID 5 | Block striping + distributed parity | 1 disk | (N-1) disks |
+   | RAID 6 | Block striping + double distributed parity | 2 disks | (N-2) disks |
+   | RAID 10 | Mirror first, then stripe (1+0) | 1 disk per mirror pair | 50% |
+
+   - RAID 2 = bit-level striping with Hamming code; RAID 3 = byte-level striping with a dedicated parity disk; RAID 4 = block-level striping with a dedicated parity disk.
+
+   </blockquote>
+   </details>
+
+4. **What is RAID 10?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 823]*  
+   (a) A combination of RAID 0 and RAID 1 (Striping + Mirroring)  
+   (b) A combination of RAID I and RAID 5  
+   (c) A single disk storage technology  
+   (d) A backup software system
+
+   answer: a — A combination of RAID 0 and RAID 1 (Striping + Mirroring)  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: (a) A combination of RAID 0 and RAID 1 (Striping + Mirroring).** RAID 10 is a *nested* RAID level: it builds RAID 1 mirror pairs and then stripes data across those pairs with RAID 0.
+
+   *Mirroring* (RAID 1) means two disks hold the same data. *Striping* (RAID 0) means data is cut into blocks and spread over disks so they can work in parallel. RAID 10 gets the speed of striping and the safety of mirroring. The cost is that only half of the total space can be used. It needs at least 4 disks.
+
+   ![RAID 1+0: data striped across two mirrored pairs of disks](images/microprocessor-and-computer-architecture-raid-10-stripe-of-mirrors.svg)
+   *Figure: RAID 10 (RAID 1+0). Source: Wikimedia Commons.*
+
+   Why the other options are wrong:
+   - **(b)** RAID 1 + RAID 5 is not RAID 10. (RAID 5 + RAID 0 is called RAID 50.)
+   - **(c)** RAID always uses several disks; a single disk is not RAID.
+   - **(d)** RAID is a disk-storage arrangement (hardware or software), not a backup program. RAID also does not replace backups.
+
+   **Remember for the exam**
+   - **RAID 10 (1+0)** = stripe of mirrors. Survives one failure in each mirror pair. Fast rebuild.
+   - **RAID 01 (0+1)** = mirror of stripes. One disk failure breaks a whole stripe set, so it is less fault tolerant.
+   - **RAID 50** = RAID 5 sets striped together; **RAID 60** = RAID 6 sets striped together.
+   - Usable space for RAID 10 = 50%; minimum disks = 4.
+
+   </blockquote>
+   </details>
+
+5. **Which of the following RAID levels allows data recovery if one disk fails?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 365], [nipu bhai mcq clouditorg exam], [Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 876]*  
+   (a) RAID 0  
+   (b) RAID 1  
+   (c) RAID 5  
+   (d) RAID 6
+
+   answer: b — RAID 1  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: (b) RAID 1.** In RAID 1 every disk has a mirror copy, so when one disk fails the data is still complete on the other disk.
+
+   *Mirroring* means the controller writes every block to two disks at once. If disk 1 fails, disk 2 has exactly the same data, so nothing is lost and the system keeps working. After you put in a new disk, the data is simply copied back to it (this is called a *rebuild*).
+
+   ![RAID 1 showing identical blocks on two disks](images/microprocessor-and-computer-architecture-raid-1-mirroring.png)
+   *Figure: RAID 1 mirroring. Source: GeeksforGeeks.*
+
+   A note on the options: strictly speaking, RAID 5 and RAID 6 can *also* recover from one disk failure by using parity. The question expects RAID 1 because it is the classic level where recovery is a direct copy. Only RAID 0 cannot recover at all.
+
+   Why the other options are less suitable:
+   - **RAID 0**: striping only; one failed disk destroys all the data. This is definitely wrong.
+   - **RAID 5**: can rebuild one lost disk from parity, but the expected answer for "mirror copy recovery" is RAID 1.
+   - **RAID 6**: can rebuild up to two lost disks from double parity; again a parity method, not the intended answer.
+
+   **Remember for the exam**
+
+   | RAID level | How it works | Survives | Usable space (N disks) |
+   |---|---|---|---|
+   | RAID 0 | Block striping, no parity | 0 disk failures | 100% |
+   | RAID 1 | Mirroring (exact copy) | 1 disk of each pair | 50% |
+   | RAID 5 | Block striping + distributed parity | 1 disk | (N-1) disks |
+   | RAID 6 | Block striping + double distributed parity | 2 disks | (N-2) disks |
+   | RAID 10 | Mirror first, then stripe (1+0) | 1 disk per mirror pair | 50% |
+
+   </blockquote>
+   </details>
+
+6. **Which of the following in the RAID configuration for achieving the highest-speed disk access at the cost I reliability?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 364], [nipu bhai mcq clouditorg exam], [Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 872], [Combined Bank Senior Officer (IT) 17.10.2025 bitbox it book 213]*  
+   (a) RAID 0  
+   (b) RAID 1  
+   (c) RAID S  
+   (d) RAID 6
+
+   answer: a — RAID 0  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: (a) RAID 0.** RAID 0 stripes data across all disks with no copy and no parity, so all disks read and write at the same time. It gives the highest speed, but if any one disk fails, all data is lost.
+
+   *Striping* means a file is cut into blocks, and block 1 goes to disk 1, block 2 to disk 2, and so on. Because every disk works in parallel, read and write speed grows with the number of disks. But there is no *redundancy* (spare copy), so reliability is actually lower than a single disk: the more disks you add, the higher the chance one of them fails.
+
+   ![RAID 0 showing data blocks striped across disks with no parity](images/microprocessor-and-computer-architecture-raid-0-striping.png)
+   *Figure: RAID 0 striping. Source: GeeksforGeeks.*
+
+   Why the other options are wrong:
+   - **RAID 1**: mirroring. It is reliable, but writes must go to both disks, and only half the space is usable.
+   - **RAID S** (probably a misprint of RAID 5): striping with parity; slower writes because parity must be calculated.
+   - **RAID 6**: double parity; the most reliable of these, but the slowest at writing.
+
+   **Remember for the exam**
+
+   | RAID level | How it works | Survives | Usable space (N disks) |
+   |---|---|---|---|
+   | RAID 0 | Block striping, no parity | 0 disk failures | 100% |
+   | RAID 1 | Mirroring (exact copy) | 1 disk of each pair | 50% |
+   | RAID 5 | Block striping + distributed parity | 1 disk | (N-1) disks |
+   | RAID 6 | Block striping + double distributed parity | 2 disks | (N-2) disks |
+   | RAID 10 | Mirror first, then stripe (1+0) | 1 disk per mirror pair | 50% |
+
+   - Fastest, no protection: **RAID 0**. Simplest protection: **RAID 1**. Best balance of space and protection: **RAID 5**.
+
+   </blockquote>
+   </details>
+
+7. **Which of the following correctly describes RAID 5?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 365], [nipu bhai mcq 374], [Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 878], [Combined Bank Senior Officer (IT) 17.10.2025 bitbox it book 217]*  
+   (a) Bit-level striping with a dedicated parity disk  
+   (b) Block-level striping with a dedicated parity disk  
+   (c) Block-level striping with distributed parity disks  
+   (d) Byte-level striping with a dedicated parity disk
+
+   answer: c — Block-level striping with distributed parity disks  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: (c) Block-level striping with distributed parity disks.** RAID 5 spreads data blocks across the disks and also spreads the parity blocks across all disks, instead of keeping them on one parity disk.
+
+   *Block-level striping* means data is split into blocks (for example 64 KB each), and the blocks go to different disks. *Parity* is an XOR of the data blocks in one stripe; it lets the array rebuild any one missing block. In RAID 5 the parity block of stripe 1 sits on one disk, the parity of stripe 2 on another disk, and so on. This avoids a "parity disk bottleneck" on writes.
+
+   ![RAID 5 with parity blocks placed on a different disk in each stripe](images/gk-raid-5-distributed-parity.png)
+   *Figure: RAID 5 distributed parity. Source: GeeksforGeeks.*
+
+   Why the other options are wrong:
+   - **(a) Bit-level striping with a dedicated parity disk**: closest to RAID 2 (bit-level with Hamming code disks).
+   - **(b) Block-level striping with a dedicated parity disk**: this is **RAID 4**.
+   - **(d) Byte-level striping with a dedicated parity disk**: this is **RAID 3**.
+
+   **Remember for the exam**
+
+   | Level | Striping unit | Parity |
+   |---|---|---|
+   | RAID 2 | Bit | Hamming code on dedicated disks |
+   | RAID 3 | Byte | One dedicated parity disk |
+   | RAID 4 | Block | One dedicated parity disk |
+   | RAID 5 | Block | Distributed (single) |
+   | RAID 6 | Block | Distributed (double), survives 2 failures |
+
+   - RAID 5 needs at least 3 disks; usable space = (N - 1) disks.
+
+   </blockquote>
+   </details>
+
+8. **Which of the following RAID levels allows data recovery if one disk fails? [ নিচের কোন RAID level এ এক ডিস্ক ব্যর্থ হলে ডাটা পুনরুদ্ধার সম্ভব?]** *[Combined Bank Senior Officer (IT) 17.10.2025 bitbox it book 214]*  
+   (a) RAID 0  
+   (b) RAID 1  
+   (c) RAID 6  
+   (d) RAID 5
+
+   answer: d — RAID 5  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: (d) RAID 5.** RAID 5 stores *parity* information spread over all disks. If one disk fails, its data is rebuilt from the remaining data and parity. This is the classic textbook answer for "recovery after one disk fails".
+
+   **How the recovery works:** *Parity* is an extra block calculated with XOR from the data blocks in the same row (stripe). For example, P = D1 ⊕ D2 ⊕ D3. If D2 is lost, it can be rebuilt as D2 = D1 ⊕ D3 ⊕ P. RAID 5 places the parity block on a different disk in each row, so no single disk becomes a bottleneck. It needs at least 3 disks and gives up one disk's worth of space for parity.
+
+   **About the other options:**
+
+   - **RAID 0:** striping only, no redundancy — one failed disk destroys all data. Clearly wrong.
+   - **RAID 1:** mirroring; it also survives one disk failure, because a full copy exists on the other disk.
+   - **RAID 6:** double parity; it survives one and even two disk failures.
+
+   So strictly, RAID 1, 5 and 6 all allow recovery after one disk failure. The question expects RAID 5 because it is the level known for parity-based single-disk recovery.
+
+   **Remember for the exam:**
+
+   | RAID | Survives | Key idea |
+   |---|---|---|
+   | 0 | 0 failures | striping, fastest, no redundancy |
+   | 1 | 1 (per mirror pair) | mirroring, 50% space |
+   | 5 | 1 failure | distributed parity, min 3 disks |
+   | 6 | 2 failures | double distributed parity, min 4 disks |
+   | 10 | 1 per mirror pair | mirror + stripe, min 4 disks |
+
+   </blockquote>
+   </details>
+
+9. **Which RAID level creates a mirror of all disks for storing data?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 126 (ET: N/A)]*  
+   a) RAID Level 0  
+   b) RAID Level 1  
+   c) RAID Level 2  
+   d) RAID Level 3
+
+   answer: b — RAID Level 1  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: b) RAID Level 1.** RAID 1 is *mirroring*: every disk has an identical copy, so the array holds a mirror of all the data.
+
+   When the system writes a block, the RAID controller writes it to both disks of the mirror. Reads can come from either disk, which can make reads a little faster. If one disk fails, the other disk still has everything. The price is space: two 1 TB disks give only 1 TB of usable storage (50%).
+
+   ![RAID 1 showing two disks holding the same blocks](images/microprocessor-and-computer-architecture-raid-1-mirroring.png)
+   *Figure: RAID 1 mirroring. Source: GeeksforGeeks.*
+
+   Why the other options are wrong:
+   - **RAID Level 0**: striping only; no copy of the data.
+   - **RAID Level 2**: bit-level striping with Hamming-code error correction disks; not mirroring.
+   - **RAID Level 3**: byte-level striping with one dedicated parity disk; not mirroring.
+
+   **Remember for the exam**
+   - Mirroring → **RAID 1**; striping only → **RAID 0**; distributed parity → **RAID 5**; double parity → **RAID 6**; mirror + stripe → **RAID 10**.
+   - RAID 1 usable capacity = 50%; minimum 2 disks.
+   - *Duplexing* = mirroring where each disk also has its own controller, so even a controller failure is survived.
+
+   </blockquote>
+   </details>
+
+10. **The fastest read/write time and most efficient data storage of any disk array type is:** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 114 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
+   a) RAID-0  
+   b) RAID-1  
+   c) RAID-2  
+   d) RAID-3
+
+   answer: a — RAID-0  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: a) RAID-0.** RAID 0 stripes data over all disks and keeps no extra copy or parity, so every disk works in parallel and 100% of the space holds user data.
+
+   *Striping* cuts data into blocks and sends them to different disks at the same time. With 4 disks, roughly four blocks can be read or written at once, so it is the fastest RAID level. Because no space is spent on mirrors or parity, it is also the most *storage-efficient*. The downside: there is no fault tolerance, and one failed disk loses everything.
+
+   ![RAID 0 showing blocks spread across disks without parity](images/microprocessor-and-computer-architecture-raid-0-striping.png)
+   *Figure: RAID 0 striping. Source: GeeksforGeeks.*
+
+   Why the other options are wrong:
+   - **RAID-1**: mirroring wastes half the space, and every write is done twice.
+   - **RAID-2**: bit-level striping, but several disks store Hamming error-correcting codes, so space efficiency is low.
+   - **RAID-3**: byte-level striping with one parity disk; that parity disk takes space and slows small writes.
+
+   **Remember for the exam**
+   - Storage efficiency: RAID 0 = 100%, RAID 1 = 50%, RAID 5 = (N-1)/N, RAID 6 = (N-2)/N, RAID 10 = 50%.
+   - RAID 0 is used where speed matters and data can be re-created, for example video editing scratch disks.
+   - RAID 0 is the only standard level with **no redundancy**, so some say it is "not really RAID".
+
+   </blockquote>
+   </details>
+
+11. **How does RAID provide data protection?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 116 (ET: N/A)]*  
+   a) Using either data mirroring or parity  
+   b) Using either data mirroring or striping  
+   c) Using high quality disk drives  
+   d) Using dedicated data protection hardware
+
+   answer: a — Using either data mirroring or parity  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: a) Using either data mirroring or parity.** RAID protects data by storing *redundant* (extra) information: either a full copy of the data (mirroring) or a calculated parity value that can rebuild lost data.
+
+   There are two ways RAID adds redundancy:
+   - **Mirroring**: the same data is written to two disks (RAID 1, RAID 10). If one disk fails, the copy is used.
+   - **Parity**: the controller calculates an XOR value from the data blocks and stores it (RAID 3, 4, 5, 6). If one disk fails, its data is rebuilt from the other disks plus the parity. For example, if D1 = 1010 and D2 = 0110, parity P = D1 XOR D2 = 1100. If D1 is lost, D1 = D2 XOR P = 1010.
+
+   Why the other options are wrong:
+   - **b) Mirroring or striping**: striping (RAID 0) only spreads data for speed. It adds no protection at all.
+   - **c) High quality disk drives**: RAID was designed to get reliability from *ordinary, inexpensive* disks, not by buying special ones.
+   - **d) Dedicated data protection hardware**: a RAID controller can be hardware, but software RAID also exists; the protection comes from mirroring or parity, not from the hardware itself.
+
+   **Remember for the exam**
+   - Striping → speed; mirroring → copy; parity → rebuild by XOR.
+   - RAID 5 = single parity (1 failure); RAID 6 = double parity (2 failures).
+   - RAID is **not a backup**: deleting a file or a virus attack affects all copies at once.
+
+   </blockquote>
+   </details>
+
+12. **What is the name of below RAID?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 150 (ET: DU)]*  
+   a) RAID 0+1  
+   b) RAID 1+0  
+   c) RAID 01  
+   d) RAID 10
+
+   answer: b — RAID 1+0  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: b) RAID 1+0.** The figure for this question is missing here, but the same exam question (repeated in this bank with its figure) shows two RAID 1 mirror pairs joined at the top by RAID 0 striping. A stripe of mirrors is RAID 1+0.
+
+   *RAID 1+0* is a "stripe of mirrors": first pairs of disks are mirrored (RAID 1, both disks of a pair hold the same blocks), and then data is striped (RAID 0, split into blocks) across the pairs. *RAID 0+1* is the opposite, a "mirror of stripes": two striped sets are built first, and then one whole set is mirrored onto the other.
+
+   ![RAID 1+0: two RAID 1 mirror pairs with RAID 0 striping on top, Disk 0 to Disk 3](images/microprocessor-and-computer-architecture-raid-10-stripe-of-mirrors.svg)
+   *Figure: RAID 1+0, the layout used in this exam question. Source: Wikimedia Commons.*
+
+   How to read the figure: Disk 0 and Disk 1 both hold A1, A3, A5, A7, so they are a mirror. Disk 2 and Disk 3 both hold A2, A4, A6, A8, another mirror. The blocks alternate between the two pairs, which is striping. Mirror at the bottom, stripe at the top = **1+0**.
+
+   Why the other options are wrong:
+   - **a) RAID 0+1** and **c) RAID 01**: these are the same thing, a mirror of two striped sets. In that figure, RAID 1 would be on top and RAID 0 below.
+   - **d) RAID 10**: this is just another name for RAID 1+0, so it describes the same array. The exam key uses the written form "RAID 1+0", which matches the figure's labels.
+
+   **Remember for the exam**
+   - Read nested RAID names from the **bottom level up**: 1+0 = mirror first, then stripe.
+   - RAID 10 survives one failure in each mirror pair; RAID 01 loses a whole stripe set when one disk fails, so RAID 10 is more fault tolerant and rebuilds faster.
+   - Both need at least 4 disks and give 50% usable space.
+
+   </blockquote>
+   </details>
+
+13. **Why RAID is used in database storage?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 168 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 953], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 979], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 986]*  
+   a) Improve performance  
+   b) Reduce Cost  
+   c) Both a & b  
+   d) None
+
+   answer: c — Both a & b  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: c) Both a & b.** RAID improves performance by spreading reads and writes over many disks, and it was designed to cut cost by using many cheap disks instead of one large, expensive disk.
+
+   The original name of RAID was *Redundant Array of **Inexpensive** Disks* (from the 1988 Berkeley paper by Patterson, Gibson and Katz). The idea was that an array of small, low-cost disks could match or beat one big expensive disk. In a database server:
+   - **Performance**: *striping* lets several disks serve parts of a query at the same time, so throughput (data per second) goes up.
+   - **Cost**: ordinary disks plus a RAID controller are cheaper than one very large, very fast disk.
+   - **Reliability**: mirroring or parity lets the database keep running after a disk fails. (This is the third big reason, though it is not an option here.)
+
+   A small caution: redundancy uses some disk space (for example RAID 1 uses 50% for the mirror), so "lower cost" is true compared with one big disk, not compared with a plain array without protection.
+
+   Why the other options are wrong:
+   - **a)** and **b)** alone are each only half of the reason.
+   - **d) None** is wrong because RAID clearly helps with both.
+
+   **Remember for the exam**
+   - RAID today = *Redundant Array of **Independent** Disks*; originally *Inexpensive*.
+   - Three goals: performance (striping), reliability (mirroring/parity), lower cost (cheap disks).
+   - Databases often use **RAID 10** for busy transaction data (fast writes) and **RAID 5/6** for read-mostly data.
+
+   </blockquote>
+   </details>
+
+14. **What is the name of the RAID shown below?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 966]*
+   ```
+                       RAID 0
+             +----------+----------+
+          RAID 1                RAID 1
+        +----+----+          +----+----+
+      [A1]      [A1]       [A2]      [A2]
+      [A3]      [A3]       [A4]      [A4]
+      [A5]      [A5]       [A6]      [A6]
+      [A7]      [A7]       [A8]      [A8]
+     Disk 0    Disk 1     Disk 2    Disk 3
+   ```
+
+   (a) RAID 0+1  
+   (b) RAID 1+0  
+   (c) RAID 01  
+   (d) RAID 10
+
+   answer: b — RAID 1+0  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: (b) RAID 1+0.** Each pair of disks holds the same blocks (a RAID 1 mirror), and data is striped across the two pairs (RAID 0). Mirror first, then stripe = RAID 1+0.
+
+   *RAID 1+0* is a "stripe of mirrors": first pairs of disks are mirrored (RAID 1, both disks of a pair hold the same blocks), and then data is striped (RAID 0, split into blocks) across the pairs. *RAID 0+1* is the opposite, a "mirror of stripes": two striped sets are built first, and then one whole set is mirrored onto the other.
+
+   Reading the figure step by step:
+   - Disk 0 and Disk 1 both hold A1, A3, A5, A7 → they are a **mirror pair** (RAID 1).
+   - Disk 2 and Disk 3 both hold A2, A4, A6, A8 → a second mirror pair.
+   - Blocks alternate between the pairs (A1 on pair 1, A2 on pair 2, A3 on pair 1 ...) → **striping** (RAID 0) on top.
+
+   ![RAID 1+0 with two mirrored pairs striped together, the same layout as the question](images/microprocessor-and-computer-architecture-raid-10-stripe-of-mirrors.svg)
+   *Figure: RAID 1+0. Source: Wikimedia Commons.*
+
+   Why the other options are wrong:
+   - **(a) RAID 0+1** and **(c) RAID 01**: a mirror of stripes; there RAID 1 would be at the top of the figure and RAID 0 below it.
+   - **(d) RAID 10**: another name for the same array as RAID 1+0. The key chooses (b) because it matches the "RAID 1 below, RAID 0 above" labels of the figure.
+
+   **Remember for the exam**
+   - Name nested RAID from the bottom level to the top: **1+0** = mirrors, then a stripe.
+   - RAID 10 survives one disk failure in each mirror pair; RAID 01 is weaker, because one failed disk takes its whole stripe set offline.
+   - Both need at least 4 disks and give 50% usable capacity.
+
+   </blockquote>
+   </details>
+
+15. **Which RAID level can tolerate 2 simultaneous disk failures (double fault tolerance)?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. RAID 4  
+   B. RAID 0  
+   C. RAID 5  
+   D. RAID 6
+
+   answer: D — RAID 6  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: D) RAID 6.** RAID 6 stores two separate parity blocks (called P and Q) for every stripe, so the array keeps working and loses no data even if any two disks fail at the same time.
+
+   **RAID** (Redundant Array of Independent Disks) joins several physical disks so the system sees them as one big disk. Different RAID "levels" trade speed, usable space and safety in different ways. **Striping** means a file is cut into blocks and the blocks are spread across disks, so many disks work in parallel. **Parity** is extra calculated data (usually XOR) that lets the controller rebuild a lost block from the surviving blocks, just like you can find a missing number if you know the total of a row.
+
+   RAID 5 keeps one parity block per stripe, so it can rebuild only one lost disk. RAID 6 adds a second, independently calculated parity block (P and Q). With two equations, the controller can solve for two missing pieces, so two disks can die together. A third failure loses data. This matters for big disks: rebuilding a failed 10 TB disk can take many hours, and a second disk may fail during that rebuild. RAID 6 survives that, RAID 5 does not.
+
+   ![RAID 6 layout on five disks: each stripe has data blocks such as A1, A2, A3 plus two parity blocks Ap and Aq, and the parity blocks move to different disks in each stripe](images/microprocessor-and-computer-architecture-raid-6-dual-parity.png)
+   *Notice that every stripe (A, B, C, D, E) has two parity blocks (p and q), and they rotate across the disks.*
+   *Image: Wikimedia Commons (CC BY-SA)*
+
+   Why the other options are wrong:
+   - **A) RAID 4** – block striping with one dedicated parity disk. It survives only one disk failure, and the single parity disk becomes a write bottleneck.
+   - **B) RAID 0** – striping only, with no parity and no copy. It is the fastest, but if any one disk fails, all data is lost (zero fault tolerance).
+   - **C) RAID 5** – striping with one distributed parity block. It survives only one disk failure.
+
+   **Remember for the exam**
+
+   | RAID level | Technique | Min disks | Disk failures tolerated | Usable capacity (n disks) |
+   |---|---|---|---|---|
+   | RAID 0 | Striping, no redundancy | 2 | 0 | n |
+   | RAID 1 | Mirroring (exact copy) | 2 | n − 1 (all but one copy) | 1 disk |
+   | RAID 4 | Striping + dedicated parity disk | 3 | 1 | n − 1 |
+   | RAID 5 | Striping + distributed single parity | 3 | 1 | n − 1 |
+   | RAID 6 | Striping + distributed double parity (P + Q) | 4 | 2 | n − 2 |
+   | RAID 10 (1+0) | Stripe of mirrors | 4 | 1 per mirror pair (at least 1, up to n/2) | n/2 |
+
+   - RAID 6 usable space = disk size × (n − 2). Four 2 TB disks give 4 TB usable.
+   - RAID 6 writes are slower than RAID 5 because two parity blocks must be updated on every write ("write penalty" of 6 I/Os vs 4 for RAID 5).
+   - RAID 0 = performance only; RAID 1 = mirroring; RAID 5 = single parity; RAID 6 = double parity.
+   - RAID 2 uses bit-level striping with Hamming code; RAID 3 uses byte-level striping with a dedicated parity disk. Both are almost never used today.
+   - RAID is not a backup. It protects against disk failure, not against deletion, ransomware or fire.
+
+   </blockquote>
+   </details>
+
 ## Secondary Storage (HDD & Disk Organization) (14)
 
 1. **Which interface is primarily used to connect an internal HDD or SSD to the motherboard?** *[Officer (IT) 2026 nipu bhai mcq 244], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 807]*  
@@ -4529,518 +5088,6 @@
    - **Wear leveling**: spreads writes evenly because each flash cell survives only a limited number of erase cycles.
    - **Write amplification**: the SSD writes more data internally than the host asked for, because of garbage collection copies.
    - SSD has no moving parts, so there is no seek time or rotational latency.
-
-   </blockquote>
-   </details>
-
-## RAID & Storage Architecture (14)
-
-1. **Which RAID level provides fault tolerance through disk mirroring without parity?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) RAID 0  
-   B) RAID 1  
-   C) RAID 5  
-   D) RAID 10
-
-   answer: B — RAID 1  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-   <blockquote>
-
-   **Correct answer: B) RAID 1.** RAID 1 writes exactly the same data to two (or more) disks. This copying is called *mirroring*, and it gives fault tolerance without any parity calculation.
-
-   *RAID* (Redundant Array of Independent Disks) joins several disks so they act as one. *Fault tolerance* means the data survives when a disk fails. *Parity* is extra calculated data (usually an XOR) that lets a lost disk be rebuilt. RAID 1 does not need parity: if one disk dies, the other disk already holds a full copy, so the system keeps running.
-
-   ![RAID 1 showing the same blocks written to two disks](images/microprocessor-and-computer-architecture-raid-1-mirroring.png)
-   *Figure: RAID 1 mirroring. Source: GeeksforGeeks.*
-
-   Why the other options are wrong:
-   - **RAID 0**: only striping (splitting data across disks). No mirroring, no parity, no fault tolerance.
-   - **RAID 5**: uses distributed parity, not mirroring.
-   - **RAID 10**: it does mirror without parity too, but it is a *nested* level (mirroring + striping). The basic level that is defined by mirroring is RAID 1, so RAID 1 is the expected answer.
-
-   **Remember for the exam**
-
-   | RAID level | How it works | Survives | Usable space (N disks) |
-   |---|---|---|---|
-   | RAID 0 | Block striping, no parity | 0 disk failures | 100% |
-   | RAID 1 | Mirroring (exact copy) | 1 disk of each pair | 50% |
-   | RAID 5 | Block striping + distributed parity | 1 disk | (N-1) disks |
-   | RAID 6 | Block striping + double distributed parity | 2 disks | (N-2) disks |
-   | RAID 10 | Mirror first, then stripe (1+0) | 1 disk per mirror pair | 50% |
-
-   </blockquote>
-   </details>
-
-2. **A server has four 2 TB disks configured in RAID 10. What is the approximate usable capacity?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) 8 TB  
-   B) 4 TB  
-   C) 6 TB  
-   D) 2 TB
-
-   answer: B — 4 TB  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-   <blockquote>
-
-   **Correct answer: B) 4 TB.** RAID 10 keeps two copies of every block, so only half of the raw space is usable: (4 × 2 TB) / 2 = 4 TB.
-
-   *RAID 10* (also written RAID 1+0) first pairs the disks into *mirrors* (RAID 1, each disk in a pair holds the same data) and then *stripes* (RAID 0, splits data in blocks) across those pairs.
-
-   - Step 1: Raw capacity = 4 disks × 2 TB = 8 TB.
-   - Step 2: Every block is stored twice (mirroring), so usable = 8 TB / 2 = **4 TB**.
-   - Step 3: Think of it as 2 mirror pairs; each pair gives 2 TB of usable space; 2 pairs × 2 TB = 4 TB.
-
-   ![RAID 1+0: two RAID 1 mirror pairs with RAID 0 striping across them, four disks](images/microprocessor-and-computer-architecture-raid-10-stripe-of-mirrors.svg)
-   *Figure: RAID 10 = a stripe of mirrors. Source: Wikimedia Commons.*
-
-   Why the other options are wrong:
-   - **8 TB**: that is the raw total; it would be true only for RAID 0 (no redundancy).
-   - **6 TB**: that is (N-1) × 2 TB, the RAID 5 capacity.
-   - **2 TB**: that is only one disk's worth, as if all four disks were mirrors of each other.
-
-   **Remember for the exam** (N disks, each of size B)
-   - RAID 0: N × B
-   - RAID 1 and RAID 10: (N × B) / 2
-   - RAID 5: (N - 1) × B, needs at least 3 disks
-   - RAID 6: (N - 2) × B, needs at least 4 disks
-   - RAID 10 needs at least 4 disks and survives one failed disk in each mirror pair.
-
-   </blockquote>
-   </details>
-
-3. **Which RAID level uses block-level striping with distributed parity and can tolerate one disk failure?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 767]*  
-   (a) RAID 0  
-   (b) RAID 1  
-   (c) RAID 5  
-   (d) RAID 6
-
-   answer: c — RAID 5  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-   <blockquote>
-
-   **Correct answer: (c) RAID 5.** RAID 5 splits data into blocks across the disks (block-level striping) and spreads the parity blocks over all disks (distributed parity). It can survive the failure of any one disk.
-
-   *Parity* is a value calculated with XOR from the data blocks of one stripe. If one disk fails, its missing block can be rebuilt by XOR-ing the remaining blocks and the parity. Because the parity blocks are spread over all disks, no single disk becomes a bottleneck for writes (that was the weakness of RAID 4, which kept all parity on one dedicated disk).
-
-   ![RAID 5 with data blocks and parity blocks spread across all disks](images/gk-raid-5-distributed-parity.png)
-   *Figure: RAID 5 block striping with distributed parity. Source: GeeksforGeeks.*
-
-   Why the other options are wrong:
-   - **RAID 0**: striping only, no parity, no fault tolerance.
-   - **RAID 1**: mirroring, no striping and no parity.
-   - **RAID 6**: also block striping with distributed parity, but it stores *two* parity blocks per stripe and survives *two* disk failures. The question says one failure, which fits RAID 5.
-
-   **Remember for the exam**
-
-   | RAID level | How it works | Survives | Usable space (N disks) |
-   |---|---|---|---|
-   | RAID 0 | Block striping, no parity | 0 disk failures | 100% |
-   | RAID 1 | Mirroring (exact copy) | 1 disk of each pair | 50% |
-   | RAID 5 | Block striping + distributed parity | 1 disk | (N-1) disks |
-   | RAID 6 | Block striping + double distributed parity | 2 disks | (N-2) disks |
-   | RAID 10 | Mirror first, then stripe (1+0) | 1 disk per mirror pair | 50% |
-
-   - RAID 2 = bit-level striping with Hamming code; RAID 3 = byte-level striping with a dedicated parity disk; RAID 4 = block-level striping with a dedicated parity disk.
-
-   </blockquote>
-   </details>
-
-4. **What is RAID 10?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 823]*  
-   (a) A combination of RAID 0 and RAID 1 (Striping + Mirroring)  
-   (b) A combination of RAID I and RAID 5  
-   (c) A single disk storage technology  
-   (d) A backup software system
-
-   answer: a — A combination of RAID 0 and RAID 1 (Striping + Mirroring)  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-   <blockquote>
-
-   **Correct answer: (a) A combination of RAID 0 and RAID 1 (Striping + Mirroring).** RAID 10 is a *nested* RAID level: it builds RAID 1 mirror pairs and then stripes data across those pairs with RAID 0.
-
-   *Mirroring* (RAID 1) means two disks hold the same data. *Striping* (RAID 0) means data is cut into blocks and spread over disks so they can work in parallel. RAID 10 gets the speed of striping and the safety of mirroring. The cost is that only half of the total space can be used. It needs at least 4 disks.
-
-   ![RAID 1+0: data striped across two mirrored pairs of disks](images/microprocessor-and-computer-architecture-raid-10-stripe-of-mirrors.svg)
-   *Figure: RAID 10 (RAID 1+0). Source: Wikimedia Commons.*
-
-   Why the other options are wrong:
-   - **(b)** RAID 1 + RAID 5 is not RAID 10. (RAID 5 + RAID 0 is called RAID 50.)
-   - **(c)** RAID always uses several disks; a single disk is not RAID.
-   - **(d)** RAID is a disk-storage arrangement (hardware or software), not a backup program. RAID also does not replace backups.
-
-   **Remember for the exam**
-   - **RAID 10 (1+0)** = stripe of mirrors. Survives one failure in each mirror pair. Fast rebuild.
-   - **RAID 01 (0+1)** = mirror of stripes. One disk failure breaks a whole stripe set, so it is less fault tolerant.
-   - **RAID 50** = RAID 5 sets striped together; **RAID 60** = RAID 6 sets striped together.
-   - Usable space for RAID 10 = 50%; minimum disks = 4.
-
-   </blockquote>
-   </details>
-
-5. **Which of the following RAID levels allows data recovery if one disk fails?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 365], [nipu bhai mcq clouditorg exam], [Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 876]*  
-   (a) RAID 0  
-   (b) RAID 1  
-   (c) RAID 5  
-   (d) RAID 6
-
-   answer: b — RAID 1  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-   <blockquote>
-
-   **Correct answer: (b) RAID 1.** In RAID 1 every disk has a mirror copy, so when one disk fails the data is still complete on the other disk.
-
-   *Mirroring* means the controller writes every block to two disks at once. If disk 1 fails, disk 2 has exactly the same data, so nothing is lost and the system keeps working. After you put in a new disk, the data is simply copied back to it (this is called a *rebuild*).
-
-   ![RAID 1 showing identical blocks on two disks](images/microprocessor-and-computer-architecture-raid-1-mirroring.png)
-   *Figure: RAID 1 mirroring. Source: GeeksforGeeks.*
-
-   A note on the options: strictly speaking, RAID 5 and RAID 6 can *also* recover from one disk failure by using parity. The question expects RAID 1 because it is the classic level where recovery is a direct copy. Only RAID 0 cannot recover at all.
-
-   Why the other options are less suitable:
-   - **RAID 0**: striping only; one failed disk destroys all the data. This is definitely wrong.
-   - **RAID 5**: can rebuild one lost disk from parity, but the expected answer for "mirror copy recovery" is RAID 1.
-   - **RAID 6**: can rebuild up to two lost disks from double parity; again a parity method, not the intended answer.
-
-   **Remember for the exam**
-
-   | RAID level | How it works | Survives | Usable space (N disks) |
-   |---|---|---|---|
-   | RAID 0 | Block striping, no parity | 0 disk failures | 100% |
-   | RAID 1 | Mirroring (exact copy) | 1 disk of each pair | 50% |
-   | RAID 5 | Block striping + distributed parity | 1 disk | (N-1) disks |
-   | RAID 6 | Block striping + double distributed parity | 2 disks | (N-2) disks |
-   | RAID 10 | Mirror first, then stripe (1+0) | 1 disk per mirror pair | 50% |
-
-   </blockquote>
-   </details>
-
-6. **Which of the following in the RAID configuration for achieving the highest-speed disk access at the cost I reliability?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 364], [nipu bhai mcq clouditorg exam], [Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 872], [Combined Bank Senior Officer (IT) 17.10.2025 bitbox it book 213]*  
-   (a) RAID 0  
-   (b) RAID 1  
-   (c) RAID S  
-   (d) RAID 6
-
-   answer: a — RAID 0  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-   <blockquote>
-
-   **Correct answer: (a) RAID 0.** RAID 0 stripes data across all disks with no copy and no parity, so all disks read and write at the same time. It gives the highest speed, but if any one disk fails, all data is lost.
-
-   *Striping* means a file is cut into blocks, and block 1 goes to disk 1, block 2 to disk 2, and so on. Because every disk works in parallel, read and write speed grows with the number of disks. But there is no *redundancy* (spare copy), so reliability is actually lower than a single disk: the more disks you add, the higher the chance one of them fails.
-
-   ![RAID 0 showing data blocks striped across disks with no parity](images/microprocessor-and-computer-architecture-raid-0-striping.png)
-   *Figure: RAID 0 striping. Source: GeeksforGeeks.*
-
-   Why the other options are wrong:
-   - **RAID 1**: mirroring. It is reliable, but writes must go to both disks, and only half the space is usable.
-   - **RAID S** (probably a misprint of RAID 5): striping with parity; slower writes because parity must be calculated.
-   - **RAID 6**: double parity; the most reliable of these, but the slowest at writing.
-
-   **Remember for the exam**
-
-   | RAID level | How it works | Survives | Usable space (N disks) |
-   |---|---|---|---|
-   | RAID 0 | Block striping, no parity | 0 disk failures | 100% |
-   | RAID 1 | Mirroring (exact copy) | 1 disk of each pair | 50% |
-   | RAID 5 | Block striping + distributed parity | 1 disk | (N-1) disks |
-   | RAID 6 | Block striping + double distributed parity | 2 disks | (N-2) disks |
-   | RAID 10 | Mirror first, then stripe (1+0) | 1 disk per mirror pair | 50% |
-
-   - Fastest, no protection: **RAID 0**. Simplest protection: **RAID 1**. Best balance of space and protection: **RAID 5**.
-
-   </blockquote>
-   </details>
-
-7. **Which of the following correctly describes RAID 5?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 365], [nipu bhai mcq 374], [Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 878], [Combined Bank Senior Officer (IT) 17.10.2025 bitbox it book 217]*  
-   (a) Bit-level striping with a dedicated parity disk  
-   (b) Block-level striping with a dedicated parity disk  
-   (c) Block-level striping with distributed parity disks  
-   (d) Byte-level striping with a dedicated parity disk
-
-   answer: c — Block-level striping with distributed parity disks  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-   <blockquote>
-
-   **Correct answer: (c) Block-level striping with distributed parity disks.** RAID 5 spreads data blocks across the disks and also spreads the parity blocks across all disks, instead of keeping them on one parity disk.
-
-   *Block-level striping* means data is split into blocks (for example 64 KB each), and the blocks go to different disks. *Parity* is an XOR of the data blocks in one stripe; it lets the array rebuild any one missing block. In RAID 5 the parity block of stripe 1 sits on one disk, the parity of stripe 2 on another disk, and so on. This avoids a "parity disk bottleneck" on writes.
-
-   ![RAID 5 with parity blocks placed on a different disk in each stripe](images/gk-raid-5-distributed-parity.png)
-   *Figure: RAID 5 distributed parity. Source: GeeksforGeeks.*
-
-   Why the other options are wrong:
-   - **(a) Bit-level striping with a dedicated parity disk**: closest to RAID 2 (bit-level with Hamming code disks).
-   - **(b) Block-level striping with a dedicated parity disk**: this is **RAID 4**.
-   - **(d) Byte-level striping with a dedicated parity disk**: this is **RAID 3**.
-
-   **Remember for the exam**
-
-   | Level | Striping unit | Parity |
-   |---|---|---|
-   | RAID 2 | Bit | Hamming code on dedicated disks |
-   | RAID 3 | Byte | One dedicated parity disk |
-   | RAID 4 | Block | One dedicated parity disk |
-   | RAID 5 | Block | Distributed (single) |
-   | RAID 6 | Block | Distributed (double), survives 2 failures |
-
-   - RAID 5 needs at least 3 disks; usable space = (N - 1) disks.
-
-   </blockquote>
-   </details>
-
-8. **Which of the following RAID levels allows data recovery if one disk fails? [ নিচের কোন RAID level এ এক ডিস্ক ব্যর্থ হলে ডাটা পুনরুদ্ধার সম্ভব?]** *[Combined Bank Senior Officer (IT) 17.10.2025 bitbox it book 214]*  
-   (a) RAID 0  
-   (b) RAID 1  
-   (c) RAID 6  
-   (d) RAID 5
-
-   answer: d — RAID 5  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-   <blockquote>
-
-   **Correct answer: (d) RAID 5.** RAID 5 stores *parity* information spread over all disks. If one disk fails, its data is rebuilt from the remaining data and parity. This is the classic textbook answer for "recovery after one disk fails".
-
-   **How the recovery works:** *Parity* is an extra block calculated with XOR from the data blocks in the same row (stripe). For example, P = D1 ⊕ D2 ⊕ D3. If D2 is lost, it can be rebuilt as D2 = D1 ⊕ D3 ⊕ P. RAID 5 places the parity block on a different disk in each row, so no single disk becomes a bottleneck. It needs at least 3 disks and gives up one disk's worth of space for parity.
-
-   **About the other options:**
-
-   - **RAID 0:** striping only, no redundancy — one failed disk destroys all data. Clearly wrong.
-   - **RAID 1:** mirroring; it also survives one disk failure, because a full copy exists on the other disk.
-   - **RAID 6:** double parity; it survives one and even two disk failures.
-
-   So strictly, RAID 1, 5 and 6 all allow recovery after one disk failure. The question expects RAID 5 because it is the level known for parity-based single-disk recovery.
-
-   **Remember for the exam:**
-
-   | RAID | Survives | Key idea |
-   |---|---|---|
-   | 0 | 0 failures | striping, fastest, no redundancy |
-   | 1 | 1 (per mirror pair) | mirroring, 50% space |
-   | 5 | 1 failure | distributed parity, min 3 disks |
-   | 6 | 2 failures | double distributed parity, min 4 disks |
-   | 10 | 1 per mirror pair | mirror + stripe, min 4 disks |
-
-   </blockquote>
-   </details>
-
-9. **Which RAID level creates a mirror of all disks for storing data?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 126 (ET: N/A)]*  
-   a) RAID Level 0  
-   b) RAID Level 1  
-   c) RAID Level 2  
-   d) RAID Level 3
-
-   answer: b — RAID Level 1  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-   <blockquote>
-
-   **Correct answer: b) RAID Level 1.** RAID 1 is *mirroring*: every disk has an identical copy, so the array holds a mirror of all the data.
-
-   When the system writes a block, the RAID controller writes it to both disks of the mirror. Reads can come from either disk, which can make reads a little faster. If one disk fails, the other disk still has everything. The price is space: two 1 TB disks give only 1 TB of usable storage (50%).
-
-   ![RAID 1 showing two disks holding the same blocks](images/microprocessor-and-computer-architecture-raid-1-mirroring.png)
-   *Figure: RAID 1 mirroring. Source: GeeksforGeeks.*
-
-   Why the other options are wrong:
-   - **RAID Level 0**: striping only; no copy of the data.
-   - **RAID Level 2**: bit-level striping with Hamming-code error correction disks; not mirroring.
-   - **RAID Level 3**: byte-level striping with one dedicated parity disk; not mirroring.
-
-   **Remember for the exam**
-   - Mirroring → **RAID 1**; striping only → **RAID 0**; distributed parity → **RAID 5**; double parity → **RAID 6**; mirror + stripe → **RAID 10**.
-   - RAID 1 usable capacity = 50%; minimum 2 disks.
-   - *Duplexing* = mirroring where each disk also has its own controller, so even a controller failure is survived.
-
-   </blockquote>
-   </details>
-
-10. **The fastest read/write time and most efficient data storage of any disk array type is:** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 114 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
-   a) RAID-0  
-   b) RAID-1  
-   c) RAID-2  
-   d) RAID-3
-
-   answer: a — RAID-0  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-   <blockquote>
-
-   **Correct answer: a) RAID-0.** RAID 0 stripes data over all disks and keeps no extra copy or parity, so every disk works in parallel and 100% of the space holds user data.
-
-   *Striping* cuts data into blocks and sends them to different disks at the same time. With 4 disks, roughly four blocks can be read or written at once, so it is the fastest RAID level. Because no space is spent on mirrors or parity, it is also the most *storage-efficient*. The downside: there is no fault tolerance, and one failed disk loses everything.
-
-   ![RAID 0 showing blocks spread across disks without parity](images/microprocessor-and-computer-architecture-raid-0-striping.png)
-   *Figure: RAID 0 striping. Source: GeeksforGeeks.*
-
-   Why the other options are wrong:
-   - **RAID-1**: mirroring wastes half the space, and every write is done twice.
-   - **RAID-2**: bit-level striping, but several disks store Hamming error-correcting codes, so space efficiency is low.
-   - **RAID-3**: byte-level striping with one parity disk; that parity disk takes space and slows small writes.
-
-   **Remember for the exam**
-   - Storage efficiency: RAID 0 = 100%, RAID 1 = 50%, RAID 5 = (N-1)/N, RAID 6 = (N-2)/N, RAID 10 = 50%.
-   - RAID 0 is used where speed matters and data can be re-created, for example video editing scratch disks.
-   - RAID 0 is the only standard level with **no redundancy**, so some say it is "not really RAID".
-
-   </blockquote>
-   </details>
-
-11. **How does RAID provide data protection?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 116 (ET: N/A)]*  
-   a) Using either data mirroring or parity  
-   b) Using either data mirroring or striping  
-   c) Using high quality disk drives  
-   d) Using dedicated data protection hardware
-
-   answer: a — Using either data mirroring or parity  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-   <blockquote>
-
-   **Correct answer: a) Using either data mirroring or parity.** RAID protects data by storing *redundant* (extra) information: either a full copy of the data (mirroring) or a calculated parity value that can rebuild lost data.
-
-   There are two ways RAID adds redundancy:
-   - **Mirroring**: the same data is written to two disks (RAID 1, RAID 10). If one disk fails, the copy is used.
-   - **Parity**: the controller calculates an XOR value from the data blocks and stores it (RAID 3, 4, 5, 6). If one disk fails, its data is rebuilt from the other disks plus the parity. For example, if D1 = 1010 and D2 = 0110, parity P = D1 XOR D2 = 1100. If D1 is lost, D1 = D2 XOR P = 1010.
-
-   Why the other options are wrong:
-   - **b) Mirroring or striping**: striping (RAID 0) only spreads data for speed. It adds no protection at all.
-   - **c) High quality disk drives**: RAID was designed to get reliability from *ordinary, inexpensive* disks, not by buying special ones.
-   - **d) Dedicated data protection hardware**: a RAID controller can be hardware, but software RAID also exists; the protection comes from mirroring or parity, not from the hardware itself.
-
-   **Remember for the exam**
-   - Striping → speed; mirroring → copy; parity → rebuild by XOR.
-   - RAID 5 = single parity (1 failure); RAID 6 = double parity (2 failures).
-   - RAID is **not a backup**: deleting a file or a virus attack affects all copies at once.
-
-   </blockquote>
-   </details>
-
-12. **What is the name of below RAID?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 150 (ET: DU)]*  
-   a) RAID 0+1  
-   b) RAID 1+0  
-   c) RAID 01  
-   d) RAID 10
-
-   answer: b — RAID 1+0  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-   <blockquote>
-
-   **Correct answer: b) RAID 1+0.** The figure for this question is missing here, but the same exam question (repeated in this bank with its figure) shows two RAID 1 mirror pairs joined at the top by RAID 0 striping. A stripe of mirrors is RAID 1+0.
-
-   *RAID 1+0* is a "stripe of mirrors": first pairs of disks are mirrored (RAID 1, both disks of a pair hold the same blocks), and then data is striped (RAID 0, split into blocks) across the pairs. *RAID 0+1* is the opposite, a "mirror of stripes": two striped sets are built first, and then one whole set is mirrored onto the other.
-
-   ![RAID 1+0: two RAID 1 mirror pairs with RAID 0 striping on top, Disk 0 to Disk 3](images/microprocessor-and-computer-architecture-raid-10-stripe-of-mirrors.svg)
-   *Figure: RAID 1+0, the layout used in this exam question. Source: Wikimedia Commons.*
-
-   How to read the figure: Disk 0 and Disk 1 both hold A1, A3, A5, A7, so they are a mirror. Disk 2 and Disk 3 both hold A2, A4, A6, A8, another mirror. The blocks alternate between the two pairs, which is striping. Mirror at the bottom, stripe at the top = **1+0**.
-
-   Why the other options are wrong:
-   - **a) RAID 0+1** and **c) RAID 01**: these are the same thing, a mirror of two striped sets. In that figure, RAID 1 would be on top and RAID 0 below.
-   - **d) RAID 10**: this is just another name for RAID 1+0, so it describes the same array. The exam key uses the written form "RAID 1+0", which matches the figure's labels.
-
-   **Remember for the exam**
-   - Read nested RAID names from the **bottom level up**: 1+0 = mirror first, then stripe.
-   - RAID 10 survives one failure in each mirror pair; RAID 01 loses a whole stripe set when one disk fails, so RAID 10 is more fault tolerant and rebuilds faster.
-   - Both need at least 4 disks and give 50% usable space.
-
-   </blockquote>
-   </details>
-
-13. **Why RAID is used in database storage?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 168 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 953], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 979], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 986]*  
-   a) Improve performance  
-   b) Reduce Cost  
-   c) Both a & b  
-   d) None
-
-   answer: c — Both a & b  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-   <blockquote>
-
-   **Correct answer: c) Both a & b.** RAID improves performance by spreading reads and writes over many disks, and it was designed to cut cost by using many cheap disks instead of one large, expensive disk.
-
-   The original name of RAID was *Redundant Array of **Inexpensive** Disks* (from the 1988 Berkeley paper by Patterson, Gibson and Katz). The idea was that an array of small, low-cost disks could match or beat one big expensive disk. In a database server:
-   - **Performance**: *striping* lets several disks serve parts of a query at the same time, so throughput (data per second) goes up.
-   - **Cost**: ordinary disks plus a RAID controller are cheaper than one very large, very fast disk.
-   - **Reliability**: mirroring or parity lets the database keep running after a disk fails. (This is the third big reason, though it is not an option here.)
-
-   A small caution: redundancy uses some disk space (for example RAID 1 uses 50% for the mirror), so "lower cost" is true compared with one big disk, not compared with a plain array without protection.
-
-   Why the other options are wrong:
-   - **a)** and **b)** alone are each only half of the reason.
-   - **d) None** is wrong because RAID clearly helps with both.
-
-   **Remember for the exam**
-   - RAID today = *Redundant Array of **Independent** Disks*; originally *Inexpensive*.
-   - Three goals: performance (striping), reliability (mirroring/parity), lower cost (cheap disks).
-   - Databases often use **RAID 10** for busy transaction data (fast writes) and **RAID 5/6** for read-mostly data.
-
-   </blockquote>
-   </details>
-
-14. **What is the name of the RAID shown below?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 966]*
-   ```
-                       RAID 0
-             +----------+----------+
-          RAID 1                RAID 1
-        +----+----+          +----+----+
-      [A1]      [A1]       [A2]      [A2]
-      [A3]      [A3]       [A4]      [A4]
-      [A5]      [A5]       [A6]      [A6]
-      [A7]      [A7]       [A8]      [A8]
-     Disk 0    Disk 1     Disk 2    Disk 3
-   ```
-
-   (a) RAID 0+1  
-   (b) RAID 1+0  
-   (c) RAID 01  
-   (d) RAID 10
-
-   answer: b — RAID 1+0  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-   <blockquote>
-
-   **Correct answer: (b) RAID 1+0.** Each pair of disks holds the same blocks (a RAID 1 mirror), and data is striped across the two pairs (RAID 0). Mirror first, then stripe = RAID 1+0.
-
-   *RAID 1+0* is a "stripe of mirrors": first pairs of disks are mirrored (RAID 1, both disks of a pair hold the same blocks), and then data is striped (RAID 0, split into blocks) across the pairs. *RAID 0+1* is the opposite, a "mirror of stripes": two striped sets are built first, and then one whole set is mirrored onto the other.
-
-   Reading the figure step by step:
-   - Disk 0 and Disk 1 both hold A1, A3, A5, A7 → they are a **mirror pair** (RAID 1).
-   - Disk 2 and Disk 3 both hold A2, A4, A6, A8 → a second mirror pair.
-   - Blocks alternate between the pairs (A1 on pair 1, A2 on pair 2, A3 on pair 1 ...) → **striping** (RAID 0) on top.
-
-   ![RAID 1+0 with two mirrored pairs striped together, the same layout as the question](images/microprocessor-and-computer-architecture-raid-10-stripe-of-mirrors.svg)
-   *Figure: RAID 1+0. Source: Wikimedia Commons.*
-
-   Why the other options are wrong:
-   - **(a) RAID 0+1** and **(c) RAID 01**: a mirror of stripes; there RAID 1 would be at the top of the figure and RAID 0 below it.
-   - **(d) RAID 10**: another name for the same array as RAID 1+0. The key chooses (b) because it matches the "RAID 1 below, RAID 0 above" labels of the figure.
-
-   **Remember for the exam**
-   - Name nested RAID from the bottom level to the top: **1+0** = mirrors, then a stripe.
-   - RAID 10 survives one disk failure in each mirror pair; RAID 01 is weaker, because one failed disk takes its whole stripe set offline.
-   - Both need at least 4 disks and give 50% usable capacity.
 
    </blockquote>
    </details>

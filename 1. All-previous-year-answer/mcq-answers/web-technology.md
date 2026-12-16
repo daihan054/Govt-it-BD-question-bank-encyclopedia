@@ -1,13 +1,13 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 79 questions
+**Table of Contents** — 7 subtopics · 82 questions
 
 - [HTML, XML & Web Fundamentals (28)](#html-xml--web-fundamentals-28)
 - [PHP & Server-Side (11)](#php--server-side-11)
 - [Scripting & JavaScript (11)](#scripting--javascript-11)
-- [Web Services & APIs (10)](#web-services--apis-10)
-  - [REST APIs & Message Formats (9)](#rest-apis--message-formats-9)
+- [Web Services & APIs (11)](#web-services--apis-11)
+  - [REST APIs & Message Formats (10)](#rest-apis--message-formats-10)
   - [Web Application Security (1)](#web-application-security-1)
-- [HTTP & Status Codes (9)](#http--status-codes-9)
+- [HTTP & Status Codes (11)](#http--status-codes-11)
 - [Full Stack & Web Servers (8)](#full-stack--web-servers-8)
   - [Web Servers & CMS (4)](#web-servers--cms-4)
   - [Cisco Telephony/Server Platforms (4)](#cisco-telephonyserver-platforms-4)
@@ -1989,9 +1989,9 @@
    </blockquote>
    </details>
 
-## Web Services & APIs (10)
+## Web Services & APIs (11)
 
-### REST APIs & Message Formats (9)
+### REST APIs & Message Formats (10)
 
 1. **Which data format is commonly used in REST API communication?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) CSV  
@@ -2333,6 +2333,61 @@
    </blockquote>
    </details>
 
+10. **Which command-line tool is used to call and test APIs?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Traceroute  
+   B. cURL  
+   C. Ping  
+   D. Nslookup
+
+   answer: B — cURL  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: B) cURL.** cURL ("Client URL") is a command-line tool that sends requests to a URL and shows the response, so developers use it to call and test REST APIs straight from the terminal.
+
+   An **API** (Application Programming Interface) lets one program ask another for data or actions. Web APIs, such as REST APIs, work over HTTP: the client sends a request (method, URL, headers, body) and the server replies with a status code and data, usually JSON. To test an API you need a tool that can build any HTTP request. **cURL** does exactly that. It was created by Daniel Stenberg (first released in 1998), is free and open source, is built into Linux, macOS and Windows 10/11, and supports many protocols: HTTP, HTTPS, FTP, SFTP, SMTP and more. Its library, **libcurl**, is used inside countless apps.
+
+   ```bash
+   curl https://api.example.com/users/5                       # GET
+   curl -X POST https://api.example.com/users \
+        -H "Content-Type: application/json" \
+        -d '{"name":"Rahim"}'                                  # POST with JSON body
+   curl -X PUT  -d '{"name":"Karim"}' https://api.example.com/users/5
+   curl -X DELETE https://api.example.com/users/5
+   curl -i https://example.com          # show response headers too
+   curl -I https://example.com          # HEAD request, headers only
+   curl -o page.html https://example.com   # save output to a file
+   ```
+
+   Why the other options are wrong:
+   - **A) Traceroute** – shows the path (each router hop) packets take to reach a host, using TTL and ICMP. On Windows it is `tracert`. It does not call APIs.
+   - **C) Ping** – checks whether a host is reachable and measures round-trip time using ICMP Echo Request/Reply. No HTTP.
+   - **D) Nslookup** – queries DNS to find the IP address of a domain (or other DNS records). No HTTP.
+
+   **Remember for the exam**
+
+   | cURL option | Meaning |
+   |---|---|
+   | `-X` | HTTP method (GET, POST, PUT, DELETE, PATCH) |
+   | `-H` | Add a request header |
+   | `-d` | Send data in the body (makes it POST by default) |
+   | `-i` | Include response headers in output |
+   | `-I` | Send a HEAD request (headers only) |
+   | `-o` / `-O` | Save output to a named file / to the remote file name |
+   | `-L` | Follow redirects |
+   | `-u user:pass` | Basic authentication |
+   | `-v` | Verbose: show the full request and response |
+   | `-k` | Ignore TLS certificate errors (testing only) |
+
+   - Other API testing tools: **Postman**, Insomnia, HTTPie (`http` command), SoapUI (SOAP/REST), Swagger UI, JMeter (load testing). `wget` downloads files but is not designed for API testing.
+   - Network diagnostic tools: `ping` (reachability), `traceroute`/`tracert` (path), `nslookup`/`dig` (DNS), `netstat`/`ss` (open connections, ports), `ipconfig`/`ifconfig`/`ip` (interface settings), `arp` (IP-to-MAC table).
+   - REST APIs usually return JSON; SOAP APIs use XML envelopes.
+
+   </blockquote>
+   </details>
+
 ### Web Application Security (1)
 
 1. **Between a client and a web server, which of the following used for inspecting the data that is sent from the client to the web server and blocking attacks such as SQL injection?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 100 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 923]*  
@@ -2370,7 +2425,7 @@
    </blockquote>
    </details>
 
-## HTTP & Status Codes (9)
+## HTTP & Status Codes (11)
 
 1. **A REST API successfully creates a new resource in response to a POST request. The most appropriate status code is:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 774]*  
    (a) 200  
@@ -2708,6 +2763,110 @@
    | Lifetime | until expiry date or browser close | until logout or timeout |
 
    - Browser storage that is **not** sent with every request: `localStorage` (no expiry) and `sessionStorage` (cleared when the tab closes).
+
+   </blockquote>
+   </details>
+
+10. **Which HTTP method is used to update an item?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. GET  
+   B. DELETE  
+   C. PUT  
+   D. HEAD
+
+   answer: C — PUT  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: C) PUT.** PUT sends a new version of a resource to a given URL and replaces (updates) what is stored there, so it is the standard HTTP method for updating an item.
+
+   **HTTP methods** (also called verbs) tell the server what action the client wants on a resource (a user, a product, an order). In a **REST API** (Representational State Transfer, a common style of web API), the methods map to the four basic data operations called **CRUD**: Create, Read, Update, Delete.
+
+   | CRUD action | HTTP method | Example |
+   |---|---|---|
+   | Create | POST | `POST /users` with the new user in the body |
+   | Read | GET | `GET /users/5` |
+   | Update (whole) | PUT | `PUT /users/5` with the full new user |
+   | Update (part) | PATCH | `PATCH /users/5` with `{"email": "a@b.com"}` |
+   | Delete | DELETE | `DELETE /users/5` |
+
+   PUT normally sends the *complete* resource and replaces it. If you only want to change one field, **PATCH** (RFC 5789) is the partial-update method. MDN notes that PUT is always **idempotent** (sending the same request many times leaves the server in the same state as sending it once), while PATCH is not guaranteed to be.
+
+   Why the other options are wrong:
+   - **A) GET** – only reads (retrieves) data. It must not change anything on the server. It is safe and idempotent.
+   - **B) DELETE** – removes a resource. It is idempotent: deleting an already-deleted item leaves the same result.
+   - **D) HEAD** – same as GET but returns only the response headers, no body. Used to check if a resource exists, its size or last-modified date before downloading.
+
+   **Remember for the exam**
+
+   | Method | Safe? (no change) | Idempotent? | Has request body? |
+   |---|---|---|---|
+   | GET | Yes | Yes | No (normally) |
+   | HEAD | Yes | Yes | No |
+   | OPTIONS | Yes | Yes | Optional |
+   | TRACE | Yes | Yes | No |
+   | PUT | No | Yes | Yes |
+   | DELETE | No | Yes | Optional |
+   | POST | No | No | Yes |
+   | PATCH | No | Not guaranteed | Yes |
+
+   - **Safe** methods: GET, HEAD, OPTIONS, TRACE. **Idempotent** methods: all safe methods + PUT + DELETE.
+   - POST is neither safe nor idempotent: sending it twice can create two orders.
+   - OPTIONS returns which methods the server allows; browsers use it for CORS "preflight" requests.
+   - CONNECT opens a tunnel, mainly for HTTPS through a proxy.
+   - Typical success codes: 200 OK (GET/PUT), 201 Created (POST/PUT that creates), 204 No Content (DELETE/PUT with no body).
+   - HTTP methods are defined in RFC 9110 (2022); PATCH is in RFC 5789.
+
+   </blockquote>
+   </details>
+
+11. **Which HTTP status code is used for rate limiting?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. 408  
+   B. 429  
+   C. 431  
+   D. 428
+
+   answer: B — 429  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: B) 429.** HTTP status 429 "Too Many Requests" tells a client it has sent too many requests in a given amount of time; RFC 6585 itself calls this "rate limiting".
+
+   **Rate limiting** means a server caps how many requests one client (an IP address, a user or an API key) may send per second, minute or day. It protects the server from overload, brute-force password guessing, scraping and simple DoS attacks. Think of a canteen that allows each student only two plates per lunch: ask for a third and you are told "too many, come back later". When the limit is crossed the server replies `429 Too Many Requests`, and it may add a **Retry-After** header telling the client how many seconds to wait.
+
+   ```
+   HTTP/1.1 429 Too Many Requests
+   Retry-After: 60
+   Content-Type: application/json
+
+   {"error": "Rate limit exceeded. Try again in 60 seconds."}
+   ```
+
+   All of 428, 429 and 431 were added together in **RFC 6585** (April 2012, "Additional HTTP Status Codes"). Many APIs also send headers such as `X-RateLimit-Limit` and `X-RateLimit-Remaining` (not part of the RFC).
+
+   Why the other options are wrong:
+   - **A) 408 Request Timeout** – the server waited too long for the client to finish sending its request and closed the connection.
+   - **C) 431 Request Header Fields Too Large** – the request headers (for example huge cookies) are too big for the server to process.
+   - **D) 428 Precondition Required** – the server requires a *conditional* request (with a header like `If-Match`) to avoid the "lost update" problem when two clients edit the same resource.
+
+   **Remember for the exam**
+
+   | Class | Meaning | Common codes |
+   |---|---|---|
+   | 1xx | Informational | 100 Continue, 101 Switching Protocols (WebSocket) |
+   | 2xx | Success | 200 OK, 201 Created, 202 Accepted, 204 No Content |
+   | 3xx | Redirection | 301 Moved Permanently, 302 Found, 304 Not Modified, 307/308 redirects |
+   | 4xx | Client error | 400 Bad Request, 401 Unauthorized, 403 Forbidden, 404 Not Found, 405 Method Not Allowed, 408, 409 Conflict, 418 I'm a teapot, 429 |
+   | 5xx | Server error | 500 Internal Server Error, 501 Not Implemented, 502 Bad Gateway, 503 Service Unavailable, 504 Gateway Timeout |
+
+   - 401 = not authenticated (who are you?); 403 = authenticated but not allowed.
+   - 503 Service Unavailable can also carry Retry-After, but it means the server itself is overloaded or down; 429 means *this client* sent too many requests.
+   - 511 Network Authentication Required (also RFC 6585) is used by Wi-Fi captive portals.
+   - 304 Not Modified is used with caching (If-Modified-Since / ETag).
+   - Responses with 428, 429 and 431 must not be stored by a cache (RFC 6585).
 
    </blockquote>
    </details>

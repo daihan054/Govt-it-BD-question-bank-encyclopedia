@@ -1,16 +1,16 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 144 questions
+**Table of Contents** — 7 subtopics · 150 questions
 
 - [Java Programming (59)](#java-programming-59)
-- [Polymorphism & Overloading (24)](#polymorphism--overloading-24)
-  - [Polymorphism & Overloading (16)](#polymorphism--overloading-16)
+- [Polymorphism & Overloading (25)](#polymorphism--overloading-25)
+  - [Polymorphism & Overloading (17)](#polymorphism--overloading-17)
   - [Abstract Classes (3)](#abstract-classes-3)
   - [Destructors (2)](#destructors-2)
-- [OOP Concepts & Principles (22)](#oop-concepts--principles-22)
-- [Inheritance (13)](#inheritance-13)
-- [Encapsulation & Access Modifiers (12)](#encapsulation--access-modifiers-12)
+- [OOP Concepts & Principles (23)](#oop-concepts--principles-23)
+- [Inheritance (15)](#inheritance-15)
+- [Encapsulation & Access Modifiers (13)](#encapsulation--access-modifiers-13)
 - [Constructors & Destructors (8)](#constructors--destructors-8)
-- [Exception Handling (6)](#exception-handling-6)
+- [Exception Handling (7)](#exception-handling-7)
 
 <!-- TOC END -->
 
@@ -458,7 +458,7 @@ public class main\{
    c. public void start()  
    d. void run(int priority)
 
-## Polymorphism & Overloading (24)
+## Polymorphism & Overloading (25)
 
 1. **Defining multiple methods within the same class containing identical names but different parameter structures is a validation of:** *[Combined Bank Officer (IT) 2026 nipu bhai mcq 303], [Combined Bank Officer (IT) 2026 nipu bhai mcq 313], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 806]*  
    (a) Method Overriding  
@@ -493,7 +493,7 @@ public class main\{
    (c) Function overriding  
    (d) Dynamic binding
 
-### Polymorphism & Overloading (16)
+### Polymorphism & Overloading (17)
 
 1. **Which OOP concept allows the same interface or method call to exhibit different behavior depending on the actual object?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 789]*  
    (a) Encapsulation only  
@@ -588,6 +588,12 @@ public class main\{
    c. Two or more functions with same name but different number of parameter or type  
    d. None of above
 
+17. **Function overloading is which type of polymorphism?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Run-time (dynamic) polymorphism  
+   B. Subtype polymorphism  
+   C. Parametric polymorphism  
+   D. Compile-time (static) polymorphism
+
 ### Abstract Classes (3)
 
 1. **Which one describes a pure virtual function in C++ ?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 855]*  
@@ -622,7 +628,7 @@ public class main\{
    C) ~vehicle()  
    D) ~vehicle (int value)
 
-## OOP Concepts & Principles (22)
+## OOP Concepts & Principles (23)
 
 1. **"A class should have only one reason to change" describes:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 774]*  
    (a) Single Responsibility Principle  
@@ -744,7 +750,13 @@ public class main\{
    C) Parent class  
    D) Child class
 
-## Inheritance (13)
+23. **Replacing a superclass object with a subclass object without breaking the program follows which principle?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Liskov Substitution Principle  
+   B. Dependency Inversion Principle  
+   C. Interface Segregation Principle  
+   D. Open/Closed Principle
+
+## Inheritance (15)
 
 1. **Which OOP concept allows a subclass to provide its own implementation of a method inherited from a superclass?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 776]*  
    (a) Encapsulation  
@@ -818,7 +830,19 @@ public class main\{
    (c) This  
    (d) extent
 
-## Encapsulation & Access Modifiers (12)
+14. **Which type of inheritance is not supported by Java through classes?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Single inheritance  
+   B. Multilevel inheritance  
+   C. Hierarchical inheritance  
+   D. Multiple inheritance
+
+15. **Which OOP feature is mainly used for code reusability?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Polymorphism  
+   B. Encapsulation  
+   C. Inheritance  
+   D. Abstraction
+
+## Encapsulation & Access Modifiers (13)
 
 1. **Wrapping data and its related functionality into a single entity is known as** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 868]*  
    (a) Abstraction  
@@ -881,6 +905,12 @@ public class main\{
    (c) abstraction  
    (d) Encapsulation
 
+13. **Which members of a superclass cannot be accessed directly by its subclass?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Protected members  
+   B. Private members  
+   C. Public members  
+   D. Final members
+
 ## Constructors & Destructors (8)
 
 1. **Which of the following is true regarding a constructor in Object Oriented Programming?** *[NPCBL Executive Trainee (Software) 2023 compact it 40 (ET: N/A)], [NPCBL (Software) 2023 nipu bhai mcq 297], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 912]*  
@@ -931,7 +961,7 @@ public class main\{
    C) @  
    D) $
 
-## Exception Handling (6)
+## Exception Handling (7)
 
 1. **The statements that allows you to define a block of code to be tested for exceptions while it is being executed.** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)], [BCC Assistant Programmer 11.11.2023 nipu bhai mcq 910]*  
    **Ans:** Try-cache
@@ -965,3 +995,9 @@ public class main\{
    B) break  
    C) return  
    D) exit
+
+7. **In which block is the code that may throw an exception placed?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. try block  
+   B. throw block  
+   C. finally block  
+   D. catch block

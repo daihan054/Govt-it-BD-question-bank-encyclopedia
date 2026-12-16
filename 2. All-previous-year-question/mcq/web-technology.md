@@ -1,13 +1,13 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 79 questions
+**Table of Contents** — 7 subtopics · 82 questions
 
 - [HTML, XML & Web Fundamentals (28)](#html-xml--web-fundamentals-28)
 - [PHP & Server-Side (11)](#php--server-side-11)
 - [Scripting & JavaScript (11)](#scripting--javascript-11)
-- [Web Services & APIs (10)](#web-services--apis-10)
-  - [REST APIs & Message Formats (9)](#rest-apis--message-formats-9)
+- [Web Services & APIs (11)](#web-services--apis-11)
+  - [REST APIs & Message Formats (10)](#rest-apis--message-formats-10)
   - [Web Application Security (1)](#web-application-security-1)
-- [HTTP & Status Codes (9)](#http--status-codes-9)
+- [HTTP & Status Codes (11)](#http--status-codes-11)
 - [Full Stack & Web Servers (8)](#full-stack--web-servers-8)
   - [Web Servers & CMS (4)](#web-servers--cms-4)
   - [Cisco Telephony/Server Platforms (4)](#cisco-telephonyserver-platforms-4)
@@ -319,9 +319,9 @@
    c. <script>  
    d. <js>
 
-## Web Services & APIs (10)
+## Web Services & APIs (11)
 
-### REST APIs & Message Formats (9)
+### REST APIs & Message Formats (10)
 
 1. **Which data format is commonly used in REST API communication?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) CSV  
@@ -377,6 +377,12 @@
    C) HTML  
    D) JSON (JavaScript Object Notation)
 
+10. **Which command-line tool is used to call and test APIs?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Traceroute  
+   B. cURL  
+   C. Ping  
+   D. Nslookup
+
 ### Web Application Security (1)
 
 1. **Between a client and a web server, which of the following used for inspecting the data that is sent from the client to the web server and blocking attacks such as SQL injection?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 100 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 923]*  
@@ -385,7 +391,7 @@
    (c) SSL-VPN function  
    (d) WAF
 
-## HTTP & Status Codes (9)
+## HTTP & Status Codes (11)
 
 1. **A REST API successfully creates a new resource in response to a POST request. The most appropriate status code is:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 774]*  
    (a) 200  
@@ -440,6 +446,18 @@
    B) It is stored in server  
    C) Each browsing time cookies become reset  
    D) It is client-side program
+
+10. **Which HTTP method is used to update an item?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. GET  
+   B. DELETE  
+   C. PUT  
+   D. HEAD
+
+11. **Which HTTP status code is used for rate limiting?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. 408  
+   B. 429  
+   C. 431  
+   D. 428
 
 ## Full Stack & Web Servers (8)
 

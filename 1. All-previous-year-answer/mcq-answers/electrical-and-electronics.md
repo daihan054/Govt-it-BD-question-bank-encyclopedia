@@ -1,10 +1,10 @@
 <!-- TOC START -->
-**Table of Contents** — 4 subtopics · 136 questions
+**Table of Contents** — 4 subtopics · 137 questions
 
-- [Circuits & Components (98)](#circuits--components-98)
+- [Circuits & Components (99)](#circuits--components-99)
   - [Power Systems, Transformers, Machines & Protection (25)](#power-systems-transformers-machines--protection-25)
   - [Circuit Analysis & Network Theorems (25)](#circuit-analysis--network-theorems-25)
-  - [Transistors, Op-Amps & Amplifier Circuits (22)](#transistors-op-amps--amplifier-circuits-22)
+  - [Transistors, Op-Amps & Amplifier Circuits (23)](#transistors-op-amps--amplifier-circuits-23)
   - [Semiconductor Devices & Diodes (15)](#semiconductor-devices--diodes-15)
   - [Passive Components & Materials (11)](#passive-components--materials-11)
 - [Signals & Systems (17)](#signals--systems-17)
@@ -15,7 +15,7 @@
 
 ---
 
-## Circuits & Components (98)
+## Circuits & Components (99)
 
 ### Power Systems, Transformers, Machines & Protection (25)
 
@@ -1795,7 +1795,7 @@
    </blockquote>
    </details>
 
-### Transistors, Op-Amps & Amplifier Circuits (22)
+### Transistors, Op-Amps & Amplifier Circuits (23)
 
 1. **What are the correct names of the three terminal connections over a Bipolar Junction Transistor?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 804]*  
    (a) Anode, Cathode, Gate  
@@ -2700,6 +2700,53 @@
    - Gain × bandwidth stays roughly constant: gain falls by $(1 + A\beta)$ and bandwidth rises by about the same factor.
    - When $A\beta \gg 1$, $A_f \approx 1/\beta$ — gain depends only on the feedback network, not on the transistor.
    - Voltage-series feedback raises input impedance and lowers output impedance.
+
+   </blockquote>
+   </details>
+
+23. **Which component works as both an amplifier and a switch?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Transformer  
+   B. Diode  
+   C. Transistor  
+   D. Capacitor
+
+   answer: C — Transistor  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: C) Transistor.** A transistor can make a small signal bigger (amplifier) when biased in its active region, and it can act as an ON/OFF switch when driven between cutoff and saturation.
+
+   A **transistor** is a three-terminal semiconductor device. In a **BJT** (Bipolar Junction Transistor) the terminals are **emitter, base and collector**. A small current into the base controls a much larger current from collector to emitter: I_C = β × I_B, where **β (beta, current gain)** is typically 50–300. Think of it as a water tap: a small turn of the handle (base) controls a large flow of water (collector current).
+
+   How one device does both jobs depends on its **operating region**:
+
+   | Region | Base-emitter junction | Base-collector junction | Behaviour | Use |
+   |---|---|---|---|---|
+   | Cutoff | Reverse (or < ~0.7 V) | Reverse | No collector current, like an open switch | Switch OFF |
+   | Active | Forward | Reverse | I_C = β·I_B, output follows input | Amplifier |
+   | Saturation | Forward | Forward | Maximum current, V_CE ≈ 0.2 V, like a closed switch | Switch ON |
+
+   In amplifiers (radio, audio, sensors) the transistor is held in the active region. In digital circuits, every logic gate, memory cell and microprocessor uses billions of transistors (mostly MOSFETs) as tiny switches representing 0 and 1. The transistor was invented at Bell Labs in 1947 by John Bardeen, Walter Brattain and William Shockley.
+
+   ![NPN transistor structure: n-type emitter, thin p-type base in the middle, n-type collector, with its circuit symbol](images/electrical-and-electronics-npn-bjt-structure.svg)
+   *An NPN BJT is a thin p-type base sandwiched between an n-type emitter and an n-type collector.*
+   *Image: Wikimedia Commons*
+
+   Why the other options are wrong:
+   - **A) Transformer** – changes AC voltage up or down using electromagnetic induction (V_s/V_p = N_s/N_p). It cannot amplify power and cannot switch; it works only on AC.
+   - **B) Diode** – a one-way valve for current (PN junction). Used for rectification (AC → DC), protection, and as a simple switch, but it cannot amplify because it has no control terminal.
+   - **D) Capacitor** – stores energy in an electric field (Q = CV). Used for filtering, coupling, timing; it blocks DC and passes AC. It is passive and cannot amplify.
+
+   **Remember for the exam**
+   - Active vs passive: transistor, op-amp, SCR are **active** (can give gain); resistor, capacitor, inductor, transformer are **passive**.
+   - BJT = current-controlled device; FET/MOSFET = voltage-controlled device with very high input impedance.
+   - BJT types: NPN and PNP. In NPN, majority carriers are electrons; the arrow on the emitter points out.
+   - Current relation: I_E = I_B + I_C; α = I_C/I_E (slightly less than 1); β = α/(1 − α).
+   - Configurations: Common Emitter (most used amplifier, 180° phase shift, both voltage and current gain), Common Base (voltage gain, current gain < 1), Common Collector / emitter follower (current gain, voltage gain ≈ 1, buffer).
+   - The base is the thinnest and most lightly doped region; the emitter is the most heavily doped; the collector is the largest.
+   - CMOS logic uses a pair of complementary MOSFETs (NMOS + PMOS) as switches.
 
    </blockquote>
    </details>

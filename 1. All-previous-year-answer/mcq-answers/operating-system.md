@@ -1,29 +1,29 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 148 questions
+**Table of Contents** — 7 subtopics · 153 questions
 
-- [Process Management & Scheduling (45)](#process-management--scheduling-45)
-  - [Process States & Scheduling (41)](#process-states--scheduling-41)
+- [Process Management & Scheduling (47)](#process-management--scheduling-47)
+  - [Process States & Scheduling (43)](#process-states--scheduling-43)
   - [Digital Logic Circuits (1)](#digital-logic-circuits-1)
   - [Virtual Memory & Paging (1)](#virtual-memory--paging-1)
   - [File System Mounting (1)](#file-system-mounting-1)
   - [OS Kernel Concept (1)](#os-kernel-concept-1)
 - [OS Concepts & Multiprogramming (29)](#os-concepts--multiprogramming-29)
 - [Virtual Memory & Paging (25)](#virtual-memory--paging-25)
-- [Linux Commands & Administration (20)](#linux-commands--administration-20)
-  - [Linux/UNIX Commands & Administration (17)](#linuxunix-commands--administration-17)
+- [Linux Commands & Administration (21)](#linux-commands--administration-21)
+  - [Linux/UNIX Commands & Administration (18)](#linuxunix-commands--administration-18)
   - [Windows Networking Utilities (2)](#windows-networking-utilities-2)
   - [Database Roles & Privileges (1)](#database-roles--privileges-1)
-- [Deadlock (13)](#deadlock-13)
-- [File Systems & Disk Management (12)](#file-systems--disk-management-12)
+- [Deadlock (14)](#deadlock-14)
+- [File Systems & Disk Management (13)](#file-systems--disk-management-13)
 - [Process Synchronization (4)](#process-synchronization-4)
 
 <!-- TOC END -->
 
 ---
 
-## Process Management & Scheduling (45)
+## Process Management & Scheduling (47)
 
-### Process States & Scheduling (41)
+### Process States & Scheduling (43)
 
 1. **Which technique helps prevent starvation in priority scheduling?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Thrashing  
@@ -1471,6 +1471,93 @@
    - SJF gives the minimum average waiting time of all algorithms.
    - For comparison, FCFS (P1, P2, P3) here gives WT = 0, 6, 14 → average 6.67 ms.
    - SJF can starve long jobs; its preemptive form is SRTF.
+
+   </blockquote>
+   </details>
+
+42. **What can be done to avoid starvation?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Aging  
+   B. Spooling  
+   C. Paging  
+   D. Thrashing
+
+   answer: A — Aging  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: A) Aging.** Aging slowly raises the priority of a process the longer it waits in the ready queue, so even the lowest-priority process finally reaches the top and gets the CPU.
+
+   **Starvation** (also called *indefinite blocking*) happens when a ready process waits forever because the scheduler keeps choosing other processes. It is common in **priority scheduling** and in **SJF/SRTF** (shortest job first), where a steady flow of high-priority or short jobs keeps pushing one process to the back. Think of a queue at a bank where VIP customers always go first: a normal customer might never be served.
+
+   **Aging** is the cure. The OS adds a little priority to a waiting process at fixed intervals. A textbook example (Silberschatz): priorities run from 0 (highest) to 127, and a waiting process gains 1 level every 15 minutes. Even a process at 127 reaches 0 in about 32 hours and runs. Note: starvation is not deadlock. In starvation the process *could* run; it just never gets picked.
+
+   Why the other options are wrong:
+   - **B) Spooling** – Simultaneous Peripheral Operations On-Line. Jobs for a slow device (like a printer) are queued on disk so the CPU does not wait. It is about I/O, not starvation.
+   - **C) Paging** – a memory management method that splits a process into fixed-size pages and memory into frames of the same size. It removes external fragmentation.
+   - **D) Thrashing** – a problem, not a cure: the system spends more time swapping pages in and out than doing real work, because too many processes are fighting for too few frames.
+
+   **Remember for the exam**
+
+   | Problem | Typical cause | Fix |
+   |---|---|---|
+   | Starvation | Priority, SJF, SRTF keep skipping a process | Aging |
+   | Convoy effect | FCFS: one long job holds up many short jobs | SJF or Round Robin |
+   | Thrashing | Too many page faults, high degree of multiprogramming | Working-set model, page-fault frequency, fewer processes |
+   | Deadlock | Processes wait for each other in a circle | Prevention, avoidance (Banker's algorithm), detection and recovery |
+   | Priority inversion | Low-priority task holds a lock a high-priority task needs | Priority inheritance protocol |
+
+   - Algorithms that can cause starvation: Priority (preemptive and non-preemptive), SJF, SRTF, multilevel queue.
+   - Algorithms that do not cause starvation: FCFS, Round Robin.
+   - MLFQ (multilevel feedback queue) uses aging by moving long-waiting processes to a higher queue.
+   - In process synchronization, a solution must satisfy mutual exclusion, progress and **bounded waiting**; bounded waiting is the rule that prevents starvation.
+
+   </blockquote>
+   </details>
+
+43. **Which one is a non-preemptive scheduling algorithm?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Round Robin (RR)  
+   B. First-Come, First-Served (FCFS)  
+   C. Shortest Remaining Time First (SRTF)  
+   D. Multilevel Feedback Queue (MLFQ)
+
+   answer: B — First-Come, First-Served (FCFS)  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: B) First-Come, First-Served (FCFS).** In FCFS, once a process gets the CPU it keeps it until it finishes or blocks for I/O; nobody can take the CPU away, so it is non-preemptive.
+
+   **CPU scheduling** decides which ready process gets the CPU next. There are two styles:
+   - **Preemptive**: the OS can force a running process off the CPU, for example when its time slice ends or a more important process arrives. Like a teacher who says "time's up, next student".
+   - **Non-preemptive** (cooperative): a running process gives up the CPU only by itself, when it ends or waits for I/O. Like a single bank teller who serves each customer fully before calling the next.
+
+   FCFS works like a simple queue (FIFO): the process that arrives first runs first. It is the easiest algorithm, but it suffers from the **convoy effect**: one long job at the front makes many short jobs wait behind it, so the average waiting time becomes high.
+
+   Why the other options are wrong:
+   - **A) Round Robin (RR)** – each process gets a small fixed time slice (time quantum). When the slice ends, the process is preempted and goes to the back of the queue. Preemptive, designed for time-sharing systems.
+   - **C) Shortest Remaining Time First (SRTF)** – the preemptive version of SJF. If a new process arrives with less remaining time than the running one, the running one is preempted.
+   - **D) Multilevel Feedback Queue (MLFQ)** – several queues of different priority; a process that uses its full time slice is moved down, a waiting one may be moved up. It preempts processes, so it is preemptive.
+
+   **Remember for the exam**
+
+   | Algorithm | Preemptive? | Starvation? | Key fact |
+   |---|---|---|---|
+   | FCFS | No | No | Convoy effect, simplest |
+   | SJF | No (basic form) | Yes | Minimum average waiting time (optimal) |
+   | SRTF | Yes | Yes | Preemptive SJF |
+   | Priority | Either | Yes | Cure starvation with aging |
+   | Round Robin | Yes | No | Time quantum; very large quantum → behaves like FCFS |
+   | Multilevel Queue | Usually yes | Yes | Fixed queues, no movement between them |
+   | MLFQ | Yes | Can be avoided (aging/priority boost) | Processes move between queues |
+
+   - Non-preemptive algorithms: FCFS, SJF, non-preemptive priority, HRRN (Highest Response Ratio Next).
+   - HRRN response ratio = (waiting time + burst time) / burst time; it avoids starvation.
+   - Turnaround time = completion time − arrival time; waiting time = turnaround time − burst time; response time = first time on CPU − arrival time.
+   - The **dispatcher** gives the CPU to the process chosen by the short-term scheduler; the time it takes is **dispatch latency**.
+   - Too small an RR quantum → too many context switches (overhead); too large → FCFS.
 
    </blockquote>
    </details>
@@ -3512,9 +3599,9 @@
    </blockquote>
    </details>
 
-## Linux Commands & Administration (20)
+## Linux Commands & Administration (21)
 
-### Linux/UNIX Commands & Administration (17)
+### Linux/UNIX Commands & Administration (18)
 
 1. **Which Linux command displays running processes in real time?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) mkdir  
@@ -4125,6 +4212,61 @@
    </blockquote>
    </details>
 
+18. **Which command gives User: read, write, execute; Group: read; Others: execute?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. chmod 714  
+   B. chmod 751  
+   C. chmod 147  
+   D. chmod 741
+
+   answer: D — chmod 741  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: D) chmod 741.** User rwx = 4+2+1 = 7, Group r = 4, Others x = 1, so the octal mode is 741 (shown by `ls -l` as `rwxr----x`).
+
+   In Linux/UNIX every file has three sets of permissions, always in this order:
+   - **User (u)** – the owner of the file.
+   - **Group (g)** – members of the file's group.
+   - **Others (o)** – everyone else.
+
+   Each set has three bits: **read (r)**, **write (w)**, **execute (x)**. In **octal (numeric) mode**, each bit has a value: r = 4, w = 2, x = 1, and you add them up for each set. So one octal digit (0–7) describes one set, and three digits describe user, group and others in that order.
+
+   **Working:**
+   - User: read + write + execute = 4 + 2 + 1 = **7**
+   - Group: read only = **4**
+   - Others: execute only = **1**
+   - Result: `chmod 741 file` → `-rwxr----x`
+
+   Why the other options are wrong:
+   - **A) chmod 714** – user rwx (7), group x only (1), others r only (4). Group and others are swapped.
+   - **B) chmod 751** – user rwx (7), group r-x (5 = 4+1), others x (1). Group also gets execute.
+   - **C) chmod 147** – user x only (1), group r (4), others rwx (7). The order is reversed: the first digit is always the owner.
+
+   **Remember for the exam**
+
+   | Octal | Binary | Symbolic | Meaning |
+   |---|---|---|---|
+   | 0 | 000 | `---` | No permission |
+   | 1 | 001 | `--x` | Execute |
+   | 2 | 010 | `-w-` | Write |
+   | 3 | 011 | `-wx` | Write + execute |
+   | 4 | 100 | `r--` | Read |
+   | 5 | 101 | `r-x` | Read + execute |
+   | 6 | 110 | `rw-` | Read + write |
+   | 7 | 111 | `rwx` | All |
+
+   - Common modes: 777 = everyone everything (unsafe); 755 = `rwxr-xr-x` (scripts, directories); 644 = `rw-r--r--` (normal files); 700 = owner only; 600 = `rw-------` (private keys like `~/.ssh/id_rsa`).
+   - Symbolic mode: `chmod u=rwx,g=r,o=x file` gives the same result as 741. `chmod +x script.sh` adds execute for all; `chmod g-w file` removes group write.
+   - `chmod -R` applies recursively. `chown user:group file` changes the owner; `chgrp` changes the group.
+   - **umask** removes permissions from defaults: files default 666, directories 777. With umask 022 → files 644, directories 755.
+   - On a directory: r = list names, w = create/delete files inside, x = enter (`cd`) it.
+   - Special bits (a 4th leading digit): SUID = 4, SGID = 2, sticky = 1. Example: `chmod 1777 /tmp` (sticky bit, `drwxrwxrwt`), `chmod 4755` (SUID, like `/usr/bin/passwd`).
+
+   </blockquote>
+   </details>
+
 ### Windows Networking Utilities (2)
 
 1. **Which utility command on a Windows operating system displays the current NetBIOS over TCP/IP statistics and table?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 794]*  
@@ -4250,7 +4392,7 @@
    </blockquote>
    </details>
 
-## Deadlock (13)
+## Deadlock (14)
 
 1. **Which condition is necessary for deadlock?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Preemption  
@@ -4758,7 +4900,58 @@
    </blockquote>
    </details>
 
-## File Systems & Disk Management (12)
+14. **Which of these is NOT a condition for deadlock?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Race condition  
+   B. Circular wait  
+   C. Hold and wait  
+   D. Mutual exclusion
+
+   answer: A — Race condition  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: A) Race condition.** A race condition is a different concurrency bug; it is not one of the four Coffman conditions (mutual exclusion, hold and wait, no preemption, circular wait) that must all hold for a deadlock.
+
+   A **deadlock** is a situation where a set of processes are stuck forever because each one holds a resource and waits for a resource held by another process in the set. Picture two cars meeting on a one-lane bridge from opposite sides: neither can move forward, and neither will back up. Edward G. Coffman and co-authors listed (1971) four conditions that must **all** be true at the same time for a deadlock to happen:
+   - **Mutual exclusion** – at least one resource can be used by only one process at a time (for example a printer).
+   - **Hold and wait** – a process holds at least one resource while waiting for more.
+   - **No preemption** – the OS cannot forcibly take a resource away; the process must release it itself.
+   - **Circular wait** – P1 waits for P2, P2 waits for P3, ..., Pn waits for P1.
+
+   If you break any one of the four, deadlock cannot occur. That is the idea of **deadlock prevention**.
+
+   ![Resource allocation graph with processes P1 to P4 and resources R1 to R4 forming a closed cycle, showing circular wait](images/operating-system-deadlock-circular-wait.png)
+   *Each process holds one resource and waits for the next one, closing a circle.*
+   *Image: GeeksforGeeks*
+
+   A **race condition** is when two or more processes/threads access shared data at the same time and the final result depends on the timing (who "wins the race"). Example: two threads both do `count++` and one update is lost. It is solved by protecting the **critical section** with a mutex, semaphore or monitor. Ironically, careless locking to fix race conditions can *cause* deadlocks.
+
+   Why the other options are wrong:
+   - **B) Circular wait** – one of the four necessary conditions.
+   - **C) Hold and wait** – one of the four necessary conditions.
+   - **D) Mutual exclusion** – one of the four necessary conditions.
+
+   **Remember for the exam**
+
+   | Condition | How to break it (prevention) |
+   |---|---|
+   | Mutual exclusion | Make resources sharable (e.g. read-only files, spooling for printers); often not possible |
+   | Hold and wait | Request all resources at once before starting, or release all before requesting new |
+   | No preemption | Allow the OS to take resources back (preempt) |
+   | Circular wait | Number all resources and request them only in increasing order (most practical) |
+
+   - Four ways to handle deadlock: **prevention**, **avoidance** (Banker's algorithm by Dijkstra, safe state), **detection and recovery** (wait-for graph, kill or roll back a process), **ignore it** (Ostrich algorithm, used by Windows and Linux).
+   - In a resource allocation graph: a cycle means deadlock *for sure* if each resource has one instance; with multiple instances a cycle means deadlock is only *possible*.
+   - Unsafe state ≠ deadlock; it only means deadlock may happen.
+   - Livelock: processes keep changing state in response to each other but make no progress. Starvation: one process waits indefinitely while others run.
+   - Critical-section solution requirements: mutual exclusion, progress, bounded waiting.
+
+   </blockquote>
+   </details>
+
+## File Systems & Disk Management (13)
 
 1. **Which data structure is most suitable for representing a hierarchical file system?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 768]*  
    (a) Stack  
@@ -5218,6 +5411,59 @@
    - .dll — shared code library.
    - .bak — backup copy.
    - From Windows 95 onward, most settings moved from .ini files to the Windows Registry.
+
+   </blockquote>
+   </details>
+
+13. **Which backup type takes less time and needs the least storage space for subsequent backups?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Full backup  
+   B. Incremental backup  
+   C. Differential backup  
+   D. Copy backup
+
+   answer: B — Incremental backup  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: B) Incremental backup.** After the first full backup, each incremental backup copies only the data that changed since the *last backup of any kind*, so each run is small and fast and uses the least storage.
+
+   A **backup** is a copy of data kept so you can restore it after deletion, disk failure or ransomware. The main types differ in *what* they copy each time:
+   - **Full backup** – copies everything, every time. Simple to restore, but slow and uses the most space.
+   - **Incremental backup** – copies only what changed since the previous backup (full or incremental).
+   - **Differential backup** – copies everything that changed since the last *full* backup. It grows bigger each day until the next full backup.
+
+   Example with a full backup on Sunday:
+
+   | Day | Incremental copies | Differential copies |
+   |---|---|---|
+   | Monday | Monday's changes | Monday's changes |
+   | Tuesday | Tuesday's changes only | Monday + Tuesday changes |
+   | Wednesday | Wednesday's changes only | Monday + Tuesday + Wednesday changes |
+
+   The price of incremental is **restore time**. To restore on Wednesday you need the Sunday full backup plus *every* incremental (Mon, Tue, Wed), applied in order. If one of them is damaged, the chain breaks. With differential you need only two sets: Sunday full + Wednesday differential.
+
+   Why the other options are wrong:
+   - **A) Full backup** – copies all data every time, so it takes the longest and needs the most storage. Its plus point: fastest and simplest restore.
+   - **C) Differential backup** – faster than full, but each one keeps growing because it repeats all changes since the last full backup. It takes more time and space than incremental.
+   - **D) Copy backup** – a full copy taken outside the normal schedule; it does not reset the archive bit, so it does not disturb the incremental/differential chain. It is as big as a full backup.
+
+   **Remember for the exam**
+
+   | Type | Backup speed | Storage | Restore speed | Sets needed to restore |
+   |---|---|---|---|---|
+   | Full | Slowest | Most | Fastest | 1 |
+   | Differential | Medium | Medium (grows daily) | Medium | 2 (last full + last differential) |
+   | Incremental | Fastest | Least | Slowest | Last full + all incrementals since |
+
+   - Archive bit (Windows): full and incremental **clear** it; differential and copy **do not**.
+   - **3-2-1 rule**: 3 copies of data, on 2 different media, with 1 copy off-site.
+   - **RPO** (Recovery Point Objective) = how much data you can afford to lose (time since last backup). **RTO** (Recovery Time Objective) = how fast you must be back online.
+   - **Synthetic full backup**: built by merging a full backup with later incrementals, without re-reading the source.
+   - **Mirror backup**: an exact copy of the source; deleted files disappear from the mirror too.
+   - Hot backup = taken while the system is running; cold backup = taken with the system shut down.
+   - RAID and replication are not backups; they do not protect against accidental deletion.
 
    </blockquote>
    </details>

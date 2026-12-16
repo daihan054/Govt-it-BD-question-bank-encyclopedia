@@ -1,13 +1,13 @@
 <!-- TOC START -->
-**Table of Contents** — 9 subtopics · 156 questions
+**Table of Contents** — 9 subtopics · 157 questions
 
 - [CPU & Registers (59)](#cpu--registers-59)
   - [CPU Architecture, ALU & Registers (35)](#cpu-architecture-alu--registers-35)
   - [Bus Architecture & Interfaces (14)](#bus-architecture--interfaces-14)
   - [Processor Generations & RISC vs CISC (10)](#processor-generations--risc-vs-cisc-10)
 - [Memory Hierarchy (51)](#memory-hierarchy-51)
+- [RAID & Storage Architecture (15)](#raid--storage-architecture-15)
 - [Secondary Storage (HDD & Disk Organization) (14)](#secondary-storage-hdd--disk-organization-14)
-- [RAID & Storage Architecture (14)](#raid--storage-architecture-14)
 - [Assembly Language & Machine Code (6)](#assembly-language--machine-code-6)
 - [Interrupts & I/O (6)](#interrupts--io-6)
 - [Intel 8085 & 8086 Microprocessors (3)](#intel-8085--8086-microprocessors-3)
@@ -680,93 +680,7 @@
    (c) increase instruction length  
    (d) Reduce I/O latency
 
-## Secondary Storage (HDD & Disk Organization) (14)
-
-1. **Which interface is primarily used to connect an internal HDD or SSD to the motherboard?** *[Officer (IT) 2026 nipu bhai mcq 244], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 807]*  
-   (a) USB  
-   (b) HDMI  
-   (c) SATA  
-   (d) VGA
-
-2. **Which are not performance characteristics of hard disk?** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 239 (ET: N/A)], [Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 818]*  
-   A) data transfer time  
-   B) response time  
-   C) power consumption  
-   D) shelf life
-
-3. **A hard disk is divided into tracks which are further subdivided into ______** *[Pubali Bank Limited Hardware Engineer 18.03.2023 compact it 41 (ET: N/A)]*  
-   (a) Vectors  
-   (b) Clusters  
-   (c) Sectors  
-   (d) None of the above
-
-4. **Consider a magnetic disk packed with 32 surfaces. Each surface is divided into 128 tracks while 256 sectors per track. If the size of a sector is 1024 bytes, then what is the total capacity of the disk?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*  
-   a) 2³⁰ bytes  
-   b) 2³³ bytes  
-   c) 2²⁷ bytes  
-   d) 2²⁰ bytes
-
-5. **DVD এর চেয়ে বেশী Data store করা যায় কোনটিতে?** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
-   (a) CD Rom  
-   (b) Floppy  
-   (c) Blue Ray disk  
-   (d) Red Ray disk
-
-6. **Place where large amount of data is stored outside central processing unit is called** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 215 (ET: AUST)]*  
-   A) Peripherals  
-   B) Control unit  
-   C) AI unit  
-   D) Backing store
-
-7. **Which of the following is major part of time taken when accessing data on the disk?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 205 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 583], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1015]*  
-   A) Settle time  
-   B) Rotational delay  
-   C) Waiting time  
-   D) Seek time
-
-8. **Which technology is used in Compact disks?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 241 (ET: N/A)], [nipu bhai mcq clouditorg exam], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
-   A) Mechanical  
-   B) Electrical  
-   C) Electromagnetic  
-   D) Laser
-
-9. **Which of the following is a storage device?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 241 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
-   A) Tape  
-   B) Hard Disk  
-   C) Floppy Disk  
-   D) All of them
-
-10. **What does the disk drive of computer do?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 242 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
-   A) Rotate the Disk  
-   B) Read the disk  
-   C) Load a program form the disk into the memory  
-   D) Both B and C
-
-11. **Which of the items below are considered removable storage media?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 242 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1049]*  
-   A) Removable hard disk cartridges  
-   B) (Magneto-optical) disk  
-   C) Flexible disks cartridges  
-   D) All of them
-
-12. **Before a disk can be used to store data, it must be-** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 241 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1047]*  
-   A) Formatted  
-   B) Reformatted  
-   C) Addressed  
-   D) None
-
-13. **A hard disk is divided into tracks which are further subdivided into ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 270 (ET: N/A)]*  
-   a. Clusters  
-   b. Sectors  
-   c. Vectors  
-   d. Heads
-
-14. **Garbage collection is required in SSD, because:** *[49th Special BCS (Computer Science) nipu bhai mcq 839]*  
-   (a) SSD cells must be erased before being written  
-   (b) SSDs cannot store large files  
-   (c) SSDs do not support random access  
-   (d) it reduces read latency
-
-## RAID & Storage Architecture (14)
+## RAID & Storage Architecture (15)
 
 1. **Which RAID level provides fault tolerance through disk mirroring without parity?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) RAID 0  
@@ -863,6 +777,98 @@
    (b) RAID 1+0  
    (c) RAID 01  
    (d) RAID 10
+
+15. **Which RAID level can tolerate 2 simultaneous disk failures (double fault tolerance)?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. RAID 4  
+   B. RAID 0  
+   C. RAID 5  
+   D. RAID 6
+
+## Secondary Storage (HDD & Disk Organization) (14)
+
+1. **Which interface is primarily used to connect an internal HDD or SSD to the motherboard?** *[Officer (IT) 2026 nipu bhai mcq 244], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 807]*  
+   (a) USB  
+   (b) HDMI  
+   (c) SATA  
+   (d) VGA
+
+2. **Which are not performance characteristics of hard disk?** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 239 (ET: N/A)], [Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 818]*  
+   A) data transfer time  
+   B) response time  
+   C) power consumption  
+   D) shelf life
+
+3. **A hard disk is divided into tracks which are further subdivided into ______** *[Pubali Bank Limited Hardware Engineer 18.03.2023 compact it 41 (ET: N/A)]*  
+   (a) Vectors  
+   (b) Clusters  
+   (c) Sectors  
+   (d) None of the above
+
+4. **Consider a magnetic disk packed with 32 surfaces. Each surface is divided into 128 tracks while 256 sectors per track. If the size of a sector is 1024 bytes, then what is the total capacity of the disk?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*  
+   a) 2³⁰ bytes  
+   b) 2³³ bytes  
+   c) 2²⁷ bytes  
+   d) 2²⁰ bytes
+
+5. **DVD এর চেয়ে বেশী Data store করা যায় কোনটিতে?** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
+   (a) CD Rom  
+   (b) Floppy  
+   (c) Blue Ray disk  
+   (d) Red Ray disk
+
+6. **Place where large amount of data is stored outside central processing unit is called** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 215 (ET: AUST)]*  
+   A) Peripherals  
+   B) Control unit  
+   C) AI unit  
+   D) Backing store
+
+7. **Which of the following is major part of time taken when accessing data on the disk?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 205 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 583], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1015]*  
+   A) Settle time  
+   B) Rotational delay  
+   C) Waiting time  
+   D) Seek time
+
+8. **Which technology is used in Compact disks?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 241 (ET: N/A)], [nipu bhai mcq clouditorg exam], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
+   A) Mechanical  
+   B) Electrical  
+   C) Electromagnetic  
+   D) Laser
+
+9. **Which of the following is a storage device?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 241 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
+   A) Tape  
+   B) Hard Disk  
+   C) Floppy Disk  
+   D) All of them
+
+10. **What does the disk drive of computer do?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 242 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
+   A) Rotate the Disk  
+   B) Read the disk  
+   C) Load a program form the disk into the memory  
+   D) Both B and C
+
+11. **Which of the items below are considered removable storage media?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 242 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1049]*  
+   A) Removable hard disk cartridges  
+   B) (Magneto-optical) disk  
+   C) Flexible disks cartridges  
+   D) All of them
+
+12. **Before a disk can be used to store data, it must be-** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 241 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1047]*  
+   A) Formatted  
+   B) Reformatted  
+   C) Addressed  
+   D) None
+
+13. **A hard disk is divided into tracks which are further subdivided into ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 270 (ET: N/A)]*  
+   a. Clusters  
+   b. Sectors  
+   c. Vectors  
+   d. Heads
+
+14. **Garbage collection is required in SSD, because:** *[49th Special BCS (Computer Science) nipu bhai mcq 839]*  
+   (a) SSD cells must be erased before being written  
+   (b) SSDs cannot store large files  
+   (c) SSDs do not support random access  
+   (d) it reduces read latency
 
 ## Assembly Language & Machine Code (6)
 

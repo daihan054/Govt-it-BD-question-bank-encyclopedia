@@ -1,20 +1,20 @@
 <!-- TOC START -->
-**Table of Contents** — 8 subtopics · 91 questions
+**Table of Contents** — 8 subtopics · 105 questions
 
-- [Software Testing (27)](#software-testing-27)
-- [SDLC Models (27)](#sdlc-models-27)
-- [Software Design & Metrics (15)](#software-design--metrics-15)
-- [Software Engineering Fundamentals (8)](#software-engineering-fundamentals-8)
-- [Design Patterns (5)](#design-patterns-5)
+- [Software Testing (32)](#software-testing-32)
+- [SDLC Models (29)](#sdlc-models-29)
+- [Software Design & Metrics (17)](#software-design--metrics-17)
+- [Software Engineering Fundamentals (10)](#software-engineering-fundamentals-10)
+- [Design Patterns (6)](#design-patterns-6)
 - [Cost Estimation & COCOMO (4)](#cost-estimation--cocomo-4)
-- [Software Quality & Reliability (3)](#software-quality--reliability-3)
-- [Software Requirements Engineering (2)](#software-requirements-engineering-2)
+- [Software Quality & Reliability (4)](#software-quality--reliability-4)
+- [Software Requirements Engineering (3)](#software-requirements-engineering-3)
 
 <!-- TOC END -->
 
 ---
 
-## Software Testing (27)
+## Software Testing (32)
 
 1. **Testing performed to decide whether a system meets the customer's requirements and can be accepted is:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 773]*  
    (a) Unit testing  
@@ -944,7 +944,268 @@
    </blockquote>
    </details>
 
-## SDLC Models (27)
+28. **24 defects were found before release and 6 after release. What is the DRE (Defect Removal Efficiency)?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. 80%  
+   B. 25%  
+   C. 75%  
+   D. 20%
+
+   answer: A — 80%  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: A) 80%.** DRE = E / (E + D) = 24 / (24 + 6) = 24 / 30 = 0.80, which is 80%.
+
+   *Defect Removal Efficiency (DRE)* measures how good a team is at catching defects (bugs) **before** the software reaches the user. It is a quality metric made popular by Roger Pressman and Capers Jones.
+   - **E** = errors or defects found *before* release (during reviews and testing).
+   - **D** = defects found *after* release (users report them; they "escaped").
+
+   Think of a net catching fish. 30 fish came in total. The net caught 24, and 6 slipped through. The net's efficiency is 24 out of 30 = 80%. In the same way, the team caught 24 of the 30 total defects before release.
+
+   **Step by step**
+   - Step 1: Total defects = found before + found after = 24 + 6 = 30.
+   - Step 2: DRE = defects found before release / total defects = 24 / 30.
+   - Step 3: 24 / 30 = 0.8.
+   - Step 4: 0.8 × 100 = 80%.
+
+   Why the other options are wrong:
+   - **B) 25%** – this is 6 / 24, which divides escaped defects by caught defects. It is not a standard metric.
+   - **C) 75%** – this is (24 − 6) / 24, a wrong formula.
+   - **D) 20%** – this is 6 / 30, the share of defects that *escaped* to users (sometimes called the defect leakage or escape rate). It is 1 − DRE, the opposite of what was asked.
+
+   **Remember for the exam**
+
+   | Item | Meaning |
+   |---|---|
+   | DRE formula | DRE = E / (E + D) |
+   | Ideal value | 1 (100%), meaning no defect reaches the user |
+   | Typical good value | World-class teams reach above 95% (Capers Jones) |
+   | Defect leakage | D / (E + D) = 1 − DRE |
+   | Phase DRE | DRE_i = E_i / (E_i + E_(i+1)), where E_i are errors found in phase i and E_(i+1) are errors from phase i found in the next phase |
+   | Purpose | Shows how well quality assurance (reviews, inspections, testing) works |
+
+   - A higher DRE means better testing and review. A low DRE tells the team to improve reviews and tests.
+   - Quick practice: 90 defects before, 10 after gives DRE = 90/100 = 90%. 45 before, 5 after gives 45/50 = 90%.
+   - **Defect density** is a different metric: number of defects / size (for example per KLOC, thousand lines of code).
+   - Related terms: an **error** is a human mistake, a **defect/fault/bug** is the mistake left in the code, and a **failure** is when the program behaves wrongly while running.
+   - Trap: the formula always puts "found before release" on top, and "total defects" (before + after) at the bottom.
+
+   </blockquote>
+   </details>
+
+29. **'Are we building the right product?' refers to which activity?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Debugging  
+   B. Validation  
+   C. Inspection  
+   D. Verification
+
+   answer: B — Validation  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: B) Validation.** "Are we building the right product?" is Barry Boehm's famous one-line definition of validation: checking that the software really meets the user's needs.
+
+   Software quality checking has two sides, often written together as **V&V (Verification and Validation)**. Boehm described them with two short questions (1979/1984):
+   - **Verification** – *"Are we building the product right?"* Does the software match its specification (the written requirements and design)? It checks each step's output against that step's input.
+   - **Validation** – *"Are we building the right product?"* Does the finished software do what the customer actually needs and expects?
+
+   Everyday example: you order a red three-seater sofa. The factory checks every stage against the drawing: correct size, correct colour, correct stitching. That is *verification*. When the sofa arrives, you sit on it and decide whether it suits your room and your family. That is *validation*. A sofa can pass verification (built exactly to the drawing) and still fail validation (the drawing itself was wrong for your needs).
+
+   Why the other options are wrong:
+   - **A) Debugging** – finding the cause of a known failure and fixing it in the code. Testing finds that something is wrong; debugging finds *why* and fixes it.
+   - **C) Inspection** – a formal, structured review of documents or code by a team (Fagan inspection). It is one *method* of verification, not the answer to "right product?".
+   - **D) Verification** – answers "Are we building the product **right**?" Swapping the words "right" and "product" is the classic trap.
+
+   **Remember for the exam**
+
+   | Point | Verification | Validation |
+   |---|---|---|
+   | Boehm's question | Are we building the product right? | Are we building the right product? |
+   | Checks against | Specification, design documents | User needs and real use |
+   | Type of testing | Mostly **static** (no code run) | Mostly **dynamic** (code is run) |
+   | Methods | Reviews, walkthroughs, inspections, desk checking | Unit, integration, system, acceptance, alpha/beta testing |
+   | Done by | Developers, QA team | Testers, customers, end users |
+   | When | During each phase, before validation | After a build, mainly at the end |
+   | Finds | Errors early (cheaper to fix) | Errors verification missed |
+   | V-model side | Left (going down) arm | Right (going up) arm |
+
+   - IEEE 1012 is the standard for System, Software and Hardware Verification and Validation.
+   - In the **V-model**, each development phase on the left (requirements, design) has a matching test phase on the right (acceptance, system, integration, unit testing).
+   - **Static testing** = examine without running (reviews, static analysis tools). **Dynamic testing** = run the program with inputs.
+   - Short memory hook: Verification = "**spec**" (did we follow the plan?); Validation = "**user**" (is the plan right for the user?).
+   - Testing vs debugging: testing shows the presence of defects; debugging removes them.
+
+   </blockquote>
+   </details>
+
+30. **What is a temporary module that imitates a lower-level module during integration testing called?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Prototype  
+   B. Driver  
+   C. Stub  
+   D. Test oracle
+
+   answer: C — Stub  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: C) Stub.** A stub is a small dummy module that stands in for a lower-level module that is not ready yet. The upper module calls it, and it returns a simple, fixed answer so testing can go on.
+
+   *Integration testing* checks whether separately tested modules (units) work correctly when joined together. Real programs form a hierarchy: a top module (for example `main` or the user interface) calls middle modules, which call lower modules (for example database or calculation code). Often not all modules are finished at the same time, so testers use temporary fake pieces:
+   - **Stub** = a fake *called* program. It imitates a *lower-level* module. Used in **top-down** integration (we start testing from the top, so the lower parts are missing).
+   - **Driver** = a fake *calling* program. It imitates a *higher-level* module that calls the module under test. Used in **bottom-up** integration (we start from the bottom, so the upper parts are missing).
+
+   Everyday example: the payment screen of a banking app is ready, but the real `checkBalance()` module that talks to the core banking system is not. A tester writes a stub `checkBalance()` that always returns 5000. Now the payment screen can be tested.
+
+   ```c
+   int checkBalance(int accountNo) {
+       return 5000;
+   }
+   ```
+
+   ![Four small diagrams of upper, middle and lower layers showing big-bang testing all together, bottom-up testing from lower to upper, top-down testing from upper to lower, and hybrid sandwich testing in both directions](images/software-engineering-integration-testing-approaches.webp)
+   *Top-down (third diagram) moves from the upper layer down, so the missing lower layers are replaced by stubs; bottom-up (second) needs drivers instead.*
+   *Image: GeeksforGeeks*
+
+   Why the other options are wrong:
+   - **A) Prototype** – an early working model of the whole system built to collect user feedback on requirements. It is not a test helper inside integration testing.
+   - **B) Driver** – also a temporary module, but it imitates a **higher-level (calling)** module, and is used in bottom-up testing. The question says "lower-level", so the answer is stub.
+   - **D) Test oracle** – a source (a person, a document, or another program) that tells the tester what the *correct expected output* is, so the actual output can be judged pass or fail.
+
+   **Remember for the exam**
+
+   | Point | Stub | Driver |
+   |---|---|---|
+   | Imitates | Lower-level (called) module | Higher-level (calling) module |
+   | Called / calling | "Called program" | "Calling program" |
+   | Used in | Top-down integration | Bottom-up integration |
+   | Main job | Returns dummy output to the caller | Sends test input to the module and shows result |
+   | Usually simpler? | Yes, very simple | Slightly more complex |
+
+   | Integration approach | Order | Helper needed |
+   |---|---|---|
+   | Big-bang | Join all modules at once | None (but faults are hard to locate) |
+   | Top-down | Top module first, then lower ones (depth-first or breadth-first) | Stubs |
+   | Bottom-up | Lowest modules first, grouped into clusters | Drivers |
+   | Sandwich / hybrid | Top-down and bottom-up together, meeting in the middle | Both stubs and drivers |
+   | Incremental | Add and test one module at a time | Stubs or drivers |
+
+   - Memory hook: **S**tub is **S**ubordinate (below); **D**river is **D**ominant (above).
+   - Top-down gives an early working skeleton of the system; bottom-up tests the important low-level utility modules early.
+   - Modern unit testing uses **mocks** and **fakes**, which are richer versions of stubs (for example Mockito in Java).
+   - Test levels in order: unit → integration → system → acceptance.
+
+   </blockquote>
+   </details>
+
+31. **Which testing is done by real users in a real-world environment?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Beta testing  
+   B. Regression testing  
+   C. Alpha testing  
+   D. System testing
+
+   answer: A — Beta testing  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: A) Beta testing.** Beta testing is done by real end users at their own place (a real-world environment), on a nearly finished product, before the full public release.
+
+   Both alpha and beta testing are kinds of **acceptance testing**, the last level of testing where the product is checked against what users really need (validation).
+   - **Alpha testing** happens first, at the **developer's site**, in a controlled lab or test environment. It is done by internal staff (testers, QA team, sometimes a few users invited in) while developers watch and fix bugs quickly. Both white-box and black-box methods can be used.
+   - **Beta testing** happens next, at the **customer's or user's site**. The software is given to a limited group of real users, who use it in daily life on their own devices and networks. Developers are usually not present. Users report bugs and give feedback on usability. It is black-box only.
+
+   Everyday example: a mobile banking app is first tried by the bank's own IT and QA staff in the office (alpha). Then it is released as "beta" on the Play Store to 5,000 volunteer customers who use it on their own phones and mobile data (beta). Google's long "Gmail Beta" (2004–2009) is a famous example.
+
+   Why the other options are wrong:
+   - **B) Regression testing** – re-running old tests after a code change to make sure existing features still work and no new bug was introduced. It can happen at any level and is usually done by testers or automated tools.
+   - **C) Alpha testing** – done by internal people at the developer's site in a controlled environment, not by real users in a real environment.
+   - **D) System testing** – testing the complete, integrated system against its requirements, done by the testing team in a test environment, before acceptance testing.
+
+   **Remember for the exam**
+
+   | Point | Alpha testing | Beta testing |
+   |---|---|---|
+   | Where | Developer's site, lab | User's site, real world |
+   | Who | Internal testers, QA, employees | Real end users / customers |
+   | Environment | Controlled | Uncontrolled |
+   | Developers present? | Yes | No |
+   | Testing type | White-box and black-box | Black-box only |
+   | Order | First | After alpha, just before release |
+   | Bug fixing | Immediate | Collected and fixed in later versions |
+   | Focus | Functionality, finding bugs early | Usability, reliability, real-world feedback |
+
+   - Types of acceptance testing: User Acceptance Testing (UAT), Business Acceptance Testing (BAT), Contract Acceptance Testing (CAT), Regulation Acceptance Testing (RAT), Operational Acceptance Testing (OAT), Alpha and Beta testing.
+   - **Gamma testing** – rarely done; final check when the product is ready for release, with no further development planned.
+   - Open beta = anyone can join; closed beta = only invited users.
+   - **Field testing** is another name used for testing in the real environment.
+   - Testing levels in order: unit → integration → system → acceptance (alpha → beta).
+   - Memory hook: **A**lpha = **A**t the developer's home; **B**eta = **B**y the buyer.
+
+   </blockquote>
+   </details>
+
+32. **Which tool is used for load testing?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. SonarQube  
+   B. Apache JMeter  
+   C. JUnit  
+   D. Selenium
+
+   answer: B — Apache JMeter  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: B) Apache JMeter.** Apache JMeter is a free, open-source, 100% Java tool from the Apache Software Foundation, built to load test applications and measure their performance.
+
+   *Load testing* checks how a system behaves when many users use it at the same time. For example: can the bank's internet banking site handle 10,000 people logging in on salary day, and how fast does each page load then? Load testing is one kind of *performance testing*, which is non-functional testing (it checks *how well* the system works, not *what* it does).
+
+   **How JMeter works:** you build a *test plan*. A **Thread Group** sets the number of virtual users (each thread acts like one user), how fast they start (ramp-up time), and how many times they repeat. **Samplers** send the actual requests (HTTP, FTP, JDBC database queries, LDAP, JMS, SOAP/REST web services, TCP). **Listeners** show results as tables and graphs: response time, throughput (requests per second) and error percentage. JMeter was first written by Stefano Mazzocchi and became a top-level Apache project in 2011. For heavy loads, it can run without the GUI (command-line mode) and in distributed mode across many machines.
+
+   Why the other options are wrong:
+   - **A) SonarQube** – a static code analysis tool (by SonarSource). It reads source code without running it and reports bugs, code smells, security weaknesses, duplication and test coverage. It measures code quality, not load.
+   - **C) JUnit** – a unit testing framework for Java. Developers write small tests for single methods or classes (`@Test`, `assertEquals`).
+   - **D) Selenium** – a tool for automating web browsers. It is mainly used for functional and regression testing of web user interfaces (clicking buttons, filling forms) in Chrome, Firefox and others. It is not designed to create heavy load.
+
+   **Remember for the exam**
+
+   | Tool | Main use |
+   |---|---|
+   | Apache JMeter, LoadRunner (Micro Focus/OpenText), Gatling, k6, Locust, NeoLoad, BlazeMeter | Load / performance testing |
+   | Selenium, Cypress, Playwright, Katalon, UFT (QTP) | Web UI / functional test automation |
+   | Appium | Mobile app test automation |
+   | JUnit, TestNG (Java), NUnit (.NET), pytest (Python), Jest (JavaScript) | Unit testing |
+   | Mockito | Mock objects for Java unit tests |
+   | SonarQube, PMD, Checkstyle, ESLint | Static code analysis |
+   | Postman, SoapUI | API testing |
+   | Cucumber | BDD (behaviour-driven development) using Gherkin "Given-When-Then" |
+   | Jira, Bugzilla | Bug tracking / test management |
+   | Jenkins, GitHub Actions | CI/CD (runs the tests automatically) |
+
+   | Performance test type | What it checks |
+   |---|---|
+   | Load testing | Behaviour under expected normal and peak load |
+   | Stress testing | Behaviour beyond the limit, to find the breaking point and how it recovers |
+   | Spike testing | Sudden, sharp increase in users |
+   | Endurance (soak) testing | Long run at normal load to find memory leaks |
+   | Volume testing | Very large amounts of data |
+   | Scalability testing | How well the system grows when resources or users are added |
+
+   - Key performance metrics: response time, throughput, latency, error rate, CPU and memory use.
+   - JMeter test plans are saved as `.jmx` files.
+   - Trap: JMeter can test some functional behaviour too, but in MCQs it is always the "load testing" answer.
+
+   </blockquote>
+   </details>
+
+## SDLC Models (29)
 
 1. **Which document records IT incidents and their resolutions?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Purchase requisition  
@@ -1881,7 +2142,109 @@
    </blockquote>
    </details>
 
-## Software Design & Metrics (15)
+28. **Which SDLC model is risk-driven?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Spiral model  
+   B. RAD model  
+   C. Waterfall model  
+   D. V-model
+
+   answer: A — Spiral model  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: A) Spiral model.** Barry Boehm's spiral model is called *risk-driven* because every loop of the spiral starts by finding the biggest risks and reducing them (often by building a prototype) before more money is spent.
+
+   An *SDLC model* (Software Development Life Cycle model) is a plan for the order in which a team does requirements, design, coding, testing and delivery. Boehm first described the spiral model in 1986 and published it widely in 1988 (IEEE *Computer*). His own words: it creates "a risk-driven approach to the software process rather than a primarily document-driven or code-driven process." A *risk* is anything that might go wrong, such as unclear requirements, a new technology, a tight budget or a too-short deadline.
+
+   The project moves round and round a spiral. Each loop is one phase, and each loop passes through **four quadrants**:
+   - **Quadrant 1 – Determine objectives:** set goals, find alternative solutions and constraints.
+   - **Quadrant 2 – Identify and resolve risks:** do risk analysis; build prototypes to test risky ideas.
+   - **Quadrant 3 – Development and test:** design, code and test this loop's product.
+   - **Quadrant 4 – Plan the next iteration:** review with the customer and plan the next loop.
+
+   The distance from the centre shows the **cumulative cost**; the angle shows **progress**. Because of the loops, the spiral model is also an *evolutionary* and *iterative* model, and Boehm called it a "meta-model" because it can include waterfall or prototyping inside it.
+
+   ![Boehm's spiral model drawn as a spiral crossing four quadrants labelled Determine objectives, Identify and resolve risks, Development and test, and Plan the next iteration, with prototypes 1, 2 and an operational prototype in the risk quadrant and cumulative cost growing outward](images/software-engineering-spiral-model-boehm.png)
+   *Notice that every loop crosses quadrant 2 (risk analysis and prototyping) before any code is written.*
+   *Image: Wikimedia Commons (public domain)*
+
+   Why the other options are wrong:
+   - **B) RAD model** – Rapid Application Development (James Martin, 1991). It aims at *speed*: very short cycles (about 60–90 days), reusable components, user workshops and time-boxing. It is not built around risk analysis.
+   - **C) Waterfall model** – a linear, step-by-step, *document-driven* model (usually traced to Winston Royce, 1970). One phase must finish before the next starts; risk shows up late.
+   - **D) V-model** – an extension of waterfall where every development phase has a matching testing phase (verification and validation model). It is *test-driven* planning, not risk-driven.
+
+   **Remember for the exam**
+
+   | Model | Key word | Best for |
+   |---|---|---|
+   | Waterfall | Linear, sequential, document-driven | Small projects with clear, fixed requirements |
+   | V-model | Verification & validation, testing planned for each phase | Safety-critical systems with stable requirements |
+   | Prototyping | Throw-away or evolutionary sample for user feedback | Unclear requirements |
+   | Incremental | Deliver in parts (increments) | Early partial delivery |
+   | Spiral | Risk-driven, four quadrants, prototypes | Large, costly, high-risk projects |
+   | RAD | Speed, components, time-box | Projects needing quick delivery with active users |
+   | Agile (Scrum, XP, Kanban) | Iterative, short sprints, working software | Changing requirements |
+
+   - Spiral = Waterfall + Prototyping + **risk analysis**.
+   - Main drawback of spiral: costly, and it needs experts in risk assessment; not good for small, low-risk projects.
+   - Inventor: **Barry Boehm** (also known for COCOMO cost model and the "right product / product right" V&V questions).
+   - **WINWIN spiral model** is a later Boehm version that adds stakeholder negotiation at the start of each loop.
+   - Trap: "Which model has no risk analysis?" answer is usually Waterfall.
+
+   </blockquote>
+   </details>
+
+29. **Which software development methodology follows a linear sequential model rather than an Agile iterative approach?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Scrum  
+   B. Kanban  
+   C. Extreme Programming (XP)  
+   D. Waterfall
+
+   answer: D — Waterfall  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: D) Waterfall.** The Waterfall model is a linear, sequential model: requirements, design, implementation, testing, deployment and maintenance happen one after another, and each phase must finish before the next one starts. Scrum, Kanban and XP are all Agile approaches.
+
+   The name comes from the picture of water falling down steps; it flows only downward. Its first detailed description is usually traced to **Winston W. Royce (1970)**, although Royce himself warned against using it without feedback loops. Waterfall is *plan-driven* and *document-driven*: all requirements are fixed at the start and signed off, and the customer usually sees working software only near the end.
+
+   *Agile* is the opposite idea. The **Agile Manifesto (2001)** values "individuals and interactions over processes and tools, working software over comprehensive documentation, customer collaboration over contract negotiation, and responding to change over following a plan." Agile methods build software in small, repeated cycles (*iterations*), show working software often, and welcome changing requirements.
+
+   Everyday example: building a bridge is like Waterfall; you cannot change the design after the pillars are built. Cooking a new dish for friends is like Agile; you taste, adjust and taste again.
+
+   Why the other options are wrong:
+   - **A) Scrum** – an Agile framework with fixed-length iterations called **sprints** (one month or less, often 2 weeks). Roles: Product Owner, Scrum Master, Developers. Events: Sprint Planning, Daily Scrum (15 minutes), Sprint Review, Sprint Retrospective. Artifacts: Product Backlog, Sprint Backlog, Increment.
+   - **B) Kanban** – an Agile/Lean method that shows work on a board (To Do, In Progress, Done) and limits **work in progress (WIP)**. Work flows continuously; there are no fixed sprints or fixed roles. It came from Toyota's production system.
+   - **C) Extreme Programming (XP)** – an Agile method by **Kent Beck** (late 1990s, Chrysler C3 project). It is iterative with short releases and uses practices such as pair programming, test-driven development (TDD), continuous integration, refactoring, small releases and an on-site customer.
+
+   **Remember for the exam**
+
+   | Point | Waterfall | Agile (Scrum, Kanban, XP) |
+   |---|---|---|
+   | Flow | Linear, sequential | Iterative, incremental |
+   | Requirements | Fixed at the start | Can change any time |
+   | Customer involvement | Mainly at start and end | Continuous |
+   | Delivery | One big delivery at the end | Small working pieces often |
+   | Documentation | Heavy | Light ("just enough") |
+   | Testing | A separate phase after coding | Throughout every iteration |
+   | Risk | Problems found late | Problems found early |
+   | Best for | Small projects with clear, stable requirements; fixed contracts | Projects with changing or unclear requirements |
+
+   - Waterfall phases: Requirements analysis → System design → Implementation (coding) → Testing (integration and system) → Deployment → Maintenance.
+   - Other linear/plan-driven models: **V-model** (waterfall with a matching test phase for each step). Iterative models: Spiral, Incremental, RAD, Prototyping, RUP.
+   - XP's original four values: communication, simplicity, feedback, courage; **respect** was added in 2004.
+   - Scrum's five values: commitment, courage, focus, openness, respect.
+   - Other Agile methods: DSDM, Crystal, Feature-Driven Development (FDD), Lean Software Development, SAFe (scaled Agile).
+   - The Agile Manifesto has **4 values and 12 principles**, written by 17 software developers who met at Snowbird, Utah in February 2001.
+
+   </blockquote>
+   </details>
+
+## Software Design & Metrics (17)
 
 1. **Which architecture allows application components to scale independently?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Monolithic architecture  
@@ -2461,7 +2824,114 @@
    </blockquote>
    </details>
 
-## Software Engineering Fundamentals (8)
+16. **What is a code smell?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. A syntax error in the source code that stops it from compiling  
+   B. Hidden malicious code that triggers when a condition is met  
+   C. A run-time bug that crashes the program on certain inputs  
+   D. A surface sign in working code that hints at a deeper problem
+
+   answer: D — A surface sign in working code that hints at a deeper problem  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: D) A surface sign in working code that hints at a deeper problem.** Martin Fowler defines a code smell as "a surface indication that usually corresponds to a deeper problem in the system." The code still compiles and runs; the smell only warns that its design may be weak.
+
+   The term was coined by **Kent Beck** and made popular in Martin Fowler's 1999 book *Refactoring: Improving the Design of Existing Code* (chapter "Bad Smells in Code"). A smell is like a bad smell in a kitchen: it does not prove the food is rotten, but it tells you to go and check. In the same way, a very long method does not break the program, but it often means the method is doing too many jobs, which makes the code hard to read, test and change.
+
+   The usual cure for a code smell is **refactoring**: changing the internal structure of code *without* changing what it does from the outside. For example, a long method is split into small methods (Extract Method), and copied code is moved into one shared function.
+
+   Why the other options are wrong:
+   - **A) A syntax error that stops compiling** – that is a *compile-time error*. A smelly program compiles fine.
+   - **B) Hidden malicious code that triggers on a condition** – that is a *logic bomb* (a type of malware), a security threat, not a design issue.
+   - **C) A run-time bug that crashes the program on certain inputs** – that is a *run-time error* or defect. A smell does not by itself make the program fail.
+
+   **Remember for the exam**
+
+   | Common code smell | What it looks like | Typical refactoring |
+   |---|---|---|
+   | Duplicated code | Same code copied in several places | Extract Method, Pull Up Method |
+   | Long method | One method with many lines doing many things | Extract Method |
+   | Large class (God class) | One class knows and does too much | Extract Class |
+   | Long parameter list | A method takes many parameters | Introduce Parameter Object |
+   | Feature envy | A method uses another class's data more than its own | Move Method |
+   | Data clumps | The same group of variables always travel together | Extract Class |
+   | Primitive obsession | Using plain ints/strings instead of small objects (Money, Date) | Replace Primitive with Object |
+   | Switch statements | Same switch/if-else chain repeated | Replace Conditional with Polymorphism |
+   | Shotgun surgery | One change forces small edits in many classes | Move Method/Field |
+   | Divergent change | One class changed for many different reasons | Extract Class |
+   | Dead code | Code that is never used | Remove it |
+   | Comments (as deodorant) | Heavy comments explaining confusing code | Rename, Extract Method |
+   | Speculative generality | Hooks built "just in case" that nobody uses | Collapse Hierarchy, Inline Class |
+
+   - **Technical debt** = the future cost of choosing a quick, messy solution now. Code smells are signs of technical debt.
+   - Tools such as **SonarQube**, PMD and ESLint detect smells automatically through static analysis.
+   - **Anti-pattern** = a common but bad solution at design level (for example Spaghetti Code, God Object). A code smell is a smaller, code-level warning.
+   - Refactoring keeps behaviour the same; it should be done with good unit tests in place so you can prove nothing broke.
+   - Smell vs bug: a bug makes the program give wrong results; a smell makes the program hard to maintain.
+
+   </blockquote>
+   </details>
+
+17. **Which database structure is preferred in microservices?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Centralized data warehouse  
+   B. Shared database  
+   C. Database per service  
+   D. Federated database
+
+   answer: C — Database per service  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: C) Database per service.** In a microservices system, each service should own its data and keep it in its own private database. Other services can reach that data only through the owning service's API, which keeps services loosely coupled and independently deployable.
+
+   *Microservices architecture* builds one application as a set of small, independent services. Each service does one business job (orders, payments, customers), runs in its own process, and is usually owned by one small team. The opposite is a *monolith*, where the whole application is one big program with one big database.
+
+   The **Database per Service** pattern (described on microservices.io by Chris Richardson) says a service's tables are private to it. Why this matters:
+   - **Loose coupling** – a team can change its table design without breaking other services.
+   - **Independent deployment and scaling** – the Orders service and its database can be scaled up during Eid shopping without touching the Customer service.
+   - **Right tool for the job (polyglot persistence)** – one service can use MySQL, another MongoDB, another Redis.
+   - **Fault isolation** – if one database goes down, the other services keep running.
+
+   Privacy can be done at three levels: private tables per service, a private schema per service, or a separate database server per service.
+
+   The price: queries that need data from many services and transactions across services become harder. These are solved with the **Saga** pattern (a chain of local transactions with compensating steps), **API Composition**, **CQRS** (separate read model) and **event-driven** messaging.
+
+   ![Microservices architecture in which web and mobile clients call an API gateway that routes requests to catalog, shopping cart, discount and ordering services, each with its own separate database, connected by a message broker](images/software-engineering-microservices-api-gateway-architecture.webp)
+   *Notice that every service box has its own database; no two services share one.*
+   *Image: GeeksforGeeks*
+
+   Why the other options are wrong:
+   - **A) Centralized data warehouse** – a large store that collects historical data from many systems for reporting and analysis (OLAP, business intelligence). It is not the live operational database of a microservice.
+   - **B) Shared database** – all services read and write the same database. It is simple and gives easy ACID transactions, but it couples services tightly (one schema change can break many services), so it is widely treated as an anti-pattern for microservices. It is mainly used as a temporary step when breaking up a monolith.
+   - **D) Federated database** – a system that makes several separate, independent databases look like one virtual database to the user. It is a data-integration technique, not the standard microservices pattern.
+
+   **Remember for the exam**
+
+   | Microservices pattern | Purpose |
+   |---|---|
+   | Database per service | Each service owns private data |
+   | API Gateway | Single entry point for clients; routes, authenticates, rate-limits |
+   | Service discovery / registry | Services find each other's network address (for example Eureka, Consul) |
+   | Circuit breaker | Stops calling a failing service to prevent cascading failure (for example Resilience4j, Hystrix) |
+   | Saga | Manages a transaction that spans several services |
+   | CQRS | Separate models for writing (commands) and reading (queries) |
+   | Event sourcing | Store every change as an event instead of only the current state |
+   | Strangler fig | Replace a monolith step by step with microservices |
+   | Sidecar / service mesh | Helper container handles networking, security, monitoring (for example Istio) |
+
+   - Microservices vs monolith: microservices scale and deploy *independently*; a monolith deploys as one unit.
+   - Microservices usually talk through REST/HTTP, gRPC or message brokers (Kafka, RabbitMQ).
+   - They are commonly packaged in Docker containers and managed by Kubernetes.
+   - Trap: "shared database" looks simple, but it breaks the main goal of microservices, which is independence.
+
+   </blockquote>
+   </details>
+
+## Software Engineering Fundamentals (10)
 
 1. **What does ACT stands for in In Boehm model for software maintenance?** *[nipu bhai mcq 424], [Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 779]*  
    (a) Actual change track  
@@ -2775,7 +3245,97 @@
    </blockquote>
    </details>
 
-## Design Patterns (5)
+9. **Software is modified after release to fix bugs reported by its users. Which type of maintenance is this?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Preventive maintenance  
+   B. Perfective maintenance  
+   C. Adaptive maintenance  
+   D. Corrective maintenance
+
+   answer: D — Corrective maintenance  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: D) Corrective maintenance.** Fixing bugs that users report after the software is delivered is corrective maintenance: it *corrects* faults.
+
+   *Software maintenance* means any change made to software after it has been delivered to the customer. The international standard ISO/IEC/IEEE 14764 groups maintenance into four types. E. Burton Swanson first described three of them in 1976 (corrective, adaptive, perfective); preventive was added later.
+
+   **Corrective maintenance** is "reactive": something already went wrong. A user finds that the loan interest is calculated wrongly, or the app crashes when a name has a special character. The team finds the fault and releases a fix (a *patch* or *hotfix*). The standard defines it as a modification made after delivery to correct problems that were discovered.
+
+   Everyday example: you buy a new car, and the window will not roll down. The dealer repairs it. That is corrective. If a new law later requires a new type of number plate and the dealer changes it, that is adaptive. If you ask for a better sound system, that is perfective. A routine service to stop future breakdowns is preventive.
+
+   Why the other options are wrong:
+   - **A) Preventive maintenance** – changes made to stop *future* problems before they happen, for example refactoring complex code, updating documentation, or fixing latent (hidden) faults that have not yet caused a failure.
+   - **B) Perfective maintenance** – adding new features or improving performance, usability or maintainability because users asked for improvements, even though nothing is broken.
+   - **C) Adaptive maintenance** – changing software so it keeps working in a changed *environment*: a new operating system, new hardware, new database version, new laws or business rules.
+
+   **Remember for the exam**
+
+   | Type | Trigger | Example | Nature |
+   |---|---|---|---|
+   | Corrective | Bug or failure found | Fix a wrong calculation, a crash | Reactive |
+   | Adaptive | Environment changes (OS, hardware, law, policy) | Move to a new OS, new VAT rule | Proactive/reactive |
+   | Perfective | User wants improvement or new feature | Faster report, new screen | Proactive |
+   | Preventive | Avoid future problems | Refactoring, code restructuring, documentation | Proactive |
+
+   - ISO/IEC 14764 groups corrective and preventive as **corrections**, and adaptive and perfective as **enhancements**.
+   - Surveys (Lientz and Swanson) show adaptive plus perfective work takes about 75% of maintenance effort, with perfective the single largest share; corrective plus preventive take only about 25%.
+   - Maintenance usually costs more than development over the life of a system (often 60–80% of total cost).
+   - **Emergency maintenance** is a sub-type of corrective done urgently to keep a system running.
+   - **Lehman's laws** of software evolution: a program used in the real world must keep changing, or it becomes less useful (law of continuing change), and its complexity grows unless work is done to reduce it.
+   - **Re-engineering** = restructuring old (legacy) software to make it easier to maintain; **reverse engineering** = studying existing code to recover its design.
+   - Trap: "fix bugs" = corrective; "new environment" = adaptive; "new features" = perfective; "future problems" = preventive.
+
+   </blockquote>
+   </details>
+
+10. **Which type of maintenance deals with changes in the software's environment?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Perfective maintenance  
+   B. Corrective maintenance  
+   C. Adaptive maintenance  
+   D. Preventive maintenance
+
+   answer: C — Adaptive maintenance  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: C) Adaptive maintenance.** Adaptive maintenance changes software so that it keeps working when its *environment* changes, such as a new operating system, new hardware, a new database version, or new laws and business rules.
+
+   *Software maintenance* is any change made to software after delivery. ISO/IEC/IEEE 14764 defines adaptive maintenance as a modification made after delivery "to keep a software product usable in a changed or changing environment." The software itself has no bug; the world around it has changed.
+
+   The *environment* of a program means everything it depends on or must obey:
+   - **Technical environment** – operating system (for example Windows 10 to Windows 11), hardware, compilers, browsers, cloud platform, third-party libraries and APIs.
+   - **Business and legal environment** – government regulations, tax rules, central bank directives, company policies.
+
+   Example: Bangladesh Bank issues a new rule on how loan classification must be reported. The bank's software has no bug, but it must be changed to follow the new rule. That change is adaptive maintenance. Another example: an Android app must be updated because Google's new Android version stops supporting an old permission method.
+
+   Why the other options are wrong:
+   - **A) Perfective maintenance** – improving the software or adding new features because users ask for them (better speed, new reports, nicer screens). The environment has not changed; user wishes have.
+   - **B) Corrective maintenance** – fixing bugs and errors that users or testers have found.
+   - **D) Preventive maintenance** – restructuring or documenting the code to prevent future problems and make it easier to maintain (refactoring, removing dead code).
+
+   **Remember for the exam**
+
+   | Type | One-line meaning | Key word in the question |
+   |---|---|---|
+   | Corrective | Fix faults found after release | "bug", "error", "defect reported" |
+   | Adaptive | Fit a changed environment | "new OS", "new hardware", "new law/regulation", "platform migration" |
+   | Perfective | Improve or add features | "user request", "enhancement", "performance improvement" |
+   | Preventive | Stop future problems | "refactoring", "restructuring", "latent faults", "future maintainability" |
+
+   - The first three types (corrective, adaptive, perfective) were named by **E. B. Swanson (1976)**; preventive came later in IEEE/ISO standards.
+   - ISO/IEC 14764 groups adaptive and perfective as **enhancements**, corrective and preventive as **corrections**.
+   - About 75% of maintenance effort goes to adaptive plus perfective work, and only about 25% to corrective plus preventive (classic survey figures).
+   - Migrating a system to the cloud or to a new database engine is a common example of adaptive maintenance.
+   - Trap: "new government regulation" sounds like a "new requirement" (perfective), but because the change is forced by the outside environment, exam keys mark it adaptive.
+
+   </blockquote>
+   </details>
+
+## Design Patterns (6)
 
 1. **Which pattern ensures a class has only one instance with a global access point?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 774]*  
    (a) Factory Method  
@@ -2987,6 +3547,66 @@
    </blockquote>
    </details>
 
+6. **Which one is a behavioral design pattern?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Singleton  
+   B. Factory Method  
+   C. Observer  
+   D. Adapter
+
+   answer: C — Observer  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: C) Observer.** Observer is a behavioral design pattern because it is about how objects talk to each other: when one object changes, all objects that "subscribed" to it are told automatically.
+
+   A *design pattern* is a tested, reusable solution to a common design problem in object-oriented software. It is not finished code; it is a template you adapt. The famous catalogue comes from the 1994 book *Design Patterns: Elements of Reusable Object-Oriented Software* by Gamma, Helm, Johnson and Vlissides, called the **Gang of Four (GoF)**. It lists **23 patterns** in three groups:
+   - **Creational** – how objects are *created*.
+   - **Structural** – how classes and objects are *combined* into bigger structures.
+   - **Behavioral** – how objects *communicate* and share responsibility.
+
+   **How Observer works:** one object is the *subject* (publisher). Other objects are *observers* (subscribers). Observers register with the subject. When the subject's state changes, it calls a method (for example `update()`) on every observer. Everyday example: you subscribe to a YouTube channel; when a new video is uploaded, every subscriber gets a notification. Uses: GUI event listeners, stock price tickers, the "View" updating in MVC. It is also called **Publish–Subscribe** or **Dependents**.
+
+   ```
+   Subject (YouTube channel)
+     ├── attach(observer)
+     ├── detach(observer)
+     └── notify()  ──►  observer1.update()
+                   ──►  observer2.update()
+   ```
+
+   Why the other options are wrong:
+   - **A) Singleton** – a *creational* pattern. It makes sure a class has only one object and gives a global access point to it (for example one database connection pool or one logger).
+   - **B) Factory Method** – a *creational* pattern. A method decides which subclass object to create, so the caller does not use `new` with a concrete class.
+   - **D) Adapter** – a *structural* pattern. It converts one interface into another that the client expects, like a plug adapter for a foreign socket. Also called *Wrapper*.
+
+   **Remember for the exam**
+
+   | Category (count) | Patterns |
+   |---|---|
+   | Creational (5) | Singleton, Factory Method, Abstract Factory, Builder, Prototype |
+   | Structural (7) | Adapter, Bridge, Composite, Decorator, Facade, Flyweight, Proxy |
+   | Behavioral (11) | Chain of Responsibility, Command, Interpreter, Iterator, Mediator, Memento, Observer, State, Strategy, Template Method, Visitor |
+
+   - Memory trick for structural: **"ABCDFFP"** (Adapter, Bridge, Composite, Decorator, Facade, Flyweight, Proxy).
+   - Quick one-liners often asked:
+     - **Strategy** – swap algorithms at run time (for example different payment methods).
+     - **Iterator** – visit items of a collection one by one without exposing its inside.
+     - **Command** – wrap a request as an object (supports undo/redo).
+     - **State** – an object changes behaviour when its internal state changes.
+     - **Template Method** – a base class fixes the steps of an algorithm; subclasses fill in some steps.
+     - **Decorator** – add new responsibilities to an object at run time without changing its class.
+     - **Facade** – one simple interface in front of a complex subsystem.
+     - **Proxy** – a stand-in object that controls access to the real one.
+     - **Prototype** – create new objects by cloning an existing one.
+     - **Builder** – build a complex object step by step.
+   - **MVC** (Model–View–Controller) is an *architectural* pattern, not one of the 23 GoF patterns, but it uses Observer, Strategy and Composite inside.
+   - Trap: "Factory" alone is often confused; both Factory Method and Abstract Factory are creational.
+
+   </blockquote>
+   </details>
+
 ## Cost Estimation & COCOMO (4)
 
 1. **Which of the following is an appropriate definition of earned value in project management?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 883]*  
@@ -3179,7 +3799,7 @@
    </blockquote>
    </details>
 
-## Software Quality & Reliability (3)
+## Software Quality & Reliability (4)
 
 1. **Which of the following is the appropriate description of a hot site in a backup configuration?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 875]*  
    (a) A shared site prepared for loading backup data and programs after failure  
@@ -3304,7 +3924,68 @@
    </blockquote>
    </details>
 
-## Software Requirements Engineering (2)
+4. **MTBF = 90 and MTTR = 10. What is the availability?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. 90%  
+   B. 10%  
+   C. 11.1%  
+   D. 80%
+
+   answer: A — 90%  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: A) 90%.** Availability = MTBF / (MTBF + MTTR) = 90 / (90 + 10) = 90 / 100 = 0.90, which is 90%.
+
+   *Availability* tells us what share of the total time a system is up and usable. Two numbers decide it:
+   - **MTBF (Mean Time Between Failures)** – on average, how long the system runs before it breaks. Bigger is better.
+   - **MTTR (Mean Time To Repair)** – on average, how long it takes to fix the system after a failure. Smaller is better.
+
+   Think of a bank ATM. It works for 90 hours, then breaks and needs 10 hours to repair, then works for 90 hours again, and so on. In every cycle of 90 + 10 = 100 hours, it is usable for 90 hours. So it is available 90 out of 100 hours = 90%. The formula is just "up time divided by total time".
+
+   **Step by step**
+   - Step 1: Write the formula: A = MTBF / (MTBF + MTTR).
+   - Step 2: Put in the values: A = 90 / (90 + 10).
+   - Step 3: Add the bottom: A = 90 / 100.
+   - Step 4: Change to percent: A = 0.9 × 100 = 90%.
+
+   Why the other options are wrong:
+   - **B) 10%** – this is MTTR / (MTBF + MTTR) = 10/100, the share of time the system is *down* (unavailability), not available.
+   - **C) 11.1%** – this is MTTR / MTBF = 10/90. It divides the wrong numbers and has no standard meaning.
+   - **D) 80%** – this is (MTBF − MTTR) / (MTBF + MTTR) = 80/100, a wrong formula. Do not subtract MTTR on top.
+
+   **Remember for the exam**
+
+   | Term | Meaning | Formula / note |
+   |---|---|---|
+   | MTBF | Average working time between two failures (repairable systems) | Total up time / number of failures |
+   | MTTF | Mean Time To Failure, used for items that are thrown away, not repaired (for example a bulb) | Total up time / number of units failed |
+   | MTTR | Average time to repair and bring back to service | Total repair time / number of repairs |
+   | Availability (A) | Share of time the system is usable | A = MTBF / (MTBF + MTTR) |
+   | Unavailability | Share of time the system is down | 1 − A = MTTR / (MTBF + MTTR) |
+   | Failure rate (λ) | Failures per unit time | λ = 1 / MTBF |
+   | Repair rate (μ) | Repairs per unit time | μ = 1 / MTTR |
+
+   - Some books write A = MTTF / (MTTF + MTTR). In MCQs, treat MTBF and MTTF the same way unless the question says otherwise.
+   - To raise availability, either make MTBF longer (fewer failures) or make MTTR shorter (faster repair).
+   - Quick practice: MTBF = 50 h, MTTR = 10 h gives A = 50/60 ≈ 83.3%. MTBF = 99 h, MTTR = 1 h gives A = 99%.
+   - **"Nines" of availability** (per year, about 8,760 hours):
+
+   | Availability | Name | Downtime per year (about) |
+   |---|---|---|
+   | 99% | two nines | 3.65 days |
+   | 99.9% | three nines | 8.76 hours |
+   | 99.99% | four nines | 52.6 minutes |
+   | 99.999% | five nines | 5.26 minutes |
+
+   - **Reliability vs availability:** reliability is the chance the system works *without failing* for a given time; availability is the share of time it is *up*, even if it failed and was repaired in between. A system that fails often but is fixed in seconds can have high availability but low reliability.
+   - Systems in series (all must work): A_total = A1 × A2. Systems in parallel (any one is enough): A_total = 1 − (1 − A1)(1 − A2).
+
+   </blockquote>
+   </details>
+
+## Software Requirements Engineering (3)
 
 1. **Which one is an example of non-functional properties of a software system?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) Coding  
@@ -3390,6 +4071,59 @@
    | Traceable | Origin is clear and it links forward to design, code, tests |
 
    - These eight qualities come from IEEE Std 830-1998.
+
+   </blockquote>
+   </details>
+
+3. **A specification stating 'The system should have availability of 99% and process 1,000 requests in 10 seconds' represents which type of requirement?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Functional requirement  
+   B. Non-functional requirement  
+   C. Domain constraint  
+   D. Business rule
+
+   answer: B — Non-functional requirement  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: B) Non-functional requirement.** "99% availability" and "1,000 requests in 10 seconds" do not describe *what* the system does; they describe *how well* it must do it (availability and performance). Such quality targets are non-functional requirements.
+
+   *Requirements* are statements of what the customer needs from a system. They are written in the **SRS (Software Requirements Specification)** document and split into two main kinds:
+   - **Functional requirements (FR)** – the services and behaviour the system must provide: inputs, processing, outputs. They answer "*What* should the system do?" Example: "The system shall let a customer transfer money between two accounts." "The system shall send an SMS after every withdrawal."
+   - **Non-functional requirements (NFR)** – the qualities and constraints of the system. They answer "*How well* should the system do it?" Example: "Each page shall load within 3 seconds." "The system shall be available 99.9% of the time." "All passwords shall be stored encrypted."
+
+   In the question, "availability of 99%" is an **availability/reliability** requirement, and "process 1,000 requests in 10 seconds" (that is, 100 requests per second) is a **performance (throughput)** requirement. Both are measurable quality targets, so both are NFRs. A good NFR is always measurable, like these, not vague like "the system should be fast."
+
+   Why the other options are wrong:
+   - **A) Functional requirement** – describes a feature or action (for example "the system shall generate a monthly account statement"). The statement in the question names no feature; it gives quality numbers.
+   - **C) Domain constraint** – a domain requirement comes from the application field itself, such as a banking interest-calculation rule or a medical safety standard that every system in that field must follow. Availability and throughput are general quality attributes, not rules of a specific domain.
+   - **D) Business rule** – a policy of the organisation that the software must enforce, for example "a savings account cannot be overdrawn" or "transfers above 5 lakh taka need manager approval."
+
+   **Remember for the exam**
+
+   | Point | Functional | Non-functional |
+   |---|---|---|
+   | Question answered | What does it do? | How well does it do it? |
+   | Focus | Features, behaviour | Quality attributes, constraints |
+   | Example | Login, fund transfer, print report | Speed, uptime, security, usability |
+   | Testing | Functional testing (unit, integration, system) | Performance, load, security, usability testing |
+   | If missing | Feature is absent | System may work but be unusable or unsafe |
+
+   Common NFR categories (sometimes called the "-ilities"):
+   - **Performance** – response time, throughput, latency.
+   - **Availability** – percentage of uptime (99.9% = three nines).
+   - **Reliability** – MTBF, failure rate.
+   - **Scalability** – handles more users or data by adding resources.
+   - **Security** – authentication, encryption, access control.
+   - **Usability** – easy to learn and use.
+   - **Maintainability**, **portability**, **interoperability**, **recoverability** (RTO/RPO), **compliance** (legal/regulatory).
+
+   - Sommerville splits NFRs into **product**, **organisational** and **external** requirements.
+   - The **FURPS+** model: Functionality, Usability, Reliability, Performance, Supportability (+ design, implementation, interface, physical constraints).
+   - ISO/IEC 25010 (earlier ISO 9126) defines the standard software quality characteristics.
+   - **User requirements** are written in plain language for customers; **system requirements** are detailed and technical for developers.
+   - Trap: a sentence with numbers about speed, time, uptime or capacity is almost always an NFR.
 
    </blockquote>
    </details>

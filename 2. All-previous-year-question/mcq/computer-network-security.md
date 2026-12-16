@@ -1,24 +1,24 @@
 <!-- TOC START -->
-**Table of Contents** — 8 subtopics · 123 questions
+**Table of Contents** — 8 subtopics · 132 questions
 
-- [Cyber Attacks & Threats (38)](#cyber-attacks--threats-38)
-  - [Cyber Attacks & Threats (26)](#cyber-attacks--threats-26)
-  - [Security Devices & Firewalls (12)](#security-devices--firewalls-12)
-- [Cryptography (25)](#cryptography-25)
-- [Security Protocols (17)](#security-protocols-17)
-- [Security Principles (CIA Triad) (17)](#security-principles-cia-triad-17)
+- [Cyber Attacks & Threats (42)](#cyber-attacks--threats-42)
+  - [Cyber Attacks & Threats (27)](#cyber-attacks--threats-27)
+  - [Security Devices & Firewalls (15)](#security-devices--firewalls-15)
+- [Cryptography (26)](#cryptography-26)
+- [Security Principles (CIA Triad) (19)](#security-principles-cia-triad-19)
+- [Security Protocols (18)](#security-protocols-18)
 - [Malware & Security Threats (11)](#malware--security-threats-11)
 - [Web Security Vulnerabilities (7)](#web-security-vulnerabilities-7)
-- [Cyber Ethics & Cyber Law (6)](#cyber-ethics--cyber-law-6)
+- [Cyber Ethics & Cyber Law (7)](#cyber-ethics--cyber-law-7)
 - [Email Security & Spam (2)](#email-security--spam-2)
 
 <!-- TOC END -->
 
 ---
 
-## Cyber Attacks & Threats (38)
+## Cyber Attacks & Threats (42)
 
-### Cyber Attacks & Threats (26)
+### Cyber Attacks & Threats (27)
 
 1. **Which mechanism protects against repeated password guessing?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Disable logging  
@@ -176,7 +176,13 @@
    c. Popup blocker  
    d. ACL
 
-### Security Devices & Firewalls (12)
+27. **An attacker or insider changes data as it is entered, processed or transmitted, sometimes changing it back afterwards. What is this called?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Eavesdropping  
+   B. Salami attack  
+   C. Data diddling  
+   D. Logic bomb
+
+### Security Devices & Firewalls (15)
 
 1. **Firewall examines each ______ that are entering or leaving the internal network.** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 792], [nipu bhai mcq 523]*  
    (a) emails users  
@@ -246,7 +252,25 @@
    C) Switch  
    D) Hub
 
-## Cryptography (25)
+13. **Which tool inspects network packets in real time and detects intrusions?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Nessus  
+   B. Snort  
+   C. Nmap  
+   D. Wireshark
+
+14. **A proxy firewall works at which OSI layer?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Data link layer (Layer 2)  
+   B. Physical layer (Layer 1)  
+   C. Application layer (Layer 7)  
+   D. Network layer (Layer 3)
+
+15. **Which type of firewall policy denies all traffic by default except explicitly permitted requests?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Implicit Allow (Permissive)  
+   B. Deny All (Default Deny / Whitelist)  
+   C. Stateless Packet Filtering  
+   D. Port Forwarding
+
+## Cryptography (26)
 
 1. **Which technique protects password hashes against rainbow-table attacks?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Plain-text storage  
@@ -397,104 +421,13 @@
    C) Decoding  
    D) None of them
 
-## Security Protocols (17)
+26. **What is the advantage of a digital signature?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Confidentiality  
+   B. Availability  
+   C. Anonymity  
+   D. Non-repudiation
 
-1. **Which VPN protocol uses UDP-based tunneling and modern cryptography with a relatively small codebase?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) PPTP  
-   B) WireGuard  
-   C) Telnet  
-   D) FTP
-
-2. **Which protocol is commonly used for secure site-to-site VPN connectivity?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) DHCP  
-   B) HTTP  
-   C) IPsec  
-   D) ARP
-
-3. **Which one is an example of strong authentication process?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
-   ক) AES  
-   খ) RSA  
-   গ) Blockchain  
-   ঘ) 2FA
-
-4. **Which Wireless LAN (WLAN) security standard introduced Counter Mode CBC-MAC Protocol (CCMP) with AES encryption?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 794]*  
-   (a) WEP  
-   (b) WPA  
-   (c) WPA2  
-   (d) WPS
-
-5. **Which of the following is the most secure method for remote administration of a Linux server?** *[Officer (IT) 2026 nipu bhai mcq 582], [Officer (IT) 2026 Preliminary Exam nipu bhai mcq 865]*  
-   (a) Telnet using root account  
-   (b) SSH using password authentication  
-   (c) SSH using key-based authentication  
-   (d) VNC without encryption
-
-6. **HTTPS is more secure than HTTP because it uses:** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 861]*  
-   (a) IP  
-   (b) Encryption  
-   (c) Cookies  
-   (d) Proxy
-
-7. **Which of the items listed below is the least strong security protocol?** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)], [nipu bhai mcq clouditorg exam], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 503 (ET: ANZA)], [Combined Bank Officer (IT) 2024 nipu bhai mcq 482], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 898]*  
-   (a) SFTP  
-   (b) SMTP  
-   (c) SSL  
-   (d) HTTP
-
-8. **In which layer IPsec works?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
-   **Ans:** Network Layer
-
-9. **In which layer does IPsec work?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 910]*  
-
-10. **Which protocol in data encryption of Network level?** *[BREB Assistant Programmer 2023 compact it 31 (ET: N/A)]*  
-   (a) HTTPs  
-   (b) DNS  
-   (c) SMTP  
-   (d) FTP
-
-11. **What does https mean?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 258 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1050]*  
-   A) Hypertext Transfer Protocol Secure  
-   B) Hypertext Transfer Protocol System  
-   C) Hypertext Transfer Protocol Service  
-   D) Hypertext Transfer Protocol Sense
-
-12. **Which of the following is a secure way to transfer files from one device to another?** *[Pubali Bank Limited Officer (IT) 2012 compact it 262 (ET: N/A)]*  
-   a. SFTP  
-   b. SNMPv3  
-   c. TFTP  
-   d. FTP
-
-13. **Which of the following standards provides port authentication?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
-   a. 802.1x  
-   b. 802.11  
-   c. 802.19  
-   d. 802.2
-
-14. **Which of the following protocols has similar functionality to Telnet but operates more securely than Telnet?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
-   a. TFTP  
-   b. SSH  
-   c. SNAT  
-   d. RSH
-
-15. **Which of the following protocols is the MOST secure for transferring network device configurations?** *[Pubali Bank Limited Officer (IT) 2012 compact it 265 (ET: N/A)]*  
-   a. TFTP  
-   b. FTP  
-   c. SCP  
-   d. RCP
-
-16. **Which of the following connections methods is considered secure?** *[Pubali Bank Limited Officer (IT) 2012 compact it 266 (ET: N/A)]*  
-   a. HTTP  
-   b. RCP  
-   c. HTTPS  
-   d. TELNET
-
-17. **Which of the following protocols is used together with HTTP in HTTPS?** *[49th Special BCS (Computer Science) nipu bhai mcq 844]*  
-   (a) SHA  
-   (b) SSH  
-   (c) TLS  
-   (d) VPN
-
-## Security Principles (CIA Triad) (17)
+## Security Principles (CIA Triad) (19)
 
 1. **Which mechanism determines what an authenticated user is allowed to do?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Authentication  
@@ -598,6 +531,121 @@
    C) inquiry code  
    D) dump code
 
+18. **A fully equipped backup facility, ready for immediate failover, is called?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Mobile site  
+   B. Hot site  
+   C. Cold site  
+   D. Warm site
+
+19. **Eavesdropping threatens which element of the CIA triad?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Confidentiality  
+   B. Availability  
+   C. Non-repudiation  
+   D. Integrity
+
+## Security Protocols (18)
+
+1. **Which VPN protocol uses UDP-based tunneling and modern cryptography with a relatively small codebase?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) PPTP  
+   B) WireGuard  
+   C) Telnet  
+   D) FTP
+
+2. **Which protocol is commonly used for secure site-to-site VPN connectivity?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) DHCP  
+   B) HTTP  
+   C) IPsec  
+   D) ARP
+
+3. **Which one is an example of strong authentication process?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+   ক) AES  
+   খ) RSA  
+   গ) Blockchain  
+   ঘ) 2FA
+
+4. **Which Wireless LAN (WLAN) security standard introduced Counter Mode CBC-MAC Protocol (CCMP) with AES encryption?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 794]*  
+   (a) WEP  
+   (b) WPA  
+   (c) WPA2  
+   (d) WPS
+
+5. **Which of the following is the most secure method for remote administration of a Linux server?** *[Officer (IT) 2026 nipu bhai mcq 582], [Officer (IT) 2026 Preliminary Exam nipu bhai mcq 865]*  
+   (a) Telnet using root account  
+   (b) SSH using password authentication  
+   (c) SSH using key-based authentication  
+   (d) VNC without encryption
+
+6. **HTTPS is more secure than HTTP because it uses:** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 861]*  
+   (a) IP  
+   (b) Encryption  
+   (c) Cookies  
+   (d) Proxy
+
+7. **Which of the items listed below is the least strong security protocol?** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)], [nipu bhai mcq clouditorg exam], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 503 (ET: ANZA)], [Combined Bank Officer (IT) 2024 nipu bhai mcq 482], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 898]*  
+   (a) SFTP  
+   (b) SMTP  
+   (c) SSL  
+   (d) HTTP
+
+8. **In which layer IPsec works?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
+   **Ans:** Network Layer
+
+9. **In which layer does IPsec work?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 910]*  
+
+10. **Which protocol in data encryption of Network level?** *[BREB Assistant Programmer 2023 compact it 31 (ET: N/A)]*  
+   (a) HTTPs  
+   (b) DNS  
+   (c) SMTP  
+   (d) FTP
+
+11. **What does https mean?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 258 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1050]*  
+   A) Hypertext Transfer Protocol Secure  
+   B) Hypertext Transfer Protocol System  
+   C) Hypertext Transfer Protocol Service  
+   D) Hypertext Transfer Protocol Sense
+
+12. **Which of the following is a secure way to transfer files from one device to another?** *[Pubali Bank Limited Officer (IT) 2012 compact it 262 (ET: N/A)]*  
+   a. SFTP  
+   b. SNMPv3  
+   c. TFTP  
+   d. FTP
+
+13. **Which of the following standards provides port authentication?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
+   a. 802.1x  
+   b. 802.11  
+   c. 802.19  
+   d. 802.2
+
+14. **Which of the following protocols has similar functionality to Telnet but operates more securely than Telnet?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
+   a. TFTP  
+   b. SSH  
+   c. SNAT  
+   d. RSH
+
+15. **Which of the following protocols is the MOST secure for transferring network device configurations?** *[Pubali Bank Limited Officer (IT) 2012 compact it 265 (ET: N/A)]*  
+   a. TFTP  
+   b. FTP  
+   c. SCP  
+   d. RCP
+
+16. **Which of the following connections methods is considered secure?** *[Pubali Bank Limited Officer (IT) 2012 compact it 266 (ET: N/A)]*  
+   a. HTTP  
+   b. RCP  
+   c. HTTPS  
+   d. TELNET
+
+17. **Which of the following protocols is used together with HTTP in HTTPS?** *[49th Special BCS (Computer Science) nipu bhai mcq 844]*  
+   (a) SHA  
+   (b) SSH  
+   (c) TLS  
+   (d) VPN
+
+18. **Which Wi-Fi security standard is the least protected?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. WPA  
+   B. WPA2  
+   C. WPA3  
+   D. WEP
+
 ## Malware & Security Threats (11)
 
 1. **Which malware encrypts files and demands payment?** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -700,7 +748,7 @@
    C) bit defender  
    D) UML
 
-## Cyber Ethics & Cyber Law (6)
+## Cyber Ethics & Cyber Law (7)
 
 1. **What are computer crimes conducted using the Internet called?** *[nipu bhai mcq clouditorg exam], [Senior Officer (IT) 2026 nipu bhai mcq 526], [Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 824]*  
    (a) Cyber Crimes  
@@ -730,6 +778,12 @@
    (b) Original work of authorship  
    (c) Software  
    (d) All
+
+7. **BGD e-GOV CIRT, Bangladesh's e-Government Computer Incident Response Team, works under which organization?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Bangladesh Hi-Tech Park Authority (BHTPA)  
+   B. Aspire to Innovate (a2i)  
+   C. Bangladesh Computer Council (BCC)  
+   D. Bangladesh Telecommunication Regulatory Commission (BTRC)
 
 ## Email Security & Spam (2)
 

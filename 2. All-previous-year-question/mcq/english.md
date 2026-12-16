@@ -43,19 +43,19 @@
    (c) remember  
    (d) standing
 
-4. **Which sentence is incorrect?** *[CAAB Assistant Programmer 03-12-26]*  
+4. **Which sentence is incorrect?** *[CAAB Assistant programmer 04-12-26]*  
    ক) I feel unwell.  
    খ) I have a headache.  
    গ) Open page 50.  
    ঘ) I wish I could fly.
 
-5. **Translate in English: “শোঁ শোঁ করে বাতাস বইছে।”** *[CAAB Assistant Programmer 03-12-26]*  
+5. **Translate in English: “শোঁ শোঁ করে বাতাস বইছে।”** *[CAAB Assistant programmer 04-12-26]*  
    ক) The wind is blowing.  
    খ) The wind is making sound.  
    গ) It is windy.  
    ঘ) The wind is howling.
 
-6. **Which one is the correct transformation: “Move and die” (Simple)?** *[CAAB Assistant Programmer 03-12-26]*  
+6. **Which one is the correct transformation: “Move and die” (Simple)?** *[CAAB Assistant programmer 04-12-26]*  
    ক) If you move, you will die.  
    খ) By moving you will die.  
    গ) Without moving you will die.  
@@ -279,13 +279,13 @@
    c) to  
    d) of
 
-4. **He turned ______ my proposal.** *[CAAB Assistant Programmer 03-12-26]*  
+4. **He turned ______ my proposal.** *[CAAB Assistant programmer 04-12-26]*  
    ক) down  
    খ) up  
    গ) into  
    ঘ) by
 
-5. **Choose the correct preposition: “He lives ______ honest means.”** *[CAAB Assistant Programmer 03-12-26]*  
+5. **Choose the correct preposition: “He lives ______ honest means.”** *[CAAB Assistant programmer 04-12-26]*  
    ক) on  
    খ) within  
    গ) for  
@@ -860,7 +860,7 @@
 
 ### Parts of Speech & Sentence Elements (24)
 
-1. **“Children have no respect for their elders nowadays.” Here “elders” is used as a/an–** *[CAAB Assistant Programmer 03-12-26]*  
+1. **“Children have no respect for their elders nowadays.” Here “elders” is used as a/an–** *[CAAB Assistant programmer 04-12-26]*  
    ক) verb  
    খ) noun  
    গ) pronoun  
@@ -1007,7 +1007,7 @@
 
 ### Active & Passive Voice (16)
 
-1. **“We shall be taking tea” বাক্যটির passive form হবে–** *[CAAB Assistant Programmer 03-12-26]*  
+1. **“We shall be taking tea” বাক্যটির passive form হবে–** *[CAAB Assistant programmer 04-12-26]*  
    ক) Tea shall have been taken by us.  
    খ) Tea should be taken by us.  
    গ) Tea will be being taken by us.  
@@ -1108,7 +1108,7 @@
 
 ### Number, Plural & Gender (15)
 
-1. **Identify the correct plural form.** *[CAAB Assistant Programmer 03-12-26]*  
+1. **Identify the correct plural form.** *[CAAB Assistant programmer 04-12-26]*  
    ক) Phenomenous  
    খ) Phenomenones  
    গ) Phenomenon  
@@ -1311,7 +1311,7 @@
    (c) The Manager wanted to know what he could do for him.  
    (d) The Manager said that he couldn't do anything for him.
 
-5. **Which is the correct indirect speech? The man said, “No, I refused to confer guilt.”** *[CAAB Assistant Programmer 03-12-26]*  
+5. **Which is the correct indirect speech? The man said, “No, I refused to confer guilt.”** *[CAAB Assistant programmer 04-12-26]*  
    ক) The man emphatically refused to confer guilt.  
    খ) The man was stubborn enough to confer.  
    গ) The man refused to confers his guilt.  
@@ -1356,7 +1356,7 @@
 
 ### Word Formation (Noun, Verb & Adjective Derivatives) (9)
 
-1. **Which of the following words has been formed with a prefix?** *[CAAB Assistant Programmer 03-12-26]*  
+1. **Which of the following words has been formed with a prefix?** *[CAAB Assistant programmer 04-12-26]*  
    ক) Amoral  
    খ) Authentic  
    গ) Amnesia  
@@ -1449,19 +1449,19 @@
    (c) Title: Estate  
    (d) Job: Loyalty
 
-7. **The word “obligatory” means–** *[CAAB Assistant Programmer 03-12-26]*  
+7. **The word “obligatory” means–** *[CAAB Assistant programmer 04-12-26]*  
    ক) preference  
    খ) mandatory  
    গ) optional  
    ঘ) choiceable
 
-8. **Bibliography means–** *[CAAB Assistant Programmer 03-12-26]*  
+8. **Bibliography means–** *[CAAB Assistant programmer 04-12-26]*  
    ক) Collection of books  
    খ) History of books  
    গ) Worshipper of books  
    ঘ) Book on biology
 
-9. **The antonym of the word “Imitate” is–** *[CAAB Assistant Programmer 03-12-26]*  
+9. **The antonym of the word “Imitate” is–** *[CAAB Assistant programmer 04-12-26]*  
    ক) emulate  
    খ) copy  
    গ) simulate  
@@ -1908,13 +1908,13 @@
    (c) Main facilities  
    (d) Primitive man
 
-2. **The phrase “To embrace a habit” means–** *[CAAB Assistant Programmer 03-12-26]*  
+2. **The phrase “To embrace a habit” means–** *[CAAB Assistant programmer 04-12-26]*  
    ক) to reject it  
    খ) to eliminate it  
    গ) to eagerly engage in it  
    ঘ) be curious about it
 
-3. **Which is the correct meaning of the idiom “Out and out”?** *[CAAB Assistant Programmer 03-12-26]*  
+3. **Which is the correct meaning of the idiom “Out and out”?** *[CAAB Assistant programmer 04-12-26]*  
    ক) not at all  
    খ) Whole heartedly  
    গ) thoroughly  
@@ -2105,19 +2105,19 @@
    (গ) G.B. Shaw  
    (ঘ) Joseph Conrad
 
-4. **What is an epic?** *[CAAB Assistant Programmer 03-12-26]*  
+4. **What is an epic?** *[CAAB Assistant programmer 04-12-26]*  
    ক) A heroic depiction  
    খ) A historical fiction  
    গ) A long narrative poem  
    ঘ) A collection of poems
 
-5. **“The Merchant of Venice” is written by–** *[CAAB Assistant Programmer 03-12-26]*  
+5. **“The Merchant of Venice” is written by–** *[CAAB Assistant programmer 04-12-26]*  
    ক) Milton  
    খ) John Webster  
    গ) John Kyd  
    ঘ) Shakespeare
 
-6. **“Uneasy lies the head–”** *[CAAB Assistant Programmer 03-12-26]*  
+6. **“Uneasy lies the head–”** *[CAAB Assistant programmer 04-12-26]*  
    ক) when wears a crown  
    খ) which wears a crown  
    গ) that wears a crown  
@@ -2237,13 +2237,13 @@
    (c) Counterfiet  
    (d) Counterfeit
 
-2. **Which of the following is correctly spelt?** *[CAAB Assistant Programmer 03-12-26]*  
+2. **Which of the following is correctly spelt?** *[CAAB Assistant programmer 04-12-26]*  
    ক) maintinance  
    খ) maintenance  
    গ) maintainnence  
    ঘ) maintaince
 
-3. **What is the correct spelling?** *[CAAB Assistant Programmer 03-12-26]*  
+3. **What is the correct spelling?** *[CAAB Assistant programmer 04-12-26]*  
    ক) Masclaneous  
    খ) Misscellaneous  
    গ) Miscellaneous  

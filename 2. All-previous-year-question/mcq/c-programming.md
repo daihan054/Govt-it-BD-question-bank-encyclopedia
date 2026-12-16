@@ -1,12 +1,12 @@
 <!-- TOC START -->
-**Table of Contents** — 10 subtopics · 162 questions
+**Table of Contents** — 10 subtopics · 163 questions
 
 - [Output Tracing (47)](#output-tracing-47)
 - [Control Statements & Loops (29)](#control-statements--loops-29)
 - [Data Types & Variables (20)](#data-types--variables-20)
 - [Arrays & Functions (18)](#arrays--functions-18)
 - [Operators & Expressions (17)](#operators--expressions-17)
-- [Pointers & Memory Allocation (11)](#pointers--memory-allocation-11)
+- [Pointers & Memory Allocation (12)](#pointers--memory-allocation-12)
 - [Programming Concepts (7)](#programming-concepts-7)
   - [Programming & OOP Concepts (6)](#programming--oop-concepts-6)
 - [Recursion (7)](#recursion-7)
@@ -1194,7 +1194,7 @@ int main ()\{
    c. ||  
    d. |
 
-## Pointers & Memory Allocation (11)
+## Pointers & Memory Allocation (12)
 
 1. **Which C function releases dynamically allocated memory?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 776]*  
    (a) malloc()  
@@ -1287,6 +1287,12 @@ int main ()\{
    b. stdlib.h  
    c. string.h  
    d. dos.h
+
+12. **In C/C++, which expression increments the pointer rather than the value it points to?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. (*p)++  
+   B. *p++  
+   C. *p += 1  
+   D. ++*p
 
 ## Programming Concepts (7)
 

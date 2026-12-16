@@ -1,11 +1,11 @@
 <!-- TOC START -->
-**Table of Contents** — 6 subtopics · 103 questions
+**Table of Contents** — 6 subtopics · 106 questions
 
 - [Sorting Algorithms (27)](#sorting-algorithms-27)
-- [Graph Algorithms (23)](#graph-algorithms-23)
+- [Graph Algorithms (25)](#graph-algorithms-25)
 - [Searching Algorithms (22)](#searching-algorithms-22)
 - [Dynamic Programming & Greedy (14)](#dynamic-programming--greedy-14)
-- [Complexity & Analysis (9)](#complexity--analysis-9)
+- [Complexity & Analysis (10)](#complexity--analysis-10)
 - [Algorithm Design Paradigms (8)](#algorithm-design-paradigms-8)
   - [Algorithm Design Paradigms (5)](#algorithm-design-paradigms-5)
   - [Algorithm Fundamentals & Definition (3)](#algorithm-fundamentals--definition-3)
@@ -1074,7 +1074,7 @@
    </blockquote>
    </details>
 
-## Graph Algorithms (23)
+## Graph Algorithms (25)
 
 1. **Which algorithm explores a graph level by level?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) DFS  
@@ -1959,6 +1959,103 @@
    | Bellman-Ford | Single-source shortest path, any weights | Yes, and detects negative cycles | O(V · E) |
    | Floyd-Warshall | **All-pairs** shortest paths | Yes (no negative cycles) | O(V³) |
    | Prim / Kruskal | Minimum Spanning Tree (not shortest path) | — | O(E log V) |
+
+   </blockquote>
+   </details>
+
+24. **Which is an MST (Minimum Spanning Tree) algorithm?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Bellman-Ford algorithm  
+   B. Kruskal's algorithm  
+   C. Floyd-Warshall algorithm  
+   D. Dijkstra's algorithm
+
+   answer: B — Kruskal's algorithm  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: B) Kruskal's algorithm.** Kruskal's algorithm builds a Minimum Spanning Tree (MST); the other three options are shortest-path algorithms.
+
+   A **spanning tree** of a connected, undirected graph is a subset of edges that connects all V vertices with no cycle, so it always has exactly **V − 1 edges**. A **minimum spanning tree** is the spanning tree whose total edge weight is the smallest. Real-life use: laying cable to connect all towns with the least total wire.
+
+   **Kruskal's algorithm** is a greedy method (it picks the best-looking choice at each step):
+   - Sort all edges by weight, smallest first.
+   - Take the next smallest edge. If it does not form a cycle with edges already picked, keep it; otherwise skip it.
+   - Stop when you have V − 1 edges.
+
+   To check "does this edge form a cycle?" quickly, Kruskal uses the **Disjoint Set (Union-Find)** data structure. Its time is **O(E log E)**, which equals O(E log V), because sorting edges is the slow part. **Prim's algorithm** is the other famous MST algorithm: it grows one tree from a start vertex, always adding the cheapest edge that leaves the tree (O(E log V) with a binary heap). Kruskal suits sparse graphs; Prim suits dense graphs.
+
+   Why the other options are wrong:
+   - **A) Bellman-Ford algorithm** – single-source shortest path. Works with negative edge weights and can detect a negative cycle. Time O(V·E). Uses dynamic programming.
+   - **C) Floyd-Warshall algorithm** – all-pairs shortest path (shortest distance between every pair of vertices). Time O(V³). Dynamic programming.
+   - **D) Dijkstra's algorithm** – single-source shortest path for graphs with non-negative weights. Greedy. Time O((V + E) log V) with a binary heap.
+
+   **Remember for the exam**
+
+   | Algorithm | Problem solved | Technique | Time complexity |
+   |---|---|---|---|
+   | Kruskal | MST | Greedy + Union-Find | O(E log E) = O(E log V) |
+   | Prim | MST | Greedy + priority queue | O(E log V) binary heap; O(E + V log V) Fibonacci heap; O(V²) with matrix |
+   | Borůvka | MST | Greedy | O(E log V) |
+   | Dijkstra | Single-source shortest path (no negative edges) | Greedy | O((V + E) log V) |
+   | Bellman-Ford | Single-source shortest path (negative edges allowed) | Dynamic programming | O(V·E) |
+   | Floyd-Warshall | All-pairs shortest path | Dynamic programming | O(V³) |
+
+   - An MST has V − 1 edges; a complete graph Kn has n^(n−2) spanning trees (Cayley's formula).
+   - If all edge weights are distinct, the MST is unique.
+   - MST is defined for undirected, connected, weighted graphs. A disconnected graph gives a minimum spanning forest.
+   - Trap: Dijkstra and Prim look alike (both use a priority queue), but Dijkstra minimizes distance from the source, while Prim minimizes the single edge joining the tree.
+   - Kruskal can work on a disconnected graph (gives a forest); Prim needs a connected graph.
+
+   </blockquote>
+   </details>
+
+25. **In DFS on a directed graph, what indicates a cycle?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. A forward edge  
+   B. A tree edge  
+   C. A cross edge  
+   D. A back edge
+
+   answer: D — A back edge  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: D) A back edge.** A back edge goes from a vertex to one of its own ancestors in the DFS tree, which closes a loop; a directed graph has a cycle if and only if DFS finds at least one back edge.
+
+   **Depth-First Search (DFS)** explores a graph by going as deep as possible along one path, then backtracking. While it runs, each vertex has a colour (or state):
+   - **White** – not visited yet.
+   - **Gray** – visited, but DFS is still exploring its descendants (it is "on the current path", on the recursion stack).
+   - **Black** – finished; all its descendants are done.
+
+   Every edge (u, v) that DFS examines falls into one of four classes:
+
+   | Edge type | When it happens (while at u) | Meaning |
+   |---|---|---|
+   | Tree edge | v is white | DFS discovers v through this edge; it is part of the DFS tree |
+   | Back edge | v is gray | v is an ancestor of u (still on the path) → cycle |
+   | Forward edge | v is black and v is a descendant of u (discovered after u) | A shortcut to a descendant already finished |
+   | Cross edge | v is black and not a descendant of u | Goes to another branch or another tree |
+
+   Why does a back edge mean a cycle? If v is an ancestor of u, there is already a path v → ... → u along tree edges. Adding the edge u → v closes it into a loop. A self-loop (u → u) also counts as a back edge.
+
+   Why the other options are wrong:
+   - **A) A forward edge** – points to a descendant that is already finished. Both ends lie on the same downward path, so it never closes a loop.
+   - **B) A tree edge** – just the normal edge DFS uses to discover a new vertex. Tree edges alone form a tree (no cycle).
+   - **C) A cross edge** – points to a finished vertex in a different branch; it cannot reach back to an ancestor, so no cycle.
+
+   **Remember for the exam**
+   - Directed graph is acyclic (a DAG) ⇔ DFS finds no back edge. Only a DAG can be topologically sorted.
+   - In an **undirected** graph DFS produces only tree edges and back edges (no forward or cross edges). A back edge to any visited vertex other than the parent means a cycle.
+   - BFS on an undirected graph gives only tree and cross edges.
+   - DFS time complexity: O(V + E) with an adjacency list, O(V²) with an adjacency matrix. Same for BFS.
+   - DFS uses a **stack** (or recursion); BFS uses a **queue**.
+   - DFS applications: cycle detection, topological sort, strongly connected components (Kosaraju, Tarjan), finding bridges and articulation points, maze solving.
+   - BFS application: shortest path in an unweighted graph.
+   - Parenthesis theorem: discovery/finish times of any two vertices are either fully nested or fully separate.
+   - Timestamp test for (u, v): back edge if d[v] ≤ d[u] < f[u] ≤ f[v]; forward edge if d[u] < d[v] < f[v] < f[u]; cross edge if d[v] < f[v] < d[u] < f[u].
 
    </blockquote>
    </details>
@@ -3255,7 +3352,7 @@
    </blockquote>
    </details>
 
-## Complexity & Analysis (9)
+## Complexity & Analysis (10)
 
 1. **Which sorting algorithm has an average time complexity of O(nlog n)?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 776]*  
    (a) Bubble sort  
@@ -3667,6 +3764,57 @@
    | outer `i++`, inner `j*=2` up to n | $O(n \log n)$ |
    | outer `i*=2`, inner `j` up to `i` | $O(n)$ (1+2+4+…+n ≈ 2n) |
    | `for (i=1; i*i<=n; i++)` | $O(\sqrt{n})$ |
+
+   </blockquote>
+   </details>
+
+10. **A quadratic (O(n²)) algorithm processes 1,000 elements in 30 seconds. How many elements can it process in 2 minutes?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. 2,000  
+   B. 4,000  
+   C. 16,000  
+   D. 1,414
+
+   answer: A — 2,000  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: A) 2,000.** For an O(n²) algorithm, time grows with the square of n; 2 minutes is 4 times 30 seconds, and 4 times the time lets n grow by only √4 = 2 times, so 1,000 × 2 = 2,000 elements.
+
+   **Big-O** describes how running time grows as the input size n grows, ignoring constant factors. For a **quadratic** algorithm, T(n) = c × n², where c is a constant that depends on the machine. Typical quadratic algorithms: bubble sort, selection sort, insertion sort (worst case), and two nested loops over the same data. Doubling n makes the work 2² = 4 times bigger.
+
+   **Step-by-step working:**
+   - Convert units: 2 minutes = 120 seconds.
+   - Find c from the given data: 30 = c × 1000², so c = 30 / 1,000,000 = 3 × 10⁻⁵ seconds.
+   - Set up the new time: 120 = c × m² = (30 / 1000²) × m².
+   - Solve: m² = 120 × 1000² / 30 = 4 × 1000², so m = 2 × 1000 = **2,000**.
+
+   **Shortcut (ratio method):** new n / old n = (new time / old time)^(1/k) for O(n^k). Here (120 / 30)^(1/2) = √4 = 2, so n doubles to 2,000. Check: (2000/1000)² × 30 s = 4 × 30 = 120 s = 2 minutes. ✓
+
+   Why the other options are wrong:
+   - **B) 4,000** – this assumes linear growth O(n): 4 times the time, 4 times the data. For O(n²), 4,000 elements would take 16 × 30 s = 8 minutes.
+   - **C) 16,000** – this squares the time ratio instead of taking its square root (4² = 16). 16,000 elements would take 256 × 30 s ≈ 2 hours.
+   - **D) 1,414** – this is 1,000 × √2, the answer if the time had only **doubled** (to 60 seconds). It misreads 2 minutes as 2 times the time.
+
+   **Remember for the exam**
+
+   General rule: if the time limit is multiplied by k, the input you can handle is multiplied by:
+
+   | Complexity | New n when time × 4 | Time when n × 2 |
+   |---|---|---|
+   | O(1) | Any n | Same |
+   | O(log n) | n⁴ | Slightly more (+1 step) |
+   | O(n) | 4n | 2 × |
+   | O(n log n) | a bit less than 4n | a bit more than 2 × |
+   | O(n²) | 2n | 4 × |
+   | O(n³) | ∛4 × n ≈ 1.59n | 8 × |
+   | O(2ⁿ) | n + 2 | squares the time (2ⁿ → 2²ⁿ) |
+
+   - Growth order (slow to fast): 1 < log n < √n < n < n log n < n² < n³ < 2ⁿ < n! < nⁿ.
+   - Related exam question: an O(n²) algorithm takes 1 second for n = 100; for n = 1,000 it takes (10)² = 100 seconds.
+   - O(n log n) is the best possible worst case for comparison-based sorting (merge sort, heap sort).
+   - Big-O = upper bound, Big-Ω = lower bound, Big-Θ = tight bound.
 
    </blockquote>
    </details>

@@ -1,20 +1,20 @@
 <!-- TOC START -->
-**Table of Contents** — 8 subtopics · 150 questions
+**Table of Contents** — 8 subtopics · 154 questions
 
-- [Stack & Queue (48)](#stack--queue-48)
-- [Tree & Binary Search Tree (38)](#tree--binary-search-tree-38)
-- [Data Structure Basics (26)](#data-structure-basics-26)
+- [Stack & Queue (49)](#stack--queue-49)
+- [Tree & Binary Search Tree (39)](#tree--binary-search-tree-39)
+- [Data Structure Basics (27)](#data-structure-basics-27)
 - [Linked List (13)](#linked-list-13)
 - [Data Structures & Algorithms (8)](#data-structures--algorithms-8)
 - [Graphs & Graph Theory (8)](#graphs--graph-theory-8)
-- [Priority Queue & Heap (5)](#priority-queue--heap-5)
+- [Priority Queue & Heap (6)](#priority-queue--heap-6)
 - [Hashing & Hash Tables (4)](#hashing--hash-tables-4)
 
 <!-- TOC END -->
 
 ---
 
-## Stack & Queue (48)
+## Stack & Queue (49)
 
 1. **What data structure would you mostly likely see in non recursive implementation of a recursive algorithm?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 775]*  
    (a) Stack  
@@ -1889,7 +1889,65 @@
    </blockquote>
    </details>
 
-## Tree & Binary Search Tree (38)
+49. **Evaluate the postfix expression: 2 3 4 * + 5 -** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. 14  
+   B. 15  
+   C. -9  
+   D. 9
+
+   answer: D — 9  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: D) 9.** Using a stack: 3 × 4 = 12, then 2 + 12 = 14, then 14 − 5 = 9. In normal (infix) form the expression is (2 + 3 × 4) − 5 = 9.
+
+   **Postfix notation** (also called **Reverse Polish Notation, RPN**) writes the operator *after* its two operands: `a b +` means `a + b`. It needs no brackets and no precedence rules, which is why compilers and calculators (old HP calculators, the JVM's operand stack) like it. It is evaluated with a **stack** (a Last-In-First-Out pile, like a stack of plates).
+
+   **Algorithm:** read the tokens from left to right.
+   - If the token is a number, **push** it.
+   - If it is an operator, **pop** two values: the first pop is the **right** operand (B), the second pop is the **left** operand (A). Compute A op B and push the result.
+   - At the end, the single value left on the stack is the answer.
+
+   **Step-by-step trace for `2 3 4 * + 5 -`:**
+
+   | Token | Action | Stack (bottom → top) |
+   |---|---|---|
+   | 2 | Push | 2 |
+   | 3 | Push | 2, 3 |
+   | 4 | Push | 2, 3, 4 |
+   | * | Pop 4 (B), pop 3 (A), 3 × 4 = 12, push | 2, 12 |
+   | + | Pop 12 (B), pop 2 (A), 2 + 12 = 14, push | 14 |
+   | 5 | Push | 14, 5 |
+   | - | Pop 5 (B), pop 14 (A), 14 − 5 = 9, push | 9 |
+
+   Final answer: **9**.
+
+   Why the other options are wrong:
+   - **A) 14** – the value after the `+` step; it forgets the last `5 -`.
+   - **B) 15** – comes from wrong grouping such as (2 + 3) × 4 − 5 = 15, i.e. treating the expression as if `+` came before `*`.
+   - **C) -9** – comes from popping the operands in the wrong order at the last step (5 − 14 = −9). The first value popped is the right-hand operand.
+
+   **Remember for the exam**
+
+   | Notation | Operator position | Example of (2 + 3) × 4 | Also called |
+   |---|---|---|---|
+   | Infix | Between operands | (2 + 3) * 4 | Normal |
+   | Prefix | Before operands | * + 2 3 4 | Polish notation (Jan Łukasiewicz) |
+   | Postfix | After operands | 2 3 + 4 * | Reverse Polish notation |
+
+   - Postfix evaluation uses an **operand stack**; infix-to-postfix conversion uses an **operator stack** (Shunting-yard algorithm, Dijkstra).
+   - Prefix is evaluated by scanning **right to left**.
+   - For non-commutative operators (−, /, ^), order matters: second popped op first popped.
+   - Time complexity of evaluating postfix: O(n) for n tokens.
+   - Example practice: `5 6 2 + * 12 4 / -` = 5 × 8 − 3 = 37.
+   - Other stack applications: function calls (call stack), undo, bracket matching, DFS, backtracking.
+
+   </blockquote>
+   </details>
+
+## Tree & Binary Search Tree (39)
 
 1. **Keys 8, 3, 10, 1, 6, 14 are inserted in this order into an initially empty BST. The preorder traversal is:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 770]*  
    (a) 1, 3, 6, 8, 10, 14  
@@ -3464,7 +3522,67 @@
    </blockquote>
    </details>
 
-## Data Structure Basics (26)
+39. **The numbers 3, 6, 5, 4, 7, 2, 1 are inserted in this order into an empty BST. Which node has the greatest depth?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. 1  
+   B. 5  
+   C. 4  
+   D. 7
+
+   answer: C — 4  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: C) 4.** Inserting 3, 6, 5, 4, 7, 2, 1 builds a tree where node 4 sits on the path 3 → 6 → 5 → 4, at depth 3, deeper than any other node.
+
+   A **Binary Search Tree (BST)** is a binary tree with one ordering rule at every node: all values in the left subtree are **smaller**, and all values in the right subtree are **larger**. To insert a value, start at the root, go left if the value is smaller, right if it is larger, and place it in the first empty spot. The **depth** of a node is the number of edges from the root to that node (root has depth 0). The **height** of the tree is the largest depth.
+
+   **Step-by-step insertion:**
+
+   | Insert | Path taken | Placed as |
+   |---|---|---|
+   | 3 | – | Root (depth 0) |
+   | 6 | 6 > 3 → right | Right child of 3 (depth 1) |
+   | 5 | 5 > 3 → right; 5 < 6 → left | Left child of 6 (depth 2) |
+   | 4 | 4 > 3 → right; 4 < 6 → left; 4 < 5 → left | Left child of 5 (depth 3) |
+   | 7 | 7 > 3 → right; 7 > 6 → right | Right child of 6 (depth 2) |
+   | 2 | 2 < 3 → left | Left child of 3 (depth 1) |
+   | 1 | 1 < 3 → left; 1 < 2 → left | Left child of 2 (depth 2) |
+
+   ```
+             3            depth 0
+           /   \
+          2     6         depth 1
+         /     / \
+        1     5   7       depth 2
+             /
+            4             depth 3
+   ```
+
+   So the deepest node is **4** (depth 3), and the height of the tree is 3.
+
+   Why the other options are wrong:
+   - **A) 1** – it is the smallest value, but it hangs on the short left side: 3 → 2 → 1, depth 2.
+   - **B) 5** – depth 2 (3 → 6 → 5); 4 sits below it.
+   - **D) 7** – the largest value, depth 2 (3 → 6 → 7).
+
+   Trap: the deepest node is not always the smallest or the largest value; it depends on the insertion order.
+
+   **Remember for the exam**
+   - **Inorder traversal** of any BST gives the values in sorted order: here 1 2 3 4 5 6 7.
+   - Preorder of this tree: 3 2 1 6 5 4 7. Postorder: 1 2 4 5 7 6 3. Level order: 3 2 6 1 5 7 4.
+   - Search, insert, delete: O(h) where h = height. Balanced tree: O(log n). Worst case (sorted input like 1, 2, 3, 4...) gives a skewed tree: O(n).
+   - Minimum value = leftmost node; maximum = rightmost node.
+   - Deleting a node with two children: replace it with its **inorder successor** (smallest in right subtree) or **inorder predecessor** (largest in left subtree).
+   - Number of distinct BSTs with n keys = Catalan number C(n) = (2n)! / ((n+1)! n!). For n = 3, it is 5.
+   - Self-balancing BSTs: AVL tree (balance factor −1, 0, +1), Red-Black tree.
+   - Some books count depth/level starting at 1 for the root; then node 4 is at level 4, but it is still the deepest.
+
+   </blockquote>
+   </details>
+
+## Data Structure Basics (27)
 
 1. **Which of the following is a non linear data structure?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 26 (ET: BIBM)]*  
    (a) Array  
@@ -4407,6 +4525,58 @@
 
    - A linked list overflows only when the system runs out of free memory (`malloc` returns `NULL`).
    - In a simple linear queue, "full" can be reported even when front slots are free; a **circular queue** fixes this waste.
+
+   </blockquote>
+   </details>
+
+27. **The memory address of the first element of an array is called?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Offset address  
+   B. Base address  
+   C. Index pointer  
+   D. Virtual address
+
+   answer: B — Base address  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: B) Base address.** The memory address of the first element of an array is called its base address; the address of every other element is calculated from it.
+
+   An **array** stores elements of the same type in **contiguous** (side-by-side) memory locations. Because the elements sit next to each other and each takes the same number of bytes, the computer only needs to remember one address, the start, to find any element. Think of a row of houses with equal-width plots: if you know where house number 0 starts and how wide each plot is, you can find house number 7 without walking past all the others.
+
+   **Address formula (1-D array):**
+
+   `Address of A[i] = B + W × (i − LB)`
+
+   where B = base address, W = size of one element in bytes, i = index you want, LB = lower bound (first index; 0 in C, C++, Java, Python).
+
+   Example: `int A[10]` in C, base address 1000, `int` = 4 bytes. Address of `A[5]` = 1000 + 4 × (5 − 0) = **1020**.
+
+   Example with a non-zero lower bound: an array `A[1300...1900]`, B = 1020, W = 2. Address of `A[1700]` = 1020 + 2 × (1700 − 1300) = 1020 + 800 = **1820**.
+
+   In C, the array name itself gives the base address: `A`, `&A[0]` and `&A` all print the same address (though `&A` has a different type). This is also why `A[i]` equals `*(A + i)`, and why C arrays start at index 0: index 0 means "offset 0 from the base".
+
+   Why the other options are wrong:
+   - **A) Offset address** – the distance (in bytes) from a base or segment start, e.g. W × i in the formula above, or the offset part of an 8086 segment:offset address. It is not the address of the first element.
+   - **C) Index pointer** – not a standard term for this. An *index* is the position number of an element; in 8086, SI/DI are "index registers".
+   - **D) Virtual address** – an address generated by the CPU in a virtual-memory system (logical address), which the MMU translates to a physical address. Any variable has one; it is not specific to an array's first element.
+
+   **Remember for the exam**
+
+   2-D array `A[R][C]` with base B, element size W, lower bounds 0:
+
+   | Storage order | Address of A[i][j] | Used by |
+   |---|---|---|
+   | Row-major | B + W × (i × C + j) | C, C++, Java, Python (NumPy default) |
+   | Column-major | B + W × (j × R + i) | Fortran, MATLAB, R |
+
+   - With lower bounds Lr and Lc: row-major = B + W × [(i − Lr) × C + (j − Lc)], where C = number of columns.
+   - Number of elements in `A[LB...UB]` = UB − LB + 1.
+   - Accessing any array element by index takes O(1) time (random access) because of this formula.
+   - Insertion or deletion in the middle of an array costs O(n) because elements must shift.
+   - Array name in C cannot be reassigned (`A = B;` is an error) because it is not a modifiable pointer variable.
+   - `sizeof(A) / sizeof(A[0])` gives the number of elements of a C array (only where the array is declared, not inside a function that received it as a pointer).
 
    </blockquote>
    </details>
@@ -5552,7 +5722,7 @@
    </blockquote>
    </details>
 
-## Priority Queue & Heap (5)
+## Priority Queue & Heap (6)
 
 1. **Which data structure is most suitable for implementing a priority queue efficiently?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 777]*  
    (a) Heap  
@@ -5736,6 +5906,65 @@
 
    - Leaves of an n-element heap (0-based array) are at indices ⌊n/2⌋ to n − 1.
    - Heap sort: O(n log n) in all cases, in-place, not stable.
+
+   </blockquote>
+   </details>
+
+6. **Heap data structure is primarily used to implement which abstract data type?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Stack  
+   B. Priority Queue  
+   C. Hash Table  
+   D. Circular Queue
+
+   answer: B — Priority Queue  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: B) Priority Queue.** A heap always keeps the highest-priority element (largest in a max-heap, smallest in a min-heap) at the root, so it can insert and remove-the-top in O(log n) time, which is exactly what a priority queue needs.
+
+   An **abstract data type (ADT)** describes *what* operations a structure offers, not *how* they are built. A **priority queue** is an ADT where each element has a priority, and removal always takes the element with the highest priority, not the oldest one. Example: a hospital emergency room treats the most serious patient first, not the one who came first.
+
+   A **binary heap** is a **complete binary tree** (every level full except possibly the last, which is filled from the left) that obeys the **heap property**:
+   - **Max-heap**: every parent ≥ its children, so the maximum is at the root.
+   - **Min-heap**: every parent ≤ its children, so the minimum is at the root.
+
+   Because it is complete, a heap is stored in a plain array with no pointers. For index i (0-based): left child = 2i + 1, right child = 2i + 2, parent = ⌊(i − 1)/2⌋.
+
+   ![Binary heap shown as a tree and as an array, with index labels and the 2i+1, 2i+2, (i-1)/2 formulas](images/data-structure-binary-heap-array-representation.webp)
+   *A heap is a complete tree, so it fits in an array where child and parent positions are found by simple formulas.*
+   *Image: GeeksforGeeks*
+
+   Why the other options are wrong:
+   - **A) Stack** – LIFO (last in, first out); implemented simply with an array or linked list.
+   - **C) Hash Table** – stores key-value pairs using a hash function for O(1) average lookup; it is built on an array of buckets, not a heap.
+   - **D) Circular Queue** – FIFO queue where the last position wraps around to the first; implemented with an array and front/rear indices.
+
+   **Remember for the exam**
+
+   | Operation on a binary heap | Time |
+   |---|---|
+   | Find max/min (peek) | O(1) |
+   | Insert (add at end, sift up) | O(log n) |
+   | Extract max/min (move last to root, sift down) | O(log n) |
+   | Increase/decrease key | O(log n) |
+   | Build heap from n items (bottom-up heapify) | O(n) |
+   | Search for an arbitrary value | O(n) |
+
+   | Priority queue built with | Insert | Remove top |
+   |---|---|---|
+   | Unsorted array | O(1) | O(n) |
+   | Sorted array | O(n) | O(1) |
+   | Binary heap | O(log n) | O(log n) |
+
+   - Height of a heap with n nodes = ⌊log₂ n⌋.
+   - Heap sort: build a max-heap, then repeatedly extract the max; O(n log n) in all cases, in-place, not stable.
+   - Uses of heaps/priority queues: Dijkstra's and Prim's algorithms, Huffman coding, CPU scheduling, finding the k largest/smallest items, median of a stream, event simulation.
+   - In a max-heap, the smallest element is always in a leaf; leaves are at indices ⌊n/2⌋ to n − 1 (0-based).
+   - Java: `PriorityQueue` (min-heap by default); C++: `std::priority_queue` (max-heap by default); Python: `heapq` (min-heap).
+   - Fibonacci heap: decrease-key in O(1) amortized, used to speed up Dijkstra to O(E + V log V).
+   - Do not confuse heap data structure with "heap memory" (dynamic memory area used by `malloc`/`new`).
 
    </blockquote>
    </details>

@@ -1,10 +1,10 @@
 <!-- TOC START -->
-**Table of Contents** — 4 subtopics · 31 questions
+**Table of Contents** — 4 subtopics · 32 questions
 
 - [Python (15)](#python-15)
 - [Mobile & Android Development (8)](#mobile--android-development-8)
 - [Visual Basic & .NET (7)](#visual-basic--net-7)
-- [Language Classification & Translators (1)](#language-classification--translators-1)
+- [Language Classification & Translators (2)](#language-classification--translators-2)
 
 <!-- TOC END -->
 
@@ -1290,7 +1290,7 @@
    </blockquote>
    </details>
 
-## Language Classification & Translators (1)
+## Language Classification & Translators (2)
 
 1. **What is the full form of IDE in programming?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 821]*  
    (a) Integrated Development Environment  
@@ -1333,6 +1333,56 @@
    - Visual Studio Code is a code *editor* that acts like a light IDE through extensions.
    - Online IDEs (for example, the GeeksforGeeks IDE, Replit) run in a web browser.
    - Other expansions often asked: **SDK** = Software Development Kit, **API** = Application Programming Interface, **JDK** = Java Development Kit.
+
+   </blockquote>
+   </details>
+
+2. **When is the data type checked in a dynamically typed language?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Compile time  
+   B. Load time  
+   C. Run time  
+   D. Link time
+
+   answer: C — Run time  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: C) Run time.** In a dynamically typed language the type belongs to the value, not to the variable, so types are checked while the program is running.
+
+   A **data type** tells the computer what kind of value something is (integer, string, list) and which operations are allowed on it. **Type checking** is the step that catches mistakes like adding a number to a list. The question is *when* this check happens:
+   - **Statically typed** languages (C, C++, Java, C#, Go, Rust, Kotlin): each variable has a fixed type known before running. The **compiler** checks types at **compile time**, so many errors are found before the program ever runs.
+   - **Dynamically typed** languages (Python, JavaScript, Ruby, PHP, Perl, Lisp): a variable is just a name that can hold any value, and the type is checked only when the line actually **runs**.
+
+   ```python
+   x = 10          # x holds an int
+   x = "hello"     # now x holds a str – allowed
+   print(x + 5)    # TypeError raised only when this line runs
+   ```
+
+   The same idea in Java fails at compile time: `int x = 10; x = "hello";` will not compile. Analogy: static typing is like a teacher checking your exam form before the exam starts; dynamic typing is like discovering a mistake only when that question is being marked.
+
+   Why the other options are wrong:
+   - **A) Compile time** – this is when *static* typing checks types (C, Java). Many dynamic languages have no separate compile step for type checking at all.
+   - **B) Load time** – when the loader places a program into memory. It handles relocation and loading, not type checking of variables.
+   - **D) Link time** – when the linker joins object files and libraries and resolves function/variable addresses. Not type checking.
+
+   **Remember for the exam**
+
+   | | Static typing | Dynamic typing |
+   |---|---|---|
+   | Type check | Compile time | Run time |
+   | Variable type | Fixed, declared or inferred | Can change; type is on the value |
+   | Errors found | Early, before running | Late, when the line executes |
+   | Speed | Usually faster (compiler can optimize) | Usually slower (checks at run time) |
+   | Examples | C, C++, Java, C#, Go, Rust, Swift, Kotlin, TypeScript | Python, JavaScript, Ruby, PHP, Perl, Lisp |
+
+   - **Static vs dynamic** (when checked) is a different axis from **strong vs weak** (how strictly types are enforced). Python is dynamic + strong (`"3" + 5` is an error); JavaScript is dynamic + weak (`"3" + 5` gives `"35"`); C is static + weakish (implicit casts); Java is static + strong.
+   - **Type inference**: the compiler works out the type for you, but it is still static (C++ `auto`, Java `var`, Kotlin `val`).
+   - **Duck typing** ("if it walks like a duck...") is common in dynamic languages: an object is accepted if it has the needed methods.
+   - TypeScript adds static types on top of JavaScript; Python type hints are checked by external tools like mypy, not by the interpreter.
+   - Dynamic binding / late binding (choosing which method runs at run time) is related but separate from dynamic typing.
 
    </blockquote>
    </details>

@@ -1,10 +1,10 @@
 <!-- TOC START -->
-**Table of Contents** — 4 subtopics · 31 questions
+**Table of Contents** — 4 subtopics · 32 questions
 
 - [Python (15)](#python-15)
 - [Mobile & Android Development (8)](#mobile--android-development-8)
 - [Visual Basic & .NET (7)](#visual-basic--net-7)
-- [Language Classification & Translators (1)](#language-classification--translators-1)
+- [Language Classification & Translators (2)](#language-classification--translators-2)
 
 <!-- TOC END -->
 
@@ -207,10 +207,16 @@
    c. Return type  
    d. None
 
-## Language Classification & Translators (1)
+## Language Classification & Translators (2)
 
 1. **What is the full form of IDE in programming?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 821]*  
    (a) Integrated Development Environment  
    (b) Internet Development Environment  
    (c) Internal Design Engine  
    (d) Integrated Data Execution
+
+2. **When is the data type checked in a dynamically typed language?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Compile time  
+   B. Load time  
+   C. Run time  
+   D. Link time

@@ -1,20 +1,20 @@
 <!-- TOC START -->
-**Table of Contents** — 8 subtopics · 150 questions
+**Table of Contents** — 8 subtopics · 154 questions
 
-- [Stack & Queue (48)](#stack--queue-48)
-- [Tree & Binary Search Tree (38)](#tree--binary-search-tree-38)
-- [Data Structure Basics (26)](#data-structure-basics-26)
+- [Stack & Queue (49)](#stack--queue-49)
+- [Tree & Binary Search Tree (39)](#tree--binary-search-tree-39)
+- [Data Structure Basics (27)](#data-structure-basics-27)
 - [Linked List (13)](#linked-list-13)
 - [Data Structures & Algorithms (8)](#data-structures--algorithms-8)
 - [Graphs & Graph Theory (8)](#graphs--graph-theory-8)
-- [Priority Queue & Heap (5)](#priority-queue--heap-5)
+- [Priority Queue & Heap (6)](#priority-queue--heap-6)
 - [Hashing & Hash Tables (4)](#hashing--hash-tables-4)
 
 <!-- TOC END -->
 
 ---
 
-## Stack & Queue (48)
+## Stack & Queue (49)
 
 1. **What data structure would you mostly likely see in non recursive implementation of a recursive algorithm?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 775]*  
    (a) Stack  
@@ -303,7 +303,13 @@
    (c) Queue  
    (d) Graph
 
-## Tree & Binary Search Tree (38)
+49. **Evaluate the postfix expression: 2 3 4 * + 5 -** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. 14  
+   B. 15  
+   C. -9  
+   D. 9
+
+## Tree & Binary Search Tree (39)
 
 1. **Keys 8, 3, 10, 1, 6, 14 are inserted in this order into an initially empty BST. The preorder traversal is:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 770]*  
    (a) 1, 3, 6, 8, 10, 14  
@@ -525,7 +531,13 @@
    (c) i + 1  
    (d) i - 1
 
-## Data Structure Basics (26)
+39. **The numbers 3, 6, 5, 4, 7, 2, 1 are inserted in this order into an empty BST. Which node has the greatest depth?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. 1  
+   B. 5  
+   C. 4  
+   D. 7
+
+## Data Structure Basics (27)
 
 1. **Which of the following is a non linear data structure?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 26 (ET: BIBM)]*  
    (a) Array  
@@ -682,6 +694,12 @@
    B) overflow  
    C) houseful  
    D) saturated
+
+27. **The memory address of the first element of an array is called?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Offset address  
+   B. Base address  
+   C. Index pointer  
+   D. Virtual address
 
 ## Linked List (13)
 
@@ -851,7 +869,7 @@
    (c) 3  
    (d) 4
 
-## Priority Queue & Heap (5)
+## Priority Queue & Heap (6)
 
 1. **Which data structure is most suitable for implementing a priority queue efficiently?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 777]*  
    (a) Heap  
@@ -882,6 +900,12 @@
    (b) It is a type of binary search tree  
    (c) Accessing an arbitrary element is an O(n) operation  
    (d) The largest element is always at the root
+
+6. **Heap data structure is primarily used to implement which abstract data type?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Stack  
+   B. Priority Queue  
+   C. Hash Table  
+   D. Circular Queue
 
 ## Hashing & Hash Tables (4)
 
