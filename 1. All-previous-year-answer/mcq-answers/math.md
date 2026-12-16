@@ -6043,26 +6043,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C. 2.** The two lines have the same x and y coefficients, so they are parallel. Distance = |c₁ − c₂| / √(a² + b²) = |−17 − (−37)| / √(8² + 6²) = 20/10 = 2.
+   **সঠিক উত্তর: C. ২।** দুটি রেখাতেই x ও y-এর সহগ একই, তাই রেখা দুটি সমান্তরাল। দূরত্ব = |c₁ − c₂| / √(a² + b²) = |−17 − (−37)| / √(8² + 6²) = 20/10 = 2।
 
-   Two lines ax + by + c₁ = 0 and ax + by + c₂ = 0 are *parallel* (they never meet), because they have the same slope. The shortest (perpendicular) distance between them is **|c₁ − c₂| / √(a² + b²)**. The x and y coefficients must match in both lines before you use this formula.
+   ax + by + c₁ = 0 এবং ax + by + c₂ = 0 — এমন দুটি রেখার ঢাল একই, তাই এরা *সমান্তরাল*, কখনো পরস্পরকে ছেদ করে না। এদের মধ্যকার সবচেয়ে কম (লম্ব) দূরত্ব হলো **|c₁ − c₂| / √(a² + b²)**। তবে সূত্রটি প্রয়োগের আগে দেখে নিতে হবে, দুই রেখাতেই x ও y-এর সহগ হুবহু এক কি না।
 
-   Step 1: Write both in the form ax + by + c = 0: 8x + 6y − 17 = 0 and 8x + 6y − 37 = 0.
-   Step 2: a = 8, b = 6, c₁ = −17, c₂ = −37.
-   Step 3: |c₁ − c₂| = |−17 + 37| = 20.
-   Step 4: √(64 + 36) = √100 = 10.
-   Step 5: Distance = 20 ÷ 10 = **2**.
+   ধাপ ১: দুটি রেখাকেই ax + by + c = 0 আকারে লিখি: 8x + 6y − 17 = 0 এবং 8x + 6y − 37 = 0।
+   ধাপ ২: এখানে a = 8, b = 6, c₁ = −17, c₂ = −37।
+   ধাপ ৩: |c₁ − c₂| = |−17 + 37| = 20।
+   ধাপ ৪: √(64 + 36) = √100 = 10।
+   ধাপ ৫: দূরত্ব = 20 ÷ 10 = **২**।
 
-   - A. −2 — a distance can never be negative.
-   - B. 1 — would need the numerator to be 10.
-   - D. 6 — not produced by the formula.
+   - A. −২ — দূরত্ব কখনো ঋণাত্মক হতে পারে না।
+   - B. ১ — এই উত্তর পেতে লবের মান ১০ হতে হতো।
+   - D. ৬ — সূত্র থেকে এই মান কোনোভাবেই আসে না।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Point (x₁, y₁) to line ax + by + c = 0: distance = |ax₁ + by₁ + c| / √(a² + b²).
-   - Parallel lines in slope form y = mx + c₁ and y = mx + c₂: distance = |c₁ − c₂| / √(1 + m²).
-   - If the coefficients differ by a factor (e.g. 4x + 3y and 8x + 6y), first scale one line so a and b match.
-   - Distance between points: √((x₂ − x₁)² + (y₂ − y₁)²).
+   - বিন্দু (x₁, y₁) থেকে ax + by + c = 0 রেখার দূরত্ব = |ax₁ + by₁ + c| / √(a² + b²)।
+   - ঢাল-আকারে লেখা সমান্তরাল রেখা y = mx + c₁ ও y = mx + c₂-এর দূরত্ব = |c₁ − c₂| / √(1 + m²)।
+   - সহগগুলো যদি কোনো গুণকে আলাদা হয় (যেমন 4x + 3y ও 8x + 6y), তবে আগে একটি রেখাকে গুণ বা ভাগ করে a ও b মিলিয়ে নিন।
+   - দুটি বিন্দুর মধ্যকার দূরত্ব = √((x₂ − x₁)² + (y₂ − y₁)²)।
 
    </blockquote>
    </details>
@@ -6079,26 +6079,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 23.** A polygon with n sides can be cut by non-crossing diagonals into exactly **n − 2** triangles. For n = 25: 25 − 2 = 23.
+   **সঠিক উত্তর: (a) ২৩।** n বাহুবিশিষ্ট বহুভুজকে পরস্পর ছেদ করে না এমন কর্ণ দিয়ে ভাগ করলে ঠিক **n − 2**টি ত্রিভুজ পাওয়া যায়। n = 25 হলে 25 − 2 = 23।
 
-   *Triangulation* means cutting a polygon into triangles using *diagonals* (lines joining two corners that are not next to each other) that do not cross. However you draw the diagonals, the number of triangles is always the same: n − 2. A simple way to see it: pick one corner and draw every diagonal from it. Those diagonals go to all corners except itself and its two neighbours, giving n − 3 diagonals and n − 2 triangles.
+   *ত্রিভুজকরণ* (triangulation) মানে এমন কিছু *কর্ণ* টেনে বহুভুজটিকে ত্রিভুজে ভাগ করা, যেগুলো একে অপরকে ছেদ করে না (কর্ণ হলো পাশাপাশি নয় এমন দুটি কৌণিক বিন্দুর সংযোগ রেখা)। কর্ণগুলো যেভাবেই টানা হোক, ত্রিভুজের সংখ্যা সবসময় একই থাকে: n − 2। সহজে বোঝার উপায়: যেকোনো একটি কৌণিক বিন্দু বেছে নিয়ে সেখান থেকে সম্ভাব্য সব কর্ণ টানুন। ওই বিন্দু নিজে এবং তার দুই পাশের দুটি প্রতিবেশী বাদে বাকি সব বিন্দুতে কর্ণ যাবে, অর্থাৎ কর্ণ হবে n − 3টি, আর ত্রিভুজ তৈরি হবে n − 2টি।
 
    ![All 42 ways to triangulate a heptagon; every one of them has exactly 5 triangles](images/math-heptagon-triangulations-n-minus-2.png)
-   *Figure: Every triangulation of a 7-sided polygon (heptagon) has 7 − 2 = 5 triangles. Source: Wikimedia Commons.*
+   *চিত্র: ৭ বাহুর বহুভুজের (সপ্তভুজ) প্রতিটি ত্রিভুজকরণেই 7 − 2 = 5টি ত্রিভুজ থাকে। সূত্র: Wikimedia Commons।*
 
-   - (b) 20, (c) 22, (d) 21 — none equals n − 2; 22 is n − 3, which is the number of **diagonals** used, not triangles.
+   - (b) ২০, (c) ২২, (d) ২১ — কোনোটিই n − 2-এর সমান নয়। ২২ হলো n − 3, অর্থাৎ ত্রিভুজকরণে ব্যবহৃত **কর্ণের** সংখ্যা, ত্রিভুজের নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Polygon with n sides | Formula | n = 25 |
+   | n বাহুর বহুভুজ | সূত্র | n = 25 |
    |---|---|---|
-   | Triangles in a triangulation | n − 2 | 23 |
-   | Diagonals used in a triangulation | n − 3 | 22 |
-   | Total diagonals | n(n − 3)/2 | 275 |
-   | Sum of interior angles | (n − 2) × 180° | 4140° |
-   | Each exterior angle (regular) | 360°/n | 14.4° |
+   | ত্রিভুজকরণে ত্রিভুজের সংখ্যা | n − 2 | 23 |
+   | ত্রিভুজকরণে ব্যবহৃত কর্ণ | n − 3 | 22 |
+   | মোট কর্ণের সংখ্যা | n(n − 3)/2 | 275 |
+   | অন্তঃকোণগুলোর সমষ্টি | (n − 2) × 180° | 4140° |
+   | প্রতিটি বহিঃকোণ (সুষম বহুভুজ) | 360°/n | 14.4° |
 
-   - The interior-angle formula comes from the same idea: n − 2 triangles × 180° each.
+   - অন্তঃকোণের সমষ্টির সূত্রও একই ধারণা থেকে আসে: n − 2টি ত্রিভুজ, প্রতিটির কোণগুলোর সমষ্টি 180°।
 
    </blockquote>
    </details>
@@ -6159,36 +6159,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: 25 paisa.** The largest coin that can pay all three amounts exactly is the HCF (highest common factor) of the amounts, which is 25 paisa.
+   **সঠিক উত্তর: ২৫ পয়সা।** তিনটি অঙ্কই ঠিক ঠিক পরিশোধ করা যায় এমন সবচেয়ে বড় মুদ্রা হলো অঙ্কগুলোর গ.সা.গু (HCF), যা ২৫ পয়সা।
 
-   To pay an amount using only one kind of coin, the coin value must divide the amount exactly. To pay **all three** amounts with the same coin, the coin value must divide all three. The largest such value is their *HCF* (the biggest number that divides all of them).
+   একই ধরনের মুদ্রা দিয়ে কোনো অঙ্ক পরিশোধ করতে হলে মুদ্রার মান দিয়ে অঙ্কটি নিঃশেষে বিভাজ্য হতে হবে। আর **তিনটি** অঙ্কই একই মুদ্রায় দিতে হলে মুদ্রার মান দিয়ে তিনটিই নিঃশেষে বিভাজ্য হতে হবে। এমন মানগুলোর মধ্যে সবচেয়ে বড়টিই এদের *গ.সা.গু* (যে বৃহত্তম সংখ্যা দিয়ে সবগুলো সংখ্যা বিভাজ্য)।
 
-   Step 1: Change taka to paisa (1 taka = 100 paisa): 3.25 taka = 325 paisa, 4.75 taka = 475 paisa, 11.50 taka = 1150 paisa.
+   ধাপ ১: টাকাকে পয়সায় নিই (১ টাকা = ১০০ পয়সা): 3.25 টাকা = 325 পয়সা, 4.75 টাকা = 475 পয়সা, 11.50 টাকা = 1150 পয়সা।
 
-   Step 2: HCF of 325 and 475. 475 − 325 = 150. Then 325 = 2 × 150 + 25, and 150 = 6 × 25 + 0. So HCF(325, 475) = 25.
+   ধাপ ২: 325 ও 475-এর গ.সা.গু বের করি। 475 − 325 = 150। এরপর 325 = 2 × 150 + 25 এবং 150 = 6 × 25 + 0। সুতরাং গ.সা.গু(325, 475) = 25।
 
-   Step 3: HCF of 25 and 1150. 1150 = 46 × 25 + 0. So the HCF is **25**.
+   ধাপ ৩: এবার 25 ও 1150-এর গ.সা.গু। 1150 = 46 × 25 + 0। সুতরাং নির্ণেয় গ.সা.গু **২৫**।
 
-   Check: 325 ÷ 25 = 13, 475 ÷ 25 = 19, 1150 ÷ 25 = 46. All are whole numbers.
+   যাচাই: 325 ÷ 25 = 13, 475 ÷ 25 = 19, 1150 ÷ 25 = 46 — তিনটিই পূর্ণসংখ্যা।
 
-   **The short questions printed with this item (same exam)**
-   - Layers in the OSI model: **7**.
-   - C code is turned into machine code by a **compiler**.
-   - Keywords in ANSI C (C89): **32** (the item writes "ASCII", which is a misprint for ANSI).
-   - Java operator that creates a new object: **`new`**.
-   - Using one method in many forms in OOP: **polymorphism** (method overloading/overriding).
-   - Bits in an IPv6 address: **128**.
-   - Operator with the lowest precedence in C: the **comma (`,`) operator**.
-   - 1 + 1 + 1 in binary: **11** (that is, 3).
-   - OSI layer for encryption/decryption: **Presentation layer** (layer 6).
-   - Array elements are accessed by index, so access is **random (direct) access**.
-   - "Knowledge" is a **noun** (uncountable).
+   **এই প্রশ্নের সঙ্গে ছাপা ছোট প্রশ্নগুলোর উত্তর (একই পরীক্ষা)**
+   - OSI model-এ লেয়ারের সংখ্যা: **৭টি**।
+   - C-তে লেখা প্রোগ্রামকে machine code-এ রূপান্তর করে **compiler**।
+   - ANSI C (C89)-তে keyword-এর সংখ্যা: **৩২টি** (প্রশ্নে "ASCII" লেখা আছে, যা আসলে ANSI-এর ছাপার ভুল)।
+   - Java-তে নতুন object তৈরির operator: **`new`**।
+   - OOP-তে একই মেথড একাধিক রূপে ব্যবহারের পদ্ধতি: **polymorphism** (method overloading/overriding)।
+   - IPv6 address-এ bit-এর সংখ্যা: **১২৮**।
+   - C-তে সবচেয়ে কম precedence-এর operator: **comma (`,`) operator**।
+   - বাইনারিতে 1 + 1 + 1 = **11** (অর্থাৎ দশমিকে ৩)।
+   - Encryption/decryption হয় OSI-এর **Presentation layer**-এ (লেয়ার ৬)।
+   - Array-এর উপাদানে index দিয়ে সরাসরি পৌঁছানো যায়, তাই এটি **random (direct) access**।
+   - "Knowledge" একটি **noun** (uncountable)।
    - "How many eggs have your hens **laid** this month?"
-   - *War and Peace* was written by **Leo Tolstoy**.
+   - *War and Peace*-এর লেখক **Leo Tolstoy** (লিও তলস্তয়)।
 
-   **Remember for the exam**
-   - Largest coin / largest measure that fits several amounts exactly → **HCF**.
-   - Smallest amount that several coins or periods all fit into → **LCM**.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - কয়েকটি অঙ্কে ঠিক ঠিক খাটে এমন সবচেয়ে বড় মুদ্রা বা সবচেয়ে বড় মাপ → **গ.সা.গু (HCF)**।
+   - কয়েকটি মুদ্রা বা সময়কাল সবগুলোই খাটে এমন সবচেয়ে ছোট অঙ্ক → **ল.সা.গু (LCM)**।
 
    </blockquote>
    </details>
@@ -6205,27 +6205,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) ৫,২৮০.** 1 mile = 1,760 yards and 1 yard = 3 feet, so 1 mile = 1,760 × 3 = 5,280 feet.
+   **সঠিক উত্তর: (ঘ) ৫,২৮০।** ১ মাইল = ১,৭৬০ গজ এবং ১ গজ = ৩ ফুট, তাই ১ মাইল = 1,760 × 3 = 5,280 ফুট।
 
-   A *mile* is a length unit of the British (imperial) system. To change miles into feet, go through yards: first multiply by 1,760 to get yards, then by 3 to get feet.
+   *মাইল* হলো ব্রিটিশ (imperial) পদ্ধতির দৈর্ঘ্যের একক। মাইলকে ফুটে নিতে হলে গজের মধ্য দিয়ে যেতে হয়: প্রথমে ১,৭৬০ দিয়ে গুণ করে গজ, তারপর ৩ দিয়ে গুণ করে ফুট।
 
-   Step 1: 1 mile = 1,760 yards.
-   Step 2: 1,760 × 3 = **5,280 feet**.
+   ধাপ ১: ১ মাইল = ১,৭৬০ গজ।
+   ধাপ ২: 1,760 × 3 = **৫,২৮০ ফুট**।
 
-   - (ক) ১,৫৭০ — not a standard conversion.
-   - (খ) ১,৬৮০ — not a standard conversion.
-   - (গ) ১,৭৬০ — this is the number of **yards** in a mile, not feet.
+   - (ক) ১,৫৭০ — এটি কোনো প্রচলিত রূপান্তর নয়।
+   - (খ) ১,৬৮০ — এটিও কোনো প্রচলিত রূপান্তর নয়।
+   - (গ) ১,৭৬০ — এটি ১ মাইলে কত **গজ** তার সংখ্যা, ফুট নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Unit | Equals |
+   | একক | সমান |
    |---|---|
-   | 1 foot | 12 inches |
-   | 1 yard | 3 feet = 36 inches |
-   | 1 mile | 1,760 yards = 5,280 feet |
-   | 1 inch | 2.54 cm |
-   | 1 mile | ≈ 1.609 km |
-   | 1 nautical mile | 1,852 m |
+   | ১ ফুট | ১২ ইঞ্চি |
+   | ১ গজ | ৩ ফুট = ৩৬ ইঞ্চি |
+   | ১ মাইল | ১,৭৬০ গজ = ৫,২৮০ ফুট |
+   | ১ ইঞ্চি | ২.৫৪ সেমি |
+   | ১ মাইল | ≈ ১.৬০৯ কিমি |
+   | ১ নটিক্যাল মাইল | ১,৮৫২ মিটার |
 
    </blockquote>
    </details>
@@ -6242,25 +6242,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) 0.001.** 0.1 × 0.1 = 0.01, and 0.01 × 0.1 = 0.001.
+   **সঠিক উত্তর: (খ) 0.001।** 0.1 × 0.1 = 0.01, আর 0.01 × 0.1 = 0.001।
 
-   When you multiply decimals, multiply the digits as whole numbers and then count the total number of decimal places. Each 0.1 has one decimal place, so three of them give three decimal places.
+   দশমিক সংখ্যা গুণ করার নিয়ম হলো: দশমিক বিন্দু বাদ দিয়ে অঙ্কগুলোকে পূর্ণসংখ্যার মতো গুণ করুন, তারপর মোট কয়টি দশমিক স্থান আছে গুনে নিন। প্রতিটি 0.1-এ একটি করে দশমিক স্থান, তাই তিনটি মিলে উত্তরে তিনটি দশমিক স্থান থাকবে।
 
-   Step 1: Digits: 1 × 1 × 1 = 1.
-   Step 2: Total decimal places = 1 + 1 + 1 = 3.
-   Step 3: Put the decimal point 3 places from the right: **0.001**.
-   (Same as (1/10)³ = 1/1000.)
+   ধাপ ১: অঙ্কগুলোর গুণফল: 1 × 1 × 1 = 1।
+   ধাপ ২: মোট দশমিক স্থান = 1 + 1 + 1 = 3।
+   ধাপ ৩: ডান দিক থেকে ৩ ঘর বাঁয়ে দশমিক বিন্দু বসাই: **0.001**।
+   (একই কথা ভগ্নাংশে: (1/10)³ = 1/1000।)
 
-   - (ক) 0.1 — only one decimal place; this is 0.1 itself.
-   - (গ) 0.0001 — four decimal places; that is 0.1 to the power 4.
-   - (ঘ) 1.0 — multiplying numbers smaller than 1 always gives a smaller number, never 1.
+   - (ক) 0.1 — এতে মাত্র একটি দশমিক স্থান; এটি 0.1 নিজেই।
+   - (গ) 0.0001 — এতে চারটি দশমিক স্থান; এটি 0.1-এর ঘাত ৪।
+   - (ঘ) 1.0 — ১-এর চেয়ে ছোট সংখ্যাগুলো গুণ করলে ফল সবসময় আরও ছোট হয়, কখনো ১ হয় না।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - 0.1² = 0.01, 0.1³ = 0.001, 0.01² = 0.0001.
-   - 0.2 × 0.2 = 0.04 (not 0.4).
-   - Dividing by 0.1 is the same as multiplying by 10.
-   - Multiplying two numbers between 0 and 1 always gives a smaller number.
+   - 0.1² = 0.01, 0.1³ = 0.001, 0.01² = 0.0001।
+   - 0.2 × 0.2 = 0.04 (0.4 নয়)।
+   - 0.1 দিয়ে ভাগ করা আর ১০ দিয়ে গুণ করা একই কথা।
+   - ০ ও ১-এর মাঝের দুটি সংখ্যা গুণ করলে ফল সবসময় আরও ছোট হয়।
 
    </blockquote>
    </details>
@@ -6277,25 +6277,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) ১২০.** 5 = 5, 6 = 2 × 3, 8 = 2³. LCM = 2³ × 3 × 5 = 120.
+   **সঠিক উত্তর: (গ) ১২০।** 5 = 5, 6 = 2 × 3, 8 = 2³। ল.সা.গু = 2³ × 3 × 5 = 120।
 
-   The *LCM* (lowest common multiple, ল.সা.গু) is the smallest number that every given number divides exactly. To find it, write each number as a product of primes and take **each prime with its highest power**.
+   *ল.সা.গু* (লঘিষ্ঠ সাধারণ গুণিতক, LCM) হলো সেই ক্ষুদ্রতম সংখ্যা, যাকে প্রদত্ত প্রতিটি সংখ্যা নিঃশেষে ভাগ করে। এটি বের করতে প্রতিটি সংখ্যাকে মৌলিক উৎপাদকে ভাঙুন, তারপর **প্রতিটি মৌলিক উৎপাদকের সর্বোচ্চ ঘাত** নিন।
 
-   Step 1: Prime factors: 5 = 5; 6 = 2 × 3; 8 = 2³.
-   Step 2: Highest powers: 2³, 3¹, 5¹.
-   Step 3: LCM = 8 × 3 × 5 = **120**.
-   Check: 120 ÷ 5 = 24, 120 ÷ 6 = 20, 120 ÷ 8 = 15 ✓.
+   ধাপ ১: মৌলিক উৎপাদক: 5 = 5; 6 = 2 × 3; 8 = 2³।
+   ধাপ ২: সর্বোচ্চ ঘাতগুলো: 2³, 3¹, 5¹।
+   ধাপ ৩: ল.সা.গু = 8 × 3 × 5 = **১২০**।
+   যাচাই: 120 ÷ 5 = 24, 120 ÷ 6 = 20, 120 ÷ 8 = 15 ✓।
 
-   - (ক) ৮০ — not divisible by 6.
-   - (খ) ১০০ — not divisible by 6 or 8.
-   - (ঘ) ১৪০ — not divisible by 6 or 8.
+   - (ক) ৮০ — ৬ দিয়ে বিভাজ্য নয়।
+   - (খ) ১০০ — ৬ বা ৮ কোনোটি দিয়েই বিভাজ্য নয়।
+   - (ঘ) ১৪০ — ৬ বা ৮ কোনোটি দিয়েই বিভাজ্য নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - LCM: highest power of every prime. HCF (গ.সা.গু): lowest power of the **common** primes only.
-   - For two numbers: product = LCM × HCF.
-   - Least number leaving the same remainder r on division by several numbers = LCM + r.
-   - HCF of 5, 6, 8 is 1, so here LCM = 5 × 6 × 8 ÷ 2 (because 6 and 8 share a 2) = 120.
+   - ল.সা.গু: প্রতিটি মৌলিক উৎপাদকের সর্বোচ্চ ঘাত। গ.সা.গু (HCF): শুধু **সাধারণ** মৌলিক উৎপাদকগুলোর সর্বনিম্ন ঘাত।
+   - দুটি সংখ্যার ক্ষেত্রে: সংখ্যা দুটির গুণফল = ল.সা.গু × গ.সা.গু।
+   - কয়েকটি সংখ্যা দিয়ে ভাগ করলে প্রতিবার একই ভাগশেষ r থাকে এমন ক্ষুদ্রতম সংখ্যা = ল.সা.গু + r।
+   - ৫, ৬, ৮-এর গুণফল ২৪০, কিন্তু ৬ ও ৮-এর মধ্যে সাধারণ উৎপাদক ২ আছে, তাই এখানে ল.সা.গু = 5 × 6 × 8 ÷ 2 = 120। খেয়াল রাখুন, তিনটির গ.সা.গু ১ হলেও ল.সা.গু গুণফলের সমান হয়নি; গুণফল তখনই ল.সা.গু হয়, যখন সংখ্যাগুলো জোড়ায় জোড়ায় সহমৌলিক।
 
    </blockquote>
    </details>
@@ -6312,30 +6312,30 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D) 12.** First subtract each remainder: 148 − 4 = 144, 246 − 6 = 240, 623 − 11 = 612. The required number must divide all three exactly, so it is their HCF, which is 12.
+   **সঠিক উত্তর: D) ১২।** প্রথমে প্রতিটি সংখ্যা থেকে তার ভাগশেষ বাদ দিন: 148 − 4 = 144, 246 − 6 = 240, 623 − 11 = 612। নির্ণেয় সংখ্যাটি এই তিনটিকেই নিঃশেষে ভাগ করবে, তাই এটি এদের গ.সা.গু, অর্থাৎ ১২।
 
-   If a number d divides 148 and leaves remainder 4, then d divides 148 − 4 = 144 with no remainder. The same is true for the other two numbers. The **greatest** such d is the *HCF* (highest common factor) of the three differences.
+   কোনো সংখ্যা d দিয়ে 148-কে ভাগ করলে ভাগশেষ 4 থাকলে, d দিয়ে 148 − 4 = 144 নিঃশেষে বিভাজ্য হবে। বাকি দুটি সংখ্যার ক্ষেত্রেও একই কথা। এমন সব d-এর মধ্যে **বৃহত্তমটি** হলো তিনটি বিয়োগফলের *গ.সা.গু* (HCF)।
 
-   Step 1: 144 = 2⁴ × 3².
-   Step 2: 240 = 2⁴ × 3 × 5.
-   Step 3: 612 = 2² × 3² × 17.
-   Step 4: Common primes with lowest powers: 2² × 3 = **12**.
-   Check: 148 = 12 × 12 + 4, 246 = 12 × 20 + 6, 623 = 12 × 51 + 11 ✓.
+   ধাপ ১: 144 = 2⁴ × 3²।
+   ধাপ ২: 240 = 2⁴ × 3 × 5।
+   ধাপ ৩: 612 = 2² × 3² × 17।
+   ধাপ ৪: সাধারণ মৌলিক উৎপাদকগুলোর সর্বনিম্ন ঘাত নিই: 2² × 3 = **১২**।
+   যাচাই: 148 = 12 × 12 + 4, 246 = 12 × 20 + 6, 623 = 12 × 51 + 11 ✓।
 
-   - A) 6 — it also works, but it is not the **greatest** such number.
-   - B) 38 — does not divide 144.
-   - C) 18 — does not divide 240.
+   - A) ৬ — এটি দিয়েও শর্ত মেলে, কিন্তু এটি **বৃহত্তম** নয়।
+   - B) ৩৮ — ১৪৪-কে নিঃশেষে ভাগ করে না।
+   - C) ১৮ — ২৪০-কে নিঃশেষে ভাগ করে না।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Question type | Answer |
+   | প্রশ্নের ধরন | উত্তর |
    |---|---|
-   | Greatest number dividing a, b, c leaving remainders p, q, r | HCF(a − p, b − q, c − r) |
-   | Greatest number dividing a, b, c leaving the **same** remainder | HCF(b − a, c − b, c − a) |
-   | Least number that leaves remainder r when divided by x, y, z | LCM(x, y, z) + r |
-   | Least number that leaves remainders x − k, y − k, z − k | LCM(x, y, z) − k |
+   | a, b, c-কে ভাগ করলে যথাক্রমে p, q, r ভাগশেষ থাকে এমন বৃহত্তম সংখ্যা | HCF(a − p, b − q, c − r) |
+   | a, b, c-কে ভাগ করলে **একই** ভাগশেষ থাকে এমন বৃহত্তম সংখ্যা | HCF(b − a, c − b, c − a) |
+   | x, y, z দিয়ে ভাগ করলে প্রতিবার r ভাগশেষ থাকে এমন ক্ষুদ্রতম সংখ্যা | LCM(x, y, z) + r |
+   | ভাগশেষ যথাক্রমে x − k, y − k, z − k থাকে এমন ক্ষুদ্রতম সংখ্যা | LCM(x, y, z) − k |
 
-   - The divisor must always be larger than every remainder (12 > 11 ✓).
+   - ভাজককে সবসময় প্রতিটি ভাগশেষের চেয়ে বড় হতে হবে (12 > 11 ✓)।
 
    </blockquote>
    </details>
@@ -6352,27 +6352,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 484.** Numbers leaving remainder 4 when divided by 5, 6 and 8 have the form 120k + 4, because LCM(5, 6, 8) = 120. The first such number that 11 divides is 484 = 11 × 44.
+   **সঠিক উত্তর: (d) ৪৮৪।** ৫, ৬ ও ৮ দিয়ে ভাগ করলে ৪ ভাগশেষ থাকে এমন সংখ্যাগুলো 120k + 4 আকারের, কারণ LCM(5, 6, 8) = 120। এদের মধ্যে প্রথম যেটি ১১ দিয়ে বিভাজ্য, সেটি 484 = 11 × 44।
 
-   If a number leaves the same remainder 4 on division by 5, 6 and 8, then (number − 4) is divisible by all three, so it is a multiple of their *LCM* (lowest common multiple). Then we simply test multiples until one is also divisible by 11.
+   কোনো সংখ্যাকে ৫, ৬ ও ৮ দিয়ে ভাগ করলে প্রতিবার ৪ ভাগশেষ থাকলে (সংখ্যা − 4) তিনটি দিয়েই বিভাজ্য, অর্থাৎ এটি এদের *ল.সা.গু*-র একটি গুণিতক। এরপর গুণিতকগুলো একে একে পরীক্ষা করে দেখি কোনটি ১১ দিয়েও বিভাজ্য।
 
-   Step 1: LCM(5, 6, 8) = 120, so the number = 120k + 4.
-   Step 2: k = 1 → 124 = 11 × 11 + 3 ✗.
-   Step 3: k = 2 → 244 = 11 × 22 + 2 ✗.
-   Step 4: k = 3 → 364 = 11 × 33 + 1 ✗.
-   Step 5: k = 4 → 484 = 11 × 44 ✓.
+   ধাপ ১: LCM(5, 6, 8) = 120, তাই সংখ্যাটি = 120k + 4।
+   ধাপ ২: k = 1 → 124 = 11 × 11 + 3 ✗।
+   ধাপ ৩: k = 2 → 244 = 11 × 22 + 2 ✗।
+   ধাপ ৪: k = 3 → 364 = 11 × 33 + 1 ✗।
+   ধাপ ৫: k = 4 → 484 = 11 × 44 ✓।
 
-   Quick divisibility test for 11: alternate sum of digits. 4 − 8 + 4 = 0, so 484 is divisible by 11.
+   ১১ দিয়ে বিভাজ্যতার দ্রুত পরীক্ষা হলো অঙ্কগুলোকে পালাক্রমে যোগ-বিয়োগ করা। 4 − 8 + 4 = 0, তাই ৪৮৪ সংখ্যাটি ১১ দিয়ে বিভাজ্য।
 
-   - (a) 364 — leaves remainder 4 on 5, 6, 8, but 364 ÷ 11 leaves 1.
-   - (b) 244 — same form, but 244 ÷ 11 leaves 2.
-   - (c) 604 — it has the right form (604 − 4 = 600 = 120 × 5), but 604 ÷ 11 leaves 10, and it is bigger than 484 anyway.
+   - (a) ৩৬৪ — ৫, ৬, ৮ দিয়ে ভাগ করলে ৪ ভাগশেষ থাকে ঠিকই, কিন্তু ১১ দিয়ে ভাগ করলে ভাগশেষ ১।
+   - (b) ২৪৪ — একই আকারের সংখ্যা, কিন্তু ১১ দিয়ে ভাগ করলে ভাগশেষ ২।
+   - (c) ৬০৪ — আকার ঠিক আছে (604 − 4 = 600 = 120 × 5), কিন্তু ১১ দিয়ে ভাগ করলে ভাগশেষ ১০; তা ছাড়া এটি ৪৮৪-এর চেয়ে বড়ও।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Least number leaving remainder r on division by a, b, c = LCM(a, b, c) + r.
-   - With an extra "also divisible by m" condition: write LCM × k + r and try k = 1, 2, 3 … until m divides it.
-   - Divisibility by 11: (sum of digits in odd places) − (sum in even places) is 0 or a multiple of 11.
+   - a, b, c দিয়ে ভাগ করলে r ভাগশেষ থাকে এমন ক্ষুদ্রতম সংখ্যা = LCM(a, b, c) + r।
+   - সঙ্গে যদি "m দিয়েও বিভাজ্য" শর্ত থাকে: LCM × k + r লিখে k = 1, 2, 3 … বসাতে থাকুন, যতক্ষণ না m দিয়ে বিভাজ্য হয়।
+   - ১১ দিয়ে বিভাজ্যতা: (বিজোড় স্থানের অঙ্কগুলোর যোগফল) − (জোড় স্থানের অঙ্কগুলোর যোগফল) যদি ০ বা ১১-এর গুণিতক হয়।
 
    </blockquote>
    </details>
@@ -6389,21 +6389,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 4/5.** As decimals: 1/2 = 0.5, 2/3 ≈ 0.667, 3/4 = 0.75, 4/5 = 0.8. The biggest is 4/5.
+   **সঠিক উত্তর: (d) 4/5।** দশমিকে নিলে: 1/2 = 0.5, 2/3 ≈ 0.667, 3/4 = 0.75, 4/5 = 0.8। সবচেয়ে বড় 4/5।
 
-   To compare fractions, turn them into decimals or give them a common denominator. Using the LCM of 2, 3, 4, 5, which is 60: 1/2 = 30/60, 2/3 = 40/60, 3/4 = 45/60, 4/5 = 48/60. The largest numerator is 48, so **4/5** is the largest.
+   ভগ্নাংশ তুলনা করতে হয় দশমিকে রূপান্তর করুন, নয়তো সবগুলোর হর এক করে নিন। ২, ৩, ৪, ৫-এর ল.সা.গু ৬০ নিয়ে লিখলে: 1/2 = 30/60, 2/3 = 40/60, 3/4 = 45/60, 4/5 = 48/60। সবচেয়ে বড় লব ৪৮, তাই **4/5** সবচেয়ে বড়।
 
-   There is also a pattern: each fraction has the form n/(n + 1). As n grows, the fraction gets closer to 1, so the one with the biggest n is the biggest.
+   এখানে একটি প্যাটার্নও আছে: প্রতিটি ভগ্নাংশ n/(n + 1) আকারের। n যত বাড়ে, ভগ্নাংশটি তত ১-এর কাছে যায়; তাই যার n সবচেয়ে বড়, সেটিই বৃহত্তম।
 
-   - (a) 1/2 = 0.5 — the smallest of the four.
-   - (b) 2/3 ≈ 0.667 — smaller than 3/4 and 4/5.
-   - (c) 3/4 = 0.75 — smaller than 4/5 = 0.8.
+   - (a) 1/2 = 0.5 — চারটির মধ্যে সবচেয়ে ছোট।
+   - (b) 2/3 ≈ 0.667 — 3/4 ও 4/5-এর চেয়ে ছোট।
+   - (c) 3/4 = 0.75 — 4/5 = 0.8-এর চেয়ে ছোট।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - n/(n + 1) **increases** with n: 1/2 < 2/3 < 3/4 < 4/5 < 5/6 …
-   - (n + 1)/n **decreases** with n: 2/1 > 3/2 > 4/3 …
-   - Cross-multiply to compare two fractions: a/b > c/d when a × d > b × c (for positive numbers). E.g. 3/4 vs 4/5: 15 < 16, so 4/5 is bigger.
+   - n/(n + 1) আকারের ভগ্নাংশ n বাড়লে **বাড়ে**: 1/2 < 2/3 < 3/4 < 4/5 < 5/6 …
+   - (n + 1)/n আকারের ভগ্নাংশ n বাড়লে **কমে**: 2/1 > 3/2 > 4/3 …
+   - দুটি ভগ্নাংশ তুলনায় আড়গুণন করুন: ধনাত্মক সংখ্যার ক্ষেত্রে a × d > b × c হলে a/b > c/d। যেমন 3/4 বনাম 4/5: 15 < 16, তাই 4/5 বড়।
 
    </blockquote>
    </details>
@@ -6420,26 +6420,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 60.** 12 = 2² × 3, 15 = 3 × 5, 20 = 2² × 5. LCM = 2² × 3 × 5 = 60.
+   **সঠিক উত্তর: (c) ৬০।** 12 = 2² × 3, 15 = 3 × 5, 20 = 2² × 5। ল.সা.গু = 2² × 3 × 5 = 60।
 
-   The *LCM* (Least Common Multiple) is the smallest number that all the given numbers divide exactly. Write each number as primes and take every prime with its **highest** power.
+   *ল.সা.গু* (লঘিষ্ঠ সাধারণ গুণিতক, LCM) হলো সেই ক্ষুদ্রতম সংখ্যা, যাকে প্রদত্ত সব সংখ্যা নিঃশেষে ভাগ করে। প্রতিটি সংখ্যাকে মৌলিক উৎপাদকে লিখে প্রতিটি উৎপাদকের **সর্বোচ্চ** ঘাত নিন।
 
-   Step 1: 12 = 2² × 3.
-   Step 2: 15 = 3 × 5.
-   Step 3: 20 = 2² × 5.
-   Step 4: Highest powers: 2², 3, 5 → LCM = 4 × 3 × 5 = **60**.
-   Check: 60 ÷ 12 = 5, 60 ÷ 15 = 4, 60 ÷ 20 = 3 ✓.
+   ধাপ ১: 12 = 2² × 3।
+   ধাপ ২: 15 = 3 × 5।
+   ধাপ ৩: 20 = 2² × 5।
+   ধাপ ৪: সর্বোচ্চ ঘাত: 2², 3, 5 → ল.সা.গু = 4 × 3 × 5 = **৬০**।
+   যাচাই: 60 ÷ 12 = 5, 60 ÷ 15 = 4, 60 ÷ 20 = 3 ✓।
 
-   - (a) 30 — not divisible by 12 or 20.
-   - (b) 45 — not divisible by 12 or 20.
-   - (d) 120 — it is a common multiple, but not the **least** one (120 = 2 × 60).
+   - (a) ৩০ — ১২ বা ২০ দিয়ে বিভাজ্য নয়।
+   - (b) ৪৫ — ১২ বা ২০ দিয়ে বিভাজ্য নয়।
+   - (d) ১২০ — এটি একটি সাধারণ গুণিতক বটে, কিন্তু **লঘিষ্ঠ** নয় (120 = 2 × 60)।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - HCF of 12, 15, 20 = 1 (no prime common to all three).
-   - For two numbers only: LCM × HCF = product of the numbers.
-   - LCM of fractions = LCM of numerators ÷ HCF of denominators; HCF of fractions = HCF of numerators ÷ LCM of denominators.
-   - Bells ringing at 12, 15 and 20 minutes ring together again after 60 minutes — a classic LCM question.
+   - ১২, ১৫, ২০-এর গ.সা.গু = ১ (তিনটিতেই আছে এমন কোনো মৌলিক উৎপাদক নেই)।
+   - শুধু দুটি সংখ্যার ক্ষেত্রে: ল.সা.গু × গ.সা.গু = সংখ্যা দুটির গুণফল।
+   - ভগ্নাংশের ল.সা.গু = লবগুলোর ল.সা.গু ÷ হরগুলোর গ.সা.গু; ভগ্নাংশের গ.সা.গু = লবগুলোর গ.সা.গু ÷ হরগুলোর ল.সা.গু।
+   - ১২, ১৫ ও ২০ মিনিট পরপর বাজে এমন তিনটি ঘণ্টা আবার একসঙ্গে বাজবে ৬০ মিনিট পর — ল.সা.গু-র একটি ক্লাসিক প্রশ্ন।
 
    </blockquote>
    </details>
@@ -6456,26 +6456,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) ৪০ বছর.** Three years ago the three ages added to 3 × 27 = 81, so now they add to 81 + 9 = 90. Five years ago the wife and child added to 2 × 20 = 40, so now they add to 40 + 10 = 50. Husband = 90 − 50 = 40 years.
+   **সঠিক উত্তর: (খ) ৪০ বছর।** তিন বছর আগে তিনজনের বয়সের সমষ্টি ছিল 3 × 27 = 81, তাই এখন সমষ্টি 81 + 9 = 90। পাঁচ বছর আগে স্ত্রী ও সন্তানের বয়সের সমষ্টি ছিল 2 × 20 = 40, তাই এখন 40 + 10 = 50। স্বামীর বয়স = 90 − 50 = 40 বছর।
 
-   In age problems, work with the **total** of ages, not the average. Total = average × number of people. Then, when time moves forward by t years, every person gets t years older, so the total grows by (t × number of people).
+   বয়সের অঙ্কে গড় নিয়ে নয়, বয়সের **সমষ্টি** নিয়ে কাজ করুন। সমষ্টি = গড় × ব্যক্তির সংখ্যা। সময় t বছর এগোলে প্রত্যেকের বয়স t বছর করে বাড়ে, তাই সমষ্টি বাড়ে (t × ব্যক্তির সংখ্যা)।
 
-   Step 1: 3 years ago, total of husband + wife + child = 27 × 3 = 81.
-   Step 2: Now, total = 81 + 3 × 3 = 90.
-   Step 3: 5 years ago, total of wife + child = 20 × 2 = 40.
-   Step 4: Now, total = 40 + 2 × 5 = 50.
-   Step 5: Husband now = 90 − 50 = **40 years**.
+   ধাপ ১: ৩ বছর আগে স্বামী + স্ত্রী + সন্তানের বয়সের সমষ্টি = 27 × 3 = 81।
+   ধাপ ২: বর্তমানে সমষ্টি = 81 + 3 × 3 = 90।
+   ধাপ ৩: ৫ বছর আগে স্ত্রী + সন্তানের বয়সের সমষ্টি = 20 × 2 = 40।
+   ধাপ ৪: বর্তমানে সমষ্টি = 40 + 2 × 5 = 50।
+   ধাপ ৫: স্বামীর বর্তমান বয়স = 90 − 50 = **৪০ বছর**।
 
-   - (ক) ৩৫ বছর — would make the present total 85, not 90.
-   - (গ) ৫০ বছর — that is the present total of wife and child, not the husband's age.
-   - (ঘ) কোনটিই নয় — wrong, because 40 is printed.
+   - (ক) ৩৫ বছর — তাহলে বর্তমান সমষ্টি হতো ৮৫, ৯০ নয়।
+   - (গ) ৫০ বছর — এটি স্ত্রী ও সন্তানের বর্তমান বয়সের সমষ্টি, স্বামীর বয়স নয়।
+   - (ঘ) কোনটিই নয় — ভুল, কারণ ৪০ অপশনে আছে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Total = average × count.
-   - After t years, a group of n people's total age grows by n × t.
-   - A common trap: adding 3 years only once to the total instead of 3 years for each person.
-   - After t years, the **average** age of the same group simply goes up by t (27 three years ago → 30 now).
+   - সমষ্টি = গড় × সংখ্যা।
+   - t বছর পরে n জনের একটি দলের মোট বয়স বাড়ে n × t।
+   - একটি সাধারণ ফাঁদ: প্রত্যেকের জন্য ৩ বছর না যোগ করে সমষ্টিতে মাত্র একবার ৩ যোগ করা।
+   - t বছর পরে একই দলের **গড়** বয়স সরাসরি t বেড়ে যায় (তিন বছর আগে ২৭ → এখন ৩০)।
 
    </blockquote>
    </details>
@@ -6492,25 +6492,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) কোনোটিই নয়.** 4.006 ÷ 0.04 = 400.6 ÷ 4 = 100.15, which is not among the options.
+   **সঠিক উত্তর: (ঘ) কোনোটিই নয়।** 4.006 ÷ 0.04 = 400.6 ÷ 4 = 100.15, যা কোনো অপশনে নেই।
 
-   To divide by a decimal, first make the divisor a whole number. Multiply both numbers by the same power of 10 — this does not change the answer.
+   দশমিক সংখ্যা দিয়ে ভাগ করার সময় আগে ভাজককে পূর্ণসংখ্যা বানিয়ে নিন। এর জন্য ভাজ্য ও ভাজক দুটিকেই ১০-এর একই ঘাত দিয়ে গুণ করুন — এতে ভাগফল বদলায় না।
 
-   Step 1: The divisor 0.04 has two decimal places, so multiply both by 100: 4.006 ÷ 0.04 = 400.6 ÷ 4.
-   Step 2: 400.6 ÷ 4 = **100.15**.
-   Check: 0.04 × 100.15 = 4.006 ✓.
+   ধাপ ১: ভাজক 0.04-এ দুটি দশমিক স্থান, তাই দুটিকেই ১০০ দিয়ে গুণ করি: 4.006 ÷ 0.04 = 400.6 ÷ 4।
+   ধাপ ২: 400.6 ÷ 4 = **100.15**।
+   যাচাই: 0.04 × 100.15 = 4.006 ✓।
 
-   - (ক) ১.০০৯ — the decimal point is shifted wrongly and the digits are wrong.
-   - (খ) ১০.০৯ — the decimal point is in the wrong place (and 4.006 ÷ 4 = 1.0015, not 1.009).
-   - (গ) ১০০.৯ — close in size but wrong; 0.04 × 100.9 = 4.036, not 4.006.
+   - (ক) ১.০০৯ — দশমিক বিন্দু ভুল জায়গায় সরানো হয়েছে, অঙ্কগুলোও ভুল।
+   - (খ) ১০.০৯ — দশমিক বিন্দু ভুল জায়গায় (তা ছাড়া 4.006 ÷ 4 = 1.0015, 1.009 নয়)।
+   - (গ) ১০০.৯ — মানের দিক থেকে কাছাকাছি হলেও ভুল; 0.04 × 100.9 = 4.036, 4.006 নয়।
 
-   Note: an older aptitude-book version of this sum uses **4.036** ÷ 0.04, which gives exactly 100.9 (option গ). The printed number here is 4.006, so with the question as printed the answer is (ঘ).
+   দ্রষ্টব্য: পুরোনো একটি aptitude বইয়ে অঙ্কটি **4.036** ÷ 0.04 হিসেবে আছে, যার উত্তর ঠিক 100.9 (অপশন গ)। কিন্তু এখানে ছাপা সংখ্যাটি 4.006, তাই প্রশ্ন যেভাবে ছাপা আছে সে অনুযায়ী উত্তর (ঘ)।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Dividing by 0.1 = × 10; by 0.01 = × 100; by 0.04 = × 25.
-   - Shortcut: 4.006 × 25 = 100.15.
-   - Always check by multiplying back: divisor × answer should give the dividend.
+   - 0.1 দিয়ে ভাগ = × 10; 0.01 দিয়ে ভাগ = × 100; 0.04 দিয়ে ভাগ = × 25।
+   - শর্টকাট: 4.006 × 25 = 100.15।
+   - সবসময় উল্টো দিকে গুণ করে যাচাই করুন: ভাজক × ভাগফল = ভাজ্য হওয়া চাই।
 
    </blockquote>
    </details>
@@ -6527,27 +6527,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) ৬.৪৫.** 1 inch = 2.54 cm, so 1 square inch = 2.54 × 2.54 = 6.4516 ≈ 6.45 square centimetres.
+   **সঠিক উত্তর: (গ) ৬.৪৫।** ১ ইঞ্চি = ২.৫৪ সেমি, তাই ১ বর্গ ইঞ্চি = 2.54 × 2.54 = 6.4516 ≈ 6.45 বর্গ সেন্টিমিটার।
 
-   A *square inch* is the area of a square whose side is 1 inch. Since that side is 2.54 cm, the area in square centimetres is 2.54 squared. When you convert an **area**, you must square the length factor.
+   যে বর্গের প্রতিটি বাহু ১ ইঞ্চি, তার ক্ষেত্রফলই ১ *বর্গ ইঞ্চি*। ওই বাহু যেহেতু ২.৫৪ সেমি, তাই বর্গ সেন্টিমিটারে ক্ষেত্রফল হলো ২.৫৪-এর বর্গ। মনে রাখবেন, **ক্ষেত্রফল** রূপান্তরের সময় দৈর্ঘ্যের রূপান্তর-গুণকটিকে বর্গ করতে হয়।
 
-   Step 1: 1 inch = 2.54 cm (exact).
-   Step 2: 1 sq inch = 2.54² = **6.4516 sq cm** ≈ 6.45.
+   ধাপ ১: ১ ইঞ্চি = ২.৫৪ সেমি (নির্ভুল মান)।
+   ধাপ ২: ১ বর্গ ইঞ্চি = 2.54² = **6.4516 বর্গ সেমি** ≈ 6.45।
 
-   - (ক) ১ — confuses square inch with square centimetre.
-   - (খ) ৪.৪৬ — not a correct conversion.
-   - (ঘ) ৫.৪৫ — not a correct conversion.
+   - (ক) ১ — বর্গ ইঞ্চি আর বর্গ সেন্টিমিটারকে একই ধরে নেওয়া হয়েছে।
+   - (খ) ৪.৪৬ — সঠিক রূপান্তর নয়।
+   - (ঘ) ৫.৪৫ — সঠিক রূপান্তর নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Length | Area |
+   | দৈর্ঘ্য | ক্ষেত্রফল |
    |---|---|
-   | 1 inch = 2.54 cm | 1 sq inch = 6.4516 sq cm |
-   | 1 foot = 30.48 cm | 1 sq foot ≈ 929 sq cm |
-   | 1 metre = 100 cm | 1 sq metre = 10,000 sq cm |
-   | 1 km = 1000 m | 1 sq km = 10⁶ sq m |
+   | ১ ইঞ্চি = ২.৫৪ সেমি | ১ বর্গ ইঞ্চি = ৬.৪৫১৬ বর্গ সেমি |
+   | ১ ফুট = ৩০.৪৮ সেমি | ১ বর্গফুট ≈ ৯২৯ বর্গ সেমি |
+   | ১ মিটার = ১০০ সেমি | ১ বর্গমিটার = ১০,০০০ বর্গ সেমি |
+   | ১ কিমি = ১০০০ মিটার | ১ বর্গকিমি = 10⁶ বর্গমিটার |
 
-   - For volume, cube the length factor: 1 cubic inch ≈ 16.39 cubic cm.
+   - আয়তনের ক্ষেত্রে দৈর্ঘ্যের গুণকটিকে ঘন করুন: ১ ঘন ইঞ্চি ≈ ১৬.৩৯ ঘন সেমি।
 
    </blockquote>
    </details>
@@ -6564,24 +6564,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) o > m > n.** M is older than N, so m > n. M is younger than O, so o > m. Joining them: o > m > n.
+   **সঠিক উত্তর: (b) o > m > n।** M বয়সে N-এর চেয়ে বড়, তাই m > n। আবার M বয়সে O-এর চেয়ে ছোট, তাই o > m। দুটি মিলিয়ে পাই: o > m > n।
 
-   This is an *ordering* (ranking) question. Turn each sentence into an inequality, then chain the inequalities together.
+   এটি একটি *ক্রম নির্ণয়* (ranking) প্রশ্ন। প্রতিটি বাক্যকে একটি অসমতায় রূপ দিন, তারপর অসমতাগুলোকে জোড়া লাগান।
 
-   Step 1: "M is older than N" → m > n.
-   Step 2: "M is younger than O" → O is older than M → o > m.
-   Step 3: Chain: **o > m > n**. So O is the oldest and N is the youngest.
+   ধাপ ১: "M বয়সে N-এর চেয়ে বড়" → m > n।
+   ধাপ ২: "M বয়সে O-এর চেয়ে ছোট" → অর্থাৎ O বয়সে M-এর চেয়ে বড় → o > m।
+   ধাপ ৩: জোড়া লাগাই: **o > m > n**। অর্থাৎ O সবার বড়, N সবার ছোট।
 
-   - (a) m > n > o — says M is older than O, which is false.
-   - (c) n > m > o — says N is older than M, which is false.
-   - (d) o > n > m — says N is older than M, which is false.
+   - (a) m > n > o — এতে বলা হচ্ছে M বয়সে O-এর চেয়ে বড়, যা ভুল।
+   - (c) n > m > o — এতে বলা হচ্ছে N বয়সে M-এর চেয়ে বড়, যা ভুল।
+   - (d) o > n > m — এতেও N-কে M-এর চেয়ে বড় বলা হচ্ছে, যা ভুল।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - "older / taller / heavier than" → put a > sign from that person to the other.
-   - "younger than" just flips the sign: A younger than B → b > a.
-   - Inequalities chain (are *transitive*): if o > m and m > n, then o > n.
-   - Write all relations first, then find the person who appears only on the left (largest) and only on the right (smallest).
+   - "older / taller / heavier than" (বয়সে বড় / লম্বা / ভারী) → সেই ব্যক্তির দিক থেকে অন্যজনের দিকে > চিহ্ন বসান।
+   - "younger than" (বয়সে ছোট) হলে চিহ্নটি শুধু উল্টে যায়: A বয়সে B-এর চেয়ে ছোট → b > a।
+   - অসমতাগুলো জোড়া লাগানো যায় (এরা *transitive*): o > m এবং m > n হলে o > n।
+   - আগে সব সম্পর্ক লিখে ফেলুন, তারপর দেখুন কে শুধু বাঁ দিকে আসে (সবচেয়ে বড়) আর কে শুধু ডান দিকে আসে (সবচেয়ে ছোট)।
 
    </blockquote>
    </details>
@@ -6598,24 +6598,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 20.** Let the number be x. Then x/2 + 4 = 14, so x/2 = 10 and x = 20.
+   **সঠিক উত্তর: (a) ২০।** সংখ্যাটি x ধরি। তাহলে x/2 + 4 = 14, অর্থাৎ x/2 = 10 এবং x = 20।
 
-   Word problems like this become easy once you turn the sentence into an *equation*: "one half of a number" is x/2, "4 is added" is + 4, and "the result is 14" is = 14.
+   এ ধরনের কথার অঙ্ক সহজ হয়ে যায় বাক্যটিকে *সমীকরণে* রূপ দিলে: "কোনো সংখ্যার অর্ধেক" হলো x/2, "৪ যোগ করলে" হলো + 4, আর "ফল ১৪" হলো = 14।
 
-   Step 1: x/2 + 4 = 14.
-   Step 2: Subtract 4 from both sides: x/2 = 10.
-   Step 3: Multiply both sides by 2: **x = 20**.
-   Check: half of 20 is 10, and 10 + 4 = 14 ✓.
+   ধাপ ১: x/2 + 4 = 14।
+   ধাপ ২: উভয় পক্ষ থেকে ৪ বিয়োগ করি: x/2 = 10।
+   ধাপ ৩: উভয় পক্ষকে ২ দিয়ে গুণ করি: **x = 20**।
+   যাচাই: ২০-এর অর্ধেক ১০, আর 10 + 4 = 14 ✓।
 
-   - (b) 25 — 12.5 + 4 = 16.5, not 14.
-   - (c) 30 — 15 + 4 = 19, not 14.
-   - (d) 31 — 15.5 + 4 = 19.5, not 14.
+   - (b) ২৫ — 12.5 + 4 = 16.5, ১৪ নয়।
+   - (c) ৩০ — 15 + 4 = 19, ১৪ নয়।
+   - (d) ৩১ — 15.5 + 4 = 19.5, ১৪ নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - "Undo" the steps in reverse order: subtract 4, then double → (14 − 4) × 2 = 20.
-   - Fast MCQ trick: plug each option back into the sentence and see which one works.
-   - Watch the wording: "half of (a number plus 4)" would be (x + 4)/2 = 14 → x = 24, a different answer.
+   - ধাপগুলো উল্টো ক্রমে ফিরিয়ে নিন: আগে ৪ বিয়োগ, তারপর দ্বিগুণ → (14 − 4) × 2 = 20।
+   - MCQ-তে দ্রুত কৌশল: প্রতিটি অপশন বাক্যে বসিয়ে দেখুন কোনটি মেলে।
+   - শব্দচয়নে খেয়াল রাখুন: "(সংখ্যা + ৪)-এর অর্ধেক" হলে (x + 4)/2 = 14 → x = 24, যা সম্পূর্ণ আলাদা উত্তর।
 
    </blockquote>
    </details>
@@ -6632,24 +6632,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) $\frac{7}{16}$.** 3½ = 7/2, so 1/y = 7/2 and y = 2/7. Then y + 2 = 16/7, and 1/(y + 2) = 7/16.
+   **সঠিক উত্তর: (d) $\frac{7}{16}$।** 3½ = 7/2, তাই 1/y = 7/2 এবং y = 2/7। তাহলে y + 2 = 16/7, আর 1/(y + 2) = 7/16।
 
-   A *mixed number* like 3½ means 3 + ½. Turn it into an *improper fraction* first: 3½ = (3 × 2 + 1)/2 = 7/2. Then flip it to get y, since if 1/y = 7/2, then y = 2/7 (the *reciprocal*).
+   3½-এর মতো *মিশ্র ভগ্নাংশ* মানে 3 + ½। প্রথমে একে *অপ্রকৃত ভগ্নাংশে* রূপান্তর করুন: 3½ = (3 × 2 + 1)/2 = 7/2। তারপর উল্টে দিলেই y পাওয়া যায়, কারণ 1/y = 7/2 হলে y = 2/7 (এটি 7/2-এর *বিপরীত ভগ্নাংশ* বা reciprocal)।
 
-   Step 1: 1/y = 7/2 → y = 2/7.
-   Step 2: y + 2 = 2/7 + 14/7 = 16/7.
-   Step 3: 1/(y + 2) = **7/16**.
+   ধাপ ১: 1/y = 7/2 → y = 2/7।
+   ধাপ ২: y + 2 = 2/7 + 14/7 = 16/7।
+   ধাপ ৩: 1/(y + 2) = **7/16**।
 
-   - (a) 2/16 — wrong; it uses 2 on top instead of 7.
-   - (b) 2/7 — this is y itself, not 1/(y + 2).
-   - (c) 2/11 — not obtained by any correct step.
+   - (a) 2/16 — ভুল; লবে ৭-এর জায়গায় ২ বসানো হয়েছে।
+   - (b) 2/7 — এটি y নিজেই, 1/(y + 2) নয়।
+   - (c) 2/11 — কোনো সঠিক ধাপ থেকে এটি আসে না।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Mixed number a b/c = (a × c + b)/c. E.g. 3½ = 7/2, 2⅓ = 7/3.
-   - Reciprocal of a/b is b/a.
-   - Adding a whole number to a fraction: write the whole number with the same denominator (2 = 14/7).
-   - A common trap: 1/(y + 2) is **not** 1/y + 1/2.
+   - মিশ্র ভগ্নাংশ a b/c = (a × c + b)/c। যেমন 3½ = 7/2, 2⅓ = 7/3।
+   - a/b-এর বিপরীত ভগ্নাংশ হলো b/a।
+   - ভগ্নাংশের সঙ্গে পূর্ণসংখ্যা যোগ করতে পূর্ণসংখ্যাটিকে একই হরে লিখে নিন (2 = 14/7)।
+   - একটি সাধারণ ফাঁদ: 1/(y + 2) আর 1/y + 1/2 এক জিনিস **নয়**।
 
    </blockquote>
    </details>
@@ -6666,25 +6666,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 17.** $(2^4)^2 - 1 = 16^2 - 1 = 255 = 15 \times 17 = 3 \times 5 \times 17$. The greatest prime factor is 17.
+   **সঠিক উত্তর: (d) ১৭।** $(2^4)^2 - 1 = 16^2 - 1 = 255 = 15 \times 17 = 3 \times 5 \times 17$। বৃহত্তম মৌলিক উৎপাদক ১৭।
 
-   A *prime factor* is a prime number that divides the given number exactly. The quickest route here is the *difference of squares* identity: $a^2 - b^2 = (a - b)(a + b)$.
+   *মৌলিক উৎপাদক* হলো এমন মৌলিক সংখ্যা, যা প্রদত্ত সংখ্যাটিকে নিঃশেষে ভাগ করে। এখানে সবচেয়ে দ্রুত পথ হলো *দুটি বর্গের অন্তর*-এর সূত্র: $a^2 - b^2 = (a - b)(a + b)$।
 
-   Step 1: $(2^4)^2 = 16^2 = 256$, so the number is 256 − 1 = 255.
-   Step 2: $16^2 - 1^2 = (16 - 1)(16 + 1) = 15 \times 17$.
-   Step 3: 15 = 3 × 5, so 255 = 3 × 5 × 17.
-   Step 4: Prime factors are 3, 5 and 17 → greatest = **17**.
+   ধাপ ১: $(2^4)^2 = 16^2 = 256$, তাই সংখ্যাটি 256 − 1 = 255।
+   ধাপ ২: $16^2 - 1^2 = (16 - 1)(16 + 1) = 15 \times 17$।
+   ধাপ ৩: 15 = 3 × 5, তাই 255 = 3 × 5 × 17।
+   ধাপ ৪: মৌলিক উৎপাদকগুলো ৩, ৫ ও ১৭ → বৃহত্তম = **১৭**।
 
-   - (a) 3 — a prime factor, but the smallest one.
-   - (b) 5 — a prime factor, but not the greatest.
-   - (c) 11 — not a factor at all (255 ÷ 11 = 23.18…).
+   - (a) ৩ — মৌলিক উৎপাদক ঠিকই, কিন্তু সবচেয়ে ছোটটি।
+   - (b) ৫ — মৌলিক উৎপাদক, কিন্তু বৃহত্তম নয়।
+   - (c) ১১ — উৎপাদকই নয় (255 ÷ 11 = 23.18…)।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - $a^2 - b^2 = (a - b)(a + b)$; $a^3 - b^3 = (a - b)(a^2 + ab + b^2)$.
-   - $2^8 - 1 = 255 = 3 \times 5 \times 17$; $2^{16} - 1 = 3 \times 5 \times 17 \times 257$.
-   - $(a^m)^n = a^{mn}$, so $(2^4)^2 = 2^8$.
-   - Numbers of the form $2^{2^k} + 1$ (3, 5, 17, 257, 65537) are the Fermat primes.
+   - $a^2 - b^2 = (a - b)(a + b)$; $a^3 - b^3 = (a - b)(a^2 + ab + b^2)$।
+   - $2^8 - 1 = 255 = 3 \times 5 \times 17$; $2^{16} - 1 = 3 \times 5 \times 17 \times 257$।
+   - $(a^m)^n = a^{mn}$, তাই $(2^4)^2 = 2^8$।
+   - $2^{2^k} + 1$ আকারের সংখ্যাগুলো (৩, ৫, ১৭, ২৫৭, ৬৫৫৩৭) হলো Fermat মৌলিক সংখ্যা (Fermat primes)।
 
    </blockquote>
    </details>
@@ -6701,11 +6701,11 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 12.** Of all pairs of positive integers whose product is 36, the pair 6 × 6 has the smallest sum, 6 + 6 = 12.
+   **সঠিক উত্তর: (a) ১২।** যেসব ধনাত্মক পূর্ণসংখ্যার জোড়ের গুণফল ৩৬, তাদের মধ্যে 6 × 6 জোড়টির যোগফলই সবচেয়ে কম: 6 + 6 = 12।
 
-   When the product of two positive numbers is fixed, their sum is smallest when the two numbers are **equal** (or as close as possible). This is the *AM–GM inequality*: (a + b)/2 ≥ √(ab), so a + b ≥ 2√(ab) = 2√36 = 12, with equality when a = b = 6.
+   দুটি ধনাত্মক সংখ্যার গুণফল নির্দিষ্ট থাকলে সংখ্যা দুটি **সমান** (বা যতটা সম্ভব কাছাকাছি) হলে তাদের যোগফল সবচেয়ে কম হয়। এটিই *AM–GM অসমতা*: (a + b)/2 ≥ √(ab), তাই a + b ≥ 2√(ab) = 2√36 = 12, আর সমতা হয় যখন a = b = 6।
 
-   | Pair | Sum |
+   | জোড় | যোগফল |
    |---|---|
    | 1 × 36 | 37 |
    | 2 × 18 | 20 |
@@ -6713,15 +6713,15 @@
    | 4 × 9 | 13 |
    | 6 × 6 | **12** |
 
-   - (b) 15 — the sum of 3 and 12, not the minimum.
-   - (c) 20 — the sum of 2 and 18, not the minimum.
-   - (d) 35 — no integer pair with product 36 has this sum (1 + 36 = 37).
+   - (b) ১৫ — এটি ৩ ও ১২-এর যোগফল, সর্বনিম্ন নয়।
+   - (c) ২০ — এটি ২ ও ১৮-এর যোগফল, সর্বনিম্ন নয়।
+   - (d) ৩৫ — গুণফল ৩৬ এমন কোনো পূর্ণসংখ্যা জোড়ের যোগফল ৩৫ হয় না (1 + 36 = 37)।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Fixed product → sum is **minimum** when the numbers are equal: min sum = 2√P.
-   - Fixed sum S → product is **maximum** when the numbers are equal: max product = (S/2)².
-   - So a rectangle of fixed area has the least perimeter when it is a square; a rectangle of fixed perimeter has the most area when it is a square.
+   - গুণফল নির্দিষ্ট → সংখ্যাগুলো সমান হলে যোগফল **সর্বনিম্ন**: সর্বনিম্ন যোগফল = 2√P।
+   - যোগফল S নির্দিষ্ট → সংখ্যাগুলো সমান হলে গুণফল **সর্বোচ্চ**: সর্বোচ্চ গুণফল = (S/2)²।
+   - তাই নির্দিষ্ট ক্ষেত্রফলের আয়তক্ষেত্রের পরিসীমা সবচেয়ে কম হয় যখন সেটি বর্গ; আবার নির্দিষ্ট পরিসীমার আয়তক্ষেত্রের ক্ষেত্রফল সবচেয়ে বেশি হয় যখন সেটি বর্গ।
 
    </blockquote>
    </details>
@@ -6738,29 +6738,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 20 million.** 1 second = $10^9$ nanoseconds, so the number of additions = $10^9 / 50 = 2 \times 10^7$ = 20 million.
+   **সঠিক উত্তর: (a) ২০ মিলিয়ন।** ১ সেকেন্ড = $10^9$ ন্যানোসেকেন্ড, তাই যোগের সংখ্যা = $10^9 / 50 = 2 \times 10^7$, অর্থাৎ ২ কোটি বা ২০ মিলিয়ন।
 
-   A *nanosecond* (ns) is one billionth of a second, that is $10^{-9}$ s. If one addition takes 50 ns, the number of additions in one second is the total time divided by the time per addition.
+   *ন্যানোসেকেন্ড* (ns) হলো এক সেকেন্ডের একশো কোটি ভাগের এক ভাগ, অর্থাৎ $10^{-9}$ s। একটি যোগে ৫০ ns লাগলে এক সেকেন্ডে কতটি যোগ হবে, তা পেতে মোট সময়কে প্রতিটি যোগের সময় দিয়ে ভাগ করতে হবে।
 
-   Step 1: 1 s = 1,000,000,000 ns.
-   Step 2: 1,000,000,000 ÷ 50 = 20,000,000.
-   Step 3: 20,000,000 = **20 million**.
+   ধাপ ১: 1 s = 1,000,000,000 ns।
+   ধাপ ২: 1,000,000,000 ÷ 50 = 20,000,000।
+   ধাপ ৩: 20,000,000 = **২০ মিলিয়ন**।
 
-   - (b) 25 million — would need 40 ns per addition.
-   - (c) 30 million — would need about 33.3 ns per addition.
-   - (d) 35 million — would need about 28.6 ns per addition.
+   - (b) ২৫ মিলিয়ন — এর জন্য প্রতিটি যোগে ৪০ ns লাগতে হতো।
+   - (c) ৩০ মিলিয়ন — প্রতিটি যোগে প্রায় ৩৩.৩ ns লাগতে হতো।
+   - (d) ৩৫ মিলিয়ন — প্রতিটি যোগে প্রায় ২৮.৬ ns লাগতে হতো।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Unit | Seconds |
+   | একক | সেকেন্ড |
    |---|---|
-   | millisecond (ms) | 10⁻³ |
-   | microsecond (µs) | 10⁻⁶ |
-   | nanosecond (ns) | 10⁻⁹ |
-   | picosecond (ps) | 10⁻¹² |
+   | মিলিসেকেন্ড (ms) | 10⁻³ |
+   | মাইক্রোসেকেন্ড (µs) | 10⁻⁶ |
+   | ন্যানোসেকেন্ড (ns) | 10⁻⁹ |
+   | পিকোসেকেন্ড (ps) | 10⁻¹² |
 
-   - Operations per second = 1 ÷ (time per operation). E.g. 1 ns per operation → 10⁹ operations per second (1 GHz-like rate).
-   - 1 million = 10⁶, 1 billion = 10⁹.
+   - প্রতি সেকেন্ডে অপারেশনের সংখ্যা = 1 ÷ (প্রতিটি অপারেশনের সময়)। যেমন প্রতিটি অপারেশনে 1 ns লাগলে সেকেন্ডে 10⁹টি অপারেশন (প্রায় 1 GHz-এর মতো হার)।
+   - ১ মিলিয়ন = 10⁶ (১০ লাখ), ১ বিলিয়ন = 10⁹ (১০০ কোটি)।
 
    </blockquote>
    </details>
@@ -6777,25 +6777,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 30.** 1008 = $2^4 \times 3^2 \times 7^1$, so the number of divisors = (4 + 1)(2 + 1)(1 + 1) = 5 × 3 × 2 = 30.
+   **সঠিক উত্তর: (c) ৩০।** 1008 = $2^4 \times 3^2 \times 7^1$, তাই ভাজকের সংখ্যা = (4 + 1)(2 + 1)(1 + 1) = 5 × 3 × 2 = 30।
 
-   If a number is written as $p^a \times q^b \times r^c$ (p, q, r are different primes), every divisor picks a power of p from 0 to a (that is a + 1 choices), a power of q from 0 to b (b + 1 choices), and so on. Multiplying the choices gives the total number of divisors: **(a + 1)(b + 1)(c + 1)**.
+   কোনো সংখ্যাকে $p^a \times q^b \times r^c$ আকারে লেখা গেলে (p, q, r আলাদা আলাদা মৌলিক সংখ্যা), প্রতিটি ভাজক p-এর ঘাত বেছে নেয় 0 থেকে a পর্যন্ত (অর্থাৎ a + 1টি উপায়), q-এর ঘাত 0 থেকে b পর্যন্ত (b + 1টি উপায়), এভাবে বাকিগুলোর ক্ষেত্রেও। উপায়গুলো গুণ করলেই মোট ভাজকের সংখ্যা পাওয়া যায়: **(a + 1)(b + 1)(c + 1)**।
 
-   Step 1: 1008 ÷ 2 = 504, ÷ 2 = 252, ÷ 2 = 126, ÷ 2 = 63 → four 2s.
-   Step 2: 63 = 9 × 7 = $3^2 \times 7$.
-   Step 3: 1008 = $2^4 \times 3^2 \times 7^1$.
-   Step 4: Divisors = (4 + 1)(2 + 1)(1 + 1) = **30**.
+   ধাপ ১: 1008 ÷ 2 = 504, ÷ 2 = 252, ÷ 2 = 126, ÷ 2 = 63 → চারটি ২।
+   ধাপ ২: 63 = 9 × 7 = $3^2 \times 7$।
+   ধাপ ৩: 1008 = $2^4 \times 3^2 \times 7^1$।
+   ধাপ ৪: ভাজকের সংখ্যা = (4 + 1)(2 + 1)(1 + 1) = **৩০**।
 
-   - (a) 12 — too small; 1008 already has more than 12 divisors (1, 2, 3, 4, 6, 7, 8, 9, 12, 14, 16, 18, 21 …).
-   - (b) 20 — misses one of the factors.
-   - (d) 32 — not equal to the product of (power + 1) values.
+   - (a) ১২ — অনেক কম; ১০০৮-এর ১২টির বেশি ভাজক তো এক নজরেই দেখা যায় (1, 2, 3, 4, 6, 7, 8, 9, 12, 14, 16, 18, 21 …)।
+   - (b) ২০ — হিসাব থেকে কোনো একটি উৎপাদক বাদ পড়লে এমন ভুল উত্তর আসে।
+   - (d) ৩২ — (ঘাত + 1) মানগুলোর গুণফলের সমান নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Number of divisors of $p^a q^b r^c$ = (a + 1)(b + 1)(c + 1).
-   - Sum of divisors = $\frac{p^{a+1}-1}{p-1} \times \frac{q^{b+1}-1}{q-1} \times \dots$
-   - A number has an **odd** number of divisors only if it is a perfect square.
-   - Example: 36 = 2² × 3² → 3 × 3 = 9 divisors; 100 = 2² × 5² → 9 divisors.
+   - $p^a q^b r^c$-এর ভাজকের সংখ্যা = (a + 1)(b + 1)(c + 1)।
+   - ভাজকগুলোর যোগফল = $\frac{p^{a+1}-1}{p-1} \times \frac{q^{b+1}-1}{q-1} \times \dots$
+   - কোনো সংখ্যার ভাজকের সংখ্যা **বিজোড়** হয় কেবল তখনই, যখন সংখ্যাটি পূর্ণবর্গ।
+   - উদাহরণ: 36 = 2² × 3² → 3 × 3 = ৯টি ভাজক; 100 = 2² × 5² → ৯টি ভাজক।
 
    </blockquote>
    </details>
@@ -6812,24 +6812,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) ১৬.** For any two numbers, product = LCM × HCF. So HCF = 1536 ÷ 96 = 16.
+   **সঠিক উত্তর: (a) ১৬।** যেকোনো দুটি সংখ্যার ক্ষেত্রে গুণফল = ল.সা.গু × গ.সা.গু। তাই গ.সা.গু = 1536 ÷ 96 = 16।
 
-   The *HCF* (গ.সা.গু, highest common factor) is the biggest number that divides both numbers. The *LCM* (ল.সা.গু, lowest common multiple) is the smallest number both divide. For **two** numbers these are linked by a neat rule: **first number × second number = LCM × HCF**.
+   *গ.সা.গু* (HCF) হলো সেই বৃহত্তম সংখ্যা, যা দিয়ে দুটি সংখ্যাই বিভাজ্য। *ল.সা.গু* (LCM) হলো সেই ক্ষুদ্রতম সংখ্যা, যা দুটি সংখ্যা দিয়েই বিভাজ্য। **দুটি** সংখ্যার ক্ষেত্রে এদের মধ্যে একটি চমৎকার সম্পর্ক আছে: **প্রথম সংখ্যা × দ্বিতীয় সংখ্যা = ল.সা.গু × গ.সা.গু**।
 
-   Step 1: 1536 = 96 × HCF.
-   Step 2: HCF = 1536 ÷ 96 = **16**.
-   Check with real numbers: 32 and 48 have HCF 16 and LCM 96, and 32 × 48 = 1536 ✓.
+   ধাপ ১: 1536 = 96 × গ.সা.গু।
+   ধাপ ২: গ.সা.গু = 1536 ÷ 96 = **১৬**।
+   বাস্তব সংখ্যা দিয়ে যাচাই: ৩২ ও ৪৮-এর গ.সা.গু ১৬ এবং ল.সা.গু ৯৬, আর 32 × 48 = 1536 ✓।
 
-   - (b) ১৩ — 96 × 13 = 1248, not 1536.
-   - (c) ২ — 96 × 2 = 192, not 1536.
-   - (d) ৩ — 96 × 3 = 288, not 1536.
+   - (b) ১৩ — 96 × 13 = 1248, 1536 নয়।
+   - (c) ২ — 96 × 2 = 192, 1536 নয়।
+   - (d) ৩ — 96 × 3 = 288, 1536 নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Product = LCM × HCF works for **two** numbers only, not three.
-   - The HCF always divides the LCM (96 ÷ 16 = 6 ✓). If it does not, the data is impossible.
-   - If the HCF is 1 (co-prime numbers), LCM = product.
-   - Other number = (LCM × HCF) ÷ known number.
+   - গুণফল = ল.সা.গু × গ.সা.গু সূত্রটি শুধু **দুটি** সংখ্যার জন্য খাটে, তিনটির জন্য নয়।
+   - গ.সা.গু সবসময় ল.সা.গু-কে নিঃশেষে ভাগ করে (96 ÷ 16 = 6 ✓)। না করলে বুঝবেন প্রদত্ত তথ্য অসম্ভব।
+   - গ.সা.গু ১ হলে (সহমৌলিক সংখ্যা) ল.সা.গু = গুণফল।
+   - অপর সংখ্যা = (ল.সা.গু × গ.সা.গু) ÷ জানা সংখ্যা।
 
    </blockquote>
    </details>
@@ -6846,29 +6846,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 40.** Let the number of boys be $x$; then the girls are $100 - x$. Writing the money equation and solving it gives 60 boys and **40 girls**.
+   **সঠিক উত্তর: (b) ৪০।** ছেলের সংখ্যা $x$ ধরলে মেয়ের সংখ্যা $100 - x$। টাকার হিসাবের সমীকরণ লিখে সমাধান করলে পাই ৬০ জন ছেলে এবং **৪০ জন মেয়ে**।
 
-   **Working (step by step):**
+   **ধাপে ধাপে সমাধান**
 
-   - Total children = 100. Boys = $x$, girls = $100 - x$.
-   - Money given to boys = $3.6x$. Money given to girls = $2.4(100 - x)$.
-   - Total money: $3.6x + 2.4(100 - x) = 312$
+   - মোট ছেলেমেয়ে ১০০ জন। ছেলে = $x$, মেয়ে = $100 - x$।
+   - ছেলেরা মোট পায় $3.6x$ টাকা, মেয়েরা মোট পায় $2.4(100 - x)$ টাকা।
+   - মোট টাকা: $3.6x + 2.4(100 - x) = 312$
    - $3.6x + 240 - 2.4x = 312$
-   - $1.2x = 72$, so $x = 60$ boys.
-   - Girls = $100 - 60 = 40$.
-   - Check: $60 \times 3.6 = 216$ and $40 \times 2.4 = 96$; $216 + 96 = 312$. Correct.
+   - $1.2x = 72$, তাই $x = 60$ জন ছেলে।
+   - মেয়ে = $100 - 60 = 40$ জন।
+   - যাচাই: $60 \times 3.6 = 216$ এবং $40 \times 2.4 = 96$; $216 + 96 = 312$। মিলে গেছে।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) 35 girls → 65 boys → 234 + 84 = 318, not 312.
-   - (c) 55 girls → 45 boys → 162 + 132 = 294.
-   - (d) 50 girls → 50 boys → 180 + 120 = 300.
+   - (a) ৩৫ জন মেয়ে → ৬৫ জন ছেলে → 234 + 84 = 318, 312 নয়।
+   - (c) ৫৫ জন মেয়ে → ৪৫ জন ছেলে → 162 + 132 = 294।
+   - (d) ৫০ জন মেয়ে → ৫০ জন ছেলে → 180 + 120 = 300।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Fast "all-one-kind" trick: if all 100 were girls, money = 100 × 2.4 = 240. The real total is 72 more. Each boy adds 3.6 − 2.4 = 1.2 extra, so boys = 72 ÷ 1.2 = 60.
-   - The same trick solves "cows and hens with legs", "₹5 and ₹10 coins" and similar two-type mixture problems.
-   - Always check the answer by putting it back into the total.
+   - দ্রুত "সবাই এক ধরনের" কৌশল: ১০০ জনই মেয়ে হলে টাকা লাগত 100 × 2.4 = 240। আসল মোট এর চেয়ে ৭২ টাকা বেশি। প্রতিটি ছেলে একজন মেয়ের চেয়ে 3.6 − 2.4 = 1.2 টাকা বেশি পায়, তাই ছেলে = 72 ÷ 1.2 = 60 জন।
+   - "গরু ও মুরগির পা", "৫ টাকা ও ১০ টাকার কয়েন" ধরনের দুই প্রকারের মিশ্রণের অঙ্কও একই কৌশলে করা যায়।
+   - উত্তর পাওয়ার পর সবসময় মোটের সঙ্গে মিলিয়ে যাচাই করুন।
 
    </blockquote>
    </details>
@@ -6885,22 +6885,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 0.01.** $0.1 \times 0.1 = \frac{1}{10} \times \frac{1}{10} = \frac{1}{100} = 0.01$.
+   **সঠিক উত্তর: (c) 0.01।** $0.1 \times 0.1 = \frac{1}{10} \times \frac{1}{10} = \frac{1}{100} = 0.01$।
 
-   **Why it is right:** When you multiply decimals, first multiply the numbers as if there were no decimal point: 1 × 1 = 1. Then count the digits after the decimal point in both numbers: 0.1 has one, and the other 0.1 has one, so the answer must have 1 + 1 = 2 decimal places. Writing 1 with two decimal places gives 0.01.
+   **কেন এটিই সঠিক:** দশমিক সংখ্যা গুণ করতে প্রথমে দশমিক বিন্দু নেই ধরে গুণ করুন: 1 × 1 = 1। তারপর দুটি সংখ্যায় দশমিকের পরে মোট কয়টি অঙ্ক আছে গুনুন: প্রথম 0.1-এ একটি, দ্বিতীয়টিতেও একটি, তাই উত্তরে 1 + 1 = 2টি দশমিক স্থান থাকবে। ১-কে দুই দশমিক স্থান নিয়ে লিখলে হয় 0.01।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) 0.1 — this is only one of the numbers; multiplying by 0.1 makes a number ten times smaller.
-   - (b) 1 — this would be 0.1 × 10.
-   - (d) 0.001 — this has three decimal places; that is 0.1 × 0.1 × 0.1.
+   - (a) 0.1 — এটি কেবল একটি সংখ্যা; 0.1 দিয়ে গুণ করলে কোনো সংখ্যা দশ গুণ ছোট হয়ে যায়।
+   - (b) 1 — এটি হতো 0.1 × 10 করলে।
+   - (d) 0.001 — এতে তিনটি দশমিক স্থান; এটি 0.1 × 0.1 × 0.1।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Multiplying by a number less than 1 makes the result smaller.
-   - $0.1^2 = 0.01$, $0.1^3 = 0.001$, $0.2 \times 0.2 = 0.04$, $0.5 \times 0.5 = 0.25$.
-   - $0.1 + 0.1 = 0.2$ (addition) but $0.1 \times 0.1 = 0.01$ (multiplication) — a common trap.
-   - Dividing: $0.1 \div 0.1 = 1$.
+   - ১-এর চেয়ে ছোট সংখ্যা দিয়ে গুণ করলে ফল ছোট হয়ে যায়।
+   - $0.1^2 = 0.01$, $0.1^3 = 0.001$, $0.2 \times 0.2 = 0.04$, $0.5 \times 0.5 = 0.25$।
+   - $0.1 + 0.1 = 0.2$ (যোগ), কিন্তু $0.1 \times 0.1 = 0.01$ (গুণ) — এটি একটি সাধারণ ফাঁদ।
+   - ভাগের ক্ষেত্রে: $0.1 \div 0.1 = 1$।
 
    </blockquote>
    </details>
@@ -6917,34 +6917,34 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 38.2°C.** Use the formula $C = (F - 32) \times \frac{5}{9}$: $(100.7 - 32) \times \frac{5}{9} = 68.7 \times \frac{5}{9} \approx 38.17 \approx 38.2$°C.
+   **সঠিক উত্তর: (d) 38.2°C।** সূত্র $C = (F - 32) \times \frac{5}{9}$ ব্যবহার করুন: $(100.7 - 32) \times \frac{5}{9} = 68.7 \times \frac{5}{9} \approx 38.17 \approx 38.2$°C।
 
-   **Why it is right:** Water freezes at 32°F (0°C) and boils at 212°F (100°C). So 180 Fahrenheit degrees cover the same range as 100 Celsius degrees. That is why we first subtract 32 (to start from the freezing point) and then multiply by $\frac{100}{180} = \frac{5}{9}$.
+   **কেন এটিই সঠিক:** পানি বরফ হয় 32°F-এ (0°C) এবং ফোটে 212°F-এ (100°C)। অর্থাৎ ফারেনহাইটের ১৮০ ডিগ্রি আর সেলসিয়াসের ১০০ ডিগ্রি একই পরিসর জুড়ে থাকে। তাই প্রথমে ৩২ বিয়োগ করি (যাতে হিমাঙ্ক থেকে গোনা শুরু হয়), তারপর $\frac{100}{180} = \frac{5}{9}$ দিয়ে গুণ করি।
 
-   **Working:**
+   **ধাপে ধাপে হিসাব**
 
    - $F - 32 = 100.7 - 32 = 68.7$
    - $68.7 \times 5 = 343.5$
    - $343.5 \div 9 = 38.17$
-   - Rounded to one decimal place: **38.2°C**.
+   - এক দশমিক স্থান পর্যন্ত আসন্ন মান: **38.2°C**।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) 38°C — too rounded; 38°C is 100.4°F.
-   - (b) 36.5°C — this is a normal body temperature (97.7°F).
-   - (c) 37.5°C — this is 99.5°F.
+   - (a) 38°C — বেশি কাটছাঁট করা মান; 38°C আসলে 100.4°F।
+   - (b) 36.5°C — এটি শরীরের স্বাভাবিক তাপমাত্রা (97.7°F)।
+   - (c) 37.5°C — এটি 99.5°F।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Formula | Use |
+   | সূত্র | ব্যবহার |
    |---|---|
-   | $C = (F - 32) \times 5/9$ | Fahrenheit → Celsius |
-   | $F = C \times 9/5 + 32$ | Celsius → Fahrenheit |
-   | $K = C + 273$ | Celsius → Kelvin |
+   | $C = (F - 32) \times 5/9$ | ফারেনহাইট → সেলসিয়াস |
+   | $F = C \times 9/5 + 32$ | সেলসিয়াস → ফারেনহাইট |
+   | $K = C + 273$ | সেলসিয়াস → কেলভিন |
 
-   - Normal body temperature: 98.4°F ≈ 37°C.
-   - −40° is the same on both scales.
-   - General ratio: $\frac{C}{5} = \frac{F - 32}{9}$.
+   - শরীরের স্বাভাবিক তাপমাত্রা: 98.4°F ≈ 37°C।
+   - −40° দুই স্কেলেই সমান।
+   - সাধারণ অনুপাত: $\frac{C}{5} = \frac{F - 32}{9}$।
 
    </blockquote>
    </details>
@@ -6961,28 +6961,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) $2^2 \times 3^1 \times 5^1$.** The LCM (Least Common Multiple) is found by taking the **highest power** of every prime that appears in either number.
+   **সঠিক উত্তর: (a) $2^2 \times 3^1 \times 5^1$।** ল.সা.গু (LCM) বের করতে যেকোনো একটি সংখ্যায় থাকা প্রতিটি মৌলিক উৎপাদকের **সর্বোচ্চ ঘাত** নিতে হয়।
 
-   **Why it is right:** A *prime factorization* writes a number as a product of primes. Here $a = 2^2 \times 3^1 \times 5^0 = 12$ and $b = 2^1 \times 3^1 \times 5^1 = 30$. The LCM must be divisible by both, so it needs enough of each prime to cover both numbers:
+   **কেন এটিই সঠিক:** *মৌলিক উৎপাদকে বিশ্লেষণ* (prime factorization) মানে কোনো সংখ্যাকে মৌলিক সংখ্যাগুলোর গুণফল হিসেবে লেখা। এখানে $a = 2^2 \times 3^1 \times 5^0 = 12$ এবং $b = 2^1 \times 3^1 \times 5^1 = 30$। ল.সা.গু-কে দুটি সংখ্যা দিয়েই বিভাজ্য হতে হবে, তাই এতে প্রতিটি মৌলিক উৎপাদক এমন পরিমাণে থাকতে হবে, যাতে দুটি সংখ্যারই চাহিদা মেটে:
 
-   - Prime 2: powers 2 and 1 → take the larger, $2^2$
-   - Prime 3: powers 1 and 1 → $3^1$
-   - Prime 5: powers 0 and 1 → $5^1$
+   - মৌলিক ২: ঘাত ২ ও ১ → বড়টি নিই, $2^2$
+   - মৌলিক ৩: ঘাত ১ ও ১ → $3^1$
+   - মৌলিক ৫: ঘাত ০ ও ১ → $5^1$
 
-   So LCM = $2^2 \times 3^1 \times 5^1 = 60$. Check: 60 ÷ 12 = 5 and 60 ÷ 30 = 2, and no smaller number works.
+   তাই ল.সা.গু = $2^2 \times 3^1 \times 5^1 = 60$। যাচাই: 60 ÷ 12 = 5 এবং 60 ÷ 30 = 2, আর এর চেয়ে ছোট কোনো সংখ্যা এই শর্ত পূরণ করে না।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (b) $2^2 \times 3^2 \times 5^2 = 900$ — a common multiple, but not the least (the powers of 3 and 5 are too high).
-   - (c) $2^3 \times 3^1 \times 5^0 = 24$ — not divisible by 30 (no factor 5).
-   - (d) $2^2 \times 3^2 \times 5^0 = 36$ — not divisible by 30.
+   - (b) $2^2 \times 3^2 \times 5^2 = 900$ — এটি সাধারণ গুণিতক বটে, কিন্তু লঘিষ্ঠ নয় (৩ ও ৫-এর ঘাত প্রয়োজনের চেয়ে বেশি)।
+   - (c) $2^3 \times 3^1 \times 5^0 = 24$ — ৩০ দিয়ে বিভাজ্য নয় (৫ উৎপাদকটি নেই)।
+   - (d) $2^2 \times 3^2 \times 5^0 = 36$ — ৩০ দিয়ে বিভাজ্য নয়।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - **LCM → highest power** of each prime; **HCF (GCD) → lowest power** of each common prime.
-   - Here HCF = $2^1 \times 3^1 \times 5^0 = 6$.
-   - Product rule: HCF × LCM = $a \times b$ → $6 \times 60 = 360 = 12 \times 30$.
-   - Any number to the power 0 equals 1, so $5^0 = 1$.
+   - **ল.সা.গু → প্রতিটি মৌলিক উৎপাদকের সর্বোচ্চ ঘাত**; **গ.সা.গু (HCF/GCD) → প্রতিটি সাধারণ মৌলিক উৎপাদকের সর্বনিম্ন ঘাত**।
+   - এখানে গ.সা.গু = $2^1 \times 3^1 \times 5^0 = 6$।
+   - গুণফলের নিয়ম: গ.সা.গু × ল.সা.গু = $a \times b$ → $6 \times 60 = 360 = 12 \times 30$।
+   - শূন্য ঘাতে যেকোনো (অশূন্য) সংখ্যার মান ১, তাই $5^0 = 1$।
 
    </blockquote>
    </details>
