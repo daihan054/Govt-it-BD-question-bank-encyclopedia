@@ -8002,35 +8002,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: (i) English only = 57, (ii) French only = 28, (iii) both = 15.** We use the rule for two overlapping sets, called the *inclusion–exclusion principle*.
+   **সঠিক উত্তর: (i) শুধু ইংরেজি = ৫৭ জন, (ii) শুধু ফরাসি = ২৮ জন, (iii) উভয় ভাষা = ১৫ জন।** দুটি পরস্পরছেদী সেটের নিয়ম, অর্থাৎ *অন্তর্ভুক্তি–বর্জন নীতি* (inclusion–exclusion principle) দিয়ে অঙ্কটি সমাধান করা যায়।
 
-   **Why this is right**
+   **কেন এটিই সঠিক**
 
-   Think of two circles that overlap. One circle holds the English speakers, the other holds the French speakers. Students who speak both languages sit in the shared middle part. When we add 72 + 43, the students in the middle are counted twice, once in each circle. So:
+   দুটি বৃত্ত কল্পনা করুন, যারা একে অপরের কিছুটা অংশ ঢেকে রেখেছে। একটি বৃত্তে আছে ইংরেজি জানা শিক্ষার্থীরা, অন্যটিতে ফরাসি জানা শিক্ষার্থীরা। যারা দুটি ভাষাই জানে, তারা আছে মাঝখানের সাধারণ অংশে। 72 + 43 যোগ করলে এই মাঝের শিক্ষার্থীরা দুবার গোনা হয়ে যায়, প্রতিটি বৃত্তে একবার করে। তাই:
 
    $$n(E \cup F) = n(E) + n(F) - n(E \cap F)$$
 
-   Here every one of the 100 students speaks at least one language, so n(E ∪ F) = 100.
+   এখানে ১০০ জন শিক্ষার্থীর প্রত্যেকেই অন্তত একটি ভাষা জানে, তাই n(E ∪ F) = 100।
 
-   - Step 1 (both): 100 = 72 + 43 − both, so both = 115 − 100 = **15**.
-   - Step 2 (English only): 72 − 15 = **57**.
-   - Step 3 (French only): 43 − 15 = **28**.
-   - Check: 57 + 28 + 15 = 100. Correct.
+   - ধাপ ১ (উভয়): 100 = 72 + 43 − উভয়, অতএব উভয় = 115 − 100 = **১৫**।
+   - ধাপ ২ (শুধু ইংরেজি): 72 − 15 = **৫৭**।
+   - ধাপ ৩ (শুধু ফরাসি): 43 − 15 = **২৮**।
+   - যাচাই: 57 + 28 + 15 = 100। মিলে গেছে।
 
    ![Venn diagram of two overlapping sets A and B with only the shared middle region shaded, which shows the students who speak both languages](images/gk-two-set-venn-intersection.png)
-   *Figure: Two overlapping sets; the shaded part is A ∩ B (here, students who speak both English and French). Source: Wikimedia Commons.*
+   *চিত্র: দুটি পরস্পরছেদী সেট; ছায়াযুক্ত অংশটি A ∩ B (এখানে যারা ইংরেজি ও ফরাসি দুটি ভাষাই জানে)। সূত্র: Wikimedia Commons।*
 
-   The question only works if nobody speaks neither language. If the question had said, for example, "5 students speak neither", then n(E ∪ F) would be 95 and both would be 72 + 43 − 95 = 20.
+   এই হিসাব ঠিক থাকে কেবল তখনই, যখন এমন কোনো শিক্ষার্থী নেই যে দুটির একটি ভাষাও জানে না। যদি প্রশ্নে বলা থাকত, ধরুন, "৫ জন কোনো ভাষাই জানে না", তাহলে n(E ∪ F) হতো 95, আর উভয় ভাষা জানা শিক্ষার্থী হতো 72 + 43 − 95 = 20 জন।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Quantity | Formula |
+   | রাশি | সূত্র |
    |---|---|
-   | At least one (A or B) | n(A) + n(B) − n(A ∩ B) |
-   | Both | n(A) + n(B) − n(A ∪ B) |
-   | A only | n(A) − n(A ∩ B) |
-   | Exactly one | n(A) + n(B) − 2·n(A ∩ B) |
-   | Neither | Total − n(A ∪ B) |
+   | অন্তত একটি (A অথবা B) | n(A) + n(B) − n(A ∩ B) |
+   | উভয় | n(A) + n(B) − n(A ∪ B) |
+   | শুধু A | n(A) − n(A ∩ B) |
+   | ঠিক একটি | n(A) + n(B) − 2·n(A ∩ B) |
+   | কোনোটিই নয় | মোট − n(A ∪ B) |
 
    </blockquote>
    </details>
@@ -8047,28 +8047,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) Intersection.** Two sets are *disjoint* when they have no element in common, so their intersection is the empty set: $A \cap B = \varnothing$.
+   **সঠিক উত্তর: (গ) Intersection।** দুটি সেটের মধ্যে কোনো সাধারণ উপাদান না থাকলে তাদের *নিশ্ছেদ* (disjoint) সেট বলে, আর তখন তাদের ছেদ (intersection) হয় ফাঁকা সেট: $A \cap B = \varnothing$।
 
-   The *intersection* $A \cap B$ is the set of elements that belong to **both** A and B. If no element is shared, nothing goes into the intersection, and it becomes the empty set $\varnothing$ (also written { }). Example: A = {1, 2, 3} and B = {4, 5}. No number is in both, so $A \cap B = \varnothing$ and A, B are disjoint.
+   *ছেদ* $A \cap B$ হলো সেই উপাদানগুলোর সেট, যেগুলো A ও B **দুটিতেই** আছে। কোনো উপাদান যদি দুই সেটে একসাথে না থাকে, তবে ছেদে কিছুই ঢোকে না, ফলে সেটি হয়ে যায় ফাঁকা সেট $\varnothing$ (একে { } দিয়েও লেখা হয়)। উদাহরণ: A = {1, 2, 3} এবং B = {4, 5}। কোনো সংখ্যাই দুটি সেটে একসাথে নেই, তাই $A \cap B = \varnothing$, অর্থাৎ A ও B নিশ্ছেদ।
 
    ![Two separate circles A and B that do not overlap, showing disjoint sets with no common element](images/math-disjoint-sets-no-common-element.png)
-   *Figure: Disjoint sets A and B — the circles do not overlap. Source: Wikimedia Commons.*
+   *চিত্র: নিশ্ছেদ সেট A ও B — বৃত্ত দুটি কোথাও মিলিত হয়নি। সূত্র: Wikimedia Commons।*
 
-   Why the other options are wrong:
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **(ক) Union** — $A \cup B$ is empty only when both sets are themselves empty. Disjoint sets can be large.
-   - **(খ) Difference** — $A - B$ is empty when A is a subset of B, not when the sets are disjoint. For disjoint sets, $A - B = A$.
-   - **(ঘ) Complement** — a complement is taken of one set, not of a pair; it says nothing about overlap.
+   - **(ক) Union** — $A \cup B$ ফাঁকা হয় কেবল তখন, যখন দুটি সেটই নিজেরা ফাঁকা। অথচ নিশ্ছেদ সেট অনেক বড়ও হতে পারে।
+   - **(খ) Difference** — $A - B$ ফাঁকা হয় যখন A হলো B-এর উপসেট, নিশ্ছেদ হলে নয়। বরং নিশ্ছেদ সেটের ক্ষেত্রে $A - B = A$।
+   - **(ঘ) Complement** — পূরক নেওয়া হয় একটি সেটের, দুটি সেটের জোড়ার নয়; সেট দুটি মিলিত হয় কি না, সে বিষয়ে এটি কিছুই বলে না।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Term | Meaning |
+   | পরিভাষা | অর্থ |
    |---|---|
-   | Disjoint sets | $A \cap B = \varnothing$ |
-   | For disjoint sets | $n(A \cup B) = n(A) + n(B)$ and $A - B = A$ |
-   | Overlapping sets | $A \cap B \neq \varnothing$ |
-   | Subset | $A \subseteq B$ means $A - B = \varnothing$ and $A \cap B = A$ |
-   | Empty set | the set with no element, written $\varnothing$ or { } |
+   | নিশ্ছেদ সেট (Disjoint sets) | $A \cap B = \varnothing$ |
+   | নিশ্ছেদ সেটের ক্ষেত্রে | $n(A \cup B) = n(A) + n(B)$ এবং $A - B = A$ |
+   | পরস্পরছেদী সেট (Overlapping sets) | $A \cap B \neq \varnothing$ |
+   | উপসেট (Subset) | $A \subseteq B$ মানে $A - B = \varnothing$ এবং $A \cap B = A$ |
+   | ফাঁকা সেট (Empty set) | যে সেটে কোনো উপাদান নেই, লেখা হয় $\varnothing$ বা { } |
 
    </blockquote>
    </details>
@@ -8085,30 +8085,30 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 5.** Use the inclusion-exclusion rule to find how many passed at least one subject, then subtract from 100.
+   **সঠিক উত্তর: (b) ৫।** অন্তর্ভুক্তি–বর্জন নীতি দিয়ে আগে বের করুন কতজন অন্তত একটি বিষয়ে পাস করেছে, তারপর সেটি ১০০ থেকে বাদ দিন।
 
-   **Step 1:** Students who passed at least one subject:
+   **ধাপ ১:** অন্তত একটি বিষয়ে পাস করা শিক্ষার্থী:
    $n(B \cup M) = n(B) + n(M) - n(B \cap M) = 90 + 85 - 80 = 95$
 
-   We subtract the 80 "both" students once because they were counted twice — once in Bangla and once in Mathematics.
+   উভয় বিষয়ে পাস করা ৮০ জন একবার বাংলায়, আরেকবার গণিতে — মোট দুবার গোনা হয়েছে; তাই তাদের একবার বিয়োগ করতে হয়।
 
-   **Step 2:** Students who failed both = total − passed at least one = $100 - 95 = 5$.
+   **ধাপ ২:** উভয় বিষয়ে ফেল = মোট − অন্তত একটিতে পাস = $100 - 95 = 5$।
 
-   "Failed in both" means the student is outside both circles — the shaded region below.
+   "উভয় বিষয়ে ফেল" মানে শিক্ষার্থীটি দুটি বৃত্তের কোনোটির ভেতরেই নেই — নিচের ছায়াযুক্ত অংশ।
 
    ![Venn diagram of two sets where only the region outside both circles is shaded, showing neither A nor B](images/math-venn-neither-region-complement-of-union.png)
-   *Figure: The shaded part is "neither A nor B", the complement of the union. Source: Wikimedia Commons.*
+   *চিত্র: ছায়াযুক্ত অংশটি "A-ও নয়, B-ও নয়", অর্থাৎ সংযোগ সেটের পূরক। সূত্র: Wikimedia Commons।*
 
-   Why the other options are wrong:
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **(a) 7, (c) 15, (d) 10** — these come from wrong subtraction, for example $100 - 85 = 15$ or $100 - 90 = 10$, which ignore the students who passed the other subject.
+   - **(a) ৭, (c) ১৫, (d) ১০** — এগুলো ভুল বিয়োগের ফল, যেমন $100 - 85 = 15$ বা $100 - 90 = 10$; এভাবে হিসাব করলে অন্য বিষয়ে পাস করা শিক্ষার্থীদের কথা ভুলে যাওয়া হয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Union: $n(A \cup B) = n(A) + n(B) - n(A \cap B)$
-   - Neither: $n(\text{neither}) = \text{Total} - n(A \cup B)$
-   - Only A: $n(A) - n(A \cap B)$ → here only Bangla = 10, only Math = 5
-   - Three sets: $n(A \cup B \cup C) = n(A)+n(B)+n(C) - n(A\cap B) - n(B\cap C) - n(A\cap C) + n(A\cap B\cap C)$
+   - সংযোগ: $n(A \cup B) = n(A) + n(B) - n(A \cap B)$
+   - কোনোটিই নয়: $n(\text{কোনোটিই নয়}) = \text{মোট} - n(A \cup B)$
+   - শুধু A: $n(A) - n(A \cap B)$ → এখানে শুধু বাংলায় পাস = ১০ জন, শুধু গণিতে পাস = ৫ জন
+   - তিন সেট: $n(A \cup B \cup C) = n(A)+n(B)+n(C) - n(A\cap B) - n(B\cap C) - n(A\cap C) + n(A\cap B\cap C)$
 
    </blockquote>
    </details>
@@ -8125,33 +8125,33 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 12.** Everyone in the room plays at least one game, so the union is 36, and inclusion-exclusion gives both = 20 + 28 − 36 = 12.
+   **সঠিক উত্তর: (c) ১২।** ঘরের প্রত্যেকেই অন্তত একটি খেলা খেলে, তাই সংযোগ সেটের সদস্য ৩৬ জন; অন্তর্ভুক্তি–বর্জন নীতি অনুযায়ী উভয় = 20 + 28 − 36 = 12।
 
-   Let C = chess players and P = poker players. The rule for two sets is:
+   ধরি, C = দাবা খেলোয়াড় এবং P = পোকার খেলোয়াড়। দুটি সেটের নিয়মটি হলো:
 
    $n(C \cup P) = n(C) + n(P) - n(C \cap P)$
 
-   All 36 people play something, so $n(C \cup P) = 36$:
+   ৩৬ জনের সবাই কোনো না কোনো খেলা খেলে, তাই $n(C \cup P) = 36$:
 
    $36 = 20 + 28 - n(C \cap P)$ → $n(C \cap P) = 48 - 36 = 12$
 
-   Why it works: 20 + 28 = 48 is more than 36 people. The extra 12 are the people who were counted twice — they play both games.
+   কেন এভাবে মেলে: 20 + 28 = 48, যা ঘরের মোট ৩৬ জনের চেয়ে বেশি। বাড়তি ১২ জন আসলে দুবার গোনা হয়েছে — তারাই দুটি খেলাই খেলে।
 
    ![Venn diagram of two overlapping circles with only the overlap shaded, showing the intersection](images/gk-two-set-venn-intersection.png)
-   *Figure: The shaded overlap is the set of people who play both games. Source: Wikimedia Commons.*
+   *চিত্র: ছায়াযুক্ত সাধারণ অংশটি হলো দুটি খেলাই খেলে এমন মানুষদের সেট। সূত্র: Wikimedia Commons।*
 
-   Why the other options are wrong:
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **(a) 48** — this is just 20 + 28, the double-counted total.
-   - **(b) 20** — this is only the chess players.
-   - **(d) 28** — this is only the poker players.
+   - **(a) ৪৮** — এটি শুধু 20 + 28, অর্থাৎ দুবার গোনা মোট সংখ্যা।
+   - **(b) ২০** — এটি কেবল দাবা খেলোয়াড়দের সংখ্যা।
+   - **(d) ২৮** — এটি কেবল পোকার খেলোয়াড়দের সংখ্যা।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Both = $n(A) + n(B) - n(A \cup B)$
-   - Only chess = 20 − 12 = 8; only poker = 28 − 12 = 16; check: 8 + 16 + 12 = 36
-   - Smallest possible overlap = $n(A) + n(B) - \text{Total}$ (when nobody plays neither)
-   - Largest possible overlap = the smaller set (here 20)
+   - উভয় = $n(A) + n(B) - n(A \cup B)$
+   - শুধু দাবা = 20 − 12 = 8; শুধু পোকার = 28 − 12 = 16; যাচাই: 8 + 16 + 12 = 36
+   - সম্ভাব্য সবচেয়ে ছোট সাধারণ অংশ = $n(A) + n(B) - \text{মোট}$ (যখন এমন কেউ নেই যে কোনো খেলাই খেলে না)
+   - সম্ভাব্য সবচেয়ে বড় সাধারণ অংশ = ছোট সেটটির সদস্যসংখ্যা (এখানে ২০)
 
    </blockquote>
    </details>
@@ -8168,29 +8168,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 1/5.** 12 people speak at least one language, so both = 7 + 8 − 12 = 3, and 3 out of 15 is 1/5.
+   **সঠিক উত্তর: (a) ১/৫।** ১২ জন অন্তত একটি ভাষা বলতে পারে, তাই উভয় = 7 + 8 − 12 = 3; আর ১৫ জনের মধ্যে ৩ জন মানে ১/৫ অংশ।
 
-   **Step 1:** People who speak at least one language = $15 - 3 = 12$ (3 speak neither).
+   **ধাপ ১:** অন্তত একটি ভাষা জানে = $15 - 3 = 12$ জন (৩ জন কোনোটিই জানে না)।
 
-   **Step 2:** Use inclusion-exclusion:
+   **ধাপ ২:** অন্তর্ভুক্তি–বর্জন নীতি প্রয়োগ করি:
    $n(S \cap F) = n(S) + n(F) - n(S \cup F) = 7 + 8 - 12 = 3$
 
-   **Step 3:** Fraction of the group = $\dfrac{3}{15} = \dfrac{1}{5}$
+   **ধাপ ৩:** পুরো দলের যে অংশ = $\dfrac{3}{15} = \dfrac{1}{5}$
 
-   Check: only Spanish = 7 − 3 = 4, only French = 8 − 3 = 5, both = 3, neither = 3. Total = 4 + 5 + 3 + 3 = 15. ✓
+   যাচাই: শুধু স্প্যানিশ = 7 − 3 = 4, শুধু ফরাসি = 8 − 3 = 5, উভয় = 3, কোনোটিই নয় = 3। মোট = 4 + 5 + 3 + 3 = 15। ✓
 
-   Why the other options are wrong:
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **(b) 4/15** — 4 is the "only Spanish" count, not "both".
-   - **(c) 1/3** — this is 5/15, the "only French" count.
-   - **(d) 7/15** — this is all Spanish speakers, including those who speak French too.
+   - **(b) 4/15** — ৪ হলো "শুধু স্প্যানিশ" জানা মানুষের সংখ্যা, "উভয়" নয়।
+   - **(c) 1/3** — এটি 5/15, অর্থাৎ "শুধু ফরাসি" জানা মানুষের অংশ।
+   - **(d) 7/15** — এটি সব স্প্যানিশভাষীর অংশ, যার মধ্যে ফরাসি জানা মানুষেরাও আছে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Total = only A + only B + both + neither
-   - At least one = Total − neither
-   - Both = $n(A) + n(B) - \text{at least one}$
-   - The question may ask for a number, a fraction or a percentage — read the last line carefully (here 3 people = 1/5 = 20%).
+   - মোট = শুধু A + শুধু B + উভয় + কোনোটিই নয়
+   - অন্তত একটি = মোট − কোনোটিই নয়
+   - উভয় = $n(A) + n(B) - \text{অন্তত একটি}$
+   - প্রশ্নে সংখ্যা, ভগ্নাংশ বা শতাংশ — যেকোনোটি চাওয়া হতে পারে; শেষ লাইনটি মন দিয়ে পড়ুন (এখানে ৩ জন = ১/৫ = ২০%)।
 
    </blockquote>
    </details>
@@ -8207,36 +8207,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) 4 is even and −9 is negative.** By De Morgan's law, NOT (p OR q) = (NOT p) AND (NOT q).
+   **সঠিক উত্তর: C) 4 is even and −9 is negative।** De Morgan-এর সূত্র অনুযায়ী NOT (p OR q) = (NOT p) AND (NOT q)।
 
-   Let p = "4 is odd" and q = "−9 is positive". The statement is $p \lor q$ (p OR q). De Morgan's law says:
+   ধরি, p = "4 is odd" (৪ বিজোড়) এবং q = "−9 is positive" (−৯ ধনাত্মক)। মূল বাক্যটি হলো $p \lor q$ (p OR q)। De Morgan-এর সূত্র বলে:
 
    $\neg(p \lor q) \equiv \neg p \land \neg q$
 
-   So the OR becomes AND, and each part is negated:
+   অর্থাৎ OR বদলে AND হয়ে যায়, আর প্রতিটি অংশের নেতিবাচক রূপ (negation) নিতে হয়:
 
-   - NOT p = "4 is not odd" = "4 is even"
-   - NOT q = "−9 is not positive". Since −9 is not zero, "not positive" here means "−9 is negative".
+   - NOT p = "৪ বিজোড় নয়" = "৪ জোড়" (4 is even)
+   - NOT q = "−৯ ধনাত্মক নয়"। −৯ যেহেতু শূন্য নয়, তাই এখানে "ধনাত্মক নয়" মানে "−৯ ঋণাত্মক"।
 
-   Result: "4 is even **and** −9 is negative" — option C. (Strictly, "not positive" also allows zero, but −9 is a fixed number, so for −9 the two phrases mean the same thing.)
+   ফলাফল: "4 is even **and** −9 is negative" — অর্থাৎ অপশন C। (কঠোরভাবে বললে "ধনাত্মক নয়" কথাটির মধ্যে শূন্যও পড়ে; কিন্তু −৯ একটি নির্দিষ্ট সংখ্যা, তাই −৯-এর বেলায় দুটি কথার অর্থ একই।)
 
-   Why the other options are wrong:
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **A) 4 is even or −9 is not negative** — it keeps OR, and "not negative" is not the negation of "positive".
-   - **B) 4 is odd or −9 is not negative** — it does not negate "4 is odd" and still uses OR.
-   - **D) 4 is odd and −9 is not negative** — the first part is not negated.
+   - **A) 4 is even or −9 is not negative** — এখানে OR রয়ে গেছে, তাছাড়া "ঋণাত্মক নয়" কথাটি "ধনাত্মক"-এর নেতিবাচক রূপ নয়।
+   - **B) 4 is odd or −9 is not negative** — "৪ বিজোড়" অংশের নেতিবাচক রূপ নেওয়া হয়নি, আর OR-ও রয়ে গেছে।
+   - **D) 4 is odd and −9 is not negative** — প্রথম অংশটির নেতিবাচক রূপ নেওয়া হয়নি।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Statement | Negation |
+   | বাক্য | নেতিবাচক রূপ (Negation) |
    |---|---|
    | p OR q | (NOT p) AND (NOT q) |
    | p AND q | (NOT p) OR (NOT q) |
-   | If p then q | p AND (NOT q) |
-   | All x are P | Some x is not P |
-   | Some x is P | No x is P |
+   | যদি p হয় তবে q | p AND (NOT q) |
+   | সব x-ই P | অন্তত একটি x আছে যা P নয় |
+   | কিছু x হলো P | কোনো x-ই P নয় |
 
-   - Same law for sets: $(A \cup B)' = A' \cap B'$ and $(A \cap B)' = A' \cup B'$.
+   - সেটের ক্ষেত্রেও একই সূত্র খাটে: $(A \cup B)' = A' \cap B'$ এবং $(A \cap B)' = A' \cup B'$।
 
    </blockquote>
    </details>
@@ -8253,29 +8253,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) 8, 12.** The union is smallest when A sits inside B (8 elements) and largest when A and B share nothing (4 + 8 = 12).
+   **সঠিক উত্তর: B) ৮, ১২।** A পুরোপুরি B-এর ভেতরে থাকলে সংযোগ সেট সবচেয়ে ছোট হয় (৮টি উপাদান), আর A ও B-এর কোনো সাধারণ উপাদান না থাকলে সবচেয়ে বড় হয় (4 + 8 = 12)।
 
-   Use $n(A \cup B) = n(A) + n(B) - n(A \cap B) = 12 - n(A \cap B)$.
+   সূত্রটি ব্যবহার করি: $n(A \cup B) = n(A) + n(B) - n(A \cap B) = 12 - n(A \cap B)$।
 
-   - **Minimum:** make the overlap as big as possible. The overlap cannot be bigger than the smaller set, so the most is 4 (all of A is inside B). Then $n(A \cup B) = 12 - 4 = 8$.
-   - **Maximum:** make the overlap as small as possible, which is 0 (disjoint sets). Then $n(A \cup B) = 12 - 0 = 12$.
+   - **সর্বনিম্ন:** ছেদকে যত সম্ভব বড় করতে হবে। ছেদ কখনো ছোট সেটটির চেয়ে বড় হতে পারে না, তাই এর সর্বোচ্চ মান ৪ (A-এর সব উপাদান B-এর ভেতরে)। তখন $n(A \cup B) = 12 - 4 = 8$।
+   - **সর্বোচ্চ:** ছেদকে যত সম্ভব ছোট করতে হবে, অর্থাৎ ০ (নিশ্ছেদ সেট)। তখন $n(A \cup B) = 12 - 0 = 12$।
 
-   So the answer is 8 and 12.
+   তাই উত্তর ৮ ও ১২।
 
-   Why the other options are wrong:
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **A) 4, 8** — the union can never be smaller than the bigger set B, which has 8 elements.
-   - **C) 4, 12** — the minimum 4 is wrong for the same reason.
-   - **D) 6, 12** — 6 is also smaller than n(B) = 8, so it is impossible.
+   - **A) 4, 8** — সংযোগ সেট কখনো বড় সেট B-এর (৮টি উপাদান) চেয়ে ছোট হতে পারে না।
+   - **C) 4, 12** — একই কারণে সর্বনিম্ন মান ৪ ভুল।
+   - **D) 6, 12** — ৬-ও n(B) = 8-এর চেয়ে ছোট, তাই এটি অসম্ভব।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Quantity | Minimum | Maximum |
+   | রাশি | সর্বনিম্ন | সর্বোচ্চ |
    |---|---|---|
    | $n(A \cup B)$ | $\max(n(A), n(B))$ | $n(A) + n(B)$ |
-   | $n(A \cap B)$ | $\max(0,\ n(A)+n(B)-\text{Total})$ | $\min(n(A), n(B))$ |
+   | $n(A \cap B)$ | $\max(0,\ n(A)+n(B)-\text{মোট})$ | $\min(n(A), n(B))$ |
 
-   - Here $n(A \cap B)$ ranges from 0 to 4.
+   - এখানে $n(A \cap B)$-এর মান ০ থেকে ৪ পর্যন্ত হতে পারে।
 
    </blockquote>
    </details>
@@ -8292,29 +8292,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) {(1,a), (2,a), (1,b), (2,b)}.** A × B is the set of all ordered pairs whose first element comes from A and second element comes from B.
+   **সঠিক উত্তর: (c) {(1,a), (2,a), (1,b), (2,b)}।** A × B হলো এমন সব ক্রমজোড়ের সেট, যাদের প্রথম উপাদান A থেকে এবং দ্বিতীয় উপাদান B থেকে নেওয়া।
 
-   The *Cartesian product* is $A \times B = \{(x, y) : x \in A,\ y \in B\}$. An *ordered pair* (x, y) is a pair where the order matters: (1, a) is not the same as (a, 1).
+   *কার্তেসীয় গুণজ* (Cartesian product) হলো $A \times B = \{(x, y) : x \in A,\ y \in B\}$। *ক্রমজোড়* (ordered pair) (x, y)-এ ক্রম গুরুত্বপূর্ণ: (1, a) আর (a, 1) এক নয়।
 
-   Pair each element of A = {1, 2} with each element of B = {a, b}:
+   A = {1, 2}-এর প্রতিটি উপাদানকে B = {a, b}-এর প্রতিটি উপাদানের সাথে জোড়া বাঁধুন:
 
-   - 1 with a → (1, a); 1 with b → (1, b)
-   - 2 with a → (2, a); 2 with b → (2, b)
+   - 1-এর সাথে a → (1, a); 1-এর সাথে b → (1, b)
+   - 2-এর সাথে a → (2, a); 2-এর সাথে b → (2, b)
 
-   That gives $2 \times 2 = 4$ pairs. Option (c) lists exactly these four. The order in which elements are written inside a set does not matter.
+   মোট $2 \times 2 = 4$টি জোড়া পাওয়া গেল। অপশন (c)-তে ঠিক এই চারটিই আছে। সেটের ভেতরে উপাদানগুলো কোন ক্রমে লেখা হলো, তাতে কিছু যায় আসে না।
 
-   Why the other options are wrong:
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **(a)** — it contains (b, b); b is not in A, so it cannot be a first element. It also misses (2, b).
-   - **(b)** — (1,1), (2,2) have a second element not from B, and (a,a), (b,b) have a first element not from A.
-   - **(d)** — (1,1) and (a,a) are not valid pairs, and (2,b) is missing.
+   - **(a)** — এতে (b, b) আছে; কিন্তু b তো A-তে নেই, তাই এটি প্রথম উপাদান হতে পারে না। তাছাড়া (2, b) বাদ পড়েছে।
+   - **(b)** — (1,1), (2,2)-এর দ্বিতীয় উপাদান B থেকে আসেনি, আর (a,a), (b,b)-এর প্রথম উপাদান A থেকে আসেনি।
+   - **(d)** — (1,1) ও (a,a) বৈধ জোড়া নয়, এবং (2,b) অনুপস্থিত।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
    - $n(A \times B) = n(A) \times n(B)$
-   - $A \times B \neq B \times A$ in general (equal only when A = B, or one of them is empty)
+   - সাধারণভাবে $A \times B \neq B \times A$ (সমান হয় কেবল A = B হলে, অথবা যেকোনো একটি সেট ফাঁকা হলে)
    - $A \times \varnothing = \varnothing$
-   - Number of relations from A to B = $2^{n(A) \cdot n(B)}$ (every subset of A × B is a relation)
+   - A থেকে B-তে সম্পর্কের (relation) সংখ্যা = $2^{n(A) \cdot n(B)}$ (A × B-এর প্রতিটি উপসেটই একেকটি সম্পর্ক)
 
    </blockquote>
    </details>
@@ -8331,37 +8331,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) {3}.** A − B keeps the elements of A that are **not** in B; only 3 is in A but not in B.
+   **সঠিক উত্তর: C) {3}।** A − B-তে থাকে A-এর সেই উপাদানগুলো, যেগুলো B-তে **নেই**; এখানে কেবল ৩-ই A-তে আছে কিন্তু B-তে নেই।
 
-   The *set difference* $A - B$ (also written $A \setminus B$) is $\{x : x \in A \text{ and } x \notin B\}$.
+   *অন্তর সেট* (set difference) $A - B$ (একে $A \setminus B$-ও লেখা হয়) = $\{x : x \in A \text{ এবং } x \notin B\}$।
 
-   Check each element of A = {1, 2, 3} against B = {1, 2, 5}:
+   A = {1, 2, 3}-এর প্রতিটি উপাদানকে B = {1, 2, 5}-এর সাথে মিলিয়ে দেখুন:
 
-   - 1 is in B → remove
-   - 2 is in B → remove
-   - 3 is not in B → keep
+   - 1 B-তে আছে → বাদ
+   - 2 B-তে আছে → বাদ
+   - 3 B-তে নেই → থাকবে
 
-   So $A - B = \{3\}$.
+   অতএব $A - B = \{3\}$।
 
    ![Venn diagram with only the part of circle A outside circle B shaded, showing the set difference A minus B](images/math-set-difference-a-minus-b-venn.png)
-   *Figure: The shaded region is A − B (in A, not in B). Source: Wikimedia Commons.*
+   *চিত্র: ছায়াযুক্ত অংশটি A − B (A-তে আছে, B-তে নেই)। সূত্র: Wikimedia Commons।*
 
-   Why the other options are wrong:
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **A) {1}** and **D) {2}** — 1 and 2 are in both sets, so they belong to $A \cap B$, not to $A - B$.
-   - **B) {5}** — 5 is in B but not in A; that is $B - A$.
+   - **A) {1}** ও **D) {2}** — ১ ও ২ দুটি সেটেই আছে, তাই এরা $A \cap B$-এর সদস্য, $A - B$-এর নয়।
+   - **B) {5}** — ৫ আছে B-তে, A-তে নেই; এটি আসলে $B - A$।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Operation | Result here |
+   | প্রক্রিয়া | এখানে ফলাফল |
    |---|---|
    | $A - B$ | {3} |
    | $B - A$ | {5} |
    | $A \cap B$ | {1, 2} |
    | $A \cup B$ | {1, 2, 3, 5} |
-   | Symmetric difference $A \triangle B$ | $(A-B) \cup (B-A)$ = {3, 5} |
+   | প্রতিসম অন্তর (Symmetric difference) $A \triangle B$ | $(A-B) \cup (B-A)$ = {3, 5} |
 
-   - $A - B \neq B - A$ in general; $n(A - B) = n(A) - n(A \cap B)$.
+   - সাধারণভাবে $A - B \neq B - A$; আর $n(A - B) = n(A) - n(A \cap B)$।
 
    </blockquote>
    </details>
@@ -8378,27 +8378,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) {(1,3), (2,4), (1,4), (2,3)}.** A × B contains every ordered pair (a, b) with a from A and b from B — here 2 × 2 = 4 pairs.
+   **সঠিক উত্তর: (c) {(1,3), (2,4), (1,4), (2,3)}।** A × B-তে থাকে এমন প্রতিটি ক্রমজোড় (a, b), যেখানে a আসে A থেকে আর b আসে B থেকে — এখানে 2 × 2 = 4টি জোড়া।
 
-   The *Cartesian product* is $A \times B = \{(a, b) : a \in A,\ b \in B\}$. Take each element of A = {1, 2} and pair it with each element of B = {3, 4}:
+   *কার্তেসীয় গুণজ* হলো $A \times B = \{(a, b) : a \in A,\ b \in B\}$। A = {1, 2}-এর প্রতিটি উপাদান নিয়ে B = {3, 4}-এর প্রতিটির সাথে জোড়া বানান:
 
    - 1 → (1, 3), (1, 4)
    - 2 → (2, 3), (2, 4)
 
-   So $A \times B = \{(1,3), (1,4), (2,3), (2,4)\}$. Option (c) has the same four pairs in a different order, and order inside a set does not matter.
+   তাই $A \times B = \{(1,3), (1,4), (2,3), (2,4)\}$। অপশন (c)-তে এই চারটি জোড়াই আছে, শুধু অন্য ক্রমে; আর সেটের ভেতরে ক্রমের কোনো গুরুত্ব নেই।
 
-   Why the other options are wrong:
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **(a) {1, 2, 3, 4}** — this is the union $A \cup B$, a set of numbers, not of pairs.
-   - **(b) {(1,3), (2,4)}** — only 2 of the 4 pairs; (1,4) and (2,3) are missing.
-   - **(d) {(3,1), (4,1)}** — these pairs start with elements of B, so they belong to $B \times A$, and only 2 pairs are given.
+   - **(a) {1, 2, 3, 4}** — এটি সংযোগ সেট $A \cup B$, অর্থাৎ সংখ্যার সেট; জোড়ার সেট নয়।
+   - **(b) {(1,3), (2,4)}** — ৪টির মধ্যে মাত্র ২টি জোড়া; (1,4) ও (2,3) নেই।
+   - **(d) {(3,1), (4,1)}** — এই জোড়াগুলো B-এর উপাদান দিয়ে শুরু, তাই এগুলো $B \times A$-এর সদস্য; তাছাড়া মাত্র ২টি জোড়া দেওয়া আছে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - $n(A \times B) = n(A) \cdot n(B)$; here 2 × 2 = 4
-   - $A \times B \neq B \times A$, but $n(A \times B) = n(B \times A)$
-   - $A \times B$ is a set of ordered pairs; $A \cup B$ is a set of single elements
-   - If $n(A) = m$ and $n(B) = n$, the number of relations from A to B is $2^{mn}$
+   - $n(A \times B) = n(A) \cdot n(B)$; এখানে 2 × 2 = 4
+   - $A \times B \neq B \times A$, কিন্তু $n(A \times B) = n(B \times A)$
+   - $A \times B$ হলো ক্রমজোড়ের সেট; $A \cup B$ হলো একক উপাদানের সেট
+   - $n(A) = m$ এবং $n(B) = n$ হলে A থেকে B-তে সম্পর্কের সংখ্যা $2^{mn}$
 
    </blockquote>
    </details>
@@ -8415,25 +8415,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) intersection.** Two sets are disjoint exactly when their intersection is the empty set, $A \cap B = \varnothing$.
+   **সঠিক উত্তর: A) intersection।** দুটি সেট ঠিক তখনই নিশ্ছেদ, যখন তাদের ছেদ ফাঁকা সেট: $A \cap B = \varnothing$।
 
-   The *intersection* of two sets is the set of elements found in both of them. "Disjoint" means the sets do not overlap at all, so nothing can go into the intersection. Example: the set of even numbers and the set of odd numbers are disjoint, because no number is both even and odd.
+   দুটি সেটের *ছেদ* হলো সেই উপাদানগুলোর সেট, যেগুলো দুটিতেই পাওয়া যায়। "নিশ্ছেদ" মানে সেট দুটি কোথাও মিলিত হয় না, তাই ছেদে কোনো উপাদান থাকতে পারে না। উদাহরণ: জোড় সংখ্যার সেট ও বিজোড় সংখ্যার সেট নিশ্ছেদ, কারণ কোনো সংখ্যা একই সাথে জোড় ও বিজোড় হতে পারে না।
 
    ![Two separate circles A and B with no overlap, showing two disjoint sets](images/math-disjoint-sets-no-common-element.png)
-   *Figure: Disjoint sets — the two circles do not touch. Source: Wikimedia Commons.*
+   *চিত্র: নিশ্ছেদ সেট — বৃত্ত দুটি একে অপরকে স্পর্শ করে না। সূত্র: Wikimedia Commons।*
 
-   Why the other options are wrong:
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **B) union** — the union of two sets is empty only if both sets are empty.
-   - **C) difference** — $A - B = \varnothing$ means A is a subset of B, which is the opposite idea.
-   - **D) complement** — the complement of a set being empty means the set equals the universal set; it is unrelated to disjointness.
+   - **B) union** — দুটি সেটের সংযোগ ফাঁকা হয় কেবল তখন, যখন দুটি সেটই ফাঁকা।
+   - **C) difference** — $A - B = \varnothing$ মানে A হলো B-এর উপসেট, যা নিশ্ছেদের ঠিক উল্টো ধারণা।
+   - **D) complement** — কোনো সেটের পূরক ফাঁকা হওয়া মানে সেটটি সার্বিক সেটের (universal set) সমান; নিশ্ছেদ হওয়ার সাথে এর কোনো সম্পর্ক নেই।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Disjoint: $A \cap B = \varnothing$
-   - For disjoint sets: $n(A \cup B) = n(A) + n(B)$
-   - *Mutually* (pairwise) disjoint sets: every pair in the family has an empty intersection
-   - A *partition* of a set is a family of non-empty, pairwise disjoint subsets whose union is the whole set
+   - নিশ্ছেদ: $A \cap B = \varnothing$
+   - নিশ্ছেদ সেটের ক্ষেত্রে: $n(A \cup B) = n(A) + n(B)$
+   - *পরস্পর নিশ্ছেদ* (mutually বা pairwise disjoint) সেট: সেটগুলোর যেকোনো দুটির ছেদই ফাঁকা
+   - কোনো সেটের *বিভাজন* (partition) হলো এমন কতগুলো অশূন্য, পরস্পর নিশ্ছেদ উপসেট, যাদের সংযোগ পুরো সেটটির সমান
 
    </blockquote>
    </details>
@@ -8450,33 +8450,33 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Reflexive, symmetric and transitive.** A relation is an *equivalence relation* only when it has all three properties together.
+   **সঠিক উত্তর: (d) Reflexive, symmetric and transitive।** কোনো সম্পর্ক তখনই *সমতুল্যতা সম্পর্ক* (equivalence relation) হয়, যখন তার মধ্যে তিনটি ধর্মই একসাথে থাকে।
 
-   A *relation* R on a set B is a set of ordered pairs (a, b) with a, b in B. We write aRb when (a, b) is in R. The three properties are:
+   সেট B-এর ওপর একটি *সম্পর্ক* R হলো কিছু ক্রমজোড় (a, b)-এর সেট, যেখানে a ও b দুটিই B-এর উপাদান। (a, b) যদি R-এ থাকে, তবে লিখি aRb। তিনটি ধর্ম হলো:
 
-   - **Reflexive** — every element is related to itself: aRa for every a in B.
-   - **Symmetric** — if aRb then bRa.
-   - **Transitive** — if aRb and bRc then aRc.
+   - **Reflexive (স্বসম)** — প্রতিটি উপাদান নিজের সাথে সম্পর্কিত: B-এর প্রতিটি a-এর জন্য aRa।
+   - **Symmetric (প্রতিসম)** — aRb হলে bRa।
+   - **Transitive (সংক্রমণ)** — aRb এবং bRc হলে aRc।
 
-   Example: "has the same remainder when divided by 3" on the integers. 5 has the same remainder as 5 (reflexive); if 5 matches 8 then 8 matches 5 (symmetric); if 5 matches 8 and 8 matches 11, then 5 matches 11 (transitive). An equivalence relation splits the set into separate groups called *equivalence classes* — here {…, 0, 3, 6, …}, {…, 1, 4, 7, …} and {…, 2, 5, 8, …}.
+   উদাহরণ: পূর্ণসংখ্যার ওপর "৩ দিয়ে ভাগ করলে একই ভাগশেষ থাকে" সম্পর্কটি নিন। ৫-এর ভাগশেষ ৫-এর ভাগশেষের সমান (স্বসম); ৫ যদি ৮-এর সাথে মেলে, তবে ৮-ও ৫-এর সাথে মেলে (প্রতিসম); ৫ যদি ৮-এর সাথে এবং ৮ যদি ১১-এর সাথে মেলে, তবে ৫-ও ১১-এর সাথে মেলে (সংক্রমণ)। সমতুল্যতা সম্পর্ক সেটটিকে কয়েকটি আলাদা দলে ভাগ করে ফেলে, যাদের বলে *সমতুল্যতা শ্রেণি* (equivalence classes) — এখানে {…, 0, 3, 6, …}, {…, 1, 4, 7, …} এবং {…, 2, 5, 8, …}।
 
-   Why the other options are wrong:
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **(a) Reflexive and symmetric** — transitivity is missing (such a relation is only a *compatibility* relation).
-   - **(b) Reflexive and transitive** — symmetry is missing (this is a *preorder*).
-   - **(c) Symmetric and transitive** — reflexivity is missing, so some element may not be related to itself.
+   - **(a) Reflexive and symmetric** — সংক্রমণ ধর্ম নেই (এমন সম্পর্ককে কেবল *compatibility* সম্পর্ক বলা হয়)।
+   - **(b) Reflexive and transitive** — প্রতিসম ধর্ম নেই (এটি একটি *preorder*)।
+   - **(c) Symmetric and transitive** — স্বসম ধর্ম নেই, ফলে কোনো উপাদান নিজের সাথে সম্পর্কিত না-ও হতে পারে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Relation type | Properties needed |
+   | সম্পর্কের ধরন | প্রয়োজনীয় ধর্ম |
    |---|---|
-   | Equivalence relation | Reflexive + Symmetric + Transitive |
-   | Partial order | Reflexive + **Anti-symmetric** + Transitive |
-   | Total order | Partial order + every two elements comparable |
+   | সমতুল্যতা সম্পর্ক (Equivalence relation) | Reflexive + Symmetric + Transitive |
+   | আংশিক ক্রম (Partial order) | Reflexive + **Anti-symmetric** + Transitive |
+   | পূর্ণ ক্রম (Total order) | আংশিক ক্রম + যেকোনো দুটি উপাদান পরস্পর তুলনীয় |
 
-   - Examples of equivalence: equality (=), congruence mod n, "parallel to" (taking a line as parallel to itself).
-   - "≤" on numbers is a partial order, not an equivalence (it is not symmetric).
-   - Equivalence classes always form a *partition* of the set.
+   - সমতুল্যতা সম্পর্কের উদাহরণ: সমতা (=), congruence mod n, "সমান্তরাল" সম্পর্ক (যদি একটি রেখাকে নিজের সমান্তরাল ধরা হয়)।
+   - সংখ্যার ওপর "≤" একটি আংশিক ক্রম, সমতুল্যতা সম্পর্ক নয় (কারণ এটি প্রতিসম নয়)।
+   - সমতুল্যতা শ্রেণিগুলো সবসময় সেটটির একটি *বিভাজন* (partition) তৈরি করে।
 
    </blockquote>
    </details>
@@ -8495,23 +8495,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: ক — ৩:২.** Take Rahim's salary as 100 and find everyone else's salary from it.
+   **সঠিক উত্তর: (ক) ৩:২।** রহিমের বেতন ১০০ ধরে নিলে বাকি সবার বেতন সহজেই তার সাপেক্ষে বের করা যায়।
 
-   **Step-by-step working:**
-   - Let Rahim's salary = 100.
-   - Sumon = 210% of Rahim = 210/100 × 100 = **210**.
-   - Liza = double of Rahim = 2 × 100 = **200**.
-   - Liton = 70% of Liza = 70/100 × 200 = **140**.
-   - Sumon : Liton = 210 : 140. Divide both by 70 → **3 : 2**.
+   **ধাপে ধাপে সমাধান**
 
-   **Why the other options are wrong:**
-   - খ ২:১ would need Sumon = 280 — it ignores the 70% step.
-   - গ ৭:২ and ঘ ৫:২ would need Liton's salary to be 60 or 84 — neither matches 70% of 200.
+   - ধরি, রহিমের বেতন = 100।
+   - সুমনের বেতন রহিমের 210% = 210/100 × 100 = **২১০**।
+   - লিজার বেতন রহিমের দ্বিগুণ = 2 × 100 = **২০০**।
+   - লিটনের বেতন লিজার 70% = 70/100 × 200 = **১৪০**।
+   - সুমন : লিটন = 210 : 140। উভয়কে 70 দিয়ে ভাগ করলে → **৩ : ২**।
 
-   **Remember for the exam:**
-   - When everything is given as a percent or multiple of one person, put that person = 100. Percent then become plain numbers.
-   - "x% of A" = x/100 × A.
-   - Always reduce the final ratio by the HCF (here HCF of 210 and 140 is 70).
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (খ) ২:১ হতে হলে লিটনের বেতন ১৪০ থাকলে সুমনের বেতন হতে হতো ২৮০ (অথবা সুমন ২১০ হলে লিটন হতে হতো ১০৫) — কোনোটিই হিসাবের সাথে মেলে না।
+   - (গ) ৭:২ ও (ঘ) ৫:২ হতে হলে লিটনের বেতন হতে হতো যথাক্রমে ৬০ বা ৮৪ — কোনোটিই লিজার ২০০-এর 70% (অর্থাৎ ১৪০) নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - সবার বেতন যখন একজনের শতাংশ বা গুণিতক হিসেবে দেওয়া থাকে, তখন সেই ব্যক্তির মান ১০০ ধরুন। তাতে শতাংশগুলো সরাসরি সাধারণ সংখ্যা হয়ে যায়।
+   - "A-এর x%" = x/100 × A।
+   - শেষে অনুপাতটি সবসময় গসাগু (HCF) দিয়ে ভাগ করে লঘিষ্ঠ আকারে আনুন (এখানে 210 ও 140-এর গসাগু 70)।
 
    </blockquote>
    </details>
@@ -8528,25 +8531,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) Tk 10,000.** Write incomes and expenses with two unknowns, use "saving = income − expense" for each person, and solve.
+   **সঠিক উত্তর: A) ১০,০০০ টাকা।** আয় ও ব্যয়কে দুটি আলাদা অজানা রাশি দিয়ে লিখুন, প্রত্যেকের জন্য "সঞ্চয় = আয় − ব্যয়" বসান, তারপর সমীকরণ দুটি সমাধান করুন।
 
-   **Step-by-step working:**
-   - Incomes: A = 5x, B = 4x. Expenses: A = 3y, B = 2y.
-   - Saving = Income − Expense, and each saves Tk 4,000:
+   **ধাপে ধাপে সমাধান**
+
+   - আয়: A = 5x, B = 4x। ব্যয়: A = 3y, B = 2y।
+   - সঞ্চয় = আয় − ব্যয়, এবং প্রত্যেকে ৪,০০০ টাকা করে সঞ্চয় করে:
      - A: 5x − 3y = 4000 … (i)
      - B: 4x − 2y = 4000 … (ii)
-   - From (ii): 2y = 4x − 4000, so y = 2x − 2000.
-   - Put this into (i): 5x − 3(2x − 2000) = 4000 → 5x − 6x + 6000 = 4000 → x = 2000.
-   - A's income = 5x = 5 × 2000 = **Tk 10,000**. (Check: y = 2000; A spends 6000 and saves 4000; B earns 8000, spends 4000, saves 4000.)
+   - (ii) থেকে: 2y = 4x − 4000, অর্থাৎ y = 2x − 2000।
+   - এটি (i)-এ বসাই: 5x − 3(2x − 2000) = 4000 → 5x − 6x + 6000 = 4000 → x = 2000।
+   - A-এর আয় = 5x = 5 × 2000 = **১০,০০০ টাকা**। (যাচাই: y = 2000; A খরচ করে ৬,০০০ টাকা, সঞ্চয় ৪,০০০ টাকা; B আয় করে ৮,০০০ টাকা, খরচ ৪,০০০ টাকা, সঞ্চয় ৪,০০০ টাকা।)
 
-   **Why the other options are wrong:**
-   - B) Tk 8,000 is B's income, not A's.
-   - C) Tk 12,000 and D) Tk 15,000 do not satisfy both saving equations.
+   **বাকি অপশনগুলো কেন ভুল**
 
-   **Remember for the exam:**
-   - Use **different** letters for the income ratio and the expense ratio (x and y). Using the same letter is the most common mistake.
-   - Saving = Income − Expenditure; Income = Expenditure + Saving.
-   - Quick option check: try A = 10,000 → B = 8,000 → expenses 6,000 and 4,000 → ratio 3:2 ✓.
+   - B) ৮,০০০ টাকা হলো B-এর আয়, A-এর নয়।
+   - C) ১২,০০০ টাকা ও D) ১৫,০০০ টাকা সঞ্চয়ের দুটি সমীকরণ একসাথে সিদ্ধ করে না।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - আয়ের অনুপাত আর ব্যয়ের অনুপাতের জন্য **আলাদা** অক্ষর (x ও y) ব্যবহার করুন। দুটিতে একই অক্ষর বসানোই সবচেয়ে সাধারণ ভুল।
+   - সঞ্চয় = আয় − ব্যয়; আয় = ব্যয় + সঞ্চয়।
+   - অপশন দিয়ে দ্রুত যাচাই: A-এর আয় ১০,০০০ ধরলে B-এর আয় ৮,০০০ → ব্যয় ৬,০০০ ও ৪,০০০ → অনুপাত ৩:২ ✓।
 
    </blockquote>
    </details>
@@ -8563,23 +8569,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 21 liters.** Only water is added, so the milk stays the same. Use that fact to find the multiplier.
+   **সঠিক উত্তর: (a) ২১ লিটার।** শুধু পানি মেশানো হয়েছে, তাই দুধের পরিমাণ বদলায়নি। এই তথ্য কাজে লাগিয়ে গুণকটি (multiplier) বের করুন।
 
-   **Step-by-step working:**
-   - Original mixture: milk = 7x, water = 4x.
-   - After adding 18 L of water: milk = 7x, water = 4x + 18.
-   - New ratio: 7x : (4x + 18) = 7 : 10.
-   - Cross-multiply: 10 × 7x = 7 × (4x + 18) → 70x = 28x + 126 → 42x = 126 → x = 3.
-   - Original milk = 7x = 7 × 3 = **21 litres**. (Check: water 12 L → 30 L; 21 : 30 = 7 : 10 ✓.)
+   **ধাপে ধাপে সমাধান**
 
-   **Faster way:** The milk part is 7 in both ratios, so the parts are already on the same scale. Water went from 4 parts to 10 parts, a rise of 6 parts = 18 L. So 1 part = 3 L and milk = 7 × 3 = 21 L.
+   - শুরুর মিশ্রণ: দুধ = 7x, পানি = 4x।
+   - ১৮ লিটার পানি মেশানোর পর: দুধ = 7x, পানি = 4x + 18।
+   - নতুন অনুপাত: 7x : (4x + 18) = 7 : 10।
+   - আড়গুণন করে: 10 × 7x = 7 × (4x + 18) → 70x = 28x + 126 → 42x = 126 → x = 3।
+   - শুরুতে দুধ ছিল = 7x = 7 × 3 = **২১ লিটার**। (যাচাই: পানি ১২ লিটার থেকে হয় ৩০ লিটার; 21 : 30 = 7 : 10 ✓।)
 
-   **Why the other options are wrong:**
-   - (b) 28, (c) 35 and (d) 42 give x = 4, 5 and 6, which would need 24, 30 or 36 L of added water, not 18 L.
+   **দ্রুত পদ্ধতি:** দুটি অনুপাতেই দুধের অংশ ৭, তাই অংশগুলো আগে থেকেই একই মাপে আছে। পানি ৪ অংশ থেকে ১০ অংশ হয়েছে, অর্থাৎ ৬ অংশ বেড়েছে, আর এই ৬ অংশ = ১৮ লিটার। তাই ১ অংশ = ৩ লিটার, আর দুধ = 7 × 3 = ২১ লিটার।
 
-   **Remember for the exam:**
-   - When only one item is added or removed, the **other item stays fixed** — make its ratio parts equal in both ratios, then compare.
-   - 1 part = (amount added) ÷ (change in parts).
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) ২৮, (c) ৩৫ ও (d) ৪২ ধরলে x হয় যথাক্রমে ৪, ৫ ও ৬; সেক্ষেত্রে ১৮ লিটার নয়, যথাক্রমে ২৪, ৩০ বা ৩৬ লিটার পানি মেশাতে হতো।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - যখন কেবল একটি উপাদান মেশানো বা সরানো হয়, তখন **অন্য উপাদানটি অপরিবর্তিত থাকে** — দুটি অনুপাতে তার অংশ সমান করে নিন, তারপর তুলনা করুন।
+   - ১ অংশ = (মেশানো পরিমাণ) ÷ (অংশের পরিবর্তন)।
 
    </blockquote>
    </details>
@@ -8596,24 +8605,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 96.** The number of men does not change, so keep the men fixed and see how many "parts" the 12 new women add.
+   **সঠিক উত্তর: (c) ৯৬।** পুরুষ কর্মীর সংখ্যা বদলায়নি, তাই পুরুষদের স্থির রেখে দেখুন নতুন ১২ জন নারী কত "অংশ" যোগ করলেন।
 
-   **Step-by-step working:**
-   - Men = 5x, women = 3x.
-   - After 12 women join: 5x : (3x + 12) = 5 : 4.
-   - Cross-multiply: 4 × 5x = 5 × (3x + 12) → 20x = 15x + 60 → 5x = 60 → x = 12.
-   - Original total = 5x + 3x = 8x = 8 × 12 = **96**. (Check: 60 men, 36 women → 48 women; 60 : 48 = 5 : 4 ✓.)
+   **ধাপে ধাপে সমাধান**
 
-   **Faster way:** The men's part is 5 in both ratios. Women went from 3 parts to 4 parts — 1 part = 12 people. The original total was 5 + 3 = 8 parts = 8 × 12 = 96.
+   - পুরুষ = 5x, নারী = 3x।
+   - ১২ জন নারী যোগ দেওয়ার পর: 5x : (3x + 12) = 5 : 4।
+   - আড়গুণন করে: 4 × 5x = 5 × (3x + 12) → 20x = 15x + 60 → 5x = 60 → x = 12।
+   - শুরুতে মোট কর্মী = 5x + 3x = 8x = 8 × 12 = **৯৬** জন। (যাচাই: ৬০ জন পুরুষ, ৩৬ জন নারী → নারী হলেন ৪৮ জন; 60 : 48 = 5 : 4 ✓।)
 
-   **Why the other options are wrong:**
-   - (a) 72 → x = 9 → would need 9 new women, not 12.
-   - (b) 84 is not a multiple of 8, so it cannot be split 5 : 3 in whole people.
-   - (d) 108 is not a multiple of 8 either.
+   **দ্রুত পদ্ধতি:** দুটি অনুপাতেই পুরুষদের অংশ ৫। নারীরা ৩ অংশ থেকে ৪ অংশ হয়েছেন — অর্থাৎ ১ অংশ = ১২ জন। শুরুতে মোট ছিল 5 + 3 = 8 অংশ = 8 × 12 = ৯৬ জন।
 
-   **Remember for the exam:**
-   - An original total in ratio a : b must be a multiple of (a + b). Here 8 → only 72 and 96 are possible; quick elimination.
-   - The unchanged group fixes the scale of both ratios.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) ৭২ → x = 9 → সেক্ষেত্রে ১২ জন নয়, ৯ জন নারী যোগ দিতে হতো।
+   - (b) ৮৪ সংখ্যাটি ৮-এর গুণিতক নয়, তাই একে পূর্ণসংখ্যক মানুষে ৫ : ৩ অনুপাতে ভাগ করা যায় না।
+   - (d) ১০৮-ও ৮-এর গুণিতক নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - a : b অনুপাতে থাকা মূল মোট সংখ্যাটি অবশ্যই (a + b)-এর গুণিতক হবে। এখানে ৮-এর গুণিতক হিসেবে কেবল ৭২ ও ৯৬ সম্ভব; এভাবে দ্রুত অপশন বাদ দেওয়া যায়।
+   - যে দলটি বদলায় না, সেটিই দুটি অনুপাতের মাপ ঠিক করে দেয়।
 
    </blockquote>
    </details>
@@ -8630,22 +8642,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) $42\frac{2}{3}$ litres.** Find the milk and water in the 64 L first. Milk does not change when water is added, so set up the new ratio with milk fixed.
+   **সঠিক উত্তর: (a) $42\frac{2}{3}$ লিটার।** আগে ৬৪ লিটার মিশ্রণে দুধ ও পানি কত আছে বের করুন। পানি মেশালে দুধ বদলায় না, তাই দুধ স্থির রেখে নতুন অনুপাত লিখুন।
 
-   **Step-by-step working:**
-   - Total parts = 5 + 3 = 8, so 1 part = 64 ÷ 8 = 8 L.
-   - Milk = 5 × 8 = 40 L; water = 3 × 8 = 24 L.
-   - Let w litres of water be added: 40 : (24 + w) = 3 : 5.
-   - Cross-multiply: 5 × 40 = 3 × (24 + w) → 200 = 72 + 3w → 3w = 128 → w = 128/3 = **$42\frac{2}{3}$ L**.
-   - Check: water becomes 24 + 42.67 = 66.67 L; 40 : 66.67 = 3 : 5 ✓.
+   **ধাপে ধাপে সমাধান**
 
-   **Why the other options are wrong:**
-   - (b) $50\frac{5}{2}$ = 52.5 L, (c) $35\frac{2}{3}$ L and (d) $40\frac{5}{3}$ ≈ 41.67 L all give a ratio that is not 3 : 5. (Note that (b) and (d) are written in an unusual form with a top number bigger than the bottom.)
+   - মোট অংশ = 5 + 3 = 8, তাই ১ অংশ = 64 ÷ 8 = ৮ লিটার।
+   - দুধ = 5 × 8 = ৪০ লিটার; পানি = 3 × 8 = ২৪ লিটার।
+   - ধরি, w লিটার পানি মেশানো হলো: 40 : (24 + w) = 3 : 5।
+   - আড়গুণন করে: 5 × 40 = 3 × (24 + w) → 200 = 72 + 3w → 3w = 128 → w = 128/3 = **$42\frac{2}{3}$ লিটার**।
+   - যাচাই: পানি হয় 24 + 42.67 = 66.67 লিটার; 40 : 66.67 = 3 : 5 ✓।
 
-   **Remember for the exam:**
-   - Step 1 of every mixture question: turn the ratio into real litres (1 part = total ÷ sum of ratio terms).
-   - Then keep the unchanged liquid fixed and write the new ratio.
-   - Required water = milk × (new water part ÷ new milk part) − old water = 40 × 5/3 − 24 = 128/3.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) $50\frac{5}{2}$ = 52.5 লিটার, (c) $35\frac{2}{3}$ লিটার এবং (d) $40\frac{5}{3}$ ≈ 41.67 লিটার — কোনোটিতেই অনুপাত ৩ : ৫ হয় না। (খেয়াল করুন, (b) ও (d) একটু অস্বাভাবিকভাবে লেখা: এদের ভগ্নাংশ অংশে লব হরের চেয়ে বড়।)
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - যেকোনো মিশ্রণের অঙ্কে প্রথম কাজ: অনুপাতকে আসল লিটারে রূপান্তর করা (১ অংশ = মোট ÷ অনুপাতের পদগুলোর যোগফল)।
+   - তারপর যে তরলটি বদলায়নি, সেটি স্থির রেখে নতুন অনুপাত লিখুন।
+   - প্রয়োজনীয় পানি = দুধ × (নতুন পানির অংশ ÷ নতুন দুধের অংশ) − পুরোনো পানি = 40 × 5/3 − 24 = 128/3।
 
    </blockquote>
    </details>
@@ -8662,23 +8677,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 78.** First remove the people who are not students, then split the students in the ratio 13 : 19.
+   **সঠিক উত্তর: (a) ৭৮।** আগে যারা শিক্ষার্থী নয় তাদের বাদ দিন, তারপর বাকি শিক্ষার্থীদের ১৩ : ১৯ অনুপাতে ভাগ করুন।
 
-   **Step-by-step working:**
-   - Non-students = 1 teacher + 1 administrator + 30 evaluators = 32.
-   - Students = 224 − 32 = 192.
-   - Ratio parts = 13 + 19 = 32, so 1 part = 192 ÷ 32 = 6.
-   - Male students = 13 × 6 = **78**. (Female students = 19 × 6 = 114; 78 + 114 = 192 ✓.)
+   **ধাপে ধাপে সমাধান**
 
-   **Why the other options are wrong:**
-   - (b) 80 is not a multiple of 13, so it cannot be 13 parts.
-   - (c) 91 = 13 × 7 — this comes from wrongly using all 224 people (224 ÷ 32 = 7).
-   - (d) 114 is the number of **female** students.
+   - শিক্ষার্থী নন এমন মানুষ = ১ জন শিক্ষক + ১ জন প্রশাসক + ৩০ জন মূল্যায়নকারী = ৩২ জন।
+   - শিক্ষার্থী = 224 − 32 = ১৯২ জন।
+   - অনুপাতের মোট অংশ = 13 + 19 = 32, তাই ১ অংশ = 192 ÷ 32 = ৬।
+   - ছাত্র = 13 × 6 = **৭৮** জন। (ছাত্রী = 19 × 6 = ১১৪ জন; 78 + 114 = 192 ✓।)
 
-   **Remember for the exam:**
-   - Share of A = (A's ratio term ÷ sum of terms) × total.
-   - Read carefully: remove any people or items that are outside the ratio before dividing.
-   - The answer must be a multiple of its ratio term — a fast way to rule out options.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) ৮০ সংখ্যাটি ১৩-এর গুণিতক নয়, তাই এটি ১৩ অংশ হতে পারে না।
+   - (c) ৯১ = 13 × 7 — ভুল করে পুরো ২২৪ জনকেই ভাগ করলে এটি আসে (224 ÷ 32 = 7)।
+   - (d) ১১৪ হলো **ছাত্রীর** সংখ্যা।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - A-এর ভাগ = (A-এর অনুপাতের পদ ÷ পদগুলোর যোগফল) × মোট।
+   - প্রশ্ন মন দিয়ে পড়ুন: ভাগ করার আগে অনুপাতের বাইরের মানুষ বা জিনিস বাদ দিন।
+   - উত্তরটি অবশ্যই তার অনুপাতের পদের গুণিতক হবে — অপশন বাদ দেওয়ার এটি একটি দ্রুত উপায়।
 
    </blockquote>
    </details>
@@ -8695,21 +8713,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 57.** The boy with the least marbles has 3 parts, and 3 parts = 9 marbles, so 1 part = 3 marbles.
+   **সঠিক উত্তর: (d) ৫৭।** সবচেয়ে কম মার্বেল যার, তার ভাগ ৩ অংশ; ৩ অংশ = ৯টি মার্বেল, তাই ১ অংশ = ৩টি মার্বেল।
 
-   **Step-by-step working:**
-   - Ratio 19 : 5 : 3. Smallest share = 3 parts = 9 marbles.
-   - 1 part = 9 ÷ 3 = 3 marbles.
-   - Largest share = 19 parts = 19 × 3 = **57** marbles. (Middle boy = 5 × 3 = 15; total = 81.)
+   **ধাপে ধাপে সমাধান**
 
-   **Why the other options are wrong:**
-   - (a) 23 is not a multiple of 19.
-   - (b) 37 is not a multiple of 19.
-   - (c) 45 is not a multiple of 19 either. Only 57 = 19 × 3 fits.
+   - অনুপাত 19 : 5 : 3। সবচেয়ে ছোট ভাগ = ৩ অংশ = ৯টি মার্বেল।
+   - ১ অংশ = 9 ÷ 3 = ৩টি মার্বেল।
+   - সবচেয়ে বড় ভাগ = ১৯ অংশ = 19 × 3 = **৫৭**টি মার্বেল। (মাঝের ছেলেটির = 5 × 3 = ১৫টি; মোট = ৮১টি।)
 
-   **Remember for the exam:**
-   - Value of 1 part = (known amount) ÷ (its ratio term). Then multiply by any other term.
-   - Unknown share = known share × (its term ÷ known term) = 9 × 19/3 = 57.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) ২৩ সংখ্যাটি ১৯-এর গুণিতক নয়।
+   - (b) ৩৭-ও ১৯-এর গুণিতক নয়।
+   - (c) ৪৫-ও ১৯-এর গুণিতক নয়। কেবল 57 = 19 × 3 শর্তটি মানে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - ১ অংশের মান = (জানা পরিমাণ) ÷ (তার অনুপাতের পদ)। তারপর যেকোনো পদ দিয়ে গুণ করলেই সেই ভাগ পাওয়া যায়।
+   - অজানা ভাগ = জানা ভাগ × (তার পদ ÷ জানা পদ) = 9 × 19/3 = 57।
 
    </blockquote>
    </details>
@@ -8726,21 +8747,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 5/3.** One quart fills 3 large tumblers or 5 small tumblers, so 3 large = 5 small, and 1 large = 5/3 small.
+   **সঠিক উত্তর: (c) ৫/৩।** এক কোয়ার্ট দুধে ৩টি বড় গ্লাস অথবা ৫টি ছোট গ্লাস ভরে, তাই ৩টি বড় = ৫টি ছোট, অর্থাৎ ১টি বড় = ৫/৩টি ছোট।
 
-   **Step-by-step working:**
-   - 1 quart = 3 large tumblers = 5 small tumblers.
-   - So 3 × (large) = 5 × (small).
-   - Divide both sides by 3: 1 large = 5/3 small = $1\frac{2}{3}$ small tumblers.
+   **ধাপে ধাপে সমাধান**
 
-   **Why the other options are wrong:**
-   - (a) 11/5 and (d) 7/3 do not come from the numbers 3 and 5 at all.
-   - (b) 7/5 — not related to 3 large = 5 small.
-   - Watch out for the reverse value 3/5: that is how many *large* tumblers one *small* tumbler fills.
+   - ১ কোয়ার্ট = ৩টি বড় গ্লাস = ৫টি ছোট গ্লাস।
+   - অতএব 3 × (বড়) = 5 × (ছোট)।
+   - উভয় পক্ষকে 3 দিয়ে ভাগ করে: ১টি বড় = 5/3টি ছোট = $1\frac{2}{3}$টি ছোট গ্লাস।
 
-   **Remember for the exam:**
-   - If the same amount fills **a** big ones or **b** small ones, then 1 big = b/a small, and 1 small = a/b big.
-   - A bigger container holds more, so "small per large" must be greater than 1 — here 5/3 > 1 ✓.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 11/5 ও (d) 7/3 — ৩ ও ৫ সংখ্যা দুটি থেকে এগুলো কোনোভাবেই আসে না।
+   - (b) 7/5 — "৩টি বড় = ৫টি ছোট" সম্পর্কের সাথে এর কোনো যোগ নেই।
+   - উল্টো মান 3/5 থেকে সাবধান: সেটি বোঝায় ১টি *ছোট* গ্লাসের দুধে কতগুলো *বড়* গ্লাস ভরে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - একই পরিমাণে যদি **a**টি বড় অথবা **b**টি ছোট পাত্র ভরে, তবে ১টি বড় = b/a টি ছোট, আর ১টি ছোট = a/b টি বড়।
+   - বড় পাত্রে বেশি ধরে, তাই "একটি বড় পাত্রে কয়টি ছোট পাত্রের সমান" মানটি অবশ্যই ১-এর বেশি হবে — এখানে 5/3 > 1 ✓।
 
    </blockquote>
    </details>
@@ -8757,24 +8781,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 6.** Only green marbles are added, so white stays the same. Compare white with green before and after.
+   **সঠিক উত্তর: (c) ৬।** শুধু সবুজ মার্বেল যোগ হয়েছে, তাই সাদা মার্বেল একই আছে। আগে ও পরে সাদার সাথে সবুজের তুলনা করুন।
 
-   **Step-by-step working:**
-   - White : red : green = 2x : 3x : 5x.
-   - After adding 6 green: 2x : 3x : (5x + 6) = 2 : 3 : 7.
-   - Using white : green → 2x : (5x + 6) = 2 : 7.
-   - Cross-multiply: 7 × 2x = 2 × (5x + 6) → 14x = 10x + 12 → 4x = 12 → x = 3.
-   - White marbles = 2x = **6**. (Red = 9, green 15 → 21; 6 : 9 : 21 = 2 : 3 : 7 ✓.)
+   **ধাপে ধাপে সমাধান**
 
-   **Faster way:** White and red keep the same parts (2 and 3) in both ratios. Green went from 5 parts to 7 parts — 2 parts = 6 marbles, so 1 part = 3 and white = 2 × 3 = 6.
+   - সাদা : লাল : সবুজ = 2x : 3x : 5x।
+   - ৬টি সবুজ যোগ করার পর: 2x : 3x : (5x + 6) = 2 : 3 : 7।
+   - সাদা : সবুজ নিয়ে → 2x : (5x + 6) = 2 : 7।
+   - আড়গুণন করে: 7 × 2x = 2 × (5x + 6) → 14x = 10x + 12 → 4x = 12 → x = 3।
+   - সাদা মার্বেল = 2x = **৬**টি। (লাল = ৯টি, সবুজ ১৫টি থেকে হয় ২১টি; 6 : 9 : 21 = 2 : 3 : 7 ✓।)
 
-   **Why the other options are wrong:**
-   - (a) 2 → x = 1 → only 2 green would need to be added.
-   - (b) 4 → x = 2 → only 4 green would need to be added.
-   - (d) 8 → x = 4 → 8 green would need to be added, not 6.
+   **দ্রুত পদ্ধতি:** দুটি অনুপাতেই সাদা ও লালের অংশ (২ ও ৩) একই। সবুজ ৫ অংশ থেকে ৭ অংশ হয়েছে — অর্থাৎ ২ অংশ = ৬টি মার্বেল, তাই ১ অংশ = ৩ এবং সাদা = 2 × 3 = ৬টি।
 
-   **Remember for the exam:**
-   - Items that are not changed keep the same parts — the change in parts of the changed item tells you the value of 1 part.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) ২ → x = 1 → তখন মাত্র ২টি সবুজ যোগ করলেই হতো।
+   - (b) ৪ → x = 2 → তখন মাত্র ৪টি সবুজ যোগ করলেই হতো।
+   - (d) ৮ → x = 4 → তখন ৬টি নয়, ৮টি সবুজ যোগ করতে হতো।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - যে উপাদানগুলো বদলায়নি, তাদের অংশ একই থাকে — আর যে উপাদানটি বদলেছে, তার অংশের পরিবর্তন থেকেই ১ অংশের মান পাওয়া যায়।
 
    </blockquote>
    </details>
@@ -8791,22 +8818,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 1/2.** Call the equal amount of water V. Then find each jar's capacity from the fractions.
+   **সঠিক উত্তর: (d) ১/২।** সমান পরিমাণ পানিকে V ধরুন, তারপর ভগ্নাংশ থেকে প্রতিটি পাত্রের ধারণক্ষমতা বের করুন।
 
-   **Step-by-step working:**
-   - V fills 1/4 of the first jar → its capacity = 4V (the larger jar).
-   - V fills 1/3 of the second jar → its capacity = 3V (the smaller jar).
-   - Pour the smaller jar's water (V) into the larger jar, which already has V.
-   - Water in the larger jar = V + V = 2V.
-   - Fraction filled = 2V ÷ 4V = **1/2**.
+   **ধাপে ধাপে সমাধান**
 
-   **Why the other options are wrong:**
-   - (a) 1/3 and (b) 1/4 are just the starting fractions of the two jars.
-   - (c) 1/5 has no link with the numbers here.
+   - V পরিমাণ পানিতে প্রথম পাত্রের 1/4 অংশ ভরে → এর ধারণক্ষমতা = 4V (বড় পাত্র)।
+   - V পরিমাণ পানিতে দ্বিতীয় পাত্রের 1/3 অংশ ভরে → এর ধারণক্ষমতা = 3V (ছোট পাত্র)।
+   - ছোট পাত্রের পানি (V) ঢালা হলো বড় পাত্রে, যেখানে আগে থেকেই V পানি আছে।
+   - বড় পাত্রে পানি = V + V = 2V।
+   - ভরা অংশ = 2V ÷ 4V = **১/২**।
 
-   **Remember for the exam:**
-   - Equal amounts filling fractions 1/a and 1/b mean capacities are in the ratio a : b. The jar with the **smaller** fraction filled is the **bigger** jar.
-   - Pick a handy number for V (for example 12 L → jars 48 L and 36 L → 24/48 = 1/2) to check quickly.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 1/3 ও (b) 1/4 কেবল দুটি পাত্রের শুরুর ভগ্নাংশ।
+   - (c) 1/5-এর সাথে এখানকার সংখ্যাগুলোর কোনো সম্পর্ক নেই।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - সমান পরিমাণ পানিতে 1/a ও 1/b অংশ ভরলে ধারণক্ষমতার অনুপাত a : b। যে পাত্রের **কম** অংশ ভরেছে, সেটিই **বড়** পাত্র।
+   - দ্রুত যাচাইয়ের জন্য V-এর একটি সুবিধাজনক মান ধরুন (যেমন ১২ লিটার → পাত্র দুটি ৪৮ লিটার ও ৩৬ লিটার → 24/48 = 1/2)।
 
    </blockquote>
    </details>
@@ -8823,21 +8853,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 28.** Write the numbers as 3k and 4k. Since 3 and 4 have no common factor, their L.C.M. is 3 × 4 × k = 12k.
+   **সঠিক উত্তর: (a) ২৮।** সংখ্যা দুটি 3k ও 4k ধরুন। ৩ ও ৪-এর কোনো সাধারণ উৎপাদক নেই, তাই এদের লসাগু (L.C.M.) = 3 × 4 × k = 12k।
 
-   **Step-by-step working:**
-   - Numbers = 3k and 4k (k is their H.C.F.).
-   - L.C.M. = 12k = 84 → k = 7.
-   - The numbers are 3 × 7 = 21 and 4 × 7 = **28**. Only 28 is among the options.
-   - Check: L.C.M.(21, 28) = 84 ✓.
+   **ধাপে ধাপে সমাধান**
 
-   **Why the other options are wrong:**
-   - (b) 34, (c) 82 and (d) 54 do not divide 84, so none of them can be a number whose L.C.M. is 84.
+   - সংখ্যা দুটি = 3k ও 4k (k হলো এদের গসাগু বা H.C.F.)।
+   - লসাগু = 12k = 84 → k = 7।
+   - সংখ্যা দুটি 3 × 7 = ২১ এবং 4 × 7 = **২৮**। অপশনে কেবল ২৮ আছে।
+   - যাচাই: L.C.M.(21, 28) = 84 ✓।
 
-   **Remember for the exam:**
-   - If numbers are in ratio a : b (a, b co-prime) with H.C.F. k: numbers = ak and bk, L.C.M. = abk.
-   - Product of two numbers = H.C.F. × L.C.M. (here 21 × 28 = 7 × 84 = 588 ✓).
-   - Every number must divide its L.C.M. — use this to cut options quickly.
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (b) ৩৪, (c) ৮২ ও (d) ৫৪ — কোনোটিই ৮৪-কে নিঃশেষে ভাগ করে না, তাই এদের কোনোটিই এমন সংখ্যা হতে পারে না যার লসাগু ৮৪।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - সংখ্যা দুটি a : b অনুপাতে থাকলে (a, b সহমৌলিক) এবং গসাগু k হলে: সংখ্যা দুটি ak ও bk, লসাগু = abk।
+   - দুটি সংখ্যার গুণফল = গসাগু × লসাগু (এখানে 21 × 28 = 7 × 84 = 588 ✓)।
+   - প্রতিটি সংখ্যা অবশ্যই তার লসাগুর উৎপাদক হবে — এ দিয়ে দ্রুত অপশন বাদ দেওয়া যায়।
 
    </blockquote>
    </details>
@@ -8854,24 +8887,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 7/25.** Join the two ratios to get a/c, then put simple values for a and c.
+   **সঠিক উত্তর: (b) ৭/২৫।** দুটি অনুপাত জুড়ে আগে a/c বের করুন, তারপর a ও c-এর জায়গায় সহজ মান বসান।
 
-   **Step-by-step working:**
-   - a/c = (a/b) × (b/c) = (4/5) × (15/16) = 60/80 = **3/4**.
-   - So take a = 3k and c = 4k.
-   - c² − a² = 16k² − 9k² = 7k².
-   - c² + a² = 16k² + 9k² = 25k².
-   - Answer = 7k² / 25k² = **7/25**.
+   **ধাপে ধাপে সমাধান**
 
-   **Why the other options are wrong:**
-   - (a) 1/7 — this is (4 − 3)/(4 + 3), using c and a instead of their squares.
-   - (c) 3/4 is a/c itself, not the asked expression.
-   - (d) "None of these" is wrong because 7/25 is listed.
+   - a/c = (a/b) × (b/c) = (4/5) × (15/16) = 60/80 = **3/4**।
+   - অতএব ধরি a = 3k এবং c = 4k।
+   - c² − a² = 16k² − 9k² = 7k²।
+   - c² + a² = 16k² + 9k² = 25k²।
+   - উত্তর = 7k² / 25k² = **৭/২৫**।
 
-   **Remember for the exam:**
-   - Chain rule of ratios: a/c = (a/b) × (b/c).
-   - Once you know a ratio, just plug in the ratio numbers (a = 3, c = 4) — the k always cancels in such "homogeneous" expressions.
-   - 3, 4, 5 triangle link: 16 − 9 = 7, 16 + 9 = 25 (7-24-25 is also a Pythagorean triple).
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 1/7 — এটি (4 − 3)/(4 + 3), অর্থাৎ বর্গ না নিয়ে সরাসরি c ও a বসালে এই মান আসে।
+   - (c) 3/4 হলো a/c নিজেই, প্রশ্নে চাওয়া রাশিটি নয়।
+   - (d) "None of these" ভুল, কারণ ৭/২৫ অপশনে আছে।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - অনুপাতের শৃঙ্খল নিয়ম: a/c = (a/b) × (b/c)।
+   - অনুপাত জানা থাকলে সরাসরি অনুপাতের সংখ্যাগুলো বসিয়ে দিন (a = 3, c = 4) — এ ধরনের "সমমাত্রিক" (homogeneous) রাশিতে k সবসময় কেটে যায়।
+   - ৩, ৪, ৫ ত্রিভুজের সাথে যোগসূত্র: 16 − 9 = 7, 16 + 9 = 25 (7-24-25-ও একটি পিথাগোরীয় ত্রয়ী)।
 
    </blockquote>
    </details>
@@ -8888,19 +8924,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 5:11.** Put x = 5 and y = 3 (the ratio numbers) straight into the expressions.
+   **সঠিক উত্তর: (c) ৫:১১।** x = 5 ও y = 3 (অনুপাতের সংখ্যা দুটি) সরাসরি রাশিতে বসিয়ে দিন।
 
-   **Step-by-step working:**
-   - 8x − 5y = 8 × 5 − 5 × 3 = 40 − 15 = 25.
-   - 8x + 5y = 8 × 5 + 5 × 3 = 40 + 15 = 55.
-   - Ratio = 25 : 55. Divide both by 5 → **5 : 11**.
+   **ধাপে ধাপে সমাধান**
 
-   **Why the other options are wrong:**
-   - (a) 3:12 = 1:4, (b) 8:12 = 2:3 and (d) 5:15 = 1:3 — none equals 25:55.
+   - 8x − 5y = 8 × 5 − 5 × 3 = 40 − 15 = 25।
+   - 8x + 5y = 8 × 5 + 5 × 3 = 40 + 15 = 55।
+   - অনুপাত = 25 : 55। উভয়কে 5 দিয়ে ভাগ করলে → **৫ : ১১**।
 
-   **Remember for the exam:**
-   - If x : y = a : b, write x = ak, y = bk; in any expression where every term has the same power, k cancels, so you can simply use x = a, y = b.
-   - Always reduce the final ratio by the H.C.F. (here 5).
+   **বাকি অপশনগুলো কেন ভুল**
+
+   - (a) 3:12 = 1:4, (b) 8:12 = 2:3 এবং (d) 5:15 = 1:3 — কোনোটিই 25:55-এর সমান নয়।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   - x : y = a : b হলে x = ak, y = bk লিখুন; যে রাশির প্রতিটি পদের ঘাত সমান, সেখানে k কেটে যায়, তাই সরাসরি x = a, y = b বসানো যায়।
+   - শেষে অনুপাতটি সবসময় গসাগু দিয়ে ভাগ করে লঘিষ্ঠ আকারে আনুন (এখানে ৫)।
 
    </blockquote>
    </details>
