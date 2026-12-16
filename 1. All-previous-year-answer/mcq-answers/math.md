@@ -11754,25 +11754,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 10 days.** 3 men = 5 boys in work, so 6 men + 10 boys = 2 × (3 men) + 2 × (5 boys) = the work force of 4 "teams", each able to finish in 40 days → 40 ÷ 4 = 10 days.
+   **সঠিক উত্তর: (a) ১০ দিন।** কাজের দিক থেকে ৩ জন পুরুষ = ৫ জন বালক। তাই ৬ জন পুরুষ + ১০ জন বালক = ২ × (৩ জন পুরুষ) + ২ × (৫ জন বালক), অর্থাৎ এমন ৪টি দল যাদের প্রত্যেকে একা কাজটি ৪০ দিনে শেষ করতে পারে → 40 ÷ 4 = ১০ দিন।
 
-   **Step 1 (rates):** 3 men finish in 40 days, so 1 man does $\dfrac{1}{3 \times 40} = \dfrac{1}{120}$ of the job per day. 5 boys finish in 40 days, so 1 boy does $\dfrac{1}{5 \times 40} = \dfrac{1}{200}$ per day.
+   **ধাপ ১ (একজনের কাজের হার):** ৩ জন পুরুষ কাজটি ৪০ দিনে শেষ করে, তাই ১ জন পুরুষ প্রতিদিন করে $\dfrac{1}{3 \times 40} = \dfrac{1}{120}$ অংশ। ৫ জন বালক ৪০ দিনে শেষ করে, তাই ১ জন বালক প্রতিদিন করে $\dfrac{1}{5 \times 40} = \dfrac{1}{200}$ অংশ।
 
-   **Step 2 (together):** $6 \times \dfrac{1}{120} + 10 \times \dfrac{1}{200} = \dfrac{1}{20} + \dfrac{1}{20} = \dfrac{1}{10}$ per day.
+   **ধাপ ২ (সবাই একসাথে):** প্রতিদিন হয় $6 \times \dfrac{1}{120} + 10 \times \dfrac{1}{200} = \dfrac{1}{20} + \dfrac{1}{20} = \dfrac{1}{10}$ অংশ।
 
-   **Step 3:** Time = $1 \div \dfrac{1}{10} = 10$ days.
+   **ধাপ ৩:** সময় = $1 \div \dfrac{1}{10} = 10$ দিন।
 
-   Equivalence method: 3 men = 5 boys, so 6 men = 10 boys. Then 6 men + 10 boys = 20 boys. 5 boys take 40 days, so 20 boys take $\dfrac{5 \times 40}{20} = 10$ days.
+   সমতুল্য-একক পদ্ধতি: ৩ জন পুরুষ = ৫ জন বালক, কাজেই ৬ জন পুরুষ = ১০ জন বালক। তাহলে ৬ জন পুরুষ + ১০ জন বালক = ২০ জন বালক। ৫ জন বালকের লাগে ৪০ দিন, তাই ২০ জন বালকের লাগবে $\dfrac{5 \times 40}{20} = 10$ দিন।
 
-   Why the other options are wrong:
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **(b) 8 days, (c) 12 days, (d) 15 days** — none of them makes the daily work equal 1/10; 20 days would be the time for 6 men alone or 10 boys alone, and the two groups together halve it.
+   - **(b) ৮ দিন, (c) ১২ দিন, (d) ১৫ দিন** — এগুলোর কোনোটিতেই দৈনিক কাজ ১/১০ হয় না। শুধু ৬ জন পুরুষ বা শুধু ১০ জন বালক একা কাজটি করতে ২০ দিন নেবে; দুই দল একসাথে নামলে সময় অর্ধেক হয়ে ১০ দিন হয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Work formula: $M_1 D_1 = M_2 D_2$ (same job). With hours: $M_1 D_1 H_1 = M_2 D_2 H_2$.
-   - Convert everyone into one unit (all men or all boys) first, then use the formula.
-   - Daily work of one person = $\dfrac{1}{\text{persons} \times \text{days}}$.
+   - কাজের সূত্র (একই কাজ হলে): $M_1 D_1 = M_2 D_2$। ঘণ্টার হিসাব থাকলে: $M_1 D_1 H_1 = M_2 D_2 H_2$।
+   - আগে সবাইকে এক এককে আনুন (সবাইকে পুরুষ বা সবাইকে বালক বানিয়ে), তারপর সূত্র বসান।
+   - একজনের এক দিনের কাজ = $\dfrac{1}{\text{লোকসংখ্যা} \times \text{দিন}}$।
 
    </blockquote>
    </details>
@@ -11789,29 +11789,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 12 minutes.** Together the pipes fill 1/20 + 1/30 = 1/12 of the tank each minute, so the full tank takes 12 minutes.
+   **সঠিক উত্তর: (b) ১২ মিনিট।** দুটি নল মিলে প্রতি মিনিটে ট্যাঙ্কের 1/20 + 1/30 = 1/12 অংশ ভরে, তাই পুরো ট্যাঙ্ক ভরতে লাগে ১২ মিনিট।
 
-   A pipe that fills a tank in n minutes fills $\dfrac{1}{n}$ of it every minute. When pipes work together, these parts add.
+   যে নল একটি ট্যাঙ্ক n মিনিটে ভরে, সেটি প্রতি মিনিটে ট্যাঙ্কের $\dfrac{1}{n}$ অংশ ভরে। কয়েকটি নল একসাথে চললে এই অংশগুলো যোগ হয়।
 
-   **Step 1:** Pipe A: $\dfrac{1}{20}$ per minute. Pipe B: $\dfrac{1}{30}$ per minute.
+   **ধাপ ১:** নল A প্রতি মিনিটে ভরে $\dfrac{1}{20}$ অংশ, নল B ভরে $\dfrac{1}{30}$ অংশ।
 
-   **Step 2:** Together: $\dfrac{1}{20} + \dfrac{1}{30} = \dfrac{3}{60} + \dfrac{2}{60} = \dfrac{5}{60} = \dfrac{1}{12}$ per minute.
+   **ধাপ ২:** একসাথে প্রতি মিনিটে: $\dfrac{1}{20} + \dfrac{1}{30} = \dfrac{3}{60} + \dfrac{2}{60} = \dfrac{5}{60} = \dfrac{1}{12}$ অংশ।
 
-   **Step 3:** Time = 12 minutes.
+   **ধাপ ৩:** অতএব সময় = ১২ মিনিট।
 
-   Shortcut: $\dfrac{20 \times 30}{20 + 30} = \dfrac{600}{50} = 12$ minutes.
+   শর্টকাট: $\dfrac{20 \times 30}{20 + 30} = \dfrac{600}{50} = 12$ মিনিট।
 
-   Why the other options are wrong:
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **(a) 10 minutes** — would need a combined rate of 1/10, more than the two pipes give.
-   - **(c) 15 minutes** — 1/15 per minute is less than the true combined rate.
-   - **(d) 25 minutes** — the simple average of 20 and 30; it is even slower than pipe A alone, which is impossible when both run.
+   - **(a) ১০ মিনিট** — এর জন্য মিলিত হার ১/১০ হতে হতো, যা দুটি নল মিলে দিতে পারে না।
+   - **(c) ১৫ মিনিট** — প্রতি মিনিটে ১/১৫ অংশ প্রকৃত মিলিত হারের চেয়ে কম।
+   - **(d) ২৫ মিনিট** — এটি ২০ ও ৩০-এর সাধারণ গড়। এটি একা নল A-এর চেয়েও বেশি সময়, অথচ দুটি নল একসাথে চললে সময় কখনো বাড়তে পারে না।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Two inlets: $\dfrac{ab}{a+b}$; inlet a and outlet b: $\dfrac{ab}{b-a}$
-   - LCM method: take tank = LCM(20, 30) = 60 litres; A gives 3 L/min, B gives 2 L/min, total 5 L/min → 60 ÷ 5 = 12 minutes.
-   - The answer must be smaller than the faster pipe's time (20 min).
+   - দুটি পূরণকারী নল: $\dfrac{ab}{a+b}$; একটি পূরণকারী a ও একটি নিষ্কাশন নল b: $\dfrac{ab}{b-a}$
+   - LCM পদ্ধতি: ট্যাঙ্ক = LCM(20, 30) = ৬০ লিটার ধরুন; A প্রতি মিনিটে দেয় ৩ লিটার, B দেয় ২ লিটার, মোট ৫ লিটার → 60 ÷ 5 = ১২ মিনিট।
+   - উত্তর অবশ্যই দ্রুততর নলের একার সময়ের (২০ মিনিট) চেয়ে কম হবে।
 
    </blockquote>
    </details>
@@ -11828,34 +11828,34 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) 4 days.** Solving the two conditions gives 1 man's daily work = 1/100 and 1 boy's = 1/200; then 15 men + 20 boys do 15/100 + 20/200 = 1/4 of the work per day, so they need 4 days.
+   **সঠিক উত্তর: (ক) ৪ দিন।** দুটি শর্ত থেকে পাই, ১ জন পুরুষের এক দিনের কাজ = ১/১০০ এবং ১ জন ছেলের = ১/২০০। তাহলে ১৫ জন পুরুষ ও ২০ জন ছেলে দিনে করে 15/100 + 20/200 = 1/4 অংশ, অর্থাৎ সময় লাগবে ৪ দিন।
 
-   Let m = one man's work per day and b = one boy's work per day (as a fraction of the whole job).
+   ধরি, একজন পুরুষ দিনে করে m অংশ এবং একজন ছেলে দিনে করে b অংশ (পুরো কাজকে ১ ধরে)।
 
-   **Step 1 (write the equations):**
+   **ধাপ ১ (সমীকরণ গঠন):**
 
-   - 6 men + 8 boys in 10 days: $10(6m + 8b) = 1$ → $60m + 80b = 1$
-   - 26 men + 48 boys in 2 days: $2(26m + 48b) = 1$ → $52m + 96b = 1$
+   - ৬ জন পুরুষ + ৮ জন ছেলে ১০ দিনে: $10(6m + 8b) = 1$ → $60m + 80b = 1$
+   - ২৬ জন পুরুষ + ৪৮ জন ছেলে ২ দিনে: $2(26m + 48b) = 1$ → $52m + 96b = 1$
 
-   **Step 2 (solve):** Set them equal: $60m + 80b = 52m + 96b$ → $8m = 16b$ → $m = 2b$. So one man works like two boys.
+   **ধাপ ২ (সমাধান):** দুটি সমীকরণের বাম পক্ষ সমান: $60m + 80b = 52m + 96b$ → $8m = 16b$ → $m = 2b$। অর্থাৎ একজন পুরুষ দুজন ছেলের সমান কাজ করে।
 
-   Put $m = 2b$ in the first equation: $120b + 80b = 1$ → $b = \dfrac{1}{200}$, and $m = \dfrac{1}{100}$.
+   প্রথম সমীকরণে $m = 2b$ বসালে: $120b + 80b = 1$ → $b = \dfrac{1}{200}$, আর $m = \dfrac{1}{100}$।
 
-   **Step 3 (new group):** $15m + 20b = \dfrac{15}{100} + \dfrac{20}{200} = 0.15 + 0.10 = 0.25 = \dfrac{1}{4}$ per day.
+   **ধাপ ৩ (নতুন দল):** $15m + 20b = \dfrac{15}{100} + \dfrac{20}{200} = 0.15 + 0.10 = 0.25 = \dfrac{1}{4}$ অংশ প্রতিদিন।
 
-   **Step 4:** Time = $1 \div \dfrac{1}{4} = 4$ days.
+   **ধাপ ৪:** সময় = $1 \div \dfrac{1}{4} = 4$ দিন।
 
-   Quick check in "boy units": 15 men + 20 boys = 30 + 20 = 50 boys. One boy needs 200 days, so 50 boys need 200 ÷ 50 = 4 days. ✓
+   “ছেলে-একক” দিয়ে দ্রুত যাচাই: ১৫ জন পুরুষ + ২০ জন ছেলে = ৩০ + ২০ = ৫০ জন ছেলে। একজন ছেলের লাগে ২০০ দিন, তাই ৫০ জনের লাগবে 200 ÷ 50 = ৪ দিন। ✓
 
-   Why the other options are wrong:
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **(খ) 5, (গ) 6, (ঘ) 7 days** — they do not satisfy the rates found from the two given conditions.
+   - **(খ) ৫, (গ) ৬, (ঘ) ৭ দিন** — দেওয়া দুটি শর্ত থেকে যে কাজের হার পাওয়া যায়, এই মানগুলো তার সাথে মেলে না।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Two groups doing the same job → set "persons × days" totals equal to find the man : boy ratio.
-   - Convert everyone to one unit, then use $M_1 D_1 = M_2 D_2$.
-   - 1 man = 2 boys here, so total work = 200 boy-days.
+   - একই কাজ দুটি ভিন্ন দল করলে “লোক × দিন”-এর মোট মান সমান ধরে পুরুষ : ছেলে অনুপাত বের করুন।
+   - সবাইকে এক এককে এনে তারপর $M_1 D_1 = M_2 D_2$ প্রয়োগ করুন।
+   - এখানে ১ জন পুরুষ = ২ জন ছেলে, তাই মোট কাজ = ২০০ ছেলে-দিন।
 
    </blockquote>
    </details>
@@ -11889,33 +11889,33 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Tk. 18,000.** Banks use simple interest with a 360-day year, so 360 = P × 6/100 × 120/360, which gives P = 18,000.
+   **সঠিক উত্তর: (a) Tk. 18,000।** ব্যাংক সরল সুদের হিসাবে বছরকে ৩৬০ দিন ধরে, তাই 360 = P × 6/100 × 120/360, যা থেকে P = ১৮,০০০ টাকা।
 
-   *Simple interest* is $I = P \times r \times t$, where P is the principal (amount borrowed), r the yearly rate and t the time in years. A *banker* usually counts a year as 360 days for short loans; this is called *ordinary interest* or the banker's rule.
+   *সরল সুদ* $I = P \times r \times t$, যেখানে P হলো আসল (ধার নেওয়া টাকা), r বার্ষিক সুদের হার এবং t বছরে প্রকাশিত সময়। স্বল্পমেয়াদি ঋণে *ব্যাংকার* সাধারণত বছরকে ৩৬০ দিন ধরে হিসাব করেন; একে *ordinary interest* বা ব্যাংকারের নিয়ম বলে।
 
-   **Step 1:** Time in years = $\dfrac{120}{360} = \dfrac{1}{3}$ year.
+   **ধাপ ১:** সময় বছরে = $\dfrac{120}{360} = \dfrac{1}{3}$ বছর।
 
-   **Step 2:** $360 = P \times \dfrac{6}{100} \times \dfrac{1}{3} = 0.02P$
+   **ধাপ ২:** $360 = P \times \dfrac{6}{100} \times \dfrac{1}{3} = 0.02P$
 
-   **Step 3:** $P = \dfrac{360}{0.02} = 18{,}000$ taka.
+   **ধাপ ৩:** $P = \dfrac{360}{0.02} = 18{,}000$ টাকা।
 
-   Note: with a 365-day year the principal would be $\dfrac{360 \times 365}{0.06 \times 120} = 18{,}250$ taka, which is not a printed option. The word "banker" and the options show the 360-day convention is intended.
+   লক্ষ করুন: বছরকে ৩৬৫ দিন ধরলে আসল হতো $\dfrac{360 \times 365}{0.06 \times 120} = 18{,}250$ টাকা, যা কোনো অপশনে নেই। প্রশ্নে “banker” শব্দটি আর অপশনগুলো দেখেই বোঝা যায়, এখানে ৩৬০ দিনের নিয়মই উদ্দেশ্য।
 
-   Why the other options are wrong:
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **(b) Tk. 16,000** — gives interest $16000 \times 0.02 = 320$, not 360.
-   - **(c) Tk. 15,000** — gives interest 300.
-   - **(d) None of these** — 18,000 is listed and fits exactly.
+   - **(b) Tk. 16,000** — এতে সুদ হয় $16000 \times 0.02 = 320$ টাকা, ৩৬০ নয়।
+   - **(c) Tk. 15,000** — এতে সুদ হয় ৩০০ টাকা।
+   - **(d) None of these** — ১৮,০০০ অপশনে আছে এবং হুবহু মিলে যায়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Formula | Use |
+   | সূত্র | ব্যবহার |
    |---|---|
-   | $I = \dfrac{P \times r \times t}{100}$ | simple interest (r in %, t in years) |
-   | $P = \dfrac{100 \times I}{r \times t}$ | find the principal |
-   | Amount $A = P + I$ | total paid back |
-   | Ordinary (banker's) interest | days ÷ 360 |
-   | Exact interest | days ÷ 365 |
+   | $I = \dfrac{P \times r \times t}{100}$ | সরল সুদ (r শতকরায়, t বছরে) |
+   | $P = \dfrac{100 \times I}{r \times t}$ | আসল নির্ণয় |
+   | সবৃদ্ধিমূল $A = P + I$ | মোট ফেরত দেওয়া টাকা |
+   | Ordinary (ব্যাংকারের) সুদ | দিন ÷ ৩৬০ |
+   | Exact সুদ | দিন ÷ ৩৬৫ |
 
    </blockquote>
    </details>
@@ -11929,38 +11929,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   This written item has three parts. Answers: **(i) ab + bc + ca = 0, (ii) 8 sq cm, (iii) the printed question is garbled; with the usual version (50% men, 30% of men married) the answer is 35% of the population.**
+   এই লিখিত প্রশ্নটির তিনটি অংশ। উত্তর: **(i) ab + bc + ca = ০, (ii) ৮ বর্গ সেমি, (iii) ছাপা প্রশ্নটি এলোমেলো; প্রচলিত রূপ (জনসংখ্যার ৫০% পুরুষ, পুরুষদের ৩০% বিবাহিত) ধরলে উত্তর মোট জনসংখ্যার ৩৫%।**
 
-   **Part (i): If $x^a = y^b = z^c$ and $xyz = 1$, find $ab + bc + ca$.**
+   **অংশ (i): $x^a = y^b = z^c$ এবং $xyz = 1$ হলে $ab + bc + ca$ নির্ণয় করুন।**
 
-   **Step 1:** Let $x^a = y^b = z^c = k$. Then $x = k^{1/a}$, $y = k^{1/b}$, $z = k^{1/c}$.
+   **ধাপ ১:** ধরি, $x^a = y^b = z^c = k$। তাহলে $x = k^{1/a}$, $y = k^{1/b}$, $z = k^{1/c}$।
 
-   **Step 2:** $xyz = k^{1/a} \cdot k^{1/b} \cdot k^{1/c} = k^{\frac{1}{a} + \frac{1}{b} + \frac{1}{c}} = 1 = k^0$
+   **ধাপ ২:** $xyz = k^{1/a} \cdot k^{1/b} \cdot k^{1/c} = k^{\frac{1}{a} + \frac{1}{b} + \frac{1}{c}} = 1 = k^0$
 
-   **Step 3:** So $\dfrac{1}{a} + \dfrac{1}{b} + \dfrac{1}{c} = 0$ → $\dfrac{bc + ca + ab}{abc} = 0$ → $ab + bc + ca = 0$.
+   **ধাপ ৩:** সুতরাং $\dfrac{1}{a} + \dfrac{1}{b} + \dfrac{1}{c} = 0$ → $\dfrac{bc + ca + ab}{abc} = 0$ → $ab + bc + ca = 0$।
 
-   Check with a = 1, b = 1, c = −1/2: 1/a + 1/b + 1/c = 1 + 1 − 2 = 0 and ab + bc + ca = 1 − 0.5 − 0.5 = 0. ✓
+   যাচাই: a = ১, b = ১, c = −১/২ নিলে 1/a + 1/b + 1/c = 1 + 1 − 2 = 0 এবং ab + bc + ca = 1 − 0.5 − 0.5 = 0। ✓
 
-   **Part (ii): Radius of a circle is 2 cm. Find the area of the square drawn inside it (inscribed square).**
+   **অংশ (ii): বৃত্তের ব্যাসার্ধ ২ সেমি। বৃত্তের ভেতরে আঁকা (অন্তর্লিখিত) বর্গের ক্ষেত্রফল কত?**
 
-   **Step 1:** The corners of an inscribed square touch the circle, so the square's *diagonal* equals the circle's diameter = 2 × 2 = 4 cm.
+   **ধাপ ১:** অন্তর্লিখিত বর্গের চারটি কোণ বৃত্তকে স্পর্শ করে, তাই বর্গের *কর্ণ* = বৃত্তের ব্যাস = 2 × 2 = ৪ সেমি।
 
-   **Step 2:** Area of a square from its diagonal d: $\dfrac{d^2}{2} = \dfrac{4^2}{2} = 8$ sq cm. (Side = $\dfrac{4}{\sqrt{2}} = 2\sqrt{2}$ cm, and $(2\sqrt{2})^2 = 8$.)
+   **ধাপ ২:** কর্ণ d জানা থাকলে বর্গের ক্ষেত্রফল = $\dfrac{d^2}{2} = \dfrac{4^2}{2} = 8$ বর্গ সেমি। (বাহু = $\dfrac{4}{\sqrt{2}} = 2\sqrt{2}$ সেমি, আর $(2\sqrt{2})^2 = 8$।)
 
-   **Part (iii): What part of the village population is unmarried women?**
+   **অংশ (iii): গ্রামের মোট জনসংখ্যার কত অংশ অবিবাহিত মহিলা?**
 
-   The printed text ("90% men 50% … 30% men married") is broken, so no single answer is certain. The common form of this problem is: 50% of the people are men and 30% of the men are married. Assuming each married man has one wife in the same village:
+   ছাপা লেখাটি (“৯০% পুরুষ ৫০% … ৩০% পুরুষ বিবাহিত”) ভাঙাচোরা, তাই নিশ্চিত করে একটিমাত্র উত্তর বলা যায় না। এই অঙ্কের প্রচলিত রূপটি হলো: জনসংখ্যার ৫০% পুরুষ এবং পুরুষদের ৩০% বিবাহিত। ধরে নিই, প্রত্যেক বিবাহিত পুরুষের একজন করে স্ত্রী আছেন এবং তিনি একই গ্রামে থাকেন:
 
-   - Married men = 30% of 50% = 15% of the population
-   - Married women = 15% of the population
-   - Women = 50%, so unmarried women = 50% − 15% = **35%** of the population.
+   - বিবাহিত পুরুষ = ৫০%-এর ৩০% = মোট জনসংখ্যার ১৫%
+   - বিবাহিত মহিলা = মোট জনসংখ্যার ১৫%
+   - মহিলা মোট ৫০%, তাই অবিবাহিত মহিলা = ৫০% − ১৫% = মোট জনসংখ্যার **৩৫%**।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - $x^a = y^b = z^c$ and $xyz = 1$ → $\frac{1}{a} + \frac{1}{b} + \frac{1}{c} = 0$ → $ab + bc + ca = 0$
-   - Square inscribed in a circle of radius r: diagonal = 2r, area = $2r^2$
-   - Circle inscribed in a square of side s: radius = s/2
-   - Square area from diagonal: $d^2/2$
+   - $x^a = y^b = z^c$ এবং $xyz = 1$ → $\frac{1}{a} + \frac{1}{b} + \frac{1}{c} = 0$ → $ab + bc + ca = 0$
+   - r ব্যাসার্ধের বৃত্তে অন্তর্লিখিত বর্গ: কর্ণ = 2r, ক্ষেত্রফল = $2r^2$
+   - s বাহুর বর্গে অন্তর্লিখিত বৃত্ত: ব্যাসার্ধ = s/2
+   - কর্ণ থেকে বর্গের ক্ষেত্রফল: $d^2/2$
 
    </blockquote>
    </details>
@@ -11977,30 +11977,30 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 60 days.** If B takes t days, A takes 3t; their rates add to 1/15, which gives t = 20 and A = 60 days.
+   **সঠিক উত্তর: (d) ৬০ দিন।** B-এর t দিন লাগলে A-এর লাগে 3t দিন; দুজনের কাজের হার যোগ করলে ১/১৫ হয়, যা থেকে t = ২০ এবং A-এর সময় = ৬০ দিন।
 
-   **Step 1:** Let B finish the work alone in t days. Then A takes 3t days (A is slower).
+   **ধাপ ১:** ধরি, B একা কাজটি t দিনে শেষ করে। তাহলে A-এর লাগে 3t দিন (A ধীরগতির)।
 
-   **Step 2:** One day's work together: $\dfrac{1}{3t} + \dfrac{1}{t} = \dfrac{1 + 3}{3t} = \dfrac{4}{3t}$
+   **ধাপ ২:** দুজনের একসাথে এক দিনের কাজ: $\dfrac{1}{3t} + \dfrac{1}{t} = \dfrac{1 + 3}{3t} = \dfrac{4}{3t}$
 
-   **Step 3:** This equals $\dfrac{1}{15}$: $\dfrac{4}{3t} = \dfrac{1}{15}$ → $3t = 60$ → $t = 20$.
+   **ধাপ ৩:** এটি $\dfrac{1}{15}$-এর সমান: $\dfrac{4}{3t} = \dfrac{1}{15}$ → $3t = 60$ → $t = 20$।
 
-   So **A alone takes 60 days** and B alone takes 20 days.
+   সুতরাং **A একা নেয় ৬০ দিন** এবং B একা নেয় ২০ দিন।
 
-   Check: $\dfrac{1}{60} + \dfrac{1}{20} = \dfrac{1}{60} + \dfrac{3}{60} = \dfrac{4}{60} = \dfrac{1}{15}$ ✓
+   যাচাই: $\dfrac{1}{60} + \dfrac{1}{20} = \dfrac{1}{60} + \dfrac{3}{60} = \dfrac{4}{60} = \dfrac{1}{15}$ ✓
 
-   Efficiency method: A's efficiency : B's efficiency = 1 : 3 (inverse of time). Together 4 units/day × 15 days = 60 units of work. A alone does 1 unit/day → 60 days.
+   দক্ষতা পদ্ধতি: সময়ের উল্টো অনুপাতে দক্ষতা, তাই A-এর দক্ষতা : B-এর দক্ষতা = ১ : ৩। দুজনে মিলে দিনে ৪ একক, ১৫ দিনে মোট কাজ = 4 × 15 = ৬০ একক। A একা দিনে ১ একক করে → ৬০ দিন।
 
-   Why the other options are wrong:
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **(a) 15 days** — this is the time for both together.
-   - **(b) 25 days** — fits neither A nor B.
-   - **(c) 45 days** — this is 15 × 3; it forgets that B also helps.
+   - **(a) ১৫ দিন** — এটি দুজনের একসাথে লাগা সময়।
+   - **(b) ২৫ দিন** — এটি A বা B কারও সময়ের সাথেই মেলে না।
+   - **(c) ৪৫ দিন** — এটি 15 × 3; এখানে ভুলে যাওয়া হয়েছে যে B-ও কাজে সাহায্য করছে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - If A takes k times as long as B and together they take T days: A = $T(k+1)$, B = $T \cdot \dfrac{k+1}{k}$. Here A = 15 × 4 = 60, B = 15 × 4/3 = 20.
-   - Time ratio 3 : 1 means efficiency ratio 1 : 3.
+   - A যদি B-এর k গুণ সময় নেয় এবং দুজনে মিলে T দিন লাগে, তবে A = $T(k+1)$, B = $T \cdot \dfrac{k+1}{k}$। এখানে A = 15 × 4 = ৬০, B = 15 × 4/3 = ২০।
+   - সময়ের অনুপাত ৩ : ১ মানে দক্ষতার অনুপাত ১ : ৩।
 
    </blockquote>
    </details>
@@ -12019,24 +12019,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) 1/a.** Because $\csc^2\theta - \cot^2\theta = 1$, the product $(\csc\theta + \cot\theta)(\csc\theta - \cot\theta) = 1$. So if the first bracket is a, the second is 1/a.
+   **সঠিক উত্তর: (গ) 1/a।** যেহেতু $\csc^2\theta - \cot^2\theta = 1$, তাই গুণফল $(\csc\theta + \cot\theta)(\csc\theta - \cot\theta) = 1$। কাজেই প্রথম বন্ধনীর মান a হলে দ্বিতীয়টির মান 1/a।
 
-   The basic identity is $1 + \cot^2\theta = \csc^2\theta$, which gives $\csc^2\theta - \cot^2\theta = 1$. The left side is a *difference of squares*, and $x^2 - y^2 = (x + y)(x - y)$.
+   মূল অভেদটি হলো $1 + \cot^2\theta = \csc^2\theta$, যা থেকে পাই $\csc^2\theta - \cot^2\theta = 1$। বাম পক্ষটি *দুটি বর্গের অন্তর*, আর $x^2 - y^2 = (x + y)(x - y)$।
 
-   Step 1: $(\csc\theta + \cot\theta)(\csc\theta - \cot\theta) = \csc^2\theta - \cot^2\theta = 1$.
+   ধাপ ১: $(\csc\theta + \cot\theta)(\csc\theta - \cot\theta) = \csc^2\theta - \cot^2\theta = 1$।
 
-   Step 2: Put $\csc\theta + \cot\theta = a$: $a \times (\csc\theta - \cot\theta) = 1$.
+   ধাপ ২: $\csc\theta + \cot\theta = a$ বসাই: $a \times (\csc\theta - \cot\theta) = 1$।
 
-   Step 3: $\csc\theta - \cot\theta = \frac{1}{a}$.
+   ধাপ ৩: $\csc\theta - \cot\theta = \frac{1}{a}$।
 
-   Why the other options are wrong:
-   - (ক) a², (খ) −a and (ঘ) −1/a do not satisfy "product = 1"; for example a × (−1/a) = −1.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (ক) a², (খ) −a এবং (ঘ) −1/a “গুণফল = ১” শর্ত পূরণ করে না; যেমন a × (−1/a) = −১।
 
-   **Remember for the exam**
-   - $\sec^2 - \tan^2 = 1$ → if $\sec\theta + \tan\theta = p$, then $\sec\theta - \tan\theta = 1/p$.
-   - $\csc^2 - \cot^2 = 1$ → if $\csc\theta + \cot\theta = a$, then $\csc\theta - \cot\theta = 1/a$.
-   - Adding the two equations: $\csc\theta = \frac{a^2 + 1}{2a}$, $\cot\theta = \frac{a^2 - 1}{2a}$.
-   - $\sin^2 + \cos^2 = 1$ is the third identity of this family.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - $\sec^2 - \tan^2 = 1$ → যদি $\sec\theta + \tan\theta = p$ হয়, তবে $\sec\theta - \tan\theta = 1/p$।
+   - $\csc^2 - \cot^2 = 1$ → যদি $\csc\theta + \cot\theta = a$ হয়, তবে $\csc\theta - \cot\theta = 1/a$।
+   - দুটি সমীকরণ যোগ-বিয়োগ করলে: $\csc\theta = \frac{a^2 + 1}{2a}$, $\cot\theta = \frac{a^2 - 1}{2a}$।
+   - $\sin^2 + \cos^2 = 1$ এই পরিবারের তৃতীয় অভেদ।
 
    </blockquote>
    </details>
@@ -12053,23 +12053,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) 10 m.** The ladder is the hypotenuse of a right triangle, and the height on the wall is the side opposite the 30° angle, so height = 20 × sin 30° = 10 m.
+   **সঠিক উত্তর: B) ১০ মিটার।** মইটি একটি সমকোণী ত্রিভুজের অতিভুজ, আর দেয়ালে ওঠা উচ্চতা হলো ৩০° কোণের বিপরীত বাহু; তাই উচ্চতা = 20 × sin 30° = ১০ মিটার।
 
-   The wall, the ground and the ladder make a *right triangle* (one angle is 90°, where the wall meets the ground). The ladder is the *hypotenuse*, the longest side. The height reached on the wall is the side *opposite* the 30° angle at the ground.
+   দেয়াল, মাটি আর মই মিলে একটি *সমকোণী ত্রিভুজ* তৈরি করে (দেয়াল যেখানে মাটির সাথে মেশে, সেখানে কোণটি ৯০°)। মইটি *অতিভুজ*, অর্থাৎ সবচেয়ে লম্বা বাহু। মাটির সাথে তৈরি ৩০° কোণের *বিপরীত* বাহুই হলো দেয়ালে মইয়ের উচ্চতা।
 
-   $\sin(\text{angle}) = \frac{\text{opposite}}{\text{hypotenuse}}$
+   $\sin(\text{কোণ}) = \frac{\text{লম্ব}}{\text{অতিভুজ}}$
 
-   Step 1: $\sin 30° = \frac{h}{20}$.
+   ধাপ ১: $\sin 30° = \frac{h}{20}$।
 
-   Step 2: $h = 20 \times \frac{1}{2} = 10$ m.
+   ধাপ ২: $h = 20 \times \frac{1}{2} = 10$ মিটার।
 
-   Also: distance of the foot from the wall = $20 \cos 30° = 10\sqrt{3}$ m ≈ 17.3 m.
+   আরও: দেয়াল থেকে মইয়ের গোড়ার দূরত্ব = $20 \cos 30° = 10\sqrt{3}$ মিটার ≈ ১৭.৩ মিটার।
 
-   Why the other options are wrong:
-   - A) $10\sqrt{3}$ m is the distance along the ground, not the height (it uses cos instead of sin).
-   - C) 15 m and D) 20 m do not come from sin 30°; 20 m is the ladder itself.
+   **বাকি অপশনগুলো কেন ভুল**
+   - A) $10\sqrt{3}$ মিটার হলো মাটি বরাবর দূরত্ব, উচ্চতা নয় (sin-এর বদলে cos ব্যবহার করলে এটি আসে)।
+   - C) ১৫ মিটার ও D) ২০ মিটার sin 30° থেকে আসে না; ২০ মিটার তো মইয়ের নিজের দৈর্ঘ্য।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
    | θ | 30° | 45° | 60° |
    |---|---|---|---|
@@ -12077,8 +12077,8 @@
    | cos θ | √3/2 | 1/√2 | 1/2 |
    | tan θ | 1/√3 | 1 | √3 |
 
-   - Height on wall = L sin θ; foot distance = L cos θ (θ measured from the ground).
-   - A side opposite 30° in a right triangle is half the hypotenuse.
+   - দেয়ালে উচ্চতা = L sin θ; গোড়ার দূরত্ব = L cos θ (θ মাটি থেকে মাপা কোণ)।
+   - সমকোণী ত্রিভুজে ৩০° কোণের বিপরীত বাহু অতিভুজের অর্ধেক।
 
    </blockquote>
    </details>
@@ -12095,25 +12095,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) 2/5.** Since $\sec^2 A - \tan^2 A = 1$, the product $(\sec A + \tan A)(\sec A - \tan A) = 1$, so $\sec A - \tan A = 1 \div \frac{5}{2} = \frac{2}{5}$.
+   **সঠিক উত্তর: (গ) 2/5।** যেহেতু $\sec^2 A - \tan^2 A = 1$, তাই গুণফল $(\sec A + \tan A)(\sec A - \tan A) = 1$; সুতরাং $\sec A - \tan A = 1 \div \frac{5}{2} = \frac{2}{5}$।
 
-   The identity $1 + \tan^2 A = \sec^2 A$ gives $\sec^2 A - \tan^2 A = 1$. This is a *difference of squares*: $x^2 - y^2 = (x+y)(x-y)$.
+   $1 + \tan^2 A = \sec^2 A$ অভেদ থেকে পাই $\sec^2 A - \tan^2 A = 1$। এটি *দুটি বর্গের অন্তর*: $x^2 - y^2 = (x+y)(x-y)$।
 
-   Step 1: $(\sec A + \tan A)(\sec A - \tan A) = 1$.
+   ধাপ ১: $(\sec A + \tan A)(\sec A - \tan A) = 1$।
 
-   Step 2: $\frac{5}{2} \times (\sec A - \tan A) = 1$.
+   ধাপ ২: $\frac{5}{2} \times (\sec A - \tan A) = 1$।
 
-   Step 3: $\sec A - \tan A = \frac{2}{5}$.
+   ধাপ ৩: $\sec A - \tan A = \frac{2}{5}$।
 
-   Bonus: adding the two equations gives $2\sec A = \frac{5}{2} + \frac{2}{5} = \frac{29}{10}$, so $\sec A = \frac{29}{20}$ and $\tan A = \frac{21}{20}$. Check: $(29/20)^2 - (21/20)^2 = 400/400 = 1$.
+   বাড়তি: দুটি সমীকরণ যোগ করলে $2\sec A = \frac{5}{2} + \frac{2}{5} = \frac{29}{10}$, অর্থাৎ $\sec A = \frac{29}{20}$ এবং $\tan A = \frac{21}{20}$। যাচাই: $(29/20)^2 - (21/20)^2 = 400/400 = 1$।
 
-   Why the other options are wrong:
-   - (ক) 1/2 and (খ) 1/5 give a product with 5/2 that is not 1.
-   - (ঘ) 5/2 just repeats the given sum.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (ক) 1/2 ও (খ) 1/5-কে ৫/২ দিয়ে গুণ করলে গুণফল ১ হয় না।
+   - (ঘ) 5/2 শুধু প্রদত্ত যোগফলটিরই পুনরাবৃত্তি।
 
-   **Remember for the exam**
-   - If $\sec A + \tan A = p$: $\sec A - \tan A = \frac{1}{p}$, $\sec A = \frac{p^2+1}{2p}$, $\tan A = \frac{p^2-1}{2p}$, $\sin A = \frac{p^2-1}{p^2+1}$.
-   - The same trick works for $\csc A + \cot A$, because $\csc^2 A - \cot^2 A = 1$.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - যদি $\sec A + \tan A = p$ হয়: $\sec A - \tan A = \frac{1}{p}$, $\sec A = \frac{p^2+1}{2p}$, $\tan A = \frac{p^2-1}{2p}$, $\sin A = \frac{p^2-1}{p^2+1}$।
+   - $\csc A + \cot A$-এর বেলাতেও একই কৌশল খাটে, কারণ $\csc^2 A - \cot^2 A = 1$।
 
    </blockquote>
    </details>
@@ -12125,26 +12125,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: 16 metres.** The pole breaks at height h, and the broken top piece (length 48 − h) touches the ground at 30°. Then $\sin 30° = \frac{h}{48 - h}$, which gives h = 16 m.
+   **সঠিক উত্তর: ১৬ মিটার।** খুঁটিটি h উচ্চতায় ভাঙে, আর ভাঙা উপরের অংশ (দৈর্ঘ্য 48 − h) মাটিকে ৩০° কোণে স্পর্শ করে। তখন $\sin 30° = \frac{h}{48 - h}$, যা থেকে h = ১৬ মিটার।
 
-   When the pole breaks without coming off, the standing part, the ground and the broken part make a *right triangle*:
-   - the standing part (height h) is the vertical side,
-   - the broken part (length 48 − h) is the *hypotenuse* (it slopes down to the ground),
-   - the 30° angle is at the point where the top touches the ground, so h is the side *opposite* that angle.
+   খুঁটিটি ভেঙে পুরোপুরি আলাদা না হলে দাঁড়িয়ে থাকা অংশ, মাটি আর ভাঙা অংশ মিলে একটি *সমকোণী ত্রিভুজ* তৈরি হয়:
+   - দাঁড়িয়ে থাকা অংশ (উচ্চতা h) হলো খাড়া বাহু,
+   - ভাঙা অংশ (দৈর্ঘ্য 48 − h) হলো *অতিভুজ* (এটি হেলে মাটিতে নেমেছে),
+   - খুঁটির আগা যেখানে মাটি ছোঁয়, ৩০° কোণটি সেখানে; তাই h ওই কোণের *বিপরীত* বাহু।
 
-   Step 1: $\sin 30° = \frac{\text{opposite}}{\text{hypotenuse}} = \frac{h}{48 - h}$.
+   ধাপ ১: $\sin 30° = \frac{\text{লম্ব}}{\text{অতিভুজ}} = \frac{h}{48 - h}$।
 
-   Step 2: $\frac{1}{2} = \frac{h}{48 - h}$ → $48 - h = 2h$ → $3h = 48$.
+   ধাপ ২: $\frac{1}{2} = \frac{h}{48 - h}$ → $48 - h = 2h$ → $3h = 48$।
 
-   Step 3: $h = 16$ m. The broken part is 48 − 16 = 32 m.
+   ধাপ ৩: $h = 16$ মিটার। ভাঙা অংশের দৈর্ঘ্য 48 − 16 = ৩২ মিটার।
 
-   Check: 16 ÷ 32 = 1/2 = sin 30°. ✓
+   যাচাই: 16 ÷ 32 = 1/2 = sin 30°। ✓
 
-   **Remember for the exam**
-   - Angle 30° with the ground → break height = total ÷ 3 (because broken part = 2 × standing part).
-   - Angle 60° → $\sin 60° = \frac{h}{L-h}$ gives $h = L(2\sqrt{3} - 3)$ ≈ 0.464 L.
-   - Angle 45° → $h = \frac{L}{1 + \sqrt{2}}$ ≈ 0.414 L.
-   - Ground distance from foot to tip (30° case) = $(L - h)\cos 30° = 32 \times \frac{\sqrt{3}}{2} = 16\sqrt{3}$ m.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - মাটির সাথে ৩০° কোণ → ভাঙার উচ্চতা = মোট দৈর্ঘ্য ÷ ৩ (কারণ ভাঙা অংশ = ২ × দাঁড়িয়ে থাকা অংশ)।
+   - ৬০° কোণ → $\sin 60° = \frac{h}{L-h}$ থেকে $h = L(2\sqrt{3} - 3)$ ≈ 0.464 L।
+   - ৪৫° কোণ → $h = \frac{L}{1 + \sqrt{2}}$ ≈ 0.414 L।
+   - খুঁটির গোড়া থেকে আগা পর্যন্ত মাটি বরাবর দূরত্ব (৩০°-এর ক্ষেত্রে) = $(L - h)\cos 30° = 32 \times \frac{\sqrt{3}}{2} = 16\sqrt{3}$ মিটার।
 
    </blockquote>
    </details>
@@ -12161,28 +12161,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A. 5/13.** $\tan A = \frac{5}{12}$ means opposite = 5 and adjacent = 12 in a right triangle, so the hypotenuse is 13 and $\sin A = \frac{5}{13}$.
+   **সঠিক উত্তর: A. 5/13।** $\tan A = \frac{5}{12}$ মানে সমকোণী ত্রিভুজে লম্ব = ৫ এবং ভূমি = ১২; তাহলে অতিভুজ = ১৩ এবং $\sin A = \frac{5}{13}$।
 
-   In a right triangle:
-   - $\tan A = \frac{\text{opposite}}{\text{adjacent}}$,
-   - $\sin A = \frac{\text{opposite}}{\text{hypotenuse}}$,
-   - the *Pythagoras theorem*: hypotenuse² = opposite² + adjacent².
+   সমকোণী ত্রিভুজে:
+   - $\tan A = \frac{\text{লম্ব}}{\text{ভূমি}}$,
+   - $\sin A = \frac{\text{লম্ব}}{\text{অতিভুজ}}$,
+   - *পিথাগোরাসের উপপাদ্য*: অতিভুজ² = লম্ব² + ভূমি²।
 
-   Step 1: Take opposite = 5, adjacent = 12.
+   ধাপ ১: লম্ব = ৫, ভূমি = ১২ ধরি।
 
-   Step 2: Hypotenuse = $\sqrt{5^2 + 12^2} = \sqrt{25 + 144} = \sqrt{169} = 13$.
+   ধাপ ২: অতিভুজ = $\sqrt{5^2 + 12^2} = \sqrt{25 + 144} = \sqrt{169} = 13$।
 
-   Step 3: $\sin A = \frac{5}{13}$ (and $\cos A = \frac{12}{13}$).
+   ধাপ ৩: $\sin A = \frac{5}{13}$ (আর $\cos A = \frac{12}{13}$)।
 
-   Why the other options are wrong:
-   - B. 3/4 belongs to a 3-4-5 triangle, not this one.
-   - C. 5/17 uses a wrong hypotenuse (5 + 12 = 17 adds the sides instead of using squares).
-   - D. 5/12 is tan A itself, not sin A.
+   **বাকি অপশনগুলো কেন ভুল**
+   - B. 3/4 আসে ৩-৪-৫ ত্রিভুজ থেকে, এই ত্রিভুজ থেকে নয়।
+   - C. 5/17-এ অতিভুজ ভুল নেওয়া হয়েছে (বর্গ না করে সরাসরি 5 + 12 = 17 যোগ করা হয়েছে)।
+   - D. 5/12 হলো tan A নিজেই, sin A নয়।
 
-   **Remember for the exam**
-   - Common Pythagorean triples: 3-4-5, 5-12-13, 8-15-17, 7-24-25.
-   - Formula: $\sin A = \frac{\tan A}{\sqrt{1 + \tan^2 A}}$, $\cos A = \frac{1}{\sqrt{1+\tan^2 A}}$.
-   - Here $\sec A = 13/12$, $\csc A = 13/5$, $\cot A = 12/5$.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - পরিচিত পিথাগোরীয় ত্রয়ী: ৩-৪-৫, ৫-১২-১৩, ৮-১৫-১৭, ৭-২৪-২৫।
+   - সূত্র: $\sin A = \frac{\tan A}{\sqrt{1 + \tan^2 A}}$, $\cos A = \frac{1}{\sqrt{1+\tan^2 A}}$।
+   - এখানে $\sec A = 13/12$, $\csc A = 13/5$, $\cot A = 12/5$।
 
    </blockquote>
    </details>
@@ -12199,33 +12199,33 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C. π/2.** If $\sin A + \cos A = \sin B + \cos B$ and A ≠ B, then $A + B = \frac{\pi}{2}$ (that is, 90°).
+   **সঠিক উত্তর: C. π/2।** যদি $\sin A + \cos A = \sin B + \cos B$ হয় এবং A ≠ B হয়, তবে $A + B = \frac{\pi}{2}$ (অর্থাৎ ৯০°)।
 
-   Easy way to see it: if $A + B = \frac{\pi}{2}$, then $B = \frac{\pi}{2} - A$. Using the *complementary angle* rules $\sin(90° - A) = \cos A$ and $\cos(90° - A) = \sin A$:
+   সহজে দেখার উপায়: $A + B = \frac{\pi}{2}$ হলে $B = \frac{\pi}{2} - A$। *পূরক কোণের* নিয়ম $\sin(90° - A) = \cos A$ এবং $\cos(90° - A) = \sin A$ ব্যবহার করলে:
 
-   $\sin B + \cos B = \cos A + \sin A$ — the two sides become equal.
+   $\sin B + \cos B = \cos A + \sin A$ — দুই পক্ষ সমান হয়ে যায়।
 
-   Proof (step by step):
+   প্রমাণ (ধাপে ধাপে):
 
-   Step 1: Move terms: $\sin A - \sin B = \cos B - \cos A$.
+   ধাপ ১: পদগুলো সাজাই: $\sin A - \sin B = \cos B - \cos A$।
 
-   Step 2: Use sum-to-product formulas:
-   $2\cos\frac{A+B}{2}\sin\frac{A-B}{2} = 2\sin\frac{A+B}{2}\sin\frac{A-B}{2}$.
+   ধাপ ২: যোগফল-থেকে-গুণফল সূত্র প্রয়োগ করি:
+   $2\cos\frac{A+B}{2}\sin\frac{A-B}{2} = 2\sin\frac{A+B}{2}\sin\frac{A-B}{2}$।
 
-   Step 3: Since A ≠ B, divide by $2\sin\frac{A-B}{2}$: $\tan\frac{A+B}{2} = 1$, so $\frac{A+B}{2} = \frac{\pi}{4}$ and $A + B = \frac{\pi}{2}$ (taking the basic angle).
+   ধাপ ৩: A ≠ B বলে দুই পক্ষকে $2\sin\frac{A-B}{2}$ দিয়ে ভাগ করা যায়: $\tan\frac{A+B}{2} = 1$, তাই $\frac{A+B}{2} = \frac{\pi}{4}$ এবং $A + B = \frac{\pi}{2}$ (মূল কোণটি নিলে)।
 
-   Example: A = 30°, B = 60°: sin 30° + cos 30° = 0.5 + 0.866 = sin 60° + cos 60°. ✓
+   উদাহরণ: A = ৩০°, B = ৬০°: sin 30° + cos 30° = 0.5 + 0.866 = sin 60° + cos 60°। ✓
 
-   Note: if A = B the equation is true for any value, so the question assumes A ≠ B.
+   লক্ষ করুন: A = B হলে সমীকরণটি যেকোনো মানের জন্যই সত্য, তাই প্রশ্নে ধরে নেওয়া হয়েছে A ≠ B।
 
-   Why the other options are wrong:
-   - A. π: A = 60°, B = 120° gives 1.366 vs 0.366 — not equal.
-   - B. 2π and D. π/4 also fail such checks.
+   **বাকি অপশনগুলো কেন ভুল**
+   - A. π: A = ৬০°, B = ১২০° নিলে বাম পক্ষ ১.৩৬৬ আর ডান পক্ষ ০.৩৬৬ — সমান নয়।
+   - B. 2π ও D. π/4-ও এভাবে মান বসিয়ে যাচাই করলে টেকে না।
 
-   **Remember for the exam**
-   - $\sin A = \cos B$ → A + B = 90°.
-   - $\tan A = \cot B$ → A + B = 90°.
-   - $\sin A + \cos A = \sqrt{2}\sin(A + 45°)$, so its maximum value is $\sqrt{2}$.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - $\sin A = \cos B$ → A + B = ৯০°।
+   - $\tan A = \cot B$ → A + B = ৯০°।
+   - $\sin A + \cos A = \sqrt{2}\sin(A + 45°)$, তাই এর সর্বোচ্চ মান $\sqrt{2}$।
 
    </blockquote>
    </details>
@@ -12244,27 +12244,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) the difference between one and the next larger representable number.** Machine epsilon is the gap between 1.0 and the very next floating-point number above it.
+   **সঠিক উত্তর: (c) the difference between one and the next larger representable number।** Machine epsilon হলো ১.০ এবং তার ঠিক পরের বড় floating-point সংখ্যাটির মধ্যকার ফাঁক।
 
-   A computer stores real numbers in *floating-point* form with a fixed number of bits, so it cannot store every real number. Near 1.0 the stored numbers are separated by small gaps. *Machine epsilon* (ε) is the size of that gap just above 1. It tells you the best *relative precision* the format can give: any change smaller than about ε disappears when added to 1.
+   কম্পিউটার বাস্তব সংখ্যা নির্দিষ্টসংখ্যক বিট দিয়ে *floating-point* আকারে রাখে, তাই সব বাস্তব সংখ্যা হুবহু রাখা সম্ভব হয় না। ১.০-এর কাছাকাছি সংরক্ষণযোগ্য সংখ্যাগুলোর মাঝে ছোট ছোট ফাঁক থাকে। ১-এর ঠিক উপরের এই ফাঁকের মাপই *machine epsilon* (ε)। এটি বলে দেয় ফরম্যাটটি সর্বোচ্চ কতটা *আপেক্ষিক নির্ভুলতা (relative precision)* দিতে পারে: ১-এর সাথে প্রায় ε-এর চেয়ে ছোট কিছু যোগ করলে তা হারিয়ে যায়।
 
-   Example (IEEE 754 double precision, 52 fraction bits): ε = $2^{-52}$ ≈ 2.22 × 10⁻¹⁶. In Python, 1 + 2⁻⁵² > 1 is True, but 1 + 2⁻⁵³ > 1 is False (it rounds back to 1).
+   উদাহরণ (IEEE 754 double precision, ৫২টি fraction bit): ε = $2^{-52}$ ≈ 2.22 × 10⁻¹⁶। Python-এ 1 + 2⁻⁵² > 1 লিখলে True আসে, কিন্তু 1 + 2⁻⁵³ > 1 লিখলে False আসে (যোগফল আবার ১-এ রাউন্ড হয়ে যায়)।
 
-   Why the other options are wrong:
-   - (a) The largest representable number is the overflow limit (about 1.8 × 10³⁰⁸ for double).
-   - (b) The smallest representable positive number is about 2.2 × 10⁻³⁰⁸ (or smaller with subnormals) — far smaller than ε.
-   - (d) Rounding error in subtraction is a different idea (e.g. *catastrophic cancellation*).
+   **বাকি অপশনগুলো কেন ভুল**
+   - (a) সবচেয়ে বড় সংরক্ষণযোগ্য সংখ্যা হলো overflow-এর সীমা (double-এ প্রায় 1.8 × 10³⁰⁸)।
+   - (b) সবচেয়ে ছোট ধনাত্মক সংরক্ষণযোগ্য সংখ্যা প্রায় 2.2 × 10⁻³⁰⁸ (subnormal ধরলে আরও ছোট) — ε-এর চেয়ে বহুগুণ ছোট।
+   - (d) বিয়োগে রাউন্ডিং ত্রুটি সম্পূর্ণ আলাদা ধারণা (যেমন *catastrophic cancellation*)।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Format | Fraction bits | Machine epsilon |
+   | ফরম্যাট | Fraction bit | Machine epsilon |
    |---|---|---|
    | Single (float, 32-bit) | 23 | $2^{-23}$ ≈ 1.19 × 10⁻⁷ |
    | Double (64-bit) | 52 | $2^{-52}$ ≈ 2.22 × 10⁻¹⁶ |
 
-   - General formula: ε = $\beta^{1-p}$ (β = base, p = precision in digits).
-   - Some books call half of this value (the *unit roundoff*, $2^{-53}$) "machine epsilon".
-   - In C: `DBL_EPSILON`, `FLT_EPSILON`.
+   - সাধারণ সূত্র: ε = $\beta^{1-p}$ (β = ভিত্তি, p = অঙ্কে প্রকাশিত precision)।
+   - কিছু বইয়ে এর অর্ধেক মানকে (*unit roundoff*, $2^{-53}$) “machine epsilon” বলা হয়।
+   - C-তে: `DBL_EPSILON`, `FLT_EPSILON`।
 
    </blockquote>
    </details>
@@ -12281,35 +12281,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) $2^K$.** Newton-Raphson has *quadratic convergence*: each iteration roughly doubles the number of correct digits, so after K iterations the correct digits grow by a factor of $2^K$.
+   **সঠিক উত্তর: (b) $2^K$।** Newton-Raphson পদ্ধতির *quadratic convergence* আছে: প্রতিটি iteration-এ সঠিক অঙ্কের সংখ্যা মোটামুটি দ্বিগুণ হয়, তাই K বার iteration-এর পর সঠিক অঙ্ক $2^K$ গুণ বাড়ে।
 
-   The *Newton-Raphson method* finds a root of f(x) = 0 by drawing the tangent at the current guess and taking the point where the tangent cuts the x-axis as the next guess:
+   *Newton-Raphson পদ্ধতি* f(x) = 0-এর মূল বের করে এভাবে: বর্তমান অনুমিত বিন্দুতে বক্ররেখার স্পর্শক আঁকা হয়, আর স্পর্শকটি x-অক্ষকে যেখানে ছেদ করে সেটিই পরের অনুমান:
 
    $x_{n+1} = x_n - \frac{f(x_n)}{f'(x_n)}$
 
-   For the square root of N, use $f(x) = x^2 - N$. The formula becomes $x_{n+1} = \frac{1}{2}\left(x_n + \frac{N}{x_n}\right)$.
+   N-এর বর্গমূলের জন্য $f(x) = x^2 - N$ নিলে সূত্রটি দাঁড়ায় $x_{n+1} = \frac{1}{2}\left(x_n + \frac{N}{x_n}\right)$।
 
-   *Quadratic convergence* means the new error is about the square of the old error. If the error is $10^{-3}$ (3 correct digits), the next error is about $10^{-6}$ (6 correct digits). So the digits double each step: × 2, × 4, × 8, … → × $2^K$ after K steps.
+   *Quadratic convergence* মানে নতুন ত্রুটি মোটামুটি পুরোনো ত্রুটির বর্গের সমান। ত্রুটি $10^{-3}$ হলে (৩টি সঠিক অঙ্ক) পরের ধাপে ত্রুটি হয় প্রায় $10^{-6}$ (৬টি সঠিক অঙ্ক)। অর্থাৎ প্রতি ধাপে অঙ্ক দ্বিগুণ: × ২, × ৪, × ৮, … → K ধাপ পরে × $2^K$।
 
-   Python check for $\sqrt{2}$ starting at 1: correct digits after each step ≈ 1, 2, 5, 11, 24, 48 — roughly doubling each time.
+   Python দিয়ে $\sqrt{2}$ যাচাই (শুরু ১ থেকে): প্রতি ধাপ শেষে সঠিক অঙ্ক প্রায় ১, ২, ৫, ১১, ২৪, ৪৮ — প্রতিবার মোটামুটি দ্বিগুণ।
 
    ![Blue curve y = f(x) with a red tangent line drawn at the point (x_n, f(x_n)); the tangent meets the x-axis at x_(n+1), the next Newton-Raphson guess](images/math-newton-raphson-tangent-step.png)
-   *Figure: One Newton-Raphson step follows the tangent down to the x-axis. Source: Wikimedia Commons.*
+   *চিত্র: Newton-Raphson-এর একটি ধাপে স্পর্শক ধরে নেমে x-অক্ষে পৌঁছানো হয়। সূত্র: Wikimedia Commons।*
 
-   Why the other options are wrong:
-   - (a) K would be *linear* growth (a fixed number of digits per step), like bisection.
-   - (c) 3K and (d) 4K are also linear, not the doubling pattern.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (a) K মানে *রৈখিক (linear)* বৃদ্ধি (প্রতি ধাপে নির্দিষ্টসংখ্যক অঙ্ক বাড়ে), যেমন bisection পদ্ধতিতে।
+   - (c) 3K ও (d) 4K-ও রৈখিক; এগুলোতে দ্বিগুণ হওয়ার ধারা নেই।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Method | Order of convergence |
+   | পদ্ধতি | Convergence-এর ক্রম |
    |---|---|
-   | Bisection | 1 (linear, error halves each step) |
-   | Regula Falsi | 1 (linear) |
-   | Secant | ≈ 1.618 |
-   | Newton-Raphson | 2 (quadratic) |
+   | Bisection | ১ (রৈখিক, প্রতি ধাপে ত্রুটি অর্ধেক) |
+   | Regula Falsi | ১ (রৈখিক) |
+   | Secant | ≈ ১.৬১৮ |
+   | Newton-Raphson | ২ (quadratic) |
 
-   - Newton-Raphson needs f′(x); it fails if f′(x) = 0 at a guess.
+   - Newton-Raphson-এ f′(x) লাগে; কোনো অনুমিত বিন্দুতে f′(x) = 0 হলে পদ্ধতিটি ব্যর্থ হয়।
 
    </blockquote>
    </details>
@@ -12326,30 +12326,30 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) find roots of non-linear equations.** The bisection method finds a root of f(x) = 0 by halving an interval again and again.
+   **সঠিক উত্তর: (c) find roots of non-linear equations।** Bisection পদ্ধতি একটি ব্যবধানকে বারবার অর্ধেক করে f(x) = 0-এর মূল খুঁজে বের করে।
 
-   A *root* of f(x) = 0 is a value of x where the graph crosses the x-axis. A *non-linear* equation is one that is not a straight line, such as $x^3 - x - 2 = 0$.
+   f(x) = 0-এর *মূল (root)* হলো x-এর সেই মান যেখানে লেখচিত্র x-অক্ষকে ছেদ করে। *অরৈখিক (non-linear)* সমীকরণ মানে যার লেখচিত্র সরলরেখা নয়, যেমন $x^3 - x - 2 = 0$।
 
-   How it works:
-   - Step 1: Pick a and b so that f(a) and f(b) have opposite signs. If f is continuous, a root must lie between them.
-   - Step 2: Find the midpoint m = (a + b)/2.
-   - Step 3: Keep the half [a, m] or [m, b] where the sign still changes.
-   - Step 4: Repeat until the interval is small enough.
+   কীভাবে কাজ করে:
+   - ধাপ ১: এমন a ও b বাছুন যাতে f(a) ও f(b)-এর চিহ্ন বিপরীত হয়। f অবিচ্ছিন্ন হলে এদের মাঝে অবশ্যই একটি মূল আছে।
+   - ধাপ ২: মধ্যবিন্দু m = (a + b)/2 বের করুন।
+   - ধাপ ৩: [a, m] ও [m, b]-এর মধ্যে যে অর্ধেকে এখনো চিহ্ন বদলায়, সেটি রাখুন।
+   - ধাপ ৪: ব্যবধান যথেষ্ট ছোট না হওয়া পর্যন্ত পুনরাবৃত্তি করুন।
 
-   Because it cuts the interval in half each time, it is also called the *interval halving* or *binary search* method.
+   প্রতিবার ব্যবধান অর্ধেক হয় বলে একে *interval halving* বা *binary search* পদ্ধতিও বলা হয়।
 
    ![Graph of a curve going from F(a1) above the x-axis to F(b1) below it; braces show the interval being halved step by step around the root marked in red](images/math-bisection-method-halving-interval.png)
-   *Figure: Each bisection step keeps the half that still contains the sign change. Source: Wikimedia Commons.*
+   *চিত্র: Bisection-এর প্রতিটি ধাপে সেই অর্ধেকটিই রাখা হয় যেখানে চিহ্ন বদল এখনো আছে। সূত্র: Wikimedia Commons।*
 
-   Why the other options are wrong:
-   - (a) Eigenvalues are found with the Power method, QR method, etc.
-   - (b) Linear systems are solved with Gauss elimination, Gauss-Seidel, Jacobi, etc.
-   - (d) Numerical integration uses the Trapezoidal rule or Simpson's rule.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (a) Eigenvalue বের করা হয় Power method, QR method ইত্যাদি দিয়ে।
+   - (b) রৈখিক সমীকরণজোট সমাধান করা হয় Gauss elimination, Gauss-Seidel, Jacobi ইত্যাদি দিয়ে।
+   - (d) সাংখ্যিক যোগজীকরণে (numerical integration) ব্যবহৃত হয় Trapezoidal rule বা Simpson's rule।
 
-   **Remember for the exam**
-   - Bisection always converges if f(a)·f(b) < 0, but it is slow (linear convergence).
-   - After n steps the interval length is $\frac{b-a}{2^n}$.
-   - Other root-finding methods: Regula Falsi (false position), Secant, Newton-Raphson.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - f(a)·f(b) < 0 হলে bisection সবসময় converge করে, তবে এটি ধীর (রৈখিক convergence)।
+   - n ধাপ পরে ব্যবধানের দৈর্ঘ্য $\frac{b-a}{2^n}$।
+   - মূল খোঁজার অন্যান্য পদ্ধতি: Regula Falsi (false position), Secant, Newton-Raphson।
 
    </blockquote>
    </details>
@@ -12366,30 +12366,30 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Interpolation point is near the end.** Newton's backward formula starts from the last value in the table and uses backward differences, so it is most accurate for points near the end of the table.
+   **সঠিক উত্তর: (b) Interpolation point is near the end।** Newton-এর backward সূত্র সারণির শেষ মান থেকে শুরু করে backward difference ব্যবহার করে, তাই সারণির শেষের দিকের বিন্দুগুলোর জন্য এটি সবচেয়ে নির্ভুল।
 
-   *Interpolation* means estimating a value between known data points. Newton's forward and backward formulas both need data with *equal spacing* (the gap h between x values is the same).
+   *Interpolation* মানে জানা ডেটা-বিন্দুগুলোর মাঝখানের কোনো মান অনুমান করা। Newton-এর forward ও backward দুটি সূত্রেই ডেটা *সমান ব্যবধানে* থাকতে হয় (x-মানগুলোর মধ্যকার ফাঁক h সব জায়গায় সমান)।
 
-   - The *forward* formula starts at the first point $x_0$ and uses forward differences $\Delta y_0, \Delta^2 y_0, \ldots$. It works best near the **beginning** of the table.
-   - The *backward* formula starts at the last point $x_n$ and uses backward differences $\nabla y_n, \nabla^2 y_n, \ldots$. It works best near the **end** of the table.
+   - *Forward* সূত্র প্রথম বিন্দু $x_0$ থেকে শুরু করে forward difference $\Delta y_0, \Delta^2 y_0, \ldots$ ব্যবহার করে। সারণির **শুরুর দিকে** এটি সবচেয়ে ভালো কাজ করে।
+   - *Backward* সূত্র শেষ বিন্দু $x_n$ থেকে শুরু করে backward difference $\nabla y_n, \nabla^2 y_n, \ldots$ ব্যবহার করে। সারণির **শেষের দিকে** এটি সবচেয়ে ভালো কাজ করে।
 
-   The backward formula is:
+   Backward সূত্রটি হলো:
 
-   $y = y_n + p\nabla y_n + \frac{p(p+1)}{2!}\nabla^2 y_n + \ldots$, where $p = \frac{x - x_n}{h}$.
+   $y = y_n + p\nabla y_n + \frac{p(p+1)}{2!}\nabla^2 y_n + \ldots$, যেখানে $p = \frac{x - x_n}{h}$।
 
-   Why the other options are wrong:
-   - (a) Near the beginning → use Newton's forward formula.
-   - (c) Unequal spacing → use Lagrange's formula or Newton's divided difference formula.
-   - (d) Being non-polynomial does not decide the choice; both formulas fit a polynomial to the data.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (a) শুরুর দিকের বিন্দু হলে Newton-এর forward সূত্র ব্যবহার করতে হয়।
+   - (c) ব্যবধান অসমান হলে Lagrange-এর সূত্র বা Newton-এর divided difference সূত্র ব্যবহার করতে হয়।
+   - (d) ফাংশনটি বহুপদী কি না, তা দিয়ে সূত্র বাছাই হয় না; দুটি সূত্রই ডেটার ওপর একটি বহুপদী বসায়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Point location / data | Formula |
+   | বিন্দুর অবস্থান / ডেটা | সূত্র |
    |---|---|
-   | Near the beginning, equal spacing | Newton forward |
-   | Near the end, equal spacing | Newton backward |
-   | Near the middle | Stirling's / Bessel's (central difference) |
-   | Unequal spacing | Lagrange / Newton divided difference |
+   | শুরুর কাছে, সমান ব্যবধান | Newton forward |
+   | শেষের কাছে, সমান ব্যবধান | Newton backward |
+   | মাঝখানের কাছে | Stirling / Bessel (central difference) |
+   | অসমান ব্যবধান | Lagrange / Newton divided difference |
 
    </blockquote>
    </details>
@@ -12406,20 +12406,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Gauss-Seidel.** Gauss-Seidel starts from a guess and improves it again and again until the answer settles, so it is an iterative method.
+   **সঠিক উত্তর: (b) Gauss-Seidel।** Gauss-Seidel একটি অনুমান দিয়ে শুরু করে বারবার তা উন্নত করতে থাকে, যতক্ষণ না উত্তর স্থির হয়; তাই এটি একটি iterative পদ্ধতি।
 
-   To solve a system of linear equations Ax = b there are two kinds of methods:
-   - A *direct method* gives the answer in a fixed, finite number of steps (apart from rounding).
-   - An *iterative method* starts with a guess and repeats a rule to get closer and closer to the answer.
+   রৈখিক সমীকরণজোট Ax = b সমাধানের পদ্ধতি দুই ধরনের:
+   - *Direct পদ্ধতি* নির্দিষ্ট, সসীম সংখ্যক ধাপে উত্তর দেয় (রাউন্ডিং ত্রুটি বাদে)।
+   - *Iterative পদ্ধতি* একটি অনুমান দিয়ে শুরু করে একটি নিয়ম বারবার প্রয়োগ করে উত্তরের আরও কাছে যেতে থাকে।
 
-   In Gauss-Seidel, each equation is solved for one unknown, and the newest values are used immediately in the next equation. This makes it converge faster than the Jacobi method. It is sure to converge when the matrix is *diagonally dominant* (each diagonal entry is larger than the sum of the other entries in its row, in absolute value).
+   Gauss-Seidel-এ প্রতিটি সমীকরণ থেকে একটি করে অজানা রাশি বের করা হয়, এবং সদ্য পাওয়া নতুন মানগুলো সাথে সাথেই পরের সমীকরণে বসানো হয়। এ কারণে এটি Jacobi পদ্ধতির চেয়ে দ্রুত converge করে। ম্যাট্রিক্সটি *diagonally dominant* হলে (প্রতিটি সারিতে কর্ণের ভুক্তির পরম মান ওই সারির বাকি ভুক্তিগুলোর পরম মানের যোগফলের চেয়ে বড়) এর convergence নিশ্চিত।
 
-   Why the other options are wrong:
-   - (a) Gauss elimination is direct: it reduces the matrix to triangular form, then uses back substitution.
-   - (c) Cramer's rule is direct: it uses determinants, $x_i = \frac{D_i}{D}$.
-   - (d) Matrix inversion is direct: $x = A^{-1}b$.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (a) Gauss elimination direct পদ্ধতি: ম্যাট্রিক্সকে ত্রিভুজাকার রূপে এনে back substitution করা হয়।
+   - (c) Cramer's rule direct পদ্ধতি: নির্ণায়ক ব্যবহার করে, $x_i = \frac{D_i}{D}$।
+   - (d) Matrix inversion direct পদ্ধতি: $x = A^{-1}b$।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
    | Direct | Iterative |
    |---|---|
@@ -12428,7 +12428,7 @@
    | LU decomposition (Doolittle, Crout) | SOR (successive over-relaxation) |
    | Cramer's rule, matrix inverse | |
 
-   - Iterative methods suit large, sparse systems (mostly zeros).
+   - বড় ও sparse (বেশিরভাগ ভুক্তি শূন্য) সমীকরণজোটের জন্য iterative পদ্ধতি বেশি উপযোগী।
 
    </blockquote>
    </details>
@@ -12445,28 +12445,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Power method.** The power method is an iterative method that finds the largest (dominant) eigenvalue of a matrix and its eigenvector.
+   **সঠিক উত্তর: (b) Power method।** Power method একটি iterative পদ্ধতি, যা ম্যাট্রিক্সের সবচেয়ে বড় (dominant) eigenvalue এবং তার eigenvector বের করে।
 
-   For a square matrix A, an *eigenvector* v is a non-zero vector that A only stretches, not turns: $Av = \lambda v$. The number $\lambda$ is the *eigenvalue*. An *eigenvalue problem* asks for these $\lambda$ and v.
+   একটি বর্গ ম্যাট্রিক্স A-এর জন্য *eigenvector* v হলো এমন একটি অশূন্য ভেক্টর, যাকে A শুধু লম্বা বা খাটো করে, দিক ঘোরায় না: $Av = \lambda v$। সংখ্যা $\lambda$ হলো *eigenvalue*। *Eigenvalue problem* মানে এই $\lambda$ ও v খুঁজে বের করা।
 
-   How the power method works:
-   - Step 1: Start with any vector $x_0$, e.g. (1, 1).
-   - Step 2: Multiply: $y = A x_k$.
-   - Step 3: Divide y by its largest entry; that entry is the eigenvalue estimate, and the scaled vector is $x_{k+1}$.
-   - Step 4: Repeat until the estimate stops changing.
+   Power method যেভাবে কাজ করে:
+   - ধাপ ১: যেকোনো একটি ভেক্টর $x_0$ দিয়ে শুরু করুন, যেমন (1, 1)।
+   - ধাপ ২: গুণ করুন: $y = A x_k$।
+   - ধাপ ৩: y-কে তার সবচেয়ে বড় ভুক্তি দিয়ে ভাগ করুন; ওই ভুক্তিটিই eigenvalue-এর অনুমান, আর ভাগ করা ভেক্টরটি $x_{k+1}$।
+   - ধাপ ৪: অনুমান বদলানো বন্ধ না হওয়া পর্যন্ত পুনরাবৃত্তি করুন।
 
-   Example (Python check): for A = [[2, 1], [1, 3]], the estimates settle at 3.618 = $\frac{5+\sqrt5}{2}$, the largest eigenvalue.
+   উদাহরণ (Python দিয়ে যাচাই): A = [[2, 1], [1, 3]]-এর ক্ষেত্রে অনুমানগুলো ৩.৬১৮ = $\frac{5+\sqrt5}{2}$-এ গিয়ে স্থির হয়, যা সবচেয়ে বড় eigenvalue।
 
-   Why the other options are wrong:
-   - (a) Gauss elimination solves systems of linear equations.
-   - (c) Newton interpolation estimates values between data points.
-   - (d) Trapezoidal rule does numerical integration.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (a) Gauss elimination রৈখিক সমীকরণজোট সমাধান করে।
+   - (c) Newton interpolation ডেটা-বিন্দুগুলোর মাঝের মান অনুমান করে।
+   - (d) Trapezoidal rule সাংখ্যিক যোগজীকরণ করে।
 
-   **Remember for the exam**
-   - Power method → largest eigenvalue in absolute value; it is slow if the top two eigenvalues are close in size.
-   - Inverse power method → smallest eigenvalue.
-   - Other eigenvalue methods: Jacobi (symmetric matrices), QR algorithm.
-   - Sum of eigenvalues = trace; product of eigenvalues = determinant.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - Power method → পরম মানে সবচেয়ে বড় eigenvalue; ওপরের দুটি eigenvalue-এর মান কাছাকাছি হলে এটি ধীরে converge করে।
+   - Inverse power method → সবচেয়ে ছোট eigenvalue।
+   - Eigenvalue-এর অন্যান্য পদ্ধতি: Jacobi (প্রতিসম ম্যাট্রিক্সের জন্য), QR algorithm।
+   - Eigenvalue-গুলোর যোগফল = trace; গুণফল = নির্ণায়ক (determinant)।
 
    </blockquote>
    </details>
@@ -12485,28 +12485,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) P ∨ ¬P.** It is true whether P is true or false, so it is a *tautology*. Note: option (b) P → P is also always true, so strictly two options are tautologies; (c) is the textbook answer the key expects.
+   **সঠিক উত্তর: (c) P ∨ ¬P।** P সত্য হোক বা মিথ্যা, এটি সবসময় সত্য; তাই এটি একটি *tautology*। লক্ষ করুন: অপশন (b) P → P-ও সবসময় সত্য, অর্থাৎ কঠোরভাবে বললে দুটি অপশনই tautology; উত্তরমালা পাঠ্যবইয়ের প্রচলিত উদাহরণ (c)-কেই উত্তর ধরেছে।
 
-   A **tautology** is a compound statement that is **true in every row** of its truth table, no matter what truth values its parts take. To test a statement, build its truth table and look at the last column. If every entry is T, it is a tautology.
+   **Tautology** হলো এমন যৌগিক উক্তি, যার অংশগুলোর সত্যমান যা-ই হোক, সত্যসারণির **প্রতিটি সারিতে** তা সত্য। কোনো উক্তি যাচাই করতে তার সত্যসারণি তৈরি করে শেষ কলামটি দেখুন। সবগুলো ভুক্তি T হলে উক্তিটি tautology।
 
    | P | ¬P | P → ¬P | P → P | P ∨ ¬P |
    |---|---|---|---|---|
    | T | F | F | T | T |
    | F | T | T | T | T |
 
-   P ∨ ¬P says "P is true or P is false". One of the two is always true, so the OR is always true. This is called the **law of excluded middle**.
+   P ∨ ¬P বলে “P সত্য অথবা P মিথ্যা”। এ দুটির একটি সবসময় সত্য, তাই OR-টিও সবসময় সত্য। একে বলে **law of excluded middle** (নির্মধ্যম নিয়ম)।
 
-   **Why the other options are not the expected answer:**
-   - (a) P → ¬P is false when P is true (T → F = F). It is a *contingency* (sometimes true, sometimes false).
-   - (b) P → P is in fact always true (T → T and F → F are both true), so it is also a tautology. The question setter treated (c) as the classic example; if both appear, choose (c).
-   - (d) ¬P is true only when P is false, so it is a contingency.
+   **বাকি অপশনগুলো কেন প্রত্যাশিত উত্তর নয়**
+   - (a) P → ¬P মিথ্যা হয় যখন P সত্য (T → F = F)। এটি একটি *contingency* (কখনো সত্য, কখনো মিথ্যা)।
+   - (b) P → P আসলে সবসময় সত্য (T → T এবং F → F দুটিই সত্য), তাই এটিও tautology। প্রশ্নকর্তা (c)-কে ক্লাসিক উদাহরণ হিসেবে ধরেছেন; দুটিই থাকলে (c) বেছে নিন।
+   - (d) ¬P কেবল P মিথ্যা হলেই সত্য, তাই এটি contingency।
 
-   **Remember for the exam:**
-   - **Tautology** = always true: P ∨ ¬P, P → P, (P ∧ Q) → P.
-   - **Contradiction** = always false: P ∧ ¬P.
-   - **Contingency** = sometimes true, sometimes false: P → ¬P, P ∧ Q, ¬P.
-   - The negation of a tautology is a contradiction, and vice versa.
-   - P → Q is false **only** when P is true and Q is false.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - **Tautology** = সবসময় সত্য: P ∨ ¬P, P → P, (P ∧ Q) → P।
+   - **Contradiction** = সবসময় মিথ্যা: P ∧ ¬P।
+   - **Contingency** = কখনো সত্য, কখনো মিথ্যা: P → ¬P, P ∧ Q, ¬P।
+   - Tautology-র negation হলো contradiction, আর উল্টোটাও সত্য।
+   - P → Q মিথ্যা হয় **কেবল তখনই**, যখন P সত্য এবং Q মিথ্যা।
 
    </blockquote>
    </details>
@@ -12523,32 +12523,32 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Q = True, R = True.** Since P is true, "(not P) or Q" forces Q to be true, and then "(not Q) or R" forces R to be true.
+   **সঠিক উত্তর: (d) Q = True, R = True।** P সত্য বলে “(not P) or Q” সত্য হতে হলে Q-কে সত্য হতেই হবে, আর তারপর “(not Q) or R” সত্য হতে হলে R-কেও সত্য হতে হবে।
 
-   An **OR** statement (disjunction) is true when at least one side is true. So if one side is known to be false, the other side **must** be true. We use this idea step by step.
+   **OR** উক্তি (disjunction) সত্য হয় যদি অন্তত একটি পক্ষ সত্য হয়। তাই একটি পক্ষ মিথ্যা জানা থাকলে অন্য পক্ষটিকে **অবশ্যই** সত্য হতে হবে। এই ধারণাটিই ধাপে ধাপে কাজে লাগাই।
 
-   Step 1: P is true, so "not P" is false.
-   Step 2: "(not P) or Q" = "false or Q". For this to be true, **Q must be true**.
-   Step 3: Q is true, so "not Q" is false.
-   Step 4: "(not Q) or R" = "false or R". For this to be true, **R must be true**.
+   ধাপ ১: P সত্য, তাই “not P” মিথ্যা।
+   ধাপ ২: “(not P) or Q” = “false or Q”। এটি সত্য হতে হলে **Q অবশ্যই সত্য**।
+   ধাপ ৩: Q সত্য, তাই “not Q” মিথ্যা।
+   ধাপ ৪: “(not Q) or R” = “false or R”। এটি সত্য হতে হলে **R অবশ্যই সত্য**।
 
-   A quick check of all four options with P = T:
+   P = T ধরে চারটি অপশনের দ্রুত যাচাই:
 
-   | Q | R | (¬P) ∨ Q | (¬Q) ∨ R | Both true? |
+   | Q | R | (¬P) ∨ Q | (¬Q) ∨ R | দুটিই সত্য? |
    |---|---|---|---|---|
-   | F | F | F | T | No |
-   | F | T | F | T | No |
-   | T | F | T | F | No |
-   | T | T | T | T | **Yes** |
+   | F | F | F | T | না |
+   | F | T | F | T | না |
+   | T | F | T | F | না |
+   | T | T | T | T | **হ্যাঁ** |
 
-   **Why the other options are wrong:**
-   - (a) and (b): Q = False makes "(not P) or Q" = F ∨ F = False.
-   - (c): R = False with Q = True makes "(not Q) or R" = F ∨ F = False.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (a) ও (b): Q = False হলে “(not P) or Q” = F ∨ F = False হয়।
+   - (c): Q = True-এর সাথে R = False হলে “(not Q) or R” = F ∨ F = False হয়।
 
-   **Remember for the exam:**
-   - "(not P) or Q" is the same as **P → Q**, and "(not Q) or R" is **Q → R**.
-   - So the question is really: P is true, P → Q, Q → R. By **modus ponens** (if P and P → Q, then Q) we get Q, then R.
-   - Chaining P → Q and Q → R to get P → R is called the **hypothetical syllogism**.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - “(not P) or Q” আর **P → Q** একই কথা, এবং “(not Q) or R” মানে **Q → R**।
+   - তাই প্রশ্নটি আসলে: P সত্য, P → Q, Q → R। **Modus ponens** (P এবং P → Q থেকে Q) প্রয়োগ করে প্রথমে Q, তারপর R পাওয়া যায়।
+   - P → Q ও Q → R জুড়ে P → R পাওয়াকে বলে **hypothetical syllogism**।
 
    </blockquote>
    </details>
@@ -12565,27 +12565,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) If the home team does not win, it does not rain.** The contrapositive of "If P, then Q" is "If not Q, then not P".
+   **সঠিক উত্তর: (b) If the home team does not win, it does not rain।** “If P, then Q”-এর contrapositive হলো “If not Q, then not P”।
 
-   A conditional statement has the form **P → Q** ("if P, then Q"). Here P = "it rains" and Q = "the home team wins". To form the **contrapositive**, you do two things: swap P and Q, **and** negate both. So P → Q becomes ¬Q → ¬P: "If the home team does not win, then it does not rain." The contrapositive always has the **same truth value** as the original statement, so the two are logically equivalent.
+   শর্তসাপেক্ষ উক্তির রূপ **P → Q** (“যদি P, তবে Q”)। এখানে P = “বৃষ্টি হয়” এবং Q = “স্বাগতিক দল জেতে”। **Contrapositive** বানাতে দুটি কাজ একসাথে করতে হয়: P ও Q-এর জায়গা অদলবদল করা **এবং** দুটিকেই negate করা। ফলে P → Q হয়ে যায় ¬Q → ¬P: “যদি স্বাগতিক দল না জেতে, তবে বৃষ্টি হয়নি।” Contrapositive-এর সত্যমান সবসময় মূল উক্তির **সমান**, তাই দুটি যৌক্তিকভাবে সমতুল্য।
 
-   **Why the other options are wrong:**
-   - (a) "If the home team wins, then it rains" is Q → P, the **converse** (only swapped).
-   - (c) "If it does not rain then the home team does not win" is ¬P → ¬Q, the **inverse** (only negated).
-   - (d) "The home team wins whenever it rains" is just the original statement P → Q said another way.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (a) “If the home team wins, then it rains” হলো Q → P, অর্থাৎ **converse** (শুধু অদলবদল)।
+   - (c) “If it does not rain then the home team does not win” হলো ¬P → ¬Q, অর্থাৎ **inverse** (শুধু negation)।
+   - (d) “The home team wins whenever it rains” মূল উক্তি P → Q-কেই অন্যভাবে বলা।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Name | Form | Same truth value as P → Q? |
+   | নাম | রূপ | P → Q-এর সমান সত্যমান? |
    |---|---|---|
-   | Original | P → Q | — |
-   | Converse | Q → P | No |
-   | Inverse | ¬P → ¬Q | No |
-   | Contrapositive | ¬Q → ¬P | **Yes** |
+   | মূল উক্তি | P → Q | — |
+   | Converse | Q → P | না |
+   | Inverse | ¬P → ¬Q | না |
+   | Contrapositive | ¬Q → ¬P | **হ্যাঁ** |
 
-   - The converse and the inverse are equivalent to **each other** (each is the other's contrapositive).
-   - "Q whenever P", "Q if P", "P only if Q" and "P is sufficient for Q" all mean P → Q.
-   - P → Q is also equivalent to ¬P ∨ Q.
+   - Converse ও inverse **পরস্পরের** সমতুল্য (একটি অন্যটির contrapositive)।
+   - “Q whenever P”, “Q if P”, “P only if Q” এবং “P is sufficient for Q” — সবগুলোর অর্থই P → Q।
+   - P → Q আবার ¬P ∨ Q-এর সমতুল্য।
 
    </blockquote>
    </details>
@@ -12604,28 +12604,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) $\sqrt{X \cdot X}$.** The norm (length) of a vector is the square root of the dot product of the vector with itself.
+   **সঠিক উত্তর: (a) $\sqrt{X \cdot X}$।** ভেক্টরের norm (দৈর্ঘ্য) হলো ভেক্টরটির নিজের সাথে dot product-এর বর্গমূল।
 
-   For an n-vector $X = (x_1, x_2, \ldots, x_n)$, the **dot product** of X with itself is
+   n-ভেক্টর $X = (x_1, x_2, \ldots, x_n)$-এর নিজের সাথে **dot product** হলো
 
    $X \cdot X = x_1^2 + x_2^2 + \cdots + x_n^2$
 
-   The **Euclidean norm**, written $\lVert X \rVert$, is the ordinary length of the vector (Pythagoras' theorem in n dimensions):
+   **Euclidean norm**, যাকে $\lVert X \rVert$ লেখা হয়, ভেক্টরের সাধারণ দৈর্ঘ্য (n মাত্রায় পিথাগোরাসের উপপাদ্য):
 
    $\lVert X \rVert = \sqrt{x_1^2 + x_2^2 + \cdots + x_n^2} = \sqrt{X \cdot X}$
 
-   Example: X = (3, 4). Then X · X = 3² + 4² = 9 + 16 = 25, so $\lVert X \rVert = \sqrt{25} = 5$.
+   উদাহরণ: X = (3, 4) হলে X · X = 3² + 4² = 9 + 16 = 25, তাই $\lVert X \rVert = \sqrt{25} = 5$।
 
-   **Why the other options are wrong:**
-   - (b) $\sqrt{X' + X}$: adding a vector to its transpose is not even defined for an n × 1 vector, and it is not a length.
-   - (c) $X^{-1}X$: a vector has no inverse, so this has no meaning.
-   - (d) $X^2$: squaring a vector is not defined; even the sum of squares $X \cdot X$ still needs a square root to give the length.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (b) $\sqrt{X' + X}$: n × 1 ভেক্টরের সাথে তার transpose যোগ করাই সংজ্ঞায়িত নয়, আর এটি দৈর্ঘ্যও নয়।
+   - (c) $X^{-1}X$: ভেক্টরের কোনো inverse নেই, তাই এর কোনো অর্থ হয় না।
+   - (d) $X^2$: ভেক্টরের বর্গ সংজ্ঞায়িত নয়; এমনকি বর্গের যোগফল $X \cdot X$ থেকেও দৈর্ঘ্য পেতে বর্গমূল নিতে হয়।
 
-   **Remember for the exam:**
-   - $\lVert X \rVert^2 = X \cdot X = X^T X$ (for a column vector X).
-   - A **unit vector** has norm 1; to make one, divide X by $\lVert X \rVert$.
-   - $\lVert X \rVert = 0$ only when X is the zero vector.
-   - Two vectors are **orthogonal** (perpendicular) when their dot product is 0.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - $\lVert X \rVert^2 = X \cdot X = X^T X$ (কলাম ভেক্টর X-এর জন্য)।
+   - **Unit vector**-এর norm ১; X-কে $\lVert X \rVert$ দিয়ে ভাগ করলে unit vector পাওয়া যায়।
+   - $\lVert X \rVert = 0$ হয় কেবল X শূন্য ভেক্টর হলে।
+   - দুটি ভেক্টরের dot product ০ হলে তারা **orthogonal** (পরস্পর লম্ব)।
 
    </blockquote>
    </details>
@@ -12642,22 +12642,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) A is a singular matrix.** A square matrix whose determinant is 0 is called *singular*, and it has no inverse.
+   **সঠিক উত্তর: (a) A is a singular matrix।** যে বর্গ ম্যাট্রিক্সের নির্ণায়ক (determinant) ০, তাকে *singular* বলে, এবং তার কোনো inverse নেই।
 
-   The inverse of a square matrix is found by $A^{-1} = \dfrac{\text{adj}(A)}{\det(A)}$. If $\det(A) = 0$, this means dividing by zero, so the inverse does **not exist**. Such a matrix is called **singular**. A matrix with a non-zero determinant has an inverse and is called **non-singular** (or invertible).
+   বর্গ ম্যাট্রিক্সের inverse বের করার সূত্র $A^{-1} = \dfrac{\text{adj}(A)}{\det(A)}$। $\det(A) = 0$ হলে এখানে শূন্য দিয়ে ভাগ করতে হয়, তাই inverse-এর **অস্তিত্ব নেই**। এমন ম্যাট্রিক্সকে বলে **singular**। যে ম্যাট্রিক্সের নির্ণায়ক অশূন্য, তার inverse আছে এবং তাকে **non-singular** (বা invertible) বলে।
 
-   Example: $A = \begin{pmatrix} 1 & 2 \\ 2 & 4 \end{pmatrix}$, so $\det(A) = 1 \times 4 - 2 \times 2 = 4 - 4 = 0$. A is singular. Notice its rows are not equal; the second row is just 2 times the first.
+   উদাহরণ: $A = \begin{pmatrix} 1 & 2 \\ 2 & 4 \end{pmatrix}$, তাই $\det(A) = 1 \times 4 - 2 \times 2 = 4 - 4 = 0$। A singular। লক্ষ করুন, এর সারি দুটি সমান নয়; দ্বিতীয় সারিটি কেবল প্রথম সারির ২ গুণ।
 
-   **Why the other options are wrong:**
-   - (b) A non-singular matrix has $\det(A) \neq 0$, the opposite case.
-   - (c) Two equal rows do make the determinant 0, but a zero determinant does not force the first and last rows to be equal (see the example above).
-   - (d) The same reasoning applies to columns: equal columns give det = 0, but det = 0 does not need equal columns.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (b) Non-singular ম্যাট্রিক্সে $\det(A) \neq 0$, অর্থাৎ ঠিক উল্টো অবস্থা।
+   - (c) দুটি সারি সমান হলে নির্ণায়ক অবশ্যই ০ হয়, কিন্তু নির্ণায়ক ০ হলেই যে প্রথম ও শেষ সারি সমান হবে এমন নয় (উপরের উদাহরণ দেখুন)।
+   - (d) কলামের ক্ষেত্রেও একই যুক্তি: সমান কলাম থাকলে det = 0, কিন্তু det = 0 হতে সমান কলাম লাগে না।
 
-   **Remember for the exam:**
-   - det(A) = 0 ⇔ singular ⇔ no inverse ⇔ rows (or columns) are linearly dependent ⇔ rank < order.
-   - Two identical rows/columns, or a full row/column of zeros, make det = 0.
-   - A zero matrix is always singular.
-   - $\det(AB) = \det(A)\det(B)$, and $\det(A^T) = \det(A)$.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - det(A) = 0 ⇔ singular ⇔ inverse নেই ⇔ সারিগুলো (বা কলামগুলো) রৈখিকভাবে নির্ভরশীল ⇔ rank < order।
+   - দুটি অভিন্ন সারি/কলাম, অথবা পুরো একটি সারি/কলাম শূন্য হলে det = 0।
+   - শূন্য ম্যাট্রিক্স সবসময় singular।
+   - $\det(AB) = \det(A)\det(B)$, এবং $\det(A^T) = \det(A)$।
 
    </blockquote>
    </details>
