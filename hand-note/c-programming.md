@@ -589,10 +589,7 @@ Output: `Palindrome`. For input 3456 → r = 6543 ≠ 3456 → `Not palindrome`.
 *Operators higher in the table bind tighter and run first. When two operators sit on the same row, the Associativity column decides left-to-right or right-to-left. Red rows/tokens (`::`, `dynamic_cast`, `typeid`, `.*`, `->*`, `new`, `delete`) are C++ only.*
 
 ```c
-printf("%d", 10 + 20 * 30);     // 610, NOT 900 — * runs before +
-printf("%d", 100 / 5 % 2);      // 0   — / and % share precedence, left to right: (100/5)%2 = 20%2 = 0
-int exp = 100 + 200/10 - 3*10;  // 90  — (200/10)=20 and (3*10)=30 happen first, then 100+20-30
-int x = 7 + 3 * 2;              // 13, NOT 20 — * runs before +: 7 + (3*2) = 13
+int x = 7 + 3 * 2;   // 13, NOT 20 — * runs before +: 7 + (3*2) = 13
 ```
 
 **Worked Example 1 — brackets, `*`, `/`, `+`, and `*=`**
@@ -1032,24 +1029,10 @@ Every C variable belongs to one of these three families.
 ![Operator precedence and associativity table for C and C++ ordered from highest precedence at the top to lowest at the bottom, with C++ only operators highlighted in red.](images/c-operator-precedence-table.png)
 
 *Operators higher in the table run first; same-row operators follow Associativity (red rows/tokens are C++ only).*
-- Example: `10 + 20 * 30` = `10 + 600` = `610`, because `*` has higher precedence than `+`.
-- Example: `100 / 5 % 2` = `(100/5) % 2` = `20 % 2` = `0`, because `/` and `%` have equal precedence and go left-to-right.
 - Example: `x = 7 + 3 * 2;` assigns **13**, not 20 — `*` binds tighter, so `3 * 2 = 6` happens first and then `7 + 6`.
 - Rough order (high → low): `() [] . ->` → unary `++ -- ! ~ (type) * & sizeof` → `* / %` → `+ -` → `<< >>` → `< <= > >=` → `== !=` → `&` → `^` → `|` → `&&` → `||` → `?:` → `= += -= ...` → `,`.
 - C has **no chained comparison**: `c > b > a` does **not** mean `(c>b) && (b>a)` like in Python; it evaluates `(c>b)` first (giving 0 or 1) and then compares that 0/1 with `a`.
 - **Hierarchy of arithmetic operations** (MCQ answer): `/ * %` first (same level, left to right), then `+ -`, then `=`. So the "correct hierarchy" option is **`/ * % + - =`** (brackets `()` are evaluated before all).
-
-**Worked example — full evaluation order:**
-```c
-int a = 2, b = 3, c = 4, r;
-r = a + b * c - 10 / 5 % 3;
-/* step 1: b*c = 12        (* / % left to right)
-   step 2: 10/5 = 2
-   step 3: 2 % 3 = 2
-   step 4: a + 12 = 14     (+ - left to right)
-   step 5: 14 - 2 = 12
-   step 6: r = 12          (assignment last)  */
-```
 
 **Worked example 1 — brackets + `*` `/` `+` with a compound assignment `*=`**
 ```c
