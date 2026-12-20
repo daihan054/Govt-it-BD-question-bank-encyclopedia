@@ -117,6 +117,19 @@ function qStat(id) {
   return { seen, correct, last };
 }
 
+/* ---------- a reusable modal (explanation, image lightbox) ---------- */
+function modal(html, cls) {
+  const bg = document.createElement('div');
+  bg.className = 'modal-bg';
+  bg.innerHTML = `<div class="modal ${cls || ''}"><button class="modal-x" aria-label="বন্ধ">×</button><div class="modal-body">${html}</div></div>`;
+  bg.addEventListener('click', e => { if (e.target === bg || e.target.closest('.modal-x')) bg.remove(); });
+  document.body.appendChild(bg);
+  return bg;
+}
+document.addEventListener('keydown', e => { if (e.key === 'Escape') { const m = document.querySelector('.modal-bg:last-of-type'); if (m) m.remove(); } });
+/* explanation text, kept out of the DOM so it opens in a focused modal on demand */
+const EXPL = new Map();
+
 /* ---------- history: wrong / skipped questions and spaced revision ---------- */
 const GAPS = [1, 3, 7, 21];
 function progress() {
@@ -160,7 +173,9 @@ function answerBlock(q) {
   const tags = (q.exams || []).map(e => `<span class="pill">${esc(e)}</span>`).join(' ');
   const st = qStat(q.id);
   const chip = st.seen ? `<span class="pill ${st.last === 'correct' ? 'ok' : 'warn'}">আপনি: ${st.seen}× দেখেছেন · সঠিক ${st.correct}× · শেষ: ${st.last === 'correct' ? '✓' : '✗'}</span>` : '';
-  return `<div class="expl"><b>সঠিক উত্তর:</b> ${right}${q.explanation ? md(q.explanation) : ''}<div class="row">${chip}${tags}</div></div>`;
+  let explBtn = '';
+  if (q.explanation) { EXPL.set(q.id, q.explanation); explBtn = `<button class="expl-btn" data-eid="${esc(q.id)}">📖 ব্যাখ্যা দেখুন</button>`; }
+  return `<div class="expl"><b>সঠিক উত্তর:</b> ${right}<div class="row" style="margin-top:8px">${explBtn}${chip}${tags}</div></div>`;
 }
 app.addEventListener('click', e => {
   const star = e.target.closest('.star'); if (!star) return;
@@ -172,6 +187,15 @@ app.addEventListener('click', e => {
 app.addEventListener('click', e => {
   const say = e.target.closest('.say'); if (!say) return;
   stopSpeak(); speakOne(cardText(say.closest('.q')));
+});
+app.addEventListener('click', e => {
+  const btn = e.target.closest('.expl-btn'); if (!btn) return;
+  const ex = EXPL.get(btn.dataset.eid);
+  modal(`<h2>ব্যাখ্যা</h2>${ex ? md(ex) : '<p class="mut">ব্যাখ্যা নেই।</p>'}`);
+});
+app.addEventListener('click', e => {
+  const img = e.target.closest('.md img'); if (!img || img.closest('.opt')) return;
+  modal(`<img class="light" src="${esc(img.getAttribute('src'))}" alt="">`, 'img');
 });
 app.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.classList.contains('opt')) { e.preventDefault(); e.target.click(); } });
 
@@ -368,6 +392,11 @@ function home() {
       ${tile('#/search', 'স্মার্ট সার্চ', `${BANK.length} টি প্রশ্নে খুঁজুন`)}
       ${tile('#/results', 'রেজাল্ট ও অগ্রগতি', `${STATE.results.length} টি পরীক্ষা`)}
       ${tile('#/settings', 'সেটিংস', 'নম্বর, target, পরীক্ষার তারিখ')}
+    </div>
+    <div class="band">অগ্রগতি ও তথ্য</div><div class="grid">
+      ${tile('#/compass', 'প্রস্তুতি (Compass)', 'topic heat map ও readiness')}
+      ${tile('#/awards', 'অর্জন (Awards)', `streak ${streakDays()} দিন · badges`)}
+      ${tile('#/info', 'তথ্য প্যানেল', 'কারেন্ট অ্যাফেয়ার্স ও দ্রুত তথ্য')}
     </div>
     <div class="band">Written Section</div><div class="grid">
       ${tile('#/wexam/daily', 'দৈনিক Written পরীক্ষা', '৫টি IT প্রশ্ন · ৪৫ মিনিট · খাতায় লিখে নিজে নম্বর')}
@@ -941,6 +970,112 @@ function writtenCustom(topic) {
   };
 }
 
+/* ================= Compass: readiness + topic heat map ================= */
+function topicMastery() {
+  const h = progress();
+  const total = new Map();
+  BANK.forEach(q => { if (gradable(q)) total.set(q.topic, (total.get(q.topic) || 0) + 1); });
+  const agg = new Map();
+  for (const [id, v] of h) {
+    const q = BY_ID.get(id); if (!q) continue;
+    const a = agg.get(q.topic) || { attempted: 0, seen: 0, correct: 0 };
+    a.attempted++; a.seen += v.seen; a.correct += Math.max(0, v.seen - v.wrong); agg.set(q.topic, a);
+  }
+  return [...total].map(([t, tot]) => {
+    const a = agg.get(t) || { attempted: 0, seen: 0, correct: 0 };
+    return { topic: t, total: tot, attempted: a.attempted, seen: a.seen,
+             acc: a.seen ? a.correct / a.seen : null };
+  }).sort((x, y) => y.total - x.total);
+}
+function heatCls(acc) { return acc === null ? 'h0' : acc >= 0.75 ? 'h3' : acc >= 0.5 ? 'h2' : 'h1'; }
+function compass() {
+  const m = topicMastery();
+  const seen = m.reduce((a, t) => a + t.seen, 0), correct = m.reduce((a, t) => a + t.correct, 0);
+  const totalQ = m.reduce((a, t) => a + t.total, 0), attempted = m.reduce((a, t) => a + t.attempted, 0);
+  const acc = seen ? Math.round(correct / seen * 100) : 0;
+  const cover = totalQ ? Math.round(attempted / totalQ * 100) : 0;
+  const due = dueToday().length;
+  const itm = m.filter(t => !GENERAL.includes(t.topic)), gen = m.filter(t => GENERAL.includes(t.topic));
+  const cell = t => `<a class="hcell ${heatCls(t.acc)}" href="#/topic/${t.topic}"><b>${esc(tn(t.topic))}</b>
+    <span>${t.acc === null ? 'এখনো দেখা হয়নি' : Math.round(t.acc * 100) + '% সঠিক'}</span>
+    <span class="mut">${t.attempted}/${t.total} প্রশ্ন ছোঁয়া</span></a>`;
+  const weak = m.filter(t => t.acc !== null).sort((a, b) => a.acc - b.acc).slice(0, 5);
+  app.innerHTML = `<h1>প্রস্তুতি (Compass)</h1>
+    <p class="mut">তোমার নিজের উত্তরের হিসাব থেকে — কোন topic শক্ত, কোনটা দুর্বল। রঙ যত সবুজ, তত ভালো।</p>
+    <div class="card"><div class="tiles">
+      <div><b>${acc}%</b>সঠিকের হার</div><div><b>${cover}%</b>bank কভার</div>
+      <div><b>${attempted}</b>প্রশ্ন ছোঁয়া</div><div><b>${due}</b>আজ revision</div></div>
+      <p class="mut">readiness = কতটা শুদ্ধভাবে পারো (সঠিকের হার) × কতখানি দেখেছ (কভার)। দুটোই বাড়াও।</p></div>
+    ${weak.length ? `<div class="card"><h2>সবচেয়ে দুর্বল ৫টি</h2><div class="row wrap">${weak.map(t => `<a class="pill warn" href="#/topic/${t.topic}">${esc(tn(t.topic))} · ${Math.round(t.acc * 100)}%</a>`).join('')}</div></div>` : ''}
+    <h2>IT বিষয় — heat map</h2><div class="heat">${itm.map(cell).join('')}</div>
+    <h2 style="margin-top:14px">General — heat map</h2><div class="heat">${gen.map(cell).join('')}</div>
+    <p class="mut" style="margin-top:10px">কোনো cell-এ click করলে সেই topic-এ practice শুরু হবে।</p>`;
+}
+
+/* ================= Awards: streaks and badges from local history ================= */
+function activityDays() {
+  const d = new Set();
+  STATE.results.forEach(r => d.add(ymd(new Date(r.submitted_at))));
+  (STATE.practice || []).forEach(p => d.add(ymd(new Date(p.at))));
+  (STATE.written || []).forEach(w => d.add(ymd(new Date(w.at))));
+  (STATE.writtenResults || []).forEach(r => d.add(ymd(new Date(r.submitted_at))));
+  return d;
+}
+function streakDays() {
+  const d = activityDays(); let s = 0, day = ymd();
+  if (!d.has(day)) day = addDays(day, -1);      // today not done yet: count from yesterday
+  while (d.has(day)) { s++; day = addDays(day, -1); }
+  return s;
+}
+function awards() {
+  const answered = STATE.results.reduce((a, r) => a + r.answers.length, 0) + (STATE.practice || []).length;
+  const exams = STATE.results.length;
+  const wgraded = (STATE.written || []).length;
+  const best = STATE.results.reduce((a, r) => Math.max(a, r.max_score ? r.score / r.max_score : 0), 0);
+  const mastered = topicMastery().filter(t => t.seen >= 20 && t.acc >= 0.8).length;
+  const st = streakDays(), activeDays = activityDays().size;
+  const badges = [
+    { ic: '🔥', name: 'ধারাবাহিকতা', need: 3, val: st, unit: 'দিন streak' },
+    { ic: '🗓️', name: 'নিয়মিত', need: 10, val: activeDays, unit: 'দিন active' },
+    { ic: '📝', name: 'পরীক্ষার্থী', need: 10, val: exams, unit: 'পরীক্ষা' },
+    { ic: '🎯', name: 'হাজারী', need: 1000, val: answered, unit: 'প্রশ্ন' },
+    { ic: '🏆', name: 'তুখোড়', need: 90, val: Math.round(best * 100), unit: '% সেরা স্কোর' },
+    { ic: '📚', name: 'টপিক মাস্টার', need: 5, val: mastered, unit: 'topic ৮০%+' },
+    { ic: '✍️', name: 'লেখক', need: 50, val: wgraded, unit: 'written' }
+  ];
+  const card = b => { const done = b.val >= b.need, pct = Math.min(100, Math.round(b.val / b.need * 100));
+    return `<div class="badge ${done ? 'got' : ''}"><div class="bic">${b.ic}</div><b>${b.name}</b>
+      <span class="mut">${b.val} / ${b.need} ${b.unit}</span><div class="meter"><i style="width:${pct}%"></i></div>
+      ${done ? '<span class="pill ok">অর্জিত ✓</span>' : ''}</div>`; };
+  app.innerHTML = `<h1>অর্জন (Awards)</h1>
+    <div class="card"><div class="tiles"><div><b>${st}</b>দিন streak 🔥</div><div><b>${activeDays}</b>দিন active</div>
+      <div><b>${answered}</b>প্রশ্ন</div><div><b>${exams}</b>পরীক্ষা</div></div>
+      <p class="mut">প্রতিদিন অন্তত একটু পড়লে streak বাড়ে। badge গুলো তোমার লোকাল হিসাব থেকেই।</p></div>
+    <div class="grid">${badges.map(card).join('')}</div>`;
+}
+
+/* ================= Dynamic Info Panel ================= */
+function parseInfo(text) {
+  if (!text || !text.trim()) return '';
+  return text.split(/\n(?=##\s)/).map(p => {
+    const m = p.match(/^##\s+(.+)/);
+    if (!m) return p.trim() ? md(p) : '';
+    return `<details class="subj"><summary><b>${esc(m[1].trim())}</b></summary>${md(p.slice(m[0].length))}</details>`;
+  }).join('');
+}
+async function infoPanel() {
+  app.innerHTML = `<h1>তথ্য প্যানেল</h1><p class="loading">আসছে…</p>`;
+  let text = '';
+  try { const r = await fetch('/info-panel.md'); if (r.ok) text = await r.text(); } catch (e) { /* offline file */ }
+  const recent = examList().slice(0, 12);
+  const recentHtml = recent.map(([n, qs]) => `<li><a href="#/job/${encodeURIComponent(n)}">${esc(n)}</a> <span class="mut">${qs.length} টি</span></li>`).join('');
+  const sections = parseInfo(text);
+  app.innerHTML = `<h1>তথ্য প্যানেল <span class="mut" style="font-size:.78rem">(Dynamic Info)</span></h1>
+    <p class="mut">LiveMCQ-র Dynamic Info Panel-এর মতো — কারেন্ট অ্যাফেয়ার্স ও দ্রুত বদলানো তথ্য এক জায়গায়। নিচের অংশ তুমি নিজে <code>EXAM/info-panel.md</code> এডিট করে রাখবে (Rule 2 মেনে — নেট থেকে যাচাই করা তথ্য)।</p>
+    <details class="subj" open><summary><b>🆕 সম্প্রতি bank-এ আসা পরীক্ষা</b></summary><ul style="margin-left:18px">${recentHtml || '<li class="mut">নেই</li>'}</ul></details>
+    ${sections || '<div class="card mut">info-panel.md এখনো খালি। ওটা এডিট করে Bangladesh / International / সম্প্রতি পরিবর্তিত তথ্য যোগ করো — এখানে collapsible সেকশন হয়ে দেখাবে।</div>'}`;
+}
+
 /* ---------- router ---------- */
 function route() {
   clearInterval(timer); bar.innerHTML = ''; playingAll = false; stopSpeak();
@@ -962,7 +1097,7 @@ function route() {
     if (e) return startExam({ id: e.id, title: e.title, minutes: e.minutes, questions: e.ids.map(id => BY_ID.get(id)).filter(Boolean) });
   }
   const screens = {
-    '': home, subjects, custom, quiz: quizMaster, search, results, exam: examScreen, routine: routineScreen, settings: settingsScreen,
+    '': home, subjects, custom, quiz: quizMaster, search, results, compass, awards, info: infoPanel, exam: examScreen, routine: routineScreen, settings: settingsScreen,
     topic: () => topicScreen(a, b), jobs: () => jobs(), job: () => jobs(a), wrong: () => wrongScreen(a),
     favorites: favorites,
     result: () => resultScreen(a),

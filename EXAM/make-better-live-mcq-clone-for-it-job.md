@@ -76,17 +76,22 @@ Every MCQ carries `topic`, `sub` (subtopic), `source`, `exams[]`, `answer`, `exp
 
 These are additive; nothing existing is removed, no `serve.py`/`bank.py`/data touched.
 
-### Phase 2 — next (small server/data, still offline)
-- **Explanation as a focused modal** (currently inline) + image lightbox.
-- **Readiness dashboard + topic heat map** screen (`#/compass`): per-topic mastery grid colour-scaled
-  from your accuracy + spaced-repetition due-ness; one overall readiness %.
-- **Personal best / percentile** vs a static baseline (a soft "merit list" for a single user).
+### Phase 2 — ✅ implemented
+- ✅ **Explanation as a focused modal** — review now shows the correct answer + personal chip inline and a
+  **"📖 ব্যাখ্যা দেখুন"** button that opens the full explanation in a modal; **image lightbox** (click any
+  explanation/question image to zoom), Esc/overlay to close.
+- ✅ **Readiness dashboard + topic heat map** (`#/compass`): overall accuracy %, bank-coverage %, due-count;
+  a colour-scaled **topic heat map** (red→amber→green by your accuracy, grey = untouched), weakest-5 shortcut;
+  click a cell to practise that topic.
+- ➖ **Personal best / percentile** — deferred (single-user; Awards streaks/milestones cover the motivation gap).
 
-### Phase 3 — later
-- **Dynamic Info Panel** equivalent: a maintained Markdown "current affairs / fast-changing GK" sheet
-  rendered as collapsible sections (fed from repo GK content).
-- **Award Mania**-style streaks/badges from local history.
-- Optional LAN multiplayer quiz for study groups.
+### Phase 3 — ✅ implemented (except multiplayer)
+- ✅ **Dynamic Info Panel** (`#/info`): renders a user-maintained `info-panel.md` as collapsible sections
+  (Bangladesh / International / recently-changed / IT), plus an auto **"recently-added exams"** list from the bank.
+  Per repo Rule 2, facts are user-maintained from verified sources, not auto-written.
+- ✅ **Award Mania**-style **streaks + badges** (`#/awards`) from local history (day-streak, active days, exams,
+  1000-question, best-score, topics-mastered, written) with progress bars.
+- ➖ Optional LAN multiplayer quiz — out of scope (needs a networked server).
 
 ## 4. Acceptance for Phase 1
 - `node --check app.js` passes; `python3 bank.py` still prints the same counts.

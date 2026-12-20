@@ -26,7 +26,7 @@ ROOT = Path(__file__).resolve().parent
 TRACK = ROOT / "tracker"
 RESULTS, PRACTICE = TRACK / "results", TRACK / "practice"
 WRITTEN, WRITTEN_RESULTS = TRACK / "written", TRACK / "written-results"
-PUBLIC = {"index.html", "app.js", "app.css"}
+PUBLIC = {"index.html", "app.js", "app.css", "info-panel.md"}
 IMAGES = {".png", ".jpg", ".jpeg", ".webp", ".gif", ".svg"}
 LOCK = threading.Lock()
 BANK = WRITTEN_LIST = b""

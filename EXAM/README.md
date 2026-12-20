@@ -26,6 +26,12 @@ After `git pull`, restart the app to load new or corrected questions.
 - Timer, negative marking, auto-submit; a refresh does not lose answers
 - Topic / subtopic practice, job solution by exam name, search, favourites
 - Wrong and skipped questions come back after 1 day, then 3, 7 and 21 days
+- **Quiz Master** — build a quiz from chosen subjects/subtopics with a live question count, by type
+  (all / unseen / wrong+skipped / favourites) and your own negative marking
+- In-exam question navigator + All/Answered/Unanswered filter; **audio read-aloud** (browser voice)
+- **ব্যাখ্যা** opens in a focused pop-up (tap an image to zoom); each reviewed question shows your own history
+- **Compass** — a readiness % and a topic heat map (green = strong, red = weak), from your own answers
+- **Awards** — daily streak and badges; **তথ্য প্যানেল** — current-affairs notes you keep in `info-panel.md`
 
 ## Written
 3,527 previous-year written questions, each with a model answer. A written answer cannot be auto-marked, so
