@@ -1034,6 +1034,7 @@ Every C variable belongs to one of these three families.
 *Operators higher in the table run first; same-row operators follow Associativity (red rows/tokens are C++ only).*
 - Example: `10 + 20 * 30` = `10 + 600` = `610`, because `*` has higher precedence than `+`.
 - Example: `100 / 5 % 2` = `(100/5) % 2` = `20 % 2` = `0`, because `/` and `%` have equal precedence and go left-to-right.
+- Example: `x = 7 + 3 * 2;` assigns **13**, not 20 — `*` binds tighter, so `3 * 2 = 6` happens first and then `7 + 6`.
 - Rough order (high → low): `() [] . ->` → unary `++ -- ! ~ (type) * & sizeof` → `* / %` → `+ -` → `<< >>` → `< <= > >=` → `== !=` → `&` → `^` → `|` → `&&` → `||` → `?:` → `= += -= ...` → `,`.
 - C has **no chained comparison**: `c > b > a` does **not** mean `(c>b) && (b>a)` like in Python; it evaluates `(c>b)` first (giving 0 or 1) and then compares that 0/1 with `a`.
 - **Hierarchy of arithmetic operations** (MCQ answer): `/ * %` first (same level, left to right), then `+ -`, then `=`. So the "correct hierarchy" option is **`/ * % + - =`** (brackets `()` are evaluated before all).
@@ -1049,6 +1050,80 @@ r = a + b * c - 10 / 5 % 3;
    step 5: 14 - 2 = 12
    step 6: r = 12          (assignment last)  */
 ```
+
+**Worked example 1 — brackets + `*` `/` `+` with a compound assignment `*=`**
+```c
+int ans = 3;
+ans *= (8 + 9 * 2 / 3) / 2;
+```
+The operators present are `*=`, `()`, `+`, `*`, `/`.
+1. **`()` runs first.** Inside the bracket there are `+`, `*`, `/`. `*` and `/` have higher precedence than `+`, so they go first. `*` and `/` have the **same** precedence, so the left-to-right rule decides — here `*` is on the left, so `*` runs, then `/`, and `+` last:
+   - `(8 + 9 * 2 / 3)` → `9 * 2 = 18` → `(8 + 18 / 3)`
+   - `18 / 3 = 6` → `(8 + 6)` → **`14`**
+2. **Bracket finished**, the expression is now `ans *= 14 / 2`. Operators left: `*=` and `/`. `/` beats `*=`, so:
+   - `14 / 2 = 7` → `ans *= 7`
+   - `ans = ans * 7 = 3 * 7` → **`ans = 21`**
+
+**Worked example 2 — a long `*` `/` `+` `-` chain (watch the integer division at the end)**
+```c
+int ans = 1;
+ans *= (8 + 54 / 3 * 9 * 4 / 3 + 5 + 9 * 2 / 3 - 4) / 2;
+printf("%d\n", ans);
+```
+Operators present: `*=`, `()`, `+`, `-`, `*`, `/`.
+1. **`()` first.** Inside it, `*` and `/` run before `+` and `-`. Since `*` and `/` share precedence, consecutive ones go **left to right** — whichever sits further left runs first:
+   - `ans *= (8 + 54 / 3 * 9 * 4 / 3 + 5 + 9 * 2 / 3 - 4) / 2;`
+   - → `ans *= (8 + 18 * 9 * 4 / 3 + 5 + 18 / 3 - 4) / 2;`
+   - → `ans *= (8 + 162 * 4 / 3 + 5 + 6 - 4) / 2;`
+   - → `ans *= (8 + 648 / 3 + 5 + 6 - 4) / 2;`
+   - → `ans *= (8 + 216 + 5 + 6 - 4) / 2;`
+2. Now only `+` and `-` are left inside the bracket. They share precedence too, so again **left to right**:
+   - → `ans *= (224 + 5 + 6 - 4) / 2;`
+   - → `ans *= (229 + 6 - 4) / 2;`
+   - → `ans *= (235 - 4) / 2;`
+   - → `ans *= 231 / 2;`
+3. **Bracket finished.** Operators left: `*=` and `/`. `/` runs first, and because both sides are `int` it is **integer division** — the `.5` is dropped, not rounded:
+   - `231 / 2 = 115` (not 115.5) → `ans *= 115`
+   - `ans = ans * 115 = 1 * 115` → **`ans = 115`**
+
+**Worked example 3 — how a condition really runs: `&&` beats `||`, plus short-circuiting**
+
+The precedence rule and the short-circuit rule work together inside an `if`. Take a function that just announces which number it was called with:
+```c
+int call(int n)
+{
+    if (n == 1) { printf("called 1\n"); return 0; }
+    if (n == 2) { printf("called 2\n"); return 0; }
+    if (n == 3) { printf("called 3\n"); return 0; }
+    if (n == 4) { printf("called 4\n"); return 0; }
+    return 0;
+}
+```
+
+**Case A — `if (call(1) == 2 || call(2) == 0 && call(3) == 0)`**
+
+`&&` has **higher precedence** than `||`, so the compiler reads it as `call(1)==2 || ( call(2)==0 && call(3)==0 )`. Step by step:
+
+![Handwritten trace of call(1)==2 || call(2)==0 && call(3)==0 reducing step by step to true, noting that functions 1, 2 and 3 all get called.](images/c-shortcircuit-or-and-trace.jpg)
+
+- `call(1)` runs → prints `called 1`, returns `0`. `0 == 2` → **False**.
+- The left side of `||` is False, so the right side **must** be checked → `False || call(2)==0`.
+- `call(2)` runs → returns `0`. `0 == 0` → **True** → `False || true`.
+- `true` now feeds the `&&`, and `&&` with a true left side **must** check its right side → `true && call(3)==0`.
+- `call(3)` runs → returns `0` → `true && true` → **`true`**.
+- **Result: the condition is true, and 1, 2, 3 all get called.**
+- *Subtlety:* if `call(1)` had returned `2`, then `true || (...)` short-circuits straight away and **neither** `call(2)` nor `call(3)` ever runs — because `&&` binds the two of them into one right-hand operand of `||`.
+
+**Case B — `if (call(1) == 0 && call(2) == 4 && call(3) == 0 && call(4) == 0)`**
+
+![Handwritten trace of a four-term && chain breaking after call(2) returns a false comparison, so call(3) and call(4) are never evaluated.](images/c-shortcircuit-and-chain-trace.jpg)
+
+- `call(1)` runs → returns `0` → `0 == 0` → **True** → `true && call(2)==4 && ...`
+- `call(2)` runs → returns `0` → `0 == 4` → **False** → `true && false && ...`
+- `true && false` is **False**, and anything `&&`-ed with False stays False — so the chain **breaks** right there.
+- **Result: only 1 and 2 get called. The compiler never checks 3 and 4**, because the outcome is already decided.
+- Exam takeaway: when a question asks "how many times is the function called", count only up to the point where `&&` hits its first false or `||` hits its first true.
+
 
 ### Type conversion (implicit vs explicit)
 | Type | Who does it | When | Risk |
@@ -1151,6 +1226,8 @@ r = a + b * c - 10 / 5 % 3;
 - **Output in C and Java** — same precedence rules; Java int is always 32-bit and `char` is 2 bytes.
 
 *Source (GfG): Operators in C, Operator precedence and associativity in C, Data types in C, Type conversion in C, Identifiers in C, Errors in C/C++ — https://www.geeksforgeeks.org/c/operators-in-c/ , https://www.geeksforgeeks.org/c/operator-precedence-and-associativity-in-c/ , https://www.geeksforgeeks.org/c/data-types-in-c/ , https://www.geeksforgeeks.org/c/type-conversion-c/ , https://www.geeksforgeeks.org/c/c-identifiers/ , https://www.geeksforgeeks.org/c/errors-in-cc/. Escape-sequence details are lightly documented on GfG; the exam-trap bullet points, keyword list, Hungarian notation and ceil/floor notes are (not from GfG).*
+
+*Worked examples 1–3 of “Operator precedence and associativity”, and the two handwritten short-circuit trace diagrams, are ported from the personal note “Operators Precedence in C++” (not from GfG).*
 
 **Previous MCQ questions:**
 - **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 compact it 16 (ET: BIBM)]*
