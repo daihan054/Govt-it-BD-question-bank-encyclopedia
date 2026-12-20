@@ -1089,12 +1089,13 @@ int call(int n)
 
 ![Handwritten trace of call(1)==2 || call(2)==0 && call(3)==0 reducing step by step to true, noting that functions 1, 2 and 3 all get called.](images/c-shortcircuit-or-and-trace.jpg)
 
-- `call(1)` runs → prints `called 1`, returns `0`. `0 == 2` → **False**.
-- The left side of `||` is False, so the right side **must** be checked → `False || call(2)==0`.
-- `call(2)` runs → returns `0`. `0 == 0` → **True** → `False || true`.
-- `true` now feeds the `&&`, and `&&` with a true left side **must** check its right side → `true && call(3)==0`.
-- `call(3)` runs → returns `0` → `true && true` → **`true`**.
+- `call(1)` runs → prints `called 1`, returns `0`. `0 == 2` → **False**. State: `False || ( call(2)==0 && call(3)==0 )`.
+- A False left side cannot decide an `||`, so `||` **must** evaluate its right-hand operand — and that operand is the **whole `&&` group**, not just `call(2)==0`.
+- `call(2)` runs → prints `called 2`, returns `0`. `0 == 0` → **True**. State: `False || ( true && call(3)==0 )`.
+- A True left side cannot decide an `&&` either, so `&&` **must** check its right side.
+- `call(3)` runs → prints `called 3`, returns `0`. `0 == 0` → **True**. State: `False || ( true && true )` → `False || true` → **`true`**.
 - **Result: the condition is true, and 1, 2, 3 all get called.**
+- *Reading the handwritten trace above:* its middle line shortens `False || ( true && … )` to just `true && …`. That is only shorthand — the `&&` group stays a **single** right-hand operand of `||` the whole time, which is exactly what the next point depends on.
 - *Subtlety:* if `call(1)` had returned `2`, then `true || (...)` short-circuits straight away and **neither** `call(2)` nor `call(3)` ever runs — because `&&` binds the two of them into one right-hand operand of `||`.
 
 **Case B — `if (call(1) == 0 && call(2) == 4 && call(3) == 0 && call(4) == 0)`**
