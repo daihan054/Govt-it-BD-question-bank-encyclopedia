@@ -72,6 +72,51 @@ async function post(url, data) {
 }
 const failed = () => alert('সেভ করা যায়নি। start-exam.bat-এর কালো window-টা চালু আছে কিনা দেখুন।');
 
+/* ---------- audio: read a question aloud (browser TTS) ---------- */
+const TTS = window.speechSynthesis || null;
+function bnVoice() {
+  if (!TTS) return null;
+  const v = TTS.getVoices();
+  return v.find(x => /^bn/i.test(x.lang)) || v.find(x => /bangla|bengali/i.test(x.name)) || null;
+}
+function speakOne(text) {
+  if (!TTS || !text) return;
+  const u = new SpeechSynthesisUtterance(text);
+  const v = bnVoice(); if (v) { u.voice = v; u.lang = v.lang; } else u.lang = 'bn-BD';
+  u.rate = 0.95; TTS.speak(u);
+}
+function stopSpeak() { if (TTS) TTS.cancel(); }
+/* plain text of a rendered question card, for speaking */
+function cardText(qEl) {
+  const parts = [];
+  const q = qEl.querySelector(':scope > .md'); if (q) parts.push(q.textContent.trim());
+  qEl.querySelectorAll('.opt').forEach(o => { const t = o.textContent.replace(/\s+/g, ' ').trim(); if (t) parts.push(t); });
+  return parts.join('। ');
+}
+let playingAll = false;
+function playAll(scope) {
+  if (!TTS) return alert('এই ব্রাউজারে কথা বলার সুবিধা নেই।');
+  stopSpeak();
+  if (playingAll) { playingAll = false; return; }
+  playingAll = true;
+  const cards = [...scope.querySelectorAll('.q')];
+  (function next(i) {
+    if (!playingAll || i >= cards.length) { playingAll = false; return; }
+    const u = new SpeechSynthesisUtterance(cardText(cards[i]));
+    const v = bnVoice(); if (v) { u.voice = v; u.lang = v.lang; } else u.lang = 'bn-BD';
+    u.rate = 0.95; u.onend = () => next(i + 1); TTS.speak(u);
+  })(0);
+}
+
+/* ---------- a question's own history, for the review chip ---------- */
+function qStat(id) {
+  let seen = 0, correct = 0, last = null, lastAt = '';
+  const push = (st, at) => { seen++; if (st === 'correct') correct++; if (!lastAt || at >= lastAt) { lastAt = at; last = st; } };
+  STATE.results.forEach(r => r.answers.forEach(a => { if (a.id === id) push(a.status, r.submitted_at); }));
+  (STATE.practice || []).forEach(p => { if (p.id === id) push(p.status, p.at); });
+  return { seen, correct, last };
+}
+
 /* ---------- history: wrong / skipped questions and spaced revision ---------- */
 const GAPS = [1, 3, 7, 21];
 function progress() {
@@ -102,17 +147,20 @@ function card(q, n, extra = {}) {
     if (view) cls = i === q.answer ? 'right' : i === extra.chosen ? 'wrong' : '';
     return `<div class="opt ${cls}" role="button" tabindex="0" data-i="${i}"><span class="dot">${LETTERS[i]}</span><span>${md(o)}</span></div>`;
   }).join('');
+  const sayBtn = (view || extra.audio) && TTS ? '<button class="say" title="প্রশ্নটি শুনুন" aria-label="শুনুন">🔊</button>' : '';
   return `<div class="q" data-id="${q.id}" data-n="${n}">
     <div class="qhead"><div class="row"><b>প্রশ্ন ${n}</b>${q.topic ? `<span class="pill">${esc(tn(q.topic))}</span>` : ''}
       ${q.conflict ? '<span class="pill warn">⚠ দুই জায়গায় দুই রকম উত্তর, যাচাই করুন</span>' : ''}</div>
-      <button class="star ${marked ? 'on' : ''}" title="পছন্দের তালিকা">★</button></div>
+      <div class="row">${sayBtn}<button class="star ${marked ? 'on' : ''}" title="পছন্দের তালিকা">★</button></div></div>
     ${md(q.q)}${opts}
     <div class="after">${view ? answerBlock(q) : ''}</div></div>`;
 }
 function answerBlock(q) {
   const right = q.answer !== null && q.answer !== undefined ? `${LETTERS[q.answer]}) ${md(q.options[q.answer])}` : md(q.answerText || '—');
   const tags = (q.exams || []).map(e => `<span class="pill">${esc(e)}</span>`).join(' ');
-  return `<div class="expl"><b>সঠিক উত্তর:</b> ${right}${q.explanation ? md(q.explanation) : ''}<div class="row">${tags}</div></div>`;
+  const st = qStat(q.id);
+  const chip = st.seen ? `<span class="pill ${st.last === 'correct' ? 'ok' : 'warn'}">আপনি: ${st.seen}× দেখেছেন · সঠিক ${st.correct}× · শেষ: ${st.last === 'correct' ? '✓' : '✗'}</span>` : '';
+  return `<div class="expl"><b>সঠিক উত্তর:</b> ${right}${q.explanation ? md(q.explanation) : ''}<div class="row">${chip}${tags}</div></div>`;
 }
 app.addEventListener('click', e => {
   const star = e.target.closest('.star'); if (!star) return;
@@ -121,6 +169,10 @@ app.addEventListener('click', e => {
   STATE.bookmarks = [...set]; star.classList.toggle('on');
   post('/api/bookmarks', STATE.bookmarks).catch(failed);
 });
+app.addEventListener('click', e => {
+  const say = e.target.closest('.say'); if (!say) return;
+  stopSpeak(); speakOne(cardText(say.closest('.q')));
+});
 app.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.classList.contains('opt')) { e.preventDefault(); e.target.click(); } });
 
 /* ---------- practice: answer and see the result at once ---------- */
@@ -128,13 +180,14 @@ function practice(title, list, page = 0) {
   const size = 20, pages = Math.max(1, Math.ceil(list.length / size));
   const part = list.slice(page * size, (page + 1) * size);
   app.innerHTML = `<h1>${esc(title)}</h1><p class="mut">${list.length} টি প্রশ্ন · option-এ click করলেই উত্তর দেখাবে</p>
-    <div class="row" style="margin:10px 0">${list.some(gradable) ? '<button class="primary" id="asExam">এগুলো দিয়ে পরীক্ষা দিন</button>' : ''}</div>
-    <div id="qs">${part.map((q, i) => card(q, page * size + i + 1)).join('') || '<p class="mut">এখানে কোনো প্রশ্ন নেই।</p>'}</div>
+    <div class="row" style="margin:10px 0">${list.some(gradable) ? '<button class="primary" id="asExam">এগুলো দিয়ে পরীক্ষা দিন</button>' : ''}${TTS ? '<button id="playAll">🔊 সব শুনুন</button>' : ''}</div>
+    <div id="qs">${part.map((q, i) => card(q, page * size + i + 1, { audio: true })).join('') || '<p class="mut">এখানে কোনো প্রশ্ন নেই।</p>'}</div>
     ${part.filter(q => !gradable(q)).length ? '<p class="mut">যেসব প্রশ্নে বাছাই করার option নেই, সেগুলোতে click করে উত্তর দেখুন।</p>' : ''}
     <div class="row between"><button id="prev" ${page ? '' : 'disabled'}>← আগের</button><span>${page + 1} / ${pages}</span><button id="next" ${page + 1 < pages ? '' : 'disabled'}>পরের →</button></div>`;
   window.scrollTo(0, 0);
   $('#prev').onclick = () => practice(title, list, page - 1);
   $('#next').onclick = () => practice(title, list, page + 1);
+  if ($('#playAll')) $('#playAll').onclick = e => { const on = !playingAll; playAll($('#qs')); e.target.textContent = on ? '⏹ থামান' : '🔊 সব শুনুন'; };
   if ($('#asExam')) $('#asExam').onclick = () => {
     const chosen = shuffle(list.filter(gradable)).slice(0, 100);
     startExam({ id: 'custom', title, minutes: Math.ceil(chosen.length * 0.8), questions: chosen });
@@ -186,8 +239,9 @@ function startExam(exam) {
   const old = running();
   if (old && !confirm('আরেকটি পরীক্ষা চলছে। সেটা বাতিল করে নতুনটা শুরু করবেন?')) { location.hash = '#/exam'; return; }
   const s = settings();
+  const marks = exam.marks || { correct: +s.correct, wrong: -Math.abs(+s.wrong) };
   keep({ id: exam.id, title: exam.title, minutes: exam.minutes, ids: exam.questions.map(q => q.id),
-         marks: { correct: +s.correct, wrong: -Math.abs(+s.wrong) }, startedAt: Date.now(), answers: {} });
+         marks, startedAt: Date.now(), answers: {} });
   if (location.hash === '#/exam') route(); else location.hash = '#/exam';
 }
 function examScreen() {
@@ -195,15 +249,29 @@ function examScreen() {
   if (!S) { location.hash = '#/'; return; }
   const qs = S.ids.map(id => BY_ID.get(id)).filter(Boolean);
   app.innerHTML = `<h1>${esc(S.title)}</h1><p class="mut">${qs.length} প্রশ্ন · ${S.minutes} মিনিট · সঠিক +${S.marks.correct} · ভুল ${S.marks.wrong} · একই option আবার চাপলে উত্তর মুছে যায়</p>
+    <div class="exbar"><div class="row" id="exfilter">
+        <button data-f="all" class="primary">সব</button><button data-f="answered">উত্তর দেওয়া</button><button data-f="blank">বাকি</button></div>
+      <div class="nav" id="nav">${qs.map((q, i) => `<button data-j="${i}" class="${S.answers[q.id] !== undefined ? 'done' : ''}">${i + 1}</button>`).join('')}</div></div>
     <div id="qs" style="margin-top:12px">${qs.map((q, i) => card(q, i + 1, { sel: S.answers[q.id] })).join('')}</div>`;
   bar.innerHTML = `<span id="timer"></span><span id="count"></span><button class="primary" id="submit">Submit</button><button id="cancel">বাতিল</button>`;
   const count = () => $('#count').textContent = `${Object.keys(S.answers).length} / ${qs.length}`;
+  const cards = () => $('#qs').children;
+  const markNav = idx => $('#nav').children[idx].classList.toggle('done', S.answers[cards()[idx].dataset.id] !== undefined);
+  let filterMode = 'all';
+  const applyFilter = () => { [...cards()].forEach(el => {
+      const ans = S.answers[el.dataset.id] !== undefined;
+      el.style.display = (filterMode === 'all' || (filterMode === 'answered') === ans) ? '' : 'none';
+    }); };
+  $('#exfilter').onclick = e => { const b = e.target.closest('[data-f]'); if (!b) return;
+    filterMode = b.dataset.f; $('#exfilter').querySelectorAll('button').forEach(x => x.classList.toggle('primary', x === b)); applyFilter(); };
+  $('#nav').onclick = e => { const b = e.target.closest('[data-j]'); if (!b) return;
+    const el = cards()[+b.dataset.j]; el.style.display = ''; el.scrollIntoView({ behavior: 'smooth', block: 'center' }); };
   $('#qs').onclick = e => {
     const o = e.target.closest('.opt'); if (!o) return;
     const el = o.closest('.q'), id = el.dataset.id, i = +o.dataset.i;
     if (S.answers[id] === i) delete S.answers[id]; else S.answers[id] = i;
     el.querySelectorAll('.opt').forEach((x, k) => x.classList.toggle('sel', S.answers[id] === k));
-    keep(S); count();
+    keep(S); count(); markNav(+el.dataset.n - 1); applyFilter();
   };
   const tick = () => {
     const left = S.minutes * 60 - (Date.now() - S.startedAt) / 1000;
@@ -250,8 +318,9 @@ function resultScreen(file) {
         <div><b>${res.skipped}</b>বাদ</div><div><b>${fmtTime(res.time_used_sec)}</b>সময়</div></div>
       <p><b>${pct >= cut ? '✅ Target পূরণ হয়েছে' : '❌ Target থেকে পিছিয়ে'}</b> — আপনি ${pct}%, target ${cut}%</p></div>
     <div class="card"><h2>Topic অনুযায়ী (দুর্বলটা আগে)</h2><table class="t">${rows}</table></div>
-    <div class="row" style="margin-bottom:10px">${['wrong', 'skipped', 'correct', 'all'].map(f => `<button data-f="${f}">${{ wrong: 'ভুল', skipped: 'বাদ', correct: 'সঠিক', all: 'সব' }[f]}</button>`).join('')}</div>
+    <div class="row" style="margin-bottom:10px">${['wrong', 'skipped', 'correct', 'all'].map(f => `<button data-f="${f}">${{ wrong: 'ভুল', skipped: 'বাদ', correct: 'সঠিক', all: 'সব' }[f]}</button>`).join('')}${TTS ? '<button id="playAll">🔊 সব শুনুন</button>' : ''}</div>
     <div id="qs"></div>`;
+  if ($('#playAll')) $('#playAll').onclick = e => { const on = !playingAll; playAll($('#qs')); e.target.textContent = on ? '⏹ থামান' : '🔊 সব শুনুন'; };
   const draw = f => {
     app.querySelectorAll('[data-f]').forEach(b => b.classList.toggle('primary', b.dataset.f === f));
     $('#qs').innerHTML = res.answers.filter(a => f === 'all' || a.status === f).map(a => {
@@ -287,7 +356,8 @@ function home() {
       ${tile('#/preset/bbad', 'Full Model Test (BB AD)', '১০০ প্রশ্ন · ১০০ মিনিট')}
       ${tile('#/preset/mixed', 'Full Model Test (Govt IT)', '১০০ প্রশ্ন · ৯০ মিনিট')}
       ${(STATE.exams || []).map(e => tile('#/saved/' + e.id, esc(e.title) + (done.has(e.id) ? ' ✓' : ''), `যাচাই করে সেভ করা · ${e.ids.length} প্রশ্ন · ${e.minutes} মিনিট`)).join('')}
-      ${tile('#/custom', 'Custom Exam', 'নিজের মতো topic ও প্রশ্ন সংখ্যা')}
+      ${tile('#/quiz', 'Quiz Master', 'সাবজেক্ট ও সাবটপিক ধরে নিজের কুইজ')}
+      ${tile('#/custom', 'Custom Exam', 'শুধু topic বেছে দ্রুত')}
     </div>
     <div class="band">Study Section</div><div class="grid">
       ${tile('#/subjects', 'সাবজেক্ট কেয়ার', 'topic ও subtopic ধরে practice')}
@@ -363,6 +433,79 @@ function custom() {
     const qs = shuffle(pool).sort((a, b) => (hist.has(a.id) ? 1 : 0) - (hist.has(b.id) ? 1 : 0)).slice(0, n);
     startExam({ id: 'custom', title: 'Custom: ' + chosen.map(tn).join(', '), minutes: Math.max(1, +$('#min').value || 20), questions: shuffle(qs) });
   };
+}
+
+/* ---------- Quiz Master: pick subjects/subtopics, live count, instant quiz ---------- */
+function quizMaster() {
+  const sel = new Set();
+  const subKey = q => q.topic + '|' + (q.sub || 'অন্যান্য');
+  app.innerHTML = `<h1>Quiz Master</h1>
+    <p class="mut">নিজের মতো সাবজেক্ট ও সাবটপিক বেছে কুইজ বানান — LiveMCQ-র মতো, কিন্তু সাবটপিক ধরে, আর পুরোটা অফলাইন।</p>
+    <div class="card">
+      <div class="row wrap" style="gap:14px;margin-bottom:6px">
+        <label>প্রশ্নের ধরন <select id="qtype">
+          <option value="all">সব প্রশ্ন</option>
+          <option value="unseen">যেগুলো আগে দেখিনি</option>
+          <option value="wrongskip">ভুল ও বাদ দেওয়া</option>
+          <option value="fav">পছন্দের</option></select></label>
+        <label>উৎস <select id="src">
+          <option value="all">সব (বিগত + practice)</option>
+          <option value="previous">শুধু বিগত বছরের</option></select></label>
+        <label>প্রশ্ন <input type="number" id="n" value="25" min="1" max="200"></label>
+        <label>মিনিট <input type="number" id="min" value="20" min="1" max="240"></label>
+        <label>ভুলে কাটা <input type="number" id="neg" step="0.25" value="0.25" min="0"></label>
+      </div>
+      <div class="row between" style="margin:8px 0;font-size:15px"><span>বাছাই করা সাবটপিক: <b id="selcount">0</b></span><span>পাওয়া যাবে: <b id="avail">0</b> টি প্রশ্ন</span></div>
+      <div id="tree"></div>
+      <div class="row" style="margin-top:12px"><button class="primary" id="go">কুইজ শুরু</button><button id="reset">রিসেট</button></div>
+    </div>`;
+  const base = () => {
+    let p = examPool();
+    if ($('#src').value === 'previous') p = p.filter(q => q.source === 'previous');
+    const h = progress();
+    const type = $('#qtype').value;
+    if (type === 'unseen') p = p.filter(q => !h.has(q.id));
+    else if (type === 'wrongskip') p = p.filter(q => h.has(q.id) && h.get(q.id).wrong > 0);
+    else if (type === 'fav') { const b = new Set(STATE.bookmarks); p = p.filter(q => b.has(q.id)); }
+    return p;
+  };
+  const treeHtml = pool => {
+    const byTopic = new Map();
+    pool.forEach(q => { const s = q.sub || 'অন্যান্য'; if (!byTopic.has(q.topic)) byTopic.set(q.topic, new Map()); const m = byTopic.get(q.topic); m.set(s, (m.get(s) || 0) + 1); });
+    const sum = m => [...m.values()].reduce((a, b) => a + b, 0);
+    const topics = [...byTopic].sort((a, b) => sum(b[1]) - sum(a[1]));
+    return topics.map(([t, subs]) => {
+      const rows = [...subs].sort((a, b) => b[1] - a[1]).map(([s, c]) =>
+        `<label class="subrow"><input type="checkbox" data-key="${esc(t + '|' + s)}" ${sel.has(t + '|' + s) ? 'checked' : ''}><span>${esc(s)}</span><span class="mut">${c}</span></label>`).join('');
+      return `<details class="subj"><summary><b>${esc(tn(t))}</b> <span class="mut">${sum(subs)} টি</span> <button class="selall" type="button">সব বাছুন</button></summary>${rows}</details>`;
+    }).join('') || '<p class="mut">এই বাছাইয়ে কোনো প্রশ্ন নেই।</p>';
+  };
+  const renderTree = () => { $('#tree').innerHTML = treeHtml(base()); };
+  const avail = () => base().filter(q => sel.has(subKey(q))).length;
+  const refresh = () => { $('#selcount').textContent = sel.size; $('#avail').textContent = avail(); };
+  $('#qtype').onchange = $('#src').onchange = () => { renderTree(); refresh(); };
+  $('#tree').addEventListener('change', e => {
+    const cb = e.target.closest('input[type=checkbox]'); if (!cb) return;
+    cb.checked ? sel.add(cb.dataset.key) : sel.delete(cb.dataset.key); refresh();
+  });
+  $('#tree').addEventListener('click', e => {
+    const b = e.target.closest('.selall'); if (!b) return;
+    e.preventDefault();
+    b.closest('details').querySelectorAll('input[type=checkbox]').forEach(cb => { cb.checked = true; sel.add(cb.dataset.key); });
+    refresh();
+  });
+  $('#reset').onclick = () => { sel.clear(); $('#qtype').value = 'all'; $('#src').value = 'all'; renderTree(); refresh(); };
+  $('#go').onclick = () => {
+    if (!sel.size) return alert('অন্তত একটি সাবটপিক বাছুন।');
+    let qs = base().filter(q => sel.has(subKey(q)));
+    if (!qs.length) return alert('এই বাছাইয়ে কোনো প্রশ্ন নেই।');
+    qs = shuffle(qs);
+    if ($('#qtype').value === 'unseen') { const h = progress(); qs = qs.sort((a, b) => (h.has(a.id) ? 1 : 0) - (h.has(b.id) ? 1 : 0)); }
+    qs = qs.slice(0, Math.max(1, +$('#n').value || 25));
+    startExam({ id: 'quiz', title: 'Quiz Master', minutes: Math.max(1, +$('#min').value || 20),
+                questions: shuffle(qs), marks: { correct: +settings().correct, wrong: -Math.abs(+$('#neg').value || 0) } });
+  };
+  renderTree(); refresh();
 }
 
 /* ---------- wrong, favourites, search ---------- */
@@ -800,7 +943,7 @@ function writtenCustom(topic) {
 
 /* ---------- router ---------- */
 function route() {
-  clearInterval(timer); bar.innerHTML = '';
+  clearInterval(timer); bar.innerHTML = ''; playingAll = false; stopSpeak();
   const [page = '', a, b, c] = location.hash.replace(/^#\/?/, '').split('/').map(decodeURIComponent);
   window.scrollTo(0, 0);
   if (page === 'preset' && PRESETS[a]) {
@@ -819,7 +962,7 @@ function route() {
     if (e) return startExam({ id: e.id, title: e.title, minutes: e.minutes, questions: e.ids.map(id => BY_ID.get(id)).filter(Boolean) });
   }
   const screens = {
-    '': home, subjects, custom, search, results, exam: examScreen, routine: routineScreen, settings: settingsScreen,
+    '': home, subjects, custom, quiz: quizMaster, search, results, exam: examScreen, routine: routineScreen, settings: settingsScreen,
     topic: () => topicScreen(a, b), jobs: () => jobs(), job: () => jobs(a), wrong: () => wrongScreen(a),
     favorites: favorites,
     result: () => resultScreen(a),
