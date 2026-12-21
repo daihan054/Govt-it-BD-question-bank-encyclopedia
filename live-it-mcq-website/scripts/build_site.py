@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build the online (GitHub Pages) copy of the EXAM site.
 
-    python EXAM/scripts/build_site.py [out_dir]      (default: _site)
+    python live-it-mcq-website/scripts/build_site.py [out_dir]      (default: _site)
 
 There is no server online, so everything serve.py answers at run time is written out as files here:
   data/bank.json            MCQ questions                  (was GET /api/bank)
@@ -15,7 +15,7 @@ import json, re, shutil, sys
 from pathlib import Path
 from urllib.parse import unquote
 
-HERE = Path(__file__).resolve().parent.parent          # EXAM/
+HERE = Path(__file__).resolve().parent.parent          # live-it-mcq-website/
 sys.path.insert(0, str(HERE))
 import bank, serve  # noqa: E402
 

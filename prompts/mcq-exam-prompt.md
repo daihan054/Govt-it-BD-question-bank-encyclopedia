@@ -1,16 +1,16 @@
 # MCQ mock exam + tracker — how it works and how to make a new exam
 
-Read this fully before touching `EXAM/`. Also read `CLAUDE.md` (commit rules) first.
+Read this fully before touching `live-it-mcq-website/`. Also read `CLAUDE.md` (commit rules) first.
 The owner writes in Banglish (Bangla in English letters); reply the same way.
 
 ## 1. What exists
 
-`EXAM/` is a small self-contained web app. The user pulls the repo on a PC, runs `python serve.py`,
+`live-it-mcq-website/` is a small self-contained web app. The user pulls the repo on a PC, runs `python serve.py`,
 takes an exam in the browser, and every attempt is saved as a JSON file in the repo, so progress is tracked
 across exams and machines through git.
 
 ```
-EXAM/
+live-it-mcq-website/
   serve.py                 local server (Python 3 stdlib only). Serves the folder + API:
                              GET  /api/results -> all attempts      POST /api/results -> saves one attempt
   index.html               dashboard: exam list, score trend, topic accuracy, most-missed questions, attempts
@@ -47,7 +47,7 @@ Typical request: "make an exam for <post>, <N> questions, <minutes>, topics X/Y/
 1. **Get the syllabus/pattern.** Look in `Suggestion/<exam>/` (syllabus image, `mcq-*-suggestion.md` with topic stars and
    past-exam evidence). Read the notice: sections, marks per section, negative marking, time. If the pattern is
    not in the repo, ask the user; do not invent it.
-2. **Write `EXAM/configs/<new-id>.json`** (copy an existing one):
+2. **Write `live-it-mcq-website/configs/<new-id>.json`** (copy an existing one):
    `id, title, post, duration_min, marks{correct,wrong}, seed, sections[{id,name,quota{<mcq-answers file stem>: count}}]`.
    Quota keys are file names in `1. All-previous-year-answer/mcq-answers/` without `.md` (e.g. `database`, `computer-networks`,
    `gk`, `math`). Sum of a section's quotas = its question count. Allocate ICT counts by the suggestion file's star
@@ -97,5 +97,5 @@ If a question in the bank is wrong and you are sure, tell the user which one; fi
 - Commit author must be the owner (`daihan054 <abdullah.daihan@gmail.com>`), and commits must be **unsigned**: in a cloud
   container run `git config user.name daihan054; git config user.email abdullah.daihan@gmail.com; git config commit.gpgsign false`
   first. Otherwise GitHub shows a "Claude" author icon or an "Unverified" badge.
-- Commit `EXAM/` changes separately from question-bank changes. Adding a new exam does not touch the count reports in
+- Commit `live-it-mcq-website/` changes separately from question-bank changes. Adding a new exam does not touch the count reports in
   `all-previous-year-*/**/suggestion/` (RULE 1 applies only when questions are added to the bank).

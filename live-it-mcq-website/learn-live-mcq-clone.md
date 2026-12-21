@@ -2,7 +2,7 @@
 
 Hands-on notes from navigating the LiveMCQ web app end to end (logged-in account),
 including a look at the network/API layer. This is the reference we use to decide
-what to copy, what to skip, and what to do better for our Govt-IT clone in `EXAM/`.
+what to copy, what to skip, and what to do better for our Govt-IT clone in `live-it-mcq-website/`.
 
 > All MCQ content in our repo stays byte-identical (see repo `CLAUDE.md`). Nothing
 > here is copied from LiveMCQ's question bank — we only study their **product design**.

@@ -1149,7 +1149,7 @@ async function infoPanel() {
   const recentHtml = recent.map(([n, qs]) => `<li><a href="#/job/${encodeURIComponent(n)}">${esc(n)}</a> <span class="mut">${qs.length} টি</span></li>`).join('');
   const sections = parseInfo(text);
   app.innerHTML = `<h1>তথ্য প্যানেল <span class="mut" style="font-size:.78rem">(Dynamic Info)</span></h1>
-    <p class="mut">LiveMCQ-র Dynamic Info Panel-এর মতো — কারেন্ট অ্যাফেয়ার্স ও দ্রুত বদলানো তথ্য এক জায়গায়। নিচের অংশ তুমি নিজে <code>EXAM/info-panel.md</code> এডিট করে রাখবে (Rule 2 মেনে — নেট থেকে যাচাই করা তথ্য)।</p>
+    <p class="mut">LiveMCQ-র Dynamic Info Panel-এর মতো — কারেন্ট অ্যাফেয়ার্স ও দ্রুত বদলানো তথ্য এক জায়গায়। নিচের অংশ তুমি নিজে <code>live-it-mcq-website/info-panel.md</code> এডিট করে রাখবে (Rule 2 মেনে — নেট থেকে যাচাই করা তথ্য)।</p>
     <details class="subj" open><summary><b>🆕 সম্প্রতি bank-এ আসা পরীক্ষা</b></summary><ul style="margin-left:18px">${recentHtml || '<li class="mut">নেই</li>'}</ul></details>
     ${sections || '<div class="card mut">info-panel.md এখনো খালি। ওটা এডিট করে Bangladesh / International / সম্প্রতি পরিবর্তিত তথ্য যোগ করো — এখানে collapsible সেকশন হয়ে দেখাবে।</div>'}`;
 }

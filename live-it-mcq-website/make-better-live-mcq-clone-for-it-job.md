@@ -1,6 +1,6 @@
 # Plan: a better-than-LiveMCQ site for Govt IT job prep
 
-Goal: take the existing local app in `EXAM/` and make it match **and beat** LiveMCQ
+Goal: take the existing local app in `live-it-mcq-website/` and make it match **and beat** LiveMCQ
 (see `learn-live-mcq-clone.md`) — tuned for **Govt IT / BCS IT** preparation, driven by
 **our own** repo question bank. Offline, single-user, no DRM, no backend bills.
 
@@ -9,7 +9,7 @@ Goal: take the existing local app in `EXAM/` and make it match **and beat** Live
 
 ---
 
-## 0. Where we already are (current `EXAM/` app)
+## 0. Where we already are (current `live-it-mcq-website/` app)
 A complete local SPA (`index.html` + `app.js` + `app.css`, `serve.py` Python server, `bank.py`
 Markdown reader). It already clones most of LiveMCQ's core and adds things LiveMCQ web lacks:
 
