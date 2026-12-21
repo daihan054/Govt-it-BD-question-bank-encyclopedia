@@ -5,4 +5,11 @@
    window.FIREBASE_CONFIG = { apiKey: "...", authDomain: "xxx.firebaseapp.com", projectId: "xxx", appId: "..." };
    These values are not secret: every website that uses Firebase shows them. The data is protected by
    the Firestore rules in EXAM/firestore.rules. */
-window.FIREBASE_CONFIG = null;
+window.FIREBASE_CONFIG = {
+  apiKey: "AIzaSyCbg3bV4GbUgxROULjWGTRx-Ly2HpJYVmU",
+  authDomain: "govt-it-exam.firebaseapp.com",
+  projectId: "govt-it-exam",
+  storageBucket: "govt-it-exam.firebasestorage.app",
+  messagingSenderId: "859892290792",
+  appId: "1:859892290792:web:8d1ee026af13c67ea9e55d"
+};
