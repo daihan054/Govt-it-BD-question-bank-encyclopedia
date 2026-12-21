@@ -456,7 +456,6 @@ function home() {
       ${tile('#/routine', 'রুটিন', 'পরীক্ষার তারিখ ধরে পড়ার পরিকল্পনা')}
       ${tile('#/search', 'স্মার্ট সার্চ', `${BANK.length} টি প্রশ্নে খুঁজুন`)}
       ${tile('#/results', 'রেজাল্ট ও অগ্রগতি', `${STATE.results.length} টি পরীক্ষা`)}
-      ${tile('#/settings', 'সেটিংস', 'নম্বর, target, পরীক্ষার তারিখ')}
     </div>
     <div class="band">অগ্রগতি ও তথ্য</div><div class="grid">
       ${tile('#/compass', 'প্রস্তুতি (Compass)', 'topic heat map ও readiness')}
