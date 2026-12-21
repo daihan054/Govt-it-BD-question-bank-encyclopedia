@@ -49,6 +49,21 @@ the app makes you attempt it first and then grade yourself honestly — that gra
 
 There is no merit list: this is a single-user app.
 
+## Online (GitHub Pages)
+The same site also runs online, without Python: `.github/workflows/exam-site.yml` runs
+`scripts/build_site.py` on every push to `main`. That script writes the questions out as `data/*.json`
+(what `serve.py` answers at run time) and publishes the site on GitHub Pages. New or corrected questions
+appear online a minute or two after the push.
+
+- One-time setup: make the repo public, then Settings → Pages → Source: **GitHub Actions**.
+- Online, progress is kept in the browser (localStorage). Settings → **Progress export / import** moves it
+  between the local app, browsers and devices.
+- **Google sign-in** (optional): create a Firebase project, enable Authentication → Google, create a
+  Firestore database, paste `firestore.rules` into its Rules, add `<your-name>.github.io` under
+  Authentication → Settings → Authorized domains, and put the web app's config into `firebase-config.js`.
+  Signed-in users get their progress saved to their own account (`cloud.js`).
+- Try the online build on your PC: `python scripts/build_site.py _site`, then serve `_site` with any static server.
+
 ## Your data
 Everything is saved under `tracker/` (`results/`, `practice/`, `written/`, `written-results/`,
 `written-drafts.json`, `bookmarks.json`, `settings.json`).
@@ -58,6 +73,8 @@ Commit and push it to keep progress across PCs. An unfinished exam is kept only 
 | Path | What |
 |---|---|
 | `serve.py` | local server |
+| `scripts/build_site.py` | builds the online (GitHub Pages) copy |
+| `cloud.js`, `firebase-config.js`, `firestore.rules` | Google sign-in and cloud progress for the online copy |
 | `bank.py` | reads the MCQ and written questions (`python bank.py` prints the counts) |
 | `index.html`, `app.js`, `app.css` | the site |
 | `vendor/` | marked and KaTeX (MIT), for Markdown and math |

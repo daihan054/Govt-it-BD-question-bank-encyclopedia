@@ -3,6 +3,9 @@ const $ = s => document.querySelector(s);
 const app = $('#app'), bar = $('#bar');
 let BANK = [], BY_ID = new Map(), STATE = { results: [], practice: [], bookmarks: [], settings: {} };
 let LIST = [], timer = null;
+/* STATIC_SITE: the online copy (GitHub Pages) has no server — questions come from data/*.json and
+   progress lives in this browser (localStorage) and, after Google sign-in, in the user's own cloud copy. */
+const STATIC = !!window.STATIC_SITE;
 
 const GENERAL = ['gk', 'bangla', 'english', 'math'];
 const NAMES = {
@@ -40,7 +43,7 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;'
 marked.use({ gfm: true, renderer: {
   html: h => esc(h),                       // questions about HTML must show their tags
   link: (href, title, text) => /^https?:/i.test(href) ? `<a href="${esc(href)}" target="_blank" rel="noopener">${text}</a>` : text,
-  image: (href, title, text) => /^(\/repo\/|https?:)/.test(href) ? `<img src="${esc(href)}" alt="${esc(text)}" loading="lazy">` : esc(text)
+  image: (href, title, text) => /^(\/?repo\/|https?:)/.test(href) ? `<img src="${esc(href)}" alt="${esc(text)}" loading="lazy">` : esc(text)
 } });
 function md(text) {
   const math = [];
@@ -66,11 +69,73 @@ function rng(seed) {
 }
 const shuffle = (a, r = Math.random) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 async function post(url, data) {
+  if (STATIC) return Store.save(url, data);
   const r = await fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) });
   if (!r.ok) throw new Error(r.status);
   return r.json();
 }
-const failed = () => alert('সেভ করা যায়নি। start-exam.bat-এর কালো window-টা চালু আছে কিনা দেখুন।');
+const failed = () => alert(STATIC ? 'সেভ করা যায়নি। ব্রাউজারের জায়গা ভরে গেছে কিনা দেখুন (সেটিংস → Progress export করে রাখুন)।'
+  : 'সেভ করা যায়নি। start-exam.bat-এর কালো window-টা চালু আছে কিনা দেখুন।');
+
+/* ---------- online (static) storage: localStorage + optional cloud copy ---------- */
+const LS_KEY = 'livemcq-state-v1';
+const KEEP = ['results', 'practice', 'written', 'writtenResults', 'drafts', 'bookmarks', 'settings'];
+const progressOnly = () => Object.fromEntries(KEEP.map(k => [k, STATE[k]]));
+const Store = {
+  load() { try { return JSON.parse(localStorage.getItem(LS_KEY)) || {}; } catch (e) { return {}; } },
+  persist() {
+    const data = progressOnly();
+    localStorage.setItem(LS_KEY, JSON.stringify(data));
+    if (window.CLOUD) window.CLOUD.push(data);
+  },
+  async save(url, data) {
+    let saved = null;
+    if (url === '/api/results' || url === '/api/written-results') {
+      const head = url === '/api/written-results' ? 'written' : (String(data.exam_id).replace(/[^A-Za-z0-9_-]/g, '').slice(0, 60) || 'exam');
+      saved = head + '_' + new Date().toISOString().replace(/[-:.TZ]/g, '') + '.json';
+      data.file = saved;
+    }
+    this.persist();                       // the caller has already put the change into STATE
+    return saved ? { saved } : { ok: true };
+  }
+};
+/* merge another copy of the progress (cloud, or an imported file) into STATE */
+function mergeProgress(o) {
+  o = o || {};
+  const byFile = (a, b) => { const m = new Map((a || []).map(x => [x.file, x])); (b || []).forEach(x => x && x.file && !m.has(x.file) && m.set(x.file, x)); return [...m.values()]; };
+  const byEvent = (a, b) => { const m = new Map(); [...(a || []), ...(b || [])].forEach(e => e && m.set(e.id + '|' + e.at, e)); return [...m.values()]; };
+  STATE.results = byFile(STATE.results, o.results);
+  STATE.writtenResults = byFile(STATE.writtenResults, o.writtenResults);
+  STATE.practice = byEvent(STATE.practice, o.practice);
+  STATE.written = byEvent(STATE.written, o.written);
+  STATE.bookmarks = [...new Set([...(STATE.bookmarks || []), ...(o.bookmarks || [])])];
+  STATE.drafts = Object.assign({}, o.drafts, STATE.drafts);
+  STATE.settings = Object.assign({}, STATE.settings, o.settings);
+}
+let appReady; const READY = new Promise(r => appReady = r);
+window.LIVEMCQ = { ready: READY, progress: progressOnly, merge: o => { mergeProgress(o); if (STATIC) localStorage.setItem(LS_KEY, JSON.stringify(progressOnly())); }, refresh: () => route() };
+function exportProgress() {
+  const blob = new Blob([JSON.stringify(progressOnly(), null, 1)], { type: 'application/json' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob); a.download = 'livemcq-progress-' + ymd() + '.json'; a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+}
+async function importProgress(file) {
+  let data;
+  try { data = JSON.parse(await file.text()); } catch (e) { return alert('ফাইলটা পড়া যায়নি।'); }
+  mergeProgress(data);
+  if (STATIC) Store.persist();
+  else {   // local server: write the merged copy back through the normal API
+    try {
+      for (const r of data.results || []) if (r.file && !STATE.results.some(x => x !== r && x.file === r.file)) await post('/api/results', r);
+      for (const r of data.writtenResults || []) await post('/api/written-results', r);
+      if ((data.practice || []).length) await post('/api/practice', data.practice);
+      if ((data.written || []).length) await post('/api/written-grade', data.written);
+      await post('/api/bookmarks', STATE.bookmarks); await post('/api/drafts', STATE.drafts); await post('/api/settings', STATE.settings);
+    } catch (e) { return failed(); }
+  }
+  alert('Progress যোগ হয়েছে।'); route();
+}
 
 /* ---------- audio: read a question aloud (browser TTS) ---------- */
 const TTS = window.speechSynthesis || null;
@@ -617,7 +682,12 @@ function settingsScreen() {
     <p><label>ভুল উত্তরে কাটা <input type="number" step="0.25" id="wrong" value="${s.wrong}"></label></p>
     <p><label>Target (%) <input type="number" id="cut" value="${s.cut}"></label></p>
     <p><label><input type="checkbox" id="ps" ${s.practiceSet ? 'checked' : ''}> পরীক্ষায় practice MCQ-ও আসবে (বন্ধ করলে শুধু বিগত বছরের)</label></p>
-    <p style="margin-top:10px"><button class="primary" id="save">সেভ</button></p></div>`;
+    <p style="margin-top:10px"><button class="primary" id="save">সেভ</button></p></div>
+    <div class="card"><h2>Progress ব্যাকআপ</h2>
+    <p class="mut">রেজাল্ট, practice, written grade, favourite আর সেটিংস একটা ফাইলে নামিয়ে রাখুন, বা অন্য জায়গা (local app / অন্য ব্রাউজার) থেকে আনা ফাইল যোগ করুন।${STATIC ? ' Google দিয়ে sign in করলে এগুলো নিজে থেকেই আপনার account-এ সেভ হয়।' : ''}</p>
+    <p><button id="exp">Progress export</button> <label class="btn"><input type="file" id="imp" accept="application/json" hidden>Progress import</label></p></div>`;
+  $('#exp').onclick = exportProgress;
+  $('#imp').onchange = e => e.target.files[0] && importProgress(e.target.files[0]);
   $('#save').onclick = () => saveSettings({ correct: +$('#correct').value || 1, wrong: Math.abs(+$('#wrong').value || 0), cut: +$('#cut').value || 0, practiceSet: $('#ps').checked })
     .then(() => { location.hash = '#/'; });
 }
@@ -647,6 +717,15 @@ const answerCache = new Map();
 
 async function writtenAnswer(id) {
   if (!answerCache.has(id)) {
+    if (STATIC) {
+      const q = W_BY_ID.get(id), topic = q ? q.topic : '';
+      try {
+        const r = await fetch('data/answers/' + encodeURIComponent(topic) + '.json');
+        if (r.ok) Object.entries(await r.json()).forEach(([k, v]) => answerCache.set(k, v));
+      } catch (e) { /* offline */ }
+      if (!answerCache.has(id)) answerCache.set(id, '(উত্তরটি পাওয়া যায়নি)');
+      return answerCache.get(id);
+    }
     const r = await fetch('/api/written/' + encodeURIComponent(id));
     answerCache.set(id, r.ok ? (await r.json()).answer : '(উত্তরটি পাওয়া যায়নি)');
   }
@@ -1066,7 +1145,7 @@ function parseInfo(text) {
 async function infoPanel() {
   app.innerHTML = `<h1>তথ্য প্যানেল</h1><p class="loading">আসছে…</p>`;
   let text = '';
-  try { const r = await fetch('/info-panel.md'); if (r.ok) text = await r.text(); } catch (e) { /* offline file */ }
+  try { const r = await fetch(STATIC ? 'info-panel.md' : '/info-panel.md'); if (r.ok) text = await r.text(); } catch (e) { /* offline file */ }
   const recent = examList().slice(0, 12);
   const recentHtml = recent.map(([n, qs]) => `<li><a href="#/job/${encodeURIComponent(n)}">${esc(n)}</a> <span class="mut">${qs.length} টি</span></li>`).join('');
   const sections = parseInfo(text);
@@ -1121,11 +1200,18 @@ $('#theme').onclick = () => {
 try { if (localStorage.getItem('livemcq-dark')) document.body.classList.add('dark'); } catch (e) { /* ignore */ }
 
 (async function init() {
+  const get = u => fetch(u).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
   try {
-    [BANK, WRITTEN, STATE] = await Promise.all(['/api/bank', '/api/written', '/api/state']
-      .map(u => fetch(u).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })));
+    if (STATIC) {
+      let exams;
+      [BANK, WRITTEN, exams] = await Promise.all(['data/bank.json', 'data/written.json', 'data/exams.json'].map(get));
+      STATE = Object.assign({ results: [], practice: [], bookmarks: [], settings: {} }, Store.load(), { exams });
+    } else {
+      [BANK, WRITTEN, STATE] = await Promise.all(['/api/bank', '/api/written', '/api/state'].map(get));
+    }
   } catch (e) {
-    app.innerHTML = '<div class="card"><h2>Server চালু নেই</h2><p>EXAM ফোল্ডারের <code>start-exam.bat</code> double-click করুন।</p></div>';
+    app.innerHTML = STATIC ? '<div class="card"><h2>প্রশ্ন লোড হয়নি</h2><p>ইন্টারনেট সংযোগ দেখে পেজটা আবার খুলুন।</p></div>'
+      : '<div class="card"><h2>Server চালু নেই</h2><p>EXAM ফোল্ডারের <code>start-exam.bat</code> double-click করুন।</p></div>';
     return;
   }
   BY_ID = new Map(BANK.map(q => [q.id, q]));
@@ -1133,4 +1219,5 @@ try { if (localStorage.getItem('livemcq-dark')) document.body.classList.add('dar
   STATE.written = STATE.written || []; STATE.writtenResults = STATE.writtenResults || []; STATE.drafts = STATE.drafts || {};
   window.addEventListener('hashchange', route);
   route();
+  appReady();
 })();
