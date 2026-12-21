@@ -3,6 +3,7 @@ const $ = s => document.querySelector(s);
 const app = $('#app'), bar = $('#bar');
 let BANK = [], BY_ID = new Map(), STATE = { results: [], practice: [], bookmarks: [], settings: {} };
 let LIST = [], timer = null;
+let HANDNOTES = [], SUGGESTIONS = [], VIVA = { intro: '', items: [] };
 /* STATIC_SITE: the online copy (GitHub Pages) has no server — questions come from data/*.json and
    progress lives in this browser (localStorage) and, after Google sign-in, in the user's own cloud copy. */
 const STATIC = !!window.STATIC_SITE;
@@ -42,7 +43,7 @@ function scale(quota, total) {
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 marked.use({ gfm: true, renderer: {
   html: h => esc(h),                       // questions about HTML must show their tags
-  link: (href, title, text) => /^https?:/i.test(href) ? `<a href="${esc(href)}" target="_blank" rel="noopener">${text}</a>` : text,
+  link: (href, title, text) => /^(https?:|\/?repo\/)/i.test(href) ? `<a href="${esc(href)}" target="_blank" rel="noopener">${text}</a>` : text,
   image: (href, title, text) => /^(\/?repo\/|https?:)/.test(href) ? `<img src="${esc(href)}" alt="${esc(text)}" loading="lazy">` : esc(text)
 } });
 function md(text) {
@@ -467,6 +468,11 @@ function home() {
       ${now ? tile('#/w/' + now.topic + '/', 'আজকের written practice', esc(tn(now.topic))) : tile('#/wsubjects', 'Written practice', 'topic ধরে')}
       ${tile('#/wdue', 'Written revision', wdue + ' টি আজ')}
       ${tile('#/written', 'সব Written', WRITTEN.length + ' টি প্রশ্ন ও মডেল উত্তর')}
+    </div>
+    <div class="band">নোট, সাজেশন ও ভাইভা</div><div class="grid">
+      ${tile('#/handnotes', 'হ্যান্ড নোট', `${HANDNOTES.reduce((a, g) => a + g.docs.length, 0)} টি টপিক — বিস্তারিত পড়ে বোঝার জন্য`)}
+      ${tile('#/suggestions', 'সাজেশন', `${SUGGESTIONS.length} টি চাকরির MCQ ও Written সাজেশন প্যাক`)}
+      ${tile('#/viva', 'ভাইভা অভিজ্ঞতা', `${VIVA.items.length} টি প্রশ্নোত্তর`)}
     </div>`;
 }
 
@@ -1154,6 +1160,44 @@ async function infoPanel() {
     ${sections || '<div class="card mut">info-panel.md এখনো খালি। ওটা এডিট করে Bangladesh / International / সম্প্রতি পরিবর্তিত তথ্য যোগ করো — এখানে collapsible সেকশন হয়ে দেখাবে।</div>'}`;
 }
 
+/* ---------- hand-note, suggestion, viva experience (read-only reference pages) ---------- */
+const docPage = (title, sub, body) => { app.innerHTML = `<h1>${esc(title)}</h1>${sub ? `<p class="mut">${esc(sub)}</p>` : ''}<div class="card">${md(body)}</div>`; };
+
+function handNotes() {
+  app.innerHTML = `<h1>হ্যান্ড নোট</h1><p class="mut">টপিক ধরে বিস্তারিত পড়ার জন্য নোট — এখানে practice হয় না, শুধু পড়া যায়।</p>
+    ${HANDNOTES.map(g => `<div class="band">${esc(g.title)}</div>${g.intro ? `<div class="card">${md(g.intro)}</div>` : ''}<div class="grid">
+      ${g.docs.map(d => tile(`#/hn/${g.id}/${d.id}`, esc(d.title), g.id === 'topic' ? esc(tn(d.topic)) : '')).join('')}
+    </div>`).join('')}`;
+}
+function handNoteDoc(gid, id) {
+  const g = HANDNOTES.find(x => x.id === gid), d = g && g.docs.find(x => x.id === id);
+  if (!d) return handNotes();
+  docPage(d.title, g.title, d.body);
+}
+
+function suggestionJobs() {
+  app.innerHTML = `<h1>সাজেশন</h1><p class="mut">চাকরি/পরীক্ষা ধরে MCQ ও Written সাজেশন — এখানেও শুধু পড়া যায়, practice নয়।</p>
+    <div class="grid">${SUGGESTIONS.map(j => tile(`#/sg/${j.id}`, esc(j.title), `${j.docs.length} টি ডকুমেন্ট${j.images.length ? ' · ' + j.images.length + ' টি ছবি' : ''}`)).join('')}</div>`;
+}
+function suggestionJob(id) {
+  const j = SUGGESTIONS.find(x => x.id === id);
+  if (!j) return suggestionJobs();
+  const gallery = j.images.length ? `<div class="row" style="flex-wrap:wrap;gap:10px;margin-bottom:12px">
+      ${j.images.map(src => `<a href="${esc(src)}" target="_blank" rel="noopener"><img src="${esc(src)}" alt="" style="max-height:160px;border:1px solid var(--line);border-radius:8px" loading="lazy"></a>`).join('')}
+    </div>` : '';
+  app.innerHTML = `<h1>${esc(j.title)}</h1>${gallery}${j.docs.map(d => `<div class="card">${md(d.body)}</div>`).join('')}`;
+}
+
+function vivaList() {
+  app.innerHTML = `<h1>ভাইভা অভিজ্ঞতা</h1>${VIVA.intro ? `<div class="card">${md(VIVA.intro)}</div>` : ''}
+    <div class="grid">${VIVA.items.map(v => tile(`#/vv/${v.id}`, esc(v.title), '')).join('')}</div>`;
+}
+function vivaDoc(id) {
+  const v = VIVA.items.find(x => x.id === id);
+  if (!v) return vivaList();
+  docPage(v.title, 'ভাইভা অভিজ্ঞতা', v.body);
+}
+
 /* ---------- router ---------- */
 function route() {
   clearInterval(timer); bar.innerHTML = ''; playingAll = false; stopSpeak();
@@ -1186,7 +1230,10 @@ function route() {
     wdue: () => writtenPractice('আজকের written revision', writtenDue(), 0),
     wweak: () => writtenPractice('দুর্বল written প্রশ্ন', [...writtenProgress()].filter(([id, h]) => h.grade !== 'ok' && W_BY_ID.has(id)).map(([id]) => W_BY_ID.get(id)), 0),
     wrepeat: () => writtenPractice('বারবার আসা written প্রশ্ন', WRITTEN.filter(q => q.asked > 1), 0),
-    wnew: () => { const p = writtenProgress(); return writtenPractice('এখনো দেখিনি', WRITTEN.filter(q => !p.has(q.id)), 0); }
+    wnew: () => { const p = writtenProgress(); return writtenPractice('এখনো দেখিনি', WRITTEN.filter(q => !p.has(q.id)), 0); },
+    handnotes: handNotes, hn: () => handNoteDoc(a, b),
+    suggestions: suggestionJobs, sg: () => suggestionJob(a),
+    viva: vivaList, vv: () => vivaDoc(a)
   };
   (screens[page] || home)();
 }
@@ -1216,6 +1263,11 @@ try { if (localStorage.getItem('livemcq-dark')) document.body.classList.add('dar
   BY_ID = new Map(BANK.map(q => [q.id, q]));
   W_BY_ID = new Map(WRITTEN.map(q => [q.id, q]));
   STATE.written = STATE.written || []; STATE.writtenResults = STATE.writtenResults || []; STATE.drafts = STATE.drafts || {};
+  try {
+    [HANDNOTES, SUGGESTIONS, VIVA] = await Promise.all(
+      (STATIC ? ['data/handnotes.json', 'data/suggestions.json', 'data/viva.json']
+              : ['/api/handnotes', '/api/suggestions', '/api/viva']).map(get));
+  } catch (e) { /* hand-note/suggestion/viva are extra reading material; a load failure here shouldn't break the app */ }
   window.addEventListener('hashchange', route);
   route();
   appReady();

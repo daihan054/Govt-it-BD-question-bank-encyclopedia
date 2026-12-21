@@ -1,4 +1,4 @@
-# Govt IT Live MCQ and Written (local)
+# Live IT Written & MCQ Test (local)
 
 A Live MCQ style study site that runs on your own PC. Questions are read straight from this repo's Markdown.
 

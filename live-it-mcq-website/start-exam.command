@@ -1,6 +1,6 @@
 #!/bin/bash
 cd "$(dirname "$0")" || exit 1
-printf '\033]0;Govt IT Live MCQ\007'
+printf '\033]0;Live IT Written & MCQ Test\007'
 echo "Starting... keep this window open while you study. Close it or press Ctrl+C to stop."
 
 PY=""

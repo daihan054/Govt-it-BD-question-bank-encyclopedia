@@ -12,12 +12,12 @@ scripts/.resume-lock/
 scripts/.resume-off
 scripts/resume-logs/
 
-# EXAM app: its exams, results, configs and scripts must be tracked
-!EXAM/**/*.json
-!EXAM/**/*.py
+# live-it-mcq-website app (formerly EXAM/): its exams, results, configs and scripts must be tracked
+!live-it-mcq-website/**/*.json
+!live-it-mcq-website/**/*.py
 
 # personal study copy of clouditbd.org's own exam content - not ours to republish
 clouditbd-extract/
 
-# EXAM app: study progress is tracked
-!EXAM/tracker/**/*.json
+# live-it-mcq-website app: study progress is tracked
+!live-it-mcq-website/tracker/**/*.json

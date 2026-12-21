@@ -5,6 +5,9 @@
   GET  /api/written          written questions without their answers
   GET  /api/written/<id>     one written model answer
   GET  /api/state            results, practice log, bookmarks, settings
+  GET  /api/handnotes        hand-note/ study notes, grouped
+  GET  /api/suggestions      Suggestion/ job suggestion packs
+  GET  /api/viva             viva-experience/ write-ups
   POST /api/results          save an exam attempt   -> tracker/results/
   POST /api/practice         log practice answers   -> tracker/practice/<date>.json
   POST /api/written-grade    log written self-grades -> tracker/written/<date>.json
@@ -21,6 +24,7 @@ from pathlib import Path
 from urllib.parse import unquote
 
 import bank
+import notes
 
 ROOT = Path(__file__).resolve().parent
 TRACK = ROOT / "tracker"
@@ -29,7 +33,7 @@ WRITTEN, WRITTEN_RESULTS = TRACK / "written", TRACK / "written-results"
 PUBLIC = {"index.html", "app.js", "app.css", "info-panel.md"}
 IMAGES = {".png", ".jpg", ".jpeg", ".webp", ".gif", ".svg"}
 LOCK = threading.Lock()
-BANK = WRITTEN_LIST = b""
+BANK = WRITTEN_LIST = HANDNOTES = SUGGESTIONS = VIVA = b""
 ANSWERS = {}
 
 
@@ -133,6 +137,12 @@ class Handler(SimpleHTTPRequestHandler):
             return self.send_obj({"answer": answer}) if answer is not None else self.send_error(404)
         if path == "/api/state":
             return self.send_obj(state())
+        if path == "/api/handnotes":
+            return self.send_bytes(HANDNOTES, "application/json; charset=utf-8")
+        if path == "/api/suggestions":
+            return self.send_bytes(SUGGESTIONS, "application/json; charset=utf-8")
+        if path == "/api/viva":
+            return self.send_bytes(VIVA, "application/json; charset=utf-8")
         if path.startswith("/repo/"):
             target = (bank.REPO / path[6:]).resolve()
             if bank.REPO not in target.parents or target.suffix.lower() not in IMAGES or not target.is_file():
@@ -185,7 +195,7 @@ class Handler(SimpleHTTPRequestHandler):
 
 
 def main():
-    global BANK, WRITTEN_LIST, ANSWERS
+    global BANK, WRITTEN_LIST, ANSWERS, HANDNOTES, SUGGESTIONS, VIVA
     print("Reading questions from the repo ...")
     questions = bank.load()
     BANK = json.dumps(questions, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
@@ -193,6 +203,9 @@ def main():
     ANSWERS = {w["id"]: w["answer"] for w in written}
     WRITTEN_LIST = json.dumps([{k: v for k, v in w.items() if k != "answer"} for w in written],
                               ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+    HANDNOTES = json.dumps(notes.load_handnotes(), ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+    SUGGESTIONS = json.dumps(notes.load_suggestions(), ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+    VIVA = json.dumps(notes.load_viva(), ensure_ascii=False, separators=(",", ":")).encode("utf-8")
     port = next((int(a) for a in sys.argv[1:] if a.isdigit()), 8000)
     for p in range(port, port + 10):
         try:
