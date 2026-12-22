@@ -81,9 +81,12 @@ Commit and push it to keep progress across PCs. An unfinished exam is kept only 
 | `exams/`, `configs/`, `scripts/build_exam.py` | hand-reviewed saved exams |
 
 MCQ questions are read from `1. All-previous-year-answer/mcq-answers/` (previous year) and
-`3. Practice-mcq-answer-only/` (practice) — the folders that carry the answers; Settings can leave the practice
-ones out of exams. Written questions come from `1. All-previous-year-answer/written-answers/` and
-`2. All-previous-year-question/written/`.
+`3. Practice-answer-only/mcq-answer/` (practice) — the folders that carry the answers; Settings can leave the
+practice ones out of exams. Written questions come from `1. All-previous-year-answer/written-answers/`,
+`2. All-previous-year-question/written/` (previous year) and `3. Practice-answer-only/written-answer/` (practice).
+
+Question-only mirrors for human reading (no answers, not read by the site) live in
+`4. Practice-question-only/mcq-question/` and `4. Practice-question-only/written-question/`.
 
 Questions without options are shown for reading only. Questions whose two copies disagree on the answer are marked
 with a warning and left out of exams.

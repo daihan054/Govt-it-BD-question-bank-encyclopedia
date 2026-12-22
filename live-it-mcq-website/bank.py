@@ -8,7 +8,7 @@ from urllib.parse import quote
 
 REPO = Path(__file__).resolve().parent.parent
 SOURCES = [("previous", REPO / "1. All-previous-year-answer" / "mcq-answers"),
-           ("practice", REPO / "3. Practice-mcq-answer-only")]
+           ("practice", REPO / "3. Practice-answer-only" / "mcq-answer")]
 
 START = re.compile(r"^\d+\.\s+(.*)$")
 TAG = re.compile(r"\s*\*\[(.+)\]\*\s*$")
@@ -219,7 +219,7 @@ if __name__ == "__main__":
 # ---------------------------------------------------------------- written ----
 WRITTEN = [("answer", REPO / "1. All-previous-year-answer" / "written-answers"),
            ("question", REPO / "2. All-previous-year-question" / "written"),
-           ("practice", REPO / "5. Practice-written-answer-only")]
+           ("practice", REPO / "3. Practice-answer-only" / "written-answer")]
 ANSWER_MARK = re.compile(r"^\s*\**\s*(?:উত্তর|Answer|Ans)\b[^:]{0,40}:", re.I)
 HEADING_Q = re.compile(r"^(#{2,3})\s+\d+\.\s+(.*)$")
 
