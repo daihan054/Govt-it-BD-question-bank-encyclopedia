@@ -61,12 +61,15 @@ const addDays = (d, n) => new Date(Date.parse(d) + n * 86400000).toISOString().s
 const fmtTime = s => { s = Math.max(0, Math.round(s)); const h = Math.floor(s / 3600); return (h ? h + ':' : '') + String(Math.floor(s % 3600 / 60)).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0'); };
 const r2 = x => Math.round(x * 100) / 100;
 const settings = () => {
-  const s = Object.assign({ correct: 1, wrong: 0.25, cut: 50, examDate: '', removePractice: false }, STATE.settings);
-  if (STATE.settings && STATE.settings.removePractice === undefined && STATE.settings.practiceSet !== undefined) s.removePractice = !STATE.settings.practiceSet;
+  const s = Object.assign({ correct: 1, wrong: 0.25, cut: 50, examDate: '', questionSource: 'both' }, STATE.settings);
+  if (STATE.settings && STATE.settings.questionSource === undefined) {
+    if (STATE.settings.removePractice !== undefined) s.questionSource = STATE.settings.removePractice ? 'previous' : 'both';
+    else if (STATE.settings.practiceSet !== undefined) s.questionSource = STATE.settings.practiceSet ? 'both' : 'previous';
+  }
   return s;
 };
 const gradable = q => q.answer !== null && q.options.length > 1;
-const isVisible = q => !!q && (!settings().removePractice || q.source === 'previous');
+const isVisible = q => { if (!q) return false; const src = settings().questionSource; return src === 'both' || src === q.source; };
 const visibleBank = () => BANK.filter(isVisible);
 const examPool = () => visibleBank().filter(q => gradable(q) && !q.conflict);
 function rng(seed) {
@@ -692,14 +695,19 @@ function settingsScreen() {
   app.innerHTML = `<h1>সেটিংস</h1><div class="card"><p><label>সঠিক উত্তরে <input type="number" step="0.25" id="correct" value="${s.correct}"></label></p>
     <p><label>ভুল উত্তরে কাটা <input type="number" step="0.25" id="wrong" value="${s.wrong}"></label></p>
     <p><label>Target (%) <input type="number" id="cut" value="${s.cut}"></label></p>
-    <p><label><input type="checkbox" id="ps" ${s.removePractice ? 'checked' : ''}> Remove practice question (টিক দিলে পুরো ওয়েবসাইটের সব জায়গা থেকে practice MCQ বাদ যাবে, শুধু বিগত বছরের প্রশ্ন থাকবে)</label></p>
+    <p><b>প্রশ্নের উৎস</b> <span class="mut">(পুরো ওয়েবসাইটে যা দেখাবে ও যা দিয়ে পরীক্ষা হবে)</span></p>
+    <p>
+      <label><input type="radio" name="qsrc" value="previous" ${s.questionSource === 'previous' ? 'checked' : ''}> শুধু বিগত বছরের প্রশ্ন</label><br>
+      <label><input type="radio" name="qsrc" value="practice" ${s.questionSource === 'practice' ? 'checked' : ''}> শুধু practice প্রশ্ন</label><br>
+      <label><input type="radio" name="qsrc" value="both" ${s.questionSource === 'both' ? 'checked' : ''}> বিগত বছর + practice উভয়ই</label>
+    </p>
     <p style="margin-top:10px"><button class="primary" id="save">সেভ</button></p></div>
     <div class="card"><h2>Progress ব্যাকআপ</h2>
     <p class="mut">রেজাল্ট, practice, written grade, favourite আর সেটিংস একটা ফাইলে নামিয়ে রাখুন, বা অন্য জায়গা (local app / অন্য ব্রাউজার) থেকে আনা ফাইল যোগ করুন।${STATIC ? ' Google দিয়ে sign in করলে এগুলো নিজে থেকেই আপনার account-এ সেভ হয়।' : ''}</p>
     <p><button id="exp">Progress export</button> <label class="btn"><input type="file" id="imp" accept="application/json" hidden>Progress import</label></p></div>`;
   $('#exp').onclick = exportProgress;
   $('#imp').onchange = e => e.target.files[0] && importProgress(e.target.files[0]);
-  $('#save').onclick = () => saveSettings({ correct: +$('#correct').value || 1, wrong: Math.abs(+$('#wrong').value || 0), cut: +$('#cut').value || 0, removePractice: $('#ps').checked })
+  $('#save').onclick = () => saveSettings({ correct: +$('#correct').value || 1, wrong: Math.abs(+$('#wrong').value || 0), cut: +$('#cut').value || 0, questionSource: (app.querySelector('input[name=qsrc]:checked') || {}).value || 'both' })
     .then(() => { location.hash = '#/'; });
 }
 function results() {
