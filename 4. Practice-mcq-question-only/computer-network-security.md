@@ -1,9 +1,9 @@
 <!-- TOC START -->
-**Table of Contents** — 8 subtopics · 212 questions
+**Table of Contents** — 8 subtopics · 214 questions
 
 MCQ **practice questions** for **Computer Network Security** — questions and options only. These came from no real exam, so they are kept out of `2. All-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
-- [Cyber Attacks & Threats (78)](#cyber-attacks--threats-78)
+- [Cyber Attacks & Threats (80)](#cyber-attacks--threats-80)
 - [Cryptography (70)](#cryptography-70)
 - [Security Principles (CIA Triad) (34)](#security-principles-cia-triad-34)
 - [Malware & Security Threats (10)](#malware--security-threats-10)
@@ -16,7 +16,7 @@ MCQ **practice questions** for **Computer Network Security** — questions and o
 
 ---
 
-## Cyber Attacks & Threats (78)
+## Cyber Attacks & Threats (80)
 
 1. **An attack that floods a server with traffic from many sources is** *[nipu bhai mcq clouditorg exam]*  
    (a) phishing  
@@ -504,6 +504,18 @@ MCQ **practice questions** for **Computer Network Security** — questions and o
    (b) Non-targeted website attack  
    (c) Insider attack  
    (d) Physical attack
+
+79. **Which of the following security controls is specifically designed to limit the number of login attempts from a single source within a given time window, so as to defend against brute-force and credential-stuffing attacks?** *[current affairs: Dec 2026 Bangladesh bank cyberattack alerts]*  
+   (a) DMZ (Demilitarized Zone)  
+   (b) Rate Limiting  
+   (c) RTGS  
+   (d) BEFTN
+
+80. **In December 2026, when several Bangladeshi banks (including Sonali Bank) received cybersecurity threat alerts, they suspended internet-facing digital channels (e-Wallet, BEFTN, QR banking) as a precaution. Which core system remained operational throughout?** *[current affairs: Dec 2026 Bangladesh bank cyberattack alerts]*  
+   (a) Core Banking System (CBS) and ATMs  
+   (b) Internet banking portal  
+   (c) NPSB gateway  
+   (d) Mobile banking app
 
 ## Cryptography (70)
 

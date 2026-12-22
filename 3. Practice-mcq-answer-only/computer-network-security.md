@@ -1,9 +1,9 @@
 <!-- TOC START -->
-**Table of Contents** — 8 subtopics · 212 questions
+**Table of Contents** — 8 subtopics · 214 questions
 
 MCQ **practice questions** for **Computer Network Security** — with answers and explanations. These came from no real exam, so they are kept out of `2. All-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
-- [Cyber Attacks & Threats (78)](#cyber-attacks--threats-78)
+- [Cyber Attacks & Threats (80)](#cyber-attacks--threats-80)
 - [Cryptography (70)](#cryptography-70)
 - [Security Principles (CIA Triad) (34)](#security-principles-cia-triad-34)
 - [Malware & Security Threats (10)](#malware--security-threats-10)
@@ -16,7 +16,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
 ---
 
-## Cyber Attacks & Threats (78)
+## Cyber Attacks & Threats (80)
 
 1. **An attack that floods a server with traffic from many sources is** *[nipu bhai mcq clouditorg exam]*  
    (a) phishing  
@@ -2730,6 +2730,73 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    | Examples | Mass plugin exploits, worms, ransomware spray | APT, spear phishing, whaling |
 
    - Best defence against non-targeted attacks: patch and update CMS core and plugins quickly; remove unused plugins.
+
+   </blockquote>
+   </details>
+
+79. **Which of the following security controls is specifically designed to limit the number of login attempts from a single source within a given time window, so as to defend against brute-force and credential-stuffing attacks?** *[current affairs: Dec 2026 Bangladesh bank cyberattack alerts]*  
+   (a) DMZ (Demilitarized Zone)  
+   (b) Rate Limiting  
+   (c) RTGS  
+   (d) BEFTN
+
+   answer: b — Rate Limiting  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: (b) Rate Limiting.** Rate limiting caps how many requests (here, login attempts) a single IP address, account or client is allowed to make within a set time window - for example, "at most 5 login attempts per minute per account."
+
+   This directly blocks two related attacks:
+   - **Brute Force Attack** - the attacker's script tries thousands of password guesses against one account very quickly. Rate limiting slows this to a crawl, making it impractical.
+   - **Credential Stuffing** - the attacker reuses username/password pairs leaked from other websites and tries them against many accounts at once. Rate limiting (plus per-IP and per-account thresholds) stops the automated script from cycling through large lists quickly.
+
+   Why the other options are wrong:
+   - **DMZ (Demilitarized Zone)** - a network segment that isolates public-facing servers from the internal network; it controls *where* traffic can reach, not *how many* login attempts are allowed.
+   - **RTGS (Real-Time Gross Settlement)** - a payment settlement mechanism for high-value interbank transfers, unrelated to login security.
+   - **BEFTN (Bangladesh Electronic Funds Transfer Network)** - a batch-based electronic funds transfer network, also unrelated to login security.
+
+   **Remember for the exam**
+
+   | Control | What it limits |
+   |---|---|
+   | Rate Limiting | Number of requests/login attempts per time window |
+   | WAF (Web Application Firewall) | Malicious request patterns (SQLi, XSS payloads, bot signatures) |
+   | MFA/OTP | Access even after a correct password is supplied |
+   | DMZ | Network reachability of public-facing servers |
+
+   - In practice, banks combine Rate Limiting + WAF + MFA as layered "defense in depth" against brute force and credential stuffing, rather than relying on any single control.
+
+   </blockquote>
+   </details>
+
+80. **In December 2026, when several Bangladeshi banks (including Sonali Bank) received cybersecurity threat alerts, they suspended internet-facing digital channels (e-Wallet, BEFTN, QR banking) as a precaution. Which core system remained operational throughout?** *[current affairs: Dec 2026 Bangladesh bank cyberattack alerts]*  
+   (a) Core Banking System (CBS) and ATMs  
+   (b) Internet banking portal  
+   (c) NPSB gateway  
+   (d) Mobile banking app
+
+   answer: a — Core Banking System (CBS) and ATMs  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: (a) Core Banking System (CBS) and ATMs.** During the December 2026 cyberattack alerts, Sonali Bank suspended internet-facing channels (Sonali e-Wallet, BEFTN, e-challan, QR code banking) while its Core Banking System and ATM network kept running.
+
+   The reasoning follows the layered security-architecture idea: the CBS is the bank's central database and ledger system, run on an internal, segmented network that is not directly reachable from the public internet. Internet banking, mobile apps, e-Wallet and similar channels are "application layer" services exposed to the public internet, so they carry the highest exposure to attacks such as brute force, credential stuffing, DDoS and SQL injection. When a threat alert is received but the exact point of compromise is unconfirmed, the safest precaution is to cut off the externally-reachable channels first, since that removes the attacker's easiest entry point, while the core ledger - protected behind firewalls/DMZ - continues to serve customers through branches and ATMs.
+
+   Why the other options are wrong:
+   - **Internet banking portal** and **Mobile banking app** - these are exactly the internet-facing channels that get suspended first, not kept running.
+   - **NPSB gateway** - the National Payment Switch Bangladesh is the interbank card/ATM switch; it is a separate, event-specific concern (unauthorized transactions through NPSB were in fact reported at another bank during the same period) rather than the system banks keep running by design during a threat alert.
+
+   **Remember for the exam**
+
+   | Layer | Example systems | Typical action during a threat alert |
+   |---|---|---|
+   | Core / internal | CBS, ATM network | Kept running (segmented, low external exposure) |
+   | Application / internet-facing | Internet banking, mobile app, e-Wallet, QR banking | Suspended as a precaution |
 
    </blockquote>
    </details>
