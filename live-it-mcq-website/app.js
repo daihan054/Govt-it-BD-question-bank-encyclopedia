@@ -690,9 +690,11 @@ async function saveSettings(change) {
   STATE.settings = Object.assign({}, STATE.settings, change);
   await post('/api/settings', STATE.settings).catch(failed);
 }
-function settingsScreen() {
+let prevHash = '#/';
+function openSettingsDrawer() {
+  if (app.querySelector('.loading')) home();
   const s = settings();
-  app.innerHTML = `<h1>সেটিংস</h1><div class="card"><p><label>সঠিক উত্তরে <input type="number" step="0.25" id="correct" value="${s.correct}"></label></p>
+  $('#settingsBody').innerHTML = `<div class="card"><p><label>সঠিক উত্তরে <input type="number" step="0.25" id="correct" value="${s.correct}"></label></p>
     <p><label>ভুল উত্তরে কাটা <input type="number" step="0.25" id="wrong" value="${s.wrong}"></label></p>
     <p><label>Target (%) <input type="number" id="cut" value="${s.cut}"></label></p>
     <p><b>প্রশ্নের উৎস</b> <span class="mut">(পুরো ওয়েবসাইটে যা দেখাবে ও যা দিয়ে পরীক্ষা হবে)</span></p>
@@ -707,8 +709,20 @@ function settingsScreen() {
     <p><button id="exp">Progress export</button> <label class="btn"><input type="file" id="imp" accept="application/json" hidden>Progress import</label></p></div>`;
   $('#exp').onclick = exportProgress;
   $('#imp').onchange = e => e.target.files[0] && importProgress(e.target.files[0]);
-  $('#save').onclick = () => saveSettings({ correct: +$('#correct').value || 1, wrong: Math.abs(+$('#wrong').value || 0), cut: +$('#cut').value || 0, questionSource: (app.querySelector('input[name=qsrc]:checked') || {}).value || 'both' })
-    .then(() => { location.hash = '#/'; });
+  $('#save').onclick = () => saveSettings({ correct: +$('#correct').value || 1, wrong: Math.abs(+$('#wrong').value || 0), cut: +$('#cut').value || 0, questionSource: (document.querySelector('input[name=qsrc]:checked') || {}).value || 'both' })
+    .then(closeSettingsDrawer);
+  document.body.classList.add('drawer-open');
+  $('#settingsDrawer').classList.add('open');
+  $('#settingsDrawer').setAttribute('aria-hidden', 'false');
+  $('#settingsBackdrop').classList.add('open');
+}
+function closeSettingsDrawer() {
+  const d = $('#settingsDrawer');
+  if (!d || !d.classList.contains('open')) return;
+  d.classList.remove('open'); d.setAttribute('aria-hidden', 'true');
+  $('#settingsBackdrop').classList.remove('open');
+  document.body.classList.remove('drawer-open');
+  if (location.hash.replace(/^#\/?/, '').split('/')[0] === 'settings') replaceHash(prevHash);
 }
 function results() {
   const list = STATE.results.slice().sort((a, b) => a.submitted_at < b.submitted_at ? 1 : -1);
@@ -1268,8 +1282,9 @@ function vivaDoc(id) {
 
 /* ---------- router ---------- */
 function route() {
-  clearInterval(timer); bar.innerHTML = ''; playingAll = false; stopSpeak();
   const [page = '', a, b, c] = location.hash.replace(/^#\/?/, '').split('/').map(decodeURIComponent);
+  if (page === 'settings') { openSettingsDrawer(); return; }
+  clearInterval(timer); bar.innerHTML = ''; playingAll = false; stopSpeak();
   window.scrollTo(0, 0);
   if (page === 'preset' && PRESETS[a]) {
     const exam = presetExam(a);
@@ -1286,8 +1301,10 @@ function route() {
     replaceHash('#/');
     if (e) return startExam({ id: e.id, title: e.title, minutes: e.minutes, questions: e.ids.map(id => BY_ID.get(id)).filter(Boolean) });
   }
+  closeSettingsDrawer();
+  prevHash = location.hash || '#/';
   const screens = {
-    '': home, subjects, custom, quiz: quizMaster, search, results, compass, awards, info: infoPanel, exam: examScreen, routine: routineScreen, settings: settingsScreen,
+    '': home, subjects, custom, quiz: quizMaster, search, results, compass, awards, info: infoPanel, exam: examScreen, routine: routineScreen,
     topic: () => topicScreen(a, b), jobs: () => jobs(), job: () => jobs(a), wrong: () => wrongScreen(a),
     favorites: favorites,
     result: () => resultScreen(a),
@@ -1312,6 +1329,10 @@ $('#theme').onclick = () => {
   try { localStorage.setItem('livemcq-dark', dark ? '1' : ''); } catch (e) { /* ignore */ }
 };
 try { if (localStorage.getItem('livemcq-dark')) document.body.classList.add('dark'); } catch (e) { /* ignore */ }
+
+$('#settingsClose').onclick = closeSettingsDrawer;
+$('#settingsBackdrop').onclick = closeSettingsDrawer;
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeSettingsDrawer(); });
 
 (async function init() {
   const get = u => fetch(u).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
