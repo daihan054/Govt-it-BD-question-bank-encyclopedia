@@ -60,9 +60,15 @@ const days = (a, b) => Math.round((Date.parse(b) - Date.parse(a)) / 86400000);
 const addDays = (d, n) => new Date(Date.parse(d) + n * 86400000).toISOString().slice(0, 10);
 const fmtTime = s => { s = Math.max(0, Math.round(s)); const h = Math.floor(s / 3600); return (h ? h + ':' : '') + String(Math.floor(s % 3600 / 60)).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0'); };
 const r2 = x => Math.round(x * 100) / 100;
-const settings = () => Object.assign({ correct: 1, wrong: 0.25, cut: 50, examDate: '', practiceSet: true }, STATE.settings);
+const settings = () => {
+  const s = Object.assign({ correct: 1, wrong: 0.25, cut: 50, examDate: '', removePractice: false }, STATE.settings);
+  if (STATE.settings && STATE.settings.removePractice === undefined && STATE.settings.practiceSet !== undefined) s.removePractice = !STATE.settings.practiceSet;
+  return s;
+};
 const gradable = q => q.answer !== null && q.options.length > 1;
-const examPool = () => BANK.filter(q => gradable(q) && !q.conflict && (settings().practiceSet || q.source === 'previous'));
+const isVisible = q => !!q && (!settings().removePractice || q.source === 'previous');
+const visibleBank = () => BANK.filter(isVisible);
+const examPool = () => visibleBank().filter(q => gradable(q) && !q.conflict);
 function rng(seed) {
   let h = 2166136261;
   for (const c of seed) h = Math.imul(h ^ c.charCodeAt(0), 16777619);
@@ -214,7 +220,7 @@ function progress() {
   }
   return map;
 }
-const pending = () => [...progress()].filter(([id, h]) => h.due && BY_ID.has(id));
+const pending = () => [...progress()].filter(([id, h]) => h.due && BY_ID.has(id) && isVisible(BY_ID.get(id)));
 const dueToday = () => pending().filter(([, h]) => h.due <= ymd()).map(([id]) => BY_ID.get(id));
 
 /* ---------- question card ---------- */
@@ -455,7 +461,7 @@ function home() {
       ${tile('#/wrong', 'ভুল ও বাদ দেওয়া', `আজ revision: ${due} টি`)}
       ${tile('#/favorites', 'পছন্দের প্রশ্ন', `${STATE.bookmarks.length} টি`)}
       ${tile('#/routine', 'রুটিন', 'পরীক্ষার তারিখ ধরে পড়ার পরিকল্পনা')}
-      ${tile('#/search', 'স্মার্ট সার্চ', `${BANK.length} টি প্রশ্নে খুঁজুন`)}
+      ${tile('#/search', 'স্মার্ট সার্চ', `${visibleBank().length} টি প্রশ্নে খুঁজুন`)}
       ${tile('#/results', 'রেজাল্ট ও অগ্রগতি', `${STATE.results.length} টি পরীক্ষা`)}
     </div>
     <div class="band">অগ্রগতি ও তথ্য</div><div class="grid">
@@ -479,7 +485,7 @@ function home() {
 /* ---------- subjects, jobs, custom ---------- */
 const topics = () => {
   const m = new Map();
-  BANK.forEach(q => m.set(q.topic, (m.get(q.topic) || 0) + 1));
+  visibleBank().forEach(q => m.set(q.topic, (m.get(q.topic) || 0) + 1));
   return [...m].sort((a, b) => b[1] - a[1]);
 };
 function subjects() {
@@ -487,7 +493,7 @@ function subjects() {
   app.innerHTML = group('IT বিষয়', topics().filter(([t]) => !GENERAL.includes(t))) + group('General', topics().filter(([t]) => GENERAL.includes(t)));
 }
 function topicScreen(topic, sub) {
-  const list = BANK.filter(q => q.topic === topic);
+  const list = visibleBank().filter(q => q.topic === topic);
   if (sub !== undefined) return practice(`${tn(topic)} — ${sub || 'সব প্রশ্ন'}`, sub ? list.filter(q => q.sub === sub) : list);
   const subs = new Map();
   list.forEach(q => subs.set(q.sub, (subs.get(q.sub) || 0) + 1));
@@ -496,7 +502,7 @@ function topicScreen(topic, sub) {
 }
 function examList() {
   const m = new Map();
-  BANK.forEach(q => q.exams.forEach(e => { if (!m.has(e)) m.set(e, []); m.get(e).push(q); }));
+  visibleBank().forEach(q => q.exams.forEach(e => { if (!m.has(e)) m.set(e, []); m.get(e).push(q); }));
   const date = name => {
     let x = name.match(/(\d{1,2})[.\-/](\d{1,2})[.\-/](\d{4}|\d{2})\b/);
     if (x) return `${x[3].length === 2 ? '20' + x[3] : x[3]}-${x[2].padStart(2, '0')}-${x[1].padStart(2, '0')}`;
@@ -617,11 +623,11 @@ function wrongScreen(kind) {
 }
 function search() {
   app.innerHTML = `<h1>স্মার্ট সার্চ</h1><input id="find" placeholder="যেমন: subnet mask, normalization, মুক্তিযুদ্ধ" style="width:100%;margin:10px 0"><select id="kind"><option value="mcq">MCQ</option><option value="written">Written</option></select>
-    <button class="primary" id="go">খুঁজুন</button><p class="mut" style="margin-top:8px">${BANK.length} টি MCQ ও ${WRITTEN.length} টি written প্রশ্নে খোঁজা হবে।</p>`;
+    <button class="primary" id="go">খুঁজুন</button><p class="mut" style="margin-top:8px">${visibleBank().length} টি MCQ ও ${WRITTEN.length} টি written প্রশ্নে খোঁজা হবে।</p>`;
   const run = () => {
     const words = $('#find').value.toLowerCase().split(/\s+/).filter(Boolean);
     if (!words.length) return;
-    const hits = BANK.filter(q => { const t = (q.q + ' ' + q.options.join(' ')).toLowerCase(); return words.every(w => t.includes(w)); });
+    const hits = visibleBank().filter(q => { const t = (q.q + ' ' + q.options.join(' ')).toLowerCase(); return words.every(w => t.includes(w)); });
     const wHits = WRITTEN.filter(q => { const t = q.q.toLowerCase(); return words.every(w => t.includes(w)); });
     if ($('#kind').value === 'written') return writtenPractice('Written সার্চ: ' + words.join(' '), wHits, 0);
     practice(`সার্চ: ${words.join(' ')} — MCQ ${hits.length} টি, written ${wHits.length} টি`, hits);
@@ -632,7 +638,7 @@ function search() {
 }
 
 function favorites() {
-  const mcq = STATE.bookmarks.map(id => BY_ID.get(id)).filter(Boolean);
+  const mcq = STATE.bookmarks.map(id => BY_ID.get(id)).filter(isVisible);
   const written = STATE.bookmarks.map(id => W_BY_ID.get(id)).filter(Boolean);
   const which = location.hash.split('/')[2];
   if (which === 'mcq' || !written.length) return practice('পছন্দের MCQ', mcq);
@@ -686,14 +692,14 @@ function settingsScreen() {
   app.innerHTML = `<h1>সেটিংস</h1><div class="card"><p><label>সঠিক উত্তরে <input type="number" step="0.25" id="correct" value="${s.correct}"></label></p>
     <p><label>ভুল উত্তরে কাটা <input type="number" step="0.25" id="wrong" value="${s.wrong}"></label></p>
     <p><label>Target (%) <input type="number" id="cut" value="${s.cut}"></label></p>
-    <p><label><input type="checkbox" id="ps" ${s.practiceSet ? 'checked' : ''}> পরীক্ষায় practice MCQ-ও আসবে (বন্ধ করলে শুধু বিগত বছরের)</label></p>
+    <p><label><input type="checkbox" id="ps" ${s.removePractice ? 'checked' : ''}> Remove practice question (টিক দিলে পুরো ওয়েবসাইটের সব জায়গা থেকে practice MCQ বাদ যাবে, শুধু বিগত বছরের প্রশ্ন থাকবে)</label></p>
     <p style="margin-top:10px"><button class="primary" id="save">সেভ</button></p></div>
     <div class="card"><h2>Progress ব্যাকআপ</h2>
     <p class="mut">রেজাল্ট, practice, written grade, favourite আর সেটিংস একটা ফাইলে নামিয়ে রাখুন, বা অন্য জায়গা (local app / অন্য ব্রাউজার) থেকে আনা ফাইল যোগ করুন।${STATIC ? ' Google দিয়ে sign in করলে এগুলো নিজে থেকেই আপনার account-এ সেভ হয়।' : ''}</p>
     <p><button id="exp">Progress export</button> <label class="btn"><input type="file" id="imp" accept="application/json" hidden>Progress import</label></p></div>`;
   $('#exp').onclick = exportProgress;
   $('#imp').onchange = e => e.target.files[0] && importProgress(e.target.files[0]);
-  $('#save').onclick = () => saveSettings({ correct: +$('#correct').value || 1, wrong: Math.abs(+$('#wrong').value || 0), cut: +$('#cut').value || 0, practiceSet: $('#ps').checked })
+  $('#save').onclick = () => saveSettings({ correct: +$('#correct').value || 1, wrong: Math.abs(+$('#wrong').value || 0), cut: +$('#cut').value || 0, removePractice: $('#ps').checked })
     .then(() => { location.hash = '#/'; });
 }
 function results() {
@@ -1112,7 +1118,7 @@ function writtenCustom(topic) {
 function topicMastery() {
   const h = progress();
   const total = new Map();
-  BANK.forEach(q => { if (gradable(q)) total.set(q.topic, (total.get(q.topic) || 0) + 1); });
+  visibleBank().forEach(q => { if (gradable(q)) total.set(q.topic, (total.get(q.topic) || 0) + 1); });
   const agg = new Map();
   for (const [id, v] of h) {
     const q = BY_ID.get(id); if (!q) continue;
