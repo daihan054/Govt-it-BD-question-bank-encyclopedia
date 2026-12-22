@@ -7,4 +7,4 @@
    This URL itself is not secret (same idea as firebase-config.js): anyone who has it can only
    grade one written answer at a time against this site's own question bank, through your Gemini
    quota — the Gemini API key stays inside the Apps Script project, never here. */
-window.AI_GRADER_URL = null; // e.g. "https://script.google.com/macros/s/AKfycb.../exec"
+window.AI_GRADER_URL = "https://script.google.com/macros/s/AKfycbza8FhzfBj_KoTREO-eX2XXg2FJ36qmcY5jTJM0BOpvWCKcx1orYZYosaQ10SDBx9R6Lw/exec";
