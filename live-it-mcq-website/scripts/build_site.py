@@ -23,7 +23,7 @@ sys.path.insert(0, str(HERE))
 import bank, notes, serve  # noqa: E402
 
 OUT = Path(sys.argv[1] if len(sys.argv) > 1 else "_site").resolve()
-FILES = ["app.js", "app.css", "cloud.js", "firebase-config.js", "info-panel.md", "ai-config.js"]
+FILES = ["app.js", "app.css", "cloud.js", "firebase-config.js", "info-panel.md"]
 
 
 def dump(path, obj):

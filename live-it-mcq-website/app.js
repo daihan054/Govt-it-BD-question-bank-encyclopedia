@@ -790,35 +790,6 @@ function gradeWritten(q, grade, examId) {
   post('/api/written-grade', [e]).catch(failed);
 }
 
-/* ---------- AI grading of a photographed handwritten answer (optional, see ai-config.js) ---------- */
-function compressImage(file, maxDim = 1400, quality = 0.82) {
-  return new Promise((resolve, reject) => {
-    const img = new Image();
-    img.onload = () => {
-      const scale = Math.min(1, maxDim / Math.max(img.width, img.height));
-      const canvas = document.createElement('canvas');
-      canvas.width = Math.round(img.width * scale);
-      canvas.height = Math.round(img.height * scale);
-      canvas.getContext('2d').drawImage(img, 0, 0, canvas.width, canvas.height);
-      URL.revokeObjectURL(img.src);
-      resolve(canvas.toDataURL('image/jpeg', quality).split(',')[1]);
-    };
-    img.onerror = () => reject(new Error('ছবিটা পড়া যায়নি।'));
-    img.src = URL.createObjectURL(file);
-  });
-}
-async function aiGrade(question, modelAnswer, file) {
-  const imageBase64 = await compressImage(file);
-  const res = await fetch(window.AI_GRADER_URL, {
-    method: 'POST',
-    headers: { 'Content-Type': 'text/plain;charset=utf-8' },   // keeps this a CORS "simple request" (no pre-flight)
-    body: JSON.stringify({ question, modelAnswer, mimeType: 'image/jpeg', imageBase64 })
-  });
-  if (!res.ok) throw new Error('Server থেকে উত্তর আসেনি (HTTP ' + res.status + ')।');
-  const data = await res.json();
-  if (data.error) throw new Error(data.error);
-  return data;
-}
 let draftTimer = null;
 function saveDraft(id, text) {
   STATE.drafts = STATE.drafts || {};
@@ -859,34 +830,10 @@ function writtenPractice(title, list, i) {
     const answer = await writtenAnswer(q.id);
     $('#model').innerHTML = `<div class="expl"><b>মডেল উত্তর</b>${md(answer)}
       <div class="row">${(q.exams || []).map(e => `<span class="pill">${esc(e)}</span>`).join(' ')}</div></div>
-      ${window.AI_GRADER_URL ? `<div class="card" style="margin-top:10px"><b>✍️ হাতে লেখা উত্তরের ছবি দিয়ে AI দিয়ে চেক করুন</b>
-        <p class="mut">খাতায় লেখা উত্তরের একটা ছবি তুলে/বেছে দিন — AI পড়ে নম্বর ও মতামত দেবে (ইন্টারনেট লাগবে, কিছুটা সময় নিতে পারে)।</p>
-        <p class="row"><input type="file" id="aiPhoto" accept="image/*" capture="environment"> <button id="aiCheck">AI দিয়ে চেক করুন</button></p>
-        <div id="aiResult"></div></div>` : ''}
       <div class="card" style="margin-top:10px"><b>নিজেকে সৎভাবে নম্বর দিন</b>
         <p class="mut">এটাই ঠিক করে প্রশ্নটা কবে আবার ফিরে আসবে।</p>
         <div class="row" id="gbtns">${Object.entries(GRADES).map(([k, n]) => `<button data-g="${k}">${n}</button>`).join('')}</div></div>`;
     $('#show').remove();
-    if (window.AI_GRADER_URL) $('#aiCheck').onclick = async () => {
-      const file = $('#aiPhoto').files[0];
-      if (!file) { $('#aiResult').innerHTML = '<p class="mut">আগে একটা ছবি বেছে দিন।</p>'; return; }
-      $('#aiCheck').disabled = true; $('#aiCheck').textContent = 'পড়ছে…';
-      $('#aiResult').innerHTML = '<p class="loading">AI ছবিটা পড়ছে…</p>';
-      try {
-        const out = await aiGrade(q.q, answer, file);
-        const label = GRADES[out.grade] || 'অনিশ্চিত';
-        $('#aiResult').innerHTML = `<div class="expl"><b>AI-এর মতামত — ${esc(label)}</b>${md(out.feedback || '')}
-          <p class="mut">এটা একটা সহায়ক অনুমান মাত্র — নিচে নিজের বিবেচনায় নম্বর দিন।</p></div>`;
-        if (out.grade) {
-          const btn = $('#gbtns').querySelector(`[data-g="${out.grade}"]`);
-          if (btn) btn.classList.add('ai-pick');
-        }
-      } catch (e) {
-        $('#aiResult').innerHTML = `<p class="mut">AI চেক করা যায়নি: ${esc(e.message || e)}</p>`;
-      } finally {
-        $('#aiCheck').disabled = false; $('#aiCheck').textContent = 'AI দিয়ে চেক করুন';
-      }
-    };
     $('#model').querySelectorAll('[data-g]').forEach(b => b.onclick = () => {
       gradeWritten(q, b.dataset.g);
       if (i + 1 < list.length) goTo(i + 1);
