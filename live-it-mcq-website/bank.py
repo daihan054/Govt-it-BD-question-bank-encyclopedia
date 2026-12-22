@@ -218,7 +218,8 @@ if __name__ == "__main__":
 
 # ---------------------------------------------------------------- written ----
 WRITTEN = [("answer", REPO / "1. All-previous-year-answer" / "written-answers"),
-           ("question", REPO / "2. All-previous-year-question" / "written")]
+           ("question", REPO / "2. All-previous-year-question" / "written"),
+           ("practice", REPO / "5. Practice-written-answer-only")]
 ANSWER_MARK = re.compile(r"^\s*\**\s*(?:উত্তর|Answer|Ans)\b[^:]{0,40}:", re.I)
 HEADING_Q = re.compile(r"^(#{2,3})\s+\d+\.\s+(.*)$")
 
