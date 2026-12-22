@@ -465,7 +465,7 @@ function home() {
       ${tile('#/favorites', 'পছন্দের প্রশ্ন', `${STATE.bookmarks.length} টি`)}
       ${tile('#/routine', 'রুটিন', 'পরীক্ষার তারিখ ধরে পড়ার পরিকল্পনা')}
       ${tile('#/search', 'স্মার্ট সার্চ', `${visibleBank().length} টি প্রশ্নে খুঁজুন`)}
-      ${tile('#/results', 'রেজাল্ট ও অগ্রগতি', `${STATE.results.length} টি পরীক্ষা`)}
+      ${tile('#/results', 'Exam History (রেজাল্ট ও অগ্রগতি)', `${STATE.results.length} টি পরীক্ষা`)}
     </div>
     <div class="band">অগ্রগতি ও তথ্য</div><div class="grid">
       ${tile('#/compass', 'প্রস্তুতি (Compass)', 'topic heat map ও readiness')}
@@ -732,7 +732,7 @@ function results() {
     const t = by.get(q.topic) || { seen: 0, wrong: 0 }; t.seen += v.seen; t.wrong += v.wrong; by.set(q.topic, t);
   }
   const weak = [...by].map(([t, v]) => [t, Math.round((1 - v.wrong / v.seen) * 100), v.seen]).sort((a, b) => a[1] - b[1]);
-  app.innerHTML = `<h1>রেজাল্ট ও অগ্রগতি</h1>
+  app.innerHTML = `<h1>Exam History — রেজাল্ট ও অগ্রগতি</h1>
     <div class="card"><h2>MCQ পরীক্ষা</h2><table class="t">${list.map(r => `<tr><td><a href="#/result/${encodeURIComponent(r.file)}">${esc(r.exam_title)}</a></td>
       <td>${ymd(new Date(r.submitted_at))}</td><td><b>${r.score}</b>/${r.max_score}</td></tr>`).join('') || '<tr><td class="mut">এখনো কোনো পরীক্ষা দেননি।</td></tr>'}</table></div>
     <div class="card"><h2>Written পরীক্ষা</h2><table class="t">${(STATE.writtenResults || []).slice().sort((x, y) => x.submitted_at < y.submitted_at ? 1 : -1)
