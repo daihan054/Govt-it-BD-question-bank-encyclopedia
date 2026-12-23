@@ -73,21 +73,32 @@ async function start() {
       alert('Sign in হয়নি: ' + (e.message || e));
     }
   };
+  L.toggleSignIn = () => btn.onclick();
 
   A.onAuthStateChanged(auth, async user => {
     uid = user ? user.uid : null; sent = new Map();
-    if (!user) { btn.textContent = 'Google দিয়ে Sign in'; btn.title = ''; return; }
+    if (!user) {
+      btn.textContent = 'Google দিয়ে Sign in'; btn.title = '';
+      L.account = { signedIn: false }; L.refresh();
+      return;
+    }
     btn.textContent = '⏳ ' + (user.displayName || user.email || 'Account');
+    L.account = { signedIn: true, name: user.displayName || '', email: user.email || '', photo: user.photoURL || '', syncing: true };
+    L.refresh();
     try {
       L.merge(await download());
       await upload(L.progress());
       L.refresh();
       btn.textContent = '👤 ' + (user.displayName || user.email || 'Account');
       btn.title = (user.email || '') + ' — progress cloud-এ সেভ হচ্ছে। Sign out করতে চাপ দিন।';
+      L.account = Object.assign({}, L.account, { syncing: false, ok: true });
+      L.refresh();
     } catch (e) {
       console.error('cloud load', e);
       btn.textContent = '⚠️ ' + (user.displayName || 'Account');
       btn.title = 'Cloud থেকে progress আনা যায়নি (Firestore rules ঠিক আছে কিনা দেখুন)। Sign out করতে চাপ দিন।';
+      L.account = Object.assign({}, L.account, { syncing: false, ok: false });
+      L.refresh();
     }
   });
 }

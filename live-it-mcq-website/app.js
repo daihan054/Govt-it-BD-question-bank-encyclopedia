@@ -123,7 +123,7 @@ function mergeProgress(o) {
   STATE.settings = Object.assign({}, STATE.settings, o.settings);
 }
 let appReady; const READY = new Promise(r => appReady = r);
-window.LIVEMCQ = { ready: READY, progress: progressOnly, merge: o => { mergeProgress(o); if (STATIC) localStorage.setItem(LS_KEY, JSON.stringify(progressOnly())); }, refresh: () => route() };
+window.LIVEMCQ = { ready: READY, progress: progressOnly, merge: o => { mergeProgress(o); if (STATIC) localStorage.setItem(LS_KEY, JSON.stringify(progressOnly())); }, refresh: () => route(), account: { signedIn: false }, toggleSignIn: () => alert('এই সাইটে Google sign-in চালু নেই।') };
 function exportProgress() {
   const blob = new Blob([JSON.stringify(progressOnly(), null, 1)], { type: 'application/json' });
   const a = document.createElement('a');
@@ -742,6 +742,72 @@ function results() {
       `<tr><td><a href="#/topic/${t}">${esc(tn(t))}</a></td><td>${p}%</td><td class="mut">${n} বার</td><td><div class="meter"><i style="width:${p}%"></i></div></td></tr>`).join('') || '<tr><td class="mut">তথ্য নেই।</td></tr>'}</table></div>`;
 }
 
+/* ================= Profile: name + all stats in one place ================= */
+function profile() {
+  const acc = window.LIVEMCQ.account || { signedIn: false };
+  const displayName = settings().profileName || acc.name || (STATIC ? 'অতিথি ইউজার' : 'লোকাল ইউজার');
+  const examsMcq = STATE.results.length, examsWritten = (STATE.writtenResults || []).length;
+  const answered = STATE.results.reduce((a, r) => a + r.answers.length, 0) + (STATE.practice || []).length;
+  const wgraded = (STATE.written || []).length;
+  const h = progress(); let seen = 0, wrong = 0;
+  for (const [id, v] of h) { if (!BY_ID.has(id)) continue; seen += v.seen; wrong += v.wrong; }
+  const accPct = seen ? Math.round((seen - wrong) / seen * 100) : 0;
+  const m = topicMastery();
+  const totalQ = m.reduce((a, t) => a + t.total, 0), attempted = m.reduce((a, t) => a + t.attempted, 0);
+  const cover = totalQ ? Math.round(attempted / totalQ * 100) : 0;
+  const mastered = m.filter(t => t.seen >= 20 && t.acc !== null && t.acc >= 0.8).length;
+  const best = STATE.results.reduce((a, r) => Math.max(a, r.max_score ? r.score / r.max_score : 0), 0);
+  const st = streakDays(), activeDays = activityDays().size;
+  const activeList = [...activityDays()].sort();
+  const since = activeList.length ? activeList[0] : null;
+
+  const avatar = acc.signedIn && acc.photo ? `<img class="avatar" src="${esc(acc.photo)}" alt="">`
+    : `<div class="avatar ph">${esc((displayName || '?').trim().charAt(0).toUpperCase() || '?')}</div>`;
+
+  const accountCard = !STATIC ? '' : `<div class="card row" style="align-items:flex-start;gap:16px">
+    ${avatar}
+    <div style="flex:1;min-width:200px">
+      <p><label>নাম <input id="pname" value="${esc(displayName)}" style="max-width:260px"></label>
+        <button id="psave" class="btn">সেভ</button></p>
+      ${acc.signedIn
+        ? `<p class="mut">${esc(acc.email || '')}${acc.syncing ? ' · cloud-এ sync হচ্ছে…' : acc.ok === false ? ' · ⚠️ cloud sync-এ সমস্যা হয়েছে' : ' · progress cloud-এ সেভ হচ্ছে'}</p>
+           <p><button id="ptoggle" class="btn">Sign out</button></p>`
+        : `<p class="mut">Google দিয়ে sign in করলে progress আপনার account-এ cloud-এ সেভ থাকবে, অন্য ডিভাইস থেকেও দেখা যাবে।</p>
+           <p><button id="ptoggle" class="btn primary">Google দিয়ে Sign in</button></p>`}
+    </div></div>`;
+
+  app.innerHTML = `<h1>প্রোফাইল</h1>
+    ${accountCard}
+    ${!STATIC ? `<div class="card"><p><label>নাম <input id="pname" value="${esc(displayName)}" style="max-width:260px"></label>
+      <button id="psave" class="btn">সেভ</button></p><p class="mut">এটা এই কম্পিউটারেই সেভ থাকবে।</p></div>` : ''}
+    <div class="card"><h2>পরিসংখ্যান</h2>
+      <div class="tiles">
+        <div><b>${examsMcq + examsWritten}</b>মোট পরীক্ষা</div>
+        <div><b>${examsMcq}</b>MCQ পরীক্ষা</div>
+        <div><b>${examsWritten}</b>Written পরীক্ষা</div>
+        <div><b>${answered}</b>প্রশ্ন অনুশীলন</div>
+        <div><b>${accPct}%</b>সঠিকের হার</div>
+        <div><b>${cover}%</b>bank কভার</div>
+        <div><b>${st}</b>দিন streak 🔥</div>
+        <div><b>${activeDays}</b>দিন active</div>
+        <div><b>${STATE.bookmarks.length}</b>পছন্দের প্রশ্ন</div>
+        <div><b>${mastered}</b>topic mastered</div>
+        <div><b>${Math.round(best * 100)}%</b>সেরা স্কোর</div>
+        <div><b>${wgraded}</b>written গ্রেড করা</div>
+      </div>
+      ${since ? `<p class="mut">যোগ দিয়েছেন: ${since}</p>` : ''}
+    </div>
+    <div class="grid">
+      ${tile('#/results', 'Exam History', 'সব রেজাল্ট বিস্তারিত')}
+      ${tile('#/compass', 'প্রস্তুতি (Compass)', 'topic heat map ও readiness')}
+      ${tile('#/awards', 'অর্জন (Awards)', 'streak ও badge')}
+      ${tile('#/favorites', 'পছন্দের প্রশ্ন', STATE.bookmarks.length + ' টি')}
+    </div>`;
+
+  $('#pname') && ($('#psave').onclick = () => saveSettings({ profileName: $('#pname').value.trim() }).then(profile));
+  $('#ptoggle') && ($('#ptoggle').onclick = () => window.LIVEMCQ.toggleSignIn());
+}
+
 /* ================================ written ================================ */
 let WRITTEN = [], W_BY_ID = new Map();
 const WGAPS = [1, 3, 7, 21];
@@ -1251,7 +1317,7 @@ function route() {
   closeSettingsDrawer();
   prevHash = location.hash || '#/';
   const screens = {
-    '': home, subjects, custom, quiz: quizMaster, search, results, compass, awards, info: infoPanel, exam: examScreen, routine: routineScreen,
+    '': home, subjects, custom, quiz: quizMaster, search, results, compass, awards, profile, info: infoPanel, exam: examScreen, routine: routineScreen,
     topic: () => topicScreen(a, b), jobs: () => jobs(), job: () => jobs(a), wrong: () => wrongScreen(a),
     favorites: favorites,
     result: () => resultScreen(a),

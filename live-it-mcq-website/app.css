@@ -23,6 +23,8 @@ button,.btn{background:var(--card);border:1px solid var(--line);border-radius:8p
 input,select{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 10px;max-width:100%}
 input[type=number]{width:90px}
 .pill{font-size:.78rem;background:var(--soft);border-radius:99px;padding:1px 9px;color:var(--mut)}
+.avatar{width:64px;height:64px;border-radius:50%;object-fit:cover;flex:none}
+.avatar.ph{display:flex;align-items:center;justify-content:center;background:var(--blue);color:#fff;font-size:1.6rem;font-weight:700}
 .pill.warn{color:var(--warn)}
 .q{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:12px}
 .qhead{display:flex;gap:8px;justify-content:space-between;margin-bottom:8px;flex-wrap:wrap}
