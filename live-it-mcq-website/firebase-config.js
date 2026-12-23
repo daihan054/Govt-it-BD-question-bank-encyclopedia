@@ -6,7 +6,7 @@
    These values are not secret: every website that uses Firebase shows them. The data is protected by
    the Firestore rules in live-it-mcq-website/firestore.rules. */
 window.FIREBASE_CONFIG = {
-  apiKey: "AIzaSyCbg3bV4GbUgxROULjWGTRx-Ly2HpJYVmU",
+  apiKey: "AIzaSyCNx8RwFopK2qjzi_6FYPA78iOAIQhoEAc",
   authDomain: "govt-it-exam.firebaseapp.com",
   projectId: "govt-it-exam",
   storageBucket: "govt-it-exam.firebasestorage.app",
