@@ -292,8 +292,8 @@ function practice(title, list, page = 0) {
   $('#next').onclick = () => practice(title, list, page + 1);
   if ($('#playAll')) $('#playAll').onclick = e => { const on = !playingAll; playAll($('#qs')); e.target.textContent = on ? '⏹ থামান' : '🔊 সব শুনুন'; };
   if ($('#asExam')) $('#asExam').onclick = () => {
-    const chosen = shuffle(list.filter(gradable)).slice(0, 100);
-    startExam({ id: 'custom', title, minutes: Math.ceil(chosen.length * 0.8), questions: chosen });
+    const chosen = shuffle(list.filter(gradable));   // সব প্রশ্ন, কোনো ক্যাপ নেই — সময় auto = প্রশ্ন × per-question-time
+    startExam({ id: 'custom', title, questions: chosen });
   };
   part.forEach((q, k) => {
     const el = $('#qs').children[k];
