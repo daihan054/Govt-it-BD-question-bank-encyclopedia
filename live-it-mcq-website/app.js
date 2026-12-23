@@ -61,13 +61,17 @@ const addDays = (d, n) => new Date(Date.parse(d) + n * 86400000).toISOString().s
 const fmtTime = s => { s = Math.max(0, Math.round(s)); const h = Math.floor(s / 3600); return (h ? h + ':' : '') + String(Math.floor(s % 3600 / 60)).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0'); };
 const r2 = x => Math.round(x * 100) / 100;
 const settings = () => {
-  const s = Object.assign({ correct: 1, wrong: 0.25, cut: 50, examDate: '', questionSource: 'both' }, STATE.settings);
+  const s = Object.assign({ correct: 1, wrong: 0.25, cut: 50, examDate: '', questionSource: 'both', perQSec: 36 }, STATE.settings);
   if (STATE.settings && STATE.settings.questionSource === undefined) {
     if (STATE.settings.removePractice !== undefined) s.questionSource = STATE.settings.removePractice ? 'previous' : 'both';
     else if (STATE.settings.practiceSet !== undefined) s.questionSource = STATE.settings.practiceSet ? 'both' : 'previous';
   }
   return s;
 };
+/* one global rule for every MCQ exam: duration = question-count × per-question-time.
+   user sets only the count anywhere; the time is computed from this. */
+const perQSec = () => Math.max(1, +settings().perQSec || 36);
+const examMinutes = n => n * perQSec() / 60;         // may be fractional; the timer uses exact seconds
 const gradable = q => q.answer !== null && q.options.length > 1;
 const isVisible = q => { if (!q) return false; const src = settings().questionSource; return src === 'both' || src === q.source; };
 const visibleBank = () => BANK.filter(isVisible);
@@ -339,7 +343,7 @@ function startExam(exam) {
   if (old && !confirm('আরেকটি পরীক্ষা চলছে। সেটা বাতিল করে নতুনটা শুরু করবেন?')) { location.hash = '#/exam'; return; }
   const s = settings();
   const marks = exam.marks || { correct: +s.correct, wrong: -Math.abs(+s.wrong) };
-  keep({ id: exam.id, title: exam.title, minutes: exam.minutes, ids: exam.questions.map(q => q.id),
+  keep({ id: exam.id, title: exam.title, minutes: examMinutes(exam.questions.length), ids: exam.questions.map(q => q.id),
          marks, startedAt: Date.now(), answers: {} });
   if (location.hash === '#/exam') route(); else location.hash = '#/exam';
 }
@@ -347,7 +351,7 @@ function examScreen() {
   const S = running();
   if (!S) { location.hash = '#/'; return; }
   const qs = S.ids.map(id => BY_ID.get(id)).filter(Boolean);
-  app.innerHTML = `<h1>${esc(S.title)}</h1><p class="mut">${qs.length} প্রশ্ন · ${S.minutes} মিনিট · সঠিক +${S.marks.correct} · ভুল ${S.marks.wrong} · একই option আবার চাপলে উত্তর মুছে যায়</p>
+  app.innerHTML = `<h1>${esc(S.title)}</h1><p class="mut">${qs.length} প্রশ্ন · ${Math.round(S.minutes)} মিনিট (${perQSec()}s × প্রশ্ন) · সঠিক +${S.marks.correct} · ভুল ${S.marks.wrong} · একই option আবার চাপলে উত্তর মুছে যায়</p>
     <div class="exbar"><div class="row" id="exfilter">
         <button data-f="all" class="primary">সব</button><button data-f="answered">উত্তর দেওয়া</button><button data-f="blank">বাকি</button></div>
       <div class="nav" id="nav">${qs.map((q, i) => `<button data-j="${i}" class="${S.answers[q.id] !== undefined ? 'done' : ''}">${i + 1}</button>`).join('')}</div></div>
@@ -454,7 +458,7 @@ function home() {
       ${tile('#/preset/general', 'আজকের General Test' + (done.has('general-' + today) ? ' ✓' : ''), 'GK, বাংলা, English, গণিত · ৩০ প্রশ্ন')}
       ${tile('#/preset/bbad', 'Full Model Test (BB AD)', '১০০ প্রশ্ন · ১০০ মিনিট')}
       ${tile('#/preset/mixed', 'Full Model Test (Govt IT)', '১০০ প্রশ্ন · ৯০ মিনিট')}
-      ${(STATE.exams || []).map(e => tile('#/saved/' + e.id, esc(e.title) + (done.has(e.id) ? ' ✓' : ''), `যাচাই করে সেভ করা · ${e.ids.length} প্রশ্ন · ${e.minutes} মিনিট`)).join('')}
+      ${(STATE.exams || []).map(e => tile('#/saved/' + e.id, esc(e.title) + (done.has(e.id) ? ' ✓' : ''), `যাচাই করে সেভ করা · ${e.ids.length} প্রশ্ন · ${Math.round(examMinutes(e.ids.length))} মিনিট`)).join('')}
       ${tile('#/quiz', 'Quiz Master', 'সাবজেক্ট ও সাবটপিক ধরে নিজের কুইজ')}
       ${tile('#/custom', 'Custom Exam', 'শুধু topic বেছে দ্রুত')}
     </div>
@@ -528,18 +532,20 @@ function jobs(name) {
 }
 function custom() {
   const list = topics();
-  app.innerHTML = `<h1>Custom Exam</h1><div class="card"><div class="row" style="margin-bottom:10px">
+  app.innerHTML = `<h1>Custom Exam</h1><div class="card"><div class="row" style="margin-bottom:10px;align-items:center">
       <label>প্রশ্ন <input type="number" id="n" value="25" min="1" max="200"></label>
-      <label>মিনিট <input type="number" id="min" value="20" min="1" max="240"></label></div>
+      <span class="mut" id="thint"></span></div>
     <div class="grid">${list.map(([t, c]) => `<label><input type="checkbox" value="${t}"> ${esc(tn(t))} <span class="mut">(${c})</span></label>`).join('')}</div>
     <p style="margin-top:12px"><button class="primary" id="go">শুরু করুন</button></p></div>`;
+  const upd = () => $('#thint').textContent = `⏱ সময়: ~${Math.round(examMinutes(Math.max(1, +$('#n').value || 25)))} মিনিট (${perQSec()}s × প্রশ্ন)`;
+  $('#n').oninput = upd; upd();
   $('#go').onclick = () => {
     const chosen = [...app.querySelectorAll('input[type=checkbox]:checked')].map(x => x.value);
     if (!chosen.length) return alert('অন্তত একটি topic বাছুন।');
     const n = Math.max(1, +$('#n').value || 25);
     const pool = examPool().filter(q => chosen.includes(q.topic)), hist = progress();
     const qs = shuffle(pool).sort((a, b) => (hist.has(a.id) ? 1 : 0) - (hist.has(b.id) ? 1 : 0)).slice(0, n);
-    startExam({ id: 'custom', title: 'Custom: ' + chosen.map(tn).join(', '), minutes: Math.max(1, +$('#min').value || 20), questions: shuffle(qs) });
+    startExam({ id: 'custom', title: 'Custom: ' + chosen.map(tn).join(', '), questions: shuffle(qs) });
   };
 }
 
@@ -560,10 +566,9 @@ function quizMaster() {
           <option value="all">সব (বিগত + practice)</option>
           <option value="previous">শুধু বিগত বছরের</option></select></label>
         <label>প্রশ্ন <input type="number" id="n" value="25" min="1" max="200"></label>
-        <label>মিনিট <input type="number" id="min" value="20" min="1" max="240"></label>
         <label>ভুলে কাটা <input type="number" id="neg" step="0.25" value="0.25" min="0"></label>
       </div>
-      <div class="row between" style="margin:8px 0;font-size:15px"><span>বাছাই করা সাবটপিক: <b id="selcount">0</b></span><span>পাওয়া যাবে: <b id="avail">0</b> টি প্রশ্ন</span></div>
+      <div class="row between" style="margin:8px 0;font-size:15px"><span>বাছাই করা সাবটপিক: <b id="selcount">0</b> · পাওয়া যাবে: <b id="avail">0</b> টি</span><span class="mut" id="thint"></span></div>
       <div id="tree"></div>
       <div class="row" style="margin-top:12px"><button class="primary" id="go">কুইজ শুরু</button><button id="reset">রিসেট</button></div>
     </div>`;
@@ -590,8 +595,13 @@ function quizMaster() {
   };
   const renderTree = () => { $('#tree').innerHTML = treeHtml(base()); };
   const avail = () => base().filter(q => sel.has(subKey(q))).length;
-  const refresh = () => { $('#selcount').textContent = sel.size; $('#avail').textContent = avail(); };
+  const refresh = () => {
+    const av = avail(); $('#selcount').textContent = sel.size; $('#avail').textContent = av;
+    const n = Math.min(Math.max(1, +$('#n').value || 25), av || 1);
+    $('#thint').textContent = `⏱ ~${Math.round(examMinutes(n))} মিনিট (${perQSec()}s × প্রশ্ন)`;
+  };
   $('#qtype').onchange = $('#src').onchange = () => { renderTree(); refresh(); };
+  $('#n').oninput = refresh;
   $('#tree').addEventListener('change', e => {
     const cb = e.target.closest('input[type=checkbox]'); if (!cb) return;
     cb.checked ? sel.add(cb.dataset.key) : sel.delete(cb.dataset.key); refresh();
@@ -610,7 +620,7 @@ function quizMaster() {
     qs = shuffle(qs);
     if ($('#qtype').value === 'unseen') { const h = progress(); qs = qs.sort((a, b) => (h.has(a.id) ? 1 : 0) - (h.has(b.id) ? 1 : 0)); }
     qs = qs.slice(0, Math.max(1, +$('#n').value || 25));
-    startExam({ id: 'quiz', title: 'Quiz Master', minutes: Math.max(1, +$('#min').value || 20),
+    startExam({ id: 'quiz', title: 'Quiz Master',
                 questions: shuffle(qs), marks: { correct: +settings().correct, wrong: -Math.abs(+$('#neg').value || 0) } });
   };
   renderTree(); refresh();
@@ -872,6 +882,8 @@ function openSettingsDrawer() {
   $('#settingsBody').innerHTML = `<div class="card"><p><label>সঠিক উত্তরে <input type="number" step="0.25" id="correct" value="${s.correct}"></label></p>
     <p><label>ভুল উত্তরে কাটা <input type="number" step="0.25" id="wrong" value="${s.wrong}"></label></p>
     <p><label>Target (%) <input type="number" id="cut" value="${s.cut}"></label></p>
+    <p><label>প্রতি প্রশ্নে সময় (সেকেন্ড) <input type="number" id="pqs" min="1" max="600" value="${s.perQSec}"></label><br>
+      <span class="mut">পুরো সাইটে সময় = প্রশ্ন সংখ্যা × এই সেকেন্ড। যেমন ১০০ প্রশ্ন × ৩৬s = ৬০ মিনিট। সেভ করলে পেজ রিফ্রেশ হয়ে সব জায়গায় লাগবে।</span></p>
     <p><b>প্রশ্নের উৎস</b> <span class="mut">(পুরো ওয়েবসাইটে যা দেখাবে ও যা দিয়ে পরীক্ষা হবে)</span></p>
     <p>
       <label><input type="radio" name="qsrc" value="previous" ${s.questionSource === 'previous' ? 'checked' : ''}> শুধু বিগত বছরের প্রশ্ন</label><br>
@@ -884,8 +896,8 @@ function openSettingsDrawer() {
     <p><button id="exp">Progress export</button> <label class="btn"><input type="file" id="imp" accept="application/json" hidden>Progress import</label></p></div>`;
   $('#exp').onclick = exportProgress;
   $('#imp').onchange = e => e.target.files[0] && importProgress(e.target.files[0]);
-  $('#save').onclick = () => saveSettings({ correct: +$('#correct').value || 1, wrong: Math.abs(+$('#wrong').value || 0), cut: +$('#cut').value || 0, questionSource: (document.querySelector('input[name=qsrc]:checked') || {}).value || 'both' })
-    .then(closeSettingsDrawer);
+  $('#save').onclick = () => saveSettings({ correct: +$('#correct').value || 1, wrong: Math.abs(+$('#wrong').value || 0), cut: +$('#cut').value || 0, perQSec: Math.max(1, +$('#pqs').value || 36), questionSource: (document.querySelector('input[name=qsrc]:checked') || {}).value || 'both' })
+    .then(() => location.reload());
   document.body.classList.add('drawer-open');
   $('#settingsDrawer').classList.add('open');
   $('#settingsDrawer').setAttribute('aria-hidden', 'false');
