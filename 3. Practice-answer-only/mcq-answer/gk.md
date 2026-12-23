@@ -14,7 +14,7 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
 
 ## Bangladesh Affairs (8)
 
-1. **বাংলাদেশের মুক্তিযুদ্ধে ঢাকা কত নম্বর সেক্টরের অধীনে ছিল?** *[nipu bhai mcq clouditorg exam]*  
+1. **বাংলাদেশের মুক্তিযুদ্ধে ঢাকা কত নম্বর সেক্টরের অধীনে ছিল?** *[NP PreliAna clouditorg exam]*  
    (a) ১ নম্বর  
    (b) ২ নম্বর  
    (c) ৩ নম্বর  
@@ -55,7 +55,7 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
    </blockquote>
    </details>
 
-2. **মুজিবনগর সরকার কবে গঠিত হয়?** *[nipu bhai mcq clouditorg exam]*  
+2. **মুজিবনগর সরকার কবে গঠিত হয়?** *[NP PreliAna clouditorg exam]*  
    (a) ২৬ মার্চ ১৯৭১  
    (b) ১০ এপ্রিল ১৯৭১  
    (c) ১৭ এপ্রিল ১৯৭১  
@@ -97,7 +97,7 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
    </blockquote>
    </details>
 
-3. **বাংলাদেশের কেন্দ্রীয় ব্যাংকের নাম কী?** *[nipu bhai mcq clouditorg exam]*  
+3. **বাংলাদেশের কেন্দ্রীয় ব্যাংকের নাম কী?** *[NP PreliAna clouditorg exam]*  
    (a) সোনালী ব্যাংক  
    (b) বাংলাদেশ ব্যাংক  
    (c) রূপালী ব্যাংক  
@@ -131,7 +131,7 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
    </blockquote>
    </details>
 
-4. **পদ্মা সেতুর দৈর্ঘ্য কত কিলোমিটার?** *[nipu bhai mcq clouditorg exam]*  
+4. **পদ্মা সেতুর দৈর্ঘ্য কত কিলোমিটার?** *[NP PreliAna clouditorg exam]*  
    (a) ৬.১৫ কিমি  
    (b) ৫.১৫ কিমি  
    (c) ৭.১৫ কিমি  
@@ -172,7 +172,7 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
    </blockquote>
    </details>
 
-5. **মহাস্থানগড় কোন নদীর তীরে অবস্থিত?** *[nipu bhai mcq clouditorg exam]*  
+5. **মহাস্থানগড় কোন নদীর তীরে অবস্থিত?** *[NP PreliAna clouditorg exam]*  
    (a) পদ্মা  
    (b) মেঘনা  
    (c) করতোয়া  
@@ -210,7 +210,7 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
    </blockquote>
    </details>
 
-6. **বাংলাদেশের সংবিধান কতবার সংশোধন করা হয়েছে?** *[nipu bhai mcq clouditorg exam]*  
+6. **বাংলাদেশের সংবিধান কতবার সংশোধন করা হয়েছে?** *[NP PreliAna clouditorg exam]*  
    (a) ১৫ বার  
    (b) ১৬ বার  
    (c) ১৭ বার  
@@ -251,7 +251,7 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
    </blockquote>
    </details>
 
-7. **জাতীয় স্মৃতিসৌধের স্থপতি কে?** *[nipu bhai mcq clouditorg exam]*  
+7. **জাতীয় স্মৃতিসৌধের স্থপতি কে?** *[NP PreliAna clouditorg exam]*  
    (a) হামিদুর রহমান  
    (b) মাইনুল হোসেন  
    (c) শামীম সিকদার  
@@ -288,7 +288,7 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
    </blockquote>
    </details>
 
-8. **বঙ্গবন্ধুর অসমাপ্ত আত্মজীবনী কত সালে প্রকাশিত হয়?** *[nipu bhai mcq clouditorg exam]*  
+8. **বঙ্গবন্ধুর অসমাপ্ত আত্মজীবনী কত সালে প্রকাশিত হয়?** *[NP PreliAna clouditorg exam]*  
    (a) ২০১০  
    (b) ২০১১  
    (c) ২০১২  
@@ -328,7 +328,7 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
 
 ## International Affairs (6)
 
-1. **ইউনেস্কো কত তারিখে ২১শে ফেব্রুয়ারিকে আন্তর্জাতিক মাতৃভাষা দিবস হিসেবে স্বীকৃতি দেয়?** *[nipu bhai mcq clouditorg exam]*  
+1. **ইউনেস্কো কত তারিখে ২১শে ফেব্রুয়ারিকে আন্তর্জাতিক মাতৃভাষা দিবস হিসেবে স্বীকৃতি দেয়?** *[NP PreliAna clouditorg exam]*  
    (a) ১৭ নভেম্বর ১৯৯৯  
    (b) ২১ ফেব্রুয়ারি ২০০০  
    (c) ২৬ মার্চ ১৯৭১  
@@ -364,7 +364,7 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
    </blockquote>
    </details>
 
-2. **বিমস্টেক (BIMSTEC) এর সচিবালয় কোথায় অবস্থিত?** *[nipu bhai mcq clouditorg exam]*  
+2. **বিমস্টেক (BIMSTEC) এর সচিবালয় কোথায় অবস্থিত?** *[NP PreliAna clouditorg exam]*  
    (a) কাঠমান্ডু  
    (b) ব্যাংকক  
    (c) ঢাকা  
@@ -404,7 +404,7 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
    </blockquote>
    </details>
 
-3. **কোন দেশকে 'সমুদ্রের বধূ' বলা হয়?** *[nipu bhai mcq clouditorg exam]*  
+3. **কোন দেশকে 'সমুদ্রের বধূ' বলা হয়?** *[NP PreliAna clouditorg exam]*  
    (a) জাপান  
    (b) গ্রেট ব্রিটেন  
    (c) নরওয়ে  
@@ -444,7 +444,7 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
    </blockquote>
    </details>
 
-4. **জাপানের মুদ্রার নাম কী?** *[nipu bhai mcq clouditorg exam]*  
+4. **জাপানের মুদ্রার নাম কী?** *[NP PreliAna clouditorg exam]*  
    (a) ইউয়ান  
    (b) ইয়েন  
    (c) ওন  
@@ -485,7 +485,7 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
    </blockquote>
    </details>
 
-5. **লাইন অফ কন্ট্রোল (Line of Control) কোন দুটি দেশের সীমানা?** *[nipu bhai mcq clouditorg exam]*  
+5. **লাইন অফ কন্ট্রোল (Line of Control) কোন দুটি দেশের সীমানা?** *[NP PreliAna clouditorg exam]*  
    (a) ভারত ও চীন  
    (b) ভারত ও পাকিস্তান  
    (c) বাংলাদেশ ও ভারত  
@@ -525,7 +525,7 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
    </blockquote>
    </details>
 
-6. **বিশ্ব স্বাস্থ্য সংস্থা (WHO) এর সদর দপ্তর কোথায়?** *[nipu bhai mcq clouditorg exam]*  
+6. **বিশ্ব স্বাস্থ্য সংস্থা (WHO) এর সদর দপ্তর কোথায়?** *[NP PreliAna clouditorg exam]*  
    (a) নিউইয়র্ক  
    (b) লন্ডন  
    (c) জেনেভা  
@@ -568,7 +568,7 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
 
 ## Geography & Environment (3)
 
-1. **বাংলাদেশের একমাত্র প্রবাল দ্বীপ কোনটি?** *[nipu bhai mcq clouditorg exam]*  
+1. **বাংলাদেশের একমাত্র প্রবাল দ্বীপ কোনটি?** *[NP PreliAna clouditorg exam]*  
    (a) সন্দ্বীপ  
    (b) হাতিয়া  
    (c) সেন্টমার্টিন  
@@ -606,7 +606,7 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
    </blockquote>
    </details>
 
-2. **বিশ্বের বৃহত্তম মরুভূমি কোনটি?** *[nipu bhai mcq clouditorg exam]*  
+2. **বিশ্বের বৃহত্তম মরুভূমি কোনটি?** *[NP PreliAna clouditorg exam]*  
    (a) গোবি মরুভূমি  
    (b) সাহারা মরুভূমি  
    (c) থর মরুভূমি  
@@ -645,7 +645,7 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
    </blockquote>
    </details>
 
-3. **বাংলাদেশের বৃহত্তম জেলা কোনটি (আয়তনে)?** *[nipu bhai mcq clouditorg exam]*  
+3. **বাংলাদেশের বৃহত্তম জেলা কোনটি (আয়তনে)?** *[NP PreliAna clouditorg exam]*  
    (a) বান্দরবান  
    (b) রাঙ্গামাটি  
    (c) চট্টগ্রাম  
@@ -685,7 +685,7 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
 
 ## Everyday Science (2)
 
-1. **সিএনজি (CNG) এর পূর্ণরূপ কী?** *[nipu bhai mcq clouditorg exam]*  
+1. **সিএনজি (CNG) এর পূর্ণরূপ কী?** *[NP PreliAna clouditorg exam]*  
    (a) Compressed Natural Gas  
    (b) Common Natural Gas  
    (c) Carbonic Natural Gas  
@@ -721,7 +721,7 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
    </blockquote>
    </details>
 
-2. **সৌরজগতের ক্ষুদ্রতম গ্রহ কোনটি?** *[nipu bhai mcq clouditorg exam]*  
+2. **সৌরজগতের ক্ষুদ্রতম গ্রহ কোনটি?** *[NP PreliAna clouditorg exam]*  
    (a) বুধ  
    (b) শুক্র  
    (c) মঙ্গল  

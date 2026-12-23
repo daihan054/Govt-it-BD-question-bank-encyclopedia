@@ -96,7 +96,7 @@
    </blockquote>
    </details>
 
-3. **Which keyword is used to define a function in Python?** *[Combined Bank Officer (IT) 2026 nipu bhai mcq 52], [Combined Bank Officer (IT) 2026 nipu bhai mcq 73], [nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 809]*  
+3. **Which keyword is used to define a function in Python?** *[Combined Bank Officer (IT) 2026 NP PreliAna 52], [Combined Bank Officer (IT) 2026 NP PreliAna 73], [NP PreliAna clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One], [Combined Bank Officer (IT) 27.07.2026 NP PreliAna 809]*  
    (a) function  
    (b) define  
    (c) def  
@@ -142,7 +142,7 @@
    </blockquote>
    </details>
 
-4. **To start Python from the command prompt, use the command _____** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 7 (ET: BIBM)]*  
+4. **To start Python from the command prompt, use the command _____** *[Combined Bank Senior Officer (IT) 17.05.2024 CIT book 7 (ET: BIBM)]*  
    a) execute python  
    b) go python  
    c) python  
@@ -182,7 +182,7 @@
    </blockquote>
    </details>
 
-5. **What is the output of the following code?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 28 (ET: BIBM)], [nipu bhai mcq clouditorg exam]*
+5. **What is the output of the following code?** *[Bangladesh Bank Assistant Programmer 03.02.2023 CIT book 28 (ET: BIBM)], [NP PreliAna clouditorg exam]*
    ```python
    print 9//2
    ```
@@ -230,7 +230,7 @@
    </blockquote>
    </details>
 
-6. **If List= [1,2,3,4,5] and write List[3] = List[1] then what will be List[3]?** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 172 (ET: N/A)]*  
+6. **If List= [1,2,3,4,5] and write List[3] = List[1] then what will be List[3]?** *[Combined 2 Banks Senior Officer (IT) 2020 CIT book 172 (ET: N/A)]*  
    a) 1  
    b) 3  
    c) 2  
@@ -275,7 +275,7 @@
    </blockquote>
    </details>
 
-7. **In programming language DRY principle makes the code.** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 172 (ET: N/A)]*  
+7. **In programming language DRY principle makes the code.** *[Combined 2 Banks Senior Officer (IT) 2020 CIT book 172 (ET: N/A)]*  
    a) reusable  
    b) loop forever  
    c) repetitive  
@@ -315,7 +315,7 @@
    </blockquote>
    </details>
 
-8. **Which following code syntax shows a valid use of curly braces ‘{}’ in python?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 156 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 966]*  
+8. **Which following code syntax shows a valid use of curly braces ‘{}’ in python?** *[Combined 4 Bank Assistant Programmer (AP) 2020 CIT book 156 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 NP PreliAna 966]*  
    a) A={'one':1, 'two':2}  
    b) if(A>5) {print("Hello")}  
    c) A= {range(6)}  
@@ -360,7 +360,7 @@
    </blockquote>
    </details>
 
-9. **Which of the following languages causes ‘Indentation Errors’ for not using tabs properly?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 180 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 978], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1008]*  
+9. **Which of the following languages causes ‘Indentation Errors’ for not using tabs properly?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 CIT book 180 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 NP PreliAna 978], [Sonali & Janata Bank Ltd. Officer (IT) 2020 NP PreliAna 1008]*  
    a) JavaScript  
    b) Python  
    c) Java  
@@ -399,7 +399,7 @@
    </blockquote>
    </details>
 
-10. **What is the output of following code? print 9//2** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 208 (ET: AUST)]*  
+10. **What is the output of following code? print 9//2** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CIT book 208 (ET: AUST)]*  
    A) 4  
    B) 4.0  
    C) 4.5  
@@ -444,7 +444,7 @@
    </blockquote>
    </details>
 
-11. **What are the values of the following expressions? 2** (3**2), (2**3) **2, 2**3**2** *[Probashi Kallyan Bank Programmer: 2019 compact it 210 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1010]*  
+11. **What are the values of the following expressions? 2** (3**2), (2**3) **2, 2**3**2** *[Probashi Kallyan Bank Programmer: 2019 CIT book 210 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 NP PreliAna 1010]*  
    A) 64, 512, 64  
    B) 64, 64, 64  
    C) 512, 512, 512  
@@ -486,7 +486,7 @@
    </blockquote>
    </details>
 
-12. **What is the output of the code shown?** *[Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1010]*
+12. **What is the output of the code shown?** *[Probashi Kallyan Bank Programmer 2019 NP PreliAna 1010]*
    ```python
    '%(qty)d more %(food)s' % {'qty': 1, 'food': 'spam'}
    ```
@@ -537,7 +537,7 @@
    </blockquote>
    </details>
 
-13. **What is the output of the following Python code?** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1017]*
+13. **What is the output of the following Python code?** *[Combined Bank Officer (IT/ICT) 2019 NP PreliAna 1017]*
    ```python
    print(9 // 2)
    ```
@@ -586,7 +586,7 @@
    </blockquote>
    </details>
 
-14. **Which of these is not a core data type?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 208 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 314], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1017]*  
+14. **Which of these is not a core data type?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CIT book 208 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 NP PreliAna 314], [NP PreliAna clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 NP PreliAna 1017]*  
    A) Lists  
    B) Dictionary  
    C) Class  
@@ -633,7 +633,7 @@
    </blockquote>
    </details>
 
-15. **Which of the following function converts a string into float in Python?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 208 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1017], [nipu bhai mcq clouditorg exam]*  
+15. **Which of the following function converts a string into float in Python?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CIT book 208 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 NP PreliAna 1017], [NP PreliAna clouditorg exam]*  
    A) int (x [, base])  
    B) float(x)  
    C) long (x [, base])  
@@ -679,7 +679,7 @@
 
 ## Mobile & Android Development (8)
 
-1. **আইওএস (IOS) মোবাইল অপারেটিং সিস্টেমটি কোন প্রতিষ্ঠান বাজারজাত করে?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
+1. **আইওএস (IOS) মোবাইল অপারেটিং সিস্টেমটি কোন প্রতিষ্ঠান বাজারজাত করে?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 108 (ET: N/A)]*  
    (a) অ্যাপেল  
    (b) গুগল  
    (c) মাইক্রোসফট  
@@ -719,7 +719,7 @@
    </blockquote>
    </details>
 
-2. **What is the API level of Android version 11?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 101 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 926]*  
+2. **What is the API level of Android version 11?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 101 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 NP PreliAna 926]*  
    (a) 24  
    (b) 25  
    (c) 31  
@@ -760,7 +760,7 @@
    </blockquote>
    </details>
 
-3. **What is the Internal Codename of Android version 8.0?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 101 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 926]*  
+3. **What is the Internal Codename of Android version 8.0?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 101 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 NP PreliAna 926]*  
    (a) Red Velvet Cake  
    (b) Oatmeal Cookie  
    (c) Snow Cone  
@@ -800,7 +800,7 @@
    </blockquote>
    </details>
 
-4. **Which language was used to build Android Operating System?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 167 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 984], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 989]*  
+4. **Which language was used to build Android Operating System?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 167 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 NP PreliAna 959], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 NP PreliAna 984], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 NP PreliAna 989]*  
    a) Java  
    b) Python  
    c) Kotlin  
@@ -842,7 +842,7 @@
    </blockquote>
    </details>
 
-5. **Which of the following program helps you to learn Android programming?** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 215 (ET: AUST)]*  
+5. **Which of the following program helps you to learn Android programming?** *[Probashi Kallyan Bank Assistant Programmer: 2019 CIT book 215 (ET: AUST)]*  
    A) C  
    B) SQL  
    C) Java  
@@ -885,7 +885,7 @@
    </blockquote>
    </details>
 
-6. **Which of the following programming language helps you to learn Android programming?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 205 (ET: AUST)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 246 (ET: N/A)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1015], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1042]*  
+6. **Which of the following programming language helps you to learn Android programming?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CIT book 205 (ET: AUST)], [Sonali Bank Limited Assistant Engineer (IT) 2016 CIT book 246 (ET: N/A)], [Combined Bank Officer (IT/ICT) 2019 NP PreliAna 1015], [Sonali Bank Limited Assistant Engineer (IT) 2016 NP PreliAna 1042]*  
    A) C  
    B) SQL  
    C) Java  
@@ -928,7 +928,7 @@
    </blockquote>
    </details>
 
-7. **What smart phones are compatible of .apk file?** *[BREB Assistant General Manager (IT) 2016 compact it 254 (ET: N/A)]*  
+7. **What smart phones are compatible of .apk file?** *[BREB Assistant General Manager (IT) 2016 CIT book 254 (ET: N/A)]*  
    A) Microsoft  
    B) IOS  
    C) Symbian  
@@ -966,7 +966,7 @@
    </blockquote>
    </details>
 
-8. **Which smartphone operating system is compatible with .apk files?** *[BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1039]*  
+8. **Which smartphone operating system is compatible with .apk files?** *[BREB Assistant General Manager (IT) 2016 NP PreliAna 1039]*  
    (a) Microsoft  
    (b) Symbian  
    (c) iOS  
@@ -1006,7 +1006,7 @@
 
 ## Visual Basic & .NET (7)
 
-1. **.NET can be used in the following-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 101 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 925]*  
+1. **.NET can be used in the following-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 101 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 NP PreliAna 925]*  
    (a) Development of Desktop Applications  
    (b) Development of Micro services and containers  
    (c) Development of Cloud Applications  
@@ -1041,7 +1041,7 @@
    </blockquote>
    </details>
 
-2. **Microsoft .NET is ________** *[BREB Assistant General Manager (IT) 2016 compact it 254 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1039]*  
+2. **Microsoft .NET is ________** *[BREB Assistant General Manager (IT) 2016 CIT book 254 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 NP PreliAna 1039]*  
    A) Open Source  
    B) Closed Source  
    C) Browser  
@@ -1077,7 +1077,7 @@
    </blockquote>
    </details>
 
-3. **The reference library of Visual Basic books is called ________** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*  
+3. **The reference library of Visual Basic books is called ________** *[Bangladesh Bank Assistant Programmer 2011 CIT book 272 (ET: N/A)]*  
    a. MSDN library  
    b. Help library  
    c. Contents  
@@ -1108,7 +1108,7 @@
    </blockquote>
    </details>
 
-4. **A variable declared inside a method is called ________.** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*  
+4. **A variable declared inside a method is called ________.** *[Bangladesh Bank Assistant Programmer 2011 CIT book 272 (ET: N/A)]*  
    a. Static variable  
    b. Local variable  
    c. Private variable  
@@ -1153,7 +1153,7 @@
    </blockquote>
    </details>
 
-5. **Which of the method is used to display the form as model in VB.NET platform?** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*  
+5. **Which of the method is used to display the form as model in VB.NET platform?** *[Bangladesh Bank Assistant Programmer 2011 CIT book 272 (ET: N/A)]*  
    a. showdialog()  
    b. activate()  
    c. loaddialog()  
@@ -1200,7 +1200,7 @@
    </blockquote>
    </details>
 
-6. **The tool provided with .NET framework register assemblies for use by COM is ________** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*  
+6. **The tool provided with .NET framework register assemblies for use by COM is ________** *[Bangladesh Bank Assistant Programmer 2011 CIT book 272 (ET: N/A)]*  
    a. Regasm  
    b. Regsvr32  
    c. ILDASM  
@@ -1243,7 +1243,7 @@
    </blockquote>
    </details>
 
-7. **Find any errors in the following BankAccount constructor in C#.NET public int BankAccount(){ balance=0; }** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*  
+7. **Find any errors in the following BankAccount constructor in C#.NET public int BankAccount(){ balance=0; }** *[Bangladesh Bank Assistant Programmer 2011 CIT book 272 (ET: N/A)]*  
    a. Name  
    b. Formal parameters  
    c. Return type  
@@ -1292,7 +1292,7 @@
 
 ## Language Classification & Translators (2)
 
-1. **What is the full form of IDE in programming?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 821]*  
+1. **What is the full form of IDE in programming?** *[Combined Bank Senior Officer (IT) 22.05.2026 NP PreliAna 821]*  
    (a) Integrated Development Environment  
    (b) Internet Development Environment  
    (c) Internal Design Engine  

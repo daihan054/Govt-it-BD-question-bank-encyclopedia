@@ -188,8 +188,8 @@ Raster keeps the picture, vector keeps the instructions — that one difference 
 
 **Previous Written questions:**
 - **(ক) Vector এবং Raster graphics- এর সংজ্ঞাসহ পার্থক্য লিখুন।** *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
-- **(b) Differentiate between vector graphics and raster graphics. What are the applications of computer Graphics?** *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 compact it 888-889 (ET: N/A)]*
-- **Raster Image কাকে বলে?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 944 (ET: N/A)]*
+- **(b) Differentiate between vector graphics and raster graphics. What are the applications of computer Graphics?** *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 CIT book 888-889 (ET: N/A)]*
+- **Raster Image কাকে বলে?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CIT book 944 (ET: N/A)]*
 
 ## Colour Models (RGB, CMY/CMYK, HSV, YIQ) (0, 1)
 
@@ -657,7 +657,7 @@ GfG notes that the BHPF result is "much smoother than IHPF", with fewer boundary
 *Source (GfG): matlab-butterworth-highpass-filter-in-image-processing, frequency-domain-filters-and-its-types, matlab-ideal-highpass-filter-in-image-processing, fast-fourier-transform-in-image-processing — https://www.geeksforgeeks.org/computer-graphics/matlab-butterworth-highpass-filter-in-image-processing/ , https://www.geeksforgeeks.org/computer-graphics/frequency-domain-filters-and-its-types/ (ideal/Gaussian low-pass formulas and the ringing explanation are standard textbook facts, not from GfG)*
 
 **Previous Written questions:**
-- **How does Butterworth High pass Filter works?** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 674 (ET: N/A)]*
+- **How does Butterworth High pass Filter works?** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 CIT book 674 (ET: N/A)]*
 
 ## Edge Detection (Canny, Sobel, Prewitt, LoG) (0, 1)
 
@@ -909,7 +909,7 @@ Or in one line with the library: `edges = cv2.Canny(blurred, 50, 150)` — the t
 *Source (GfG): comprehensive-guide-to-edge-detection-algorithms, sobel-edge-detection-vs-canny-edge-detection-in-computer-vision, image-processing-algorithms-in-computer-vision, implement-canny-edge-detector-in-python-using-opencv — https://www.geeksforgeeks.org/computer-vision/comprehensive-guide-to-edge-detection-algorithms/ , https://www.geeksforgeeks.org/machine-learning/implement-canny-edge-detector-in-python-using-opencv/*
 
 **Previous Written questions:**
-- **What are the basic objectives of canny edge detection method?** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 674 (ET: N/A)]*
+- **What are the basic objectives of canny edge detection method?** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 CIT book 674 (ET: N/A)]*
 
 ## Morphological Image Processing (Erosion, Dilation, Opening, Closing) (0, 1)
 
@@ -1145,7 +1145,7 @@ grd = cv2.morphologyEx(bin, cv2.MORPH_GRADIENT, k)   # gradient = dilation - ero
 *Source (GfG): different-morphological-operations-in-image-processing, difference-between-opening-and-closing-in-digital-image-processing, image-processing-techniques-types-applications, python-opencv-morphological-operations — https://www.geeksforgeeks.org/computer-vision/different-morphological-operations-in-image-processing/ , https://www.geeksforgeeks.org/python/python-opencv-morphological-operations/ (set-theory definitions, duality and the numeric examples are standard textbook facts/own working, not from GfG)*
 
 **Previous Written questions:**
-- **Define: (i) Erosion and Dilation; (ii) Opening and Closing.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 674 (ET: N/A)]*
+- **Define: (i) Erosion and Dilation; (ii) Opening and Closing.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 CIT book 674 (ET: N/A)]*
 
 ## Digital Image Fundamentals — Pixel, Sampling & Quantization (0, 0)
 

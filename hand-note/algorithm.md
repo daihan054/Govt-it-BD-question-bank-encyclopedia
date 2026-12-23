@@ -299,31 +299,31 @@ Each comparison removes half of the remaining items.
 *Source (GfG): binary-search (and search summary of complexity-analysis-of-binary-search). The 1-million calculation, the sample trace and the majority-element hint are worked out by me (not from GfG).* Additional GfG pages: https://www.geeksforgeeks.org/dsa/binary-search/ , https://www.geeksforgeeks.org/dsa/complexity-analysis-of-binary-search/ (overflow-safe mid, max-comparison table, Java `Arrays.binarySearch`, variants list wording: not from GfG).
 
 **Previous MCQ questions:**
-- **Which of the following is not the required condition for a binary search algorithm?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 25 (ET: BIBM)]*
-- **In binary search, what is the average number of comparison required for search an element in a list is the element number is–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 127 (ET: N/A)]*
-- **The Average-case Time Complexity of the binary search algorithm is-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 104 (ET: N/A)]*
-- **The binary search algorithm is used to search for a given item when items are sorted. If the number of items is 1 million, which of the following is the closest to the maximum number of comparisons required to find the item.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 105 (ET: N/A)]*
-- **Suppose you searching student data using student number as the key. Which of following arrangement of the student data is suited for binary search?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 85 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 183 (ET: N/A)]*
-- **Which of the following operations is not O(1) for an array of sorted data. You may assume that array elements are distinct.** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 88 (ET: N/A)]*
-- **The minimum number of comparisons required to determine if an integer appears more than n/2 times in a sorted array of n integers is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 89 (ET: N/A)]*
-- **The complexity of Binary search algorithm is-** *[Combined Bank Senior Officer (IT) 2018 compact it 221 (ET: DU)], [Probashi Kallyan Bank Assistant Programmer 2018 compact it 235 (ET: N/A)]*
-- **The time complexity of binary search is -----** *[Combined 3 Bank Assistant Programmer 2018 compact it 229 (ET: N/A)]*
-- **Binary search worst time complexity is-** *[DESCO Assistant Engineer (CSE) 2016 compact it 256 (ET: N/A)]*
-- **For s sorted linear array, which is the fastest algorithm to find the location?** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*
+- **Which of the following is not the required condition for a binary search algorithm?** *[Bangladesh Bank Assistant Programmer 03.02.2023 CIT book 25 (ET: BIBM)]*
+- **In binary search, what is the average number of comparison required for search an element in a list is the element number is–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 127 (ET: N/A)]*
+- **The Average-case Time Complexity of the binary search algorithm is-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 104 (ET: N/A)]*
+- **The binary search algorithm is used to search for a given item when items are sorted. If the number of items is 1 million, which of the following is the closest to the maximum number of comparisons required to find the item.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 105 (ET: N/A)]*
+- **Suppose you searching student data using student number as the key. Which of following arrangement of the student data is suited for binary search?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 85 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 CIT book 183 (ET: N/A)]*
+- **Which of the following operations is not O(1) for an array of sorted data. You may assume that array elements are distinct.** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 88 (ET: N/A)]*
+- **The minimum number of comparisons required to determine if an integer appears more than n/2 times in a sorted array of n integers is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 89 (ET: N/A)]*
+- **The complexity of Binary search algorithm is-** *[Combined Bank Senior Officer (IT) 2018 CIT book 221 (ET: DU)], [Probashi Kallyan Bank Assistant Programmer 2018 CIT book 235 (ET: N/A)]*
+- **The time complexity of binary search is -----** *[Combined 3 Bank Assistant Programmer 2018 CIT book 229 (ET: N/A)]*
+- **Binary search worst time complexity is-** *[DESCO Assistant Engineer (CSE) 2016 CIT book 256 (ET: N/A)]*
+- **For s sorted linear array, which is the fastest algorithm to find the location?** *[Bangladesh Bank Assistant Maintenance Engineer 2013 CIT book 262 (ET: N/A)]*
 
 **Previous Written questions:**
 - **An array contains one million sorted integers. Which searching algorithm would you choose to find a given element? Justify your answer.** [SO IT 25-07-2026]
-- **Write down the Pseudo Code for recursive binary search algorithm. Use the following function definition: binarySearch(array, target, low, high).** *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 compact it 1338 (ET: N/A)]*
-- **What is the complexity of Binary algorithm?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
+- **Write down the Pseudo Code for recursive binary search algorithm. Use the following function definition: binarySearch(array, target, low, high).** *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 CIT book 1338 (ET: N/A)]*
+- **What is the complexity of Binary algorithm?** *[BARI Assistant Maintenance Engineer 15.11.2025 CIT book 1451 (ET: N/A)]*
 - **6.14 An array contains one million sorted integers. Which searching algorithm would you choose to find a given element? Justify your answer.** *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)]*
-- **Explain Algorithm of Binary search.** *[BEPZA Programmer 03.11.2023 compact it 562 (ET: N/A)]*
-- **Binary search using recursive function.** *[Teletalk Assistant Manager (IT) 2023 compact it 466 (ET: N/A)]*
-- **(খ) Linear Search এবং Binary Search এর মধ্যে পার্থক্য লিখুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 605 (ET: N/A)]*
-- **Write a C/C++ program for binary search.** *[Petrobangla Assistant Manager (IT) 16.09.2022 compact it 712 (ET: BUET)]*
-- **(a) Write a program in C/C++/Java to perform binary search on a list of integer members.** *[BPSC Workshop Maintenance Engineer (CSE) 2021 compact it 791 (ET: N/A)]*
-- **যে কোন একটা array নাও, সেই array থেকে একটি সংখ্যার binary search করার step গুলো লিখ এবং এর time complexity কত হবে তা বের কর।** *[DPDC ( Technical part) JAM (ICT) 2020 compact it 973-974 (ET: BUET)]*
-- **(খ) Binary Search কিভাবে করা হয়? উদাহরণসহ দেখান।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 compact it 1087 (ET: N/A)]*
-- **You are given a sorted array of integers. Write an algorithm using Binary Search to search for a given key element in the array. If the element is found, return its index; otherwise, return -1.** *[ICB Asset Management Company Ltd Assistant Programmer; Date: 01 January 2024 Exam taker: FBS, DU; Marks: Non:50 Tech:50 [bitbox it book 319]]*
+- **Explain Algorithm of Binary search.** *[BEPZA Programmer 03.11.2023 CIT book 562 (ET: N/A)]*
+- **Binary search using recursive function.** *[Teletalk Assistant Manager (IT) 2023 CIT book 466 (ET: N/A)]*
+- **(খ) Linear Search এবং Binary Search এর মধ্যে পার্থক্য লিখুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 CIT book 605 (ET: N/A)]*
+- **Write a C/C++ program for binary search.** *[Petrobangla Assistant Manager (IT) 16.09.2022 CIT book 712 (ET: BUET)]*
+- **(a) Write a program in C/C++/Java to perform binary search on a list of integer members.** *[BPSC Workshop Maintenance Engineer (CSE) 2021 CIT book 791 (ET: N/A)]*
+- **যে কোন একটা array নাও, সেই array থেকে একটি সংখ্যার binary search করার step গুলো লিখ এবং এর time complexity কত হবে তা বের কর।** *[DPDC ( Technical part) JAM (ICT) 2020 CIT book 973-974 (ET: BUET)]*
+- **(খ) Binary Search কিভাবে করা হয়? উদাহরণসহ দেখান।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 CIT book 1087 (ET: N/A)]*
+- **You are given a sorted array of integers. Write an algorithm using Binary Search to search for a given key element in the array. If the element is found, return its index; otherwise, return -1.** *[ICB Asset Management Company Ltd Assistant Programmer; Date: 01 January 2024 Exam taker: FBS, DU; Marks: Non:50 Tech:50 [BTBX it book 319]]*
 
 ## BFS & DFS (Graph Traversal) (2, 15)
 
@@ -546,25 +546,25 @@ Same start, two strategies. Pick BFS for nearest answers and DFS for structure p
 *Source (GfG): breadth-first-search-or-bfs-for-a-graph, depth-first-search-or-dfs-for-a-graph, difference-between-bfs-and-dfs — https://www.geeksforgeeks.org/dsa/difference-between-bfs-and-dfs/. The BFS branching-factor calculation, the sample tree and the DFS fixes (depth-limited, iterative deepening) are (not from GfG).* Additional GfG pages: https://www.geeksforgeeks.org/dsa/breadth-first-search-or-bfs-for-a-graph/ , https://www.geeksforgeeks.org/dsa/depth-first-search-or-dfs-for-a-graph/ (C matrix code, alphabetical-order trace, edge types, memory calculation: not from GfG).
 
 **Previous MCQ questions:**
-- **Which of the following search algorithm requires less memory?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 44 (ET: N/A)]*
-- **To implement Dijkstra's shortest path algorithm on unweighted graphs so that it runs in linear time, the data structure to be used is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 86 (ET: N/A)]*
+- **Which of the following search algorithm requires less memory?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CIT book 44 (ET: N/A)]*
+- **To implement Dijkstra's shortest path algorithm on unweighted graphs so that it runs in linear time, the data structure to be used is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 86 (ET: N/A)]*
 
 **Previous Written questions:**
-- **Why DFS better than BFS, Explain?** *[DPDC Assistant Engineer (CSE) 17.10.2025 compact it 1453 (ET: N/A)]*
-- **What are the BFS and DFS value for the Binary tree from the following figure?** *[BIWTA Assistant Engineer (CSE) 24.02.2023 compact it 459 (ET: BUET)]*
-- **What are BFS and DFS for Binary Tree?** *[BAPEX Assistant General Manager (ICT) 20.01.2023 compact it 464 (ET: BUET)]*
-- **(খ) BFS ও DFS এর পার্থক্য লিখুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 604 (ET: N/A)]*
-- **অথবা, (ক) BFS অ্যালগরিদম উদাহরণসহ ব্যাখ্যা করুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 622 (ET: N/A)]*
-- **(খ) Node A থেকে শুরু করে নিম্নোক্ত গ্রাফটির DFS Traversal লিখুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 622 (ET: N/A)]*
-- **Difference between depth first and breadth first search.** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 compact it 682 (ET: N/A)]*
-- **(b) What are the main limitation of Depth First Search (DFS)? Is there any way to solve these issues?** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 compact it 687 (ET: N/A)]*
-- **DFS complexity (Approximate)** *[Telephone Shilpa Sangstha Ltd. (TSS) Assistant Programmer 2022 compact it 718 (ET: N/A)]*
-- **Follow alphabetical ordering while considering the order of nodes traversed. (Find BFS and DFS)** *[Titas Gas Assistant Engineer (CSE) 2021 compact it 823 (ET: BUET)]*
-- **True false (DFS/ Directed graph related) [হুবহু প্রশ্ন সংগ্রহ করা সম্ভব হয়নি]** *[RAKUB Maintenance Engineer (PO) 05.10.2021 compact it 858 (ET: N/A)]*
-- **Draw BFS and DFS tree starting node A-** *[BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 compact it 878 (ET: BUET)]*
-- **(c) Between Depths first search (DFS) and Breath first search (BFS). Which one is faster? Which one requires more memory?** *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 compact it 887 (ET: N/A)]*
-- **Find the time and space complexity of BFS which has branch 4 branch and the target at level 5? If cpu can explore 10000 nodes per second find the time required and if the memory 1KB find the required memory.** *[NRCC Assistant Programmer 2021 compact it 931 (ET: N/A)]*
-- **Run the BFS algorithm from vertex 1 and draw the BFS tree.** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 compact it 1033-1034 (ET: BUET)]*
+- **Why DFS better than BFS, Explain?** *[DPDC Assistant Engineer (CSE) 17.10.2025 CIT book 1453 (ET: N/A)]*
+- **What are the BFS and DFS value for the Binary tree from the following figure?** *[BIWTA Assistant Engineer (CSE) 24.02.2023 CIT book 459 (ET: BUET)]*
+- **What are BFS and DFS for Binary Tree?** *[BAPEX Assistant General Manager (ICT) 20.01.2023 CIT book 464 (ET: BUET)]*
+- **(খ) BFS ও DFS এর পার্থক্য লিখুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 CIT book 604 (ET: N/A)]*
+- **অথবা, (ক) BFS অ্যালগরিদম উদাহরণসহ ব্যাখ্যা করুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CIT book 622 (ET: N/A)]*
+- **(খ) Node A থেকে শুরু করে নিম্নোক্ত গ্রাফটির DFS Traversal লিখুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CIT book 622 (ET: N/A)]*
+- **Difference between depth first and breadth first search.** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CIT book 682 (ET: N/A)]*
+- **(b) What are the main limitation of Depth First Search (DFS)? Is there any way to solve these issues?** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 CIT book 687 (ET: N/A)]*
+- **DFS complexity (Approximate)** *[Telephone Shilpa Sangstha Ltd. (TSS) Assistant Programmer 2022 CIT book 718 (ET: N/A)]*
+- **Follow alphabetical ordering while considering the order of nodes traversed. (Find BFS and DFS)** *[Titas Gas Assistant Engineer (CSE) 2021 CIT book 823 (ET: BUET)]*
+- **True false (DFS/ Directed graph related) [হুবহু প্রশ্ন সংগ্রহ করা সম্ভব হয়নি]** *[RAKUB Maintenance Engineer (PO) 05.10.2021 CIT book 858 (ET: N/A)]*
+- **Draw BFS and DFS tree starting node A-** *[BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 CIT book 878 (ET: BUET)]*
+- **(c) Between Depths first search (DFS) and Breath first search (BFS). Which one is faster? Which one requires more memory?** *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 CIT book 887 (ET: N/A)]*
+- **Find the time and space complexity of BFS which has branch 4 branch and the target at level 5? If cpu can explore 10000 nodes per second find the time required and if the memory 1KB find the required memory.** *[NRCC Assistant Programmer 2021 CIT book 931 (ET: N/A)]*
+- **Run the BFS algorithm from vertex 1 and draw the BFS tree.** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CIT book 1033-1034 (ET: BUET)]*
 
 ## Algorithm Complexity & Asymptotic Notation (Time, Space, Big-O) (3, 14)
 
@@ -784,25 +784,25 @@ Complexity is measured for time and space, and each is given for best, average a
 *Source (GfG): types-of-asymptotic-notations-in-complexity-analysis-of-algorithms, understanding-time-complexity-simple-examples (fetched page was short: only O(1), O(n), O(log n) examples) — https://www.geeksforgeeks.org/dsa/types-of-asymptotic-notations-in-complexity-analysis-of-algorithms/. The loop-pattern table, code answers, factors list and space rules are (not from GfG).* Additional GfG page: https://www.geeksforgeeks.org/dsa/analysis-of-algorithms-set-4-analysis-of-loops/ (loop rules, O(log log n), consecutive loops, if-else rule). Worked proofs, examples B–D, n = 1000 table and time-vs-space table: not from GfG.
 
 **Previous MCQ questions:**
-- **The time taken by NP-class sorting algorithm is-** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 25 (ET: BIBM)]*
-- **The \Theta notation in asymptotic evaluation represents—** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 129 (ET: N/A)]*
-- **Two main measures for the efficiency of an algorithm are?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 235 (ET: N/A)]*
+- **The time taken by NP-class sorting algorithm is-** *[Bangladesh Bank Assistant Programmer 03.02.2023 CIT book 25 (ET: BIBM)]*
+- **The \Theta notation in asymptotic evaluation represents—** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 129 (ET: N/A)]*
+- **Two main measures for the efficiency of an algorithm are?** *[Probashi Kallyan Bank Assistant Programmer 2018 CIT book 235 (ET: N/A)]*
 
 **Previous Written questions:**
 - **(a) Algorithm এর Computational Complexity এর মধ্যে পার্থক্য**
-- **Analyze the following C function and determine its Big O Time Complexity and Space Complexity. Explain your reasoning.** *[Dhaka Power Distribution Company (DPDC) Post: Junior Assistant Manager Exam Taker: BUET Date: 27.06.2025 [bitbox it book 83-84]]*
+- **Analyze the following C function and determine its Big O Time Complexity and Space Complexity. Explain your reasoning.** *[Dhaka Power Distribution Company (DPDC) Post: Junior Assistant Manager Exam Taker: BUET Date: 27.06.2025 [BTBX it book 83-84]]*
 - **Analyze the time and space complexity of the following code:**
-- **What is complexity of Algorithm? Categorize complexity of Algorihm.** *[BKSP Assistant Programmer 13.07.2024 compact it 1458 (ET: N/A)]*
+- **What is complexity of Algorithm? Categorize complexity of Algorihm.** *[BKSP Assistant Programmer 13.07.2024 CIT book 1458 (ET: N/A)]*
 - **(ক) Algorithm-এর Computational Complexity এর সংজ্ঞা লিখুন।** *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
-- **Including Time and Space complexity....** *[RAKUB Assistant Network System Engineer 03.11.2023 compact it 553 (ET: BIBM)]*
-- **What is complexity? Find the Complexity from code and explain.** *[NPCBL Executive Trainee (Software) 26.05.2023 compact it 501 (ET: IBA)]*
-- **What is Big O and Big Omega?** *[Bangladesh Livestock Research Institute Assistant Maintenance Engineer 20.05.2023 compact it 498 (ET: N/A)]*
-- **(খ) অ্যালগরিদমের complexity বলতে কী বোঝায়? কয়েকটি Sorting algorithm এর complexity উল্লেখ করুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 606 (ET: N/A)]*
-- **Find out Best case, Worst case complexity of Binary search, Quick sort, Depth First Search.** *[RPGCL Assistant Manager (ICT) 2022 compact it 653 (ET: BUET)]*
-- **Data structure: Complexity O(N^2). [Full question collect সম্ভব হয় নি]** *[RAKUB Programmer (PO) 12.10.2021 compact it 853 (ET: N/A)]*
-- **There are no well-defined standards for writing algorithms. Efficiency of an algorithm depends on several factors. Similarly, complexity of an algorithm also depends of several factors. Describe the algorithm complexity factors.** *[Sonali & Janata Bank Officer (IT) 2020 compact it 983-984 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
-- **Write an algorithm which complexity is O(logn).** *[DESCO Sub-Assistant Engineer (CSE) 2019 compact it 1122 (ET: BUET)]*
-- **Find time and space complexity like below pseudo code.** *[Bangladesh Bank Assistant Programmer 2016 compact it 1266 (ET: N/A)]*
+- **Including Time and Space complexity....** *[RAKUB Assistant Network System Engineer 03.11.2023 CIT book 553 (ET: BIBM)]*
+- **What is complexity? Find the Complexity from code and explain.** *[NPCBL Executive Trainee (Software) 26.05.2023 CIT book 501 (ET: IBA)]*
+- **What is Big O and Big Omega?** *[Bangladesh Livestock Research Institute Assistant Maintenance Engineer 20.05.2023 CIT book 498 (ET: N/A)]*
+- **(খ) অ্যালগরিদমের complexity বলতে কী বোঝায়? কয়েকটি Sorting algorithm এর complexity উল্লেখ করুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 CIT book 606 (ET: N/A)]*
+- **Find out Best case, Worst case complexity of Binary search, Quick sort, Depth First Search.** *[RPGCL Assistant Manager (ICT) 2022 CIT book 653 (ET: BUET)]*
+- **Data structure: Complexity O(N^2). [Full question collect সম্ভব হয় নি]** *[RAKUB Programmer (PO) 12.10.2021 CIT book 853 (ET: N/A)]*
+- **There are no well-defined standards for writing algorithms. Efficiency of an algorithm depends on several factors. Similarly, complexity of an algorithm also depends of several factors. Describe the algorithm complexity factors.** *[Sonali & Janata Bank Officer (IT) 2020 CIT book 983-984 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
+- **Write an algorithm which complexity is O(logn).** *[DESCO Sub-Assistant Engineer (CSE) 2019 CIT book 1122 (ET: BUET)]*
+- **Find time and space complexity like below pseudo code.** *[Bangladesh Bank Assistant Programmer 2016 CIT book 1266 (ET: N/A)]*
 
 ## Bubble, Selection & Insertion Sort (4, 12)
 
@@ -1061,24 +1061,24 @@ All three are simple O(n²) sorts. They differ in how they move items.
 *Source (GfG): bubble-sort-algorithm, insertion-sort-algorithm, comparison-among-bubble-sort-selection-sort-and-insertion-sort, analysis-of-different-sorting-techniques — https://www.geeksforgeeks.org/dsa/bubble-sort-algorithm/. The selection-sort pseudocode and my step-by-step traces of the exam arrays are worked out by me (not from GfG).* Additional GfG pages: https://www.geeksforgeeks.org/dsa/selection-sort-algorithm-2/ , https://www.geeksforgeeks.org/dsa/insertion-sort-algorithm/ (trace tables of exam arrays, stability counter-example, inversion check: not from GfG).
 
 **Previous MCQ questions:**
-- **Which is correct characteristic of Selection Sort?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 129 (ET: N/A)]*
-- **The complexity of Bubble short algorithm is-** *[Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)], [Probashi Kallyan Bank Assistant Programmer: 2019 compact it 217 (ET: AUST)]*
-- **Bubble sort algorithm sorts n data items using?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 235 (ET: N/A)]*
-- **The complexity of Bubble sort algorithm is-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 248 (ET: N/A)]*
+- **Which is correct characteristic of Selection Sort?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 129 (ET: N/A)]*
+- **The complexity of Bubble short algorithm is-** *[Combined Bank Maintenance Engineer 2018 CIT book 225 (ET: N/A)], [Probashi Kallyan Bank Assistant Programmer: 2019 CIT book 217 (ET: AUST)]*
+- **Bubble sort algorithm sorts n data items using?** *[Probashi Kallyan Bank Assistant Programmer 2018 CIT book 235 (ET: N/A)]*
+- **The complexity of Bubble sort algorithm is-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 CIT book 248 (ET: N/A)]*
 
 **Previous Written questions:**
-- **(b) Write down the selection sort algorithm. Find out the best case, average case, and worst case time completely.** *[Cadet College (Combined) Lecturer ICT 11.05.2025 compact it 1448 (ET: N/A)]*
-- **Sort the following array using Insertion sort. 14, 33, 27, 10, 35, 19, 48, 44.** *[BREB Assistant Programmer (AP) 21.02.2025 compact it 1334 (ET: N/A)]*
+- **(b) Write down the selection sort algorithm. Find out the best case, average case, and worst case time completely.** *[Cadet College (Combined) Lecturer ICT 11.05.2025 CIT book 1448 (ET: N/A)]*
+- **Sort the following array using Insertion sort. 14, 33, 27, 10, 35, 19, 48, 44.** *[BREB Assistant Programmer (AP) 21.02.2025 CIT book 1334 (ET: N/A)]*
 - **(খ) Bubble sort algorithm ব্যবহার করে নিচের সংখ্যাগুলো sort করুন। প্রতিটি ধাপ প্রদর্শন করতে হবে।** *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
-- **How many member of swapping is needed to sort the number sequence 5, 8, 3, 6, 2 in ascending order using bubble sort.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 672 (ET: N/A)]*
-- **(i) Bubble sort Algorithm লিখুন। এ অ্যালগরিদমটির Time Complexity বের করুন।** *[BPSC Assistant Programmer (Ministry of Commerce) 2021 compact it 783 (ET: N/A)]*
-- **Insertion sort is a simple sorting algorithm. Write a program to sort some given numbers using insertion sort algorithm.** *[Sonali & Janata Bank Officer (IT) 2020 compact it 989-990 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
-- **Bubble Sort কীভাবে কাজ করে উদাহরণসহ বুঝিয়ে লিখুন?** *[BPSC Assistant Maintenance Engineer (CSE) 2020 compact it 1021 (ET: N/A)]*
-- **Selection Sort টেকনিক ব্যবহার করে নিম্নোক্ত ডাটা গুলোকে সর্টিং করুন। 45, 72, 80, 65, 84, 52, 37** *[NWPGCL Assistant Manager(ICT) 2020 compact it 1039-1040 (ET: DPI)]*
-- **(গ) উদাহরনসহ Bubble sort algorithm লিখুন।** *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1076-1077 (ET: N/A)]*
-- **(ক) নিম্নের সংখ্যাগুলোকে ঊর্ধ্বক্রমানুসারে সাজানোর জন্য Bubble Sort কিভাবে কাজ করবে তা ধাপে ধাপে প্রদর্শন করুন। 5, 8, 3, 6, 2** *[16th NTRCA Lecturer (ICT) (ICT): 2019 compact it 1087 (ET: N/A)]*
-- **(ক) Selection sort পদ্ধতির Algorithm লিখুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 compact it 1087-1088 (ET: N/A)]*
-- **(খ) ৭ জন ছাত্রের পরীক্ষার প্রাপ্ত Marks দেওয়া আছে: 45, 72, 80, 65, 84, 52, 37 Selection short ব্যবহার করে নম্বরগুলো নিম্নক্রমানুযায়ী সাজানোর প্রক্রিয়া ধাপে ধাপে লিখুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 compact it 1088 (ET: N/A)]*
+- **How many member of swapping is needed to sort the number sequence 5, 8, 3, 6, 2 in ascending order using bubble sort.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 CIT book 672 (ET: N/A)]*
+- **(i) Bubble sort Algorithm লিখুন। এ অ্যালগরিদমটির Time Complexity বের করুন।** *[BPSC Assistant Programmer (Ministry of Commerce) 2021 CIT book 783 (ET: N/A)]*
+- **Insertion sort is a simple sorting algorithm. Write a program to sort some given numbers using insertion sort algorithm.** *[Sonali & Janata Bank Officer (IT) 2020 CIT book 989-990 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
+- **Bubble Sort কীভাবে কাজ করে উদাহরণসহ বুঝিয়ে লিখুন?** *[BPSC Assistant Maintenance Engineer (CSE) 2020 CIT book 1021 (ET: N/A)]*
+- **Selection Sort টেকনিক ব্যবহার করে নিম্নোক্ত ডাটা গুলোকে সর্টিং করুন। 45, 72, 80, 65, 84, 52, 37** *[NWPGCL Assistant Manager(ICT) 2020 CIT book 1039-1040 (ET: DPI)]*
+- **(গ) উদাহরনসহ Bubble sort algorithm লিখুন।** *[16th NTRCA Lecturer (ICT) (CSE): 2019 CIT book 1076-1077 (ET: N/A)]*
+- **(ক) নিম্নের সংখ্যাগুলোকে ঊর্ধ্বক্রমানুসারে সাজানোর জন্য Bubble Sort কিভাবে কাজ করবে তা ধাপে ধাপে প্রদর্শন করুন। 5, 8, 3, 6, 2** *[16th NTRCA Lecturer (ICT) (ICT): 2019 CIT book 1087 (ET: N/A)]*
+- **(ক) Selection sort পদ্ধতির Algorithm লিখুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 CIT book 1087-1088 (ET: N/A)]*
+- **(খ) ৭ জন ছাত্রের পরীক্ষার প্রাপ্ত Marks দেওয়া আছে: 45, 72, 80, 65, 84, 52, 37 Selection short ব্যবহার করে নম্বরগুলো নিম্নক্রমানুযায়ী সাজানোর প্রক্রিয়া ধাপে ধাপে লিখুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 CIT book 1088 (ET: N/A)]*
 
 ## Sorting Algorithms Overview (Complexity, Stability, In-place, Choosing) (10, 4)
 
@@ -1223,22 +1223,22 @@ Simple sorts are O(n²). Divide-and-conquer or heap sorts are O(n log n). Counti
 *Source (GfG): analysis-of-different-sorting-techniques, comparison-among-bubble-sort-selection-sort-and-insertion-sort — https://www.geeksforgeeks.org/dsa/analysis-of-different-sorting-techniques/. The external-sort recipe and the maximum-inversion formula `n(n−1)/2` are (not from GfG).* Additional GfG page: https://www.geeksforgeeks.org/dsa/stable-and-unstable-sorting-algorithms/ (student-record stability example, making unstable sorts stable). Classification table rows on internal/external, Ω(n log n) lower bound, four-algorithm traces: not from GfG.
 
 **Previous MCQ questions:**
-- **Which of the following sorting algorithms can be used to sort a random linked list with minimum time complexity?** *[Combined Bank Officer (IT) 04.10.2024 compact it 15 (ET: BIBM)], [Combined Bank Assistant Programmer 09.02.2024 compact it 20 (ET: BIBM)]*
-- **Which of the following sort algorithms has execution time that is least dependent on initial ordering of the input?** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*
-- **If we have a very small amount of additional memory, but a large number of items to sort, which of the following sorting algorithm should we use?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 44 (ET: N/A)]*
-- **Which of the following is not an in-place algorithm?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 87 (ET: N/A)]*
-- **An inversion in a an array A[] is a pair (A[i], A[j] such that A[i]>A[j} and i<j. An array will have maximum number of inversions if it is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 87 (ET: N/A)]*
-- **Given a sequence, S= {1, 2, 3, 8, 15, 10}; which of the following algorithms will be the fasted to sort this sequence in ascending order?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 153 (ET: DU)]*
-- **কোন Algorithm টি দ্রুত sorting করে?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)]*
-- **Which of the following is not a stable sorting algorithm in its typical implementation?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 204 (ET: AUST)]*
-- **You have to sort 1GB of data with only 100MB of available main memory. Which sorting technique will be more appropriate?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 204 (ET: AUST)]*
-- **Which is the slowest algorithm?** *[Bangladesh Bank Assistant Programmer 2016 compact it 244 (ET: N/A)]*
+- **Which of the following sorting algorithms can be used to sort a random linked list with minimum time complexity?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 15 (ET: BIBM)], [Combined Bank Assistant Programmer 09.02.2024 CIT book 20 (ET: BIBM)]*
+- **Which of the following sort algorithms has execution time that is least dependent on initial ordering of the input?** *[BREB Assistant Programmer 2023 CIT book 32 (ET: N/A)]*
+- **If we have a very small amount of additional memory, but a large number of items to sort, which of the following sorting algorithm should we use?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CIT book 44 (ET: N/A)]*
+- **Which of the following is not an in-place algorithm?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 87 (ET: N/A)]*
+- **An inversion in a an array A[] is a pair (A[i], A[j] such that A[i]>A[j} and i<j. An array will have maximum number of inversions if it is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 87 (ET: N/A)]*
+- **Given a sequence, S= {1, 2, 3, 8, 15, 10}; which of the following algorithms will be the fasted to sort this sequence in ascending order?** *[Combined 4 Bank Assistant Programmer (AP) 2020 CIT book 153 (ET: DU)]*
+- **কোন Algorithm টি দ্রুত sorting করে?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CIT book 188 (ET: N/A)]*
+- **Which of the following is not a stable sorting algorithm in its typical implementation?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CIT book 204 (ET: AUST)]*
+- **You have to sort 1GB of data with only 100MB of available main memory. Which sorting technique will be more appropriate?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CIT book 204 (ET: AUST)]*
+- **Which is the slowest algorithm?** *[Bangladesh Bank Assistant Programmer 2016 CIT book 244 (ET: N/A)]*
 
 **Previous Written questions:**
-- **Write the Best case, worst case and average case time complexity for the following sorting algorithms.** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1365 (ET: BUET)]*
-- **Fastest sorting algorithms?** *[BCC Assistant Programmer 11.11.2023 compact it 548 (ET: N/A)]*
-- **Bubble sort, Quick sort and Merge sort algorithm এর Worst case complexity নির্ণয় কর।** *[BTCL Junior Assistant Manager 2022 compact it 640 (ET: BUET)]*
-- **Describe four types sorting algorithm with example.** *[Combined Bank Senior Officer (IT/ICT) 2019 compact it 1114-1115 (ET: DU)]*
+- **Write the Best case, worst case and average case time complexity for the following sorting algorithms.** *[DPDC Assistant Manager (ICT) 27.06.2025 CIT book 1365 (ET: BUET)]*
+- **Fastest sorting algorithms?** *[BCC Assistant Programmer 11.11.2023 CIT book 548 (ET: N/A)]*
+- **Bubble sort, Quick sort and Merge sort algorithm এর Worst case complexity নির্ণয় কর।** *[BTCL Junior Assistant Manager 2022 CIT book 640 (ET: BUET)]*
+- **Describe four types sorting algorithm with example.** *[Combined Bank Senior Officer (IT/ICT) 2019 CIT book 1114-1115 (ET: DU)]*
 
 ## Shortest Path (Dijkstra, Bellman-Ford, Floyd-Warshall) (4, 10)
 
@@ -1425,22 +1425,22 @@ Pick the algorithm by whether the graph is weighted and whether it has negative 
 *Source (GfG): shortest-path-algorithms-a-complete-guide, bellman-ford-algorithm-dp-23, why-does-dijkstras-algorithm-fail-on-negative-weights (search summary) — https://www.geeksforgeeks.org/dsa/shortest-path-algorithms-a-complete-guide/. My Dijkstra numeric example, the diagonal negative-cycle check and the "−∞" note are (not from GfG).* Additional GfG pages: https://www.geeksforgeeks.org/dsa/dijkstras-shortest-path-algorithm-greedy-algo-7/ , https://www.geeksforgeeks.org/dsa/bellman-ford-algorithm-dp-23/ . C matrix code, negative-edge counter-example, substation example, OSPF/RIP and A\* notes: not from GfG.
 
 **Previous MCQ questions:**
-- **Which of the following data structures is more suitable for graph representation in Floyd Warshall Algorithm?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 84 (ET: N/A)]*
-- **In the following graph, determine the cost of the shortest path between node 1 to node 4.** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 85 (ET: N/A)]*
-- **In the following graph, determine the cost of the shortest path between node 1 to node 4** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 167 (ET: N/A)]*
-- **Which algorithm will be the most efficient to find out the shortest path between two given nodes in an undirected weighted graph?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 156 (ET: DU)]*
+- **Which of the following data structures is more suitable for graph representation in Floyd Warshall Algorithm?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 84 (ET: N/A)]*
+- **In the following graph, determine the cost of the shortest path between node 1 to node 4.** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 85 (ET: N/A)]*
+- **In the following graph, determine the cost of the shortest path between node 1 to node 4** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 167 (ET: N/A)]*
+- **Which algorithm will be the most efficient to find out the shortest path between two given nodes in an undirected weighted graph?** *[Combined 4 Bank Assistant Programmer (AP) 2020 CIT book 156 (ET: DU)]*
 
 **Previous Written questions:**
-- **A pathfinding robot is searching for shortest path. Which algorithm you will select? Why? Write the steps how your chosen algorithm works.** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1365 (ET: BUET)]*
-- **Shortest path বের করা : Dijkstra's Algorithm** *[BTCL - JAM ( Technical) 05.04.2024 compact it 383 (ET: BUET)]*
-- **Find the shortest path from following graph starts from:** *[BPDB Assistant Engineer (CSE) 10.05.2024 compact it 394 (ET: BUET)]*
-- **How to find single source shortest path from negative weighted cycle. Justify and how you find it is negative weighted graph.** *[Petrobangla Assistant Manager (IT) 16.09.2022 compact it 713 (ET: BUET)]*
-- **Shortest path algorithm (Djikstra's algorithm)** *[BPDB Assistant Engineer (CSE) 2021 compact it 817 (ET: BUET)]*
-- **Several substations of SGFL Company exist in different places of the city. You have to travel from one substation to another. Write an algorithm to travel using the shortest path between two substations for SGFL Company.** *[SGFL Assistant General Engineer 2021 compact it 935-936 (ET: BUET)]*
-- **Shortest Path Algorithm.** *[Janata Bank Assistant System Administrator 2021 compact it 940 (ET: N/A)]*
-- **How to Determine the weighted graph has negative cycle?** *[Combined 4 Banks Assistant Programmer 2020 compact it 1006-1007 (ET: DU)]*
-- **নিচের Graph থেকে যে কোন একটি algorithm ব্যবহার করে sortest path বের করার পদ্ধতি ব্যাখ্যা কর।** *[Sundharban Gas Assistant Programmer 2020 compact it 1048 (ET: N/A)]*
-- **S1, S2, S3, S4, S5 are five nodes and a value on lines denotes the cost to transmit power. (i) Draw a graph to find the shortest path to transmit power. (ii) Calculates the average cost.** *[NESCO Assistant Manager (MIS & ICT) 2018 compact it 1177 (ET: N/A)]*
+- **A pathfinding robot is searching for shortest path. Which algorithm you will select? Why? Write the steps how your chosen algorithm works.** *[DPDC Assistant Manager (ICT) 27.06.2025 CIT book 1365 (ET: BUET)]*
+- **Shortest path বের করা : Dijkstra's Algorithm** *[BTCL - JAM ( Technical) 05.04.2024 CIT book 383 (ET: BUET)]*
+- **Find the shortest path from following graph starts from:** *[BPDB Assistant Engineer (CSE) 10.05.2024 CIT book 394 (ET: BUET)]*
+- **How to find single source shortest path from negative weighted cycle. Justify and how you find it is negative weighted graph.** *[Petrobangla Assistant Manager (IT) 16.09.2022 CIT book 713 (ET: BUET)]*
+- **Shortest path algorithm (Djikstra's algorithm)** *[BPDB Assistant Engineer (CSE) 2021 CIT book 817 (ET: BUET)]*
+- **Several substations of SGFL Company exist in different places of the city. You have to travel from one substation to another. Write an algorithm to travel using the shortest path between two substations for SGFL Company.** *[SGFL Assistant General Engineer 2021 CIT book 935-936 (ET: BUET)]*
+- **Shortest Path Algorithm.** *[Janata Bank Assistant System Administrator 2021 CIT book 940 (ET: N/A)]*
+- **How to Determine the weighted graph has negative cycle?** *[Combined 4 Banks Assistant Programmer 2020 CIT book 1006-1007 (ET: DU)]*
+- **নিচের Graph থেকে যে কোন একটি algorithm ব্যবহার করে sortest path বের করার পদ্ধতি ব্যাখ্যা কর।** *[Sundharban Gas Assistant Programmer 2020 CIT book 1048 (ET: N/A)]*
+- **S1, S2, S3, S4, S5 are five nodes and a value on lines denotes the cost to transmit power. (i) Draw a graph to find the shortest path to transmit power. (ii) Calculates the average cost.** *[NESCO Assistant Manager (MIS & ICT) 2018 CIT book 1177 (ET: N/A)]*
 
 ## Dynamic Programming (Memoization, Tabulation, Fibonacci, Kadane) (6, 6)
 
@@ -1646,20 +1646,20 @@ Both DP styles solve each sub-problem only once.
 *Source (GfG): introduction-to-dynamic-programming-data-structures-and-algorithm-tutorials, tabulation-vs-memoization — https://www.geeksforgeeks.org/dsa/introduction-to-dynamic-programming-data-structures-and-algorithm-tutorials/. The Kadane trace, matrix-chain answer and the "principle of optimality" wording are (not from GfG).* Additional GfG page: https://www.geeksforgeeks.org/dsa/largest-sum-contiguous-subarray/ (Kadane idea, C code, [2, 3, −8, 7, −1, 2, 3] example). The repeater DP, recursion-tree picture, analogy and complexity of knapsack/LCS/matrix-chain: not from GfG.
 
 **Previous MCQ questions:**
-- **Which of the following is an example of dynamic programming approach?** *[NPCBL Executive Trainee (Software) 2023 compact it 39 (ET: N/A)]*
-- **Which one of the following algorithm design techniques is used in finding all pairs of shortest distances in a graph?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 28 (ET: BIBM)]*
-- **Which algorithm used in memorization?** *[BREB Assistant Programmer 2023 compact it 31 (ET: N/A)]*
-- **Which of the following technique uses memorizations?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 127 (ET: N/A)]*
-- **An algorithm which is use previous step for calculation-** *[Combined 3 Bank Assistant Programmer 2018 compact it 230 (ET: N/A)]*
-- **Dynamic programming approach is used to solve-** *[DESCO Assistant Engineer (CSE) 2016 compact it 256 (ET: N/A)]*
+- **Which of the following is an example of dynamic programming approach?** *[NPCBL Executive Trainee (Software) 2023 CIT book 39 (ET: N/A)]*
+- **Which one of the following algorithm design techniques is used in finding all pairs of shortest distances in a graph?** *[Bangladesh Bank Assistant Programmer 03.02.2023 CIT book 28 (ET: BIBM)]*
+- **Which algorithm used in memorization?** *[BREB Assistant Programmer 2023 CIT book 31 (ET: N/A)]*
+- **Which of the following technique uses memorizations?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 127 (ET: N/A)]*
+- **An algorithm which is use previous step for calculation-** *[Combined 3 Bank Assistant Programmer 2018 CIT book 230 (ET: N/A)]*
+- **Dynamic programming approach is used to solve-** *[DESCO Assistant Engineer (CSE) 2016 CIT book 256 (ET: N/A)]*
 
 **Previous Written questions:**
-- **Write the name of Algorithm: (a) Matrix multiplication (b) Knapsack is _____** *[NWPGCL Assistant Engineer (IT) 03.12.2021 compact it 879-880 (ET: BUET)]*
+- **Write the name of Algorithm: (a) Matrix multiplication (b) Knapsack is _____** *[NWPGCL Assistant Engineer (IT) 03.12.2021 CIT book 879-880 (ET: BUET)]*
 - **A communication link is established from Cox’s Bazar to Kuakata through a sequence of stations M_1, M_2, M_3, \dots, M_n. Each location can have at most one repeater, and the distance between consecutive locations is given by P_i > 0. For reliable communication, two selected repeater stations must be at least K kilometers apart. Using Dynamic Programming, determine the maximum number of repeaters that can be installed while maintaining the required minimum distance between any two selected stations.** [BSCCPL AME 21-08-2026 (BUET)]
-- **What is Dynamic programming? Explain with example.** *[Dhaka Mass Transit Company Limited (DMTCL) Assistant Engineer (ICT) 27.01.2023 compact it 474 (ET: N/A)]*
-- **The maximum subarray is the task of finding a contiguous subarray with the largest sum within a given one dimentional array of numbers. Suppose the array is: A: [-2, 1, -3, -1, 2, 1, -5, 4]** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 448 (ET: BUET)]*
-- **Write down the Algorithm for determining Fibonacci number through dynamic programming.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 665 (ET: N/A)]*
-- **What will be the time and space complexity of the above algorithm?** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 665 (ET: N/A)]*
+- **What is Dynamic programming? Explain with example.** *[Dhaka Mass Transit Company Limited (DMTCL) Assistant Engineer (ICT) 27.01.2023 CIT book 474 (ET: N/A)]*
+- **The maximum subarray is the task of finding a contiguous subarray with the largest sum within a given one dimentional array of numbers. Suppose the array is: A: [-2, 1, -3, -1, 2, 1, -5, 4]** *[BPDB Assistant Engineer (CSE) 24.02.2023 CIT book 448 (ET: BUET)]*
+- **Write down the Algorithm for determining Fibonacci number through dynamic programming.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CIT book 665 (ET: N/A)]*
+- **What will be the time and space complexity of the above algorithm?** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CIT book 665 (ET: N/A)]*
 
 ## Merge Sort (2, 9)
 
@@ -1913,19 +1913,19 @@ The array is split down to single items, then sorted pairs are merged back up.
 *Source (GfG): merge-sort, analysis-of-different-sorting-techniques — https://www.geeksforgeeks.org/dsa/merge-sort/. The merge pseudocode, the "why linear" argument and the `1..8` trace are written by me (not from GfG). Quick vs Merge and Merge vs Heap tables combine GfG facts.* Additional GfG page: https://www.geeksforgeeks.org/dsa/quick-sort-vs-merge-sort/ (division ratio, locality, tail recursion, linked lists). The substitution derivation, the [3, 13, …] and [12, 45, …] traces, the merge trace table and the comparison count are (not from GfG).
 
 **Previous MCQ questions:**
-- **What is the complexity of Merge sort?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 25 (ET: BIBM)]*
-- **Which is correct for Merge sort–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 130 (ET: N/A)]*
+- **What is the complexity of Merge sort?** *[Bangladesh Bank Assistant Programmer 03.02.2023 CIT book 25 (ET: BIBM)]*
+- **Which is correct for Merge sort–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 130 (ET: N/A)]*
 
 **Previous Written questions:**
-- **Sort this array using merge sort 12, 45, 23, 6, 80, 20.** *[DPDC Assistant Engineer (CSE) 17.10.2025 compact it 1453 (ET: N/A)]*
-- **Write a liner algorithm two sorted item merge. Why this algorithm takes O(n) time complexity?** *[Sylhet Gas Field Limited (SGFL) Assistant Engineer (IT) 2023 compact it 591 (ET: BUET)]*
-- **(a) The complexity of merge sort is T(n) = 2T\left(\frac{n}{2}\right) + n. Explain how the above equation is derived?** *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 compact it 479 (ET: N/A)]*
-- **Sort the following data using merge sort. Also mention best and worst case of the algorithm.** *[BIWTA Assistant Engineer (CSE) 24.02.2023 compact it 459 (ET: BUET)]*
-- **(a) Compaire and contrast between Quick sort and Merge sort in terms of their time and space complexity.** *[BPSC Workshop Maintenance Engineer (CSE) 2021 compact it 793 (ET: N/A)]*
-- **Analize and compare the Quick-sort and Merge-sort algorithms in term of their time and space complexity.** *[BPSC Assistant Programmer (Ministry of Health) 2021 compact it 915 (ET: N/A)]*
-- **(a) Write down the Merge sort algorithm. What is the time complexity of this algorithm?** *[BPSC Assistant Programmer (CSE) 2019 compact it 1125-1127 (ET: N/A)]*
-- **Marge sort Algorithm ব্যবহার করে নিম্নের Data গুলো sorting করুন। [3, 13, 25, 7, 15, 2, 5, 35]** *[NPCBL Junior Technical Engineer 2019 compact it 1148 (ET: BUET)]*
-- **Apply the Merge Sort algorithm using the divide and conquer approach to sort the following list of numbers: 5, 1, 6, 3, 7, 2, 8, and 4.** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 438]]*
+- **Sort this array using merge sort 12, 45, 23, 6, 80, 20.** *[DPDC Assistant Engineer (CSE) 17.10.2025 CIT book 1453 (ET: N/A)]*
+- **Write a liner algorithm two sorted item merge. Why this algorithm takes O(n) time complexity?** *[Sylhet Gas Field Limited (SGFL) Assistant Engineer (IT) 2023 CIT book 591 (ET: BUET)]*
+- **(a) The complexity of merge sort is T(n) = 2T\left(\frac{n}{2}\right) + n. Explain how the above equation is derived?** *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 CIT book 479 (ET: N/A)]*
+- **Sort the following data using merge sort. Also mention best and worst case of the algorithm.** *[BIWTA Assistant Engineer (CSE) 24.02.2023 CIT book 459 (ET: BUET)]*
+- **(a) Compaire and contrast between Quick sort and Merge sort in terms of their time and space complexity.** *[BPSC Workshop Maintenance Engineer (CSE) 2021 CIT book 793 (ET: N/A)]*
+- **Analize and compare the Quick-sort and Merge-sort algorithms in term of their time and space complexity.** *[BPSC Assistant Programmer (Ministry of Health) 2021 CIT book 915 (ET: N/A)]*
+- **(a) Write down the Merge sort algorithm. What is the time complexity of this algorithm?** *[BPSC Assistant Programmer (CSE) 2019 CIT book 1125-1127 (ET: N/A)]*
+- **Marge sort Algorithm ব্যবহার করে নিম্নের Data গুলো sorting করুন। [3, 13, 25, 7, 15, 2, 5, 35]** *[NPCBL Junior Technical Engineer 2019 CIT book 1148 (ET: BUET)]*
+- **Apply the Merge Sort algorithm using the divide and conquer approach to sort the following list of numbers: 5, 1, 6, 3, 7, 2, 8, and 4.** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [CIT book 438]]*
 
 ## Graph Basics & Terminology (Types, Eulerian, Bipartite, Tree) (4, 7)
 
@@ -2096,18 +2096,18 @@ A graph can be undirected, directed or weighted. Trees and complete graphs are s
 *Source (GfG): fundamentals-of-graph-theory, eulerian-path-and-circuit — https://www.geeksforgeeks.org/maths/fundamentals-of-graph-theory/. Handshake rule, Cayley's formula, chromatic number, clique, bipartite/isomorphism checks and the tree-edge proof are (not from GfG).* Additional GfG pages: https://www.geeksforgeeks.org/dsa/eulerian-path-and-circuit/ (check algorithm, 2/1/0 return, O(V+E)), https://www.geeksforgeeks.org/dsa/chromatic-number-of-a-graph-graph-colouring/ (chromatic number table, clique bound, Brooks, applications), https://www.geeksforgeeks.org/maths/mathematics-graph-theory-basics-set-1/ (regular, biconnected, complete bipartite). The induction proof, Königsberg example, isomorphism table, directed Euler rule, loop-counts-2 and the trees' degree example are (not from GfG).
 
 **Previous MCQ questions:**
-- **What is the number of edges in a complete graph with 5 nodes?** *[NPCBL Executive Trainee (Software) 2023 compact it 39 (ET: N/A)]*
-- **Which of the following statements is/are TRUE for an undirected graph?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 87 (ET: N/A)]*
-- **A graph having an edge from each vertex to every other vertex is called:** *[Combined 3 Bank Assistant Programmer 2018 compact it 233 (ET: N/A)]*
-- **The degree of any vertex of a graph is:** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 261 (ET: N/A)]*
+- **What is the number of edges in a complete graph with 5 nodes?** *[NPCBL Executive Trainee (Software) 2023 CIT book 39 (ET: N/A)]*
+- **Which of the following statements is/are TRUE for an undirected graph?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 87 (ET: N/A)]*
+- **A graph having an edge from each vertex to every other vertex is called:** *[Combined 3 Bank Assistant Programmer 2018 CIT book 233 (ET: N/A)]*
+- **The degree of any vertex of a graph is:** *[Janata Bank Limited Assistant Engineer (IT) 2015 CIT book 261 (ET: N/A)]*
 
 **Previous Written questions:**
-- **Determine whether the following pair of graphs are isomorphic, and justify your answer in one sentence.** *[Combined Bank Senior Officer (IT) 17.10.2025 compact it 1419 (ET: E-Zone)]*
-- **(b) Define the following terms- (i) Chromatic number (ii) Bipartite Graph (iii) Clique** *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 compact it 488 (ET: N/A)]*
-- **(খ) দেখান যে, n সংখ্যক vertex এর একটি tree এর ঠিক n-1 সংখ্যক edge আছে।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 623 (ET: N/A)]*
-- **(b) Define Eulerian path. What are the necessary and sufficient conditions for the Eulerian path? Expalin.** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 compact it 690 (ET: N/A)]*
-- **(c) What is a strongly connected graph?** *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 compact it 895 (ET: N/A)]*
-- **True False with explanation about Graph related (Two).** *[Sonali Bank Ltd. Officer IT 2021 compact it 910 (ET: N/A)]*
+- **Determine whether the following pair of graphs are isomorphic, and justify your answer in one sentence.** *[Combined Bank Senior Officer (IT) 17.10.2025 CIT book 1419 (ET: E-Zone)]*
+- **(b) Define the following terms- (i) Chromatic number (ii) Bipartite Graph (iii) Clique** *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 CIT book 488 (ET: N/A)]*
+- **(খ) দেখান যে, n সংখ্যক vertex এর একটি tree এর ঠিক n-1 সংখ্যক edge আছে।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CIT book 623 (ET: N/A)]*
+- **(b) Define Eulerian path. What are the necessary and sufficient conditions for the Eulerian path? Expalin.** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 CIT book 690 (ET: N/A)]*
+- **(c) What is a strongly connected graph?** *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 CIT book 895 (ET: N/A)]*
+- **True False with explanation about Graph related (Two).** *[Sonali Bank Ltd. Officer IT 2021 CIT book 910 (ET: N/A)]*
 - **State whether the following are True or False:** *[6 Banks & Financial Institutions Assistant Programmer 2021 (ET: N/A)]*
 
 ## Quick Sort (2, 8)
@@ -2338,18 +2338,18 @@ The pivot lands in its final place. The two sides are then sorted the same way.
 *Source (GfG): quick-sort-algorithm, when-does-the-worst-case-of-quicksort-occur, analysis-of-different-sorting-techniques — https://www.geeksforgeeks.org/dsa/quick-sort-algorithm/. The pseudocode, the `n(n+1)/2` sum and the trace are written by me (not from GfG).* Additional GfG page: https://www.geeksforgeeks.org/dsa/hoares-vs-lomuto-partition-scheme-quicksort/ (Hoare pseudocode, Hoare vs Lomuto table). The Lomuto trace table, the 35-pivot example, the comparison-count table, the 1.39 n log n fact and the 3-way comparison table are (not from GfG).
 
 **Previous MCQ questions:**
-- **Randomized quicksort is an extension of quicksort where the pivot is chosen randomly. What is the worst-case complexity of sorting n numbers using randomized quicksort?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 204 (ET: AUST)]*
-- **Quicksort can be categorized as:** *[Combined 3 Bank Assistant Programmer 2018 compact it 231 (ET: N/A)]*
+- **Randomized quicksort is an extension of quicksort where the pivot is chosen randomly. What is the worst-case complexity of sorting n numbers using randomized quicksort?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CIT book 204 (ET: AUST)]*
+- **Quicksort can be categorized as:** *[Combined 3 Bank Assistant Programmer 2018 CIT book 231 (ET: N/A)]*
 
 **Previous Written questions:**
 - **Explain the **QuickSort** algorithm with an example. Analyze its best-case, average-case, and worst-case time complexities.** *[Officer (IT) 31 Jul 2026 bscs 03 (ET: N/A)]*
-- **Explain the Quick Sort algorithm with a suitable example. Under what conditions does Quick Sort exhibit its worst-case time complexity, and why does this situation occur?** *[Combined Bank Senior Officer (IT) 17.10.2025 compact it 1420 (ET: E-Zone)]*
-- **What is the worst-case time and space complexity of quicksort? Briefly explain how this worst-case behavior can occur.** *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 compact it 428 (ET: BIBM)]*
-- **Why Quick sort worst complexity in O(n^2)? Explain with example.** *[BKSP Assistant Programmer 13.07.2024 compact it 1458 (ET: N/A)]*
-- **In a quicksort algorithm taking the first element as a pivot element. Now Analyze the time complexity of the quicksort algorithm when all services of the quicks sort algorithm are already sorted.** *[Bangladesh Oil Gas Mineral Corporation (PetroBangla) Assistant Manager (CSE/IT) 31.06.2024 compact it 1455 (ET: BUET)]*
-- **Write down the pseudocode of quick sort algorithm through recursive algorithm. Express the arrange complexity off this algorithm.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 667 (ET: N/A)]*
-- **(a) How the quick sort is implemented? What is the complexity of quick sort?** *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 compact it 892, 895 (ET: N/A)]*
-- **Explain the Quick Sort algorithm with a suitable example. What is the worst-case time complexity, and in which scenario does it occur?** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 220]]*
+- **Explain the Quick Sort algorithm with a suitable example. Under what conditions does Quick Sort exhibit its worst-case time complexity, and why does this situation occur?** *[Combined Bank Senior Officer (IT) 17.10.2025 CIT book 1420 (ET: E-Zone)]*
+- **What is the worst-case time and space complexity of quicksort? Briefly explain how this worst-case behavior can occur.** *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 CIT book 428 (ET: BIBM)]*
+- **Why Quick sort worst complexity in O(n^2)? Explain with example.** *[BKSP Assistant Programmer 13.07.2024 CIT book 1458 (ET: N/A)]*
+- **In a quicksort algorithm taking the first element as a pivot element. Now Analyze the time complexity of the quicksort algorithm when all services of the quicks sort algorithm are already sorted.** *[Bangladesh Oil Gas Mineral Corporation (PetroBangla) Assistant Manager (CSE/IT) 31.06.2024 CIT book 1455 (ET: BUET)]*
+- **Write down the pseudocode of quick sort algorithm through recursive algorithm. Express the arrange complexity off this algorithm.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CIT book 667 (ET: N/A)]*
+- **(a) How the quick sort is implemented? What is the complexity of quick sort?** *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 CIT book 892, 895 (ET: N/A)]*
+- **Explain the Quick Sort algorithm with a suitable example. What is the worst-case time complexity, and in which scenario does it occur?** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [BTBX it book 220]]*
 
 ## Greedy Algorithms (Activity Selection, Fractional Knapsack) (0, 9)
 
@@ -2550,15 +2550,15 @@ Sort by a rule, then keep taking the best choice that still fits.
 *Source (GfG): introduction-to-greedy-algorithm-data-structures-and-algorithm-tutorials, fractional-knapsack-problem, activity-selection-problem-greedy-algo-1 — https://www.geeksforgeeks.org/dsa/introduction-to-greedy-algorithm-data-structures-and-algorithm-tutorials/. The table-based knapsack answers, the customer/job mapping and pseudocode are my working (not from GfG).* Additional GfG pages: https://www.geeksforgeeks.org/dsa/fractional-knapsack-problem/ (second example, "highest value first" failure, code), https://www.geeksforgeeks.org/dsa/activity-selection-problem-greedy-algo-1/ (approach table, strict start > finish test, min-heap approach). The C knapsack code, the jobs example, the exchange-argument line and the greedy-problems time table are (not from GfG).
 
 **Previous Written questions:**
-- **(b) Does greedy algorithm always achieve optimal solution? If not, when does greedy approach achieve optimal solution?** *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 compact it 485 (ET: N/A)]*
-- **Greedy algorithm উদাহরণসহ ব্যাখ্যা করুন।** *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1080 (ET: N/A)]*
-- **(খ) Greedy Algorithm কাকে বলে? দুটি এমন সমস্যা বর্ণনা করুন যা Greedy Algorithm দিয়ে সমাধান করা যায়।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 compact it 1088 (ET: N/A)]*
+- **(b) Does greedy algorithm always achieve optimal solution? If not, when does greedy approach achieve optimal solution?** *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 CIT book 485 (ET: N/A)]*
+- **Greedy algorithm উদাহরণসহ ব্যাখ্যা করুন।** *[16th NTRCA Lecturer (ICT) (CSE): 2019 CIT book 1080 (ET: N/A)]*
+- **(খ) Greedy Algorithm কাকে বলে? দুটি এমন সমস্যা বর্ণনা করুন যা Greedy Algorithm দিয়ে সমাধান করা যায়।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 CIT book 1088 (ET: N/A)]*
 - **(a) Vector এবং Raster graphics এর মধ্যে প্রধান পার্থক্য গুলি লেখ।**
 - **(খ) নিচের সারণীটি বিবেচনা করুন:** *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
-- **BPDB can provide service one customer at a time. BPDB want to provide service multiple customers at same time. If n number of customer at a time requesting for service with the time slot [start, end]. If two customers requesting for the same time slot then only one customer can receive the service. Write an algorithm such that BPDB can provide service maximum number of customer at a time.** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 453 (ET: BUET)]*
-- **Given n jobs starting time n[] and duration d[], print maximum number of jobs that don't overlap between each other.** *[6 Banks & Financial Institutions Assistant Programmer 2021 compact it 834 (ET: N/A)]*
-- **You are given a set of activities with their starting time s[] and finishing time f[].** *[RAKUB Programmer (PO) 12.10.2021 compact it 852 (ET: N/A)]*
-- **What is the difference between the cost increased in the greedy algorithm and the optimal cost? Show your calculation. [Full question collect সম্ভব হয় নি]** *[RAKUB Programmer (PO) 12.10.2021 compact it 853 (ET: N/A)]*
+- **BPDB can provide service one customer at a time. BPDB want to provide service multiple customers at same time. If n number of customer at a time requesting for service with the time slot [start, end]. If two customers requesting for the same time slot then only one customer can receive the service. Write an algorithm such that BPDB can provide service maximum number of customer at a time.** *[BPDB Assistant Engineer (CSE) 24.02.2023 CIT book 453 (ET: BUET)]*
+- **Given n jobs starting time n[] and duration d[], print maximum number of jobs that don't overlap between each other.** *[6 Banks & Financial Institutions Assistant Programmer 2021 CIT book 834 (ET: N/A)]*
+- **You are given a set of activities with their starting time s[] and finishing time f[].** *[RAKUB Programmer (PO) 12.10.2021 CIT book 852 (ET: N/A)]*
+- **What is the difference between the cost increased in the greedy algorithm and the optimal cost? Show your calculation. [Full question collect সম্ভব হয় নি]** *[RAKUB Programmer (PO) 12.10.2021 CIT book 853 (ET: N/A)]*
 
 ## Linear Search & Hashing-based Search (6, 2)
 
@@ -2715,16 +2715,16 @@ Check every item in order. Stop at the first match or at the end.
 *Source (GfG): linear-search (and search summary of what-is-linear-search-useful-for). Hashing O(1) and the average-comparisons value (n+1)/2 are (not from GfG).* Additional GfG pages: https://www.geeksforgeeks.org/dsa/linear-search/ (steps, worked example, advantages/disadvantages, applications), https://www.geeksforgeeks.org/dsa/sentinel-linear-search/, https://www.geeksforgeeks.org/dsa/hashing-data-structure/ (H(x) = x % 10, O(1) average, chaining / open addressing). The (n + 1)/2 derivation, chaining example table and linear vs binary table are (not from GfG).
 
 **Previous MCQ questions:**
-- **What are the advantages of Linear Search over Binary Search?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxii (ET: DU)]*
-- **Linear search is also called _____** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*
-- **What is the worst case time complexity of linear search algorithm?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*
-- **Which searching algorithm can take O (1) time to find a data from a list?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 127 (ET: N/A)]*
-- **The average number of key comparisons done in a successful sequential search in a list of length n, it is-** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 204 (ET: AUST)]*
-- **When the linear search used?** *[Combined 3 Bank Assistant Programmer 2018 compact it 233 (ET: N/A)]*
+- **What are the advantages of Linear Search over Binary Search?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CIT book xxii (ET: DU)]*
+- **Linear search is also called _____** *[Combined Bank Senior Officer (IT) 17.05.2024 CIT book 8 (ET: BIBM)]*
+- **What is the worst case time complexity of linear search algorithm?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 55 (ET: N/A)]*
+- **Which searching algorithm can take O (1) time to find a data from a list?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 127 (ET: N/A)]*
+- **The average number of key comparisons done in a successful sequential search in a list of length n, it is-** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CIT book 204 (ET: AUST)]*
+- **When the linear search used?** *[Combined 3 Bank Assistant Programmer 2018 CIT book 233 (ET: N/A)]*
 
 **Previous Written questions:**
-- **(ক) Linear Search অ্যালগরিদম কী? এই অ্যালগরিদম এর best case এবং wrose case complexity বর্ণনা করুন।** *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 compact it 772 (ET: N/A)]*
-- **(ক) Liner search কী? উহার সুবিধা ও অসুবিধা গুলো লিখুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 compact it 1088-1089 (ET: N/A)]*
+- **(ক) Linear Search অ্যালগরিদম কী? এই অ্যালগরিদম এর best case এবং wrose case complexity বর্ণনা করুন।** *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 CIT book 772 (ET: N/A)]*
+- **(ক) Liner search কী? উহার সুবিধা ও অসুবিধা গুলো লিখুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 CIT book 1088-1089 (ET: N/A)]*
 
 ## Divide & Conquer (incl. Matrix Multiplication, Strassen) (4, 4)
 
@@ -2908,16 +2908,16 @@ Split, solve the pieces, then combine.
 *Source (GfG): introduction-to-divide-and-conquer-algorithm, strassens-matrix-multiplication-algorithm-implementation — https://www.geeksforgeeks.org/dsa/introduction-to-divide-and-conquer-algorithm/. The 16×16 → 8×8 walk-through is (not from GfG).* Additional GfG page: https://www.geeksforgeeks.org/dsa/strassens-matrix-multiplication/ (naive O(n·m·q), M1–M7 form, padding, practical drawbacks). The generic pseudocode, power-function trace, C matrix code, numeric Strassen check, BLOCK-MULTIPLY-16 pseudocode and max-min/Karatsuba facts are (not from GfG).
 
 **Previous MCQ questions:**
-- **Which of the following sorting algorithms is a divide and conquer algorithm?** *[NPCBL Executive Trainee (Software) 2023 compact it 41 (ET: N/A)]*
-- **Which of the following belongs to the algorithm paradigm?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 26 (ET: BIBM)]*
-- **Quick sort algorithm is an example of –** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*
-- **Divide and Conquer method is used in-** *[DESCO Assistant Engineer (CSE) 2016 compact it 256 (ET: N/A)]*
+- **Which of the following sorting algorithms is a divide and conquer algorithm?** *[NPCBL Executive Trainee (Software) 2023 CIT book 41 (ET: N/A)]*
+- **Which of the following belongs to the algorithm paradigm?** *[Bangladesh Bank Assistant Programmer 03.02.2023 CIT book 26 (ET: BIBM)]*
+- **Quick sort algorithm is an example of –** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 54 (ET: N/A)]*
+- **Divide and Conquer method is used in-** *[DESCO Assistant Engineer (CSE) 2016 CIT book 256 (ET: N/A)]*
 
 **Previous Written questions:**
-- **Which short uses divide and conquer technique?** *[BCC Assistant Programmer 11.11.2023 compact it 548 (ET: N/A)]*
-- **You have given two 16 \times 16 metrics but your processor support 8 \times 8 matrices how can you multiply write algorithm?** *[BGDCL Assistant Manager (CSE) 15.03.2024 compact it 378 (ET: BUET)]*
-- **(খ) Divide and Conquer technique কী? একটি সমস্যা বর্ণনা করুন যা Divide and Conquer Technique এ সমাধান করা যায়।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 compact it 1089 (ET: N/A)]*
-- **Write an algorithm for matrix multiplication.** *[WZPDCL Assistant Engineer (CSE) 2019 compact it 1151 (ET: KUET)]*
+- **Which short uses divide and conquer technique?** *[BCC Assistant Programmer 11.11.2023 CIT book 548 (ET: N/A)]*
+- **You have given two 16 \times 16 metrics but your processor support 8 \times 8 matrices how can you multiply write algorithm?** *[BGDCL Assistant Manager (CSE) 15.03.2024 CIT book 378 (ET: BUET)]*
+- **(খ) Divide and Conquer technique কী? একটি সমস্যা বর্ণনা করুন যা Divide and Conquer Technique এ সমাধান করা যায়।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 CIT book 1089 (ET: N/A)]*
+- **Write an algorithm for matrix multiplication.** *[WZPDCL Assistant Engineer (CSE) 2019 CIT book 1151 (ET: KUET)]*
 
 ## Minimum Spanning Tree (Kruskal & Prim) (1, 6)
 
@@ -3089,15 +3089,15 @@ Kruskal keeps adding the cheapest safe edge until the tree has V−1 edges.
 *Source (GfG): kruskals-minimum-spanning-tree-algorithm-greedy-algo-2, prims-minimum-spanning-tree-mst-greedy-algo-5, difference-between-prims-and-kruskals-algorithm-for-mst (search summary) — https://www.geeksforgeeks.org/dsa/kruskals-minimum-spanning-tree-algorithm-greedy-algo-2/. The exam recipe and "up to 16 MSTs" note are (not from GfG).* Additional GfG page: https://www.geeksforgeeks.org/dsa/prims-minimum-spanning-tree-mst-greedy-algo-5/ (key/mstSet steps, cut property, sample output, complexities, pros/cons). The 6-vertex graph, both trace tables, the C Kruskal code layout, cycle property, MST vs SPT table and negative-weight note are (not from GfG).
 
 **Previous MCQ questions:**
-- **Suppose you have a complete undirected graph with 4 nodes. What is the maximum number of Minimum Spanning Tree (MST) you can form?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 129 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 180 (ET: N/A)]*
+- **Suppose you have a complete undirected graph with 4 nodes. What is the maximum number of Minimum Spanning Tree (MST) you can form?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 129 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 CIT book 180 (ET: N/A)]*
 
 **Previous Written questions:**
-- **(a) Apply the Kruskal's algorithm for the following graph to find out the cost of the minimum spanning Tree (MST).** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1356 (ET: N/A)]*
-- **Find the minimum spanning tree:** *[DESCO Assistant Engineer (CSE) 10.09.2022 compact it 700 (ET: BUET)]*
-- **Find the Minimum Spanning Tree of the following graph using Kruskal's algorithm.** *[RAKUB Programmer (PO) 12.10.2021 compact it 847-849 (ET: N/A)]*
-- **Find out minimum spanning tree from a given graph using krushkal algorithm.** *[Sonali Bank Ltd. Officer IT 2021 compact it 908 (ET: N/A)]*
-- **Consider the following graph: Now find the minimum spanning tree using Kruskal's algorithm.** *[BAUST Assistant Programmer 2021 compact it 920 (ET: N/A)]*
-- **(a) Apply the Krushkal's algorithm for the following graph to find out the cost of the Minimum Spanning Tree (MST).** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 67]]*
+- **(a) Apply the Kruskal's algorithm for the following graph to find out the cost of the minimum spanning Tree (MST).** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CIT book 1356 (ET: N/A)]*
+- **Find the minimum spanning tree:** *[DESCO Assistant Engineer (CSE) 10.09.2022 CIT book 700 (ET: BUET)]*
+- **Find the Minimum Spanning Tree of the following graph using Kruskal's algorithm.** *[RAKUB Programmer (PO) 12.10.2021 CIT book 847-849 (ET: N/A)]*
+- **Find out minimum spanning tree from a given graph using krushkal algorithm.** *[Sonali Bank Ltd. Officer IT 2021 CIT book 908 (ET: N/A)]*
+- **Consider the following graph: Now find the minimum spanning tree using Kruskal's algorithm.** *[BAUST Assistant Programmer 2021 CIT book 920 (ET: N/A)]*
+- **(a) Apply the Krushkal's algorithm for the following graph to find out the cost of the Minimum Spanning Tree (MST).** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [BTBX it book 67]]*
 
 ## Algorithm Definition & Basics (5, 1)
 
@@ -3260,14 +3260,14 @@ An algorithm turns an input into an output using clear, finite steps. It is judg
 *Source (GfG): introduction-to-algorithms (what-is-an-algorithm), algorithms-design-techniques (search summary) — https://www.geeksforgeeks.org/dsa/introduction-to-algorithms/. The five properties, the design-paradigm table details, the second-highest algorithm and flowchart symbols are (not from GfG).* Additional GfG page: https://www.geeksforgeeks.org/dsa/introduction-to-recursion-2/ (base case, call stack, direct/indirect recursion, "every recursive program can be written iteratively", pros/cons). The algorithm-vs-program table, a priori/a posteriori, al-Khwarizmi, largest-of-three example, trace table and C code are (not from GfG).
 
 **Previous MCQ questions:**
-- **Which of the following algorithms can not be designed without recursion?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 46 (ET: N/A)]*
-- **The step-by-step instruction that solve a problem is called:** *[BREB Assistant Junior Engineer (IT) 2019 compact it 217 (ET: N/A)]*
-- **The step by step instruction that solved a problem are called ________.** *[Combined Bank Maintenance Engineer 2018 compact it 228 (ET: N/A)]*
-- **The step by step instructions that solve a problem are called?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 247 (ET: N/A)]*
-- **What is the name given to the sequence of steps which a computer follows?** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*
+- **Which of the following algorithms can not be designed without recursion?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CIT book 46 (ET: N/A)]*
+- **The step-by-step instruction that solve a problem is called:** *[BREB Assistant Junior Engineer (IT) 2019 CIT book 217 (ET: N/A)]*
+- **The step by step instruction that solved a problem are called ________.** *[Combined Bank Maintenance Engineer 2018 CIT book 228 (ET: N/A)]*
+- **The step by step instructions that solve a problem are called?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 CIT book 247 (ET: N/A)]*
+- **What is the name given to the sequence of steps which a computer follows?** *[Bangladesh Bank Assistant Maintenance Engineer 2013 CIT book 262 (ET: N/A)]*
 
 **Previous Written questions:**
-- **What is algorithm? Write down the algorithm to find out the second highest element in an n-element array.** *[ICT Ministry Assistant Programmer 2017 compact it 1236 (ET: N/A)]*
+- **What is algorithm? Write down the algorithm to find out the second highest element in an n-element array.** *[ICT Ministry Assistant Programmer 2017 CIT book 1236 (ET: N/A)]*
 
 ## Heap Sort & Binary Heap (0, 5)
 
@@ -3479,11 +3479,11 @@ The biggest item is repeatedly moved to the end. Then the heap is repaired.
 *Source (GfG): heap-sort, binary-heap — https://www.geeksforgeeks.org/dsa/heap-sort/, https://www.geeksforgeeks.org/dsa/binary-heap/, https://www.geeksforgeeks.org/dsa/time-complexity-of-building-a-heap/. My step-by-step heap traces for the exam data, the 1-based formulas, the insert-65 example, the one-by-one insertion table and the C translation are worked out by me (not from GfG).*
 
 **Previous Written questions:**
-- **(b) Difference between Heap Sort and Merge Sort.** *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 compact it 885 (ET: N/A)]*
-- **(ক) Heap sort কিভাবে কাজ করে? উদাহরণসহ দেখান।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 compact it 1088 (ET: N/A)]*
-- **(b) What is heap sort? Build a heap tree from the following list of numbers: [44, 30, 50, 22, 60, 55, 70, 55].** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 67]]*
-- **Construction of Min Heap: Given Value 12, 29, 33, 56, 66, 99, 100, and 344** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it 1321 (ET: DU)]*
-- **Describe, and estimate the costs of, a procedure to insert a new item into an existing binary max-heap.** *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 compact it 427 (ET: BIBM)]*
+- **(b) Difference between Heap Sort and Merge Sort.** *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 CIT book 885 (ET: N/A)]*
+- **(ক) Heap sort কিভাবে কাজ করে? উদাহরণসহ দেখান।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 CIT book 1088 (ET: N/A)]*
+- **(b) What is heap sort? Build a heap tree from the following list of numbers: [44, 30, 50, 22, 60, 55, 70, 55].** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [BTBX it book 67]]*
+- **Construction of Min Heap: Given Value 12, 29, 33, 56, 66, 99, 100, and 344** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CIT book 1321 (ET: DU)]*
+- **Describe, and estimate the costs of, a procedure to insert a new item into an existing binary max-heap.** *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 CIT book 427 (ET: BIBM)]*
 
 ## Graph Representation (Adjacency Matrix vs List) (1, 4)
 
@@ -3659,13 +3659,13 @@ Choose the matrix for dense graphs and edge queries. Choose the list for sparse 
 *Source (GfG): comparison-between-adjacency-list-and-adjacency-matrix-representation-of-graph, graph-and-its-representations — https://www.geeksforgeeks.org/dsa/comparison-between-adjacency-list-and-adjacency-matrix-representation-of-graph/, https://www.geeksforgeeks.org/dsa/graph-and-its-representations/. The 7-vertex complete-binary-tree conversion, the weighted directed example, the incidence matrix, edge list and the counting facts are written by me (not from GfG).*
 
 **Previous MCQ questions:**
-- **What is the maximum number of possible nonzero values in an adjacency matrix of a simple graph with n vertices?** *[NPCBL Executive Trainee (Software) 2023 compact it 38 (ET: N/A)]*
+- **What is the maximum number of possible nonzero values in an adjacency matrix of a simple graph with n vertices?** *[NPCBL Executive Trainee (Software) 2023 CIT book 38 (ET: N/A)]*
 
 **Previous Written questions:**
-- **Problem solved more efficiently in adjacency list representation then adjacency matrix representation and problem solved more effective in adjacency matrix adjacency list.** *[Combined Bank Assistant Programmer 09.06.2023 compact it 495 (ET: N/A)]*
-- **Given an adjacency list representation for a complete binary tree on 7 vertices. Given an equivalent adjacency matrix representation. Assume that vertices are numbered from 1 to 7 as in a binary heap.** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 437 (ET: BIBM)]*
-- **(b) How a graph can be represented? Explain with example.** *[BPSC Assistant Programmer (CSE) 2019 compact it 1125-1127 (ET: N/A)]*
-- **নিম্নে উল্লেখিত Graph- এর Adjacency Metrix এবং Adjacency List বের করুন।** *[NPCBL Junior Technical Engineer 2019 compact it 1148-1149 (ET: BUET)]*
+- **Problem solved more efficiently in adjacency list representation then adjacency matrix representation and problem solved more effective in adjacency matrix adjacency list.** *[Combined Bank Assistant Programmer 09.06.2023 CIT book 495 (ET: N/A)]*
+- **Given an adjacency list representation for a complete binary tree on 7 vertices. Given an equivalent adjacency matrix representation. Assume that vertices are numbered from 1 to 7 as in a binary heap.** *[Bangladesh Bank Assistant Programmer 03.02.2023 CIT book 437 (ET: BIBM)]*
+- **(b) How a graph can be represented? Explain with example.** *[BPSC Assistant Programmer (CSE) 2019 CIT book 1125-1127 (ET: N/A)]*
+- **নিম্নে উল্লেখিত Graph- এর Adjacency Metrix এবং Adjacency List বের করুন।** *[NPCBL Junior Technical Engineer 2019 CIT book 1148-1149 (ET: BUET)]*
 
 ## Greedy vs Dynamic Programming vs Divide & Conquer (Comparison) (0, 5)
 
@@ -3833,11 +3833,11 @@ A rough guide to choosing a paradigm.
 *Source (GfG): comparison-among-greedy-divide-and-conquer-and-dynamic-programming-algorithm, greedy-approach-vs-dynamic-programming, dynamic-programming-vs-divide-and-conquer — https://www.geeksforgeeks.org/dsa/comparison-among-greedy-divide-and-conquer-and-dynamic-programming-algorithm/, https://www.geeksforgeeks.org/dsa/greedy-approach-vs-dynamic-programming/, https://www.geeksforgeeks.org/dsa/dynamic-programming-vs-divide-and-conquer/. The decision flowchart, the one-line answers, the coin-change example, the analogies, the "Bellman" name and the step lists are (not from GfG).*
 
 **Previous Written questions:**
-- **State the Principle of Optimality in Dynamic Programming. How does it distinguish Dynamic Programming from Greedy Algorithms?** *[Combined Bank Senior Officer (IT) 17.10.2025 compact it 1420 (ET: E-Zone)]*
-- **(খ) Greedy Method ও Dynamic Algorithm এর মধ্যে পার্থক্য লিখুন।** *[18th NTRCA - College Lecturer (ICT) 13.07.2024 compact it 411 (ET: N/A)]*
-- **Write down the difference between Divide and Conquer and Dynamic Programming.** *[WZPGCL Assistant Engineer (CSE) 27.05.2023 compact it 505 (ET: N/A)]*
-- **(a) How does dynamic programming relate with divide and conquer approach?** *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 compact it 484 (ET: N/A)]*
-- **Both the algorithm the Divide and Conquer and Dynamic Programming solve a problem by breaking it into smaller problem instances and by solving them. What are the difference between there two techniques?** *[BCC Assistant Programmer 12.02.2021 compact it 813 (ET: BUET)]*
+- **State the Principle of Optimality in Dynamic Programming. How does it distinguish Dynamic Programming from Greedy Algorithms?** *[Combined Bank Senior Officer (IT) 17.10.2025 CIT book 1420 (ET: E-Zone)]*
+- **(খ) Greedy Method ও Dynamic Algorithm এর মধ্যে পার্থক্য লিখুন।** *[18th NTRCA - College Lecturer (ICT) 13.07.2024 CIT book 411 (ET: N/A)]*
+- **Write down the difference between Divide and Conquer and Dynamic Programming.** *[WZPGCL Assistant Engineer (CSE) 27.05.2023 CIT book 505 (ET: N/A)]*
+- **(a) How does dynamic programming relate with divide and conquer approach?** *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 CIT book 484 (ET: N/A)]*
+- **Both the algorithm the Divide and Conquer and Dynamic Programming solve a problem by breaking it into smaller problem instances and by solving them. What are the difference between there two techniques?** *[BCC Assistant Programmer 12.02.2021 CIT book 813 (ET: BUET)]*
 
 ## Topological Sort & Cycle Detection (2, 2)
 
@@ -4025,12 +4025,12 @@ Kahn's algorithm repeatedly removes vertices that have no remaining dependencies
 *Source (GfG): topological-sorting, detect-cycle-in-a-graph, detect-cycle-undirected-graph, detect-cycle-in-directed-graph-using-topological-sort — https://www.geeksforgeeks.org/dsa/topological-sorting/, https://www.geeksforgeeks.org/dsa/detect-cycle-in-a-graph/, https://www.geeksforgeeks.org/dsa/detect-cycle-undirected-graph/. The pseudocode, the exam-data traces, the dressing analogy, the E ≥ V check and the C++ program layout are (not from GfG).*
 
 **Previous MCQ questions:**
-- **In which of the following graphs can we apply topological sort?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 46 (ET: N/A)]*
-- **Which of the following techniques/algorithms cannot be used to detect cycles in an undirected and unweighted graph?** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 compact it 179 (ET: N/A)]*
+- **In which of the following graphs can we apply topological sort?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CIT book 46 (ET: N/A)]*
+- **Which of the following techniques/algorithms cannot be used to detect cycles in an undirected and unweighted graph?** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 CIT book 179 (ET: N/A)]*
 
 **Previous Written questions:**
-- **Write an Algorithm to detect a cycle in a directed graph.** *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 compact it 1336 (ET: N/A)]*
-- **Topological sorting for Directed Acyclic Graph (DAG) is a linear ordering of vertices such that for every directed edge u v, vertex u comes before v in the ordering. Topological Sorting for a graph is not possible if the graph is not a DAG. Now write a C/C++ Program with the following Input and Output. Input: 5 2, 5 0, 4 0, 4 1, 2 3, 3 1 Output: 5 4 2 3 1 0** *[6 Banks & Financial Institutions Assistant Programmer 2021 compact it 831-833 (ET: N/A)]*
+- **Write an Algorithm to detect a cycle in a directed graph.** *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 CIT book 1336 (ET: N/A)]*
+- **Topological sorting for Directed Acyclic Graph (DAG) is a linear ordering of vertices such that for every directed edge u v, vertex u comes before v in the ordering. Topological Sorting for a graph is not possible if the graph is not a DAG. Now write a C/C++ Program with the following Input and Output. Input: 5 2, 5 0, 4 0, 4 1, 2 3, 3 1 Output: 5 4 2 3 1 0** *[6 Banks & Financial Institutions Assistant Programmer 2021 CIT book 831-833 (ET: N/A)]*
 
 ## Huffman Coding (Data Compression) (2, 1)
 
@@ -4202,11 +4202,11 @@ The two rarest symbols are merged again and again. Rare symbols end up deep, so 
 *Source (GfG): huffman-coding-greedy-algo-3 — https://www.geeksforgeeks.org/dsa/huffman-coding-greedy-algo-3/. The CONNECTION worked example, total-bit calculations, the A/B/C/D example, the encode/decode example, the ASCII trees, the comparison tables and the O(n) two-queue note are my working (not from GfG).*
 
 **Previous MCQ questions:**
-- **Which of the following techniques is popular for Data Compression?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 156 (ET: DU)]*
-- **What is time complexity of Huffman coding?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 207 (ET: AUST)]*
+- **Which of the following techniques is popular for Data Compression?** *[Combined 4 Bank Assistant Programmer (AP) 2020 CIT book 156 (ET: DU)]*
+- **What is time complexity of Huffman coding?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CIT book 207 (ET: AUST)]*
 
 **Previous Written questions:**
-- **Huffman encoding draw huffman tree. Given word “CONNECTION”.** *[NPCBL Executive Trainee (IT) 2022 compact it 645 (ET: BUET)]*
+- **Huffman encoding draw huffman tree. Given word “CONNECTION”.** *[NPCBL Executive Trainee (IT) 2022 CIT book 645 (ET: BUET)]*
 
 ## Recurrence Relations (Substitution & Recursion Tree) (0, 2)
 
@@ -4390,8 +4390,8 @@ Each level of the recursion tree costs n. There are log n levels.
 *Source (GfG): recurrence-relations-a-complete-guide, how-to-solve-time-complexity-recurrence-relations-using-recursion-tree-method — https://www.geeksforgeeks.org/dsa/recurrence-relations-a-complete-guide/, https://www.geeksforgeeks.org/dsa/how-to-solve-time-complexity-recurrence-relations-using-recursion-tree-method/. The full solution of T(n)=3T(n−1)+2, the binary-search expansion and code, Examples C–E, the 3T(n/4)+n² tree, the method-choice table and the analogy are my working (not from GfG).*
 
 **Previous Written questions:**
-- **Recurrence equation of binary search and solve it.** *[Petrobangla Assistant Manager (IT) 16.09.2022 compact it 714 (ET: BUET)]*
-- **Solve the recurrence relation: T(n) = 3T(n-1) + 2, T(1) = 1.** *[BPSC Assistant Programmer (Ministry of Health) 2021 compact it 915 (ET: N/A)]*
+- **Recurrence equation of binary search and solve it.** *[Petrobangla Assistant Manager (IT) 16.09.2022 CIT book 714 (ET: BUET)]*
+- **Solve the recurrence relation: T(n) = 3T(n-1) + 2, T(1) = 1.** *[BPSC Assistant Programmer (Ministry of Health) 2021 CIT book 915 (ET: N/A)]*
 
 ## NP-Hard, NP-Complete & Reduction (1, 1)
 
@@ -4516,10 +4516,10 @@ P sits inside NP. NP-complete problems are the overlap of NP and NP-hard.
 *Source (GfG): introduction-to-np-completeness, types-of-complexity-classes-p-np-conp-np-hard-and-np-complete, travelling-salesman-problem-using-dynamic-programming — https://www.geeksforgeeks.org/dsa/introduction-to-np-completeness/, https://www.geeksforgeeks.org/dsa/types-of-complexity-classes-p-np-conp-np-hard-and-np-complete/, https://www.geeksforgeeks.org/dsa/travelling-salesman-problem-using-dynamic-programming/. The "A reduces to B, which is better" explanation, the worked reductions, the subset-sum and tour tables, the ASCII picture, the comparison table and the Millennium-problem note are (not from GfG).*
 
 **Previous MCQ questions:**
-- **Travelling Salesperson Problem is an example of-** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 45 (ET: N/A)]*
+- **Travelling Salesperson Problem is an example of-** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CIT book 45 (ET: N/A)]*
 
 **Previous Written questions:**
-- **A reduces to B Polynomial time. Which is better and why?** *[Titas Gas Assistant Engineer (CSE) 24.05.2024 compact it 418 (ET: BUET)]*
+- **A reduces to B Polynomial time. Which is better and why?** *[Titas Gas Assistant Engineer (CSE) 24.05.2024 CIT book 418 (ET: BUET)]*
 
 ## Radix Sort (0, 1)
 
@@ -4661,7 +4661,7 @@ One stable pass per digit place, from the right to the left.
 *Source (GfG): radix-sort — https://www.geeksforgeeks.org/dsa/radix-sort/. The trace for the exam array, the bucket table, the string example, the C program layout, LSD vs MSD and the comparison table are worked out by me (not from GfG).*
 
 **Previous Written questions:**
-- **Sorting the value with radix sort: 608, 5, 768, 298, 576, 975, 90, 80** *[DESCO Assistant Engineer (CSE) 2019 compact it 1117-1118 (ET: BUET)]*
+- **Sorting the value with radix sort: 608, 5, 768, 298, 576, 975, 90, 80** *[DESCO Assistant Engineer (CSE) 2019 CIT book 1117-1118 (ET: BUET)]*
 
 ## Master Theorem (Solving Divide & Conquer Recurrences) (0, 0)
 

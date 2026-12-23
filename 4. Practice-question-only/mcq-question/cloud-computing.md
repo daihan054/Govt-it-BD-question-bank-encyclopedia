@@ -12,13 +12,13 @@ MCQ **practice questions** for **Cloud Computing** — questions and options onl
 
 ## Containers & Virtualization (2)
 
-1. **What is the primary purpose of virtualization in computing?** *[nipu bhai mcq 589]*  
+1. **What is the primary purpose of virtualization in computing?** *[NP PreliAna 589]*  
    (a) To increase physical hardware costs  
    (b) To reduce the number of physical servers required  
    (c) To slow down computing processes  
    (d) To complicate IT management
 
-2. **In virtualization, what does a hypervisor do?** *[nipu bhai mcq 589]*  
+2. **In virtualization, what does a hypervisor do?** *[NP PreliAna 589]*  
    (a) Acts as a physical server for virtual machines  
    (b) Manages network traffic exclusively  
    (c) Enables direct communication between virtual machines  
@@ -26,7 +26,7 @@ MCQ **practice questions** for **Cloud Computing** — questions and options onl
 
 ## Cloud Computing Fundamentals (1)
 
-1. **Cloud computing primarily enables users to:** *[nipu bhai mcq 589]*  
+1. **Cloud computing primarily enables users to:** *[NP PreliAna 589]*  
    (a) Store data locally on physical drives  
    (b) Access computing resources over the internet  
    (c) Use software without internet access  

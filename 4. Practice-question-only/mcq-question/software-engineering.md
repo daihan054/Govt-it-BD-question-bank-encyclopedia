@@ -17,133 +17,133 @@ MCQ **practice questions** for **Software Engineering** — questions and option
 
 ## SDLC Models (65)
 
-1. **Spiral Model was developed by** *[nipu bhai mcq 397]*  
+1. **Spiral Model was developed by** *[NP PreliAna 397]*  
    (a) Bev Little wood  
    (b) Berry Boehm  
    (c) Roger Pressman  
    (d) Victor Basili
 
-2. **Which model is most popular for student's small projects?** *[nipu bhai mcq 397]*  
+2. **Which model is most popular for student's small projects?** *[NP PreliAna 397]*  
    (a) Waterfall model  
    (b) Spiral model  
    (c) Quick and fix model  
    (d) Prototyping model
 
-3. **Which is not a software life cycle model?** *[nipu bhai mcq 397]*  
+3. **Which is not a software life cycle model?** *[NP PreliAna 397]*  
    (a) Waterfall model  
    (b) Spiral model  
    (c) Prototyping model  
    (d) Capability maturity model
 
-4. **Project risk factor is considered in** *[nipu bhai mcq 397]*  
+4. **Project risk factor is considered in** *[NP PreliAna 397]*  
    (a) Waterfall model  
    (b) Prototyping model  
    (c) Spiral model  
    (d) Iterative enhancement model
 
-5. **SDLC stands for** *[nipu bhai mcq 398]*  
+5. **SDLC stands for** *[NP PreliAna 398]*  
    (a) Software design life cycle  
    (b) Software development life cycle  
    (c) System development life cycle  
    (d) System design life cycle
 
-6. **Build and fix model has** *[nipu bhai mcq 398]*  
+6. **Build and fix model has** *[NP PreliAna 398]*  
    (a) 3 phases  
    (b) 2 phases  
    (c) 1 phase  
    (d) 4 phases
 
-7. **Waterfall model is not suitable for** *[nipu bhai mcq 398]*  
+7. **Waterfall model is not suitable for** *[NP PreliAna 398]*  
    (a) Small projects  
    (b) Accommodating change  
    (c) complex projects  
    (d) None of the above
 
-8. **RAD stands for** *[nipu bhai mcq 398]*  
+8. **RAD stands for** *[NP PreliAna 398]*  
    (a) Rapid application development  
    (b) Relative application development  
    (c) Ready application development  
    (d) Repeated application development
 
-9. **RAD model was proposed by** *[nipu bhai mcq 398]*  
+9. **RAD model was proposed by** *[NP PreliAna 398]*  
    (a) Lucent technologies  
    (b) Motorola  
    (c) IBM  
    (d) Microsoft
 
-10. **If requirements are easily understandable and defined, which model is best suited?** *[nipu bhai mcq 398]*  
+10. **If requirements are easily understandable and defined, which model is best suited?** *[NP PreliAna 398]*  
    (a) Waterfall model  
    (b) Prototyping model  
    (c) Spiral model  
    (d) None of the above
 
-11. **If requirements are frequently changing, which model is to be selected?** *[nipu bhai mcq 398]*  
+11. **If requirements are frequently changing, which model is to be selected?** *[NP PreliAna 398]*  
    (a) Waterfall model  
    (b) Prototyping model  
    (c) RAD model  
    (d) Iterative enhancement model
 
-12. **If user participation is available, which model is to be chosen?** *[nipu bhai mcq 398]*  
+12. **If user participation is available, which model is to be chosen?** *[NP PreliAna 398]*  
    (a) Waterfall model  
    (b) Iterative enhancement model  
    (c) Spiral model  
    (d) RAD model
 
-13. **If limited user participation is available, which model is to be selected?** *[nipu bhai mcq 398]*  
+13. **If limited user participation is available, which model is to be selected?** *[NP PreliAna 398]*  
    (a) Waterfall model  
    (b) Spiral model  
    (c) Iterative enhancement model  
    (d) Any of the above
 
-14. **If project is the enhancement of existing system, which model is best suited?** *[nipu bhai mcq 398]*  
+14. **If project is the enhancement of existing system, which model is best suited?** *[NP PreliAna 398]*  
    (a) Waterfall model  
    (b) Prototyping model  
    (c) Iterative enhancement model  
    (d) Spiral model
 
-15. **Which one is the most important feature of spiral model?** *[nipu bhai mcq 399]*  
+15. **Which one is the most important feature of spiral model?** *[NP PreliAna 399]*  
    (a) Quality management  
    (b) Risk management  
    (c) Performance management  
    (d) Efficiency management
 
-16. **Most suitable model for new technology that is not well understood is** *[nipu bhai mcq 399]*  
+16. **Most suitable model for new technology that is not well understood is** *[NP PreliAna 399]*  
    (a) Waterfall mode  
    (b) RAD model  
    (c) Iterative enhancement model  
    (d) Evolutionary development model
 
-17. **Statistically, the maximum percentage of errors belong to the following phase of SDLC** *[nipu bhai mcq 399]*  
+17. **Statistically, the maximum percentage of errors belong to the following phase of SDLC** *[NP PreliAna 399]*  
    (a) Coding  
    (b) Design  
    (c) Specifications  
    (d) Installation and maintenance
 
-18. **Which phase is not available in software life cycle?** *[nipu bhai mcq 399]*  
+18. **Which phase is not available in software life cycle?** *[NP PreliAna 399]*  
    (a) Coding  
    (b) Testing  
    (c) Maintenance  
    (d) Abstraction
 
-19. **The development is supposed to proceed linearly through the phase in** *[nipu bhai mcq 399]*  
+19. **The development is supposed to proceed linearly through the phase in** *[NP PreliAna 399]*  
    (a) Spiral model  
    (b) Waterfall model  
    (c) Prototyping model  
    (d) None of the above
 
-20. **The outcome of construction phased can be treated as:** *[nipu bhai mcq 399]*  
+20. **The outcome of construction phased can be treated as:** *[NP PreliAna 399]*  
    (a) Product release  
    (b) Beta release  
    (c) Alpha release  
    (d) All of the above
 
-21. **Which one of the following is not a software process model?** *[nipu bhai mcq 411]*  
+21. **Which one of the following is not a software process model?** *[NP PreliAna 411]*  
    (a) Linear sequential model  
    (b) Prototyping model  
    (c) The spiral model  
    (d) COCOMO model
 
-22. **System Development Life-cycle has following stages:** *[nipu bhai mcq 412]*  
+22. **System Development Life-cycle has following stages:** *[NP PreliAna 412]*  
    I. Requirement analysis
    II. Coding
    III. Design
@@ -155,7 +155,7 @@ MCQ **practice questions** for **Software Engineering** — questions and option
    (c) I, III, II, IV  
    (d) None of these
 
-23. **Problems with waterfall model are:** *[nipu bhai mcq 413]*  
+23. **Problems with waterfall model are:** *[NP PreliAna 413]*  
    1. Real projects rarely follow this model proposes.
    2. It is often difficult for the customer.
    3. Working model is available only in the end.
@@ -167,193 +167,193 @@ MCQ **practice questions** for **Software Engineering** — questions and option
    (c) 1, 2 and 3 only  
    (d) 1, 2, 3 and 4
 
-24. **Water fall model for software development is** *[nipu bhai mcq 413]*  
+24. **Water fall model for software development is** *[NP PreliAna 413]*  
    (a) A top down approach  
    (b) A bottom up approach  
    (c) A sequential approach  
    (d) A consequential approach
 
-25. **Which model is simplest model in Software Development?** *[nipu bhai mcq 415]*  
+25. **Which model is simplest model in Software Development?** *[NP PreliAna 415]*  
    (a) Waterfall model  
    (b) Prototyping  
    (c) Iterative  
    (d) None of these
 
-26. **For a data entry project for office staff who have never used computers before (user interface and user friendliness are extremely important), one will use** *[nipu bhai mcq 416]*  
+26. **For a data entry project for office staff who have never used computers before (user interface and user friendliness are extremely important), one will use** *[NP PreliAna 416]*  
    (a) Spiral model  
    (b) Component based model  
    (c) Prototyping  
    (d) Waterfall model
 
-27. **Define Agile scrum methodology.** *[nipu bhai mcq 420]*  
+27. **Define Agile scrum methodology.** *[NP PreliAna 420]*  
    (a) project management that emphasizes incremental progress  
    (b) project management that emphasizes decremental progress  
    (c) project management that emphasizes neutral progress  
    (d) project management that emphasizes no progress
 
-28. **What does SDLC stands for?** *[nipu bhai mcq 421]*  
+28. **What does SDLC stands for?** *[NP PreliAna 421]*  
    (a) System Design Life Cycle  
    (b) Software Design Life Cycle  
    (c) Software Development Life Cycle  
    (d) System Development Life cycle
 
-29. **Who proposed the spiral model?** *[nipu bhai mcq 421]*  
+29. **Who proposed the spiral model?** *[NP PreliAna 421]*  
    (a) Barry Boehm  
    (b) Pressman  
    (c) Royce  
    (d) IBM
 
-30. **Which four framework activities are found in the Extreme Programming(XP) ?** *[nipu bhai mcq 421], [nipu bhai mcq 427]*  
+30. **Which four framework activities are found in the Extreme Programming(XP) ?** *[NP PreliAna 421], [NP PreliAna 427]*  
    (a) analysis, design, coding, testing  
    (b) planning, analysis, design, coding  
    (c) planning, design, coding, testing  
    (d) planning, analysis, coding, testing
 
-31. **________ suits the Manifesto for Agile Software Development.** *[nipu bhai mcq 421]*  
+31. **________ suits the Manifesto for Agile Software Development.** *[NP PreliAna 421]*  
    (a) Customer collaboration  
    (b) Individuals and interactions  
    (c) Working software  
    (d) All of the mentioned
 
-32. **What are agile manifesto principles?** *[nipu bhai mcq 422]*  
+32. **What are agile manifesto principles?** *[NP PreliAna 422]*  
    (a) Customer satisfaction  
    (b) Face-to-face communication within a development team  
    (c) Changes in requirements are welcome  
    (d) All of the mentioned
 
-33. **________ is a software development life cycle model that is chosen if the development team has less experience on similar projects.** *[nipu bhai mcq 422]*  
+33. **________ is a software development life cycle model that is chosen if the development team has less experience on similar projects.** *[NP PreliAna 422]*  
    (a) Iterative Enhancement Model  
    (b) RAD  
    (c) Spiral  
    (d) Waterfall
 
-34. **Agile Software Development is based on which of the following type?** *[nipu bhai mcq 422]*  
+34. **Agile Software Development is based on which of the following type?** *[NP PreliAna 422]*  
    (a) Iterative Development  
    (b) Incremental Development  
    (c) Both Incremental and Iterative Development  
    (d) Linear Development
 
-35. **4GT Model is a set of ________** *[nipu bhai mcq 422]*  
+35. **4GT Model is a set of ________** *[NP PreliAna 422]*  
    (a) Programs  
    (b) CASE Tools  
    (c) Software tools  
    (d) None of the mentioned
 
-36. **________ is not suitable for accommodating any change?** *[nipu bhai mcq 423]*  
+36. **________ is not suitable for accommodating any change?** *[NP PreliAna 423]*  
    (a) RAD Model  
    (b) Waterfall Model  
    (c) Build & Fix Model  
    (d) Prototyping Model
 
-37. **The model which has a major disadvantage in terms of the coding phase of a software life cycle model is ________** *[nipu bhai mcq 423]*  
+37. **The model which has a major disadvantage in terms of the coding phase of a software life cycle model is ________** *[NP PreliAna 423]*  
    (a) Rad Model  
    (b) Spiral Model  
    (c) 4GT Model  
    (d) Waterfall Model
 
-38. **Adaptive Software Development(ASD) has which of the following three framework activities?** *[nipu bhai mcq 423]*  
+38. **Adaptive Software Development(ASD) has which of the following three framework activities?** *[NP PreliAna 423]*  
    (a) speculation, collaboration, learning  
    (b) analysis, design, coding  
    (c) requirements gathering, adaptive cycle planning, iterative development  
    (d) all of the mentioned
 
-39. **In which step of SDLC actual programming of software code is done?** *[nipu bhai mcq 424]*  
+39. **In which step of SDLC actual programming of software code is done?** *[NP PreliAna 424]*  
    (a) Development and Documentation  
    (b) Maintenance and Evaluation  
    (c) Design  
    (d) Analysis
 
-40. **Build & Fix Model is suitable for programming exercises of ________ LOC (Line of Code).** *[nipu bhai mcq 424]*  
+40. **Build & Fix Model is suitable for programming exercises of ________ LOC (Line of Code).** *[NP PreliAna 424]*  
    (a) 100-200  
    (b) 200-400  
    (c) 400-1000  
    (d) above 1000
 
-41. **Which one of the following models is not suitable for accommodating any change?** *[nipu bhai mcq 425]*  
+41. **Which one of the following models is not suitable for accommodating any change?** *[NP PreliAna 425]*  
    (a) Build & Fix Model  
    (b) Prototyping Model  
    (c) RAD Model  
    (d) Waterfall Model
 
-42. **Which of the following statements regarding Build & Fix Model is wrong?** *[nipu bhai mcq 425]*  
+42. **Which of the following statements regarding Build & Fix Model is wrong?** *[NP PreliAna 425]*  
    (a) No room for structured design  
    (b) Code soon becomes unfixable & unchangeable  
    (c) Maintenance is practically not possible  
    (d) It scales up well to large projects
 
-43. **What is the major drawback of using RAD Model?** *[nipu bhai mcq 425]*  
+43. **What is the major drawback of using RAD Model?** *[NP PreliAna 425]*  
    (a) Highly specialized & skilled developers/designers are required  
    (b) Increases reusability of components  
    (c) Encourages customer/client feedback  
    (d) Increases reusability of components, Highly specialized & skilled developers/designers are required
 
-44. **The Incremental Model is a result of combination of elements of which two models?** *[nipu bhai mcq 425]*  
+44. **The Incremental Model is a result of combination of elements of which two models?** *[NP PreliAna 425]*  
    (a) Build & FIX Model & Waterfall Model  
    (b) Linear Model & RAD Model  
    (c) Linear Model & Prototyping Model  
    (d) Waterfall Model & RAD Model
 
-45. **What is the major advantage of using Incremental Model?** *[nipu bhai mcq 425]*  
+45. **What is the major advantage of using Incremental Model?** *[NP PreliAna 425]*  
    (a) Customer can respond to each increment  
    (b) Easier to test and debug  
    (c) It is used when there is a need to get a product to the market early  
    (d) Easier to test and debug & It is used when there is a need to get a product to the market early
 
-46. **The spiral model has two dimensions namely ________ and ________** *[nipu bhai mcq 425]*  
+46. **The spiral model has two dimensions namely ________ and ________** *[NP PreliAna 425]*  
    (a) diagonal, angular  
    (b) radial, perpendicular  
    (c) radial, angular  
    (d) diagonal, perpendicular
 
-47. **How is WINWIN Spiral Model different from Spiral Model?** *[nipu bhai mcq 425]*  
+47. **How is WINWIN Spiral Model different from Spiral Model?** *[NP PreliAna 425]*  
    (a) It defines tasks required to define resources, timelines, and other project related information  
    (b) It defines a set of negotiation activities at the beginning of each pass around the spiral  
    (c) It defines tasks required to assess both technical and management risks  
    (d) It defines tasks required to construct, test, install, and provide user support
 
-48. **Identify the disadvantage of Spiral Model.** *[nipu bhai mcq 425]*  
+48. **Identify the disadvantage of Spiral Model.** *[NP PreliAna 425]*  
    (a) Doesn't work well for smaller projects  
    (b) High amount of risk analysis  
    (c) Strong approval and documentation control  
    (d) Additional Functionality can be added at a later date
 
-49. **If you were to create client/server applications, which model would you go for?** *[nipu bhai mcq 425]*  
+49. **If you were to create client/server applications, which model would you go for?** *[NP PreliAna 425]*  
    (a) WINWIN Spiral Model  
    (b) Spiral Model  
    (c) Concurrent Model  
    (d) Incremental Model
 
-50. **Selection of a model is based on** *[nipu bhai mcq 426]*  
+50. **Selection of a model is based on** *[NP PreliAna 426]*  
    (a) Requirements  
    (b) Development team & Users  
    (c) Project type and associated risk  
    (d) All of the mentioned
 
-51. **Which two models doesn't allow defining requirements early in the cycle?** *[nipu bhai mcq 426]*  
+51. **Which two models doesn't allow defining requirements early in the cycle?** *[NP PreliAna 426]*  
    (a) Waterfall & RAD  
    (b) Prototyping & Spiral  
    (c) Prototyping & RAD  
    (d) Waterfall & Spiral
 
-52. **Which of the following life cycle model can be chosen if the development team has less experience on similar projects?** *[nipu bhai mcq 426]*  
+52. **Which of the following life cycle model can be chosen if the development team has less experience on similar projects?** *[NP PreliAna 426]*  
    (a) Spiral  
    (b) Waterfall  
    (c) RAD  
    (d) Iterative Enhancement Model
 
-53. **If you were a lead developer of a software company and you are asked to submit a project/product within a stipulated time-frame with no cost barriers, which model would you select?** *[nipu bhai mcq 426]*  
+53. **If you were a lead developer of a software company and you are asked to submit a project/product within a stipulated time-frame with no cost barriers, which model would you select?** *[NP PreliAna 426]*  
    (a) Waterfall  
    (b) Spiral  
    (c) RAD  
    (d) Incremental
 
-54. **Which two of the following models will not be able to give the desired outcome if user's participation is not involved?** *[nipu bhai mcq 426]*  
+54. **Which two of the following models will not be able to give the desired outcome if user's participation is not involved?** *[NP PreliAna 426]*  
    (a) Waterfall & Spiral  
    (b) RAD & Spiral  
    (c) RAD & Waterfall  
    (d) RAD & Prototyping
 
-55. **Arrange the following activities for making a software product using 4GT.** *[nipu bhai mcq 426]*  
+55. **Arrange the following activities for making a software product using 4GT.** *[NP PreliAna 426]*  
    i. Design strategy
    ii. Transformation into product
    iii. Implementation
@@ -364,61 +364,61 @@ MCQ **practice questions** for **Software Engineering** — questions and option
    (c) 4, 1, 3, 2  
    (d) 1, 3, 4, 2
 
-56. **The 4GT Model is a package of ________** *[nipu bhai mcq 426]*  
+56. **The 4GT Model is a package of ________** *[NP PreliAna 426]*  
    (a) CASE Tools  
    (b) Software tools  
    (c) Software Programs  
    (d) None of the mentioned
 
-57. **Agile Software Development is based on** *[nipu bhai mcq 427]*  
+57. **Agile Software Development is based on** *[NP PreliAna 427]*  
    (a) Incremental Development  
    (b) Iterative Development  
    (c) Linear Development  
    (d) Both Incremental and Iterative Development
 
-58. **How is plan driven development different from agile development ?** *[nipu bhai mcq 427]*  
+58. **How is plan driven development different from agile development ?** *[NP PreliAna 427]*  
    (a) Outputs are decided through a process of negotiation during the software development process  
    (b) Specification, design, implementation and testing are interleaved  
    (c) Iteration occurs within activities  
    (d) All of the mentioned
 
-59. **Which of the following does not apply to agility to a software process?** *[nipu bhai mcq 427]*  
+59. **Which of the following does not apply to agility to a software process?** *[NP PreliAna 427]*  
    (a) Uses incremental product delivery strategy  
    (b) Only essential work products are produced  
    (c) Eliminate the use of project planning and testing  
    (d) All of the mentioned
 
-60. **Which SDLC model is built around risk analysis in every cycle?** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+60. **Which SDLC model is built around risk analysis in every cycle?** *[NP PreliAna clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) Spiral model  
    (b) Waterfall model  
    (c) Big bang model  
    (d) Code-and-fix model
 
-61. **In the Waterfall model, which phase comes immediately after requirement analysis?** *[nipu bhai mcq clouditorg exam]*  
+61. **In the Waterfall model, which phase comes immediately after requirement analysis?** *[NP PreliAna clouditorg exam]*  
    (a) Maintenance  
    (b) Design  
    (c) Testing  
    (d) Coding
 
-62. **The first step of the implementation phase is** *[nipu bhai mcq 755]*  
+62. **The first step of the implementation phase is** *[NP PreliAna 755]*  
    (a) select the computer  
    (b) announce the implementation project  
    (c) implementation planning  
    (d) prepare physical facilities
 
-63. **Includes acquisition testing, training and conversion to a new system** *[nipu bhai mcq 755]*  
+63. **Includes acquisition testing, training and conversion to a new system** *[NP PreliAna 755]*  
    (a) computer industry  
    (b) implementation process  
    (c) Hardware  
    (d) software
 
-64. **Modifying an operational system by adding Internet Web site access would be an example of** *[nipu bhai mcq 755]*  
+64. **Modifying an operational system by adding Internet Web site access would be an example of** *[NP PreliAna 755]*  
    (a) Documentation  
    (b) systems maintenance  
    (c) system developments  
    (d) none of these
 
-65. **A business can prosper in rapidly changing markets while offering its customers individualized solutions to their needs through** *[nipu bhai mcq 755]*  
+65. **A business can prosper in rapidly changing markets while offering its customers individualized solutions to their needs through** *[NP PreliAna 755]*  
    (a) strategic business use of internet technologies  
    (b) virtual company  
    (c) agile competitor  
@@ -426,97 +426,97 @@ MCQ **practice questions** for **Software Engineering** — questions and option
 
 ## Software Engineering Fundamentals (57)
 
-1. **Software is** *[nipu bhai mcq 395]*  
+1. **Software is** *[NP PreliAna 395]*  
    (a) Superset of programs  
    (b) Subset of programs  
    (c) Set of programs  
    (d) None of the above
 
-2. **Which is NOT the part of operating procedure manuals?** *[nipu bhai mcq 395]*  
+2. **Which is NOT the part of operating procedure manuals?** *[NP PreliAna 395]*  
    (a) User manuals  
    (b) Operational manuals  
    (c) Documentation manuals  
    (d) Installation manuals
 
-3. **Which is NOT a software characteristic?** *[nipu bhai mcq 395]*  
+3. **Which is NOT a software characteristic?** *[NP PreliAna 395]*  
    (a) Software does not wear out  
    (b) Software is flexible  
    (c) Software is not manufactured  
    (d) Software is always correct
 
-4. **Product is** *[nipu bhai mcq 395]*  
+4. **Product is** *[NP PreliAna 395]*  
    (a) Deliverables  
    (b) User expectations  
    (c) Organization's effort in development  
    (d) None of the above
 
-5. **To produce a good quality product, process should be** *[nipu bhai mcq 396]*  
+5. **To produce a good quality product, process should be** *[NP PreliAna 396]*  
    (a) Complex  
    (b) Efficient  
    (c) Rigorous  
    (d) None of the above
 
-6. **An independently deliverable piece of functionality providing access to its services through interface is called** *[nipu bhai mcq 396]*  
+6. **An independently deliverable piece of functionality providing access to its services through interface is called** *[NP PreliAna 396]*  
    (a) Software measurement  
    (b) Software composition  
    (c) Software measure  
    (d) Software component
 
-7. **Infrastructure software are covered under** *[nipu bhai mcq 396]*  
+7. **Infrastructure software are covered under** *[NP PreliAna 396]*  
    (a) Generic products  
    (b) Customized products  
    (c) Generic and Customized products  
    (d) None of the above
 
-8. **Management of software development is dependent on** *[nipu bhai mcq 396]*  
+8. **Management of software development is dependent on** *[NP PreliAna 396]*  
    (a) People  
    (b) Product  
    (c) Process  
    (d) All of the above
 
-9. **During software development, which factor is most crucial?** *[nipu bhai mcq 396]*  
+9. **During software development, which factor is most crucial?** *[NP PreliAna 396]*  
    (a) People  
    (b) Product  
    (c) Process  
    (d) Project
 
-10. **Program is** *[nipu bhai mcq 396]*  
+10. **Program is** *[NP PreliAna 396]*  
    (a) Subset of software  
    (b) Super set of software  
    (c) Software  
    (d) None of the above
 
-11. **Milestones are used to** *[nipu bhai mcq 397]*  
+11. **Milestones are used to** *[NP PreliAna 397]*  
    (a) Know the cost of the project  
    (b) know the status of the project  
    (c) Know user expectations  
    (d) None of the above
 
-12. **Software consists of** *[nipu bhai mcq 397]*  
+12. **Software consists of** *[NP PreliAna 397]*  
    (a) Set of instructions + operating system  
    (b) Programs + documentation + operating + procedures  
    (c) Programs + hardware manuals  
    (d) Set of programs
 
-13. **Software engineering approach is used to achieve:** *[nipu bhai mcq 397]*  
+13. **Software engineering approach is used to achieve:** *[NP PreliAna 397]*  
    (a) Better performance of hardware  
    (b) Error free software  
    (c) Reusable software  
    (d) Quality software product
 
-14. **Concept of software engineering is applicable to** *[nipu bhai mcq 397]*  
+14. **Concept of software engineering is applicable to** *[NP PreliAna 397]*  
    (a) FORTRAN language only  
    (b) Pascal language only  
    (c) 'C' language only  
    (d) All of the above
 
-15. **CASE Tool is** *[nipu bhai mcq 397]*  
+15. **CASE Tool is** *[NP PreliAna 397]*  
    (a) Computer Aided Software Engineering  
    (b) Component Aided Software Engineering  
    (c) Constructive Aided Software Engineering  
    (d) Computer Analysis Software Engineering
 
-16. **Which of the following is a type of software?** *[nipu bhai mcq 398]*  
+16. **Which of the following is a type of software?** *[NP PreliAna 398]*  
    (a) System Software (b) Embedded Software (c) Application (d) All of the above
 
    (a) System Software  
@@ -524,139 +524,139 @@ MCQ **practice questions** for **Software Engineering** — questions and option
    (c) Application  
    (d) All of the above
 
-17. **APIs stand for:** *[nipu bhai mcq 401]*  
+17. **APIs stand for:** *[NP PreliAna 401]*  
    (a) Application performance interfaces  
    (b) Application programming interfaces  
    (c) Application programming integration  
    (d) Application performance integration
 
-18. **A system that does not interact with external environment is called** *[nipu bhai mcq 410]*  
+18. **A system that does not interact with external environment is called** *[NP PreliAna 410]*  
    (a) Closed system  
    (b) Logical system  
    (c) Open system  
    (d) Hierarchal system
 
-19. **Data Mining can be used as ——— tool.** *[nipu bhai mcq 411]*  
+19. **Data Mining can be used as ——— tool.** *[NP PreliAna 411]*  
    (a) Software  
    (b) Hardware  
    (c) Research  
    (d) Process
 
-20. **Software Risk estimation involves following two tasks:** *[nipu bhai mcq 412]*  
+20. **Software Risk estimation involves following two tasks:** *[NP PreliAna 412]*  
    (a) Risk magnitude and risk impact  
    (b) Risk probability and risk impact  
    (c) Risk maintenance and risk impact  
    (d) Risk development and risk impact
 
-21. **In clean room software engineering** *[nipu bhai mcq 414]*  
+21. **In clean room software engineering** *[NP PreliAna 414]*  
    (a) Only eco-friendly hardware is used.  
    (b) Only hired facilities are used for development.  
    (c) Correctness of the code is verified before testing.  
    (d) Implementation is done only after ensuring correctness.
 
-22. **In the light of software engineering software consists of:** *[nipu bhai mcq 414]*  
+22. **In the light of software engineering software consists of:** *[NP PreliAna 414]*  
    (a) Programs  
    (b) Data  
    (c) Documentation  
    (d) All of these
 
-23. **Reverse engineering is the process which deals with:** *[nipu bhai mcq 415]*  
+23. **Reverse engineering is the process which deals with:** *[NP PreliAna 415]*  
    (a) Size measurement  
    (b) Cost measurement  
    (c) Design recovery  
    (d) All of the above
 
-24. **Which one of these are not software maintenance activity?** *[nipu bhai mcq 415]*  
+24. **Which one of these are not software maintenance activity?** *[NP PreliAna 415]*  
    (a) Error correction  
    (b) Adaptation  
    (c) Implementation of Enhancement  
    (d) Establishing scope
 
-25. **Software engineering primarily aims on** *[nipu bhai mcq 415]*  
+25. **Software engineering primarily aims on** *[NP PreliAna 415]*  
    (a) Reliable software  
    (b) Cost effective software  
    (c) Reliable and cost effective software  
    (d) None of the above
 
-26. **Applications-software** *[nipu bhai mcq 415]*  
+26. **Applications-software** *[NP PreliAna 415]*  
    (a) Is used to control the operating system.  
    (b) Includes programs designed to help programmers.  
    (c) Performs a specific task for computer users.  
    (d) All of the above
 
-27. **The cost of the network is usually determined by** *[nipu bhai mcq 416]*  
+27. **The cost of the network is usually determined by** *[NP PreliAna 416]*  
    (a) Time complexity  
    (b) Switching complexity  
    (c) Circuit complexity  
    (d) None of these
 
-28. **Emergency fixes known as patches are result of** *[nipu bhai mcq 416]*  
+28. **Emergency fixes known as patches are result of** *[NP PreliAna 416]*  
    (a) Adaptive maintenance  
    (b) Perfective maintenance  
    (c) Corrective maintenance  
    (d) None of the above
 
-29. **Design recovery from source code is done during** *[nipu bhai mcq 416]*  
+29. **Design recovery from source code is done during** *[NP PreliAna 416]*  
    (a) Reverse engineering  
    (b) Re-engineering  
    (c) Reuse  
    (d) All of the above
 
-30. **Software is defined as ____** *[nipu bhai mcq 420]*  
+30. **Software is defined as ____** *[NP PreliAna 420]*  
    (a) set of programs, documentation & configuration of data  
    (b) set of programs  
    (c) documentation and configuration of data  
    (d) None of the mentioned
 
-31. **What is Software Engineering?** *[nipu bhai mcq 420]*  
+31. **What is Software Engineering?** *[NP PreliAna 420]*  
    (a) Designing a software  
    (b) Testing a software  
    (c) Application of engineering principles to the design a software  
    (d) None of the above
 
-32. **Who is the father of Software Engineering?** *[nipu bhai mcq 420]*  
+32. **Who is the father of Software Engineering?** *[NP PreliAna 420]*  
    (a) Margaret Hamilton  
    (b) Watts S. Humphrey  
    (c) Alan Turing  
    (d) Boris Beizer
 
-33. **________ is a software development activity that is not a part of software processes.** *[nipu bhai mcq 420]*  
+33. **________ is a software development activity that is not a part of software processes.** *[NP PreliAna 420]*  
    (a) Validation  
    (b) Specification  
    (c) Development  
    (d) Dependence
 
-34. **CASE stands for** *[nipu bhai mcq 420]*  
+34. **CASE stands for** *[NP PreliAna 420]*  
    (a) Computer-Aided Software Engineering  
    (b) Control Aided Science and Engineering  
    (c) Cost Aided System Experiments  
    (d) None of the mentioned
 
-35. **________ is defined as the process of generating analysis and designing documents?** *[nipu bhai mcq 420]*  
+35. **________ is defined as the process of generating analysis and designing documents?** *[NP PreliAna 420]*  
    (a) Re-engineering  
    (b) Reverse engineering  
    (c) Software re-engineering  
    (d) Science and engineering
 
-36. **Why do bugs and failures occur in software?** *[nipu bhai mcq 421]*  
+36. **Why do bugs and failures occur in software?** *[NP PreliAna 421]*  
    (a) Because of Developers  
    (b) Because of companies  
    (c) Because of both companies and Developers  
    (d) None of the mentioned
 
-37. **Software patch is defined as ________** *[nipu bhai mcq 421], [nipu bhai mcq 428]*  
+37. **Software patch is defined as ________** *[NP PreliAna 421], [NP PreliAna 428]*  
    (a) Daily or routine Fix  
    (b) Required or Critical Fix  
    (c) Emergency Fix  
    (d) None of the mentioned
 
-38. **________ software development team has no permanent leader.** *[nipu bhai mcq 421]*  
+38. **________ software development team has no permanent leader.** *[NP PreliAna 421]*  
    (a) Controlled Centralized (CC)  
    (b) Controlled decentralized (CD)  
    (c) Democratic decentralized (DD)  
    (d) None of the mentioned
 
-39. **Regardless of application area, project size, or complexity, software development work may be divided into three generic phases: the ________ phase, which focuses on what, the ________ phase, which focuses on how, and the ________ phase, which focuses on change.** *[nipu bhai mcq 422]*  
+39. **Regardless of application area, project size, or complexity, software development work may be divided into three generic phases: the ________ phase, which focuses on what, the ________ phase, which focuses on how, and the ________ phase, which focuses on change.** *[NP PreliAna 422]*  
    i. support
    ii. development
    iii. definition
@@ -666,61 +666,61 @@ MCQ **practice questions** for **Software Engineering** — questions and option
    (c) i, ii, iii  
    (d) ii, i, iii
 
-40. **________ is not a fundamental activity for software processes in software development.** *[nipu bhai mcq 422]*  
+40. **________ is not a fundamental activity for software processes in software development.** *[NP PreliAna 422]*  
    (a) Evolution  
    (b) Design and implementation  
    (c) Validation  
    (d) Verification
 
-41. **________ is a software developing team has a defined leader who coordinates specific tasks and secondary leaders that have responsibility for sub tasks.** *[nipu bhai mcq 422]*  
+41. **________ is a software developing team has a defined leader who coordinates specific tasks and secondary leaders that have responsibility for sub tasks.** *[NP PreliAna 422]*  
    (a) Democratic decentralized (DD)  
    (b) Controlled centralized (CC)  
    (c) Controlled decentralized (CD)  
    (d) None of the mentioned
 
-42. **Engineers developing software should not** *[nipu bhai mcq 422]*  
+42. **Engineers developing software should not** *[NP PreliAna 422]*  
    (a) be dependent on their colleagues  
    (b) maintain integrity and independence in their professional judgment  
    (c) not knowingly accept work that is outside your competence  
    (d) not use your technical skills to misuse other people's computers
 
-43. **Which of the following is not a project factor that should be considered when planning the structure of software developing teams?** *[nipu bhai mcq 423]*  
+43. **Which of the following is not a project factor that should be considered when planning the structure of software developing teams?** *[NP PreliAna 423]*  
    (a) The rigidity of the delivery date  
    (b) The degree of sociability required for the project  
    (c) High frustration caused by personal, business, or technological factors that causes friction among team members  
    (d) The difficulty of the problem to be solved
 
-44. **What is system software?** *[nipu bhai mcq 423]*  
+44. **What is system software?** *[NP PreliAna 423]*  
    (a) computer program  
    (b) Testing  
    (c) AI  
    (d) IOT
 
-45. **________ is the definition of objects in the database that leads directly to a standard approach for the creation of software documentation.** *[nipu bhai mcq 423]*  
+45. **________ is the definition of objects in the database that leads directly to a standard approach for the creation of software documentation.** *[NP PreliAna 423]*  
    (a) Data/data integration  
    (b) Information sharing  
    (c) Document standardization  
    (d) Data integrity
 
-46. **According to an IBM research, "31% of projects are abandoned before they are completed, 53% exceed their cost projections by an average of 189 percent, and 94 projects are restarted for every 100 projects." What is the significance of these figures?** *[nipu bhai mcq 424]*  
+46. **According to an IBM research, "31% of projects are abandoned before they are completed, 53% exceed their cost projections by an average of 189 percent, and 94 projects are restarted for every 100 projects." What is the significance of these figures?** *[NP PreliAna 424]*  
    (a) Lack of software ethics and understanding  
    (b) Management issues in the company  
    (c) Lack of adequate training  
    (d) All of the mentioned
 
-47. **The incorrect activity among the following for the configuration management of a software system is ________** *[nipu bhai mcq 424]*  
+47. **The incorrect activity among the following for the configuration management of a software system is ________** *[NP PreliAna 424]*  
    (a) Version management  
    (b) System management  
    (c) Change management  
    (d) Internship management
 
-48. **________ & ________ are two kinds of software products.** *[nipu bhai mcq 426]*  
+48. **________ & ________ are two kinds of software products.** *[NP PreliAna 426]*  
    (a) CAD, CAM  
    (b) Firmware, Embedded  
    (c) Generic, Customised  
    (d) None of the mentioned
 
-49. **The work associated with software engineering can be categorized into three generic phases, regardless of application area, project size, or complexity namely the ________ phase which focuses on what, the ________ phase which focuses on how and the ________ phase which focuses on change.** *[nipu bhai mcq 426]*  
+49. **The work associated with software engineering can be categorized into three generic phases, regardless of application area, project size, or complexity namely the ________ phase which focuses on what, the ________ phase which focuses on how and the ________ phase which focuses on change.** *[NP PreliAna 426]*  
    i. support
    ii. development
    iii. definition
@@ -730,49 +730,49 @@ MCQ **practice questions** for **Software Engineering** — questions and option
    (c) 3, 2, 1  
    (d) 3, 1, 2
 
-50. **Which one of the following is not a fundamental activity for software processes in software engineering ?** *[nipu bhai mcq 426]*  
+50. **Which one of the following is not a fundamental activity for software processes in software engineering ?** *[NP PreliAna 426]*  
    (a) Software Verification  
    (b) Software Validation  
    (c) Software design and implementation  
    (d) Software evolution
 
-51. **________ is not among the eight principles followed by the Software Code of Ethics and Professional Practice.** *[nipu bhai mcq 428]*  
+51. **________ is not among the eight principles followed by the Software Code of Ethics and Professional Practice.** *[NP PreliAna 428]*  
    (a) PRODUCT  
    (b) ENVIRONMENT  
    (c) PUBLIC  
    (d) PROFESSION
 
-52. **Which of the following are CASE tools?** *[nipu bhai mcq 428]*  
+52. **Which of the following are CASE tools?** *[NP PreliAna 428]*  
    (a) Central Repository  
    (b) Integrated Case Tools  
    (c) Upper Case Tools  
    (d) All of the mentioned
 
-53. **Which of the following is not a part of Software evolution?** *[nipu bhai mcq 428]*  
+53. **Which of the following is not a part of Software evolution?** *[NP PreliAna 428]*  
    (a) Re-engineering activities  
    (b) Maintenance activities  
    (c) Development activities  
    (d) Negotiating with client
 
-54. **Which of the following manuals is a user documentation?** *[nipu bhai mcq 428]*  
+54. **Which of the following manuals is a user documentation?** *[NP PreliAna 428]*  
    (a) SRS Software Requirement Specification  
    (b) SDD Software Design Document  
    (c) System Overview  
    (d) None of the mentioned
 
-55. **Which tools are used to modify online database systems?** *[nipu bhai mcq 428]*  
+55. **Which tools are used to modify online database systems?** *[NP PreliAna 428]*  
    (a) Reverse engineering specification tools  
    (b) Code restructuring and analysis tools  
    (c) Test management tools  
    (d) online system re-engineering tools
 
-56. **Planning and controlling data centre operations, is** *[nipu bhai mcq 755]*  
+56. **Planning and controlling data centre operations, is** *[NP PreliAna 755]*  
    (a) operations management  
    (b) data center  
    (c) development center  
    (d) information center
 
-57. **Maintenance, conversion, training and business position are examples. Select one answer** *[nipu bhai mcq 755]*  
+57. **Maintenance, conversion, training and business position are examples. Select one answer** *[NP PreliAna 755]*  
    (a) IS service  
    (b) end user resistance  
    (c) conversion methods  
@@ -780,151 +780,151 @@ MCQ **practice questions** for **Software Engineering** — questions and option
 
 ## Cost Estimation & COCOMO (33)
 
-1. **Effort is measured in terms of:** *[nipu bhai mcq 396]*  
+1. **Effort is measured in terms of:** *[NP PreliAna 396]*  
    (a) Person-months  
    (b) Rupees  
    (c) Persons  
    (d) Months
 
-2. **After the finalization of SRS, we may like to estimate** *[nipu bhai mcq 401]*  
+2. **After the finalization of SRS, we may like to estimate** *[NP PreliAna 401]*  
    (a) Size  
    (b) Cost  
    (c) Development time  
    (d) All of the above
 
-3. **Which one is not a size measure for software?** *[nipu bhai mcq 401]*  
+3. **Which one is not a size measure for software?** *[NP PreliAna 401]*  
    (a) LOC  
    (b) Function Count  
    (c) Cyclomatic Complexity  
    (d) Halstead's program length
 
-4. **Function count method was developed by** *[nipu bhai mcq 402]*  
+4. **Function count method was developed by** *[NP PreliAna 402]*  
    (a) B. Beizer  
    (b) B. Boehm  
    (c) M. Halstead  
    (d) Alan Albrecht
 
-5. **Function point analysis (FPA) method decomposes the system into functional units. The total numbers of functional units are** *[nipu bhai mcq 402]*  
+5. **Function point analysis (FPA) method decomposes the system into functional units. The total numbers of functional units are** *[NP PreliAna 402]*  
    (a) 2  
    (b) 5  
    (c) 4  
    (d) 1
 
-6. **COCOMO was developed initially by** *[nipu bhai mcq 402]*  
+6. **COCOMO was developed initially by** *[NP PreliAna 402]*  
    (a) B.W. Bohem  
    (b) Gregg Rothermal  
    (c) B.Beizer  
    (d) Rajiv Gupta
 
-7. **A COCOMO model is** *[nipu bhai mcq 402]*  
+7. **A COCOMO model is** *[NP PreliAna 402]*  
    (a) Common Cost estimation model  
    (b) Constructive cost Estimation model  
    (c) Complete cost estimation model  
    (d) Comprehensive Cost estimation model
 
-8. **Estimation of software development effort for organic software is COCOMO is** *[nipu bhai mcq 402]*  
+8. **Estimation of software development effort for organic software is COCOMO is** *[NP PreliAna 402]*  
    (a) E = 2.4(KLOC)^1.05 PM  
    (b) E = 3.4(KLOC)^1.06 PM  
    (c) E = 2.0(KLOC)^1.05 PM  
    (d) E = 2.4(KLOC)^1.07 PM
 
-9. **Estimation of size for a project is dependent on** *[nipu bhai mcq 402]*  
+9. **Estimation of size for a project is dependent on** *[NP PreliAna 402]*  
    (a) Cost  
    (b) Schedule  
    (c) Time  
    (d) None of the above
 
-10. **In function point analysis, number of complexity adjustment factor is** *[nipu bhai mcq 402]*  
+10. **In function point analysis, number of complexity adjustment factor is** *[NP PreliAna 402]*  
    (a) 10  
    (b) 14  
    (c) 20  
    (d) 12
 
-11. **COCOMO-II estimation model is based on** *[nipu bhai mcq 402]*  
+11. **COCOMO-II estimation model is based on** *[NP PreliAna 402]*  
    (a) Complex approach  
    (b) Algorithm approach  
    (c) Bottom up approach  
    (d) Top down approach
 
-12. **Cost estimation for a project may include** *[nipu bhai mcq 402]*  
+12. **Cost estimation for a project may include** *[NP PreliAna 402]*  
    (a) Software Cost  
    (b) Hardware Cost  
    (c) Personnel Costs  
    (d) All of the above
 
-13. **In COCOMO model, if project size is typically 2-50 KLOC, then which mode is to be selected?** *[nipu bhai mcq 403]*  
+13. **In COCOMO model, if project size is typically 2-50 KLOC, then which mode is to be selected?** *[NP PreliAna 403]*  
    (a) Organic  
    (b) Semidetached  
    (c) Embedded  
    (d) None of the above
 
-14. **COCOMO-II was developed at** *[nipu bhai mcq 403]*  
+14. **COCOMO-II was developed at** *[NP PreliAna 403]*  
    (a) University of Maryland  
    (b) University of Southern California  
    (c) IBM  
    (d) AT and T Bell labs
 
-15. **Which one is not a Category of COCOMO-II?** *[nipu bhai mcq 403]*  
+15. **Which one is not a Category of COCOMO-II?** *[NP PreliAna 403]*  
    (a) End User Programming  
    (b) Infrastructure Sector  
    (c) Requirement Sector  
    (d) System Integration
 
-16. **Which one is not infrastructure software?** *[nipu bhai mcq 403]*  
+16. **Which one is not infrastructure software?** *[NP PreliAna 403]*  
    (a) Operating system  
    (b) Database management system  
    (c) Compilers  
    (d) Result management system
 
-17. **How many stages are in COCOMO-11?** *[nipu bhai mcq 403]*  
+17. **How many stages are in COCOMO-11?** *[NP PreliAna 403]*  
    (a) 2  
    (b) 3  
    (c) 4  
    (d) 5
 
-18. **Which one is not a stage of COCOMO-11?** *[nipu bhai mcq 403]*  
+18. **Which one is not a stage of COCOMO-11?** *[NP PreliAna 403]*  
    (a) Application Composition estimation model  
    (b) Early design estimation model  
    (c) Post architecture estimation model  
    (d) Comprehensive cost estimation model
 
-19. **Three essential components of a software project plan are:** *[nipu bhai mcq 411]*  
+19. **Three essential components of a software project plan are:** *[NP PreliAna 411]*  
    (a) Team structure, Quality assurance plans, Cost estimation.  
    (b) Cost estimation, Time estimation, Quality assurance plan.  
    (c) Cost estimation, Time estimation, Personnel estimation.  
    (d) Cost estimation, Personnel estimation, Team structure.
 
-20. **The Function Point (FP) metric is:** *[nipu bhai mcq 411]*  
+20. **The Function Point (FP) metric is:** *[NP PreliAna 411]*  
    (a) Calculated from user requirements  
    (b) Calculated from lines of code  
    (c) Calculated from software's complexity assessment  
    (d) None of the above
 
-21. **Which one is measure of software complexity?** *[nipu bhai mcq 412]*  
+21. **Which one is measure of software complexity?** *[NP PreliAna 412]*  
    (a) Number of lines of code (LOC)  
    (b) Number of man years  
    (c) Number of function points (FP)  
    (d) All of the above
 
-22. **Function point metric of a software also depends on the:** *[nipu bhai mcq 412]*  
+22. **Function point metric of a software also depends on the:** *[NP PreliAna 412]*  
    (a) Number of function needed.  
    (b) Number of final users of the software.  
    (c) Number of external inputs and outputs.  
    (d) Time required for one set of output from a set of input data.
 
-23. **COCOMO model is used for:** *[nipu bhai mcq 413]*  
+23. **COCOMO model is used for:** *[NP PreliAna 413]*  
    (a) Product quality estimation  
    (b) Product complexity estimation  
    (c) Product cost estimation  
    (d) All of the above
 
-24. **In software cost estimation, base estimation is related to:** *[nipu bhai mcq 414]*  
+24. **In software cost estimation, base estimation is related to:** *[NP PreliAna 414]*  
    (a) Cost of similar projects already completed.  
    (b) Cost of the base model of the present project.  
    (c) Cost of the project with the base minimum profit.  
    (d) Cost of the project under ideal situations.
 
-25. **Recorded software attributes can be used in the following endeavors:** *[nipu bhai mcq 414]*  
+25. **Recorded software attributes can be used in the following endeavors:** *[NP PreliAna 414]*  
    (i) Cost and schedule estimates.
    (ii) Software product reliability predictions.
    (iii) Managing the development process.
@@ -935,49 +935,49 @@ MCQ **practice questions** for **Software Engineering** — questions and option
    (c) (i), (ii) and (iii)  
    (d) (i), (ii), (iii) and (iv)
 
-26. **The COCOMO model was introduced in the book title "Software Engineering Economics" authorised by** *[nipu bhai mcq 415]*  
+26. **The COCOMO model was introduced in the book title "Software Engineering Economics" authorised by** *[NP PreliAna 415]*  
    (a) Abraham Silberschatz  
    (b) Barry Boehm  
    (c) C. J. Date  
    (d) D.E. Knuth
 
-27. **McCabe's cyclomatic metric V(G) of a graph G with n vertices, e edges and p connected component is** *[nipu bhai mcq 416]*  
+27. **McCabe's cyclomatic metric V(G) of a graph G with n vertices, e edges and p connected component is** *[NP PreliAna 416]*  
    (a) e  
    (b) n  
    (c) e – n + p  
    (d) e – n + 2p
 
-28. **Software measurement is useful to** *[nipu bhai mcq 418]*  
+28. **Software measurement is useful to** *[NP PreliAna 418]*  
    (a) indicate quality of the product  
    (b) track progress  
    (c) form a baseline for estimation and prediction  
    (d) all of the above.
 
-29. **The activity that distributes estimated effort across the planned project duration by allocating the effort to specific software developing tasks is ________.** *[nipu bhai mcq 420]*  
+29. **The activity that distributes estimated effort across the planned project duration by allocating the effort to specific software developing tasks is ________.** *[NP PreliAna 420]*  
    (a) Project scheduling  
    (b) Detailed schedule  
    (c) Macroscopic schedule  
    (d) None of the mentioned
 
-30. **Who proposed Function Points?** *[nipu bhai mcq 422]*  
+30. **Who proposed Function Points?** *[NP PreliAna 422]*  
    (a) Albrecht  
    (b) Jacobson  
    (c) Boehm  
    (d) Booch
 
-31. **What is the full form of the "COCOMO" model?** *[nipu bhai mcq 423]*  
+31. **What is the full form of the "COCOMO" model?** *[NP PreliAna 423]*  
    (a) Cost Constructive Estimation Model  
    (b) Constructive Cost Estimation Model  
    (c) Constructive Case Estimation Model  
    (d) Constructive Cost Estimating Model
 
-32. **________ is an indirect measure of software development process.** *[nipu bhai mcq 424]*  
+32. **________ is an indirect measure of software development process.** *[NP PreliAna 424]*  
    (a) Cost  
    (b) Effort Applied  
    (c) Efficiency  
    (d) All of the mentioned
 
-33. **Which of the following is a systematic attempt to specify threats to the project plan?** *[nipu bhai mcq 428]*  
+33. **Which of the following is a systematic attempt to specify threats to the project plan?** *[NP PreliAna 428]*  
    (a) Risk identification  
    (b) Performance risk  
    (c) Support risk  
@@ -985,193 +985,193 @@ MCQ **practice questions** for **Software Engineering** — questions and option
 
 ## Software Requirements Engineering (32)
 
-1. **Which one is not a step of requirement engineering?** *[nipu bhai mcq 399]*  
+1. **Which one is not a step of requirement engineering?** *[NP PreliAna 399]*  
    (a) Requirements elicitation  
    (b) Requirements analysis  
    (c) Requirements design  
    (d) Requirements documentation
 
-2. **Requirements elicitation means-** *[nipu bhai mcq 400]*  
+2. **Requirements elicitation means-** *[NP PreliAna 400]*  
    (a) Gathering of requirements.  
    (b) Capturing of requirements  
    (c) Understanding of requirements  
    (d) All of the above
 
-3. **SRS stands for** *[nipu bhai mcq 400]*  
+3. **SRS stands for** *[NP PreliAna 400]*  
    (a) Software requirements specification  
    (b) System requirements specification  
    (c) Systematic requirements specifications  
    (d) None of the above
 
-4. **SRS document is for** *[nipu bhai mcq 400]*  
+4. **SRS document is for** *[NP PreliAna 400]*  
    (a) "What" of a system?  
    (b) How to design the system?  
    (c) Costing and scheduling of a system  
    (d) System's requirement
 
-5. **Requirements review process is carried out to** *[nipu bhai mcq 400]*  
+5. **Requirements review process is carried out to** *[NP PreliAna 400]*  
    (a) Spend time in requirements gathering  
    (b) Improve the quality of SRS  
    (c) Document the requirements  
    (d) None of the above
 
-6. **Which one of the statements is not correct during requirements engineering?** *[nipu bhai mcq 400]*  
+6. **Which one of the statements is not correct during requirements engineering?** *[NP PreliAna 400]*  
    (a) Requirements are difficult to uncover  
    (b) Requirements are subject to change  
    (c) Requirements should be consistent  
    (d) Requirements are always precisely known
 
-7. **Which one is not a type of requirements?** *[nipu bhai mcq 400]*  
+7. **Which one is not a type of requirements?** *[NP PreliAna 400]*  
    (a) Known requirements  
    (b) Unknown requirements  
    (c) Undreamt requirements  
    (d) Complex requirements
 
-8. **Which one is not a requirements elicitation technique?** *[nipu bhai mcq 400]*  
+8. **Which one is not a requirements elicitation technique?** *[NP PreliAna 400]*  
    (a) Interviews  
    (b) The use case approach  
    (c) FAST  
    (d) Data flow diagram
 
-9. **FAST stands for** *[nipu bhai mcq 400]*  
+9. **FAST stands for** *[NP PreliAna 400]*  
    (a) Functional Application Specification Technique  
    (b) Fast Application Specification Technique  
    (c) Facilitated Application Specification Technique  
    (d) None of the above
 
-10. **QFD in requirement engineering stands for** *[nipu bhai mcq 400]*  
+10. **QFD in requirement engineering stands for** *[NP PreliAna 400]*  
    (a) Quality function design  
    (b) Quality factor design  
    (c) Quality function development  
    (d) Quality function deployment
 
-11. **Which is not a type of requirements under quality function deployment?** *[nipu bhai mcq 400]*  
+11. **Which is not a type of requirements under quality function deployment?** *[NP PreliAna 400]*  
    (a) Normal requirements  
    (b) Abnormal requirements  
    (c) Expected requirements  
    (d) Exciting requirements
 
-12. **Use case approach was developed by** *[nipu bhai mcq 400]*  
+12. **Use case approach was developed by** *[NP PreliAna 400]*  
    (a) I. Jacobson and others  
    (b) J.D. Musa and others  
    (c) B. Little wood  
    (d) None of the above
 
-13. **Context diagram explains** *[nipu bhai mcq 401]*  
+13. **Context diagram explains** *[NP PreliAna 401]*  
    (a) The overview of the system  
    (b) The internal view of the system  
    (c) The entities of the system  
    (d) None of the above
 
-14. **DFD stands for** *[nipu bhai mcq 401], [nipu bhai mcq clouditorg exam]*  
+14. **DFD stands for** *[NP PreliAna 401], [NP PreliAna clouditorg exam]*  
    (a) Data Flow design  
    (b) Descriptive functional design  
    (c) Data flow diagram  
    (d) None of the above
 
-15. **ERD stands for** *[nipu bhai mcq 401]*  
+15. **ERD stands for** *[NP PreliAna 401]*  
    (a) Entity relationship diagram  
    (b) Exit related diagram  
    (c) Entity relationship design  
    (d) Exit related design
 
-16. **Which is not a characteristic of a good SRS?** *[nipu bhai mcq 401]*  
+16. **Which is not a characteristic of a good SRS?** *[NP PreliAna 401]*  
    (a) Correct  
    (b) Complete  
    (c) Consistent  
    (d) Brief
 
-17. **Outcome of requirements specification phase is** *[nipu bhai mcq 401]*  
+17. **Outcome of requirements specification phase is** *[NP PreliAna 401]*  
    (a) Design Document  
    (b) SRS Document  
    (c) Test Document  
    (d) None of the above
 
-18. **The basic concepts of ER model are:** *[nipu bhai mcq 401]*  
+18. **The basic concepts of ER model are:** *[NP PreliAna 401]*  
    (a) Entity and relationship  
    (b) Relationships and keys  
    (c) Entity, effects and relationship.  
    (d) Entity, relationship and attribute
 
-19. **The DFD depicts** *[nipu bhai mcq 401]*  
+19. **The DFD depicts** *[NP PreliAna 401]*  
    (a) Flow of data  
    (b) Flow of control  
    (c) Both (a) and (b)  
    (d) None of the above
 
-20. **Product features are related to:** *[nipu bhai mcq 401]*  
+20. **Product features are related to:** *[NP PreliAna 401]*  
    (a) Functional requirements  
    (b) Non-functional requirements  
    (c) Interface requirement  
    (d) None of the above
 
-21. **IEEE standard for SRS is:** *[nipu bhai mcq 401]*  
+21. **IEEE standard for SRS is:** *[NP PreliAna 401]*  
    (a) IEEE Standard 837-1998  
    (b) IEEE Standard 830-1998  
    (c) IEEE Standard 832-1998  
    (d) IEEE Standard 839-1998
 
-22. **Which one is not a functional requirement?** *[nipu bhai mcq 401]*  
+22. **Which one is not a functional requirement?** *[NP PreliAna 401]*  
    (a) Efficiency  
    (b) Reliability  
    (c) Product features  
    (d) Stability
 
-23. **Prototyping is used to** *[nipu bhai mcq 415]*  
+23. **Prototyping is used to** *[NP PreliAna 415]*  
    (a) Test the software as an end product.  
    (b) Expand design details  
    (c) Refine and establish requirements gathering  
    (d) None of the above
 
-24. **The system specification is the first deliverable in the computer system engineering process which does not include** *[nipu bhai mcq 415]*  
+24. **The system specification is the first deliverable in the computer system engineering process which does not include** *[NP PreliAna 415]*  
    (a) Functional Description  
    (b) Cost  
    (c) Schedule  
    (d) Technical Analysis
 
-25. **An SRS** *[nipu bhai mcq 416]*  
+25. **An SRS** *[NP PreliAna 416]*  
    (a) Establishes the basis for agreement between client and the supplier.  
    (b) Provides a reference for validation of the final product.  
    (c) is a prerequisite to high quality software.  
    (d) All of the above
 
-26. **What is a Functional Requirement?** *[nipu bhai mcq 421]*  
+26. **What is a Functional Requirement?** *[NP PreliAna 421]*  
    (a) specifies the tasks the program must complete  
    (b) specifies the tasks the program should not complete  
    (c) specifies the tasks the program must not work  
    (d) All of the mentioned
 
-27. **Which of the following document contains the user system requirements?** *[nipu bhai mcq 424]*  
+27. **Which of the following document contains the user system requirements?** *[NP PreliAna 424]*  
    (a) SRD  
    (b) DDD  
    (c) SDD  
    (d) SRS
 
-28. **________ specification is also known as SRS document.** *[nipu bhai mcq 424]*  
+28. **________ specification is also known as SRS document.** *[NP PreliAna 424]*  
    (a) white-box  
    (b) grey-box  
    (c) black-box  
    (d) none of the mentioned
 
-29. **Which is one of the most important stakeholder from the following ?** *[nipu bhai mcq 427]*  
+29. **Which is one of the most important stakeholder from the following ?** *[NP PreliAna 427]*  
    (a) Entry level personnel  
    (b) Middle level stakeholder  
    (c) Managers  
    (d) Users of the software
 
-30. **Which of the following term is best defined by the statement: "Derive traceability information to maximize information hiding in the design." ?** *[nipu bhai mcq 427]*  
+30. **Which of the following term is best defined by the statement: "Derive traceability information to maximize information hiding in the design." ?** *[NP PreliAna 427]*  
    (a) Underestimated development time  
    (b) Organizational restructuring  
    (c) Requirements changes  
    (d) None of the mentioned
 
-31. **Which one is the most correct statement?** *[nipu bhai mcq clouditorg exam]*  
+31. **Which one is the most correct statement?** *[NP PreliAna clouditorg exam]*  
    (a) Systems constraints are usually negotiable  
    (b) System constraints are usually non-negotiable  
    (c) System constraints do not impose any restriction on the software/hardware  
    (d) System constraints are always avoidable
 
-32. **Amazon website should allow to search for a product within 2 seconds for 95% of customers' requests. This statement fits well with which one of the following quality properties:** *[nipu bhai mcq clouditorg exam]*  
+32. **Amazon website should allow to search for a product within 2 seconds for 95% of customers' requests. This statement fits well with which one of the following quality properties:** *[NP PreliAna clouditorg exam]*  
    (a) Scalability  
    (b) Security  
    (c) Performance  
@@ -1179,31 +1179,31 @@ MCQ **practice questions** for **Software Engineering** — questions and option
 
 ## Software Testing (31)
 
-1. **Software testing is** *[nipu bhai mcq 404]*  
+1. **Software testing is** *[NP PreliAna 404]*  
    (a) The process of demonstrating that errors are not present  
    (b) The process of establishing confidence that a program does what it is supposed to do.  
    (c) The process of executing a program to show it is working as per specifications.  
    (d) The process of executing a program with the intent of finding errors.
 
-2. **Software mistakes during coding are known as:** *[nipu bhai mcq 409], [nipu bhai mcq 756]*  
+2. **Software mistakes during coding are known as:** *[NP PreliAna 409], [NP PreliAna 756]*  
    (a) Failures  
    (b) Defects  
    (c) Bugs  
    (d) Errors
 
-3. **Functional testing is known as:** *[nipu bhai mcq 409]*  
+3. **Functional testing is known as:** *[NP PreliAna 409]*  
    (a) Structural testing  
    (b) Behavior testing  
    (c) Regression testing  
    (d) None of the above
 
-4. **Regression testing is primarily related to:** *[nipu bhai mcq 409]*  
+4. **Regression testing is primarily related to:** *[NP PreliAna 409]*  
    (a) Functional testing  
    (b) Data flow testing  
    (c) Development testing  
    (d) Maintenance testing
 
-5. **Match the following:** *[nipu bhai mcq 413]*  
+5. **Match the following:** *[NP PreliAna 413]*  
 
    | List-I | List-II |
    |---|---|
@@ -1219,25 +1219,25 @@ MCQ **practice questions** for **Software Engineering** — questions and option
    (c) A-3, B-4, C-1, D-2  
    (d) None of the above
 
-6. **Black Box testing is done** *[nipu bhai mcq 414]*  
+6. **Black Box testing is done** *[NP PreliAna 414]*  
    (a) To show that software is operational at its interfaces i.e. input and output  
    (b) To examine internal details of code  
    (c) At client side  
    (d) None of above
 
-7. **Which of the following is used for test data generation?** *[nipu bhai mcq 415]*  
+7. **Which of the following is used for test data generation?** *[NP PreliAna 415]*  
    (a) White Box  
    (b) Black Box  
    (c) Boundary-value analysis.  
    (d) All of the above
 
-8. **Following is used to demonstrate that the new release of software still performs the old one did by rerunning the old tests:** *[nipu bhai mcq 416]*  
+8. **Following is used to demonstrate that the new release of software still performs the old one did by rerunning the old tests:** *[NP PreliAna 416]*  
    (a) Functional testing  
    (b) Path testing  
    (c) Stress testing  
    (d) Regression testing
 
-9. **To carry out white box testing of a program, its flow chart representation is obtained as shown in the figure below:** *[nipu bhai mcq 416]*  
+9. **To carry out white box testing of a program, its flow chart representation is obtained as shown in the figure below:** *[NP PreliAna 416]*  
    For basis path based testing of this program, its cyclomatic complexity is
 
    (a) 5  
@@ -1245,55 +1245,55 @@ MCQ **practice questions** for **Software Engineering** — questions and option
    (c) 3  
    (d) 2
 
-10. **What is Software Testing?** *[nipu bhai mcq 418]*  
+10. **What is Software Testing?** *[NP PreliAna 418]*  
    (a) Analyzing documentation  
    (b) Writing code  
    (c) Executing a system to identify bugs and errors  
    (d) Compiling source code
 
-11. **What is User Acceptance Testing (UAT)?** *[nipu bhai mcq 418]*  
+11. **What is User Acceptance Testing (UAT)?** *[NP PreliAna 418]*  
    (a) Debugging system errors  
    (b) Running automated test execution  
    (c) Validating business requirements with end-users  
    (d) Testing system architecture
 
-12. **Which of the following tools is primarily used for automating web application testing?** *[nipu bhai mcq 418]*  
+12. **Which of the following tools is primarily used for automating web application testing?** *[NP PreliAna 418]*  
    (a) JMeter  
    (b) SonarQube  
    (c) Selenium  
    (d) Bugzilla
 
-13. **Which of the following is not a part of bug report?** *[nipu bhai mcq 421]*  
+13. **Which of the following is not a part of bug report?** *[NP PreliAna 421]*  
    (a) Test case  
    (b) Output  
    (c) Software Version  
    (d) LOC
 
-14. **Software Debugging is known as ________________** *[nipu bhai mcq 424]*  
+14. **Software Debugging is known as ________________** *[NP PreliAna 424]*  
    (a) identifying the task to be computerized  
    (b) creating program code  
    (c) creating the algorithm  
    (d) finding and correcting errors in the program code
 
-15. **What is the primary objective of software testing?** *[nipu bhai mcq 427]*  
+15. **What is the primary objective of software testing?** *[NP PreliAna 427]*  
    (a) To fix bugs in the software  
    (b) To develop new features for the software  
    (c) To identify and ensure the software is free of defects and meets the specified requirements  
    (d) To improve the speed of the software
 
-16. **Which of the following is a key consideration for Mobile Application Testing?** *[nipu bhai mcq 428]*  
+16. **Which of the following is a key consideration for Mobile Application Testing?** *[NP PreliAna 428]*  
    (a) Screen size variations  
    (b) Fast internet  
    (c) High device storage  
    (d) Desktop resolution
 
-17. **Testing done by real users in the real environment with actual data is** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+17. **Testing done by real users in the real environment with actual data is** *[NP PreliAna clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) alpha testing  
    (b) beta testing  
    (c) unit testing  
    (d) smoke testing
 
-18. **Black-box testing checks:** *[nipu bhai mcq clouditorg exam]*  
+18. **Black-box testing checks:** *[NP PreliAna clouditorg exam]*  
    (a) Functionality without knowledge of the internal code  
    (b) Only the compiler output  
    (c) Only memory usage  
@@ -1305,73 +1305,73 @@ MCQ **practice questions** for **Software Engineering** — questions and option
    (c) Beta testing  
    (d) White-box testing
 
-20. **Testing which performed first is ---** *[nipu bhai mcq 756]*  
+20. **Testing which performed first is ---** *[NP PreliAna 756]*  
    (a) Dynamic testing  
    (b) Black box testing  
    (c) White box testing  
    (d) Static testing
 
-21. **the testing have been stopped When ______** *[nipu bhai mcq 755]*  
+21. **the testing have been stopped When ______** *[NP PreliAna 755]*  
    (a) the faults have been fixed  
    (b) all the tests run  
    (c) the time completed  
    (d) the risk are resolved
 
-22. **______ is not Structural Testing?** *[nipu bhai mcq 756]*  
+22. **______ is not Structural Testing?** *[NP PreliAna 756]*  
    (a) Parallel  
    (b) Acceptance  
    (c) Stress  
    (d) Regression
 
-23. **Verification is ______** *[nipu bhai mcq 756]*  
+23. **Verification is ______** *[NP PreliAna 756]*  
    (a) Making sure that it is what the user really wants  
    (b) Checking that we are building the right system  
    (c) Checking that we are building the system right  
    (d) Performed by an independent test team
 
-24. **Which one of the following techniques is applied for usability testing?** *[nipu bhai mcq 755]*  
+24. **Which one of the following techniques is applied for usability testing?** *[NP PreliAna 755]*  
    (a) White box  
    (b) Black box  
    (c) Grey box  
    (d) All of the mentioned above
 
-25. **Testing of individual components by the developers are comes under ______** *[nipu bhai mcq 755]*  
+25. **Testing of individual components by the developers are comes under ______** *[NP PreliAna 755]*  
    (a) Integration testing  
    (b) Validation testing  
    (c) Unit testing  
    (d) None of mentioned
 
-26. **Which one is the main focus of acceptance testing.** *[nipu bhai mcq 756]*  
+26. **Which one is the main focus of acceptance testing.** *[NP PreliAna 756]*  
    (a) testing the system with other systems  
    (b) testing for a business perspective  
    (c) finding faults in the system  
    (d) testing the system with other systems
 
-27. **Full form of ITG.** *[nipu bhai mcq 756]*  
+27. **Full form of ITG.** *[NP PreliAna 756]*  
    (a) individual testing group  
    (b) integration testing group  
    (c) instantaneous test group  
    (d) independent test group
 
-28. **Which of the following is/are White box technique?\** *[nipu bhai mcq 756]*  
+28. **Which of the following is/are White box technique?\** *[NP PreliAna 756]*  
    (a) Statement Testing  
    (b) Decision Testing  
    (c) Condition Coverage  
    (d) All of the mentioned
 
-29. **Alpha testing is done at** *[nipu bhai mcq 756]*  
+29. **Alpha testing is done at** *[NP PreliAna 756]*  
    (a) Developer’s end  
    (b) User’s end  
    (c) Developer’s & User’s end  
    (d) None of the mentioned
 
-30. **Boundary value analysis belongs to?** *[nipu bhai mcq 756]*  
+30. **Boundary value analysis belongs to?** *[NP PreliAna 756]*  
    (a) White Box Testing  
    (b) Black Box Testing  
    (c) White Box & Black Box Testing  
    (d) None of the mentioned
 
-31. **Which testing checks whether different modules work correctly when integrated?** *[nipu bhai mcq 765]*  
+31. **Which testing checks whether different modules work correctly when integrated?** *[NP PreliAna 765]*  
    (a) Unit Testing  
    (b) Integration Testing  
    (c) Acceptance Testing  
@@ -1379,133 +1379,133 @@ MCQ **practice questions** for **Software Engineering** — questions and option
 
 ## Software Design & Metrics (29)
 
-1. **Which is not a product metric?** *[nipu bhai mcq 396]*  
+1. **Which is not a product metric?** *[NP PreliAna 396]*  
    (a) Size  
    (b) Reliability  
    (c) Productivity  
    (d) Functionality
 
-2. **Which is NOT a process metric?** *[nipu bhai mcq 396]*  
+2. **Which is NOT a process metric?** *[NP PreliAna 396]*  
    (a) Productivity  
    (b) Functionality  
    (c) Quality  
    (d) Efficiency
 
-3. **UML stands for** *[nipu bhai mcq 396]*  
+3. **UML stands for** *[NP PreliAna 396]*  
    (a) Uniform modeling language  
    (b) Unified modeling language  
    (c) Unit modeling language  
    (d) Universal modeling language
 
-4. **The term module used during design phase refers to** *[nipu bhai mcq 397]*  
+4. **The term module used during design phase refers to** *[NP PreliAna 397]*  
    (a) Function  
    (b) Procedure  
    (c) Sub program  
    (d) All of the above
 
-5. **The most desirable form of coupling is** *[nipu bhai mcq 403]*  
+5. **The most desirable form of coupling is** *[NP PreliAna 403]*  
    (a) Control  
    (b) Data  
    (c) Common  
    (d) Content
 
-6. **The worst type of coupling is** *[nipu bhai mcq 403]*  
+6. **The worst type of coupling is** *[NP PreliAna 403]*  
    (a) Content  
    (b) Common  
    (c) External  
    (d) Data coupling
 
-7. **The most desirable form of cohesion is** *[nipu bhai mcq 403]*  
+7. **The most desirable form of cohesion is** *[NP PreliAna 403]*  
    (a) Logical cohesion  
    (b) Procedural cohesion  
    (c) Functional cohesion  
    (d) Temporal cohesion
 
-8. **The worst type of cohesion is** *[nipu bhai mcq 404]*  
+8. **The worst type of cohesion is** *[NP PreliAna 404]*  
    (a) Temporal cohesion  
    (b) Coincidental cohesion  
    (c) Logical cohesion  
    (d) Sequential cohesion
 
-9. **Which one is not a strategy for design?** *[nipu bhai mcq 404]*  
+9. **Which one is not a strategy for design?** *[NP PreliAna 404]*  
    (a) Bottom up design  
    (b) Top down design  
    (c) Embedded design  
    (d) Hybrid design
 
-10. **The relationship of data elements in a module is called** *[nipu bhai mcq 410]*  
+10. **The relationship of data elements in a module is called** *[NP PreliAna 410]*  
    (a) Coupling  
    (b) Cohesion  
    (c) Modularity  
    (d) None of the above
 
-11. **The extent to which different modules are dependent upon each other is called** *[nipu bhai mcq 410]*  
+11. **The extent to which different modules are dependent upon each other is called** *[NP PreliAna 410]*  
    (a) Coupling  
    (b) Cohesion  
    (c) Modularity  
    (d) Stability
 
-12. **The main objective of designing various modules of a software system is:** *[nipu bhai mcq 410]*  
+12. **The main objective of designing various modules of a software system is:** *[NP PreliAna 410]*  
    (a) To decrease the cohesion and to increase the coupling.  
    (b) To increase the cohesion and to decrease the coupling.  
    (c) To increase the coupling only.  
    (d) To increase the cohesion only.
 
-13. **In transform analysis, input portion is called:** *[nipu bhai mcq 411]*  
+13. **In transform analysis, input portion is called:** *[NP PreliAna 411]*  
    (a) Afferent branch  
    (b) Efferent branch.  
    (c) Central Transform  
    (d) None of the above
 
-14. **Which type of coupling is least preferred?** *[nipu bhai mcq 412]*  
+14. **Which type of coupling is least preferred?** *[NP PreliAna 412]*  
    (a) Content coupling  
    (b) Data coupling  
    (c) Control coupling  
    (d) Common coupling
 
-15. **Which of the following combination is preferred with respect to cohesion and coupling:** *[nipu bhai mcq 412]*  
+15. **Which of the following combination is preferred with respect to cohesion and coupling:** *[NP PreliAna 412]*  
    (a) Low and low  
    (b) Low and high  
    (c) High and low  
    (d) High and high
 
-16. **Difference between flow-chart and data-flow diagram is:** *[nipu bhai mcq 412]*  
+16. **Difference between flow-chart and data-flow diagram is:** *[NP PreliAna 412]*  
    (a) There is no difference.  
    (b) Usage in high level design and low level design.  
    (c) Control flow and data flow.  
    (d) Used in application programs and system programs.
 
-17. **While designing the user interface, one should** *[nipu bhai mcq 414]*  
+17. **While designing the user interface, one should** *[NP PreliAna 414]*  
    (a) Use as many short cuts as possible.  
    (b) Use as many defaults as possible.  
    (c) Use as many visual layouts as possible.  
    (d) Reduce the demand on short-term memory.
 
-18. **The Warnier diagram enables analyst** *[nipu bhai mcq 415]*  
+18. **The Warnier diagram enables analyst** *[NP PreliAna 415]*  
    (a) To represent information hierarchy in a compact manner.  
    (b) To further identify requirement.  
    (c) To estimate the total cost involved.  
    (d) None of the above
 
-19. **Top down design does not require** *[nipu bhai mcq 415]*  
+19. **Top down design does not require** *[NP PreliAna 415]*  
    (a) Step-wise refinement  
    (b) Loop invariants  
    (c) Flow charting  
    (d) Modularity
 
-20. **Design phase will usually be** *[nipu bhai mcq 415]*  
+20. **Design phase will usually be** *[NP PreliAna 415]*  
    (a) Top-down  
    (b) Bottom-up  
    (c) Random  
    (d) Centre fringing
 
-21. **In a data flow diagram, the segment shown below is identified as having transaction flow characteristics, with p2 identified as the transaction center a first level architectural design of this segment will result in a set of process modules with an associated invocation sequence. The most appropriate architecture is** *[nipu bhai mcq 417]*  
+21. **In a data flow diagram, the segment shown below is identified as having transaction flow characteristics, with p2 identified as the transaction center a first level architectural design of this segment will result in a set of process modules with an associated invocation sequence. The most appropriate architecture is** *[NP PreliAna 417]*  
    (a) p1 invokes p2, p2 invokes either p3, or p4, or p5  
    (b) p2 invokes p1, and then invokes p3, or p4, or p5  
    (c) A new module Tc is defined to control the transaction flow. This module Tc first invokes p1 and then invokes p2. p2 in turn invokes p3, or p4, or p5  
    (d) A new module Tc is defined to control the transaction flow. This module Tc invokes p2. p2 invokes p1, and then invokes p3, or p4, or p5
 
-22. **Consider the following structure chart diagram. The boxes have function names embedded in them, while the variables are indicated along the arcs. Given below are a set of statements relevant to the above diagram.** *[nipu bhai mcq 417]*  
+22. **Consider the following structure chart diagram. The boxes have function names embedded in them, while the variables are indicated along the arcs. Given below are a set of statements relevant to the above diagram.** *[NP PreliAna 417]*  
    I. F3 and F6 can be in the same module.
    II. F4 and F6 can be in the same module.
    III. A4 is both an output and a control variable.
@@ -1517,37 +1517,37 @@ MCQ **practice questions** for **Software Engineering** — questions and option
    (c) II and IV  
    (d) I, II and IV
 
-23. **What are the features of Software Code?** *[nipu bhai mcq 420]*  
+23. **What are the features of Software Code?** *[NP PreliAna 420]*  
    (a) Simplicity  
    (b) Accessibility  
    (c) Modularity  
    (d) All of the above
 
-24. **The word which describes the importance of software design is?** *[nipu bhai mcq 424]*  
+24. **The word which describes the importance of software design is?** *[NP PreliAna 424]*  
    (a) Complexity  
    (b) Quality  
    (c) Efficiency  
    (d) Accuracy
 
-25. **The Unified Modeling Language (UML) has become an effective standard for software modelling. How many different notations does it have ?** *[nipu bhai mcq 427]*  
+25. **The Unified Modeling Language (UML) has become an effective standard for software modelling. How many different notations does it have ?** *[NP PreliAna 427]*  
    (a) Three  
    (b) Four  
    (c) Six  
    (d) Nine
 
-26. **Which model in system modelling depicts the dynamic behaviour of the system ?** *[nipu bhai mcq 427]*  
+26. **Which model in system modelling depicts the dynamic behaviour of the system ?** *[NP PreliAna 427]*  
    (a) Context Model  
    (b) Behavioral Model  
    (c) Data Model  
    (d) Object Model
 
-27. **Which system model is being depicted by the ATM operations shown below:** *[nipu bhai mcq 427]*  
+27. **Which system model is being depicted by the ATM operations shown below:** *[NP PreliAna 427]*  
    (a) Structural model  
    (b) Context model  
    (c) Behavioral model  
    (d) Interaction model
 
-28. **Which of the followings is not the fundamental principles guiding the design?** *[nipu bhai mcq clouditorg exam]*  
+28. **Which of the followings is not the fundamental principles guiding the design?** *[NP PreliAna clouditorg exam]*  
    (a) Classification  
    (b) Abstraction  
    (c) Coupling  
@@ -1561,55 +1561,55 @@ MCQ **practice questions** for **Software Engineering** — questions and option
 
 ## Software Quality & Reliability (27)
 
-1. **Which one is a quality attribute?** *[nipu bhai mcq 401]*  
+1. **Which one is a quality attribute?** *[NP PreliAna 401]*  
    (a) Reliability  
    (b) Availability  
    (c) Security  
    (d) All of the above
 
-2. **Which one is not a phase of "bath tub curve" of hardware reliability** *[nipu bhai mcq 410]*  
+2. **Which one is not a phase of "bath tub curve" of hardware reliability** *[NP PreliAna 410]*  
    (a) Burn-in  
    (b) Useful life  
    (c) Wear-out  
    (d) Test-out
 
-3. **Software reliability is** *[nipu bhai mcq 410]*  
+3. **Software reliability is** *[NP PreliAna 410]*  
    (a) The probability of failure free operation of a program for a specified time in a specified environment.  
    (b) The probability of failure of a program for a specified time in a specified environment  
    (c) The probability of success of a program for a specified time in any environment  
    (d) None of the above
 
-4. **Fault is** *[nipu bhai mcq 410]*  
+4. **Fault is** *[NP PreliAna 410]*  
    (a) Defect in the program  
    (b) Mistake in the program.  
    (c) Error in the program  
    (d) All of the above
 
-5. **One fault may lead to** *[nipu bhai mcq 410]*  
+5. **One fault may lead to** *[NP PreliAna 410]*  
    (a) One failure  
    (b) Two failures  
    (c) Many failures  
    (d) All of the above
 
-6. **Which 'time' unit is not used in reliability studies?** *[nipu bhai mcq 410]*  
+6. **Which 'time' unit is not used in reliability studies?** *[NP PreliAna 410]*  
    (a) Execution time  
    (b) Machine time  
    (c) Clock time  
    (d) Calendar time
 
-7. **Failure occurrences can be represented as** *[nipu bhai mcq 410]*  
+7. **Failure occurrences can be represented as** *[NP PreliAna 410]*  
    (a) Time to failure  
    (b) Time interval between failures  
    (c) Failures experienced in a time interval  
    (d) All of the above
 
-8. **Reliability of software is dependent on:** *[nipu bhai mcq 411]*  
+8. **Reliability of software is dependent on:** *[NP PreliAna 411]*  
    (a) Number of errors present in software  
    (b) Documentation  
    (c) Testing suites  
    (d) Development Processes
 
-9. **The capability maturity model (CMM) defines 5 levels:** *[nipu bhai mcq 411]*  
+9. **The capability maturity model (CMM) defines 5 levels:** *[NP PreliAna 411]*  
 
    | List-I | List-II |
    |---|---|
@@ -1626,109 +1626,109 @@ MCQ **practice questions** for **Software Engineering** — questions and option
    (c) A-5, B-1, C-2, D-3, E-4  
    (d) A-5, B-2, C-1, D-3, E-4
 
-10. **Reliability of software is directly dependent on:** *[nipu bhai mcq 412]*  
+10. **Reliability of software is directly dependent on:** *[NP PreliAna 412]*  
    (a) Quality of the design  
    (b) Number of errors present  
    (c) Software engineer's experience  
    (d) User requirement
 
-11. **Software Quality Assurance (SQA) encompasses:** *[nipu bhai mcq 413]*  
+11. **Software Quality Assurance (SQA) encompasses:** *[NP PreliAna 413]*  
    (a) Verification  
    (b) Validation  
    (c) Both verification and validation  
    (d) None of the above
 
-12. **Which level is called as "Defined" in capability maturity model?** *[nipu bhai mcq 413]*  
+12. **Which level is called as "Defined" in capability maturity model?** *[NP PreliAna 413]*  
    (a) Level 0  
    (b) Level 3  
    (c) Level 4  
    (d) Level 1
 
-13. **Capability Maturity Model is meant for:** *[nipu bhai mcq 414]*  
+13. **Capability Maturity Model is meant for:** *[NP PreliAna 414]*  
    (a) Product  
    (b) Process  
    (c) Product and Process  
    (d) None of the above
 
-14. **Which one of the following ISO standard is used for software process?** *[nipu bhai mcq 414]*  
+14. **Which one of the following ISO standard is used for software process?** *[NP PreliAna 414]*  
    (a) ISO 9000  
    (b) ISO 9001  
    (c) ISO 9003  
    (d) ISO 9000-3
 
-15. **Attributes of good software is ________** *[nipu bhai mcq 421]*  
+15. **Attributes of good software is ________** *[NP PreliAna 421]*  
    (a) Development  
    (b) Maintainability & functionality  
    (c) Functionality  
    (d) Maintainability
 
-16. **The Cleanroom philosophy was proposed by ________** *[nipu bhai mcq 421]*  
+16. **The Cleanroom philosophy was proposed by ________** *[NP PreliAna 421]*  
    (a) Linger  
    (b) Mills  
    (c) Dyer  
    (d) All of the Mentioned
 
-17. **Which one of the following is not a software process quality?** *[nipu bhai mcq 423]*  
+17. **Which one of the following is not a software process quality?** *[NP PreliAna 423]*  
    (a) Visibility  
    (b) Timeliness  
    (c) Productivity  
    (d) Portability
 
-18. **Cleanroom software development process complies with the operational analysis principles by using a method called known as** *[nipu bhai mcq 423]*  
+18. **Cleanroom software development process complies with the operational analysis principles by using a method called known as** *[NP PreliAna 423]*  
    (a) referential transparency  
    (b) degenerative error correction  
    (c) box structure specification  
    (d) none of the mentioned
 
-19. **Quality Management is known as ________** *[nipu bhai mcq 423]*  
+19. **Quality Management is known as ________** *[NP PreliAna 423]*  
    (a) SQI  
    (b) SQA  
    (c) SQM  
    (d) SQA and SQM
 
-20. **Which of the following is not included in External failure costs?** *[nipu bhai mcq 424]*  
+20. **Which of the following is not included in External failure costs?** *[NP PreliAna 424]*  
    (a) testing  
    (b) help line support  
    (c) warranty work  
    (d) complaint resolution
 
-21. **________ is a Strategy to achieve Software diversity.** *[nipu bhai mcq 428]*  
+21. **________ is a Strategy to achieve Software diversity.** *[NP PreliAna 428]*  
    (a) Explicit specification of different algorithms  
    (b) Different programming languages  
    (c) Different design methods and tools  
    (d) All of the mentioned
 
-22. **What are the goals to gain Laboratory Accreditation?** *[nipu bhai mcq 428]*  
+22. **What are the goals to gain Laboratory Accreditation?** *[NP PreliAna 428]*  
    (a) Increase availability of testing services through third-party laboratories  
    (b) Increase availability of testing market to encourage development of software testing industry  
    (c) Reduce cost by increasing supply of testing services  
    (d) All of the mentioned
 
-23. **According to ISO 9001, inspection and testing comes under which management responsibility?** *[nipu bhai mcq 428]*  
+23. **According to ISO 9001, inspection and testing comes under which management responsibility?** *[NP PreliAna 428]*  
    (a) Process control  
    (b) Document control  
    (c) Control of nonconforming products  
    (d) Servicing
 
-24. **The application is not available maximum 2 seconds per day. This statement fits well with which one of the following quality properties:** *[nipu bhai mcq clouditorg exam]*  
+24. **The application is not available maximum 2 seconds per day. This statement fits well with which one of the following quality properties:** *[NP PreliAna clouditorg exam]*  
    (a) Security  
    (b) Interoperability  
    (c) Reliability  
    (d) Availability
 
-25. **Select the most correct statement?** *[nipu bhai mcq clouditorg exam]*  
+25. **Select the most correct statement?** *[NP PreliAna clouditorg exam]*  
    (a) Low availability usually results in low performance  
    (b) High availability usually results in high performance  
    (c) High portability usually results in high performance  
    (d) High availability usually results in low performance
 
-26. **Which one is the reputed testing standard?** *[nipu bhai mcq 756]*  
+26. **Which one is the reputed testing standard?** *[NP PreliAna 756]*  
    (a) QAI  
    (b) M Bridge awards  
    (c) ISO  
    (d) Microsoft
 
-27. **______ is not a software quality model.** *[nipu bhai mcq 755]*  
+27. **______ is not a software quality model.** *[NP PreliAna 755]*  
    (a) McCall model  
    (b) Boehm model  
    (c) ISO 9000  

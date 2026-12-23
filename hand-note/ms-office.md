@@ -182,13 +182,13 @@ Everything in Excel revolves around the worksheet grid — the ribbon supplies t
 *Source (GfG): Introduction to MS Excel, Top 100+ Excel Shortcut Keys List, Statistical Functions in Excel With Examples, Basic Excel Formulas — https://www.geeksforgeeks.org/excel/introduction-to-ms-excel/, https://www.geeksforgeeks.org/excel/excel-shortcuts/, https://www.geeksforgeeks.org/excel/statistical-functions-in-excel-with-examples/, https://www.geeksforgeeks.org/excel/basic-excel-formulas/. Worksheet size limits and the workbook table are not from GfG (the Word Ctrl+Shift+C shortcut is from GfG's Word shortcut list).*
 
 **Previous MCQ questions:**
-- **In a spreadsheet, ________ can help you make sense of a worksheet contents.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 163 (ET: N/A)]*
-- **Which area in an excel window allow entering values and formulas?** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 171 (ET: N/A)]*
-- **পরিসংখ্যানের বিভিন্ন পরিমাপ নির্ণয়ের জন্য নিচের কোনটি ব্যবহৃত হয়?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 198 (ET: IBA)]*
-- **কপি ফরমেট করার শর্টকাট কোনটি?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 199 (ET: IBA)]*
-- **Which of the following is spreadsheet software?** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 239 (ET: N/A)]*
-- **What happens when you press Ctrl+X after selecting some cells in Excel?** *[Bangladesh Bank Assistant Programmer 2011 compact it 274 (ET: N/A)]*
-- **What program do you use to create a spreadsheet?** *[Bangladesh Bank Assistant Programmer 2011 compact it 274 (ET: N/A)]*
+- **In a spreadsheet, ________ can help you make sense of a worksheet contents.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CIT book 163 (ET: N/A)]*
+- **Which area in an excel window allow entering values and formulas?** *[Combined 2 Banks Senior Officer (IT) 2020 CIT book 171 (ET: N/A)]*
+- **পরিসংখ্যানের বিভিন্ন পরিমাপ নির্ণয়ের জন্য নিচের কোনটি ব্যবহৃত হয়?** *[BTRC Sub-Assistant Director (Technical) 2019 CIT book 198 (ET: IBA)]*
+- **কপি ফরমেট করার শর্টকাট কোনটি?** *[BTRC Sub-Assistant Director (Technical) 2019 CIT book 199 (ET: IBA)]*
+- **Which of the following is spreadsheet software?** *[Sonali & Janata Bank Assistant Programmer 2018 CIT book 239 (ET: N/A)]*
+- **What happens when you press Ctrl+X after selecting some cells in Excel?** *[Bangladesh Bank Assistant Programmer 2011 CIT book 274 (ET: N/A)]*
+- **What program do you use to create a spreadsheet?** *[Bangladesh Bank Assistant Programmer 2011 CIT book 274 (ET: N/A)]*
 
 ## MS Word Features & Interface (5, 0)
 
@@ -342,11 +342,11 @@ The ribbon organises Word's large toolset into labelled tabs, so a beginner can 
 *Source (GfG): Introduction to Microsoft Word, What is a Word Processor?, Microsoft Word Shortcut Keys — https://www.geeksforgeeks.org/ms-word/introduction-to-microsoft-word/, https://www.geeksforgeeks.org/ms-word/what-is-a-word-processor/, https://www.geeksforgeeks.org/microsoft-word-shortcut-keys-command-list/. File extension, the Ctrl+W close row and the status-bar/ruler details are common knowledge (not from GfG).*
 
 **Previous MCQ questions:**
-- **What is the range of Font Size available in Font Size drop down toolbar?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*
-- **By default, Footers are printed on:** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 137 (ET: N/A)]*
-- **The feature in MS word automatically connects correct spelling, typing, capitalization on grammar errors ---** *[BREB Assistant General Manager (IT) 2016 compact it 256 (ET: N/A)]*
-- **Where can you find the horizontal split bar on MS Word screen?** *[Bangladesh Bank Assistant Programmer 2011 compact it 274 (ET: N/A)]*
-- **You cannot close MS Word application by ________.** *[Bangladesh Bank Assistant Programmer 2011 compact it 274 (ET: N/A)]*
+- **What is the range of Font Size available in Font Size drop down toolbar?** *[BREB Assistant General Manager (O&M/E&C) 2021 CIT book 136 (ET: N/A)]*
+- **By default, Footers are printed on:** *[BREB Assistant General Manager (O&M/E&C) 2021 CIT book 137 (ET: N/A)]*
+- **The feature in MS word automatically connects correct spelling, typing, capitalization on grammar errors ---** *[BREB Assistant General Manager (IT) 2016 CIT book 256 (ET: N/A)]*
+- **Where can you find the horizontal split bar on MS Word screen?** *[Bangladesh Bank Assistant Programmer 2011 CIT book 274 (ET: N/A)]*
+- **You cannot close MS Word application by ________.** *[Bangladesh Bank Assistant Programmer 2011 CIT book 274 (ET: N/A)]*
 
 ## Excel Formulas & Functions (3, 1)
 
@@ -522,12 +522,12 @@ Every formula follows this same shape: the equals sign switches the cell into "c
 *Source (GfG): Basic Excel Formulas, Introduction to MS Excel, Excel VLOOKUP Function, How to find Top or Bottom N values in Excel, Statistical Functions in Excel — https://www.geeksforgeeks.org/excel/basic-excel-formulas/, https://www.geeksforgeeks.org/excel/introduction-to-ms-excel/, https://www.geeksforgeeks.org/excel/excel-vlookup-function/, https://www.geeksforgeeks.org/excel/how-to-find-top-or-bottom-n-values-in-excel/, https://www.geeksforgeeks.org/excel/statistical-functions-in-excel-with-examples/. The error-value table, order-of-operations note and worked examples 2 and 3 are common knowledge / my own working (not from GfG).*
 
 **Previous MCQ questions:**
-- **Which is the correct Addition formula in MS Excel?** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*
-- **Multiple calculation can be made in a single formula using.** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 170 (ET: N/A)]*
-- **What is entered by the function = today()?** *[Bangladesh Bank Assistant Programmer 2011 compact it 274 (ET: N/A)]*
+- **Which is the correct Addition formula in MS Excel?** *[BREB Assistant Programmer 2023 CIT book 32 (ET: N/A)]*
+- **Multiple calculation can be made in a single formula using.** *[Combined 2 Banks Senior Officer (IT) 2020 CIT book 170 (ET: N/A)]*
+- **What is entered by the function = today()?** *[Bangladesh Bank Assistant Programmer 2011 CIT book 274 (ET: N/A)]*
 
 **Previous Written questions:**
-- **In an excel sheet cell A1, A2, A3, A4 contains the value of power generation by four plants. Write a function in A5 to show the average of best three power plants.** *[NESCO Assistant Manager (MIS & ICT) 2018 compact it 1177 (ET: N/A)]*
+- **In an excel sheet cell A1, A2, A3, A4 contains the value of power generation by four plants. Write a function in A5 to show the average of best three power plants.** *[NESCO Assistant Manager (MIS & ICT) 2018 CIT book 1177 (ET: N/A)]*
 
 ## MS PowerPoint Features (3, 0)
 
@@ -689,9 +689,9 @@ A transition governs how the whole slide changes; an animation governs how one o
 *Source (GfG): Introduction to Microsoft PowerPoint (What is PPT), Top PowerPoint Shortcut Keys List, Layout and Views in Presentation Tool — https://www.geeksforgeeks.org/ppt-full-form-features-functions-and-uses/, https://www.geeksforgeeks.org/top-powerpoint-shortcut-keys-list/, https://www.geeksforgeeks.org/computer-science-fundamentals/layout-and-views-in-presentation-tool/. File extensions (.pptx/.ppsx) and the ribbon-tab table are common knowledge (not from GfG).*
 
 **Previous MCQ questions:**
-- **Which file format can be added to a PowerPoint show?** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 170 (ET: N/A)]*
-- **Which shortcut key on the keyboard can be used to view slide show?** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 170 (ET: N/A)]*
-- **What is term used when you press and hold the left mouse key and move the mouse round the slide?** *[Bangladesh Bank Assistant Programmer 2011 compact it 274 (ET: N/A)]*
+- **Which file format can be added to a PowerPoint show?** *[Combined 2 Banks Senior Officer (IT) 2020 CIT book 170 (ET: N/A)]*
+- **Which shortcut key on the keyboard can be used to view slide show?** *[Combined 2 Banks Senior Officer (IT) 2020 CIT book 170 (ET: N/A)]*
+- **What is term used when you press and hold the left mouse key and move the mouse round the slide?** *[Bangladesh Bank Assistant Programmer 2011 CIT book 274 (ET: N/A)]*
 
 ## MS Access Database Objects (1, 0)
 
@@ -831,7 +831,7 @@ Tables hold the data; queries pull out exactly what is needed; forms and reports
 *Source (GfG): MS Access – A GUI Database, Difference between Microsoft Excel and Microsoft Access, Database Objects in DBMS — https://www.geeksforgeeks.org/dbms/ms-access-a-gui-database/, https://www.geeksforgeeks.org/excel/difference-between-microsoft-excel-and-microsoft-access/, https://www.geeksforgeeks.org/dbms/database-objects-in-dbms/ (the last page was seen only in search results, not fully fetched). Primary/foreign key notes, data types, views, query types and .accdb extension are common knowledge (not from GfG).*
 
 **Previous MCQ questions:**
-- **Which of the following is not a type of Microsoft Access Database object?** *[Bangladesh Bank Assistant Programmer 2011 compact it 274 (ET: N/A)]*
+- **Which of the following is not a type of Microsoft Access Database object?** *[Bangladesh Bank Assistant Programmer 2011 CIT book 274 (ET: N/A)]*
 
 ## Excel Cell Referencing (Relative, Absolute & Mixed) (0, 0)
 

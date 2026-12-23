@@ -184,14 +184,14 @@ A compiler translates first and runs later. An interpreter translates and runs t
 *Source (GfG): Difference Between Compiler and Interpreter; Difference between Compiled and Interpreted Language; Language Processors: Assembler, Compiler and Interpreter; Phases of a Compiler — https://www.geeksforgeeks.org/compiler-design/difference-between-compiler-and-interpreter/ ; https://www.geeksforgeeks.org/compiler-design/compiler-vs-interpreter-2/ ; https://www.geeksforgeeks.org/compiler-design/language-processors-assembler-compiler-and-interpreter/ ; https://www.geeksforgeeks.org/compiler-design/phases-of-a-compiler/. The open-source advantages/disadvantages, the Java note, the example-program remark and the preprocessor/linker line are not from GfG.*
 
 **Previous Written questions:**
-- **b) Write down the difference between Interpreter and Compiler?** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 compact it 1036 (ET: BUET)], [BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 672 (ET: N/A)], [CAAB Assistant Programmer (AP) 2022 compact it 725 (ET: N/A)], [PGCB Sub-Assistant Engineer (CSE) 30.09.2021 compact it 865 (ET: BUET)], [Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)], [BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 compact it 678 (ET: N/A)]*
+- **b) Write down the difference between Interpreter and Compiler?** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CIT book 1036 (ET: BUET)], [BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 CIT book 672 (ET: N/A)], [CAAB Assistant Programmer (AP) 2022 CIT book 725 (ET: N/A)], [PGCB Sub-Assistant Engineer (CSE) 30.09.2021 CIT book 865 (ET: BUET)], [Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)], [BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CIT book 678 (ET: N/A)]*
 - **What are Compilers and Interpreters? Briefly describe their role and differences. Write some key points on the advantages and disadvantages of Open Source Software.** *[Senior Officer IT (Job ID: 10225) Date: 22-05-2026 (ET: N/A)]*
-- **(a) Difference between interpreter and compiler. Write down the phases of a compiler.** *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 compact it 488 (ET: N/A)]*
-- **Define an Interpreted language.** *[Titas Gas Assistant Engineer (CSE) 2021 compact it 823 (ET: BUET)]*
-- **Difference between compiler and interpreter with example?** *[Bangladesh Competition Commission Programmer 2019 compact it 1059 (ET: DU)]*
-- **Compiler and Interpreter-এর মধ্যে পার্থক্য লিখুন।** *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1080 (ET: N/A)]*
-- **Difference between Interpreter and Compiler.** *[Palli Sanchay Bank Assistant Database Administrator 2018 compact it 1169 (ET: N/A)]*
-- **Write difference between compiler and interpreter.** *[ICB Asset Management Company Ltd Assistant Programmer; Date: 01 January 2024 Exam taker: FBS, DU; Marks: Non:50 Tech:50 [bitbox it book 317]]*
+- **(a) Difference between interpreter and compiler. Write down the phases of a compiler.** *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 CIT book 488 (ET: N/A)]*
+- **Define an Interpreted language.** *[Titas Gas Assistant Engineer (CSE) 2021 CIT book 823 (ET: BUET)]*
+- **Difference between compiler and interpreter with example?** *[Bangladesh Competition Commission Programmer 2019 CIT book 1059 (ET: DU)]*
+- **Compiler and Interpreter-এর মধ্যে পার্থক্য লিখুন।** *[16th NTRCA Lecturer (ICT) (CSE): 2019 CIT book 1080 (ET: N/A)]*
+- **Difference between Interpreter and Compiler.** *[Palli Sanchay Bank Assistant Database Administrator 2018 CIT book 1169 (ET: N/A)]*
+- **Write difference between compiler and interpreter.** *[ICB Asset Management Company Ltd Assistant Programmer; Date: 01 January 2024 Exam taker: FBS, DU; Marks: Non:50 Tech:50 [BTBX it book 317]]*
 
 ## Regular Expressions & Regular Languages (4, 2)
 
@@ -343,14 +343,14 @@ A regular expression, an NFA and a DFA all describe the same class of languages.
 *Source (GfG): Regular Expressions, Regular Grammar and Regular Languages; Designing Finite Automata from Regular Expression; GATE CS 2020 Q17; Closure properties of Regular languages — https://www.geeksforgeeks.org/theory-of-computation/regular-expressions-regular-grammar-and-regular-languages/ ; https://www.geeksforgeeks.org/theory-of-computation/designing-finite-automata-from-regular-expression-set-1/ ; https://www.geeksforgeeks.org/questions/which-one-of-the-following-regular-expressions-represents-the-1/ ; https://www.geeksforgeeks.org/closure-properties-of-regular-languages/. The number-of-0s RE and the bank-answer notes are not from GfG. Extra: https://www.geeksforgeeks.org/closure-properties-of-regular-languages/ (re-read for closure/decision properties). The precedence list, extra RE examples and Thompson table are standard theory, not from GfG.*
 
 **Previous MCQ questions:**
-- **Complement of a regular set is-** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)]*
-- **Which of the following regular expressions represents the set of all the binary strings with an odd number of 1's?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 77 (ET: N/A)]*
-- **Which of the following is the regular expression to represent all the binary strings with odd number of 1's?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 88 (ET: N/A)]*
-- **Which one of the following regular expressions represents the set of all binary strings with an odd number of 1's?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 185 (ET: N/A)]*
+- **Complement of a regular set is-** *[Combined Bank Officer (IT) 04.10.2024 CIT book 12 (ET: BIBM)]*
+- **Which of the following regular expressions represents the set of all the binary strings with an odd number of 1's?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 CIT book 77 (ET: N/A)]*
+- **Which of the following is the regular expression to represent all the binary strings with odd number of 1's?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 88 (ET: N/A)]*
+- **Which one of the following regular expressions represents the set of all binary strings with an odd number of 1's?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 CIT book 185 (ET: N/A)]*
 
 **Previous Written questions:**
-- **Which one of the following regular expressions represents the language: the set of all binary strings having two consecutive 0s and two consecutive 1s?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 448 (ET: BUET)]*
-- **Which one of the following regular expressions represents the language: The set of all binary strings having two consecutive 0's and two consecutive 1's? Explain why?** *[BITAC Assistant Programmer 27.10.2023 compact it 561 (ET: BUTEX)]*
+- **Which one of the following regular expressions represents the language: the set of all binary strings having two consecutive 0s and two consecutive 1s?** *[BPDB Assistant Engineer (CSE) 24.02.2023 CIT book 448 (ET: BUET)]*
+- **Which one of the following regular expressions represents the language: The set of all binary strings having two consecutive 0's and two consecutive 1's? Explain why?** *[BITAC Assistant Programmer 27.10.2023 CIT book 561 (ET: BUTEX)]*
 
 ## Context-Free Grammar, Derivation Trees & Ambiguity (1, 5)
 
@@ -506,14 +506,14 @@ Example with `E → E+T | T`, `T → T*F | F`, `F → (E) | id` for `id + id * i
 *Source (GfG): What is Context-Free Grammar; Ambiguous Grammar; Removal of Ambiguity; Chomsky Hierarchy — https://www.geeksforgeeks.org/what-is-context-free-grammar/ ; https://www.geeksforgeeks.org/compiler-design/ambiguous-grammar/ ; https://www.geeksforgeeks.org/removal-of-ambiguity-converting-an-ambiguos-grammar-into-unambiguos-grammar/ ; https://www.geeksforgeeks.org/chomsky-hierarchy-in-theory-of-computation/. The "bab" tree, decimal-palindrome grammar and the 7-vs-9 numeric check are the writer's own (not from GfG). Re-fetched for this elaboration: https://www.geeksforgeeks.org/what-is-context-free-grammar/ and https://www.geeksforgeeks.org/compiler-design/ambiguous-grammar/. The undecidability note and the extra grammar table are standard theory (not from GfG).*
 
 **Previous MCQ questions:**
-- **Number of steps required to get 'aab' from A→ aA|a|b—** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)]*
+- **Number of steps required to get 'aab' from A→ aA|a|b—** *[Combined Bank Officer (IT) 04.10.2024 CIT book 12 (ET: BIBM)]*
 
 **Previous Written questions:**
 - **Consider the grammar: E -> E + E | E * E | id. Show that the grammar is ambiguous for the string: id + id * id.** [SO IT 25-07-2026]
 - **6.15 Consider the grammar: E \to E + E \mid E * E \mid id. Show that the grammar is ambiguous for the string: id + id * id.** *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)]*
-- **How CFG to represent a palindrome number?** *[JGTDSL Assistant Engineer (CSE) 08.10.2021 compact it 858 (ET: N/A)]*
-- **Context free Grammar: (like as....)** *[PGCB Assistant Engineer (CSE) 30.09.2021 compact it 864 (ET: BUET)]*
-- **Draw a derivation tree for the string “bab” from the CFG given by- S \to bSb \mid a \mid b** *[BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 compact it 877-878 (ET: BUET)]*
+- **How CFG to represent a palindrome number?** *[JGTDSL Assistant Engineer (CSE) 08.10.2021 CIT book 858 (ET: N/A)]*
+- **Context free Grammar: (like as....)** *[PGCB Assistant Engineer (CSE) 30.09.2021 CIT book 864 (ET: BUET)]*
+- **Draw a derivation tree for the string “bab” from the CFG given by- S \to bSb \mid a \mid b** *[BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 CIT book 877-878 (ET: BUET)]*
 
 ## Finite Automata: DFA, NFA & Design Problems (0, 5)
 
@@ -718,11 +718,11 @@ Input `1100` (12): q0 -1-> q1 -1-> q3 -0-> q2 -0-> q0 (final) → accepted. Inpu
 *Source (GfG): Introduction of Finite Automata; Difference between DFA and NFA; Constructing a DFA for Binary Numbers Divisible by 2, 3 and 4; DFA that recognizes number of 0 is multiple of 3 — https://www.geeksforgeeks.org/theory-of-computation/introduction-of-finite-automata/ ; https://www.geeksforgeeks.org/theory-of-computation/difference-between-dfa-and-nfa/ ; https://www.geeksforgeeks.org/theory-of-computation/construct-dfa-which-interpreted-as-binary-number-is-divisible-by-2-3-4/ ; https://www.geeksforgeeks.org/theory-of-computation/dfa-that-recognizes-number-of-0-is-multiple-of-3-on-input-01/. The floating-point DFA, elevator machine and the regex for multiples of 3 zeros are not from GfG. Also fetched: https://www.geeksforgeeks.org/theory-of-computation/introduction-of-finite-automata/ . The Mealy/Moore table, state-count table and traces are standard theory (not from GfG).*
 
 **Previous Written questions:**
-- **Design a DFA to accept floating-point numbers of the form +/- n or +/- n.m, where n and m are decimal integers (non-empty strings over the digits \{0, 1, 2, 3, 4, 5, 6, 7, 8, 9\}).** *[EGCB Assistant Engineer (CSE) 2022 compact it 717 (ET: BUET)]*
-- **State diagram of DFA using binary strings having 0 with multiple of 3 on input \{0,1\}. Also showing regular expression.** *[6 Banks & Financial Institutions Assistant Programmer 2021 compact it 836-837 (ET: N/A)], [Janata Bank Assistant System Administrator 2021 compact it 938 (ET: N/A)]*
-- **Draw the state diagram of deterministic Finite Automata (DFA), which accepts set of all strings over \{0, 1\} which interpreted as binary number is divisible by 4.** *[RAKUB Programmer (PO) 12.10.2021 compact it 851 (ET: N/A)]*
-- **Design a finite automaton for an elevator. The elevator can be at one of two floors: Ground or First. There is one button that controls the elevator, and it has two values: Up or Down. Also, there are two lights in the elevator that indicate the current floor: Red for Ground and Green for First.** *[SGFL Assistant General Engineer 2021 compact it 937 (ET: BUET)]*
-- **What are the components of finite automation model? Difference between DFA and NFA.** *[Sonali & Janata Bank Officer (IT/ICT) 2019 compact it 1103-1104 (ET: AUST)]*
+- **Design a DFA to accept floating-point numbers of the form +/- n or +/- n.m, where n and m are decimal integers (non-empty strings over the digits \{0, 1, 2, 3, 4, 5, 6, 7, 8, 9\}).** *[EGCB Assistant Engineer (CSE) 2022 CIT book 717 (ET: BUET)]*
+- **State diagram of DFA using binary strings having 0 with multiple of 3 on input \{0,1\}. Also showing regular expression.** *[6 Banks & Financial Institutions Assistant Programmer 2021 CIT book 836-837 (ET: N/A)], [Janata Bank Assistant System Administrator 2021 CIT book 938 (ET: N/A)]*
+- **Draw the state diagram of deterministic Finite Automata (DFA), which accepts set of all strings over \{0, 1\} which interpreted as binary number is divisible by 4.** *[RAKUB Programmer (PO) 12.10.2021 CIT book 851 (ET: N/A)]*
+- **Design a finite automaton for an elevator. The elevator can be at one of two floors: Ground or First. There is one button that controls the elevator, and it has two values: Up or Down. Also, there are two lights in the elevator that indicate the current floor: Red for Ground and Green for First.** *[SGFL Assistant General Engineer 2021 CIT book 937 (ET: BUET)]*
+- **What are the components of finite automation model? Difference between DFA and NFA.** *[Sonali & Janata Bank Officer (IT/ICT) 2019 CIT book 1103-1104 (ET: AUST)]*
 
 ## Phases of a Compiler: Lexical Analysis, Tokens, Semantic Errors (0, 3)
 
@@ -869,9 +869,9 @@ Source code goes through six phases. Each phase passes its output to the next on
 *Source (GfG): Phases of a Compiler; Introduction of Lexical Analysis; Working of Lexical Analyzer in Compiler; Semantic Analysis in Compiler Design — https://www.geeksforgeeks.org/compiler-design/phases-of-a-compiler/ ; https://www.geeksforgeeks.org/compiler-design/introduction-of-lexical-analysis/ ; https://www.geeksforgeeks.org/compiler-design/working-of-lexical-analyzer-in-compiler/ ; https://www.geeksforgeeks.org/semantic-analysis-in-compiler-design/. The 11-token count and comment-nesting remark are not from GfG. Re-fetched: https://www.geeksforgeeks.org/compiler-design/phases-of-a-compiler/ , https://www.geeksforgeeks.org/compiler-design/introduction-of-lexical-analysis/ . Token/lexeme/pattern table, the m x n remark and Lex/Flex are standard theory (not from GfG).*
 
 **Previous Written questions:**
-- **(a) How does a compiler handle comments in source code?** *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 compact it 483 (ET: N/A)]*
-- **What is the total number of tokens that will be generated by the logical analyzer for the C statement given below? You can disigned the spaces:** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 447 (ET: BUET)]*
-- **Explain Semantic Error in a context of Compiler.** *[SGFL Assistant General Engineer 2021 compact it 935 (ET: BUET)]*
+- **(a) How does a compiler handle comments in source code?** *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 CIT book 483 (ET: N/A)]*
+- **What is the total number of tokens that will be generated by the logical analyzer for the C statement given below? You can disigned the spaces:** *[BPDB Assistant Engineer (CSE) 24.02.2023 CIT book 447 (ET: BUET)]*
+- **Explain Semantic Error in a context of Compiler.** *[SGFL Assistant General Engineer 2021 CIT book 935 (ET: BUET)]*
 
 ## Pushdown Automata (PDA) (1, 0)
 
@@ -1018,7 +1018,7 @@ The control unit reads input and uses the stack as memory. This extra memory let
 *Source (GfG): Introduction of Pushdown Automata; Chomsky Hierarchy in Theory of Computation — https://www.geeksforgeeks.org/theory-of-computation/introduction-of-pushdown-automata/ ; https://www.geeksforgeeks.org/chomsky-hierarchy-in-theory-of-computation/ Re-fetched: https://www.geeksforgeeks.org/theory-of-computation/introduction-of-pushdown-automata/ . The aab/aabbb rejection checks and the language table are standard theory (not from GfG).*
 
 **Previous MCQ questions:**
-- **Which of the operation is eligible in Push Down Automate?** *[Combined Bank Officer (IT) 04.10.2024 compact it 16 (ET: BIBM)]*
+- **Which of the operation is eligible in Push Down Automate?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 16 (ET: BIBM)]*
 
 ## Parsing: Top-Down and Bottom-Up (0, 1)
 
@@ -1147,7 +1147,7 @@ Grammar `E → E + T | T`, `T → id`; input `id + id`:
 *Source (GfG): Types of Parsers in Compiler Design; Difference Between Top Down Parsing and Bottom Up Parsing — https://www.geeksforgeeks.org/compiler-design/types-of-parsers-in-compiler-design/ ; https://www.geeksforgeeks.org/compiler-design/difference-between-top-down-parsing-and-bottom-up-parsing/. The small aabb example is not from GfG. Re-fetched: https://www.geeksforgeeks.org/compiler-design/types-of-parsers-in-compiler-design/ . The step-by-step traces, LL/LR name decoding and YACC/Bison remark are standard theory (not from GfG).*
 
 **Previous Written questions:**
-- **(খ) Parsing কী? Top-down parsing and bottom-up parsing সম্পর্কে লিখুন।** *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1070 (ET: N/A)]*
+- **(খ) Parsing কী? Top-down parsing and bottom-up parsing সম্পর্কে লিখুন।** *[16th NTRCA Lecturer (ICT) (CSE): 2019 CIT book 1070 (ET: N/A)]*
 
 ## Code Optimization (0, 1)
 
@@ -1285,7 +1285,7 @@ Result: fewer operations, same output.
 *Source (GfG): Code Optimization in Compiler Design; Phases of a Compiler — https://www.geeksforgeeks.org/compiler-design/code-optimization-in-compiler-design/ ; https://www.geeksforgeeks.org/compiler-design/phases-of-a-compiler/. The wording of "compile time vs run time" is the writer's; peephole optimization is from a GfG search summary only. Re-fetched: https://www.geeksforgeeks.org/compiler-design/code-optimization-in-compiler-design/ . The combined worked example is the writer's own (not from GfG).*
 
 **Previous Written questions:**
-- **Why we optimize algorithm when it runs in compile time?** *[JGTDSL Assistant Engineer (CSE) 08.10.2021 compact it 858 (ET: N/A)]*
+- **Why we optimize algorithm when it runs in compile time?** *[JGTDSL Assistant Engineer (CSE) 08.10.2021 CIT book 858 (ET: N/A)]*
 
 ## Linker and Loader (0, 1)
 
@@ -1407,7 +1407,7 @@ The linker builds the executable. The loader puts it into memory and starts it.
 *Source (GfG): Difference Between Linker and Loader; Phases of a Compiler — https://www.geeksforgeeks.org/operating-systems/difference-between-linker-and-loader/ ; https://www.geeksforgeeks.org/compiler-design/phases-of-a-compiler/. The a.c/b.c example is not from GfG. Re-fetched: https://www.geeksforgeeks.org/operating-systems/difference-between-linker-and-loader/ . The static/dynamic table, relocation note and undefined-reference note are standard (not from GfG).*
 
 **Previous Written questions:**
-- **(b) What are the tasks of linker and loader? Describe briefly using examples.** *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 compact it 479 (ET: N/A)]*
+- **(b) What are the tasks of linker and loader? Describe briefly using examples.** *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 CIT book 479 (ET: N/A)]*
 
 ## Chomsky Hierarchy (Types of Grammars and Languages) (0, 0)
 

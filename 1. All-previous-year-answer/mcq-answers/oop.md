@@ -18,7 +18,7 @@
 
 ## Java Programming (59)
 
-1. **Which keyword is used to include classes from another package?** *[Combined Bank Officer (IT) 2026 nipu bhai mcq 295], [Combined Bank Officer (IT) 2026 nipu bhai mcq 313], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 806]*  
+1. **Which keyword is used to include classes from another package?** *[Combined Bank Officer (IT) 2026 NP PreliAna 295], [Combined Bank Officer (IT) 2026 NP PreliAna 313], [Combined Bank Officer (IT) 27.07.2026 NP PreliAna 806]*  
    (a) include  
    (b) import  
    (c) using  
@@ -55,7 +55,7 @@
    </blockquote>
    </details>
 
-2. **Which Java keyword is used to allocate memory and create a new object?** *[Combined Bank Officer (IT) 2026 nipu bhai mcq 295], [Combined Bank Officer (IT) 2026 nipu bhai mcq 313], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 807]*  
+2. **Which Java keyword is used to allocate memory and create a new object?** *[Combined Bank Officer (IT) 2026 NP PreliAna 295], [Combined Bank Officer (IT) 2026 NP PreliAna 313], [Combined Bank Officer (IT) 27.07.2026 NP PreliAna 807]*  
    (a) class  
    (b) new  
    (c) delete  
@@ -94,7 +94,7 @@
    </blockquote>
    </details>
 
-3. **Which command is used for a single-line comment in Java?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 824]*  
+3. **Which command is used for a single-line comment in Java?** *[Combined Bank Senior Officer (IT) 22.05.2026 NP PreliAna 824]*  
    (a) / Comment \\\*/  
    (b) // Comment  
    (c) \<!- Comment -->  
@@ -138,7 +138,7 @@
    </blockquote>
    </details>
 
-4. **Read the following statement in a Java program that compiles and executes-** *[Combined Bank Officer (IT) 04.10.2024 compact it 17 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 909], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 512 (ET: ANZA)]*  
+4. **Read the following statement in a Java program that compiles and executes-** *[Combined Bank Officer (IT) 04.10.2024 CIT book 17 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 NP PreliAna 909], [Combined Bank Senior Officer (IT) 04.10.2024 BTBX it book 512 (ET: ANZA)]*  
    **submarine.dive (depth); What can you say for sure?**  
    (a) depth must be an int  
    (b) dive must be the name of an instance field  
@@ -172,7 +172,7 @@
    </blockquote>
    </details>
 
-5. **What type of variable should be used to store data that is important throughout an object's lifespan?** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 899], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 504 (ET: ANZA)]*  
+5. **What type of variable should be used to store data that is important throughout an object's lifespan?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 14 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 NP PreliAna 899], [Combined Bank Senior Officer (IT) 04.10.2024 BTBX it book 504 (ET: ANZA)]*  
    (a) A reference variable  
    (b) A method variable  
    (c) An instance variable  
@@ -214,7 +214,7 @@
    </blockquote>
    </details>
 
-6. **A collection of objects that use common structure and a common behavior is knownas-** *[Combined Bank Officer (IT) 04.10.2024 compact it 16 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 904], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 509 (ET: ANZA)]*  
+6. **A collection of objects that use common structure and a common behavior is knownas-** *[Combined Bank Officer (IT) 04.10.2024 CIT book 16 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 NP PreliAna 904], [Combined Bank Senior Officer (IT) 04.10.2024 BTBX it book 509 (ET: ANZA)]*  
    (a) Object  
    (b) Entity  
    (c) Instance  
@@ -247,7 +247,7 @@
    </blockquote>
    </details>
 
-7. **The following method, which is intended to find the maximum element of the parameter array, is incorrect.** *[Combined Bank Officer (IT) 04.10.2024 compact it 17 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 907], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 511-512 (ET: ANZA)]*
+7. **The following method, which is intended to find the maximum element of the parameter array, is incorrect.** *[Combined Bank Officer (IT) 04.10.2024 CIT book 17 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 NP PreliAna 907], [Combined Bank Senior Officer (IT) 04.10.2024 BTBX it book 511-512 (ET: ANZA)]*
    ```java
    public int max (int[] a) {
    int max = 0;
@@ -301,7 +301,7 @@
    </blockquote>
    </details>
 
-8. **Which of the following statements about abstract classes and interfaces in Java is correct?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 7 (ET: BIBM)]*  
+8. **Which of the following statements about abstract classes and interfaces in Java is correct?** *[Combined Bank Senior Officer (IT) 17.05.2024 CIT book 7 (ET: BIBM)]*  
    a) An abstract class can implement multiple interfaces.  
    b) An interface can have concrete methods (methods with a body).  
    c) An abstract class cannot have any method implementations.  
@@ -342,7 +342,7 @@
    </blockquote>
    </details>
 
-9. **Which of the following correctly describes the meaning of "Class", "&&", and "&" in Java?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 7 (ET: BIBM)]*  
+9. **Which of the following correctly describes the meaning of "Class", "&&", and "&" in Java?** *[Combined Bank Senior Officer (IT) 17.05.2024 CIT book 7 (ET: BIBM)]*  
    a) Class is a keyword to define a new class; && is a bitwise AND operator; & is a logical AND operator.  
    b) Class is used to create objects; && is a bitwise OR operator; & is a logical OR operator.  
    c) Class is used to create objects; && is a logical OR operator; & is a bitwise OR operator.  
@@ -381,7 +381,7 @@
    </blockquote>
    </details>
 
-10. **What is Java's machine code?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 7 (ET: BIBM)]*  
+10. **What is Java's machine code?** *[Combined Bank Senior Officer (IT) 17.05.2024 CIT book 7 (ET: BIBM)]*  
    a) Java source code is directly executed by the CPU.  
    b) Java source code is compiled into platform-specific machine code by the Java compiler.  
    c) Java source code is compiled into assembly code, which is then executed by the CPU.  
@@ -418,7 +418,7 @@
    </blockquote>
    </details>
 
-11. **What is the output of this Java program?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 20 (ET: BIBM)], [Combined 4 Bank Assistant Programmer (AP) 2020 compact it 154 (ET: DU)]*
+11. **What is the output of this Java program?** *[Combined Bank Assistant Programmer 09.02.2024 CIT book 20 (ET: BIBM)], [Combined 4 Bank Assistant Programmer (AP) 2020 CIT book 154 (ET: DU)]*
    ```java
    class Test{
    int i=1;
@@ -466,7 +466,7 @@
    </blockquote>
    </details>
 
-12. **Interfaces in Java are meant to be-** *[Combined Bank Assistant Programmer 09.02.2024 compact it 20 (ET: BIBM)], [Combined 4 Bank Assistant Programmer (AP) 2020 compact it 155 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 965], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 346 (ET: ANZA)]*  
+12. **Interfaces in Java are meant to be-** *[Combined Bank Assistant Programmer 09.02.2024 CIT book 20 (ET: BIBM)], [Combined 4 Bank Assistant Programmer (AP) 2020 CIT book 155 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 NP PreliAna 965], [Combined Bank Assistant Programmer 15.02.2024 BTBX it book 346 (ET: ANZA)]*  
    a) Extended  
    b) Implemented  
    c) Overridden  
@@ -503,7 +503,7 @@
    </blockquote>
    </details>
 
-13. **What is the output of this Java program? [ নিচের Java প্রোগ্রামটির আউটপুট কী হবে? ]** *[Combined Bank Assistant Programmer 15.02.2024 bitbox it book 346 (ET: ANZA)]*
+13. **What is the output of this Java program? [ নিচের Java প্রোগ্রামটির আউটপুট কী হবে? ]** *[Combined Bank Assistant Programmer 15.02.2024 BTBX it book 346 (ET: ANZA)]*
 
     ```java
     class Test {
@@ -566,7 +566,7 @@
    </blockquote>
    </details>
 
-14. **What are the inbuit classes?** *[BCC Assistant Programmer 11.11.2023 compact it 35 (ET: N/A)]*  
+14. **What are the inbuit classes?** *[BCC Assistant Programmer 11.11.2023 CIT book 35 (ET: N/A)]*  
    **Ans:** Predefined Method
 
    <details>
@@ -595,7 +595,7 @@
    </blockquote>
    </details>
 
-15. **What is syntax for call static method in class?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
+15. **What is syntax for call static method in class?** *[BCC Assistant Programmer 11.11.2023 CIT book 36 (ET: N/A)]*  
    **Ans:** class name, Method name
 
    <details>
@@ -625,7 +625,7 @@
    </blockquote>
    </details>
 
-16. **What does runFinalize() do?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
+16. **What does runFinalize() do?** *[BCC Assistant Programmer 11.11.2023 CIT book 36 (ET: N/A)]*  
    **Ans:** The runFinalization() method is a part of the Runtime class, and its purpose is to trigger the execution of the finalization methods of any objects that are awaiting finalization. Its sentence structure is as follows: public void runFinalization()
 
    <details>
@@ -655,7 +655,7 @@
    </blockquote>
    </details>
 
-17. **What is the result of compiling and running the following code?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 27 (ET: BIBM)]*
+17. **What is the result of compiling and running the following code?** *[Bangladesh Bank Assistant Programmer 03.02.2023 CIT book 27 (ET: BIBM)]*
    ```java
    public class Test{
    public static void main(String[] args) {
@@ -700,7 +700,7 @@
    </blockquote>
    </details>
 
-18. **Find the correct output: System.out.print('D' + 'E'+ 'F');** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 129 (ET: N/A)]*  
+18. **Find the correct output: System.out.print('D' + 'E'+ 'F');** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 CIT book 129 (ET: N/A)]*  
    a) 137  
    b) DEF  
    c) 207  
@@ -736,7 +736,7 @@
    </blockquote>
    </details>
 
-19. **Find the output of the following code:** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 130 (ET: N/A)]*
+19. **Find the output of the following code:** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 CIT book 130 (ET: N/A)]*
    ```java
    int a=15, b=15;
    if((a-100) == (b-a)) System.out.print(b+a) ;
@@ -779,7 +779,7 @@
    </blockquote>
    </details>
 
-20. **Java Virtual Machine is-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 102 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 927]*  
+20. **Java Virtual Machine is-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 102 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 NP PreliAna 927]*  
    (a) Acts as a full-fledged hypervisor  
    (b) Converts bytecodes to Operating System dependent code  
    (c) Is known as the Compiler of Java programming language  
@@ -818,7 +818,7 @@
    </blockquote>
    </details>
 
-21. **What is the output of this Java program?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 85 (ET: N/A)]*
+21. **What is the output of this Java program?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 85 (ET: N/A)]*
    ```java
    class Test {
    int i;
@@ -867,7 +867,7 @@
    </blockquote>
    </details>
 
-22. **Which of the following is not a method of the Thread class?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 84 (ET: N/A)], [nipu bhai mcq clouditorg exam], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 917], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 941]*  
+22. **Which of the following is not a method of the Thread class?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 84 (ET: N/A)], [NP PreliAna clouditorg exam], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 NP PreliAna 917], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 NP PreliAna 941]*  
    a. sleep (long msec)  
    b. stop()  
    c. go()  
@@ -910,7 +910,7 @@
    </blockquote>
    </details>
 
-23. **What will be the output of the following Java program?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 918], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 942], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 958], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 965], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 983], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 989]*
+23. **What will be the output of the following Java program?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 NP PreliAna 918], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 NP PreliAna 942], [Sonali Bank Ltd. Assistant Database Administrator 2020 NP PreliAna 958], [Combined 4 Bank Assistant Programmer (AP) 2020 NP PreliAna 965], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 NP PreliAna 983], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 NP PreliAna 989]*
    ```java
    class Test {
        int i;
@@ -960,7 +960,7 @@
    </blockquote>
    </details>
 
-24. **Converting a primitive type data into its corresponding wrapper class object instance is called-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 86 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 918], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 943]*  
+24. **Converting a primitive type data into its corresponding wrapper class object instance is called-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 86 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 NP PreliAna 918], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 NP PreliAna 943]*  
    a. Boxing  
    b. Wrapping  
    c. Instantiation  
@@ -1006,7 +1006,7 @@
    </blockquote>
    </details>
 
-25. **Which of the following statements is correct regarding abstract classes?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 84 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 917], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 942]*  
+25. **Which of the following statements is correct regarding abstract classes?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 84 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 NP PreliAna 917], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 NP PreliAna 942]*  
    a. An abstract class cannot be extended  
    b. A subclass of a non-abstract superclass cannot be abstract  
    c. A subclass can override a concreate method in a superclass to declare it abstract  
@@ -1043,7 +1043,7 @@
    </blockquote>
    </details>
 
-26. **What is the output of this Java program?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 167 (ET: N/A)]*
+26. **What is the output of this Java program?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 167 (ET: N/A)]*
    ```java
    class Test {
    int i;
@@ -1088,7 +1088,7 @@
    </blockquote>
    </details>
 
-27. **Which of the following statements is/are true about Inheritance in Java?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 155 (ET: DU)]*  
+27. **Which of the following statements is/are true about Inheritance in Java?** *[Combined 4 Bank Assistant Programmer (AP) 2020 CIT book 155 (ET: DU)]*  
    i) Private methods are final  
    ii) Protected methods are final  
    iii) Private methods cannot be overridden  
@@ -1134,7 +1134,7 @@
    </blockquote>
    </details>
 
-28. **Which of the following statements is not true for Java Language?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 155 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 965]*  
+28. **Which of the following statements is not true for Java Language?** *[Combined 4 Bank Assistant Programmer (AP) 2020 CIT book 155 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 NP PreliAna 965]*  
    a) The number 1 can be used instead of the keyword ‘true’  
    b) Trying to store a fraction value in an ‘int’ datatype causes compile error  
    c) Static members of a class can be accessed without creating objects of that class  
@@ -1163,7 +1163,7 @@
    </blockquote>
    </details>
 
-29. **Which information is not correct for any constructor of a java class?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 164 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 954], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 981], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 987]*  
+29. **Which information is not correct for any constructor of a java class?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 164 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 NP PreliAna 954], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 NP PreliAna 981], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 NP PreliAna 987]*  
    a) Constructor is not inherited  
    b) Constructor has no return type  
    c) Constructor can be final  
@@ -1198,7 +1198,7 @@
    </blockquote>
    </details>
 
-30. **Which of the followings can be used in a Java Server Page (JSP) page?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 155 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 967]*  
+30. **Which of the followings can be used in a Java Server Page (JSP) page?** *[Combined 4 Bank Assistant Programmer (AP) 2020 CIT book 155 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 NP PreliAna 967]*  
    a) HTML  
    b) AJAX  
    c) JSTL  
@@ -1244,7 +1244,7 @@
    </blockquote>
    </details>
 
-31. **Which of the following is a valid declaration to create an object of class Box?** *[Combined Bank Assistant Programmer 2019 nipu bhai mcq 295]*  
+31. **Which of the following is a valid declaration to create an object of class Box?** *[Combined Bank Assistant Programmer 2019 NP PreliAna 295]*  
    (a) Box obj = new Box();  
    (b) Box obj =new Box;  
    (c) obj = new Box();  
@@ -1279,7 +1279,7 @@
    </blockquote>
    </details>
 
-32. **Which of the following is not an operator in Java?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 208 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 313], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1016]*  
+32. **Which of the following is not an operator in Java?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CIT book 208 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 NP PreliAna 313], [NP PreliAna clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 NP PreliAna 1016]*  
    A) instanceof  
    B) sizeof  
    C) new  
@@ -1323,7 +1323,7 @@
    </blockquote>
    </details>
 
-33. **Which of the following is an incorrect statement about packages?** *[Combined Bank Senior Officer (IT/ICT) 2019 nipu bhai mcq 297], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 314], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1027]*  
+33. **Which of the following is an incorrect statement about packages?** *[Combined Bank Senior Officer (IT/ICT) 2019 NP PreliAna 297], [Combined Bank Senior Officer (IT/ICT) 2018 NP PreliAna 314], [Combined Bank Senior Officer (IT/ICT) 2018 NP PreliAna 1027]*  
    (a) Package defines a namespace in which classes are stored  
    (b) A package can contain other packages within  
    (c) Java uses file system directories to store packages  
@@ -1359,7 +1359,7 @@
    </blockquote>
    </details>
 
-34. **Find the output of following Java code line: System.out.println (math.floor (-7.4)** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 208 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 313], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1016]*  
+34. **Find the output of following Java code line: System.out.println (math.floor (-7.4)** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CIT book 208 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 NP PreliAna 313], [NP PreliAna clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 NP PreliAna 1016]*  
    A) -7  
    B) -7.4  
    C) -8  
@@ -1404,7 +1404,7 @@
    </blockquote>
    </details>
 
-35. **In Java, which operator is used to create an object?** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 216 (ET: AUST)], [Probashi Kallyan Bank Assistant Programmer 2019 nipu bhai mcq 311], [Probashi Kallyan Bank Assistant Programmer 2019 nipu bhai mcq 314]*  
+35. **In Java, which operator is used to create an object?** *[Probashi Kallyan Bank Assistant Programmer: 2019 CIT book 216 (ET: AUST)], [Probashi Kallyan Bank Assistant Programmer 2019 NP PreliAna 311], [Probashi Kallyan Bank Assistant Programmer 2019 NP PreliAna 314]*  
    A) class  
    B) scanf  
    C) print  
@@ -1443,7 +1443,7 @@
    </blockquote>
    </details>
 
-36. **Which keyword must be used to inherit class in java?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 236 (ET: N/A)]*  
+36. **Which keyword must be used to inherit class in java?** *[Probashi Kallyan Bank Assistant Programmer 2018 CIT book 236 (ET: N/A)]*  
    A) extends  
    B) super  
    C) this  
@@ -1487,7 +1487,7 @@
    </blockquote>
    </details>
 
-37. **A class that is inherited in java is called a ________.** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 236 (ET: N/A)]*  
+37. **A class that is inherited in java is called a ________.** *[Probashi Kallyan Bank Assistant Programmer 2018 CIT book 236 (ET: N/A)]*  
    A) sub class  
    B) super class  
    C) state class  
@@ -1535,7 +1535,7 @@
    </blockquote>
    </details>
 
-38. **In java, which operator is used to create an object?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 237 (ET: N/A)]*  
+38. **In java, which operator is used to create an object?** *[Probashi Kallyan Bank Assistant Programmer 2018 CIT book 237 (ET: N/A)]*  
    A) class  
    B) scanf  
    C) print  
@@ -1574,7 +1574,7 @@
    </blockquote>
    </details>
 
-39. **In java, which one will be used for comprising whether the two String object str1 and str2 are same?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 238 (ET: N/A)]*  
+39. **In java, which one will be used for comprising whether the two String object str1 and str2 are same?** *[Probashi Kallyan Bank Assistant Programmer 2018 CIT book 238 (ET: N/A)]*  
    A) str1=str2  
    B) str1.equalsIgnoreCase(str2)  
    C) str1==str2  
@@ -1625,7 +1625,7 @@
    </blockquote>
    </details>
 
-40. **Which of the following is an incorrect statement about packages?** *[Combined Bank Senior Officer (IT) 2018 compact it 220 (ET: DU)]*  
+40. **Which of the following is an incorrect statement about packages?** *[Combined Bank Senior Officer (IT) 2018 CIT book 220 (ET: DU)]*  
    A) Package defines a namespace in which classes are stored  
    B) A package can contain other packages within  
    C) A package can be renamed without renaming the directory, in which the classes are stored  
@@ -1661,7 +1661,7 @@
    </blockquote>
    </details>
 
-41. **In java, which operator is used to create an object?** *[Combined Bank Maintenance Engineer 2018 compact it 228 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1026], [ICB Assistant Programmer 2017 nipu bhai mcq 1034]*  
+41. **In java, which operator is used to create an object?** *[Combined Bank Maintenance Engineer 2018 CIT book 228 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 NP PreliAna 1026], [ICB Assistant Programmer 2017 NP PreliAna 1034]*  
    A) class  
    B) scanf  
    C) print  
@@ -1700,7 +1700,7 @@
    </blockquote>
    </details>
 
-42. **Which of the following produce an answer that is closest in value to a double, d, while not being greater than d?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 236 (ET: N/A)], [Combined Bank Maintenance Engineer 2018 compact it 229 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1026], [ICB Assistant Programmer 2017 nipu bhai mcq 1033]*  
+42. **Which of the following produce an answer that is closest in value to a double, d, while not being greater than d?** *[Probashi Kallyan Bank Assistant Programmer 2018 CIT book 236 (ET: N/A)], [Combined Bank Maintenance Engineer 2018 CIT book 229 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 NP PreliAna 1026], [ICB Assistant Programmer 2017 NP PreliAna 1033]*  
    A) (int.Math.min(d))  
    B) (int.Math.max(d))  
    C) int.Math.abs(d))  
@@ -1741,7 +1741,7 @@
    </blockquote>
    </details>
 
-43. **What is the output of the following Java code?** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1030]*
+43. **What is the output of the following Java code?** *[Combined Bank Senior Officer (IT/ICT) 2018 NP PreliAna 1030]*
    ```java
    int C = 10;
    System.out.println(C--);
@@ -1798,7 +1798,7 @@
    </blockquote>
    </details>
 
-44. **Which one of these interfaces is implemented by thread class?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 237 (ET: N/A)], [ICB Assistant Programmer 2017 nipu bhai mcq 1033]*  
+44. **Which one of these interfaces is implemented by thread class?** *[Probashi Kallyan Bank Assistant Programmer 2018 CIT book 237 (ET: N/A)], [ICB Assistant Programmer 2017 NP PreliAna 1033]*  
    A) Set  
    B) Connections  
    C) Runnable  
@@ -1844,7 +1844,7 @@
    </blockquote>
    </details>
 
-45. **Which of the keywords can be used in a subclass to call the constructor of superclass?** *[Combined 3 Bank Assistant Programmer 2018 compact it 230 (ET: N/A)], [Combined Bank Assistant Programmer 2018 nipu bhai mcq 315], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1019]*  
+45. **Which of the keywords can be used in a subclass to call the constructor of superclass?** *[Combined 3 Bank Assistant Programmer 2018 CIT book 230 (ET: N/A)], [Combined Bank Assistant Programmer 2018 NP PreliAna 315], [Combined 3 Bank Assistant Programmer 2018 NP PreliAna 1019]*  
    A) Extent  
    B) Extends  
    C) Super  
@@ -1900,7 +1900,7 @@
    </blockquote>
    </details>
 
-46. **Multiple inheritances in Java can be implemented using which of the following?** *[Combined Bank Senior Officer (IT) 2018 compact it 220 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 314], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1027]*  
+46. **Multiple inheritances in Java can be implemented using which of the following?** *[Combined Bank Senior Officer (IT) 2018 CIT book 220 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 NP PreliAna 314], [Combined Bank Senior Officer (IT/ICT) 2018 NP PreliAna 1027]*  
    A) Interfaces  
    B) Multithreading  
    C) Protected methods  
@@ -1946,7 +1946,7 @@
    </blockquote>
    </details>
 
-47. **Source code is a(an) ----------------** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 315], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1029]*  
+47. **Source code is a(an) ----------------** *[Combined Bank Senior Officer (IT/ICT) 2018 NP PreliAna 315], [Combined Bank Senior Officer (IT/ICT) 2018 NP PreliAna 1029]*  
    (a) Program  
    (b) List of commands  
    (c) Source of variables  
@@ -1987,7 +1987,7 @@
    </blockquote>
    </details>
 
-48. **int C=10; System.out.println(C--); gives a output of-** *[Combined Bank Senior Officer (IT) 2018 compact it 224 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 74]*  
+48. **int C=10; System.out.println(C--); gives a output of-** *[Combined Bank Senior Officer (IT) 2018 CIT book 224 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 NP PreliAna 74]*  
    A) 10  
    B) 11  
    C) 9  
@@ -2039,7 +2039,7 @@
    </blockquote>
    </details>
 
-49. **Which of these data types is used by operating system to manage the Recursion in Java?** *[Combined Bank Senior Officer (IT) 2018 compact it 220 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 314], [Combined Bank (IT/ICT) 2018 nipu bhai mcq 124], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1027]*  
+49. **Which of these data types is used by operating system to manage the Recursion in Java?** *[Combined Bank Senior Officer (IT) 2018 CIT book 220 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 NP PreliAna 314], [Combined Bank (IT/ICT) 2018 NP PreliAna 124], [Combined Bank Senior Officer (IT/ICT) 2018 NP PreliAna 1027]*  
    A) Array  
    B) Stack  
    C) Queue  
@@ -2085,7 +2085,7 @@
    </blockquote>
    </details>
 
-50. **Which component is used to compile, debug and execute in Java program?** *[Combined Bank Senior Officer (IT) 2018 compact it 220 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 315], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1027]*  
+50. **Which component is used to compile, debug and execute in Java program?** *[Combined Bank Senior Officer (IT) 2018 CIT book 220 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 NP PreliAna 315], [Combined Bank Senior Officer (IT/ICT) 2018 NP PreliAna 1027]*  
    A) JVM  
    B) JDK  
    C) JIT  
@@ -2127,7 +2127,7 @@
    </blockquote>
    </details>
 
-51. **Which of the following is a valid declaration of an object of class Box?** *[Combined 3 Bank Assistant Programmer 2018 compact it 232 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1021], [Combined Bank Assistant Programmer 2018 nipu bhai mcq 315]*  
+51. **Which of the following is a valid declaration of an object of class Box?** *[Combined 3 Bank Assistant Programmer 2018 CIT book 232 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 NP PreliAna 1021], [Combined Bank Assistant Programmer 2018 NP PreliAna 315]*  
    A) Box obj = new Box();  
    B) Box obj = new Box;  
    C) obj = new Box();  
@@ -2162,7 +2162,7 @@
    </blockquote>
    </details>
 
-52. **In Java, which operator is used to create an object ---** *[ICB Assistant Programmer 2017 nipu bhai mcq 295], [ICB Assistant Programmer 2017 nipu bhai mcq 298]*  
+52. **In Java, which operator is used to create an object ---** *[ICB Assistant Programmer 2017 NP PreliAna 295], [ICB Assistant Programmer 2017 NP PreliAna 298]*  
    (a) class  
    (b) new  
    (c) print  
@@ -2202,7 +2202,7 @@
    </blockquote>
    </details>
 
-53. **In Java, which one is used to check whether the two String objects str1 and str2 are the same?** *[ICB Assistant Programmer 2017 nipu bhai mcq 1037]*  
+53. **In Java, which one is used to check whether the two String objects str1 and str2 are the same?** *[ICB Assistant Programmer 2017 NP PreliAna 1037]*  
    (a) str1 == str2  
    (b) str1.equalsIgnoreCase(str2)  
    (c) str1 == str2  
@@ -2253,7 +2253,7 @@
    </blockquote>
    </details>
 
-54. **A class that is inherited in java is called a ________.** *[Sonali Bank Limited Assistant Programmer 2016 compact it 252 (ET: N/A)], [ICB Assistant Programmer 2017 nipu bhai mcq 1033], [Sonali Bank Ltd. Assistant Programmer 2016 nipu bhai mcq 316]*  
+54. **A class that is inherited in java is called a ________.** *[Sonali Bank Limited Assistant Programmer 2016 CIT book 252 (ET: N/A)], [ICB Assistant Programmer 2017 NP PreliAna 1033], [Sonali Bank Ltd. Assistant Programmer 2016 NP PreliAna 316]*  
    A) Subclass  
    B) Super class  
    C) Static class  
@@ -2303,7 +2303,7 @@
    </blockquote>
    </details>
 
-55. **In Java, which operator is used to create an object-** *[Sonali Bank Limited Assistant Programmer 2016 compact it 252 (ET: N/A)]*  
+55. **In Java, which operator is used to create an object-** *[Sonali Bank Limited Assistant Programmer 2016 CIT book 252 (ET: N/A)]*  
    A) Class  
    B) scanf  
    C) Print  
@@ -2346,7 +2346,7 @@
    </blockquote>
    </details>
 
-56. **In Java, which operator is used to create an object?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 251 (ET: N/A)]*  
+56. **In Java, which operator is used to create an object?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 CIT book 251 (ET: N/A)]*  
    A) class  
    B) scanf  
    C) print  
@@ -2387,7 +2387,7 @@
    </blockquote>
    </details>
 
-57. **Java source code is compiled into ________** *[BREB Assistant General Manager (IT) 2016 compact it 256 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1040]*  
+57. **Java source code is compiled into ________** *[BREB Assistant General Manager (IT) 2016 CIT book 256 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 NP PreliAna 1040]*  
    A) Source Code  
    B) Byte Code  
    C) Object  
@@ -2425,7 +2425,7 @@
    </blockquote>
    </details>
 
-58. **Which one of these lists contains only Java programming language keywords?** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*  
+58. **Which one of these lists contains only Java programming language keywords?** *[Bangladesh Bank Assistant Programmer 2011 CIT book 272 (ET: N/A)]*  
    a. class, if, void, long, int, continue  
    b. goto, instanceof, native, finally, default, throws  
    c. try, virtual, throw, final, volatile, transient  
@@ -2464,7 +2464,7 @@
    </blockquote>
    </details>
 
-59. **Which method must be defined by a class implementing java.lang.Runnable interface?** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*  
+59. **Which method must be defined by a class implementing java.lang.Runnable interface?** *[Bangladesh Bank Assistant Programmer 2011 CIT book 272 (ET: N/A)]*  
    a. void run()  
    b. public void run()  
    c. public void start()  
@@ -2515,7 +2515,7 @@
 
 ## Polymorphism & Overloading (25)
 
-1. **Defining multiple methods within the same class containing identical names but different parameter structures is a validation of:** *[Combined Bank Officer (IT) 2026 nipu bhai mcq 303], [Combined Bank Officer (IT) 2026 nipu bhai mcq 313], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 806]*  
+1. **Defining multiple methods within the same class containing identical names but different parameter structures is a validation of:** *[Combined Bank Officer (IT) 2026 NP PreliAna 303], [Combined Bank Officer (IT) 2026 NP PreliAna 313], [Combined Bank Officer (IT) 27.07.2026 NP PreliAna 806]*  
    (a) Method Overriding  
    (b) Dynamic Binding / Polymorphism  
    (c) Method Overloading  
@@ -2567,7 +2567,7 @@
    </blockquote>
    </details>
 
-2. **What is the output of following code?** *[DESCO Assistant Engineer (CSE) 2019 nipu bhai mcq 304]*  
+2. **What is the output of following code?** *[DESCO Assistant Engineer (CSE) 2019 NP PreliAna 304]*  
    ```java
    Public class Car{
    Void run()
@@ -2636,7 +2636,7 @@
    </blockquote>
    </details>
 
-3. **Which one is a compile-time polymorphism?** *[49th Special BCS nipu bhai mcq 313], [49th Special BCS (Computer Science) nipu bhai mcq 829]*  
+3. **Which one is a compile-time polymorphism?** *[49th Special BCS NP PreliAna 313], [49th Special BCS (Computer Science) NP PreliAna 829]*  
    (a) Virtual function  
    (b) Operator overloading  
    (c) Function overriding  
@@ -2681,7 +2681,7 @@
 
 ### Polymorphism & Overloading (17)
 
-1. **Which OOP concept allows the same interface or method call to exhibit different behavior depending on the actual object?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 789]*  
+1. **Which OOP concept allows the same interface or method call to exhibit different behavior depending on the actual object?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 NP PreliAna 789]*  
    (a) Encapsulation only  
    (b) Serialization  
    (c) Polymorphism  
@@ -2730,7 +2730,7 @@
    </blockquote>
    </details>
 
-2. **In Java, which keyword prevents a method from being overridden?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 855]*  
+2. **In Java, which keyword prevents a method from being overridden?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 NP PreliAna 855]*  
    (a) const  
    (b) final  
    (c) static  
@@ -2778,7 +2778,7 @@
    </blockquote>
    </details>
 
-3. **Which of the following operators should be preferred to overload as a global function rather than a member method?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxii (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
+3. **Which of the following operators should be preferred to overload as a global function rather than a member method?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CIT book xxii (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 NP PreliAna 888]*  
    (a) Postfix ++  
    (b) Comparison Operator  
    (c) Insertion Operator <<  
@@ -2826,7 +2826,7 @@
    </blockquote>
    </details>
 
-4. **A feature of Object oriented programming languages that allows a specific routine to use variables of different types at different times, is called OOP?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)], [BCC Assistant Programmer 11.11.2023 nipu bhai mcq 910]*  
+4. **A feature of Object oriented programming languages that allows a specific routine to use variables of different types at different times, is called OOP?** *[BCC Assistant Programmer 11.11.2023 CIT book 36 (ET: N/A)], [BCC Assistant Programmer 11.11.2023 NP PreliAna 910]*  
    **Ans:** Polymorphism
 
    <details>
@@ -2863,7 +2863,7 @@
    </blockquote>
    </details>
 
-5. **Which of the following operators cannot be overloaded in C/C++ ?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 28 (ET: BIBM)]*  
+5. **Which of the following operators cannot be overloaded in C/C++ ?** *[Bangladesh Bank Assistant Programmer 03.02.2023 CIT book 28 (ET: BIBM)]*  
    (a) Bitwise right shift assignment  
    (b) Address of  
    (c) Indirection  
@@ -2913,7 +2913,7 @@
    </blockquote>
    </details>
 
-6. **A function having more than one distinct meaning is called ______ function** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)], [BPSC Assistant Programmer 2022 nipu bhai mcq 309]*  
+6. **A function having more than one distinct meaning is called ______ function** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 54 (ET: N/A)], [BPSC Assistant Programmer 2022 NP PreliAna 309]*  
    (ক) Parameter  
    (খ) Prototype  
    (গ) Overloaded  
@@ -2955,7 +2955,7 @@
    </blockquote>
    </details>
 
-7. **The feature in object-oriented programming that allows the same operation to be carried out differently, depending on the object, is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 85 (ET: N/A)], [nipu bhai mcq clouditorg exam], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 917], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 942]*  
+7. **The feature in object-oriented programming that allows the same operation to be carried out differently, depending on the object, is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 85 (ET: N/A)], [NP PreliAna clouditorg exam], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 NP PreliAna 917], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 NP PreliAna 942]*  
    a. Inheritance  
    b. Polymorphism  
    c. Over functioning  
@@ -3000,7 +3000,7 @@
    </blockquote>
    </details>
 
-8. **The most common use of ________ in OOP occurs when a parent class reference is used to refer to a child class object.** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 174 (ET: N/A)]*  
+8. **The most common use of ________ in OOP occurs when a parent class reference is used to refer to a child class object.** *[Combined 2 Banks Senior Officer (IT) 2020 CIT book 174 (ET: N/A)]*  
    a) Polymorphism  
    b) Inheritance  
    d) Encapsulation  
@@ -3045,7 +3045,7 @@
    </blockquote>
    </details>
 
-9. **What is the process of defining two or more methods within the same class that have same name but different parameters declaration?** *[Combined 3 Bank Assistant Programmer 2018 compact it 232 (ET: N/A)], [Combined Bank Assistant Programmer 2018 nipu bhai mcq 306], [Combined Bank Assistant Programmer 2019 nipu bhai mcq 309], [Combined Bank Assistant Programmer 2018 nipu bhai mcq 316], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1021]*  
+9. **What is the process of defining two or more methods within the same class that have same name but different parameters declaration?** *[Combined 3 Bank Assistant Programmer 2018 CIT book 232 (ET: N/A)], [Combined Bank Assistant Programmer 2018 NP PreliAna 306], [Combined Bank Assistant Programmer 2019 NP PreliAna 309], [Combined Bank Assistant Programmer 2018 NP PreliAna 316], [Combined 3 Bank Assistant Programmer 2018 NP PreliAna 1021]*  
    A) Method overriding  
    B) Method overloading  
    C) Method hiding  
@@ -3093,7 +3093,7 @@
    </blockquote>
    </details>
 
-10. **Which functions overloads the ">>" operator?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 208 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1017], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 314], [nipu bhai mcq clouditorg exam]*  
+10. **Which functions overloads the ">>" operator?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CIT book 208 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 NP PreliAna 1017], [Combined Bank Officer (IT/ICT) 2019 NP PreliAna 314], [NP PreliAna clouditorg exam]*  
    A) gt()  
    B) more()  
    C) ge()  
@@ -3143,7 +3143,7 @@
    </blockquote>
    </details>
 
-11. **The operator that cannot be overloaded is ________.** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 207 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 313], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1016]*  
+11. **The operator that cannot be overloaded is ________.** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CIT book 207 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 NP PreliAna 313], [NP PreliAna clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 NP PreliAna 1016]*  
    A) ++  
    B) ()  
    C) ~  
@@ -3183,7 +3183,7 @@
    </blockquote>
    </details>
 
-12. **Which of the following operator functions cannot be global i.e. must be a member function?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 208 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 313], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1016]*  
+12. **Which of the following operator functions cannot be global i.e. must be a member function?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CIT book 208 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 NP PreliAna 313], [NP PreliAna clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 NP PreliAna 1016]*  
    A) Conversion operator  
    B) new  
    C) delete  
@@ -3230,7 +3230,7 @@
    </blockquote>
    </details>
 
-13. **Which operator that can be overloaded is?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 237 (ET: N/A)]*  
+13. **Which operator that can be overloaded is?** *[Probashi Kallyan Bank Assistant Programmer 2018 CIT book 237 (ET: N/A)]*  
    A) ++  
    B) ::  
    C) . (dot)  
@@ -3273,7 +3273,7 @@
    </blockquote>
    </details>
 
-14. **If same message is passed to objects of several different classes and all of those can respond in a different way, what is this feature called?** *[Combined Bank Senior Officer (IT) 2018 compact it 221 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 315], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1028]*  
+14. **If same message is passed to objects of several different classes and all of those can respond in a different way, what is this feature called?** *[Combined Bank Senior Officer (IT) 2018 CIT book 221 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 NP PreliAna 315], [Combined Bank Senior Officer (IT/ICT) 2018 NP PreliAna 1028]*  
    A) Inheritance  
    B) Overloading  
    C) Polymorphism  
@@ -3319,7 +3319,7 @@
    </blockquote>
    </details>
 
-15. **Which of the following operators can be overloaded?** *[ICB Assistant Programmer 2017 nipu bhai mcq 1034]*  
+15. **Which of the following operators can be overloaded?** *[ICB Assistant Programmer 2017 NP PreliAna 1034]*  
    (a) ++  
    (b) ::  
    (c) ~  
@@ -3377,7 +3377,7 @@
    </blockquote>
    </details>
 
-16. **Overloaded functions are ________** *[Bangladesh Bank Assistant Programmer 2011 compact it 271 (ET: N/A)]*  
+16. **Overloaded functions are ________** *[Bangladesh Bank Assistant Programmer 2011 CIT book 271 (ET: N/A)]*  
    a. Very long functions that can hardly run  
    b. One function containing another one or more functions inside it  
    c. Two or more functions with same name but different number of parameter or type  
@@ -3484,7 +3484,7 @@
 
 ### Abstract Classes (3)
 
-1. **Which one describes a pure virtual function in C++ ?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 855]*  
+1. **Which one describes a pure virtual function in C++ ?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 NP PreliAna 855]*  
    (a) virtual void f() = 0;  
    (b) virtual void f();  
    (c) void f() = 0 ;  
@@ -3530,7 +3530,7 @@
    </blockquote>
    </details>
 
-2. **How many instances of an abstract can be created?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 237 (ET: N/A)]*  
+2. **How many instances of an abstract can be created?** *[Probashi Kallyan Bank Assistant Programmer 2018 CIT book 237 (ET: N/A)]*  
    A) 0  
    B) 1  
    C) 2  
@@ -3568,7 +3568,7 @@
    </blockquote>
    </details>
 
-3. **How many instances of an abstract class can be created?** *[ICB Assistant Programmer 2017 nipu bhai mcq 1037]*  
+3. **How many instances of an abstract class can be created?** *[ICB Assistant Programmer 2017 NP PreliAna 1037]*  
    (a) 1  
    (b) 2  
    (c) 0  
@@ -3608,7 +3608,7 @@
 
 ### Destructors (2)
 
-1. **Which of the following is the destructor of class Vehicle?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 207 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1016], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 297], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 313], [nipu bhai mcq clouditorg exam]*  
+1. **Which of the following is the destructor of class Vehicle?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CIT book 207 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 NP PreliAna 1016], [Combined Bank Officer (IT/ICT) 2019 NP PreliAna 297], [Combined Bank Officer (IT/ICT) 2019 NP PreliAna 313], [NP PreliAna clouditorg exam]*  
    A) *Vehicle()  
    B) ~Vehicle ()  
    C) ~Vehicle (int value)  
@@ -3649,7 +3649,7 @@
    </blockquote>
    </details>
 
-2. **Which of the following is the destructor for class “vehicle”?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 236 (ET: N/A)], [ICB Assistant Programmer 2017 nipu bhai mcq 1033]*  
+2. **Which of the following is the destructor for class “vehicle”?** *[Probashi Kallyan Bank Assistant Programmer 2018 CIT book 236 (ET: N/A)], [ICB Assistant Programmer 2017 NP PreliAna 1033]*  
    A) *vehicle()  
    B) *vehicle (int value)  
    C) ~vehicle()  
@@ -3691,7 +3691,7 @@
 
 ## OOP Concepts & Principles (23)
 
-1. **"A class should have only one reason to change" describes:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 774]*  
+1. **"A class should have only one reason to change" describes:** *[Combined Bank Assistant Programmer 31.10.2026 NP PreliAna 774]*  
    (a) Single Responsibility Principle  
    (b) Open/Closed Principle  
    (c) Liskov Substitution Principle  
@@ -3733,7 +3733,7 @@
    </blockquote>
    </details>
 
-2. **Each time a new discount type is added, developers edit an existing if-else chain in Pricing Service. Which principle is mainly violated?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 774]*  
+2. **Each time a new discount type is added, developers edit an existing if-else chain in Pricing Service. Which principle is mainly violated?** *[Combined Bank Assistant Programmer 31.10.2026 NP PreliAna 774]*  
    (a) Liskov Substitution  
    (b) Interface Segregation  
    (c) DRY  
@@ -3775,7 +3775,7 @@
    </blockquote>
    </details>
 
-3. **Which of the following is NOT an object-oriented programming principle?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 775]*  
+3. **Which of the following is NOT an object-oriented programming principle?** *[Combined Bank Assistant Programmer 31.10.2026 NP PreliAna 775]*  
    (a) Encapsulation  
    (b) Inheritance generally  
    (c) Polymorphism  
@@ -3814,7 +3814,7 @@
    </blockquote>
    </details>
 
-4. **An object is an instance of a:** *[Combined Bank Officer (IT) 2026 nipu bhai mcq 295], [Combined Bank Officer (IT) 2026 nipu bhai mcq 313], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 806]*  
+4. **An object is an instance of a:** *[Combined Bank Officer (IT) 2026 NP PreliAna 295], [Combined Bank Officer (IT) 2026 NP PreliAna 313], [Combined Bank Officer (IT) 27.07.2026 NP PreliAna 806]*  
    (a) Method  
    (b) Variable  
    (c) Class  
@@ -3851,7 +3851,7 @@
    </blockquote>
    </details>
 
-5. **Object-Oriented Programming (OOP) is based on:** *[Combined Bank Officer (IT) 2026 nipu bhai mcq 295], [Combined Bank Officer (IT) 2026 nipu bhai mcq 313], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 806]*  
+5. **Object-Oriented Programming (OOP) is based on:** *[Combined Bank Officer (IT) 2026 NP PreliAna 295], [Combined Bank Officer (IT) 2026 NP PreliAna 313], [Combined Bank Officer (IT) 27.07.2026 NP PreliAna 806]*  
    (a) Functions only  
    (b) Objects and Classes  
    (c) Variables only  
@@ -3888,7 +3888,7 @@
    </blockquote>
    </details>
 
-6. **OOP stands for** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 861]*  
+6. **OOP stands for** *[Officer (IT) 2026 Preliminary Exam NP PreliAna 861]*  
    (a) Object Oriented Programming  
    (b) Open office Protocol  
    (c) Object Operating Program  
@@ -3920,7 +3920,7 @@
    </blockquote>
    </details>
 
-7. **Which of the following is an appropriate definition of structured programming?** *[Senior Officer (IT) 2025 nipu bhai mcq 292], [Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 881]*  
+7. **Which of the following is an appropriate definition of structured programming?** *[Senior Officer (IT) 2025 NP PreliAna 292], [Combined Bank Senior Officer (IT) 23.10.2025 NP PreliAna 881]*  
    (a) Breaking a program into modules that perform distinct functions.  
    (b) Writing all code as a single sequence without procedures.  
    (c) Implementing recursion exclusively instead of iteration.  
@@ -3955,7 +3955,7 @@
    </blockquote>
    </details>
 
-8. **The class in C + + contains:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 859]*  
+8. **The class in C + + contains:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 NP PreliAna 859]*  
    (a) data only  
    (b) function only  
    (c) data and function both  
@@ -3998,7 +3998,7 @@
    </blockquote>
    </details>
 
-9. **We have a library and library has number of books. Each book has a title, an ISBN number, and an author. You are asked to design a software system for managing a library. The system should be able to keep track of the total number of books in the library and the number of books that have been borrowed.** *[BGDCL (Bakhrabad Gas) Assistant Engineer 15.03.2024 bitbox it book 383 (ET: BUET)]*
+9. **We have a library and library has number of books. Each book has a title, an ISBN number, and an author. You are asked to design a software system for managing a library. The system should be able to keep track of the total number of books in the library and the number of books that have been borrowed.** *[BGDCL (Bakhrabad Gas) Assistant Engineer 15.03.2024 BTBX it book 383 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -4068,7 +4068,7 @@
    </blockquote>
    </details>
 
-10. **What are inbuilt classes?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 910]*  
+10. **What are inbuilt classes?** *[BCC Assistant Programmer 11.11.2023 NP PreliAna 910]*  
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -4103,7 +4103,7 @@
    </blockquote>
    </details>
 
-11. **What is the syntax for calling a static method of a class?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 911]*  
+11. **What is the syntax for calling a static method of a class?** *[BCC Assistant Programmer 11.11.2023 NP PreliAna 911]*  
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -4142,7 +4142,7 @@
    </blockquote>
    </details>
 
-12. **Which of the following is not property of the Object Oriented Programming Concept?** *[NPCBL Executive Trainee (Software) 2023 compact it 38 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 912]*  
+12. **Which of the following is not property of the Object Oriented Programming Concept?** *[NPCBL Executive Trainee (Software) 2023 CIT book 38 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 NP PreliAna 912]*  
    a) Encapsulation  
    b) Inheritance  
    c) Exception  
@@ -4178,7 +4178,7 @@
    </blockquote>
    </details>
 
-13. **Which of the following modifiers cannot be applied to a method in C++?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
+13. **Which of the following modifiers cannot be applied to a method in C++?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 54 (ET: N/A)]*  
    (ক) Protected  
    (খ) Private  
    (গ) Public  
@@ -4225,7 +4225,7 @@
    </blockquote>
    </details>
 
-14. **Which is not the feature of JAVA OOP?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 180 (ET: N/A)]*  
+14. **Which is not the feature of JAVA OOP?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 CIT book 180 (ET: N/A)]*  
    a) Multiple Inheritance  
    b) Multi-level inheritance  
    c) Compile time Polymorphism  
@@ -4268,7 +4268,7 @@
    </blockquote>
    </details>
 
-15. **Object Oriented programming এর বৈশিষ্ট্য কোনটি?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 186 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 198 (ET: N/A)], [BPSC Assistant Programmer 2019 nipu bhai mcq 295]*  
+15. **Object Oriented programming এর বৈশিষ্ট্য কোনটি?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CIT book 186 (ET: N/A)], [BPSC Assistant Network Engineer 2019 CIT book 198 (ET: N/A)], [BPSC Assistant Programmer 2019 NP PreliAna 295]*  
    A) Polymorphism  
    B) Friend function  
    C) Structure  
@@ -4307,7 +4307,7 @@
    </blockquote>
    </details>
 
-16. **Encapsulation এর মাধ্যমে object oriented programming এর কোন বৈশিষ্ট্যটি নিশ্চিত হয়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 189 (ET: N/A)]*  
+16. **Encapsulation এর মাধ্যমে object oriented programming এর কোন বৈশিষ্ট্যটি নিশ্চিত হয়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CIT book 189 (ET: N/A)]*  
    A) Inheritance  
    B) Abstraction  
    C) Polymorphism  
@@ -4343,7 +4343,7 @@
    </blockquote>
    </details>
 
-17. **Which of the following provides a programmer with the facility of using object of a class inside other classes?** *[Probashi Kallyan Bank Programmer: 2019 compact it 209 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 314], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1009]*  
+17. **Which of the following provides a programmer with the facility of using object of a class inside other classes?** *[Probashi Kallyan Bank Programmer: 2019 CIT book 209 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 NP PreliAna 314], [Probashi Kallyan Bank Programmer 2019 NP PreliAna 1009]*  
    A) Inheritance  
    B) Abstraction  
    C) Encapsulation  
@@ -4390,7 +4390,7 @@
    </blockquote>
    </details>
 
-18. **Which one is pure object-oriented language?** *[BREB Assistant Junior Engineer (IT) 2019 compact it 219 (ET: N/A)], [BREB Assistant Junior Engineer 2019 nipu bhai mcq 295], [BREB Assistant Junior Engineer 2019 nipu bhai mcq 311], [BREB Assistant Junior Engineer 2019 nipu bhai mcq 314]*  
+18. **Which one is pure object-oriented language?** *[BREB Assistant Junior Engineer (IT) 2019 CIT book 219 (ET: N/A)], [BREB Assistant Junior Engineer 2019 NP PreliAna 295], [BREB Assistant Junior Engineer 2019 NP PreliAna 311], [BREB Assistant Junior Engineer 2019 NP PreliAna 314]*  
    A) C++  
    B) C+  
    C) Java  
@@ -4430,7 +4430,7 @@
    </blockquote>
    </details>
 
-19. **Which is not feature of object-oriented programming?** *[Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1023]*  
+19. **Which is not feature of object-oriented programming?** *[Combined Bank Maintenance Engineer 2018 CIT book 225 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 NP PreliAna 1023]*  
    A) inheritance  
    B) recursion  
    C) encapsulation  
@@ -4468,7 +4468,7 @@
    </blockquote>
    </details>
 
-20. **Which is not a feature of object-oriented programming?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 251 (ET: N/A)]*  
+20. **Which is not a feature of object-oriented programming?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 CIT book 251 (ET: N/A)]*  
    A) Inheritance  
    B) Encapsulation  
    C) Recursion  
@@ -4506,7 +4506,7 @@
    </blockquote>
    </details>
 
-21. **Which one of the following is the core property of Object-Oriented Programming?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 259 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1051]*  
+21. **Which one of the following is the core property of Object-Oriented Programming?** *[Janata Bank Limited Assistant Engineer (IT) 2015 CIT book 259 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 NP PreliAna 1051]*  
    A) Encapsulation, inheritance  
    B) Encapsulation, Object  
    C) polymorphism, overloading  
@@ -4544,7 +4544,7 @@
    </blockquote>
    </details>
 
-22. **In object Oriented Programming, a property can be accessed from ________** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 260 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1051]*  
+22. **In object Oriented Programming, a property can be accessed from ________** *[Janata Bank Limited Assistant Engineer (IT) 2015 CIT book 260 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 NP PreliAna 1051]*  
    A) Anywhere the project  
    B) Only from its own class  
    C) Parent class  
@@ -4626,7 +4626,7 @@
 
 ## Inheritance (15)
 
-1. **Which OOP concept allows a subclass to provide its own implementation of a method inherited from a superclass?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 776]*  
+1. **Which OOP concept allows a subclass to provide its own implementation of a method inherited from a superclass?** *[Combined Bank Assistant Programmer 31.10.2026 NP PreliAna 776]*  
    (a) Encapsulation  
    (b) Method overriding  
    (c) Method overloading  
@@ -4681,7 +4681,7 @@
    </blockquote>
    </details>
 
-2. **(b) Class C has some features. Class D uses all features of Class C and has some extra features of its own. Identify the concept used here in Object-Oriented Programming (OOP) and explain with an example.** *[DPDC Assistant Engineer (ICT) 17.10.2025 bitbox it book 230]*
+2. **(b) Class C has some features. Class D uses all features of Class C and has some extra features of its own. Identify the concept used here in Object-Oriented Programming (OOP) and explain with an example.** *[DPDC Assistant Engineer (ICT) 17.10.2025 BTBX it book 230]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -4739,7 +4739,7 @@
    </blockquote>
    </details>
 
-3. **Which type of members can't accessed in derived classes of a base class?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
+3. **Which type of members can't accessed in derived classes of a base class?** *[BCC Assistant Programmer 11.11.2023 CIT book 36 (ET: N/A)]*  
    **Ans:** Private members
 
    <details>
@@ -4785,7 +4785,7 @@
    </blockquote>
    </details>
 
-4. **Which type of members of a base class cannot be accessed in its derived classes?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 910]*  
+4. **Which type of members of a base class cannot be accessed in its derived classes?** *[BCC Assistant Programmer 11.11.2023 NP PreliAna 910]*  
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -4830,7 +4830,7 @@
    </blockquote>
    </details>
 
-5. **Which language is not support OOP four Inheritance feature?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+5. **Which language is not support OOP four Inheritance feature?** *[BREB Assistant Programmer 2023 CIT book 33 (ET: N/A)]*  
    (a) Smaltalk  
    (b) Java  
    (c) C  
@@ -4868,7 +4868,7 @@
    </blockquote>
    </details>
 
-6. **When a class serves as base class for many derived classes, the situation is called-** *[NPCBL Executive Trainee (Software) 2023 compact it 39 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 912], [NPCBL (Software) 2023 nipu bhai mcq 297], [NPCBL 2023 nipu bhai mcq 304]*  
+6. **When a class serves as base class for many derived classes, the situation is called-** *[NPCBL Executive Trainee (Software) 2023 CIT book 39 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 NP PreliAna 912], [NPCBL (Software) 2023 NP PreliAna 297], [NPCBL 2023 NP PreliAna 304]*  
    a) Polymorphism  
    b) hierarchical inheritance  
    c) Hybrid inheritance  
@@ -4912,7 +4912,7 @@
    </blockquote>
    </details>
 
-7. **Which of the following is correct?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 84 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 917], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 941], [Combined 6 Bank Assistant Programmer 2021 nipu bhai mcq 304]*  
+7. **Which of the following is correct?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 84 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 NP PreliAna 917], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 NP PreliAna 941], [Combined 6 Bank Assistant Programmer 2021 NP PreliAna 304]*  
    a. “X extends Y” is correct if and only if X is a class and Y is an interface  
    b. “X extends Y” is correct if and only if X is an interface and Y is a class  
    c. “X extends Y” is correct if X and Y are either both classes or both interfaces  
@@ -4958,7 +4958,7 @@
    </blockquote>
    </details>
 
-8. **Which of the following statements is/are true about inheritance in Java?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 968]*
+8. **Which of the following statements is/are true about inheritance in Java?** *[Combined 4 Bank Assistant Programmer (AP) 2020 NP PreliAna 968]*
    - (1) Private methods are final.
    - (2) Protected methods are final.
    - (3) Private methods cannot be overridden.
@@ -5016,7 +5016,7 @@
    </blockquote>
    </details>
 
-9. **Which is not a feature of JAVA OOP?** *[Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 304], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 991]*  
+9. **Which is not a feature of JAVA OOP?** *[Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 NP PreliAna 304], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 NP PreliAna 991]*  
    (a) Multiple inheritance  
    (b) Multi-Level inheritance  
    (c) Compile time Polymorphism  
@@ -5054,7 +5054,7 @@
    </blockquote>
    </details>
 
-10. **What is default level of inheritance has to be specified in C++?** *[BPSC Assistant Maintenance Engineer 2019 compact it 193 (ET: N/A)]*  
+10. **What is default level of inheritance has to be specified in C++?** *[BPSC Assistant Maintenance Engineer 2019 CIT book 193 (ET: N/A)]*  
    (a) Public  
    (b) Private  
    (c) Protected  
@@ -5102,7 +5102,7 @@
    </blockquote>
    </details>
 
-11. **How to access the overridden method of base class from the derived class?** *[Combined Bank Senior Officer (IT) 2018 compact it 222 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 315], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1029]*  
+11. **How to access the overridden method of base class from the derived class?** *[Combined Bank Senior Officer (IT) 2018 CIT book 222 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 NP PreliAna 315], [Combined Bank Senior Officer (IT/ICT) 2018 NP PreliAna 1029]*  
    A) Using arrow operator  
    B) Using dot operator  
    C) Using scope resolution operator  
@@ -5153,7 +5153,7 @@
    </blockquote>
    </details>
 
-12. **A derived class inherits attributes from a-** *[Combined Bank Senior Officer (IT) 2018 compact it 220 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1027], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 314]*  
+12. **A derived class inherits attributes from a-** *[Combined Bank Senior Officer (IT) 2018 CIT book 220 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 NP PreliAna 1027], [Combined Bank Senior Officer (IT/ICT) 2018 NP PreliAna 314]*  
    A) Super Class  
    B) Sub Class  
    C) Inner Class  
@@ -5189,7 +5189,7 @@
    </blockquote>
    </details>
 
-13. **Which keyword must be used to inherit a class in Java?** *[ICB Assistant Programmer 2017 nipu bhai mcq 304], [ICB Assistant Programmer 2017 nipu bhai mcq 1033]*  
+13. **Which keyword must be used to inherit a class in Java?** *[ICB Assistant Programmer 2017 NP PreliAna 304], [ICB Assistant Programmer 2017 NP PreliAna 1033]*  
    (a) extends  
    (b) super  
    (c) This  
@@ -5334,7 +5334,7 @@
 
 ## Encapsulation & Access Modifiers (13)
 
-1. **Wrapping data and its related functionality into a single entity is known as** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 868]*  
+1. **Wrapping data and its related functionality into a single entity is known as** *[Officer (IT) 2026 Preliminary Exam NP PreliAna 868]*  
    (a) Abstraction  
    (b) Encapsulation  
    (c) Polymorphism  
@@ -5374,7 +5374,7 @@
    </blockquote>
    </details>
 
-2. **Which one corresponds to binding data and code together?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 851]*  
+2. **Which one corresponds to binding data and code together?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 NP PreliAna 851]*  
    (a) Polymorphism  
    (b) Abstraction  
    (c) Encapsulation  
@@ -5420,7 +5420,7 @@
    </blockquote>
    </details>
 
-3. **Which of the following does NOT achieve encapsulation?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 887]*  
+3. **Which of the following does NOT achieve encapsulation?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CIT book xix (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 NP PreliAna 887]*  
    (a) Using private access specifier  
    (b) Using classes in object-oriented programming  
    (c) Using getter and setter methods  
@@ -5466,7 +5466,7 @@
    </blockquote>
    </details>
 
-4. **Which variable violates the principle of encapsulation?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
+4. **Which variable violates the principle of encapsulation?** *[BCC Assistant Programmer 11.11.2023 CIT book 36 (ET: N/A)]*  
    **Ans:** Global variable
 
    <details>
@@ -5501,7 +5501,7 @@
    </blockquote>
    </details>
 
-5. **Which variable violates the principle of encapsulation?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 910]*  
+5. **Which variable violates the principle of encapsulation?** *[BCC Assistant Programmer 11.11.2023 NP PreliAna 910]*  
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -5535,7 +5535,7 @@
    </blockquote>
    </details>
 
-6. **Which of the following is a technique for hiding the internal implementation details of an object?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 115 (ET: N/A)]*  
+6. **Which of the following is a technique for hiding the internal implementation details of an object?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 CIT book 115 (ET: N/A)]*  
    a) Encapsulation  
    b) Polymorphism  
    c) Inheritance  
@@ -5570,7 +5570,7 @@
    </blockquote>
    </details>
 
-7. **What is the characteristic of OOP programming that allows binding data and methods to work as a unit?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 81 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
+7. **What is the characteristic of OOP programming that allows binding data and methods to work as a unit?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 CIT book 81 (ET: N/A)], [NP PreliAna clouditorg exam]*  
    a. Inheritance  
    b. Encapsulation  
    c. Polymorphism  
@@ -5606,7 +5606,7 @@
    </blockquote>
    </details>
 
-8. **Encapsulation এর মাধ্যমে object oriented programming এর কোন বৈশিষ্ট্যটি নিশ্চিত হয়?** *[Bangladesh Bank Data Entry Operator (IT) 2020 compact it 189 (ET: N/A)]*
+8. **Encapsulation এর মাধ্যমে object oriented programming এর কোন বৈশিষ্ট্যটি নিশ্চিত হয়?** *[Bangladesh Bank Data Entry Operator (IT) 2020 CIT book 189 (ET: N/A)]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -5634,7 +5634,7 @@
    </blockquote>
    </details>
 
-9. **Encapsulation object oriented programming এর বৈশিষ্ট্য রক্ষা করে?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 123], [BPSC Assistant Programmer 2019 nipu bhai mcq 295]*  
+9. **Encapsulation object oriented programming এর বৈশিষ্ট্য রক্ষা করে?** *[BPSC Assistant Programmer 2020 NP PreliAna 123], [BPSC Assistant Programmer 2019 NP PreliAna 295]*  
    (a) Inheritance  
    (b) Abstraction  
    (c) Polymorphism  
@@ -5673,7 +5673,7 @@
    </blockquote>
    </details>
 
-10. **In C++, the idea to hiding the details of how something is implemented is known as** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 215 (ET: AUST)], [Probashi Kallyan Bank Assistant Programmer 2019 nipu bhai mcq 311], [Probashi Kallyan Bank Assistant Programmer 2019 nipu bhai mcq 314]*  
+10. **In C++, the idea to hiding the details of how something is implemented is known as** *[Probashi Kallyan Bank Assistant Programmer: 2019 CIT book 215 (ET: AUST)], [Probashi Kallyan Bank Assistant Programmer 2019 NP PreliAna 311], [Probashi Kallyan Bank Assistant Programmer 2019 NP PreliAna 314]*  
    A) inheritance  
    B) encapsulation  
    C) recursion  
@@ -5720,7 +5720,7 @@
    </blockquote>
    </details>
 
-11. **In C++, the idea to hiding the details of how something is implemented is known as-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 251 (ET: N/A)]*  
+11. **In C++, the idea to hiding the details of how something is implemented is known as-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 CIT book 251 (ET: N/A)]*  
    A) inheritance  
    B) polymorphism  
    C) recursion  
@@ -5767,7 +5767,7 @@
    </blockquote>
    </details>
 
-12. **In OOP, -------is used to restrict access to certain details of an object** *[49th Special BCS nipu bhai mcq 306], [49th Special BCS (Computer Science) nipu bhai mcq 839]*  
+12. **In OOP, -------is used to restrict access to certain details of an object** *[49th Special BCS NP PreliAna 306], [49th Special BCS (Computer Science) NP PreliAna 839]*  
    (a) inheritance  
    (b) Polymorphism  
    (c) abstraction  
@@ -5870,7 +5870,7 @@
 
 ## Constructors & Destructors (8)
 
-1. **Which of the following is true regarding a constructor in Object Oriented Programming?** *[NPCBL Executive Trainee (Software) 2023 compact it 40 (ET: N/A)], [NPCBL (Software) 2023 nipu bhai mcq 297], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 912]*  
+1. **Which of the following is true regarding a constructor in Object Oriented Programming?** *[NPCBL Executive Trainee (Software) 2023 CIT book 40 (ET: N/A)], [NPCBL (Software) 2023 NP PreliAna 297], [NPCBL Executive Trainee (Software) 2023 NP PreliAna 912]*  
    a) May consist of a return type  
    b) Does not consist of any return type  
    c) has some return type  
@@ -5905,7 +5905,7 @@
    </blockquote>
    </details>
 
-2. **A constructor is a special type of-** *[BPSC Assistant Maintenance Engineer 2019 compact it 192 (ET: N/A)]*  
+2. **A constructor is a special type of-** *[BPSC Assistant Maintenance Engineer 2019 CIT book 192 (ET: N/A)]*  
    (a) Class  
    (b) Field  
    (c) Method  
@@ -5942,7 +5942,7 @@
    </blockquote>
    </details>
 
-3. **Public class Test{} what is the prototype of the default constructor?** *[BREB 2019 nipu bhai mcq 297]*  
+3. **Public class Test{} what is the prototype of the default constructor?** *[BREB 2019 NP PreliAna 297]*  
    (a) Test()  
    (b) Test(Void)  
    (c) public Test()  
@@ -5991,7 +5991,7 @@
    </blockquote>
    </details>
 
-4. **Object being passed to a copy constructor------** *[Combined Bank Senior Officer (IT/ICT) 2019 nipu bhai mcq 298], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 315], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1028]*  
+4. **Object being passed to a copy constructor------** *[Combined Bank Senior Officer (IT/ICT) 2019 NP PreliAna 298], [Combined Bank Senior Officer (IT/ICT) 2018 NP PreliAna 315], [Combined Bank Senior Officer (IT/ICT) 2018 NP PreliAna 1028]*  
    (a) Must be passed by reference  
    (b) Must be passed by value  
    (c) Must be passed with integer type  
@@ -6026,7 +6026,7 @@
    </blockquote>
    </details>
 
-5. **Does constructor overloading include different return types for constructors to be overloaded?** *[Combined Bank Senior Officer (IT) 2018 compact it 221 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2019 nipu bhai mcq 295], [Combined Bank Senior Officer (IT/ICT) 2019 nipu bhai mcq 298], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 315], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1028]*  
+5. **Does constructor overloading include different return types for constructors to be overloaded?** *[Combined Bank Senior Officer (IT) 2018 CIT book 221 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2019 NP PreliAna 295], [Combined Bank Senior Officer (IT/ICT) 2019 NP PreliAna 298], [Combined Bank Senior Officer (IT/ICT) 2018 NP PreliAna 315], [Combined Bank Senior Officer (IT/ICT) 2018 NP PreliAna 1028]*  
    A) Yes, if return types are different, signature becomes different  
    B) Yes, because return types can differentiate two functions  
    C) No, return type can't differentiate two functions  
@@ -6069,7 +6069,7 @@
    </blockquote>
    </details>
 
-6. **Which part of a class is invoked when an object is initialized in java?** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 239 (ET: N/A)], [Sonali & Janata Bank Ltd. Senior Officer (IT/ICT) 2018 nipu bhai mcq 316]*  
+6. **Which part of a class is invoked when an object is initialized in java?** *[Sonali & Janata Bank Assistant Programmer 2018 CIT book 239 (ET: N/A)], [Sonali & Janata Bank Ltd. Senior Officer (IT/ICT) 2018 NP PreliAna 316]*  
    A) constructor  
    B) fields  
    C) methods  
@@ -6109,7 +6109,7 @@
    </blockquote>
    </details>
 
-7. **Object being passed to a copy constructor-** *[Combined Bank Senior Officer (IT) 2018 compact it 221 (ET: DU)]*  
+7. **Object being passed to a copy constructor-** *[Combined Bank Senior Officer (IT) 2018 CIT book 221 (ET: DU)]*  
    A) Must be passed by reference  
    B) Must not be mentioned in parameter list  
    C) Must be passed with integer type  
@@ -6141,7 +6141,7 @@
    </blockquote>
    </details>
 
-8. **Which operator is used to declare the destructor in C++?** *[Combined Bank Senior Officer (IT) 2018 compact it 220 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 314], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1027]*  
+8. **Which operator is used to declare the destructor in C++?** *[Combined Bank Senior Officer (IT) 2018 CIT book 220 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 NP PreliAna 314], [Combined Bank Senior Officer (IT/ICT) 2018 NP PreliAna 1027]*  
    A) #  
    B) ~  
    C) @  
@@ -6181,7 +6181,7 @@
 
 ## Exception Handling (7)
 
-1. **The statements that allows you to define a block of code to be tested for exceptions while it is being executed.** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)], [BCC Assistant Programmer 11.11.2023 nipu bhai mcq 910]*  
+1. **The statements that allows you to define a block of code to be tested for exceptions while it is being executed.** *[BCC Assistant Programmer 11.11.2023 CIT book 36 (ET: N/A)], [BCC Assistant Programmer 11.11.2023 NP PreliAna 910]*  
    **Ans:** Try-catch
 
    <details>
@@ -6219,7 +6219,7 @@
    </blockquote>
    </details>
 
-2. **The ________ block used to execute a given set of the statement whether the exception is thrown or not.** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 171 (ET: N/A)]*  
+2. **The ________ block used to execute a given set of the statement whether the exception is thrown or not.** *[Combined 2 Banks Senior Officer (IT) 2020 CIT book 171 (ET: N/A)]*  
    a) try  
    b) tryif  
    c) finally  
@@ -6267,7 +6267,7 @@
    </blockquote>
    </details>
 
-3. **Java uses a keyword ________ to preface a block of code that is likely to cause an error condition and ‘throw’ an exception.** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 171 (ET: N/A)]*  
+3. **Java uses a keyword ________ to preface a block of code that is likely to cause an error condition and ‘throw’ an exception.** *[Combined 2 Banks Senior Officer (IT) 2020 CIT book 171 (ET: N/A)]*  
    a) throw  
    b) catch  
    c) finally  
@@ -6313,7 +6313,7 @@
    </blockquote>
    </details>
 
-4. **Which of the following method(s) not included in InputStream class?** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 171 (ET: N/A)]*  
+4. **Which of the following method(s) not included in InputStream class?** *[Combined 2 Banks Senior Officer (IT) 2020 CIT book 171 (ET: N/A)]*  
    a) available()  
    b) reset()  
    c) flush()  
@@ -6347,7 +6347,7 @@
    </blockquote>
    </details>
 
-5. **Why do you need to handle exceptions?** *[Combined Bank Senior Officer (IT) 2018 compact it 221 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 315], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1028]*  
+5. **Why do you need to handle exceptions?** *[Combined Bank Senior Officer (IT) 2018 CIT book 221 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 NP PreliAna 315], [Combined Bank Senior Officer (IT/ICT) 2018 NP PreliAna 1028]*  
    A) To prevent abnormal termination of program  
    B) To encourage exception prone program  
    C) To avoid syntax errors  
@@ -6377,7 +6377,7 @@
    </blockquote>
    </details>
 
-6. **Which alternative can replace the throw statement in C++?** *[Combined Bank Senior Officer (IT) 2018 compact it 220 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1027], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 314]*  
+6. **Which alternative can replace the throw statement in C++?** *[Combined Bank Senior Officer (IT) 2018 CIT book 220 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 NP PreliAna 1027], [Combined Bank Senior Officer (IT/ICT) 2018 NP PreliAna 314]*  
    A) for  
    B) break  
    C) return  

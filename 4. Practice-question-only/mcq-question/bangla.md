@@ -16,55 +16,55 @@ MCQ **practice questions** for **Bangla** — questions and options only. These 
 
 ## বাংলা সাহিত্য (9)
 
-1. **‘বনফুল’ কার ছদ্মনাম?** *[nipu bhai mcq clouditorg exam]*  
+1. **‘বনফুল’ কার ছদ্মনাম?** *[NP PreliAna clouditorg exam]*  
    (a) বিভূতিভূষণ বন্দ্যোপাধ্যায়  
    (b) বলাইচাঁদ মুখোপাধ্যায়  
    (c) মানিক বন্দ্যোপাধ্যায়  
    (d) তারাশঙ্কর বন্দ্যোপাধ্যায়
 
-2. **‘মেঘনাদবধ কাব্য’ কোন ছন্দে রচিত?** *[nipu bhai mcq clouditorg exam]*  
+2. **‘মেঘনাদবধ কাব্য’ কোন ছন্দে রচিত?** *[NP PreliAna clouditorg exam]*  
    (a) পয়ার  
    (b) ত্রিপদী  
    (c) অমিত্রাক্ষর  
    (d) মাত্রাবৃত্ত
 
-3. **‘ধূমকেতু’ পত্রিকার সম্পাদক কে ছিলেন?** *[nipu bhai mcq clouditorg exam]*  
+3. **‘ধূমকেতু’ পত্রিকার সম্পাদক কে ছিলেন?** *[NP PreliAna clouditorg exam]*  
    (a) রবীন্দ্রনাথ ঠাকুর  
    (b) কাজী নজরুল ইসলাম  
    (c) শরৎচন্দ্র চট্টোপাধ্যায়  
    (d) দীনেশচন্দ্র সেন
 
-4. **বাংলা ভাষার আদি নিদর্শন কোনটি?** *[nipu bhai mcq clouditorg exam]*  
+4. **বাংলা ভাষার আদি নিদর্শন কোনটি?** *[NP PreliAna clouditorg exam]*  
    (a) শ্রীকৃষ্ণকীর্তন  
    (b) চর্যাপদ  
    (c) মঙ্গলকাব্য  
    (d) গীতাঞ্জলি
 
-5. **‘হাজার বছর ধরে’ উপন্যাসের রচয়িতা কে?** *[nipu bhai mcq clouditorg exam]*  
+5. **‘হাজার বছর ধরে’ উপন্যাসের রচয়িতা কে?** *[NP PreliAna clouditorg exam]*  
    (a) জহির রায়হান  
    (b) শওকত ওসমান  
    (c) জহিরুল ইসলাম  
    (d) সৈয়দ ওয়ালীউল্লাহ
 
-6. **‘বিদ্রোহী’ কবিতার কবি কে?** *[nipu bhai mcq clouditorg exam]*  
+6. **‘বিদ্রোহী’ কবিতার কবি কে?** *[NP PreliAna clouditorg exam]*  
    (a) জসীমউদ্দীন  
    (b) কাজী নজরুল ইসলাম  
    (c) রবীন্দ্রনাথ ঠাকুর  
    (d) সুকান্ত ভট্টাচার্য
 
-7. **‘রাখিব বন্ধনহীন গ্রন্থি’ পঙক্তিটি কার?** *[nipu bhai mcq clouditorg exam]*  
+7. **‘রাখিব বন্ধনহীন গ্রন্থি’ পঙক্তিটি কার?** *[NP PreliAna clouditorg exam]*  
    (a) রবীন্দ্রনাথ ঠাকুর  
    (b) কাজী নজরুল ইসলাম  
    (c) জীবনানন্দ দাশ  
    (d) সুকান্ত ভট্টাচার্য
 
-8. **‘কাবুলিওয়ালা’ গল্পের রচয়িতা কে?** *[nipu bhai mcq clouditorg exam]*  
+8. **‘কাবুলিওয়ালা’ গল্পের রচয়িতা কে?** *[NP PreliAna clouditorg exam]*  
    (a) মানিক বন্দ্যোপাধ্যায়  
    (b) রবীন্দ্রনাথ ঠাকুর  
    (c) শরৎচন্দ্র চট্টোপাধ্যায়  
    (d) বিভূতিভূষণ বন্দ্যোপাধ্যায়
 
-9. **‘পদ্মা নদীর মাঝি’ উপন্যাসের লেখক কে?** *[nipu bhai mcq clouditorg exam]*  
+9. **‘পদ্মা নদীর মাঝি’ উপন্যাসের লেখক কে?** *[NP PreliAna clouditorg exam]*  
    (a) মানিক বন্দ্যোপাধ্যায়  
    (b) তারাশঙ্কর বন্দ্যোপাধ্যায়  
    (c) বিভূতিভূষণ বন্দ্যোপাধ্যায়  
@@ -72,31 +72,31 @@ MCQ **practice questions** for **Bangla** — questions and options only. These 
 
 ## বাংলা ব্যাকরণ (5)
 
-1. **‘অবশেষে’ শব্দে কোন উপসর্গ আছে?** *[nipu bhai mcq clouditorg exam]*  
+1. **‘অবশেষে’ শব্দে কোন উপসর্গ আছে?** *[NP PreliAna clouditorg exam]*  
    (a) অব  
    (b) অ  
    (c) শেষ  
    (d) অবে
 
-2. **‘অপভ্রংশ’ শব্দের অর্থ কী?** *[nipu bhai mcq clouditorg exam]*  
+2. **‘অপভ্রংশ’ শব্দের অর্থ কী?** *[NP PreliAna clouditorg exam]*  
    (a) ভাষার শুদ্ধ রূপ  
    (b) ভাষার বিকৃত রূপ  
    (c) ভাষার প্রাচীন রূপ  
    (d) ভাষার সাহিত্যিক রূপ
 
-3. **‘কপোলকল্পিত’ শব্দের সঠিক অর্থ কোনটি?** *[nipu bhai mcq clouditorg exam]*  
+3. **‘কপোলকল্পিত’ শব্দের সঠিক অর্থ কোনটি?** *[NP PreliAna clouditorg exam]*  
    (a) বাস্তব  
    (b) কল্পিত  
    (c) অতীত  
    (d) অলঙ্কৃত
 
-4. **‘নদী’ শব্দের সমার্থক নয় কোনটি?** *[nipu bhai mcq clouditorg exam]*  
+4. **‘নদী’ শব্দের সমার্থক নয় কোনটি?** *[NP PreliAna clouditorg exam]*  
    (a) তটিনী  
    (b) সরিতা  
    (c) বারিধি  
    (d) প্রবাহিণী
 
-5. **‘অদ্য’ শব্দের অর্থ কী?** *[nipu bhai mcq clouditorg exam]*  
+5. **‘অদ্য’ শব্দের অর্থ কী?** *[NP PreliAna clouditorg exam]*  
    (a) আজ  
    (b) আগামীকাল  
    (c) গতকাল  
@@ -104,13 +104,13 @@ MCQ **practice questions** for **Bangla** — questions and options only. These 
 
 ## বাগধারা ও প্রবাদ (2)
 
-1. **‘চোখে সর্ষেফুল দেখা’ বাগধারার অর্থ কী?** *[nipu bhai mcq clouditorg exam]*  
+1. **‘চোখে সর্ষেফুল দেখা’ বাগধারার অর্থ কী?** *[NP PreliAna clouditorg exam]*  
    (a) আনন্দিত হওয়া  
    (b) মূর্ছা যাওয়া  
    (c) রাগ করা  
    (d) হতবাক হওয়া
 
-2. **‘মাথা নত করা’ বাগধারার অর্থ কী?** *[nipu bhai mcq clouditorg exam]*  
+2. **‘মাথা নত করা’ বাগধারার অর্থ কী?** *[NP PreliAna clouditorg exam]*  
    (a) ঘুমানো  
    (b) পরাজয় স্বীকার করা  
    (c) রাগ করা  
@@ -118,13 +118,13 @@ MCQ **practice questions** for **Bangla** — questions and options only. These 
 
 ## সন্ধি ও বিচ্ছেদ (2)
 
-1. **‘সন্ধি’ শব্দের অর্থ কী?** *[nipu bhai mcq clouditorg exam]*  
+1. **‘সন্ধি’ শব্দের অর্থ কী?** *[NP PreliAna clouditorg exam]*  
    (a) বিচ্ছেদ  
    (b) মিলন  
    (c) পরিবর্তন  
    (d) প্রত্যয়
 
-2. **‘যদ্যপি’ এর সঠিক সন্ধি বিচ্ছেদ কোনটি?** *[nipu bhai mcq clouditorg exam]*  
+2. **‘যদ্যপি’ এর সঠিক সন্ধি বিচ্ছেদ কোনটি?** *[NP PreliAna clouditorg exam]*  
    (a) যদি+অপি  
    (b) যদ+অপি  
    (c) যৎ+অপি  
@@ -132,7 +132,7 @@ MCQ **practice questions** for **Bangla** — questions and options only. These 
 
 ## বাংলা ভাষা বিষয়ক তথ্য (1)
 
-1. **‘একুশে ফেব্রুয়ারি’ কোন দিবস?** *[nipu bhai mcq clouditorg exam]*  
+1. **‘একুশে ফেব্রুয়ারি’ কোন দিবস?** *[NP PreliAna clouditorg exam]*  
    (a) স্বাধীনতা দিবস  
    (b) আন্তর্জাতিক মাতৃভাষা দিবস  
    (c) বিজয় দিবস  
@@ -140,7 +140,7 @@ MCQ **practice questions** for **Bangla** — questions and options only. These 
 
 ## সমাস (1)
 
-1. **‘শিক্ষাগুরু’ সমাসের প্রকৃতি কী?** *[nipu bhai mcq clouditorg exam]*  
+1. **‘শিক্ষাগুরু’ সমাসের প্রকৃতি কী?** *[NP PreliAna clouditorg exam]*  
    (a) দ্বন্দ্ব  
    (b) কর্মধারয়  
    (c) তৎপুরুষ  

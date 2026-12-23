@@ -427,53 +427,53 @@ Semantic HTML5 tags let the page's own markup describe its structure, instead of
 *Source (GfG): HTML5 Semantics, HTML Cheat Sheet - A Complete HTML Guide — https://www.geeksforgeeks.org/html/html5-semantics/, https://www.geeksforgeeks.org/html/html-cheat-sheet/ ; Static vs dynamic web pages — https://www.geeksforgeeks.org/html/difference-between-static-and-dynamic-web-pages/ ; SVG vs Canvas — https://www.geeksforgeeks.org/html/difference-between-svg-and-html-5-canvas/ ; HTML Tables — https://www.geeksforgeeks.org/html/html-tables/ ; HTML Forms — https://www.geeksforgeeks.org/html/html-forms/ ; localStorage/sessionStorage (search summary) — https://www.geeksforgeeks.org/javascript/localstorage-and-sessionstorage-web-storage-apis/. URL breakdown, website structures, web portal, hosting types and HTML dates are (not from GfG).*
 
 **Previous MCQ questions:**
-- **Which of the following is the root tag of the HTML document?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 6 (ET: BIBM)]*
-- **How to create an unordered list (a list with the list items in bullets) in HTML?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 6 (ET: BIBM)]*
-- **What is the popular way to linking many documents?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*
-- **URL stands for–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 130 (ET: N/A)]*
-- **XSLT processors evaluate each statement in the context of the match that has been made. That is, XSLT processors are:** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 113 (ET: N/A)]*
-- **Suppose you are using an HTML browser at a client machine C to access a static HTML webpage hosted in a HTTP server S. The page contains exactly one static embedded image which also resides at S. Assuming no web caching which of the following is correct when you load the webpage along with the embedded image?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 85 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 183 (ET: N/A)]*
-- **Which one is the first search engine?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 160 (ET: N/A)]*
-- **The newest version of HTML is:** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 161 (ET: N/A)]*
-- **When a web browser interacts with a web server, the following actions take place?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 183 (ET: N/A)]*
-- **Which HTML attribute is used to hide characters of an input password?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 156 (ET: DU)]*
-- **Which of the followings is not a built-in HTML tag?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 157 (ET: DU)]*
-- **Which of the following converts the documents written by HTML?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*
-- **A nonstandard HTML extension that causes scrolling text to appear as pan of a Web page is-** *[Combined Bank Senior Officer (IT) 2018 compact it 221 (ET: DU)]*
-- **Which of the following tags is used to create a paragraph in HTML?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)]*
-- **One advantage of XML compared to HTML is ________** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*
+- **Which of the following is the root tag of the HTML document?** *[Combined Bank Senior Officer (IT) 17.05.2024 CIT book 6 (ET: BIBM)]*
+- **How to create an unordered list (a list with the list items in bullets) in HTML?** *[Combined Bank Senior Officer (IT) 17.05.2024 CIT book 6 (ET: BIBM)]*
+- **What is the popular way to linking many documents?** *[BCC Assistant Programmer 11.11.2023 CIT book 36 (ET: N/A)]*
+- **URL stands for–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 130 (ET: N/A)]*
+- **XSLT processors evaluate each statement in the context of the match that has been made. That is, XSLT processors are:** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 CIT book 113 (ET: N/A)]*
+- **Suppose you are using an HTML browser at a client machine C to access a static HTML webpage hosted in a HTTP server S. The page contains exactly one static embedded image which also resides at S. Assuming no web caching which of the following is correct when you load the webpage along with the embedded image?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 85 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 CIT book 183 (ET: N/A)]*
+- **Which one is the first search engine?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CIT book 160 (ET: N/A)]*
+- **The newest version of HTML is:** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CIT book 161 (ET: N/A)]*
+- **When a web browser interacts with a web server, the following actions take place?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 CIT book 183 (ET: N/A)]*
+- **Which HTML attribute is used to hide characters of an input password?** *[Combined 4 Bank Assistant Programmer (AP) 2020 CIT book 156 (ET: DU)]*
+- **Which of the followings is not a built-in HTML tag?** *[Combined 4 Bank Assistant Programmer (AP) 2020 CIT book 157 (ET: DU)]*
+- **Which of the following converts the documents written by HTML?** *[BTRC Sub-Assistant Director (Technical) 2019 CIT book 201 (ET: IBA)]*
+- **A nonstandard HTML extension that causes scrolling text to appear as pan of a Web page is-** *[Combined Bank Senior Officer (IT) 2018 CIT book 221 (ET: DU)]*
+- **Which of the following tags is used to create a paragraph in HTML?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 CIT book 250 (ET: N/A)]*
+- **One advantage of XML compared to HTML is ________** *[Bangladesh Bank Assistant Programmer 2011 CIT book 272 (ET: N/A)]*
 
 **Previous Written questions:**
-- **What is HTML Image tag?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
-- **What is URL? Give an Example.** *[BKSP Assistant Programmer 13.07.2024 compact it 1457 (ET: N/A)]*
-- **(খ) নিচের টেবিলটি তৈরি করার জন্য HTML কোড লিখুন :** *[18th NTRCA - College Lecturer (ICT) 13.07.2024 compact it 413 (ET: N/A)]*
+- **What is HTML Image tag?** *[BARI Assistant Maintenance Engineer 15.11.2025 CIT book 1451 (ET: N/A)]*
+- **What is URL? Give an Example.** *[BKSP Assistant Programmer 13.07.2024 CIT book 1457 (ET: N/A)]*
+- **(খ) নিচের টেবিলটি তৈরি করার জন্য HTML কোড লিখুন :** *[18th NTRCA - College Lecturer (ICT) 13.07.2024 CIT book 413 (ET: N/A)]*
 - **একটি ওয়েবসাইটের (Website) কয়টি অংশ থাকে এবং কী কী?** *[সাধারণ জ্ঞান: বিজ্ঞান ও প্রযুক্তি, বিষয় কোড: ১০৪, মান: ৪০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
 - **(ক) ওয়েব ডিজাইন কী? স্ট্যাটিক ও ডায়নামিক ওয়েবসাইটের পার্থক্য ব্যাখ্যা করুন।** *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
-- **What is the popular way of linking many documents?** *[BCC Assistant Programmer 11.11.2023 compact it 547 (ET: N/A)]*
-- **Which tag is used for creating button in html?** *[BCC Assistant Programmer 11.11.2023 compact it 547 (ET: N/A)]*
-- **(ক) HTML Element কী? উদাহরণসহ বর্ণনা করুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 607 (ET: N/A)]*
-- **(খ) Static ও Dynamic ওয়েবসাইটের মধ্যে পার্থক্য লিখুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 607 (ET: N/A)]*
-- **অথবা, (ক) উদাহরণসহ HTML webpage এর গঠন ব্যাখ্যা করুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 608 (ET: N/A)]*
-- **(খ) নিচের লিস্টটি তৈরি করার জন্য HTML কোড লিখুন :** *[17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 609 (ET: N/A)]*
-- **অথবা, নিম্নোক্ত উপাদানগুলোসহ একটি HTML page লিখুন। Hyperlink, Ordered list, Unordered list, Form (Tent box, Check box, Option Button).** *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 623 (ET: N/A)]*
-- **(ক) HTML এবং CSS কী? সংক্ষেপে ব্যাখ্যা করুন। শুধুমাত্র HTML এবং CSS ব্যবহার করে Web Site তৈরির ক্ষেত্রে সীমাবদ্ধতা আলোচনা করুন।** *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 compact it 705 (ET: N/A)]*
-- **(খ) Static Web Page এবং Dynamic Web Page এর মধ্যে পার্থক্য আলোচনা করুন।** *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 compact it 705 (ET: N/A)]*
-- **(ক) কোন প্রতিষ্ঠানের Web page development এ HTML এবং CSS এর ভূমিকা কি? শুধুমাত্র HTML এবং CSS ব্যবহার করে কোন ধরনের Web Page Development করা যেতে পারে?** *[BPSC Assistant Programmer (ICT Ministry) 2021 compact it 771 (ET: N/A)]*
-- **(ii) HTML ও CSS কী?** *[BPSC Assistant Network Engineer 2020 compact it 950-951 (ET: N/A)]*
-- **একটি Image ও একটি Web site URL HTML প্রদর্শন করার জন্য প্রয়োজনীয় code লিখুন?** *[BPSC Assistant Maintenance Engineer (ICT) 2020 compact it 1022 (ET: N/A)]*
-- **Write down the description of `<header>`, `<footer>`, `<section>` and `<article>` tag of new HTML5.** *[Combined 5 Banks Assistant Maintenance Engineer 2019 compact it 1057 (ET: AUST)]*
-- **(ক) Web portal ও Web hosting কী? Web hosting এর প্রয়োজনীয়তা ব্যাখ্যা করুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 compact it 1089-1090 (ET: N/A)]*
-- **(ক) Web site কি? Linear/Sequential structure and Tree/Hierarchical structure সচিত্র বর্ণনা করুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 compact it 1091 (ET: N/A)]*
-- **(খ) নিচের টেবিলটি তৈরি করার জন্য HTML কোড লিখুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 compact it 1091 (ET: N/A)]*
-- **(b) Explain `<div>`.............`</div>` tag of HTML with an example.** *[BPSC Assistant Programmer (ICT) 2019 compact it 1143-1144 (ET: N/A)]*
-- **Write HTML5 media tags name.** *[Probashi Kallyan Bank Programmer 2019 compact it 1158 (ET: AUST)]*
-- **Write down the proper use of these semantics in HTML-`<header>`, `<footer>`, `<article>` and `<section>`.** *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 compact it 1162 (ET: N/A)]*, *[Agrani Bank Ltd. Officer (ICT) 2017 compact it 1224 (ET: N/A)]*
-- **Write down the name of some HTML5 media tag.** *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 compact it 1162 (ET: N/A)]*
-- **What is canvas HTML? What is difference between HTML canvas and SVG?** *[Investment Corporation Bangladesh Assistant Programmer 2017 compact it 1216 (ET: N/A)]*
-- **What are the uses of `<header>`, `<article>`, `<section>` and `<footer>` in html?** *[Bangladesh Development Bank Senior Officer (IT) 2017 compact it 1217 (ET: N/A)]*
-- **What is HTML Canvas? Differentiate between canvas and SVG.** *[Bangladesh Development Bank Senior Officer (IT) 2017 compact it 1219 (ET: N/A)]*
-- **What is local Storage and session Storage in HTML5?** *[Agrani Bank Ltd. Officer (ICT) 2017 compact it 1224 (ET: N/A)]*
-- **What are the minimum HTML Tags is used web pages? How can your comments at web pages so that browser not read this?** *[Bangladesh Bank Assistant Programmer 2016 compact it 1266 (ET: N/A)]*
+- **What is the popular way of linking many documents?** *[BCC Assistant Programmer 11.11.2023 CIT book 547 (ET: N/A)]*
+- **Which tag is used for creating button in html?** *[BCC Assistant Programmer 11.11.2023 CIT book 547 (ET: N/A)]*
+- **(ক) HTML Element কী? উদাহরণসহ বর্ণনা করুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 CIT book 607 (ET: N/A)]*
+- **(খ) Static ও Dynamic ওয়েবসাইটের মধ্যে পার্থক্য লিখুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 CIT book 607 (ET: N/A)]*
+- **অথবা, (ক) উদাহরণসহ HTML webpage এর গঠন ব্যাখ্যা করুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 CIT book 608 (ET: N/A)]*
+- **(খ) নিচের লিস্টটি তৈরি করার জন্য HTML কোড লিখুন :** *[17th NTRCA Lecturer (ICT) (CSE): 2023 CIT book 609 (ET: N/A)]*
+- **অথবা, নিম্নোক্ত উপাদানগুলোসহ একটি HTML page লিখুন। Hyperlink, Ordered list, Unordered list, Form (Tent box, Check box, Option Button).** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CIT book 623 (ET: N/A)]*
+- **(ক) HTML এবং CSS কী? সংক্ষেপে ব্যাখ্যা করুন। শুধুমাত্র HTML এবং CSS ব্যবহার করে Web Site তৈরির ক্ষেত্রে সীমাবদ্ধতা আলোচনা করুন।** *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 CIT book 705 (ET: N/A)]*
+- **(খ) Static Web Page এবং Dynamic Web Page এর মধ্যে পার্থক্য আলোচনা করুন।** *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 CIT book 705 (ET: N/A)]*
+- **(ক) কোন প্রতিষ্ঠানের Web page development এ HTML এবং CSS এর ভূমিকা কি? শুধুমাত্র HTML এবং CSS ব্যবহার করে কোন ধরনের Web Page Development করা যেতে পারে?** *[BPSC Assistant Programmer (ICT Ministry) 2021 CIT book 771 (ET: N/A)]*
+- **(ii) HTML ও CSS কী?** *[BPSC Assistant Network Engineer 2020 CIT book 950-951 (ET: N/A)]*
+- **একটি Image ও একটি Web site URL HTML প্রদর্শন করার জন্য প্রয়োজনীয় code লিখুন?** *[BPSC Assistant Maintenance Engineer (ICT) 2020 CIT book 1022 (ET: N/A)]*
+- **Write down the description of `<header>`, `<footer>`, `<section>` and `<article>` tag of new HTML5.** *[Combined 5 Banks Assistant Maintenance Engineer 2019 CIT book 1057 (ET: AUST)]*
+- **(ক) Web portal ও Web hosting কী? Web hosting এর প্রয়োজনীয়তা ব্যাখ্যা করুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 CIT book 1089-1090 (ET: N/A)]*
+- **(ক) Web site কি? Linear/Sequential structure and Tree/Hierarchical structure সচিত্র বর্ণনা করুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 CIT book 1091 (ET: N/A)]*
+- **(খ) নিচের টেবিলটি তৈরি করার জন্য HTML কোড লিখুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 CIT book 1091 (ET: N/A)]*
+- **(b) Explain `<div>`.............`</div>` tag of HTML with an example.** *[BPSC Assistant Programmer (ICT) 2019 CIT book 1143-1144 (ET: N/A)]*
+- **Write HTML5 media tags name.** *[Probashi Kallyan Bank Programmer 2019 CIT book 1158 (ET: AUST)]*
+- **Write down the proper use of these semantics in HTML-`<header>`, `<footer>`, `<article>` and `<section>`.** *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 CIT book 1162 (ET: N/A)]*, *[Agrani Bank Ltd. Officer (ICT) 2017 CIT book 1224 (ET: N/A)]*
+- **Write down the name of some HTML5 media tag.** *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 CIT book 1162 (ET: N/A)]*
+- **What is canvas HTML? What is difference between HTML canvas and SVG?** *[Investment Corporation Bangladesh Assistant Programmer 2017 CIT book 1216 (ET: N/A)]*
+- **What are the uses of `<header>`, `<article>`, `<section>` and `<footer>` in html?** *[Bangladesh Development Bank Senior Officer (IT) 2017 CIT book 1217 (ET: N/A)]*
+- **What is HTML Canvas? Differentiate between canvas and SVG.** *[Bangladesh Development Bank Senior Officer (IT) 2017 CIT book 1219 (ET: N/A)]*
+- **What is local Storage and session Storage in HTML5?** *[Agrani Bank Ltd. Officer (ICT) 2017 CIT book 1224 (ET: N/A)]*
+- **What are the minimum HTML Tags is used web pages? How can your comments at web pages so that browser not read this?** *[Bangladesh Bank Assistant Programmer 2016 CIT book 1266 (ET: N/A)]*
 
 ## JavaScript & jQuery (DOM, AJAX, Validation) (8, 16)
 
@@ -875,32 +875,32 @@ The DOM is the shared target both plain JavaScript and jQuery ultimately update 
 *Source (GfG): JavaScript DOM Manipulation, jQuery Tutorial — https://www.geeksforgeeks.org/javascript/how-to-manipulate-dom-elements-in-javascript/, https://www.geeksforgeeks.org/jquery/jquery-tutorial/ ; JavaScript Hoisting — https://www.geeksforgeeks.org/javascript/javascript-hoisting/ ; Closure in JavaScript — https://www.geeksforgeeks.org/javascript/closure-in-javascript/ ; AJAX methods in jQuery (search summary) — https://www.geeksforgeeks.org/jquery/what-are-various-methods-to-make-ajax-request-in-jquery/ ; Ajax introduction (search summary) — https://www.geeksforgeeks.org/javascript/ajax-introduction/. NID length rule, script placement tip, fetch(), history are (not from GfG).*
 
 **Previous MCQ questions:**
-- **Where can JavaScript code be placed in an html page?** *[Combined Bank Maintenance Engineer 2018 compact it 228 (ET: N/A)]*
-- **What is the value of variable x after the following statement is executed in JavaScript var x2= "3" + "4" ?** *[Combined Bank Maintenance Engineer 2018 compact it 228 (ET: N/A)]*
-- **Which is correct to open new window/tab of browser?** *[Bangladesh Bank Assistant Programmer 2016 compact it 244 (ET: N/A)]*
-- **Which is the correct variable declaration in JavaScript?** *[Bangladesh Bank Assistant Programmer 2016 compact it 244 (ET: N/A)]*
-- **Which one does run on client side?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 258 (ET: N/A)]*
-- **A script is a ________** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*
-- **What is the correct JavaScript syntax to view "Hello World"?** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*
-- **Inside which HTML element do we put the JavaScript?** *[Bangladesh Bank Assistant Programmer 2011 compact it 273 (ET: N/A)]*
+- **Where can JavaScript code be placed in an html page?** *[Combined Bank Maintenance Engineer 2018 CIT book 228 (ET: N/A)]*
+- **What is the value of variable x after the following statement is executed in JavaScript var x2= "3" + "4" ?** *[Combined Bank Maintenance Engineer 2018 CIT book 228 (ET: N/A)]*
+- **Which is correct to open new window/tab of browser?** *[Bangladesh Bank Assistant Programmer 2016 CIT book 244 (ET: N/A)]*
+- **Which is the correct variable declaration in JavaScript?** *[Bangladesh Bank Assistant Programmer 2016 CIT book 244 (ET: N/A)]*
+- **Which one does run on client side?** *[Janata Bank Limited Assistant Engineer (IT) 2015 CIT book 258 (ET: N/A)]*
+- **A script is a ________** *[Bangladesh Bank Assistant Programmer 2011 CIT book 272 (ET: N/A)]*
+- **What is the correct JavaScript syntax to view "Hello World"?** *[Bangladesh Bank Assistant Programmer 2011 CIT book 272 (ET: N/A)]*
+- **Inside which HTML element do we put the JavaScript?** *[Bangladesh Bank Assistant Programmer 2011 CIT book 273 (ET: N/A)]*
 
 **Previous Written questions:**
-- **Jquery for email validation** *[DPDC Assistant Engineer (CSE) 17.10.2025 compact it 1453 (ET: N/A)]*
-- **Write Javascript code to check NID validity?** *[DESCO Sub-Assistant Engineer 20.06.2025 compact it 1359 (ET: BUET)]*
-- **Which tag is used to write JavaScript in html?** *[BCC Assistant Programmer 11.11.2023 compact it 547 (ET: N/A)]*
-- **Write Javascript function to validate a customer number where the customer number in 3 uppercase letter and district code followed by 8 digits.** *[BICIC Assistant Programmer 2022 compact it 630 (ET: BUET)]*
-- **Write HTML and Javascript code of following box.** *[EGCB Assistant Engineer (CSE) 2022 compact it 716 (ET: BUET)]*
-- **Explain hoisting in JavaScript?** *[BIWTA; Assistant Programmer 25.11.2022 compact it 761 (ET: N/A)]*
-- **Display element by id in JavaScript?** *[BIWTA; Assistant Programmer 25.11.2022 compact it 762 (ET: N/A)]*
-- **if-else ব্যবহার করে Javascript দিয়ে নিচের কোডটি সম্পন্ন কর, যেন Output ডান পাশের মত আসে।** *[PGCB Sub-Assistant Engineer (CSE) 30.09.2021 compact it 865 (ET: BUET)]*
-- **Differentiate among $.ajax(), $.get() and $.load() function of jQuery with necessary example.** *[Combined 5 Banks Assistant Maintenance Engineer 2019 compact it 1058 (ET: AUST)]*, *[Probashi Kallyan Bank Programmer 2019 compact it 1158 (ET: AUST)]*
-- **How do you change the value of a HTML element using HTML DOM?** *[Combined 5 Banks Assistant Maintenance Engineer 2019 compact it 1058 (ET: AUST)]*
-- **Difference among $.ajax(), $.load() and $.get().** *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 compact it 1162 (ET: N/A)]*
-- **How to change html attribute through html DOM?** *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 compact it 1163 (ET: N/A)]*, *[Investment Corporation Bangladesh Assistant Programmer 2017 compact it 1216 (ET: N/A)]*
-- **Suppose you've a javaScript code name as “bankScript” write the code for loading in HTML using JS.** *[Pubali Bank Ltd. Senior Officer (SD) 2018 compact it 1173 (ET: N/A)]*
-- **What is closure in JavaScript? Explain with an example?** *[Bangladesh Development Bank Senior Officer (IT) 2017 compact it 1217 (ET: N/A)]*
-- **Difference among $.ajax(), $.load(), $.get().** *[Bangladesh Development Bank Senior Officer (IT) 2017 compact it 1217 (ET: N/A)]*
-- **What is the working procedure of AJAX?** *[Agrani Bank Ltd. Senior Officer (IT) 2017 compact it 1221-1222 (ET: N/A)]*
+- **Jquery for email validation** *[DPDC Assistant Engineer (CSE) 17.10.2025 CIT book 1453 (ET: N/A)]*
+- **Write Javascript code to check NID validity?** *[DESCO Sub-Assistant Engineer 20.06.2025 CIT book 1359 (ET: BUET)]*
+- **Which tag is used to write JavaScript in html?** *[BCC Assistant Programmer 11.11.2023 CIT book 547 (ET: N/A)]*
+- **Write Javascript function to validate a customer number where the customer number in 3 uppercase letter and district code followed by 8 digits.** *[BICIC Assistant Programmer 2022 CIT book 630 (ET: BUET)]*
+- **Write HTML and Javascript code of following box.** *[EGCB Assistant Engineer (CSE) 2022 CIT book 716 (ET: BUET)]*
+- **Explain hoisting in JavaScript?** *[BIWTA; Assistant Programmer 25.11.2022 CIT book 761 (ET: N/A)]*
+- **Display element by id in JavaScript?** *[BIWTA; Assistant Programmer 25.11.2022 CIT book 762 (ET: N/A)]*
+- **if-else ব্যবহার করে Javascript দিয়ে নিচের কোডটি সম্পন্ন কর, যেন Output ডান পাশের মত আসে।** *[PGCB Sub-Assistant Engineer (CSE) 30.09.2021 CIT book 865 (ET: BUET)]*
+- **Differentiate among $.ajax(), $.get() and $.load() function of jQuery with necessary example.** *[Combined 5 Banks Assistant Maintenance Engineer 2019 CIT book 1058 (ET: AUST)]*, *[Probashi Kallyan Bank Programmer 2019 CIT book 1158 (ET: AUST)]*
+- **How do you change the value of a HTML element using HTML DOM?** *[Combined 5 Banks Assistant Maintenance Engineer 2019 CIT book 1058 (ET: AUST)]*
+- **Difference among $.ajax(), $.load() and $.get().** *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 CIT book 1162 (ET: N/A)]*
+- **How to change html attribute through html DOM?** *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 CIT book 1163 (ET: N/A)]*, *[Investment Corporation Bangladesh Assistant Programmer 2017 CIT book 1216 (ET: N/A)]*
+- **Suppose you've a javaScript code name as “bankScript” write the code for loading in HTML using JS.** *[Pubali Bank Ltd. Senior Officer (SD) 2018 CIT book 1173 (ET: N/A)]*
+- **What is closure in JavaScript? Explain with an example?** *[Bangladesh Development Bank Senior Officer (IT) 2017 CIT book 1217 (ET: N/A)]*
+- **Difference among $.ajax(), $.load(), $.get().** *[Bangladesh Development Bank Senior Officer (IT) 2017 CIT book 1217 (ET: N/A)]*
+- **What is the working procedure of AJAX?** *[Agrani Bank Ltd. Senior Officer (IT) 2017 CIT book 1221-1222 (ET: N/A)]*
 
 ## Web Services & APIs (SOAP vs REST, JSON/XML) (6, 9)
 
@@ -1156,23 +1156,23 @@ REST speaks the web's own native language (plain HTTP + JSON); SOAP wraps everyt
 *Source (GfG): REST API vs SOAP API, REST API Introduction, Basics of SOAP, Difference Between JSON and XML — https://www.geeksforgeeks.org/websites-apps/difference-between-rest-api-and-soap-api/, https://www.geeksforgeeks.org/node-js/rest-api-introduction/, https://www.geeksforgeeks.org/computer-networks/basics-of-soap-simple-object-access-protocol/, https://www.geeksforgeeks.org/html/difference-between-json-and-xml/. WAF paragraph: not from GfG.*
 
 **Previous MCQ questions:**
-- **Between a client and a web server, which of the following used for inspecting the data that is sent from the client to the web server and blocking attacks such as SQL injection?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 100 (ET: N/A)]*
-- **Which one of the following statements with respect to REST API is false?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 102 (ET: N/A)]*
-- **Which is the lightweight message format?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 168 (ET: N/A)]*
-- **Which one is modern light weight message exchange format?** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 215 (ET: AUST)]*
-- **Which one is modern lightweight message exchange format?** *[Combined Bank Maintenance Engineer 2018 compact it 224 (ET: N/A)]*
-- **Which one is modern lightweight message exchange format?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 246 (ET: N/A)]*
+- **Between a client and a web server, which of the following used for inspecting the data that is sent from the client to the web server and blocking attacks such as SQL injection?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 100 (ET: N/A)]*
+- **Which one of the following statements with respect to REST API is false?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 102 (ET: N/A)]*
+- **Which is the lightweight message format?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 168 (ET: N/A)]*
+- **Which one is modern light weight message exchange format?** *[Probashi Kallyan Bank Assistant Programmer: 2019 CIT book 215 (ET: AUST)]*
+- **Which one is modern lightweight message exchange format?** *[Combined Bank Maintenance Engineer 2018 CIT book 224 (ET: N/A)]*
+- **Which one is modern lightweight message exchange format?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 CIT book 246 (ET: N/A)]*
 
 **Previous Written questions:**
-- **What are SOAP and RESTful APIs? Discuss the differences between them in terms of architecture, format, and usage.** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 223]]*
-- **What are SOAP and RESTful APIs in web services? State one main difference between SOAP and REST in terms of how they exchange data.** *[Combined Bank Senior Officer (IT) 17.10.2025 compact it 1426 (ET: E-Zone)]*
-- **What is API?** *[BCC Assistant Programmer 18.10.2025 compact it 1442 (ET: BCC)]*
-- **What is an API?** *[BBA Assistant Programmer 12.07.2025 compact it 1432 (ET: BUET)]*
-- **Write difference between REST API and SOAP API.** *[BKSP Assistant Programmer 13.07.2024 compact it 1460 (ET: N/A)]*
-- **What is API? Explain with example.** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 compact it 679 (ET: N/A)]*
-- **What is the two prime advantages of RESTful API?** *[Pubali Bank Limited; Assistant Engineer (SD) 2022 compact it 756 (ET: N/A)]*
-- **What is API?** *[PGCB Sub-Assistant Engineer (CSE) 30.09.2021 compact it 865 (ET: BUET)]*
-- **What is SOAP?** *[Bangladesh Bank Assistant Programmer 2019 compact it 1157 (ET: DU)]*
+- **What are SOAP and RESTful APIs? Discuss the differences between them in terms of architecture, format, and usage.** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [BTBX it book 223]]*
+- **What are SOAP and RESTful APIs in web services? State one main difference between SOAP and REST in terms of how they exchange data.** *[Combined Bank Senior Officer (IT) 17.10.2025 CIT book 1426 (ET: E-Zone)]*
+- **What is API?** *[BCC Assistant Programmer 18.10.2025 CIT book 1442 (ET: BCC)]*
+- **What is an API?** *[BBA Assistant Programmer 12.07.2025 CIT book 1432 (ET: BUET)]*
+- **Write difference between REST API and SOAP API.** *[BKSP Assistant Programmer 13.07.2024 CIT book 1460 (ET: N/A)]*
+- **What is API? Explain with example.** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CIT book 679 (ET: N/A)]*
+- **What is the two prime advantages of RESTful API?** *[Pubali Bank Limited; Assistant Engineer (SD) 2022 CIT book 756 (ET: N/A)]*
+- **What is API?** *[PGCB Sub-Assistant Engineer (CSE) 30.09.2021 CIT book 865 (ET: BUET)]*
+- **What is SOAP?** *[Bangladesh Bank Assistant Programmer 2019 CIT book 1157 (ET: DU)]*
 
 ## HTTP Protocol, Cookies & Sessions (5, 10)
 
@@ -1452,23 +1452,23 @@ The server keeps the real data (session); the browser only keeps the small ID (c
 *Source (GfG): What are HTTP Status Codes?, HTTP Cookies, Difference Between Session and Cookies, GET vs POST, HTTP vs HTTPS — https://www.geeksforgeeks.org/computer-networks/what-are-http-status-codes/, https://www.geeksforgeeks.org/http-cookies/, https://www.geeksforgeeks.org/difference-between-session-and-cookies/, https://www.geeksforgeeks.org/php/difference-between-http-get-and-post-methods/, https://www.geeksforgeeks.org/computer-networks/difference-between-http-and-https-2/. Cookie flags, 5xx extra codes, stateless/stateful examples, storage sizes: not from GfG.*
 
 **Previous MCQ questions:**
-- **What does HTTP Status Code 500 indicate?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xx (ET: DU)]*
-- **When we browse internet, browser store some data in the computer. We are talking about-** *[DESCO Assistant Engineer (CSE) 2016 compact it 257 (ET: N/A)]*
-- **While browsing, internet browser stores some data in the computer. Which is called by?** *[BREB Assistant General Manager (IT) 2016 compact it 255 (ET: N/A)]*
-- **Programs that is automatically loaded and operates as a part of browser ----** *[BREB Assistant General Manager (IT) 2016 compact it 256 (ET: N/A)]*
-- **Which of the following statements is true regarding Cookies?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 258 (ET: N/A)]*
+- **What does HTTP Status Code 500 indicate?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CIT book xx (ET: DU)]*
+- **When we browse internet, browser store some data in the computer. We are talking about-** *[DESCO Assistant Engineer (CSE) 2016 CIT book 257 (ET: N/A)]*
+- **While browsing, internet browser stores some data in the computer. Which is called by?** *[BREB Assistant General Manager (IT) 2016 CIT book 255 (ET: N/A)]*
+- **Programs that is automatically loaded and operates as a part of browser ----** *[BREB Assistant General Manager (IT) 2016 CIT book 256 (ET: N/A)]*
+- **Which of the following statements is true regarding Cookies?** *[Janata Bank Limited Assistant Engineer (IT) 2015 CIT book 258 (ET: N/A)]*
 
 **Previous Written questions:**
 - **What do the following specific HTTP status codes mean? Write down the exact standard text phrase for each: (a) 200 (b) 403 (c) 503** [SO IT 25-07-2026]
 - **Describe any two key differences between the HTTP GET and HTTP POST methods used for communication between a web browser and a web server.** *[Officer (IT) 31 Jul 2026 bscs 02 (ET: N/A)]*
 - **6.7 What do the following specific HTTP status codes mean? Write down the exact standard text phrase for each: (a) 200 (b) 403 (c) 503** *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)]*
-- **(ক) ফর্ম জমা দেয়ার পদ্ধতি GET এবং POST এর মধ্যে পার্থক্য কী, কখন কোন পদ্ধতি ব্যবহার করতে হয় উদাহরণসহ ব্যাখ্যা করুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 623 (ET: N/A)]*
-- **What is cookie? What is its purpose?** *[BPSC (Ministry of Home Affairs) Assistant Engineer 17.05.2022 compact it 637 (ET: N/A)]*
-- **What is the difference between http and https?** *[MGMCL Assistant Manager (ICT) 20.05.2022 compact it 648 (ET: BUET)], [BPSC Workshop Maintenance Engineer (CSE) 2021 compact it 796 (ET: N/A)]*
-- **(গ) URL কী? একটি URL ক্লিক করার পর Web Page Show করার পূর্ব পর্যন্ত যে কয়টি Step হয় সেগুলির নাম লিখুন।** *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 compact it 705 (ET: N/A)]*
-- **(c) Explain the difference between Stateless and Stateful protocols. Which type of protocol http is?** *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 compact it 885-886 (ET: N/A)]*
-- **What is the difference between http session and http cookies?** *[NESCO Junior Assistant Manager (ICT) 2021 compact it 911 (ET: BUET)]*
-- **It is a small price of data stored on a user's computer by the web browser while browsing a website. What we are talking about?** *[Sadharan Bima Corporation Programmer/ AP/AME 2020 compact it 1002 (ET: DU)], [BSEC Assistant Director (MIS) 2021 compact it 938 (ET: IBA)]*
+- **(ক) ফর্ম জমা দেয়ার পদ্ধতি GET এবং POST এর মধ্যে পার্থক্য কী, কখন কোন পদ্ধতি ব্যবহার করতে হয় উদাহরণসহ ব্যাখ্যা করুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CIT book 623 (ET: N/A)]*
+- **What is cookie? What is its purpose?** *[BPSC (Ministry of Home Affairs) Assistant Engineer 17.05.2022 CIT book 637 (ET: N/A)]*
+- **What is the difference between http and https?** *[MGMCL Assistant Manager (ICT) 20.05.2022 CIT book 648 (ET: BUET)], [BPSC Workshop Maintenance Engineer (CSE) 2021 CIT book 796 (ET: N/A)]*
+- **(গ) URL কী? একটি URL ক্লিক করার পর Web Page Show করার পূর্ব পর্যন্ত যে কয়টি Step হয় সেগুলির নাম লিখুন।** *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 CIT book 705 (ET: N/A)]*
+- **(c) Explain the difference between Stateless and Stateful protocols. Which type of protocol http is?** *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 CIT book 885-886 (ET: N/A)]*
+- **What is the difference between http session and http cookies?** *[NESCO Junior Assistant Manager (ICT) 2021 CIT book 911 (ET: BUET)]*
+- **It is a small price of data stored on a user's computer by the web browser while browsing a website. What we are talking about?** *[Sadharan Bima Corporation Programmer/ AP/AME 2020 CIT book 1002 (ET: DU)], [BSEC Assistant Director (MIS) 2021 CIT book 938 (ET: IBA)]*
 
 ## PHP & Server-Side Scripting (9, 2)
 
@@ -1745,19 +1745,19 @@ The browser never sees the PHP code itself — only the finished HTML that PHP g
 *Source (GfG): PHP Introduction, What is PHP and Why we use it?, PHP Tutorial, PHP Variables — https://www.geeksforgeeks.org/php/php-introduction/, https://www.geeksforgeeks.org/php/what-is-php-and-why-we-use-it/, https://www.geeksforgeeks.org/php/php-tutorial/, https://www.geeksforgeeks.org/php/php-variables/. Form/session/cookie code snippets, framework list and JavaScript-need bullets: not from GfG.*
 
 **Previous MCQ questions:**
-- **Which is not a valid variable name in PHP?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 6 (ET: BIBM)]*
-- **Which of the followings is a Web Framework built with PHP?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 153 (ET: DU)]*
-- **What will be the output of the following PHP code? <?php "Hello World" ?>** *[Probashi Kallyan Bank Programmer: 2019 compact it 211 (ET: AUST)]*
-- **Which is correct for concatenation in PHP?** *[Bangladesh Bank Assistant Programmer 2016 compact it 244 (ET: N/A)]*
-- **Which is used for adding two or more string in PHP?** *[Bangladesh Bank Assistant Programmer 2016 compact it 244 (ET: N/A)]*
-- **Which of the following function returns the number of characters in a string variable?** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*
-- **PHP is widely used ________ scripting language that is especially suited for web development and can be embedded into html.** *[Bangladesh Bank Assistant Programmer 2011 compact it 273 (ET: N/A)]*
-- **Which of the following is not true?** *[Bangladesh Bank Assistant Programmer 2011 compact it 273 (ET: N/A)]*
-- **How do you write a conditional statement for executing some statements only if "1" is not equal to 5?** *[Bangladesh Bank Assistant Programmer 2011 compact it 273 (ET: N/A)]*
+- **Which is not a valid variable name in PHP?** *[Combined Bank Senior Officer (IT) 17.05.2024 CIT book 6 (ET: BIBM)]*
+- **Which of the followings is a Web Framework built with PHP?** *[Combined 4 Bank Assistant Programmer (AP) 2020 CIT book 153 (ET: DU)]*
+- **What will be the output of the following PHP code? <?php "Hello World" ?>** *[Probashi Kallyan Bank Programmer: 2019 CIT book 211 (ET: AUST)]*
+- **Which is correct for concatenation in PHP?** *[Bangladesh Bank Assistant Programmer 2016 CIT book 244 (ET: N/A)]*
+- **Which is used for adding two or more string in PHP?** *[Bangladesh Bank Assistant Programmer 2016 CIT book 244 (ET: N/A)]*
+- **Which of the following function returns the number of characters in a string variable?** *[Bangladesh Bank Assistant Programmer 2011 CIT book 272 (ET: N/A)]*
+- **PHP is widely used ________ scripting language that is especially suited for web development and can be embedded into html.** *[Bangladesh Bank Assistant Programmer 2011 CIT book 273 (ET: N/A)]*
+- **Which of the following is not true?** *[Bangladesh Bank Assistant Programmer 2011 CIT book 273 (ET: N/A)]*
+- **How do you write a conditional statement for executing some statements only if "1" is not equal to 5?** *[Bangladesh Bank Assistant Programmer 2011 CIT book 273 (ET: N/A)]*
 
 **Previous Written questions:**
-- **(খ) Client-side scripting এর তুলনায় Server-side scripting এর সুবিধাগুলো কী কী?** *[Software Assistant Programmer 13.10.2022 compact it 709 (ET: N/A)]*
-- **(খ) PHP কি? Web Development এ Java Script এর প্রয়োজনীয়তা সম্পর্কে বিবরণ দিন।** *[BPSC Assistant Programmer (ICT Ministry) 2021 compact it 771 (ET: N/A)]*
+- **(খ) Client-side scripting এর তুলনায় Server-side scripting এর সুবিধাগুলো কী কী?** *[Software Assistant Programmer 13.10.2022 CIT book 709 (ET: N/A)]*
+- **(খ) PHP কি? Web Development এ Java Script এর প্রয়োজনীয়তা সম্পর্কে বিবরণ দিন।** *[BPSC Assistant Programmer (ICT Ministry) 2021 CIT book 771 (ET: N/A)]*
 
 ## Full Stack Web Development & Web Servers (5, 5)
 
@@ -1957,18 +1957,18 @@ Splitting a web application into these three tiers is what lets a small site and
 *Source (GfG): Three-Tier Client Server Architecture in Distributed System, What is a web server - Working and Architecture, Introduction to Web Server, Difference between Apache and Nginx, Frontend vs Backend — https://www.geeksforgeeks.org/computer-networks/three-tier-client-server-architecture-in-distributed-system/, https://www.geeksforgeeks.org/what-is-a-web-server-working-and-architecture/, https://www.geeksforgeeks.org/node-js/web-server-and-its-type/, https://www.geeksforgeeks.org/computer-networks/difference-between-apache-and-nginx/, https://www.geeksforgeeks.org/blogs/frontend-vs-backend/. Login code sample, framework benefits list, Cisco mail answer: not from GfG.*
 
 **Previous MCQ questions:**
-- **Which of the following is not a web server?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)]*
-- **What is invoked via HTTP on the Web server computer when it responds to requests from a user's Web browser?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 116 (ET: N/A)]*
-- **Word Press can be called as ________** *[BREB Assistant General Manager (IT) 2016 compact it 256 (ET: N/A)]*
-- **What type of system is Cisco mail platform?** *[Pubali Bank Limited Officer (IT) 2012 compact it 267 (ET: N/A)]*
-- **Where the application server is installed for the web server?** *[Pubali Bank Limited Officer (IT) 2012 compact it 269 (ET: N/A)]*
+- **Which of the following is not a web server?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CIT book xix (ET: DU)]*
+- **What is invoked via HTTP on the Web server computer when it responds to requests from a user's Web browser?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 CIT book 116 (ET: N/A)]*
+- **Word Press can be called as ________** *[BREB Assistant General Manager (IT) 2016 CIT book 256 (ET: N/A)]*
+- **What type of system is Cisco mail platform?** *[Pubali Bank Limited Officer (IT) 2012 CIT book 267 (ET: N/A)]*
+- **Where the application server is installed for the web server?** *[Pubali Bank Limited Officer (IT) 2012 CIT book 269 (ET: N/A)]*
 
 **Previous Written questions:**
-- **Write appropriate program client and database using any language and a login page using ID and password. [Approximate Web page login code]** *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 compact it 320 (ET: N/A)]*
-- **(b) What are the resources you need to access a web enabled application?** *[BPSC Workshop Maintenance Engineer (CSE) 2021 compact it 796 (ET: N/A)]*
-- **Apache কোন ধরনের Server এক কথায় লিখ?** *[PGCB Sub-Assistant Engineer (CSE) 30.09.2021 compact it 866 (ET: BUET)]*
-- **Discuss the necessary of using application framework in web application development.** *[Bangladesh Bank Assistant Maintenance Engineer 2019 compact it 1053 (ET: BUET)]*
-- **(b) Draw three tier architecture of web technology.** *[BPSC Assistant Programmer (ICT) 2019 compact it 1142 (ET: N/A)]*
+- **Write appropriate program client and database using any language and a login page using ID and password. [Approximate Web page login code]** *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 CIT book 320 (ET: N/A)]*
+- **(b) What are the resources you need to access a web enabled application?** *[BPSC Workshop Maintenance Engineer (CSE) 2021 CIT book 796 (ET: N/A)]*
+- **Apache কোন ধরনের Server এক কথায় লিখ?** *[PGCB Sub-Assistant Engineer (CSE) 30.09.2021 CIT book 866 (ET: BUET)]*
+- **Discuss the necessary of using application framework in web application development.** *[Bangladesh Bank Assistant Maintenance Engineer 2019 CIT book 1053 (ET: BUET)]*
+- **(b) Draw three tier architecture of web technology.** *[BPSC Assistant Programmer (ICT) 2019 CIT book 1142 (ET: N/A)]*
 
 ## CSS & Styling (Inline, Internal, External) (1, 4)
 
@@ -2161,13 +2161,13 @@ As the scope widens from inline to external, maintainability improves — changi
 *Source (GfG): Difference between Inline, Internal and External CSS, CSS Box Model, CSS Specificity — https://www.geeksforgeeks.org/css/difference-between-inline-internal-and-external-css/, https://www.geeksforgeeks.org/css/css-box-model/, https://www.geeksforgeeks.org/css/css-specificity/. Property table, selector list, box-size worked example, framework extras: not from GfG.*
 
 **Previous MCQ questions:**
-- **Which CSS property is used to set the thickness or boldness of the text?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 7 (ET: BIBM)]*
+- **Which CSS property is used to set the thickness or boldness of the text?** *[Combined Bank Senior Officer (IT) 17.05.2024 CIT book 7 (ET: BIBM)]*
 
 **Previous Written questions:**
-- **(ক) CSS কী? CSS এর প্রকারভেদসমূহ উদাহরণসহ আলোচনা করুন।** *[18th NTRCA - College Lecturer (ICT) 13.07.2024 compact it 411 (ET: N/A)]*
-- **What is CSS? What is CSS framework? Write down 3 CSS framework name?** *[BEPZA Programmer 03.11.2023 compact it 562 (ET: N/A)]*
-- **(খ) CSS Box Model এ ‘Padding’ এবং ‘Margin’ এরিয়ার মধ্যে পার্থক্য লিখুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 623 (ET: N/A)]*
-- **(খ) CSS কী? কতভাবে একজন Website develop কারী তার page-এ CSS ব্যবহার করতে পারে।** *[Software Assistant Programmer 13.10.2022 compact it 708 (ET: N/A)]*
+- **(ক) CSS কী? CSS এর প্রকারভেদসমূহ উদাহরণসহ আলোচনা করুন।** *[18th NTRCA - College Lecturer (ICT) 13.07.2024 CIT book 411 (ET: N/A)]*
+- **What is CSS? What is CSS framework? Write down 3 CSS framework name?** *[BEPZA Programmer 03.11.2023 CIT book 562 (ET: N/A)]*
+- **(খ) CSS Box Model এ ‘Padding’ এবং ‘Margin’ এরিয়ার মধ্যে পার্থক্য লিখুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CIT book 623 (ET: N/A)]*
+- **(খ) CSS কী? কতভাবে একজন Website develop কারী তার page-এ CSS ব্যবহার করতে পারে।** *[Software Assistant Programmer 13.10.2022 CIT book 708 (ET: N/A)]*
 
 ## Web Security & Browser Same-Origin Policy (0, 2)
 
@@ -2411,8 +2411,8 @@ A frame may only navigate frames it visually contains — never a sibling or unr
 *Source (GfG): What is Same Origin Policy (SOP)?, Understanding CORS and Resolving CORS Errors, Clickjacking / UI Redressing — https://www.geeksforgeeks.org/what-is-same-origin-policy-sop/, https://www.geeksforgeeks.org/web-tech/understanding-cors-and-resolving-cors-errors/, https://www.geeksforgeeks.org/ethical-hacking/clickjacking-ui-redressing/. The descendant frame-navigation policy and "pixel delegation" reasoning are (not from GfG) — a browser-security-course explanation of why that specific navigation rule is safe.*
 
 **Previous Written questions:**
-- **A & B two frames in a browser loaded from different origins. Why is it a reasonable security policy to allow A to navigate B to another origin base only on whether the display area of A contains dis-pare of B and A has the control over area.** *[Combined Bank Assistant Programmer 09.06.2023 compact it 494 (ET: N/A)]*
-- **What is CORS in web development?** *[BIWTA; Assistant Programmer 25.11.2022 compact it 761 (ET: N/A)]*
+- **A & B two frames in a browser loaded from different origins. Why is it a reasonable security policy to allow A to navigate B to another origin base only on whether the display area of A contains dis-pare of B and A has the control over area.** *[Combined Bank Assistant Programmer 09.06.2023 CIT book 494 (ET: N/A)]*
+- **What is CORS in web development?** *[BIWTA; Assistant Programmer 25.11.2022 CIT book 761 (ET: N/A)]*
 
 ## Modern JS Frameworks (React, Angular, Vue) (0, 0)
 

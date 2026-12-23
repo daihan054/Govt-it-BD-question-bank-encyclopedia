@@ -49,7 +49,7 @@ Answer: (Answered in English, as required for IT topics.) `Vector graphics` desc
 
    *বড় করলেই পার্থক্যটা ধরা পড়ে। **Raster** ছবি পিক্সেলের গ্রিড — বড় করলে পিক্সেলগুলো চোখে পড়ে এবং ছবি ঝাপসা হয়ে যায় (JPEG, PNG, BMP, GIF)। **Vector** ছবি গাণিতিক সমীকরণে আঁকা রেখা ও বক্ররেখা — যত বড়ই করুন, কম্পিউটার আবার হিসাব করে আঁকে, তাই কখনো ভাঙে না (SVG, AI, EPS)। তাই লোগো ও ব্যানার vector-এ, আর আলোকচিত্র raster-এ রাখা হয়। (Diagram: GeeksforGeeks, "Vector vs Raster Graphics".)*
 
-## 2. (b) Differentiate between vector graphics and raster graphics. What are the applications of computer Graphics? *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 compact it 888-889 (ET: N/A)]*
+## 2. (b) Differentiate between vector graphics and raster graphics. What are the applications of computer Graphics? *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 CIT book 888-889 (ET: N/A)]*
 
 Answer: `Vector graphics` describes an image with mathematical objects — points, lines, curves and polygons — each with coordinates, colour and thickness. It is redrawn from equations at any size, so it scales with `no loss of quality`. Formats: `SVG, AI, EPS, PDF, CDR`.
 
@@ -86,7 +86,7 @@ Answer: `Vector graphics` describes an image with mathematical objects — point
 
    ***Raster** — a fixed grid of coloured pixels; resolution-dependent, large files, perfect for photographs and anything with continuous tone. **Vector** — a description in terms of points, lines and curves; resolution-independent, tiny files, perfect for logos, typefaces, maps and technical drawings. Computer graphics applications: CAD, animation, games, GIS, medical imaging, data visualisation and user interfaces. (Diagram: GeeksforGeeks, "Vector vs Raster Graphics".)*
 
-## 3. Raster Image কাকে বলে? *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 944 (ET: N/A)]*
+## 3. Raster Image কাকে বলে? *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CIT book 944 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) A `raster image` is an image stored as a rectangular `grid of pixels`, where each pixel holds a colour value. It is also called a `bitmap` image.
 
@@ -161,7 +161,7 @@ Answer: (Answered in English, as required for IT topics.) A `colour model` is a 
 
 # Frequency Domain Filtering (1)
 
-## 1. How does Butterworth High pass Filter works? *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 674 (ET: N/A)]*
+## 1. How does Butterworth High pass Filter works? *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 CIT book 674 (ET: N/A)]*
 
 Answer: A `high-pass filter` in the frequency domain keeps the `high frequencies` — edges, fine detail and noise — and suppresses the `low frequencies`, which carry the smooth, slowly varying background. The result is a sharpened image with edges standing out.
 
@@ -239,7 +239,7 @@ Answer: A `high-pass filter` in the frequency domain keeps the `high frequencies
 
 # Edge Detection (1)
 
-## 1. What are the basic objectives of canny edge detection method? *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 674 (ET: N/A)]*
+## 1. What are the basic objectives of canny edge detection method? *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 CIT book 674 (ET: N/A)]*
 
 Answer: The `Canny edge detector` (John F. Canny, 1986) was designed around three mathematical objectives, which the algorithm's steps exist to satisfy.
 
@@ -291,7 +291,7 @@ Answer: The `Canny edge detector` (John F. Canny, 1986) was designed around thre
 
 # Morphological Operations (1)
 
-## 1. Define: (i) Erosion and Dilation; (ii) Opening and Closing. *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 674 (ET: N/A)]*
+## 1. Define: (i) Erosion and Dilation; (ii) Opening and Closing. *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 CIT book 674 (ET: N/A)]*
 
 Answer: `Morphological operations` process the `shape` of objects in a binary (or grayscale) image. Each one slides a small shape called a `structuring element (SE)` over the image and decides each output pixel from the neighbourhood the SE covers.
 

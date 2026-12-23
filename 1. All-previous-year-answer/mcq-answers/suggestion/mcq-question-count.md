@@ -3,7 +3,7 @@
 Category and subcategory wise count of **previous-year questions only** from the [`mcq-answers/`](../) folder. Practice questions are excluded.
 Sorted by count, highest first. Total **4307** previous-year questions.
 
-> Counted per CLAUDE.md RULE 1c: a question is previous-year unless every part of its `*[source]*` tag starts with `nipu bhai mcq` or `Coaching Exam`. All **4307** question lines in the folder are previous-year questions — the practice questions live in [`4. Practice-question-only/mcq-question/`](../../../4.%20Practice-question-only/mcq-question/) and [`3. Practice-answer-only/mcq-answer/`](../../../3.%20Practice-answer-only/mcq-answer/) and are never counted here.
+> Counted per CLAUDE.md RULE 1c: a question is previous-year unless every part of its `*[source]*` tag starts with `NP PreliAna` or `Coaching Exam`. All **4307** question lines in the folder are previous-year questions — the practice questions live in [`4. Practice-question-only/mcq-question/`](../../../4.%20Practice-question-only/mcq-question/) and [`3. Practice-answer-only/mcq-answer/`](../../../3.%20Practice-answer-only/mcq-answer/) and are never counted here.
 >
 > **4** questions carry no source tag yet and are counted as previous-year, because nothing marks them as practice. Tag them when you touch them.
 

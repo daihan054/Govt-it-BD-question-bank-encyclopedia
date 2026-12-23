@@ -111,7 +111,7 @@ these 14, since that's a structural/content-loss check, not a word-count check.
 - NEVER delete or shrink a mermaid diagram, ASCII diagram, code fence, or markdown table —
   those are cheaper to handwrite than equivalent prose, so they're always kept; only the
   surrounding prose gets trimmed.
-- NEVER touch: question text, the exam citation bracket `*[Exam Name Date compact it 123]*`,
+- NEVER touch: question text, the exam citation bracket `*[Exam Name Date CIT book 123]*`,
   question numbers, any `##` / `###` heading, the TOC, or any file outside `1. All-previous-year-answer/written-answers/`.
 - NEVER invent new technical facts or change the actual correct answer/conclusion — only
   compress existing correct content. If unsure whether a cut is safe, leave it.

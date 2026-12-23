@@ -250,84 +250,84 @@ r = a + b * c - 10 / 5 % 3;
 *Source (GfG): Operators in C, Operator precedence and associativity in C, Data types in C, Type conversion in C, Identifiers in C, Errors in C/C++ — https://www.geeksforgeeks.org/c/operators-in-c/ , https://www.geeksforgeeks.org/c/operator-precedence-and-associativity-in-c/ , https://www.geeksforgeeks.org/c/data-types-in-c/ , https://www.geeksforgeeks.org/c/type-conversion-c/ , https://www.geeksforgeeks.org/c/c-identifiers/ , https://www.geeksforgeeks.org/c/errors-in-cc/. Escape-sequence details are lightly documented on GfG; the exam-trap bullet points, keyword list, Hungarian notation and ceil/floor notes are (not from GfG).*
 
 **Previous MCQ questions:**
-- **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 compact it 16 (ET: BIBM)]*
-- **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 compact it 17 (ET: BIBM)]*
-- **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 compact it 17 (ET: BIBM)]*
-- **What will be the output of this C program?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)]*
-- **Given Output:** *[Combined Bank Assistant Programmer 09.02.2024 compact it 21 (ET: BIBM)]*
-- **Determine Output:** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 26 (ET: BIBM)]*
-- **Assume that the size of an integer is 4 bytes, predict the output of following program.** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 28 (ET: BIBM)]*
-- **Which is the correct output?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 129 (ET: N/A)]*
-- **Find the correct output:** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 130 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 166 (ET: N/A)]*
-- **What is the output for the following C code segment?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 84 (ET: N/A)]*
-- **Find the output:** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 163 (ET: N/A)]*
-- **What will be the output of following code?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 164 (ET: N/A)]*
-- **What will be the output of the given line?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 165 (ET: N/A)]*
-- **Which type of following errors is generated when the program is being execute?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 159 (ET: N/A)]*
-- **Which is the correct output?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 180 (ET: N/A)]*
-- **What will be the output of this C program?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 153 (ET: DU)]*
-- **If any error occurs due to violation of programming rule is ________.** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 173 (ET: N/A)]*
-- **Find output in C- Program:** *[BPSC Assistant Network Engineer 2019 compact it 198 (ET: N/A)]*
-- **What will be output if you compile & and execute following C code?** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*
-- **Which of the following correctly shows the hierarchy of algorithm operation in C?** *[Combined Bank Maintenance Engineer 2018 compact it 227 (ET: N/A)]*
-- **What is the minimum value that can be stored accurately in a 32-bit signed integer of C programming language?** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 compact it 179 (ET: N/A)]*
-- **What is the maximum value that can be stored in a 32-bit signed integer of C language?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 155 (ET: DU)]*
-- **C programming এ নিচের কোনটি Invalid variable name?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 197 (ET: N/A)]*
-- **C কী ধরনের programming language?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)]*
-- **নিচের কোনটি C ভাষার Keyword নয়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)]*
-- **C programming language এ নিচের কোনটিকে "if" দিয়ে Replace করা যায়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 198 (ET: N/A)]*
-- **Suppose a C program has floating constant 1.414, what's the best way to convert it as a float data type?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 203 (ET: AUST)]*
-- **Which format specifier is used for typing double data?** *[BREB Assistant Junior Engineer (IT) 2019 compact it 218 (ET: N/A)]*
-- **Which one of the following is not a valid identifier?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 235 (ET: N/A)]*
-- **Which of the following correctly shows the hierarchy of algorithm operation in C?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 236 (ET: N/A)]*
-- **The value 9.87 to 10 when use?** *[Bangladesh Bank Assistant Programmer 2016 compact it 246 (ET: N/A)]*
-- **Hungarian notation is used to ________.** *[BREB Assistant General Manager (IT) 2016 compact it 254 (ET: N/A)]*
-- **Which of the following is not derived data type in C?** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*
-- **Let x be an integer which can take a value of 0 or 1. The statement if (x==0) x=1; else x=0; is equivalent to which of the following?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 203 (ET: AUST)]*
-- **For a given integer, which of the following operators can be used to set and reset a particular bit respectively?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 203 (ET: AUST)]*
-- **Which of the declaration is correct?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [Probashi Kallyan Bank Assistant Programmer 2018 compact it 237 (ET: N/A)]*
-- **What is the precedence of arithmetic operators (from highest to lowest)?** *[Probashi Kallyan Bank Programmer: 2019 compact it 210 (ET: AUST)]*
-- **Which is logical operator?** *[BREB Assistant General Manager (IT) 2016 compact it 253 (ET: N/A)]*
-- **Which of the following will not increase the value of variable c by 1?** *[BREB Assistant General Manager (IT) 2016 compact it 253 (ET: N/A)]*
-- **The escape sequence “\b” in C programming is -----** *[BREB Assistant General Manager (IT) 2016 compact it 254 (ET: N/A)]*
-- **What is not the kind of data type?** *[BREB Assistant General Manager (IT) 2016 compact it 254 (ET: N/A)]*
-- **Which keyword is used in C language?** *[BREB Assistant General Manager (IT) 2016 compact it 255 (ET: N/A)]*
-- **Find out the error in following block of code: if (x=100) cout<<"x is 100";** *[Bangladesh Bank Assistant Programmer 2011 compact it 271 (ET: N/A)]*
-- **Which of the following is not a logical operator?** *[Bangladesh Bank Assistant Programmer 2011 compact it 271 (ET: N/A)]*
+- **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 16 (ET: BIBM)]*
+- **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 17 (ET: BIBM)]*
+- **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 17 (ET: BIBM)]*
+- **What will be the output of this C program?** *[Combined Bank Assistant Programmer 09.02.2024 CIT book 19 (ET: BIBM)]*
+- **Given Output:** *[Combined Bank Assistant Programmer 09.02.2024 CIT book 21 (ET: BIBM)]*
+- **Determine Output:** *[Bangladesh Bank Assistant Programmer 03.02.2023 CIT book 26 (ET: BIBM)]*
+- **Assume that the size of an integer is 4 bytes, predict the output of following program.** *[Bangladesh Bank Assistant Programmer 03.02.2023 CIT book 28 (ET: BIBM)]*
+- **Which is the correct output?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 129 (ET: N/A)]*
+- **Find the correct output:** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 130 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 166 (ET: N/A)]*
+- **What is the output for the following C code segment?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 84 (ET: N/A)]*
+- **Find the output:** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 163 (ET: N/A)]*
+- **What will be the output of following code?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 164 (ET: N/A)]*
+- **What will be the output of the given line?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 165 (ET: N/A)]*
+- **Which type of following errors is generated when the program is being execute?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CIT book 159 (ET: N/A)]*
+- **Which is the correct output?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 CIT book 180 (ET: N/A)]*
+- **What will be the output of this C program?** *[Combined 4 Bank Assistant Programmer (AP) 2020 CIT book 153 (ET: DU)]*
+- **If any error occurs due to violation of programming rule is ________.** *[Combined 2 Banks Senior Officer (IT) 2020 CIT book 173 (ET: N/A)]*
+- **Find output in C- Program:** *[BPSC Assistant Network Engineer 2019 CIT book 198 (ET: N/A)]*
+- **What will be output if you compile & and execute following C code?** *[Bangladesh Bank Assistant Programmer 2011 CIT book 272 (ET: N/A)]*
+- **Which of the following correctly shows the hierarchy of algorithm operation in C?** *[Combined Bank Maintenance Engineer 2018 CIT book 227 (ET: N/A)]*
+- **What is the minimum value that can be stored accurately in a 32-bit signed integer of C programming language?** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 CIT book 179 (ET: N/A)]*
+- **What is the maximum value that can be stored in a 32-bit signed integer of C language?** *[Combined 4 Bank Assistant Programmer (AP) 2020 CIT book 155 (ET: DU)]*
+- **C programming এ নিচের কোনটি Invalid variable name?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CIT book 187 (ET: N/A)], [BPSC Assistant Network Engineer 2019 CIT book 197 (ET: N/A)]*
+- **C কী ধরনের programming language?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CIT book 187 (ET: N/A)]*
+- **নিচের কোনটি C ভাষার Keyword নয়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CIT book 188 (ET: N/A)]*
+- **C programming language এ নিচের কোনটিকে "if" দিয়ে Replace করা যায়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CIT book 188 (ET: N/A)], [BPSC Assistant Network Engineer 2019 CIT book 198 (ET: N/A)]*
+- **Suppose a C program has floating constant 1.414, what's the best way to convert it as a float data type?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CIT book 203 (ET: AUST)]*
+- **Which format specifier is used for typing double data?** *[BREB Assistant Junior Engineer (IT) 2019 CIT book 218 (ET: N/A)]*
+- **Which one of the following is not a valid identifier?** *[Probashi Kallyan Bank Assistant Programmer 2018 CIT book 235 (ET: N/A)]*
+- **Which of the following correctly shows the hierarchy of algorithm operation in C?** *[Probashi Kallyan Bank Assistant Programmer 2018 CIT book 236 (ET: N/A)]*
+- **The value 9.87 to 10 when use?** *[Bangladesh Bank Assistant Programmer 2016 CIT book 246 (ET: N/A)]*
+- **Hungarian notation is used to ________.** *[BREB Assistant General Manager (IT) 2016 CIT book 254 (ET: N/A)]*
+- **Which of the following is not derived data type in C?** *[Bangladesh Bank Assistant Programmer 2011 CIT book 272 (ET: N/A)]*
+- **Let x be an integer which can take a value of 0 or 1. The statement if (x==0) x=1; else x=0; is equivalent to which of the following?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CIT book 203 (ET: AUST)]*
+- **For a given integer, which of the following operators can be used to set and reset a particular bit respectively?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CIT book 203 (ET: AUST)]*
+- **Which of the declaration is correct?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CIT book 206 (ET: AUST)], [Probashi Kallyan Bank Assistant Programmer 2018 CIT book 237 (ET: N/A)]*
+- **What is the precedence of arithmetic operators (from highest to lowest)?** *[Probashi Kallyan Bank Programmer: 2019 CIT book 210 (ET: AUST)]*
+- **Which is logical operator?** *[BREB Assistant General Manager (IT) 2016 CIT book 253 (ET: N/A)]*
+- **Which of the following will not increase the value of variable c by 1?** *[BREB Assistant General Manager (IT) 2016 CIT book 253 (ET: N/A)]*
+- **The escape sequence “\b” in C programming is -----** *[BREB Assistant General Manager (IT) 2016 CIT book 254 (ET: N/A)]*
+- **What is not the kind of data type?** *[BREB Assistant General Manager (IT) 2016 CIT book 254 (ET: N/A)]*
+- **Which keyword is used in C language?** *[BREB Assistant General Manager (IT) 2016 CIT book 255 (ET: N/A)]*
+- **Find out the error in following block of code: if (x=100) cout<<"x is 100";** *[Bangladesh Bank Assistant Programmer 2011 CIT book 271 (ET: N/A)]*
+- **Which of the following is not a logical operator?** *[Bangladesh Bank Assistant Programmer 2011 CIT book 271 (ET: N/A)]*
 
 **Previous Written questions:**
-- **C output problem.** *[DPDC Assistant Engineer (CSE) 17.10.2025 compact it 1453 (ET: N/A)]*
+- **C output problem.** *[DPDC Assistant Engineer (CSE) 17.10.2025 CIT book 1453 (ET: N/A)]*
 - **What will be the output of following program?**
-- **Find the output of the following program:** *[BREB Assistant Programmer (AP) 21.02.2025 compact it 1334 (ET: N/A)]*
-- **Output problem:** *[BREB Assistant Programmer 18.02.2023 compact it 470 (ET: N/A)]*
+- **Find the output of the following program:** *[BREB Assistant Programmer (AP) 21.02.2025 CIT book 1334 (ET: N/A)]*
+- **Output problem:** *[BREB Assistant Programmer 18.02.2023 CIT book 470 (ET: N/A)]*
 - **Output problem:** *[BREB Assistant Programmer 18.02.2023 (ET: N/A)]*
-- **C programming output problem.** *[Teletalk Assistant Manager (IT) 2023 compact it 468 (ET: N/A)]*
-- **Find the output of the following program:** *[DESCO Assistant Engineer (CSE) 10.09.2022 compact it 699 (ET: BUET)]*
-- **Find the output of the following program:** *[DESCO Assistant Engineer (CSE) 10.09.2022 compact it 699 (ET: BUET)]*
-- **What is the output of the following code?** *[NWPGCL Junior Assistant Manager (IT) 2022 compact it 731 (ET: N/A)]*
-- **Write down the output from following statement:** *[Pubali Bank Limited; Assistant Engineer (SD) 2022 compact it 758 (ET: N/A)]*
-- **After compilation and execution, what will be output in the following code:** *[DPDC ( Technical part) JAM (ICT) 2020 compact it 972 (ET: BUET)]*
-- **What will be the output in C and java code? (i) C program:** *[Combined 4 Banks Assistant Programmer 2020 compact it 1003 (ET: DU)]*
-- **Find the Output:** *[Sundharban Gas Assistant Programmer 2020 compact it 1047 (ET: N/A)]*
-- **Find the error of given code** *[Combined 5 Banks Assistant Maintenance Engineer 2019 compact it 1055 (ET: AUST)]*
-- **Find the output of the code:** *[DESCO Sub-Assistant Engineer (CSE) 2019 compact it 1120 (ET: BUET)]*
-- **What is the output of the following program?** *[NPCBL Junior Technical Engineer 2019 compact it 1148 (ET: BUET)]*
-- **What will be the output of following program?** *[Bangladesh Water Development Board Assistant Programmer 2018 compact it 1190 (ET: N/A)]*
-- **Find output:** *[NWPGCL Assistant Engineer (CSE) 2018 compact it 1213 (ET: N/A)]*
-- **Find the mistake in the following program and write it correct form.** *[Investment Corporation Bangladesh Assistant Programmer 2017 compact it 1216 (ET: N/A)]*
-- **Write output:** *[BCC Assistant Programmer 2017 compact it 1257 (ET: N/A)]*
-- **Write output:** *[DESCO Assistant Engineer (CSE) 2016 compact it 1268 (ET: N/A)]*
-- **(b) What is the difference between sizeof c+1 and sizeof (c+1)?** *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 compact it 483 (ET: N/A)]*
-- **What is the difference between Null and Void?** *[BCC Assistant Programmer 11.11.2023 compact it 546 (ET: N/A)]*
-- **(খ) আমি কী ৩২৬৭৮ মান সংরক্ষণ করতে ‘int’ ডাটা টাইপ ব্যবহার করতে পারি? না পারলে কেন?** *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 617 (ET: N/A)]*
-- **(গ) ‘++i’ এবং ‘i++’ অভিব্যক্তি দুটির মধ্যে পার্থক্য কী? উদাহরণসহ ব্যাখ্যা করুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 617 (ET: N/A)]*
-- **Write down the types of errors which can occur the execution of a program.** *[BARI Assistant Maintenance Engineer 26.08.2022 compact it 702 (ET: N/A)]*
-- **Write some default data type in C.** *[BCC CA Monitoring System Project 2021 compact it 830 (ET: N/A)]*
-- **Short question: (i) Difference between ++i and i++ (ii) Difference between Overloading and Overriding (iii) Polymorphism in Java (iv) String variable (v) Control structure in C programming (vi) Stack (vii) Debugging (viii) Increment and Decrement process in C programming (ix) Object in C++ (x) Data encapsulation** *[National University Assistant Programmer 2020 compact it 978-980 (ET: DU)]*
-- **Coding এর সময় সংঘটিত ভুলসমূহ উদাহরণসহ ব্যাখ্যা করুন।** *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1080 (ET: N/A)]*
-- **উদাহরণসহ i++ and ++i এর মধ্যে পার্থক্য লিখুন। Nested if কী?** *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1082 (ET: N/A)]*
-- **Which of the following is the correct order of evaluation?** *[BREB Assistant Hardware & Network Engineer 2019 compact it 1124 (ET: BREB)]*
-- **Using examples explain data types used in C language.** *[Multiple Ministry Assistant Programmer 2017 compact it 1231 (ET: N/A)]*
+- **C programming output problem.** *[Teletalk Assistant Manager (IT) 2023 CIT book 468 (ET: N/A)]*
+- **Find the output of the following program:** *[DESCO Assistant Engineer (CSE) 10.09.2022 CIT book 699 (ET: BUET)]*
+- **Find the output of the following program:** *[DESCO Assistant Engineer (CSE) 10.09.2022 CIT book 699 (ET: BUET)]*
+- **What is the output of the following code?** *[NWPGCL Junior Assistant Manager (IT) 2022 CIT book 731 (ET: N/A)]*
+- **Write down the output from following statement:** *[Pubali Bank Limited; Assistant Engineer (SD) 2022 CIT book 758 (ET: N/A)]*
+- **After compilation and execution, what will be output in the following code:** *[DPDC ( Technical part) JAM (ICT) 2020 CIT book 972 (ET: BUET)]*
+- **What will be the output in C and java code? (i) C program:** *[Combined 4 Banks Assistant Programmer 2020 CIT book 1003 (ET: DU)]*
+- **Find the Output:** *[Sundharban Gas Assistant Programmer 2020 CIT book 1047 (ET: N/A)]*
+- **Find the error of given code** *[Combined 5 Banks Assistant Maintenance Engineer 2019 CIT book 1055 (ET: AUST)]*
+- **Find the output of the code:** *[DESCO Sub-Assistant Engineer (CSE) 2019 CIT book 1120 (ET: BUET)]*
+- **What is the output of the following program?** *[NPCBL Junior Technical Engineer 2019 CIT book 1148 (ET: BUET)]*
+- **What will be the output of following program?** *[Bangladesh Water Development Board Assistant Programmer 2018 CIT book 1190 (ET: N/A)]*
+- **Find output:** *[NWPGCL Assistant Engineer (CSE) 2018 CIT book 1213 (ET: N/A)]*
+- **Find the mistake in the following program and write it correct form.** *[Investment Corporation Bangladesh Assistant Programmer 2017 CIT book 1216 (ET: N/A)]*
+- **Write output:** *[BCC Assistant Programmer 2017 CIT book 1257 (ET: N/A)]*
+- **Write output:** *[DESCO Assistant Engineer (CSE) 2016 CIT book 1268 (ET: N/A)]*
+- **(b) What is the difference between sizeof c+1 and sizeof (c+1)?** *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 CIT book 483 (ET: N/A)]*
+- **What is the difference between Null and Void?** *[BCC Assistant Programmer 11.11.2023 CIT book 546 (ET: N/A)]*
+- **(খ) আমি কী ৩২৬৭৮ মান সংরক্ষণ করতে ‘int’ ডাটা টাইপ ব্যবহার করতে পারি? না পারলে কেন?** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CIT book 617 (ET: N/A)]*
+- **(গ) ‘++i’ এবং ‘i++’ অভিব্যক্তি দুটির মধ্যে পার্থক্য কী? উদাহরণসহ ব্যাখ্যা করুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CIT book 617 (ET: N/A)]*
+- **Write down the types of errors which can occur the execution of a program.** *[BARI Assistant Maintenance Engineer 26.08.2022 CIT book 702 (ET: N/A)]*
+- **Write some default data type in C.** *[BCC CA Monitoring System Project 2021 CIT book 830 (ET: N/A)]*
+- **Short question: (i) Difference between ++i and i++ (ii) Difference between Overloading and Overriding (iii) Polymorphism in Java (iv) String variable (v) Control structure in C programming (vi) Stack (vii) Debugging (viii) Increment and Decrement process in C programming (ix) Object in C++ (x) Data encapsulation** *[National University Assistant Programmer 2020 CIT book 978-980 (ET: DU)]*
+- **Coding এর সময় সংঘটিত ভুলসমূহ উদাহরণসহ ব্যাখ্যা করুন।** *[16th NTRCA Lecturer (ICT) (CSE): 2019 CIT book 1080 (ET: N/A)]*
+- **উদাহরণসহ i++ and ++i এর মধ্যে পার্থক্য লিখুন। Nested if কী?** *[16th NTRCA Lecturer (ICT) (CSE): 2019 CIT book 1082 (ET: N/A)]*
+- **Which of the following is the correct order of evaluation?** *[BREB Assistant Hardware & Network Engineer 2019 CIT book 1124 (ET: BREB)]*
+- **Using examples explain data types used in C language.** *[Multiple Ministry Assistant Programmer 2017 CIT book 1231 (ET: N/A)]*
 
 ---
 
@@ -565,101 +565,101 @@ int fun(int x, int y) {
 *Source (GfG): Operator Precedence and Associativity in C, Increment and Decrement Operators in C, Implicit Type Conversion in C with Examples, Errors in C/C++, Sequence Points in C, Return values of printf() and scanf(), Output of C Programs Set 1 — https://www.geeksforgeeks.org/c/operator-precedence-and-associativity-in-c/ , https://www.geeksforgeeks.org/c/increment-and-decrement-operators-in-c/ , https://www.geeksforgeeks.org/c/implicit-type-conversion-in-c-with-examples/ , https://www.geeksforgeeks.org/c/errors-in-cc/ , https://www.geeksforgeeks.org/c/sequence-points-in-c-set-1/ , https://www.geeksforgeeks.org/c/return-values-of-printf-and-scanf-in-c-cpp/ , https://www.geeksforgeeks.org/c/output-of-a-program-set-1/*
 
 **Previous MCQ questions:**
-- **Find Output:** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xviii (ET: DU)]*
-- **Find Output:** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xviii (ET: DU)]*
-- **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 compact it 16 (ET: BIBM)]*
-- **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 compact it 16 (ET: BIBM)]*
-- **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 compact it 16 (ET: BIBM)]*
-- **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 compact it 17 (ET: BIBM)]*
-- **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 compact it 17 (ET: BIBM)]*
-- **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 compact it 17 (ET: BIBM)]*
-- **What will be the output of this C program?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)]*
-- **Which of the following Output of this program?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 21 (ET: BIBM)]*
-- **Given Output:** *[Combined Bank Assistant Programmer 09.02.2024 compact it 21 (ET: BIBM)]*
-- **How many times will loop iterate?** *[NPCBL Executive Trainee (Software) 2023 compact it 38 (ET: N/A)]*
-- **What will be the output of the following “C” code fragment?** *[NPCBL Executive Trainee (Software) 2023 compact it 40 (ET: N/A)]*
-- **Determine Output:** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 26 (ET: BIBM)]*
-- **Determine Output:** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 27 (ET: BIBM)]*
-- **Assume that the size of an integer is 4 bytes, predict the output of following program.** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 28 (ET: BIBM)]*
-- **Which is the correct output?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 129 (ET: N/A)]*
-- **Which is correct output?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 130 (ET: N/A)]*
-- **Find the correct output:** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 130 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 166 (ET: N/A)]*
-- **What is the correct output of the following C program statements?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 81 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 88 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 186 (ET: N/A)]*
-- **What is the output for the following C code segment?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 84 (ET: N/A)]*
-- **Consider the function fun (x, y) below. That is the value of fun (4, 3)?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 87 (ET: N/A)]*
-- **What does the following function do?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 87 (ET: N/A)]*
-- **Find Output:** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 90 (ET: N/A)]*
-- **Find the output:** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 163 (ET: N/A)]*
-- **What will be the output of following code?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 164 (ET: N/A)]*
-- **What will be the output of the given line?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 165 (ET: N/A)]*
-- **Which for loop statement is invalid?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 167 (ET: N/A)]*
-- **Which type of following errors is generated when the program is being execute?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 159 (ET: N/A)]*
-- **Which is the correct output?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 180 (ET: N/A)]*
-- **What will happen if this C program is compiled and executed?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 152 (ET: DU)]*
-- **What will be the output of this C program?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 153 (ET: DU)]*
-- **What will be the output of this C program?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 153 (ET: DU)]*
-- **If any error occurs due to violation of programming rule is ________.** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 173 (ET: N/A)]*
-- **Find output in C- Program:** *[BPSC Assistant Network Engineer 2019 compact it 198 (ET: N/A)]*
-- **What will be output if you compile & and execute following C code?** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*
+- **Find Output:** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CIT book xviii (ET: DU)]*
+- **Find Output:** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CIT book xviii (ET: DU)]*
+- **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 16 (ET: BIBM)]*
+- **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 16 (ET: BIBM)]*
+- **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 16 (ET: BIBM)]*
+- **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 17 (ET: BIBM)]*
+- **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 17 (ET: BIBM)]*
+- **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 17 (ET: BIBM)]*
+- **What will be the output of this C program?** *[Combined Bank Assistant Programmer 09.02.2024 CIT book 19 (ET: BIBM)]*
+- **Which of the following Output of this program?** *[Combined Bank Assistant Programmer 09.02.2024 CIT book 21 (ET: BIBM)]*
+- **Given Output:** *[Combined Bank Assistant Programmer 09.02.2024 CIT book 21 (ET: BIBM)]*
+- **How many times will loop iterate?** *[NPCBL Executive Trainee (Software) 2023 CIT book 38 (ET: N/A)]*
+- **What will be the output of the following “C” code fragment?** *[NPCBL Executive Trainee (Software) 2023 CIT book 40 (ET: N/A)]*
+- **Determine Output:** *[Bangladesh Bank Assistant Programmer 03.02.2023 CIT book 26 (ET: BIBM)]*
+- **Determine Output:** *[Bangladesh Bank Assistant Programmer 03.02.2023 CIT book 27 (ET: BIBM)]*
+- **Assume that the size of an integer is 4 bytes, predict the output of following program.** *[Bangladesh Bank Assistant Programmer 03.02.2023 CIT book 28 (ET: BIBM)]*
+- **Which is the correct output?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 129 (ET: N/A)]*
+- **Which is correct output?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 130 (ET: N/A)]*
+- **Find the correct output:** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 130 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 166 (ET: N/A)]*
+- **What is the correct output of the following C program statements?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 CIT book 81 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 88 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 CIT book 186 (ET: N/A)]*
+- **What is the output for the following C code segment?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 84 (ET: N/A)]*
+- **Consider the function fun (x, y) below. That is the value of fun (4, 3)?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 87 (ET: N/A)]*
+- **What does the following function do?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 87 (ET: N/A)]*
+- **Find Output:** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 90 (ET: N/A)]*
+- **Find the output:** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 163 (ET: N/A)]*
+- **What will be the output of following code?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 164 (ET: N/A)]*
+- **What will be the output of the given line?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 165 (ET: N/A)]*
+- **Which for loop statement is invalid?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 167 (ET: N/A)]*
+- **Which type of following errors is generated when the program is being execute?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CIT book 159 (ET: N/A)]*
+- **Which is the correct output?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 CIT book 180 (ET: N/A)]*
+- **What will happen if this C program is compiled and executed?** *[Combined 4 Bank Assistant Programmer (AP) 2020 CIT book 152 (ET: DU)]*
+- **What will be the output of this C program?** *[Combined 4 Bank Assistant Programmer (AP) 2020 CIT book 153 (ET: DU)]*
+- **What will be the output of this C program?** *[Combined 4 Bank Assistant Programmer (AP) 2020 CIT book 153 (ET: DU)]*
+- **If any error occurs due to violation of programming rule is ________.** *[Combined 2 Banks Senior Officer (IT) 2020 CIT book 173 (ET: N/A)]*
+- **Find output in C- Program:** *[BPSC Assistant Network Engineer 2019 CIT book 198 (ET: N/A)]*
+- **What will be output if you compile & and execute following C code?** *[Bangladesh Bank Assistant Programmer 2011 CIT book 272 (ET: N/A)]*
 
 **Previous Written questions:**
-- **C output problem.** *[DPDC Assistant Engineer (CSE) 17.10.2025 compact it 1453 (ET: N/A)]*
+- **C output problem.** *[DPDC Assistant Engineer (CSE) 17.10.2025 CIT book 1453 (ET: N/A)]*
 - **What will be the output of following program?**
 - **(b) Find out the output of this program.**
-- **Find the output of the following program:** *[BREB Assistant Programmer (AP) 21.02.2025 compact it 1334 (ET: N/A)]*
-- **Output problem:** *[BREB Assistant Programmer 18.02.2023 compact it 470 (ET: N/A)]*
+- **Find the output of the following program:** *[BREB Assistant Programmer (AP) 21.02.2025 CIT book 1334 (ET: N/A)]*
+- **Output problem:** *[BREB Assistant Programmer 18.02.2023 CIT book 470 (ET: N/A)]*
 - **Output problem:** *[BREB Assistant Programmer 18.02.2023 (ET: N/A)]*
-- **Explain following program while part in step for the input 1221 and 3456 and also write the output of the program. (সম্পূর্ণ প্রশ্ন সংগ্রহ করা সম্ভব হয় নি!!)** *[BAPEX Assistant General Manager (ICT) 20.01.2023 compact it 463 (ET: BUET)]*
-- **Write the function for which the output is 1 for that input.** *[BAPEX Assistant General Manager (ICT) 20.01.2023 compact it 463 (ET: BUET)]*
+- **Explain following program while part in step for the input 1221 and 3456 and also write the output of the program. (সম্পূর্ণ প্রশ্ন সংগ্রহ করা সম্ভব হয় নি!!)** *[BAPEX Assistant General Manager (ICT) 20.01.2023 CIT book 463 (ET: BUET)]*
+- **Write the function for which the output is 1 for that input.** *[BAPEX Assistant General Manager (ICT) 20.01.2023 CIT book 463 (ET: BUET)]*
 - **In the below C code. Write the Output on below table based on code and left side. And also explain the line 7-11 in below code.**
-- **C programming output problem.** *[Teletalk Assistant Manager (IT) 2023 compact it 468 (ET: N/A)]*
-- **What is the output of code snippet?** *[BICIC Assistant Programmer 2022 compact it 631 (ET: BUET)]*
-- **নিচের পাইথন program এর Output বের কর:** *[BTCL Junior Assistant Manager 2022 compact it 641 (ET: BUET)]*
-- **Output Tracing:** *[NSDA Assistant Programmer Date: 04-03-2022 compact it 657 (ET: N/A)]*
-- **Find the output of the following program:** *[DESCO Assistant Engineer (CSE) 10.09.2022 compact it 699 (ET: BUET)]*
-- **Find the output of the following program:** *[DESCO Assistant Engineer (CSE) 10.09.2022 compact it 699 (ET: BUET)]*
-- **What will be the output of the program?** *[Telephone Shilpa Sangstha Ltd. (TSS) Assistant Programmer 2022 compact it 717 (ET: N/A)]*
-- **What is the output of the following code?** *[NWPGCL Junior Assistant Manager (IT) 2022 compact it 731 (ET: N/A)]*
-- **Output programs:** *[BOF Assistant Programmer 2022 compact it 733 (ET: MIST)], [Water Supply and Sewerage Authority (WASA); Assistant Programmer 25.11.2022 compact it 763 (ET: N/A)]*
-- **Write down the output from following statement:** *[Pubali Bank Limited; Assistant Engineer (SD) 2022 compact it 758 (ET: N/A)]*
-- **(ii) নিচের C প্রোগ্রামটির ভুলগুলো সঠিক করুন এবং প্রোগ্রামটির আউটপুট লিখুন।** *[BPSC Assistant Programmer (Ministry of Commerce) 2021 compact it 783 (ET: N/A)]*
-- **Find the Output of following C Program:** *[BCC Assistant Programmer 12.02.2021 compact it 812 (ET: BUET)]*
-- **Write Output from below code:** *[BITAC Assistant Maintenance Engineer (ICT) 2021 compact it 819 (ET: BUET)]*
-- **Fill in the gape and find output of the following program:** *[Titas Gas Assistant Engineer (CSE) 2021 compact it 823 (ET: BUET)]*
-- **Find out program output of f(\text{arr}, 2), f(\text{arr}, 3), f(\text{arr}, 5), f(\text{arr}, 8). \text{arr}[] = [0, 1, 1, 0, 1, 1, 0, 1]** *[JGTDSL Assistant Engineer (CSE) 08.10.2021 compact it 861-862 (ET: N/A)]*
-- **Output of the following program:** *[APSCL Assistant Engineer (ICT/MIS) 12.11.2021 compact it 868 (ET: BUET)]*
-- **Find the output of following program:** *[BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 compact it 875 (ET: BUET)]*
-- **Output of the following program:** *[NWPGCL Assistant Engineer (IT) 03.12.2021 compact it 878-879 (ET: BUET)]*
-- **Find Output:** *[NESCO Junior Assistant Manager (ICT) 2021 compact it 911-912 (ET: BUET)]*
-- **Find the output of the following program. You must show each staps.** *[NRCC Assistant Programmer 2021 compact it 931 (ET: N/A)]*
-- **Find out the output of the following program.** *[SGFL Assistant General Engineer 2021 compact it 935 (ET: BUET)]*
-- **After compilation and execution, what will be output in the following code:** *[DPDC ( Technical part) JAM (ICT) 2020 compact it 972 (ET: BUET)]*
-- **Write down the output of following program:** *[NACTAR Assistant Instructor (ICT) 2020 compact it 991 (ET: N/A)]*
-- **What will be the output in C and java code? (i) C program:** *[Combined 4 Banks Assistant Programmer 2020 compact it 1003 (ET: DU)]*
-- **a) Using Pseudocode give an example of run time error.** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 compact it 1035-1036 (ET: BUET)]*
-- **Find the Output:** *[Sundharban Gas Assistant Programmer 2020 compact it 1047 (ET: N/A)]*
-- **Find the error of given code** *[Combined 5 Banks Assistant Maintenance Engineer 2019 compact it 1055 (ET: AUST)]*
-- **What is the output of following code?** *[Bangladesh Competition Commission Programmer 2019 compact it 1062 (ET: DU)]*
-- **Find the output of a program:** *[DESCO Assistant Engineer (CSE) 2019 compact it 1117 (ET: BUET)]*
-- **Find the output of the code:** *[DESCO Sub-Assistant Engineer (CSE) 2019 compact it 1120 (ET: BUET)]*
-- **What is the output of the following program?** *[NPCBL Junior Technical Engineer 2019 compact it 1148 (ET: BUET)]*
-- **Find the output of the following code:** *[Dutch Bangla Bank Assistant Network/Hardware Engineer 2019 compact it 1160 (ET: BUET)]*
-- **Find the output of the following code:** *[Dutch Bangla Bank Assistant Network/Hardware Engineer 2019 compact it 1160-1161 (ET: BUET)]*
-- **What is the output of following program?** *[Sonali & Janata Bank Senior Officer (IT/ICT) 2018 compact it 1166 (ET: N/A)]*
-- **Find the output of following program.** *[Palli Sanchay Bank Assistant Programmer 2018 compact it 1169 (ET: N/A)]*
-- **Find the output following program:** *[Palli Sanchay Bank Assistant Database Administrator 2018 compact it 1170 (ET: N/A)]*
-- **Find the output of following program.** *[Palli Sanchay Bank Programmer 2018 compact it 1171 (ET: N/A)]*
-- **What will be the output of following program?** *[Bangladesh Water Development Board Assistant Programmer 2018 compact it 1190 (ET: N/A)]*
-- **Write output:** *[Jiban Bima Corporation Assistant Programmer 2018 compact it 1212 (ET: N/A)]*
-- **Write output:** *[Jiban Bima Corporation Assistant Programmer 2018 compact it 1212 (ET: N/A)]*
-- **Find output:** *[NWPGCL Assistant Engineer (CSE) 2018 compact it 1213 (ET: N/A)]*
-- **Find the mistake in the following program and write it correct form.** *[Investment Corporation Bangladesh Assistant Programmer 2017 compact it 1216 (ET: N/A)]*
-- **Find the output of a program.** *[BTCL Assistant Manager (Technical) 2017 compact it 1255 (ET: N/A)]*
-- **Write output:** *[BCC Assistant Programmer 2017 compact it 1257 (ET: N/A)]*
-- **Write output:** *[BCC Assistant Programmer 2017 compact it 1257-1258 (ET: N/A)]*
-- **Write output:** *[BCC Assistant Programmer 2017 compact it 1258 (ET: N/A)]*
-- **Write output:** *[DESCO Assistant Engineer (CSE) 2016 compact it 1268 (ET: N/A)]*
-- **Write output:** *[DESCO Assistant Engineer (CSE) 2016 compact it 1268 (ET: N/A)]*
+- **C programming output problem.** *[Teletalk Assistant Manager (IT) 2023 CIT book 468 (ET: N/A)]*
+- **What is the output of code snippet?** *[BICIC Assistant Programmer 2022 CIT book 631 (ET: BUET)]*
+- **নিচের পাইথন program এর Output বের কর:** *[BTCL Junior Assistant Manager 2022 CIT book 641 (ET: BUET)]*
+- **Output Tracing:** *[NSDA Assistant Programmer Date: 04-03-2022 CIT book 657 (ET: N/A)]*
+- **Find the output of the following program:** *[DESCO Assistant Engineer (CSE) 10.09.2022 CIT book 699 (ET: BUET)]*
+- **Find the output of the following program:** *[DESCO Assistant Engineer (CSE) 10.09.2022 CIT book 699 (ET: BUET)]*
+- **What will be the output of the program?** *[Telephone Shilpa Sangstha Ltd. (TSS) Assistant Programmer 2022 CIT book 717 (ET: N/A)]*
+- **What is the output of the following code?** *[NWPGCL Junior Assistant Manager (IT) 2022 CIT book 731 (ET: N/A)]*
+- **Output programs:** *[BOF Assistant Programmer 2022 CIT book 733 (ET: MIST)], [Water Supply and Sewerage Authority (WASA); Assistant Programmer 25.11.2022 CIT book 763 (ET: N/A)]*
+- **Write down the output from following statement:** *[Pubali Bank Limited; Assistant Engineer (SD) 2022 CIT book 758 (ET: N/A)]*
+- **(ii) নিচের C প্রোগ্রামটির ভুলগুলো সঠিক করুন এবং প্রোগ্রামটির আউটপুট লিখুন।** *[BPSC Assistant Programmer (Ministry of Commerce) 2021 CIT book 783 (ET: N/A)]*
+- **Find the Output of following C Program:** *[BCC Assistant Programmer 12.02.2021 CIT book 812 (ET: BUET)]*
+- **Write Output from below code:** *[BITAC Assistant Maintenance Engineer (ICT) 2021 CIT book 819 (ET: BUET)]*
+- **Fill in the gape and find output of the following program:** *[Titas Gas Assistant Engineer (CSE) 2021 CIT book 823 (ET: BUET)]*
+- **Find out program output of f(\text{arr}, 2), f(\text{arr}, 3), f(\text{arr}, 5), f(\text{arr}, 8). \text{arr}[] = [0, 1, 1, 0, 1, 1, 0, 1]** *[JGTDSL Assistant Engineer (CSE) 08.10.2021 CIT book 861-862 (ET: N/A)]*
+- **Output of the following program:** *[APSCL Assistant Engineer (ICT/MIS) 12.11.2021 CIT book 868 (ET: BUET)]*
+- **Find the output of following program:** *[BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 CIT book 875 (ET: BUET)]*
+- **Output of the following program:** *[NWPGCL Assistant Engineer (IT) 03.12.2021 CIT book 878-879 (ET: BUET)]*
+- **Find Output:** *[NESCO Junior Assistant Manager (ICT) 2021 CIT book 911-912 (ET: BUET)]*
+- **Find the output of the following program. You must show each staps.** *[NRCC Assistant Programmer 2021 CIT book 931 (ET: N/A)]*
+- **Find out the output of the following program.** *[SGFL Assistant General Engineer 2021 CIT book 935 (ET: BUET)]*
+- **After compilation and execution, what will be output in the following code:** *[DPDC ( Technical part) JAM (ICT) 2020 CIT book 972 (ET: BUET)]*
+- **Write down the output of following program:** *[NACTAR Assistant Instructor (ICT) 2020 CIT book 991 (ET: N/A)]*
+- **What will be the output in C and java code? (i) C program:** *[Combined 4 Banks Assistant Programmer 2020 CIT book 1003 (ET: DU)]*
+- **a) Using Pseudocode give an example of run time error.** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CIT book 1035-1036 (ET: BUET)]*
+- **Find the Output:** *[Sundharban Gas Assistant Programmer 2020 CIT book 1047 (ET: N/A)]*
+- **Find the error of given code** *[Combined 5 Banks Assistant Maintenance Engineer 2019 CIT book 1055 (ET: AUST)]*
+- **What is the output of following code?** *[Bangladesh Competition Commission Programmer 2019 CIT book 1062 (ET: DU)]*
+- **Find the output of a program:** *[DESCO Assistant Engineer (CSE) 2019 CIT book 1117 (ET: BUET)]*
+- **Find the output of the code:** *[DESCO Sub-Assistant Engineer (CSE) 2019 CIT book 1120 (ET: BUET)]*
+- **What is the output of the following program?** *[NPCBL Junior Technical Engineer 2019 CIT book 1148 (ET: BUET)]*
+- **Find the output of the following code:** *[Dutch Bangla Bank Assistant Network/Hardware Engineer 2019 CIT book 1160 (ET: BUET)]*
+- **Find the output of the following code:** *[Dutch Bangla Bank Assistant Network/Hardware Engineer 2019 CIT book 1160-1161 (ET: BUET)]*
+- **What is the output of following program?** *[Sonali & Janata Bank Senior Officer (IT/ICT) 2018 CIT book 1166 (ET: N/A)]*
+- **Find the output of following program.** *[Palli Sanchay Bank Assistant Programmer 2018 CIT book 1169 (ET: N/A)]*
+- **Find the output following program:** *[Palli Sanchay Bank Assistant Database Administrator 2018 CIT book 1170 (ET: N/A)]*
+- **Find the output of following program.** *[Palli Sanchay Bank Programmer 2018 CIT book 1171 (ET: N/A)]*
+- **What will be the output of following program?** *[Bangladesh Water Development Board Assistant Programmer 2018 CIT book 1190 (ET: N/A)]*
+- **Write output:** *[Jiban Bima Corporation Assistant Programmer 2018 CIT book 1212 (ET: N/A)]*
+- **Write output:** *[Jiban Bima Corporation Assistant Programmer 2018 CIT book 1212 (ET: N/A)]*
+- **Find output:** *[NWPGCL Assistant Engineer (CSE) 2018 CIT book 1213 (ET: N/A)]*
+- **Find the mistake in the following program and write it correct form.** *[Investment Corporation Bangladesh Assistant Programmer 2017 CIT book 1216 (ET: N/A)]*
+- **Find the output of a program.** *[BTCL Assistant Manager (Technical) 2017 CIT book 1255 (ET: N/A)]*
+- **Write output:** *[BCC Assistant Programmer 2017 CIT book 1257 (ET: N/A)]*
+- **Write output:** *[BCC Assistant Programmer 2017 CIT book 1257-1258 (ET: N/A)]*
+- **Write output:** *[BCC Assistant Programmer 2017 CIT book 1258 (ET: N/A)]*
+- **Write output:** *[DESCO Assistant Engineer (CSE) 2016 CIT book 1268 (ET: N/A)]*
+- **Write output:** *[DESCO Assistant Engineer (CSE) 2016 CIT book 1268 (ET: N/A)]*
 
 ### Step-by-step method for any "find the output" question
 1. **Check for errors first.** Missing `;`, undeclared variable, `case` with a variable, `float` in switch, `const` changed → the answer is "compile error", not an output.
@@ -870,101 +870,101 @@ int fun(int x, int y) {
 *Source (GfG): Operator Precedence and Associativity in C, Increment and Decrement Operators in C, Implicit Type Conversion in C with Examples, Errors in C/C++, Sequence Points in C, Return values of printf() and scanf(), Output of C Programs Set 1 — https://www.geeksforgeeks.org/c/operator-precedence-and-associativity-in-c/ , https://www.geeksforgeeks.org/c/increment-and-decrement-operators-in-c/ , https://www.geeksforgeeks.org/c/implicit-type-conversion-in-c-with-examples/ , https://www.geeksforgeeks.org/c/errors-in-cc/ , https://www.geeksforgeeks.org/c/sequence-points-in-c-set-1/ , https://www.geeksforgeeks.org/c/return-values-of-printf-and-scanf-in-c-cpp/ , https://www.geeksforgeeks.org/c/output-of-a-program-set-1/*
 
 **Previous MCQ questions:**
-- **Find Output:** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xviii (ET: DU)]*
-- **Find Output:** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xviii (ET: DU)]*
-- **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 compact it 16 (ET: BIBM)]*
-- **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 compact it 16 (ET: BIBM)]*
-- **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 compact it 16 (ET: BIBM)]*
-- **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 compact it 17 (ET: BIBM)]*
-- **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 compact it 17 (ET: BIBM)]*
-- **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 compact it 17 (ET: BIBM)]*
-- **What will be the output of this C program?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)]*
-- **Which of the following Output of this program?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 21 (ET: BIBM)]*
-- **Given Output:** *[Combined Bank Assistant Programmer 09.02.2024 compact it 21 (ET: BIBM)]*
-- **How many times will loop iterate?** *[NPCBL Executive Trainee (Software) 2023 compact it 38 (ET: N/A)]*
-- **What will be the output of the following “C” code fragment?** *[NPCBL Executive Trainee (Software) 2023 compact it 40 (ET: N/A)]*
-- **Determine Output:** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 26 (ET: BIBM)]*
-- **Determine Output:** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 27 (ET: BIBM)]*
-- **Assume that the size of an integer is 4 bytes, predict the output of following program.** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 28 (ET: BIBM)]*
-- **Which is the correct output?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 129 (ET: N/A)]*
-- **Which is correct output?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 130 (ET: N/A)]*
-- **Find the correct output:** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 130 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 166 (ET: N/A)]*
-- **What is the correct output of the following C program statements?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 81 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 88 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 186 (ET: N/A)]*
-- **What is the output for the following C code segment?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 84 (ET: N/A)]*
-- **Consider the function fun (x, y) below. That is the value of fun (4, 3)?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 87 (ET: N/A)]*
-- **What does the following function do?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 87 (ET: N/A)]*
-- **Find Output:** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 90 (ET: N/A)]*
-- **Find the output:** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 163 (ET: N/A)]*
-- **What will be the output of following code?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 164 (ET: N/A)]*
-- **What will be the output of the given line?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 165 (ET: N/A)]*
-- **Which for loop statement is invalid?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 167 (ET: N/A)]*
-- **Which type of following errors is generated when the program is being execute?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 159 (ET: N/A)]*
-- **Which is the correct output?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 180 (ET: N/A)]*
-- **What will happen if this C program is compiled and executed?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 152 (ET: DU)]*
-- **What will be the output of this C program?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 153 (ET: DU)]*
-- **What will be the output of this C program?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 153 (ET: DU)]*
-- **If any error occurs due to violation of programming rule is ________.** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 173 (ET: N/A)]*
-- **Find output in C- Program:** *[BPSC Assistant Network Engineer 2019 compact it 198 (ET: N/A)]*
-- **What will be output if you compile & and execute following C code?** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*
+- **Find Output:** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CIT book xviii (ET: DU)]*
+- **Find Output:** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CIT book xviii (ET: DU)]*
+- **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 16 (ET: BIBM)]*
+- **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 16 (ET: BIBM)]*
+- **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 16 (ET: BIBM)]*
+- **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 17 (ET: BIBM)]*
+- **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 17 (ET: BIBM)]*
+- **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 17 (ET: BIBM)]*
+- **What will be the output of this C program?** *[Combined Bank Assistant Programmer 09.02.2024 CIT book 19 (ET: BIBM)]*
+- **Which of the following Output of this program?** *[Combined Bank Assistant Programmer 09.02.2024 CIT book 21 (ET: BIBM)]*
+- **Given Output:** *[Combined Bank Assistant Programmer 09.02.2024 CIT book 21 (ET: BIBM)]*
+- **How many times will loop iterate?** *[NPCBL Executive Trainee (Software) 2023 CIT book 38 (ET: N/A)]*
+- **What will be the output of the following “C” code fragment?** *[NPCBL Executive Trainee (Software) 2023 CIT book 40 (ET: N/A)]*
+- **Determine Output:** *[Bangladesh Bank Assistant Programmer 03.02.2023 CIT book 26 (ET: BIBM)]*
+- **Determine Output:** *[Bangladesh Bank Assistant Programmer 03.02.2023 CIT book 27 (ET: BIBM)]*
+- **Assume that the size of an integer is 4 bytes, predict the output of following program.** *[Bangladesh Bank Assistant Programmer 03.02.2023 CIT book 28 (ET: BIBM)]*
+- **Which is the correct output?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 129 (ET: N/A)]*
+- **Which is correct output?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 130 (ET: N/A)]*
+- **Find the correct output:** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 130 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 166 (ET: N/A)]*
+- **What is the correct output of the following C program statements?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 CIT book 81 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 88 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 CIT book 186 (ET: N/A)]*
+- **What is the output for the following C code segment?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 84 (ET: N/A)]*
+- **Consider the function fun (x, y) below. That is the value of fun (4, 3)?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 87 (ET: N/A)]*
+- **What does the following function do?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 87 (ET: N/A)]*
+- **Find Output:** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 90 (ET: N/A)]*
+- **Find the output:** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 163 (ET: N/A)]*
+- **What will be the output of following code?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 164 (ET: N/A)]*
+- **What will be the output of the given line?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 165 (ET: N/A)]*
+- **Which for loop statement is invalid?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 167 (ET: N/A)]*
+- **Which type of following errors is generated when the program is being execute?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CIT book 159 (ET: N/A)]*
+- **Which is the correct output?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 CIT book 180 (ET: N/A)]*
+- **What will happen if this C program is compiled and executed?** *[Combined 4 Bank Assistant Programmer (AP) 2020 CIT book 152 (ET: DU)]*
+- **What will be the output of this C program?** *[Combined 4 Bank Assistant Programmer (AP) 2020 CIT book 153 (ET: DU)]*
+- **What will be the output of this C program?** *[Combined 4 Bank Assistant Programmer (AP) 2020 CIT book 153 (ET: DU)]*
+- **If any error occurs due to violation of programming rule is ________.** *[Combined 2 Banks Senior Officer (IT) 2020 CIT book 173 (ET: N/A)]*
+- **Find output in C- Program:** *[BPSC Assistant Network Engineer 2019 CIT book 198 (ET: N/A)]*
+- **What will be output if you compile & and execute following C code?** *[Bangladesh Bank Assistant Programmer 2011 CIT book 272 (ET: N/A)]*
 
 **Previous Written questions:**
-- **C output problem.** *[DPDC Assistant Engineer (CSE) 17.10.2025 compact it 1453 (ET: N/A)]*
+- **C output problem.** *[DPDC Assistant Engineer (CSE) 17.10.2025 CIT book 1453 (ET: N/A)]*
 - **What will be the output of following program?**
 - **(b) Find out the output of this program.**
-- **Find the output of the following program:** *[BREB Assistant Programmer (AP) 21.02.2025 compact it 1334 (ET: N/A)]*
-- **Output problem:** *[BREB Assistant Programmer 18.02.2023 compact it 470 (ET: N/A)]*
+- **Find the output of the following program:** *[BREB Assistant Programmer (AP) 21.02.2025 CIT book 1334 (ET: N/A)]*
+- **Output problem:** *[BREB Assistant Programmer 18.02.2023 CIT book 470 (ET: N/A)]*
 - **Output problem:** *[BREB Assistant Programmer 18.02.2023 (ET: N/A)]*
-- **Explain following program while part in step for the input 1221 and 3456 and also write the output of the program. (সম্পূর্ণ প্রশ্ন সংগ্রহ করা সম্ভব হয় নি!!)** *[BAPEX Assistant General Manager (ICT) 20.01.2023 compact it 463 (ET: BUET)]*
-- **Write the function for which the output is 1 for that input.** *[BAPEX Assistant General Manager (ICT) 20.01.2023 compact it 463 (ET: BUET)]*
+- **Explain following program while part in step for the input 1221 and 3456 and also write the output of the program. (সম্পূর্ণ প্রশ্ন সংগ্রহ করা সম্ভব হয় নি!!)** *[BAPEX Assistant General Manager (ICT) 20.01.2023 CIT book 463 (ET: BUET)]*
+- **Write the function for which the output is 1 for that input.** *[BAPEX Assistant General Manager (ICT) 20.01.2023 CIT book 463 (ET: BUET)]*
 - **In the below C code. Write the Output on below table based on code and left side. And also explain the line 7-11 in below code.**
-- **C programming output problem.** *[Teletalk Assistant Manager (IT) 2023 compact it 468 (ET: N/A)]*
-- **What is the output of code snippet?** *[BICIC Assistant Programmer 2022 compact it 631 (ET: BUET)]*
-- **নিচের পাইথন program এর Output বের কর:** *[BTCL Junior Assistant Manager 2022 compact it 641 (ET: BUET)]*
-- **Output Tracing:** *[NSDA Assistant Programmer Date: 04-03-2022 compact it 657 (ET: N/A)]*
-- **Find the output of the following program:** *[DESCO Assistant Engineer (CSE) 10.09.2022 compact it 699 (ET: BUET)]*
-- **Find the output of the following program:** *[DESCO Assistant Engineer (CSE) 10.09.2022 compact it 699 (ET: BUET)]*
-- **What will be the output of the program?** *[Telephone Shilpa Sangstha Ltd. (TSS) Assistant Programmer 2022 compact it 717 (ET: N/A)]*
-- **What is the output of the following code?** *[NWPGCL Junior Assistant Manager (IT) 2022 compact it 731 (ET: N/A)]*
-- **Output programs:** *[BOF Assistant Programmer 2022 compact it 733 (ET: MIST)], [Water Supply and Sewerage Authority (WASA); Assistant Programmer 25.11.2022 compact it 763 (ET: N/A)]*
-- **Write down the output from following statement:** *[Pubali Bank Limited; Assistant Engineer (SD) 2022 compact it 758 (ET: N/A)]*
-- **(ii) নিচের C প্রোগ্রামটির ভুলগুলো সঠিক করুন এবং প্রোগ্রামটির আউটপুট লিখুন।** *[BPSC Assistant Programmer (Ministry of Commerce) 2021 compact it 783 (ET: N/A)]*
-- **Find the Output of following C Program:** *[BCC Assistant Programmer 12.02.2021 compact it 812 (ET: BUET)]*
-- **Write Output from below code:** *[BITAC Assistant Maintenance Engineer (ICT) 2021 compact it 819 (ET: BUET)]*
-- **Fill in the gape and find output of the following program:** *[Titas Gas Assistant Engineer (CSE) 2021 compact it 823 (ET: BUET)]*
-- **Find out program output of f(\text{arr}, 2), f(\text{arr}, 3), f(\text{arr}, 5), f(\text{arr}, 8). \text{arr}[] = [0, 1, 1, 0, 1, 1, 0, 1]** *[JGTDSL Assistant Engineer (CSE) 08.10.2021 compact it 861-862 (ET: N/A)]*
-- **Output of the following program:** *[APSCL Assistant Engineer (ICT/MIS) 12.11.2021 compact it 868 (ET: BUET)]*
-- **Find the output of following program:** *[BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 compact it 875 (ET: BUET)]*
-- **Output of the following program:** *[NWPGCL Assistant Engineer (IT) 03.12.2021 compact it 878-879 (ET: BUET)]*
-- **Find Output:** *[NESCO Junior Assistant Manager (ICT) 2021 compact it 911-912 (ET: BUET)]*
-- **Find the output of the following program. You must show each staps.** *[NRCC Assistant Programmer 2021 compact it 931 (ET: N/A)]*
-- **Find out the output of the following program.** *[SGFL Assistant General Engineer 2021 compact it 935 (ET: BUET)]*
-- **After compilation and execution, what will be output in the following code:** *[DPDC ( Technical part) JAM (ICT) 2020 compact it 972 (ET: BUET)]*
-- **Write down the output of following program:** *[NACTAR Assistant Instructor (ICT) 2020 compact it 991 (ET: N/A)]*
-- **What will be the output in C and java code? (i) C program:** *[Combined 4 Banks Assistant Programmer 2020 compact it 1003 (ET: DU)]*
-- **a) Using Pseudocode give an example of run time error.** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 compact it 1035-1036 (ET: BUET)]*
-- **Find the Output:** *[Sundharban Gas Assistant Programmer 2020 compact it 1047 (ET: N/A)]*
-- **Find the error of given code** *[Combined 5 Banks Assistant Maintenance Engineer 2019 compact it 1055 (ET: AUST)]*
-- **What is the output of following code?** *[Bangladesh Competition Commission Programmer 2019 compact it 1062 (ET: DU)]*
-- **Find the output of a program:** *[DESCO Assistant Engineer (CSE) 2019 compact it 1117 (ET: BUET)]*
-- **Find the output of the code:** *[DESCO Sub-Assistant Engineer (CSE) 2019 compact it 1120 (ET: BUET)]*
-- **What is the output of the following program?** *[NPCBL Junior Technical Engineer 2019 compact it 1148 (ET: BUET)]*
-- **Find the output of the following code:** *[Dutch Bangla Bank Assistant Network/Hardware Engineer 2019 compact it 1160 (ET: BUET)]*
-- **Find the output of the following code:** *[Dutch Bangla Bank Assistant Network/Hardware Engineer 2019 compact it 1160-1161 (ET: BUET)]*
-- **What is the output of following program?** *[Sonali & Janata Bank Senior Officer (IT/ICT) 2018 compact it 1166 (ET: N/A)]*
-- **Find the output of following program.** *[Palli Sanchay Bank Assistant Programmer 2018 compact it 1169 (ET: N/A)]*
-- **Find the output following program:** *[Palli Sanchay Bank Assistant Database Administrator 2018 compact it 1170 (ET: N/A)]*
-- **Find the output of following program.** *[Palli Sanchay Bank Programmer 2018 compact it 1171 (ET: N/A)]*
-- **What will be the output of following program?** *[Bangladesh Water Development Board Assistant Programmer 2018 compact it 1190 (ET: N/A)]*
-- **Write output:** *[Jiban Bima Corporation Assistant Programmer 2018 compact it 1212 (ET: N/A)]*
-- **Write output:** *[Jiban Bima Corporation Assistant Programmer 2018 compact it 1212 (ET: N/A)]*
-- **Find output:** *[NWPGCL Assistant Engineer (CSE) 2018 compact it 1213 (ET: N/A)]*
-- **Find the mistake in the following program and write it correct form.** *[Investment Corporation Bangladesh Assistant Programmer 2017 compact it 1216 (ET: N/A)]*
-- **Find the output of a program.** *[BTCL Assistant Manager (Technical) 2017 compact it 1255 (ET: N/A)]*
-- **Write output:** *[BCC Assistant Programmer 2017 compact it 1257 (ET: N/A)]*
-- **Write output:** *[BCC Assistant Programmer 2017 compact it 1257-1258 (ET: N/A)]*
-- **Write output:** *[BCC Assistant Programmer 2017 compact it 1258 (ET: N/A)]*
-- **Write output:** *[DESCO Assistant Engineer (CSE) 2016 compact it 1268 (ET: N/A)]*
-- **Write output:** *[DESCO Assistant Engineer (CSE) 2016 compact it 1268 (ET: N/A)]*
+- **C programming output problem.** *[Teletalk Assistant Manager (IT) 2023 CIT book 468 (ET: N/A)]*
+- **What is the output of code snippet?** *[BICIC Assistant Programmer 2022 CIT book 631 (ET: BUET)]*
+- **নিচের পাইথন program এর Output বের কর:** *[BTCL Junior Assistant Manager 2022 CIT book 641 (ET: BUET)]*
+- **Output Tracing:** *[NSDA Assistant Programmer Date: 04-03-2022 CIT book 657 (ET: N/A)]*
+- **Find the output of the following program:** *[DESCO Assistant Engineer (CSE) 10.09.2022 CIT book 699 (ET: BUET)]*
+- **Find the output of the following program:** *[DESCO Assistant Engineer (CSE) 10.09.2022 CIT book 699 (ET: BUET)]*
+- **What will be the output of the program?** *[Telephone Shilpa Sangstha Ltd. (TSS) Assistant Programmer 2022 CIT book 717 (ET: N/A)]*
+- **What is the output of the following code?** *[NWPGCL Junior Assistant Manager (IT) 2022 CIT book 731 (ET: N/A)]*
+- **Output programs:** *[BOF Assistant Programmer 2022 CIT book 733 (ET: MIST)], [Water Supply and Sewerage Authority (WASA); Assistant Programmer 25.11.2022 CIT book 763 (ET: N/A)]*
+- **Write down the output from following statement:** *[Pubali Bank Limited; Assistant Engineer (SD) 2022 CIT book 758 (ET: N/A)]*
+- **(ii) নিচের C প্রোগ্রামটির ভুলগুলো সঠিক করুন এবং প্রোগ্রামটির আউটপুট লিখুন।** *[BPSC Assistant Programmer (Ministry of Commerce) 2021 CIT book 783 (ET: N/A)]*
+- **Find the Output of following C Program:** *[BCC Assistant Programmer 12.02.2021 CIT book 812 (ET: BUET)]*
+- **Write Output from below code:** *[BITAC Assistant Maintenance Engineer (ICT) 2021 CIT book 819 (ET: BUET)]*
+- **Fill in the gape and find output of the following program:** *[Titas Gas Assistant Engineer (CSE) 2021 CIT book 823 (ET: BUET)]*
+- **Find out program output of f(\text{arr}, 2), f(\text{arr}, 3), f(\text{arr}, 5), f(\text{arr}, 8). \text{arr}[] = [0, 1, 1, 0, 1, 1, 0, 1]** *[JGTDSL Assistant Engineer (CSE) 08.10.2021 CIT book 861-862 (ET: N/A)]*
+- **Output of the following program:** *[APSCL Assistant Engineer (ICT/MIS) 12.11.2021 CIT book 868 (ET: BUET)]*
+- **Find the output of following program:** *[BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 CIT book 875 (ET: BUET)]*
+- **Output of the following program:** *[NWPGCL Assistant Engineer (IT) 03.12.2021 CIT book 878-879 (ET: BUET)]*
+- **Find Output:** *[NESCO Junior Assistant Manager (ICT) 2021 CIT book 911-912 (ET: BUET)]*
+- **Find the output of the following program. You must show each staps.** *[NRCC Assistant Programmer 2021 CIT book 931 (ET: N/A)]*
+- **Find out the output of the following program.** *[SGFL Assistant General Engineer 2021 CIT book 935 (ET: BUET)]*
+- **After compilation and execution, what will be output in the following code:** *[DPDC ( Technical part) JAM (ICT) 2020 CIT book 972 (ET: BUET)]*
+- **Write down the output of following program:** *[NACTAR Assistant Instructor (ICT) 2020 CIT book 991 (ET: N/A)]*
+- **What will be the output in C and java code? (i) C program:** *[Combined 4 Banks Assistant Programmer 2020 CIT book 1003 (ET: DU)]*
+- **a) Using Pseudocode give an example of run time error.** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CIT book 1035-1036 (ET: BUET)]*
+- **Find the Output:** *[Sundharban Gas Assistant Programmer 2020 CIT book 1047 (ET: N/A)]*
+- **Find the error of given code** *[Combined 5 Banks Assistant Maintenance Engineer 2019 CIT book 1055 (ET: AUST)]*
+- **What is the output of following code?** *[Bangladesh Competition Commission Programmer 2019 CIT book 1062 (ET: DU)]*
+- **Find the output of a program:** *[DESCO Assistant Engineer (CSE) 2019 CIT book 1117 (ET: BUET)]*
+- **Find the output of the code:** *[DESCO Sub-Assistant Engineer (CSE) 2019 CIT book 1120 (ET: BUET)]*
+- **What is the output of the following program?** *[NPCBL Junior Technical Engineer 2019 CIT book 1148 (ET: BUET)]*
+- **Find the output of the following code:** *[Dutch Bangla Bank Assistant Network/Hardware Engineer 2019 CIT book 1160 (ET: BUET)]*
+- **Find the output of the following code:** *[Dutch Bangla Bank Assistant Network/Hardware Engineer 2019 CIT book 1160-1161 (ET: BUET)]*
+- **What is the output of following program?** *[Sonali & Janata Bank Senior Officer (IT/ICT) 2018 CIT book 1166 (ET: N/A)]*
+- **Find the output of following program.** *[Palli Sanchay Bank Assistant Programmer 2018 CIT book 1169 (ET: N/A)]*
+- **Find the output following program:** *[Palli Sanchay Bank Assistant Database Administrator 2018 CIT book 1170 (ET: N/A)]*
+- **Find the output of following program.** *[Palli Sanchay Bank Programmer 2018 CIT book 1171 (ET: N/A)]*
+- **What will be the output of following program?** *[Bangladesh Water Development Board Assistant Programmer 2018 CIT book 1190 (ET: N/A)]*
+- **Write output:** *[Jiban Bima Corporation Assistant Programmer 2018 CIT book 1212 (ET: N/A)]*
+- **Write output:** *[Jiban Bima Corporation Assistant Programmer 2018 CIT book 1212 (ET: N/A)]*
+- **Find output:** *[NWPGCL Assistant Engineer (CSE) 2018 CIT book 1213 (ET: N/A)]*
+- **Find the mistake in the following program and write it correct form.** *[Investment Corporation Bangladesh Assistant Programmer 2017 CIT book 1216 (ET: N/A)]*
+- **Find the output of a program.** *[BTCL Assistant Manager (Technical) 2017 CIT book 1255 (ET: N/A)]*
+- **Write output:** *[BCC Assistant Programmer 2017 CIT book 1257 (ET: N/A)]*
+- **Write output:** *[BCC Assistant Programmer 2017 CIT book 1257-1258 (ET: N/A)]*
+- **Write output:** *[BCC Assistant Programmer 2017 CIT book 1258 (ET: N/A)]*
+- **Write output:** *[DESCO Assistant Engineer (CSE) 2016 CIT book 1268 (ET: N/A)]*
+- **Write output:** *[DESCO Assistant Engineer (CSE) 2016 CIT book 1268 (ET: N/A)]*
 
 ---
 
@@ -1225,28 +1225,28 @@ for (int i = 0; i < 5; i++) printf("%d ", ptr[i]);   // 0 0 0 0 0
 *Source (GfG): Pointers in C, Pointer Arithmetic in C, Dynamic Memory Allocation in C using malloc(), calloc(), free() and realloc(), Difference between Arrays and Pointers, Difference between pointer to an array and array of pointers — https://www.geeksforgeeks.org/c/c-pointers/ , https://www.geeksforgeeks.org/c/pointer-arithmetics-in-c-with-examples/ , https://www.geeksforgeeks.org/c/dynamic-memory-allocation-in-c-using-malloc-calloc-free-and-realloc/ , https://www.geeksforgeeks.org/c/difference-between-array-and-pointers/ , https://www.geeksforgeeks.org/c/difference-between-pointer-to-an-array-and-array-of-pointers/*
 
 **Previous MCQ questions:**
-- **Find Output:** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xviii (ET: DU)]*
-- **Which is correct output?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 130 (ET: N/A)]*
-- **What is the correct output of the following C program statements?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 81 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 88 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 186 (ET: N/A)]*
-- **When you pass array as an argument to a function, which actually gets passed?** *[BPSC Assistant Maintenance Engineer 2019 compact it 191 (ET: N/A)]*
-- **What type of reference should be used in vector arithmetic in C++?** *[Combined Bank Senior Officer (IT) 2018 compact it 220 (ET: DU)]*
-- **In C, if you pass an array as an argument to a function, what actually gets passed?** *[Bangladesh Bank Assistant Programmer 2011 compact it 271 (ET: N/A)]*
-- **Address stored in the pointer variable is of type ______** *[NPCBL Executive Trainee (Software) 2023 compact it 40 (ET: N/A)]*
-- **Address variable রাখা যায় কোনটিতে?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)]*
-- **C-programming এ address রাখার জন্য কোনটি সাধারণত ব্যবহৃত হয়?** *[BPSC Assistant Network Engineer 2019 compact it 196 (ET: N/A)]*
-- **What is the following declaration for? int (*a)[10];** *[BPSC Assistant Maintenance Engineer 2019 compact it 192 (ET: N/A)]*
-- **Which header file should be included to use functions like malloc() and calloc()?** *[Bangladesh Bank Assistant Programmer 2011 compact it 271 (ET: N/A)]*
+- **Find Output:** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CIT book xviii (ET: DU)]*
+- **Which is correct output?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 130 (ET: N/A)]*
+- **What is the correct output of the following C program statements?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 CIT book 81 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 88 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 CIT book 186 (ET: N/A)]*
+- **When you pass array as an argument to a function, which actually gets passed?** *[BPSC Assistant Maintenance Engineer 2019 CIT book 191 (ET: N/A)]*
+- **What type of reference should be used in vector arithmetic in C++?** *[Combined Bank Senior Officer (IT) 2018 CIT book 220 (ET: DU)]*
+- **In C, if you pass an array as an argument to a function, what actually gets passed?** *[Bangladesh Bank Assistant Programmer 2011 CIT book 271 (ET: N/A)]*
+- **Address stored in the pointer variable is of type ______** *[NPCBL Executive Trainee (Software) 2023 CIT book 40 (ET: N/A)]*
+- **Address variable রাখা যায় কোনটিতে?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CIT book 188 (ET: N/A)]*
+- **C-programming এ address রাখার জন্য কোনটি সাধারণত ব্যবহৃত হয়?** *[BPSC Assistant Network Engineer 2019 CIT book 196 (ET: N/A)]*
+- **What is the following declaration for? int (*a)[10];** *[BPSC Assistant Maintenance Engineer 2019 CIT book 192 (ET: N/A)]*
+- **Which header file should be included to use functions like malloc() and calloc()?** *[Bangladesh Bank Assistant Programmer 2011 CIT book 271 (ET: N/A)]*
 
 **Previous Written questions:**
-- **What is the output of code snippet?** *[BICIC Assistant Programmer 2022 compact it 631 (ET: BUET)]*
-- **Write Output from below code:** *[BITAC Assistant Maintenance Engineer (ICT) 2021 compact it 819 (ET: BUET)]*
-- **Find out program output of f(\text{arr}, 2), f(\text{arr}, 3), f(\text{arr}, 5), f(\text{arr}, 8). \text{arr}[] = [0, 1, 1, 0, 1, 1, 0, 1]** *[JGTDSL Assistant Engineer (CSE) 08.10.2021 compact it 861-862 (ET: N/A)]*
-- **What is the output of following code?** *[Bangladesh Competition Commission Programmer 2019 compact it 1062 (ET: DU)]*
-- **Write output:** *[BCC Assistant Programmer 2017 compact it 1257-1258 (ET: N/A)]*
-- **অথবা, (ক) Pointer কী? Pointer ব্যবহারের সুবিধাগুলো লিখুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 600 (ET: N/A)]*
-- **(গ) পয়েন্টার কী? Malloc( ) এবং Calloc( ) এর মধ্যে পার্থক্য লিখুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 619 (ET: N/A)]*
-- **Describe Dynamic memory allocation in programming in C?** *[SPCB Sub-Assistant Programmer 2022 compact it 738 (ET: N/A)]*
-- **(a) What is the difference between array and pointer?** *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 compact it 891-892 (ET: N/A)]*
+- **What is the output of code snippet?** *[BICIC Assistant Programmer 2022 CIT book 631 (ET: BUET)]*
+- **Write Output from below code:** *[BITAC Assistant Maintenance Engineer (ICT) 2021 CIT book 819 (ET: BUET)]*
+- **Find out program output of f(\text{arr}, 2), f(\text{arr}, 3), f(\text{arr}, 5), f(\text{arr}, 8). \text{arr}[] = [0, 1, 1, 0, 1, 1, 0, 1]** *[JGTDSL Assistant Engineer (CSE) 08.10.2021 CIT book 861-862 (ET: N/A)]*
+- **What is the output of following code?** *[Bangladesh Competition Commission Programmer 2019 CIT book 1062 (ET: DU)]*
+- **Write output:** *[BCC Assistant Programmer 2017 CIT book 1257-1258 (ET: N/A)]*
+- **অথবা, (ক) Pointer কী? Pointer ব্যবহারের সুবিধাগুলো লিখুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 CIT book 600 (ET: N/A)]*
+- **(গ) পয়েন্টার কী? Malloc( ) এবং Calloc( ) এর মধ্যে পার্থক্য লিখুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CIT book 619 (ET: N/A)]*
+- **Describe Dynamic memory allocation in programming in C?** *[SPCB Sub-Assistant Programmer 2022 CIT book 738 (ET: N/A)]*
+- **(a) What is the difference between array and pointer?** *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 CIT book 891-892 (ET: N/A)]*
 
 ---
 
@@ -1522,45 +1522,45 @@ Output for n = 3 (7 moves): `1 A→C, 2 A→B, 1 C→B, 3 A→C, 1 B→A, 2 B→
 *Source (GfG): C Recursion, Types of Recursion in C, C Program for Tower of Hanoi — https://www.geeksforgeeks.org/c/c-recursion/ , https://www.geeksforgeeks.org/c/types-of-recursion-in-c/ , https://www.geeksforgeeks.org/dsa/c-program-for-tower-of-hanoi/ (call-count formulas and permutation code: not from GfG)*
 
 **Previous MCQ questions:**
-- **Consider the function fun (x, y) below. That is the value of fun (4, 3)?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 87 (ET: N/A)]*
-- **What does the following function do?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 87 (ET: N/A)]*
-- **When a function is called more than one time that is called?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*
-- **How many function calls will be performed to execute the following recursive function?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 156 (ET: DU)]*
-- **Consider the following recursive function fun (x,y) . What is the value of fun (4,3) ?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 204 (ET: AUST)]*
-- **An algorithm that calls itself directly or indirectly is known as?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 234 (ET: N/A)], [Sonali Bank Limited Assistant Programmer 2016 compact it 252 (ET: N/A)]*
+- **Consider the function fun (x, y) below. That is the value of fun (4, 3)?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 87 (ET: N/A)]*
+- **What does the following function do?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 87 (ET: N/A)]*
+- **When a function is called more than one time that is called?** *[BCC Assistant Programmer 11.11.2023 CIT book 36 (ET: N/A)]*
+- **How many function calls will be performed to execute the following recursive function?** *[Combined 4 Bank Assistant Programmer (AP) 2020 CIT book 156 (ET: DU)]*
+- **Consider the following recursive function fun (x,y) . What is the value of fun (4,3) ?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CIT book 204 (ET: AUST)]*
+- **An algorithm that calls itself directly or indirectly is known as?** *[Probashi Kallyan Bank Assistant Programmer 2018 CIT book 234 (ET: N/A)], [Sonali Bank Limited Assistant Programmer 2016 CIT book 252 (ET: N/A)]*
 
 **Previous Written questions:**
-- **(b) What are the rules for calculating the n-th Fibonacci number, and what is the recurrence relation that defines this sequence?** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 339]]*
-- **Output programs:** *[BOF Assistant Programmer 2022 compact it 733 (ET: MIST)], [Water Supply and Sewerage Authority (WASA); Assistant Programmer 25.11.2022 compact it 763 (ET: N/A)]*
-- **Find the Output of following C Program:** *[BCC Assistant Programmer 12.02.2021 compact it 812 (ET: BUET)]*
-- **Find the output of a program:** *[DESCO Assistant Engineer (CSE) 2019 compact it 1117 (ET: BUET)]*
-- **What is the output of following program?** *[Sonali & Janata Bank Senior Officer (IT/ICT) 2018 compact it 1166 (ET: N/A)]*
+- **(b) What are the rules for calculating the n-th Fibonacci number, and what is the recurrence relation that defines this sequence?** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [BTBX it book 339]]*
+- **Output programs:** *[BOF Assistant Programmer 2022 CIT book 733 (ET: MIST)], [Water Supply and Sewerage Authority (WASA); Assistant Programmer 25.11.2022 CIT book 763 (ET: N/A)]*
+- **Find the Output of following C Program:** *[BCC Assistant Programmer 12.02.2021 CIT book 812 (ET: BUET)]*
+- **Find the output of a program:** *[DESCO Assistant Engineer (CSE) 2019 CIT book 1117 (ET: BUET)]*
+- **What is the output of following program?** *[Sonali & Janata Bank Senior Officer (IT/ICT) 2018 CIT book 1166 (ET: N/A)]*
 - **(a) Microprocessor এবং Microcontroller এর মধ্যে পার্থক্য লিখুন।**
-- **Write a C program to find the sum of digits of an integer number using "recursion".** *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 compact it 1338 (ET: N/A)]*
-- **What is recursion?** *[BBA Assistant Programmer 12.07.2025 compact it 1432 (ET: BUET)]*
-- **Write recursive way below this program:** *[Titas Gas Assistant Engineer (CSE) 24.05.2024 compact it 417 (ET: BUET)]*
-- **Output find out from recursion:** *[Combined Bank Assistant Programmer 09.02.2024 compact it 298 (ET: BIBM)]*
+- **Write a C program to find the sum of digits of an integer number using "recursion".** *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 CIT book 1338 (ET: N/A)]*
+- **What is recursion?** *[BBA Assistant Programmer 12.07.2025 CIT book 1432 (ET: BUET)]*
+- **Write recursive way below this program:** *[Titas Gas Assistant Engineer (CSE) 24.05.2024 CIT book 417 (ET: BUET)]*
+- **Output find out from recursion:** *[Combined Bank Assistant Programmer 09.02.2024 CIT book 298 (ET: BIBM)]*
 - **Find the output of following program:**
-- **Write a C/C++ program to calculte factorial of N using recursive function.** *[Milk Vita Assistant Manager (CSE/MIS) 2023 compact it 472 (ET: N/A)]*
-- **Write the recursive function of the below problem and find the recurrence relation of the function. F(n) = 1+2+3+..........+(n-1)+n** *[Milk Vita Assistant Manager (CSE/MIS) 2023 compact it 472 (ET: N/A)]*
-- **(b) Write a program in C using recursion to find the factorial of an integer.** *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 compact it 492 (ET: N/A)]*
-- **When a function is called more than one time that is called?** *[BCC Assistant Programmer 11.11.2023 compact it 548 (ET: N/A)]*
-- **(খ) উদাহরণসহ recursion ব্যাখ্যা করুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 619 (ET: N/A)]*
-- **(ক) Tower of Hanoi সমস্যাটি সমাধানের জন্যে একটি recursive অ্যালগরিদম লিখুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 622 (ET: N/A)]*
-- **Write a recursive algorithm to find the factorial of a positive integer from 1 to N.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 674 (ET: N/A)]*
-- **What do you mean by recursion? Calculate factorial function using recursion with C programming code.** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 compact it 679 (ET: N/A)]*
-- **Write a program with a recursive function that shows the sum of its digits. For example, input =3426, output will be 3+4+2+6=15.** *[GTCL Assistant Engineer (CSE) 2022 compact it 684 (ET: BUET)]*
-- **(a) Write down a recursive function to find out number of digits is an integer number (n). Draw the recursion tree when n= 5396.** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 compact it 690 (ET: N/A)]*
-- **(খ) Recursion কি? Recursion পদ্ধতিতে একটি Integer সংখ্যার Factorial নির্ণয়ের জন্য C-Language এ একটি Program লিখুন।** *[BPSC Assistant Programmer (ICT Ministry) 2021 compact it 767 (ET: N/A)]*
-- **Given an integer number the following C program finds the sum of the digits of the number using recursion. You need to complete the recursive function in the following program. So that it does the intended task.** *[BTCL Assistant Manager (Technical) 2021 compact it 764 (ET: BUET)]*
-- **(b) Write down a pseudocode/program to generate all possible permutation for a given word.** *[BPSC Workshop Maintenance Engineer (CSE) 2021 compact it 793 (ET: N/A)]*
-- **Paython এ Recursive function ব্যবহার করে একটি ধনাত্মক সংখ্যার factorial মান বের করার function লিখ?** *[PGCB Sub-Assistant Engineer (CSE) 30.09.2021 compact it 866 (ET: BUET)]*
-- **Write a program in C/Java to find out the factorial of a number using recursion also write its iterative program.** *[BPSC Assistant Programmer (Ministry of Health) 2021 compact it 915 (ET: N/A)]*
-- **১. পাইথন প্রোগ্রামিং এর রিকার্সিভ ফাংশন ব্যবহার করে ১০টি সংখ্যার যোগফল বের করার প্রোগ্রাম লিখ।** *[PGCL Sub Assistant Engineer (CSE) 2021 compact it 946 (ET: BUET)]*
-- **(ii) Recursion কী? Recursion পদ্ধতির একটি Simple C-programming এর Code লিখুন।** *[BPSC Assistant Network Engineer 2020 compact it 954 (ET: N/A)]*
-- **Usually, recursion involves a function calling itself until specified condition is met and it is very useful to find out the factorial. Write a recursive algorithm to find the factorial of a number.** *[Sonali & Janata Bank Officer (IT) 2020 compact it 985 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
-- **What is recursive function? Give an example of recursive function.** *[WZPDCL Assistant Engineer (CSE) 2019 compact it 1152 (ET: KUET)]*
-- **Write Algorithm of Fibonacci series.** *[Palli Sanchay Bank Programmer 2018 compact it 1171-1172 (ET: N/A)]*
-- **Write the performance of a non-recursive function which is written in recursive way.** *[Agrani Bank Ltd. Officer (ICT) 2017 compact it 1224 (ET: N/A)]*
-- **Write a program in C with recursive function to compute the value $X^n$ where n is a positive integer and x has real value.** *[Multiple Ministry Assistant Programmer 2017 compact it 1235-1236 (ET: N/A)]*
-- **a) Using recursion, develop a computer program to find the n-th Fibonacci number using this rule. [5 marks]** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 340]]*
+- **Write a C/C++ program to calculte factorial of N using recursive function.** *[Milk Vita Assistant Manager (CSE/MIS) 2023 CIT book 472 (ET: N/A)]*
+- **Write the recursive function of the below problem and find the recurrence relation of the function. F(n) = 1+2+3+..........+(n-1)+n** *[Milk Vita Assistant Manager (CSE/MIS) 2023 CIT book 472 (ET: N/A)]*
+- **(b) Write a program in C using recursion to find the factorial of an integer.** *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 CIT book 492 (ET: N/A)]*
+- **When a function is called more than one time that is called?** *[BCC Assistant Programmer 11.11.2023 CIT book 548 (ET: N/A)]*
+- **(খ) উদাহরণসহ recursion ব্যাখ্যা করুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CIT book 619 (ET: N/A)]*
+- **(ক) Tower of Hanoi সমস্যাটি সমাধানের জন্যে একটি recursive অ্যালগরিদম লিখুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CIT book 622 (ET: N/A)]*
+- **Write a recursive algorithm to find the factorial of a positive integer from 1 to N.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 CIT book 674 (ET: N/A)]*
+- **What do you mean by recursion? Calculate factorial function using recursion with C programming code.** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CIT book 679 (ET: N/A)]*
+- **Write a program with a recursive function that shows the sum of its digits. For example, input =3426, output will be 3+4+2+6=15.** *[GTCL Assistant Engineer (CSE) 2022 CIT book 684 (ET: BUET)]*
+- **(a) Write down a recursive function to find out number of digits is an integer number (n). Draw the recursion tree when n= 5396.** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 CIT book 690 (ET: N/A)]*
+- **(খ) Recursion কি? Recursion পদ্ধতিতে একটি Integer সংখ্যার Factorial নির্ণয়ের জন্য C-Language এ একটি Program লিখুন।** *[BPSC Assistant Programmer (ICT Ministry) 2021 CIT book 767 (ET: N/A)]*
+- **Given an integer number the following C program finds the sum of the digits of the number using recursion. You need to complete the recursive function in the following program. So that it does the intended task.** *[BTCL Assistant Manager (Technical) 2021 CIT book 764 (ET: BUET)]*
+- **(b) Write down a pseudocode/program to generate all possible permutation for a given word.** *[BPSC Workshop Maintenance Engineer (CSE) 2021 CIT book 793 (ET: N/A)]*
+- **Paython এ Recursive function ব্যবহার করে একটি ধনাত্মক সংখ্যার factorial মান বের করার function লিখ?** *[PGCB Sub-Assistant Engineer (CSE) 30.09.2021 CIT book 866 (ET: BUET)]*
+- **Write a program in C/Java to find out the factorial of a number using recursion also write its iterative program.** *[BPSC Assistant Programmer (Ministry of Health) 2021 CIT book 915 (ET: N/A)]*
+- **১. পাইথন প্রোগ্রামিং এর রিকার্সিভ ফাংশন ব্যবহার করে ১০টি সংখ্যার যোগফল বের করার প্রোগ্রাম লিখ।** *[PGCL Sub Assistant Engineer (CSE) 2021 CIT book 946 (ET: BUET)]*
+- **(ii) Recursion কী? Recursion পদ্ধতির একটি Simple C-programming এর Code লিখুন।** *[BPSC Assistant Network Engineer 2020 CIT book 954 (ET: N/A)]*
+- **Usually, recursion involves a function calling itself until specified condition is met and it is very useful to find out the factorial. Write a recursive algorithm to find the factorial of a number.** *[Sonali & Janata Bank Officer (IT) 2020 CIT book 985 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
+- **What is recursive function? Give an example of recursive function.** *[WZPDCL Assistant Engineer (CSE) 2019 CIT book 1152 (ET: KUET)]*
+- **Write Algorithm of Fibonacci series.** *[Palli Sanchay Bank Programmer 2018 CIT book 1171-1172 (ET: N/A)]*
+- **Write the performance of a non-recursive function which is written in recursive way.** *[Agrani Bank Ltd. Officer (ICT) 2017 CIT book 1224 (ET: N/A)]*
+- **Write a program in C with recursive function to compute the value $X^n$ where n is a positive integer and x has real value.** *[Multiple Ministry Assistant Programmer 2017 CIT book 1235-1236 (ET: N/A)]*
+- **a) Using recursion, develop a computer program to find the n-th Fibonacci number using this rule. [5 marks]** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [BTBX it book 340]]*

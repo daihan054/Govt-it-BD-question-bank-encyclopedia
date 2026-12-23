@@ -74,7 +74,7 @@
      $$s = 3(18) + 6 = 54 + 6 = \mathbf{60\text{ students}}$$
    - Check with Condition 1: $4(18 - 3) = 4 \times 15 = 60$.
 
-### 3. একজন ৪% ও ৬% সুদে দুটি ঋণ নিয়েছে। মোট ঋণ এবং মোট সুদের মান দেওয়া আছে। ৪% ও ৬% হারে নেওয়া ঋণের পরিমাণ কত ছিল? [সম্পূর্ণ প্রশ্ন সংগ্রহ করা সম্ভব হয়নি] *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 239]*
+### 3. একজন ৪% ও ৬% সুদে দুটি ঋণ নিয়েছে। মোট ঋণ এবং মোট সুদের মান দেওয়া আছে। ৪% ও ৬% হারে নেওয়া ঋণের পরিমাণ কত ছিল? [সম্পূর্ণ প্রশ্ন সংগ্রহ করা সম্ভব হয়নি] *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 BTBX it book 239]*
 
 Answer: *প্রশ্নটির সংখ্যাগুলো (মোট ঋণ ও মোট সুদ) মূল প্রশ্নপত্রে দেওয়া থাকলেও এখানে সংগ্রহ করা যায়নি। তাই নিচে এই ধরনের প্রশ্নের **সাধারণ সমাধান পদ্ধতি** এবং একটি **প্রতিনিধিত্বমূলক উদাহরণ** দেওয়া হলো — পরীক্ষার হলে যে সংখ্যাই আসুক, ধাপগুলো হুবহু একই থাকবে।*
 
@@ -124,7 +124,7 @@ Answer: *প্রশ্নটির সংখ্যাগুলো (মোট �
 - **সময় এক বছর না হলে** প্রতিটি সুদকে তার নিজের সময় দিয়ে গুণ করতে ভুলবেন না।
 - **Alligation** পদ্ধতিতে গড় হার মাঝে বসিয়ে দুই পাশের পার্থক্য নিলে অনুপাত সঙ্গে সঙ্গে পাওয়া যায় — নৈর্ব্যক্তিক প্রশ্নে এটি সবচেয়ে দ্রুত।
 
-### 4. ২০ মিটার দৈর্ঘ্যের একটি মেঝেতে কার্পেট বিছাতে ৭৫০০ টাকা খরচ হয়। যদি প্রস্থ ৪ মিটার কম হতো, তাহলে ৬০০০ টাকা খরচ হতো। মেঝাটির প্রস্থ কত? *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1368 (ET: BUET)]*
+### 4. ২০ মিটার দৈর্ঘ্যের একটি মেঝেতে কার্পেট বিছাতে ৭৫০০ টাকা খরচ হয়। যদি প্রস্থ ৪ মিটার কম হতো, তাহলে ৬০০০ টাকা খরচ হতো। মেঝাটির প্রস্থ কত? *[DPDC Assistant Manager (ICT) 27.06.2025 CIT book 1368 (ET: BUET)]*
 
 Answer: মেঝের প্রস্থ **২০ মিটার**।
 
@@ -160,7 +160,7 @@ Answer: মেঝের প্রস্থ **২০ মিটার**।
 - **আরেকটি সহজ পথ:** খরচ কমেছে $7500 - 6000 = 1500$ টাকা, আর ক্ষেত্রফল কমেছে $20 \times 4 = 80$ বর্গমিটার। তাই দর $= 1500 \div 80 = 18.75$ টাকা/বর্গমিটার। মোট ক্ষেত্রফল $= 7500 \div 18.75 = 400$ বর্গমিটার, সুতরাং প্রস্থ $= 400 \div 20 = 20$ মিটার।
 - **সাধারণ ভুল:** $\frac{w}{w-4} = \frac{6000}{7500}$ লিখে ফেলা, অর্থাৎ অনুপাতের দিক উল্টে দেওয়া। **ছোট ক্ষেত্রফলের সঙ্গে ছোট খরচ** — এই মিল রেখে লিখলে ভুল হবে না।
 
-### 5. ৮০ লক্ষ জনসংখ্যার একটি দেশে প্রতি হাজারে ৩০ জন মানুষ জন্মগ্রহণ করে। ৩ বছর পর দেশটির মোট জনসংখ্যা কত হবে? *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1368 (ET: BUET)]*
+### 5. ৮০ লক্ষ জনসংখ্যার একটি দেশে প্রতি হাজারে ৩০ জন মানুষ জন্মগ্রহণ করে। ৩ বছর পর দেশটির মোট জনসংখ্যা কত হবে? *[DPDC Assistant Manager (ICT) 27.06.2025 CIT book 1368 (ET: BUET)]*
 
 Answer: ৩ বছর পর জনসংখ্যা হবে প্রায় **৮৭,৪১,৮১৬ জন**।
 
@@ -194,7 +194,7 @@ Answer: ৩ বছর পর জনসংখ্যা হবে প্রায�
 - **জনসংখ্যা কমার ক্ষেত্রে** সূত্র হবে $A = P(1 - r)^n$।
 - বাস্তবে জনসংখ্যা বৃদ্ধির হার = **জন্মহার − মৃত্যুহার ± অভিবাসন**। প্রশ্নে শুধু জন্মহার দেওয়া আছে বলে সেটিকেই নিট বৃদ্ধির হার ধরা হয়েছে।
 
-### 6. A man could buy a certain number of notebooks for Rs.300. If each notebook cost is Rs.5 more, he could have bought 10 notebooks less for the same amount. Find the price of each notebook? *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 compact it 559 (ET: BIBM)]*
+### 6. A man could buy a certain number of notebooks for Rs.300. If each notebook cost is Rs.5 more, he could have bought 10 notebooks less for the same amount. Find the price of each notebook? *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 CIT book 559 (ET: BIBM)]*
 
 Answer: Each notebook costs **Rs. 10**.
 
@@ -241,7 +241,7 @@ Difference     : 30 - 20 = 10 notebooks fewer   <- matches the question
 - **Which way round?** Price went **up**, so the number bought went **down**. Writing $\frac{300}{x+5} - \frac{300}{x} = 10$ gives a negative result — the classic error here.
 - Always **reject the negative root** in money, age, length and count problems, and say why.
 
-### 7. Students of a class are made to stand in rows. If students are extra in each row, then there would be 2 rows less. If four students are less in each row, then there would be 4 more rows. What is the number of students in the class? *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 439 (ET: BIBM)]*
+### 7. Students of a class are made to stand in rows. If students are extra in each row, then there would be 2 rows less. If four students are less in each row, then there would be 4 more rows. What is the number of students in the class? *[Bangladesh Bank Assistant Programmer 03.02.2023 CIT book 439 (ET: BIBM)]*
 
 Answer: The class has **96 students**.
 
@@ -289,7 +289,7 @@ Case 2   :  8 students per row x 12 rows = 96   (4 fewer per row, 4 more rows)
 - The $xy$ term cancels on both sides every time, which is what turns a messy quadratic-looking problem into two **linear** equations.
 - **Common mistake:** mixing up which factor increases and which decreases. More students in each row means **fewer** rows are needed.
 
-### 8. পিতার বর্তমান বয়স পুত্রের বয়সের ৩ গুণ। ৫ বছর আগে পিতার বয়স পুত্রের বয়সের ৪ গুণ ছিল। পিতা ও পুত্রের বর্তমান বয়স কত? *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
+### 8. পিতার বর্তমান বয়স পুত্রের বয়সের ৩ গুণ। ৫ বছর আগে পিতার বয়স পুত্রের বয়সের ৪ গুণ ছিল। পিতা ও পুত্রের বর্তমান বয়স কত? *[BWMRI Assistant Maintenance Engineer 2022 CIT book 736 (ET: N/A)]*
 
 Answer: পিতার বর্তমান বয়স **৪৫ বছর**, পুত্রের বর্তমান বয়স **১৫ বছর**।
 
@@ -329,7 +329,7 @@ Answer: পিতার বর্তমান বয়স **৪৫ বছর**,
 - বয়সের **পার্থক্য কখনো বদলায় না** — এখানে সব সময় $45 - 15 = 30$ বছর। এটি ব্যবহার করেও দ্রুত সমাধান করা যায়: ৫ বছর আগে পিতার বয়স পুত্রের ৪ গুণ, অর্থাৎ পার্থক্য ছিল পুত্রের বয়সের ৩ গুণ। তাই $3 \times (\text{তখনকার পুত্র}) = 30 \implies$ তখন পুত্র ১০, এখন ১৫।
 - **অনুপাত কিন্তু বদলায়** — আগে ছিল ৪:১, এখন ৩:১। অনুপাতকে স্থির ধরে নেওয়া চলবে না।
 
-### 9. দুইটি সংখ্যার যোগফল ১১২০ এবং বিয়োগফল বড় সংখ্যাটির ২/৩ অংশ। সংখ্যা দুইটি কত? *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
+### 9. দুইটি সংখ্যার যোগফল ১১২০ এবং বিয়োগফল বড় সংখ্যাটির ২/৩ অংশ। সংখ্যা দুইটি কত? *[BWMRI Assistant Maintenance Engineer 2022 CIT book 736 (ET: N/A)]*
 
 Answer: সংখ্যা দুইটি **৮৪০** এবং **২৮০**।
 
@@ -385,7 +385,7 @@ Answer: সংখ্যা দুইটি **৮৪০** এবং **২৮০**
    - **Step 3 — Substitute the values:**
      - $= 2(14) - 22 = 28 - 22 = \mathbf{6}$.
 
-### 2. If x is an Integer and x + \frac{1}{x} = \frac{17}{4}, then value of x - \frac{1}{x} = ? *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 439 (ET: BIBM)]*
+### 2. If x is an Integer and x + \frac{1}{x} = \frac{17}{4}, then value of x - \frac{1}{x} = ? *[Bangladesh Bank Assistant Programmer 03.02.2023 CIT book 439 (ET: BIBM)]*
 
 Answer: $x - \dfrac{1}{x} = \mathbf{\dfrac{15}{4}}$ (that is, 3.75).
 
@@ -418,7 +418,7 @@ Answer: $x - \dfrac{1}{x} = \mathbf{\dfrac{15}{4}}$ (that is, 3.75).
 - **The identity family worth memorising:**
   $$x^2 + \frac{1}{x^2} = \left(x+\frac1x\right)^2 - 2, \qquad x^3 + \frac{1}{x^3} = \left(x+\frac1x\right)^3 - 3\left(x+\frac1x\right)$$
 
-### 3. x + y = 7 এবং xy = 10 হলে এর মান কত? *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
+### 3. x + y = 7 এবং xy = 10 হলে এর মান কত? *[BWMRI Assistant Maintenance Engineer 2022 CIT book 736 (ET: N/A)]*
 
 Answer: প্রশ্নে কোন রাশিটির মান চাওয়া হয়েছে তা মুদ্রণে বাদ পড়েছে। $x + y = 7$ ও $xy = 10$ থেকে যে রাশিগুলো সাধারণত চাওয়া হয়, তার সবগুলোই নিচে বের করা হলো।
 
@@ -464,7 +464,7 @@ x + y = 7, xy = 10  ->  সমীকরণ : t^2 - 7t + 10 = 0
 - $x - y$ সব সময় **± দুটি মান** দেয়, কারণ বর্গমূলের দুটি চিহ্ন থাকে। প্রশ্নে কোন সংখ্যা বড় তা বলা না থাকলে দুটিই লিখুন।
 - **সতর্কতা:** $x^3 + y^3$-এর সূত্রে $3xy(x+y)$ অংশটি **বিয়োগ** হয় এবং $x^3 - y^3$-এর সূত্রে $3xy(x-y)$ অংশটি **যোগ** হয় — চিহ্ন উল্টে ফেলাই এখানকার প্রধান ভুল।
 
-### 4. ২. x + \frac{1}{x} = 4 হলে, x^2 + \frac{1}{x^2} এর মান কত? *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 943 (ET: N/A)]*
+### 4. ২. x + \frac{1}{x} = 4 হলে, x^2 + \frac{1}{x^2} এর মান কত? *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CIT book 943 (ET: N/A)]*
 
 Answer: $x^2 + \dfrac{1}{x^2} = \mathbf{14}$।
 
@@ -503,7 +503,7 @@ x^2     = 13.928203
 - **সাধারণ ভুল:** $4^2 = 16$ লিখেই থেমে যাওয়া, অর্থাৎ ২ বিয়োগ করতে ভুলে যাওয়া।
 - **লক্ষণীয়:** বাস্তব $x$-এর জন্য $x + \frac1x$ এর মান কখনোই $-2$ থেকে $2$-এর মাঝে হতে পারে না।
 
-### 5. ২. x + \frac{1}{x} = \sqrt{3} হলে x^3 + \frac{1}{x^3} এর মান কত? *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 946 (ET: N/A)]*
+### 5. ২. x + \frac{1}{x} = \sqrt{3} হলে x^3 + \frac{1}{x^3} এর মান কত? *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CIT book 946 (ET: N/A)]*
 
 Answer: $x^3 + \dfrac{1}{x^3} = \mathbf{0}$।
 
@@ -536,7 +536,7 @@ Answer: $x^3 + \dfrac{1}{x^3} = \mathbf{0}$।
 
 ## Surds & Logarithms (3)
 
-### 1. \frac{4(\sqrt{6}+\sqrt{2})}{\sqrt{6}-\sqrt{2}} - \frac{2+\sqrt{3}}{2-\sqrt{3}} = ? *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 447 (ET: BIBM)]*
+### 1. \frac{4(\sqrt{6}+\sqrt{2})}{\sqrt{6}-\sqrt{2}} - \frac{2+\sqrt{3}}{2-\sqrt{3}} = ? *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 CIT book 447 (ET: BIBM)]*
 
 Answer: The value is **1**.
 
@@ -576,7 +576,7 @@ Difference  : 14.928203 - 13.928203 = 1.000000
 - **Common mistake:** writing $(\sqrt6+\sqrt2)^2 = 6 + 2 = 8$, i.e. forgetting the middle term $2\sqrt{12}$.
 - Notice the design: the $4\sqrt3$ terms were built to cancel, leaving a clean integer. If your surd parts do not cancel, re-check the expansion.
 
-### 2. \log_3 \frac{1}{81} এর মান কত? *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
+### 2. \log_3 \frac{1}{81} এর মান কত? *[BWMRI Assistant Maintenance Engineer 2022 CIT book 736 (ET: N/A)]*
 
 Answer: $\log_3 \dfrac{1}{81} = \mathbf{-4}$।
 
@@ -606,7 +606,7 @@ Answer: $\log_3 \dfrac{1}{81} = \mathbf{-4}$।
 - **১-এর চেয়ে ছোট ধনাত্মক সংখ্যার লগ সব সময় ঋণাত্মক** (ভিত্তি ১-এর বড় হলে)। উত্তর ধনাত্মক এলে বুঝবেন কোথাও ভুল হয়েছে।
 - **লগ কখনো শূন্য বা ঋণাত্মক সংখ্যার হয় না** — $\log_3(-81)$ বাস্তব সংখ্যায় অসংজ্ঞায়িত।
 
-### 3. M^0 + \sqrt[3]{8} + \text{Logs}_5{125} + (0100)^2 + 5 *[BREB Junior Assistant Manager (ICT) 2021 compact it 949 (ET: N/A)]*
+### 3. M^0 + \sqrt[3]{8} + \text{Logs}_5{125} + (0100)^2 + 5 *[BREB Junior Assistant Manager (ICT) 2021 CIT book 949 (ET: N/A)]*
 
 Answer: প্রশ্নটিতে $(0100)^2$ পদটি **দ্ব্যর্থবোধক** — এটিকে বাইনারি সংখ্যা ধরলে এক উত্তর, সাধারণ দশমিক সংখ্যা ধরলে আরেক উত্তর। দুটিই নিচে দেখানো হলো।
 
@@ -646,7 +646,7 @@ log_5 125  : 5^? = 125  ->  5^3 = 125  ->  উত্তর 3
 
 ## Number Series & Sequences (2)
 
-### 1. প্রথম ক সংখ্যক বিজোড় স্বাভাবিক সংখ্যার সমষ্টি কত? *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1368 (ET: BUET)]*
+### 1. প্রথম ক সংখ্যক বিজোড় স্বাভাবিক সংখ্যার সমষ্টি কত? *[DPDC Assistant Manager (ICT) 27.06.2025 CIT book 1368 (ET: BUET)]*
 
 Answer: প্রথম **ক** সংখ্যক বিজোড় স্বাভাবিক সংখ্যার সমষ্টি $= \mathbf{ক^2}$ (ইংরেজি অক্ষরে লিখলে $n^2$)।
 
@@ -687,7 +687,7 @@ n = 1     n = 2       n = 3
 - পাশের সূত্রগুলোও একসঙ্গে মনে রাখুন: প্রথম $n$টি **জোড়** সংখ্যার সমষ্টি $= n(n+1)$; প্রথম $n$টি **স্বাভাবিক** সংখ্যার সমষ্টি $= \dfrac{n(n+1)}{2}$; বর্গের সমষ্টি $= \dfrac{n(n+1)(2n+1)}{6}$।
 - **সাধারণ ভুল:** ‘প্রথম $n$টি বিজোড় সংখ্যা’ আর ‘১ থেকে $n$ পর্যন্ত বিজোড় সংখ্যা’ গুলিয়ে ফেলা। ১ থেকে ৯ পর্যন্ত বিজোড় সংখ্যা ৫টি, সমষ্টি ২৫ — এখানে $n = 5$, $n = 9$ নয়।
 
-### 2. 9+7+5+.......ধারাটির যোগফল -১৪৪ হলে, n = কত? *[BARC Data Entry Officer 10.09.2022 compact it 703 (ET: N/A)]*
+### 2. 9+7+5+.......ধারাটির যোগফল -১৪৪ হলে, n = কত? *[BARC Data Entry Officer 10.09.2022 CIT book 703 (ET: N/A)]*
 
 Answer: $n = \mathbf{18}$।
 
@@ -731,7 +731,7 @@ S_18 = (18/2) x (প্রথম পদ + শেষ পদ) = 9 x (9 + (-25)) = 
 
 ## Magic Square (1)
 
-### 1. তিন ক্রমের ম্যাজিক সংখ্যা কোনটি? *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1368 (ET: BUET)]*
+### 1. তিন ক্রমের ম্যাজিক সংখ্যা কোনটি? *[DPDC Assistant Manager (ICT) 27.06.2025 CIT book 1368 (ET: BUET)]*
 
 Answer: তিন ক্রমের (3 × 3) ম্যাজিক সংখ্যা **১৫**।
 
@@ -796,7 +796,7 @@ Answer: তিন ক্রমের (3 × 3) ম্যাজিক সংখ্
    - **Step 4 — Probability:**
      - $P(\text{exactly one subject}) = \frac{85}{120} = \mathbf{\frac{17}{24}}$.
 
-### 2. Given, n(A) = 20, n(B) = 30 and n(A \cup B) = 40 what is n(A \cap B)? *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1452 (ET: N/A)]*
+### 2. Given, n(A) = 20, n(B) = 30 and n(A \cup B) = 40 what is n(A \cap B)? *[BARI Assistant Maintenance Engineer 15.11.2025 CIT book 1452 (ET: N/A)]*
 
 Answer: $n(A \cap B) = \mathbf{10}$.
 
@@ -833,7 +833,7 @@ Answer: $n(A \cap B) = \mathbf{10}$.
 - **Sanity limits:** the intersection can never exceed the smaller set, so $n(A \cap B) \le 20$ here, and the union can never exceed $n(A) + n(B) = 50$. Our answer sits comfortably inside both limits.
 - **For three sets:** $n(A \cup B \cup C) = n(A) + n(B) + n(C) - n(A\cap B) - n(B \cap C) - n(C \cap A) + n(A \cap B \cap C)$.
 
-### 3. Find the sets X and Y if X \cup Y = \{1, 2, 3, 5, 6, 8, 9, 10\}, X \cap Y = \{1, 5\} and Y - X = \{2, 6, 9, 10\}. *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 compact it 419 (ET: BIBM)]*
+### 3. Find the sets X and Y if X \cup Y = \{1, 2, 3, 5, 6, 8, 9, 10\}, X \cap Y = \{1, 5\} and Y - X = \{2, 6, 9, 10\}. *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 CIT book 419 (ET: BIBM)]*
 
 Answer: $X = \{1, 3, 5, 8\}$ and $Y = \{1, 2, 5, 6, 9, 10\}$.
 
@@ -874,7 +874,7 @@ Y - X = {1,2,5,6,9,10} minus {1,3,5,8} = {2,6,9,10}        matches
 - **Start with whichever set has both of its pieces handed to you** — here that is $Y$. Trying to start with $X$ means solving for a missing region first.
 - Elements are never repeated inside a set, and order does not matter: $\{1,3,5,8\}$ and $\{8,5,3,1\}$ are the same set.
 
-### 4. ১ থেকে ১০০ পর্যন্ত কয়টি সংখ্যা রয়েছে যা ৩ ও ৪ দ্বারা বিভাজ্য নয়? *[BTCL - Junior Assistant Manager ( Technical) 05.04.2024 compact it 382 (ET: BUET)]*
+### 4. ১ থেকে ১০০ পর্যন্ত কয়টি সংখ্যা রয়েছে যা ৩ ও ৪ দ্বারা বিভাজ্য নয়? *[BTCL - Junior Assistant Manager ( Technical) 05.04.2024 CIT book 382 (ET: BUET)]*
 
 Answer: **৫০টি** সংখ্যা ৩ বা ৪ কোনোটি দ্বারাই বিভাজ্য নয়।
 
@@ -919,7 +919,7 @@ Answer: **৫০টি** সংখ্যা ৩ বা ৪ কোনোটি �
 - $\lfloor \; \rfloor$ চিহ্নটি **নিচের দিকে পূর্ণসংখ্যা** বোঝায়: $\frac{100}{3} = 33.33 \to 33$।
 - **সাধারণ ভুল:** $n(A \cap B)$ বিয়োগ করতে ভুলে গিয়ে $33 + 25 = 58$ ধরা।
 
-### 5. Math: Set related (72%, 40% and both 30%) *[Combined Bank Assistant Programmer 09.02.2024 compact it 299 (ET: BIBM)]*
+### 5. Math: Set related (72%, 40% and both 30%) *[Combined Bank Assistant Programmer 09.02.2024 CIT book 299 (ET: BIBM)]*
 
 Answer: **18%** belong to neither group.
 
@@ -952,7 +952,7 @@ total                 :         100%
 - **Common mistake:** computing $100 - 72 - 40 + 30$ in the wrong order, or treating 30% as "only both" when it already includes everyone in both.
 - If the numbers are given as actual counts rather than percentages, the method is identical.
 
-### 6. (ক) Set, Power set এবং Proper set কী? Membership table এর মাধ্যমে প্রমাণ করুন যে, A \cup (B \cap C) = (\bar{C} \cup \bar{B}) \cap \bar{A}. এখানে A, B, C এগুলো Sets. *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 compact it 779 (ET: N/A)]*
+### 6. (ক) Set, Power set এবং Proper set কী? Membership table এর মাধ্যমে প্রমাণ করুন যে, A \cup (B \cap C) = (\bar{C} \cup \bar{B}) \cap \bar{A}. এখানে A, B, C এগুলো Sets. *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 CIT book 779 (ET: N/A)]*
 
 Answer:
 
@@ -1001,7 +1001,7 @@ A = {1,2,3} ->  2^3 = 8 টি উপসেট
 - দুটি কলাম **সব সারিতে** এক হলেই কেবল সেট দুটি সমান; একটিও সারি না মিললে সমান নয়।
 - $n$ উপাদানের তিনটি সেট নিয়ে কাজ করলে মেম্বারশিপ টেবিলে সব সময় $2^3 = 8$টি সারি হবে।
 
-### 7. (খ) যদি A-B = \{1, 5, 7, 8\}, B-A = \{2, 10\} এবং A \cap B = \{3, 6, 9\} হয়, তবে A, B Set এর মান কত? *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 compact it 779 (ET: N/A)]*
+### 7. (খ) যদি A-B = \{1, 5, 7, 8\}, B-A = \{2, 10\} এবং A \cap B = \{3, 6, 9\} হয়, তবে A, B Set এর মান কত? *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 CIT book 779 (ET: N/A)]*
 
 Answer: $A = \{1, 3, 5, 6, 7, 8, 9\}$ এবং $B = \{2, 3, 6, 9, 10\}$।
 
@@ -1039,7 +1039,7 @@ A n B : দুই সেটের সাধারণ উপাদান {3,6,9} 
 - $A - B$ এবং $B - A$ **কখনো এক নয়** — বিয়োগের ক্ষেত্রে ক্রম গুরুত্বপূর্ণ। এদের একত্রে বলে **সিমেট্রিক ডিফারেন্স**, $A \triangle B = \{1,2,5,7,8,10\}$।
 - উপাদান গুনে মিলিয়ে নিন: $|A| = 7$, $|B| = 5$, $|A \cap B| = 3$, তাই $|A \cup B| = 7 + 5 - 3 = 9$।
 
-### 8. (a) Out of ten families, six families have dogs, four have cats and two have neither cats nor dogs. Find the number of families that have both cats and dogs? *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 compact it 806 (ET: N/A)]*
+### 8. (a) Out of ten families, six families have dogs, four have cats and two have neither cats nor dogs. Find the number of families that have both cats and dogs? *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 CIT book 806 (ET: N/A)]*
 
 Answer: **2 families** have both cats and dogs.
 
@@ -1077,7 +1077,7 @@ total families                         : 10
 
 ## Propositional & Predicate Logic (6)
 
-### 1. (ক) p \land (\neg p \lor q) - logical expression টির জন্য Truth table প্রস্তুত করুন। যেখানে p, q- Boolean variable. *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 compact it 706 (ET: N/A)]*
+### 1. (ক) p \land (\neg p \lor q) - logical expression টির জন্য Truth table প্রস্তুত করুন। যেখানে p, q- Boolean variable. *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 CIT book 706 (ET: N/A)]*
 
 Answer: সত্যক সারণি ও সরলীকরণ দুটোই দেখাচ্ছে যে $p \land (\neg p \lor q) \equiv p \land q$।
 
@@ -1118,7 +1118,7 @@ Answer: সত্যক সারণি ও সরলীকরণ দুটো�
 - $n$ সংখ্যক চলক থাকলে সত্যক সারণিতে সব সময় $2^n$ সারি হবে।
 - **সাধারণ ভুল:** $\neg$ কেবল $p$-এর ওপর কাজ করছে, গোটা $(p \lor q)$-এর ওপর নয় — বন্ধনী খেয়াল না করলেই ভুল হয়।
 
-### 2. Express the following statement as a logical expression, “If someone is female and is a parent, then this person is someone's mother”. *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 664 (ET: N/A)]*
+### 2. Express the following statement as a logical expression, “If someone is female and is a parent, then this person is someone's mother”. *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CIT book 664 (ET: N/A)]*
 
 Answer:
 
@@ -1164,7 +1164,7 @@ Answer:
 
    *The inclusion–exclusion formula `n(A ∪ B) = n(A) + n(B) − n(A ∩ B)` is just this picture. Adding n(A) and n(B) counts the overlap **twice**, so one copy of n(A ∩ B) must be subtracted back out. Every two-set word problem in this chapter is the same equation with different numbers. (Diagram: GeeksforGeeks, "Set Operations".)*
 
-### 3. (c) Using truth table finds which of the following implications are equivalent to p \to (p \lor \neg(p \land q)) is a contradiction. *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 compact it 890 (ET: N/A)]*
+### 3. (c) Using truth table finds which of the following implications are equivalent to p \to (p \lor \neg(p \land q)) is a contradiction. *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 CIT book 890 (ET: N/A)]*
 
 Answer: রাশিটি **কনট্রাডিকশন নয় — এটি একটি টটোলজি (Tautology)**, কারণ সব সম্ভাব্য সত্যমানের জন্যই এর মান **T**।
 
@@ -1203,7 +1203,7 @@ Answer: রাশিটি **কনট্রাডিকশন নয় — এ
 - দরকারি সূত্র: $p \lor \neg p \equiv T$ (Excluded Middle), $p \land \neg p \equiv F$, $T \lor X \equiv T$ (Domination), $F \land X \equiv F$।
 - পরপদ (consequent) টটোলজি হলে **গোটা ইমপ্লিকেশনই** টটোলজি — এটি দ্রুত শনাক্ত করার সবচেয়ে কাজের কৌশল।
 
-### 4. (খ) দেখাও যে, (p \land q) \rightarrow (p \lor q) is a tautology. *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 compact it 774 (ET: N/A)]*
+### 4. (খ) দেখাও যে, (p \land q) \rightarrow (p \lor q) is a tautology. *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 CIT book 774 (ET: N/A)]*
 
 Answer: সত্যক সারণির শেষ কলামে সব সারিতেই **T** আসায় $(p \land q) \rightarrow (p \lor q)$ একটি **টটোলজি (Tautology)**।
 
@@ -1244,7 +1244,7 @@ F -> F = T   <- পূর্বপদ মিথ্যা হলে গোটা 
 - $p \land q$ সব সময় $p \lor q$-কে ‘ইমপ্লাই’ করে, উল্টোটা নয়। $(p \lor q) \to (p \land q)$ টটোলজি **নয়** (যেমন $p = T$, $q = F$ হলে মিথ্যা)।
 - $X \to Y \equiv \neg X \lor Y$ — এই রূপান্তর দিয়েও প্রমাণ করা যায়: $\neg(p \land q) \lor (p \lor q) \equiv (\neg p \lor \neg q) \lor (p \lor q) \equiv (\neg p \lor p) \lor (\neg q \lor q) \equiv T \lor T \equiv T$।
 
-### 5. (ii) Propositional logic ও Predicate Logic উদাহরণসহ বর্ণনা করুন। *[BPSC Assistant Network Engineer 2020 compact it 952-953 (ET: N/A)]*
+### 5. (ii) Propositional logic ও Predicate Logic উদাহরণসহ বর্ণনা করুন। *[BPSC Assistant Network Engineer 2020 CIT book 952-953 (ET: N/A)]*
 
 Answer:
 
@@ -1294,7 +1294,7 @@ Answer:
 
    ***Intersection (A ∩ B)** — only what is in **both**; the overlap alone. Hold these two pictures in mind and the distributive law `A ∪ (B ∩ C) = (A ∪ B) ∩ (A ∪ C)` stops being a formula to memorise — the membership table below is just that picture written out row by row. (Diagram: GeeksforGeeks, "Set Operations".)*
 
-### 6. Propositional Logic and Predicate Logic উদাহরণসহ বুঝিয়ে লিখুন? *[BPSC Assistant Maintenance Engineer (CSE) 2020 compact it 1020 (ET: N/A)]*
+### 6. Propositional Logic and Predicate Logic উদাহরণসহ বুঝিয়ে লিখুন? *[BPSC Assistant Maintenance Engineer (CSE) 2020 CIT book 1020 (ET: N/A)]*
 
 Answer: Both are branches of mathematical logic, but one works with **whole statements** and the other looks **inside** them.
 
@@ -1336,7 +1336,7 @@ Answer: Both are branches of mathematical logic, but one works with **whole stat
 
 # Percentage, Profit & Loss, Simple & Compound Interest (12)
 
-## 1. Math: Interest realated *[Combined Bank Assistant Programmer 09.02.2024 compact it 299 (ET: BIBM)]*
+## 1. Math: Interest realated *[Combined Bank Assistant Programmer 09.02.2024 CIT book 299 (ET: BIBM)]*
 
 Answer: The question only says *"interest related"*, so here are the two interest formulas every exam uses, worked on one common example — **Principal P = Tk. 10,000, rate r = 10% per year, time t = 3 years**.
 
@@ -1376,7 +1376,7 @@ Year 3 : 12,100 + 10% of 12,100 = 12,100 + 1,210 = 13,310
 - **Rule of 72** — money roughly doubles under compound interest in $72 \div r$ years. At 10%, about 7.2 years.
 - **Common mistake:** putting $r$ as a decimal *and* dividing by 100. Use either $r = 10$ with $\div 100$, or $r = 0.10$ without — never both.
 
-## 2. A scored 30% marks and failed by 15 marks. B scored 40% marks and obtained 35 marks more than those required to pass. The pass percentage is? *[BARC Programmer 04.08.2023 compact it 598 (ET: N/A)]*
+## 2. A scored 30% marks and failed by 15 marks. B scored 40% marks and obtained 35 marks more than those required to pass. The pass percentage is? *[BARC Programmer 04.08.2023 CIT book 598 (ET: N/A)]*
 
 Answer: The pass percentage is **33%**.
 
@@ -1417,7 +1417,7 @@ Answer: The pass percentage is **33%**.
   The two students' scores differ by $50$ marks and by $10\%$ of the total, so $10\%$ of the total **is** 50.
 - **Common mistake:** writing $P = 0.30T - 15$ for the failing student. If you failed, you are **below** the pass mark, so the shortfall must be **added** to reach it.
 
-## 3. A father has divided his property between his two sons A and B. A invests the amount at a compound profit of 8\% p.a. B invests the amount of 10\% p.a. simple profit. At the end of 2 years, the profit received by B is Taka 1336 more than the interest received by A. Find A's share in the fathers property of Taka 25000. *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 446 (ET: BIBM)]*
+## 3. A father has divided his property between his two sons A and B. A invests the amount at a compound profit of 8\% p.a. B invests the amount of 10\% p.a. simple profit. At the end of 2 years, the profit received by B is Taka 1336 more than the interest received by A. Find A's share in the fathers property of Taka 25000. *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 CIT book 446 (ET: BIBM)]*
 
 Answer: A's share is **Taka 10,000** (so B's share is Taka 15,000).
 
@@ -1462,7 +1462,7 @@ Difference = 3,000 - 1,664 = Tk. 1,336   matches the question
 - **Common mistake:** forgetting the "$-x$" and writing $I_A = 1.1664x$. That gives A's *amount*, not A's *interest*, and the equation collapses.
 - Notice the design of the numbers: $0.3664x = 3664$ gives a clean $x = 10{,}000$. If your arithmetic does not land on a round number here, re-check $(1.08)^2$.
 
-## 4. The percentage profit earned by selling an artical for Tk. 1920 is equal to the percentage loss incurred by selling the same artical for Tk. 1280. At what price should the artical be sold to make 25\% profit? *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 447 (ET: BIBM)]*
+## 4. The percentage profit earned by selling an artical for Tk. 1920 is equal to the percentage loss incurred by selling the same artical for Tk. 1280. At what price should the artical be sold to make 25\% profit? *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 CIT book 447 (ET: BIBM)]*
 
 Answer: The article should be sold for **Tk. 2,000**.
 
@@ -1500,7 +1500,7 @@ Selling at 2000 : profit = 2000 - 1600 = 400  ->  400/1600 = 25% profit
 - To go backwards from a selling price to the cost price, **divide** — do not subtract the percentage. $CP = \dfrac{SP \times 100}{100 + \text{profit}\%}$.
 - **Common mistake:** averaging the two *percentages* instead of the two *prices*.
 
-## 5. A basketball team has won 15 games and lost 9. If these games represent 16\frac{2}{3}\% of the games to be played, then how many more games must the team win to average 75% for the season? *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 439 (ET: BIBM)]*
+## 5. A basketball team has won 15 games and lost 9. If these games represent 16\frac{2}{3}\% of the games to be played, then how many more games must the team win to average 75% for the season? *[Bangladesh Bank Assistant Programmer 03.02.2023 CIT book 439 (ET: BIBM)]*
 
 Answer: The team must win **93 more games**.
 
@@ -1534,7 +1534,7 @@ Answer: The team must win **93 more games**.
 - Useful fraction equivalents to memorise: $12\tfrac12\% = \tfrac18$, $16\tfrac23\% = \tfrac16$, $20\% = \tfrac15$, $25\% = \tfrac14$, $33\tfrac13\% = \tfrac13$, $37\tfrac12\% = \tfrac38$, $66\tfrac23\% = \tfrac23$.
 - **Careful with "more":** the question asks for **additional** wins, so the 15 already won must be subtracted. Answering 108 is the trap.
 
-## 6. ১০০ টাকার ২৫টি করে লেবু ক্রয় করে ১০০ টাকায় ২০টি করে লেবু বিক্রি করলে শতকরা কত লাভ হবে? *[Ministry of Land Assistant Maintenance Engineer 2023 compact it 597 (ET: N/A)]*
+## 6. ১০০ টাকার ২৫টি করে লেবু ক্রয় করে ১০০ টাকায় ২০টি করে লেবু বিক্রি করলে শতকরা কত লাভ হবে? *[Ministry of Land Assistant Maintenance Engineer 2023 CIT book 597 (ET: N/A)]*
 
 Answer: **২৫% লাভ।**
 
@@ -1563,7 +1563,7 @@ Answer: **২৫% লাভ।**
 - **লাভ/ক্ষতি সব সময় ক্রয়মূল্যের ওপর** হিসাব করতে হয়, বিক্রয়মূল্যের ওপর নয়। ভুলটা এখানেই সবচেয়ে বেশি হয় — $\frac{1}{5} \times 100 = 20\%$ লিখে ফেলা।
 - **উল্টো ক্ষেত্রে:** ১০০ টাকায় ২০টি কিনে ১০০ টাকায় ২৫টি বিক্রি করলে ক্ষতি হতো $\frac{25-20}{25} \times 100\% = 20\%$ — লক্ষ্য করুন, ২৫% লাভ আর ২০% ক্ষতি এক নয়।
 
-## 7. জনাব রহিম তার সম্পদের ২৫% স্ত্রীকে, ৪৫% ছেলেকে এবং অবশিষ্ট ৭২০০০ টাকা মেয়েকে দিলেন। তার সম্পদের মোট মূল কত? *[Ministry of Land Assistant Maintenance Engineer 2023 compact it 597 (ET: N/A)]*
+## 7. জনাব রহিম তার সম্পদের ২৫% স্ত্রীকে, ৪৫% ছেলেকে এবং অবশিষ্ট ৭২০০০ টাকা মেয়েকে দিলেন। তার সম্পদের মোট মূল কত? *[Ministry of Land Assistant Maintenance Engineer 2023 CIT book 597 (ET: N/A)]*
 
 Answer: মোট সম্পত্তির মূল্য **২,৪০,০০০ টাকা**।
 
@@ -1601,7 +1601,7 @@ Answer: মোট সম্পত্তির মূল্য **২,৪০,০�
 - সাধারণ সূত্র: $\text{মোট} = \dfrac{\text{প্রদত্ত টাকা} \times 100}{\text{অবশিষ্ট শতাংশ}}$
 - **সতর্কতা:** ৭২,০০০-কে সরাসরি ৭০% বা ১০০% ধরে ফেলা — এটিই সবচেয়ে সাধারণ ভুল।
 
-## 8. আগে যে টাকায় ৭ লিটার সয়াবিন তেল পাওয়া যেত, এখন সে টাকায় ৫ লিটার সয়াবিন তেল পাওয়া যায়। সয়াবিন তেলের দাম শতকরা কত ভাগ বৃদ্ধি পেল? *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
+## 8. আগে যে টাকায় ৭ লিটার সয়াবিন তেল পাওয়া যেত, এখন সে টাকায় ৫ লিটার সয়াবিন তেল পাওয়া যায়। সয়াবিন তেলের দাম শতকরা কত ভাগ বৃদ্ধি পেল? *[BWMRI Assistant Maintenance Engineer 2022 CIT book 736 (ET: N/A)]*
 
 Answer: তেলের দাম **৪০%** বৃদ্ধি পেয়েছে।
 
@@ -1639,7 +1639,7 @@ Answer: তেলের দাম **৪০%** বৃদ্ধি পেয়ে
 - **হরে কোনটি বসবে?** বৃদ্ধি হিসাব হয় **পুরোনো দামের** ওপর, তাই হরে বসবে পুরোনো দাম ($T/7$), এবং সংখ্যার হিসাবে হরে বসবে **নতুন পরিমাণ ৫**। ভুল করে $\frac{7-5}{7} \times 100\% = 28.57\%$ লিখে ফেলা এখানকার প্রধান ফাঁদ।
 - **উল্টো প্রশ্ন:** দাম ৪০% বাড়লে একই টাকায় ব্যবহার কত কমবে? উত্তর $\frac{40}{140} \times 100\% = 28.57\%$ — লক্ষ্য করুন দুটি সংখ্যা এক নয়।
 
-## 9. ০.০২৫ এর শতকরা ১ অংশ কত? *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
+## 9. ০.০২৫ এর শতকরা ১ অংশ কত? *[BWMRI Assistant Maintenance Engineer 2022 CIT book 736 (ET: N/A)]*
 
 Answer: **০.০০০২৫** (অর্থাৎ $2.5 \times 10^{-4}$)।
 
@@ -1670,7 +1670,7 @@ Answer: **০.০০০২৫** (অর্থাৎ $2.5 \times 10^{-4}$)।
 - **সাধারণ ভুল:** $0.025 \times 1 = 0.025$ লিখে ফেলা, অর্থাৎ ‘শতকরা’ শব্দটি উপেক্ষা করা। আরেকটি ভুল হলো ১০০ দিয়ে **গুণ** করে ২.৫ লিখে ফেলা।
 - **দ্রুত পরীক্ষা:** ১% সব সময় মূল সংখ্যার চেয়ে **অনেক ছোট** হবে — উত্তর বড় এলে বুঝবেন কোথাও গুণ-ভাগ উল্টে গেছে।
 
-## 10. ৩. চিনির মূল্য ২০% বৃদ্ধির পাওয়ার পর চিনির ব্যবহার শতকরা কত কমালে মোট খরচের কোনো পরিবর্তন হবে না। *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 943 (ET: N/A)]*
+## 10. ৩. চিনির মূল্য ২০% বৃদ্ধির পাওয়ার পর চিনির ব্যবহার শতকরা কত কমালে মোট খরচের কোনো পরিবর্তন হবে না। *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CIT book 943 (ET: N/A)]*
 
 Answer: চিনির ব্যবহার **১৬⅔% (প্রায় ১৬.৬৭%)** কমাতে হবে।
 
@@ -1699,7 +1699,7 @@ Answer: চিনির ব্যবহার **১৬⅔% (প্রায় �
 - মনে রাখার জন্য: **বাড়লে হরে যোগ, কমলে হরে বিয়োগ।**
 - কাজে লাগে এমন মান: ২৫% বাড়লে হ্রাস ২০%, ৫০% বাড়লে হ্রাস ৩৩⅓%, ১০০% বাড়লে হ্রাস ৫০%।
 
-## 11. ৪. একই হার সুদে ৩০০ টাকার ৪ বছরের সুদ এবং ৫০০ টাকার ৫ বছরের সুদ একতে ১৪৮ টাকা হলে, শতকনা বার্ষিক সুদের হার কত? *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 946 (ET: N/A)]*
+## 11. ৪. একই হার সুদে ৩০০ টাকার ৪ বছরের সুদ এবং ৫০০ টাকার ৫ বছরের সুদ একতে ১৪৮ টাকা হলে, শতকনা বার্ষিক সুদের হার কত? *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CIT book 946 (ET: N/A)]*
 
 Answer: বার্ষিক সুদের হার **৪%**।
 
@@ -1735,7 +1735,7 @@ Answer: বার্ষিক সুদের হার **৪%**।
 - **সতর্কতা:** এটি **সরল সুদ**। চক্রবৃদ্ধি হলে সুদগুলো এভাবে সরলরৈখিকভাবে যোগ করা যেত না।
 - এ ধরনের প্রশ্নে সময়ের একক অবশ্যই **বছরে** হতে হবে; মাসে দেওয়া থাকলে ১২ দিয়ে ভাগ করে নিন।
 
-## 12. মিঃ কবির সাহেব তার স্ত্রীকে ৫৮%, ছেলেকে ১২% সম্পত্তি দান করেন। দান করার পর তার কাছে অবশিষ্ট সম্পত্তির পরিমাণ ৭২,০০০ টাকা। তার মোট সম্পত্তির পরিমান কত? *[BREB Junior Assistant Manager (ICT) 2021 compact it 949 (ET: N/A)]*
+## 12. মিঃ কবির সাহেব তার স্ত্রীকে ৫৮%, ছেলেকে ১২% সম্পত্তি দান করেন। দান করার পর তার কাছে অবশিষ্ট সম্পত্তির পরিমাণ ৭২,০০০ টাকা। তার মোট সম্পত্তির পরিমান কত? *[BREB Junior Assistant Manager (ICT) 2021 CIT book 949 (ET: N/A)]*
 
 Answer: মোট সম্পত্তির পরিমাণ **২,৪০,০০০ টাকা**।
 
@@ -1775,7 +1775,7 @@ Answer: মোট সম্পত্তির পরিমাণ **২,৪০,�
 
 ## Number Theory (GCD, LCM, Primes, Divisibility) (6)
 
-### 1. What is the largest two-digit natural number (a part of the number system, which includes all positive integers from 1 to infinity)? *[BCC Assistant Programmer 11.11.2023 compact it 547 (ET: N/A)]*
+### 1. What is the largest two-digit natural number (a part of the number system, which includes all positive integers from 1 to infinity)? *[BCC Assistant Programmer 11.11.2023 CIT book 547 (ET: N/A)]*
 
 Answer: **99**.
 
@@ -1800,7 +1800,7 @@ how many two-digit numbers: 99 - 10 + 1 = 90
 - **Natural numbers** are the counting numbers $1, 2, 3, \dots$ — as the question itself notes, they start at 1 and go on without end. **Whole numbers** are the same set with **0** added.
 - **Common mistake:** answering 100, which is a **three**-digit number.
 
-### 2. দুইটি সংখ্যার গ.সা.গু. ১১ এবং ল.সা.গু. ৭৭০০। একটি সংখ্যা ২৭৫ হলে অপর সংখ্যাটি কত? *[Ministry of Land Assistant Maintenance Engineer 2023 compact it 597 (ET: N/A)]*
+### 2. দুইটি সংখ্যার গ.সা.গু. ১১ এবং ল.সা.গু. ৭৭০০। একটি সংখ্যা ২৭৫ হলে অপর সংখ্যাটি কত? *[Ministry of Land Assistant Maintenance Engineer 2023 CIT book 597 (ET: N/A)]*
 
 Answer: অপর সংখ্যাটি **৩০৮**।
 
@@ -1831,7 +1831,7 @@ Answer: অপর সংখ্যাটি **৩০৮**।
 - **গ.সা.গু. সব সময় ল.সা.গু.-কে ভাগ করে** এবং গ.সা.গু. ≤ ছোট সংখ্যাটি ≤ বড় সংখ্যাটি ≤ ল.সা.গু.। উত্তর মেলানোর দ্রুত পরীক্ষা এটি।
 - ইংরেজি নাম: গ.সা.গু. = **HCF/GCD**, ল.সা.গু. = **LCM**।
 
-### 3. কোন ক্ষুদ্রতম সংখ্যাকে ৩, ৫ এবং ৬ দ্বারা ভাগ করলে ভাগশেষ ১ হবে? *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
+### 3. কোন ক্ষুদ্রতম সংখ্যাকে ৩, ৫ এবং ৬ দ্বারা ভাগ করলে ভাগশেষ ১ হবে? *[BWMRI Assistant Maintenance Engineer 2022 CIT book 736 (ET: N/A)]*
 
 Answer: ক্ষুদ্রতম সংখ্যাটি **৩১**।
 
@@ -1870,7 +1870,7 @@ Answer: ক্ষুদ্রতম সংখ্যাটি **৩১**।
 - **নিঃশেষে বিভাজ্য** চাইলে উত্তর হতো ল.সা.গু. নিজেই, অর্থাৎ ৩০।
 - **সাধারণ ভুল:** ল.সা.গু.-র বদলে গ.সা.গু. নেওয়া, অথবা ১ যোগ করতে ভুলে যাওয়া।
 
-### 4. ১. তিন অংকের বৃহত্তম সংখ্যা ও ক্ষুদ্রতম সংখ্যার পার্থক্য কত? *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 943 (ET: N/A)]*
+### 4. ১. তিন অংকের বৃহত্তম সংখ্যা ও ক্ষুদ্রতম সংখ্যার পার্থক্য কত? *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CIT book 943 (ET: N/A)]*
 
 Answer: পার্থক্য **৮৯৯**।
 
@@ -1898,7 +1898,7 @@ Answer: পার্থক্য **৮৯৯**।
 - **সাধারণ ভুল:** ক্ষুদ্রতম সংখ্যা ০০১ বা ০ ধরা, অথবা পার্থক্যকে ৯০০ লিখে ফেলা।
 - **মনে রাখুন:** তিন অঙ্কের সংখ্যা মোট $999 - 100 + 1 = 900$টি — *পার্থক্য* ৮৯৯, কিন্তু *সংখ্যার পরিমাণ* ৯০০। দুটি গুলিয়ে ফেলা চলবে না।
 
-### 5. ৪. দুইটি সংখ্যার গ. সা. গু ও ল. সা. গু যথাক্রমে ১২ ও ১৫। সংখ্যা দুইটির গুনফল কত? *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 943 (ET: N/A)]*
+### 5. ৪. দুইটি সংখ্যার গ. সা. গু ও ল. সা. গু যথাক্রমে ১২ ও ১৫। সংখ্যা দুইটির গুনফল কত? *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CIT book 943 (ET: N/A)]*
 
 Answer: সূত্র প্রয়োগে গুণফল $= 12 \times 15 = \mathbf{180}$ — পরীক্ষায় এটিই প্রত্যাশিত উত্তর।
 
@@ -1936,7 +1936,7 @@ Answer: সূত্র প্রয়োগে গুণফল $= 12 \times 15
 - দ্রুত যাচাইয়ের নিয়ম: **ল.সা.গু. ÷ গ.সা.গু. সব সময় একটি পূর্ণসংখ্যা হবে।**
 - এই সূত্র **কেবল দুইটি সংখ্যার** জন্য প্রযোজ্য।
 
-### 6. ১. ১ থেকে ৩০ পর্যন্ত মৌলিক সংখ্যা কয়টি ও কি কি? *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 946 (ET: N/A)]*
+### 6. ১. ১ থেকে ৩০ পর্যন্ত মৌলিক সংখ্যা কয়টি ও কি কি? *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CIT book 946 (ET: N/A)]*
 
 Answer: ১ থেকে ৩০ পর্যন্ত মৌলিক সংখ্যা **১০টি** — **২, ৩, ৫, ৭, ১১, ১৩, ১৭, ১৯, ২৩, ২৯**।
 
@@ -1967,7 +1967,7 @@ Answer: ১ থেকে ৩০ পর্যন্ত মৌলিক সংখ�
 
 ## Averages (4)
 
-### 1. What is the Average of 1 to 49 numbers? *[BARI Assistant Maintenance Engineer 10.05.2024 compact it 1462 (ET: N/A)]*
+### 1. What is the Average of 1 to 49 numbers? *[BARI Assistant Maintenance Engineer 10.05.2024 CIT book 1462 (ET: N/A)]*
 
 Answer: The average is **25**.
 
@@ -1994,7 +1994,7 @@ Answer: The average is **25**.
 - For **any** evenly spaced series: $\text{Average} = \dfrac{\text{first term} + \text{last term}}{2}$. For 1 to 49 that is $\frac{1+49}{2} = 25$.
 - **Common mistake:** using $\frac{n}{2} = 24.5$. The formula needs $n+1$, not $n$.
 
-### 2. If the average of seven consecutive even numbers is 62, then the one-fourth of twice of total of first and sixth number is? *[BCC Assistant Programmer 11.11.2023 compact it 548 (ET: N/A)]*
+### 2. If the average of seven consecutive even numbers is 62, then the one-fourth of twice of total of first and sixth number is? *[BCC Assistant Programmer 11.11.2023 CIT book 548 (ET: N/A)]*
 
 Answer: **61**.
 
@@ -2031,7 +2031,7 @@ number   : 56   58   60   62   64   66   68
 - **Read the wording in order:** *one-fourth of* (twice of (the total)). Doing the quarter first and then doubling gives the same answer here, but with different numbers it would not.
 - **Common mistake:** taking the sixth number as 68 by counting the seven numbers wrongly, or treating 62 as the first number instead of the middle one.
 
-### 3. ৩. একজনন ক্রিকেটারের 10 ইনিংসে রানের গড় 44.5. 11 তম ইনিংসে কত রান করে আউট হলে, সব ইনিংস মিলিয়ে তার রানের গড় 50 হবে? *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 946 (ET: N/A)]*
+### 3. ৩. একজনন ক্রিকেটারের 10 ইনিংসে রানের গড় 44.5. 11 তম ইনিংসে কত রান করে আউট হলে, সব ইনিংস মিলিয়ে তার রানের গড় 50 হবে? *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CIT book 946 (ET: N/A)]*
 
 Answer: ১১তম ইনিংসে তাঁকে **১০৫ রান** করতে হবে।
 
@@ -2066,7 +2066,7 @@ Answer: ১১তম ইনিংসে তাঁকে **১০৫ রান** 
 - **সাধারণ ভুল:** $50 - 44.5 = 5.5$ কে সরাসরি উত্তর ধরে ফেলা, অথবা ১১-এর বদলে ১০ দিয়ে গুণ করা।
 - ক্রিকেটে ‘ব্যাটিং গড়’ হিসাব হয় **আউট হওয়া ইনিংস** দিয়ে ভাগ করে; প্রশ্নে ‘আউট হলে’ বলা হয়েছে বলেই এখানে ১১ দিয়ে ভাগ করা যাচ্ছে।
 
-### 4. ৫. দুইটি সংখ্যার গড় xy. একটি সংখ্যা x হলে অপর সংখ্যাটি কি? *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 946 (ET: N/A)]*
+### 4. ৫. দুইটি সংখ্যার গড় xy. একটি সংখ্যা x হলে অপর সংখ্যাটি কি? *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CIT book 946 (ET: N/A)]*
 
 Answer: অপর সংখ্যাটি $\mathbf{2xy - x}$, যাকে $\mathbf{x(2y - 1)}$ আকারেও লেখা যায়।
 
@@ -2102,7 +2102,7 @@ Answer: অপর সংখ্যাটি $\mathbf{2xy - x}$, যাকে $\ma
 
 ## Number Series (1)
 
-### 1. ৯৯ + ৯৮ + ৯৭ + ------+৪০ = কত? *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
+### 1. ৯৯ + ৯৮ + ৯৭ + ------+৪০ = কত? *[BWMRI Assistant Maintenance Engineer 2022 CIT book 736 (ET: N/A)]*
 
 Answer: যোগফল **৪১৭০**।
 
@@ -2136,7 +2136,7 @@ Answer: যোগফল **৪১৭০**।
 
 # Geometry & Coordinate Geometry (10)
 
-## 1. একটি বৃত্তের সমীকরণ দেয়া ছিল এবং একটি বিন্দুতে স্পর্শক এর সমীকরণ চাওয়া হয়েছিল *[PGCB Assistant Engineer (CSE) 17.05.2024 compact it 402 (ET: BUET)]*
+## 1. একটি বৃত্তের সমীকরণ দেয়া ছিল এবং একটি বিন্দুতে স্পর্শক এর সমীকরণ চাওয়া হয়েছিল *[PGCB Assistant Engineer (CSE) 17.05.2024 CIT book 402 (ET: BUET)]*
 
 Answer: *মূল প্রশ্নপত্রের নির্দিষ্ট বৃত্তের সমীকরণ ও বিন্দুটি এখানে সংগ্রহ করা যায়নি। তাই নিচে স্পর্শক নির্ণয়ের **পূর্ণ পদ্ধতি** ও **কার্যকর উদাহরণ** দেওয়া হলো — যে সমীকরণই আসুক, ধাপগুলো একই থাকবে।*
 
@@ -2188,7 +2188,7 @@ P বিন্দু দিয়ে যাওয়া সরলরেখা : 
 - **স্পর্শকের শর্ত:** সরলরেখা $y = mx + c$ বৃত্ত $x^2+y^2=r^2$-কে স্পর্শ করবে যদি $c^2 = r^2(1+m^2)$ হয়।
 - **সতর্কতা:** বিন্দুটি বৃত্তের ওপরে না থাকলে এই সূত্র চলবে না — তখন বাইরের বিন্দু থেকে **দুটি** স্পর্শক আঁকা যায় এবং ভিন্ন পদ্ধতি লাগে।
 
-## 2. In the figure, ABCD is a rectangle. The area of quadrilateral EBFD is one-half the area of the rectangle ABCD. Which one of the following is the value of AD? *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 compact it 312 (ET: BIBM)]*
+## 2. In the figure, ABCD is a rectangle. The area of quadrilateral EBFD is one-half the area of the rectangle ABCD. Which one of the following is the value of AD? *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 CIT book 312 (ET: BIBM)]*
 
 Answer: *এই প্রশ্নের সঙ্গে একটি চিত্র ছিল, যেখানে $E$ ও $F$ বিন্দু দুটির অবস্থান এবং কয়েকটি বাহুর দৈর্ঘ্য দেওয়া ছিল। চিত্রটি সংগ্রহ করা যায়নি, তাই নির্দিষ্ট সংখ্যামান বের করা সম্ভব নয়। নিচে এই ধরনের প্রশ্নের **মূল নীতি** ও একটি **পূর্ণ কার্যকর উদাহরণ** দেওয়া হলো।*
 
@@ -2232,7 +2232,7 @@ AD নির্ণয় : ক্ষেত্রফল(ADE) = (1/2) x AE x AD
 - **কৌশল:** ভেতরের চতুর্ভুজ সরাসরি হিসাব না করে **বাইরের টুকরোগুলো বিয়োগ** করাই সব সময় সহজ।
 - আয়তের **একই ভূমির ওপর দাঁড়ানো** ত্রিভুজের উচ্চতা সব সময় আয়তের প্রস্থের সমান — এই পর্যবেক্ষণই হিসাব সহজ করে দেয়।
 
-## 3. Math : Geometry *[Combined Bank Assistant Programmer 09.02.2024 compact it 299 (ET: BIBM)]*
+## 3. Math : Geometry *[Combined Bank Assistant Programmer 09.02.2024 CIT book 299 (ET: BIBM)]*
 
 Answer: *প্রশ্নে কেবল “Math: Geometry” লেখা আছে, নির্দিষ্ট সমস্যাটি সংগ্রহ করা যায়নি। তাই ব্যাংক ও সরকারি পরীক্ষায় জ্যামিতি থেকে যে সূত্রগুলো বারবার আসে, সেগুলো কাজে লাগার উদাহরণসহ নিচে গুছিয়ে দেওয়া হলো।*
 
@@ -2284,7 +2284,7 @@ Answer: *প্রশ্নে কেবল “Math: Geometry” লেখা �
 - **শতকরা পরিবর্তন:** বাহু $r\%$ বাড়লে ক্ষেত্রফল বাড়ে $\left(2r + \frac{r^2}{100}\right)\%$ এবং আয়তন বাড়ে প্রায় তিন গুণ হারে।
 - **জটিল আকৃতি:** আকৃতিটিকে **চেনা অংশে ভেঙে** (ত্রিভুজ + আয়ত + অর্ধবৃত্ত) আলাদা ক্ষেত্রফল যোগ বা বিয়োগ করুন।
 
-## 4. Two sides of a plot 32m and 24m and the angle between them a perfect right angle. The other two sides measure 25m each and the other three angles are not right angles. What is the area of the plot? *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 compact it 559 (ET: BIBM)]*
+## 4. Two sides of a plot 32m and 24m and the angle between them a perfect right angle. The other two sides measure 25m each and the other three angles are not right angles. What is the area of the plot? *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 CIT book 559 (ET: BIBM)]*
 
 Answer: The area of the plot is **684 m²**.
 
@@ -2339,7 +2339,7 @@ Area = sqrt( 45 x (45-25) x (45-25) x (45-40) )
 - **3-4-5 in disguise:** $32 = 8 \times 4$ and $24 = 8 \times 3$, so the hypotenuse is $8 \times 5 = 40$. Likewise $15$–$20$–$25$ is $5 \times (3,4,5)$. Spotting these triples saves all the squaring.
 - **Common mistake:** trying to use the formula for a trapezium or parallelogram. The shape is an irregular quadrilateral — splitting it is the only safe route.
 
-## 5. AD is the longest side of the triangle ABD shown in the figure, what is the length of longest side of \Delta\text{ABC}? *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 447 (ET: BIBM)]*
+## 5. AD is the longest side of the triangle ABD shown in the figure, what is the length of longest side of \Delta\text{ABC}? *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 CIT book 447 (ET: BIBM)]*
 
 Answer: *এই প্রশ্নের সঙ্গেও একটি চিত্র ছিল, যেখানে $\triangle ABD$ ও $\triangle ABC$-এর কোণ বা বাহুর মান দেওয়া ছিল। চিত্রটি সংগ্রহ করা যায়নি, তাই নির্দিষ্ট সংখ্যা দেওয়া সম্ভব নয়। নিচে এই ধরনের প্রশ্নের সমাধানের **নিয়ম ও ধাপ** দেওয়া হলো।*
 
@@ -2379,7 +2379,7 @@ Answer: *এই প্রশ্নের সঙ্গেও একটি চি�
 - **সমকোণী ত্রিভুজে অতিভুজই সব সময় বৃহত্তম বাহু**, কারণ $90^\circ$ই সেখানে বৃহত্তম কোণ।
 - **সাধারণ ভুল:** চিত্রে যে বাহুটি দেখতে লম্বা মনে হয় সেটিকেই উত্তর ধরে নেওয়া। চিত্র সব সময় মাপমতো আঁকা থাকে না — **কোণ দেখে সিদ্ধান্ত নিন।**
 
-## 6. In the given figure, PQT is a right triangle then what is the area of square QRST. *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 439 (ET: BIBM)]*
+## 6. In the given figure, PQT is a right triangle then what is the area of square QRST. *[Bangladesh Bank Assistant Programmer 03.02.2023 CIT book 439 (ET: BIBM)]*
 
 Answer: *এই প্রশ্নের সঙ্গে একটি চিত্র ছিল, যেখানে $PQ$ ও $PT$-এর (অথবা অন্য কোনো বাহুর) দৈর্ঘ্য দেওয়া ছিল। চিত্রটি সংগ্রহ করা যায়নি, তাই নির্দিষ্ট সংখ্যামান দেওয়া সম্ভব নয়। নিচে **সাধারণ সমাধান** ও একটি **কার্যকর উদাহরণ** দেওয়া হলো।*
 
@@ -2423,7 +2423,7 @@ QT^2 = PQ^2 + PT^2 = 9 + 16 = 25
 - **কোথায় সমকোণ, সেটি চিত্র থেকে নিশ্চিত হোন** — অতিভুজ ভুল ধরলে যোগের বদলে বিয়োগ হয়ে যাবে।
 - পিথাগোরাসের উপপাদ্যের জ্যামিতিক অর্থই হলো: *অতিভুজের ওপর আঁকা বর্গের ক্ষেত্রফল = অপর দুই বাহুর ওপর আঁকা বর্গ দুটির ক্ষেত্রফলের সমষ্টি।* এই প্রশ্নটি ঠিক সেই ধারণারই প্রয়োগ।
 
-## 7. একটি সমদ্বিবাহু সমকোণী ত্রিভুজের অতিভুজ ১২ সেমি হলে, ত্রিভুজটির ক্ষেত্রফল কত বর্গ সেমি? *[BARC Data Entry Officer 10.09.2022 compact it 703 (ET: N/A)]*
+## 7. একটি সমদ্বিবাহু সমকোণী ত্রিভুজের অতিভুজ ১২ সেমি হলে, ত্রিভুজটির ক্ষেত্রফল কত বর্গ সেমি? *[BARC Data Entry Officer 10.09.2022 CIT book 703 (ET: N/A)]*
 
 Answer: ক্ষেত্রফল **৩৬ বর্গ সেমি**।
 
@@ -2468,7 +2468,7 @@ a^2 = 72
 - **সাধারণ ভুল:** অতিভুজকেই ভূমি বা উচ্চতা ধরে $\frac12 \times 12 \times 12 = 72$ লিখে ফেলা। ক্ষেত্রফলের জন্য **পরস্পর লম্ব** দুটি বাহু লাগবে।
 - তুলনার জন্য অন্য বিশেষ ত্রিভুজ: **30°–60°–90°**, যার বাহুর অনুপাত $1 : \sqrt3 : 2$।
 
-## 8. বৃত্তস্থ চতুর্ভুজের একটি কোণ ৮০° হলে তার বিপরীত কোণের মান কত? *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
+## 8. বৃত্তস্থ চতুর্ভুজের একটি কোণ ৮০° হলে তার বিপরীত কোণের মান কত? *[BWMRI Assistant Maintenance Engineer 2022 CIT book 736 (ET: N/A)]*
 
 Answer: বিপরীত কোণের মান **১০০°**।
 
@@ -2504,7 +2504,7 @@ Answer: বিপরীত কোণের মান **১০০°**।
 - **সতর্কতা:** উপপাদ্যটি **বিপরীত** কোণের জন্য, **সংলগ্ন** কোণের জন্য নয়। সংলগ্ন কোণ সম্পর্কে এখান থেকে কিছুই বলা যায় না।
 - **আয়ত ও বর্গ সব সময় বৃত্তস্থ** (সব কোণ $90^\circ$, বিপরীত জোড়ার সমষ্টি $180^\circ$); কিন্তু সাধারণ সামান্তরিক বৃত্তস্থ নয়।
 
-## 9. কোন বর্গক্ষেত্রের ক্ষেত্রফল ১০০ বর্গমিটার। এর বাহুর দৈর্ঘ্য ১০% বৃদ্ধি পেলে এর ক্ষেত্রফলের শতকরা বৃদ্ধির হার কত? *[BOF Assistant Engineer (EEE/ME/CSE) 2021 compact it 923 (ET: N/A)]*
+## 9. কোন বর্গক্ষেত্রের ক্ষেত্রফল ১০০ বর্গমিটার। এর বাহুর দৈর্ঘ্য ১০% বৃদ্ধি পেলে এর ক্ষেত্রফলের শতকরা বৃদ্ধির হার কত? *[BOF Assistant Engineer (EEE/ME/CSE) 2021 CIT book 923 (ET: N/A)]*
 
 Answer: ক্ষেত্রফল **২১%** বৃদ্ধি পাবে।
 
@@ -2546,7 +2546,7 @@ Answer: ক্ষেত্রফল **২১%** বৃদ্ধি পাবে�
 - **ঘনবস্তুতে:** বাহু $r\%$ বাড়লে আয়তন বাড়ে $\left(3r + \frac{3r^2}{100} + \frac{r^3}{10000}\right)\%$ — ১০%-এর জন্য $33.1\%$।
 - **বাহু কমলে:** $r$-এর জায়গায় $-r$ বসান। ১০% কমলে ক্ষেত্রফল কমে $20 - 1 = 19\%$ — লক্ষ্য করুন, বাড়া ও কমার হার সমান নয়।
 
-## 10. ৫. সমকোণী ত্রিভুজের সমকোণ সংলগ্ন দুই বাহুর মান ৩ এবং ৪ হলে। ইহার অতিভুজ এর মান কত? *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 943 (ET: N/A)]*
+## 10. ৫. সমকোণী ত্রিভুজের সমকোণ সংলগ্ন দুই বাহুর মান ৩ এবং ৪ হলে। ইহার অতিভুজ এর মান কত? *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CIT book 943 (ET: N/A)]*
 
 Answer: অতিভুজের মান **৫**।
 
@@ -2592,7 +2592,7 @@ Answer: অতিভুজের মান **৫**।
 
 # Permutations & Combinations (6)
 
-## 1. CARBON word permutations that vowel must occupy odd positions? *[BCIC Assistant Programmer 14.02.2025 compact it 1329 (ET: BUET)]*
+## 1. CARBON word permutations that vowel must occupy odd positions? *[BCIC Assistant Programmer 14.02.2025 CIT book 1329 (ET: BUET)]*
 
 Answer: **144** arrangements.
 
@@ -2631,7 +2631,7 @@ odd ones   : 1     3     5       (3 positions available)
 - **If letters repeated** (for example BANANA), the total would be divided by the factorial of each repeat count. CARBON has no repeats, so no division is needed.
 - Total arrangements with no restriction would be $6! = 720$, so the restriction cuts it to exactly one-fifth.
 
-## 2. PROBLEMS শব্দটির P ও S কে প্রথমে এবং শেষে যথাক্রমে রেখে কতগুলো শব্দ গঠন করা যায়? *[PGCB Assistant Engineer (CSE) 17.05.2024 compact it 402 (ET: BUET)]*
+## 2. PROBLEMS শব্দটির P ও S কে প্রথমে এবং শেষে যথাক্রমে রেখে কতগুলো শব্দ গঠন করা যায়? *[PGCB Assistant Engineer (CSE) 17.05.2024 CIT book 402 (ET: BUET)]*
 
 Answer: **৭২০টি** শব্দ গঠন করা যায়।
 
@@ -2673,7 +2673,7 @@ P R O B L E M S  ->  মোট 8টি বর্ণ, সবগুলোই ভ�
 - **ভিন্ন ধরনের শর্ত:** “P ও S পাশাপাশি থাকবে” হলে দুটিকে একটি একক ধরে $7! \times 2! = 10{,}080$ হতো।
 - এখানে ‘শব্দ’ মানে অর্থবোধক শব্দ নয় — বর্ণের যেকোনো সাজানো ক্রমই একেকটি শব্দ।
 
-## 3. In how many ways you can distribute 3 identical green shirt and 3 identical red shirt among 6 individual persons. *[PGCB Assistant Engineer (CSE) 17.05.2024 compact it 402 (ET: BUET)]*
+## 3. In how many ways you can distribute 3 identical green shirt and 3 identical red shirt among 6 individual persons. *[PGCB Assistant Engineer (CSE) 17.05.2024 CIT book 402 (ET: BUET)]*
 
 Answer: **20 ways**.
 
@@ -2701,7 +2701,7 @@ formula     : C(4,2) = 4! / (2! x 2!) = 6    <- matches
 - A useful second way to see it: arrange the multiset G, G, G, R, R, R in a row, one per person. The count is $\dfrac{6!}{3!\,3!} = 20$ — the same number, since repeated items are divided out by the factorial of their repeats.
 - **Symmetry check:** $\binom{6}{3} = \binom{6}{3}$ — choosing who gets green is the same as choosing who gets red, and both give 20.
 
-## 4. Suppose we have 6 hospital and 4 police station. Need to select a 4 stations for interrupted power supply. How many ways can we select where at least one hospital on the uninterrupted power supply list? *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 454 (ET: BUET)]*
+## 4. Suppose we have 6 hospital and 4 police station. Need to select a 4 stations for interrupted power supply. How many ways can we select where at least one hospital on the uninterrupted power supply list? *[BPDB Assistant Engineer (CSE) 24.02.2023 CIT book 454 (ET: BUET)]*
 
 Answer: **209 ways**.
 
@@ -2740,7 +2740,7 @@ exactly 4 hospitals: C(6,4) x C(4,0) = 15 x 1  =  15
 - **Combination, not permutation:** the four selected stations form a list, and the order of selection does not change the outcome — so $\binom{n}{r}$ is correct.
 - Handy values: $\binom{n}{0} = \binom{n}{n} = 1$, $\binom{n}{1} = n$, and $\binom{n}{r} = \binom{n}{n-r}$.
 
-## 5. Reliability, Permutation related math. (প্রশ্ন সংগ্রহ করা সম্ভব হয়নি) *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 compact it 1038 (ET: BUET)]*
+## 5. Reliability, Permutation related math. (প্রশ্ন সংগ্রহ করা সম্ভব হয়নি) *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CIT book 1038 (ET: BUET)]*
 
 Answer: *প্রশ্নটির মূল পাঠ সংগ্রহ করা যায়নি — কেবল জানা যায় এটি **রিলায়েবিলিটি ও বিন্যাস** সংক্রান্ত। তাই এই দুটি বিষয়ের প্রয়োজনীয় সূত্র ও কার্যকর উদাহরণ নিচে দেওয়া হলো।*
 
@@ -2780,7 +2780,7 @@ Answer: *প্রশ্নটির মূল পাঠ সংগ্রহ ক�
 - **MTBF** (Mean Time Between Failures) বেশি মানে নির্ভরযোগ্যতা বেশি; $R(t) = e^{-\lambda t}$, যেখানে $\lambda$ ব্যর্থতার হার।
 - ক্রম গুরুত্বপূর্ণ কি না — এই একটি প্রশ্নের উত্তরেই ঠিক হয় $P$ লাগবে না $C$ লাগবে।
 
-## 6. If 10 people meet each other and each shakes hands only once with each of the others, how many handshakes will there be? *[Pubali Bank Ltd. Senior Officer (SD) 2018 compact it 1173 (ET: N/A)]*
+## 6. If 10 people meet each other and each shakes hands only once with each of the others, how many handshakes will there be? *[Pubali Bank Ltd. Senior Officer (SD) 2018 CIT book 1173 (ET: N/A)]*
 
 Answer: **45 handshakes**.
 
@@ -2821,7 +2821,7 @@ formula            : 4 x 3 / 2 = 6     <- matches
 
 ## Probability (5)
 
-### 1. In a survey of 500 people, 180 are smokers, 90 have lung cancer, and 54 are both smokers and diagnosed with lung cancer. Determine the probability that a randomly selected smoker has lung cancer. Determine the probability, P(Lung Cancer | Smoker). *[BUET Msc 03.10.2026 compact it 1465 (ET: BUET)]*
+### 1. In a survey of 500 people, 180 are smokers, 90 have lung cancer, and 54 are both smokers and diagnosed with lung cancer. Determine the probability that a randomly selected smoker has lung cancer. Determine the probability, P(Lung Cancer | Smoker). *[BUET Msc 03.10.2026 CIT book 1465 (ET: BUET)]*
 
 Answer: $P(\text{Lung Cancer} \mid \text{Smoker}) = \mathbf{0.3}$, that is **30%**.
 
@@ -2916,7 +2916,7 @@ total failures                        32 out of 1000  =  3.2%
 - **Never confuse $P(F \mid Y)$ with $P(Y \mid F)$.** Here they are 0.05 and 0.625 — wildly different numbers. Mixing them up is called the *prosecutor's fallacy*.
 - **General Bayes formula:** $P(A\mid B) = \dfrac{P(B\mid A)\,P(A)}{P(B)}$.
 
-### 3. (b) In Bangladesh Bank, there are 6 Assistant Directors (ADs) and 4 Deputy Directors (DDs). Each AD brings a bag, while only half of the DDs bring a bag. If a bag is selected at random from all the bags, what is the probability that the chosen bag belongs to a Deputy Director (DD)? *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it 1324 (ET: DU)]*
+### 3. (b) In Bangladesh Bank, there are 6 Assistant Directors (ADs) and 4 Deputy Directors (DDs). Each AD brings a bag, while only half of the DDs bring a bag. If a bag is selected at random from all the bags, what is the probability that the chosen bag belongs to a Deputy Director (DD)? *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CIT book 1324 (ET: DU)]*
 
 Answer: $P(\text{DD bag}) = \dfrac{1}{4} = \mathbf{0.25}$, i.e. **25%**.
 
@@ -2942,7 +2942,7 @@ total bags                                               8 bags
 - The complementary probability is $P(\text{AD bag}) = \frac{6}{8} = 0.75$, and the two add to 1 — a quick sanity check.
 - Every probability must satisfy $0 \le P \le 1$. If an answer falls outside that range, something has gone wrong.
 
-### 4. If you throw two unbiased dice (each with six sides) together, what is the probability that the sum of two upward faces will be 7? Explain your answer. *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 compact it 421 (ET: BIBM)]*
+### 4. If you throw two unbiased dice (each with six sides) together, what is the probability that the sum of two upward faces will be 7? Explain your answer. *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 CIT book 421 (ET: BIBM)]*
 
 Answer: $P(\text{sum} = 7) = \dfrac{6}{36} = \mathbf{\dfrac{1}{6}} \approx 0.167$, i.e. about **16.7%**.
 
@@ -2986,7 +2986,7 @@ prob  : 1/36 2/36 ... 6/36 ...              1/36
 - **A neat way to see the answer instantly:** whatever the first die shows, there is **exactly one** face on the second die that completes a 7. So $P = \frac{1}{6}$ regardless of the first roll.
 - "Unbiased" (or fair) means each face has probability $\frac16$.
 
-### 5. 10-bits number taken randomly, find the probability that all the bits are 1. *[Bangladesh Bank Assistant Programmer 2019 compact it 1155 (ET: DU)]*
+### 5. 10-bits number taken randomly, find the probability that all the bits are 1. *[Bangladesh Bank Assistant Programmer 2019 CIT book 1155 (ET: DU)]*
 
 Answer: $P = \left(\dfrac{1}{2}\right)^{10} = \dfrac{1}{1024} \approx \mathbf{0.000977}$, i.e. about **0.098%**.
 
@@ -3023,7 +3023,7 @@ P(all 10 bits are 1) = (1/2)^10 = 1/1024
 
 ## Statistics (Mean, Median, Mode) (1)
 
-### 1. (b) Find out the mean, median, mode from the following sequence: 24, 24, 23, 25, 28, 30, 22, 12. *[Bangladesh Submarine Cables PLC (BSCPLC) Assistant Manager (Engineering) 13.12.2024 compact it 433 (ET: BUET)]*
+### 1. (b) Find out the mean, median, mode from the following sequence: 24, 24, 23, 25, 28, 30, 22, 12. *[Bangladesh Submarine Cables PLC (BSCPLC) Assistant Manager (Engineering) 13.12.2024 CIT book 433 (ET: BUET)]*
 
 Answer: **Mean = 23.5, Median = 24, Mode = 24.**
 
@@ -3096,7 +3096,7 @@ frequency :  1   1   1   2   1   1   1
    - **Step 3 — Find the original total:**
      - $\text{Total} = 15x + 20x + 24x = 59x = 59 \times 1500 = \mathbf{\text{Tk } 88,500}$.
 
-### 2. In the group of boys and girls, 4 of girls and 13 of boys are 12 years younger. If the members are girls from total members then what would be the strongest group between 12 years younger or more? *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 compact it 312 (ET: BIBM)]*
+### 2. In the group of boys and girls, 4 of girls and 13 of boys are 12 years younger. If the members are girls from total members then what would be the strongest group between 12 years younger or more? *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 CIT book 312 (ET: BIBM)]*
 
 Answer: *প্রশ্নটির ইংরেজি পাঠ মূল প্রশ্নপত্রেই ভেঙেচুরে ছাপা হয়েছে — “If the members are girls from total members” অংশে কত ভাগ মেয়ে তা বলা নেই, এবং মোট সদস্যসংখ্যাও দেওয়া নেই। তাই নির্দিষ্ট সংখ্যামান বের করা সম্ভব নয়। যতটুকু তথ্য আছে তা থেকে যা বলা যায়, নিচে তা গুছিয়ে দেওয়া হলো।*
 
@@ -3129,7 +3129,7 @@ N = 25 হলে : 12 বছরের কম = 17, বেশি =  8  ->  'ক�
 - এ ধরনের প্রশ্নে সব সময় **ভাগরেখা (break-even) বের করে** তিনটি ক্ষেত্রে ভাগ করে উত্তর লিখুন — তথ্য অসম্পূর্ণ থাকলেও এটিই সবচেয়ে সম্পূর্ণ উত্তর।
 - পরীক্ষায় প্রশ্ন অস্পষ্ট বা অসম্পূর্ণ মনে হলে **নিজের ধরে নেওয়া শর্তটি স্পষ্ট করে লিখে** সমাধান দিন — পরীক্ষক সেটিই দেখতে চান।
 
-### 3. In the three jars, milk and water are mixed with the ratio 1:2, 2:3, and 3:4. If all are mixed into one jar, what will be the ratio of milk and water? *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 compact it 312 (ET: BIBM)]*
+### 3. In the three jars, milk and water are mixed with the ratio 1:2, 2:3, and 3:4. If all are mixed into one jar, what will be the ratio of milk and water? *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 CIT book 312 (ET: BIBM)]*
 
 Answer: The final ratio of milk to water is **122 : 193**.
 
@@ -3168,7 +3168,7 @@ LCM(3, 5, 7) = 105       <- take each jar as 105 units
 - Milk is roughly $\frac{122}{315} \approx 38.7\%$ of the mixture.
 - **Where the LCM trick helps most:** any "mix several ratios" problem. Pick the LCM of the ratio totals and all fractions disappear.
 
-### 4. Math : Gold purity *[Combined Bank Assistant Programmer 09.02.2024 compact it 299 (ET: BIBM)]*
+### 4. Math : Gold purity *[Combined Bank Assistant Programmer 09.02.2024 CIT book 299 (ET: BIBM)]*
 
 Answer: *প্রশ্নে কেবল “Math: Gold purity” লেখা আছে; নির্দিষ্ট সমস্যাটি সংগ্রহ করা যায়নি। তাই সোনার বিশুদ্ধতা ও মিশ্রণ সংক্রান্ত যে হিসাবগুলো ব্যাংক পরীক্ষায় আসে, সেগুলো উদাহরণসহ নিচে দেওয়া হলো।*
 
@@ -3239,7 +3239,7 @@ W1 : W2 = (24 - 22) : (22 - 18) = 2 : 4 = 1 : 2
 
    Since $\frac{1}{12}$ of the tank fills in $1$ hour, the full tank will be filled in **12 hours**.
 
-### 2. ১২ জন লোক একটি কাজ ৯ দিনে করতে পারে। একই হারে কাজ করলে ১৮ জনে কাজটি কত দিনে করতে পারবে? *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
+### 2. ১২ জন লোক একটি কাজ ৯ দিনে করতে পারে। একই হারে কাজ করলে ১৮ জনে কাজটি কত দিনে করতে পারবে? *[BWMRI Assistant Maintenance Engineer 2022 CIT book 736 (ET: N/A)]*
 
 Answer: ১৮ জন লোক কাজটি **৬ দিনে** শেষ করতে পারবে।
 
@@ -3370,7 +3370,7 @@ Answer: সত্যক সারণির দুটি কলাম প্র�
 - বাইকন্ডিশনালের অন্য দুটি রূপ: $(p \to q) \land (q \to p)$ এবং $\neg(p \oplus q)$ — অর্থাৎ **XOR-এর বিপরীত** (XNOR)।
 - **সতর্কতা:** $p \leftrightarrow q$ **নয়** $(p \land q) \lor (\neg p \lor \neg q)$ — দ্বিতীয় অংশে $\land$-এর বদলে $\lor$ বসালে পুরোটা টটোলজি হয়ে যাবে।
 
-## 3. (d) Simplify the following expression: $\neg(\neg q \land (\neg p \lor q)) \lor \neg p$. *[BPSC Assistant Programmer (CSE) 2019 compact it 1132-1134 (ET: N/A)]*
+## 3. (d) Simplify the following expression: $\neg(\neg q \land (\neg p \lor q)) \lor \neg p$. *[BPSC Assistant Programmer (CSE) 2019 CIT book 1132-1134 (ET: N/A)]*
 
 Answer: The expression simplifies to **T** — it is a **tautology**.
 
@@ -3412,7 +3412,7 @@ Answer: The expression simplifies to **T** — it is a **tautology**.
 - **A shortcut worth spotting:** the whole expression has the shape $X \lor \neg p$. In the one row where $\neg p$ is false ($p = T$), you only need to check $X$ — and $X$ turns out to be true there. That alone proves the tautology.
 - **Common mistake:** applying De Morgan to only one part of the bracket, or forgetting that $\neg(\neg p \lor q)$ becomes $p \land \neg q$ — **both** the sign and the connective must flip.
 
-## 4. What is tautology? Write an example of a tautology. *[WZPDCL Assistant Engineer (CSE) 2019 compact it 1150 (ET: KUET)]*
+## 4. What is tautology? Write an example of a tautology. *[WZPDCL Assistant Engineer (CSE) 2019 CIT book 1150 (ET: KUET)]*
 
 Answer: A **tautology** is a compound proposition that is **true for every possible combination of truth values** of its variables. Its truth does not depend on the facts of the world — it is guaranteed by its logical form alone.
 
@@ -3451,7 +3451,7 @@ p -> (p v q)                            (addition)
 - **Two expressions are logically equivalent** exactly when $X \leftrightarrow Y$ is a tautology.
 - **How to test:** build a truth table of $2^n$ rows, or simplify algebraically until it reduces to $T$.
 
-## 5. What is tautology? A statement like $[(A \rightarrow B) \land A] \rightarrow A$ was given and said to prove it is a tautology by using truth table. *[Bangladesh Bank Assistant Programmer 2016 compact it 1264 (ET: N/A)]*
+## 5. What is tautology? A statement like $[(A \rightarrow B) \land A] \rightarrow A$ was given and said to prove it is a tautology by using truth table. *[Bangladesh Bank Assistant Programmer 2016 CIT book 1264 (ET: N/A)]*
 
 Answer: A **tautology** is a propositional formula that evaluates to **True under every possible truth assignment**. The given statement $[(A \to B) \land A] \to A$ is a tautology, as the truth table proves.
 
@@ -3514,7 +3514,7 @@ A -> B                : false only when A = T and B = F
    - **Step 4 — Add to Car B's start time:**
      - $9:30\text{ AM} + 4\text{ hours } 30\text{ minutes} = \mathbf{2:00\text{ PM}}$.
 
-## 2. A boat travels 15 km upstream and 22 km downstream in 5 hr. find out the speed of the stream. *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 compact it 312 (ET: BIBM)]*
+## 2. A boat travels 15 km upstream and 22 km downstream in 5 hr. find out the speed of the stream. *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 CIT book 312 (ET: BIBM)]*
 
 Answer: The speed of the stream is **3 km/h** (and the boat's speed in still water is 8 km/h).
 
@@ -3564,7 +3564,7 @@ total time = 5 hours                    correct
 - **The boat must be faster than the stream** ($u > v$), otherwise it can never move upstream. Any solution with $u \le v$ must be rejected.
 - The same formulas apply to an aeroplane with a tailwind or headwind.
 
-## 3. An aeroplane started 30 minutes later than the scheduled time from a place 1500 km away from its destination. To reach the destination at the scheduled time the pilot had to increase the speed by 250 km/h. What was the speed of the aeroplane per hour during the journey? *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 compact it 559 (ET: BIBM)]*
+## 3. An aeroplane started 30 minutes later than the scheduled time from a place 1500 km away from its destination. To reach the destination at the scheduled time the pilot had to increase the speed by 250 km/h. What was the speed of the aeroplane per hour during the journey? *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 CIT book 559 (ET: BIBM)]*
 
 Answer: The speed during the journey was **1000 km/h** (the usual scheduled speed being 750 km/h).
 
@@ -3612,7 +3612,7 @@ time saved = 2.0 - 1.5 = 0.5 hour = 30 minutes     correct
 - **Watch the units:** 30 minutes must become $\frac12$ hour, since the distance is in km and the speed in km/h.
 - **Which time is larger?** The slower (usual) speed takes longer, so it must come first in the subtraction. Reversing the order gives a negative result.
 
-## 4. A boat covers 143 km upstream in 13 hours and the same distance downstream in 11 hours. What is the speed (in km/hr) of the boat in still (without stream) water? *[BARC Programmer 04.08.2023 compact it 597 (ET: N/A)]*
+## 4. A boat covers 143 km upstream in 13 hours and the same distance downstream in 11 hours. What is the speed (in km/hr) of the boat in still (without stream) water? *[BARC Programmer 04.08.2023 CIT book 597 (ET: N/A)]*
 
 Answer: The speed of the boat in still water is **12 km/h**.
 
@@ -3646,7 +3646,7 @@ subtracting:  2v =  2  ->  v =  1   (the boat cancels out)
 - **Common mistake:** averaging the **times** instead of the **speeds**. Speed is not linear in time, so that gives the wrong answer.
 - The **average speed for the whole round trip** is not 12 either; it is the harmonic mean $\frac{2 \times 13 \times 11}{13 + 11} = \frac{286}{24} \approx 11.92$ km/h.
 
-## 5. নৌকার গতিবেগ ঘন্টায় ১৫কিমি ও স্রোতের গতিবেগ ঘন্টায় ৫কিমি। ৩০কিমি গিয়ে ফিরে আসতে মোট সময় কত? *[BOF Assistant Engineer (EEE/ME/CSE) 2021 compact it 923 (ET: N/A)]*
+## 5. নৌকার গতিবেগ ঘন্টায় ১৫কিমি ও স্রোতের গতিবেগ ঘন্টায় ৫কিমি। ৩০কিমি গিয়ে ফিরে আসতে মোট সময় কত? *[BOF Assistant Engineer (EEE/ME/CSE) 2021 CIT book 923 (ET: N/A)]*
 
 Answer: মোট সময় লাগবে **৪.৫ ঘণ্টা** (৪ ঘণ্টা ৩০ মিনিট)।
 
@@ -3689,7 +3689,7 @@ Answer: মোট সময় লাগবে **৪.৫ ঘণ্টা** (৪ 
 
 ## Mathematical Induction (2)
 
-### 1. (b) Using mathematical induction, show that 3^n-1 is multiple of 2 for n>=1. *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 compact it 806 (ET: N/A)]*
+### 1. (b) Using mathematical induction, show that 3^n-1 is multiple of 2 for n>=1. *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 CIT book 806 (ET: N/A)]*
 
 Answer: Proved below by mathematical induction.
 
@@ -3736,7 +3736,7 @@ n :  1    2    3    4     5
 - The hypothesis must be **used** somewhere in the inductive step — if it is not, the proof is not really an induction.
 - **The same pattern works for** "$a^n - 1$ is a multiple of $a - 1$", which is the general form of this result.
 
-### 2. Proved that $1+2+3+4+\dots\dots\dots\dots+n = \frac{n(n+1)}{2}$ *[DESCO Sub-Assistant Engineer (CSE) 2019 compact it 1121 (ET: BUET)]*
+### 2. Proved that $1+2+3+4+\dots\dots\dots\dots+n = \frac{n(n+1)}{2}$ *[DESCO Sub-Assistant Engineer (CSE) 2019 CIT book 1121 (ET: BUET)]*
 
 Answer: Proved below by mathematical induction.
 
@@ -3796,7 +3796,7 @@ S       = n(n+1)/2
 
 ## Recurrence Relations (1)
 
-### 1. Find a recurrence relation and give initial conditions for the number of bit strings of length n that do not have two consecutive 0s. *[Sylhet Gas Field Limited (SGFL) Assistant Engineer (IT) 2023 compact it 592 (ET: BUET)]*
+### 1. Find a recurrence relation and give initial conditions for the number of bit strings of length n that do not have two consecutive 0s. *[Sylhet Gas Field Limited (SGFL) Assistant Engineer (IT) 2023 CIT book 592 (ET: BUET)]*
 
 Answer:
 
@@ -3852,7 +3852,7 @@ a5 = a4 + a3 = 8 + 5 = 13
 
 # Analytical Ability & Logical Reasoning (3)
 
-## 1. A, B, C, D, E, F, G are sitting in a circular arrangement. Each of them wears caps of either red, blue, or green color. Conditions are (i) D sits two seats right of A. A is wearing green cap (ii) C sits two seats left of B. C is wearing blue cap (iii) E sits in between F and G. E is wearing red cap (iv) No two person sitting next to each other can have same color cap Find the cap color of everyone. *[PGCB Assistant Engineer (CSE) 17.05.2024 compact it 402 (ET: BUET)]*
+## 1. A, B, C, D, E, F, G are sitting in a circular arrangement. Each of them wears caps of either red, blue, or green color. Conditions are (i) D sits two seats right of A. A is wearing green cap (ii) C sits two seats left of B. C is wearing blue cap (iii) E sits in between F and G. E is wearing red cap (iv) No two person sitting next to each other can have same color cap Find the cap color of everyone. *[PGCB Assistant Engineer (CSE) 17.05.2024 CIT book 402 (ET: BUET)]*
 
 Answer: One consistent solution is **A – Green, B – Blue, C – Blue, D – Red, E – Red, F – Green, G – Blue.**
 
@@ -3922,7 +3922,7 @@ G-A  : Blue  - Green   different   (closes the circle)
 - **Start colouring where the choice is forced** — here, the seat with two already-coloured neighbours (G).
 - A circle with an **odd** number of seats cannot be coloured with only two colours, which is exactly why three colours are needed here.
 
-## 2. Explain knight knave problem. *[Teletalk Assistant Manager (IT) 2023 compact it 465 (ET: N/A)]*
+## 2. Explain knight knave problem. *[Teletalk Assistant Manager (IT) 2023 CIT book 465 (ET: N/A)]*
 
 Answer: The **Knights and Knaves** puzzle is a classic family of logic problems invented by the logician **Raymond Smullyan**. Everyone on the island belongs to one of two types:
 
@@ -3982,7 +3982,7 @@ If A is a knave  : the statement is false, so A is not a knave  CONTRADICTION
 - **Check the final answer against every statement**, not just the one you used. A partial check can hide an inconsistency.
 - **Variants** add a third type, the **Spy** (or Normal), who may either lie or tell the truth. The same assume-and-test method still works, but there are more cases.
 
-## 3. Suppose You've [1-9] ordering number, put the appropriate number below this figure such as each side have 17 up. *[Pubali Bank Ltd. Senior Officer (SD) 2018 compact it 1174 (ET: N/A)]*
+## 3. Suppose You've [1-9] ordering number, put the appropriate number below this figure such as each side have 17 up. *[Pubali Bank Ltd. Senior Officer (SD) 2018 CIT book 1174 (ET: N/A)]*
 
 Answer: Place **1, 2, 3 at the three corners** and the remaining numbers along the sides as shown — every side then adds to **17**.
 
@@ -4040,7 +4040,7 @@ therefore  corner1 + corner2 + corner3 = 6
 
 # Calculus & Integration (2)
 
-## 1. (a) $\int_0^2 (2x^2+3x)dx$ *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it 1324 (ET: DU)]*
+## 1. (a) $\int_0^2 (2x^2+3x)dx$ *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CIT book 1324 (ET: DU)]*
 
 Answer: $\displaystyle\int_0^2 (2x^2 + 3x)\,dx = \mathbf{\dfrac{34}{3}} = 11\dfrac{1}{3} \approx 11.33$.
 
@@ -4079,7 +4079,7 @@ integral of 3x   from 0 to 2 : [3x^2 / 2]  = 12/2 = 6.000
 - **Always substitute the upper limit first**, then subtract the lower — reversing the order flips the sign.
 - **Common mistake:** writing $\int 2x^2 dx = \frac{2x^3}{2}$ instead of $\frac{2x^3}{3}$. The division is by the **new** power.
 
-## 2. Solve the problem: \int e^x \cos x\,dx *[BREB Assistant General Manager (IT) 2021 compact it 935 (ET: N/A)]*
+## 2. Solve the problem: \int e^x \cos x\,dx *[BREB Assistant General Manager (IT) 2021 CIT book 935 (ET: N/A)]*
 
 Answer: $\displaystyle\int e^x \cos x\,dx = \mathbf{\dfrac{e^x}{2}(\sin x + \cos x) + C}$.
 
@@ -4127,7 +4127,7 @@ d/dx [ (e^x / 2)(sin x + cos x) ]
 
 # Comprehensive Math Problems (2)
 
-## 1. ৫ টা ম্যাথ সংক্রান্ত প্রশ্নাবলি। *[BRiCM Assistant Maintenance Engineer 24.02.2024 compact it 405 (ET: N/A)]*
+## 1. ৫ টা ম্যাথ সংক্রান্ত প্রশ্নাবলি। *[BRiCM Assistant Maintenance Engineer 24.02.2024 CIT book 405 (ET: N/A)]*
 
 Answer: *প্রশ্নপত্রে কেবল লেখা আছে “৫টা ম্যাথ সংক্রান্ত প্রশ্নাবলি” — আলাদা প্রশ্নগুলো সংগ্রহ করা যায়নি। তাই এই পরীক্ষায় যে পাঁচটি ক্ষেত্র থেকে প্রশ্ন আসে, সেগুলোর মূল সূত্র ও একটি করে **কার্যকর উদাহরণ** নিচে দেওয়া হলো।*
 
@@ -4185,7 +4185,7 @@ Answer: *প্রশ্নপত্রে কেবল লেখা আছে �
 - **একক লিখতে ভুলবেন না** (টাকা, কিমি/ঘণ্টা, বর্গ সেমি)।
 - শেষে **‘উত্তর:’** লিখে ফলটি আলাদা করে দিন, এবং সময় থাকলে সংখ্যাটি প্রশ্নের শর্তে বসিয়ে যাচাই করে নিন।
 
-## 2. Math: 3 \times 5 = 15 Marks *[BSEC Assistant Director (MIS) 2021 compact it 938 (ET: IBA)]*
+## 2. Math: 3 \times 5 = 15 Marks *[BSEC Assistant Director (MIS) 2021 CIT book 938 (ET: IBA)]*
 
 Answer: *প্রশ্নপত্রে কেবল “Math: 3 × 5 = 15 Marks” লেখা আছে — তিনটি আলাদা সমস্যার পাঠ সংগ্রহ করা যায়নি। এই ধরনের ১৫ নম্বরের গণিত অংশে যে তিনটি বিষয় সবচেয়ে বেশি আসে, সেগুলো পূর্ণ সমাধানসহ নিচে দেওয়া হলো।*
 
@@ -4246,7 +4246,7 @@ Answer: *প্রশ্নপত্রে কেবল “Math: 3 × 5 = 15 Mar
 
 # Numerical Methods & Root Finding (2)
 
-## 1. Determine the root of the given equation x^2 - 3 = 0 for x \in [1, 2] *[BIWTA Assistant Engineer (CSE) 24.02.2023 compact it 458 (ET: BUET)]*
+## 1. Determine the root of the given equation x^2 - 3 = 0 for x \in [1, 2] *[BIWTA Assistant Engineer (CSE) 24.02.2023 CIT book 458 (ET: BUET)]*
 
 Answer: The root is $x \approx \mathbf{1.732}$, that is $\sqrt{3}$.
 
@@ -4299,7 +4299,7 @@ x3 = (3.000319 + 3)/3.464286 = 1.7320508   <- correct to 7 decimal places
 - **The other root** is $x = -\sqrt3 \approx -1.732$, which lies outside the given interval $[1, 2]$.
 - This iteration $x_{n+1} = \frac{x_n^2 + a}{2x_n}$ is the classical **Babylonian method** for computing square roots.
 
-## 2. (ক) কোন একটি সমীকরণের মূল নির্ণয়ের জন্য নিউমেরিক্যাল এনালাইসিসে ব্যবহৃত বিভিন্ন পদ্ধতির নাম লিখুন এবং বাইসেকশান পদ্ধতি ব্যবহার করে সমীকরণটির মূল নির্ণয়ের পদ্ধতি ব্যাখ্যা করুন। *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1073 (ET: N/A)]*
+## 2. (ক) কোন একটি সমীকরণের মূল নির্ণয়ের জন্য নিউমেরিক্যাল এনালাইসিসে ব্যবহৃত বিভিন্ন পদ্ধতির নাম লিখুন এবং বাইসেকশান পদ্ধতি ব্যবহার করে সমীকরণটির মূল নির্ণয়ের পদ্ধতি ব্যাখ্যা করুন। *[16th NTRCA Lecturer (ICT) (CSE): 2019 CIT book 1073 (ET: N/A)]*
 
 Answer:
 

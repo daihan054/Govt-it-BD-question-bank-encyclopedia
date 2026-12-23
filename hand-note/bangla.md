@@ -261,42 +261,42 @@ Source: `1. All-previous-year-answer/written-answers/bangla.md` and `1. All-prev
 *Source: own knowledge*
 
 **Previous MCQ questions:**
-- **‘Lyric’ শব্দের প্রতিশব্দ-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*
-- **'বিভাবরী' অর্থ?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 9 (ET: BIBM)]*
-- **'শম' শব্দের অর্থ কি?** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)]*, *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 493]]*
-- **অনুরোধ এর বিপরীত শব্দ কোনটি?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*
-- **শশাঙ্ক শব্দের প্রতিশব্দ-** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*
-- **বৃক্ষ শব্দের সমার্থক শব্দ কোনটি?** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*
-- **'ব্যক্ত' শব্দের বিপরীতার্থক শব্দ কোনটি?** *[NPCBL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*
-- **“কাদম্বিনী” শব্দের অর্থ কী? **Ans: মেঘ**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
-- **সাপ এর সমার্থক শব্দ কি?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*
-- **কাদম্বিনী শব্দের অর্থ কি?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*
-- **'সূর্য' শব্দের সমার্থক শব্দ কোনটি?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*
-- **‘শিষ্টাচার’ শব্দের সমার্থক কোনটি?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*
-- **'দাতা' শব্দের বিপরীত শব্দ কোনটি?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*
-- **কোনটি ‘খবর’ শব্দের সমার্থক নয়?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*
-- **অম্বুর এর সমার্থক শব্দ কোনটি?** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 73 (ET: N/A)]*
-- **নিচের কোনটি “সূর্য” এর সমার্থক শব্দ?** *[BCIC Assistant Programmer 2022 compact it 61 (ET: BUET)]*
-- **‘অর্ণব’ শব্দের অর্থ কী?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 132 (ET: N/A)]*
-- **'ব্যক্ত' শব্দের বিপরীতার্থক শব্দ কোনটি?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*
-- **বিপরীতার্থক শব্দের ক্ষেত্রে নিচের কোনটি ভুল?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 121 (ET: N/A)]*
-- **সূর্য শব্দের সমর্থক কী?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*
-- **কোনটি সূর্য এর সমর্থক শব্দ?** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*
-- **নিচের কোন বিপরীত শব্দগুচ্ছ সঠিক নয়?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)]*
-- **বৃক্ষ শব্দের সমার্থক নয় কোনটি?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)]*
-- **"Lyric" শব্দের প্রতিশব্দ-** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*
+- **‘Lyric’ শব্দের প্রতিশব্দ-** *[PGCB Assistant Engineer (CSE) 05.04.2024 CIT book 3 (ET: BUET)]*
+- **'বিভাবরী' অর্থ?** *[Combined Bank Senior Officer (IT) 17.05.2024 CIT book 9 (ET: BIBM)]*
+- **'শম' শব্দের অর্থ কি?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 10 (ET: BIBM)]*, *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [BTBX it book 493]]*
+- **অনুরোধ এর বিপরীত শব্দ কোনটি?** *[BREB Assistant Programmer 2023 CIT book 33 (ET: N/A)]*
+- **শশাঙ্ক শব্দের প্রতিশব্দ-** *[BPDB Assistant Engineer (CSE) 24.02.2023 CIT book 31 (ET: BUET)]*
+- **বৃক্ষ শব্দের সমার্থক শব্দ কোনটি?** *[RPGCL Assistant Engineer 2022 CIT book 37 (ET: MIST)]*
+- **'ব্যক্ত' শব্দের বিপরীতার্থক শব্দ কোনটি?** *[NPCBL Assistant Engineer 07/01/2022 CIT book 75 (ET: N/A)]*
+- **“কাদম্বিনী” শব্দের অর্থ কী? **Ans: মেঘ**** *[EGCB Assistant Engineer (ICT) 2022 CIT book 72 (ET: BUET)]*
+- **সাপ এর সমার্থক শব্দ কি?** *[BTRC Assistant Director (Technical) 2022 CIT book 64 (ET: MIST)]*
+- **কাদম্বিনী শব্দের অর্থ কি?** *[BPSC Instructor 31.10.2022 CIT book 68 (ET: N/A)]*
+- **'সূর্য' শব্দের সমার্থক শব্দ কোনটি?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 53 (ET: N/A)]*
+- **‘শিষ্টাচার’ শব্দের সমার্থক কোনটি?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 57 (ET: N/A)]*
+- **'দাতা' শব্দের বিপরীত শব্দ কোনটি?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CIT book 48 (ET: N/A)]*
+- **কোনটি ‘খবর’ শব্দের সমার্থক নয়?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CIT book 50 (ET: N/A)]*
+- **অম্বুর এর সমার্থক শব্দ কোনটি?** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 CIT book 73 (ET: N/A)]*
+- **নিচের কোনটি “সূর্য” এর সমার্থক শব্দ?** *[BCIC Assistant Programmer 2022 CIT book 61 (ET: BUET)]*
+- **‘অর্ণব’ শব্দের অর্থ কী?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 132 (ET: N/A)]*
+- **'ব্যক্ত' শব্দের বিপরীতার্থক শব্দ কোনটি?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 108 (ET: N/A)]*
+- **বিপরীতার্থক শব্দের ক্ষেত্রে নিচের কোনটি ভুল?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CIT book 121 (ET: N/A)]*
+- **সূর্য শব্দের সমর্থক কী?** *[BREB Assistant Enforcement Coordinator 2021 CIT book 139 (ET: N/A)]*
+- **কোনটি সূর্য এর সমর্থক শব্দ?** *[BPSC Senior Instructor (MEW) 2021 CIT book 145 (ET: N/A)]*
+- **নিচের কোন বিপরীত শব্দগুচ্ছ সঠিক নয়?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 91 (ET: N/A)]*
+- **বৃক্ষ শব্দের সমার্থক নয় কোনটি?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 169 (ET: N/A)]*
+- **"Lyric" শব্দের প্রতিশব্দ-** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [CIT book 405]]*
 
 **Previous Written questions:**
-- **পাঁচটি করে প্রতিশব্দ লিখুন : ভুল, কপালরর** *[PGCB Assistant Engineer (CSE) 17.05.2024 compact it 402 (ET: BUET)]*
-- **বিপরীত শব্দ: ঈর্ষা, উহ্য** *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 compact it 508 (ET: N/A)]*
-- **বিপরীত শব্দ লিখুন: উজান, আবাহন, প্রতিকূল।** *[Ministry of Land Assistant Maintenance Engineer 2023 compact it 597 (ET: N/A)]*
-- **বিপরীত শব্দ: গৃহী?** *[BCC Assistant Programmer 11.11.2023 compact it 548 (ET: N/A)]*
-- **৩টি করে সমার্থক শব্দ লিখুন। (ক) কূল (খ) জল** *[BOF Assistant Programmer 2022 compact it 735 (ET: MIST)]*
-- **‘তিমির’ শব্দের বিপরীত শব্দ কী?** *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
-- **৩. বিপরীত শব্দ লিখুন: প্রাচীন সৌম্য।** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 942 (ET: N/A)]*
-- **৭. চন্দ্র শব্দের ২টি সমার্থক শব্দ লিখুন?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 942 (ET: N/A)]*
-- **১. আর্দ্র ও আপদ শব্দের বিপরীত শব্দ কী?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 945 (ET: N/A)]*
-- **৪. মহিলা শব্দের ৪টি সমার্থক শব্দ লিখ।** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 945 (ET: N/A)]*
+- **পাঁচটি করে প্রতিশব্দ লিখুন : ভুল, কপালরর** *[PGCB Assistant Engineer (CSE) 17.05.2024 CIT book 402 (ET: BUET)]*
+- **বিপরীত শব্দ: ঈর্ষা, উহ্য** *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 CIT book 508 (ET: N/A)]*
+- **বিপরীত শব্দ লিখুন: উজান, আবাহন, প্রতিকূল।** *[Ministry of Land Assistant Maintenance Engineer 2023 CIT book 597 (ET: N/A)]*
+- **বিপরীত শব্দ: গৃহী?** *[BCC Assistant Programmer 11.11.2023 CIT book 548 (ET: N/A)]*
+- **৩টি করে সমার্থক শব্দ লিখুন। (ক) কূল (খ) জল** *[BOF Assistant Programmer 2022 CIT book 735 (ET: MIST)]*
+- **‘তিমির’ শব্দের বিপরীত শব্দ কী?** *[BWMRI Assistant Maintenance Engineer 2022 CIT book 736 (ET: N/A)]*
+- **৩. বিপরীত শব্দ লিখুন: প্রাচীন সৌম্য।** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CIT book 942 (ET: N/A)]*
+- **৭. চন্দ্র শব্দের ২টি সমার্থক শব্দ লিখুন?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CIT book 942 (ET: N/A)]*
+- **১. আর্দ্র ও আপদ শব্দের বিপরীত শব্দ কী?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CIT book 945 (ET: N/A)]*
+- **৪. মহিলা শব্দের ৪টি সমার্থক শব্দ লিখ।** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CIT book 945 (ET: N/A)]*
 
 ## রচনা / প্রবন্ধ / Focus Writing (0, 29)
 
@@ -471,34 +471,34 @@ Source: `1. All-previous-year-answer/written-answers/bangla.md` and `1. All-prev
 
 **Previous Written questions:**
 - **Focus Writing in Bangla: "বাংলাদেশের অর্থনীতিতে মোবাইল ব্যাংকিং: সম্ভাবনা, বাধা ও উত্তরণের উপায়"** *[Officer (IT) 31 Jul 2026 bscs 01 (ET: N/A)]*
-- **‘প্রযুক্তি নির্ভর বর্তমান প্রজন্ম’ বিষয়ক একটি প্রবন্ধ রচনা করুন।** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1463 (ET: N/A)], [বাংলা, বিষয় কোড: ১০১, মান: ৪০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
-- **গ্রামীণ জীবন যাত্রার মান উন্নয়নে পল্লী বিদ্যুৎ ভূমিকা সম্বন্ধে রচনা লিখ?** *[BREB Assistant Programmer (AP) 21.02.2025 compact it 1336 (ET: N/A)]*
-- **প্রবন্ধ রচনা করুন : “অপার সম্ভাবনার বাংলাদেশ” ।** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1356 (ET: N/A)]*
-- **নিজে শিরোনাম তৈরি করে যুদ্ধ, শান্তি ও ক্ষুধা বিষয়ে একটি প্রবন্ধ লিখুন।** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 compact it 1348 (ET: N/A)]*
-- **প্রকাশনার মান উন্নয়নে সু-সম্পাদিত পান্ডুলিপির ভূমিকা লিখুন।** *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 compact it 312 (ET: N/A)]*
-- **‘তীব্র তাপদাহ হ্রাসে পরিবেশ সুরক্ষার গুরুত্ব’-এর উপর একটি রচনা লিখুন ১৫০ (+/-১০%) শব্দের মধ্যে।** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 322 (ET: BIBM)]*
-- **Focus Writing in Bangla** *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 compact it 431 (ET: BIBM)]*
+- **‘প্রযুক্তি নির্ভর বর্তমান প্রজন্ম’ বিষয়ক একটি প্রবন্ধ রচনা করুন।** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CIT book 1463 (ET: N/A)], [বাংলা, বিষয় কোড: ১০১, মান: ৪০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+- **গ্রামীণ জীবন যাত্রার মান উন্নয়নে পল্লী বিদ্যুৎ ভূমিকা সম্বন্ধে রচনা লিখ?** *[BREB Assistant Programmer (AP) 21.02.2025 CIT book 1336 (ET: N/A)]*
+- **প্রবন্ধ রচনা করুন : “অপার সম্ভাবনার বাংলাদেশ” ।** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CIT book 1356 (ET: N/A)]*
+- **নিজে শিরোনাম তৈরি করে যুদ্ধ, শান্তি ও ক্ষুধা বিষয়ে একটি প্রবন্ধ লিখুন।** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CIT book 1348 (ET: N/A)]*
+- **প্রকাশনার মান উন্নয়নে সু-সম্পাদিত পান্ডুলিপির ভূমিকা লিখুন।** *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 CIT book 312 (ET: N/A)]*
+- **‘তীব্র তাপদাহ হ্রাসে পরিবেশ সুরক্ষার গুরুত্ব’-এর উপর একটি রচনা লিখুন ১৫০ (+/-১০%) শব্দের মধ্যে।** *[Combined Bank Senior Officer (IT) 17.05.2024 CIT book 322 (ET: BIBM)]*
+- **Focus Writing in Bangla** *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 CIT book 431 (ET: BIBM)]*
 - **Focus Writing in Bangla: বাংলাদেশের ব্যাংকিং খাতে চতুর্থ শিল্পবিপ্লবের (4th Industrial Revolution) প্রভাব: ডিজিটাল রূপান্তরের সম্ভাবনা, আধুনিক প্রযুক্তির ব্যবহার, গ্রাহকসেবার পরিবর্তন এবং সংশ্লিষ্ট প্রযুক্তিগত চ্যালেঞ্জসমূহ বিশ্লেষণ করুন।** *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)]*
-- **শিক্ষাবিস্তারে গণমাধ্যমের ভূমিকা।** *[Sonali & Janata Bank Officer (IT) 14.10.2023 compact it 529 (ET: MIST)]*
-- **"সমৃদ্ধির অগ্রযাত্রায় বাংলাদেশ" - এর উপর বাংলায় একটি রচনা লিখুন ২০০ (+/- ১০%) শব্দের মধ্যে।** *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 compact it 529 (ET: MIST)]*
-- **বিজ্ঞানমনস্কতা - নিয়ে একটা রচনা লিখুন।** *[Combined Bank Senior Officer (IT) 13.10.2023 compact it 521 (ET: MIST)]*
-- **দশটি বাক্যে একটি অনুচ্ছেদ লিখুন: ‘শুধু শিক্ষা নয় দক্ষতাও জরুরি’** *[NSDA Assistant Maintenance Engineer Date: 04-03-2022 compact it 659 (ET: N/A)]*
-- **Focus: Bangla (Technology disadvantage).** *[Sonali & Janata Bank Ltd. Assistant Database Administrator 2022 compact it 663 (ET: N/A)]*
-- **১. যে-কোনো একটি বিষয়ে প্রবন্ধ লিখুন: ক. বিজ্ঞান শিক্ষা; খ. জাতির পিতা বঙ্গবন্ধু শেখ মুজিবুর রহমানের জন্ম শতবার্ষিকী; গ. আন্তর্জাতিক মাতৃভাষা দিবস; ঘ. ভাষা আন্দোলন ও মুক্তিযুদ্ধ; ঙ. তথ্য প্রযুক্তি ও বাংলাদেশ।** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 668 (ET: N/A)]*
-- **১. প্রবন্ধ রচনা করুন : মুক্তিযুদ্ধের চেতনা ও আমাদের সংস্কৃতি** *[Software Assistant Programmer 13.10.2022 compact it 711 (ET: N/A)]*
-- **Composition: Bangla** *[RAKUB Network System Engineer (PO) 10.10.2021 compact it 844 (ET: N/A)]*
-- **Write a composition in Bangla: “বর্তমান সময়ে প্রোগ্রামার হিসাবে ক্যারিয়ার গঠনের প্রয়োজনীয়তা”** *[RAKUB Programmer (PO) 12.10.2021 compact it 854 (ET: N/A)]*
-- **Write a composition: “ব্যাংকিং খাতে সুশাসনের প্রয়োজনীয়তা”** *[RAKUB Maintenance Engineer (PO) 05.10.2021 compact it 858 (ET: N/A)]*
-- **Write a Composition in Bangla: কাজের সঙ্গে শিক্ষার অমিল- শ্রমশক্তি সর্বোচ্চ ব্যবহারের অন্তরায়।** *[BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 compact it 875 (ET: BUET)]*
-- **Bangla focus: “দক্ষ মানবসম্পদ যুগোপযোগী তৈরীতে শিক্ষাব্যবস্থার প্রয়োজনীয়তা”** *[Sonali Bank Ltd. Officer IT 2021 compact it 910 (ET: N/A)]*
-- **বাংলা: স্বল্পোন্নত দেশ থেকে উন্নয়নশীল দেশে বাংলাদেশের যাত্রা।** *[Rupali Bank Limited Assistant Network Engineer (ANE) 2021 compact it 930 (ET: CTI)]*
-- **Bangla রচনা: সামাজিক মূল্যবোধ বৃদ্ধিতে দেশীয় সংস্কৃতি গুরুত্ব ব্যাখ্যা কর।** *[Janata Bank Assistant System Administrator 2021 compact it 940 (ET: N/A)]*
+- **শিক্ষাবিস্তারে গণমাধ্যমের ভূমিকা।** *[Sonali & Janata Bank Officer (IT) 14.10.2023 CIT book 529 (ET: MIST)]*
+- **"সমৃদ্ধির অগ্রযাত্রায় বাংলাদেশ" - এর উপর বাংলায় একটি রচনা লিখুন ২০০ (+/- ১০%) শব্দের মধ্যে।** *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 CIT book 529 (ET: MIST)]*
+- **বিজ্ঞানমনস্কতা - নিয়ে একটা রচনা লিখুন।** *[Combined Bank Senior Officer (IT) 13.10.2023 CIT book 521 (ET: MIST)]*
+- **দশটি বাক্যে একটি অনুচ্ছেদ লিখুন: ‘শুধু শিক্ষা নয় দক্ষতাও জরুরি’** *[NSDA Assistant Maintenance Engineer Date: 04-03-2022 CIT book 659 (ET: N/A)]*
+- **Focus: Bangla (Technology disadvantage).** *[Sonali & Janata Bank Ltd. Assistant Database Administrator 2022 CIT book 663 (ET: N/A)]*
+- **১. যে-কোনো একটি বিষয়ে প্রবন্ধ লিখুন: ক. বিজ্ঞান শিক্ষা; খ. জাতির পিতা বঙ্গবন্ধু শেখ মুজিবুর রহমানের জন্ম শতবার্ষিকী; গ. আন্তর্জাতিক মাতৃভাষা দিবস; ঘ. ভাষা আন্দোলন ও মুক্তিযুদ্ধ; ঙ. তথ্য প্রযুক্তি ও বাংলাদেশ।** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CIT book 668 (ET: N/A)]*
+- **১. প্রবন্ধ রচনা করুন : মুক্তিযুদ্ধের চেতনা ও আমাদের সংস্কৃতি** *[Software Assistant Programmer 13.10.2022 CIT book 711 (ET: N/A)]*
+- **Composition: Bangla** *[RAKUB Network System Engineer (PO) 10.10.2021 CIT book 844 (ET: N/A)]*
+- **Write a composition in Bangla: “বর্তমান সময়ে প্রোগ্রামার হিসাবে ক্যারিয়ার গঠনের প্রয়োজনীয়তা”** *[RAKUB Programmer (PO) 12.10.2021 CIT book 854 (ET: N/A)]*
+- **Write a composition: “ব্যাংকিং খাতে সুশাসনের প্রয়োজনীয়তা”** *[RAKUB Maintenance Engineer (PO) 05.10.2021 CIT book 858 (ET: N/A)]*
+- **Write a Composition in Bangla: কাজের সঙ্গে শিক্ষার অমিল- শ্রমশক্তি সর্বোচ্চ ব্যবহারের অন্তরায়।** *[BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 CIT book 875 (ET: BUET)]*
+- **Bangla focus: “দক্ষ মানবসম্পদ যুগোপযোগী তৈরীতে শিক্ষাব্যবস্থার প্রয়োজনীয়তা”** *[Sonali Bank Ltd. Officer IT 2021 CIT book 910 (ET: N/A)]*
+- **বাংলা: স্বল্পোন্নত দেশ থেকে উন্নয়নশীল দেশে বাংলাদেশের যাত্রা।** *[Rupali Bank Limited Assistant Network Engineer (ANE) 2021 CIT book 930 (ET: CTI)]*
+- **Bangla রচনা: সামাজিক মূল্যবোধ বৃদ্ধিতে দেশীয় সংস্কৃতি গুরুত্ব ব্যাখ্যা কর।** *[Janata Bank Assistant System Administrator 2021 CIT book 940 (ET: N/A)]*
 - **Focus Writing (বাংলা): বাংলা বন্ড** *[6 Banks & Financial Institutions Assistant Programmer 2021 (ET: N/A)]*
 - **কোভিড-১৯ এর ক্ষতিকারক প্রভাব মোকাবেলায় তথ্য প্রযুক্তির প্রয়োগ ও ভূমিকার উপর একটি সংক্ষিপ্ত রচনা বাংলায় লিখুন।** *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
-- **"৩৬ জুলাই" বিষয়ে একটি অনুচ্ছেদ লিখ। (৩ নম্বর)** *[Bangladesh Computer Council (BCC) Post: AP/Technical Writer (TW), ANE Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
-- **রচনা লিখুনঃ “সমাজে নৈতিকতার ভূমিকা” (০৭)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 315]]*
-- **“রোহিঙ্গাদের মায়ানমারে প্রত্যাবর্তন, বাংলাদেশের স্থিতিশীলতা ও নিরাপত্তার জন্য জরুরী” – এ বিষয়ে আপনার মতামত দিন। (03)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 316]]*
-- **Bangla: রচনা “আন্তর্জাতিক প্রযুক্তিতে বৈদেশিক আয়”** *[National Skills Development Authority – NSDA Post: Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:90 GK:60, T:30 [bitbox it book 376]]*
+- **"৩৬ জুলাই" বিষয়ে একটি অনুচ্ছেদ লিখ। (৩ নম্বর)** *[Bangladesh Computer Council (BCC) Post: AP/Technical Writer (TW), ANE Marks: 80; Date: 18 Oct 2025 [BTBX it book 238]]*
+- **রচনা লিখুনঃ “সমাজে নৈতিকতার ভূমিকা” (০৭)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [BTBX it book 315]]*
+- **“রোহিঙ্গাদের মায়ানমারে প্রত্যাবর্তন, বাংলাদেশের স্থিতিশীলতা ও নিরাপত্তার জন্য জরুরী” – এ বিষয়ে আপনার মতামত দিন। (03)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [BTBX it book 316]]*
+- **Bangla: রচনা “আন্তর্জাতিক প্রযুক্তিতে বৈদেশিক আয়”** *[National Skills Development Authority – NSDA Post: Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:90 GK:60, T:30 [BTBX it book 376]]*
 
 ## অনুবাদ ও পারিভাষিক শব্দ (Translation) (4, 22)
 
@@ -719,33 +719,33 @@ student*), এবং **লিঙ্গভেদে he/she**।
 *Source: own knowledge*
 
 **Previous MCQ questions:**
-- **Civil Society এর পারিভাষিক শব্দ কোনটি?** *[PGCB Sub-Assistant Engineer (Computer) 2021 compact it 138 (ET: BUET)]*
-- **‘Graphic’ এর বাংলা পরিভাষা কী?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 121 (ET: N/A)]*
-- **“Every man is for himself” এর সঠিক বাংলা অনুবাদ কী?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 121 (ET: N/A)]*
-- **“For good’ এর অনুবাদ কোনটি?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*
+- **Civil Society এর পারিভাষিক শব্দ কোনটি?** *[PGCB Sub-Assistant Engineer (Computer) 2021 CIT book 138 (ET: BUET)]*
+- **‘Graphic’ এর বাংলা পরিভাষা কী?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CIT book 121 (ET: N/A)]*
+- **“Every man is for himself” এর সঠিক বাংলা অনুবাদ কী?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CIT book 121 (ET: N/A)]*
+- **“For good’ এর অনুবাদ কোনটি?** *[BTRC Sub-Assistant Director (Tech.) 2021 CIT book 147 (ET: IBA)]*
 
 **Previous Written questions:**
-- **‘Null and void’ - এর বাংলা পরিভাষা কী?** *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
-- **Translate ৩টি বাক্য বাংলা থেকে ইংরেজিতে।** *[Bangladesh Computer Council (BCC) Post: AP/Technical Writer (TW), ANE Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
-- **Translation [Bangla to English]** *[compact it 523]*
+- **‘Null and void’ - এর বাংলা পরিভাষা কী?** *[BWMRI Assistant Maintenance Engineer 2022 CIT book 736 (ET: N/A)]*
+- **Translate ৩টি বাক্য বাংলা থেকে ইংরেজিতে।** *[Bangladesh Computer Council (BCC) Post: AP/Technical Writer (TW), ANE Marks: 80; Date: 18 Oct 2025 [BTBX it book 238]]*
+- **Translation [Bangla to English]** *[CIT book 523]*
 - **Translate the following passage into Bangla:**
-- **বাংলায় অনুবাদ করুন:** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1463 (ET: N/A)], [বাংলা, বিষয় কোড: ১০১, মান: ৪০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+- **বাংলায় অনুবাদ করুন:** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CIT book 1463 (ET: N/A)], [বাংলা, বিষয় কোড: ১০১, মান: ৪০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
 - **(a) বাংলায় অনুবাদ করো: "Cybersecurity protects information systems from unauthorized access."** *[NPCBL Sub Assistant Engineer: Cyber Security Analyst Date: 11 July 2026 (ET: N/A)]*
-- **বাংলায় অনুবাদ করুন:** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1357 (ET: N/A)]*
-- **বাংলায় অনুবাদ করুন:** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 compact it 1348 (ET: N/A)]*
-- **বিদ্যালয়ের সৃজনশীলতা নিয়ে অনুবাদ** *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 compact it 312 (ET: N/A)]*
-- **বাংলাদেশে ব্যবসাপ্রতিষ্ঠান বাসাবাড়ি ও বিভিন্ন প্রকল্পে সৌরবিদ্যুৎ তথা সোলার প্যানেলের ব্যবহার দিন দিন বাড়ছে। সূর্য থেকে সোলার প্যানেল আলো শোষণ করে বৈদ্যুতিক প্রবাহ তৈরি করে, যা দিয়ে পরবর্তী সময়ে লাইট, ফ্যান প্রভৃতি চালানো যায়। সরকারের টেকসই উন্নয়ন লক্ষ্যমাত্রায় ২০৩০ সালের মধ্যে ৪ হাজার ১০০ মেগাওয়াট বিদ্যুৎ নবায়নযোগ্য উৎস থেকে উৎপাদনের পরিকল্পনা নেয়া হয়েছে। ফলে নীতিগত ও ব্যবহারিক উভয় দিক দিয়ে দেশে সৌরবিদ্যুৎ খাতের বেশ সম্ভাবনা রয়েছে। সোলার প্যানেলের মাধ্যমে বিদ্যুৎ উৎপাদন মূলত একটি পরিবেশবান্ধব প্রক্রিয়া এবং এ প্রক্রিয়ায় বিদ্যুৎ উৎপাদন করে তা জাতীয় গ্রিডে যুক্ত করা গেলে বিদ্যুৎ খরচ ২০ শতাংশ কমবে।** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 322 (ET: BIBM)]*
-- **English to Bangla translation:** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 compact it 312 (ET: BIBM)], [Sonali & Janata Bank Officer (IT) 14.10.2023 compact it 529 (ET: MIST)], [RAKUB Network System Engineer (PO) 10.10.2021 compact it 844 (ET: N/A)], [RAKUB Programmer (PO) 12.10.2021 compact it 854 (ET: N/A)], [RAKUB Maintenance Engineer (PO) 05.10.2021 compact it 858 (ET: N/A)], [BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 compact it 875 (ET: BUET)], [Combined Bank Assistant Programmer 09.02.2024 compact it 299 (ET: BIBM)], [Bangladesh Bank Assistant Programmer 03.02.2023 compact it 439 (ET: BIBM)], [Sonali Bank Ltd. Officer IT 2021 compact it 910 (ET: N/A)]*
-- **Translation [English to Bangla]** *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 compact it 430 (ET: BIBM)]*
-- **অনুবাদ সংক্রান্ত প্রশ্নাবলি।** *[BRiCM Assistant Maintenance Engineer 24.02.2024 compact it 405 (ET: N/A)]*
+- **বাংলায় অনুবাদ করুন:** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CIT book 1357 (ET: N/A)]*
+- **বাংলায় অনুবাদ করুন:** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CIT book 1348 (ET: N/A)]*
+- **বিদ্যালয়ের সৃজনশীলতা নিয়ে অনুবাদ** *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 CIT book 312 (ET: N/A)]*
+- **বাংলাদেশে ব্যবসাপ্রতিষ্ঠান বাসাবাড়ি ও বিভিন্ন প্রকল্পে সৌরবিদ্যুৎ তথা সোলার প্যানেলের ব্যবহার দিন দিন বাড়ছে। সূর্য থেকে সোলার প্যানেল আলো শোষণ করে বৈদ্যুতিক প্রবাহ তৈরি করে, যা দিয়ে পরবর্তী সময়ে লাইট, ফ্যান প্রভৃতি চালানো যায়। সরকারের টেকসই উন্নয়ন লক্ষ্যমাত্রায় ২০৩০ সালের মধ্যে ৪ হাজার ১০০ মেগাওয়াট বিদ্যুৎ নবায়নযোগ্য উৎস থেকে উৎপাদনের পরিকল্পনা নেয়া হয়েছে। ফলে নীতিগত ও ব্যবহারিক উভয় দিক দিয়ে দেশে সৌরবিদ্যুৎ খাতের বেশ সম্ভাবনা রয়েছে। সোলার প্যানেলের মাধ্যমে বিদ্যুৎ উৎপাদন মূলত একটি পরিবেশবান্ধব প্রক্রিয়া এবং এ প্রক্রিয়ায় বিদ্যুৎ উৎপাদন করে তা জাতীয় গ্রিডে যুক্ত করা গেলে বিদ্যুৎ খরচ ২০ শতাংশ কমবে।** *[Combined Bank Senior Officer (IT) 17.05.2024 CIT book 322 (ET: BIBM)]*
+- **English to Bangla translation:** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 CIT book 312 (ET: BIBM)], [Sonali & Janata Bank Officer (IT) 14.10.2023 CIT book 529 (ET: MIST)], [RAKUB Network System Engineer (PO) 10.10.2021 CIT book 844 (ET: N/A)], [RAKUB Programmer (PO) 12.10.2021 CIT book 854 (ET: N/A)], [RAKUB Maintenance Engineer (PO) 05.10.2021 CIT book 858 (ET: N/A)], [BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 CIT book 875 (ET: BUET)], [Combined Bank Assistant Programmer 09.02.2024 CIT book 299 (ET: BIBM)], [Bangladesh Bank Assistant Programmer 03.02.2023 CIT book 439 (ET: BIBM)], [Sonali Bank Ltd. Officer IT 2021 CIT book 910 (ET: N/A)]*
+- **Translation [English to Bangla]** *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 CIT book 430 (ET: BIBM)]*
+- **অনুবাদ সংক্রান্ত প্রশ্নাবলি।** *[BRiCM Assistant Maintenance Engineer 24.02.2024 CIT book 405 (ET: N/A)]*
 - **Translate the following passage into Bangla:** *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)]*
 - **Translate the following passage from English to Bangla:**
 - **Translation (English to Bangla)**
-- **English to Bangla Translation (Bank, Risk Management Related)** *[Combined Bank Assistant Programmer 09.06.2023 compact it 497 (ET: N/A)]*
-- **Translate English to Bangla:** *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 compact it 559 (ET: BIBM)]*
-- **৪. বাংলা অনুবাদ করুন: Love is the crown of all virtues. It adores a man with divine qualities. It is love that strengthens our family ties and make heaven of the world. Love for god is a virtue of the highest excellence. It governs society and secures personal liberty. Love of one's own country is an inherent instinct of human nature.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 668 (ET: N/A)]*
-- **৪. বাংলায় অনুবাদ করুন: Cleanliness is a virtue. It is the habit of keeping the body and all other things free from dirts. Without a clean body one cannot have a merry mind. Cleanliness keeps health. It is also a mark of politeness. Good health keeps mind healthy.** *[Software Assistant Programmer 13.10.2022 compact it 711 (ET: N/A)]*
-- **English to Bangla: Global Economic debt pandemic.** *[Janata Bank Assistant System Administrator 2021 compact it 940 (ET: N/A)]*
+- **English to Bangla Translation (Bank, Risk Management Related)** *[Combined Bank Assistant Programmer 09.06.2023 CIT book 497 (ET: N/A)]*
+- **Translate English to Bangla:** *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 CIT book 559 (ET: BIBM)]*
+- **৪. বাংলা অনুবাদ করুন: Love is the crown of all virtues. It adores a man with divine qualities. It is love that strengthens our family ties and make heaven of the world. Love for god is a virtue of the highest excellence. It governs society and secures personal liberty. Love of one's own country is an inherent instinct of human nature.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CIT book 668 (ET: N/A)]*
+- **৪. বাংলায় অনুবাদ করুন: Cleanliness is a virtue. It is the habit of keeping the body and all other things free from dirts. Without a clean body one cannot have a merry mind. Cleanliness keeps health. It is also a mark of politeness. Good health keeps mind healthy.** *[Software Assistant Programmer 13.10.2022 CIT book 711 (ET: N/A)]*
+- **English to Bangla: Global Economic debt pandemic.** *[Janata Bank Assistant System Administrator 2021 CIT book 940 (ET: N/A)]*
 - **Translate the following passage into Bengali.** *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
 
 ## সন্ধি ও সন্ধি বিচ্ছেদ (17, 5)
@@ -920,30 +920,30 @@ student*), এবং **লিঙ্গভেদে he/she**।
 *Source: own knowledge*
 
 **Previous MCQ questions:**
-- **'আবির্ভাব' শব্দটি গঠিত হয়েছে-** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)]*
-- **তন্ময় এর সন্ধি বিচ্ছেদ কি?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 9 (ET: BIBM)]*
-- **'গীতাঞ্জলি' কোন সন্ধির উদাহরণ?** *[Combined Bank Officer (IT) 04.10.2024 compact it 9 (ET: BIBM)]*
-- **বাগাড়ম্বর শব্দের সন্ধি বিচ্ছেদ করুন-** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*
-- **জনৈক এর সন্ধি বিচ্ছেদ কোনটি?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*
-- **'বহ্ন্যুৎসব' শব্দের সঠিক সন্ধি বিচ্ছেদ কোনটি?** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 73 (ET: N/A)]*
-- **অহরহ শব্দের সন্ধি বিচ্ছেদ কর?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*
-- **‘স্বাগত’ শব্দের সঠিক সন্ধি বিচ্ছেদ কোনটি?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*
-- **‘পিতালয়’ এর সন্ধি বিচ্ছেদ কোনটি?** *[BCIC Assistant Programmer 2022 compact it 61 (ET: BUET)]*
-- **‘সন্ধি’ ব্যাকরণের কোন অংশে আলোচিত হয়?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 132 (ET: N/A)]*
-- **সঠিক সন্ধি বিচ্ছেদ কোনটি?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 132 (ET: N/A)]*
-- **‘ক্ষুধপিপাসা’ শব্দের সন্ধি বিচ্ছেদ কী?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 121 (ET: N/A)]*
-- **সঠিক সন্ধি বিচ্ছেদ কোনটি?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 121 (ET: N/A)]*
-- **সন্ধি ব্যাকরণের কোন অংশে আলোচিত হয়?** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*
-- **'মাথাঘষা' শব্দটির সঠিক সন্ধি-বিচ্ছেদ কোনটি?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*
-- **'আবির্ভাব' শব্দটি গঠিত হয়েছে-** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 342]]*
-- **'গীতাঞ্জলি' কোন সন্ধির উদাহরণ?** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 492]]*
+- **'আবির্ভাব' শব্দটি গঠিত হয়েছে-** *[Combined Bank Assistant Programmer 09.02.2024 CIT book 18 (ET: BIBM)]*
+- **তন্ময় এর সন্ধি বিচ্ছেদ কি?** *[Combined Bank Senior Officer (IT) 17.05.2024 CIT book 9 (ET: BIBM)]*
+- **'গীতাঞ্জলি' কোন সন্ধির উদাহরণ?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 9 (ET: BIBM)]*
+- **বাগাড়ম্বর শব্দের সন্ধি বিচ্ছেদ করুন-** *[BREB Assistant Programmer 2023 CIT book 33 (ET: N/A)]*
+- **জনৈক এর সন্ধি বিচ্ছেদ কোনটি?** *[BREB Assistant Programmer 2023 CIT book 33 (ET: N/A)]*
+- **'বহ্ন্যুৎসব' শব্দের সঠিক সন্ধি বিচ্ছেদ কোনটি?** *[Petrobangla; Assistant Engineer 16/12/2022 CIT book 73 (ET: N/A)]*
+- **অহরহ শব্দের সন্ধি বিচ্ছেদ কর?** *[BTRC Assistant Director (Technical) 2022 CIT book 64 (ET: MIST)]*
+- **‘স্বাগত’ শব্দের সঠিক সন্ধি বিচ্ছেদ কোনটি?** *[BPSC Instructor 31.10.2022 CIT book 66 (ET: N/A)]*
+- **‘পিতালয়’ এর সন্ধি বিচ্ছেদ কোনটি?** *[BCIC Assistant Programmer 2022 CIT book 61 (ET: BUET)]*
+- **‘সন্ধি’ ব্যাকরণের কোন অংশে আলোচিত হয়?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 132 (ET: N/A)]*
+- **সঠিক সন্ধি বিচ্ছেদ কোনটি?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 132 (ET: N/A)]*
+- **‘ক্ষুধপিপাসা’ শব্দের সন্ধি বিচ্ছেদ কী?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CIT book 121 (ET: N/A)]*
+- **সঠিক সন্ধি বিচ্ছেদ কোনটি?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CIT book 121 (ET: N/A)]*
+- **সন্ধি ব্যাকরণের কোন অংশে আলোচিত হয়?** *[BPSC Senior Instructor (MEW) 2021 CIT book 143 (ET: N/A)]*
+- **'মাথাঘষা' শব্দটির সঠিক সন্ধি-বিচ্ছেদ কোনটি?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [BTBX it book 46]]*
+- **'আবির্ভাব' শব্দটি গঠিত হয়েছে-** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [BTBX it book 342]]*
+- **'গীতাঞ্জলি' কোন সন্ধির উদাহরণ?** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [BTBX it book 492]]*
 
 **Previous Written questions:**
-- **সন্ধি : ঈদগাহ, পড়াশুনা,** *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 compact it 508 (ET: N/A)]*
-- **সন্ধি বিচ্ছেদ করুন: তপোবন, প্রাতরাশ, চলচ্চিত্র, দ্যুলোক, দোলনা।** *[Ministry of Land Assistant Maintenance Engineer 2023 compact it 597 (ET: N/A)]*
-- **সন্ধি বিচ্ছেদ: সদৈব, পরমৌষধ, বহ্বর্থ তন্বী, লবণ।** *[NSDA Assistant Programmer Date: 04-03-2022 compact it 658 (ET: N/A)]*
-- **‘রবীন্দ্র’-এর সন্ধিবিচ্ছেদ লিখুন।** *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
-- **সন্ধি বিচ্ছেদ করুন। (ক) সংসার (খ) জনৈক** *[BOF Assistant Engineer (EEE/ME/CSE) 2021 compact it 923 (ET: N/A)]*
+- **সন্ধি : ঈদগাহ, পড়াশুনা,** *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 CIT book 508 (ET: N/A)]*
+- **সন্ধি বিচ্ছেদ করুন: তপোবন, প্রাতরাশ, চলচ্চিত্র, দ্যুলোক, দোলনা।** *[Ministry of Land Assistant Maintenance Engineer 2023 CIT book 597 (ET: N/A)]*
+- **সন্ধি বিচ্ছেদ: সদৈব, পরমৌষধ, বহ্বর্থ তন্বী, লবণ।** *[NSDA Assistant Programmer Date: 04-03-2022 CIT book 658 (ET: N/A)]*
+- **‘রবীন্দ্র’-এর সন্ধিবিচ্ছেদ লিখুন।** *[BWMRI Assistant Maintenance Engineer 2022 CIT book 736 (ET: N/A)]*
+- **সন্ধি বিচ্ছেদ করুন। (ক) সংসার (খ) জনৈক** *[BOF Assistant Engineer (EEE/ME/CSE) 2021 CIT book 923 (ET: N/A)]*
 
 ## সমাস (17, 5)
 
@@ -1113,30 +1113,30 @@ student*), এবং **লিঙ্গভেদে he/she**।
 *Source: own knowledge*
 
 **Previous MCQ questions:**
-- **'সপ্তাহ' কোন সমাস?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*
-- **তৎপুরুষ সমাসের উদাহরণ কোনটি?** *[Combined Bank Officer (IT) 04.10.2024 compact it 9 (ET: BIBM)]*
-- **সমাস ভাষাকে কি করে?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*
-- **পুষ্পসৌরভ কোন সমাস?** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*
-- **ঢেক ছাঁটা কোন সমাস?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*
-- **উপমিত কর্মধারায় সমাসের উদাহরণ কোনটি?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*
-- **‘ক্রোধানল’ শব্দটি কোন সমাস?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 58 (ET: N/A)]*
-- **নিচের কোনটি ‘বহুব্রীহি’ সমাস?** *[BCIC Assistant Programmer 2022 compact it 61 (ET: BUET)]*
-- **সমাসবদ্ধ শব্দ আনত কোন সমাসের উদাহরণ?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*
-- **বহুব্রীহি সমাসবদ্ধ পদ কোনটি?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*
-- **জায়া ও পতি এর সমাস করলে কি হবে?** *[PGCB Sub-Assistant Engineer (Computer) 2021 compact it 138 (ET: BUET)]*
-- **‘কানে-কলম’ কোন সমাসের উদাহরণ?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 121 (ET: N/A)]*
-- **‘চৌরাস্তা’ কোন সমাসের উদাহরণ?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 121 (ET: N/A)]*
-- **নিচের কোনটি নিত্য সমাস-** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*
-- **দ্বন্দ্ব সমাসে দ্বন্দ্ব শব্দের অর্থ হল-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)]*
-- **'সপ্তাহ' কোন সমাস?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*
-- **তৎপুরুষ সমাসের উদাহরণ কোনটি?** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 492]]*
+- **'সপ্তাহ' কোন সমাস?** *[PGCB Assistant Engineer (CSE) 05.04.2024 CIT book 4 (ET: BUET)]*
+- **তৎপুরুষ সমাসের উদাহরণ কোনটি?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 9 (ET: BIBM)]*
+- **সমাস ভাষাকে কি করে?** *[BPDB Assistant Engineer (CSE) 24.02.2023 CIT book 31 (ET: BUET)]*
+- **পুষ্পসৌরভ কোন সমাস?** *[RPGCL Assistant Engineer 2022 CIT book 37 (ET: MIST)]*
+- **ঢেক ছাঁটা কোন সমাস?** *[BTRC Assistant Director (Technical) 2022 CIT book 64 (ET: MIST)]*
+- **উপমিত কর্মধারায় সমাসের উদাহরণ কোনটি?** *[BPSC Instructor 31.10.2022 CIT book 69 (ET: N/A)]*
+- **‘ক্রোধানল’ শব্দটি কোন সমাস?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 58 (ET: N/A)]*
+- **নিচের কোনটি ‘বহুব্রীহি’ সমাস?** *[BCIC Assistant Programmer 2022 CIT book 61 (ET: BUET)]*
+- **সমাসবদ্ধ শব্দ আনত কোন সমাসের উদাহরণ?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 CIT book 120 (ET: N/A)]*
+- **বহুব্রীহি সমাসবদ্ধ পদ কোনটি?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 109 (ET: N/A)]*
+- **জায়া ও পতি এর সমাস করলে কি হবে?** *[PGCB Sub-Assistant Engineer (Computer) 2021 CIT book 138 (ET: BUET)]*
+- **‘কানে-কলম’ কোন সমাসের উদাহরণ?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CIT book 121 (ET: N/A)]*
+- **‘চৌরাস্তা’ কোন সমাসের উদাহরণ?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CIT book 121 (ET: N/A)]*
+- **নিচের কোনটি নিত্য সমাস-** *[BPSC Senior Instructor (MEW) 2021 CIT book 146 (ET: N/A)]*
+- **দ্বন্দ্ব সমাসে দ্বন্দ্ব শব্দের অর্থ হল-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 91 (ET: N/A)]*
+- **'সপ্তাহ' কোন সমাস?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [CIT book 405]]*
+- **তৎপুরুষ সমাসের উদাহরণ কোনটি?** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [BTBX it book 492]]*
 
 **Previous Written questions:**
-- **সমাস পরিবর্তন :** *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 compact it 508 (ET: N/A)]*
-- **সমাস: কদর্থ, আলুসিদ্ধ, সাহিত্যসভা, তুষারশুভ্র, মনমাঝি।** *[NSDA Assistant Programmer Date: 04-03-2022 compact it 658 (ET: N/A)]*
-- **(খ) ব্যাসবাক্যসহ সমাস নির্ণয় করুন : ধর্মঘট, দশানন, প্রভাত, মোহনিদ্রা, সাত-সতের** *[Software Assistant Programmer 13.10.2022 compact it 711 (ET: N/A)]*
-- **‘বীণাপাণি’ সমস্ত শব্দটির ব্যাসবাক্যসহ সমাস নির্ণয় করুন। ‘পাণি’ শব্দটির অর্থ কী?** *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
-- **৫. ব্যাসবাক্য সহ সমাস নির্ণয় করুন: (ক) রাজমিস্ত্রী; (খ) চন্দ্রমূখ।** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 942 (ET: N/A)]*
+- **সমাস পরিবর্তন :** *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 CIT book 508 (ET: N/A)]*
+- **সমাস: কদর্থ, আলুসিদ্ধ, সাহিত্যসভা, তুষারশুভ্র, মনমাঝি।** *[NSDA Assistant Programmer Date: 04-03-2022 CIT book 658 (ET: N/A)]*
+- **(খ) ব্যাসবাক্যসহ সমাস নির্ণয় করুন : ধর্মঘট, দশানন, প্রভাত, মোহনিদ্রা, সাত-সতের** *[Software Assistant Programmer 13.10.2022 CIT book 711 (ET: N/A)]*
+- **‘বীণাপাণি’ সমস্ত শব্দটির ব্যাসবাক্যসহ সমাস নির্ণয় করুন। ‘পাণি’ শব্দটির অর্থ কী?** *[BWMRI Assistant Maintenance Engineer 2022 CIT book 736 (ET: N/A)]*
+- **৫. ব্যাসবাক্য সহ সমাস নির্ণয় করুন: (ক) রাজমিস্ত্রী; (খ) চন্দ্রমূখ।** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CIT book 942 (ET: N/A)]*
 
 ## বাগধারা ও প্রবাদ (14, 8)
 
@@ -1340,30 +1340,30 @@ student*), এবং **লিঙ্গভেদে he/she**।
 *Source: own knowledge*
 
 **Previous MCQ questions:**
-- **অলস এর বাগধারা কোনটি?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*
-- **‘ইতর-বিশেষ’ বলতে বুঝায়-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*
-- **' তামার বিষ' অর্থ কী?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*
-- **হাতকামড়ানো বাগধারাটির অর্থ কি?** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*
-- **“ইঁদুর কপালে” - এর বিপরীত বাগধারা কোনটি?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*
-- **'ঢাকের কাঠি' বাগধারাটির অর্থ কী?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*
-- **‘সাক্ষী গোপাল’ বাগধারাটির অর্থ কী?** *[BCIC Assistant Programmer 2022 compact it 61 (ET: BUET)]*
-- **শিব রাত্রির সলতে- বাগধারাটির অর্থ কী?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*
-- **নিচের কোন বাগধারাটি ব্যতিক্রম?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 121 (ET: N/A)]*
-- **“দহরম মহরম” এর বিপরীতার্থক বাগধারা কোনটি?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*
-- **অরণ্যে রোদন কী?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*
-- **'কেতাদুরস্ত' বাগধারাটির অর্থ-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)]*
-- **বাগধারা লিখুন: (০৩)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 315]]*
-- **বাগধারাগুলোর অর্থ লিখুন।** *[National Skills Development Authority – NSDA Post: Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:90 GK:60, T:30 [bitbox it book 376]]*
+- **অলস এর বাগধারা কোনটি?** *[BREB Assistant General Manager (O&M/E&C) 2021 CIT book 135 (ET: N/A)]*
+- **‘ইতর-বিশেষ’ বলতে বুঝায়-** *[PGCB Assistant Engineer (CSE) 05.04.2024 CIT book 3 (ET: BUET)]*
+- **' তামার বিষ' অর্থ কী?** *[PGCB Assistant Engineer (CSE) 05.04.2024 CIT book 4 (ET: BUET)]*
+- **হাতকামড়ানো বাগধারাটির অর্থ কি?** *[RPGCL Assistant Engineer 2022 CIT book 37 (ET: MIST)]*
+- **“ইঁদুর কপালে” - এর বিপরীত বাগধারা কোনটি?** *[BTCL Junior Assistant Manager (JAM) 2022 CIT book 60 (ET: BUET)]*
+- **'ঢাকের কাঠি' বাগধারাটির অর্থ কী?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CIT book 48 (ET: N/A)]*
+- **‘সাক্ষী গোপাল’ বাগধারাটির অর্থ কী?** *[BCIC Assistant Programmer 2022 CIT book 61 (ET: BUET)]*
+- **শিব রাত্রির সলতে- বাগধারাটির অর্থ কী?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 CIT book 120 (ET: N/A)]*
+- **নিচের কোন বাগধারাটি ব্যতিক্রম?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CIT book 121 (ET: N/A)]*
+- **“দহরম মহরম” এর বিপরীতার্থক বাগধারা কোনটি?** *[BTRC Sub-Assistant Director (Tech.) 2021 CIT book 147 (ET: IBA)]*
+- **অরণ্যে রোদন কী?** *[BREB Assistant Enforcement Coordinator 2021 CIT book 139 (ET: N/A)]*
+- **'কেতাদুরস্ত' বাগধারাটির অর্থ-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 91 (ET: N/A)]*
+- **বাগধারা লিখুন: (০৩)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [BTBX it book 315]]*
+- **বাগধারাগুলোর অর্থ লিখুন।** *[National Skills Development Authority – NSDA Post: Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:90 GK:60, T:30 [BTBX it book 376]]*
 
 **Previous Written questions:**
-- **বাগধারার অর্থ : গৌরচন্দ্রিকা, দিল্লি কা লাড্ডু** *[PGCB Assistant Engineer (CSE) 17.05.2024 compact it 402 (ET: BUET)]*
-- **অর্থসহ একটি করে বাক্য রচনা করুন: আট কপালে, কড়ায় গণ্ডায়।** *[Ministry of Land Assistant Maintenance Engineer 2023 compact it 597 (ET: N/A)]*
-- **বাগধারা দিয়ে বাক্য রচনা: অগস্ত্য যাত্রা, আটকপালে, ইতর বিশেষ, কাঁচা পয়সা, কান পাতলা।** *[NSDA Assistant Maintenance Engineer Date: 04-03-2022 compact it 659 (ET: N/A)]*
-- **অর্থসহ বাক্যরচনা করুন: কচুবনের কালাচাঁদ, কাকনিদ্রা, গোবর গণেশ, কাঠালের আমসত্ত্ব, উনপঞ্চাশ বায়ু।** *[BARC Data Entry Officer 10.09.2022 compact it 703 (ET: N/A)]*
-- **অর্থসহ বাক্য লিখুন: (ক) উনপাজুরে (খ) আমড়াগাছি (গ) হাতির পাঁচ পা দেখা (ঘ) উনপঞ্চাশ বায়ু** *[BOF Assistant Programmer 2022 compact it 735 (ET: MIST)]*
-- **বাগধারা: অর্থসহ বাক্য গঠন করুন। (ক) আদায় কাঁচকলায় (খ) অনুরোধে ঢেঁকিগেলা** *[BOF Assistant Engineer (EEE/ME/CSE) 2021 compact it 923 (ET: N/A)]*
-- **৬. অর্থ সহ বাক্য রচনা করুন: ননীর পুতুল, গোবর গণেশ।** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 942 (ET: N/A)]*
-- **২. বাক্য সহ অর্থ লিখ: ভানুমতির খেল।** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 945 (ET: N/A)]*
+- **বাগধারার অর্থ : গৌরচন্দ্রিকা, দিল্লি কা লাড্ডু** *[PGCB Assistant Engineer (CSE) 17.05.2024 CIT book 402 (ET: BUET)]*
+- **অর্থসহ একটি করে বাক্য রচনা করুন: আট কপালে, কড়ায় গণ্ডায়।** *[Ministry of Land Assistant Maintenance Engineer 2023 CIT book 597 (ET: N/A)]*
+- **বাগধারা দিয়ে বাক্য রচনা: অগস্ত্য যাত্রা, আটকপালে, ইতর বিশেষ, কাঁচা পয়সা, কান পাতলা।** *[NSDA Assistant Maintenance Engineer Date: 04-03-2022 CIT book 659 (ET: N/A)]*
+- **অর্থসহ বাক্যরচনা করুন: কচুবনের কালাচাঁদ, কাকনিদ্রা, গোবর গণেশ, কাঠালের আমসত্ত্ব, উনপঞ্চাশ বায়ু।** *[BARC Data Entry Officer 10.09.2022 CIT book 703 (ET: N/A)]*
+- **অর্থসহ বাক্য লিখুন: (ক) উনপাজুরে (খ) আমড়াগাছি (গ) হাতির পাঁচ পা দেখা (ঘ) উনপঞ্চাশ বায়ু** *[BOF Assistant Programmer 2022 CIT book 735 (ET: MIST)]*
+- **বাগধারা: অর্থসহ বাক্য গঠন করুন। (ক) আদায় কাঁচকলায় (খ) অনুরোধে ঢেঁকিগেলা** *[BOF Assistant Engineer (EEE/ME/CSE) 2021 CIT book 923 (ET: N/A)]*
+- **৬. অর্থ সহ বাক্য রচনা করুন: ননীর পুতুল, গোবর গণেশ।** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CIT book 942 (ET: N/A)]*
+- **২. বাক্য সহ অর্থ লিখ: ভানুমতির খেল।** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CIT book 945 (ET: N/A)]*
 
 ## উপন্যাস ও ছোটগল্প (কথাসাহিত্য) (16, 6)
 
@@ -1525,30 +1525,30 @@ student*), এবং **লিঙ্গভেদে he/she**।
 *Source: own knowledge*
 
 **Previous MCQ questions:**
-- **মীর মশাররফ হোসেনের “বিষাদ সিন্ধু” একটি-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*
-- **বঙ্কিমচন্দ্রের জন্ম ও মৃত্যু সাল কত?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 9 (ET: BIBM)]*
-- **ঠাকুরমার ঝুলি রবীন্দ্রনাথের কোন ধরনের রচনা?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*
-- **বাংলা সাহিত্যের প্রথম মহিলা ঔপন্যাসিক কে?** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 73 (ET: N/A)]*
-- **‘তিতাস একটি নদীর নাম’ উপন্যাসটি রচয়িতা কে?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*
-- **‘প্রাগৈতিহাসিক’ গল্পের রচয়িতা কে?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*
-- **‘অচলা’ কোন উপন্যাসের চরিত্র?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*
-- **‘কাঁদো নদী কাঁদো’- এর রচয়িতা কে?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*
-- **‘প্রাগৈতিহাসিক’ গল্পটি কার রচনা?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*
-- **'বিষাদ সিন্ধু' একটি-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*
-- **মহাকাব্যিক উপন্যাস নয় কোনটি?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*
-- **শওকত ওসমান কবে জন্ম গ্রহণ করেন?** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*
-- **“নীল ময়ূরের যৌবন” উপন্যাস এর রচয়িতার নাম-** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*
-- **“কাশবনের কন্যা”-উপন্যাসের নাম কি?** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*
-- **“লালসালু” সৈয়দ ওয়ালিউল্লাহর কোনজাতীয় রচনা?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*
-- **মীর মোশাররফ হোসেন এর 'বিষাদ সিন্ধু' একটি?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*
+- **মীর মশাররফ হোসেনের “বিষাদ সিন্ধু” একটি-** *[PGCB Assistant Engineer (CSE) 05.04.2024 CIT book 3 (ET: BUET)]*
+- **বঙ্কিমচন্দ্রের জন্ম ও মৃত্যু সাল কত?** *[Combined Bank Senior Officer (IT) 17.05.2024 CIT book 9 (ET: BIBM)]*
+- **ঠাকুরমার ঝুলি রবীন্দ্রনাথের কোন ধরনের রচনা?** *[BREB Assistant Programmer 2023 CIT book 33 (ET: N/A)]*
+- **বাংলা সাহিত্যের প্রথম মহিলা ঔপন্যাসিক কে?** *[Petrobangla; Assistant Engineer 16/12/2022 CIT book 73 (ET: N/A)]*
+- **‘তিতাস একটি নদীর নাম’ উপন্যাসটি রচয়িতা কে?** *[BTCL Junior Assistant Manager (JAM) 2022 CIT book 60 (ET: BUET)]*
+- **‘প্রাগৈতিহাসিক’ গল্পের রচয়িতা কে?** *[BPSC Instructor 31.10.2022 CIT book 65 (ET: N/A)]*
+- **‘অচলা’ কোন উপন্যাসের চরিত্র?** *[BPSC Instructor 31.10.2022 CIT book 66 (ET: N/A)]*
+- **‘কাঁদো নদী কাঁদো’- এর রচয়িতা কে?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 52 (ET: N/A)]*
+- **‘প্রাগৈতিহাসিক’ গল্পটি কার রচনা?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CIT book 50 (ET: N/A)]*
+- **'বিষাদ সিন্ধু' একটি-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 109 (ET: N/A)]*
+- **মহাকাব্যিক উপন্যাস নয় কোনটি?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CIT book 122 (ET: N/A)]*
+- **শওকত ওসমান কবে জন্ম গ্রহণ করেন?** *[BPSC Senior Instructor (MEW) 2021 CIT book 143 (ET: N/A)]*
+- **“নীল ময়ূরের যৌবন” উপন্যাস এর রচয়িতার নাম-** *[BPSC Senior Instructor (MEW) 2021 CIT book 144 (ET: N/A)]*
+- **“কাশবনের কন্যা”-উপন্যাসের নাম কি?** *[BPSC Senior Instructor (MEW) 2021 CIT book 144 (ET: N/A)]*
+- **“লালসালু” সৈয়দ ওয়ালিউল্লাহর কোনজাতীয় রচনা?** *[BPSC Senior Instructor (MEW) 2021 CIT book 146 (ET: N/A)]*
+- **মীর মোশাররফ হোসেন এর 'বিষাদ সিন্ধু' একটি?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [CIT book 404]]*
 
 **Previous Written questions:**
-- **'লালসালু' উপন্যাসটির লেখক কে?** *[Ministry of Land Assistant Maintenance Engineer 2023 compact it 597 (ET: N/A)]*
-- **“রক্তে আঁকা ভোর” কার লেখা?** *[BCC Assistant Programmer 11.11.2023 compact it 548 (ET: N/A)]*
-- **“তুমি অধম তাই বলিয়া আমি উত্তম হইবনা কেন? -প্রবাদটির রচয়িতা কে?** *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
-- **এককথায় উত্তর লিখুন। (ক) শাহনামা গ্রন্থের লেখক কে? (খ) পথের পাঁচালী উপন্যাসের লেখক কে?** *[BOF Assistant Engineer (EEE/ME/CSE) 2021 compact it 923 (ET: N/A)]*
-- **১. নন্দিত নরকে কার লেখা?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 942 (ET: N/A)]*
-- **৫. বরফ গলা নদী কার লেখা?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 945 (ET: N/A)]*
+- **'লালসালু' উপন্যাসটির লেখক কে?** *[Ministry of Land Assistant Maintenance Engineer 2023 CIT book 597 (ET: N/A)]*
+- **“রক্তে আঁকা ভোর” কার লেখা?** *[BCC Assistant Programmer 11.11.2023 CIT book 548 (ET: N/A)]*
+- **“তুমি অধম তাই বলিয়া আমি উত্তম হইবনা কেন? -প্রবাদটির রচয়িতা কে?** *[BWMRI Assistant Maintenance Engineer 2022 CIT book 736 (ET: N/A)]*
+- **এককথায় উত্তর লিখুন। (ক) শাহনামা গ্রন্থের লেখক কে? (খ) পথের পাঁচালী উপন্যাসের লেখক কে?** *[BOF Assistant Engineer (EEE/ME/CSE) 2021 CIT book 923 (ET: N/A)]*
+- **১. নন্দিত নরকে কার লেখা?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CIT book 942 (ET: N/A)]*
+- **৫. বরফ গলা নদী কার লেখা?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CIT book 945 (ET: N/A)]*
 
 ## শব্দ গঠন: উপসর্গ, প্রত্যয়, ধাতু ও গঠন অনুযায়ী শব্দ (14, 7)
 
@@ -1758,29 +1758,29 @@ student*), এবং **লিঙ্গভেদে he/she**।
 *Source: own knowledge*
 
 **Previous MCQ questions:**
-- **'জলধি' কোন শব্দ?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*
-- **কোনটি রূঢ়ি শব্দ?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*
-- **কোনটি যৌগিক শব্দ? **Ans: গায়ক = গৈ + অক (অক) – অর্থ : গান করে যে।**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
-- **বাংলা ভাষায় কয় প্রকারের উপসর্গ আছে?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*
-- **ধাতু কয় প্রকার?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*
-- **নিচের কোনটি মৌলিক শব্দ নয়?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 132 (ET: N/A)]*
-- **সহচর শব্দের শুদ্ধ গঠন কোনটি?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*
-- **উপসর্গ কোনটি?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*
-- **“লা, খাস, আম " কোন ধরনের উপসর্গ?** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 137 (ET: BUET)]*
-- **কোনটি মৌলিক শব্দ?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 121 (ET: N/A)]*
-- **সর্বাঙ্গীন এর প্রকৃতি-প্রত্যয়;** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*
-- **শব্দের মূলকে কি বলে?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*
-- **নিচের কোনটি রূঢ়ি শব্দ?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 406]]*
-- **অর্থ অনুসারে শব্দ কত প্রকার?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 447]]*
+- **'জলধি' কোন শব্দ?** *[DPDC Assistant Manager (ICT) 27.06.2025 CIT book 1 (ET: BUET)]*
+- **কোনটি রূঢ়ি শব্দ?** *[PGCB Assistant Engineer (CSE) 05.04.2024 CIT book 4 (ET: BUET)]*
+- **কোনটি যৌগিক শব্দ? **Ans: গায়ক = গৈ + অক (অক) – অর্থ : গান করে যে।**** *[EGCB Assistant Engineer (ICT) 2022 CIT book 72 (ET: BUET)]*
+- **বাংলা ভাষায় কয় প্রকারের উপসর্গ আছে?** *[BPSC Instructor 31.10.2022 CIT book 67 (ET: N/A)]*
+- **ধাতু কয় প্রকার?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 56 (ET: N/A)]*
+- **নিচের কোনটি মৌলিক শব্দ নয়?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 132 (ET: N/A)]*
+- **সহচর শব্দের শুদ্ধ গঠন কোনটি?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 CIT book 120 (ET: N/A)]*
+- **উপসর্গ কোনটি?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 109 (ET: N/A)]*
+- **“লা, খাস, আম " কোন ধরনের উপসর্গ?** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 CIT book 137 (ET: BUET)]*
+- **কোনটি মৌলিক শব্দ?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CIT book 121 (ET: N/A)]*
+- **সর্বাঙ্গীন এর প্রকৃতি-প্রত্যয়;** *[BREB Assistant Enforcement Coordinator 2021 CIT book 139 (ET: N/A)]*
+- **শব্দের মূলকে কি বলে?** *[BREB Assistant Enforcement Coordinator 2021 CIT book 139 (ET: N/A)]*
+- **নিচের কোনটি রূঢ়ি শব্দ?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [CIT book 406]]*
+- **অর্থ অনুসারে শব্দ কত প্রকার?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [CIT book 447]]*
 
 **Previous Written questions:**
-- **নিচের প্রশ্নগুলোর উত্তর লিখুন:** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1463 (ET: N/A)]*
-- **নিচের প্রশ্নগুলোর উত্তর লিখুন :** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1357 (ET: N/A)]*
-- **(ক) ভাষায় উপসর্গ ও অনুসর্গ কীভাবে কাজ করে আলোচনা করুন।** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 compact it 1348 (ET: N/A)]*
-- **বাংলা ব্যাকরণ সংক্রান্ত প্রশ্নাবলি।** *[BRiCM Assistant Maintenance Engineer 24.02.2024 compact it 405 (ET: N/A)]*
+- **নিচের প্রশ্নগুলোর উত্তর লিখুন:** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CIT book 1463 (ET: N/A)]*
+- **নিচের প্রশ্নগুলোর উত্তর লিখুন :** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CIT book 1357 (ET: N/A)]*
+- **(ক) ভাষায় উপসর্গ ও অনুসর্গ কীভাবে কাজ করে আলোচনা করুন।** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CIT book 1348 (ET: N/A)]*
+- **বাংলা ব্যাকরণ সংক্রান্ত প্রশ্নাবলি।** *[BRiCM Assistant Maintenance Engineer 24.02.2024 CIT book 405 (ET: N/A)]*
 - **নিচের প্রশ্নগুলোর উত্তর লিখুন:** *[বাংলা, বিষয় কোড: ১০১, মান: ৪০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
-- **৩. (ক) অনুসর্গ ও উপসর্গের পাঁচটি পার্থক্য লিখুন।** *[Software Assistant Programmer 13.10.2022 compact it 711 (ET: N/A)]*
-- **‘মেধাবী’ শব্দটির সঠিক প্রকৃতি ও প্রত্যয় লিখুন।** *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
+- **৩. (ক) অনুসর্গ ও উপসর্গের পাঁচটি পার্থক্য লিখুন।** *[Software Assistant Programmer 13.10.2022 CIT book 711 (ET: N/A)]*
+- **‘মেধাবী’ শব্দটির সঠিক প্রকৃতি ও প্রত্যয় লিখুন।** *[BWMRI Assistant Maintenance Engineer 2022 CIT book 736 (ET: N/A)]*
 
 ## নাটক, প্রবন্ধ ও গদ্যসাহিত্য (19, 2)
 
@@ -1946,29 +1946,29 @@ student*), এবং **লিঙ্গভেদে he/she**।
 *Source: own knowledge*
 
 **Previous MCQ questions:**
-- **আত্মঘাতী বাঙালি কার রচিত গ্রন্থ?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*
-- **চাচা কাহিনীর লেখক কে?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*
-- **মুখরা রমণী বশীকরণ মুনির চৌধুরীর কি ধরনের লেখা?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*
-- **রক্তাক্ত প্রান্তর এর বিষয়বস্তু কি?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*
-- **“রক্তাক্ত প্রান্তর” নাটকটির রচয়িতা কে? **Ans: মুনীর চৌধুরী**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
-- **‘বই পড়া’ প্রবন্ধটি কার লেখা?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*
-- **বাংলা সাহিত্যে কখন গদ্যের সূচনা হয়?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*
-- **বাঙালি রচিত বাংলা অক্ষরে মুদ্রিত প্রথম গ্রন্থ কোনটি?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*
-- **'আমার দেখা নয়াচীন' গ্রন্থের লেখক কে?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*
-- **ফররুখ আহমেদের 'নৌফেল ও হাতেম' কোন শ্রেণির নাটক?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*
-- **‘আমার দেখা নয়াচীন’ গ্রন্থের রচয়িতা কে?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*
-- **‘পায়ের আওয়াজ পাওয়া যায়’ নাটকটির লেখক কে?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*
-- **কোনটি জসিম উদ্দিনের নাটক?** *[BCIC Assistant Programmer 2022 compact it 61 (ET: BUET)]*
-- **‘রক্তাক্ত প্রান্তর’ নাটকের পটভূমি–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 132 (ET: N/A)]*
-- **বাংলাদেশের নাটকে ‘কথানাট্যের’ পথিকৃৎ–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 132 (ET: N/A)]*
-- **বাংলা গদ্যের জনক কে?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*
-- **মুনীর চৌধুরীর 'মুখরা রমণী বশীকরণ' একটি-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*
-- **"সুশিক্ষিত লোক মাত্রই স্বশিক্ষিত" এই উক্তি কার?** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 137 (ET: BUET)]*
-- **“রচনায় শিল্পগুণ” প্রবন্ধটি কার লেখা?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*
+- **আত্মঘাতী বাঙালি কার রচিত গ্রন্থ?** *[BREB Assistant Programmer 2023 CIT book 33 (ET: N/A)]*
+- **চাচা কাহিনীর লেখক কে?** *[BREB Assistant Programmer 2023 CIT book 33 (ET: N/A)]*
+- **মুখরা রমণী বশীকরণ মুনির চৌধুরীর কি ধরনের লেখা?** *[BPDB Assistant Engineer (CSE) 24.02.2023 CIT book 31 (ET: BUET)]*
+- **রক্তাক্ত প্রান্তর এর বিষয়বস্তু কি?** *[BPDB Assistant Engineer (CSE) 24.02.2023 CIT book 31 (ET: BUET)]*
+- **“রক্তাক্ত প্রান্তর” নাটকটির রচয়িতা কে? **Ans: মুনীর চৌধুরী**** *[EGCB Assistant Engineer (ICT) 2022 CIT book 72 (ET: BUET)]*
+- **‘বই পড়া’ প্রবন্ধটি কার লেখা?** *[BPSC Instructor 31.10.2022 CIT book 69 (ET: N/A)]*
+- **বাংলা সাহিত্যে কখন গদ্যের সূচনা হয়?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 53 (ET: N/A)]*
+- **বাঙালি রচিত বাংলা অক্ষরে মুদ্রিত প্রথম গ্রন্থ কোনটি?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 54 (ET: N/A)]*
+- **'আমার দেখা নয়াচীন' গ্রন্থের লেখক কে?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 55 (ET: N/A)]*
+- **ফররুখ আহমেদের 'নৌফেল ও হাতেম' কোন শ্রেণির নাটক?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 56 (ET: N/A)]*
+- **‘আমার দেখা নয়াচীন’ গ্রন্থের রচয়িতা কে?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CIT book 50 (ET: N/A)]*
+- **‘পায়ের আওয়াজ পাওয়া যায়’ নাটকটির লেখক কে?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CIT book 51 (ET: N/A)]*
+- **কোনটি জসিম উদ্দিনের নাটক?** *[BCIC Assistant Programmer 2022 CIT book 61 (ET: BUET)]*
+- **‘রক্তাক্ত প্রান্তর’ নাটকের পটভূমি–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 132 (ET: N/A)]*
+- **বাংলাদেশের নাটকে ‘কথানাট্যের’ পথিকৃৎ–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 132 (ET: N/A)]*
+- **বাংলা গদ্যের জনক কে?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 CIT book 120 (ET: N/A)]*
+- **মুনীর চৌধুরীর 'মুখরা রমণী বশীকরণ' একটি-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 108 (ET: N/A)]*
+- **"সুশিক্ষিত লোক মাত্রই স্বশিক্ষিত" এই উক্তি কার?** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 CIT book 137 (ET: BUET)]*
+- **“রচনায় শিল্পগুণ” প্রবন্ধটি কার লেখা?** *[BPSC Senior Instructor (MEW) 2021 CIT book 146 (ET: N/A)]*
 
 **Previous Written questions:**
-- **রক্তাক্ত প্রান্তরের রচয়িতা কে এবং এর প্রেক্ষাপট কি?** *[PGCB Assistant Engineer (CSE) 17.05.2024 compact it 402 (ET: BUET)]*
-- **বাংলা সাহিত্যে চলিত রীতির প্রবর্তক কে?** *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
+- **রক্তাক্ত প্রান্তরের রচয়িতা কে এবং এর প্রেক্ষাপট কি?** *[PGCB Assistant Engineer (CSE) 17.05.2024 CIT book 402 (ET: BUET)]*
+- **বাংলা সাহিত্যে চলিত রীতির প্রবর্তক কে?** *[BWMRI Assistant Maintenance Engineer 2022 CIT book 736 (ET: N/A)]*
 
 ## ধ্বনিতত্ত্ব, বর্ণমালা ও বাংলা ভাষার পরিচয় (19, 1)
 
@@ -2156,28 +2156,28 @@ student*), এবং **লিঙ্গভেদে he/she**।
 *Source: own knowledge*
 
 **Previous MCQ questions:**
-- **বড় থেকে বড্ড কোন ধরনের পরিবর্তন?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*
-- **নিচের কোনটি বাগযন্ত্রের সাহায্যে উচ্চারিত হয়?** *[Combined Bank Officer (IT) 04.10.2024 compact it 9 (ET: BIBM)]*
-- **হ্ম কোন কোন বর্ণের সমন্বয়ে তৈরি?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*
-- **কোন দুটি মূল স্বরধ্বনি নয়?** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 73 (ET: N/A)]*
-- **ভাষার মূল উপাদান কী?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*
-- **ভাষার মূল উপকরণ কী?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*
-- **বাংলা বর্ণমালায় কয়টি ফলা?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*
-- **ভাষার ক্ষুদ্রতম একক কোনটি?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*
-- **কোন দুটি মূল স্বরধ্বনি নয়?** *[BCIC Assistant Programmer 2022 compact it 61 (ET: BUET)]*
-- **'বন্ধন' শব্দের সঠিক অক্ষর বিন্যাস কোনটি?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*
-- **প্রত্যেক ভাষারই তিনটি মৌলিক অংশ হলো?** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 137 (ET: BUET)]*
-- **‘তীক্ষ্ণ’ শব্দের যুক্তব্যঞ্জনের সঠিক বিশ্লেষণ কোনটি?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 121 (ET: N/A)]*
-- **বাংলা স্বরধ্বনি কয়টি?** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*
-- **ভাষার ক্ষুদ্রতম একক হচ্ছে-** *[BPSC Senior Instructor (MEW) 2021 compact it 147 (ET: N/A)]*
-- **দুটি ব্যঞ্জনবর্ণের পরস্পর পরিবর্তন কে বলে-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 170 (ET: N/A)]*
-- **ব্রাহ্মণশব্দে ‘হ্ম’-এর বিশ্লেষিত রূপ-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 170 (ET: N/A)]*
-- **নিচের কোনটি বাগযন্ত্রের সাহায্যে উচ্চারিত হয়?** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 492]]*
-- **ভাষাভাষী জনসংখ্যার দিক থেকে বাংলা পৃথিবীর কোন স্থানে অবস্থান করছে?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 406]]*
-- **ভাষাভাষী জনসংখ্যার দিক দিয়ে বাংলা ভাষার অবস্থান-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*
+- **বড় থেকে বড্ড কোন ধরনের পরিবর্তন?** *[PGCB Assistant Engineer (CSE) 05.04.2024 CIT book 3 (ET: BUET)]*
+- **নিচের কোনটি বাগযন্ত্রের সাহায্যে উচ্চারিত হয়?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 9 (ET: BIBM)]*
+- **হ্ম কোন কোন বর্ণের সমন্বয়ে তৈরি?** *[BPDB Assistant Engineer (CSE) 24.02.2023 CIT book 31 (ET: BUET)]*
+- **কোন দুটি মূল স্বরধ্বনি নয়?** *[Petrobangla; Assistant Engineer 16/12/2022 CIT book 73 (ET: N/A)]*
+- **ভাষার মূল উপাদান কী?** *[BPSC Instructor 31.10.2022 CIT book 67 (ET: N/A)]*
+- **ভাষার মূল উপকরণ কী?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 56 (ET: N/A)]*
+- **বাংলা বর্ণমালায় কয়টি ফলা?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 57 (ET: N/A)]*
+- **ভাষার ক্ষুদ্রতম একক কোনটি?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CIT book 50 (ET: N/A)]*
+- **কোন দুটি মূল স্বরধ্বনি নয়?** *[BCIC Assistant Programmer 2022 CIT book 61 (ET: BUET)]*
+- **'বন্ধন' শব্দের সঠিক অক্ষর বিন্যাস কোনটি?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 109 (ET: N/A)]*
+- **প্রত্যেক ভাষারই তিনটি মৌলিক অংশ হলো?** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 CIT book 137 (ET: BUET)]*
+- **‘তীক্ষ্ণ’ শব্দের যুক্তব্যঞ্জনের সঠিক বিশ্লেষণ কোনটি?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CIT book 121 (ET: N/A)]*
+- **বাংলা স্বরধ্বনি কয়টি?** *[BPSC Senior Instructor (MEW) 2021 CIT book 145 (ET: N/A)]*
+- **ভাষার ক্ষুদ্রতম একক হচ্ছে-** *[BPSC Senior Instructor (MEW) 2021 CIT book 147 (ET: N/A)]*
+- **দুটি ব্যঞ্জনবর্ণের পরস্পর পরিবর্তন কে বলে-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 170 (ET: N/A)]*
+- **ব্রাহ্মণশব্দে ‘হ্ম’-এর বিশ্লেষিত রূপ-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 170 (ET: N/A)]*
+- **নিচের কোনটি বাগযন্ত্রের সাহায্যে উচ্চারিত হয়?** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [BTBX it book 492]]*
+- **ভাষাভাষী জনসংখ্যার দিক থেকে বাংলা পৃথিবীর কোন স্থানে অবস্থান করছে?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [CIT book 406]]*
+- **ভাষাভাষী জনসংখ্যার দিক দিয়ে বাংলা ভাষার অবস্থান-** *[PGCB Assistant Engineer (CSE) 05.04.2024 CIT book 4 (ET: BUET)]*
 
 **Previous Written questions:**
-- **‘আহবান’ এর প্রকৃত উচ্চারণ লিখুন।** *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
+- **‘আহবান’ এর প্রকৃত উচ্চারণ লিখুন।** *[BWMRI Assistant Maintenance Engineer 2022 CIT book 736 (ET: N/A)]*
 
 ## সাহিত্যিক উপাধি, ছদ্মনাম, উক্তি, পত্রিকা ও প্রতিষ্ঠান (19, 1)
 
@@ -2371,28 +2371,28 @@ student*), এবং **লিঙ্গভেদে he/she**।
 *Source: own knowledge*
 
 **Previous MCQ questions:**
-- **‘বাংলা একাডেমি সংক্ষিপ্ত বাংলা অভিধান’ এর সম্পাদক-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*
-- **বাংলা সাহিত্যে 'ভোরের পাখি' বলা হয় কাকে?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*
-- **সকলে কবি নন, কেউ কেউ কবি- উক্তিটি কি?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 9 (ET: BIBM)]*
-- **কোন কবিকে 'নির্জনতার কবি' বলা হয়?** *[Combined Bank Officer (IT) 04.10.2024 compact it 9 (ET: BIBM)]*
-- **কোনটি বাংলা একাডেমি থেকে প্রকাশিত মাসিক পত্রিকা?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)]*
-- **'জীবন আমার বোন' কোন ধরনের সাহিত্যকর্ম?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)]*
-- **প্রথম বাংলা সাময়িক পত্র কোনটি?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*
-- **সবুজপত্র পত্রিকা বাংলা সাহিত্যে কোন ভাষারীতির প্রবর্তনে অগ্রণী ভূমিকা রেখেছে?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*
-- **‘বঙ্গীয় মুসলমান সাহিত্য সমাজ’ প্রতিষ্ঠিত হয় কত সালে?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 51 (ET: N/A)]*
-- **বাংলা ভাষার ছন্দের যাদুকর কাকে বলা হয়?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*
-- **'তত্ত্ববোধিনী' পত্রিকার সম্পাদক কে?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*
-- **‘ভোরের পাখি’ কার ছদ্ম নাম?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*
-- **মোহাম্মদ নাসিরউদ্দিন কোন পত্রিকা সম্পাদনা করেছিলেন?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*
-- **শেখ রাসেল কে লিখেছেন?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 134 (ET: N/A)]*
-- **ছন্দের জাদুকর কোন কবি?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*
-- **প্রমথ চৌধুরীর ছদ্মনাম কী?** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*
-- **“দৈনিক আজাদ” পত্রিকার সম্পাদকের নাম কী?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*
-- **‘জীবন আমার বোন’ কোন ধরণের সাহিত্যকর্ম?** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 341]]*
-- **বাংলা সাহিত্যে 'ভোরের পাখি' বলা হয় কাকে?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 406]]*
+- **‘বাংলা একাডেমি সংক্ষিপ্ত বাংলা অভিধান’ এর সম্পাদক-** *[PGCB Assistant Engineer (CSE) 05.04.2024 CIT book 3 (ET: BUET)]*
+- **বাংলা সাহিত্যে 'ভোরের পাখি' বলা হয় কাকে?** *[PGCB Assistant Engineer (CSE) 05.04.2024 CIT book 3 (ET: BUET)]*
+- **সকলে কবি নন, কেউ কেউ কবি- উক্তিটি কি?** *[Combined Bank Senior Officer (IT) 17.05.2024 CIT book 9 (ET: BIBM)]*
+- **কোন কবিকে 'নির্জনতার কবি' বলা হয়?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 9 (ET: BIBM)]*
+- **কোনটি বাংলা একাডেমি থেকে প্রকাশিত মাসিক পত্রিকা?** *[Combined Bank Assistant Programmer 09.02.2024 CIT book 18 (ET: BIBM)]*
+- **'জীবন আমার বোন' কোন ধরনের সাহিত্যকর্ম?** *[Combined Bank Assistant Programmer 09.02.2024 CIT book 18 (ET: BIBM)]*
+- **প্রথম বাংলা সাময়িক পত্র কোনটি?** *[BPSC Instructor 31.10.2022 CIT book 65 (ET: N/A)]*
+- **সবুজপত্র পত্রিকা বাংলা সাহিত্যে কোন ভাষারীতির প্রবর্তনে অগ্রণী ভূমিকা রেখেছে?** *[BPSC Instructor 31.10.2022 CIT book 68 (ET: N/A)]*
+- **‘বঙ্গীয় মুসলমান সাহিত্য সমাজ’ প্রতিষ্ঠিত হয় কত সালে?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 51 (ET: N/A)]*
+- **বাংলা ভাষার ছন্দের যাদুকর কাকে বলা হয়?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 52 (ET: N/A)]*
+- **'তত্ত্ববোধিনী' পত্রিকার সম্পাদক কে?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CIT book 48 (ET: N/A)]*
+- **‘ভোরের পাখি’ কার ছদ্ম নাম?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CIT book 51 (ET: N/A)]*
+- **মোহাম্মদ নাসিরউদ্দিন কোন পত্রিকা সম্পাদনা করেছিলেন?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CIT book 122 (ET: N/A)]*
+- **শেখ রাসেল কে লিখেছেন?** *[BREB Assistant General Manager (O&M/E&C) 2021 CIT book 134 (ET: N/A)]*
+- **ছন্দের জাদুকর কোন কবি?** *[BREB Assistant Enforcement Coordinator 2021 CIT book 139 (ET: N/A)]*
+- **প্রমথ চৌধুরীর ছদ্মনাম কী?** *[BPSC Senior Instructor (MEW) 2021 CIT book 145 (ET: N/A)]*
+- **“দৈনিক আজাদ” পত্রিকার সম্পাদকের নাম কী?** *[BPSC Senior Instructor (MEW) 2021 CIT book 146 (ET: N/A)]*
+- **‘জীবন আমার বোন’ কোন ধরণের সাহিত্যকর্ম?** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [BTBX it book 341]]*
+- **বাংলা সাহিত্যে 'ভোরের পাখি' বলা হয় কাকে?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [CIT book 406]]*
 
 **Previous Written questions:**
-- **৭. পল্লীকবি কে? বাংলা সাহিত্যে সনেটের জনক কাকে বলা হয়? “লালসালু” উপন্যাসের লেখক কে?** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 669 (ET: N/A)]*
+- **৭. পল্লীকবি কে? বাংলা সাহিত্যে সনেটের জনক কাকে বলা হয়? “লালসালু” উপন্যাসের লেখক কে?** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CIT book 669 (ET: N/A)]*
 
 ## বানান ও শুদ্ধিকরণ (18, 1)
 
@@ -2572,27 +2572,27 @@ student*), এবং **লিঙ্গভেদে he/she**।
 *Source: own knowledge*
 
 **Previous MCQ questions:**
-- **আমি ______ প্রার্থনা করি। শূন্যস্থানে বসবে?** *[BCIC Assistant Programmer 2022 compact it 61 (ET: BUET)]*
-- **নিচের কোন বানানটি শুদ্ধ?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*
-- **ষত্ববিধানের বহুল ব্যবহৃত অঙ্গ কোনটি?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 9 (ET: BIBM)]*
-- **উৎকর্ষতা কি কারণে অশুদ্ধ?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 9 (ET: BIBM)]*
-- **নিচের কোন বানানটি সঠিক?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*
-- **সঠিক বানান চিহ্নিত করুনঃ** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 73 (ET: N/A)]*
-- **সঠিক শব্দ কোনটি?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*
-- **সঠিক কোনটি?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*
-- **কোনটি বানানটি শুদ্ধ?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*
-- **কোনটি সঠিক বানান-** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 73 (ET: N/A)]*
-- **কোনটি শুদ্ধ বানান?** *[BCIC Assistant Programmer 2022 compact it 61 (ET: BUET)]*
-- **নিচের কোনটি সঠিক বানান?** *[PGCB Sub-Assistant Engineer (Computer) 2021 compact it 138 (ET: BUET)]*
-- **কোন বানানটি শুদ্ধ?** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 137 (ET: BUET)]*
-- **কোন শব্দগুচ্ছের বানান শুদ্ধ?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 121 (ET: N/A)]*
-- **লক্ষন এর বানান কোনটি?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*
-- **কোনটি সঠিক বানান?** *[BREB Assistant Enforcement Coordinator 2021 compact it 138 (ET: N/A)]*
-- **কোন বানানটি বিশুদ্ধ?** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*
-- **নিচের কোন বানানটি শুদ্ধ?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*
+- **আমি ______ প্রার্থনা করি। শূন্যস্থানে বসবে?** *[BCIC Assistant Programmer 2022 CIT book 61 (ET: BUET)]*
+- **নিচের কোন বানানটি শুদ্ধ?** *[DPDC Assistant Manager (ICT) 27.06.2025 CIT book 1 (ET: BUET)]*
+- **ষত্ববিধানের বহুল ব্যবহৃত অঙ্গ কোনটি?** *[Combined Bank Senior Officer (IT) 17.05.2024 CIT book 9 (ET: BIBM)]*
+- **উৎকর্ষতা কি কারণে অশুদ্ধ?** *[Combined Bank Senior Officer (IT) 17.05.2024 CIT book 9 (ET: BIBM)]*
+- **নিচের কোন বানানটি সঠিক?** *[BPDB Assistant Engineer (CSE) 24.02.2023 CIT book 31 (ET: BUET)]*
+- **সঠিক বানান চিহ্নিত করুনঃ** *[Petrobangla; Assistant Engineer 16/12/2022 CIT book 73 (ET: N/A)]*
+- **সঠিক শব্দ কোনটি?** *[BTCL Junior Assistant Manager (JAM) 2022 CIT book 60 (ET: BUET)]*
+- **সঠিক কোনটি?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CIT book 49 (ET: N/A)]*
+- **কোনটি বানানটি শুদ্ধ?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CIT book 49 (ET: N/A)]*
+- **কোনটি সঠিক বানান-** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 CIT book 73 (ET: N/A)]*
+- **কোনটি শুদ্ধ বানান?** *[BCIC Assistant Programmer 2022 CIT book 61 (ET: BUET)]*
+- **নিচের কোনটি সঠিক বানান?** *[PGCB Sub-Assistant Engineer (Computer) 2021 CIT book 138 (ET: BUET)]*
+- **কোন বানানটি শুদ্ধ?** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 CIT book 137 (ET: BUET)]*
+- **কোন শব্দগুচ্ছের বানান শুদ্ধ?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CIT book 121 (ET: N/A)]*
+- **লক্ষন এর বানান কোনটি?** *[BREB Assistant General Manager (O&M/E&C) 2021 CIT book 135 (ET: N/A)]*
+- **কোনটি সঠিক বানান?** *[BREB Assistant Enforcement Coordinator 2021 CIT book 138 (ET: N/A)]*
+- **কোন বানানটি বিশুদ্ধ?** *[BPSC Senior Instructor (MEW) 2021 CIT book 142 (ET: N/A)]*
+- **নিচের কোন বানানটি শুদ্ধ?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [BTBX it book 46]]*
 
 **Previous Written questions:**
-- **২. শুদ্ধ বানান লিখুন: মুমুর্ষ, সমীচিন।** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 942 (ET: N/A)]*
+- **২. শুদ্ধ বানান লিখুন: মুমুর্ষ, সমীচিন।** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CIT book 942 (ET: N/A)]*
 
 ## কারক ও বিভক্তি (15, 3)
 
@@ -2759,26 +2759,26 @@ student*), এবং **লিঙ্গভেদে he/she**।
 *Source: own knowledge*
 
 **Previous MCQ questions:**
-- **আরিফ বই পড়ে। "বই" শব্দটি কোন কারক ও বিভক্তি?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*
-- **'দেবতার ধন কে যায় ফিরায়ে লয়ে' কোন কারকে কোন বিভক্তি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*
-- **'আপন পাঠেতে করহ নিবেশ', বাক্যে 'পাঠাতে' শব্দটি কোন কারকে কোন বিভক্তি?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)]*
-- **যখন পড়বে না মোর পায়ের চিহ্ন। বাক্যে নিম্নরেখ শব্দটি কোন কারকে কোন বিভক্তি?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*
-- **সারারাত বৃষ্টি হয়েছে। 'সারারাত' কোন কারকে কোন বিভক্তি?** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 73 (ET: N/A)]*
-- **'দুধ থেকে দই হয়'- এখানে 'দুধ থেকে' কোন অর্থে অপাদান কারক?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*
-- **“পলাতক দাসে দাও স্বাধীনতা” এখানে “দাসে” কোন কারকে কোন বিভক্তি?** *[BCIC Assistant Programmer 2022 compact it 61 (ET: BUET)]*
-- **বিভক্তিহীন নাম শব্দকে কী বলে?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 132 (ET: N/A)]*
-- **কারক ও বিভক্তি নির্ণয় করুন: কাননে কুসুমকলি সকলি ফুটিল।** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 121 (ET: N/A)]*
-- **‘প্রিয়জনে যাহা দিতে চাই তাই দিই দেবতারে’। কারক ও বিভক্তি নির্ণয় করুন।** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 121 (ET: N/A)]*
-- **‘আমি কি ডরাই সখি ভিখারি রাঘবে?’ কোন কারকে কোন বিভক্তি?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)]*
-- **'ঘোড়া গাড়ি টানে।' কোন কারক?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*
-- **কারক ও বিভক্তি নির্ণয় করুন: (০৩)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 315]]*
-- **‘আপন পাঠেতে করহ নিবেশ’, বাক্যে ‘পাঠেতে’ শব্দটি কোন কারকে কোন বিভক্তি?** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 341]]*
-- **'দেবতার ধন কে যায় ফিরায়ে লয়ে' কোন কারকে কোন বিভক্তি?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 406]]*
+- **আরিফ বই পড়ে। "বই" শব্দটি কোন কারক ও বিভক্তি?** *[DPDC Assistant Manager (ICT) 27.06.2025 CIT book 1 (ET: BUET)]*
+- **'দেবতার ধন কে যায় ফিরায়ে লয়ে' কোন কারকে কোন বিভক্তি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 CIT book 4 (ET: BUET)]*
+- **'আপন পাঠেতে করহ নিবেশ', বাক্যে 'পাঠাতে' শব্দটি কোন কারকে কোন বিভক্তি?** *[Combined Bank Assistant Programmer 09.02.2024 CIT book 18 (ET: BIBM)]*
+- **যখন পড়বে না মোর পায়ের চিহ্ন। বাক্যে নিম্নরেখ শব্দটি কোন কারকে কোন বিভক্তি?** *[BPDB Assistant Engineer (CSE) 24.02.2023 CIT book 31 (ET: BUET)]*
+- **সারারাত বৃষ্টি হয়েছে। 'সারারাত' কোন কারকে কোন বিভক্তি?** *[Petrobangla; Assistant Engineer 16/12/2022 CIT book 73 (ET: N/A)]*
+- **'দুধ থেকে দই হয়'- এখানে 'দুধ থেকে' কোন অর্থে অপাদান কারক?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 55 (ET: N/A)]*
+- **“পলাতক দাসে দাও স্বাধীনতা” এখানে “দাসে” কোন কারকে কোন বিভক্তি?** *[BCIC Assistant Programmer 2022 CIT book 61 (ET: BUET)]*
+- **বিভক্তিহীন নাম শব্দকে কী বলে?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 132 (ET: N/A)]*
+- **কারক ও বিভক্তি নির্ণয় করুন: কাননে কুসুমকলি সকলি ফুটিল।** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CIT book 121 (ET: N/A)]*
+- **‘প্রিয়জনে যাহা দিতে চাই তাই দিই দেবতারে’। কারক ও বিভক্তি নির্ণয় করুন।** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CIT book 121 (ET: N/A)]*
+- **‘আমি কি ডরাই সখি ভিখারি রাঘবে?’ কোন কারকে কোন বিভক্তি?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 169 (ET: N/A)]*
+- **'ঘোড়া গাড়ি টানে।' কোন কারক?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [BTBX it book 46]]*
+- **কারক ও বিভক্তি নির্ণয় করুন: (০৩)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [BTBX it book 315]]*
+- **‘আপন পাঠেতে করহ নিবেশ’, বাক্যে ‘পাঠেতে’ শব্দটি কোন কারকে কোন বিভক্তি?** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [BTBX it book 341]]*
+- **'দেবতার ধন কে যায় ফিরায়ে লয়ে' কোন কারকে কোন বিভক্তি?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [CIT book 406]]*
 
 **Previous Written questions:**
-- **আরিফ বই পড়ে। "বই" শব্দটি কোন কারক ও বিভক্তি?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1368 (ET: BUET)]*
-- **“শনিবার থেকে পরীক্ষা শুরু” বাক্যে “শনিবার থেকে” কোন কারক?** *[BCC Assistant Programmer 11.11.2023 compact it 548 (ET: N/A)]*
-- **৪. কারক নির্ণয় করুন: টাকায় টাকা হয়, পাগলে কিনা বলে।** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 942 (ET: N/A)]*
+- **আরিফ বই পড়ে। "বই" শব্দটি কোন কারক ও বিভক্তি?** *[DPDC Assistant Manager (ICT) 27.06.2025 CIT book 1368 (ET: BUET)]*
+- **“শনিবার থেকে পরীক্ষা শুরু” বাক্যে “শনিবার থেকে” কোন কারক?** *[BCC Assistant Programmer 11.11.2023 CIT book 548 (ET: N/A)]*
+- **৪. কারক নির্ণয় করুন: টাকায় টাকা হয়, পাগলে কিনা বলে।** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CIT book 942 (ET: N/A)]*
 
 ## বাক্য, বাচ্য, সাধু-চলিত ও যতিচিহ্ন (16, 2)
 
@@ -2987,26 +2987,26 @@ student*), এবং **লিঙ্গভেদে he/she**।
 *Source: own knowledge*
 
 **Previous MCQ questions:**
-- **কথাটা অপূর্ব ঠিক বিশ্বাস করিতে পারিল না কোন বাচ্যের উদাহরণ?** *[Combined Bank Officer (IT) 04.10.2024 compact it 9 (ET: BIBM)]*
-- **"বিবাহ করিতে আসিয়াছি বিবাহ করিয়া যাইব কোন বাক্যের উদাহরণ?** *[Combined Bank Officer (IT) 04.10.2024 compact it 9 (ET: BIBM)]*
-- **নিচের কোনটি শুদ্ধ বাক্য?** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)]*
-- **একাধিক স্বাধীন বাক্যকে একটি বাক্যে লিখলে সেগুলোর মাঝখানে কোন চিহ্ন বসে?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)]*
-- **কোনটি অস্তিবাচক বাক্য-** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)]*
-- **কমার বিরতিকাল কতক্ষণ?** *[NPCBL Executive Trainee (Software) 2023 compact it 37 (ET: N/A)]*
-- **সাধু ও চলিত রীতির মিশ্রণে বাক্য কোন দোষে দুষ্ট হয়?** *[NPCBL Executive Trainee (Software) 2023 compact it 37 (ET: N/A)]*
-- **নিচের কোনটি সরল বাক্য?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*
-- **সাধুভাষা থেকে চলিত বাংলায় লিখতে কোন পদযুগলের পরিবর্তন ঘটে?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*
-- **তার বয়স বেড়েছে কিন্তু বুদ্ধি বাড়েনি- এটি কোন ধরনের বাক্য ?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*
-- **কোনটিতে ক্রিয়াকাল উহ্য** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 73 (ET: N/A)]*
-- **তুমি আসবে বলে হে স্বাধীনতা সখিনা বিবির কপাল ভাঙল। এটি কোন বাক্য?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*
-- **“যে পরিশ্রম করে, সে-ই সুখলাভ করে”। কোন ধরনের বাক্য?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*
-- **কোনটি সার্থক বাক্যের গুণাবলীর মধ্যে পড়ে না-** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*
-- **‘কাজটি শেষ করার জন্য সে আদা-কাঁচকলা খেয়ে নেমেছে।’ বাক্যটি কী হারিয়েছে?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 170 (ET: N/A)]*
-- **নিচের কোনটি সাধু রীতির বৈশিষ্ট্য নয়?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 170 (ET: N/A)]*
+- **কথাটা অপূর্ব ঠিক বিশ্বাস করিতে পারিল না কোন বাচ্যের উদাহরণ?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 9 (ET: BIBM)]*
+- **"বিবাহ করিতে আসিয়াছি বিবাহ করিয়া যাইব কোন বাক্যের উদাহরণ?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 9 (ET: BIBM)]*
+- **নিচের কোনটি শুদ্ধ বাক্য?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 10 (ET: BIBM)]*
+- **একাধিক স্বাধীন বাক্যকে একটি বাক্যে লিখলে সেগুলোর মাঝখানে কোন চিহ্ন বসে?** *[Combined Bank Assistant Programmer 09.02.2024 CIT book 18 (ET: BIBM)]*
+- **কোনটি অস্তিবাচক বাক্য-** *[Combined Bank Assistant Programmer 09.02.2024 CIT book 18 (ET: BIBM)]*
+- **কমার বিরতিকাল কতক্ষণ?** *[NPCBL Executive Trainee (Software) 2023 CIT book 37 (ET: N/A)]*
+- **সাধু ও চলিত রীতির মিশ্রণে বাক্য কোন দোষে দুষ্ট হয়?** *[NPCBL Executive Trainee (Software) 2023 CIT book 37 (ET: N/A)]*
+- **নিচের কোনটি সরল বাক্য?** *[BPDB Assistant Engineer (CSE) 24.02.2023 CIT book 31 (ET: BUET)]*
+- **সাধুভাষা থেকে চলিত বাংলায় লিখতে কোন পদযুগলের পরিবর্তন ঘটে?** *[BTCL Junior Assistant Manager (JAM) 2022 CIT book 60 (ET: BUET)]*
+- **তার বয়স বেড়েছে কিন্তু বুদ্ধি বাড়েনি- এটি কোন ধরনের বাক্য ?** *[BPSC Instructor 31.10.2022 CIT book 68 (ET: N/A)]*
+- **কোনটিতে ক্রিয়াকাল উহ্য** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 CIT book 73 (ET: N/A)]*
+- **তুমি আসবে বলে হে স্বাধীনতা সখিনা বিবির কপাল ভাঙল। এটি কোন বাক্য?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 CIT book 120 (ET: N/A)]*
+- **“যে পরিশ্রম করে, সে-ই সুখলাভ করে”। কোন ধরনের বাক্য?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CIT book 122 (ET: N/A)]*
+- **কোনটি সার্থক বাক্যের গুণাবলীর মধ্যে পড়ে না-** *[BPSC Senior Instructor (MEW) 2021 CIT book 145 (ET: N/A)]*
+- **‘কাজটি শেষ করার জন্য সে আদা-কাঁচকলা খেয়ে নেমেছে।’ বাক্যটি কী হারিয়েছে?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 170 (ET: N/A)]*
+- **নিচের কোনটি সাধু রীতির বৈশিষ্ট্য নয়?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 170 (ET: N/A)]*
 
 **Previous Written questions:**
-- **৫. যে-কোন দুইটি প্রশ্নের উত্তর দিন: ক. সাধু ও চলিত ভাষারীতির পাঁচটি পার্থক্য উল্লেখ করুন। খ. ণ-ত্ব বিধানের পাঁচটি নিয়ম লিখুন। গ. ‘পাকা’ শব্দের মাধ্যমে ভিন্নার্থকভাবে পাঁচটি বাক্য রচনা করুন।** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 668 (ET: N/A)]*
-- **৬. বাক্য শুদ্ধ কর: আপনি স্ববান্ধবে আমন্ত্রিত।** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 945 (ET: N/A)]*
+- **৫. যে-কোন দুইটি প্রশ্নের উত্তর দিন: ক. সাধু ও চলিত ভাষারীতির পাঁচটি পার্থক্য উল্লেখ করুন। খ. ণ-ত্ব বিধানের পাঁচটি নিয়ম লিখুন। গ. ‘পাকা’ শব্দের মাধ্যমে ভিন্নার্থকভাবে পাঁচটি বাক্য রচনা করুন।** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CIT book 668 (ET: N/A)]*
+- **৬. বাক্য শুদ্ধ কর: আপনি স্ববান্ধবে আমন্ত্রিত।** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CIT book 945 (ET: N/A)]*
 
 ## প্রাচীন ও মধ্যযুগের বাংলা সাহিত্য (18, 0)
 
@@ -3267,24 +3267,24 @@ student*), এবং **লিঙ্গভেদে he/she**।
 *Source: own knowledge*
 
 **Previous MCQ questions:**
-- **বাংলা সাহিত্যের প্রথম ইতিহাস গ্রন্থ কোনটি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*
-- **'সতীময়না ও লোরচন্দ্রানী' কার লেখা?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*
-- **বাংলা সাহিত্যের প্রথম মুসলিম কবি কে?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*
-- **বাংলা সাহিত্যের প্রথম মুসলমান কবি হচ্ছেন–** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*
-- **ভারতচন্দ্র রায়গুণাকর কোন কাব্য রচনা করেছেন?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*
-- **মধ্যযুগের বাংলা সাহিত্যের প্রথম মুসলমান কবি কে?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*
-- **বাংলা সাহিত্যের প্রাচীনতম শাখা কোনটি?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*
-- **‘সবার উপরে মানুষ সত্য, তাহার উপরে নাই’- কে বলেছেন?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*
-- **'পদ্মাবতী' কাব্যের রচয়িতা কে?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*
-- **‘চর্যাপদ’ আবিষ্কৃত হয় কত সালে?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*
-- **“মেঘদূত” কাব্যটি কার লেখা?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*
-- **চর্যাপদে কোন পদকর্তার রচনা সর্বাধিক?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 132 (ET: N/A)]*
-- **বৈষ্ণব পদাবলির সঙ্গে কোন তথ্য সম্পর্কিত?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*
-- **বাংলা ভাষার আদি নিদর্শন চর্যাপদ আবিষ্কৃত হয় কত সালে?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*
-- **বাংলা কথ্য ভাষার আদি গ্রন্থ কোনটি?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*
-- **বাংলা কথ্য ভাষার আদি গ্রন্থ কোনটি?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*
-- **“যে সবে বঙ্গেতে জন্মি হিংসেই বঙ্গবাণী/ সে সব কাহার জন্ম নির্ণয় ন’ জানি।” কবিতাটি কার রচনা?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*
-- **বাংলা সাহিত্যের প্রথম ইতিহাস গ্রন্থ কোনটি?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*
+- **বাংলা সাহিত্যের প্রথম ইতিহাস গ্রন্থ কোনটি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 CIT book 3 (ET: BUET)]*
+- **'সতীময়না ও লোরচন্দ্রানী' কার লেখা?** *[PGCB Assistant Engineer (CSE) 05.04.2024 CIT book 3 (ET: BUET)]*
+- **বাংলা সাহিত্যের প্রথম মুসলিম কবি কে?** *[BREB Assistant Programmer 2023 CIT book 33 (ET: N/A)]*
+- **বাংলা সাহিত্যের প্রথম মুসলমান কবি হচ্ছেন–** *[BPSC Instructor 31.10.2022 CIT book 66 (ET: N/A)]*
+- **ভারতচন্দ্র রায়গুণাকর কোন কাব্য রচনা করেছেন?** *[BPSC Instructor 31.10.2022 CIT book 69 (ET: N/A)]*
+- **মধ্যযুগের বাংলা সাহিত্যের প্রথম মুসলমান কবি কে?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 55 (ET: N/A)]*
+- **বাংলা সাহিত্যের প্রাচীনতম শাখা কোনটি?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 56 (ET: N/A)]*
+- **‘সবার উপরে মানুষ সত্য, তাহার উপরে নাই’- কে বলেছেন?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 57 (ET: N/A)]*
+- **'পদ্মাবতী' কাব্যের রচয়িতা কে?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CIT book 48 (ET: N/A)]*
+- **‘চর্যাপদ’ আবিষ্কৃত হয় কত সালে?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CIT book 50 (ET: N/A)]*
+- **“মেঘদূত” কাব্যটি কার লেখা?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CIT book 51 (ET: N/A)]*
+- **চর্যাপদে কোন পদকর্তার রচনা সর্বাধিক?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 132 (ET: N/A)]*
+- **বৈষ্ণব পদাবলির সঙ্গে কোন তথ্য সম্পর্কিত?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 CIT book 120 (ET: N/A)]*
+- **বাংলা ভাষার আদি নিদর্শন চর্যাপদ আবিষ্কৃত হয় কত সালে?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 CIT book 120 (ET: N/A)]*
+- **বাংলা কথ্য ভাষার আদি গ্রন্থ কোনটি?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 CIT book 120 (ET: N/A)]*
+- **বাংলা কথ্য ভাষার আদি গ্রন্থ কোনটি?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 109 (ET: N/A)]*
+- **“যে সবে বঙ্গেতে জন্মি হিংসেই বঙ্গবাণী/ সে সব কাহার জন্ম নির্ণয় ন’ জানি।” কবিতাটি কার রচনা?** *[BTRC Sub-Assistant Director (Tech.) 2021 CIT book 147 (ET: IBA)]*
+- **বাংলা সাহিত্যের প্রথম ইতিহাস গ্রন্থ কোনটি?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [CIT book 404]]*
 
 ## শব্দের উৎস ও শ্রেণিবিভাগ (তৎসম, তদ্ভব, দেশি, বিদেশি) (15, 1)
 
@@ -3445,24 +3445,24 @@ student*), এবং **লিঙ্গভেদে he/she**।
 *Source: own knowledge*
 
 **Previous MCQ questions:**
-- **'কিন্ডারগার্টেন' কোন ভাষার শব্দ?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*
-- **'আবাদ' শব্দটি কোন ধরনের শব্দ?** *[Combined Bank Officer (IT) 04.10.2024 compact it 9 (ET: BIBM)]*
-- **কোন শব্দটি ইংরেজি ভাষা হতে আগত-** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*
-- **রেস্তোরা কোন ভাষার শব্দ?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*
-- **‘কলম’ শব্দটি কোন ভাষা থেকে এসেছে?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*
-- **চন্দ্র কোন শব্দের উদাহরণ?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*
-- **‘আনারস’ শব্দটি কোন ভাষা থেকে আগত?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*
-- **বন্য শব্দের চলিত রূপ কোনটি?** *[BCIC Assistant Programmer 2022 compact it 61 (ET: BUET)]*
-- **চৌ-হদ্দি শব্দটি কোন কোন ভাষার শব্দ মিলে হয়েছে?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*
-- **বিদেশাগত বাংলা শব্দের ভিন্ন জাতীয় শব্দগুচ্ছ কোনটি?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 121 (ET: N/A)]*
-- **Cinema, Pistol ইংরেজি কিনা?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*
-- **বাবা শব্দটি কোন ভাষা থেকে আগত?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*
-- **‘চশমা’ শব্দটি কোন ভাষা থেকে এসেছে?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)]*
-- **নিচের কোনটি দেশী শব্দ?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)]*
-- **"কিন্ডারগার্টেন" কোন ভাষার শব্দ?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*
+- **'কিন্ডারগার্টেন' কোন ভাষার শব্দ?** *[PGCB Assistant Engineer (CSE) 05.04.2024 CIT book 3 (ET: BUET)]*
+- **'আবাদ' শব্দটি কোন ধরনের শব্দ?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 9 (ET: BIBM)]*
+- **কোন শব্দটি ইংরেজি ভাষা হতে আগত-** *[BREB Assistant Programmer 2023 CIT book 33 (ET: N/A)]*
+- **রেস্তোরা কোন ভাষার শব্দ?** *[BPDB Assistant Engineer (CSE) 24.02.2023 CIT book 31 (ET: BUET)]*
+- **‘কলম’ শব্দটি কোন ভাষা থেকে এসেছে?** *[BPSC Instructor 31.10.2022 CIT book 67 (ET: N/A)]*
+- **চন্দ্র কোন শব্দের উদাহরণ?** *[BPSC Instructor 31.10.2022 CIT book 69 (ET: N/A)]*
+- **‘আনারস’ শব্দটি কোন ভাষা থেকে আগত?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CIT book 50 (ET: N/A)]*
+- **বন্য শব্দের চলিত রূপ কোনটি?** *[BCIC Assistant Programmer 2022 CIT book 61 (ET: BUET)]*
+- **চৌ-হদ্দি শব্দটি কোন কোন ভাষার শব্দ মিলে হয়েছে?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 CIT book 120 (ET: N/A)]*
+- **বিদেশাগত বাংলা শব্দের ভিন্ন জাতীয় শব্দগুচ্ছ কোনটি?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CIT book 121 (ET: N/A)]*
+- **Cinema, Pistol ইংরেজি কিনা?** *[BREB Assistant General Manager (O&M/E&C) 2021 CIT book 135 (ET: N/A)]*
+- **বাবা শব্দটি কোন ভাষা থেকে আগত?** *[BREB Assistant Enforcement Coordinator 2021 CIT book 139 (ET: N/A)]*
+- **‘চশমা’ শব্দটি কোন ভাষা থেকে এসেছে?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 169 (ET: N/A)]*
+- **নিচের কোনটি দেশী শব্দ?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 169 (ET: N/A)]*
+- **"কিন্ডারগার্টেন" কোন ভাষার শব্দ?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [CIT book 405]]*
 
 **Previous Written questions:**
-- **বাংলা ভাষার কোন প্রকার শব্দের মূল নির্ধারণ করা যায় না।** *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
+- **বাংলা ভাষার কোন প্রকার শব্দের মূল নির্ধারণ করা যায় না।** *[BWMRI Assistant Maintenance Engineer 2022 CIT book 736 (ET: N/A)]*
 
 ## আধুনিক কবি ও কাব্য (12, 1)
 
@@ -3658,21 +3658,21 @@ student*), এবং **লিঙ্গভেদে he/she**।
 *Source: own knowledge*
 
 **Previous MCQ questions:**
-- **‘ধনধান্য পুষ্প ভরা আমাদের এই বসুন্ধরা’ চরণের রচয়িতা-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*
-- **অমিত্রাক্ষর ছন্দের প্রবর্তক কে?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*
-- **আমি কিংবদন্তীর কথা বলছি’ কবিতাটির লেখক কে?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*
-- **কোন গ্রন্থটি মহাকাব্য?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*
-- **ইসলামের ইতিহাস ও ঐতিহ্য কোন কাব্যের উপজীব্য?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)], [BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*
-- **‘কোন পান্থ ক্ষান্ত হও হেরি দীর্ঘ পথ’- কার লেখা?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*
-- **‘শোকার্ত তরবারী’ কাব্যগ্রন্থের রচয়িতা কে?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*
-- **পল্লী কবি জসিম উদ্দীনের জন্মস্থান-** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*
-- **বাংলা সাহিত্যে সার্থক মহাকাব্যের রচয়িতা-** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*
-- **'দুহাতে দুই আদিম পাথর'- কার রচিত কাব্য গ্রন্থ?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)]*
-- **'ধনধান্য পুষ্প ভরা আমাদের এই বসুন্ধরা' চরনের রচয়িতা -** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*
-- **অমিত্রাক্ষর ছন্দের প্রবর্তক -** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*
+- **‘ধনধান্য পুষ্প ভরা আমাদের এই বসুন্ধরা’ চরণের রচয়িতা-** *[PGCB Assistant Engineer (CSE) 05.04.2024 CIT book 3 (ET: BUET)]*
+- **অমিত্রাক্ষর ছন্দের প্রবর্তক কে?** *[PGCB Assistant Engineer (CSE) 05.04.2024 CIT book 3 (ET: BUET)]*
+- **আমি কিংবদন্তীর কথা বলছি’ কবিতাটির লেখক কে?** *[BTRC Assistant Director (Technical) 2022 CIT book 64 (ET: MIST)]*
+- **কোন গ্রন্থটি মহাকাব্য?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 53 (ET: N/A)]*
+- **ইসলামের ইতিহাস ও ঐতিহ্য কোন কাব্যের উপজীব্য?** *[BDCCL Assistant Manager (Transmission) 2022 CIT book 35 (ET: BUET)], [BDCCL Assistant Manager (Transmission) 2022 CIT book 71 (ET: N/A)]*
+- **‘কোন পান্থ ক্ষান্ত হও হেরি দীর্ঘ পথ’- কার লেখা?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 CIT book 120 (ET: N/A)]*
+- **‘শোকার্ত তরবারী’ কাব্যগ্রন্থের রচয়িতা কে?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CIT book 122 (ET: N/A)]*
+- **পল্লী কবি জসিম উদ্দীনের জন্মস্থান-** *[BPSC Senior Instructor (MEW) 2021 CIT book 142 (ET: N/A)]*
+- **বাংলা সাহিত্যে সার্থক মহাকাব্যের রচয়িতা-** *[BPSC Senior Instructor (MEW) 2021 CIT book 146 (ET: N/A)]*
+- **'দুহাতে দুই আদিম পাথর'- কার রচিত কাব্য গ্রন্থ?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 91 (ET: N/A)]*
+- **'ধনধান্য পুষ্প ভরা আমাদের এই বসুন্ধরা' চরনের রচয়িতা -** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [CIT book 405]]*
+- **অমিত্রাক্ষর ছন্দের প্রবর্তক -** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [CIT book 405]]*
 
 **Previous Written questions:**
-- **শূন্যস্থান পূরণ করুন: (ক) এ জগতে হায় _____ আছে ভূরি ভূরি। (খ) শাসন করা তারই সাজে _____ করে যে।** *[BOF Assistant Engineer (EEE/ME/CSE) 2021 compact it 923 (ET: N/A)]*
+- **শূন্যস্থান পূরণ করুন: (ক) এ জগতে হায় _____ আছে ভূরি ভূরি। (খ) শাসন করা তারই সাজে _____ করে যে।** *[BOF Assistant Engineer (EEE/ME/CSE) 2021 CIT book 923 (ET: N/A)]*
 
 ## পদ প্রকরণ: বিশেষ্য, বিশেষণ, সর্বনাম, ক্রিয়া, অব্যয়, অনুসর্গ, বচন-লিঙ্গ (8, 4)
 
@@ -3935,20 +3935,20 @@ student*), এবং **লিঙ্গভেদে he/she**।
 *Source: own knowledge*
 
 **Previous MCQ questions:**
-- **'সুন্দর মাত্রেরই একটি আকর্ষণ শক্তি আছে'। এই বাক্যে 'সুন্দর' শব্দটি কোন পদ?** *[NPCBL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*
-- **‘পহেলা’ কোন ধরণের শব্দ?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*
-- **কোনটি তারিখবাচক শব্দ?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 58 (ET: N/A)]*
-- **‘ঠিক’, তুমি সত্য বলেছ।’–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 132 (ET: N/A)]*
-- **লিঙ্গান্তর হয় না, এমন শব্দ কোনটি?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*
-- **না কোন পদ?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*
-- **অবাক হয়ে ওর দিকে তাকিয়ে থাকে ওরা। এখানে ‘দিকে ’ শব্দটি-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)]*
-- **'বর্ষার রূপ ভারি মনোমুগ্ধকর' এখানে 'ভারি' শব্দটি কি অর্থে -** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 447]]*
+- **'সুন্দর মাত্রেরই একটি আকর্ষণ শক্তি আছে'। এই বাক্যে 'সুন্দর' শব্দটি কোন পদ?** *[NPCBL Assistant Engineer 07/01/2022 CIT book 75 (ET: N/A)]*
+- **‘পহেলা’ কোন ধরণের শব্দ?** *[BPSC Instructor 31.10.2022 CIT book 67 (ET: N/A)]*
+- **কোনটি তারিখবাচক শব্দ?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 58 (ET: N/A)]*
+- **‘ঠিক’, তুমি সত্য বলেছ।’–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 132 (ET: N/A)]*
+- **লিঙ্গান্তর হয় না, এমন শব্দ কোনটি?** *[BTRC Sub-Assistant Director (Tech.) 2021 CIT book 147 (ET: IBA)]*
+- **না কোন পদ?** *[BREB Assistant General Manager (O&M/E&C) 2021 CIT book 136 (ET: N/A)]*
+- **অবাক হয়ে ওর দিকে তাকিয়ে থাকে ওরা। এখানে ‘দিকে ’ শব্দটি-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 169 (ET: N/A)]*
+- **'বর্ষার রূপ ভারি মনোমুগ্ধকর' এখানে 'ভারি' শব্দটি কি অর্থে -** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [CIT book 447]]*
 
 **Previous Written questions:**
-- **‘ও’, এবং’ এর মধ্যে পার্থক্য লিখ?** *[BREB Assistant Programmer (AP) 21.02.2025 compact it 1336 (ET: N/A)]*
-- **‘পুষ্প’ শব্দের বহুবচন লিখুন?** *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
-- **“এ এক বিরাট সত্য” - বাক্যটিতে ‘সত্য’ শব্দটি কোন পদ?** *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
-- **৩. সততা ও ইচ্ছা শব্দের বিশেষণ লিখ।** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 945 (ET: N/A)]*
+- **‘ও’, এবং’ এর মধ্যে পার্থক্য লিখ?** *[BREB Assistant Programmer (AP) 21.02.2025 CIT book 1336 (ET: N/A)]*
+- **‘পুষ্প’ শব্দের বহুবচন লিখুন?** *[BWMRI Assistant Maintenance Engineer 2022 CIT book 736 (ET: N/A)]*
+- **“এ এক বিরাট সত্য” - বাক্যটিতে ‘সত্য’ শব্দটি কোন পদ?** *[BWMRI Assistant Maintenance Engineer 2022 CIT book 736 (ET: N/A)]*
+- **৩. সততা ও ইচ্ছা শব্দের বিশেষণ লিখ।** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CIT book 945 (ET: N/A)]*
 
 ## মুক্তিযুদ্ধ ও ভাষা আন্দোলনভিত্তিক সাহিত্য (12, 0)
 
@@ -4122,18 +4122,18 @@ student*), এবং **লিঙ্গভেদে he/she**।
 *Source: own knowledge*
 
 **Previous MCQ questions:**
-- **The poem 'Shadhinota Tumi' is written by— [ ‘স্বাধীনতা তুমি’ কবিতাটি কার লেখা? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 343]]*
-- **'কাঁদতে আসিনি ফাঁসির দাবি নিয়ে এসেছি' এই কবিতাটির রচয়িতা কে?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 406]]*
-- **‘ কাঁদতে আসিনি, ফাঁসির দাবী নিয়ে এসেছি' - কার লেখা?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*
-- **The poem 'Shadhinota Tumi' is written by-** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)]*
-- **ভাষা আন্দোলনের পটভূমিতে রচিত নাটক কোনটি?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*
-- **কোন উপন্যাসটি মুক্তিযুদ্ধভিত্তিক?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*
-- **কোনটি মুক্তিযুদ্ধভিত্তিক উপন্যাস?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*
-- **মুক্তিযুদ্ধভিত্তিক উপন্যাস কোনটি?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*
-- **‘তুমি আসবে বলে হে স্বাধীনতা’- কার রচনা?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 compact it 132 (ET: N/A)]*
-- **মুক্তিযুদ্ধের পটভূমিতে রচিত কাব্যগ্রন্থ কোনটি?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*
-- **মুক্তিযুদ্ধের পটভূমিতে লেখা কাব্যগ্রন্থ কোনটি?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*
-- **ভাষা আন্দোলনের পটভূমিতে কবর নাটকটি রচনা করেন-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 170 (ET: N/A)]*
+- **The poem 'Shadhinota Tumi' is written by— [ ‘স্বাধীনতা তুমি’ কবিতাটি কার লেখা? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [BTBX it book 343]]*
+- **'কাঁদতে আসিনি ফাঁসির দাবি নিয়ে এসেছি' এই কবিতাটির রচয়িতা কে?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [CIT book 406]]*
+- **‘ কাঁদতে আসিনি, ফাঁসির দাবী নিয়ে এসেছি' - কার লেখা?** *[PGCB Assistant Engineer (CSE) 05.04.2024 CIT book 3 (ET: BUET)]*
+- **The poem 'Shadhinota Tumi' is written by-** *[Combined Bank Assistant Programmer 09.02.2024 CIT book 18 (ET: BIBM)]*
+- **ভাষা আন্দোলনের পটভূমিতে রচিত নাটক কোনটি?** *[BPSC Instructor 31.10.2022 CIT book 65 (ET: N/A)]*
+- **কোন উপন্যাসটি মুক্তিযুদ্ধভিত্তিক?** *[BPSC Instructor 31.10.2022 CIT book 68 (ET: N/A)]*
+- **কোনটি মুক্তিযুদ্ধভিত্তিক উপন্যাস?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 57 (ET: N/A)]*
+- **মুক্তিযুদ্ধভিত্তিক উপন্যাস কোনটি?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CIT book 50 (ET: N/A)]*
+- **‘তুমি আসবে বলে হে স্বাধীনতা’- কার রচনা?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 132 (ET: N/A)]*
+- **মুক্তিযুদ্ধের পটভূমিতে রচিত কাব্যগ্রন্থ কোনটি?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 108 (ET: N/A)]*
+- **মুক্তিযুদ্ধের পটভূমিতে লেখা কাব্যগ্রন্থ কোনটি?** *[BPSC Senior Instructor (MEW) 2021 CIT book 146 (ET: N/A)]*
+- **ভাষা আন্দোলনের পটভূমিতে কবর নাটকটি রচনা করেন-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 170 (ET: N/A)]*
 
 ## এক কথায় প্রকাশ (বাক্য সংকোচন) (6, 5)
 
@@ -4379,19 +4379,19 @@ student*), এবং **লিঙ্গভেদে he/she**।
 *Source: own knowledge*
 
 **Previous MCQ questions:**
-- **'যে উপকারীর অপকার করে' তাকে এক কথায় বলে-** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*
-- **যা সহজে উত্তীর্ণ হওয়া যায় না-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*
-- **যে নারীর স্বামী বিদেশে থাকে-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*
-- **সাদাতে হলুদ বর্ণকে কী বলা হয়?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)]*
-- **এককথায় প্রকাশ করুন: যে ভবিষ্যৎ না ভেবে কাজ করে:** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*
-- **এক কথায় প্রকাশ করুন: অক্ষির অভিমুখে—** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 121 (ET: N/A)]*
+- **'যে উপকারীর অপকার করে' তাকে এক কথায় বলে-** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CIT book 49 (ET: N/A)]*
+- **যা সহজে উত্তীর্ণ হওয়া যায় না-** *[PGCB Assistant Engineer (CSE) 05.04.2024 CIT book 3 (ET: BUET)]*
+- **যে নারীর স্বামী বিদেশে থাকে-** *[PGCB Assistant Engineer (CSE) 05.04.2024 CIT book 3 (ET: BUET)]*
+- **সাদাতে হলুদ বর্ণকে কী বলা হয়?** *[Combined Bank Assistant Programmer 09.02.2024 CIT book 18 (ET: BIBM)]*
+- **এককথায় প্রকাশ করুন: যে ভবিষ্যৎ না ভেবে কাজ করে:** *[RPGCL Assistant Engineer 2022 CIT book 37 (ET: MIST)]*
+- **এক কথায় প্রকাশ করুন: অক্ষির অভিমুখে—** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CIT book 121 (ET: N/A)]*
 
 **Previous Written questions:**
-- **এক কথায় প্রকাশ: ৫ টি?** *[BREB Assistant Programmer (AP) 21.02.2025 compact it 1336 (ET: N/A)]*
-- **এক কথায় প্রকাশ : যে নারী কখনও সূর্য দেখে নি,** *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 compact it 508 (ET: N/A)]*
-- **এক কথায় প্রকাশ করুন: অক্ষির অগোচরে, ইতিহাস রচনা করেন যিনি, উপকারীর অপকার করে যে, বিজয় করার ইচ্ছা, দিনের আলো ও সন্ধ্যার মিলনের সময়।** *[BARC Data Entry Officer 10.09.2022 compact it 703 (ET: N/A)]*
-- **এক কথায় প্রকাশ: (ক) অল্প অল্প ব্যথা। (খ) যা পূর্বে কখনো দেখা যায়নি। (গ) যার সর্বস্ব হারিয়ে গেছে। (ঘ) পরকে পালন করে যে।** *[BOF Assistant Programmer 2022 compact it 735 (ET: MIST)]*
-- **এক কথায় প্রকাশ করুন। (ক) অকাল জাত কুসমান্ড (খ) অগ্র-পশ্চাত না ভেবে কাজ করে যে** *[BOF Assistant Engineer (EEE/ME/CSE) 2021 compact it 923 (ET: N/A)]*
+- **এক কথায় প্রকাশ: ৫ টি?** *[BREB Assistant Programmer (AP) 21.02.2025 CIT book 1336 (ET: N/A)]*
+- **এক কথায় প্রকাশ : যে নারী কখনও সূর্য দেখে নি,** *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 CIT book 508 (ET: N/A)]*
+- **এক কথায় প্রকাশ করুন: অক্ষির অগোচরে, ইতিহাস রচনা করেন যিনি, উপকারীর অপকার করে যে, বিজয় করার ইচ্ছা, দিনের আলো ও সন্ধ্যার মিলনের সময়।** *[BARC Data Entry Officer 10.09.2022 CIT book 703 (ET: N/A)]*
+- **এক কথায় প্রকাশ: (ক) অল্প অল্প ব্যথা। (খ) যা পূর্বে কখনো দেখা যায়নি। (গ) যার সর্বস্ব হারিয়ে গেছে। (ঘ) পরকে পালন করে যে।** *[BOF Assistant Programmer 2022 CIT book 735 (ET: MIST)]*
+- **এক কথায় প্রকাশ করুন। (ক) অকাল জাত কুসমান্ড (খ) অগ্র-পশ্চাত না ভেবে কাজ করে যে** *[BOF Assistant Engineer (EEE/ME/CSE) 2021 CIT book 923 (ET: N/A)]*
 
 ## রবীন্দ্রনাথ ঠাকুর (10, 1)
 
@@ -4556,19 +4556,19 @@ Offerings*)-এর জন্য **সাহিত্যে নোবেল প�
 *Source: own knowledge*
 
 **Previous MCQ questions:**
-- **কোনদিন কর্মহীন পূর্ণ অবকাশে বসন্ত বাতাসে অতীতে র তীর হতে যে রাত্রে বহিবে দীর্ঘশ্বাস, করা বকুলের কান্না ব্যথিবে আকাশ। উপরিউক্ত চরণের রচয়িতা কে?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*
-- **রবীন্দ্রনাথের কোন ছোট গল্পটি উপন্যাসের পর্যায়ে পড়ে?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*
-- **রবীন্দ্রনাথ ঠাকুরের ‘শেষের কবিতা’ একটি—** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*
-- **গীতাঞ্জলি কোন সালে প্রকাশিত হয়** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 73 (ET: N/A)]*
-- **কোনটি রবীন্দ্রনাথ ঠাকুরের কাব্যগ্রন্থ?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*
-- **‘বিমলা-কুমুদিনী’ কোন দুটি উপন্যাসের কেন্দ্রীয় চরিত্র?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*
-- **দ্বার বন্ধ করে ভ্রমটাকে রুধি, সত্য বলে, আমি কোথা দিয়ে ঢুকি” নীতিকবিতাংশটির রচয়িতা কে?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*
-- **শেষের কবিতা কোন ধরনের রচনা?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*
-- **কোনটি রবীন্দ্রনাথ ঠাকুরের কাব্য নয়?** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*
-- **ঢাকা বিশ্ববিদ্যালয়ে কোন তারিখে রবীন্দ্রনাথ ঠাকুর তাঁর প্রথম বক্তৃতা করেন-** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*
+- **কোনদিন কর্মহীন পূর্ণ অবকাশে বসন্ত বাতাসে অতীতে র তীর হতে যে রাত্রে বহিবে দীর্ঘশ্বাস, করা বকুলের কান্না ব্যথিবে আকাশ। উপরিউক্ত চরণের রচয়িতা কে?** *[BPDB Assistant Engineer (CSE) 24.02.2023 CIT book 30 (ET: BUET)]*
+- **রবীন্দ্রনাথের কোন ছোট গল্পটি উপন্যাসের পর্যায়ে পড়ে?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 52 (ET: N/A)]*
+- **রবীন্দ্রনাথ ঠাকুরের ‘শেষের কবিতা’ একটি—** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CIT book 50 (ET: N/A)]*
+- **গীতাঞ্জলি কোন সালে প্রকাশিত হয়** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 CIT book 73 (ET: N/A)]*
+- **কোনটি রবীন্দ্রনাথ ঠাকুরের কাব্যগ্রন্থ?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 108 (ET: N/A)]*
+- **‘বিমলা-কুমুদিনী’ কোন দুটি উপন্যাসের কেন্দ্রীয় চরিত্র?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CIT book 122 (ET: N/A)]*
+- **দ্বার বন্ধ করে ভ্রমটাকে রুধি, সত্য বলে, আমি কোথা দিয়ে ঢুকি” নীতিকবিতাংশটির রচয়িতা কে?** *[BTRC Sub-Assistant Director (Tech.) 2021 CIT book 147 (ET: IBA)]*
+- **শেষের কবিতা কোন ধরনের রচনা?** *[BREB Assistant Enforcement Coordinator 2021 CIT book 139 (ET: N/A)]*
+- **কোনটি রবীন্দ্রনাথ ঠাকুরের কাব্য নয়?** *[BPSC Senior Instructor (MEW) 2021 CIT book 142 (ET: N/A)]*
+- **ঢাকা বিশ্ববিদ্যালয়ে কোন তারিখে রবীন্দ্রনাথ ঠাকুর তাঁর প্রথম বক্তৃতা করেন-** *[BPSC Senior Instructor (MEW) 2021 CIT book 145 (ET: N/A)]*
 
 **Previous Written questions:**
-- **রবীন্দ্রনাথ ঠাকুর কোন সাহিত্যকর্মের জন্য দ্য নোবেল পান?** *[Ministry of Land Assistant Maintenance Engineer 2023 compact it 597 (ET: N/A)]*
+- **রবীন্দ্রনাথ ঠাকুর কোন সাহিত্যকর্মের জন্য দ্য নোবেল পান?** *[Ministry of Land Assistant Maintenance Engineer 2023 CIT book 597 (ET: N/A)]*
 
 ## সারমর্ম, সারাংশ, ভাব-সম্প্রসারণ ও অনুধাবন (1, 9)
 
@@ -4716,18 +4716,18 @@ Offerings*)-এর জন্য **সাহিত্যে নোবেল প�
 *Source: own knowledge*
 
 **Previous MCQ questions:**
-- **ইঙ্গিতময়, অর্থপূর্ণ, ভাবঘন বাক্যকে সম্প্রসারিত করার নাম কী?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*
+- **ইঙ্গিতময়, অর্থপূর্ণ, ভাবঘন বাক্যকে সম্প্রসারিত করার নাম কী?** *[DPDC Assistant Manager (ICT) 27.06.2025 CIT book 1 (ET: BUET)]*
 
 **Previous Written questions:**
-- **ইঙ্গিতময়, অর্থপূর্ণ, ভাবঘন বাক্যকে সম্প্রসারিত করার নাম কী?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1368 (ET: BUET)]*
-- **অনুধাবনমূলক প্রশ্নের উত্তরের ভিত্তিতে নিচের প্রশ্নগুলোর উত্তর দাও:** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 328]]*
-- **নিচের কবিতাংশটি পড়ে প্রশ্নগুলোর উত্তর দাও:** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 328-329]]*
-- **সারমর্ম লিখুন:** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1463 (ET: N/A)]*
-- **সারমর্ম লিখুন :** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1357 (ET: N/A)]*
-- **সারমর্ম লিখুন:** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 compact it 1348 (ET: N/A)]*
+- **ইঙ্গিতময়, অর্থপূর্ণ, ভাবঘন বাক্যকে সম্প্রসারিত করার নাম কী?** *[DPDC Assistant Manager (ICT) 27.06.2025 CIT book 1368 (ET: BUET)]*
+- **অনুধাবনমূলক প্রশ্নের উত্তরের ভিত্তিতে নিচের প্রশ্নগুলোর উত্তর দাও:** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [BTBX it book 328]]*
+- **নিচের কবিতাংশটি পড়ে প্রশ্নগুলোর উত্তর দাও:** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [BTBX it book 328-329]]*
+- **সারমর্ম লিখুন:** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CIT book 1463 (ET: N/A)]*
+- **সারমর্ম লিখুন :** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CIT book 1357 (ET: N/A)]*
+- **সারমর্ম লিখুন:** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CIT book 1348 (ET: N/A)]*
 - **সারমর্ম লিখুন:** *[বাংলা, বিষয় কোড: ১০১, মান: ৪০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
-- **২. সারমর্ম লিখুন: এসেছে নতুন শিশু, তাকে ছেড়ে দিতে হবে স্থান, জীর্ণ পৃথিবীতে ব্যর্থ, মৃত আর ধ্বংস স্তূপ পিঠে চলে যেতে হবে আমাদের, চলে যাবো তবু আজ যতক্ষণ দেহে আছে জ্ঞান। প্রাণপণে পৃথিবীর সরাবো জঞ্জাল, এ বিশ্বকে এ শিশুর বাসযোগ্য করে যাবো আমি নবজাতকের কাছে এ আমার দৃঢ় অঙ্গীকার।** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 668 (ET: N/A)]*
-- **৫. সারমর্ম লিখুন : শৈশবে সদুপদেশ যাহার না রোচে, জীবনে তাহারে কভু মূর্খতা না ঘোচে। চৈত্র মাসে চাষ দিয়া না বোনে বৈশাখে, কবে সেই হৈমন্তিক ধান্য পেয়ে তাকে? সময় ছাড়িয়া দিয়া করে পণ্ডশ্রম, ফল কহে সেও অতি নির্বোধ অধম। খেয়াতরী চলে গেলে বসে থাকে তীরে, কিসে পার হবে তারা না আসিলে ফিরে॥** *[Software Assistant Programmer 13.10.2022 compact it 711 (ET: N/A)]*
+- **২. সারমর্ম লিখুন: এসেছে নতুন শিশু, তাকে ছেড়ে দিতে হবে স্থান, জীর্ণ পৃথিবীতে ব্যর্থ, মৃত আর ধ্বংস স্তূপ পিঠে চলে যেতে হবে আমাদের, চলে যাবো তবু আজ যতক্ষণ দেহে আছে জ্ঞান। প্রাণপণে পৃথিবীর সরাবো জঞ্জাল, এ বিশ্বকে এ শিশুর বাসযোগ্য করে যাবো আমি নবজাতকের কাছে এ আমার দৃঢ় অঙ্গীকার।** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CIT book 668 (ET: N/A)]*
+- **৫. সারমর্ম লিখুন : শৈশবে সদুপদেশ যাহার না রোচে, জীবনে তাহারে কভু মূর্খতা না ঘোচে। চৈত্র মাসে চাষ দিয়া না বোনে বৈশাখে, কবে সেই হৈমন্তিক ধান্য পেয়ে তাকে? সময় ছাড়িয়া দিয়া করে পণ্ডশ্রম, ফল কহে সেও অতি নির্বোধ অধম। খেয়াতরী চলে গেলে বসে থাকে তীরে, কিসে পার হবে তারা না আসিলে ফিরে॥** *[Software Assistant Programmer 13.10.2022 CIT book 711 (ET: N/A)]*
 
 ## কাজী নজরুল ইসলাম (9, 1)
 
@@ -4863,18 +4863,18 @@ Offerings*)-এর জন্য **সাহিত্যে নোবেল প�
 *Source: own knowledge*
 
 **Previous MCQ questions:**
-- **কোন পত্রিকাটি কাজী নজরুল ইসলাম কর্তৃক সম্পাদিত?** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)]*, *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 493]]*
-- **কাজী নজরুল ইসলাম সম্পাদিত সাহিত্য পত্রিকা কোনটি?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*
-- **কাজী নজরুল ইসলামের অগ্নিবীণা কাব্যের প্রথম কবিতা কোনটি?** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*
-- **কাজী নজরুল ইসলামের জন্ম তারিখ কোনটি?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*
-- **কোন গ্রন্থটি কাজী নজরুল ইসলামের লেখা নয়?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*
-- **কোনটি কাজী নজরুল ইসলামের রচনা?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*
-- **কাজী নজরুল ইসলামের 'অগ্নি-বীণা' কাব্যের প্রথম কবিতা কোনটি?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*
-- **রবীন্দ্রনাথ ঠাকুর ও কাজী নজরুল ইসলামের বয়সের পার্থক্য কত?** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 137 (ET: BUET)]*
-- **বাংলাদেশের রণসংগীতের রচয়িতা কে?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*
+- **কোন পত্রিকাটি কাজী নজরুল ইসলাম কর্তৃক সম্পাদিত?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 10 (ET: BIBM)]*, *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [BTBX it book 493]]*
+- **কাজী নজরুল ইসলাম সম্পাদিত সাহিত্য পত্রিকা কোনটি?** *[BREB Assistant Programmer 2023 CIT book 33 (ET: N/A)]*
+- **কাজী নজরুল ইসলামের অগ্নিবীণা কাব্যের প্রথম কবিতা কোনটি?** *[RPGCL Assistant Engineer 2022 CIT book 37 (ET: MIST)]*
+- **কাজী নজরুল ইসলামের জন্ম তারিখ কোনটি?** *[BPSC Instructor 31.10.2022 CIT book 66 (ET: N/A)]*
+- **কোন গ্রন্থটি কাজী নজরুল ইসলামের লেখা নয়?** *[BPSC Instructor 31.10.2022 CIT book 69 (ET: N/A)]*
+- **কোনটি কাজী নজরুল ইসলামের রচনা?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CIT book 51 (ET: N/A)]*
+- **কাজী নজরুল ইসলামের 'অগ্নি-বীণা' কাব্যের প্রথম কবিতা কোনটি?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 108 (ET: N/A)]*
+- **রবীন্দ্রনাথ ঠাকুর ও কাজী নজরুল ইসলামের বয়সের পার্থক্য কত?** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 CIT book 137 (ET: BUET)]*
+- **বাংলাদেশের রণসংগীতের রচয়িতা কে?** *[BPSC Senior Instructor (MEW) 2021 CIT book 146 (ET: N/A)]*
 
 **Previous Written questions:**
-- **৭. চক্রবাক কাব্যগ্রন্থ কার লেখা?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 945 (ET: N/A)]*
+- **৭. চক্রবাক কাব্যগ্রন্থ কার লেখা?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CIT book 945 (ET: N/A)]*
 
 ## পত্র লিখন / আবেদন / সম্পাদকের কাছে পত্র (0, 7)
 
@@ -5059,13 +5059,13 @@ Offerings*)-এর জন্য **সাহিত্যে নোবেল প�
 *Source: own knowledge*
 
 **Previous Written questions:**
-- **অনুকৃতিশীল নারী সমাজের জীবনে সত্যের গুরুত্ব বর্ণনা করে ছোট বোনকে একটি পত্র লিখুন।** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1463 (ET: N/A)]*
-- **ছোট বোনকে স্বাবলম্বী হওয়ার অনুপ্রেরণা দিয়ে একটি পত্র লিখুন।** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1357 (ET: N/A)]*
-- **দুর্নীতিমুক্ত সমাজ গঠনে পারিবারিক শিক্ষার ভূমিকা কতটুকু, এ নিয়ে পত্রিকায় প্রকাশের উপযোগী একটি পত্র লিখুন।** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 compact it 1348 (ET: N/A)]*
+- **অনুকৃতিশীল নারী সমাজের জীবনে সত্যের গুরুত্ব বর্ণনা করে ছোট বোনকে একটি পত্র লিখুন।** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CIT book 1463 (ET: N/A)]*
+- **ছোট বোনকে স্বাবলম্বী হওয়ার অনুপ্রেরণা দিয়ে একটি পত্র লিখুন।** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CIT book 1357 (ET: N/A)]*
+- **দুর্নীতিমুক্ত সমাজ গঠনে পারিবারিক শিক্ষার ভূমিকা কতটুকু, এ নিয়ে পত্রিকায় প্রকাশের উপযোগী একটি পত্র লিখুন।** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CIT book 1348 (ET: N/A)]*
 - **আত্মনির্ভরশীল নারী হিসেবে জীবন গড়ার গুরুত্ব বর্ণনা করে ছোট বোনকে একটি পত্র লিখুন।** *[বাংলা, বিষয় কোড: ১০১, মান: ৪০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
-- **৩. ক. বাংলা নববর্ষ উপলক্ষ্যে একটি আমন্ত্রণপত্র লিখুন। অথবা খ. মুক্তিযুদ্ধ জাদুঘর পরিদর্শনের গুরুত্ব জানিয়ে ছোটভাইকে একটি চিঠি লিখুন।** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 668 (ET: N/A)]*
-- **২. তোমার এলাকায় একটি পাঠাগার স্থাপনের জন্য জেলা প্রশাসকের নিকট একটি আবেদন পত্র লিখুন।** *[Software Assistant Programmer 13.10.2022 compact it 711 (ET: N/A)]*
-- **একটি দৈনিক পত্রিকায় আপনার বিরুদ্ধে একটু মিথ্যা প্রতিবেদন করা হলে, ওই পত্রিকার সম্পাদকের কাছে এর বিপক্ষে একটি আবেদন করুন।** *[BSEC Assistant Director (MIS) 2021 compact it 938 (ET: IBA)]*
+- **৩. ক. বাংলা নববর্ষ উপলক্ষ্যে একটি আমন্ত্রণপত্র লিখুন। অথবা খ. মুক্তিযুদ্ধ জাদুঘর পরিদর্শনের গুরুত্ব জানিয়ে ছোটভাইকে একটি চিঠি লিখুন।** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CIT book 668 (ET: N/A)]*
+- **২. তোমার এলাকায় একটি পাঠাগার স্থাপনের জন্য জেলা প্রশাসকের নিকট একটি আবেদন পত্র লিখুন।** *[Software Assistant Programmer 13.10.2022 CIT book 711 (ET: N/A)]*
+- **একটি দৈনিক পত্রিকায় আপনার বিরুদ্ধে একটু মিথ্যা প্রতিবেদন করা হলে, ওই পত্রিকার সম্পাদকের কাছে এর বিপক্ষে একটি আবেদন করুন।** *[BSEC Assistant Director (MIS) 2021 CIT book 938 (ET: IBA)]*
 
 ## প্রবাদ-প্রবচন ও ভাব-সম্প্রসারণের উক্তি (0, 0)
 

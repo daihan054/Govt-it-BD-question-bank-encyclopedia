@@ -15,7 +15,7 @@
 
 ## MS Excel (12)
 
-1. **In Microsoft Excel, every formula must begin with which of the following symbols?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 798]*  
+1. **In Microsoft Excel, every formula must begin with which of the following symbols?** *[Combined Bank Officer (IT) 27.07.2026 NP PreliAna 798]*  
    (a) #  
    (b) @  
    (c) +  
@@ -45,7 +45,7 @@
    </blockquote>
    </details>
 
-2. **একটি অফিসের কর্মচারীর ১০০০ টাকার কম সেলারে বের করার এবং ১০% কমিশন যুক্ত করার এক্সেল syntax লিখুন। HTML এর কোন tag ব্যবহার করে স্ক্রলিং text করা হয়।** *[Petrobangla Sub-Assistant Engineer 07.06.2024 compact it 475 (ET: BUET)]*
+2. **একটি অফিসের কর্মচারীর ১০০০ টাকার কম সেলারে বের করার এবং ১০% কমিশন যুক্ত করার এক্সেল syntax লিখুন। HTML এর কোন tag ব্যবহার করে স্ক্রলিং text করা হয়।** *[Petrobangla Sub-Assistant Engineer 07.06.2024 CIT book 475 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -93,7 +93,7 @@
    </blockquote>
    </details>
 
-3. **Which is the correct Addition formula in MS Excel?** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
+3. **Which is the correct Addition formula in MS Excel?** *[BREB Assistant Programmer 2023 CIT book 32 (ET: N/A)]*  
    (a) sum(C9:C12)  
    (b) = sum(C9:C12)  
    (c) sum=(C9:C12)  
@@ -122,7 +122,7 @@
    </blockquote>
    </details>
 
-4. **Multiple calculation can be made in a single formula using.** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 170 (ET: N/A)]*  
+4. **Multiple calculation can be made in a single formula using.** *[Combined 2 Banks Senior Officer (IT) 2020 CIT book 170 (ET: N/A)]*  
    a) Standard Formula  
    b) Array Formula  
    c) Complex Formula  
@@ -151,7 +151,7 @@
    </blockquote>
    </details>
 
-5. **Which area in an excel window allow entering values and formulas?** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 171 (ET: N/A)]*  
+5. **Which area in an excel window allow entering values and formulas?** *[Combined 2 Banks Senior Officer (IT) 2020 CIT book 171 (ET: N/A)]*  
    a) Title bar  
    b) Menu bar  
    c) Formula bar  
@@ -180,7 +180,7 @@
    </blockquote>
    </details>
 
-6. **In a spreadsheet, ________ can help you make sense of a worksheet contents.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 163 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 964], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1002]*  
+6. **In a spreadsheet, ________ can help you make sense of a worksheet contents.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CIT book 163 (ET: N/A)], [Combined Bank Officer (IT) 2020 NP PreliAna 964], [Sonali & Janata Bank Ltd. Officer (IT) 2020 NP PreliAna 1002]*  
    A) value  
    B) Labels  
    C) formula  
@@ -209,7 +209,7 @@
    </blockquote>
    </details>
 
-7. **পরিসংখ্যানের বিভিন্ন পরিমাপ নির্ণয়ের জন্য নিচের কোনটি ব্যবহৃত হয়?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 198 (ET: IBA)]*  
+7. **পরিসংখ্যানের বিভিন্ন পরিমাপ নির্ণয়ের জন্য নিচের কোনটি ব্যবহৃত হয়?** *[BTRC Sub-Assistant Director (Technical) 2019 CIT book 198 (ET: IBA)]*  
    A. MS Word  
    B. MS Access  
    C. MS Excel  
@@ -244,7 +244,7 @@
    </blockquote>
    </details>
 
-8. **কপি ফরমেট করার শর্টকাট কোনটি?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 199 (ET: IBA)]*  
+8. **কপি ফরমেট করার শর্টকাট কোনটি?** *[BTRC Sub-Assistant Director (Technical) 2019 CIT book 199 (ET: IBA)]*  
    A. Clt+C  
    B. Shift+C  
    C. Clt+Shift+C  
@@ -274,7 +274,7 @@
    </blockquote>
    </details>
 
-9. **Which of the following is spreadsheet software?** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 239 (ET: N/A)]*  
+9. **Which of the following is spreadsheet software?** *[Sonali & Janata Bank Assistant Programmer 2018 CIT book 239 (ET: N/A)]*  
    A) Adobe Acrobat  
    B) MS Excel  
    C) Fax Pro  
@@ -308,7 +308,7 @@
    </blockquote>
    </details>
 
-10. **What is entered by the function = today()?** *[Bangladesh Bank Assistant Programmer 2011 compact it 274 (ET: N/A)]*  
+10. **What is entered by the function = today()?** *[Bangladesh Bank Assistant Programmer 2011 CIT book 274 (ET: N/A)]*  
    a. The date value for the day according to system clock  
    b. The time value according to system clock  
    c. Today's date as text format  
@@ -337,7 +337,7 @@
    </blockquote>
    </details>
 
-11. **What happens when you press Ctrl+X after selecting some cells in Excel?** *[Bangladesh Bank Assistant Programmer 2011 compact it 274 (ET: N/A)]*  
+11. **What happens when you press Ctrl+X after selecting some cells in Excel?** *[Bangladesh Bank Assistant Programmer 2011 CIT book 274 (ET: N/A)]*  
    a. The cell content of selected cells disappears from cell and stored in clipboard  
    b. The cells selected are marked for cutting  
    c. The selected cells are deleted and shifted left  
@@ -366,7 +366,7 @@
    </blockquote>
    </details>
 
-12. **What program do you use to create a spreadsheet?** *[Bangladesh Bank Assistant Programmer 2011 compact it 274 (ET: N/A)]*  
+12. **What program do you use to create a spreadsheet?** *[Bangladesh Bank Assistant Programmer 2011 CIT book 274 (ET: N/A)]*  
    a. Word  
    b. Excel  
    c. Access  
@@ -397,7 +397,7 @@
 
 ## MS Word (5)
 
-1. **What is the range of Font Size available in Font Size drop down toolbar?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
+1. **What is the range of Font Size available in Font Size drop down toolbar?** *[BREB Assistant General Manager (O&M/E&C) 2021 CIT book 136 (ET: N/A)]*  
    A. From 10 to Large 70  
    B. From 8 to Large 72  
    C. From 5 to Large 75  
@@ -426,7 +426,7 @@
    </blockquote>
    </details>
 
-2. **By default, Footers are printed on:** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 137 (ET: N/A)]*  
+2. **By default, Footers are printed on:** *[BREB Assistant General Manager (O&M/E&C) 2021 CIT book 137 (ET: N/A)]*  
    A. First Page  
    B. Last Page  
    C. All Pages  
@@ -455,7 +455,7 @@
    </blockquote>
    </details>
 
-3. **The feature in MS word automatically connects correct spelling, typing, capitalization on grammar errors ---** *[BREB Assistant General Manager (IT) 2016 compact it 256 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1041]*  
+3. **The feature in MS word automatically connects correct spelling, typing, capitalization on grammar errors ---** *[BREB Assistant General Manager (IT) 2016 CIT book 256 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 NP PreliAna 1041]*  
    A) Auto fix  
    B) Auto spell  
    C) Auto mark  
@@ -485,7 +485,7 @@
    </blockquote>
    </details>
 
-4. **Where can you find the horizontal split bar on MS Word screen?** *[Bangladesh Bank Assistant Programmer 2011 compact it 274 (ET: N/A)]*  
+4. **Where can you find the horizontal split bar on MS Word screen?** *[Bangladesh Bank Assistant Programmer 2011 CIT book 274 (ET: N/A)]*  
    a. On the left of horizontal scroll bar  
    b. On the right of horizontal scroll bar  
    c. On the top of vertical scroll bar  
@@ -513,7 +513,7 @@
    </blockquote>
    </details>
 
-5. **You cannot close MS Word application by ________.** *[Bangladesh Bank Assistant Programmer 2011 compact it 274 (ET: N/A)]*  
+5. **You cannot close MS Word application by ________.** *[Bangladesh Bank Assistant Programmer 2011 CIT book 274 (ET: N/A)]*  
    a. Choosing File Menu and then exit Sub Menu  
    b. From File Menu choose close Sub Menu  
    c. Click X button on title bar  
@@ -546,7 +546,7 @@
 
 ### English Language & Literature (2)
 
-1. **Find the correctly spelt word** *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 447 (ET: BUET)]*  
+1. **Find the correctly spelt word** *[Titas Gas Sub-Assistant Engineer 24.05.2024 CIT book 447 (ET: BUET)]*  
    a) aggrandize  
    b) aggrandiize  
    c) aggrandice  
@@ -574,7 +574,7 @@
    </blockquote>
    </details>
 
-2. **The most famous romantic poet of English literature is-** *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 406 (ET: ANZA)]*  
+2. **The most famous romantic poet of English literature is-** *[Combined Bank Senior Officer (ICT) 17.05.2024 CIT book 406 (ET: ANZA)]*  
    a. John Dryden  
    b. Alexander Pope  
    c. William Wordsworth  
@@ -606,7 +606,7 @@
 
 ### General Computer & OS Knowledge (1)
 
-1. **Which of the following is an example of system software? [ নিচের কোনটি সিস্টেম সফটওয়্যারের উদাহরণ? ]** *[Combined Bank Assistant Programmer 15.02.2024 bitbox it book 349 (ET: ANZA)]*  
+1. **Which of the following is an example of system software? [ নিচের কোনটি সিস্টেম সফটওয়্যারের উদাহরণ? ]** *[Combined Bank Assistant Programmer 15.02.2024 BTBX it book 349 (ET: ANZA)]*  
    (a) MS Word  
    (b) Google Chrome  
    (c) Operating System  
@@ -643,7 +643,7 @@
 
 ## MS PowerPoint (3)
 
-1. **Which file format can be added to a PowerPoint show?** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 170 (ET: N/A)]*  
+1. **Which file format can be added to a PowerPoint show?** *[Combined 2 Banks Senior Officer (IT) 2020 CIT book 170 (ET: N/A)]*  
    a) .jpg  
    b) .gif  
    c) .wav  
@@ -672,7 +672,7 @@
    </blockquote>
    </details>
 
-2. **Which shortcut key on the keyboard can be used to view slide show?** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 170 (ET: N/A)]*  
+2. **Which shortcut key on the keyboard can be used to view slide show?** *[Combined 2 Banks Senior Officer (IT) 2020 CIT book 170 (ET: N/A)]*  
    a) F1  
    b) F7  
    c) F5  
@@ -702,7 +702,7 @@
    </blockquote>
    </details>
 
-3. **What is term used when you press and hold the left mouse key and move the mouse round the slide?** *[Bangladesh Bank Assistant Programmer 2011 compact it 274 (ET: N/A)]*  
+3. **What is term used when you press and hold the left mouse key and move the mouse round the slide?** *[Bangladesh Bank Assistant Programmer 2011 CIT book 274 (ET: N/A)]*  
    a. Highlighting  
    b. Dragging  
    c. Selecting  
@@ -738,7 +738,7 @@
 
 ## MS Access (2)
 
-1. **What kind of data is a name?** *[BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1039]*  
+1. **What kind of data is a name?** *[BREB Assistant General Manager (IT) 2016 NP PreliAna 1039]*  
    (a) Logical  
    (b) Number  
    (c) Text  
@@ -775,7 +775,7 @@
    </blockquote>
    </details>
 
-2. **Which of the following is not a type of Microsoft Access Database object?** *[Bangladesh Bank Assistant Programmer 2011 compact it 274 (ET: N/A)]*  
+2. **Which of the following is not a type of Microsoft Access Database object?** *[Bangladesh Bank Assistant Programmer 2011 CIT book 274 (ET: N/A)]*  
    a. Table  
    b. Form  
    c. Worksheets  

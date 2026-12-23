@@ -23,9 +23,19 @@ def norm(text):
     return re.sub(r"[\W_]+", "", text.lower())
 
 
+# Book references inside a question's text were renamed; ids are hashed with the old names so saved progress keeps matching.
+OLD_NAMES = [("NP PreliAna", "nipu bhai mcq"), ("CIT book", "compact it"), ("BTBX", "bitbox")]
+
+
+def id_text(text):
+    for new, old in OLD_NAMES:
+        text = text.replace(new, old)
+    return norm(text)
+
+
 def question_id(topic, text, options):
     images = "".join(IMAGE.findall(text) and [m[1] for m in IMAGE.findall(text)] or [])
-    key = "|".join([topic, norm(text), images] + sorted(norm(o) or o.strip() for o in options))
+    key = "|".join([topic, id_text(text), images] + sorted(id_text(o) or o.strip() for o in options))
     return hashlib.sha1(key.encode("utf-8")).hexdigest()[:12]
 
 
@@ -91,9 +101,9 @@ def exam_names(tag):
     """Real exam names inside a source tag ('' for book / coaching practice tags)."""
     names = []
     for part in re.split(r"\]\*?\s*,\s*\*?\[", tag):
-        if part.strip().lower().startswith(("nipu bhai mcq", "coaching exam")):
+        if part.strip().lower().startswith(("np preliana", "nipu bhai mcq", "coaching exam")):
             continue
-        name = re.split(r"\bnipu bhai\b|\bcompact it\b|\(ET\b", part, flags=re.I)[0]
+        name = re.split(r"\bNP PreliAna\b|\bCIT book\b|\bBTBX\b|\bnipu bhai\b|\bcompact it\b|\bbitbox\b|\(ET\b", part, flags=re.I)[0]
         name = re.sub(r"\s+", " ", name).strip(" ,;-")
         if name and name not in names:
             names.append(name)
@@ -255,7 +265,7 @@ def parse_written_file(path):
         answer = clean([strip_indent(l) for l in tail])
         names = exam_names(tag)
         out.append({
-            "id": hashlib.sha1(("w|" + topic + "|" + norm(question)).encode("utf-8")).hexdigest()[:12],
+            "id": hashlib.sha1(("w|" + topic + "|" + id_text(question)).encode("utf-8")).hexdigest()[:12],
             "topic": topic, "sub": current["sub"], "theory": current["theory"],
             "q": fix_images(question, folder), "answer": fix_images(answer, folder),
             "tag": tag, "exams": names, "asked": len(names),
