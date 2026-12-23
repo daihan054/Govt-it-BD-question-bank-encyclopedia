@@ -118,3 +118,4 @@ body.drawer-open{overflow:hidden}
 .acct.open .acct-menu{display:block}
 .acct-menu a,.acct-menu button{display:block;width:100%;text-align:left;border:0;background:none;border-radius:7px;padding:8px 12px;color:var(--ink);font:inherit;cursor:pointer}
 .acct-menu a:hover,.acct-menu button:hover{background:var(--soft)}.acct-menu [data-out]{color:var(--no)}
+.danger{border-color:var(--no);color:var(--no)}.danger:hover{background:var(--nobg)}

@@ -840,7 +840,8 @@ function routineScreen() {
       <div class="rit"><i>IT topic</i>${it}</div><div><i>MCQ subtopic</i>${mcq}</div><div><i>Written subtopic</i>${wr}</div><div><i>General</i>${general(p)}</div></div>`;
   };
   const classes = plan ? new Set(plan.flatMap(p => p.units.filter(u => u.v).map(u => u.v))).size : 0;
-  app.innerHTML = `<h1>রুটিন</h1><div class="card row"><label>পরীক্ষার তারিখ <input type="date" id="date" value="${esc(s.examDate)}"></label><button class="primary" id="make">আজ থেকে রুটিন বানান</button>
+  app.innerHTML = `<h1>রুটিন</h1><div class="card row"><label>পরীক্ষার তারিখ <input type="date" id="date" value="${esc(s.examDate)}"></label><button class="primary" id="make">${plan ? 'আজ থেকে নতুন রুটিন বানান' : 'আজ থেকে রুটিন বানান'}</button>
+      ${s.examDate ? '<button class="danger" id="drop">রুটিন মুছে ফেলুন</button>' : ''}
       <a class="btn" href="${VIDEO_FOLDER}" target="_blank" rel="noopener">▶ সব class video (Google Drive)</a></div>
     ${plan ? `<div class="card"><p class="mut">প্রতিদিন: আগে সেদিনের class video দেখুন → তারপর MCQ subtopic practice → written subtopic → একটু general → শেষে আজকের test। Video-র ক্রম (Class 1, 2, 3 …) ধরে চললে ${classes} টি class-এর সাথে IT-র সব subtopic শেষ হবে; যে topic-এর video নেই সেগুলো শেষে "নিজে পড়ুন" দিনে আছে। শেষের ${plan.length - plan.study} দিন revision ও full model test।${plan.packed ? ' <b>দিন কম, তাই কিছু দিনে একাধিক class রাখা হয়েছে।</b>' : ''}</p>
       <p class="row legend"><span class="chip">MCQ subtopic <small>প্রশ্ন সংখ্যা</small></span><span class="chip w">Written subtopic <small>প্রশ্ন সংখ্যা</small></span>
@@ -852,6 +853,10 @@ function routineScreen() {
     const d = $('#date').value;
     if (!d || d <= ymd()) return alert('আজকের পরের একটা তারিখ দিন।');
     saveSettings({ examDate: d, planStart: ymd() }).then(routineScreen);
+  };
+  if ($('#drop')) $('#drop').onclick = () => {
+    if (!confirm('এই রুটিনটা মুছে ফেলবেন? পরে নতুন পরীক্ষার তারিখ দিয়ে আবার বানাতে পারবেন।')) return;
+    saveSettings({ examDate: '', planStart: '' }).then(routineScreen);
   };
   const jump = $('#jump');
   if (jump) jump.onclick = () => document.getElementById('day-' + today).scrollIntoView({ behavior: 'smooth', block: 'center' });
