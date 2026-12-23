@@ -18,41 +18,41 @@
 
 ### Sustainable Development Goals (SDG) (2)
 
-1. **Number of SDGs (Sustainable Development Goals)?** *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 BTBX it book 238]*
+1. **Number of SDGs (Sustainable Development Goals)?** *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 BTBX 238]*
 
-2. **SDG বা “Sustainable Development Goal” কী?** *[BPSC Assistant Maintenance Engineer 09.02.2024 BTBX it book 331 (ET: BPSC)]*
+2. **SDG বা “Sustainable Development Goal” কী?** *[BPSC Assistant Maintenance Engineer 09.02.2024 BTBX 331 (ET: BPSC)]*
 
 ### Programming Exercise (Leap Year) (1)
 
-1. **Write a C/JAVA program to determine if a given year is a leap year or not.** *[DPDC Junior Assistant Manager 27.06.2025 BTBX it book 81 (ET: BUET)]*
+1. **Write a C/JAVA program to determine if a given year is a leap year or not.** *[DPDC Junior Assistant Manager 27.06.2025 BTBX 81 (ET: BUET)]*
 
 ### AI Search Algorithms (1)
 
-1. **Write down the difference between informed and uninformed search algorithm.** *[DPDC Junior Assistant Manager 27.06.2025 BTBX it book 82 (ET: BUET)]*
+1. **Write down the difference between informed and uninformed search algorithm.** *[DPDC Junior Assistant Manager 27.06.2025 BTBX 82 (ET: BUET)]*
 
 ### RSA Algorithm & Cryptography (1)
 
-1. **Write the RSA Algorithm used for public key cryptography.** *[ICB Asset Management Company Ltd. Assistant Programmer 01.01.2024 BTBX it book 318-319 (ET: FBS, DU)]*
+1. **Write the RSA Algorithm used for public key cryptography.** *[ICB Asset Management Company Ltd. Assistant Programmer 01.01.2024 BTBX 318-319 (ET: FBS, DU)]*
 
 ### English Grammar Correction (1)
 
-1. **Change the following sentences as directed:** *[BPSC Assistant Maintenance Engineer 09.02.2024 BTBX it book 330 (ET: BPSC)]*
+1. **Change the following sentences as directed:** *[BPSC Assistant Maintenance Engineer 09.02.2024 BTBX 330 (ET: BPSC)]*
 (a) He is capable to do the work. (Correct the sentence) (b) It is high time he leave the place. (Use the right form of verb) (c) Honesty is the best policy. (Transform the sentence into comparative degree) (d) Man is never content with long life. (e) The player (wear) Jersey No-10 is Messy. (Use the right form of verb) (f) I had been there. (Complete the sentence) (g) John, Tom and his friends were going to the playground. (Correct the sentence) (h) Four years - long time to complete the course. (Fill in the gap) (i) He is not loyal to me. (Correct the sentence) (j) He has said to me, “When will you come?” (Change the narration)
 
 ### OS Page Replacement (LRU) (1)
 
-1. **Consider the page reference of LRU Page Replacement Algorithm string in 7, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3, 2, 3. Assume number for frame 4. Find number of page faults.** *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 CIT book 397 (ET: JOCL)]*
+1. **Consider the page reference of LRU Page Replacement Algorithm string in 7, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3, 2, 3. Assume number for frame 4. Find number of page faults.** *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 CMPCT 397 (ET: JOCL)]*
 
 ## Visual Basic & .NET (6)
 
-1. **What is .NET framework? Write down the different component of .NET Framework.** *[Combined 5 Banks Assistant Maintenance Engineer 2019 CIT book 1056 (ET: AUST)]*, *[Probashi Kallyan Bank Programmer 2019 CIT book 1158 (ET: AUST)]*
+1. **What is .NET framework? Write down the different component of .NET Framework.** *[Combined 5 Banks Assistant Maintenance Engineer 2019 CMPCT 1056 (ET: AUST)]*, *[Probashi Kallyan Bank Programmer 2019 CMPCT 1158 (ET: AUST)]*
 
-2. **What is CLR in .NET framework? List the components of .NET Framework.** *[Bangladesh Television Assistant Programmer 2019 CIT book 1066 (ET: N/A)]*, *[Investment Corporation Bangladesh Assistant Programmer 2017 CIT book 1216 (ET: N/A)]*
+2. **What is CLR in .NET framework? List the components of .NET Framework.** *[Bangladesh Television Assistant Programmer 2019 CMPCT 1066 (ET: N/A)]*, *[Investment Corporation Bangladesh Assistant Programmer 2017 CMPCT 1216 (ET: N/A)]*
 
-3. **List the components of .NET Framework.** *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 CIT book 1162 (ET: N/A)]*
+3. **List the components of .NET Framework.** *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 CMPCT 1162 (ET: N/A)]*
 
-4. **Write down the component of .NET Framework.** *[Pubali Bank Ltd. Senior Officer (SD) 2018 CIT book 1175 (ET: N/A)]*
+4. **Write down the component of .NET Framework.** *[Pubali Bank Ltd. Senior Officer (SD) 2018 CMPCT 1175 (ET: N/A)]*
 
-5. **What is garbage collection? Write down the difference between garbage collection in .NET 4 and earlier version of .NET** *[Bangladesh Development Bank Senior Officer (IT) 2017 CIT book 1219 (ET: N/A)]*
+5. **What is garbage collection? Write down the difference between garbage collection in .NET 4 and earlier version of .NET** *[Bangladesh Development Bank Senior Officer (IT) 2017 CMPCT 1219 (ET: N/A)]*
 
-6. **What is .NET framework? Write the main components of .NET framework?** *[Agrani Bank Ltd. Officer (ICT) 2017 CIT book 1224 (ET: N/A)]*
+6. **What is .NET framework? Write the main components of .NET framework?** *[Agrani Bank Ltd. Officer (ICT) 2017 CMPCT 1224 (ET: N/A)]*

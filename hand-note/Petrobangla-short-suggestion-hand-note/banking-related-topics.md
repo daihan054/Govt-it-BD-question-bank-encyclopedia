@@ -252,10 +252,10 @@ The gateway carries the request to the customer's bank and brings back approval.
 *Source (GfG): Electronic Banking (e-Banking); Payment Gateway; What is Cashless Payment System — https://www.geeksforgeeks.org/finance/electronic-banking-e-banking-types-features-advantages/ ; https://www.geeksforgeeks.org/blogs/payment-gateway/ ; https://www.geeksforgeeks.org/blogs/what-is-cashless-payment-system/ ; https://www.geeksforgeeks.org/computer-networks/e-commerce/. The worked channel examples and SSLCOMMERZ are the writer's own (not from GfG). Bangladesh-specific software/EPS types and the ten ICT innovations come from the question bank, not GfG.*
 
 **Previous Written questions:**
-- **Describe the transformative power of ICT with ten innovative applications for the online banking system.** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 CIT book 304 (ET: BIBM)]*
-- **Make a list of banking software used in Bangladesh. List the essential features for successful Banking Software and Apps.** *[Sonali & Janata Bank Officer (IT) 2020 CIT book 986-987 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
-- **What is digital banking and how does it differ from traditional banking? How can digital banking promote financial inclusion?** *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 CIT book 554 (ET: BIBM)]*
-- **(a) Define Electronic Payment System (EPS) with necessary diagram. Name 5 types of EPS.** *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 CIT book 486 (ET: N/A)]*
+- **Describe the transformative power of ICT with ten innovative applications for the online banking system.** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 CMPCT 304 (ET: BIBM)]*
+- **Make a list of banking software used in Bangladesh. List the essential features for successful Banking Software and Apps.** *[Sonali & Janata Bank Officer (IT) 2020 CMPCT 986-987 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
+- **What is digital banking and how does it differ from traditional banking? How can digital banking promote financial inclusion?** *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 CMPCT 554 (ET: BIBM)]*
+- **(a) Define Electronic Payment System (EPS) with necessary diagram. Name 5 types of EPS.** *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 CMPCT 486 (ET: N/A)]*
 The gateway carries the request to the customer's bank and brings back approval.
 
 ### RTGS (Real Time Gross Settlement) (Huo Academy)
@@ -348,7 +348,7 @@ The gateway carries the request to the customer's bank and brings back approval.
 *Source (GfG): Electronic Banking (e-Banking); Payment Gateway; What is Cashless Payment System — https://www.geeksforgeeks.org/finance/electronic-banking-e-banking-types-features-advantages/ ; https://www.geeksforgeeks.org/blogs/payment-gateway/ ; https://www.geeksforgeeks.org/blogs/what-is-cashless-payment-system/ ; https://www.geeksforgeeks.org/computer-networks/e-commerce/. The worked channel examples and SSLCOMMERZ are the writer's own (not from GfG). Bangladesh-specific software/EPS types and the ten ICT innovations come from the question bank, not GfG.*
 
 **Previous Written questions:**
-- **Describe the transformative power of ICT with ten innovative applications for the online banking system.** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 CIT book 304 (ET: BIBM)]*
-- **Make a list of banking software used in Bangladesh. List the essential features for successful Banking Software and Apps.** *[Sonali & Janata Bank Officer (IT) 2020 CIT book 986-987 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
-- **What is digital banking and how does it differ from traditional banking? How can digital banking promote financial inclusion?** *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 CIT book 554 (ET: BIBM)]*
-- **(a) Define Electronic Payment System (EPS) with necessary diagram. Name 5 types of EPS.** *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 CIT book 486 (ET: N/A)]*
+- **Describe the transformative power of ICT with ten innovative applications for the online banking system.** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 CMPCT 304 (ET: BIBM)]*
+- **Make a list of banking software used in Bangladesh. List the essential features for successful Banking Software and Apps.** *[Sonali & Janata Bank Officer (IT) 2020 CMPCT 986-987 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
+- **What is digital banking and how does it differ from traditional banking? How can digital banking promote financial inclusion?** *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 CMPCT 554 (ET: BIBM)]*
+- **(a) Define Electronic Payment System (EPS) with necessary diagram. Name 5 types of EPS.** *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 CMPCT 486 (ET: N/A)]*

@@ -298,50 +298,50 @@ Study in groups. Most exam full forms fall into these groups.
 *Source (GfG): Computer Related Terms Abbreviations (A to Z) — https://www.geeksforgeeks.org/ssc-banking/computer-related-terms-abbreviations/ (re-read at https://www.geeksforgeeks.org/computer-related-terms-abbreviations/); Technical Terminology of Computer — https://www.geeksforgeeks.org/computer-networks/technical-terminology-of-computer/. The page https://www.geeksforgeeks.org/important-computer-abbreviations-for-bank-exams/ returned 404 and was not read. Entries marked "not from GfG" are added from general knowledge and the question bank.*
 
 **Previous MCQ questions:**
-- **CMP এর পূর্ণ অভিব্যক্তি হলো-** *[BPSC Senior Instructor (MEW) 2021 CIT book 145 (ET: N/A)]*
-- **What is the full name of LCD?** *[BREB Assistant Junior Engineer (IT) 2019 CIT book 219 (ET: N/A)]*
-- **MIRC Means-** *[BPSC Assistant Maintenance Engineer 2019 CIT book 193 (ET: N/A)]*
-- **An acronym for Conference/Committee on Data Systems Languages is?** *[Combined Bank Maintenance Engineer 2018 CIT book 227 (ET: N/A)]*
-- **An acronym for Conference/Committee on Data Systems Languages is?** *[Sonali Bank Limited Assistant Programmer 2016 CIT book 252 (ET: N/A)]*
-- **An acronym for conference of Data systems languages is –** *[Sonali Bank Limited Assistant Engineer (IT) 2016 CIT book 249 (ET: N/A)]*
-- **What is the full meaning of SQL?** *[BREB Assistant General Manager (IT) 2016 CIT book 253 (ET: N/A)]*
-- **OCR Stands for ________** *[BREB Assistant General Manager (IT) 2016 CIT book 255 (ET: N/A)]*
-- **What is TEST SYNC?** *[Pubali Bank Limited Officer (IT) 2012 CIT book 269 (ET: N/A)]*
-- **What is the full form ICM?** *[Pubali Bank Limited Officer (IT) 2012 CIT book 269 (ET: N/A)]*
-- **Cisco IOS firewall is aware of VRF. What is the full from of VRF?** *[Pubali Bank Limited Officer (IT) 2012 CIT book 269 (ET: N/A)]*
-- **DIP stands for ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 CIT book 270 (ET: N/A)]*
+- **CMP এর পূর্ণ অভিব্যক্তি হলো-** *[BPSC Senior Instructor (MEW) 2021 CMPCT 145 (ET: N/A)]*
+- **What is the full name of LCD?** *[BREB Assistant Junior Engineer (IT) 2019 CMPCT 219 (ET: N/A)]*
+- **MIRC Means-** *[BPSC Assistant Maintenance Engineer 2019 CMPCT 193 (ET: N/A)]*
+- **An acronym for Conference/Committee on Data Systems Languages is?** *[Combined Bank Maintenance Engineer 2018 CMPCT 227 (ET: N/A)]*
+- **An acronym for Conference/Committee on Data Systems Languages is?** *[Sonali Bank Limited Assistant Programmer 2016 CMPCT 252 (ET: N/A)]*
+- **An acronym for conference of Data systems languages is –** *[Sonali Bank Limited Assistant Engineer (IT) 2016 CMPCT 249 (ET: N/A)]*
+- **What is the full meaning of SQL?** *[BREB Assistant General Manager (IT) 2016 CMPCT 253 (ET: N/A)]*
+- **OCR Stands for ________** *[BREB Assistant General Manager (IT) 2016 CMPCT 255 (ET: N/A)]*
+- **What is TEST SYNC?** *[Pubali Bank Limited Officer (IT) 2012 CMPCT 269 (ET: N/A)]*
+- **What is the full form ICM?** *[Pubali Bank Limited Officer (IT) 2012 CMPCT 269 (ET: N/A)]*
+- **Cisco IOS firewall is aware of VRF. What is the full from of VRF?** *[Pubali Bank Limited Officer (IT) 2012 CMPCT 269 (ET: N/A)]*
+- **DIP stands for ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 CMPCT 270 (ET: N/A)]*
 
 **Previous Written questions:**
-- **সব প্রশ্নের উত্তর দিতে হবে। ব্র্যাকেটে সংক্ষেপান এবং বিস্তারিত সূচক সংক্ষেপের সংক্ষেপের রূপ বিশ্লেষণ কি?** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CIT book 1464 (ET: N/A)]*
-- **নিজের উল্লেখিত সূত্রের নাম রূপ (RAIN, FRAME, NAME, HEART) বিশ্লেষণ করুন।** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CIT book 1464 (ET: N/A)]*
-- **Write the full meaning: HTTP, DVD, and SMTP?** *[BREB Assistant Programmer (AP) 21.02.2025 CIT book 1335 (ET: N/A)]*
-- **Provide the full form of the following terms: HTTP, SMTP, ASCII, DHCP, ICMP.** *[BBA Assistant Maintenance Engineer 12.07.2025 CIT book 1432 (ET: BUET)]*
-- **MOOC stands for __________.** *[BARI Assistant Maintenance Engineer 15.11.2025 CIT book 1451 (ET: N/A)]*
-- **Write down the full form of VIRUS?** *[BARI Assistant Maintenance Engineer 15.11.2025 CIT book 1451 (ET: N/A)]*
-- **Write full form of NAT, DHCP, MAC and TCP-IP** *[NSDA Assistant Maintenance Engineer 11.05.2024 CIT book 384 (ET: N/A)]*
-- **Write short note : SMTP, RIP, RDBMS, ITSQN** *[Sheikh Kamal IT Training & Incubation Center Assistant Programmer/Instructor 04.08.2023 CIT book 599 (ET: N/A)]*
-- **Write down the Meaning: MIME, PNG, JPGE, OSPF** *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 CIT book 507 (ET: N/A)]*
-- **Full meaning of : HTTPs** *[EGCB Sub-Divisional Engineer (ICT) 28.01.2023 CIT book 563 (ET: BUET)]*
-- **Here some idea in computer architecture. You fill the idea part of the table which describe the best? GUI, RAID, API, LRU** *[BPDB Assistant Engineer (CSE) 24.02.2023 CIT book 453 (ET: BUET)]*
-- **১৬. পূর্ণরূপ লিখুন: HTTP, POP, ATM, PROM** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CIT book 670 (ET: N/A)]*
-- **Write down the full meaning of SMTP?** *[BARC Data Entry Officer 10.09.2022 CIT book 703 (ET: N/A)]*
-- **Write short answer on the following: (a) Plaintext (b) HTTP (c) Gateway used in \underline{\phantom{\text{Network}}} layer. (d) VIRUS full form (e) Who is the father of Computer? (f) What is Cyber security? (g) What is Malware? (h) Write the IEEE standards WiFi and WiMax. (i) Write two HTML empty tag.** *[CAAB Assistant Maintenance Engineer (AME) 2022 CIT book 724 (ET: N/A)]*
-- **Write full form: DHCP, POP3, VSAT and LCD.** *[IDRA Assistant Network Administrator 2022 CIT book 728 (ET: N/A)]*
-- **পূর্ণরূপ লিখুন: BTRC, MICR, SMTP, Virus, Wimax.** *[BPSC Computer Operator 2021 CIT book 780 (ET: N/A)]*
-- **Meaning of the GPS system? (a) Global Pointing System (b) Global Positioning System (c) Global Partion System (d) None** *[BCC Assistant Programmer 12.02.2021 CIT book 812 (ET: BUET)]*
-- **Write the full form of: VIRUS, BIOS, DoS attack, OSPF, DVD, WiFi.** *[BCC CA Monitoring System Project 2021 CIT book 830 (ET: N/A)]*
-- **Write down the full meaning: DHCP, ICMP, ACNS, GARP.** *[RAKUB Network System Engineer (PO) 10.10.2021 CIT book 842 (ET: N/A)]*
-- **Write the full form: TCP/IP, DHCP, XML, PoSQL, CSMA** *[BOF Assistant Engineer (EEE/ME/CSE) 2021 CIT book 920 (ET: N/A)]*
-- **What does COBOL stand for?** *[BSEC Assistant Director (MIS) 2021 CIT book 938 (ET: IBA)]*
-- **JPEG and RAID full form কি?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CIT book 943-944 (ET: N/A)]*
-- **VGA, EGA এর পূর্ণ নাম লিখ।** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CIT book 944 (ET: N/A)]*
-- **পূর্ণরূপ লিখ: (a) LTE (b) IOT (c) RDBMS (d) FORTRAN** *[PGCL Sub Assistant Engineer (CSE) 2021 CIT book 947-948 (ET: BUET)]*
-- **Write down the full meaning: (i) DNS (ii) TCP (iii) FTP (iv) ARP (v) UDP** *[PGCB Sub-Assistant Engineer (CSE) 2020 CIT book 1045-1046 (ET: BUET)]*
-- **Answer the following question** *[NWPGCL Assistant Engineer (CSE) 2019 CIT book 1154 (ET: RUET)]*
-- **Short question:** *[BINA Assistant Programmer 2019 CIT book 1154 (ET: IBA)]*
-- **Write the full form of following topics:** *[Palli Sanchay Bank Assistant Programmer 2018 CIT book 1168 (ET: N/A)]*
-- **Explain URL, FTP, ASCII and BIOS** *[Multiple Ministry Assistant Programmer 2017 CIT book 1229-1230 (ET: N/A)]*
-- **Explain URL, VOIP and Broadband.** *[Bangladesh Bank Assistant Maintenance Engineer 2016 CIT book 1264 (ET: N/A)]*
+- **সব প্রশ্নের উত্তর দিতে হবে। ব্র্যাকেটে সংক্ষেপান এবং বিস্তারিত সূচক সংক্ষেপের সংক্ষেপের রূপ বিশ্লেষণ কি?** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CMPCT 1464 (ET: N/A)]*
+- **নিজের উল্লেখিত সূত্রের নাম রূপ (RAIN, FRAME, NAME, HEART) বিশ্লেষণ করুন।** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CMPCT 1464 (ET: N/A)]*
+- **Write the full meaning: HTTP, DVD, and SMTP?** *[BREB Assistant Programmer (AP) 21.02.2025 CMPCT 1335 (ET: N/A)]*
+- **Provide the full form of the following terms: HTTP, SMTP, ASCII, DHCP, ICMP.** *[BBA Assistant Maintenance Engineer 12.07.2025 CMPCT 1432 (ET: BUET)]*
+- **MOOC stands for __________.** *[BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1451 (ET: N/A)]*
+- **Write down the full form of VIRUS?** *[BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1451 (ET: N/A)]*
+- **Write full form of NAT, DHCP, MAC and TCP-IP** *[NSDA Assistant Maintenance Engineer 11.05.2024 CMPCT 384 (ET: N/A)]*
+- **Write short note : SMTP, RIP, RDBMS, ITSQN** *[Sheikh Kamal IT Training & Incubation Center Assistant Programmer/Instructor 04.08.2023 CMPCT 599 (ET: N/A)]*
+- **Write down the Meaning: MIME, PNG, JPGE, OSPF** *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 CMPCT 507 (ET: N/A)]*
+- **Full meaning of : HTTPs** *[EGCB Sub-Divisional Engineer (ICT) 28.01.2023 CMPCT 563 (ET: BUET)]*
+- **Here some idea in computer architecture. You fill the idea part of the table which describe the best? GUI, RAID, API, LRU** *[BPDB Assistant Engineer (CSE) 24.02.2023 CMPCT 453 (ET: BUET)]*
+- **১৬. পূর্ণরূপ লিখুন: HTTP, POP, ATM, PROM** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CMPCT 670 (ET: N/A)]*
+- **Write down the full meaning of SMTP?** *[BARC Data Entry Officer 10.09.2022 CMPCT 703 (ET: N/A)]*
+- **Write short answer on the following: (a) Plaintext (b) HTTP (c) Gateway used in \underline{\phantom{\text{Network}}} layer. (d) VIRUS full form (e) Who is the father of Computer? (f) What is Cyber security? (g) What is Malware? (h) Write the IEEE standards WiFi and WiMax. (i) Write two HTML empty tag.** *[CAAB Assistant Maintenance Engineer (AME) 2022 CMPCT 724 (ET: N/A)]*
+- **Write full form: DHCP, POP3, VSAT and LCD.** *[IDRA Assistant Network Administrator 2022 CMPCT 728 (ET: N/A)]*
+- **পূর্ণরূপ লিখুন: BTRC, MICR, SMTP, Virus, Wimax.** *[BPSC Computer Operator 2021 CMPCT 780 (ET: N/A)]*
+- **Meaning of the GPS system? (a) Global Pointing System (b) Global Positioning System (c) Global Partion System (d) None** *[BCC Assistant Programmer 12.02.2021 CMPCT 812 (ET: BUET)]*
+- **Write the full form of: VIRUS, BIOS, DoS attack, OSPF, DVD, WiFi.** *[BCC CA Monitoring System Project 2021 CMPCT 830 (ET: N/A)]*
+- **Write down the full meaning: DHCP, ICMP, ACNS, GARP.** *[RAKUB Network System Engineer (PO) 10.10.2021 CMPCT 842 (ET: N/A)]*
+- **Write the full form: TCP/IP, DHCP, XML, PoSQL, CSMA** *[BOF Assistant Engineer (EEE/ME/CSE) 2021 CMPCT 920 (ET: N/A)]*
+- **What does COBOL stand for?** *[BSEC Assistant Director (MIS) 2021 CMPCT 938 (ET: IBA)]*
+- **JPEG and RAID full form কি?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CMPCT 943-944 (ET: N/A)]*
+- **VGA, EGA এর পূর্ণ নাম লিখ।** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CMPCT 944 (ET: N/A)]*
+- **পূর্ণরূপ লিখ: (a) LTE (b) IOT (c) RDBMS (d) FORTRAN** *[PGCL Sub Assistant Engineer (CSE) 2021 CMPCT 947-948 (ET: BUET)]*
+- **Write down the full meaning: (i) DNS (ii) TCP (iii) FTP (iv) ARP (v) UDP** *[PGCB Sub-Assistant Engineer (CSE) 2020 CMPCT 1045-1046 (ET: BUET)]*
+- **Answer the following question** *[NWPGCL Assistant Engineer (CSE) 2019 CMPCT 1154 (ET: RUET)]*
+- **Short question:** *[BINA Assistant Programmer 2019 CMPCT 1154 (ET: IBA)]*
+- **Write the full form of following topics:** *[Palli Sanchay Bank Assistant Programmer 2018 CMPCT 1168 (ET: N/A)]*
+- **Explain URL, FTP, ASCII and BIOS** *[Multiple Ministry Assistant Programmer 2017 CMPCT 1229-1230 (ET: N/A)]*
+- **Explain URL, VOIP and Broadband.** *[Bangladesh Bank Assistant Maintenance Engineer 2016 CMPCT 1264 (ET: N/A)]*
 
 ## Input & Output Devices (Keyboard, Monitor, Printer, Scanner, OCR/OMR/MICR) (19, 10)
 
@@ -551,37 +551,37 @@ Worked example 4 — "pixel number 130": a single number is **not** a resolution
 *Source (GfG): Input and Output Devices; What is a Monitor; Difference between CRT and LCD; Types of Printers; Difference between OMR and MICR; Difference between OMR and OCR; What is OCR; What is a Barcode Reader — https://www.geeksforgeeks.org/computer-science-fundamentals/input-and-output-devices/ ; https://www.geeksforgeeks.org/computer-science-fundamentals/what-is-a-monitor/ ; https://www.geeksforgeeks.org/difference-between-crt-and-lcd/ ; https://www.geeksforgeeks.org/computer-organization-architecture/types-of-printers/ ; https://www.geeksforgeeks.org/difference-between-omr-and-micr/ ; https://www.geeksforgeeks.org/techtips/difference-between-omr-and-ocr/ ; https://www.geeksforgeeks.org/what-is-optical-character-recognition-ocr/ ; https://www.geeksforgeeks.org/what-is-a-barcode-reader/. TFT, plasma electrodes, 60 Hz refresh, DPI, MICR code contents, toner recycling, PPM/CPS and the PPI/frame-memory formulas are not from GfG (from the question bank and general knowledge).*
 
 **Previous MCQ questions:**
-- **কোনটি আউটপুট ডিভাইস?** *[BPSC Instructor 31.10.2022 CIT book 69 (ET: N/A)]*
-- **নিচের কোনটি ইনপুট ডিভাইস নয়?** *[BCIC Assistant Programmer 2022 CIT book 61 (ET: BUET)]*
-- **কি-বোর্ড একটি-** *[BREB Assistant General Manager (O&M/E&C) 2021 CIT book 135 (ET: N/A)]*
-- **Which one is output device?** *[BREB Assistant Enforcement Coordinator 2021 CIT book 140 (ET: N/A)]*
-- **Data are entered into a computer through;** *[BREB Assistant Enforcement Coordinator 2021 CIT book 140 (ET: N/A)]*
-- **কম্পিউটার মনিটরকে আরও বলা হয়-** *[BPSC Senior Instructor (MEW) 2021 CIT book 144 (ET: N/A)]*
-- **Which one is not contained in MICR code?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CIT book 158 (ET: N/A)]*
-- **The job of ________ is to translate the array of dots into text.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CIT book 162 (ET: N/A)]*
-- **A barcode reader emits ________.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CIT book 162 (ET: N/A)]*
-- **In a plasma display, gas is electrified by grid of ________.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CIT book 162 (ET: N/A)]*
-- **Active matrix displays use ________ Technology.** *[BTRC Sub-Assistant Director (Technical) 2019 CIT book 199 (ET: IBA)]*
-- **Portable computer এ কোন ধরনের Monitor সচরাচর ব্যবহৃত হয়?** *[BTRC Sub-Assistant Director (Technical) 2019 CIT book 200 (ET: IBA)]*
-- **Which of the following produces the best quality graphics reproduction?** *[Bangladesh Bank Assistant Director (IT) 2016 CIT book 241 (ET: N/A)]*
-- **What type of device is computer keyboard?** *[Bangladesh Bank Assistant Director (IT) 2016 CIT book 243 (ET: N/A)]*
-- **To convert paper into an editable document, a scanner would employ ________ technology.** *[Janata Bank Limited Assistant Engineer (IT) 2015 CIT book 261 (ET: N/A)]*
-- **The resolution of a printer is measured in ________.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 CIT book 262 (ET: N/A)]*
-- **CRT monitor produce image by ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 CIT book 270 (ET: N/A)]*
-- **Monitor image is refreshed at least ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 CIT book 270 (ET: N/A)]*
-- **Which type of Software can translate scanned text into text that one can edit?** *[BTRC Sub-Assistant Director (Technical) 2019 CIT book 199 (ET: IBA)]*
+- **কোনটি আউটপুট ডিভাইস?** *[BPSC Instructor 31.10.2022 CMPCT 69 (ET: N/A)]*
+- **নিচের কোনটি ইনপুট ডিভাইস নয়?** *[BCIC Assistant Programmer 2022 CMPCT 61 (ET: BUET)]*
+- **কি-বোর্ড একটি-** *[BREB Assistant General Manager (O&M/E&C) 2021 CMPCT 135 (ET: N/A)]*
+- **Which one is output device?** *[BREB Assistant Enforcement Coordinator 2021 CMPCT 140 (ET: N/A)]*
+- **Data are entered into a computer through;** *[BREB Assistant Enforcement Coordinator 2021 CMPCT 140 (ET: N/A)]*
+- **কম্পিউটার মনিটরকে আরও বলা হয়-** *[BPSC Senior Instructor (MEW) 2021 CMPCT 144 (ET: N/A)]*
+- **Which one is not contained in MICR code?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CMPCT 158 (ET: N/A)]*
+- **The job of ________ is to translate the array of dots into text.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CMPCT 162 (ET: N/A)]*
+- **A barcode reader emits ________.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CMPCT 162 (ET: N/A)]*
+- **In a plasma display, gas is electrified by grid of ________.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CMPCT 162 (ET: N/A)]*
+- **Active matrix displays use ________ Technology.** *[BTRC Sub-Assistant Director (Technical) 2019 CMPCT 199 (ET: IBA)]*
+- **Portable computer এ কোন ধরনের Monitor সচরাচর ব্যবহৃত হয়?** *[BTRC Sub-Assistant Director (Technical) 2019 CMPCT 200 (ET: IBA)]*
+- **Which of the following produces the best quality graphics reproduction?** *[Bangladesh Bank Assistant Director (IT) 2016 CMPCT 241 (ET: N/A)]*
+- **What type of device is computer keyboard?** *[Bangladesh Bank Assistant Director (IT) 2016 CMPCT 243 (ET: N/A)]*
+- **To convert paper into an editable document, a scanner would employ ________ technology.** *[Janata Bank Limited Assistant Engineer (IT) 2015 CMPCT 261 (ET: N/A)]*
+- **The resolution of a printer is measured in ________.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 CMPCT 262 (ET: N/A)]*
+- **CRT monitor produce image by ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 CMPCT 270 (ET: N/A)]*
+- **Monitor image is refreshed at least ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 CMPCT 270 (ET: N/A)]*
+- **Which type of Software can translate scanned text into text that one can edit?** *[BTRC Sub-Assistant Director (Technical) 2019 CMPCT 199 (ET: IBA)]*
 
 **Previous Written questions:**
-- **What is OCR? Write down the difference between OCR and OMR.** *[NPCBL Junior Assistant Manager (ICT) 2022 CIT book 642 (ET: BUET)]*
-- **What do understand by the resolution of computer screen?** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CIT book 676 (ET: N/A)]*
-- **Pixel number 130 হলে রেজুলেশন কত হবে?** *[BARC Data Entry Officer 10.09.2022 CIT book 703 (ET: N/A)]*
-- **Plotter কোন ধরনের Device?** *[BPSC Computer Operator 2021 CIT book 781 (ET: N/A)]*
-- **পিক্সেল ও রেজ্যুলেশন কি ব্যাখ্যা করুন।** *[DMLC Assistant Teacher (ICT) 2021 CIT book 827 (ET: N/A)]*
-- **গ্রাফিক্স কার্ড কি?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CIT book 944 (ET: N/A)]*
-- **ডট মেট্রিক্স প্রিন্টারের মূল উপাদান কি?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CIT book 944 (ET: N/A)]*
-- **Touch Screen কি জাতীয় ডিভাইস?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CIT book 945 (ET: N/A)]*
-- **Suppose you are entering data into computer but facing some problem with your monitor. You need to buy a new monitor. What factor should you consider in case of monitor?** *[Bangladesh Bank Assistant Maintenance Engineer 2016 CIT book 1263 (ET: N/A)]*
-- **Distinguish between OMR and MICR.** *[Bangladesh Bank Assistant Maintenance Engineer 2016 CIT book 1263 (ET: N/A)]*
+- **What is OCR? Write down the difference between OCR and OMR.** *[NPCBL Junior Assistant Manager (ICT) 2022 CMPCT 642 (ET: BUET)]*
+- **What do understand by the resolution of computer screen?** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 676 (ET: N/A)]*
+- **Pixel number 130 হলে রেজুলেশন কত হবে?** *[BARC Data Entry Officer 10.09.2022 CMPCT 703 (ET: N/A)]*
+- **Plotter কোন ধরনের Device?** *[BPSC Computer Operator 2021 CMPCT 781 (ET: N/A)]*
+- **পিক্সেল ও রেজ্যুলেশন কি ব্যাখ্যা করুন।** *[DMLC Assistant Teacher (ICT) 2021 CMPCT 827 (ET: N/A)]*
+- **গ্রাফিক্স কার্ড কি?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CMPCT 944 (ET: N/A)]*
+- **ডট মেট্রিক্স প্রিন্টারের মূল উপাদান কি?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CMPCT 944 (ET: N/A)]*
+- **Touch Screen কি জাতীয় ডিভাইস?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CMPCT 945 (ET: N/A)]*
+- **Suppose you are entering data into computer but facing some problem with your monitor. You need to buy a new monitor. What factor should you consider in case of monitor?** *[Bangladesh Bank Assistant Maintenance Engineer 2016 CMPCT 1263 (ET: N/A)]*
+- **Distinguish between OMR and MICR.** *[Bangladesh Bank Assistant Maintenance Engineer 2016 CMPCT 1263 (ET: N/A)]*
 
 ## Computer History, Generations & Inventors (15, 13)
 
@@ -733,36 +733,36 @@ Each generation makes computers smaller, faster and cheaper. Remember the four k
 *Source (GfG): History of Computers; Generations of Computers – Computer Fundamentals; Computer: Definition, History, Types; search summary for Search Engine History — https://www.geeksforgeeks.org/computer-science-fundamentals/history-of-computers/ ; https://www.geeksforgeeks.org/computer-science-fundamentals/generations-of-computers-computer-fundamentals/ ; https://www.geeksforgeeks.org/computer-science-fundamentals/computer/ ; https://www.geeksforgeeks.org/software-engineering/search-engine/ (history and generations pages re-read for this revision). The "who/when" table, integration-scale table and machine details marked above are not from GfG.*
 
 **Previous MCQ questions:**
-- **Which one is the first high level programming language?** *[Combined Bank Assistant Programmer 09.02.2024 CIT book 20 (ET: BIBM)], [Sonali & Janata Bank Ltd. Officer (IT) 2020 CIT book 160 (ET: N/A)]*
-- **EDSAC কম্পিউটার এ ডাটা সংরক্ষণের জন্য কি ধরণের মেমরি ব্যবহার হত?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 CIT book 120 (ET: N/A)]*
-- **In which year were chips used inside the computer for the first time?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 107 (ET: N/A)]*
-- **Which was the world's first electronic computer?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CIT book 124 (ET: N/A)]*
-- **WWW (World Wide Web) এর জনক কে?** *[BPSC Senior Instructor (MEW) 2021 CIT book 142 (ET: N/A)]*
-- **English scientist ________ invented the World Wide Web in 1989.** *[Combined 4 Bank Assistant Programmer (AP) 2020 CIT book 150 (ET: DU)]*
-- **Who is known as the first computer programmer?** *[Combined 4 Bank Assistant Programmer (AP) 2020 CIT book 152 (ET: DU)]*
-- **________ was a chess-playing computer developed by IBM?** *[Bangladesh Bank Data Entry Operator (IT) 2020 CIT book 189 (ET: N/A)]*
-- **When was first artificial satellite established?** *[Bangladesh Bank Data Entry Operator (IT) 2020 CIT book 189 (ET: N/A)]*
-- **Who invented QWERTY keyboard?** *[Sonali & Janata Bank Assistant Programmer 2018 CIT book 238 (ET: N/A)]*
-- **Microprocessor is used first in which generation computers?** *[DESCO Assistant Engineer (CSE) 2016 CIT book 257 (ET: N/A)]*
-- **How many numbers could ENIAC store in its internal memory?** *[Bangladesh Bank Assistant Director (IT) 2016 CIT book 240 (ET: N/A)]*
-- **Which of the following is not true?** *[Bangladesh Bank Assistant Director (IT) 2016 CIT book 242 (ET: N/A)]*
-- **Which was the most popular first-generation computer?** *[Bangladesh Bank Assistant Director (IT) 2016 CIT book 242 (ET: N/A)]*
-- **Who among the following is associated with the invention of computer?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 CIT book 269 (ET: N/A)]*
+- **Which one is the first high level programming language?** *[Combined Bank Assistant Programmer 09.02.2024 CMPCT 20 (ET: BIBM)], [Sonali & Janata Bank Ltd. Officer (IT) 2020 CMPCT 160 (ET: N/A)]*
+- **EDSAC কম্পিউটার এ ডাটা সংরক্ষণের জন্য কি ধরণের মেমরি ব্যবহার হত?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 CMPCT 120 (ET: N/A)]*
+- **In which year were chips used inside the computer for the first time?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CMPCT 107 (ET: N/A)]*
+- **Which was the world's first electronic computer?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CMPCT 124 (ET: N/A)]*
+- **WWW (World Wide Web) এর জনক কে?** *[BPSC Senior Instructor (MEW) 2021 CMPCT 142 (ET: N/A)]*
+- **English scientist ________ invented the World Wide Web in 1989.** *[Combined 4 Bank Assistant Programmer (AP) 2020 CMPCT 150 (ET: DU)]*
+- **Who is known as the first computer programmer?** *[Combined 4 Bank Assistant Programmer (AP) 2020 CMPCT 152 (ET: DU)]*
+- **________ was a chess-playing computer developed by IBM?** *[Bangladesh Bank Data Entry Operator (IT) 2020 CMPCT 189 (ET: N/A)]*
+- **When was first artificial satellite established?** *[Bangladesh Bank Data Entry Operator (IT) 2020 CMPCT 189 (ET: N/A)]*
+- **Who invented QWERTY keyboard?** *[Sonali & Janata Bank Assistant Programmer 2018 CMPCT 238 (ET: N/A)]*
+- **Microprocessor is used first in which generation computers?** *[DESCO Assistant Engineer (CSE) 2016 CMPCT 257 (ET: N/A)]*
+- **How many numbers could ENIAC store in its internal memory?** *[Bangladesh Bank Assistant Director (IT) 2016 CMPCT 240 (ET: N/A)]*
+- **Which of the following is not true?** *[Bangladesh Bank Assistant Director (IT) 2016 CMPCT 242 (ET: N/A)]*
+- **Which was the most popular first-generation computer?** *[Bangladesh Bank Assistant Director (IT) 2016 CMPCT 242 (ET: N/A)]*
+- **Who among the following is associated with the invention of computer?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 CMPCT 269 (ET: N/A)]*
 
 **Previous Written questions:**
-- **What is the base of 5th generation Computer?** *[BARI Assistant Maintenance Engineer 10.05.2024 CIT book 1461 (ET: N/A)]*
-- **কম্পিউটার প্রজন্ম বলতে কী বোঝায়? কম্পিউটারের বিভিন্ন প্রজন্মের বৈশিষ্ট্য বর্ণনা করুন।** *[18th NTRCA Assistant Teacher (ICT) 12.07.2024 CIT book 405 (ET: N/A)]*
-- **What is first programming language?** *[BARC Data Entry Officer 10.09.2022 CIT book 703 (ET: N/A)]*
-- **বিশ্বের সবচেয়ে শক্তিশালী সুপার কম্পিউটারের নাম কী?** *[BWMRI Assistant Maintenance Engineer 2022 CIT book 736 (ET: N/A)]*
-- **“Copy and Paste” এর উদ্ভাবক কে?** *[BWMRI Assistant Maintenance Engineer 2022 CIT book 736 (ET: N/A)]*
-- **Internet চালু হয় কত সালে?** *[BPSC Computer Operator 2021 CIT book 781 (ET: N/A)]*
-- **আধুনিক Computer এর জনক কাকে বলা হয়?** *[BPSC Computer Operator 2021 CIT book 781 (ET: N/A)]*
-- **Bangla font এর উদ্ভাবক কে?** *[BPSC Computer Operator 2021 CIT book 781 (ET: N/A)]*
-- **Which year gmail is started? (a) 1998 (b) 1988 (c) 2004 (d) 2021** *[BCC Assistant Programmer 12.02.2021 CIT book 812 (ET: BUET)]*
-- **Facebook এর জনক কে?** *[DMLC Assistant Teacher (ICT) 2021 CIT book 826 (ET: N/A)]*
-- **Which It company nickname is “The Big Blue”?** *[BSEC Assistant Director (MIS) 2021 CIT book 938 (ET: IBA)]*
-- **Whose codename was Longhorn?** *[BSEC Assistant Director (MIS) 2021 CIT book 938 (ET: IBA)]*
-- **১৭. কোন প্রজন্মের কম্পিউটারে VLSI (Very Large Scale Integration) চিপ ব্যবহার শুরু হয়?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CIT book 942 (ET: N/A)]*
+- **What is the base of 5th generation Computer?** *[BARI Assistant Maintenance Engineer 10.05.2024 CMPCT 1461 (ET: N/A)]*
+- **কম্পিউটার প্রজন্ম বলতে কী বোঝায়? কম্পিউটারের বিভিন্ন প্রজন্মের বৈশিষ্ট্য বর্ণনা করুন।** *[18th NTRCA Assistant Teacher (ICT) 12.07.2024 CMPCT 405 (ET: N/A)]*
+- **What is first programming language?** *[BARC Data Entry Officer 10.09.2022 CMPCT 703 (ET: N/A)]*
+- **বিশ্বের সবচেয়ে শক্তিশালী সুপার কম্পিউটারের নাম কী?** *[BWMRI Assistant Maintenance Engineer 2022 CMPCT 736 (ET: N/A)]*
+- **“Copy and Paste” এর উদ্ভাবক কে?** *[BWMRI Assistant Maintenance Engineer 2022 CMPCT 736 (ET: N/A)]*
+- **Internet চালু হয় কত সালে?** *[BPSC Computer Operator 2021 CMPCT 781 (ET: N/A)]*
+- **আধুনিক Computer এর জনক কাকে বলা হয়?** *[BPSC Computer Operator 2021 CMPCT 781 (ET: N/A)]*
+- **Bangla font এর উদ্ভাবক কে?** *[BPSC Computer Operator 2021 CMPCT 781 (ET: N/A)]*
+- **Which year gmail is started? (a) 1998 (b) 1988 (c) 2004 (d) 2021** *[BCC Assistant Programmer 12.02.2021 CMPCT 812 (ET: BUET)]*
+- **Facebook এর জনক কে?** *[DMLC Assistant Teacher (ICT) 2021 CMPCT 826 (ET: N/A)]*
+- **Which It company nickname is “The Big Blue”?** *[BSEC Assistant Director (MIS) 2021 CMPCT 938 (ET: IBA)]*
+- **Whose codename was Longhorn?** *[BSEC Assistant Director (MIS) 2021 CMPCT 938 (ET: IBA)]*
+- **১৭. কোন প্রজন্মের কম্পিউটারে VLSI (Very Large Scale Integration) চিপ ব্যবহার শুরু হয়?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CMPCT 942 (ET: N/A)]*
 
 ## Programming Languages & Language Translators (14, 3)
 
@@ -912,25 +912,25 @@ Everything must end as machine code before the CPU can run it.
 *Source (GfG): Language Processors: Assembler, Compiler and Interpreter; Introduction to Programming Languages; Difference between Assembly Language and High Level Language; Generations of Programming Languages — https://www.geeksforgeeks.org/computer-science-fundamentals/language-processors-assembler-compiler-and-interpreter/ ; https://www.geeksforgeeks.org/computer-science-fundamentals/introduction-to-programming-languages/ ; https://www.geeksforgeeks.org/difference-between-assembly-language-and-high-level-language/ ; https://www.geeksforgeeks.org/blogs/generation-programming-languages/. Java bytecode/JVM, Android language, linker/loader, opcode bytes and the MCQ-specific items are not from GfG.*
 
 **Previous MCQ questions:**
-- **Which language is directly understood by the Computer without translating?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 57 (ET: N/A)]*
-- **A computer program that converts an entire program into machine language is called a/an:** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 58 (ET: N/A)]*
-- **Which of the following language does not need any translation?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CIT book 159 (ET: N/A)]*
-- **A ________ translate file of program source code into machine language.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CIT book 161 (ET: N/A)]*
-- **All programming languages require users to follow certain rules of ________.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CIT book 162 (ET: N/A)]*
-- **Object code is the ________ language file that tells the CPU what to do.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CIT book 163 (ET: N/A)]*
-- **Which of the following is not standard compiler of C programming language?** *[Combined 4 Bank Assistant Programmer (AP) 2020 CIT book 155 (ET: DU)]*
-- **Which is not a programming language below?** *[Bangladesh Bank Data Entry Operator (IT) 2020 CIT book 189 (ET: N/A)]*
-- **Language compilers and interpreters does not translate statements correctly when they have____** *[Probashi Kallyan Bank Programmer: 2019 CIT book 214 (ET: AUST)]*
-- **The only language understood by a digital computer is called ________** *[Probashi Kallyan Bank Assistant Programmer: 2019 CIT book 215 (ET: AUST)]*
-- **Source code is a(an) ________.** *[Combined Bank Senior Officer (IT) 2018 CIT book 222 (ET: DU)]*
-- **The only language understood by a digital computer is called-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 CIT book 249 (ET: N/A)]*
-- **Which language is used to build website?** *[BREB Assistant General Manager (IT) 2016 CIT book 255 (ET: N/A)]*
-- **What are the three main types of computer languages?** *[Janata Bank Limited Assistant Engineer (IT) 2015 CIT book 259 (ET: N/A)]*
+- **Which language is directly understood by the Computer without translating?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CMPCT 57 (ET: N/A)]*
+- **A computer program that converts an entire program into machine language is called a/an:** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CMPCT 58 (ET: N/A)]*
+- **Which of the following language does not need any translation?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CMPCT 159 (ET: N/A)]*
+- **A ________ translate file of program source code into machine language.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CMPCT 161 (ET: N/A)]*
+- **All programming languages require users to follow certain rules of ________.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CMPCT 162 (ET: N/A)]*
+- **Object code is the ________ language file that tells the CPU what to do.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CMPCT 163 (ET: N/A)]*
+- **Which of the following is not standard compiler of C programming language?** *[Combined 4 Bank Assistant Programmer (AP) 2020 CMPCT 155 (ET: DU)]*
+- **Which is not a programming language below?** *[Bangladesh Bank Data Entry Operator (IT) 2020 CMPCT 189 (ET: N/A)]*
+- **Language compilers and interpreters does not translate statements correctly when they have____** *[Probashi Kallyan Bank Programmer: 2019 CMPCT 214 (ET: AUST)]*
+- **The only language understood by a digital computer is called ________** *[Probashi Kallyan Bank Assistant Programmer: 2019 CMPCT 215 (ET: AUST)]*
+- **Source code is a(an) ________.** *[Combined Bank Senior Officer (IT) 2018 CMPCT 222 (ET: DU)]*
+- **The only language understood by a digital computer is called-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 CMPCT 249 (ET: N/A)]*
+- **Which language is used to build website?** *[BREB Assistant General Manager (IT) 2016 CMPCT 255 (ET: N/A)]*
+- **What are the three main types of computer languages?** *[Janata Bank Limited Assistant Engineer (IT) 2015 CMPCT 259 (ET: N/A)]*
 
 **Previous Written questions:**
-- **What is platform independent software discuss with example?** *[Combined Bank Senior Officer (IT) 13.10.2023 CIT book 514 (ET: MIST)]*
-- **Difference between High level languages and low level language with some example?** *[SPCB Sub-Assistant Programmer 2022 CIT book 739 (ET: N/A)]*
-- **Which language help you to learn android programming? (a) C (b) C++ (c) Java (d) IOS** *[BCC Assistant Programmer 12.02.2021 CIT book 812 (ET: BUET)]*
+- **What is platform independent software discuss with example?** *[Combined Bank Senior Officer (IT) 13.10.2023 CMPCT 514 (ET: MIST)]*
+- **Difference between High level languages and low level language with some example?** *[SPCB Sub-Assistant Programmer 2022 CMPCT 739 (ET: N/A)]*
+- **Which language help you to learn android programming? (a) C (b) C++ (c) Java (d) IOS** *[BCC Assistant Programmer 12.02.2021 CMPCT 812 (ET: BUET)]*
 
 ## System Software vs Application Software, OS & Utilities (11, 5)
 
@@ -1063,24 +1063,24 @@ Users work with apps. Apps work through system software. System software control
 *Source (GfG): Software and Its Types; System Software vs Application Software; Difference between System Software and Utility Software; Functions of Operating System; Open Source, Freeware and Shareware Softwares (search summary) — https://www.geeksforgeeks.org/computer-science-fundamentals/software-and-its-types/ ; https://www.geeksforgeeks.org/operating-systems/difference-between-system-software-and-application-software/ ; https://www.geeksforgeeks.org/difference-between-system-software-and-utility-software/ ; https://www.geeksforgeeks.org/operating-systems/functions-of-operating-system/ ; https://www.geeksforgeeks.org/computer-science-fundamentals/open-source-freeware-and-shareware-softwares/. The page https://www.geeksforgeeks.org/difference-between-freeware-and-shareware/ returned 404. The MCQ specifics (Windows most used, Oracle not an OS, macros, game engine, hardware vs software rows) are not from GfG.*
 
 **Previous MCQ questions:**
-- **Type of software which is designed for users to customize programs is-** *[Probashi Kallyan Bank Programmer: 2019 CIT book 209 (ET: AUST)]*
-- **Consist of Instructions that control the computers ________.** *[BTRC Sub-Assistant Director (Technical) 2019 CIT book 199 (ET: IBA)]*
-- **To remove a program from your computer you can it,** *[BTRC Sub-Assistant Director (Technical) 2019 CIT book 199 (ET: IBA)]*
-- **সর্বাধিক ব্যবহৃত Operating system কোনটি?** *[BTRC Sub-Assistant Director (Technical) 2019 CIT book 200 (ET: IBA)]*
-- **Some program exists for computers use to help it manage it task and devices, which are called-** *[BPSC Assistant Maintenance Engineer 2019 CIT book 191 (ET: N/A)]*
-- **Which one of the following is not required in a game engine?** *[Sonali & Janata Bank Assistant Programmer 2018 CIT book 239 (ET: N/A)]*
-- **All of the following are considered gaming engine except-** *[Combined Bank Senior Officer (IT) 2018 CIT book 224 (ET: DU)]*
-- **Which is not Application software?** *[DESCO Assistant Engineer (CSE) 2016 CIT book 257 (ET: N/A)]*
-- **Which is not application software?** *[BREB Assistant General Manager (IT) 2016 CIT book 253 (ET: N/A)]*
-- **Which one is not operating system software?** *[BREB Assistant General Manager (IT) 2016 CIT book 254 (ET: N/A)]*
-- **The software used to drive microprocessor based systems is called ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 CIT book 270 (ET: N/A)]*
+- **Type of software which is designed for users to customize programs is-** *[Probashi Kallyan Bank Programmer: 2019 CMPCT 209 (ET: AUST)]*
+- **Consist of Instructions that control the computers ________.** *[BTRC Sub-Assistant Director (Technical) 2019 CMPCT 199 (ET: IBA)]*
+- **To remove a program from your computer you can it,** *[BTRC Sub-Assistant Director (Technical) 2019 CMPCT 199 (ET: IBA)]*
+- **সর্বাধিক ব্যবহৃত Operating system কোনটি?** *[BTRC Sub-Assistant Director (Technical) 2019 CMPCT 200 (ET: IBA)]*
+- **Some program exists for computers use to help it manage it task and devices, which are called-** *[BPSC Assistant Maintenance Engineer 2019 CMPCT 191 (ET: N/A)]*
+- **Which one of the following is not required in a game engine?** *[Sonali & Janata Bank Assistant Programmer 2018 CMPCT 239 (ET: N/A)]*
+- **All of the following are considered gaming engine except-** *[Combined Bank Senior Officer (IT) 2018 CMPCT 224 (ET: DU)]*
+- **Which is not Application software?** *[DESCO Assistant Engineer (CSE) 2016 CMPCT 257 (ET: N/A)]*
+- **Which is not application software?** *[BREB Assistant General Manager (IT) 2016 CMPCT 253 (ET: N/A)]*
+- **Which one is not operating system software?** *[BREB Assistant General Manager (IT) 2016 CMPCT 254 (ET: N/A)]*
+- **The software used to drive microprocessor based systems is called ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 CMPCT 270 (ET: N/A)]*
 
 **Previous Written questions:**
-- **What is the difference between System Software and Application Software?** *[NPCBL Junior Assistant Manager (ICT) 2022 CIT book 642 (ET: BUET)], [Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
-- **Software বলতে কী বোঝেন? উদাহরণসহ System Software and Application Software -এর সংক্ষিপ্ত বর্ণনা দিন?** *[41th BCS 2021 CIT book 881 (ET: N/A)]*
-- **Differentiate between system software and application software.** *[Multiple Ministry Assistant Programmer 2017 CIT book 1228-1229 (ET: N/A)]*
-- **Define system software and application software with three examples of each.** *[Bangladesh Bank Assistant Maintenance Engineer 2016 CIT book 1263 (ET: N/A)]*
-- **b) What are the main differences between software and hardware? Discuss with examples.** *[Ministry of Finance Programmer 2013 CIT book 1271 (ET: N/A)]*
+- **What is the difference between System Software and Application Software?** *[NPCBL Junior Assistant Manager (ICT) 2022 CMPCT 642 (ET: BUET)], [Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
+- **Software বলতে কী বোঝেন? উদাহরণসহ System Software and Application Software -এর সংক্ষিপ্ত বর্ণনা দিন?** *[41th BCS 2021 CMPCT 881 (ET: N/A)]*
+- **Differentiate between system software and application software.** *[Multiple Ministry Assistant Programmer 2017 CMPCT 1228-1229 (ET: N/A)]*
+- **Define system software and application software with three examples of each.** *[Bangladesh Bank Assistant Maintenance Engineer 2016 CMPCT 1263 (ET: N/A)]*
+- **b) What are the main differences between software and hardware? Discuss with examples.** *[Ministry of Finance Programmer 2013 CMPCT 1271 (ET: N/A)]*
 
 ## Internet, Web, Browsers, Search Engines & File Formats (13, 2)
 
@@ -1242,23 +1242,23 @@ The browser asks DNS for the address, the server replies, and the browser shows 
 *Source (GfG): Web Browser; Search Engine; Search Engine vs Web Browser; File Formats with Types and Extensions; Internet vs WWW (search summary) — https://www.geeksforgeeks.org/computer-networks/web-browser/ ; https://www.geeksforgeeks.org/software-engineering/search-engine/ ; https://www.geeksforgeeks.org/techtips/difference-between-search-engine-and-web-browser/ ; https://www.geeksforgeeks.org/techtips/list-of-file-formats/ ; https://www.geeksforgeeks.org/computer-networks/difference-between-internet-and-www/. The page https://www.geeksforgeeks.org/computer-networks/difference-between-world-wide-web-www-and-internet/ returned 404. Lynx, Pipilika, MPEG-2 for HDTV, "Portal", search-engine types, rendering-engine names and the short-note one-liners are not from GfG.*
 
 **Previous MCQ questions:**
-- **নিচের কোনটি Browser নয়?** *[BTCL Junior Assistant Manager (JAM) 2022 CIT book 60 (ET: BUET)]*
-- **নিচের কোনটি image ফাইলের extension হিসাবে ব্যবহৃত হয়?** *[BTCL Junior Assistant Manager (JAM) 2022 CIT book 61 (ET: BUET)]*
-- **Which of the following file format is not a Video file format?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 52 (ET: N/A)]*
-- **Which one of the following is not a web browser?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 54 (ET: N/A)]*
-- **কোনটি ইমেজ ফাইল এক্সটেনশন নয়?** *[BCIC Assistant Programmer 2022 CIT book 61 (ET: BUET)]*
-- **Which one of the following is not a search engine?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 CIT book 76 (ET: N/A)]*
-- **Which one is the text based web browser?** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 CIT book 177 (ET: N/A)]*
-- **Which one is a Web Browser?** *[BREB Assistant Junior Engineer (IT) 2019 CIT book 217 (ET: N/A)]*
-- **Baidu is one kind of -** *[BPSC Assistant Maintenance Engineer 2019 CIT book 191 (ET: N/A)]*
-- **Which one of the following is not a type of Web search engine?** *[Combined Bank Maintenance Engineer 2018 CIT book 227 (ET: N/A)], [Sonali Bank Limited Assistant Engineer (IT) 2016 CIT book 249 (ET: N/A)]*
-- **Which video File format is used for HDTV?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 CIT book 251 (ET: N/A)]*
-- **Which one is the first search engine?** *[Combined Bank Assistant Programmer 09.02.2024 CIT book 20 (ET: BIBM)]*
-- **কোনটি Social media network নয়?** *[BPSC Assistant Network Engineer 2019 CIT book 197 (ET: N/A)]*
+- **নিচের কোনটি Browser নয়?** *[BTCL Junior Assistant Manager (JAM) 2022 CMPCT 60 (ET: BUET)]*
+- **নিচের কোনটি image ফাইলের extension হিসাবে ব্যবহৃত হয়?** *[BTCL Junior Assistant Manager (JAM) 2022 CMPCT 61 (ET: BUET)]*
+- **Which of the following file format is not a Video file format?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CMPCT 52 (ET: N/A)]*
+- **Which one of the following is not a web browser?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CMPCT 54 (ET: N/A)]*
+- **কোনটি ইমেজ ফাইল এক্সটেনশন নয়?** *[BCIC Assistant Programmer 2022 CMPCT 61 (ET: BUET)]*
+- **Which one of the following is not a search engine?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 CMPCT 76 (ET: N/A)]*
+- **Which one is the text based web browser?** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 CMPCT 177 (ET: N/A)]*
+- **Which one is a Web Browser?** *[BREB Assistant Junior Engineer (IT) 2019 CMPCT 217 (ET: N/A)]*
+- **Baidu is one kind of -** *[BPSC Assistant Maintenance Engineer 2019 CMPCT 191 (ET: N/A)]*
+- **Which one of the following is not a type of Web search engine?** *[Combined Bank Maintenance Engineer 2018 CMPCT 227 (ET: N/A)], [Sonali Bank Limited Assistant Engineer (IT) 2016 CMPCT 249 (ET: N/A)]*
+- **Which video File format is used for HDTV?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 CMPCT 251 (ET: N/A)]*
+- **Which one is the first search engine?** *[Combined Bank Assistant Programmer 09.02.2024 CMPCT 20 (ET: BIBM)]*
+- **কোনটি Social media network নয়?** *[BPSC Assistant Network Engineer 2019 CMPCT 197 (ET: N/A)]*
 
 **Previous Written questions:**
-- **Image file এর extension নিচের কোনটি?** *[BTCL Junior Assistant Manager 2022 CIT book 640 (ET: BUET)]*
-- **c) Enter annotation (any 5)** *[Ministry of Finance Programmer 2013 CIT book 1273 (ET: N/A)]*
+- **Image file এর extension নিচের কোনটি?** *[BTCL Junior Assistant Manager 2022 CMPCT 640 (ET: BUET)]*
+- **c) Enter annotation (any 5)** *[Ministry of Finance Programmer 2013 CMPCT 1273 (ET: N/A)]*
 
 ## Data Center Infrastructure & Server Hardware (0, 15)
 
@@ -1478,21 +1478,21 @@ Power and cooling protect the racks, and DCIM watches everything.
 *Source (GfG): Core Components of Data Center Infrastructure and Facilities; What is Data Center in Cloud Computing; What is Data Center Security; Difference Between Cloud and Data Center; Difference Between SMPS and UPS; Difference between SAN and NAS; Difference between IDE and SATA; What is SCSI (SAS mention); Computer Hardware — https://www.geeksforgeeks.org/computer-networks/core-components-of-data-center-infrastructure-and-facilities/ ; https://www.geeksforgeeks.org/cloud-computing/what-is-data-center-in-cloud-computing/ ; https://www.geeksforgeeks.org/what-is-data-center-security/ ; https://www.geeksforgeeks.org/difference-between-cloud-and-data-center/ ; https://www.geeksforgeeks.org/electronics-engineering/difference-between-smps-and-ups/ ; https://www.geeksforgeeks.org/computer-networks/difference-between-storage-area-network-san-and-network-attached-storage-nas/ ; https://www.geeksforgeeks.org/computer-organization-architecture/difference-between-ide-and-sata/ ; https://www.geeksforgeeks.org/computer-networks/what-is-small-computer-system-interface-scsi/ ; https://www.geeksforgeeks.org/computer-science-fundamentals/computer-hardware/. GfG's "What is DCIM" page (https://www.geeksforgeeks.org/techtips/what-is-dcim/) is about phone camera images. Tier percentages, online vs offline UPS, PUE, SAS-vs-SATA numbers, server buying/maintenance lists, National Data Center and generator advice are not from GfG (taken from the question bank / Uptime Institute).*
 
 **Previous Written questions:**
-- **To maintain a data center cooling system sometimes where you need a DC generator. Which type of generator do you prefer based on fuel type generator type, cost, energy, and budget?** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 CIT book 305 (ET: BIBM)]*
-- **Describe the most important factors of data center for banking organization.** *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 CIT book 557 (ET: BIBM)]*
-- **What are the challenges in optimizing energy efficiency of data centers? Explain!** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 CIT book 442 (ET: BIBM)]*
-- **What do you mean by national data center?** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CIT book 677 (ET: N/A)]*
-- **What is DCIM in a data center?** *[BDCCL Assistant Manager (Cloud) 14.10.2022 CIT book 745 (ET: N/A)]*
-- **What do you mean by TIERing data center? Difference between data center TIER standards with illustrative figures.** *[BDCCL Assistant Manager (Cloud) 14.10.2022 CIT book 750 (ET: N/A)]*
-- **What do you mean by dynamic capacity provisioning? Why it is essential for data center?** *[BDCCL Assistant Manager (Cloud) 14.10.2022 CIT book 751 (ET: N/A)]*
-- **Write down the element of data center.** *[BREB Assistant Hardware & Network Engineer 2019 CIT book 1125 (ET: BREB)]*
-- **Write down difference between Online UPS and Offline UPS.** *[Dutch Bangla Bank Assistant Network/Hardware Engineer 2019 CIT book 1159-1160 (ET: BUET)]*
-- **Explain the component of Data Center.** *[Agrani Bank Ltd. Senior Officer (IT) 2017 CIT book 1222-1223 (ET: N/A)]*
-- **What should be checked before buying servers?** *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 CIT book 318 (ET: N/A)]*
-- **Scenario based descriptive question for server related problem ( How do you handle those problem for your company )** *[Sonali & Janata Bank Officer (IT) 14.10.2023 CIT book 529 (ET: MIST)]*
-- **What are the key hardware components that make up a typical server, and how do they contribute to its overall performance and functionality?** *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 CIT book 537 (ET: MIST)]*
-- **Discuss server maintenance best practices, including routine tasks like cleaning, monitoring, and applying security patches. How do these practices contribute to server longevity and performance?** *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 CIT book 540 (ET: MIST)]*
-- **Difference between SAS and SATA. Which one is best server?** *[Pubali Bank Limited Hardware Engineer 18.03.2023 CIT book 565 (ET: N/A)]*
+- **To maintain a data center cooling system sometimes where you need a DC generator. Which type of generator do you prefer based on fuel type generator type, cost, energy, and budget?** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 CMPCT 305 (ET: BIBM)]*
+- **Describe the most important factors of data center for banking organization.** *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 CMPCT 557 (ET: BIBM)]*
+- **What are the challenges in optimizing energy efficiency of data centers? Explain!** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 CMPCT 442 (ET: BIBM)]*
+- **What do you mean by national data center?** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 677 (ET: N/A)]*
+- **What is DCIM in a data center?** *[BDCCL Assistant Manager (Cloud) 14.10.2022 CMPCT 745 (ET: N/A)]*
+- **What do you mean by TIERing data center? Difference between data center TIER standards with illustrative figures.** *[BDCCL Assistant Manager (Cloud) 14.10.2022 CMPCT 750 (ET: N/A)]*
+- **What do you mean by dynamic capacity provisioning? Why it is essential for data center?** *[BDCCL Assistant Manager (Cloud) 14.10.2022 CMPCT 751 (ET: N/A)]*
+- **Write down the element of data center.** *[BREB Assistant Hardware & Network Engineer 2019 CMPCT 1125 (ET: BREB)]*
+- **Write down difference between Online UPS and Offline UPS.** *[Dutch Bangla Bank Assistant Network/Hardware Engineer 2019 CMPCT 1159-1160 (ET: BUET)]*
+- **Explain the component of Data Center.** *[Agrani Bank Ltd. Senior Officer (IT) 2017 CMPCT 1222-1223 (ET: N/A)]*
+- **What should be checked before buying servers?** *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 CMPCT 318 (ET: N/A)]*
+- **Scenario based descriptive question for server related problem ( How do you handle those problem for your company )** *[Sonali & Janata Bank Officer (IT) 14.10.2023 CMPCT 529 (ET: MIST)]*
+- **What are the key hardware components that make up a typical server, and how do they contribute to its overall performance and functionality?** *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 CMPCT 537 (ET: MIST)]*
+- **Discuss server maintenance best practices, including routine tasks like cleaning, monitoring, and applying security patches. How do these practices contribute to server longevity and performance?** *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 CMPCT 540 (ET: MIST)]*
+- **Difference between SAS and SATA. Which one is best server?** *[Pubali Bank Limited Hardware Engineer 18.03.2023 CMPCT 565 (ET: N/A)]*
 
 ## Blockchain Technology (6, 8)
 
@@ -1655,22 +1655,22 @@ Power and cooling protect the racks, and DCIM watches everything.
 *Source (GfG): Introduction to Blockchain Technology; Types of Blockchain; Proof of Stake (PoS) in Blockchain; Blockchain – Block Hashing; Digital Signatures and Certificates — https://www.geeksforgeeks.org/ethical-hacking/blockchain-technology-introduction/ ; https://www.geeksforgeeks.org/ethical-hacking/types-of-blockchain/ ; https://www.geeksforgeeks.org/computer-networks/proof-of-stake-pos-in-blockchain/ ; https://www.geeksforgeeks.org/computer-networks/blockchain-block-hashing/ ; https://www.geeksforgeeks.org/computer-networks/digital-signatures-certificates/. The GfG "Difference between PoW and PoS" page returned 404; the PoW vs PoS table is built from the PoS page and search summary. Satoshi/wei facts, genesis block, traditional vs digital banking table and MCQ wording are not from GfG.*
 
 **Previous MCQ questions:**
-- **What does a block in a Blockchain?** *[BREB Assistant Programmer 2023 CIT book 32 (ET: N/A)]*
-- **What is a distributed ledger on a peer-to-peer network called?** *[BCC Assistant Programmer 11.11.2023 CIT book 36 (ET: N/A)]*
-- **In which way blockchain data can be modifued?** *[BCC Assistant Programmer 11.11.2023 CIT book 36 (ET: N/A)]*
-- **Which of the following is not in connection with blockchain technology?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CIT book 47 (ET: N/A)]*
-- **Smallest unit of bit coin is called:** *[Combined 2 Banks Senior Officer (IT) 2020 CIT book 173 (ET: N/A)]*
-- **In a block chain, a bundle of transaction is called:** *[Combined 2 Banks Senior Officer (IT) 2020 CIT book 173 (ET: N/A)]*
+- **What does a block in a Blockchain?** *[BREB Assistant Programmer 2023 CMPCT 32 (ET: N/A)]*
+- **What is a distributed ledger on a peer-to-peer network called?** *[BCC Assistant Programmer 11.11.2023 CMPCT 36 (ET: N/A)]*
+- **In which way blockchain data can be modifued?** *[BCC Assistant Programmer 11.11.2023 CMPCT 36 (ET: N/A)]*
+- **Which of the following is not in connection with blockchain technology?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CMPCT 47 (ET: N/A)]*
+- **Smallest unit of bit coin is called:** *[Combined 2 Banks Senior Officer (IT) 2020 CMPCT 173 (ET: N/A)]*
+- **In a block chain, a bundle of transaction is called:** *[Combined 2 Banks Senior Officer (IT) 2020 CMPCT 173 (ET: N/A)]*
 
 **Previous Written questions:**
-- **What is Blockchain technology? How it works?** *[Combined Bank Senior Officer (IT) 17.05.2024 CIT book 324 (ET: BIBM)]*
-- **What is blockchain technology? Why it is more secure( Such type)** *[NPCBL Executive Trainee (Software) 26.05.2023 CIT book 500 (ET: IBA)]*
-- **Write about Blockchain.** *[WZPGCL Assistant Engineer (CSE) 27.05.2023 CIT book 506 (ET: N/A)]*
-- **What is Blockchain? How does work it? Mention 5 top benefits of blockchain. Write down the difference between Traditional banking and Digital banking.** *[Combined Bank Senior Officer (IT) 13.10.2023 CIT book 513 (ET: MIST)]*
-- **A distributive ledger in a peer-to-peer network is called?** *[BCC Assistant Programmer 11.11.2023 CIT book 544 (ET: N/A)]*
-- **(a) Write short note on (i) Blockchain technology (ii) Cloud Computing** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 CIT book 691 (ET: N/A)]*
-- **Write short notes on the following: (a) Digital Signature (b) Cloud Computing (c) Block Chain (d) TOT** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (ICT) 13.09.2022 CIT book 696 (ET: N/A)]*
-- **Write short note on the folloing topics** *[BPSC Assistant Programmer (ICT) 2019 CIT book 1144-1145 (ET: N/A)]*
+- **What is Blockchain technology? How it works?** *[Combined Bank Senior Officer (IT) 17.05.2024 CMPCT 324 (ET: BIBM)]*
+- **What is blockchain technology? Why it is more secure( Such type)** *[NPCBL Executive Trainee (Software) 26.05.2023 CMPCT 500 (ET: IBA)]*
+- **Write about Blockchain.** *[WZPGCL Assistant Engineer (CSE) 27.05.2023 CMPCT 506 (ET: N/A)]*
+- **What is Blockchain? How does work it? Mention 5 top benefits of blockchain. Write down the difference between Traditional banking and Digital banking.** *[Combined Bank Senior Officer (IT) 13.10.2023 CMPCT 513 (ET: MIST)]*
+- **A distributive ledger in a peer-to-peer network is called?** *[BCC Assistant Programmer 11.11.2023 CMPCT 544 (ET: N/A)]*
+- **(a) Write short note on (i) Blockchain technology (ii) Cloud Computing** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 CMPCT 691 (ET: N/A)]*
+- **Write short notes on the following: (a) Digital Signature (b) Cloud Computing (c) Block Chain (d) TOT** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (ICT) 13.09.2022 CMPCT 696 (ET: N/A)]*
+- **Write short note on the folloing topics** *[BPSC Assistant Programmer (ICT) 2019 CMPCT 1144-1145 (ET: N/A)]*
 
 ## Computer System: Components, Types & Characteristics (5, 8)
 
@@ -1835,21 +1835,21 @@ Power and cooling protect the racks, and DCIM watches everything.
 *Source (GfG): Components of Computer; Computer: Definition, History, Types; Classification of Computers; Difference between Analog and Digital Computer — https://www.geeksforgeeks.org/computer-organization-architecture/computer-and-its-components/ ; https://www.geeksforgeeks.org/computer-science-fundamentals/computer/ ; https://www.geeksforgeeks.org/computer-science-fundamentals/classification-of-computers/ ; https://www.geeksforgeeks.org/difference-between-analog-computer-and-digital-computer/. IQ = 0, "computer vs computer system", five elements, XT/AT model classes, optical input devices list and register names other than ACC are not from GfG.*
 
 **Previous MCQ questions:**
-- **একটি কম্পিউটারের আইকিউ কত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 CIT book 2 (ET: BUET)]*
-- **On which aspect the analog computers are better than digital?** *[Bangladesh Bank Assistant Director (IT) 2016 CIT book 240 (ET: N/A)]*
-- **Which of the following is a class of computers based on model?** *[Bangladesh Bank Assistant Director (IT) 2016 CIT book 241 (ET: N/A)]*
-- **CPU, ________ are the basic components of a computer system.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 CIT book 261 (ET: N/A)]*
-- **What are the four key functions of a computer system?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 CIT book 269 (ET: N/A)]*
+- **একটি কম্পিউটারের আইকিউ কত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 CMPCT 2 (ET: BUET)]*
+- **On which aspect the analog computers are better than digital?** *[Bangladesh Bank Assistant Director (IT) 2016 CMPCT 240 (ET: N/A)]*
+- **Which of the following is a class of computers based on model?** *[Bangladesh Bank Assistant Director (IT) 2016 CMPCT 241 (ET: N/A)]*
+- **CPU, ________ are the basic components of a computer system.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 CMPCT 261 (ET: N/A)]*
+- **What are the four key functions of a computer system?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 CMPCT 269 (ET: N/A)]*
 
 **Previous Written questions:**
-- **(ক) “Computer” এবং “Computer System' এই দুটি term এর মধ্যে পার্থক্য কি?** *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 CIT book 703 (ET: N/A)]*
-- **Computer এর IQ কত?** *[BPSC Computer Operator 2021 CIT book 781 (ET: N/A)]*
-- **(ক) আকার আকৃতি ও ক্ষমতার ভিত্তিতে Digital Computer-এর প্রকারভেদ আলোচনা করুন।** *[16th NTRCA Lecturer (ICT) (CSE): 2019 CIT book 1066-1067 (ET: N/A)]*
-- **What are the characteristics and elements of a computer system?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 CIT book 1277-1278 (ET: N/A)]*
-- **Name and define the components of a computer system. Mention two optical input devices.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CIT book 663 (ET: N/A)]*
-- **What are the components of a Micro computer system?** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 CIT book 670 (ET: N/A)]*
-- **(খ) Computer System এর Components গুলির সংক্ষিপ্ত বর্ণনাসহ লিখুন।** *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 CIT book 704 (ET: N/A)]*
-- **(ক) কম্পিউটার সিস্টেমের কর্মক্ষমতার উপর প্রভাব রাখতে সক্ষম এরূপ ৩টি Component এর সংক্ষিপ্ত বর্ণনা দিন।** *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 CIT book 704 (ET: N/A)]*
+- **(ক) “Computer” এবং “Computer System' এই দুটি term এর মধ্যে পার্থক্য কি?** *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 CMPCT 703 (ET: N/A)]*
+- **Computer এর IQ কত?** *[BPSC Computer Operator 2021 CMPCT 781 (ET: N/A)]*
+- **(ক) আকার আকৃতি ও ক্ষমতার ভিত্তিতে Digital Computer-এর প্রকারভেদ আলোচনা করুন।** *[16th NTRCA Lecturer (ICT) (CSE): 2019 CMPCT 1066-1067 (ET: N/A)]*
+- **What are the characteristics and elements of a computer system?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 CMPCT 1277-1278 (ET: N/A)]*
+- **Name and define the components of a computer system. Mention two optical input devices.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CMPCT 663 (ET: N/A)]*
+- **What are the components of a Micro computer system?** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 CMPCT 670 (ET: N/A)]*
+- **(খ) Computer System এর Components গুলির সংক্ষিপ্ত বর্ণনাসহ লিখুন।** *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 CMPCT 704 (ET: N/A)]*
+- **(ক) কম্পিউটার সিস্টেমের কর্মক্ষমতার উপর প্রভাব রাখতে সক্ষম এরূপ ৩টি Component এর সংক্ষিপ্ত বর্ণনা দিন।** *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 CMPCT 704 (ET: N/A)]*
 
 ## Data Units, Number Codes & Data vs Information (Bit, Byte, ASCII, Unicode) (8, 5)
 
@@ -2014,21 +2014,21 @@ Each step from byte upward is 1024 times bigger in the binary system.
 *Source (GfG): Understanding file sizes (Bytes, KB, MB, GB, TB…); ASCII vs Unicode; Unicode – UTF-8, UTF-16 and UTF-32; Difference between Information and Data; Binary Representations in Digital Logic — https://www.geeksforgeeks.org/computer-science-fundamentals/understanding-file-sizes-bytes-kb-mb-gb-tb-pb-eb-zb-yb/ ; https://www.geeksforgeeks.org/operating-systems/ascii-vs-unicode/ ; https://www.geeksforgeeks.org/computer-organization-architecture/what-is-unicode/ ; https://www.geeksforgeeks.org/computer-organization-architecture/difference-between-information-and-data/ ; https://www.geeksforgeeks.org/digital-logic/binary-representations-in-digital-logic/. The 16-bit exam answer, 1,114,112 code points, EBCDIC, extended ASCII, `a`/`0` codes, Bangla code point and the 64-bit word length are not from GfG.*
 
 **Previous MCQ questions:**
-- **Which of the following is the most commonly used encoding standard of Unicode?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CIT book 46 (ET: N/A)]*
-- **How many bits are there in Unicode?** *[Bangladesh Bank Data Entry Operator (IT) 2020 CIT book 189 (ET: N/A)]*
-- **1 Terabyte ________ gigabyte in the decimal system?** *[Bangladesh Bank Data Entry Operator (IT) 2020 CIT book 189 (ET: N/A)]*
-- **Which of the following is the smallest size in the list?** *[Combined Bank Senior Officer (IT) 2018 CIT book 223 (ET: DU)]*
-- **Which of the following is not a form of data?** *[Bangladesh Bank Assistant Director (IT) 2016 CIT book 243 (ET: N/A)]*
-- **Which is equivalent is 1GB?** *[Janata Bank Limited Assistant Engineer (IT) 2015 CIT book 261 (ET: N/A)]*
-- **This is the smallest unit of data in a computer ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 CIT book 270 (ET: N/A)]*
-- **The computer code of the interchange of information between terminals is—** *[Bangladesh Bank Assistant Director (IT) 2016 CIT book 243 (ET: N/A)]*
+- **Which of the following is the most commonly used encoding standard of Unicode?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CMPCT 46 (ET: N/A)]*
+- **How many bits are there in Unicode?** *[Bangladesh Bank Data Entry Operator (IT) 2020 CMPCT 189 (ET: N/A)]*
+- **1 Terabyte ________ gigabyte in the decimal system?** *[Bangladesh Bank Data Entry Operator (IT) 2020 CMPCT 189 (ET: N/A)]*
+- **Which of the following is the smallest size in the list?** *[Combined Bank Senior Officer (IT) 2018 CMPCT 223 (ET: DU)]*
+- **Which of the following is not a form of data?** *[Bangladesh Bank Assistant Director (IT) 2016 CMPCT 243 (ET: N/A)]*
+- **Which is equivalent is 1GB?** *[Janata Bank Limited Assistant Engineer (IT) 2015 CMPCT 261 (ET: N/A)]*
+- **This is the smallest unit of data in a computer ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 CMPCT 270 (ET: N/A)]*
+- **The computer code of the interchange of information between terminals is—** *[Bangladesh Bank Assistant Director (IT) 2016 CMPCT 243 (ET: N/A)]*
 
 **Previous Written questions:**
-- **1TB = কত বাইট?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CIT book 944 (ET: N/A)], [BARI Assistant Maintenance Engineer 15.11.2025 CIT book 1451 (ET: N/A)]*
-- **Difference between Data and Information.** *[SPCB Sub-Assistant Programmer 2022 CIT book 739 (ET: N/A)]*
-- **Unicode এর মাধ্যমে সম্ভাব্য কতগুলো চিহ্নকে নির্দিষ্ট করা যায়?** *[BPSC Computer Operator 2021 CIT book 781 (ET: N/A)]*
-- **How many bit is use of Unicode digit? (a) 8 (b) 16 (c) 20 (d) 24** *[BCC Assistant Programmer 12.02.2021 CIT book 811 (ET: BUET)]*
-- **You have created a file containing 1 million characters. Suppose you want to save the file in ASCII format. How much memory space in MB in needed to store the file?** *[Bangladesh Bank Assistant Maintenance Engineer 2016 CIT book 1264 (ET: N/A)]*
+- **1TB = কত বাইট?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CMPCT 944 (ET: N/A)], [BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1451 (ET: N/A)]*
+- **Difference between Data and Information.** *[SPCB Sub-Assistant Programmer 2022 CMPCT 739 (ET: N/A)]*
+- **Unicode এর মাধ্যমে সম্ভাব্য কতগুলো চিহ্নকে নির্দিষ্ট করা যায়?** *[BPSC Computer Operator 2021 CMPCT 781 (ET: N/A)]*
+- **How many bit is use of Unicode digit? (a) 8 (b) 16 (c) 20 (d) 24** *[BCC Assistant Programmer 12.02.2021 CMPCT 811 (ET: BUET)]*
+- **You have created a file containing 1 million characters. Suppose you want to save the file in ASCII format. How much memory space in MB in needed to store the file?** *[Bangladesh Bank Assistant Maintenance Engineer 2016 CMPCT 1264 (ET: N/A)]*
 
 ## BIOS, UEFI, CMOS & the Boot Process (5, 8)
 
@@ -2156,21 +2156,21 @@ Each step from byte upward is 1024 times bigger in the binary system.
 *Source (GfG): Introduction of BIOS; BIOS vs UEFI; What is the need of CMOS battery; What Happens When We Turn on Computer — https://www.geeksforgeeks.org/introduction-of-basic-input-output-system-bios/ ; https://www.geeksforgeeks.org/computer-organization-architecture/difference-between-basic-input-output-system-bios-and-unified-extensible-firmware-interface-uefi/ ; https://www.geeksforgeeks.org/blogs/what-is-the-need-of-cmos-battery-in-computers/ ; https://www.geeksforgeeks.org/operating-systems/what-happens-when-we-turn-on-computer/. The clearing-CMOS method, beep meanings, cold/warm boot, MBR size, EFI naming, boot loader vs firmware table and server-BIOS points are not from GfG.*
 
 **Previous MCQ questions:**
-- **BIOS দিয়ে কি বোঝানো হয়?** *[BTCL Junior Assistant Manager (JAM) 2022 CIT book 60 (ET: BUET)]*
-- **How can you clear CMOS password?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 127 (ET: N/A)]*
-- **Which one is wrong statement for BIOS of a computer?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 CIT book 181 (ET: N/A)], [Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 130 (ET: N/A)]*
-- **BIOS কী** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CIT book 187 (ET: N/A)]*
-- **From what location are the 1st computer instructions available on boot up?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 CIT book 269 (ET: N/A)]*
+- **BIOS দিয়ে কি বোঝানো হয়?** *[BTCL Junior Assistant Manager (JAM) 2022 CMPCT 60 (ET: BUET)]*
+- **How can you clear CMOS password?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CMPCT 127 (ET: N/A)]*
+- **Which one is wrong statement for BIOS of a computer?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 CMPCT 181 (ET: N/A)], [Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CMPCT 130 (ET: N/A)]*
+- **BIOS কী** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CMPCT 187 (ET: N/A)]*
+- **From what location are the 1st computer instructions available on boot up?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 CMPCT 269 (ET: N/A)]*
 
 **Previous Written questions:**
-- **Performance of CMOS battery?** *[National Legal Aid Services Organization Assistant Maintenance Engineer 18.10.2025 CIT book 1450 (ET: N/A)]*
-- **(c) Explain the rule of BIOS (Basic Input Output System) in the boot process of a PC. Describe the steps involved in booting a computer from power on to loading operating system.** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CIT book 1356 (ET: N/A)]*
-- **Explain BIOS in Server. How does affect booting configuration in Hardware maintenance.** *[RAKUB Assistant Network System Engineer 03.11.2023 CIT book 552 (ET: BIBM)]*
-- **What is BIOS?** *[EGCB Sub-Divisional Engineer (ICT) 28.01.2023 CIT book 563 (ET: BUET)]*
-- **What is BIOS?** *[BARC Data Entry Officer 10.09.2022 CIT book 703 (ET: N/A)]*
-- **What is the difference between UEFI and BIOS?** *[CAAB Assistant Maintenance Engineer (AME) 2022 CIT book 724 (ET: N/A)]*
-- **Write the difference between BIOS and CMOS?** *[BOF Assistant Engineer (EEE/ME/CSE) 2021 CIT book 922 (ET: N/A)]*
-- **Difference between BIOS and EFI also BOOT loader and firmware.** *[DESCO Sub-Assistant Engineer (CSE) 2019 CIT book 1120 (ET: BUET)]*
+- **Performance of CMOS battery?** *[National Legal Aid Services Organization Assistant Maintenance Engineer 18.10.2025 CMPCT 1450 (ET: N/A)]*
+- **(c) Explain the rule of BIOS (Basic Input Output System) in the boot process of a PC. Describe the steps involved in booting a computer from power on to loading operating system.** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CMPCT 1356 (ET: N/A)]*
+- **Explain BIOS in Server. How does affect booting configuration in Hardware maintenance.** *[RAKUB Assistant Network System Engineer 03.11.2023 CMPCT 552 (ET: BIBM)]*
+- **What is BIOS?** *[EGCB Sub-Divisional Engineer (ICT) 28.01.2023 CMPCT 563 (ET: BUET)]*
+- **What is BIOS?** *[BARC Data Entry Officer 10.09.2022 CMPCT 703 (ET: N/A)]*
+- **What is the difference between UEFI and BIOS?** *[CAAB Assistant Maintenance Engineer (AME) 2022 CMPCT 724 (ET: N/A)]*
+- **Write the difference between BIOS and CMOS?** *[BOF Assistant Engineer (EEE/ME/CSE) 2021 CMPCT 922 (ET: N/A)]*
+- **Difference between BIOS and EFI also BOOT loader and firmware.** *[DESCO Sub-Assistant Engineer (CSE) 2019 CMPCT 1120 (ET: BUET)]*
 
 ## CPU Registers, Memory & Storage (RAM, ROM, Cache, Optical Disc) (8, 3)
 
@@ -2344,19 +2344,19 @@ Higher = faster, smaller and costlier. Lower = slower, bigger and cheaper.
 *Source (GfG): Primary Memory; Computer Memory; Different Classes of CPU Registers; Optical Storage Systems; What is a Storage Device — https://www.geeksforgeeks.org/computer-science-fundamentals/primary-memory/ ; https://www.geeksforgeeks.org/computer-science-fundamentals/computer-memory/ ; https://www.geeksforgeeks.org/computer-organization-architecture/different-classes-of-cpu-registers/ ; https://www.geeksforgeeks.org/computer-organization-architecture/optical-storage-systems/ ; https://www.geeksforgeeks.org/computer-science-fundamentals/what-is-a-storage-device-definition-types-examples/. The primary/foreign key notes, "fewer page faults" reasoning, cache levels, flash, SSD details, DDR types, CD/DVD laser wavelengths and 64-bit word length are not from GfG.*
 
 **Previous MCQ questions:**
-- **Which technology is used in Compact Disk (CD)?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 55 (ET: N/A)]*
-- **What is the word length of a personal computer?** *[BREB Assistant General Manager (O&M/E&C) 2021 CIT book 137 (ET: N/A)]*
-- **Which technology has made possible to pinpoint precision to the optical storage?** *[Bangladesh Bank Data Entry Operator (IT) 2020 CIT book 189 (ET: N/A)]*
-- **In a CPU, which of the following is a special register that contains the address of the next instruction to be fetched? [ CPU-তে কোনটি এমন একটি বিশেষ রেজিস্টার যা পরবর্তী যে instructionটি fetch করা হবে তার ঠিকানা (address) সংরক্ষণ করে?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [BTBX it book 213]]*
-- **Which of the following is a non-volatile memory? [ নিচের কোনটি নন-ভোলাটাইল (Non-volatile) মেমোরি? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [BTBX it book 350]]*
-- **c) তিনটি Optical Storage এর নাম লিখুন** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [CIT book 450]]*
-- **Out of all the following, which one isn’t a form of memory?[ নিচের কোনটি মেমোরির একটি রূপ নয়? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [BTBX it book 501]]*
-- **An increase in a computer’s RAM leads to a typical improvement in performance because—[ RAM বাড়ালে সাধারণত পারফরম্যান্স কেন বাড়ে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [BTBX it book 501]]*
+- **Which technology is used in Compact Disk (CD)?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CMPCT 55 (ET: N/A)]*
+- **What is the word length of a personal computer?** *[BREB Assistant General Manager (O&M/E&C) 2021 CMPCT 137 (ET: N/A)]*
+- **Which technology has made possible to pinpoint precision to the optical storage?** *[Bangladesh Bank Data Entry Operator (IT) 2020 CMPCT 189 (ET: N/A)]*
+- **In a CPU, which of the following is a special register that contains the address of the next instruction to be fetched? [ CPU-তে কোনটি এমন একটি বিশেষ রেজিস্টার যা পরবর্তী যে instructionটি fetch করা হবে তার ঠিকানা (address) সংরক্ষণ করে?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [BTBX 213]]*
+- **Which of the following is a non-volatile memory? [ নিচের কোনটি নন-ভোলাটাইল (Non-volatile) মেমোরি? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [BTBX 350]]*
+- **c) তিনটি Optical Storage এর নাম লিখুন** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [CMPCT 450]]*
+- **Out of all the following, which one isn’t a form of memory?[ নিচের কোনটি মেমোরির একটি রূপ নয়? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [BTBX 501]]*
+- **An increase in a computer’s RAM leads to a typical improvement in performance because—[ RAM বাড়ালে সাধারণত পারফরম্যান্স কেন বাড়ে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [BTBX 501]]*
 
 **Previous Written questions:**
-- **(b) What is register? What are the common register found in a basic computer?** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CIT book 1356 (ET: N/A)]*
-- **Write short notes on: (i) RAM (ii) ROM (iii) Primary key (iv) Foreign key (v) Data** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 CIT book 671 (ET: N/A)]*
-- **Question: Matching with Definition** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [CIT book 437]]*
+- **(b) What is register? What are the common register found in a basic computer?** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CMPCT 1356 (ET: N/A)]*
+- **Write short notes on: (i) RAM (ii) ROM (iii) Primary key (iv) Foreign key (v) Data** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 CMPCT 671 (ET: N/A)]*
+- **Question: Matching with Definition** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [CMPCT 437]]*
 
 ## Motherboard, Ports, Buses & Expansion Cards (10, 1)
 
@@ -2543,19 +2543,19 @@ Everything plugs into the motherboard, which passes data and power between the p
 *Source (GfG): Motherboard; Expansion Slot in Computer; Types of Computer Ports; Difference between Serial Port and Parallel Port; What is a Computer Bus; Difference Between System Bus and Address Bus; What is SCSI; Difference between IDE and SATA; Difference between AT and ATX Power Supply — https://www.geeksforgeeks.org/computer-organization-architecture/what-is-a-motherboard/ ; https://www.geeksforgeeks.org/computer-organization-architecture/expansion-slot-in-computer/ ; https://www.geeksforgeeks.org/computer-organization-architecture/types-of-computer-ports/ ; https://www.geeksforgeeks.org/computer-organization-architecture/difference-between-serial-port-and-parallel-ports/ ; https://www.geeksforgeeks.org/computer-organization-architecture/what-is-a-computer-bus/ ; https://www.geeksforgeeks.org/computer-organization-architecture/difference-between-system-bus-and-address-bus/ ; https://www.geeksforgeeks.org/computer-networks/what-is-small-computer-system-interface-scsi/ ; https://www.geeksforgeeks.org/computer-organization-architecture/difference-between-ide-and-sata/ ; https://www.geeksforgeeks.org/difference-between-at-and-atx-power-supply/. MIDI, IRQ numbers, MPSU, VRM, PCH, modem, USB speeds/generation count, audio colours and "fastest interface" are not from GfG (question-bank answers).*
 
 **Previous MCQ questions:**
-- **The Expansion cards are inserted into ______ in a computer.** *[Pubali Bank Limited Hardware Engineer 18.03.2023 CIT book 41 (ET: N/A)]*
-- **How many generations are an available of USB specifications?** *[Bangladesh Bank Data Entry Operator (IT) 2020 CIT book 189 (ET: N/A)]*
-- **Small computer system interface (SCSI) is pronounced as ________?** *[Bangladesh Bank Data Entry Operator (IT) 2020 CIT book 189 (ET: N/A)]*
-- **Which device converts the computer's digital data into analog signals?** *[BTRC Sub-Assistant Director (Technical) 2019 CIT book 199 (ET: IBA)]*
-- **You can connect an electronic instrument to your computer via the ________ port.** *[BTRC Sub-Assistant Director (Technical) 2019 CIT book 200 (ET: IBA)]*
-- **Which is the best choice for specification for a video card?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 CIT book 269 (ET: N/A)]*
-- **IRQ1 is commonly assigned to ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 CIT book 269 (ET: N/A)]*
-- **What is different between AT & ATX power supplies?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 CIT book 270 (ET: N/A)]*
-- **What type of interface has the fastest data transfer?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 CIT book 270 (ET: N/A)]*
-- **মাদার বোর্ডে কোনটি 'বিদ্যুৎ নিয়ন্ত্রণ' করে?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [CIT book 404]]*
+- **The Expansion cards are inserted into ______ in a computer.** *[Pubali Bank Limited Hardware Engineer 18.03.2023 CMPCT 41 (ET: N/A)]*
+- **How many generations are an available of USB specifications?** *[Bangladesh Bank Data Entry Operator (IT) 2020 CMPCT 189 (ET: N/A)]*
+- **Small computer system interface (SCSI) is pronounced as ________?** *[Bangladesh Bank Data Entry Operator (IT) 2020 CMPCT 189 (ET: N/A)]*
+- **Which device converts the computer's digital data into analog signals?** *[BTRC Sub-Assistant Director (Technical) 2019 CMPCT 199 (ET: IBA)]*
+- **You can connect an electronic instrument to your computer via the ________ port.** *[BTRC Sub-Assistant Director (Technical) 2019 CMPCT 200 (ET: IBA)]*
+- **Which is the best choice for specification for a video card?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 CMPCT 269 (ET: N/A)]*
+- **IRQ1 is commonly assigned to ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 CMPCT 269 (ET: N/A)]*
+- **What is different between AT & ATX power supplies?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 CMPCT 270 (ET: N/A)]*
+- **What type of interface has the fastest data transfer?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 CMPCT 270 (ET: N/A)]*
+- **মাদার বোর্ডে কোনটি 'বিদ্যুৎ নিয়ন্ত্রণ' করে?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [CMPCT 404]]*
 
 **Previous Written questions:**
-- **Write down the difference between Serial Port and Parallel Port.** *[DESCO Sub-Assistant Engineer 20.05.2023 CIT book 581 (ET: DESCO)]*
+- **Write down the difference between Serial Port and Parallel Port.** *[DESCO Sub-Assistant Engineer 20.05.2023 CMPCT 581 (ET: DESCO)]*
 
 ## E-Government, Digital Bangladesh & Bangladesh ICT Facts (3, 8)
 
@@ -2702,19 +2702,19 @@ parishads), the **National Data Centre at Kaliakoir (Bangabandhu Hi-Tech City)**
 *Source (GfG): E-Governance — https://www.geeksforgeeks.org/computer-networks/e-governance/. Smart Bangladesh pillars from web results (https://dig.watch/resource/smart-bangladesh ; https://digitalmahbub.com/smart-bangladesh/). All other Bangladesh-specific facts (Digital Bangladesh pillars, BCC year, ICT Division date, a2i, e-GP, BREB, BPSC, health/education services, Bioscope, Pipilika, helplines, satellite) are not from GfG; they come from the question bank's answers and should be checked.*
 
 **Previous MCQ questions:**
-- **What is Smart Bangladesh?** *[BPDB Assistant Engineer (CSE) 24.02.2023 CIT book 29 (ET: BUET)]*
-- **What is pipilika form www.pipilika.com?** *[BREB Assistant General Manager (IT) 2016 CIT book 253 (ET: N/A)]*
-- **Which one is government base procurement website in Bangladesh?** *[BREB Assistant General Manager (IT) 2016 CIT book 254 (ET: N/A)]*
+- **What is Smart Bangladesh?** *[BPDB Assistant Engineer (CSE) 24.02.2023 CMPCT 29 (ET: BUET)]*
+- **What is pipilika form www.pipilika.com?** *[BREB Assistant General Manager (IT) 2016 CMPCT 253 (ET: N/A)]*
+- **Which one is government base procurement website in Bangladesh?** *[BREB Assistant General Manager (IT) 2016 CMPCT 254 (ET: N/A)]*
 
 **Previous Written questions:**
-- **BCC establishment year.** *[Bangladesh Computer Council (BCC) Post: AP/Technical Writer (TW), ANE Marks: 80; Date: 18 Oct 2025 [BTBX it book 238]]*
-- **ICT কার্যালয় কবে শুরু?** *[Bangladesh Computer Council (BCC) Post: AP/Technical Writer (TW), ANE Marks: 80; Date: 18 Oct 2025 [BTBX it book 238]]*
-- **১৪. বাংলাদেশের প্রথম ভিডিও লাইভ শেয়ারিং অ্যাপস কোনটি?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CIT book 942 (ET: N/A)]*
-- **বর্তমান যুগ চতুর্থ শিল্প বিপ্লবের যুগ। BREB ও সেই যুগের সাথে তালমিলিয়ে চলছে, মানুষের দ্বারপ্রান্তে বিদ্যুৎ সেবা পৌছে দেওয়ার জন্য। BREB এর এমন ৫টি পরিকল্পনা বা উদ্যোগ লিখুন।** *[BREB Junior Assistant Manager (ICT) 2021 CIT book 949 (ET: N/A)]*
-- **a) What is E-Government? How can E-Government be implemented through the vision of Digital Bangladesh?** *[BPSC Assistant Maintenance Engineer (ICT) 2020 CIT book 1031 (ET: N/A)]*
-- **b) List some factors that are needed to implement Digital Bangladesh.** *[BPSC Assistant Maintenance Engineer (ICT) 2020 CIT book 1031 (ET: N/A)]*
-- **c) Mention some government entities that have taken E-Government initiatives. What initiatives are taken by the Bangladesh Public Service Commission?** *[BPSC Assistant Maintenance Engineer (ICT) 2020 CIT book 1031 (ET: N/A)]*
-- **d) State the E-Government initiatives taken in health and education sectors of Bangladesh?** *[BPSC Assistant Maintenance Engineer (ICT) 2020 CIT book 1031 (ET: N/A)]*
+- **BCC establishment year.** *[Bangladesh Computer Council (BCC) Post: AP/Technical Writer (TW), ANE Marks: 80; Date: 18 Oct 2025 [BTBX 238]]*
+- **ICT কার্যালয় কবে শুরু?** *[Bangladesh Computer Council (BCC) Post: AP/Technical Writer (TW), ANE Marks: 80; Date: 18 Oct 2025 [BTBX 238]]*
+- **১৪. বাংলাদেশের প্রথম ভিডিও লাইভ শেয়ারিং অ্যাপস কোনটি?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CMPCT 942 (ET: N/A)]*
+- **বর্তমান যুগ চতুর্থ শিল্প বিপ্লবের যুগ। BREB ও সেই যুগের সাথে তালমিলিয়ে চলছে, মানুষের দ্বারপ্রান্তে বিদ্যুৎ সেবা পৌছে দেওয়ার জন্য। BREB এর এমন ৫টি পরিকল্পনা বা উদ্যোগ লিখুন।** *[BREB Junior Assistant Manager (ICT) 2021 CMPCT 949 (ET: N/A)]*
+- **a) What is E-Government? How can E-Government be implemented through the vision of Digital Bangladesh?** *[BPSC Assistant Maintenance Engineer (ICT) 2020 CMPCT 1031 (ET: N/A)]*
+- **b) List some factors that are needed to implement Digital Bangladesh.** *[BPSC Assistant Maintenance Engineer (ICT) 2020 CMPCT 1031 (ET: N/A)]*
+- **c) Mention some government entities that have taken E-Government initiatives. What initiatives are taken by the Bangladesh Public Service Commission?** *[BPSC Assistant Maintenance Engineer (ICT) 2020 CMPCT 1031 (ET: N/A)]*
+- **d) State the E-Government initiatives taken in health and education sectors of Bangladesh?** *[BPSC Assistant Maintenance Engineer (ICT) 2020 CMPCT 1031 (ET: N/A)]*
 
 ## 4th Industrial Revolution, AI, IoT, RFID, AR/VR, Quantum & Web 3.0 (3, 8)
 
@@ -2961,19 +2961,19 @@ Industry 4.0 is a bundle of smart technologies that work together.
 *Source (GfG): Introduction to IoT; Introduction to Quantum Computing; Difference Between Web 1.0, Web 2.0 and Web 3.0; Immersive technologies – Augmented Reality; Top 25 New Technology Trends; Introduction of Radio Frequency Identification (RFID); Virtual Reality vs Augmented Reality — https://www.geeksforgeeks.org/computer-networks/introduction-to-internet-of-things-iot-set-1/ ; https://www.geeksforgeeks.org/blogs/introduction-quantum-computing/ ; https://www.geeksforgeeks.org/blogs/web-1-0-web-2-0-and-web-3-0-with-their-difference/ ; https://geeksforgeeks.org/immersive-technologies-augmented-reality ; https://www.geeksforgeeks.org/blogs/top-new-technology-trends/ ; https://www.geeksforgeeks.org/computer-networks/introduction-of-radio-frequency-identification-rfid/ ; https://www.geeksforgeeks.org/python/virtual-reality-vs-augmented-reality-whats-the-difference/. GfG has no direct page on the 4th Industrial Revolution (search returned unrelated results); the IR 4.0 history/lines, AI-in-banking points, DNA computer, MR, VR working and disruptive-technology answer are not from GfG.*
 
 **Previous MCQ questions:**
-- **Which one is not an example of disruptive technology?** *[Sonali & Janata Bank Assistant Programmer 2018 CIT book 238 (ET: N/A)]*
-- **AR refers to which of the following environment—** *[Combined Bank Senior Officer (IT) 2018 CIT book 223 (ET: DU)]*
-- **What kind of image is created in virtual reality?** *[BREB Assistant General Manager (IT) 2016 CIT book 255 (ET: N/A)]*
+- **Which one is not an example of disruptive technology?** *[Sonali & Janata Bank Assistant Programmer 2018 CMPCT 238 (ET: N/A)]*
+- **AR refers to which of the following environment—** *[Combined Bank Senior Officer (IT) 2018 CMPCT 223 (ET: DU)]*
+- **What kind of image is created in virtual reality?** *[BREB Assistant General Manager (IT) 2016 CMPCT 255 (ET: N/A)]*
 
 **Previous Written questions:**
-- **Web 3.0 কোন প্রযুক্তির সঙ্গে সম্পর্কিত?** *[Bangladesh Computer Council (BCC) Post: AP/Technical Writer (TW), ANE Marks: 80; Date: 18 Oct 2025 [BTBX it book 239]]*
+- **Web 3.0 কোন প্রযুক্তির সঙ্গে সম্পর্কিত?** *[Bangladesh Computer Council (BCC) Post: AP/Technical Writer (TW), ANE Marks: 80; Date: 18 Oct 2025 [BTBX 239]]*
 - **Discuss the impact of Artificial Intelligence and Automation on the banking sector of Bangladesh. What strategies should financial institutions adopt to balance technological advancement and employment?** [SO IT 25-07-2026]
-- **(ক) IR 4.0 বলতে কি বুঝায়? IR 4.0 এর গুরুত্বপূর্ণ উপাদানগুলো লিখুন।** *[BPSC Assistant Programmer (ICT Ministry) 2021 CIT book 766 (ET: N/A)]*
-- **৯. চতুর্থ শিল্প বিপ্লব কি? ইহার সম্পর্কে ৪ লাইন লিখুন।** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CIT book 943 (ET: N/A)]*
-- **RFID has huge applications in business, especially in supply chain management and toll collection system. Show the basic working principle of RFID in brief.** *[Sonali & Janata Bank Officer (IT) 2020 CIT book 987-988 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
-- **কোয়ান্টাম কম্পিউটিং কি? এর গুরুত্ব এবং অসুবিধাগুলো কি কি? সংক্ষেপে আলোচনা করুন।** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CIT book 1464 (ET: N/A)]*
-- **What is the name of molecular scale computer?** *[BARI Assistant Maintenance Engineer 10.05.2024 CIT book 1462 (ET: N/A)]*
-- **Virtual Reality বলতে কি বুঝায় ব্যাখ্যা করুন।** *[DMLC Assistant Teacher (ICT) 2021 CIT book 826 (ET: N/A)]*
+- **(ক) IR 4.0 বলতে কি বুঝায়? IR 4.0 এর গুরুত্বপূর্ণ উপাদানগুলো লিখুন।** *[BPSC Assistant Programmer (ICT Ministry) 2021 CMPCT 766 (ET: N/A)]*
+- **৯. চতুর্থ শিল্প বিপ্লব কি? ইহার সম্পর্কে ৪ লাইন লিখুন।** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CMPCT 943 (ET: N/A)]*
+- **RFID has huge applications in business, especially in supply chain management and toll collection system. Show the basic working principle of RFID in brief.** *[Sonali & Janata Bank Officer (IT) 2020 CMPCT 987-988 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
+- **কোয়ান্টাম কম্পিউটিং কি? এর গুরুত্ব এবং অসুবিধাগুলো কি কি? সংক্ষেপে আলোচনা করুন।** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CMPCT 1464 (ET: N/A)]*
+- **What is the name of molecular scale computer?** *[BARI Assistant Maintenance Engineer 10.05.2024 CMPCT 1462 (ET: N/A)]*
+- **Virtual Reality বলতে কি বুঝায় ব্যাখ্যা করুন।** *[DMLC Assistant Teacher (ICT) 2021 CMPCT 826 (ET: N/A)]*
 
 ## Application Software & Productivity Tools (Word, Excel, DTP, Graphics) (1, 7)
 
@@ -3148,16 +3148,16 @@ Pick the right tool: text (Word), numbers (Excel), slides (PowerPoint), page lay
 *Source (GfG): Introduction to Excel Spreadsheet; Excel IF function With Examples; Desktop Publishing Software (DTP); What is Graphics Software; Application Software — https://www.geeksforgeeks.org/excel/introduction-to-excel-spreadsheet/ ; https://www.geeksforgeeks.org/excel/excel-if-function-with-examples/ ; https://www.geeksforgeeks.org/desktop-publishing-software-dtp/ ; https://www.geeksforgeeks.org/computer-graphics/what-is-graphics-software/ ; https://www.geeksforgeeks.org/computer-science-fundamentals/what-is-application-software/. The D1 formulas, Win+R method, macro file types, Bangla email software note, LOGO note, DPDC blank answers and raster/vector file types are not from GfG. The DTP page did not name specific DTP products (PageMaker/InDesign/Publisher are from search-result text).*
 
 **Previous MCQ questions:**
-- **The process of laying out a document with text, graphics, headlines and photographs is involved in:** *[BPSC Assistant Maintenance Engineer 2019 CIT book 194 (ET: N/A)]*
+- **The process of laying out a document with text, graphics, headlines and photographs is involved in:** *[BPSC Assistant Maintenance Engineer 2019 CMPCT 194 (ET: N/A)]*
 
 **Previous Written questions:**
-- **Computer এ হিসাব কার্যক্রম করার জন্য কোন Software টি ব্যবহৃত হয়?** *[BPSC Computer Operator 2021 CIT book 781 (ET: N/A)]*
-- **Spreed sheet program এ অসংখ্য ঘর বিশিষ্ট ছককে কি বলে?** *[BPSC Computer Operator 2021 CIT book 781 (ET: N/A)]*
-- **LOGO কি ধরনের প্রোগ্রাম?** *[DMLC Assistant Teacher (ICT) 2021 CIT book 826 (ET: N/A)]*
-- **MS-Excell এর IF Function ব্যবহার করে A1, B1, C1 থেকে ডাটা বের করে D1 এর মধ্যে রাখার ফাংশন লিখ।** *[PGCB Sub-Assistant Engineer (CSE) 30.09.2021 CIT book 867 (ET: BUET)]*
-- **১৫. বাংলায় ই-মেইল করার সফটওয়্যারের নাম কি?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CIT book 942 (ET: N/A)]*
-- **Graphics Design এর চারটি Software এর নাম লিখ।** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CIT book 944 (ET: N/A)]*
-- **Fill in the blank: (i) Run command to MS word open করবেন কিভাবে _____? (ii) MS Word, Excel, Spreadsheet Macro ব্যবহার করা হয় _____ সুবিধার জন্য। (iii) Spreadsheet এর একেকটা ঘরকে _____ বলে? (iv) Storage device এর মূল folder এর নাম _____? (v) Database এর data file গুলোর তালিকাকে _____ বলা হয়?** *[DPDC ( Technical part) JAM (ICT) 2020 CIT book 975 (ET: BUET)]*
+- **Computer এ হিসাব কার্যক্রম করার জন্য কোন Software টি ব্যবহৃত হয়?** *[BPSC Computer Operator 2021 CMPCT 781 (ET: N/A)]*
+- **Spreed sheet program এ অসংখ্য ঘর বিশিষ্ট ছককে কি বলে?** *[BPSC Computer Operator 2021 CMPCT 781 (ET: N/A)]*
+- **LOGO কি ধরনের প্রোগ্রাম?** *[DMLC Assistant Teacher (ICT) 2021 CMPCT 826 (ET: N/A)]*
+- **MS-Excell এর IF Function ব্যবহার করে A1, B1, C1 থেকে ডাটা বের করে D1 এর মধ্যে রাখার ফাংশন লিখ।** *[PGCB Sub-Assistant Engineer (CSE) 30.09.2021 CMPCT 867 (ET: BUET)]*
+- **১৫. বাংলায় ই-মেইল করার সফটওয়্যারের নাম কি?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CMPCT 942 (ET: N/A)]*
+- **Graphics Design এর চারটি Software এর নাম লিখ।** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CMPCT 944 (ET: N/A)]*
+- **Fill in the blank: (i) Run command to MS word open করবেন কিভাবে _____? (ii) MS Word, Excel, Spreadsheet Macro ব্যবহার করা হয় _____ সুবিধার জন্য। (iii) Spreadsheet এর একেকটা ঘরকে _____ বলে? (iv) Storage device এর মূল folder এর নাম _____? (v) Database এর data file গুলোর তালিকাকে _____ বলা হয়?** *[DPDC ( Technical part) JAM (ICT) 2020 CMPCT 975 (ET: BUET)]*
 
 ## Hardware Performance, Troubleshooting & Maintenance (5, 2)
 
@@ -3321,15 +3321,15 @@ Fix software first, then hardware. Always back up before big changes.
 *Source (GfG): How to Improve Performance of PC/Laptop; How to Keep Your PC Cool; Performance of Computer in Computer Organization; 10 Tips for Troubleshooting Your PC; What is POST — https://www.geeksforgeeks.org/how-to-improve-performance-of-pc-laptop/ ; https://www.geeksforgeeks.org/techtips/10-ways-to-keep-your-pc-cool/ ; https://www.geeksforgeeks.org/computer-organization-architecture/computer-organization-performance-of-computer/ ; https://www.geeksforgeeks.org/10-tips-for-troubleshooting-your-pc/ ; https://www.geeksforgeeks.org/what-is-postpower-on-self-test/. The troubleshooting MCQ answers, backup types, the 3-2-1 rule, maintenance schedule, recycling note and worked examples 2–3 are not from GfG.*
 
 **Previous MCQ questions:**
-- **What is the best way to protect your hard drive data?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 127 (ET: N/A)]*
-- **Which would you do first when troubleshooting a faulty monitor?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 129 (ET: N/A)]*
-- **Most PCs give a single beep on boot up to indicate that the hardware is ok. If you do not get any beep, then what will be the first thing to check?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 131 (ET: N/A)]*
-- **Which is the easiest component to environmentally recycle?** *[BREB Assistant Junior Engineer (IT) 2019 CIT book 218 (ET: N/A)]*
-- **Simplifying the PC configuration means ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 CIT book 271 (ET: N/A)]*
+- **What is the best way to protect your hard drive data?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CMPCT 127 (ET: N/A)]*
+- **Which would you do first when troubleshooting a faulty monitor?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CMPCT 129 (ET: N/A)]*
+- **Most PCs give a single beep on boot up to indicate that the hardware is ok. If you do not get any beep, then what will be the first thing to check?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CMPCT 131 (ET: N/A)]*
+- **Which is the easiest component to environmentally recycle?** *[BREB Assistant Junior Engineer (IT) 2019 CMPCT 218 (ET: N/A)]*
+- **Simplifying the PC configuration means ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 CMPCT 271 (ET: N/A)]*
 
 **Previous Written questions:**
-- **(d) Mention and discuss some fectors that affect the processing speed a computer.** *[BPSC Assistant Maintenance Engineer (ICT) 2020 CIT book 1024-1025 (ET: N/A)]*
-- **How to solve laptop overheating problem?** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CIT book 1034 (ET: BUET)]*
+- **(d) Mention and discuss some fectors that affect the processing speed a computer.** *[BPSC Assistant Maintenance Engineer (ICT) 2020 CMPCT 1024-1025 (ET: N/A)]*
+- **How to solve laptop overheating problem?** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CMPCT 1034 (ET: BUET)]*
 
 ## E-Commerce, E-Business & F-Commerce (0, 7)
 
@@ -3490,13 +3490,13 @@ The customer orders on a platform, pays through a gateway, and receives the good
 *Source (GfG): E-commerce; Types of E-commerce; Scope of e-Business (B2B | B2C | C2C | Intra B-Commerce); Difference between E-Commerce and E-Business; Difference between Traditional Commerce and E-commerce; Internet, Intranet and Extranet; What are Search Engines — https://www.geeksforgeeks.org/computer-networks/e-commerce/ ; https://www.geeksforgeeks.org/business-studies/types-of-e-commerce/ ; https://www.geeksforgeeks.org/business-studies/scope-of-e-business-b2b-commerce-b2c-commercec2c-commerceintra-b-commerce/ ; https://www.geeksforgeeks.org/software-engineering/difference-between-e-commerce-and-e-business/ ; https://www.geeksforgeeks.org/software-engineering/difference-between-traditional-commerce-and-e-commerce/ ; https://www.geeksforgeeks.org/computer-networks/internet-intranet-and-extranet/ ; https://www.geeksforgeeks.org/what-are-search-engines-and-how-do-they-work/. F-commerce, M-/S-commerce, payment-gateway name, self-service, sense-and-respond, legacy/intranet middleware and Bangladeshi site lists are not from GfG.*
 
 **Previous Written questions:**
-- **E-commerce ভিত্তিক ৪টি সাইটের নাম লিখুন?** *[BPSC Computer Operator 2021 CIT book 781 (ET: N/A)]*
-- **E-commerce and F-commerce -এর মধ্যে পার্থক্য লিখুন। নারী গোষ্ঠী দ্বারা পরিচালিত F-Commerce -এর সামাজিক প্রভাব সম্বন্ধে লিখুন।** *[41th BCS 2021 CIT book 883 (ET: N/A)]*
-- **(ii) E-Commerce কী? E-Commerce-এর প্রকারভেদ উল্লেখ করুন। Search engine কী? এর কয়েকটি উদাহরণ দিন।** *[BPSC Assistant Network Engineer 2020 CIT book 956, 958 (ET: N/A)]*
-- **(a) Differentiate between e-commerce and e-business. How does e-commerce exploit self-serviced strategy to increase the market share?** *[BPSC Assistant Programmer (CSE) 2019 CIT book 1127-1129 (ET: N/A)]*
-- **(b) Distinguish between traditional business planning assumption and today’s sense and response strategy.** *[BPSC Assistant Programmer (CSE) 2019 CIT book 1127-1129 (ET: N/A)]*
-- **(c) Write down the advantages of using internet in business organization. How is legacy system included in intranet of an organization?** *[BPSC Assistant Programmer (CSE) 2019 CIT book 1127-1129 (ET: N/A)]*
-- **What is E-Commerce? What are the types of E-commerce?** *[NESCO Assistant Manager (MIS & ICT) 2018 CIT book 1177 (ET: N/A)]*
+- **E-commerce ভিত্তিক ৪টি সাইটের নাম লিখুন?** *[BPSC Computer Operator 2021 CMPCT 781 (ET: N/A)]*
+- **E-commerce and F-commerce -এর মধ্যে পার্থক্য লিখুন। নারী গোষ্ঠী দ্বারা পরিচালিত F-Commerce -এর সামাজিক প্রভাব সম্বন্ধে লিখুন।** *[41th BCS 2021 CMPCT 883 (ET: N/A)]*
+- **(ii) E-Commerce কী? E-Commerce-এর প্রকারভেদ উল্লেখ করুন। Search engine কী? এর কয়েকটি উদাহরণ দিন।** *[BPSC Assistant Network Engineer 2020 CMPCT 956, 958 (ET: N/A)]*
+- **(a) Differentiate between e-commerce and e-business. How does e-commerce exploit self-serviced strategy to increase the market share?** *[BPSC Assistant Programmer (CSE) 2019 CMPCT 1127-1129 (ET: N/A)]*
+- **(b) Distinguish between traditional business planning assumption and today’s sense and response strategy.** *[BPSC Assistant Programmer (CSE) 2019 CMPCT 1127-1129 (ET: N/A)]*
+- **(c) Write down the advantages of using internet in business organization. How is legacy system included in intranet of an organization?** *[BPSC Assistant Programmer (CSE) 2019 CMPCT 1127-1129 (ET: N/A)]*
+- **What is E-Commerce? What are the types of E-commerce?** *[NESCO Assistant Manager (MIS & ICT) 2018 CMPCT 1177 (ET: N/A)]*
 
 ## Keyboard Shortcuts, Function Keys & User Interfaces (CLI vs GUI) (6, 1)
 
@@ -3669,15 +3669,15 @@ Both interfaces send your request to the operating system through a shell.
 *Source (GfG): What Are Function Keys (F1–F12); 500+ Keyboard Shortcuts List; Difference between CLI and GUI; Command Line Interface; What is a Keyboard — https://www.geeksforgeeks.org/computer-organization-architecture/function-keys-on-keyboard/ ; https://www.geeksforgeeks.org/computer-science-fundamentals/computer-shortcut-keys/ ; https://www.geeksforgeeks.org/operating-systems/difference-between-cli-and-gui/ ; https://www.geeksforgeeks.org/operating-systems/what-is-command-line-interface-cli/ ; https://www.geeksforgeeks.org/computer-science-fundamentals/what-is-a-keyboard/ (search summary). The F8×3 Word behaviour/extend-mode ladder, Delete key meaning, Ctrl+H, Excel F4, PowerPoint F5, other UI types and Linux commands are not from GfG.*
 
 **Previous MCQ questions:**
-- **Which one is the modifier key of the keyboard?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CIT book 159 (ET: N/A)]*
-- **Which one is used to close running document?** *[BREB Assistant Junior Engineer (IT) 2019 CIT book 218 (ET: N/A)]*
-- **Which of the following keyboard shortcuts is commonly used to close a tab in most web browsers?** *[Combined Bank Senior Officer (IT) 17.05.2024 CIT book 8 (ET: BIBM)]*
-- **Which operation dose F1 key perform for all types of application?** *[Combined Bank Assistant Programmer 09.02.2024 CIT book 20 (ET: BIBM)], [Sonali & Janata Bank Ltd. Officer (IT) 2020 CIT book 160 (ET: N/A)]*
-- **কি-বোর্ডের Del বাটন চাপলে কি হয়?** *[BREB Assistant Programmer 2023 CIT book 33 (ET: N/A)]*
-- **In the keyboard of a computer processing F8 Key for three times selects?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CIT book 125 (ET: N/A)]*
+- **Which one is the modifier key of the keyboard?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CMPCT 159 (ET: N/A)]*
+- **Which one is used to close running document?** *[BREB Assistant Junior Engineer (IT) 2019 CMPCT 218 (ET: N/A)]*
+- **Which of the following keyboard shortcuts is commonly used to close a tab in most web browsers?** *[Combined Bank Senior Officer (IT) 17.05.2024 CMPCT 8 (ET: BIBM)]*
+- **Which operation dose F1 key perform for all types of application?** *[Combined Bank Assistant Programmer 09.02.2024 CMPCT 20 (ET: BIBM)], [Sonali & Janata Bank Ltd. Officer (IT) 2020 CMPCT 160 (ET: N/A)]*
+- **কি-বোর্ডের Del বাটন চাপলে কি হয়?** *[BREB Assistant Programmer 2023 CMPCT 33 (ET: N/A)]*
+- **In the keyboard of a computer processing F8 Key for three times selects?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CMPCT 125 (ET: N/A)]*
 
 **Previous Written questions:**
-- **What is CLI?** *[DESCO Sub-Assistant Engineer 20.06.2025 CIT book 1358 (ET: BUET)]*
+- **What is CLI?** *[DESCO Sub-Assistant Engineer 20.06.2025 CMPCT 1358 (ET: BUET)]*
 
 ## ICT in Society: Copyright, Multimedia, GIS, Ergonomics & Viral Content (3, 3)
 
@@ -3821,14 +3821,14 @@ These are small but frequent ICT-awareness topics.
 *Source (GfG): Intellectual Property Rights; What is Copyright Act in Cyber Security; What is Multimedia; Geographical Information System (GIS) and its Components; Viral Marketing: Advantages, Disadvantages, Examples — https://www.geeksforgeeks.org/intellectual-property-rights/ ; https://www.geeksforgeeks.org/ethical-hacking/what-is-copyright-act-in-cyber-security/ ; https://www.geeksforgeeks.org/computer-science-fundamentals/what-is-multimedia/ ; https://www.geeksforgeeks.org/social-science/geographical-information-system-gis-and-its-components/ ; https://www.geeksforgeeks.org/marketing/viral-marketing-advantages-disadvantages-examples-and-faqs/. For ergonomics only a GfG search-result summary was used (the HCI guidelines page has no physical ergonomics). Bangladesh copyright law details, RSI/20-20-20/workstation table, GIS steps, viral-video social risks and post-COVID points are from the question bank or general knowledge, not GfG.*
 
 **Previous MCQ questions:**
-- **Which one of the following process is the main task for the computer in mapping the geographical data?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 56 (ET: N/A)]*
-- **The study of the way people work with tools is called.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CIT book 161 (ET: N/A)]*
-- **Information, a combination of graphics, text, sound, video and animation is called-** *[BPSC Assistant Maintenance Engineer 2019 CIT book 194 (ET: N/A)]*
+- **Which one of the following process is the main task for the computer in mapping the geographical data?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CMPCT 56 (ET: N/A)]*
+- **The study of the way people work with tools is called.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CMPCT 161 (ET: N/A)]*
+- **Information, a combination of graphics, text, sound, video and animation is called-** *[BPSC Assistant Maintenance Engineer 2019 CMPCT 194 (ET: N/A)]*
 
 **Previous Written questions:**
-- **What do you mean by viral video? List three advantages of viral vedio.** *[BPSC (Ministry of Home Affairs) Assistant Engineer 17.05.2022 CIT book 637 (ET: N/A)]*
-- **Describe in Bangali or English on the post COVID-19 social challenge that Bangladesh may can front end the way ICT can support to overcome them.** *[BTRC Assistant Director (Technical) 2021 CIT book 809 (ET: IBA)]*
-- **Copyright আইন কি? এর প্রয়োজনীয়তা ব্যাখ্যা করুন।** *[DMLC Assistant Teacher (ICT) 2021 CIT book 826 (ET: N/A)]*
+- **What do you mean by viral video? List three advantages of viral vedio.** *[BPSC (Ministry of Home Affairs) Assistant Engineer 17.05.2022 CMPCT 637 (ET: N/A)]*
+- **Describe in Bangali or English on the post COVID-19 social challenge that Bangladesh may can front end the way ICT can support to overcome them.** *[BTRC Assistant Director (Technical) 2021 CMPCT 809 (ET: IBA)]*
+- **Copyright আইন কি? এর প্রয়োজনীয়তা ব্যাখ্যা করুন।** *[DMLC Assistant Teacher (ICT) 2021 CMPCT 826 (ET: N/A)]*
 
 ## Information Systems: MIS, DSS, TPS & ERP (0, 4)
 
@@ -4002,10 +4002,10 @@ Data flows upward: transactions become reports, then analysis, then decisions.
 *Source (GfG): Types Of Information System; Difference between MIS and DSS; Introduction to ERP; ERP Implementation Life Cycle; Decision Support System; Management Information System (search summary) — https://www.geeksforgeeks.org/types-of-information-system/ ; https://www.geeksforgeeks.org/computer-organization-architecture/difference-between-management-information-system-mis-and-decision-support-system-dss/ ; https://www.geeksforgeeks.org/software-engineering/introduction-to-erp/ ; https://www.geeksforgeeks.org/software-engineering/erp-implementation-life-cycle/ ; https://www.geeksforgeeks.org/decision-support-system/ ; https://www.geeksforgeeks.org/management-information-system-mis/. The TPS-vs-DSS table, ESS level, MYCIN, the pyramid diagram and the banking-role points are the writer's own, not from GfG.*
 
 **Previous Written questions:**
-- **Comparison between MIS and DSS. What is the roles of MIS in Banking sector?** *[SPCBL Assistant Maintenance Engineer 20.11.2021 CIT book 872 (ET: N/A)]*
-- **What is ERP? Write down the Implementation Challenges of ERP?** *[BREB Junior Assistant Manager (ICT) 2021 CIT book 948 (ET: N/A)]*
-- **What is DSS? Write the difference between MIS and DSS.** *[NWPGCL Assistant Engineer (CSE) 2019 CIT book 1152 (ET: RUET)]*
-- **Compare between TPS and DSS.** *[Sonali & Janata Bank Senior Officer (IT/ICT) 2018 CIT book 1165-1166 (ET: N/A)]*
+- **Comparison between MIS and DSS. What is the roles of MIS in Banking sector?** *[SPCBL Assistant Maintenance Engineer 20.11.2021 CMPCT 872 (ET: N/A)]*
+- **What is ERP? Write down the Implementation Challenges of ERP?** *[BREB Junior Assistant Manager (ICT) 2021 CMPCT 948 (ET: N/A)]*
+- **What is DSS? Write the difference between MIS and DSS.** *[NWPGCL Assistant Engineer (CSE) 2019 CMPCT 1152 (ET: RUET)]*
+- **Compare between TPS and DSS.** *[Sonali & Janata Bank Senior Officer (IT/ICT) 2018 CMPCT 1165-1166 (ET: N/A)]*
 
 ## Digital Banking, Electronic Payment Systems & Banking Software (0, 4)
 
@@ -4246,10 +4246,10 @@ The gateway carries the request to the customer's bank and brings back approval.
 *Source (GfG): Electronic Banking (e-Banking); Payment Gateway; What is Cashless Payment System — https://www.geeksforgeeks.org/finance/electronic-banking-e-banking-types-features-advantages/ ; https://www.geeksforgeeks.org/blogs/payment-gateway/ ; https://www.geeksforgeeks.org/blogs/what-is-cashless-payment-system/ ; https://www.geeksforgeeks.org/computer-networks/e-commerce/. The worked channel examples and SSLCOMMERZ are the writer's own (not from GfG). Bangladesh-specific software/EPS types and the ten ICT innovations come from the question bank, not GfG.*
 
 **Previous Written questions:**
-- **Describe the transformative power of ICT with ten innovative applications for the online banking system.** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 CIT book 304 (ET: BIBM)]*
-- **Make a list of banking software used in Bangladesh. List the essential features for successful Banking Software and Apps.** *[Sonali & Janata Bank Officer (IT) 2020 CIT book 986-987 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
-- **What is digital banking and how does it differ from traditional banking? How can digital banking promote financial inclusion?** *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 CIT book 554 (ET: BIBM)]*
-- **(a) Define Electronic Payment System (EPS) with necessary diagram. Name 5 types of EPS.** *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 CIT book 486 (ET: N/A)]*
+- **Describe the transformative power of ICT with ten innovative applications for the online banking system.** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 CMPCT 304 (ET: BIBM)]*
+- **Make a list of banking software used in Bangladesh. List the essential features for successful Banking Software and Apps.** *[Sonali & Janata Bank Officer (IT) 2020 CMPCT 986-987 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
+- **What is digital banking and how does it differ from traditional banking? How can digital banking promote financial inclusion?** *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 CMPCT 554 (ET: BIBM)]*
+- **(a) Define Electronic Payment System (EPS) with necessary diagram. Name 5 types of EPS.** *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 CMPCT 486 (ET: N/A)]*
 
 ## Operating System: Functions & Types (0, 0)
 

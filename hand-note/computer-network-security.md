@@ -245,39 +245,39 @@ A common 4-phase textbook model (not from GfG): **Dormant → Propagation → Tr
 *Source (GfG): Malware and its types, What is a computer virus, Malwares – malicious software, Virus vs worm vs Trojan, Rootkit vs virus, Ransomware — https://www.geeksforgeeks.org/ethical-hacking/malware-and-its-types/ , https://www.geeksforgeeks.org/ethical-hacking/what-is-a-computer-virus/ , https://www.geeksforgeeks.org/ethical-hacking/what-is-computer-virus/ , https://www.geeksforgeeks.org/computer-networks/malwares-malicious-software/ , https://www.geeksforgeeks.org/computer-networks/difference-between-virus-worm-and-trojan-horse/ , https://www.geeksforgeeks.org/difference-between-rootkit-and-virus/ , https://www.geeksforgeeks.org/computer-networks/ransomware-explained-how-it-works-and-how-to-prevent-it/. Bootkit, exfiltration, backdoor, 4-phase virus model, QR code, antivirus detection methods and product names are (not from GfG).*
 
 **Previous MCQ questions:**
-- **Which of the following is a package of unauthorized programs and tools that has functions to create a back door in a server and hide the trace of entry into the server?** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 CIT book 176 (ET: N/A)]*
-- **In computer systems, what is ‘Trojan Horse’?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CIT book 161 (ET: N/A)]*
-- **Viruses that take up residence in the computer’s memory and making hard to detect is called:** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CIT book 162 (ET: N/A)]*
-- **________ a means of regaining access to a compromised system by installing software or configuring existing software to enable remote access under attacker-defined conditions.** *[Combined 4 Bank Assistant Programmer (AP) 2020 CIT book 151 (ET: DU)]*
-- **Software downloaded from internet and installed that is malicious is called-** *[BCC Assistant Programmer 11.11.2023 CIT book 36 (ET: N/A)]*
-- **এন্টি ভাইরাস কি?** *[BPSC Instructor 31.10.2022 CIT book 67 (ET: N/A)]*
-- **নিচের কোনটি Antivirus নয়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CIT book 187 (ET: N/A)]*
-- **Which of the following is not antivirus software?** *[Sonali & Janata Bank Assistant Programmer 2018 CIT book 240 (ET: N/A)]*
-- **Which of the following is not a malware?** *[Combined Bank Senior Officer (IT) 2018 CIT book 222 (ET: DU)]*
-- **Trojan can be introduced through-** *[Combined Bank Maintenance Engineer 2018 CIT book 226 (ET: N/A)]*
-- **Computer virus is a ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 CIT book 270 (ET: N/A)]*
+- **Which of the following is a package of unauthorized programs and tools that has functions to create a back door in a server and hide the trace of entry into the server?** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 CMPCT 176 (ET: N/A)]*
+- **In computer systems, what is ‘Trojan Horse’?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CMPCT 161 (ET: N/A)]*
+- **Viruses that take up residence in the computer’s memory and making hard to detect is called:** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CMPCT 162 (ET: N/A)]*
+- **________ a means of regaining access to a compromised system by installing software or configuring existing software to enable remote access under attacker-defined conditions.** *[Combined 4 Bank Assistant Programmer (AP) 2020 CMPCT 151 (ET: DU)]*
+- **Software downloaded from internet and installed that is malicious is called-** *[BCC Assistant Programmer 11.11.2023 CMPCT 36 (ET: N/A)]*
+- **এন্টি ভাইরাস কি?** *[BPSC Instructor 31.10.2022 CMPCT 67 (ET: N/A)]*
+- **নিচের কোনটি Antivirus নয়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CMPCT 187 (ET: N/A)]*
+- **Which of the following is not antivirus software?** *[Sonali & Janata Bank Assistant Programmer 2018 CMPCT 240 (ET: N/A)]*
+- **Which of the following is not a malware?** *[Combined Bank Senior Officer (IT) 2018 CMPCT 222 (ET: DU)]*
+- **Trojan can be introduced through-** *[Combined Bank Maintenance Engineer 2018 CMPCT 226 (ET: N/A)]*
+- **Computer virus is a ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 CMPCT 270 (ET: N/A)]*
 
 **Previous Written questions:**
 - **Differentiate between a Computer Virus and a Computer Worm based on how they spread and replicate across host networks.** *[Officer (IT) 31 Jul 2026 bscs 02 (ET: N/A)]*
-- **What is exfiltration?** *[National Legal Aid Services Organization Assistant Maintenance Engineer 18.10.2025 CIT book 1449 (ET: N/A)]*
-- **Software downloaded from internet and installed that is not malicious is called?** *[BCC Assistant Programmer 11.11.2023 CIT book 547 (ET: N/A)]*
-- **একটি Virus ও Ransomware এর নাম লিখ?** *[BTCL Junior Assistant Manager 2022 CIT book 640 (ET: BUET)]*
-- **What is Trojan horse virus?** *[CAAB Assistant Programmer (AP) 2022 CIT book 726 (ET: N/A)]*
-- **Computer এর Virus কি?** *[BPSC Computer Operator 2021 CIT book 780 (ET: N/A)]*
-- **Trojan Horse কি?** *[BPSC Computer Operator 2021 CIT book 781 (ET: N/A)]*
-- **What is QR code? What is Rootkit and bootkit?** *[BITAC Assistant Maintenance Engineer (ICT) 2021 CIT book 820-821 (ET: BUET)]*
-- **Suppose your computer system is attack by a VIRUS and it's also copy into the six neighbor computer. Then it encrypts your all data in your all data in your system so that you can’t detect your data. What is the name of the VIRUS, how can you detect it?** *[BITAC Assistant Maintenance Engineer (ICT) 2021 CIT book 821 (ET: BUET)]*
-- **‘Trojan Horse’ এর একটি বৈশিষ্ট্য লিখুন।** *[DMLC Assistant Teacher (ICT) 2021 CIT book 825 (ET: N/A)]*
-- **Explain: Worm, Botnet, Ransomware and Trojan horse.** *[SPCBL Assistant Maintenance Engineer 20.11.2021 CIT book 874 (ET: N/A)]*
-- **Malware বলতে কী বুঝানো হয়? উদাহরণসহ সংক্ষেপে বর্ণনা করুন।** *[41th BCS 2021 CIT book 883 (ET: N/A)]*
-- **Define component of computer virus.** *[BREB Assistant General Manager (IT) 2021 CIT book 934 (ET: N/A)]*
-- **দুটি এন্টিভাইরাস সফটওয়্যার এর নাম লিখ।** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CIT book 945 (ET: N/A)]*
-- **কম্পিউটার ভাইরাস, ওয়ার্ম এবং ট্রোজান হর্স এর মধ্যে পার্থক্য লিখ।** *[PGCL Sub Assistant Engineer (CSE) 2021 CIT book 947 (ET: BUET)]*
-- **Write down possible threats to a computer systems and how to provide security?** *[BTRC Assistant Director (Technical) 2019 CIT book 1146 (ET: N/A)]*
-- **What protection do you provide for your computer from malware?** *[Bangladesh Bank Assistant Programmer 2019 CIT book 1155 (ET: DU)]*
-- **Describe five types of malware threats and mention five known countermeasures.** *[Combined 3 Banks Assistant Programmer 2018 CIT book 1197-1198 (ET: N/A)]*
-- **Define ransomware attack.** *[NESCO Manager (Software) 2018 CIT book 1209 (ET: N/A)]*
-- **c) What is a computer virus? Name of the two software that are used to prevent the virus.** *[Ministry of Finance Programmer 2013 CIT book 1272 (ET: N/A)]*
+- **What is exfiltration?** *[National Legal Aid Services Organization Assistant Maintenance Engineer 18.10.2025 CMPCT 1449 (ET: N/A)]*
+- **Software downloaded from internet and installed that is not malicious is called?** *[BCC Assistant Programmer 11.11.2023 CMPCT 547 (ET: N/A)]*
+- **একটি Virus ও Ransomware এর নাম লিখ?** *[BTCL Junior Assistant Manager 2022 CMPCT 640 (ET: BUET)]*
+- **What is Trojan horse virus?** *[CAAB Assistant Programmer (AP) 2022 CMPCT 726 (ET: N/A)]*
+- **Computer এর Virus কি?** *[BPSC Computer Operator 2021 CMPCT 780 (ET: N/A)]*
+- **Trojan Horse কি?** *[BPSC Computer Operator 2021 CMPCT 781 (ET: N/A)]*
+- **What is QR code? What is Rootkit and bootkit?** *[BITAC Assistant Maintenance Engineer (ICT) 2021 CMPCT 820-821 (ET: BUET)]*
+- **Suppose your computer system is attack by a VIRUS and it's also copy into the six neighbor computer. Then it encrypts your all data in your all data in your system so that you can’t detect your data. What is the name of the VIRUS, how can you detect it?** *[BITAC Assistant Maintenance Engineer (ICT) 2021 CMPCT 821 (ET: BUET)]*
+- **‘Trojan Horse’ এর একটি বৈশিষ্ট্য লিখুন।** *[DMLC Assistant Teacher (ICT) 2021 CMPCT 825 (ET: N/A)]*
+- **Explain: Worm, Botnet, Ransomware and Trojan horse.** *[SPCBL Assistant Maintenance Engineer 20.11.2021 CMPCT 874 (ET: N/A)]*
+- **Malware বলতে কী বুঝানো হয়? উদাহরণসহ সংক্ষেপে বর্ণনা করুন।** *[41th BCS 2021 CMPCT 883 (ET: N/A)]*
+- **Define component of computer virus.** *[BREB Assistant General Manager (IT) 2021 CMPCT 934 (ET: N/A)]*
+- **দুটি এন্টিভাইরাস সফটওয়্যার এর নাম লিখ।** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CMPCT 945 (ET: N/A)]*
+- **কম্পিউটার ভাইরাস, ওয়ার্ম এবং ট্রোজান হর্স এর মধ্যে পার্থক্য লিখ।** *[PGCL Sub Assistant Engineer (CSE) 2021 CMPCT 947 (ET: BUET)]*
+- **Write down possible threats to a computer systems and how to provide security?** *[BTRC Assistant Director (Technical) 2019 CMPCT 1146 (ET: N/A)]*
+- **What protection do you provide for your computer from malware?** *[Bangladesh Bank Assistant Programmer 2019 CMPCT 1155 (ET: DU)]*
+- **Describe five types of malware threats and mention five known countermeasures.** *[Combined 3 Banks Assistant Programmer 2018 CMPCT 1197-1198 (ET: N/A)]*
+- **Define ransomware attack.** *[NESCO Manager (Software) 2018 CMPCT 1209 (ET: N/A)]*
+- **c) What is a computer virus? Name of the two software that are used to prevent the virus.** *[Ministry of Finance Programmer 2013 CMPCT 1272 (ET: N/A)]*
 
 ## Network Attacks (MITM, Spoofing, DoS/DDoS, ARP/DHCP/MAC/DNS, Sniffing, Session Hijacking) (6, 22)
 
@@ -527,36 +527,36 @@ Set-Cookie: SESSIONID=8f3a...e1; Secure; HttpOnly; SameSite=Strict
 *Source (GfG): ARP spoofing, Session hijacking, MITM prevention, DoS vs DDoS, Types of DoS, DHCP starvation, MAC flooding prevention, DNS spoofing, Types of DNS attacks, DNS amplification, DNS tunneling, IP spoofing, Spoofing, Sniffing attack, Active and passive attacks, Types of client-side attacks — https://www.geeksforgeeks.org/computer-networks/what-is-arp-spoofing-arp-poisoning-attack/ , https://www.geeksforgeeks.org/ethical-hacking/session-hijacking/ , https://www.geeksforgeeks.org/blogs/how-to-prevent-man-in-the-middle-attack/ , https://www.geeksforgeeks.org/difference-between-dos-and-ddos-attack/ , https://www.geeksforgeeks.org/computer-networks/types-of-dos-attacks/ , https://www.geeksforgeeks.org/ethical-hacking/dhcp-starvation-attack/ , https://www.geeksforgeeks.org/how-to-prevent-mac-flooding/ , https://www.geeksforgeeks.org/computer-networks/dns-spoofing-or-dns-cache-poisoning/ , https://www.geeksforgeeks.org/ethical-hacking/types-of-dns-attacks-and-tactics-for-security/ , https://www.geeksforgeeks.org/computer-networks/dns-amplification/ , https://www.geeksforgeeks.org/computer-networks/dns-tunneling/ , https://www.geeksforgeeks.org/computer-networks/ip-spoofing/ , https://www.geeksforgeeks.org/computer-networks/what-is-spoofing-in-cyber-security/ , https://www.geeksforgeeks.org/ethical-hacking/active-and-passive-attacks-in-information-security/ , https://www.geeksforgeeks.org/what-is-sniffing-attack-in-system-hacking/ , https://www.geeksforgeeks.org/ethical-hacking/types-of-client-side-attacks/. The MAC-flooding page did not explain the CAM table, so that part is (not from GfG); GfG's sniffing page calls sniffing a form of DoS, which is unusual, so the spoofing-vs-sniffing table follows the GfG "What is Spoofing" page. OSI-layer mapping, amplification factor, DHCP snooping, C&C wording and the UDP note are (not from GfG).*
 
 **Previous MCQ questions:**
-- **An attacker sits between the sender and receiver and captures the information and retransmits to the receiver after some time without altering the information. This attack is called as ____** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 CIT book 83 (ET: N/A)]*
-- **Which is not a type of DNS attack?** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 CIT book 177 (ET: N/A)]*
-- **________ is an assault on a service from a single source that floods it with so many requests that is becomes overwhelmed and is either stopped completely or operates at a significantly reduced rate.** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 CIT book 186 (ET: N/A)]*
-- **Which of the following sends data packets over unprotected system?** *[Combined 3 Bank Assistant Programmer 2018 CIT book 232 (ET: N/A)]*
-- **Which of the following mitigation techniques is MOST effective against a Man in the middle attack?** *[Pubali Bank Limited Officer (IT) 2012 CIT book 266 (ET: N/A)]*
-- **A student breaks the door of a professor's office to obtain a copy of the next day's examination. Define the type of security attack in this case.** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 128 (ET: N/A)]*
+- **An attacker sits between the sender and receiver and captures the information and retransmits to the receiver after some time without altering the information. This attack is called as ____** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 CMPCT 83 (ET: N/A)]*
+- **Which is not a type of DNS attack?** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 CMPCT 177 (ET: N/A)]*
+- **________ is an assault on a service from a single source that floods it with so many requests that is becomes overwhelmed and is either stopped completely or operates at a significantly reduced rate.** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 CMPCT 186 (ET: N/A)]*
+- **Which of the following sends data packets over unprotected system?** *[Combined 3 Bank Assistant Programmer 2018 CMPCT 232 (ET: N/A)]*
+- **Which of the following mitigation techniques is MOST effective against a Man in the middle attack?** *[Pubali Bank Limited Officer (IT) 2012 CMPCT 266 (ET: N/A)]*
+- **A student breaks the door of a professor's office to obtain a copy of the next day's examination. Define the type of security attack in this case.** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CMPCT 128 (ET: N/A)]*
 
 **Previous Written questions:**
 - **(b) What is an ARP poisoning attack, and how does it work?** *[NPCBL Sub Assistant Engineer: Cyber Security Analyst Date: 11 July 2026 (ET: N/A)]*
 - **What is a Man-in-the-Middle (MITM) attack? Describe two countermeasures to prevent it.** *[NPCBL Sub Assistant Engineer: Cyber Security Analyst Date: 11 July 2026 (ET: N/A)]*
 - **What is a DoS attack? Explain the mechanism of a DDoS attack and how it differs from a simple DoS attack.** *[NPCBL Sub Assistant Engineer: Cyber Security Analyst Date: 11 July 2026 (ET: N/A)]*
-- **What is a Man-inThe Middle (MitM) attack? How can it be prevented?** *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 CIT book 1337 (ET: N/A)]*
-- **How to attack DHCP server in MIMA?** *[Titas Gas Assistant Engineer (CSE) 24.05.2024 CIT book 416 (ET: BUET)]*
-- **What is MAC flooding? How to prevent MAC flooding?** *[Teletalk Assistant Manager (IT) 2023 CIT book 466 (ET: N/A)], [Telephone Shilpa Sangstha Ltd. (TSS) Assistant Programmer 2022 CIT book 717 (ET: N/A)]*
-- **What is Denial of Service (DoS) is and NAT?** *[NSDA Assistant Maintenance Engineer Date: 04-03-2022 CIT book 659 (ET: N/A)]*
-- **What do you understand by DOS attack and Man-in-the-middle attack? Please explain how it can be occurred?** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CIT book 667 (ET: N/A)]*
-- **What do you mean by a DNS poisoning attack, and how does it work?** *[GTCL Assistant Engineer (CSE) 2022 CIT book 685 (ET: BUET)]*
-- **What is DHCP starvation and how DHCP starvation work with diagram? Write down the related attack introduced by DHCP starvation?** *[BDCCL Assistant Manager (Cyber Security) 14.10.2022 CIT book 753 (ET: N/A)]*
-- **What is MAC flooding attack? What is the impact of this switch?** *[BDCCL Assistant Manager (Cyber Security) 14.10.2022 CIT book 753 (ET: N/A)]*
-- **What is DDoS and SQL Injection attack?** *[Sonali Bank Ltd. Officer IT 2021 CIT book 909 (ET: N/A)]*
-- **Explain ARP Spoofing attack with diagram. Why ARP spoofing attacker used to launch Man-in-the-Middle attack.** *[SGFL Assistant General Engineer 2021 CIT book 936 (ET: BUET)]*
-- **Difference between spoofing and sniffing** *[Combined 4 Banks Assistant Programmer 2020 CIT book 1002 (ET: DU)]*
-- **(d) Explain the principle of man in the middle and session hijacking attack with appropriate diagrams.** *[BPSC Assistant Programmer (CSE) 2019 CIT book 1134-1136 (ET: N/A)]*
-- **(b) What is DHCP Starvation Attack? Explain briefly.** *[BPSC Assistant Programmer (CSE) 2019 CIT book 1138 (ET: N/A)]*
-- **Briefly describe about DoS, IP address spoofing and Man-in-the-middle attacks.** *[BPDB Assistant Engineer (CSE) 2018 CIT book 1215 (ET: N/A)]*
-- **What is MAC Flood in Switch? How attacker gets benefitted from it?** *[BTCL Assistant Manager (Technical) 2017 CIT book 1255 (ET: N/A)]*
-- **Difference between active and passive atack.** *[BEPZA Programmer 03.11.2023 CIT book 562 (ET: N/A)]*
-- **Write down the difference between Active and Passive attack.** *[Microcredit Regulatory Authority (MRA) Assistant Maintenance Engineer 2022 CIT book 719 (ET: N/A)]*
-- **Which security attacks (given) occur on client side or server side?** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CIT book 1033 (ET: BUET)]*
-- **What is a spoofed packet, and how can it be used in network attacks?** *[Bangladesh Planning Commission Assistant Programmer; Date: 03 February 2024 Exam taker: BPSC; Sort Question and Broad Question:20+60 [BTBX it book 325]]*
+- **What is a Man-inThe Middle (MitM) attack? How can it be prevented?** *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 CMPCT 1337 (ET: N/A)]*
+- **How to attack DHCP server in MIMA?** *[Titas Gas Assistant Engineer (CSE) 24.05.2024 CMPCT 416 (ET: BUET)]*
+- **What is MAC flooding? How to prevent MAC flooding?** *[Teletalk Assistant Manager (IT) 2023 CMPCT 466 (ET: N/A)], [Telephone Shilpa Sangstha Ltd. (TSS) Assistant Programmer 2022 CMPCT 717 (ET: N/A)]*
+- **What is Denial of Service (DoS) is and NAT?** *[NSDA Assistant Maintenance Engineer Date: 04-03-2022 CMPCT 659 (ET: N/A)]*
+- **What do you understand by DOS attack and Man-in-the-middle attack? Please explain how it can be occurred?** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CMPCT 667 (ET: N/A)]*
+- **What do you mean by a DNS poisoning attack, and how does it work?** *[GTCL Assistant Engineer (CSE) 2022 CMPCT 685 (ET: BUET)]*
+- **What is DHCP starvation and how DHCP starvation work with diagram? Write down the related attack introduced by DHCP starvation?** *[BDCCL Assistant Manager (Cyber Security) 14.10.2022 CMPCT 753 (ET: N/A)]*
+- **What is MAC flooding attack? What is the impact of this switch?** *[BDCCL Assistant Manager (Cyber Security) 14.10.2022 CMPCT 753 (ET: N/A)]*
+- **What is DDoS and SQL Injection attack?** *[Sonali Bank Ltd. Officer IT 2021 CMPCT 909 (ET: N/A)]*
+- **Explain ARP Spoofing attack with diagram. Why ARP spoofing attacker used to launch Man-in-the-Middle attack.** *[SGFL Assistant General Engineer 2021 CMPCT 936 (ET: BUET)]*
+- **Difference between spoofing and sniffing** *[Combined 4 Banks Assistant Programmer 2020 CMPCT 1002 (ET: DU)]*
+- **(d) Explain the principle of man in the middle and session hijacking attack with appropriate diagrams.** *[BPSC Assistant Programmer (CSE) 2019 CMPCT 1134-1136 (ET: N/A)]*
+- **(b) What is DHCP Starvation Attack? Explain briefly.** *[BPSC Assistant Programmer (CSE) 2019 CMPCT 1138 (ET: N/A)]*
+- **Briefly describe about DoS, IP address spoofing and Man-in-the-middle attacks.** *[BPDB Assistant Engineer (CSE) 2018 CMPCT 1215 (ET: N/A)]*
+- **What is MAC Flood in Switch? How attacker gets benefitted from it?** *[BTCL Assistant Manager (Technical) 2017 CMPCT 1255 (ET: N/A)]*
+- **Difference between active and passive atack.** *[BEPZA Programmer 03.11.2023 CMPCT 562 (ET: N/A)]*
+- **Write down the difference between Active and Passive attack.** *[Microcredit Regulatory Authority (MRA) Assistant Maintenance Engineer 2022 CMPCT 719 (ET: N/A)]*
+- **Which security attacks (given) occur on client side or server side?** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CMPCT 1033 (ET: BUET)]*
+- **What is a spoofed packet, and how can it be used in network attacks?** *[Bangladesh Planning Commission Assistant Programmer; Date: 03 February 2024 Exam taker: BPSC; Sort Question and Broad Question:20+60 [BTBX 325]]*
 
 ## Firewall, DMZ, Proxy, Blacklist/Whitelist, ACL (5, 21)
 
@@ -804,34 +804,34 @@ interface g0/0
 *Source (GfG): Firewall in computer network, Types of network firewall, Packet filter firewall and application level gateway, Stateless vs stateful, Traditional vs NGFW, WAF vs firewall, DMZ, Proxy server, Firewall vs antivirus, Access-lists (ACL), SSRF (whitelist/blacklist wording) — https://www.geeksforgeeks.org/computer-networks/introduction-of-firewall-in-computer-network/ , https://www.geeksforgeeks.org/computer-networks/types-of-network-firewall/ , https://www.geeksforgeeks.org/computer-networks/types-of-firewall-and-possible-attacks/ , https://www.geeksforgeeks.org/computer-networks/stateless-vs-stateful-packet-filtering-firewalls/ , https://www.geeksforgeeks.org/computer-networks/difference-between-traditional-firewall-and-next-generation-firewall/ , https://www.geeksforgeeks.org/computer-networks/difference-between-waf-and-firewall/ , https://www.geeksforgeeks.org/computer-networks/what-is-demiltarized-zone/ , https://www.geeksforgeeks.org/computer-networks/what-is-proxy-server/ , https://www.geeksforgeeks.org/difference-between-firewall-and-antivirus/ , https://www.geeksforgeeks.org/computer-networks/access-lists-acl/ , https://www.geeksforgeeks.org/ethical-hacking/server-side-request-forgery-ssrf/. Sandbox, NGFW-vs-WAF table, the nuclear-plant IDS strategy, the sample rule table and the Cisco ACL commands are (not from GfG).*
 
 **Previous MCQ questions:**
-- **In computers, why is Firewall used for?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CIT book 161 (ET: N/A)]*
-- **A proxy firewall filters at ________.** *[Combined 2 Banks Senior Officer (IT) 2020 CIT book 171 (ET: N/A)]*
-- **To prevent we use firewall-** *[BPSC Assistant Maintenance Engineer 2019 CIT book 190 (ET: N/A)]*
-- **Which of the following is the security equipment?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 CIT book 248 (ET: N/A)]*
-- **ACL (Access Control List) এর দুটি প্রধান ধরন হল?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CIT book 187 (ET: N/A)]*
+- **In computers, why is Firewall used for?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CMPCT 161 (ET: N/A)]*
+- **A proxy firewall filters at ________.** *[Combined 2 Banks Senior Officer (IT) 2020 CMPCT 171 (ET: N/A)]*
+- **To prevent we use firewall-** *[BPSC Assistant Maintenance Engineer 2019 CMPCT 190 (ET: N/A)]*
+- **Which of the following is the security equipment?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 CMPCT 248 (ET: N/A)]*
+- **ACL (Access Control List) এর দুটি প্রধান ধরন হল?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CMPCT 187 (ET: N/A)]*
 
 **Previous Written questions:**
 - **As a cybersecurity analyst at a nuclear power plant, what IDS strategies and steps are required to prevent cyberattacks?** *[NPCBL Sub Assistant Engineer: Cyber Security Analyst Date: 11 July 2026 (ET: N/A)]*
-- **What is Packet Filter of Firewall?** *[National Legal Aid Services Organization Assistant Maintenance Engineer 18.10.2025 CIT book 1450 (ET: N/A)]*
-- **Write down the difference between Next-Generation Firewall (NGFW) and Web Application Firewall (WAF)?** *[Islami Bank PLC Senior Officer (Network/System) 14.03.2025 CIT book 1331 (ET: BUET)]*
-- **Bangladesh Bank have client server and the communication with Mail Server, DNS server, Web server. Bangladesh Bank want to ensure the security using firewall on those server. Draw a diagram with the scenario.** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CIT book 1323 (ET: DU)]*
-- **What is Demilitarized Zone (DMZ) and sandbox for security test?** *[PGCB Assistant Engineer (CSE) 17.05.2024 CIT book 398 (ET: BUET)]*
-- **Different types of network firewalls. Explain NGFW compared to traditional firewall.** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 CIT book 301 (ET: BIBM)]*
-- **What is Firewall? Discuss about different types of Firewall.** *[Sonali & Janata Bank Officer (IT) 14.10.2023 CIT book 528 (ET: MIST)]*
-- **Draw a diagram of LAN including network Firewall. Why is firewall important in network security? List 5 major types of network firewalls. Differentiate between Traditional Firewall and Next Generation Firewall.** *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 CIT book 532 (ET: MIST)]*
-- **What is firewall and why it is used?** *[Dhaka Mass Transit Company Limited (DMTCL) Assistant Engineer (ICT) 27.01.2023 CIT book 475 (ET: N/A)]*
-- **What is the function of a firewall?** *[BCC Assistant Programmer 11.11.2023 CIT book 545 (ET: N/A)]*
-- **DMZ and firewall placement in a diagram. (Approximate)** *[MGMCL Assistant Manager (ICT) 20.05.2022 CIT book 651 (ET: BUET)]*
-- **What is Blacklist and Whitelist? Write down the difference between Black list and White list.** *[SPCB Sub-Assistant Programmer 2022 CIT book 737 (ET: N/A)]*
-- **What is DMZ in data center? Describe using diagram? Write the network devices in this system?** *[BDCCL Assistant Manager (Cyber Security) 14.10.2022 CIT book 756 (ET: N/A)]*
-- **Difference between blacklisting and whitelisting. Which is more secure and why?** *[PGCB Assistant Engineer (CSE) 30.09.2021 CIT book 864 (ET: BUET)]*
-- **Write difference between Antivirus and Firewall.** *[BREB Assistant General Manager (IT) 2021 CIT book 934 (ET: N/A)]*
-- **What is firewell? Draw a LAN network to showing firewall.** *[BREB Junior Assistant Manager (ICT) 2021 CIT book 949 (ET: N/A)]*
-- **What is proxy server? Explain it.** *[BREB Assistant Junior Engineer (IT) 2019 CIT book 1123 (ET: BREB)]*
-- **What is firewall? explain its work. Draw a LAN network and a firewall where firewall will be situated.** *[Bangladesh Bank Assistant Programmer 2019 CIT book 1156 (ET: DU)]*
-- **What is Stateful and Stateless Firewall?** *[Dutch Bangla Bank Assistant Network/Hardware Engineer 2019 CIT book 1159 (ET: BUET)]*
-- **What is DMZ? Explain with appropriate figure.** *[NESCO Manager (Software) 2018 CIT book 1207 (ET: N/A)]*
-- **Write the difference between WPA firewall and Network Firewall.** *[BR-Powergen Post: Assistant Engineer Date: 29 March, 2024 Exam Taker: BUET Marks: GK:60; Written: 5*8=40 [BTBX it book 385]]*
+- **What is Packet Filter of Firewall?** *[National Legal Aid Services Organization Assistant Maintenance Engineer 18.10.2025 CMPCT 1450 (ET: N/A)]*
+- **Write down the difference between Next-Generation Firewall (NGFW) and Web Application Firewall (WAF)?** *[Islami Bank PLC Senior Officer (Network/System) 14.03.2025 CMPCT 1331 (ET: BUET)]*
+- **Bangladesh Bank have client server and the communication with Mail Server, DNS server, Web server. Bangladesh Bank want to ensure the security using firewall on those server. Draw a diagram with the scenario.** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CMPCT 1323 (ET: DU)]*
+- **What is Demilitarized Zone (DMZ) and sandbox for security test?** *[PGCB Assistant Engineer (CSE) 17.05.2024 CMPCT 398 (ET: BUET)]*
+- **Different types of network firewalls. Explain NGFW compared to traditional firewall.** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 CMPCT 301 (ET: BIBM)]*
+- **What is Firewall? Discuss about different types of Firewall.** *[Sonali & Janata Bank Officer (IT) 14.10.2023 CMPCT 528 (ET: MIST)]*
+- **Draw a diagram of LAN including network Firewall. Why is firewall important in network security? List 5 major types of network firewalls. Differentiate between Traditional Firewall and Next Generation Firewall.** *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 CMPCT 532 (ET: MIST)]*
+- **What is firewall and why it is used?** *[Dhaka Mass Transit Company Limited (DMTCL) Assistant Engineer (ICT) 27.01.2023 CMPCT 475 (ET: N/A)]*
+- **What is the function of a firewall?** *[BCC Assistant Programmer 11.11.2023 CMPCT 545 (ET: N/A)]*
+- **DMZ and firewall placement in a diagram. (Approximate)** *[MGMCL Assistant Manager (ICT) 20.05.2022 CMPCT 651 (ET: BUET)]*
+- **What is Blacklist and Whitelist? Write down the difference between Black list and White list.** *[SPCB Sub-Assistant Programmer 2022 CMPCT 737 (ET: N/A)]*
+- **What is DMZ in data center? Describe using diagram? Write the network devices in this system?** *[BDCCL Assistant Manager (Cyber Security) 14.10.2022 CMPCT 756 (ET: N/A)]*
+- **Difference between blacklisting and whitelisting. Which is more secure and why?** *[PGCB Assistant Engineer (CSE) 30.09.2021 CMPCT 864 (ET: BUET)]*
+- **Write difference between Antivirus and Firewall.** *[BREB Assistant General Manager (IT) 2021 CMPCT 934 (ET: N/A)]*
+- **What is firewell? Draw a LAN network to showing firewall.** *[BREB Junior Assistant Manager (ICT) 2021 CMPCT 949 (ET: N/A)]*
+- **What is proxy server? Explain it.** *[BREB Assistant Junior Engineer (IT) 2019 CMPCT 1123 (ET: BREB)]*
+- **What is firewall? explain its work. Draw a LAN network and a firewall where firewall will be situated.** *[Bangladesh Bank Assistant Programmer 2019 CMPCT 1156 (ET: DU)]*
+- **What is Stateful and Stateless Firewall?** *[Dutch Bangla Bank Assistant Network/Hardware Engineer 2019 CMPCT 1159 (ET: BUET)]*
+- **What is DMZ? Explain with appropriate figure.** *[NESCO Manager (Software) 2018 CMPCT 1207 (ET: N/A)]*
+- **Write the difference between WPA firewall and Network Firewall.** *[BR-Powergen Post: Assistant Engineer Date: 29 March, 2024 Exam Taker: BUET Marks: GK:60; Written: 5*8=40 [BTBX 385]]*
 
 ## Web Vulnerabilities (SQL Injection, XSS, CSRF, Web Server Security) (6, 19)
 
@@ -1010,33 +1010,33 @@ $stmt->execute();                                // input can never change the S
 *Source (GfG): SQL injection, XSS, CSRF, XSS vs CSRF, XSS vs SQL injection, Web server and its types of attacks, Threat vulnerability risk exploit — https://www.geeksforgeeks.org/sql/sql-injection/ , https://www.geeksforgeeks.org/ethical-hacking/what-is-cross-site-scripting-xss/ , https://www.geeksforgeeks.org/ethical-hacking/what-is-cross-site-request-forgery-csrf/ , https://www.geeksforgeeks.org/difference-between-xss-and-csrf/ , https://www.geeksforgeeks.org/ethical-hacking/difference-between-xss-and-sql-injection/ , https://www.geeksforgeeks.org/web-server-and-its-types-of-attacks/ , https://www.geeksforgeeks.org/computer-networks/threat-vulnerability-risk-and-exploit/. The PHP password-hashing advice is (not from GfG).*
 
 **Previous MCQ questions:**
-- **How can we prevent SQL Injection Attack?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 CIT book 181 (ET: N/A)]*
-- **Which of the following is not a web server attack type?** *[Combined 2 Banks Senior Officer (IT) 2020 CIT book 170 (ET: N/A)]*
-- **How can we prevent SQL Injection Attack?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 131 (ET: N/A)]*
-- **A database can be hacked by-** *[Sonali and Janata Bank Assistant Database Administrator 25.09.2021 CIT book 110 (ET: N/A)]*
-- **Which tool could be used for detecting vulnerability through SQL injection?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CIT book 206 (ET: AUST)]*
-- **Which tool could be used for deleting vulnerability through SQL Injection?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 CIT book 247 (ET: N/A)]*
+- **How can we prevent SQL Injection Attack?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 CMPCT 181 (ET: N/A)]*
+- **Which of the following is not a web server attack type?** *[Combined 2 Banks Senior Officer (IT) 2020 CMPCT 170 (ET: N/A)]*
+- **How can we prevent SQL Injection Attack?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CMPCT 131 (ET: N/A)]*
+- **A database can be hacked by-** *[Sonali and Janata Bank Assistant Database Administrator 25.09.2021 CMPCT 110 (ET: N/A)]*
+- **Which tool could be used for detecting vulnerability through SQL injection?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CMPCT 206 (ET: AUST)]*
+- **Which tool could be used for deleting vulnerability through SQL Injection?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 CMPCT 247 (ET: N/A)]*
 
 **Previous Written questions:**
 - **Describe the SQL Injection and Cross-Site Scripting (XSS) web security threats and suggest preventive measures for each.** *[Officer (IT) 31 Jul 2026 bscs 02 (ET: N/A)]*
 - **Explain the vulnerability of SQL Injection. How can it be prevented?** *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
-- **What is Cross site script and SQL injection?** *[Islami Bank PLC Quality Assurance (QA) Engineer 14.03.2025 CIT book 1333 (ET: BUET)]*
-- **What is CSRF attack?** *[Islami Bank PLC Quality Assurance (QA) Engineer 14.03.2025 CIT book 1333 (ET: BUET)]*
-- **What is CSRF and XSS?** *[DESCO Sub-Assistant Engineer 20.06.2025 CIT book 1361 (ET: BUET)]*
-- **What is SQL Injection? How to Prevent against SQL Injection Attacks?** *[RAKUB Programmer (PO) 12.10.2021 CIT book 853-854 (ET: N/A)], [RAKUB Maintenance Engineer (PO) 05.10.2021 CIT book 857 (ET: N/A)], [Dhaka WASA Assistant Maintenance Engineer (Network) 04.07.2025 CIT book 1439 (ET: BUET)]*
-- **(b) Explain XSS and CSRF (how do you prevent these attacks).** *[Titas Gas Assistant Engineer (CSE) 24.05.2024 CIT book 415 (ET: BUET)]*
-- **Your bank wants to secure an e-banking online system and wants to configure a web server in your data center. What kind of tools and technology do you use for this?** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 CIT book 309 (ET: BIBM)]*
-- **What is SQL Injection attack? How it launched?** *[Sylhet Gas Field Limited (SGFL) Assistant Engineer (IT) 2023 CIT book 588 (ET: BUET)]*
-- **Write the difference types of Web application attacks?** *[Ministry of Land Assistant Maintenance Engineer 2023 CIT book 595 (ET: N/A)]*
-- **Write two differences between SQL Injection and cross site scripting (XSS).** *[BICIC Assistant Programmer 2022 CIT book 630 (ET: BUET)]*
-- **What is SQL injection? How to prevent it?** *[SPCB Sub-Assistant Programmer 2022 CIT book 738 (ET: N/A)]*
-- **What is Cross site script XSS and how can fix it?** *[SPCB Sub-Assistant Programmer 2022 CIT book 738 (ET: N/A)]*
-- **Write down the counter measure of SQL injection attack.** *[BDCCL Assistant Manager (Cyber Security) 14.10.2022 CIT book 753 (ET: N/A)]*
-- **What is SQL Injection? How can we protect web Application from SQL Injection attack?** *[SPCBL Assistant Maintenance Engineer 20.11.2021 CIT book 874 (ET: N/A)]*
-- **What is SQL injection? How many ways to prevent it?** *[Bangladesh Television Assistant Programmer 2019 CIT book 1064 (ET: N/A)]*
-- **(খ) Cross Site Scripting (XSS) বলতে কী বোঝায়? এর হাত থেকে রক্ষা পাওয়ার পদ্ধতিগুলো লিখুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 CIT book 1090 (ET: N/A)]*
-- **What is session hijacking and how to encrypt username and password in PHP?** *[Bangladesh Bank Assistant Maintenance Engineer 2017 CIT book 1227-1228 (ET: N/A)]*
-- **What are the important steps to secure a web server?** *[Bangladesh Bank Assistant Maintenance Engineer 2017 CIT book 1228 (ET: N/A)]*
+- **What is Cross site script and SQL injection?** *[Islami Bank PLC Quality Assurance (QA) Engineer 14.03.2025 CMPCT 1333 (ET: BUET)]*
+- **What is CSRF attack?** *[Islami Bank PLC Quality Assurance (QA) Engineer 14.03.2025 CMPCT 1333 (ET: BUET)]*
+- **What is CSRF and XSS?** *[DESCO Sub-Assistant Engineer 20.06.2025 CMPCT 1361 (ET: BUET)]*
+- **What is SQL Injection? How to Prevent against SQL Injection Attacks?** *[RAKUB Programmer (PO) 12.10.2021 CMPCT 853-854 (ET: N/A)], [RAKUB Maintenance Engineer (PO) 05.10.2021 CMPCT 857 (ET: N/A)], [Dhaka WASA Assistant Maintenance Engineer (Network) 04.07.2025 CMPCT 1439 (ET: BUET)]*
+- **(b) Explain XSS and CSRF (how do you prevent these attacks).** *[Titas Gas Assistant Engineer (CSE) 24.05.2024 CMPCT 415 (ET: BUET)]*
+- **Your bank wants to secure an e-banking online system and wants to configure a web server in your data center. What kind of tools and technology do you use for this?** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 CMPCT 309 (ET: BIBM)]*
+- **What is SQL Injection attack? How it launched?** *[Sylhet Gas Field Limited (SGFL) Assistant Engineer (IT) 2023 CMPCT 588 (ET: BUET)]*
+- **Write the difference types of Web application attacks?** *[Ministry of Land Assistant Maintenance Engineer 2023 CMPCT 595 (ET: N/A)]*
+- **Write two differences between SQL Injection and cross site scripting (XSS).** *[BICIC Assistant Programmer 2022 CMPCT 630 (ET: BUET)]*
+- **What is SQL injection? How to prevent it?** *[SPCB Sub-Assistant Programmer 2022 CMPCT 738 (ET: N/A)]*
+- **What is Cross site script XSS and how can fix it?** *[SPCB Sub-Assistant Programmer 2022 CMPCT 738 (ET: N/A)]*
+- **Write down the counter measure of SQL injection attack.** *[BDCCL Assistant Manager (Cyber Security) 14.10.2022 CMPCT 753 (ET: N/A)]*
+- **What is SQL Injection? How can we protect web Application from SQL Injection attack?** *[SPCBL Assistant Maintenance Engineer 20.11.2021 CMPCT 874 (ET: N/A)]*
+- **What is SQL injection? How many ways to prevent it?** *[Bangladesh Television Assistant Programmer 2019 CMPCT 1064 (ET: N/A)]*
+- **(খ) Cross Site Scripting (XSS) বলতে কী বোঝায়? এর হাত থেকে রক্ষা পাওয়ার পদ্ধতিগুলো লিখুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 CMPCT 1090 (ET: N/A)]*
+- **What is session hijacking and how to encrypt username and password in PHP?** *[Bangladesh Bank Assistant Maintenance Engineer 2017 CMPCT 1227-1228 (ET: N/A)]*
+- **What are the important steps to secure a web server?** *[Bangladesh Bank Assistant Maintenance Engineer 2017 CMPCT 1228 (ET: N/A)]*
 
 ## Cryptography Basics (Encryption, Symmetric/Asymmetric, Ciphers, DES/AES) (5, 19)
 
@@ -1339,32 +1339,32 @@ int main(void) {
 *Source (GfG): Cryptography and its types, Symmetric vs asymmetric encryption, What is cipher, Caesar cipher, Vigenère cipher, AES vs DES, Hashing vs encryption, DES, AES — https://www.geeksforgeeks.org/computer-networks/cryptography-and-its-types/ , https://www.geeksforgeeks.org/computer-networks/difference-between-symmetric-and-asymmetric-key-encryption/ , https://www.geeksforgeeks.org/computer-networks/what-is-cipher/ , https://www.geeksforgeeks.org/caesar-cipher-in-cryptography/ , https://www.geeksforgeeks.org/dsa/vigenere-cipher/ , https://www.geeksforgeeks.org/computer-networks/difference-between-aes-and-des-ciphers/ , https://www.geeksforgeeks.org/computer-networks/difference-between-hashing-and-encryption/ , https://www.geeksforgeeks.org/computer-networks/data-encryption-standard-des-set-1/ , https://www.geeksforgeeks.org/computer-networks/advanced-encryption-standard-aes/. The C code, key-count formulas, strength-factor list, multipath design, e-commerce flow and scenario analysis are (not from GfG).*
 
 **Previous MCQ questions:**
-- **________ is the technique of hiding secret data within an ordinary, non-secret, file or message in order to avoid detection; the secret data is then extracted at its destination.** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 CIT book 178 (ET: N/A)]*
-- **Which one is an encryption function?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 57 (ET: N/A)]*
-- **Which one of the following is false with respect to cryptography?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 108 (ET: N/A)]*
-- **In a Vigenere cipher, plaintext is *mypassword* and key is *stream*. What is the cipher text?** *[Combined 4 Bank Assistant Programmer (AP) 2020 CIT book 149 (ET: DU)]*
-- **The transformation of a message into an encoded from is known as ________** *[Sonali Bank Limited Assistant Programmer 2016 CIT book 252 (ET: N/A)]*
+- **________ is the technique of hiding secret data within an ordinary, non-secret, file or message in order to avoid detection; the secret data is then extracted at its destination.** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 CMPCT 178 (ET: N/A)]*
+- **Which one is an encryption function?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CMPCT 57 (ET: N/A)]*
+- **Which one of the following is false with respect to cryptography?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CMPCT 108 (ET: N/A)]*
+- **In a Vigenere cipher, plaintext is *mypassword* and key is *stream*. What is the cipher text?** *[Combined 4 Bank Assistant Programmer (AP) 2020 CMPCT 149 (ET: DU)]*
+- **The transformation of a message into an encoded from is known as ________** *[Sonali Bank Limited Assistant Programmer 2016 CMPCT 252 (ET: N/A)]*
 
 **Previous Written questions:**
 - **Explain the concepts of encryption and decryption with an example.** *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
 - **What is Encryption? What are the types? Explain the role of Encryption in security.** *[Senior Officer IT (Job ID: 10225) Date: 22-05-2026 (ET: N/A)]*
 - **Write the differences among encryption, hashing, and digital signatures. Mention their uses in cybersecurity.** *[NPCBL Sub Assistant Engineer: Cyber Security Analyst Date: 11 July 2026 (ET: N/A)]*
-- **Distinguish between Symmetric Encryption and Asymmetric Encryption. Give some examples of encryption algorithm. What are the different types of ciphers in cryptography? What are the factors to be considered for cryptographic strength?** *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 CIT book 533 (ET: MIST)]*
-- **What is Symmetric and Asymmetric Encryption? Explain with example.** *[NPCBL Executive Trainee (Software) 26.05.2023 CIT book 499 (ET: IBA)]*
-- **What is symmetric and Asymmetric key explain with example?** *[Mongla Port Authority Assistant Programmer 2023 CIT book 573 (ET: N/A)]*
-- **What is Cryptography? Difference between Symmetric and Asymmetric encryption with example. Draw and design public key encryption using Hash function. Draw a diagram for e-commerce online transactions.** *[Combined Bank Senior Officer (IT) 13.10.2023 CIT book 512 (ET: MIST)]*
-- **The high level method of DES...** *[BPDB Assistant Engineer (CSE) 24.02.2023 CIT book 450 (ET: BUET)]*
-- **Difference between symmetric and asymetric key encryption.** *[BEPZA Programmer 03.11.2023 CIT book 562 (ET: N/A)]*
-- **Identify the type of algorithm? (i) MD5 (ii) AES (iii) RSA (iv) Diffie-Hellman** *[BAPEX Assistant General Manager (ICT) 20.01.2023 CIT book 461 (ET: BUET)]*
-- **(খ) Plaintext ও Cipher text এর পার্থক্য লিখুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 CIT book 614 (ET: N/A)]*
-- **(ii) Symmetric Key Encryption and Asymmetric Key Encryption ব্যাখ্যা করুন।** *[BPSC Assistant Programmer (Ministry of Commerce) 2021 CIT book 790 (ET: N/A)]*
-- **(a) What is meant by Encryption and Decryption?** *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 CIT book 796 (ET: N/A)]*
-- **Write two symmetric key algorithm name.** *[JGTDSL Assistant Engineer (CSE) 08.10.2021 CIT book 859 (ET: N/A)]*
-- **The Caesar Cipher is a type of shift cipher. Shift Ciphers work by using the modulo operator to encrypt and decrypt messages. The Shift Cipher has a key K, which is an integer from 0 to 25. How to Encrypt, How to decrypt.** *[Janata Bank Ltd SO ( Assistant Network Engineer) 2020 CIT book 1009-1010 (ET: N/A)]*
-- **(গ) Plain Text and Cipher Text-এর মধ্যে মূল পার্থক্য কী? লিখুন।** *[16th NTRCA Lecturer (ICT) (CSE): 2019 CIT book 1069 (ET: N/A)]*
-- **(ক) Data encryption বলতে কী বোঝায়? বহুল ব্যবহৃত কয়েকটি encryption পদ্ধতির নাম লিখুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 CIT book 1095 (ET: N/A)]*
+- **Distinguish between Symmetric Encryption and Asymmetric Encryption. Give some examples of encryption algorithm. What are the different types of ciphers in cryptography? What are the factors to be considered for cryptographic strength?** *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 CMPCT 533 (ET: MIST)]*
+- **What is Symmetric and Asymmetric Encryption? Explain with example.** *[NPCBL Executive Trainee (Software) 26.05.2023 CMPCT 499 (ET: IBA)]*
+- **What is symmetric and Asymmetric key explain with example?** *[Mongla Port Authority Assistant Programmer 2023 CMPCT 573 (ET: N/A)]*
+- **What is Cryptography? Difference between Symmetric and Asymmetric encryption with example. Draw and design public key encryption using Hash function. Draw a diagram for e-commerce online transactions.** *[Combined Bank Senior Officer (IT) 13.10.2023 CMPCT 512 (ET: MIST)]*
+- **The high level method of DES...** *[BPDB Assistant Engineer (CSE) 24.02.2023 CMPCT 450 (ET: BUET)]*
+- **Difference between symmetric and asymetric key encryption.** *[BEPZA Programmer 03.11.2023 CMPCT 562 (ET: N/A)]*
+- **Identify the type of algorithm? (i) MD5 (ii) AES (iii) RSA (iv) Diffie-Hellman** *[BAPEX Assistant General Manager (ICT) 20.01.2023 CMPCT 461 (ET: BUET)]*
+- **(খ) Plaintext ও Cipher text এর পার্থক্য লিখুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 CMPCT 614 (ET: N/A)]*
+- **(ii) Symmetric Key Encryption and Asymmetric Key Encryption ব্যাখ্যা করুন।** *[BPSC Assistant Programmer (Ministry of Commerce) 2021 CMPCT 790 (ET: N/A)]*
+- **(a) What is meant by Encryption and Decryption?** *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 CMPCT 796 (ET: N/A)]*
+- **Write two symmetric key algorithm name.** *[JGTDSL Assistant Engineer (CSE) 08.10.2021 CMPCT 859 (ET: N/A)]*
+- **The Caesar Cipher is a type of shift cipher. Shift Ciphers work by using the modulo operator to encrypt and decrypt messages. The Shift Cipher has a key K, which is an integer from 0 to 25. How to Encrypt, How to decrypt.** *[Janata Bank Ltd SO ( Assistant Network Engineer) 2020 CMPCT 1009-1010 (ET: N/A)]*
+- **(গ) Plain Text and Cipher Text-এর মধ্যে মূল পার্থক্য কী? লিখুন।** *[16th NTRCA Lecturer (ICT) (CSE): 2019 CMPCT 1069 (ET: N/A)]*
+- **(ক) Data encryption বলতে কী বোঝায়? বহুল ব্যবহৃত কয়েকটি encryption পদ্ধতির নাম লিখুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 CMPCT 1095 (ET: N/A)]*
 - **Cryptography and Network Security Scenario: [BSCCPL AME 21-08-2026 (BUET)] Cox's Bazar wants to send confidential information to Kuakata through an insecure network. Cox's Bazar first generates a hash value using a Hash Function (H). The message, hash value, and routing data are combined and encrypted using Kuakata's Public Key (Ku). The encrypted ciphertext is transmitted through the network. During transmission, an attacker positioned between Cox's Bazar and Kuakata intercepts the encrypted data. The attacker captures the ciphertext and deliberately blocks it so that Kuakata never receives the message. However, the attacker is unable to read or decrypt the original message because Kuakata's Private Key (\text{Ku}^{-1}) is not available to the attacker. Kuakata is expected to decrypt the received ciphertext using its Private Key (\text{Ku}^{-1}) and verify the integrity of the message using the hash value whenever the message is successfully delivered. Questions: (a) Is there any digital signature? (b) Identify attack. (c) How to identify origin of the? (d) How to manage the attack. (e) Does the described communication provide a Digital Signature? Give reasons. If not, explain how Cox's Bazar can add a Digital Signature using Cox's Bazar's Private Key (\text{Kc}^{-1}) and verification using Cox's Bazar's Public Key (\text{Kc}). (f) Which security services are provided by the system among Confidentiality, Integrity, Authentication, Non-repudiation, and Availability? (g) Suggest suitable techniques or mechanisms to protect the communication against the attack identified in question (b). (h) Draw a complete communication diagram showing \text{Message} \to \text{Hash} \to \text{Routing Data} \to \text{Encryption with Ku} \to \text{Attacker} \to \text{Kuakata} \to \text{Decryption with } \text{Ku}^{-1}, and indicate the keys used in each stage.**
-- **Imagine yu should design a secure transmission protocol for sending data from one node to another node. You should divide the message in the multiple packets and this packets will be using different path so that any one cannot decrypt the message.** *[BDCCL Assistant Manager (Cyber Security) 14.10.2022 CIT book 756 (ET: N/A)]*
+- **Imagine yu should design a secure transmission protocol for sending data from one node to another node. You should divide the message in the multiple packets and this packets will be using different path so that any one cannot decrypt the message.** *[BDCCL Assistant Manager (Cyber Security) 14.10.2022 CMPCT 756 (ET: N/A)]*
 
 ## SSL/TLS, HTTPS, Secure Protocols (SSH, SFTP, SCP, 802.1x) (10, 12)
 
@@ -1595,30 +1595,30 @@ sftp admin@192.168.1.10                # interactive secure file transfer
 *Source (GfG): Secure Socket Layer, HTTP vs HTTPS, SSL/TLS handshake, SSH vs Telnet, SFTP, SSH command, Wireless security (802.1X/EAP) — https://www.geeksforgeeks.org/computer-networks/secure-socket-layer-ssl/ , https://www.geeksforgeeks.org/computer-networks/difference-between-http-and-https-2/ , https://www.geeksforgeeks.org/computer-networks/what-is-ssl-tls-handshake/ , https://www.geeksforgeeks.org/computer-networks/difference-ssh-telnet/ , https://www.geeksforgeeks.org/computer-networks/sftp-file-transfer-protocol/ , https://www.geeksforgeeks.org/linux-unix/ssh-command-in-linux-with-examples/ , https://www.geeksforgeeks.org/computer-networks/wireless-security-set-1/. The secure-protocol tables, port map, DB-connection steps, private-key-theft reasoning, public-CA/IP note, FTPS/SCP/TFTP details and the RADIUS port-state details are (not from GfG).*
 
 **Previous MCQ questions:**
-- **Which of the following statements is false with respect to SSL?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 101 (ET: N/A)]*
-- **What is/are the main operation of SSL/TLS?** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 CIT book 176 (ET: N/A)]*
-- **Which of the items listed below is the least strong security protocol?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 14 (ET: BIBM)]*
-- **Which protocol in data encryption of Network level?** *[BREB Assistant Programmer 2023 CIT book 31 (ET: N/A)]*
-- **What does https mean?** *[Janata Bank Limited Assistant Engineer (IT) 2015 CIT book 258 (ET: N/A)]*
-- **Which of the following is a secure way to transfer files from one device to another?** *[Pubali Bank Limited Officer (IT) 2012 CIT book 262 (ET: N/A)]*
-- **Which of the following standards provides port authentication?** *[Pubali Bank Limited Officer (IT) 2012 CIT book 264 (ET: N/A)]*
-- **Which of the following protocols has similar functionality to Telnet but operates more securely than Telnet?** *[Pubali Bank Limited Officer (IT) 2012 CIT book 264 (ET: N/A)]*
-- **Which of the following protocols is the MOST secure for transferring network device configurations?** *[Pubali Bank Limited Officer (IT) 2012 CIT book 265 (ET: N/A)]*
-- **Which of the following connections methods is considered secure?** *[Pubali Bank Limited Officer (IT) 2012 CIT book 266 (ET: N/A)]*
+- **Which of the following statements is false with respect to SSL?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CMPCT 101 (ET: N/A)]*
+- **What is/are the main operation of SSL/TLS?** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 CMPCT 176 (ET: N/A)]*
+- **Which of the items listed below is the least strong security protocol?** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 14 (ET: BIBM)]*
+- **Which protocol in data encryption of Network level?** *[BREB Assistant Programmer 2023 CMPCT 31 (ET: N/A)]*
+- **What does https mean?** *[Janata Bank Limited Assistant Engineer (IT) 2015 CMPCT 258 (ET: N/A)]*
+- **Which of the following is a secure way to transfer files from one device to another?** *[Pubali Bank Limited Officer (IT) 2012 CMPCT 262 (ET: N/A)]*
+- **Which of the following standards provides port authentication?** *[Pubali Bank Limited Officer (IT) 2012 CMPCT 264 (ET: N/A)]*
+- **Which of the following protocols has similar functionality to Telnet but operates more securely than Telnet?** *[Pubali Bank Limited Officer (IT) 2012 CMPCT 264 (ET: N/A)]*
+- **Which of the following protocols is the MOST secure for transferring network device configurations?** *[Pubali Bank Limited Officer (IT) 2012 CMPCT 265 (ET: N/A)]*
+- **Which of the following connections methods is considered secure?** *[Pubali Bank Limited Officer (IT) 2012 CMPCT 266 (ET: N/A)]*
 
 **Previous Written questions:**
-- **What is SSL?** *[BCC Assistant Network Engineer 18.10.2025 CIT book 1441 (ET: BCC)]*, *[BREB Assistant Hardware & Network Engineer 2019 CIT book 1124 (ET: BREB)]*
-- **Which client is used to security cannot to a remote server?** *[BARI Assistant Maintenance Engineer 15.11.2025 CIT book 1452 (ET: N/A)]*
-- **Ensure secure communication between a client application and the database server.** *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 CIT book 314 (ET: N/A)]*
-- **Difference between HTTP and HTTPs.** *[PGCB Assistant Engineer (CSE) 17.05.2024 CIT book 398 (ET: BUET)]*
+- **What is SSL?** *[BCC Assistant Network Engineer 18.10.2025 CMPCT 1441 (ET: BCC)]*, *[BREB Assistant Hardware & Network Engineer 2019 CMPCT 1124 (ET: BREB)]*
+- **Which client is used to security cannot to a remote server?** *[BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1452 (ET: N/A)]*
+- **Ensure secure communication between a client application and the database server.** *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 CMPCT 314 (ET: N/A)]*
+- **Difference between HTTP and HTTPs.** *[PGCB Assistant Engineer (CSE) 17.05.2024 CMPCT 398 (ET: BUET)]*
 - **(গ) HTTP ও HTTPS প্রোটোকলের মধ্যে সুরক্ষার দিক থেকে কোনটি কার্যকর?** *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
 - **Write down the basic differences of the following:**
-- **What is SSL, TLS, and HTTPs?** *[Ministry of Land Assistant Maintenance Engineer 2023 CIT book 594 (ET: N/A)]*
-- **Attacker steals private key of website that uses transport layer security and remains undetected what can be done with private key?** *[Combined Bank Assistant Programmer 09.06.2023 CIT book 493 (ET: N/A)]*
-- **(a) Write the full form of those: (i) SSL (ii) TSL** *[BITAC Assistant Maintenance Engineer (ICT) 2021 CIT book 819 (ET: BUET)]*
-- **(b) Which IP address may have secured via SSL and publicly by the Certificate Authority(CA). If secured Write Yes or otherwise No.** *[BITAC Assistant Maintenance Engineer (ICT) 2021 CIT book 819 (ET: BUET)]*
-- **HTTPs কীভাবে একটি Website-এর সুরক্ষা দেয়? ব্লক ডায়াফ্রামের মাধ্যমে উত্তর দিন।** *[40th BCS 2020 CIT book 971 (ET: BPSC)]*
-- **What is the difference among threat, vulnerability and risk? Explain SSL and TLS.** *[Bangladesh Bank Assistant Maintenance Engineer 2019 CIT book 1050 (ET: BUET)]*
+- **What is SSL, TLS, and HTTPs?** *[Ministry of Land Assistant Maintenance Engineer 2023 CMPCT 594 (ET: N/A)]*
+- **Attacker steals private key of website that uses transport layer security and remains undetected what can be done with private key?** *[Combined Bank Assistant Programmer 09.06.2023 CMPCT 493 (ET: N/A)]*
+- **(a) Write the full form of those: (i) SSL (ii) TSL** *[BITAC Assistant Maintenance Engineer (ICT) 2021 CMPCT 819 (ET: BUET)]*
+- **(b) Which IP address may have secured via SSL and publicly by the Certificate Authority(CA). If secured Write Yes or otherwise No.** *[BITAC Assistant Maintenance Engineer (ICT) 2021 CMPCT 819 (ET: BUET)]*
+- **HTTPs কীভাবে একটি Website-এর সুরক্ষা দেয়? ব্লক ডায়াফ্রামের মাধ্যমে উত্তর দিন।** *[40th BCS 2020 CMPCT 971 (ET: BPSC)]*
+- **What is the difference among threat, vulnerability and risk? Explain SSL and TLS.** *[Bangladesh Bank Assistant Maintenance Engineer 2019 CMPCT 1050 (ET: BUET)]*
 
 ## Cyber Crime, Cyber Threats, Vulnerability & Cyber Ethics (4, 11)
 
@@ -1794,23 +1794,23 @@ The two branches separate crimes against computers from ordinary crimes done thr
 *Source (GfG): Cyber crime, Threat vulnerability risk and exploit, White/Gray/Black hat hackers, Cybersecurity threats 2025, Cyberethics — https://www.geeksforgeeks.org/cyber-crime/ , https://www.geeksforgeeks.org/computer-networks/threat-vulnerability-risk-and-exploit/ , https://www.geeksforgeeks.org/computer-networks/what-are-white-hat-gray-hat-and-black-hat-hackers/ , https://www.geeksforgeeks.org/blogs/cybersecurity-threats/ , https://www.geeksforgeeks.org/computer-networks/what-is-cyberethics/. Copyright, cyberchondria, CTI database, Bangladesh Bank heist details, Bangladesh reporting bodies, extra crime names, banking-security outline, numeric risk examples and insider controls are (not from GfG).*
 
 **Previous MCQ questions:**
-- **The Bangladesh Bank robbery, also known as the Bangladesh bank cyber heist, was a theft that took place in February 2016. The governor of the central bank engaged ________ to lead the security incident response, vulnerability assessment and remediation.** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 CIT book 178 (ET: N/A)]*
-- **Which of the following describes investigating moral conduct concerning the digital media landscape?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 13 (ET: BIBM)]*
-- **What are hackers who find bugs and vulnerabilities called?** *[BCC Assistant Programmer 11.11.2023 CIT book 36 (ET: N/A)]*
-- **Which one of the following is the reason for “Cyberchondria”?** *[Sonali & Janata Bank Assistant Programmer 2018 CIT book 238 (ET: N/A)]*
+- **The Bangladesh Bank robbery, also known as the Bangladesh bank cyber heist, was a theft that took place in February 2016. The governor of the central bank engaged ________ to lead the security incident response, vulnerability assessment and remediation.** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 CMPCT 178 (ET: N/A)]*
+- **Which of the following describes investigating moral conduct concerning the digital media landscape?** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 13 (ET: BIBM)]*
+- **What are hackers who find bugs and vulnerabilities called?** *[BCC Assistant Programmer 11.11.2023 CMPCT 36 (ET: N/A)]*
+- **Which one of the following is the reason for “Cyberchondria”?** *[Sonali & Janata Bank Assistant Programmer 2018 CMPCT 238 (ET: N/A)]*
 
 **Previous Written questions:**
-- **Focus Witting: Banking Security (English) [Discuss the key security measures used in modern banking applications to protect customer data and prevent fraud.]** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [BTBX it book 229]]*
-- **সাইবার অপরাধের প্রকারভেদ পরিবেশের স্থায়িত্ব বর্ণনা করুন।** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CIT book 1464 (ET: N/A)]*
+- **Focus Witting: Banking Security (English) [Discuss the key security measures used in modern banking applications to protect customer data and prevent fraud.]** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [BTBX 229]]*
+- **সাইবার অপরাধের প্রকারভেদ পরিবেশের স্থায়িত্ব বর্ণনা করুন।** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CMPCT 1464 (ET: N/A)]*
 - **Why is cyber security important? What are the common types of cyber threats? Explain cyber security measures.** *[Senior Officer IT (Job ID: 10225) Date: 22-05-2026 (ET: N/A)]*
-- **Hacking a system without cracking the system, only for finding bugs and vulgarities is called?** *[BCC Assistant Programmer 11.11.2023 CIT book 545 (ET: N/A)]*
-- **What is Cybercrime? Cybercrime রোধে প্রয়োজনীয় পদক্ষেপ গুলো লিখ।** *[NPCBL Junior Assistant Manager (ICT) 2022 CIT book 642 (ET: BUET)]*
-- **What is Cyber space? Write some threats of cyber space.** *[DESCO Assistant Engineer (CSE) 10.09.2022 CIT book 699 (ET: BUET)]*
-- **Write the cyber security threats.** *[BARI Assistant Maintenance Engineer 26.08.2022 CIT book 702 (ET: N/A)]*
-- **What is Vulnerability?** *[BKSP Assistant Programmer 03.12.2022 CIT book 730 (ET: N/A)]*
-- **What is cyber threat intelligence database? What is the use of this in corporate office network?** *[BDCCL Assistant Manager (Cyber Security) 14.10.2022 CIT book 752 (ET: N/A)]*
-- **সাইবার অপরাধ কি? ৮টি সাইবার অপরাধ এর নাম লিখুন। সাইবার অপরাধ দূর করার জন্য ৬টি পন্থার নাম লিখুন।** *[BREB Junior Assistant Manager (ICT) 2021 CIT book 948-949 (ET: N/A)]*
-- **Employee causes the most risk of fraud and computer compromises- do you agree with the statement. Justify your answer.** *[Combined Bank Senior Officer (IT/ICT) 2019 CIT book 1113 (ET: DU)]*
+- **Hacking a system without cracking the system, only for finding bugs and vulgarities is called?** *[BCC Assistant Programmer 11.11.2023 CMPCT 545 (ET: N/A)]*
+- **What is Cybercrime? Cybercrime রোধে প্রয়োজনীয় পদক্ষেপ গুলো লিখ।** *[NPCBL Junior Assistant Manager (ICT) 2022 CMPCT 642 (ET: BUET)]*
+- **What is Cyber space? Write some threats of cyber space.** *[DESCO Assistant Engineer (CSE) 10.09.2022 CMPCT 699 (ET: BUET)]*
+- **Write the cyber security threats.** *[BARI Assistant Maintenance Engineer 26.08.2022 CMPCT 702 (ET: N/A)]*
+- **What is Vulnerability?** *[BKSP Assistant Programmer 03.12.2022 CMPCT 730 (ET: N/A)]*
+- **What is cyber threat intelligence database? What is the use of this in corporate office network?** *[BDCCL Assistant Manager (Cyber Security) 14.10.2022 CMPCT 752 (ET: N/A)]*
+- **সাইবার অপরাধ কি? ৮টি সাইবার অপরাধ এর নাম লিখুন। সাইবার অপরাধ দূর করার জন্য ৬টি পন্থার নাম লিখুন।** *[BREB Junior Assistant Manager (ICT) 2021 CMPCT 948-949 (ET: N/A)]*
+- **Employee causes the most risk of fraud and computer compromises- do you agree with the statement. Justify your answer.** *[Combined Bank Senior Officer (IT/ICT) 2019 CMPCT 1113 (ET: DU)]*
 
 ## Authentication, 2FA/MFA, Passwords & LDAP (2, 12)
 
@@ -1987,22 +1987,22 @@ if (password_verify($_POST['pass'], $hash)) { echo "Login OK"; }
 *Source (GfG): Two-factor authentication, Multi-factor authentication, Access control and its types, LDAP, Salted password hashing — https://www.geeksforgeeks.org/ethical-hacking/how-does-two-factor-authentication-2fa-work/ , https://www.geeksforgeeks.org/computer-networks/multifactor-authentication/ , https://www.geeksforgeeks.org/ethical-hacking/access-control-and-its-types/ , https://www.geeksforgeeks.org/lightweight-directory-access-protocol-ldap/ , https://www.geeksforgeeks.org/what-is-salted-password-hashing/. The TOTP diagram, banking strategy list, PHP code, salt table, LDAP ports, password tips and other-methods list are (not from GfG).*
 
 **Previous MCQ questions:**
-- **“Concurrent two-factor identity verification” is a biometric identification system that would requires ________.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CIT book 125 (ET: N/A)]*
-- **Special set of characters that computer associates with specific user identification is classified as ____.** *[Probashi Kallyan Bank Programmer: 2019 CIT book 210 (ET: AUST)]*
+- **“Concurrent two-factor identity verification” is a biometric identification system that would requires ________.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CMPCT 125 (ET: N/A)]*
+- **Special set of characters that computer associates with specific user identification is classified as ____.** *[Probashi Kallyan Bank Programmer: 2019 CMPCT 210 (ET: AUST)]*
 
 **Previous Written questions:**
 - **Multi-Factor Authentication (MFA) is mandatory in modern banking infrastructure. (a) Define the concept of MFA and explicitly list the three globally recognized categories of authentication factors.** *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
-- **টু-ফ্যাক্টর অথেনটিকেশন এবং ডিজিটাল সিগনেচার দিয়ে ডেটার সুরক্ষা কীভাবে করা হয়?** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CIT book 1464 (ET: N/A)]*
-- **(a) What is 2-factor authentication? Describe it with an example.** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CIT book 1356 (ET: N/A)], [BPSC Workshop Maintenance Engineer (CSE) 2021 CIT book 796 (ET: N/A)]*
-- **Your bank has an online banking system and this process is performed by sending OTP in mobile or OTP in mail when a customer transfers money from a mobile banking app or online. This is a secured policy. Without this biometric policy, how can you more secure your online banking? Explain your strategy.** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 CIT book 306 (ET: BIBM)]*
-- **How to work two factor authentication?** *[Mongla Port Authority Assistant Programmer 2023 CIT book 574 (ET: N/A)]*
-- **(b) How do you define 2 factor authentication? Give example.** *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 CIT book 486 (ET: N/A)]*
-- **(খ) Authentication বলতে কি বুঝায়? Two Factor Authenticating কি? উদাহরণসহ ব্যাখ্যা করুন।** *[BPSC Assistant Programmer (ICT Ministry) 2021 CIT book 769 (ET: N/A)]*
-- **What do you mean by two factor authentication? Explain with example.** *[BTRC Assistant Director (Technical) 2019 CIT book 1147-1148 (ET: N/A)]*
-- **Write down the full form of LDAP?** *[BARI Assistant Maintenance Engineer 15.11.2025 CIT book 1451 (ET: N/A)]*
-- **১৮. পাসওয়ার্ড সুরক্ষা জন্য যে পদ্ধতি ব্যবহার করা হয় তার নাম কী?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CIT book 942 (ET: N/A)]*
-- **(a) What is 2-factor authentication? Describe it with an example.** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [BTBX it book 65]]*
-- **(a) What is authentication? With example write a short note on “Two factor authentication”. [5 marks]** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [BTBX it book 335]]*
+- **টু-ফ্যাক্টর অথেনটিকেশন এবং ডিজিটাল সিগনেচার দিয়ে ডেটার সুরক্ষা কীভাবে করা হয়?** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CMPCT 1464 (ET: N/A)]*
+- **(a) What is 2-factor authentication? Describe it with an example.** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CMPCT 1356 (ET: N/A)], [BPSC Workshop Maintenance Engineer (CSE) 2021 CMPCT 796 (ET: N/A)]*
+- **Your bank has an online banking system and this process is performed by sending OTP in mobile or OTP in mail when a customer transfers money from a mobile banking app or online. This is a secured policy. Without this biometric policy, how can you more secure your online banking? Explain your strategy.** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 CMPCT 306 (ET: BIBM)]*
+- **How to work two factor authentication?** *[Mongla Port Authority Assistant Programmer 2023 CMPCT 574 (ET: N/A)]*
+- **(b) How do you define 2 factor authentication? Give example.** *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 CMPCT 486 (ET: N/A)]*
+- **(খ) Authentication বলতে কি বুঝায়? Two Factor Authenticating কি? উদাহরণসহ ব্যাখ্যা করুন।** *[BPSC Assistant Programmer (ICT Ministry) 2021 CMPCT 769 (ET: N/A)]*
+- **What do you mean by two factor authentication? Explain with example.** *[BTRC Assistant Director (Technical) 2019 CMPCT 1147-1148 (ET: N/A)]*
+- **Write down the full form of LDAP?** *[BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1451 (ET: N/A)]*
+- **১৮. পাসওয়ার্ড সুরক্ষা জন্য যে পদ্ধতি ব্যবহার করা হয় তার নাম কী?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CMPCT 942 (ET: N/A)]*
+- **(a) What is 2-factor authentication? Describe it with an example.** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [BTBX 65]]*
+- **(a) What is authentication? With example write a short note on “Two factor authentication”. [5 marks]** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [BTBX 335]]*
 
 ## Phishing, Cyber Attack Types & Hackers (1, 11)
 
@@ -2156,20 +2156,20 @@ The flow shows how one click on a fake link can end in stolen accounts.
 *Source (GfG): Types of phishing attacks, Phishing vs pharming, Types of cyber attacks, Cyber security intro, White/Gray/Black hat hackers, Cybersecurity threats 2025, Ransomware — https://www.geeksforgeeks.org/ethical-hacking/types-of-phishing-attacks-and-how-to-identify-them/ , https://www.geeksforgeeks.org/difference-between-phishing-and-pharming/ , https://www.geeksforgeeks.org/cybersecurity/types-of-cyber-attacks/ , https://www.geeksforgeeks.org/ethical-hacking/what-is-cyber-security/ , https://www.geeksforgeeks.org/computer-networks/what-are-white-hat-gray-hat-and-black-hat-hackers/ , https://www.geeksforgeeks.org/blogs/cybersecurity-threats/ , https://www.geeksforgeeks.org/computer-networks/ransomware-explained-how-it-works-and-how-to-prevent-it/. The step-by-step phishing process, damage list, microfinance scenario table, scenario template, SPF/DKIM/DMARC, DNSSEC, 3-2-1 backup, EternalBlue and extra hacker names are (not from GfG).*
 
 **Previous MCQ questions:**
-- **Which of the following describes an email that is sent to users with web links that direct them to malicious websites?** *[Pubali Bank Limited Officer (IT) 2012 CIT book 263 (ET: N/A)]*
+- **Which of the following describes an email that is sent to users with web links that direct them to malicious websites?** *[Pubali Bank Limited Officer (IT) 2012 CMPCT 263 (ET: N/A)]*
 
 **Previous Written questions:**
 - **What is a phishing attack? Explain its types and discuss methods to prevent it.** *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
-- **Briefly explain phishing attack and denial-of-service (DoS) attack.** *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 CIT book 1341 (ET: N/A)]*
-- **(b) Distinguish between phishing and pharming. Give examples to explain.** *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 CIT book 801 (ET: N/A)]*
-- **Phishing attack এর মাধ্যমে কীভাবে attack করা হয়। উহার কারণে কি ক্ষতি হতে পারে?** *[NESCO Junior Assistant Manager (ICT) 2021 CIT book 913 (ET: BUET)]*
-- **Let you procure a microfinance application and host it in your office's data centre. What kind of cyber-security threats should you be aware of and what steps would you take to mitigate the threats?** *[Combined Bank Senior Officer (IT) 17.05.2024 CIT book 332 (ET: BIBM)]*
-- **Write down the 10 most Cyber attacks. Difference among Black Hat hacker, Grey hat hacker and white hat hacker.** *[Sonali & Janata Bank Officer (IT) 14.10.2023 CIT book 526 (ET: MIST)]*
-- **What is Cyber Security? Write down the top 10 cyber attack. Discuss about Ransomware and DDoS attack.** *[Combined Bank Senior Officer (IT) 13.10.2023 CIT book 512 (ET: MIST)]*
-- **What is meant by Encryption and Decryption? What is Cyber security? Write down the top 10 cyber attack.** *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 CIT book 557 (ET: BIBM)]*
-- **Write down ten name of different attack through internet.** *[Sonali & Janata Bank Officer (IT/ICT) 2019 CIT book 1105-1106 (ET: AUST)]*, *[Probashi Kallyan Bank Programmer 2019 CIT book 1158 (ET: AUST)]*
-- **Write down the name of different attack through internet.** *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 CIT book 1162 (ET: N/A)]*, *[Bangladesh Development Bank Senior Officer (IT) 2017 CIT book 1219 (ET: N/A)]*
-- **Explain Cyber Attack Scenario-** *[DPDC Junior Assistant Manager (JAM) 27.06.2025 CIT book 1441 (ET: BUET)]*
+- **Briefly explain phishing attack and denial-of-service (DoS) attack.** *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 CMPCT 1341 (ET: N/A)]*
+- **(b) Distinguish between phishing and pharming. Give examples to explain.** *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 CMPCT 801 (ET: N/A)]*
+- **Phishing attack এর মাধ্যমে কীভাবে attack করা হয়। উহার কারণে কি ক্ষতি হতে পারে?** *[NESCO Junior Assistant Manager (ICT) 2021 CMPCT 913 (ET: BUET)]*
+- **Let you procure a microfinance application and host it in your office's data centre. What kind of cyber-security threats should you be aware of and what steps would you take to mitigate the threats?** *[Combined Bank Senior Officer (IT) 17.05.2024 CMPCT 332 (ET: BIBM)]*
+- **Write down the 10 most Cyber attacks. Difference among Black Hat hacker, Grey hat hacker and white hat hacker.** *[Sonali & Janata Bank Officer (IT) 14.10.2023 CMPCT 526 (ET: MIST)]*
+- **What is Cyber Security? Write down the top 10 cyber attack. Discuss about Ransomware and DDoS attack.** *[Combined Bank Senior Officer (IT) 13.10.2023 CMPCT 512 (ET: MIST)]*
+- **What is meant by Encryption and Decryption? What is Cyber security? Write down the top 10 cyber attack.** *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 CMPCT 557 (ET: BIBM)]*
+- **Write down ten name of different attack through internet.** *[Sonali & Janata Bank Officer (IT/ICT) 2019 CMPCT 1105-1106 (ET: AUST)]*, *[Probashi Kallyan Bank Programmer 2019 CMPCT 1158 (ET: AUST)]*
+- **Write down the name of different attack through internet.** *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 CMPCT 1162 (ET: N/A)]*, *[Bangladesh Development Bank Senior Officer (IT) 2017 CMPCT 1219 (ET: N/A)]*
+- **Explain Cyber Attack Scenario-** *[DPDC Junior Assistant Manager (JAM) 27.06.2025 CMPCT 1441 (ET: BUET)]*
 
 ## Public-Key Cryptography (RSA, Diffie-Hellman, PKI) (3, 9)
 
@@ -2405,20 +2405,20 @@ Key S1 = g^(ad)            Key S2 = g^(bc)
 *Source (GfG): RSA algorithm, Public key encryption, Diffie-Hellman implementation, MITM on Diffie-Hellman, Diffie-Hellman vs RSA, Public Key Infrastructure, Symmetric vs asymmetric — https://www.geeksforgeeks.org/computer-networks/rsa-algorithm-cryptography/ , https://www.geeksforgeeks.org/computer-networks/public-key-encryption/ , https://www.geeksforgeeks.org/implementation-diffie-hellman-algorithm/ , https://www.geeksforgeeks.org/python/man-in-the-middle-attack-in-diffie-hellman-key-exchange/ , https://www.geeksforgeeks.org/computer-networks/difference-between-diffie-hellman-and-rsa/ , https://www.geeksforgeeks.org/computer-networks/public-key-infrastructure/ , https://www.geeksforgeeks.org/computer-networks/difference-between-symmetric-and-asymmetric-key-encryption/. The p=7/q=13 example, key-count formula, DH prevention and DH year are (not from GfG).*
 
 **Previous MCQ questions:**
-- **In cryptography, RSA is-** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 52 (ET: N/A)]*
-- **In an asymmetric key encryption process, the key used to encrypt the data is known as a-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 CIT book 116 (ET: N/A)]*
-- **In the ____ protocol, the symmetric key is K= G^{xy} \pmod N, where G and N are public numbers.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 103 (ET: N/A)]*
+- **In cryptography, RSA is-** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CMPCT 52 (ET: N/A)]*
+- **In an asymmetric key encryption process, the key used to encrypt the data is known as a-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 CMPCT 116 (ET: N/A)]*
+- **In the ____ protocol, the symmetric key is K= G^{xy} \pmod N, where G and N are public numbers.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CMPCT 103 (ET: N/A)]*
 
 **Previous Written questions:**
-- **Describe a man-in the middle attack on the Diffie-Hellman key exchange protocol in which the adversary generates two public key pairs for the attack.** *[Bangladesh Bank Assistant Programmer 03.02.2023 CIT book 434 (ET: BIBM)]*
-- **What type of key used for decrypt message of PKI?** *[BARI Assistant Maintenance Engineer 10.05.2024 CIT book 1462 (ET: N/A)]*
-- **Breifly Explain Asymmetric encryption.** *[WZPGCL Assistant Engineer (CSE) 27.05.2023 CIT book 501 (ET: N/A)]*
-- **Describe RSA Algorithm and how it works?** *[Teletalk Assistant Manager (IT) 2023 CIT book 467 (ET: N/A)]*
-- **অথবা, (ক) Private key এবং Public key উদাহরণসহ ব্যাখ্যা করুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 CIT book 614 (ET: N/A)]*
-- **Difference between private key and public key.** *[BCC CA Monitoring System Project 2021 CIT book 829 (ET: N/A)]*
-- **(b) Describe secret key and public key encryption.** *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 CIT book 896 (ET: N/A)]*
-- **Public key cryptography কীভাবে কাজ করে?** *[BPSC Assistant Maintenance Engineer (CSE) 2020 CIT book 1020 (ET: N/A)]*
-- **What is public key encryption? Explain digital signature with example.** *[ICT Ministry Assistant Programmer 2017 CIT book 1238-1239 (ET: N/A)]*
+- **Describe a man-in the middle attack on the Diffie-Hellman key exchange protocol in which the adversary generates two public key pairs for the attack.** *[Bangladesh Bank Assistant Programmer 03.02.2023 CMPCT 434 (ET: BIBM)]*
+- **What type of key used for decrypt message of PKI?** *[BARI Assistant Maintenance Engineer 10.05.2024 CMPCT 1462 (ET: N/A)]*
+- **Breifly Explain Asymmetric encryption.** *[WZPGCL Assistant Engineer (CSE) 27.05.2023 CMPCT 501 (ET: N/A)]*
+- **Describe RSA Algorithm and how it works?** *[Teletalk Assistant Manager (IT) 2023 CMPCT 467 (ET: N/A)]*
+- **অথবা, (ক) Private key এবং Public key উদাহরণসহ ব্যাখ্যা করুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 CMPCT 614 (ET: N/A)]*
+- **Difference between private key and public key.** *[BCC CA Monitoring System Project 2021 CMPCT 829 (ET: N/A)]*
+- **(b) Describe secret key and public key encryption.** *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 CMPCT 896 (ET: N/A)]*
+- **Public key cryptography কীভাবে কাজ করে?** *[BPSC Assistant Maintenance Engineer (CSE) 2020 CMPCT 1020 (ET: N/A)]*
+- **What is public key encryption? Explain digital signature with example.** *[ICT Ministry Assistant Programmer 2017 CMPCT 1238-1239 (ET: N/A)]*
 
 ## Digital Signature, Digital Certificate & Certificate Authority (5, 7)
 
@@ -2581,20 +2581,20 @@ Receiver: Signature -> (decrypt with sender PUBLIC key) -> Digest D1
 *Source (GfG): Digital signatures and certificates, Public Key Infrastructure, X.509 authentication service, Cryptographic hash functions, What are digital certificates — https://www.geeksforgeeks.org/computer-networks/digital-signatures-certificates/ , https://www.geeksforgeeks.org/computer-networks/public-key-infrastructure/ , https://www.geeksforgeeks.org/computer-networks/x-509-authentication-service/ , https://www.geeksforgeeks.org/dsa/cryptography-hash-functions/ , https://www.geeksforgeeks.org/computer-networks/what-are-digital-certificates/. The toy RSA signing example, ICT Act/CCA note, CA brand examples and encryption-vs-hash-vs-signature table are (not from GfG).*
 
 **Previous MCQ questions:**
-- **Digital Signature uses which algorithm?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CIT book xx (ET: DU)]*
-- **Digital signature uses which algorithm for encryption?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CIT book xxii (ET: DU)]*
-- **Laili digitally signs a message and sends it to Mojnu. Verification of the signature by Mojnu requires-** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 CIT book 82 (ET: N/A)]*
-- **Which of the following is the role of Certification Authority (CA) in electronic commerce using public key encryption?** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 CIT book 174 (ET: N/A)]*
-- **Digital signature is a cryptographic method that ensures-** *[Combined 4 Bank Assistant Programmer (AP) 2020 CIT book 152 (ET: DU)]*
+- **Digital Signature uses which algorithm?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CMPCT xx (ET: DU)]*
+- **Digital signature uses which algorithm for encryption?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CMPCT xxii (ET: DU)]*
+- **Laili digitally signs a message and sends it to Mojnu. Verification of the signature by Mojnu requires-** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 CMPCT 82 (ET: N/A)]*
+- **Which of the following is the role of Certification Authority (CA) in electronic commerce using public key encryption?** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 CMPCT 174 (ET: N/A)]*
+- **Digital signature is a cryptographic method that ensures-** *[Combined 4 Bank Assistant Programmer (AP) 2020 CMPCT 152 (ET: DU)]*
 
 **Previous Written questions:**
-- **b) What is a digital signature? And why is that important?** *[Ministry of Finance Programmer 2013 CIT book 1272 (ET: N/A)]*
-- **ডিজিটাল সিগনেচার (Digital Signature) কী? এর কার্যকারিতা ব্যাখ্যা করুন।** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CIT book 1464 (ET: N/A)]*
-- **Difference between Digital signature and Digital certificate.** *[Sonali & Janata Bank Officer (IT) 14.10.2023 CIT book 527 (ET: MIST)]*
-- **What is digital signature? Where is it used?** *[BPSC (Ministry of Home Affairs) Assistant Engineer 17.05.2022 CIT book 635 (ET: N/A)]*
-- **What is a digital signature? Describe its role in digital security?** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CIT book 679 (ET: N/A)]*
-- **What is Digital signature? Explain shortly.** *[Microcredit Regulatory Authority (MRA) Assistant Maintenance Engineer 2022 CIT book 718 (ET: N/A)]*
-- **(b) Write down the purpose of Certification Authority (CA) in Digital Signature.** *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 CIT book 797 (ET: N/A)]*
+- **b) What is a digital signature? And why is that important?** *[Ministry of Finance Programmer 2013 CMPCT 1272 (ET: N/A)]*
+- **ডিজিটাল সিগনেচার (Digital Signature) কী? এর কার্যকারিতা ব্যাখ্যা করুন।** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CMPCT 1464 (ET: N/A)]*
+- **Difference between Digital signature and Digital certificate.** *[Sonali & Janata Bank Officer (IT) 14.10.2023 CMPCT 527 (ET: MIST)]*
+- **What is digital signature? Where is it used?** *[BPSC (Ministry of Home Affairs) Assistant Engineer 17.05.2022 CMPCT 635 (ET: N/A)]*
+- **What is a digital signature? Describe its role in digital security?** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 679 (ET: N/A)]*
+- **What is Digital signature? Explain shortly.** *[Microcredit Regulatory Authority (MRA) Assistant Maintenance Engineer 2022 CMPCT 718 (ET: N/A)]*
+- **(b) Write down the purpose of Certification Authority (CA) in Digital Signature.** *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 CMPCT 797 (ET: N/A)]*
 
 ## CIA Triad, Authorization & Non-Repudiation (3, 8)
 
@@ -2763,19 +2763,19 @@ Host A: data --hash--> H1 ----(data + H1)----> Host B: data --hash--> H2
 *Source (GfG): The CIA Triad in cryptography, Authentication vs authorization, What is non-repudiation, OSI security architecture, Cryptography and its types, What is cyber security — https://www.geeksforgeeks.org/cybersecurity/the-cia-triad-in-cryptography/ , https://www.geeksforgeeks.org/computer-networks/difference-between-authentication-and-authorization/ , https://www.geeksforgeeks.org/computer-networks/what-is-non-repudiation/ , https://www.geeksforgeeks.org/osi-security-architecture/ , https://www.geeksforgeeks.org/computer-networks/cryptography-and-its-types/ , https://www.geeksforgeeks.org/ethical-hacking/what-is-cyber-security/. The attack-to-CIA mapping, breach examples, information-system definition, protection-step list and Parkerian hexad are (not from GfG).*
 
 **Previous MCQ questions:**
-- **Which of the following is an attack that threatens the integrity of information?** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 CIT book 176 (ET: N/A)]*
-- **Which of the following statements best describes how the principle would be broken if a computer was no longer accessible?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 13 (ET: BIBM)]*
-- **Cyber security Triad means-** *[Combined 4 Bank Assistant Programmer (AP) 2020 CIT book 151 (ET: DU)]*
+- **Which of the following is an attack that threatens the integrity of information?** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 CMPCT 176 (ET: N/A)]*
+- **Which of the following statements best describes how the principle would be broken if a computer was no longer accessible?** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 13 (ET: BIBM)]*
+- **Cyber security Triad means-** *[Combined 4 Bank Assistant Programmer (AP) 2020 CMPCT 151 (ET: DU)]*
 
 **Previous Written questions:**
 - **What does CIA stand for in information security? Explain each component briefly.** *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
 - **What is authentication and authorization? What is the CIA triad in cyber security? How does it work?** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*
 - **(a) What is the CIA triad of information system? Briefly describe its each component.** *[NPCBL Sub Assistant Engineer: Cyber Security Analyst Date: 11 July 2026 (ET: N/A)]*
-- **Describe how the principles of Confidentiality, Integrity, and Availability work together to protect organizational data, and provide one real-world example of a security breach where one or more of these principles were compromised.** *[Combined Bank Senior Officer (IT) 17.10.2025 CIT book 1428 (ET: E-Zone)]*
-- **What is CIA Triad?** *[EGCB Sub-Divisional Engineer (ICT) 28.01.2023 CIT book 563 (ET: BUET)], [Teletalk Assistant Manager (IT) 2023 CIT book 465 (ET: N/A)]*
-- **Preserving confidentiality integrity and availability of data is a restatement of the concern over falsification, interception, masquerade and denial of service. Explain how the first three concepts relate to the last four.** *[Bangladesh Bank Assistant Programmer 03.02.2023 CIT book 435 (ET: BIBM)]*
-- **Information System কী? Information Syetem -এর সুরক্ষায় প্রয়োজনীয় পদক্ষেপ সংক্ষেপে বর্ণনা করুন?** *[41th BCS 2021 CIT book 883-884 (ET: N/A)]*
-- **What is non-repudiation in network security? Give a proper example.** *[Bangladesh Water Development Board Assistant Programmer 2018 CIT book 1189 (ET: N/A)]*
+- **Describe how the principles of Confidentiality, Integrity, and Availability work together to protect organizational data, and provide one real-world example of a security breach where one or more of these principles were compromised.** *[Combined Bank Senior Officer (IT) 17.10.2025 CMPCT 1428 (ET: E-Zone)]*
+- **What is CIA Triad?** *[EGCB Sub-Divisional Engineer (ICT) 28.01.2023 CMPCT 563 (ET: BUET)], [Teletalk Assistant Manager (IT) 2023 CMPCT 465 (ET: N/A)]*
+- **Preserving confidentiality integrity and availability of data is a restatement of the concern over falsification, interception, masquerade and denial of service. Explain how the first three concepts relate to the last four.** *[Bangladesh Bank Assistant Programmer 03.02.2023 CMPCT 435 (ET: BIBM)]*
+- **Information System কী? Information Syetem -এর সুরক্ষায় প্রয়োজনীয় পদক্ষেপ সংক্ষেপে বর্ণনা করুন?** *[41th BCS 2021 CMPCT 883-884 (ET: N/A)]*
+- **What is non-repudiation in network security? Give a proper example.** *[Bangladesh Water Development Board Assistant Programmer 2018 CMPCT 1189 (ET: N/A)]*
 
 ## VPN & IPsec (1, 7)
 
@@ -2957,16 +2957,16 @@ REMOTE ACCESS
 *Source (GfG): What is VPN, Site-to-site vs remote access VPN, IP Security (IPsec) — https://www.geeksforgeeks.org/computer-networks/what-is-vpn-how-it-works-types-of-vpn/ , https://www.geeksforgeeks.org/computer-networks/difference-between-site-to-site-vpn-and-remote-access-vpn/ , https://www.geeksforgeeks.org/computer-networks/ip-security-ipsec/. Protocol numbers (AH 51, ESP 50, UDP 500), the IPsec-vs-SSL VPN table and the layer of PPTP/L2TP are (not from GfG).*
 
 **Previous MCQ questions:**
-- **In which layer IPsec works?** *[BCC Assistant Programmer 11.11.2023 CIT book 36 (ET: N/A)]*
+- **In which layer IPsec works?** *[BCC Assistant Programmer 11.11.2023 CMPCT 36 (ET: N/A)]*
 
 **Previous Written questions:**
-- **What is IPSec? Describe components of IPSec. (05)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [BTBX it book 313]]*
-- **What is the purpose of VPN used in computer security?** *[Dhaka Mass Transit Company Limited (DMTCL) Assistant Engineer (ICT) 27.01.2023 CIT book 476 (ET: N/A)]*
-- **In which layer IPsec works?** *[BCC Assistant Programmer 11.11.2023 CIT book 547 (ET: N/A)]*
-- **What is VPN? How it is working.** *[BOF Assistant Programmer 2022 CIT book 732 (ET: MIST)]*
-- **(a) How can VPN provide secure communication platform? Explain site-to-site VPN and remote-access VPN using necessary figures.** *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 CIT book 800 (ET: N/A)]*
-- **What is VPN? Difference between site to site VPN and Remote access VPN.** *[RAKUB Network System Engineer (PO) 10.10.2021 CIT book 840 (ET: N/A)]*
-- **What is VPN? Why we use it?** *[Sonali Bank Ltd. Officer IT 2021 CIT book 909 (ET: N/A)]*
+- **What is IPSec? Describe components of IPSec. (05)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [BTBX 313]]*
+- **What is the purpose of VPN used in computer security?** *[Dhaka Mass Transit Company Limited (DMTCL) Assistant Engineer (ICT) 27.01.2023 CMPCT 476 (ET: N/A)]*
+- **In which layer IPsec works?** *[BCC Assistant Programmer 11.11.2023 CMPCT 547 (ET: N/A)]*
+- **What is VPN? How it is working.** *[BOF Assistant Programmer 2022 CMPCT 732 (ET: MIST)]*
+- **(a) How can VPN provide secure communication platform? Explain site-to-site VPN and remote-access VPN using necessary figures.** *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 CMPCT 800 (ET: N/A)]*
+- **What is VPN? Difference between site to site VPN and Remote access VPN.** *[RAKUB Network System Engineer (PO) 10.10.2021 CMPCT 840 (ET: N/A)]*
+- **What is VPN? Why we use it?** *[Sonali Bank Ltd. Officer IT 2021 CMPCT 909 (ET: N/A)]*
 
 ## Hashing (MD5, SHA, Avalanche Effect) & Hashing vs Encryption (1, 5)
 
@@ -3115,14 +3115,14 @@ print(hashlib.sha256(b"abd").hexdigest())   # one letter changed
 *Source (GfG): Difference between hashing, encryption and encoding, Cryptographic hash functions, Avalanche effect, MD5 vs SHA-1, How does a secure hash algorithm work, SHA-256 and SHA-3 — https://www.geeksforgeeks.org/computer-networks/difference-between-hashing-and-encryption/ , https://www.geeksforgeeks.org/dsa/cryptography-hash-functions/ , https://www.geeksforgeeks.org/computer-networks/avalanche-effect-in-cryptography/ , https://www.geeksforgeeks.org/computer-networks/difference-between-md5-and-sha1/ , https://www.geeksforgeeks.org/computer-networks/how-does-a-secure-hash-algorithm-work-in-cryptography/ , https://www.geeksforgeeks.org/computer-networks/sha-256-and-sha-3/. Block sizes, round counts, Python code outputs, salt/bcrypt note and the social-engineering paragraph are (not from GfG).*
 
 **Previous MCQ questions:**
-- **Which of the followings is not a data encryption algorithm?** *[Combined 4 Bank Assistant Programmer (AP) 2020 CIT book 153 (ET: DU)]*
+- **Which of the followings is not a data encryption algorithm?** *[Combined 4 Bank Assistant Programmer (AP) 2020 CMPCT 153 (ET: DU)]*
 
 **Previous Written questions:**
-- **Explain the operational difference between Hashing and Encryption. [SO IT 25-07-2026]** *[DESCO Assistant Engineer (CSE) 10.09.2022 CIT book 701 (ET: BUET)], [BKSP Assistant Programmer 03.12.2022 CIT book 730 (ET: N/A)]*
+- **Explain the operational difference between Hashing and Encryption. [SO IT 25-07-2026]** *[DESCO Assistant Engineer (CSE) 10.09.2022 CMPCT 701 (ET: BUET)], [BKSP Assistant Programmer 03.12.2022 CMPCT 730 (ET: N/A)]*
 - **What is social engineering? What is hashing? How is it different from encryption?** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*
-- **How many bits MD5 encryption?** *[BARI Assistant Maintenance Engineer 15.11.2025 CIT book 1451 (ET: N/A)]*
+- **How many bits MD5 encryption?** *[BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1451 (ET: N/A)]*
 - **6.2 Explain the operational difference between Hashing and Encryption.** *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)]*
-- **What is SHA-256 and SHA-512 in network security, what is avalanche effect, is it desirable or undesirable.** *[RPGCL Assistant Manager (ICT) 2022 CIT book 655 (ET: BUET)]*
+- **What is SHA-256 and SHA-512 in network security, what is avalanche effect, is it desirable or undesirable.** *[RPGCL Assistant Manager (ICT) 2022 CMPCT 655 (ET: BUET)]*
 
 ## Email Security & Email Attacks (Spam, Phishing, Malware by Email) (3, 3)
 
@@ -3254,14 +3254,14 @@ The flow shows that user action on one email starts most attacks.
 *Source (GfG): Types of email attacks, What is email security, What is DMARC, Spoofing in cyber security — https://www.geeksforgeeks.org/types-of-email-attacks/ , https://www.geeksforgeeks.org/ethical-hacking/what-is-email-security/ , https://www.geeksforgeeks.org/techtips/what-is-dmarc/ , https://www.geeksforgeeks.org/computer-networks/what-is-spoofing-in-cyber-security/. The email definition, ports, email path, attachment-attack steps, TLS-in-transit detail, algorithm list, several spam precautions and the "downloaded email" answer are (not from GfG).*
 
 **Previous MCQ questions:**
-- **Which algorithm is used in email security?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CIT book xix (ET: DU)]*
-- **What kind of encryption is used for securing emails in transit?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CIT book xx (ET: DU)]*
-- **An unsolicited e-mail message sent to many recipients at once is a-** *[Combined Bank Officer (IT) 04.10.2024 CIT book 17 (ET: BIBM)]*
+- **Which algorithm is used in email security?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CMPCT xix (ET: DU)]*
+- **What kind of encryption is used for securing emails in transit?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CMPCT xx (ET: DU)]*
+- **An unsolicited e-mail message sent to many recipients at once is a-** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 17 (ET: BIBM)]*
 
 **Previous Written questions:**
-- **Unsoliciated email is called?** *[BARI Assistant Maintenance Engineer 10.05.2024 CIT book 1462 (ET: N/A)]*
-- **If you downloaded the email, you will be able to face the problem. Which attack do you face?** *[BCC Assistant Programmer 11.11.2023 CIT book 546 (ET: N/A)]*
-- **e) What is email? What precautions can be taken to prevent unnecessary and unwanted e-mails?** *[Ministry of Finance Programmer 2013 CIT book 1272 (ET: N/A)]*
+- **Unsoliciated email is called?** *[BARI Assistant Maintenance Engineer 10.05.2024 CMPCT 1462 (ET: N/A)]*
+- **If you downloaded the email, you will be able to face the problem. Which attack do you face?** *[BCC Assistant Programmer 11.11.2023 CMPCT 546 (ET: N/A)]*
+- **e) What is email? What precautions can be taken to prevent unnecessary and unwanted e-mails?** *[Ministry of Finance Programmer 2013 CMPCT 1272 (ET: N/A)]*
 
 ## Cyber Law of Bangladesh & Critical Information Infrastructure (CII) (2, 3)
 
@@ -3378,12 +3378,12 @@ Bangladesh's main cyber law changed step by step; each law replaced or reformed 
 *Source: not from GfG (GfG has no Bangladesh cyber-law page). Top web results used — https://en.wikipedia.org/wiki/Cyber_Security_Act,_2023 , https://www.mondaq.com/new-technology/1659100/cyber-security-ordinance-2025-implications-for-businesses-in-bangladesh , https://www.tbsnews.net/bangladesh/govt-approves-cyber-security-ordinance-2025-repeals-9-sections-previous-law-1135181 , https://www.dhakatribune.com/bangladesh/295214/29-organizations-listed-as-%E2%80%98critical-information , https://www.thedailystar.net/news/bangladesh/news/29-institutions-critical-info-infrastructure-3134666 ; plus this repository's answer files (`1. All-previous-year-answer/written-answers`, `1. All-previous-year-answer/mcq-answers`), which carry a "verify" note on the CII count.*
 
 **Previous MCQ questions:**
-- **Which of the following protected by copyright ACT?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 CIT book 22 (ET: BIBM)]*
-- **Which year declared Cybersecurity act in Bangladesh?** *[BPDB Assistant Engineer (CSE) 24.02.2023 CIT book 29 (ET: BUET)]*
+- **Which of the following protected by copyright ACT?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 CMPCT 22 (ET: BIBM)]*
+- **Which year declared Cybersecurity act in Bangladesh?** *[BPDB Assistant Engineer (CSE) 24.02.2023 CMPCT 29 (ET: BUET)]*
 
 **Previous Written questions:**
 - **What is CII? How many CII organizations? Name 10 CII organization name.** *[BEPRC Assistant Programmer 08.08.2026 (ET: N/A)]*
-- **CTC কী? কী কাজে ব্যবহার হয়?** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CIT book 1464 (ET: N/A)]*
+- **CTC কী? কী কাজে ব্যবহার হয়?** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CMPCT 1464 (ET: N/A)]*
 - **(c) Briefly write about the cybersecurity laws of Bangladesh.** *[NPCBL Sub Assistant Engineer: Cyber Security Analyst Date: 11 July 2026 (ET: N/A)]*
 
 ## Buffer Overflow & Software Security Checks (1, 2)
@@ -3555,11 +3555,11 @@ GfG says **security testing** is non-functional testing that verifies the applic
 *Source (GfG): Buffer overflow attack with example, Threat vulnerability risk and exploit, Security testing — https://www.geeksforgeeks.org/cpp/buffer-overflow-attack-with-example/ , https://www.geeksforgeeks.org/computer-networks/threat-vulnerability-risk-and-exploit/ , https://www.geeksforgeeks.org/software-testing/security-testing/. The stack-frame diagram, safe code version, canary/ASLR/DEP, Morris worm, Heartbleed, memory-bug list and the arranged pre-release checklist are (not from GfG).*
 
 **Previous MCQ questions:**
-- **Which one is the part of software vulnerability?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CIT book 159 (ET: N/A)]*
+- **Which one is the part of software vulnerability?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CMPCT 159 (ET: N/A)]*
 
 **Previous Written questions:**
-- **As a programmer when you release a software What security should you check before release your software.** *[National Skills Development Authority – NSDA Post: Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:90 GK:60, T:30 [BTBX it book 376-377]]*
-- **Explain buffer overflow attack with an example.** *[BTCL Assistant Manager (Technical) 2023 CIT book 592 (ET: BUET)]*
+- **As a programmer when you release a software What security should you check before release your software.** *[National Skills Development Authority – NSDA Post: Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:90 GK:60, T:30 [BTBX 376-377]]*
+- **Explain buffer overflow attack with an example.** *[BTCL Assistant Manager (Technical) 2023 CMPCT 592 (ET: BUET)]*
 
 ## IDS & IPS (Intrusion Detection / Prevention Systems) (0, 0)
 

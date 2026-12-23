@@ -393,135 +393,135 @@ else             { printf("Imaginary roots"); }
 *Source (GfG): Loops in C, Switch statement in C, Difference between break and continue statement in C, do...while loop in C — https://www.geeksforgeeks.org/c/c-loops/ , https://www.geeksforgeeks.org/c/c-switch-statement/ , https://www.geeksforgeeks.org/c/difference-between-break-and-continue-statement-in-c/ , https://www.geeksforgeeks.org/c/c-do-while-loop/*
 
 **Previous MCQ questions:**
-- **Find Output:** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CIT book xviii (ET: DU)]*
-- **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 16 (ET: BIBM)]*
-- **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 16 (ET: BIBM)]*
-- **How many times will loop iterate?** *[NPCBL Executive Trainee (Software) 2023 CIT book 38 (ET: N/A)]*
-- **What will be the output of the following “C” code fragment?** *[NPCBL Executive Trainee (Software) 2023 CIT book 40 (ET: N/A)]*
-- **Which for loop statement is invalid?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 167 (ET: N/A)]*
-- **What will be the output of this C program?** *[Combined 4 Bank Assistant Programmer (AP) 2020 CIT book 153 (ET: DU)]*
-- **Which of the following statements about the "do while" loop is correct?** *[Combined Bank Senior Officer (IT) 17.05.2024 CIT book 6 (ET: BIBM)]*
-- **Which for loop has range of similar indexes of 'i' used in for (i = 0; i < n; i++)?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 16 (ET: BIBM)]*
-- **Consider int i=0; Then which of the following is not an infinite loop?** *[NPCBL Executive Trainee (Software) 2023 CIT book 40 (ET: N/A)]*
-- **Which keyword is used to skip the rest of a loop and carry on from the top of the loop again?** *[NPCBL Executive Trainee (Software) 2023 CIT book 40 (ET: N/A)]*
-- **What can be used to terminate for(;;)?** *[BCC Assistant Programmer 11.11.2023 CIT book 36 (ET: N/A)]*
-- **The ________ loop is especially useful when you process a menu selection?** *[Combined 2 Banks Senior Officer (IT) 2020 CIT book 170 (ET: N/A)]*
-- **C programming Language এ কোনো loop থেকে তৎক্ষণাৎ বের করার জন্য উল্লেখিত কোনটি ব্যবহৃত হয়?** *[BPSC Assistant Network Engineer 2019 CIT book 196 (ET: N/A)]*
-- **Which Control statement can be executed at least once?** *[Probashi Kallyan Bank Assistant Programmer 2018 CIT book 235 (ET: N/A)]*
-- **Which of the following cannot be checked in a switch-case statement?** *[Probashi Kallyan Bank Assistant Programmer 2018 CIT book 238 (ET: N/A)]*
-- **Which control statement can be executed at least once?** *[Combined Bank Maintenance Engineer 2018 CIT book 226 (ET: N/A)]*
-- **What is an example of iteration in C?** *[Combined 3 Bank Assistant Programmer 2018 CIT book 231 (ET: N/A)]*
-- **What are the final values of a and c in the following C statement? (initialize value a=2, c=1) c=c? c=2:a=0;** *[Combined 3 Bank Assistant Programmer 2018 CIT book 233 (ET: N/A)]*
-- **Which of the following doesn’t require an ‘&’ for the input in scanf ( ) ?** *[Combined 3 Bank Assistant Programmer 2018 CIT book 233 (ET: N/A)]*
-- **Which are the keywords of structured programming?** *[Bangladesh Bank Assistant Programmer 2016 CIT book 245 (ET: N/A)]*
-- **Which for loop has range of similar indexes of ‘i’ used in for(i=0; i<n; i++)?[ for(i=0; i<n; i++) লুপের সমান ইনডেক্স রেঞ্জ নিচের কোন লুপটিতে ব্যবহৃত হয়েছে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [BTBX it book 508]]*
+- **Find Output:** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CMPCT xviii (ET: DU)]*
+- **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 16 (ET: BIBM)]*
+- **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 16 (ET: BIBM)]*
+- **How many times will loop iterate?** *[NPCBL Executive Trainee (Software) 2023 CMPCT 38 (ET: N/A)]*
+- **What will be the output of the following “C” code fragment?** *[NPCBL Executive Trainee (Software) 2023 CMPCT 40 (ET: N/A)]*
+- **Which for loop statement is invalid?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CMPCT 167 (ET: N/A)]*
+- **What will be the output of this C program?** *[Combined 4 Bank Assistant Programmer (AP) 2020 CMPCT 153 (ET: DU)]*
+- **Which of the following statements about the "do while" loop is correct?** *[Combined Bank Senior Officer (IT) 17.05.2024 CMPCT 6 (ET: BIBM)]*
+- **Which for loop has range of similar indexes of 'i' used in for (i = 0; i < n; i++)?** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 16 (ET: BIBM)]*
+- **Consider int i=0; Then which of the following is not an infinite loop?** *[NPCBL Executive Trainee (Software) 2023 CMPCT 40 (ET: N/A)]*
+- **Which keyword is used to skip the rest of a loop and carry on from the top of the loop again?** *[NPCBL Executive Trainee (Software) 2023 CMPCT 40 (ET: N/A)]*
+- **What can be used to terminate for(;;)?** *[BCC Assistant Programmer 11.11.2023 CMPCT 36 (ET: N/A)]*
+- **The ________ loop is especially useful when you process a menu selection?** *[Combined 2 Banks Senior Officer (IT) 2020 CMPCT 170 (ET: N/A)]*
+- **C programming Language এ কোনো loop থেকে তৎক্ষণাৎ বের করার জন্য উল্লেখিত কোনটি ব্যবহৃত হয়?** *[BPSC Assistant Network Engineer 2019 CMPCT 196 (ET: N/A)]*
+- **Which Control statement can be executed at least once?** *[Probashi Kallyan Bank Assistant Programmer 2018 CMPCT 235 (ET: N/A)]*
+- **Which of the following cannot be checked in a switch-case statement?** *[Probashi Kallyan Bank Assistant Programmer 2018 CMPCT 238 (ET: N/A)]*
+- **Which control statement can be executed at least once?** *[Combined Bank Maintenance Engineer 2018 CMPCT 226 (ET: N/A)]*
+- **What is an example of iteration in C?** *[Combined 3 Bank Assistant Programmer 2018 CMPCT 231 (ET: N/A)]*
+- **What are the final values of a and c in the following C statement? (initialize value a=2, c=1) c=c? c=2:a=0;** *[Combined 3 Bank Assistant Programmer 2018 CMPCT 233 (ET: N/A)]*
+- **Which of the following doesn’t require an ‘&’ for the input in scanf ( ) ?** *[Combined 3 Bank Assistant Programmer 2018 CMPCT 233 (ET: N/A)]*
+- **Which are the keywords of structured programming?** *[Bangladesh Bank Assistant Programmer 2016 CMPCT 245 (ET: N/A)]*
+- **Which for loop has range of similar indexes of ‘i’ used in for(i=0; i<n; i++)?[ for(i=0; i<n; i++) লুপের সমান ইনডেক্স রেঞ্জ নিচের কোন লুপটিতে ব্যবহৃত হয়েছে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [BTBX 508]]*
 
 **Previous Written questions:**
-- **Write a C program to check the number in EVEN or ODD.** *[BCC CA Monitoring System Project 2021 CIT book 830 (ET: N/A)], [BEPRC Assistant Programmer 08.08.2026 (ET: N/A)]*
-- **Write a C/Java program to determine if a given year is a leap year nor not.** *[DPDC Junior Assistant Manager (JAM) 27.06.2025 CIT book 1440 (ET: BUET)]*
-- **Write a structured program (in C or Python) that takes an integer input n and prints the sum of all even numbers from 1 to n.** *[Combined Bank Senior Officer (IT) 17.10.2025 CIT book 1423 (ET: E-Zone)]*
-- **(a) Difference between a while loop and do-while loop.** *[Cadet College (Combined) Lecturer ICT 11.05.2025 CIT book 1446 (ET: N/A)]*
-- **Write down a program is any high level language to read an integer and display a pattern like below. For example, if the given integer number is 1234, then the following pattern will be printed.** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CIT book 1354 (ET: N/A)]*
-- **Write a C/Java program to check Armstrong number or not.** *[BREB Assistant General Manager (IT) 2021 CIT book 934 (ET: N/A)], [BREB Assistant Programmer (AP) 21.02.2025 CIT book 1334 (ET: N/A)]*
-- **Write a program from the following series: $e^x = 1 + \frac{x}{1} + \frac{x^2}{2!} + \frac{x^3}{3!} + \dots$** *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 CIT book 316 (ET: N/A)]*
-- **Write a C program to find sum of: $X - \frac{X^3}{3!} + \frac{X^5}{5!} - \frac{X^7}{7!} \dots N$** *[PGCB Assistant Engineer (CSE) 17.05.2024 CIT book 397 (ET: BUET)]*
+- **Write a C program to check the number in EVEN or ODD.** *[BCC CA Monitoring System Project 2021 CMPCT 830 (ET: N/A)], [BEPRC Assistant Programmer 08.08.2026 (ET: N/A)]*
+- **Write a C/Java program to determine if a given year is a leap year nor not.** *[DPDC Junior Assistant Manager (JAM) 27.06.2025 CMPCT 1440 (ET: BUET)]*
+- **Write a structured program (in C or Python) that takes an integer input n and prints the sum of all even numbers from 1 to n.** *[Combined Bank Senior Officer (IT) 17.10.2025 CMPCT 1423 (ET: E-Zone)]*
+- **(a) Difference between a while loop and do-while loop.** *[Cadet College (Combined) Lecturer ICT 11.05.2025 CMPCT 1446 (ET: N/A)]*
+- **Write down a program is any high level language to read an integer and display a pattern like below. For example, if the given integer number is 1234, then the following pattern will be printed.** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CMPCT 1354 (ET: N/A)]*
+- **Write a C/Java program to check Armstrong number or not.** *[BREB Assistant General Manager (IT) 2021 CMPCT 934 (ET: N/A)], [BREB Assistant Programmer (AP) 21.02.2025 CMPCT 1334 (ET: N/A)]*
+- **Write a program from the following series: $e^x = 1 + \frac{x}{1} + \frac{x^2}{2!} + \frac{x^3}{3!} + \dots$** *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 CMPCT 316 (ET: N/A)]*
+- **Write a C program to find sum of: $X - \frac{X^3}{3!} + \frac{X^5}{5!} - \frac{X^7}{7!} \dots N$** *[PGCB Assistant Engineer (CSE) 17.05.2024 CMPCT 397 (ET: BUET)]*
 - **Salary Range and Tax Calculation are given:**
-- **Write a C program find prime number 1 to n.** *[NSDA Assistant Maintenance Engineer 11.05.2024 CIT book 384 (ET: N/A)]*
+- **Write a C program find prime number 1 to n.** *[NSDA Assistant Maintenance Engineer 11.05.2024 CMPCT 384 (ET: N/A)]*
 - **Write a program in any language to find the prime numbers between 1.......n, where n is taken as user input.**
-- **Write a Program Prime number print from 1 to n.** *[Combined Bank Assistant Programmer 09.02.2024 CIT book 294 (ET: BIBM)]*
+- **Write a Program Prime number print from 1 to n.** *[Combined Bank Assistant Programmer 09.02.2024 CMPCT 294 (ET: BIBM)]*
 - **Write a Program Floyds triangle n=5**
-- **Write a C Program Find sum of the series: 1+2+4+7+11+..........+N** *[Combined Bank Assistant Programmer 09.02.2024 CIT book 295 (ET: BIBM)]*
-- **Write a C program: ax^2+bx+c=0** *[BPDB Assistant Engineer (CSE) 10.05.2024 CIT book 390 (ET: BUET)]*
-- **Write a program that take a number as input and output should be sum of digits of that number using python/C also draw its flow chart.** *[BKSP Assistant Programmer 13.07.2024 CIT book 1457 (ET: N/A)]*
+- **Write a C Program Find sum of the series: 1+2+4+7+11+..........+N** *[Combined Bank Assistant Programmer 09.02.2024 CMPCT 295 (ET: BIBM)]*
+- **Write a C program: ax^2+bx+c=0** *[BPDB Assistant Engineer (CSE) 10.05.2024 CMPCT 390 (ET: BUET)]*
+- **Write a program that take a number as input and output should be sum of digits of that number using python/C also draw its flow chart.** *[BKSP Assistant Programmer 13.07.2024 CMPCT 1457 (ET: N/A)]*
 - **Find the output from the following: take input and looks the output:**
 - **Given a code with a variable value "a=85" and finds its output a=85**
-- **(ক) C ভাষায় ব্যবহৃত বিভিন্ন ধরনের Data Type বর্ণনা করুন।** *[18th NTRCA - College Lecturer (ICT) 13.07.2024 CIT book 407 (ET: N/A)]*
-- **(খ) একটি ধনাত্মক পূর্ণ সংখ্যার Factorial নির্ণয়ের C program লিখুন।** *[18th NTRCA - College Lecturer (ICT) 13.07.2024 CIT book 408 (ET: N/A)]*
-- **Write a program swap two numbers without using 3rd variable.** *[WZPGCL Assistant Engineer (CSE) 27.05.2023 CIT book 501 (ET: N/A)]*
-- **Write a program for following sequence and analyze complexity of the program** *[Sonali & Janata Bank Officer (IT) 14.10.2023 CIT book 522 (ET: MIST)]*
-- **Write a C/C++ program to count the prime number up to N.** *[Sheikh Kamal IT Training & Incubation Center Assistant Programmer/Instructor 04.08.2023 CIT book 599 (ET: N/A)]*
-- **Write a C/C++ program for check out a leap year program.** *[Sheikh Kamal IT Training & Incubation Center Assistant Programmer/Instructor 04.08.2023 CIT book 599 (ET: N/A)]*
-- **Write a Program:** *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 CIT book 506 (ET: N/A)]*
-- **Find the output of the following program including time and space complexity.** *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 CIT book 542 (ET: MIST)]*
-- **Write a program find prime number between 1 to 100?** *[NPCBL Executive Trainee (Software) 26.05.2023 CIT book 499 (ET: IBA)]*
-- **Write a C program sum of 1 to 100.** *[Mongla Port Authority Assistant Programmer 2023 CIT book 571 (ET: N/A)]*
-- **Write a Program:** *[DESCO Assistant Engineer 20.05.2023 CIT book 579 (ET: DESCO)]*
+- **(ক) C ভাষায় ব্যবহৃত বিভিন্ন ধরনের Data Type বর্ণনা করুন।** *[18th NTRCA - College Lecturer (ICT) 13.07.2024 CMPCT 407 (ET: N/A)]*
+- **(খ) একটি ধনাত্মক পূর্ণ সংখ্যার Factorial নির্ণয়ের C program লিখুন।** *[18th NTRCA - College Lecturer (ICT) 13.07.2024 CMPCT 408 (ET: N/A)]*
+- **Write a program swap two numbers without using 3rd variable.** *[WZPGCL Assistant Engineer (CSE) 27.05.2023 CMPCT 501 (ET: N/A)]*
+- **Write a program for following sequence and analyze complexity of the program** *[Sonali & Janata Bank Officer (IT) 14.10.2023 CMPCT 522 (ET: MIST)]*
+- **Write a C/C++ program to count the prime number up to N.** *[Sheikh Kamal IT Training & Incubation Center Assistant Programmer/Instructor 04.08.2023 CMPCT 599 (ET: N/A)]*
+- **Write a C/C++ program for check out a leap year program.** *[Sheikh Kamal IT Training & Incubation Center Assistant Programmer/Instructor 04.08.2023 CMPCT 599 (ET: N/A)]*
+- **Write a Program:** *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 CMPCT 506 (ET: N/A)]*
+- **Find the output of the following program including time and space complexity.** *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 CMPCT 542 (ET: MIST)]*
+- **Write a program find prime number between 1 to 100?** *[NPCBL Executive Trainee (Software) 26.05.2023 CMPCT 499 (ET: IBA)]*
+- **Write a C program sum of 1 to 100.** *[Mongla Port Authority Assistant Programmer 2023 CMPCT 571 (ET: N/A)]*
+- **Write a Program:** *[DESCO Assistant Engineer 20.05.2023 CMPCT 579 (ET: DESCO)]*
 - **Write a C program to print the following pattern:**
-- **Write a C code that show factorial of a number.** *[BITAC Assistant Programmer 27.10.2023 CIT book 561 (ET: BUTEX)]*
-- **Given two integers A and B as input write a program to compute the least common multiple of A and B.** *[Bangladesh Bank Assistant Programmer 03.02.2023 CIT book 436 (ET: BIBM)]*
-- **(খ) প্রথম দশটি Fibonacci number প্রদর্শনের জন্য একটি C program লিখুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 CIT book 601 (ET: N/A)]*
-- **Write a C program: x - \frac{x^3}{3} + \frac{x^5}{5} - \dots** *[MGMCL Assistant Manager (ICT) 20.05.2022 CIT book 650 (ET: BUET)]*
-- **C program to find sum of odd numbers from 1 to n.** *[NSDA Assistant Programmer Date: 04-03-2022 CIT book 656 (ET: N/A)]*
-- **Determine whwther a given number is prime or not?** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CIT book 682 (ET: N/A)]*
-- **Determine even or odd numbers.** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CIT book 684 (ET: N/A)]*
-- **Write a C/C++ program to find out the prime from 1 to N.** *[Telephone Shilpa Sangstha Ltd. (TSS) Assistant Programmer 2022 CIT book 718 (ET: N/A)]*
-- **Write a C/C++ program to find the reverse number of a number.** *[CAAB Programmer 2022 CIT book 721 (ET: N/A)]*
-- **Write a C/C++ program to find the HCF.** *[CAAB Programmer 2022 CIT book 721 (ET: N/A)]*
-- **Write a C/C++ program to find the sum of digits.** *[CAAB Assistant Programmer (AP) 2022 CIT book 725 (ET: N/A)]*
-- **(ক) নিচের সিরিজ টি ক্যালকুলেটর এবং প্রিন্ট করার জন্য একটি C Program লিখুন। 1 + 2 + 3 + \dots + 100** *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 CIT book 776 (ET: N/A)]*
-- **(b) Write a program in C/C++/Java to identify the largest number of given 3 numbers.** *[BPSC Workshop Maintenance Engineer (CSE) 2021 CIT book 791 (ET: N/A)]*
-- **(b) Write down a program in C language that will find the maximum of four integer gives as inputs.** *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 CIT book 804 (ET: N/A)]*
-- **Write a programme in C/C++/Java what finds sum of digits of a number until sum becomes single digit, simple input/output is: Input: 12345 Output: 6** *[RAKUB Programmer (PO) 12.10.2021 CIT book 844 (ET: N/A)], [Sonali Bank Ltd. Officer IT 2021 CIT book 908 (ET: N/A)]*
-- **Pattern this print using C++ program-** *[PGCB Assistant Engineer (CSE) 30.09.2021 CIT book 862 (ET: BUET)]*
-- **(i) Write a C/C++ program up to series n: \frac{1}{2\times 3} + \frac{2}{3\times 4} + \frac{3}{4\times 5} \dots\dots\dots\dots\dots** *[NESCO Assistant Manager (ICT) 2021 CIT book 907 (ET: BUET)]*
-- **Write a C program to compute the perimeter and area of a circle with a given radius.** *[Sonali Bank Ltd. Officer IT 2021 CIT book 909-910 (ET: N/A)]*
-- **A হলো মিটার নং, B হলো ব্যবহৃত ইউনিট। 300 ইউনিটের বেশী তাদের মিটার নং এবং ইউনিটের যোগফল বের কর।** *[NESCO Junior Assistant Manager (ICT) 2021 CIT book 912 (ET: BUET)]*
-- **Write the code for second highest maximum from given three number in c/c++.** *[BOF Assistant Engineer (EEE/ME/CSE) 2021 CIT book 920-921 (ET: N/A)]*
-- **Write a simple output C program to check odd-even number.** *[BMA Signal Assistant Engineer (Computer) 2021 CIT book 932 (ET: BUET)]*
-- **Write a C program for prime numbers between 1 to N.** *[BMA Signal Assistant Engineer (Computer) 2021 CIT book 932 (ET: BUET)]*
-- **Write a program for the following series: 1^2+2^2+3^2+4^2+\dots\dots\dots\dots+N^2** *[BREB Junior Assistant Manager (ICT) 2021 CIT book 948 (ET: N/A)]*
-- **(i) Formatted Input/Output Statement কাকে বলে? Key-Board থেকে কিভাবে input নেয়া যায়? %d এর অর্থ কী?** *[BPSC Assistant Network Engineer 2020 CIT book 954-955 (ET: N/A)]*
-- **(ii) if......else statement এর format লিখ। 1+3+5+7+\dots+n সিরিজটির যোগফল নির্ণয়ের জন্য C-language এ একটি প্রোগ্রাম লিখ।** *[BPSC Assistant Network Engineer 2020 CIT book 955 (ET: N/A)]*
-- **An employee’s total weekly pay is calculated by multiplying the hourly wage and number of regular hours plus any overtime pays which in turn is calculated as total overtime hours multiplied by 1.5 times the hourly wage. Write a program that takes as inputs the hourly wage, total regular hours, and total overtime hours and prints an employee’s total weekly pay.** *[Sonali & Janata Bank Officer (IT) 2020 CIT book 985 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
-- **Write a C program: 1+2^n+3^n+4^n+\dots\dots\dots\dots+n^n (where n>0).** *[NACTAR Assistant Instructor (ICT) 2020 CIT book 990-991 (ET: N/A)]*
-- **0 থেকে n সংখ্যক পর্যন্ত Fibonacci Series লেখার জন্য প্রোগ্রাম লিখুন।** *[NWPGCL Assistant Manager(ICT) 2020 CIT book 1040-1041 (ET: DPI)]*
-- **Write a program in C to find the sum of following series: $1^2+2^2+3^2+\dots\dots\dots\dots+n^2$** *[Bangladesh Competition Commission Programmer 2019 CIT book 1061 (ET: DU)]*
-- **A prim number is a number that is evenly divided by only 1 and itself. Write a program to your favorite language to print the first 100 prime numbers.** *[Bangladesh Competition Commission Programmer 2019 CIT book 1062 (ET: DU)]*
-- **(গ) Array processor কী? $1+\frac{1}{2}+\frac{1}{3}+\dots\dots\dots\dots+\frac{1}{N}$ ধারাটির যোগফল নির্ণয়ের জন্য C ভাষায় একটি প্রোগ্রাম লিখুন।** *[16th NTRCA Lecturer (ICT) (CSE): 2019 CIT book 1072-1073 (ET: N/A)]*
-- **(খ) $ax^2+bx+c=0$ সমীকরণটির x চলকের মান নির্ণয়ের জন্য C প্রোগ্রামিং ল্যাঙ্গুয়েজে একটি কোড লিখুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 CIT book 1084-1085 (ET: N/A)]*
-- **What is the equivalant code of the following statement in while loop format?** *[Sonali & Janata Bank Officer (IT/ICT) 2019 CIT book 1107 (ET: AUST)]*
-- **(a) Write a Java/C program to find the sum of the following series? $\frac{1}{1!} + \frac{2}{2!} + \frac{3}{3!} + \dots\dots\dots\dots + \frac{N}{N!}$** *[BPSC Assistant Programmer (ICT) 2019 CIT book 1139 (ET: N/A)]*
-- **একটি ৯ ধার বিশিষ্ট বহুভুজের প্রতিটির ধার সমান। উক্ত বহুভুজের অভ্যন্তরীণ কোন ডিগ্রিতে প্রকাশের C Program লিখুন।** *[NPCBL Junior Technical Engineer 2019 CIT book 1148 (ET: BUET)]*
-- **Write a program to find the GCD using C/C++.** *[NWPGCL Assistant Engineer (CSE) 2019 CIT book 1153 (ET: RUET)]*
-- **Write program for following pattern:** *[BCC-4TDC Assistant Programmer 2019 CIT book 1161 (ET: BCC)]*
-- **Write a c program to verify a perfect number. Perfect number is a positive integer which is equal to the sum of its proper positive divisors.** *[Bangladesh Water Development Board Assistant Programmer 2018 CIT book 1190 (ET: N/A)]*
-- **Write a program check a number is prime or not prime.** *[Jiban Bima Corporation Assistant Programmer 2018 CIT book 1211-1212 (ET: N/A)]*
-- **Write a program to read the coordinates of the end points of a line and to find its length.** *[Multiple Ministry Assistant Programmer 2017 CIT book 1231 (ET: N/A)]*
-- **Write a program in C++ to calculate the sum of the series: $1+(1+2)+(1+2+3)+\dots\dots+(1+2+\dots\dots+n)$.** *[Multiple Ministry Assistant Programmer 2017 CIT book 1232 (ET: N/A)]*
-- **Write a program to find out the minimum number from a series.** *[BTCL Assistant Manager (Technical) 2017 CIT book 1254 (ET: N/A)]*
-- **Write a C program to reverse an integer number.** *[BCC Assistant Programmer 2017 CIT book 1256-1257 (ET: N/A)]*
-- **Write a structured program to display Fibonacci series up to 100 Numbers.** *[Bangladesh Bank Assistant Programmer 2016 CIT book 1265 (ET: N/A)]*
-- **Write a program in any language to find out maximum among three numbers.** *[DESCO Assistant Engineer (CSE) 2016 CIT book 1267 (ET: N/A)]*
-- **(a) Write down a program is any high level language to read an integer and display a pattern like below. For example, if the given integer number is 1234, then the following pattern will be printed.** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [BTBX it book 68]]*
-- **Write a program (in C or any language) to find the sum of even numbers from 1 to n.** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [BTBX it book 221]]*
-- **When the statement numbered 4,5,6,7 are replaced by** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [BTBX it book 311-312]]*
-- **Write a code to print the following pattern. You can use C/Java as programming language.** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [BTBX it book 353]]*
+- **Write a C code that show factorial of a number.** *[BITAC Assistant Programmer 27.10.2023 CMPCT 561 (ET: BUTEX)]*
+- **Given two integers A and B as input write a program to compute the least common multiple of A and B.** *[Bangladesh Bank Assistant Programmer 03.02.2023 CMPCT 436 (ET: BIBM)]*
+- **(খ) প্রথম দশটি Fibonacci number প্রদর্শনের জন্য একটি C program লিখুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 CMPCT 601 (ET: N/A)]*
+- **Write a C program: x - \frac{x^3}{3} + \frac{x^5}{5} - \dots** *[MGMCL Assistant Manager (ICT) 20.05.2022 CMPCT 650 (ET: BUET)]*
+- **C program to find sum of odd numbers from 1 to n.** *[NSDA Assistant Programmer Date: 04-03-2022 CMPCT 656 (ET: N/A)]*
+- **Determine whwther a given number is prime or not?** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 682 (ET: N/A)]*
+- **Determine even or odd numbers.** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 684 (ET: N/A)]*
+- **Write a C/C++ program to find out the prime from 1 to N.** *[Telephone Shilpa Sangstha Ltd. (TSS) Assistant Programmer 2022 CMPCT 718 (ET: N/A)]*
+- **Write a C/C++ program to find the reverse number of a number.** *[CAAB Programmer 2022 CMPCT 721 (ET: N/A)]*
+- **Write a C/C++ program to find the HCF.** *[CAAB Programmer 2022 CMPCT 721 (ET: N/A)]*
+- **Write a C/C++ program to find the sum of digits.** *[CAAB Assistant Programmer (AP) 2022 CMPCT 725 (ET: N/A)]*
+- **(ক) নিচের সিরিজ টি ক্যালকুলেটর এবং প্রিন্ট করার জন্য একটি C Program লিখুন। 1 + 2 + 3 + \dots + 100** *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 CMPCT 776 (ET: N/A)]*
+- **(b) Write a program in C/C++/Java to identify the largest number of given 3 numbers.** *[BPSC Workshop Maintenance Engineer (CSE) 2021 CMPCT 791 (ET: N/A)]*
+- **(b) Write down a program in C language that will find the maximum of four integer gives as inputs.** *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 CMPCT 804 (ET: N/A)]*
+- **Write a programme in C/C++/Java what finds sum of digits of a number until sum becomes single digit, simple input/output is: Input: 12345 Output: 6** *[RAKUB Programmer (PO) 12.10.2021 CMPCT 844 (ET: N/A)], [Sonali Bank Ltd. Officer IT 2021 CMPCT 908 (ET: N/A)]*
+- **Pattern this print using C++ program-** *[PGCB Assistant Engineer (CSE) 30.09.2021 CMPCT 862 (ET: BUET)]*
+- **(i) Write a C/C++ program up to series n: \frac{1}{2\times 3} + \frac{2}{3\times 4} + \frac{3}{4\times 5} \dots\dots\dots\dots\dots** *[NESCO Assistant Manager (ICT) 2021 CMPCT 907 (ET: BUET)]*
+- **Write a C program to compute the perimeter and area of a circle with a given radius.** *[Sonali Bank Ltd. Officer IT 2021 CMPCT 909-910 (ET: N/A)]*
+- **A হলো মিটার নং, B হলো ব্যবহৃত ইউনিট। 300 ইউনিটের বেশী তাদের মিটার নং এবং ইউনিটের যোগফল বের কর।** *[NESCO Junior Assistant Manager (ICT) 2021 CMPCT 912 (ET: BUET)]*
+- **Write the code for second highest maximum from given three number in c/c++.** *[BOF Assistant Engineer (EEE/ME/CSE) 2021 CMPCT 920-921 (ET: N/A)]*
+- **Write a simple output C program to check odd-even number.** *[BMA Signal Assistant Engineer (Computer) 2021 CMPCT 932 (ET: BUET)]*
+- **Write a C program for prime numbers between 1 to N.** *[BMA Signal Assistant Engineer (Computer) 2021 CMPCT 932 (ET: BUET)]*
+- **Write a program for the following series: 1^2+2^2+3^2+4^2+\dots\dots\dots\dots+N^2** *[BREB Junior Assistant Manager (ICT) 2021 CMPCT 948 (ET: N/A)]*
+- **(i) Formatted Input/Output Statement কাকে বলে? Key-Board থেকে কিভাবে input নেয়া যায়? %d এর অর্থ কী?** *[BPSC Assistant Network Engineer 2020 CMPCT 954-955 (ET: N/A)]*
+- **(ii) if......else statement এর format লিখ। 1+3+5+7+\dots+n সিরিজটির যোগফল নির্ণয়ের জন্য C-language এ একটি প্রোগ্রাম লিখ।** *[BPSC Assistant Network Engineer 2020 CMPCT 955 (ET: N/A)]*
+- **An employee’s total weekly pay is calculated by multiplying the hourly wage and number of regular hours plus any overtime pays which in turn is calculated as total overtime hours multiplied by 1.5 times the hourly wage. Write a program that takes as inputs the hourly wage, total regular hours, and total overtime hours and prints an employee’s total weekly pay.** *[Sonali & Janata Bank Officer (IT) 2020 CMPCT 985 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
+- **Write a C program: 1+2^n+3^n+4^n+\dots\dots\dots\dots+n^n (where n>0).** *[NACTAR Assistant Instructor (ICT) 2020 CMPCT 990-991 (ET: N/A)]*
+- **0 থেকে n সংখ্যক পর্যন্ত Fibonacci Series লেখার জন্য প্রোগ্রাম লিখুন।** *[NWPGCL Assistant Manager(ICT) 2020 CMPCT 1040-1041 (ET: DPI)]*
+- **Write a program in C to find the sum of following series: $1^2+2^2+3^2+\dots\dots\dots\dots+n^2$** *[Bangladesh Competition Commission Programmer 2019 CMPCT 1061 (ET: DU)]*
+- **A prim number is a number that is evenly divided by only 1 and itself. Write a program to your favorite language to print the first 100 prime numbers.** *[Bangladesh Competition Commission Programmer 2019 CMPCT 1062 (ET: DU)]*
+- **(গ) Array processor কী? $1+\frac{1}{2}+\frac{1}{3}+\dots\dots\dots\dots+\frac{1}{N}$ ধারাটির যোগফল নির্ণয়ের জন্য C ভাষায় একটি প্রোগ্রাম লিখুন।** *[16th NTRCA Lecturer (ICT) (CSE): 2019 CMPCT 1072-1073 (ET: N/A)]*
+- **(খ) $ax^2+bx+c=0$ সমীকরণটির x চলকের মান নির্ণয়ের জন্য C প্রোগ্রামিং ল্যাঙ্গুয়েজে একটি কোড লিখুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 CMPCT 1084-1085 (ET: N/A)]*
+- **What is the equivalant code of the following statement in while loop format?** *[Sonali & Janata Bank Officer (IT/ICT) 2019 CMPCT 1107 (ET: AUST)]*
+- **(a) Write a Java/C program to find the sum of the following series? $\frac{1}{1!} + \frac{2}{2!} + \frac{3}{3!} + \dots\dots\dots\dots + \frac{N}{N!}$** *[BPSC Assistant Programmer (ICT) 2019 CMPCT 1139 (ET: N/A)]*
+- **একটি ৯ ধার বিশিষ্ট বহুভুজের প্রতিটির ধার সমান। উক্ত বহুভুজের অভ্যন্তরীণ কোন ডিগ্রিতে প্রকাশের C Program লিখুন।** *[NPCBL Junior Technical Engineer 2019 CMPCT 1148 (ET: BUET)]*
+- **Write a program to find the GCD using C/C++.** *[NWPGCL Assistant Engineer (CSE) 2019 CMPCT 1153 (ET: RUET)]*
+- **Write program for following pattern:** *[BCC-4TDC Assistant Programmer 2019 CMPCT 1161 (ET: BCC)]*
+- **Write a c program to verify a perfect number. Perfect number is a positive integer which is equal to the sum of its proper positive divisors.** *[Bangladesh Water Development Board Assistant Programmer 2018 CMPCT 1190 (ET: N/A)]*
+- **Write a program check a number is prime or not prime.** *[Jiban Bima Corporation Assistant Programmer 2018 CMPCT 1211-1212 (ET: N/A)]*
+- **Write a program to read the coordinates of the end points of a line and to find its length.** *[Multiple Ministry Assistant Programmer 2017 CMPCT 1231 (ET: N/A)]*
+- **Write a program in C++ to calculate the sum of the series: $1+(1+2)+(1+2+3)+\dots\dots+(1+2+\dots\dots+n)$.** *[Multiple Ministry Assistant Programmer 2017 CMPCT 1232 (ET: N/A)]*
+- **Write a program to find out the minimum number from a series.** *[BTCL Assistant Manager (Technical) 2017 CMPCT 1254 (ET: N/A)]*
+- **Write a C program to reverse an integer number.** *[BCC Assistant Programmer 2017 CMPCT 1256-1257 (ET: N/A)]*
+- **Write a structured program to display Fibonacci series up to 100 Numbers.** *[Bangladesh Bank Assistant Programmer 2016 CMPCT 1265 (ET: N/A)]*
+- **Write a program in any language to find out maximum among three numbers.** *[DESCO Assistant Engineer (CSE) 2016 CMPCT 1267 (ET: N/A)]*
+- **(a) Write down a program is any high level language to read an integer and display a pattern like below. For example, if the given integer number is 1234, then the following pattern will be printed.** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [BTBX 68]]*
+- **Write a program (in C or any language) to find the sum of even numbers from 1 to n.** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [BTBX 221]]*
+- **When the statement numbered 4,5,6,7 are replaced by** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [BTBX 311-312]]*
+- **Write a code to print the following pattern. You can use C/Java as programming language.** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [BTBX 353]]*
 - **Find the sum of the series: $1 + \frac{1}{2} + \frac{1}{3} + \dots\dots\dots\dots + \frac{1}{n}$** *[Uttara Bank Assistant Programmer 2019 habib collection 13 (ET: N/A)]*
 - **Find the sum of the series: $1^2 - 2^2 + 3^2 - 4^2 + 5^2 - \dots\dots\dots\dots \pm n^2$** *[Bangladesh Competition Commission Programmer 2019 habib collection 13, 19 (ET: N/A)]*
 - **Find the number of occurrences of a digit in a number.** *[Dutch-Bangla Bank Limited 2018 habib collection 15 (ET: N/A)]*
 - **Evaluate the series: $1\times3 + 2\times5 + 3\times7 + \dots\dots\dots\dots + n\times(2n+1)$** *[Dutch-Bangla Bank Limited 2018 habib collection 16 (ET: N/A)]*
 - **(b) Find out the output of this program.**
-- **Explain following program while part in step for the input 1221 and 3456 and also write the output of the program. (সম্পূর্ণ প্রশ্ন সংগ্রহ করা সম্ভব হয় নি!!)** *[BAPEX Assistant General Manager (ICT) 20.01.2023 CIT book 463 (ET: BUET)]*
+- **Explain following program while part in step for the input 1221 and 3456 and also write the output of the program. (সম্পূর্ণ প্রশ্ন সংগ্রহ করা সম্ভব হয় নি!!)** *[BAPEX Assistant General Manager (ICT) 20.01.2023 CMPCT 463 (ET: BUET)]*
 - **In the below C code. Write the Output on below table based on code and left side. And also explain the line 7-11 in below code.**
-- **নিচের পাইথন program এর Output বের কর:** *[BTCL Junior Assistant Manager 2022 CIT book 641 (ET: BUET)]*
-- **(ii) নিচের C প্রোগ্রামটির ভুলগুলো সঠিক করুন এবং প্রোগ্রামটির আউটপুট লিখুন।** *[BPSC Assistant Programmer (Ministry of Commerce) 2021 CIT book 783 (ET: N/A)]*
-- **Find the output of following program:** *[BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 CIT book 875 (ET: BUET)]*
-- **Find Output:** *[NESCO Junior Assistant Manager (ICT) 2021 CIT book 911-912 (ET: BUET)]*
-- **Find the output of the following program. You must show each staps.** *[NRCC Assistant Programmer 2021 CIT book 931 (ET: N/A)]*
-- **Write down the output of following program:** *[NACTAR Assistant Instructor (ICT) 2020 CIT book 991 (ET: N/A)]*
-- **Find the output of the following code:** *[Dutch Bangla Bank Assistant Network/Hardware Engineer 2019 CIT book 1160 (ET: BUET)]*
-- **Find the output of the following code:** *[Dutch Bangla Bank Assistant Network/Hardware Engineer 2019 CIT book 1160-1161 (ET: BUET)]*
-- **Find the output of following program.** *[Palli Sanchay Bank Assistant Programmer 2018 CIT book 1169 (ET: N/A)]*
-- **Find the output following program:** *[Palli Sanchay Bank Assistant Database Administrator 2018 CIT book 1170 (ET: N/A)]*
-- **Write output:** *[Jiban Bima Corporation Assistant Programmer 2018 CIT book 1212 (ET: N/A)]*
-- **Write output:** *[BCC Assistant Programmer 2017 CIT book 1258 (ET: N/A)]*
-- **What can be used to terminate for(;;)?** *[BCC Assistant Programmer 11.11.2023 CIT book 547 (ET: N/A)]*
-- **Write the syntax of while and do while loop.** *[CAAB Assistant Programmer (AP) 2022 CIT book 726 (ET: N/A)]*
-- **নিচের if-else কে switch case এ পরিনত করুন। if(ch== 'A':: ch== 'E' :: ch== 'I' :: ch == 'O':: ch== 'U')** *[BPSC Assistant Maintenance Engineer (CSE) 2020 CIT book 1021 (ET: N/A)]*
-- **Answer the following question:** *[Bangladesh Competition Commission Programmer 2019 CIT book 1063 (ET: DU)]*
-- **(c) Is it possible to convert all if-else code into switch code block? Give an example.** *[BPSC Assistant Programmer (CSE) 2019 CIT book 1130-1131 (ET: N/A)]*
-- **Explain in details the different forms of looping statement in C language.** *[Multiple Ministry Assistant Programmer 2017 CIT book 1233-1235 (ET: N/A)]*
-- **(a) Write an algorithm to find Palindrome number.** *[BPSC Assistant Programmer (ICT) 2019 CIT book 1140 (ET: N/A)]*
+- **নিচের পাইথন program এর Output বের কর:** *[BTCL Junior Assistant Manager 2022 CMPCT 641 (ET: BUET)]*
+- **(ii) নিচের C প্রোগ্রামটির ভুলগুলো সঠিক করুন এবং প্রোগ্রামটির আউটপুট লিখুন।** *[BPSC Assistant Programmer (Ministry of Commerce) 2021 CMPCT 783 (ET: N/A)]*
+- **Find the output of following program:** *[BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 CMPCT 875 (ET: BUET)]*
+- **Find Output:** *[NESCO Junior Assistant Manager (ICT) 2021 CMPCT 911-912 (ET: BUET)]*
+- **Find the output of the following program. You must show each staps.** *[NRCC Assistant Programmer 2021 CMPCT 931 (ET: N/A)]*
+- **Write down the output of following program:** *[NACTAR Assistant Instructor (ICT) 2020 CMPCT 991 (ET: N/A)]*
+- **Find the output of the following code:** *[Dutch Bangla Bank Assistant Network/Hardware Engineer 2019 CMPCT 1160 (ET: BUET)]*
+- **Find the output of the following code:** *[Dutch Bangla Bank Assistant Network/Hardware Engineer 2019 CMPCT 1160-1161 (ET: BUET)]*
+- **Find the output of following program.** *[Palli Sanchay Bank Assistant Programmer 2018 CMPCT 1169 (ET: N/A)]*
+- **Find the output following program:** *[Palli Sanchay Bank Assistant Database Administrator 2018 CMPCT 1170 (ET: N/A)]*
+- **Write output:** *[Jiban Bima Corporation Assistant Programmer 2018 CMPCT 1212 (ET: N/A)]*
+- **Write output:** *[BCC Assistant Programmer 2017 CMPCT 1258 (ET: N/A)]*
+- **What can be used to terminate for(;;)?** *[BCC Assistant Programmer 11.11.2023 CMPCT 547 (ET: N/A)]*
+- **Write the syntax of while and do while loop.** *[CAAB Assistant Programmer (AP) 2022 CMPCT 726 (ET: N/A)]*
+- **নিচের if-else কে switch case এ পরিনত করুন। if(ch== 'A':: ch== 'E' :: ch== 'I' :: ch == 'O':: ch== 'U')** *[BPSC Assistant Maintenance Engineer (CSE) 2020 CMPCT 1021 (ET: N/A)]*
+- **Answer the following question:** *[Bangladesh Competition Commission Programmer 2019 CMPCT 1063 (ET: DU)]*
+- **(c) Is it possible to convert all if-else code into switch code block? Give an example.** *[BPSC Assistant Programmer (CSE) 2019 CMPCT 1130-1131 (ET: N/A)]*
+- **Explain in details the different forms of looping statement in C language.** *[Multiple Ministry Assistant Programmer 2017 CMPCT 1233-1235 (ET: N/A)]*
+- **(a) Write an algorithm to find Palindrome number.** *[BPSC Assistant Programmer (ICT) 2019 CMPCT 1140 (ET: N/A)]*
 - **Sum of Cubes — find the sum of the series $1^3 + 2^3 + 3^3 + \dots\dots\dots\dots + n^3$ using its closed-form formula.** *[Huo Academy Coding Practice Set habib collection 25 (ET: N/A)]*
 - **Geometric Progression (GP) — find the sum of a geometric series using its closed-form formula.** *[Huo Academy Coding Practice Set habib collection 28 (ET: N/A)]*
 - **Arithmetic Progression (AP) — find the sum of an arithmetic series using its closed-form formula.** *[Huo Academy Coding Practice Set habib collection 29 (ET: N/A)]*
@@ -817,101 +817,101 @@ int fun(int x, int y) {
 *Source (GfG): Operator Precedence and Associativity in C, Increment and Decrement Operators in C, Implicit Type Conversion in C with Examples, Errors in C/C++, Sequence Points in C, Return values of printf() and scanf(), Output of C Programs Set 1 — https://www.geeksforgeeks.org/c/operator-precedence-and-associativity-in-c/ , https://www.geeksforgeeks.org/c/increment-and-decrement-operators-in-c/ , https://www.geeksforgeeks.org/c/implicit-type-conversion-in-c-with-examples/ , https://www.geeksforgeeks.org/c/errors-in-cc/ , https://www.geeksforgeeks.org/c/sequence-points-in-c-set-1/ , https://www.geeksforgeeks.org/c/return-values-of-printf-and-scanf-in-c-cpp/ , https://www.geeksforgeeks.org/c/output-of-a-program-set-1/*
 
 **Previous MCQ questions:**
-- **Find Output:** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CIT book xviii (ET: DU)]*
-- **Find Output:** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CIT book xviii (ET: DU)]*
-- **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 16 (ET: BIBM)]*
-- **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 16 (ET: BIBM)]*
-- **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 16 (ET: BIBM)]*
-- **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 17 (ET: BIBM)]*
-- **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 17 (ET: BIBM)]*
-- **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 17 (ET: BIBM)]*
-- **What will be the output of this C program?** *[Combined Bank Assistant Programmer 09.02.2024 CIT book 19 (ET: BIBM)]*
-- **Which of the following Output of this program?** *[Combined Bank Assistant Programmer 09.02.2024 CIT book 21 (ET: BIBM)]*
-- **Given Output:** *[Combined Bank Assistant Programmer 09.02.2024 CIT book 21 (ET: BIBM)]*
-- **How many times will loop iterate?** *[NPCBL Executive Trainee (Software) 2023 CIT book 38 (ET: N/A)]*
-- **What will be the output of the following “C” code fragment?** *[NPCBL Executive Trainee (Software) 2023 CIT book 40 (ET: N/A)]*
-- **Determine Output:** *[Bangladesh Bank Assistant Programmer 03.02.2023 CIT book 26 (ET: BIBM)]*
-- **Determine Output:** *[Bangladesh Bank Assistant Programmer 03.02.2023 CIT book 27 (ET: BIBM)]*
-- **Assume that the size of an integer is 4 bytes, predict the output of following program.** *[Bangladesh Bank Assistant Programmer 03.02.2023 CIT book 28 (ET: BIBM)]*
-- **Which is the correct output?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 129 (ET: N/A)]*
-- **Which is correct output?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 130 (ET: N/A)]*
-- **Find the correct output:** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 130 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 166 (ET: N/A)]*
-- **What is the correct output of the following C program statements?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 CIT book 81 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 88 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 CIT book 186 (ET: N/A)]*
-- **What is the output for the following C code segment?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 84 (ET: N/A)]*
-- **Consider the function fun (x, y) below. That is the value of fun (4, 3)?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 87 (ET: N/A)]*
-- **What does the following function do?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 87 (ET: N/A)]*
-- **Find Output:** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 90 (ET: N/A)]*
-- **Find the output:** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 163 (ET: N/A)]*
-- **What will be the output of following code?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 164 (ET: N/A)]*
-- **What will be the output of the given line?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 165 (ET: N/A)]*
-- **Which for loop statement is invalid?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 167 (ET: N/A)]*
-- **Which type of following errors is generated when the program is being execute?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CIT book 159 (ET: N/A)]*
-- **Which is the correct output?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 CIT book 180 (ET: N/A)]*
-- **What will happen if this C program is compiled and executed?** *[Combined 4 Bank Assistant Programmer (AP) 2020 CIT book 152 (ET: DU)]*
-- **What will be the output of this C program?** *[Combined 4 Bank Assistant Programmer (AP) 2020 CIT book 153 (ET: DU)]*
-- **What will be the output of this C program?** *[Combined 4 Bank Assistant Programmer (AP) 2020 CIT book 153 (ET: DU)]*
-- **If any error occurs due to violation of programming rule is ________.** *[Combined 2 Banks Senior Officer (IT) 2020 CIT book 173 (ET: N/A)]*
-- **Find output in C- Program:** *[BPSC Assistant Network Engineer 2019 CIT book 198 (ET: N/A)]*
-- **What will be output if you compile & and execute following C code?** *[Bangladesh Bank Assistant Programmer 2011 CIT book 272 (ET: N/A)]*
+- **Find Output:** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CMPCT xviii (ET: DU)]*
+- **Find Output:** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CMPCT xviii (ET: DU)]*
+- **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 16 (ET: BIBM)]*
+- **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 16 (ET: BIBM)]*
+- **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 16 (ET: BIBM)]*
+- **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 17 (ET: BIBM)]*
+- **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 17 (ET: BIBM)]*
+- **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 17 (ET: BIBM)]*
+- **What will be the output of this C program?** *[Combined Bank Assistant Programmer 09.02.2024 CMPCT 19 (ET: BIBM)]*
+- **Which of the following Output of this program?** *[Combined Bank Assistant Programmer 09.02.2024 CMPCT 21 (ET: BIBM)]*
+- **Given Output:** *[Combined Bank Assistant Programmer 09.02.2024 CMPCT 21 (ET: BIBM)]*
+- **How many times will loop iterate?** *[NPCBL Executive Trainee (Software) 2023 CMPCT 38 (ET: N/A)]*
+- **What will be the output of the following “C” code fragment?** *[NPCBL Executive Trainee (Software) 2023 CMPCT 40 (ET: N/A)]*
+- **Determine Output:** *[Bangladesh Bank Assistant Programmer 03.02.2023 CMPCT 26 (ET: BIBM)]*
+- **Determine Output:** *[Bangladesh Bank Assistant Programmer 03.02.2023 CMPCT 27 (ET: BIBM)]*
+- **Assume that the size of an integer is 4 bytes, predict the output of following program.** *[Bangladesh Bank Assistant Programmer 03.02.2023 CMPCT 28 (ET: BIBM)]*
+- **Which is the correct output?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CMPCT 129 (ET: N/A)]*
+- **Which is correct output?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CMPCT 130 (ET: N/A)]*
+- **Find the correct output:** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CMPCT 130 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 CMPCT 166 (ET: N/A)]*
+- **What is the correct output of the following C program statements?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 CMPCT 81 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CMPCT 88 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 CMPCT 186 (ET: N/A)]*
+- **What is the output for the following C code segment?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CMPCT 84 (ET: N/A)]*
+- **Consider the function fun (x, y) below. That is the value of fun (4, 3)?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CMPCT 87 (ET: N/A)]*
+- **What does the following function do?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CMPCT 87 (ET: N/A)]*
+- **Find Output:** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CMPCT 90 (ET: N/A)]*
+- **Find the output:** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CMPCT 163 (ET: N/A)]*
+- **What will be the output of following code?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CMPCT 164 (ET: N/A)]*
+- **What will be the output of the given line?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CMPCT 165 (ET: N/A)]*
+- **Which for loop statement is invalid?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CMPCT 167 (ET: N/A)]*
+- **Which type of following errors is generated when the program is being execute?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CMPCT 159 (ET: N/A)]*
+- **Which is the correct output?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 CMPCT 180 (ET: N/A)]*
+- **What will happen if this C program is compiled and executed?** *[Combined 4 Bank Assistant Programmer (AP) 2020 CMPCT 152 (ET: DU)]*
+- **What will be the output of this C program?** *[Combined 4 Bank Assistant Programmer (AP) 2020 CMPCT 153 (ET: DU)]*
+- **What will be the output of this C program?** *[Combined 4 Bank Assistant Programmer (AP) 2020 CMPCT 153 (ET: DU)]*
+- **If any error occurs due to violation of programming rule is ________.** *[Combined 2 Banks Senior Officer (IT) 2020 CMPCT 173 (ET: N/A)]*
+- **Find output in C- Program:** *[BPSC Assistant Network Engineer 2019 CMPCT 198 (ET: N/A)]*
+- **What will be output if you compile & and execute following C code?** *[Bangladesh Bank Assistant Programmer 2011 CMPCT 272 (ET: N/A)]*
 
 **Previous Written questions:**
-- **C output problem.** *[DPDC Assistant Engineer (CSE) 17.10.2025 CIT book 1453 (ET: N/A)]*
+- **C output problem.** *[DPDC Assistant Engineer (CSE) 17.10.2025 CMPCT 1453 (ET: N/A)]*
 - **What will be the output of following program?**
 - **(b) Find out the output of this program.**
-- **Find the output of the following program:** *[BREB Assistant Programmer (AP) 21.02.2025 CIT book 1334 (ET: N/A)]*
-- **Output problem:** *[BREB Assistant Programmer 18.02.2023 CIT book 470 (ET: N/A)]*
+- **Find the output of the following program:** *[BREB Assistant Programmer (AP) 21.02.2025 CMPCT 1334 (ET: N/A)]*
+- **Output problem:** *[BREB Assistant Programmer 18.02.2023 CMPCT 470 (ET: N/A)]*
 - **Output problem:** *[BREB Assistant Programmer 18.02.2023 (ET: N/A)]*
-- **Explain following program while part in step for the input 1221 and 3456 and also write the output of the program. (সম্পূর্ণ প্রশ্ন সংগ্রহ করা সম্ভব হয় নি!!)** *[BAPEX Assistant General Manager (ICT) 20.01.2023 CIT book 463 (ET: BUET)]*
-- **Write the function for which the output is 1 for that input.** *[BAPEX Assistant General Manager (ICT) 20.01.2023 CIT book 463 (ET: BUET)]*
+- **Explain following program while part in step for the input 1221 and 3456 and also write the output of the program. (সম্পূর্ণ প্রশ্ন সংগ্রহ করা সম্ভব হয় নি!!)** *[BAPEX Assistant General Manager (ICT) 20.01.2023 CMPCT 463 (ET: BUET)]*
+- **Write the function for which the output is 1 for that input.** *[BAPEX Assistant General Manager (ICT) 20.01.2023 CMPCT 463 (ET: BUET)]*
 - **In the below C code. Write the Output on below table based on code and left side. And also explain the line 7-11 in below code.**
-- **C programming output problem.** *[Teletalk Assistant Manager (IT) 2023 CIT book 468 (ET: N/A)]*
-- **What is the output of code snippet?** *[BICIC Assistant Programmer 2022 CIT book 631 (ET: BUET)]*
-- **নিচের পাইথন program এর Output বের কর:** *[BTCL Junior Assistant Manager 2022 CIT book 641 (ET: BUET)]*
-- **Output Tracing:** *[NSDA Assistant Programmer Date: 04-03-2022 CIT book 657 (ET: N/A)]*
-- **Find the output of the following program:** *[DESCO Assistant Engineer (CSE) 10.09.2022 CIT book 699 (ET: BUET)]*
-- **Find the output of the following program:** *[DESCO Assistant Engineer (CSE) 10.09.2022 CIT book 699 (ET: BUET)]*
-- **What will be the output of the program?** *[Telephone Shilpa Sangstha Ltd. (TSS) Assistant Programmer 2022 CIT book 717 (ET: N/A)]*
-- **What is the output of the following code?** *[NWPGCL Junior Assistant Manager (IT) 2022 CIT book 731 (ET: N/A)]*
-- **Output programs:** *[BOF Assistant Programmer 2022 CIT book 733 (ET: MIST)], [Water Supply and Sewerage Authority (WASA); Assistant Programmer 25.11.2022 CIT book 763 (ET: N/A)]*
-- **Write down the output from following statement:** *[Pubali Bank Limited; Assistant Engineer (SD) 2022 CIT book 758 (ET: N/A)]*
-- **(ii) নিচের C প্রোগ্রামটির ভুলগুলো সঠিক করুন এবং প্রোগ্রামটির আউটপুট লিখুন।** *[BPSC Assistant Programmer (Ministry of Commerce) 2021 CIT book 783 (ET: N/A)]*
-- **Find the Output of following C Program:** *[BCC Assistant Programmer 12.02.2021 CIT book 812 (ET: BUET)]*
-- **Write Output from below code:** *[BITAC Assistant Maintenance Engineer (ICT) 2021 CIT book 819 (ET: BUET)]*
-- **Fill in the gape and find output of the following program:** *[Titas Gas Assistant Engineer (CSE) 2021 CIT book 823 (ET: BUET)]*
-- **Find out program output of f(\text{arr}, 2), f(\text{arr}, 3), f(\text{arr}, 5), f(\text{arr}, 8). \text{arr}[] = [0, 1, 1, 0, 1, 1, 0, 1]** *[JGTDSL Assistant Engineer (CSE) 08.10.2021 CIT book 861-862 (ET: N/A)]*
-- **Output of the following program:** *[APSCL Assistant Engineer (ICT/MIS) 12.11.2021 CIT book 868 (ET: BUET)]*
-- **Find the output of following program:** *[BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 CIT book 875 (ET: BUET)]*
-- **Output of the following program:** *[NWPGCL Assistant Engineer (IT) 03.12.2021 CIT book 878-879 (ET: BUET)]*
-- **Find Output:** *[NESCO Junior Assistant Manager (ICT) 2021 CIT book 911-912 (ET: BUET)]*
-- **Find the output of the following program. You must show each staps.** *[NRCC Assistant Programmer 2021 CIT book 931 (ET: N/A)]*
-- **Find out the output of the following program.** *[SGFL Assistant General Engineer 2021 CIT book 935 (ET: BUET)]*
-- **After compilation and execution, what will be output in the following code:** *[DPDC ( Technical part) JAM (ICT) 2020 CIT book 972 (ET: BUET)]*
-- **Write down the output of following program:** *[NACTAR Assistant Instructor (ICT) 2020 CIT book 991 (ET: N/A)]*
-- **What will be the output in C and java code? (i) C program:** *[Combined 4 Banks Assistant Programmer 2020 CIT book 1003 (ET: DU)]*
-- **a) Using Pseudocode give an example of run time error.** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CIT book 1035-1036 (ET: BUET)]*
-- **Find the Output:** *[Sundharban Gas Assistant Programmer 2020 CIT book 1047 (ET: N/A)]*
-- **Find the error of given code** *[Combined 5 Banks Assistant Maintenance Engineer 2019 CIT book 1055 (ET: AUST)]*
-- **What is the output of following code?** *[Bangladesh Competition Commission Programmer 2019 CIT book 1062 (ET: DU)]*
-- **Find the output of a program:** *[DESCO Assistant Engineer (CSE) 2019 CIT book 1117 (ET: BUET)]*
-- **Find the output of the code:** *[DESCO Sub-Assistant Engineer (CSE) 2019 CIT book 1120 (ET: BUET)]*
-- **What is the output of the following program?** *[NPCBL Junior Technical Engineer 2019 CIT book 1148 (ET: BUET)]*
-- **Find the output of the following code:** *[Dutch Bangla Bank Assistant Network/Hardware Engineer 2019 CIT book 1160 (ET: BUET)]*
-- **Find the output of the following code:** *[Dutch Bangla Bank Assistant Network/Hardware Engineer 2019 CIT book 1160-1161 (ET: BUET)]*
-- **What is the output of following program?** *[Sonali & Janata Bank Senior Officer (IT/ICT) 2018 CIT book 1166 (ET: N/A)]*
-- **Find the output of following program.** *[Palli Sanchay Bank Assistant Programmer 2018 CIT book 1169 (ET: N/A)]*
-- **Find the output following program:** *[Palli Sanchay Bank Assistant Database Administrator 2018 CIT book 1170 (ET: N/A)]*
-- **Find the output of following program.** *[Palli Sanchay Bank Programmer 2018 CIT book 1171 (ET: N/A)]*
-- **What will be the output of following program?** *[Bangladesh Water Development Board Assistant Programmer 2018 CIT book 1190 (ET: N/A)]*
-- **Write output:** *[Jiban Bima Corporation Assistant Programmer 2018 CIT book 1212 (ET: N/A)]*
-- **Write output:** *[Jiban Bima Corporation Assistant Programmer 2018 CIT book 1212 (ET: N/A)]*
-- **Find output:** *[NWPGCL Assistant Engineer (CSE) 2018 CIT book 1213 (ET: N/A)]*
-- **Find the mistake in the following program and write it correct form.** *[Investment Corporation Bangladesh Assistant Programmer 2017 CIT book 1216 (ET: N/A)]*
-- **Find the output of a program.** *[BTCL Assistant Manager (Technical) 2017 CIT book 1255 (ET: N/A)]*
-- **Write output:** *[BCC Assistant Programmer 2017 CIT book 1257 (ET: N/A)]*
-- **Write output:** *[BCC Assistant Programmer 2017 CIT book 1257-1258 (ET: N/A)]*
-- **Write output:** *[BCC Assistant Programmer 2017 CIT book 1258 (ET: N/A)]*
-- **Write output:** *[DESCO Assistant Engineer (CSE) 2016 CIT book 1268 (ET: N/A)]*
-- **Write output:** *[DESCO Assistant Engineer (CSE) 2016 CIT book 1268 (ET: N/A)]*
+- **C programming output problem.** *[Teletalk Assistant Manager (IT) 2023 CMPCT 468 (ET: N/A)]*
+- **What is the output of code snippet?** *[BICIC Assistant Programmer 2022 CMPCT 631 (ET: BUET)]*
+- **নিচের পাইথন program এর Output বের কর:** *[BTCL Junior Assistant Manager 2022 CMPCT 641 (ET: BUET)]*
+- **Output Tracing:** *[NSDA Assistant Programmer Date: 04-03-2022 CMPCT 657 (ET: N/A)]*
+- **Find the output of the following program:** *[DESCO Assistant Engineer (CSE) 10.09.2022 CMPCT 699 (ET: BUET)]*
+- **Find the output of the following program:** *[DESCO Assistant Engineer (CSE) 10.09.2022 CMPCT 699 (ET: BUET)]*
+- **What will be the output of the program?** *[Telephone Shilpa Sangstha Ltd. (TSS) Assistant Programmer 2022 CMPCT 717 (ET: N/A)]*
+- **What is the output of the following code?** *[NWPGCL Junior Assistant Manager (IT) 2022 CMPCT 731 (ET: N/A)]*
+- **Output programs:** *[BOF Assistant Programmer 2022 CMPCT 733 (ET: MIST)], [Water Supply and Sewerage Authority (WASA); Assistant Programmer 25.11.2022 CMPCT 763 (ET: N/A)]*
+- **Write down the output from following statement:** *[Pubali Bank Limited; Assistant Engineer (SD) 2022 CMPCT 758 (ET: N/A)]*
+- **(ii) নিচের C প্রোগ্রামটির ভুলগুলো সঠিক করুন এবং প্রোগ্রামটির আউটপুট লিখুন।** *[BPSC Assistant Programmer (Ministry of Commerce) 2021 CMPCT 783 (ET: N/A)]*
+- **Find the Output of following C Program:** *[BCC Assistant Programmer 12.02.2021 CMPCT 812 (ET: BUET)]*
+- **Write Output from below code:** *[BITAC Assistant Maintenance Engineer (ICT) 2021 CMPCT 819 (ET: BUET)]*
+- **Fill in the gape and find output of the following program:** *[Titas Gas Assistant Engineer (CSE) 2021 CMPCT 823 (ET: BUET)]*
+- **Find out program output of f(\text{arr}, 2), f(\text{arr}, 3), f(\text{arr}, 5), f(\text{arr}, 8). \text{arr}[] = [0, 1, 1, 0, 1, 1, 0, 1]** *[JGTDSL Assistant Engineer (CSE) 08.10.2021 CMPCT 861-862 (ET: N/A)]*
+- **Output of the following program:** *[APSCL Assistant Engineer (ICT/MIS) 12.11.2021 CMPCT 868 (ET: BUET)]*
+- **Find the output of following program:** *[BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 CMPCT 875 (ET: BUET)]*
+- **Output of the following program:** *[NWPGCL Assistant Engineer (IT) 03.12.2021 CMPCT 878-879 (ET: BUET)]*
+- **Find Output:** *[NESCO Junior Assistant Manager (ICT) 2021 CMPCT 911-912 (ET: BUET)]*
+- **Find the output of the following program. You must show each staps.** *[NRCC Assistant Programmer 2021 CMPCT 931 (ET: N/A)]*
+- **Find out the output of the following program.** *[SGFL Assistant General Engineer 2021 CMPCT 935 (ET: BUET)]*
+- **After compilation and execution, what will be output in the following code:** *[DPDC ( Technical part) JAM (ICT) 2020 CMPCT 972 (ET: BUET)]*
+- **Write down the output of following program:** *[NACTAR Assistant Instructor (ICT) 2020 CMPCT 991 (ET: N/A)]*
+- **What will be the output in C and java code? (i) C program:** *[Combined 4 Banks Assistant Programmer 2020 CMPCT 1003 (ET: DU)]*
+- **a) Using Pseudocode give an example of run time error.** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CMPCT 1035-1036 (ET: BUET)]*
+- **Find the Output:** *[Sundharban Gas Assistant Programmer 2020 CMPCT 1047 (ET: N/A)]*
+- **Find the error of given code** *[Combined 5 Banks Assistant Maintenance Engineer 2019 CMPCT 1055 (ET: AUST)]*
+- **What is the output of following code?** *[Bangladesh Competition Commission Programmer 2019 CMPCT 1062 (ET: DU)]*
+- **Find the output of a program:** *[DESCO Assistant Engineer (CSE) 2019 CMPCT 1117 (ET: BUET)]*
+- **Find the output of the code:** *[DESCO Sub-Assistant Engineer (CSE) 2019 CMPCT 1120 (ET: BUET)]*
+- **What is the output of the following program?** *[NPCBL Junior Technical Engineer 2019 CMPCT 1148 (ET: BUET)]*
+- **Find the output of the following code:** *[Dutch Bangla Bank Assistant Network/Hardware Engineer 2019 CMPCT 1160 (ET: BUET)]*
+- **Find the output of the following code:** *[Dutch Bangla Bank Assistant Network/Hardware Engineer 2019 CMPCT 1160-1161 (ET: BUET)]*
+- **What is the output of following program?** *[Sonali & Janata Bank Senior Officer (IT/ICT) 2018 CMPCT 1166 (ET: N/A)]*
+- **Find the output of following program.** *[Palli Sanchay Bank Assistant Programmer 2018 CMPCT 1169 (ET: N/A)]*
+- **Find the output following program:** *[Palli Sanchay Bank Assistant Database Administrator 2018 CMPCT 1170 (ET: N/A)]*
+- **Find the output of following program.** *[Palli Sanchay Bank Programmer 2018 CMPCT 1171 (ET: N/A)]*
+- **What will be the output of following program?** *[Bangladesh Water Development Board Assistant Programmer 2018 CMPCT 1190 (ET: N/A)]*
+- **Write output:** *[Jiban Bima Corporation Assistant Programmer 2018 CMPCT 1212 (ET: N/A)]*
+- **Write output:** *[Jiban Bima Corporation Assistant Programmer 2018 CMPCT 1212 (ET: N/A)]*
+- **Find output:** *[NWPGCL Assistant Engineer (CSE) 2018 CMPCT 1213 (ET: N/A)]*
+- **Find the mistake in the following program and write it correct form.** *[Investment Corporation Bangladesh Assistant Programmer 2017 CMPCT 1216 (ET: N/A)]*
+- **Find the output of a program.** *[BTCL Assistant Manager (Technical) 2017 CMPCT 1255 (ET: N/A)]*
+- **Write output:** *[BCC Assistant Programmer 2017 CMPCT 1257 (ET: N/A)]*
+- **Write output:** *[BCC Assistant Programmer 2017 CMPCT 1257-1258 (ET: N/A)]*
+- **Write output:** *[BCC Assistant Programmer 2017 CMPCT 1258 (ET: N/A)]*
+- **Write output:** *[DESCO Assistant Engineer (CSE) 2016 CMPCT 1268 (ET: N/A)]*
+- **Write output:** *[DESCO Assistant Engineer (CSE) 2016 CMPCT 1268 (ET: N/A)]*
 
 ## Operators, Data Types, Precedence & Type Conversion (44, 32)
 
@@ -1214,84 +1214,84 @@ int call(int n)
 *Worked examples 1–3 of “Operator precedence and associativity”, and the two handwritten short-circuit trace diagrams, are ported from the personal note “Operators Precedence in C++” (not from GfG).*
 
 **Previous MCQ questions:**
-- **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 16 (ET: BIBM)]*
-- **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 17 (ET: BIBM)]*
-- **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 17 (ET: BIBM)]*
-- **What will be the output of this C program?** *[Combined Bank Assistant Programmer 09.02.2024 CIT book 19 (ET: BIBM)]*
-- **Given Output:** *[Combined Bank Assistant Programmer 09.02.2024 CIT book 21 (ET: BIBM)]*
-- **Determine Output:** *[Bangladesh Bank Assistant Programmer 03.02.2023 CIT book 26 (ET: BIBM)]*
-- **Assume that the size of an integer is 4 bytes, predict the output of following program.** *[Bangladesh Bank Assistant Programmer 03.02.2023 CIT book 28 (ET: BIBM)]*
-- **Which is the correct output?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 129 (ET: N/A)]*
-- **Find the correct output:** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 130 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 166 (ET: N/A)]*
-- **What is the output for the following C code segment?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 84 (ET: N/A)]*
-- **Find the output:** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 163 (ET: N/A)]*
-- **What will be the output of following code?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 164 (ET: N/A)]*
-- **What will be the output of the given line?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 165 (ET: N/A)]*
-- **Which type of following errors is generated when the program is being execute?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CIT book 159 (ET: N/A)]*
-- **Which is the correct output?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 CIT book 180 (ET: N/A)]*
-- **What will be the output of this C program?** *[Combined 4 Bank Assistant Programmer (AP) 2020 CIT book 153 (ET: DU)]*
-- **If any error occurs due to violation of programming rule is ________.** *[Combined 2 Banks Senior Officer (IT) 2020 CIT book 173 (ET: N/A)]*
-- **Find output in C- Program:** *[BPSC Assistant Network Engineer 2019 CIT book 198 (ET: N/A)]*
-- **What will be output if you compile & and execute following C code?** *[Bangladesh Bank Assistant Programmer 2011 CIT book 272 (ET: N/A)]*
-- **Which of the following correctly shows the hierarchy of algorithm operation in C?** *[Combined Bank Maintenance Engineer 2018 CIT book 227 (ET: N/A)]*
-- **What is the minimum value that can be stored accurately in a 32-bit signed integer of C programming language?** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 CIT book 179 (ET: N/A)]*
-- **What is the maximum value that can be stored in a 32-bit signed integer of C language?** *[Combined 4 Bank Assistant Programmer (AP) 2020 CIT book 155 (ET: DU)]*
-- **C programming এ নিচের কোনটি Invalid variable name?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CIT book 187 (ET: N/A)], [BPSC Assistant Network Engineer 2019 CIT book 197 (ET: N/A)]*
-- **C কী ধরনের programming language?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CIT book 187 (ET: N/A)]*
-- **নিচের কোনটি C ভাষার Keyword নয়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CIT book 188 (ET: N/A)]*
-- **C programming language এ নিচের কোনটিকে "if" দিয়ে Replace করা যায়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CIT book 188 (ET: N/A)], [BPSC Assistant Network Engineer 2019 CIT book 198 (ET: N/A)]*
-- **Suppose a C program has floating constant 1.414, what's the best way to convert it as a float data type?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CIT book 203 (ET: AUST)]*
-- **Which format specifier is used for typing double data?** *[BREB Assistant Junior Engineer (IT) 2019 CIT book 218 (ET: N/A)]*
-- **Which one of the following is not a valid identifier?** *[Probashi Kallyan Bank Assistant Programmer 2018 CIT book 235 (ET: N/A)]*
-- **Which of the following correctly shows the hierarchy of algorithm operation in C?** *[Probashi Kallyan Bank Assistant Programmer 2018 CIT book 236 (ET: N/A)]*
-- **The value 9.87 to 10 when use?** *[Bangladesh Bank Assistant Programmer 2016 CIT book 246 (ET: N/A)]*
-- **Hungarian notation is used to ________.** *[BREB Assistant General Manager (IT) 2016 CIT book 254 (ET: N/A)]*
-- **Which of the following is not derived data type in C?** *[Bangladesh Bank Assistant Programmer 2011 CIT book 272 (ET: N/A)]*
-- **Let x be an integer which can take a value of 0 or 1. The statement if (x==0) x=1; else x=0; is equivalent to which of the following?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CIT book 203 (ET: AUST)]*
-- **For a given integer, which of the following operators can be used to set and reset a particular bit respectively?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CIT book 203 (ET: AUST)]*
-- **Which of the declaration is correct?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CIT book 206 (ET: AUST)], [Probashi Kallyan Bank Assistant Programmer 2018 CIT book 237 (ET: N/A)]*
-- **What is the precedence of arithmetic operators (from highest to lowest)?** *[Probashi Kallyan Bank Programmer: 2019 CIT book 210 (ET: AUST)]*
-- **Which is logical operator?** *[BREB Assistant General Manager (IT) 2016 CIT book 253 (ET: N/A)]*
-- **Which of the following will not increase the value of variable c by 1?** *[BREB Assistant General Manager (IT) 2016 CIT book 253 (ET: N/A)]*
-- **The escape sequence “\b” in C programming is -----** *[BREB Assistant General Manager (IT) 2016 CIT book 254 (ET: N/A)]*
-- **What is not the kind of data type?** *[BREB Assistant General Manager (IT) 2016 CIT book 254 (ET: N/A)]*
-- **Which keyword is used in C language?** *[BREB Assistant General Manager (IT) 2016 CIT book 255 (ET: N/A)]*
-- **Find out the error in following block of code: if (x=100) cout<<"x is 100";** *[Bangladesh Bank Assistant Programmer 2011 CIT book 271 (ET: N/A)]*
-- **Which of the following is not a logical operator?** *[Bangladesh Bank Assistant Programmer 2011 CIT book 271 (ET: N/A)]*
+- **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 16 (ET: BIBM)]*
+- **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 17 (ET: BIBM)]*
+- **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 17 (ET: BIBM)]*
+- **What will be the output of this C program?** *[Combined Bank Assistant Programmer 09.02.2024 CMPCT 19 (ET: BIBM)]*
+- **Given Output:** *[Combined Bank Assistant Programmer 09.02.2024 CMPCT 21 (ET: BIBM)]*
+- **Determine Output:** *[Bangladesh Bank Assistant Programmer 03.02.2023 CMPCT 26 (ET: BIBM)]*
+- **Assume that the size of an integer is 4 bytes, predict the output of following program.** *[Bangladesh Bank Assistant Programmer 03.02.2023 CMPCT 28 (ET: BIBM)]*
+- **Which is the correct output?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CMPCT 129 (ET: N/A)]*
+- **Find the correct output:** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CMPCT 130 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 CMPCT 166 (ET: N/A)]*
+- **What is the output for the following C code segment?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CMPCT 84 (ET: N/A)]*
+- **Find the output:** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CMPCT 163 (ET: N/A)]*
+- **What will be the output of following code?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CMPCT 164 (ET: N/A)]*
+- **What will be the output of the given line?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CMPCT 165 (ET: N/A)]*
+- **Which type of following errors is generated when the program is being execute?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CMPCT 159 (ET: N/A)]*
+- **Which is the correct output?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 CMPCT 180 (ET: N/A)]*
+- **What will be the output of this C program?** *[Combined 4 Bank Assistant Programmer (AP) 2020 CMPCT 153 (ET: DU)]*
+- **If any error occurs due to violation of programming rule is ________.** *[Combined 2 Banks Senior Officer (IT) 2020 CMPCT 173 (ET: N/A)]*
+- **Find output in C- Program:** *[BPSC Assistant Network Engineer 2019 CMPCT 198 (ET: N/A)]*
+- **What will be output if you compile & and execute following C code?** *[Bangladesh Bank Assistant Programmer 2011 CMPCT 272 (ET: N/A)]*
+- **Which of the following correctly shows the hierarchy of algorithm operation in C?** *[Combined Bank Maintenance Engineer 2018 CMPCT 227 (ET: N/A)]*
+- **What is the minimum value that can be stored accurately in a 32-bit signed integer of C programming language?** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 CMPCT 179 (ET: N/A)]*
+- **What is the maximum value that can be stored in a 32-bit signed integer of C language?** *[Combined 4 Bank Assistant Programmer (AP) 2020 CMPCT 155 (ET: DU)]*
+- **C programming এ নিচের কোনটি Invalid variable name?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CMPCT 187 (ET: N/A)], [BPSC Assistant Network Engineer 2019 CMPCT 197 (ET: N/A)]*
+- **C কী ধরনের programming language?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CMPCT 187 (ET: N/A)]*
+- **নিচের কোনটি C ভাষার Keyword নয়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CMPCT 188 (ET: N/A)]*
+- **C programming language এ নিচের কোনটিকে "if" দিয়ে Replace করা যায়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CMPCT 188 (ET: N/A)], [BPSC Assistant Network Engineer 2019 CMPCT 198 (ET: N/A)]*
+- **Suppose a C program has floating constant 1.414, what's the best way to convert it as a float data type?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CMPCT 203 (ET: AUST)]*
+- **Which format specifier is used for typing double data?** *[BREB Assistant Junior Engineer (IT) 2019 CMPCT 218 (ET: N/A)]*
+- **Which one of the following is not a valid identifier?** *[Probashi Kallyan Bank Assistant Programmer 2018 CMPCT 235 (ET: N/A)]*
+- **Which of the following correctly shows the hierarchy of algorithm operation in C?** *[Probashi Kallyan Bank Assistant Programmer 2018 CMPCT 236 (ET: N/A)]*
+- **The value 9.87 to 10 when use?** *[Bangladesh Bank Assistant Programmer 2016 CMPCT 246 (ET: N/A)]*
+- **Hungarian notation is used to ________.** *[BREB Assistant General Manager (IT) 2016 CMPCT 254 (ET: N/A)]*
+- **Which of the following is not derived data type in C?** *[Bangladesh Bank Assistant Programmer 2011 CMPCT 272 (ET: N/A)]*
+- **Let x be an integer which can take a value of 0 or 1. The statement if (x==0) x=1; else x=0; is equivalent to which of the following?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CMPCT 203 (ET: AUST)]*
+- **For a given integer, which of the following operators can be used to set and reset a particular bit respectively?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CMPCT 203 (ET: AUST)]*
+- **Which of the declaration is correct?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CMPCT 206 (ET: AUST)], [Probashi Kallyan Bank Assistant Programmer 2018 CMPCT 237 (ET: N/A)]*
+- **What is the precedence of arithmetic operators (from highest to lowest)?** *[Probashi Kallyan Bank Programmer: 2019 CMPCT 210 (ET: AUST)]*
+- **Which is logical operator?** *[BREB Assistant General Manager (IT) 2016 CMPCT 253 (ET: N/A)]*
+- **Which of the following will not increase the value of variable c by 1?** *[BREB Assistant General Manager (IT) 2016 CMPCT 253 (ET: N/A)]*
+- **The escape sequence “\b” in C programming is -----** *[BREB Assistant General Manager (IT) 2016 CMPCT 254 (ET: N/A)]*
+- **What is not the kind of data type?** *[BREB Assistant General Manager (IT) 2016 CMPCT 254 (ET: N/A)]*
+- **Which keyword is used in C language?** *[BREB Assistant General Manager (IT) 2016 CMPCT 255 (ET: N/A)]*
+- **Find out the error in following block of code: if (x=100) cout<<"x is 100";** *[Bangladesh Bank Assistant Programmer 2011 CMPCT 271 (ET: N/A)]*
+- **Which of the following is not a logical operator?** *[Bangladesh Bank Assistant Programmer 2011 CMPCT 271 (ET: N/A)]*
 
 **Previous Written questions:**
-- **C output problem.** *[DPDC Assistant Engineer (CSE) 17.10.2025 CIT book 1453 (ET: N/A)]*
+- **C output problem.** *[DPDC Assistant Engineer (CSE) 17.10.2025 CMPCT 1453 (ET: N/A)]*
 - **What will be the output of following program?**
-- **Find the output of the following program:** *[BREB Assistant Programmer (AP) 21.02.2025 CIT book 1334 (ET: N/A)]*
-- **Output problem:** *[BREB Assistant Programmer 18.02.2023 CIT book 470 (ET: N/A)]*
+- **Find the output of the following program:** *[BREB Assistant Programmer (AP) 21.02.2025 CMPCT 1334 (ET: N/A)]*
+- **Output problem:** *[BREB Assistant Programmer 18.02.2023 CMPCT 470 (ET: N/A)]*
 - **Output problem:** *[BREB Assistant Programmer 18.02.2023 (ET: N/A)]*
-- **C programming output problem.** *[Teletalk Assistant Manager (IT) 2023 CIT book 468 (ET: N/A)]*
-- **Find the output of the following program:** *[DESCO Assistant Engineer (CSE) 10.09.2022 CIT book 699 (ET: BUET)]*
-- **Find the output of the following program:** *[DESCO Assistant Engineer (CSE) 10.09.2022 CIT book 699 (ET: BUET)]*
-- **What is the output of the following code?** *[NWPGCL Junior Assistant Manager (IT) 2022 CIT book 731 (ET: N/A)]*
-- **Write down the output from following statement:** *[Pubali Bank Limited; Assistant Engineer (SD) 2022 CIT book 758 (ET: N/A)]*
-- **After compilation and execution, what will be output in the following code:** *[DPDC ( Technical part) JAM (ICT) 2020 CIT book 972 (ET: BUET)]*
-- **What will be the output in C and java code? (i) C program:** *[Combined 4 Banks Assistant Programmer 2020 CIT book 1003 (ET: DU)]*
-- **Find the Output:** *[Sundharban Gas Assistant Programmer 2020 CIT book 1047 (ET: N/A)]*
-- **Find the error of given code** *[Combined 5 Banks Assistant Maintenance Engineer 2019 CIT book 1055 (ET: AUST)]*
-- **Find the output of the code:** *[DESCO Sub-Assistant Engineer (CSE) 2019 CIT book 1120 (ET: BUET)]*
-- **What is the output of the following program?** *[NPCBL Junior Technical Engineer 2019 CIT book 1148 (ET: BUET)]*
-- **What will be the output of following program?** *[Bangladesh Water Development Board Assistant Programmer 2018 CIT book 1190 (ET: N/A)]*
-- **Find output:** *[NWPGCL Assistant Engineer (CSE) 2018 CIT book 1213 (ET: N/A)]*
-- **Find the mistake in the following program and write it correct form.** *[Investment Corporation Bangladesh Assistant Programmer 2017 CIT book 1216 (ET: N/A)]*
-- **Write output:** *[BCC Assistant Programmer 2017 CIT book 1257 (ET: N/A)]*
-- **Write output:** *[DESCO Assistant Engineer (CSE) 2016 CIT book 1268 (ET: N/A)]*
-- **(b) What is the difference between sizeof c+1 and sizeof (c+1)?** *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 CIT book 483 (ET: N/A)]*
-- **What is the difference between Null and Void?** *[BCC Assistant Programmer 11.11.2023 CIT book 546 (ET: N/A)]*
-- **(খ) আমি কী ৩২৬৭৮ মান সংরক্ষণ করতে ‘int’ ডাটা টাইপ ব্যবহার করতে পারি? না পারলে কেন?** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CIT book 617 (ET: N/A)]*
-- **(গ) ‘++i’ এবং ‘i++’ অভিব্যক্তি দুটির মধ্যে পার্থক্য কী? উদাহরণসহ ব্যাখ্যা করুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CIT book 617 (ET: N/A)]*
-- **Write down the types of errors which can occur the execution of a program.** *[BARI Assistant Maintenance Engineer 26.08.2022 CIT book 702 (ET: N/A)]*
-- **Write some default data type in C.** *[BCC CA Monitoring System Project 2021 CIT book 830 (ET: N/A)]*
-- **Short question: (i) Difference between ++i and i++ (ii) Difference between Overloading and Overriding (iii) Polymorphism in Java (iv) String variable (v) Control structure in C programming (vi) Stack (vii) Debugging (viii) Increment and Decrement process in C programming (ix) Object in C++ (x) Data encapsulation** *[National University Assistant Programmer 2020 CIT book 978-980 (ET: DU)]*
-- **Coding এর সময় সংঘটিত ভুলসমূহ উদাহরণসহ ব্যাখ্যা করুন।** *[16th NTRCA Lecturer (ICT) (CSE): 2019 CIT book 1080 (ET: N/A)]*
-- **উদাহরণসহ i++ and ++i এর মধ্যে পার্থক্য লিখুন। Nested if কী?** *[16th NTRCA Lecturer (ICT) (CSE): 2019 CIT book 1082 (ET: N/A)]*
-- **Which of the following is the correct order of evaluation?** *[BREB Assistant Hardware & Network Engineer 2019 CIT book 1124 (ET: BREB)]*
-- **Using examples explain data types used in C language.** *[Multiple Ministry Assistant Programmer 2017 CIT book 1231 (ET: N/A)]*
+- **C programming output problem.** *[Teletalk Assistant Manager (IT) 2023 CMPCT 468 (ET: N/A)]*
+- **Find the output of the following program:** *[DESCO Assistant Engineer (CSE) 10.09.2022 CMPCT 699 (ET: BUET)]*
+- **Find the output of the following program:** *[DESCO Assistant Engineer (CSE) 10.09.2022 CMPCT 699 (ET: BUET)]*
+- **What is the output of the following code?** *[NWPGCL Junior Assistant Manager (IT) 2022 CMPCT 731 (ET: N/A)]*
+- **Write down the output from following statement:** *[Pubali Bank Limited; Assistant Engineer (SD) 2022 CMPCT 758 (ET: N/A)]*
+- **After compilation and execution, what will be output in the following code:** *[DPDC ( Technical part) JAM (ICT) 2020 CMPCT 972 (ET: BUET)]*
+- **What will be the output in C and java code? (i) C program:** *[Combined 4 Banks Assistant Programmer 2020 CMPCT 1003 (ET: DU)]*
+- **Find the Output:** *[Sundharban Gas Assistant Programmer 2020 CMPCT 1047 (ET: N/A)]*
+- **Find the error of given code** *[Combined 5 Banks Assistant Maintenance Engineer 2019 CMPCT 1055 (ET: AUST)]*
+- **Find the output of the code:** *[DESCO Sub-Assistant Engineer (CSE) 2019 CMPCT 1120 (ET: BUET)]*
+- **What is the output of the following program?** *[NPCBL Junior Technical Engineer 2019 CMPCT 1148 (ET: BUET)]*
+- **What will be the output of following program?** *[Bangladesh Water Development Board Assistant Programmer 2018 CMPCT 1190 (ET: N/A)]*
+- **Find output:** *[NWPGCL Assistant Engineer (CSE) 2018 CMPCT 1213 (ET: N/A)]*
+- **Find the mistake in the following program and write it correct form.** *[Investment Corporation Bangladesh Assistant Programmer 2017 CMPCT 1216 (ET: N/A)]*
+- **Write output:** *[BCC Assistant Programmer 2017 CMPCT 1257 (ET: N/A)]*
+- **Write output:** *[DESCO Assistant Engineer (CSE) 2016 CMPCT 1268 (ET: N/A)]*
+- **(b) What is the difference between sizeof c+1 and sizeof (c+1)?** *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 CMPCT 483 (ET: N/A)]*
+- **What is the difference between Null and Void?** *[BCC Assistant Programmer 11.11.2023 CMPCT 546 (ET: N/A)]*
+- **(খ) আমি কী ৩২৬৭৮ মান সংরক্ষণ করতে ‘int’ ডাটা টাইপ ব্যবহার করতে পারি? না পারলে কেন?** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 617 (ET: N/A)]*
+- **(গ) ‘++i’ এবং ‘i++’ অভিব্যক্তি দুটির মধ্যে পার্থক্য কী? উদাহরণসহ ব্যাখ্যা করুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 617 (ET: N/A)]*
+- **Write down the types of errors which can occur the execution of a program.** *[BARI Assistant Maintenance Engineer 26.08.2022 CMPCT 702 (ET: N/A)]*
+- **Write some default data type in C.** *[BCC CA Monitoring System Project 2021 CMPCT 830 (ET: N/A)]*
+- **Short question: (i) Difference between ++i and i++ (ii) Difference between Overloading and Overriding (iii) Polymorphism in Java (iv) String variable (v) Control structure in C programming (vi) Stack (vii) Debugging (viii) Increment and Decrement process in C programming (ix) Object in C++ (x) Data encapsulation** *[National University Assistant Programmer 2020 CMPCT 978-980 (ET: DU)]*
+- **Coding এর সময় সংঘটিত ভুলসমূহ উদাহরণসহ ব্যাখ্যা করুন।** *[16th NTRCA Lecturer (ICT) (CSE): 2019 CMPCT 1080 (ET: N/A)]*
+- **উদাহরণসহ i++ and ++i এর মধ্যে পার্থক্য লিখুন। Nested if কী?** *[16th NTRCA Lecturer (ICT) (CSE): 2019 CMPCT 1082 (ET: N/A)]*
+- **Which of the following is the correct order of evaluation?** *[BREB Assistant Hardware & Network Engineer 2019 CMPCT 1124 (ET: BREB)]*
+- **Using examples explain data types used in C language.** *[Multiple Ministry Assistant Programmer 2017 CMPCT 1231 (ET: N/A)]*
 
 ## Arrays & Multidimensional Arrays (1D, 2D matrices) (9, 49)
 
@@ -1531,66 +1531,66 @@ for (j = 0; j < n; j++) {
 *Source (GfG): Arrays in C, Multidimensional Arrays in C - 2D and 3D Arrays — https://www.geeksforgeeks.org/c/c-arrays/ , https://www.geeksforgeeks.org/c/multidimensional-arrays-in-c/ (address formulas, lower bound, ready-made algorithms: not from GfG)*
 
 **Previous MCQ questions:**
-- **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 17 (ET: BIBM)]*
-- **Which of the following correctly accesses the seventh element stored in arr, an array with 100 elements?** *[Bangladesh Bank Assistant Programmer 03.02.2023 CIT book 27 (ET: BIBM)]*
-- **Assuming an int is of 4 bytes, What is the size of “int array[15]”?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 55 (ET: N/A)]*
-- **Which of the following is correct to initialize arrays in C?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 83 (ET: N/A)]*
-- **What is the access methodology in array?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 83 (ET: N/A)]*
-- **An n*n array v is defined as follows: v[i, j]=i-j for all i, j; 1<=i<=n, 1<=j<=n, the sum of the element of array v is** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CIT book 207 (ET: AUST)]*
-- **int number [] = {10,20,30,40,50}; number[3] =?** *[Sonali & Janata Bank Assistant Programmer 2018 CIT book 240 (ET: N/A)]*
-- **Two dimensional arrays are also called?** *[Probashi Kallyan Bank Assistant Programmer 2018 CIT book 234 (ET: N/A)]*
-- **The smallest element of array index is called it-** *[Probashi Kallyan Bank Assistant Programmer 2018 CIT book 235 (ET: N/A)]*
+- **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 17 (ET: BIBM)]*
+- **Which of the following correctly accesses the seventh element stored in arr, an array with 100 elements?** *[Bangladesh Bank Assistant Programmer 03.02.2023 CMPCT 27 (ET: BIBM)]*
+- **Assuming an int is of 4 bytes, What is the size of “int array[15]”?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CMPCT 55 (ET: N/A)]*
+- **Which of the following is correct to initialize arrays in C?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CMPCT 83 (ET: N/A)]*
+- **What is the access methodology in array?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CMPCT 83 (ET: N/A)]*
+- **An n*n array v is defined as follows: v[i, j]=i-j for all i, j; 1<=i<=n, 1<=j<=n, the sum of the element of array v is** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CMPCT 207 (ET: AUST)]*
+- **int number [] = {10,20,30,40,50}; number[3] =?** *[Sonali & Janata Bank Assistant Programmer 2018 CMPCT 240 (ET: N/A)]*
+- **Two dimensional arrays are also called?** *[Probashi Kallyan Bank Assistant Programmer 2018 CMPCT 234 (ET: N/A)]*
+- **The smallest element of array index is called it-** *[Probashi Kallyan Bank Assistant Programmer 2018 CMPCT 235 (ET: N/A)]*
 
 **Previous Written questions:**
-- **a) Suppose you are working with an array of size 10. It contains all the numbers from 1 to 10 exactly once in a random order. But accidentally, one of the numbers in the array got replaced by a zero (0). Write a C/C++ programme using functions, to restore the lost number.** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CIT book 1343 (ET: N/A)]*
-- **Find biggest elements in an array of 10 components.** *[BCC Assistant Programmer 18.10.2025 CIT book 1442 (ET: BCC)]*
-- **Write a C program that accepts 10 elements in an array and finds the maximum elements from the array.** *[BBA Assistant Programmer 12.07.2025 CIT book 1433 (ET: BUET)]*
-- **Write a function to find minimum number from an array, return minimum value as argument.** *[Bangladesh Satellite Company Limited Assistant Engineer (CSE) 23.08.2025 CIT book 1430 (ET: BUET)]*
+- **a) Suppose you are working with an array of size 10. It contains all the numbers from 1 to 10 exactly once in a random order. But accidentally, one of the numbers in the array got replaced by a zero (0). Write a C/C++ programme using functions, to restore the lost number.** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CMPCT 1343 (ET: N/A)]*
+- **Find biggest elements in an array of 10 components.** *[BCC Assistant Programmer 18.10.2025 CMPCT 1442 (ET: BCC)]*
+- **Write a C program that accepts 10 elements in an array and finds the maximum elements from the array.** *[BBA Assistant Programmer 12.07.2025 CMPCT 1433 (ET: BUET)]*
+- **Write a function to find minimum number from an array, return minimum value as argument.** *[Bangladesh Satellite Company Limited Assistant Engineer (CSE) 23.08.2025 CMPCT 1430 (ET: BUET)]*
 - **Write a program in any language to find the sum of rows and columns of a m \times n matrix, where m and n is taken input from the user. Give the output in the following format:**
-- **Write a function which receives an array of integers as parameter and print the numbers divisible by 3 in the array.** *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 CIT book 428 (ET: BIBM)]*
-- **(b) Print the output:** *[Bangladesh Submarine Cables PLC (BSCPLC) Assistant Manager (Engineering) 13.12.2024 CIT book 433 (ET: BUET)]*
-- **Find the output from this code-** *[Sylhet Gas Field Limited (SGFL) Assistant Engineer (IT) 2023 CIT book 590 (ET: BUET)]*
+- **Write a function which receives an array of integers as parameter and print the numbers divisible by 3 in the array.** *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 CMPCT 428 (ET: BIBM)]*
+- **(b) Print the output:** *[Bangladesh Submarine Cables PLC (BSCPLC) Assistant Manager (Engineering) 13.12.2024 CMPCT 433 (ET: BUET)]*
+- **Find the output from this code-** *[Sylhet Gas Field Limited (SGFL) Assistant Engineer (IT) 2023 CMPCT 590 (ET: BUET)]*
 - **Write a program in any language that takes two matrices A and B as inputs ensure your code handles matrices of different dimensions—**
-- **Write a function to find the smallest element from an array.** *[Combined Bank Assistant Programmer 09.06.2023 CIT book 492 (ET: N/A)]*
-- **Suppose you have an array. The array contains elements from 0 to 10. This array also contains 0. To replace these 0s, write a program in C/C++ language.** *[BTCL Assistant Manager (Technical) 2023 CIT book 593 (ET: BUET)]*
-- **Write a function int equilibrium (int[] arr, int n); that given a sequence arr[] of size n, returns an equilibrium index (if any) or -1 if no equilibrium indexes exist. The equilibrium index of an array is an index such that the sum of elements at lower indexes is equal to the sum of elements at higher indexes. Foe example:** *[BPDB Assistant Engineer (CSE) 24.02.2023 CIT book 455 (ET: BUET)]*
-- **Write a C Program to delete duplicate element from array.** *[BEPZA Programmer 03.11.2023 CIT book 561 (ET: N/A)]*
-- **(খ) এমন একটি C program লিখুন যা একটি array তৈরি করে কতগুলো ডেটা রাখবে, তারপর ফলাফল হিসেবে ডেটাগুলোকে বিপরীত দিক থেকে print করবে।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 CIT book 600 (ET: N/A)]*
-- **Find the most significant number in an array of N elements.** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CIT book 683 (ET: N/A)]*
-- **Print the following matrix using for loop.** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CIT book 682 (ET: N/A)]*
-- **ইউজার হতে 10 টি integer data input করে যে data গুলো 5 দ্বারা বিভাজ্য তাদের গড় মান নির্ণয় এর একটি program লিখুন।** *[DESCO Sub-Assistant Engineer (CSE) 16.09.2022 CIT book 698 (ET: DPI)]*
-- **Write a function in C/C++ that return kth largest number of an array. The function has three parameters array_name, size, k.** *[EGCB Assistant Engineer (CSE) 2022 CIT book 714 (ET: BUET)]*
-- **Write a C program using array, here N is the number of total students. Take the input and find the average marks. Find out the students who got the above marks or low marks according to average marks.** *[BOF Assistant Programmer 2022 CIT book 732 (ET: MIST)]*
-- **Consider int num[20][4] holds the marks of four class test(CT) of a class of 20 students. Write a program to find out the sum of best three CT marks for each student.** *[BDCCL Assistant Manager (Cloud) 14.10.2022 CIT book 748 (ET: N/A)]*
-- **(খ) তোমার ক্লাসের ছাত্রদের তালিকা Sort করার জন্য একটি C Program লিখ।** *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 CIT book 776 (ET: N/A)]*
-- **We are given an array of integers and a range, we need to find whether the subarray which falls in this range has values in the form of a mountain or not. All values of the subarray are said to be in the form of a mountain if either all values are increasing or decreasing or first increasing and then decreasing. Write a C/C++ Program that shows input is a Mountain sequence or Not Mountain sequence.** *[6 Banks & Financial Institutions Assistant Programmer 2021 CIT book 833 (ET: N/A)]*
-- **(a) Write down a function in C Programming language, that will take an n\times n matrix as parameter and the dimension n as another parameter, then compute the sum of main diagonal elements of the matrix.** *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 CIT book 884 (ET: N/A)]*
-- **(b) Write down a program to find sum of diagonal elements of a two dimensional matrix.** *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 CIT book 895 (ET: N/A)]*
-- **X is an integer stream of N numbers. You have to select 2 data P and Q such that A <= (P+Q) <= B. Write an algorithm / pseudo code/ C program how many ways you can select P & Q. The time complexity must be n log n.** *[Combined 4 Banks Assistant Programmer 2020 CIT book 1005-1006 (ET: DU)]*
-- **Write a code in C/C++ that will output the 2nd largest number. (If N>=1)** *[Combined 4 Banks Assistant Programmer 2020 CIT book 1008-1009 (ET: DU)]*
-- **(ক) একটি Array তে পাঁচটি সংখ্যা Input হিসেবে নিয়ে তাদের গড় বের করার জন্য C প্রোগ্রামিং ল্যাঙ্গুয়েজে কোড লিখুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 CIT book 1082-1083 (ET: N/A)]*
-- **Write a c program to find max price from 20 items.** *[Bangladesh Bank Assistant Programmer 2019 CIT book 1155 (ET: DU)]*
-- **Write a program to calculate GPA, Avg and total marks.** *[Probashi Kallyan Bank Programmer 2019 CIT book 1158 (ET: AUST)]*
-- **Write a program of find Prime number in 1 to 100 number. (Using any language)** *[BCC-4TDC Assistant Programmer 2019 CIT book 1161 (ET: BCC)]*
-- **Write a program of find max from 20 item price. (Using any language)** *[BCC-4TDC Assistant Programmer 2019 CIT book 1161 (ET: BCC)]*
-- **Suppose an array is {4,5,6,7}. Write a C program that will output like {4,5}, {4,6}, {4,7}, {5,6}, {5,7}, {6,7}.** *[NWPGCL Assistant Engineer (CSE) 2018 CIT book 1212-1213 (ET: N/A)]*
-- **Write a program using any programming language that reads five numbers from keyboard and display the smaller, larger and average of those numbers.** *[Bangladesh Development Bank Senior Officer (IT) 2017 CIT book 1217-1218 (ET: N/A)]*
-- **Write a C program to acending (A-Z) using selection sort.** *[BCC Assistant Programmer 2017 CIT book 1257 (ET: N/A)]*
-- **Write a C program to get max element of an array.** *[Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15 [BTBX it book 91]]*
-- **Write a program/code to find the largest number in an array of 10 elements.** *[Bangladesh Computer Council (BCC) Post: AP/TW Mark: 4*10=40; Date: 18 Oct 2025 [BTBX it book 241]]*
-- **Write a program that takes two inputs, n and k, where n>k. The program should prompt the user to enter n numbers of data and then return the k^\text{th} smallest data.** *[BR-Powergen Post: Assistant Engineer Date: 29 March, 2024 Exam Taker: BUET Marks: GK:60; Written: 5*8=40 [BTBX it book 384-385]]*
-- **Write a C program that performs this matrices problem. Calculate and display the sum of the elements on the main diagonal and the sum of the elements on the anti-diagonal of the product matrix.** *[CIT book 520]*
+- **Write a function to find the smallest element from an array.** *[Combined Bank Assistant Programmer 09.06.2023 CMPCT 492 (ET: N/A)]*
+- **Suppose you have an array. The array contains elements from 0 to 10. This array also contains 0. To replace these 0s, write a program in C/C++ language.** *[BTCL Assistant Manager (Technical) 2023 CMPCT 593 (ET: BUET)]*
+- **Write a function int equilibrium (int[] arr, int n); that given a sequence arr[] of size n, returns an equilibrium index (if any) or -1 if no equilibrium indexes exist. The equilibrium index of an array is an index such that the sum of elements at lower indexes is equal to the sum of elements at higher indexes. Foe example:** *[BPDB Assistant Engineer (CSE) 24.02.2023 CMPCT 455 (ET: BUET)]*
+- **Write a C Program to delete duplicate element from array.** *[BEPZA Programmer 03.11.2023 CMPCT 561 (ET: N/A)]*
+- **(খ) এমন একটি C program লিখুন যা একটি array তৈরি করে কতগুলো ডেটা রাখবে, তারপর ফলাফল হিসেবে ডেটাগুলোকে বিপরীত দিক থেকে print করবে।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 CMPCT 600 (ET: N/A)]*
+- **Find the most significant number in an array of N elements.** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 683 (ET: N/A)]*
+- **Print the following matrix using for loop.** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 682 (ET: N/A)]*
+- **ইউজার হতে 10 টি integer data input করে যে data গুলো 5 দ্বারা বিভাজ্য তাদের গড় মান নির্ণয় এর একটি program লিখুন।** *[DESCO Sub-Assistant Engineer (CSE) 16.09.2022 CMPCT 698 (ET: DPI)]*
+- **Write a function in C/C++ that return kth largest number of an array. The function has three parameters array_name, size, k.** *[EGCB Assistant Engineer (CSE) 2022 CMPCT 714 (ET: BUET)]*
+- **Write a C program using array, here N is the number of total students. Take the input and find the average marks. Find out the students who got the above marks or low marks according to average marks.** *[BOF Assistant Programmer 2022 CMPCT 732 (ET: MIST)]*
+- **Consider int num[20][4] holds the marks of four class test(CT) of a class of 20 students. Write a program to find out the sum of best three CT marks for each student.** *[BDCCL Assistant Manager (Cloud) 14.10.2022 CMPCT 748 (ET: N/A)]*
+- **(খ) তোমার ক্লাসের ছাত্রদের তালিকা Sort করার জন্য একটি C Program লিখ।** *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 CMPCT 776 (ET: N/A)]*
+- **We are given an array of integers and a range, we need to find whether the subarray which falls in this range has values in the form of a mountain or not. All values of the subarray are said to be in the form of a mountain if either all values are increasing or decreasing or first increasing and then decreasing. Write a C/C++ Program that shows input is a Mountain sequence or Not Mountain sequence.** *[6 Banks & Financial Institutions Assistant Programmer 2021 CMPCT 833 (ET: N/A)]*
+- **(a) Write down a function in C Programming language, that will take an n\times n matrix as parameter and the dimension n as another parameter, then compute the sum of main diagonal elements of the matrix.** *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 CMPCT 884 (ET: N/A)]*
+- **(b) Write down a program to find sum of diagonal elements of a two dimensional matrix.** *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 CMPCT 895 (ET: N/A)]*
+- **X is an integer stream of N numbers. You have to select 2 data P and Q such that A <= (P+Q) <= B. Write an algorithm / pseudo code/ C program how many ways you can select P & Q. The time complexity must be n log n.** *[Combined 4 Banks Assistant Programmer 2020 CMPCT 1005-1006 (ET: DU)]*
+- **Write a code in C/C++ that will output the 2nd largest number. (If N>=1)** *[Combined 4 Banks Assistant Programmer 2020 CMPCT 1008-1009 (ET: DU)]*
+- **(ক) একটি Array তে পাঁচটি সংখ্যা Input হিসেবে নিয়ে তাদের গড় বের করার জন্য C প্রোগ্রামিং ল্যাঙ্গুয়েজে কোড লিখুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 CMPCT 1082-1083 (ET: N/A)]*
+- **Write a c program to find max price from 20 items.** *[Bangladesh Bank Assistant Programmer 2019 CMPCT 1155 (ET: DU)]*
+- **Write a program to calculate GPA, Avg and total marks.** *[Probashi Kallyan Bank Programmer 2019 CMPCT 1158 (ET: AUST)]*
+- **Write a program of find Prime number in 1 to 100 number. (Using any language)** *[BCC-4TDC Assistant Programmer 2019 CMPCT 1161 (ET: BCC)]*
+- **Write a program of find max from 20 item price. (Using any language)** *[BCC-4TDC Assistant Programmer 2019 CMPCT 1161 (ET: BCC)]*
+- **Suppose an array is {4,5,6,7}. Write a C program that will output like {4,5}, {4,6}, {4,7}, {5,6}, {5,7}, {6,7}.** *[NWPGCL Assistant Engineer (CSE) 2018 CMPCT 1212-1213 (ET: N/A)]*
+- **Write a program using any programming language that reads five numbers from keyboard and display the smaller, larger and average of those numbers.** *[Bangladesh Development Bank Senior Officer (IT) 2017 CMPCT 1217-1218 (ET: N/A)]*
+- **Write a C program to acending (A-Z) using selection sort.** *[BCC Assistant Programmer 2017 CMPCT 1257 (ET: N/A)]*
+- **Write a C program to get max element of an array.** *[Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15 [BTBX 91]]*
+- **Write a program/code to find the largest number in an array of 10 elements.** *[Bangladesh Computer Council (BCC) Post: AP/TW Mark: 4*10=40; Date: 18 Oct 2025 [BTBX 241]]*
+- **Write a program that takes two inputs, n and k, where n>k. The program should prompt the user to enter n numbers of data and then return the k^\text{th} smallest data.** *[BR-Powergen Post: Assistant Engineer Date: 29 March, 2024 Exam Taker: BUET Marks: GK:60; Written: 5*8=40 [BTBX 384-385]]*
+- **Write a C program that performs this matrices problem. Calculate and display the sum of the elements on the main diagonal and the sum of the elements on the anti-diagonal of the product matrix.** *[CMPCT 520]*
 - **Write a program to print the common element between two arrays and the total number of elements found.** *[Bangladesh Bank Assistant Director (ICT) 2025 habib collection 1 (ET: N/A)]*
 - **Array - Reverse the whole array.** *[Huo Academy Coding Practice Set habib collection 48 (ET: N/A)]*
 - **Array - Frequency count of elements.** *[Huo Academy Coding Practice Set habib collection 49 (ET: N/A)]*
 - **Matrix - Sum of two matrices.** *[Huo Academy Coding Practice Set habib collection 52 (ET: N/A)]*
 - **Matrix - Find the transpose.** *[Huo Academy Coding Practice Set habib collection 54 (ET: N/A)]*
 - **Matrix - Check identity matrix.** *[Huo Academy Coding Practice Set habib collection 56 (ET: N/A)]*
-- **What will be the output of the program?** *[Telephone Shilpa Sangstha Ltd. (TSS) Assistant Programmer 2022 CIT book 717 (ET: N/A)]*
-- **Output of the following program:** *[NWPGCL Assistant Engineer (IT) 03.12.2021 CIT book 878-879 (ET: BUET)]*
-- **Find the output of a program.** *[BTCL Assistant Manager (Technical) 2017 CIT book 1255 (ET: N/A)]*
-- **(a) Write down a function to compute the sum of the row an $n \times m$ matrix of integer.** *[BPSC Assistant Programmer (CSE) 2019 CIT book 1130-1131 (ET: N/A)]*
-- **What will occur when an array is declared without size?** *[BCC Assistant Programmer 11.11.2023 CIT book 548 (ET: N/A)]*
+- **What will be the output of the program?** *[Telephone Shilpa Sangstha Ltd. (TSS) Assistant Programmer 2022 CMPCT 717 (ET: N/A)]*
+- **Output of the following program:** *[NWPGCL Assistant Engineer (IT) 03.12.2021 CMPCT 878-879 (ET: BUET)]*
+- **Find the output of a program.** *[BTCL Assistant Manager (Technical) 2017 CMPCT 1255 (ET: N/A)]*
+- **(a) Write down a function to compute the sum of the row an $n \times m$ matrix of integer.** *[BPSC Assistant Programmer (CSE) 2019 CMPCT 1130-1131 (ET: N/A)]*
+- **What will occur when an array is declared without size?** *[BCC Assistant Programmer 11.11.2023 CMPCT 548 (ET: N/A)]*
 
 ## Recursion (Base Case, Recursive Case, Tower of Hanoi) (6, 34)
 
@@ -1867,48 +1867,48 @@ Output for n = 3 (7 moves): `1 A→C, 2 A→B, 1 C→B, 3 A→C, 1 B→A, 2 B→
 *Source (GfG): C Recursion, Types of Recursion in C, C Program for Tower of Hanoi — https://www.geeksforgeeks.org/c/c-recursion/ , https://www.geeksforgeeks.org/c/types-of-recursion-in-c/ , https://www.geeksforgeeks.org/dsa/c-program-for-tower-of-hanoi/ (call-count formulas and permutation code: not from GfG)*
 
 **Previous MCQ questions:**
-- **Consider the function fun (x, y) below. That is the value of fun (4, 3)?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 87 (ET: N/A)]*
-- **What does the following function do?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 87 (ET: N/A)]*
-- **When a function is called more than one time that is called?** *[BCC Assistant Programmer 11.11.2023 CIT book 36 (ET: N/A)]*
-- **How many function calls will be performed to execute the following recursive function?** *[Combined 4 Bank Assistant Programmer (AP) 2020 CIT book 156 (ET: DU)]*
-- **Consider the following recursive function fun (x,y) . What is the value of fun (4,3) ?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CIT book 204 (ET: AUST)]*
-- **An algorithm that calls itself directly or indirectly is known as?** *[Probashi Kallyan Bank Assistant Programmer 2018 CIT book 234 (ET: N/A)], [Sonali Bank Limited Assistant Programmer 2016 CIT book 252 (ET: N/A)]*
+- **Consider the function fun (x, y) below. That is the value of fun (4, 3)?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CMPCT 87 (ET: N/A)]*
+- **What does the following function do?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CMPCT 87 (ET: N/A)]*
+- **When a function is called more than one time that is called?** *[BCC Assistant Programmer 11.11.2023 CMPCT 36 (ET: N/A)]*
+- **How many function calls will be performed to execute the following recursive function?** *[Combined 4 Bank Assistant Programmer (AP) 2020 CMPCT 156 (ET: DU)]*
+- **Consider the following recursive function fun (x,y) . What is the value of fun (4,3) ?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CMPCT 204 (ET: AUST)]*
+- **An algorithm that calls itself directly or indirectly is known as?** *[Probashi Kallyan Bank Assistant Programmer 2018 CMPCT 234 (ET: N/A)], [Sonali Bank Limited Assistant Programmer 2016 CMPCT 252 (ET: N/A)]*
 
 **Previous Written questions:**
-- **(b) What are the rules for calculating the n-th Fibonacci number, and what is the recurrence relation that defines this sequence?** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [BTBX it book 339]]*
-- **Output programs:** *[BOF Assistant Programmer 2022 CIT book 733 (ET: MIST)], [Water Supply and Sewerage Authority (WASA); Assistant Programmer 25.11.2022 CIT book 763 (ET: N/A)]*
-- **Find the Output of following C Program:** *[BCC Assistant Programmer 12.02.2021 CIT book 812 (ET: BUET)]*
-- **Find the output of a program:** *[DESCO Assistant Engineer (CSE) 2019 CIT book 1117 (ET: BUET)]*
-- **What is the output of following program?** *[Sonali & Janata Bank Senior Officer (IT/ICT) 2018 CIT book 1166 (ET: N/A)]*
+- **(b) What are the rules for calculating the n-th Fibonacci number, and what is the recurrence relation that defines this sequence?** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [BTBX 339]]*
+- **Output programs:** *[BOF Assistant Programmer 2022 CMPCT 733 (ET: MIST)], [Water Supply and Sewerage Authority (WASA); Assistant Programmer 25.11.2022 CMPCT 763 (ET: N/A)]*
+- **Find the Output of following C Program:** *[BCC Assistant Programmer 12.02.2021 CMPCT 812 (ET: BUET)]*
+- **Find the output of a program:** *[DESCO Assistant Engineer (CSE) 2019 CMPCT 1117 (ET: BUET)]*
+- **What is the output of following program?** *[Sonali & Janata Bank Senior Officer (IT/ICT) 2018 CMPCT 1166 (ET: N/A)]*
 - **(a) Microprocessor এবং Microcontroller এর মধ্যে পার্থক্য লিখুন।**
-- **Write a C program to find the sum of digits of an integer number using "recursion".** *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 CIT book 1338 (ET: N/A)]*
-- **What is recursion?** *[BBA Assistant Programmer 12.07.2025 CIT book 1432 (ET: BUET)]*
-- **Write recursive way below this program:** *[Titas Gas Assistant Engineer (CSE) 24.05.2024 CIT book 417 (ET: BUET)]*
-- **Output find out from recursion:** *[Combined Bank Assistant Programmer 09.02.2024 CIT book 298 (ET: BIBM)]*
+- **Write a C program to find the sum of digits of an integer number using "recursion".** *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 CMPCT 1338 (ET: N/A)]*
+- **What is recursion?** *[BBA Assistant Programmer 12.07.2025 CMPCT 1432 (ET: BUET)]*
+- **Write recursive way below this program:** *[Titas Gas Assistant Engineer (CSE) 24.05.2024 CMPCT 417 (ET: BUET)]*
+- **Output find out from recursion:** *[Combined Bank Assistant Programmer 09.02.2024 CMPCT 298 (ET: BIBM)]*
 - **Find the output of following program:**
-- **Write a C/C++ program to calculte factorial of N using recursive function.** *[Milk Vita Assistant Manager (CSE/MIS) 2023 CIT book 472 (ET: N/A)]*
-- **Write the recursive function of the below problem and find the recurrence relation of the function. F(n) = 1+2+3+..........+(n-1)+n** *[Milk Vita Assistant Manager (CSE/MIS) 2023 CIT book 472 (ET: N/A)]*
-- **(b) Write a program in C using recursion to find the factorial of an integer.** *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 CIT book 492 (ET: N/A)]*
-- **When a function is called more than one time that is called?** *[BCC Assistant Programmer 11.11.2023 CIT book 548 (ET: N/A)]*
-- **(খ) উদাহরণসহ recursion ব্যাখ্যা করুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CIT book 619 (ET: N/A)]*
-- **(ক) Tower of Hanoi সমস্যাটি সমাধানের জন্যে একটি recursive অ্যালগরিদম লিখুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CIT book 622 (ET: N/A)]*
-- **Write a recursive algorithm to find the factorial of a positive integer from 1 to N.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 CIT book 674 (ET: N/A)]*
-- **What do you mean by recursion? Calculate factorial function using recursion with C programming code.** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CIT book 679 (ET: N/A)]*
-- **Write a program with a recursive function that shows the sum of its digits. For example, input =3426, output will be 3+4+2+6=15.** *[GTCL Assistant Engineer (CSE) 2022 CIT book 684 (ET: BUET)]*
-- **(a) Write down a recursive function to find out number of digits is an integer number (n). Draw the recursion tree when n= 5396.** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 CIT book 690 (ET: N/A)]*
-- **(খ) Recursion কি? Recursion পদ্ধতিতে একটি Integer সংখ্যার Factorial নির্ণয়ের জন্য C-Language এ একটি Program লিখুন।** *[BPSC Assistant Programmer (ICT Ministry) 2021 CIT book 767 (ET: N/A)]*
-- **Given an integer number the following C program finds the sum of the digits of the number using recursion. You need to complete the recursive function in the following program. So that it does the intended task.** *[BTCL Assistant Manager (Technical) 2021 CIT book 764 (ET: BUET)]*
-- **(b) Write down a pseudocode/program to generate all possible permutation for a given word.** *[BPSC Workshop Maintenance Engineer (CSE) 2021 CIT book 793 (ET: N/A)]*
-- **Paython এ Recursive function ব্যবহার করে একটি ধনাত্মক সংখ্যার factorial মান বের করার function লিখ?** *[PGCB Sub-Assistant Engineer (CSE) 30.09.2021 CIT book 866 (ET: BUET)]*
-- **Write a program in C/Java to find out the factorial of a number using recursion also write its iterative program.** *[BPSC Assistant Programmer (Ministry of Health) 2021 CIT book 915 (ET: N/A)]*
-- **১. পাইথন প্রোগ্রামিং এর রিকার্সিভ ফাংশন ব্যবহার করে ১০টি সংখ্যার যোগফল বের করার প্রোগ্রাম লিখ।** *[PGCL Sub Assistant Engineer (CSE) 2021 CIT book 946 (ET: BUET)]*
-- **(ii) Recursion কী? Recursion পদ্ধতির একটি Simple C-programming এর Code লিখুন।** *[BPSC Assistant Network Engineer 2020 CIT book 954 (ET: N/A)]*
-- **Usually, recursion involves a function calling itself until specified condition is met and it is very useful to find out the factorial. Write a recursive algorithm to find the factorial of a number.** *[Sonali & Janata Bank Officer (IT) 2020 CIT book 985 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
-- **What is recursive function? Give an example of recursive function.** *[WZPDCL Assistant Engineer (CSE) 2019 CIT book 1152 (ET: KUET)]*
-- **Write Algorithm of Fibonacci series.** *[Palli Sanchay Bank Programmer 2018 CIT book 1171-1172 (ET: N/A)]*
-- **Write the performance of a non-recursive function which is written in recursive way.** *[Agrani Bank Ltd. Officer (ICT) 2017 CIT book 1224 (ET: N/A)]*
-- **Write a program in C with recursive function to compute the value $X^n$ where n is a positive integer and x has real value.** *[Multiple Ministry Assistant Programmer 2017 CIT book 1235-1236 (ET: N/A)]*
-- **a) Using recursion, develop a computer program to find the n-th Fibonacci number using this rule. [5 marks]** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [BTBX it book 340]]*
+- **Write a C/C++ program to calculte factorial of N using recursive function.** *[Milk Vita Assistant Manager (CSE/MIS) 2023 CMPCT 472 (ET: N/A)]*
+- **Write the recursive function of the below problem and find the recurrence relation of the function. F(n) = 1+2+3+..........+(n-1)+n** *[Milk Vita Assistant Manager (CSE/MIS) 2023 CMPCT 472 (ET: N/A)]*
+- **(b) Write a program in C using recursion to find the factorial of an integer.** *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 CMPCT 492 (ET: N/A)]*
+- **When a function is called more than one time that is called?** *[BCC Assistant Programmer 11.11.2023 CMPCT 548 (ET: N/A)]*
+- **(খ) উদাহরণসহ recursion ব্যাখ্যা করুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 619 (ET: N/A)]*
+- **(ক) Tower of Hanoi সমস্যাটি সমাধানের জন্যে একটি recursive অ্যালগরিদম লিখুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 622 (ET: N/A)]*
+- **Write a recursive algorithm to find the factorial of a positive integer from 1 to N.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 CMPCT 674 (ET: N/A)]*
+- **What do you mean by recursion? Calculate factorial function using recursion with C programming code.** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 679 (ET: N/A)]*
+- **Write a program with a recursive function that shows the sum of its digits. For example, input =3426, output will be 3+4+2+6=15.** *[GTCL Assistant Engineer (CSE) 2022 CMPCT 684 (ET: BUET)]*
+- **(a) Write down a recursive function to find out number of digits is an integer number (n). Draw the recursion tree when n= 5396.** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 CMPCT 690 (ET: N/A)]*
+- **(খ) Recursion কি? Recursion পদ্ধতিতে একটি Integer সংখ্যার Factorial নির্ণয়ের জন্য C-Language এ একটি Program লিখুন।** *[BPSC Assistant Programmer (ICT Ministry) 2021 CMPCT 767 (ET: N/A)]*
+- **Given an integer number the following C program finds the sum of the digits of the number using recursion. You need to complete the recursive function in the following program. So that it does the intended task.** *[BTCL Assistant Manager (Technical) 2021 CMPCT 764 (ET: BUET)]*
+- **(b) Write down a pseudocode/program to generate all possible permutation for a given word.** *[BPSC Workshop Maintenance Engineer (CSE) 2021 CMPCT 793 (ET: N/A)]*
+- **Paython এ Recursive function ব্যবহার করে একটি ধনাত্মক সংখ্যার factorial মান বের করার function লিখ?** *[PGCB Sub-Assistant Engineer (CSE) 30.09.2021 CMPCT 866 (ET: BUET)]*
+- **Write a program in C/Java to find out the factorial of a number using recursion also write its iterative program.** *[BPSC Assistant Programmer (Ministry of Health) 2021 CMPCT 915 (ET: N/A)]*
+- **১. পাইথন প্রোগ্রামিং এর রিকার্সিভ ফাংশন ব্যবহার করে ১০টি সংখ্যার যোগফল বের করার প্রোগ্রাম লিখ।** *[PGCL Sub Assistant Engineer (CSE) 2021 CMPCT 946 (ET: BUET)]*
+- **(ii) Recursion কী? Recursion পদ্ধতির একটি Simple C-programming এর Code লিখুন।** *[BPSC Assistant Network Engineer 2020 CMPCT 954 (ET: N/A)]*
+- **Usually, recursion involves a function calling itself until specified condition is met and it is very useful to find out the factorial. Write a recursive algorithm to find the factorial of a number.** *[Sonali & Janata Bank Officer (IT) 2020 CMPCT 985 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
+- **What is recursive function? Give an example of recursive function.** *[WZPDCL Assistant Engineer (CSE) 2019 CMPCT 1152 (ET: KUET)]*
+- **Write Algorithm of Fibonacci series.** *[Palli Sanchay Bank Programmer 2018 CMPCT 1171-1172 (ET: N/A)]*
+- **Write the performance of a non-recursive function which is written in recursive way.** *[Agrani Bank Ltd. Officer (ICT) 2017 CMPCT 1224 (ET: N/A)]*
+- **Write a program in C with recursive function to compute the value $X^n$ where n is a positive integer and x has real value.** *[Multiple Ministry Assistant Programmer 2017 CMPCT 1235-1236 (ET: N/A)]*
+- **a) Using recursion, develop a computer program to find the n-th Fibonacci number using this rule. [5 marks]** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [BTBX 340]]*
 
 ## Functions, Parameters & Call by Value/Reference (5, 15)
 
@@ -2138,28 +2138,28 @@ int main(int argc, char *argv[]) {
 *Source (GfG): Functions in C, Pass by Value Vs Pass by Reference in C — https://www.geeksforgeeks.org/c/c-functions/ , https://www.geeksforgeeks.org/c/difference-between-call-by-value-and-call-by-reference/ (exit vs return and declaration-format notes: not from GfG)*
 
 **Previous MCQ questions:**
-- **What will happen if this C program is compiled and executed?** *[Combined 4 Bank Assistant Programmer (AP) 2020 CIT book 152 (ET: DU)]*
-- **Which of the following format is a correct format for declaration of function?** *[Combined 3 Bank Assistant Programmer 2018 CIT book 232 (ET: N/A)]*
-- **The number of values a function can return at a time?** *[NPCBL Executive Trainee (Software) 2023 CIT book 40 (ET: N/A)]*
-- **Which of the following do not return any value?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 53 (ET: N/A)]*
-- **In C++, The library function exit() causes an exit from-** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 57 (ET: N/A)]*
+- **What will happen if this C program is compiled and executed?** *[Combined 4 Bank Assistant Programmer (AP) 2020 CMPCT 152 (ET: DU)]*
+- **Which of the following format is a correct format for declaration of function?** *[Combined 3 Bank Assistant Programmer 2018 CMPCT 232 (ET: N/A)]*
+- **The number of values a function can return at a time?** *[NPCBL Executive Trainee (Software) 2023 CMPCT 40 (ET: N/A)]*
+- **Which of the following do not return any value?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CMPCT 53 (ET: N/A)]*
+- **In C++, The library function exit() causes an exit from-** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CMPCT 57 (ET: N/A)]*
 
 **Previous Written questions:**
-- **Write a program to find this is Leap year or not, using function.** *[BKSP Assistant Programmer 03.12.2022 CIT book 729 (ET: N/A)]*
-- **Write down a function int reverse (int n) that takes a positive integer as input parameter and returns the reverse of the given integer. For example, if input integer N=2579, then reversed output is= 9752** *[BDCCL Assistant Manager (Cloud) 14.10.2022 CIT book 748 (ET: N/A)]*
-- **Answer the following Questions** *[National Skills Development Authority – NSDA Post: Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:90 GK:60, T:30 [BTBX it book 375]]*
-- **Write the function for which the output is 1 for that input.** *[BAPEX Assistant General Manager (ICT) 20.01.2023 CIT book 463 (ET: BUET)]*
-- **Fill in the gape and find output of the following program:** *[Titas Gas Assistant Engineer (CSE) 2021 CIT book 823 (ET: BUET)]*
-- **What is function?** *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 CIT book 507 (ET: N/A)]*
-- **(a) Mention two basic differences between ‘Call by Value’ and ‘Call by Reference’. Write a simple program in C to swap two integer values using ‘Call by value’.** *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 CIT book 487 (ET: N/A)]*
-- **(e) Write about the syntax of function.** *[BARC Programmer 04.08.2023 CIT book 598 (ET: N/A)]*
-- **(ক) C প্রোগ্রামিং ল্যাঙ্গুয়েজে user defined function এবং library function এর পার্থক্য লিখুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 CIT book 600 (ET: N/A)]*
-- **(ক) Call by Value এবং Call by Reference এর মধ্যে পার্থক্য কী?** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CIT book 617 (ET: N/A)]*
-- **(ঘ) উদাহরণসহ Parameter Passing ব্যাখ্যা করুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CIT book 617 (ET: N/A)]*
-- **What are the differences between call by value and call by Reference?** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CIT book 667 (ET: N/A)], [BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CIT book 677 (ET: N/A)]*
-- **Distinguish between Call by value and Call by referee in C/C++.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 CIT book 670 (ET: N/A)]*
-- **Difference between call by value and call by reference with example.** *[Palli Sanchay Bank Assistant Programmer 2018 CIT book 1166-1167 (ET: N/A)]*
-- **Write a C program that takes inputs integer values from command line interface and print the summation of the integers.** *[DPDC Assistant Manager (ICT) 27.06.2025 CIT book 1361 (ET: BUET)]*
+- **Write a program to find this is Leap year or not, using function.** *[BKSP Assistant Programmer 03.12.2022 CMPCT 729 (ET: N/A)]*
+- **Write down a function int reverse (int n) that takes a positive integer as input parameter and returns the reverse of the given integer. For example, if input integer N=2579, then reversed output is= 9752** *[BDCCL Assistant Manager (Cloud) 14.10.2022 CMPCT 748 (ET: N/A)]*
+- **Answer the following Questions** *[National Skills Development Authority – NSDA Post: Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:90 GK:60, T:30 [BTBX 375]]*
+- **Write the function for which the output is 1 for that input.** *[BAPEX Assistant General Manager (ICT) 20.01.2023 CMPCT 463 (ET: BUET)]*
+- **Fill in the gape and find output of the following program:** *[Titas Gas Assistant Engineer (CSE) 2021 CMPCT 823 (ET: BUET)]*
+- **What is function?** *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 CMPCT 507 (ET: N/A)]*
+- **(a) Mention two basic differences between ‘Call by Value’ and ‘Call by Reference’. Write a simple program in C to swap two integer values using ‘Call by value’.** *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 CMPCT 487 (ET: N/A)]*
+- **(e) Write about the syntax of function.** *[BARC Programmer 04.08.2023 CMPCT 598 (ET: N/A)]*
+- **(ক) C প্রোগ্রামিং ল্যাঙ্গুয়েজে user defined function এবং library function এর পার্থক্য লিখুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 CMPCT 600 (ET: N/A)]*
+- **(ক) Call by Value এবং Call by Reference এর মধ্যে পার্থক্য কী?** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 617 (ET: N/A)]*
+- **(ঘ) উদাহরণসহ Parameter Passing ব্যাখ্যা করুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 617 (ET: N/A)]*
+- **What are the differences between call by value and call by Reference?** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CMPCT 667 (ET: N/A)], [BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 677 (ET: N/A)]*
+- **Distinguish between Call by value and Call by referee in C/C++.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 CMPCT 670 (ET: N/A)]*
+- **Difference between call by value and call by reference with example.** *[Palli Sanchay Bank Assistant Programmer 2018 CMPCT 1166-1167 (ET: N/A)]*
+- **Write a C program that takes inputs integer values from command line interface and print the summation of the integers.** *[DPDC Assistant Manager (ICT) 27.06.2025 CMPCT 1361 (ET: BUET)]*
 
 ## Strings & String Library Functions (0, 20)
 
@@ -2404,25 +2404,25 @@ Note: a string like `"1..2.3"` needs an extra check because `strtok` skips empty
 *Source (GfG): Strings in C, C String Functions — https://www.geeksforgeeks.org/c/strings-in-c/ , https://www.geeksforgeeks.org/c/string-functions-in-c/ (ASCII table, gets() note, IPv4 and other code-bank programs: not from GfG)*
 
 **Previous Written questions:**
-- **Write a program that read n number string and print these strings in ascending order.** *[Bangladesh Planning Commission Assistant Programmer; Date: 03 February 2024 Exam taker: BPSC; Sort Question and Broad Question:20+60 [BTBX it book 326]]*
-- **Write a program that takes a single alphanumeric string as input. The string may contain both letters (a-z, A-Z) and digits (0-9). Your task is to calculate and print the sum of all numeric digit characters in the string.** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [CIT book 438]]*
-- **Output Tracing:** *[NSDA Assistant Programmer Date: 04-03-2022 CIT book 657 (ET: N/A)]*
-- **Find out the output of the following program.** *[SGFL Assistant General Engineer 2021 CIT book 935 (ET: BUET)]*
-- **Find the output of following program.** *[Palli Sanchay Bank Programmer 2018 CIT book 1171 (ET: N/A)]*
-- **Write output:** *[Jiban Bima Corporation Assistant Programmer 2018 CIT book 1212 (ET: N/A)]*
-- **Write a C or Java program to convert string to integer without using any built-in function.** *[DPDC Assistant Manager (ICT) 27.06.2025 CIT book 1362 (ET: BUET)]*
-- **Write a C program to check whether a string is a Palindrome.** *[BUET Assistant Programmer 21.06.2025 CIT book 1433 (ET: BUET)]*
-- **Write a C program upper case to lower case conversion.** *[Dhaka Mass Transit Company Limited (DMTCL) Assistant Engineer (ICT) 27.01.2023 CIT book 475 (ET: N/A)]*
-- **String reverse program but without without using the library function.** *[Sonali & Janata Bank Ltd. Assistant Database Administrator 2022 CIT book 660 (ET: N/A)], [BREB Assistant Programmer 18.02.2023 CIT book 468 (ET: N/A)]*
-- **Write a C program to remove given character from string: Example input: programming and we want to remove: gram now output: proming without having the gram from string.** *[RPGCL Assistant Manager (ICT) 2022 CIT book 652 (ET: BUET)]*
-- **Write a program IPv4 IP validation from given IP with valid and not valid.** *[RPGCL Assistant Manager (ICT) 2022 CIT book 653 (ET: BUET)]*
-- **Find occurrence of a Character in a string. String: Bangladesh is a big country. Sample Input: b, Output: 2 times Sample Input p, Output: Not foud this letter** *[BKSP Assistant Programmer 03.12.2022 CIT book 729 (ET: N/A)]*
-- **What is the purpose of '\0' character in C?** *[BCC CA Monitoring System Project 2021 CIT book 830 (ET: N/A)]*
-- **(c) Write down a program to find length of a string without using any library function.** *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 CIT book 892 (ET: N/A)]*
-- **Write a program to read a character “lower case ” and convert it into upper case.** *[BAUST Assistant Programmer 2021 CIT book 918-919 (ET: N/A)]*
-- **Given a IPv4 address string, write C/C++/JAVA code to show the class the IP address belongs to.** *[Rupali Bank Limited Assistant Network Engineer (ANE) 2021 CIT book 923-924 (ET: CTI)]*
-- **(b) Write down a C function to sort a list of strings in alphabetic order.** *[BPSC Assistant Programmer (CSE) 2019 CIT book 1130-1131 (ET: N/A)]*
-- **Check string str2 is superscript of string str1.** *[NESCO Manager (Software) 2018 CIT book 1209-1210 (ET: N/A)]*
+- **Write a program that read n number string and print these strings in ascending order.** *[Bangladesh Planning Commission Assistant Programmer; Date: 03 February 2024 Exam taker: BPSC; Sort Question and Broad Question:20+60 [BTBX 326]]*
+- **Write a program that takes a single alphanumeric string as input. The string may contain both letters (a-z, A-Z) and digits (0-9). Your task is to calculate and print the sum of all numeric digit characters in the string.** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [CMPCT 438]]*
+- **Output Tracing:** *[NSDA Assistant Programmer Date: 04-03-2022 CMPCT 657 (ET: N/A)]*
+- **Find out the output of the following program.** *[SGFL Assistant General Engineer 2021 CMPCT 935 (ET: BUET)]*
+- **Find the output of following program.** *[Palli Sanchay Bank Programmer 2018 CMPCT 1171 (ET: N/A)]*
+- **Write output:** *[Jiban Bima Corporation Assistant Programmer 2018 CMPCT 1212 (ET: N/A)]*
+- **Write a C or Java program to convert string to integer without using any built-in function.** *[DPDC Assistant Manager (ICT) 27.06.2025 CMPCT 1362 (ET: BUET)]*
+- **Write a C program to check whether a string is a Palindrome.** *[BUET Assistant Programmer 21.06.2025 CMPCT 1433 (ET: BUET)]*
+- **Write a C program upper case to lower case conversion.** *[Dhaka Mass Transit Company Limited (DMTCL) Assistant Engineer (ICT) 27.01.2023 CMPCT 475 (ET: N/A)]*
+- **String reverse program but without without using the library function.** *[Sonali & Janata Bank Ltd. Assistant Database Administrator 2022 CMPCT 660 (ET: N/A)], [BREB Assistant Programmer 18.02.2023 CMPCT 468 (ET: N/A)]*
+- **Write a C program to remove given character from string: Example input: programming and we want to remove: gram now output: proming without having the gram from string.** *[RPGCL Assistant Manager (ICT) 2022 CMPCT 652 (ET: BUET)]*
+- **Write a program IPv4 IP validation from given IP with valid and not valid.** *[RPGCL Assistant Manager (ICT) 2022 CMPCT 653 (ET: BUET)]*
+- **Find occurrence of a Character in a string. String: Bangladesh is a big country. Sample Input: b, Output: 2 times Sample Input p, Output: Not foud this letter** *[BKSP Assistant Programmer 03.12.2022 CMPCT 729 (ET: N/A)]*
+- **What is the purpose of '\0' character in C?** *[BCC CA Monitoring System Project 2021 CMPCT 830 (ET: N/A)]*
+- **(c) Write down a program to find length of a string without using any library function.** *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 CMPCT 892 (ET: N/A)]*
+- **Write a program to read a character “lower case ” and convert it into upper case.** *[BAUST Assistant Programmer 2021 CMPCT 918-919 (ET: N/A)]*
+- **Given a IPv4 address string, write C/C++/JAVA code to show the class the IP address belongs to.** *[Rupali Bank Limited Assistant Network Engineer (ANE) 2021 CMPCT 923-924 (ET: CTI)]*
+- **(b) Write down a C function to sort a list of strings in alphabetic order.** *[BPSC Assistant Programmer (CSE) 2019 CMPCT 1130-1131 (ET: N/A)]*
+- **Check string str2 is superscript of string str1.** *[NESCO Manager (Software) 2018 CMPCT 1209-1210 (ET: N/A)]*
 - **String - Find frequency of each character.** *[Huo Academy Coding Practice Set habib collection 60 (ET: N/A)]*
 
 ## Pointers, Pointer Arithmetic & Dynamic Memory Allocation (11, 9)
@@ -2682,28 +2682,28 @@ for (int i = 0; i < 5; i++) printf("%d ", ptr[i]);   // 0 0 0 0 0
 *Source (GfG): Pointers in C, Pointer Arithmetic in C, Dynamic Memory Allocation in C using malloc(), calloc(), free() and realloc(), Difference between Arrays and Pointers, Difference between pointer to an array and array of pointers — https://www.geeksforgeeks.org/c/c-pointers/ , https://www.geeksforgeeks.org/c/pointer-arithmetics-in-c-with-examples/ , https://www.geeksforgeeks.org/c/dynamic-memory-allocation-in-c-using-malloc-calloc-free-and-realloc/ , https://www.geeksforgeeks.org/c/difference-between-array-and-pointers/ , https://www.geeksforgeeks.org/c/difference-between-pointer-to-an-array-and-array-of-pointers/*
 
 **Previous MCQ questions:**
-- **Find Output:** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CIT book xviii (ET: DU)]*
-- **Which is correct output?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 130 (ET: N/A)]*
-- **What is the correct output of the following C program statements?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 CIT book 81 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 88 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 CIT book 186 (ET: N/A)]*
-- **When you pass array as an argument to a function, which actually gets passed?** *[BPSC Assistant Maintenance Engineer 2019 CIT book 191 (ET: N/A)]*
-- **What type of reference should be used in vector arithmetic in C++?** *[Combined Bank Senior Officer (IT) 2018 CIT book 220 (ET: DU)]*
-- **In C, if you pass an array as an argument to a function, what actually gets passed?** *[Bangladesh Bank Assistant Programmer 2011 CIT book 271 (ET: N/A)]*
-- **Address stored in the pointer variable is of type ______** *[NPCBL Executive Trainee (Software) 2023 CIT book 40 (ET: N/A)]*
-- **Address variable রাখা যায় কোনটিতে?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CIT book 188 (ET: N/A)]*
-- **C-programming এ address রাখার জন্য কোনটি সাধারণত ব্যবহৃত হয়?** *[BPSC Assistant Network Engineer 2019 CIT book 196 (ET: N/A)]*
-- **What is the following declaration for? int (*a)[10];** *[BPSC Assistant Maintenance Engineer 2019 CIT book 192 (ET: N/A)]*
-- **Which header file should be included to use functions like malloc() and calloc()?** *[Bangladesh Bank Assistant Programmer 2011 CIT book 271 (ET: N/A)]*
+- **Find Output:** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CMPCT xviii (ET: DU)]*
+- **Which is correct output?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CMPCT 130 (ET: N/A)]*
+- **What is the correct output of the following C program statements?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 CMPCT 81 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CMPCT 88 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 CMPCT 186 (ET: N/A)]*
+- **When you pass array as an argument to a function, which actually gets passed?** *[BPSC Assistant Maintenance Engineer 2019 CMPCT 191 (ET: N/A)]*
+- **What type of reference should be used in vector arithmetic in C++?** *[Combined Bank Senior Officer (IT) 2018 CMPCT 220 (ET: DU)]*
+- **In C, if you pass an array as an argument to a function, what actually gets passed?** *[Bangladesh Bank Assistant Programmer 2011 CMPCT 271 (ET: N/A)]*
+- **Address stored in the pointer variable is of type ______** *[NPCBL Executive Trainee (Software) 2023 CMPCT 40 (ET: N/A)]*
+- **Address variable রাখা যায় কোনটিতে?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CMPCT 188 (ET: N/A)]*
+- **C-programming এ address রাখার জন্য কোনটি সাধারণত ব্যবহৃত হয়?** *[BPSC Assistant Network Engineer 2019 CMPCT 196 (ET: N/A)]*
+- **What is the following declaration for? int (*a)[10];** *[BPSC Assistant Maintenance Engineer 2019 CMPCT 192 (ET: N/A)]*
+- **Which header file should be included to use functions like malloc() and calloc()?** *[Bangladesh Bank Assistant Programmer 2011 CMPCT 271 (ET: N/A)]*
 
 **Previous Written questions:**
-- **What is the output of code snippet?** *[BICIC Assistant Programmer 2022 CIT book 631 (ET: BUET)]*
-- **Write Output from below code:** *[BITAC Assistant Maintenance Engineer (ICT) 2021 CIT book 819 (ET: BUET)]*
-- **Find out program output of f(\text{arr}, 2), f(\text{arr}, 3), f(\text{arr}, 5), f(\text{arr}, 8). \text{arr}[] = [0, 1, 1, 0, 1, 1, 0, 1]** *[JGTDSL Assistant Engineer (CSE) 08.10.2021 CIT book 861-862 (ET: N/A)]*
-- **What is the output of following code?** *[Bangladesh Competition Commission Programmer 2019 CIT book 1062 (ET: DU)]*
-- **Write output:** *[BCC Assistant Programmer 2017 CIT book 1257-1258 (ET: N/A)]*
-- **অথবা, (ক) Pointer কী? Pointer ব্যবহারের সুবিধাগুলো লিখুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 CIT book 600 (ET: N/A)]*
-- **(গ) পয়েন্টার কী? Malloc( ) এবং Calloc( ) এর মধ্যে পার্থক্য লিখুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CIT book 619 (ET: N/A)]*
-- **Describe Dynamic memory allocation in programming in C?** *[SPCB Sub-Assistant Programmer 2022 CIT book 738 (ET: N/A)]*
-- **(a) What is the difference between array and pointer?** *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 CIT book 891-892 (ET: N/A)]*
+- **What is the output of code snippet?** *[BICIC Assistant Programmer 2022 CMPCT 631 (ET: BUET)]*
+- **Write Output from below code:** *[BITAC Assistant Maintenance Engineer (ICT) 2021 CMPCT 819 (ET: BUET)]*
+- **Find out program output of f(\text{arr}, 2), f(\text{arr}, 3), f(\text{arr}, 5), f(\text{arr}, 8). \text{arr}[] = [0, 1, 1, 0, 1, 1, 0, 1]** *[JGTDSL Assistant Engineer (CSE) 08.10.2021 CMPCT 861-862 (ET: N/A)]*
+- **What is the output of following code?** *[Bangladesh Competition Commission Programmer 2019 CMPCT 1062 (ET: DU)]*
+- **Write output:** *[BCC Assistant Programmer 2017 CMPCT 1257-1258 (ET: N/A)]*
+- **অথবা, (ক) Pointer কী? Pointer ব্যবহারের সুবিধাগুলো লিখুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 CMPCT 600 (ET: N/A)]*
+- **(গ) পয়েন্টার কী? Malloc( ) এবং Calloc( ) এর মধ্যে পার্থক্য লিখুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 619 (ET: N/A)]*
+- **Describe Dynamic memory allocation in programming in C?** *[SPCB Sub-Assistant Programmer 2022 CMPCT 738 (ET: N/A)]*
+- **(a) What is the difference between array and pointer?** *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 CMPCT 891-892 (ET: N/A)]*
 
 ## Algorithms, Flowcharts & Pseudocode (1, 17)
 
@@ -3083,26 +3083,26 @@ PRINT result
 *Source (GfG): Difference Between Algorithm and Flowchart, What is PseudoCode, Introduction to Flowcharts — https://www.geeksforgeeks.org/dsa/difference-between-algorithm-and-flowchart/ , https://www.geeksforgeeks.org/dsa/what-is-pseudocode-a-complete-tutorial/ , https://www.geeksforgeeks.org/dsa/an-introduction-to-flowcharts/*
 
 **Previous MCQ questions:**
-- **In flowchart what does below represent?** *[Bangladesh Bank Data Entry Operator (IT) 2020 CIT book 189 (ET: N/A)]*
+- **In flowchart what does below represent?** *[Bangladesh Bank Data Entry Operator (IT) 2020 CMPCT 189 (ET: N/A)]*
 
 **Previous Written questions:**
-- **a) Using Pseudocode give an example of run time error.** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CIT book 1035-1036 (ET: BUET)]*
+- **a) Using Pseudocode give an example of run time error.** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CMPCT 1035-1036 (ET: BUET)]*
 - **Draw and clearly describe a step-by-step flowchart for a User Login system. Your login must include: Taking a Username and Password as input. Checking the database. If correct: Granting access. If wrong: Adding 1 to a failed attempt counter. Access denied and block the account if the counter reaches 3.** *[Senior Officer IT (Job ID: 10225) Date: 22-05-2026 (ET: N/A)]*
-- **Draw a Flow chart for print odd number for 1 to N.** *[BCC Assistant Programmer 18.10.2025 CIT book 1442 (ET: BCC)]*
-- **১ থেকে ১০০ পর্যন্ত নাম্বার প্রদর্শনের ফ্লোচার্ট আক।** *[BTCL - JAM ( Technical) 05.04.2024 CIT book 381 (ET: BUET)]*
-- **দুইটি সংখ্যার গ.সা.গু নির্ণয়ের জন্য ফ্লোচার্ট অঙ্কন করুন ও অ্যালগরিদম লিখুন।** *[18th NTRCA Assistant Teacher (ICT) 12.07.2024 CIT book 406 (ET: N/A)]*
-- **Write Algorithm and flowchart to find odd numbers between 1 to n where n is a positive integer.** *[Ministry of Land Assistant Maintenance Engineer 2023 CIT book 596 (ET: N/A)]*
-- **Write Algorithm and flowchart for printing 1+3+5+ \dots + N.** *[NPCBL Junior Assistant Manager (ICT) 2022 CIT book 643 (ET: BUET)]*
-- **Write an Algorithm to check a number is Prime or not Prime.** *[NSDA Assistant Programmer Date: 04-03-2022 CIT book 656 (ET: N/A)]*
-- **Write down the algorithm and draw the flowchart of Quadratic equation.** *[CAAB Programmer 2022 CIT book 722 (ET: N/A)]*
-- **Draw a flowchart and write algorithm for finding Factorial value of an integer number.** *[CAAB Assistant Maintenance Engineer (AME) 2022 CIT book 723 (ET: N/A)]*
-- **Draw a flowchart of the following series: 1+3+5+7+\dots+N** *[CAAB Assistant Programmer (AP) 2022 CIT book 725 (ET: N/A)]*
-- **(খ) Algorithm কি? Algorithm প্রকাশের তিনটি পদ্ধতির নাম লিখুন।** *[BPSC Assistant Programmer (ICT Ministry) 2021 CIT book 770 (ET: N/A)]*
-- **Three types of control statements and their graphical presentation using flowchart or flow graph.** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CIT book 1037-1038 (ET: BUET)]*
-- **(ক) Loop কী? প্রবাহচিত্রসহ এর গঠন ব্যাখ্যা করুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 CIT book 1084 (ET: N/A)]*
-- **Write a pesudcode that takes in one positive number only and returns the factor for that number.** *[Combined Bank Senior Officer (IT/ICT) 2019 CIT book 1113 (ET: DU)]*
-- **Write down the psudo-code that accepts i, n is integer and value as input, store all n integers in an array, called pairs and return all pairs where the summation of individual's pair=value.** *[Sonali & Janata Bank Senior Officer (IT/ICT) 2018 CIT book 1165 (ET: N/A)]*
-- **Draw flowchart to input five positive numbers and sort them is ascending order.** *[Combined 3 Banks Assistant Programmer 2018 CIT book 1199 (ET: N/A)]*
+- **Draw a Flow chart for print odd number for 1 to N.** *[BCC Assistant Programmer 18.10.2025 CMPCT 1442 (ET: BCC)]*
+- **১ থেকে ১০০ পর্যন্ত নাম্বার প্রদর্শনের ফ্লোচার্ট আক।** *[BTCL - JAM ( Technical) 05.04.2024 CMPCT 381 (ET: BUET)]*
+- **দুইটি সংখ্যার গ.সা.গু নির্ণয়ের জন্য ফ্লোচার্ট অঙ্কন করুন ও অ্যালগরিদম লিখুন।** *[18th NTRCA Assistant Teacher (ICT) 12.07.2024 CMPCT 406 (ET: N/A)]*
+- **Write Algorithm and flowchart to find odd numbers between 1 to n where n is a positive integer.** *[Ministry of Land Assistant Maintenance Engineer 2023 CMPCT 596 (ET: N/A)]*
+- **Write Algorithm and flowchart for printing 1+3+5+ \dots + N.** *[NPCBL Junior Assistant Manager (ICT) 2022 CMPCT 643 (ET: BUET)]*
+- **Write an Algorithm to check a number is Prime or not Prime.** *[NSDA Assistant Programmer Date: 04-03-2022 CMPCT 656 (ET: N/A)]*
+- **Write down the algorithm and draw the flowchart of Quadratic equation.** *[CAAB Programmer 2022 CMPCT 722 (ET: N/A)]*
+- **Draw a flowchart and write algorithm for finding Factorial value of an integer number.** *[CAAB Assistant Maintenance Engineer (AME) 2022 CMPCT 723 (ET: N/A)]*
+- **Draw a flowchart of the following series: 1+3+5+7+\dots+N** *[CAAB Assistant Programmer (AP) 2022 CMPCT 725 (ET: N/A)]*
+- **(খ) Algorithm কি? Algorithm প্রকাশের তিনটি পদ্ধতির নাম লিখুন।** *[BPSC Assistant Programmer (ICT Ministry) 2021 CMPCT 770 (ET: N/A)]*
+- **Three types of control statements and their graphical presentation using flowchart or flow graph.** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CMPCT 1037-1038 (ET: BUET)]*
+- **(ক) Loop কী? প্রবাহচিত্রসহ এর গঠন ব্যাখ্যা করুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 CMPCT 1084 (ET: N/A)]*
+- **Write a pesudcode that takes in one positive number only and returns the factor for that number.** *[Combined Bank Senior Officer (IT/ICT) 2019 CMPCT 1113 (ET: DU)]*
+- **Write down the psudo-code that accepts i, n is integer and value as input, store all n integers in an array, called pairs and return all pairs where the summation of individual's pair=value.** *[Sonali & Janata Bank Senior Officer (IT/ICT) 2018 CMPCT 1165 (ET: N/A)]*
+- **Draw flowchart to input five positive numbers and sort them is ascending order.** *[Combined 3 Banks Assistant Programmer 2018 CMPCT 1199 (ET: N/A)]*
 
 ## Storage Classes (auto, static, register, extern) & Variable Scope (5, 3)
 
@@ -3316,16 +3316,16 @@ int recursion(int x) {
 *Source (GfG): Storage Classes in C, Scope Rules in C, Difference between Local Variable and Global Variable — https://www.geeksforgeeks.org/c/storage-classes-in-c/ , https://www.geeksforgeeks.org/c/scope-rules-in-c/ , https://www.geeksforgeeks.org/dsa/difference-between-local-variable-and-global-variable/*
 
 **Previous MCQ questions:**
-- **Which of the following Output of this program?** *[Combined Bank Assistant Programmer 09.02.2024 CIT book 21 (ET: BIBM)]*
-- **Variable which use same name in whole program and in its all routines thus best classified as-** *[Probashi Kallyan Bank Programmer: 2019 CIT book 213 (ET: AUST)]*
-- **Which of the following is not a storage class specifier in C?** *[Combined Bank Assistant Programmer 09.02.2024 CIT book 21 (ET: BIBM)]*
-- **In C, static storage class cannot be used with:** *[Combined Bank Assistant Programmer 09.02.2024 CIT book 21 (ET: BIBM)]*
-- **Which of the following storage classes have global visibility in C/C++?** *[Combined Bank Assistant Programmer 09.02.2024 CIT book 21 (ET: BIBM)]*
+- **Which of the following Output of this program?** *[Combined Bank Assistant Programmer 09.02.2024 CMPCT 21 (ET: BIBM)]*
+- **Variable which use same name in whole program and in its all routines thus best classified as-** *[Probashi Kallyan Bank Programmer: 2019 CMPCT 213 (ET: AUST)]*
+- **Which of the following is not a storage class specifier in C?** *[Combined Bank Assistant Programmer 09.02.2024 CMPCT 21 (ET: BIBM)]*
+- **In C, static storage class cannot be used with:** *[Combined Bank Assistant Programmer 09.02.2024 CMPCT 21 (ET: BIBM)]*
+- **Which of the following storage classes have global visibility in C/C++?** *[Combined Bank Assistant Programmer 09.02.2024 CMPCT 21 (ET: BIBM)]*
 
 **Previous Written questions:**
-- **Output of the following program:** *[APSCL Assistant Engineer (ICT/MIS) 12.11.2021 CIT book 868 (ET: BUET)]*
-- **Write output:** *[DESCO Assistant Engineer (CSE) 2016 CIT book 1268 (ET: N/A)]*
-- **(ক) Local variable এবং Global variable এর মধ্যে পার্থক্য লিখুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 CIT book 601 (ET: N/A)]*
+- **Output of the following program:** *[APSCL Assistant Engineer (ICT/MIS) 12.11.2021 CMPCT 868 (ET: BUET)]*
+- **Write output:** *[DESCO Assistant Engineer (CSE) 2016 CMPCT 1268 (ET: N/A)]*
+- **(ক) Local variable এবং Global variable এর মধ্যে পার্থক্য লিখুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 CMPCT 601 (ET: N/A)]*
 
 ## Structures & Unions (struct, union, nested structures, self-referential) (2, 6)
 
@@ -3548,16 +3548,16 @@ printf("%d %s %d", marks[1], s.name, s.age);  // 75 Rahim 21
 *Source (GfG): C Structures, Unions in C, Difference Between Structure and Union in C, Difference between Structure and Array in C — https://www.geeksforgeeks.org/c/structures-c/ , https://www.geeksforgeeks.org/c/c-unions/ , https://www.geeksforgeeks.org/c/structure-vs-union-in-c/ , https://www.geeksforgeeks.org/c/difference-between-structure-and-array-in-c/*
 
 **Previous MCQ questions:**
-- **Determine Output:** *[Bangladesh Bank Assistant Programmer 03.02.2023 CIT book 27 (ET: BIBM)]*
-- **Find Output:** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 90 (ET: N/A)]*
+- **Determine Output:** *[Bangladesh Bank Assistant Programmer 03.02.2023 CMPCT 27 (ET: BIBM)]*
+- **Find Output:** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CMPCT 90 (ET: N/A)]*
 
 **Previous Written questions:**
-- **What is the main difference between structure and array in C programming? Explain with examples.** *[BPSC (Ministry of Home Affairs) Assistant Engineer 17.05.2022 CIT book 635 (ET: N/A)]*
-- **Difference between array and structure data type.** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CIT book 679 (ET: N/A)]*
-- **What is nested structure in C programming? Explain with example.** *[SPCB Sub-Assistant Programmer 2022 CIT book 741 (ET: N/A)]*
-- **(ii) C Programming Language এ Array and Structure এর মধ্যে পার্থক্য লিখুন।** *[BPSC Assistant Programmer (Ministry of Commerce) 2021 CIT book 784 (ET: N/A)]*
-- **Write the difference between Structure and Array.** *[BOF Assistant Engineer (EEE/ME/CSE) 2021 CIT book 922 (ET: N/A)]*
-- **(খ) C প্রোগ্রামিং ল্যাঙ্গুয়েজে Structure ও Union এর মধ্যে পার্থক্য কী? উদাহরণসহ লিখুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 CIT book 1083 (ET: N/A)]*
+- **What is the main difference between structure and array in C programming? Explain with examples.** *[BPSC (Ministry of Home Affairs) Assistant Engineer 17.05.2022 CMPCT 635 (ET: N/A)]*
+- **Difference between array and structure data type.** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 679 (ET: N/A)]*
+- **What is nested structure in C programming? Explain with example.** *[SPCB Sub-Assistant Programmer 2022 CMPCT 741 (ET: N/A)]*
+- **(ii) C Programming Language এ Array and Structure এর মধ্যে পার্থক্য লিখুন।** *[BPSC Assistant Programmer (Ministry of Commerce) 2021 CMPCT 784 (ET: N/A)]*
+- **Write the difference between Structure and Array.** *[BOF Assistant Engineer (EEE/ME/CSE) 2021 CMPCT 922 (ET: N/A)]*
+- **(খ) C প্রোগ্রামিং ল্যাঙ্গুয়েজে Structure ও Union এর মধ্যে পার্থক্য কী? উদাহরণসহ লিখুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 CMPCT 1083 (ET: N/A)]*
 
 ## File Handling in C (fopen, fread/fwrite, fseek) (0, 4)
 
@@ -3816,9 +3816,9 @@ def jpeg_to_png(folder, filename):
 
 **Previous Written questions:**
 - **Name Top C 5 File Management Function Name.** *[BEPRC Assistant Programmer 08.08.2026 (ET: N/A)]*
-- **Write a function in Python programming language which takes a filename as parameter, orders first 10 line in output.** *[BCC Assistant Programmer 12.02.2021 CIT book 814 (ET: BUET)]*
-- **You have a file name accounts.txt which contain the following information. Now write a C/C++/Java program to find the following: Total balance of saving account, Find the highest and second highest balance of saving account.** *[NRCC Assistant Programmer 2021 CIT book 931-932 (ET: N/A)]*
-- **Folder থেকে একটি Image নিয়ে ঐ Image এর নামের .jpeg extention কে .png extention এ convert করার জন্য Python language এর Function লিখুন?** *[PGCB Sub-Assistant Engineer (CSE) 2020 CIT book 1046 (ET: BUET)]*
+- **Write a function in Python programming language which takes a filename as parameter, orders first 10 line in output.** *[BCC Assistant Programmer 12.02.2021 CMPCT 814 (ET: BUET)]*
+- **You have a file name accounts.txt which contain the following information. Now write a C/C++/Java program to find the following: Total balance of saving account, Find the highest and second highest balance of saving account.** *[NRCC Assistant Programmer 2021 CMPCT 931-932 (ET: N/A)]*
+- **Folder থেকে একটি Image নিয়ে ঐ Image এর নামের .jpeg extention কে .png extention এ convert করার জন্য Python language এর Function লিখুন?** *[PGCB Sub-Assistant Engineer (CSE) 2020 CMPCT 1046 (ET: BUET)]*
 
 ## Function Pointers & Callback Functions (0, 0)
 

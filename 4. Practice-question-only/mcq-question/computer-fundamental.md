@@ -13,193 +13,193 @@ MCQ **practice questions** for **Computer Fundamentals** — questions and optio
 
 ## Computer Fundamentals & Generations (32)
 
-1. **Which of the following computers is least powerful?** *[NP PreliAna 195]*  
+1. **Which of the following computers is least powerful?** *[NPU PreliAna 195]*  
    (a) Minicomputer  
    (b) Micro computer  
    (c) Main frame computer  
    (d) Super computer
 
-2. **A device that works in conjunction with a computer but not as part of it is called** *[NP PreliAna 195]*  
+2. **A device that works in conjunction with a computer but not as part of it is called** *[NPU PreliAna 195]*  
    (a) Microprocessor  
    (b) Peripheral device  
    (c) Hardware  
    (d) Memory
 
-3. **Digital computers are more widely used as compared to analog computers because they are** *[NP PreliAna 195]*  
+3. **Digital computers are more widely used as compared to analog computers because they are** *[NPU PreliAna 195]*  
    (a) Easier to maintain  
    (b) Less expensive  
    (c) Always more accurate and faster  
    (d) Useful over wider ranges of problem types
 
-4. **Fourth-generation computers are mainly based on:** *[NP PreliAna clouditorg exam]*  
+4. **Fourth-generation computers are mainly based on:** *[NPU PreliAna clouditorg exam]*  
    (a) Vacuum tubes  
    (b) Transistors  
    (c) VLSI circuits  
    (d) Artificial intelligence
 
-5. **Which of the following is NOT one of the main functional units of a computer?** *[NP PreliAna clouditorg exam]*  
+5. **Which of the following is NOT one of the main functional units of a computer?** *[NPU PreliAna clouditorg exam]*  
    (a) Input unit  
    (b) Arithmetic & Logic Unit  
    (c) Control unit  
    (d) Compiler
 
-6. **Super computers are mainly useful for** *[NP PreliAna 712]*  
+6. **Super computers are mainly useful for** *[NPU PreliAna 712]*  
    (a) Mathematical intensive scientific applications  
    (b) Data-retrieval operations  
    (c) Input-output intensive processing  
    (d) All of the above
 
-7. **A digital computer did not score over, an analog computer in terms of** *[NP PreliAna 712]*  
+7. **A digital computer did not score over, an analog computer in terms of** *[NPU PreliAna 712]*  
    (a) speed  
    (b) accuracy  
    (c) reliability  
    (d) cost
 
-8. **In analog computer** *[NP PreliAna 712]*  
+8. **In analog computer** *[NPU PreliAna 712]*  
    (a) input is first converted to digital form  
    (b) input is never converted to digital form  
    (c) output is displayed in digital form  
    (d) all of them
 
-9. **Which of the following is the first generation of computer?** *[NP PreliAna 712]*  
+9. **Which of the following is the first generation of computer?** *[NPU PreliAna 712]*  
    (a) EDSAC  
    (b) IBM-1401  
    (c) CDC-1604  
    (d) ICL-2900
 
-10. **Chief component of first generation computer was** *[NP PreliAna 712]*  
+10. **Chief component of first generation computer was** *[NPU PreliAna 712]*  
    (a) transistors  
    (b) vacuum tubes and valves  
    (c) integrated circuits  
    (d) none of them
 
-11. **Modern Computer are very reliable but they are not** *[NP PreliAna 713]*  
+11. **Modern Computer are very reliable but they are not** *[NPU PreliAna 713]*  
    (a) fast  
    (b) powerful  
    (c) infallible  
    (d) cheap
 
-12. **Which of the following required large computer memory?** *[NP PreliAna 713]*  
+12. **Which of the following required large computer memory?** *[NPU PreliAna 713]*  
    (a) imaging  
    (b) graphics  
    (c) voice  
    (d) all of them
 
-13. **Super Computer was invented by** *[NP PreliAna 714]*  
+13. **Super Computer was invented by** *[NPU PreliAna 714]*  
    (a) J.H. Van Tassel  
    (b) J.C Perrier  
    (c) W.L. Judson  
    (d) A.J. Garnering
 
-14. **Second Generations computers were developed during** *[NP PreliAna 714]*  
+14. **Second Generations computers were developed during** *[NPU PreliAna 714]*  
    (a) 1949 to 1955  
    (b) 1956 to 1965  
    (c) 1965 to 1970  
    (d) 1970 to 1990
 
-15. **The special files of DOS are** *[NP PreliAna 715]*  
+15. **The special files of DOS are** *[NPU PreliAna 715]*  
    (a) COM  
    (b) EXE  
    (c) BATCH  
    (d) all of them
 
-16. **One computer that is not considered a portable computer is** *[NP PreliAna 715]*  
+16. **One computer that is not considered a portable computer is** *[NPU PreliAna 715]*  
    (a) minicomputer  
    (b) a laptop computer  
    (c) both a and b  
    (d) none of them
 
-17. **Most important advantages of an IC is its** *[NP PreliAna 717], [NP PreliAna 718]*  
+17. **Most important advantages of an IC is its** *[NPU PreliAna 717], [NPU PreliAna 718]*  
    (a) easy replacement in case of circuit failure  
    (b) extremely high reliability  
    (c) reduced cost  
    (d) low powers consumption
 
-18. **The act of retrieving existing data from memory is called** *[NP PreliAna 717]*  
+18. **The act of retrieving existing data from memory is called** *[NPU PreliAna 717]*  
    (a) read-out  
    (b) read from  
    (c) read  
    (d) all of them
 
-19. **All modern computer operate on** *[NP PreliAna 717]*  
+19. **All modern computer operate on** *[NPU PreliAna 717]*  
    (a) information  
    (b) floppies  
    (c) data  
    (d) word
 
-20. **The first electronic computer in the world was** *[NP PreliAna 718]*  
+20. **The first electronic computer in the world was** *[NPU PreliAna 718]*  
    (a) UNIVAC  
    (b) EDVAC  
    (c) ENIAC  
    (d) all of them
 
-21. **Which statement is valid about computer program?** *[NP PreliAna 718]*  
+21. **Which statement is valid about computer program?** *[NPU PreliAna 718]*  
    (a) it is understood by a computer  
    (b) it is understood by programmer  
    (c) it is understood user  
    (d) all of them
 
-22. **An error in computer data is called** *[NP PreliAna 719]*  
+22. **An error in computer data is called** *[NPU PreliAna 719]*  
    (a) chip  
    (b) bug  
    (c) CPU  
    (d) storage
 
-23. **Which of the following is the unit to express the memory of a computer?** *[NP PreliAna 716]*  
+23. **Which of the following is the unit to express the memory of a computer?** *[NPU PreliAna 716]*  
    (a) complier  
    (b) bus  
    (c) byte  
    (d) clone
 
-24. **Which statement is valid?** *[NP PreliAna 718]*  
+24. **Which statement is valid?** *[NPU PreliAna 718]*  
    (a) 1 KB = 1024 bytes  
    (b) 1 MB = 2048 bytes  
    (c) 1 MB = 1000 kilobytes  
    (d) 1 KB = 1000 bytes
 
-25. **Human beings are referred to as Homosapinens, which device is called Silicon Sapiens?** *[NP PreliAna 711]*  
+25. **Human beings are referred to as Homosapinens, which device is called Silicon Sapiens?** *[NPU PreliAna 711]*  
    (a) monitor  
    (b) hardware  
    (c) robot  
    (d) computer
 
-26. **A term associated with the comparison of processing speeds of different computer system is** *[NP PreliAna 714]*  
+26. **A term associated with the comparison of processing speeds of different computer system is** *[NPU PreliAna 714]*  
    (a) EFTS  
    (b) MPG  
    (c) MIPS  
    (d) CFPS
 
-27. **What is meant by a dedicated computer?** *[NP PreliAna 715]*  
+27. **What is meant by a dedicated computer?** *[NPU PreliAna 715]*  
    (a) which is used by one person only  
    (b) which is assigned one and only task  
    (c) which uses one kind of software  
    (d) which is meant for application software
 
-28. **UNIVAC is** *[NP PreliAna 713]*  
+28. **UNIVAC is** *[NPU PreliAna 713]*  
    (a) Universal Automatic Computer  
    (b) Universal Array Computer  
    (c) Unique Automatic Computer  
    (d) Unvalued Automatic Computer
 
-29. **A typical modern computer uses** *[NP PreliAna 712]*  
+29. **A typical modern computer uses** *[NPU PreliAna 712]*  
    (a) Magnetic cores for secondary storage  
    (b) LSI chips  
    (c) Magnetic tape for primary memory  
    (d) More than 10,000 vaccum tubes
 
-30. **In how many generations a computer can be classified** *[NP PreliAna 711]*  
+30. **In how many generations a computer can be classified** *[NPU PreliAna 711]*  
    (a) 3  
    (b) 4  
    (c) 5  
    (d) 6
 
-31. **First generation of computer was based on which technology?** *[NP PreliAna 711]*  
+31. **First generation of computer was based on which technology?** *[NPU PreliAna 711]*  
    (a) Transistor  
    (b) LSI  
    (c) VLSI  
    (d) Vaccum Tube
 
-32. **In the third Generation of computers** *[NP PreliAna 717]*  
+32. **In the third Generation of computers** *[NPU PreliAna 717]*  
    (a) distributed data processing first became popular  
    (b) an operating system was first developed  
    (c) high level procedural language were first used  
@@ -207,109 +207,109 @@ MCQ **practice questions** for **Computer Fundamentals** — questions and optio
 
 ## Hardware Components & Peripherals (18)
 
-1. **কম্পিউটারের মস্তিষ্ক বলা হয় কোন অংশকে?** *[NP PreliAna clouditorg exam]*  
+1. **কম্পিউটারের মস্তিষ্ক বলা হয় কোন অংশকে?** *[NPU PreliAna clouditorg exam]*  
    (a) RAM  
    (b) Monitor  
    (c) CPU  
    (d) Hard Disk
 
-2. **On which chip is the BIOS program permanently stored?** *[NP PreliAna 543]*  
+2. **On which chip is the BIOS program permanently stored?** *[NPU PreliAna 543]*  
    (a) RAM  
    (b) ROM  
    (c) SIMBA  
    (d) None of these
 
-3. **An online backing storage system capable of storing larger quantities of data of** *[NP PreliAna 719]*  
+3. **An online backing storage system capable of storing larger quantities of data of** *[NPU PreliAna 719]*  
    (a) CPU  
    (b) memory  
    (c) mass storage  
    (d) secondary storage
 
-4. **Auto dialing allow** *[NP PreliAna 475]*  
+4. **Auto dialing allow** *[NPU PreliAna 475]*  
    (a) You to dial a phone numbers by typing them on the keyboard.  
    (b) A personal computer to answer incoming calls without human assistance.  
    (c) Both (a) and (b)  
    (d) None of these
 
-5. **The memory which is programmed at the time it is manufactured** *[NP PreliAna 712]*  
+5. **The memory which is programmed at the time it is manufactured** *[NPU PreliAna 712]*  
    (a) POM  
    (b) RAM  
    (c) PROM  
    (d) EPROM
 
-6. **CD-ROM stands for** *[NP PreliAna 714]*  
+6. **CD-ROM stands for** *[NPU PreliAna 714]*  
    (a) Compactable Read Only Memory  
    (b) Compact Data Read Only Memory  
    (c) Compactable Disk Read Only Memory  
    (d) Compact Disk Read Only Memory
 
-7. **Personal computers use a number of chips mounted on a main circuit board. What is the common name for such boards?** *[NP PreliAna 715]*  
+7. **Personal computers use a number of chips mounted on a main circuit board. What is the common name for such boards?** *[NPU PreliAna 715]*  
    (a) daughter board  
    (b) motherboard  
    (c) father board  
    (d) breadboard
 
-8. **Which of the devices can be used to directly image printed text?** *[NP PreliAna 715]*  
+8. **Which of the devices can be used to directly image printed text?** *[NPU PreliAna 715]*  
    (a) OCR  
    (b) OMR  
    (c) MICR  
    (d) all of them
 
-9. **The output quality of a printer is measured my** *[NP PreliAna 716]*  
+9. **The output quality of a printer is measured my** *[NPU PreliAna 716]*  
    (a) dot per inch  
    (b) dot per s. inch  
    (c) dots printed per unit time  
    (d) all of them
 
-10. **A dumb terminal has** *[NP PreliAna 716]*  
+10. **A dumb terminal has** *[NPU PreliAna 716]*  
    (a) an embedded microcomputer  
    (b) extensive memory  
    (c) independent processing  
    (d) a keyboard and screen
 
-11. **Plotter accuracy is measured in terms of repeatable and** *[NP PreliAna 717]*  
+11. **Plotter accuracy is measured in terms of repeatable and** *[NPU PreliAna 717]*  
    (a) buffer size  
    (b) resolution  
    (c) vertical dimensions  
    (d) intelligence
 
-12. **Regarding a VDU, which statement is more correct?** *[NP PreliAna 717]*  
+12. **Regarding a VDU, which statement is more correct?** *[NPU PreliAna 717]*  
    (a) it is an output device  
    (b) it is an input device  
    (c) it is a peripheral device  
    (d) it is hardware item
 
-13. **Two kinds of main memory are** *[NP PreliAna 718]*  
+13. **Two kinds of main memory are** *[NPU PreliAna 718]*  
    (a) primary and secondary  
    (b) random and sequential  
    (c) ROM and RAM  
    (d) all of them
 
-14. **The latest PC keyboards use a circuit that senses the movement by the change in its capacitance** *[NP PreliAna 718]*  
+14. **The latest PC keyboards use a circuit that senses the movement by the change in its capacitance** *[NPU PreliAna 718]*  
    (a) capacitance keyboard  
    (b) mechanical keyboard  
    (c) qwerty keyboard  
    (d) dvorak keyboard
 
-15. **Offline device is** *[NP PreliAna 718]*  
+15. **Offline device is** *[NPU PreliAna 718]*  
    (a) a device which is not connected to CPU  
    (b) a device which is connected to CPU  
    (c) a direct access storage device  
    (d) an I/O device
 
-16. **A computer is running very slowly. The most likely cause is:** *[NP PreliAna 588]*  
+16. **A computer is running very slowly. The most likely cause is:** *[NPU PreliAna 588]*  
    (a) Too many browser tabs open  
    (b) Insufficient RAM  
    (c) Outdated graphics drivers  
    (d) A disconnected printer
 
-17. **VGA is** *[NP PreliAna 715]*  
+17. **VGA is** *[NPU PreliAna 715]*  
    (a) Video Graphics Array  
    (b) Visual Graphics Array  
    (c) Volatile Graphics Array  
    (d) Video Graphics Adapter
 
-18. **Arithmetic logic unit** *[NP PreliAna 711]*  
+18. **Arithmetic logic unit** *[NPU PreliAna 711]*  
    I. perform arithmetic operations  
    II. store data  
    III. perform comparison  
@@ -322,19 +322,19 @@ MCQ **practice questions** for **Computer Fundamentals** — questions and optio
 
 ## Software Types & Classification (3)
 
-1. **A program written in a high-level language, before it is compiled, is called a(n):** *[NP PreliAna clouditorg exam]*  
+1. **A program written in a high-level language, before it is compiled, is called a(n):** *[NPU PreliAna clouditorg exam]*  
    (a) Object program  
    (b) Source program  
    (c) Executable program  
    (d) Machine code
 
-2. **The advantage of using prewritten software packages is** *[NP PreliAna 755]*  
+2. **The advantage of using prewritten software packages is** *[NPU PreliAna 755]*  
    (a) saves time and cost  
    (b) eliminates writing program  
    (c) eliminates program testing  
    (d) all of these
 
-3. **The translator is best described as** *[NP PreliAna 611], [NP PreliAna 625]*  
+3. **The translator is best described as** *[NPU PreliAna 611], [NPU PreliAna 625]*  
    (a) Application software  
    (b) A system software  
    (c) A hardware component  

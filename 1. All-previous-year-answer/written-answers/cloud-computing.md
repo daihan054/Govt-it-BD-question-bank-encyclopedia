@@ -79,7 +79,7 @@ Answer: Cloud computing is the delivery of computing services — servers, stora
 
    *Read the stack upward and watch responsibility shift from you to the provider. **IaaS** — they give you the virtual machines, you install everything above. **PaaS** — they also run the OS and runtime, you supply only code and data. **SaaS** — they run everything, you just log in and use it. (Diagram: GeeksforGeeks, "Cloud Service Models".)*
 
-## 4. What is SaaS and multi-tenant architecture? How are they related? What are the advantages and disadvantages of multi-tenancy? For a multi-vendor e-commerce application, you can choose a database architecture where you can put all the vendors in a single database or each vendor in a separate database. Which architecture will you follow and why? *[Combined Bank Senior Officer (IT) 17.05.2024 CIT book 328 (ET: BIBM)]*
+## 4. What is SaaS and multi-tenant architecture? How are they related? What are the advantages and disadvantages of multi-tenancy? For a multi-vendor e-commerce application, you can choose a database architecture where you can put all the vendors in a single database or each vendor in a separate database. Which architecture will you follow and why? *[Combined Bank Senior Officer (IT) 17.05.2024 CMPCT 328 (ET: BIBM)]*
 
 Answer:
 
@@ -172,7 +172,7 @@ Answer: The three models differ in how much of the stack the cloud provider take
 
    *A useful analogy: IaaS is renting an empty flat, PaaS is a furnished flat, SaaS is a hotel room. The further up you go, the less you control and the less you have to maintain. (Diagram: GeeksforGeeks, "Cloud Service Models".)*
 
-## 7. Describe SaaS, IaaS and PaaS. *[Dhaka Mass Transit Company Limited (DMTCL) Assistant Engineer (ICT) 27.01.2023 CIT book 476 (ET: N/A)]*
+## 7. Describe SaaS, IaaS and PaaS. *[Dhaka Mass Transit Company Limited (DMTCL) Assistant Engineer (ICT) 27.01.2023 CMPCT 476 (ET: N/A)]*
 
 Answer: These are the three cloud service models, each abstracting away a different amount of the technology stack.
 
@@ -204,7 +204,7 @@ Answer: These are the three cloud service models, each abstracting away a differ
 
    *A one-line example each: **IaaS** — AWS EC2, Azure VMs; **PaaS** — Google App Engine, Heroku; **SaaS** — Gmail, Google Docs, Salesforce. (Diagram: GeeksforGeeks, "Cloud Service Models".)*
 
-## 8. What do you mean by multi-tenancy in the cloud? Why is it beneficial for cloud service providers? *[BDCCL Assistant Manager (Cloud) 14.10.2022 CIT book 749 (ET: N/A)]*
+## 8. What do you mean by multi-tenancy in the cloud? Why is it beneficial for cloud service providers? *[BDCCL Assistant Manager (Cloud) 14.10.2022 CMPCT 749 (ET: N/A)]*
 
 Answer: Multi-tenancy means a single instance of an application and its supporting infrastructure serves multiple customers, called tenants, at the same time. Each tenant's data and configuration are kept logically separate, so no tenant can see another's data even though the underlying resources are shared.
 
@@ -228,7 +228,7 @@ Answer: Multi-tenancy means a single instance of an application and its supporti
 
    - Multi-tenancy is what makes the low subscription prices of SaaS possible at all.
 
-## 9. (c) What are the three types of services provided by the cloud? *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 CIT book 888 (ET: N/A)]*
+## 9. (c) What are the three types of services provided by the cloud? *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 CMPCT 888 (ET: N/A)]*
 
 Answer: The cloud provides **three** service models. They differ in **how much the provider manages and how much you manage** — the higher the model, the less you control and the less you have to look after.
 
@@ -279,7 +279,7 @@ Answer: The cloud provides **three** service models. They differ in **how much t
 
    *Three and only three in the classic model: **IaaS, PaaS, SaaS**. Newer labels such as FaaS (serverless) and DBaaS are specialisations of PaaS. (Diagram: GeeksforGeeks, "Cloud Service Models".)*
 
-## 10. (ক) Cloud Computing এর সার্ভিসগুলো লিখুন। *[BPSC Assistant Programmer (ICT Ministry) 2021 CIT book 770 (ET: N/A)]*
+## 10. (ক) Cloud Computing এর সার্ভিসগুলো লিখুন। *[BPSC Assistant Programmer (ICT Ministry) 2021 CMPCT 770 (ET: N/A)]*
 
 Answer: Cloud computing offers three main service models.
 
@@ -301,7 +301,7 @@ Answer: Cloud computing offers three main service models.
 
    ***IaaS** — অবকাঠামো ভাড়া (সার্ভার, স্টোরেজ, নেটওয়ার্ক)। **PaaS** — অবকাঠামোর সঙ্গে অপারেটিং সিস্টেম ও রানটাইমও প্রদানকারীর, ব্যবহারকারী কেবল কোড লেখেন। **SaaS** — সম্পূর্ণ তৈরি সফটওয়্যার, ব্যবহারকারী কেবল ব্যবহার করেন। (Diagram: GeeksforGeeks, "Cloud Service Models".)*
 
-## 11. Software as a Service is SaaS, Platform as a Service is PaaS and Infrastructure as a Service is IaaS. Those are three types of Cloud services. In the following table, there are some Cloud services. Write the category of those: *[BITAC Assistant Maintenance Engineer (ICT) 2021 CIT book 819-820 (ET: BUET)]*
+## 11. Software as a Service is SaaS, Platform as a Service is PaaS and Infrastructure as a Service is IaaS. Those are three types of Cloud services. In the following table, there are some Cloud services. Write the category of those: *[BITAC Assistant Maintenance Engineer (ICT) 2021 CMPCT 819-820 (ET: BUET)]*
    Search engine for a web server
    Google Docs
    Microsoft Azure
@@ -320,7 +320,7 @@ Answer: Cloud computing offers three main service models.
 
    - Note that Azure and AWS are full platforms spanning all three models — Azure VMs and AWS EC2 are IaaS, Azure App Service and Elastic Beanstalk are PaaS, and Microsoft 365 is SaaS. In an exam answer they are classified by their primary offering, which is IaaS.
 
-## 12. Write the three basic function of cloud services? *[BOF Assistant Engineer (EEE/ME/CSE) 2021 CIT book 922 (ET: N/A)]*
+## 12. Write the three basic function of cloud services? *[BOF Assistant Engineer (EEE/ME/CSE) 2021 CMPCT 922 (ET: N/A)]*
 
 Answer: Every cloud service, however it is packaged, delivers one of **three basic functions** — **compute, storage and networking**. Everything else is built on top of these three.
 
@@ -359,7 +359,7 @@ Answer: Every cloud service, however it is packaged, delivers one of **three bas
     - A useful one-line answer: **compute runs it, storage keeps it, networking delivers it.**
     - All three are **metered and elastic** — you pay for what you use and can scale each one independently. That independence is the real advantage over a physical server, where CPU, disk and bandwidth are fixed together in one box.
 
-## 13. ক্লাউড কম্পিউটিং এর সুবিধা ও অসুবিধা লিখুন। *[BREB Junior Assistant Manager (ICT) 2021 CIT book 949 (ET: N/A)]*
+## 13. ক্লাউড কম্পিউটিং এর সুবিধা ও অসুবিধা লিখুন। *[BREB Junior Assistant Manager (ICT) 2021 CMPCT 949 (ET: N/A)]*
 
 Answer:
 
@@ -381,7 +381,7 @@ Answer:
     - Long-term cost — for a steady, predictable workload, owning servers can eventually be cheaper than renting.
     - Compliance issues — data may be stored in another country, which some regulations forbid.
 
-## 14. What is cloud computing? Mention five advantages threat of cloud computing. Describe IaaS, PaaS and SaaS. *[Combined 3 Banks Assistant Programmer 2018 CIT book 1196 (ET: N/A)]*
+## 14. What is cloud computing? Mention five advantages threat of cloud computing. Describe IaaS, PaaS and SaaS. *[Combined 3 Banks Assistant Programmer 2018 CMPCT 1196 (ET: N/A)]*
 
 Answer:
 
@@ -468,7 +468,7 @@ A submarine cable connects Bangladesh to an international data center. At the ca
    - If all five services belonged to ONE organization needing frequent redeployment on limited hardware, containers would win on efficiency.
    - Practical middle path used in real data centres: run containers INSIDE VMs — each organization keeps its VM boundary, with its services containerised inside for easy deployment.
 
-## 3. What is Server Virtualization? Explain with example of its. *[RAKUB Assistant Network System Engineer 03.11.2023 CIT book 551 (ET: BIBM)]*
+## 3. What is Server Virtualization? Explain with example of its. *[RAKUB Assistant Network System Engineer 03.11.2023 CMPCT 551 (ET: BIBM)]*
 
 Answer: Server virtualization is the process of dividing one physical server into several isolated virtual servers, each running its own operating system and applications as if it were a separate machine. A hypervisor sits between the hardware and the virtual servers and allocates CPU, memory, disk and network to each.
 
@@ -509,7 +509,7 @@ Answer: Server virtualization is the process of dividing one physical server int
 
    *Server virtualisation splits one physical server into several virtual servers. A single machine with 32 cores and 128 GB of RAM can run a web server, a database server and a test environment side by side, each believing it owns the machine — instead of three separate boxes each running at 10 % load. (Diagram: GeeksforGeeks, "Virtualization in Cloud Computing".)*
 
-## 4. What is Virtualization? Write down the benefits of Virtualization. Write down the top 5 virtual platform software. *[Sonali & Janata Bank Officer (IT) 14.10.2023 CIT book 529 (ET: MIST)]*
+## 4. What is Virtualization? Write down the benefits of Virtualization. Write down the top 5 virtual platform software. *[Sonali & Janata Bank Officer (IT) 14.10.2023 CMPCT 529 (ET: MIST)]*
 
 Answer: Virtualization is the technology that creates a software-based (virtual) version of a physical resource — a server, storage device, network or operating system — so that one physical machine can run several isolated virtual machines at the same time. A software layer called the hypervisor sits between the hardware and the virtual machines and shares the CPU, memory and disk among them.
 
@@ -539,7 +539,7 @@ Answer: Virtualization is the technology that creates a software-based (virtual)
 
    *Virtualisation inserts a **hypervisor** between the hardware and the operating systems, so one physical machine can present itself as many independent virtual ones. Benefits: far better hardware utilisation, isolation between workloads, snapshots and fast recovery, easy migration, and lower power and space costs. (Diagram: GeeksforGeeks, "Virtualization in Cloud Computing".)*
 
-## 5. How virtualization help physical server. *[Pubali Bank Limited Hardware Engineer 18.03.2023 CIT book 566 (ET: N/A)]*
+## 5. How virtualization help physical server. *[Pubali Bank Limited Hardware Engineer 18.03.2023 CMPCT 566 (ET: N/A)]*
 
 Answer: Virtualization helps a physical server mainly by turning wasted capacity into useful work.
 
@@ -559,7 +559,7 @@ Answer: Virtualization helps a physical server mainly by turning wasted capacity
 
    *Most physical servers sit idle most of the time. Virtualisation pools that wasted capacity: **consolidation** cuts the number of boxes, **isolation** means one crashed VM cannot touch another, and **live migration** lets a VM move to another host with no downtime for maintenance. (Diagram: GeeksforGeeks, "Virtualization in Cloud Computing".)*
 
-## 6. Define a virtual machine with a neat diagram, explain the working of VM. What are the benefits of a VM? *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 CIT book 442 (ET: BIBM)]*
+## 6. Define a virtual machine with a neat diagram, explain the working of VM. What are the benefits of a VM? *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 CMPCT 442 (ET: BIBM)]*
 
 Answer: A virtual machine (VM) is a software emulation of a complete physical computer. It has its own virtual CPU, memory, disk and network interface, and runs its own operating system, called the guest OS, completely isolated from other VMs on the same hardware.
 
@@ -605,7 +605,7 @@ Answer: A virtual machine (VM) is a software emulation of a complete physical co
 
    *The hypervisor intercepts privileged instructions from each guest and schedules the real CPU, memory and devices among them. Each VM sees virtual hardware and never knows it is sharing. (Diagram: GeeksforGeeks, "Virtualization in Cloud Computing".)*
 
-## 7. What is docker? An application running on windows server shifted in linux server. What problem will occur? Can Docker solve it? *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CIT book 1036 (ET: BUET)]*
+## 7. What is docker? An application running on windows server shifted in linux server. What problem will occur? Can Docker solve it? *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CMPCT 1036 (ET: BUET)]*
 
 Answer:
 
@@ -639,7 +639,7 @@ Answer:
 
    *Note the limit this implies: a container shares the host **kernel**, so a Windows application cannot simply be dropped into a container on a Linux host — it needs a Windows kernel, which means a VM or a Windows host. (Diagram: GeeksforGeeks, "Containerization using Docker".)*
 
-## 8. What is type 2 hypervisors in virtual machine? *[Probashi Kallyan Bank Programmer 2019 CIT book 1157 (ET: AUST)]*
+## 8. What is type 2 hypervisors in virtual machine? *[Probashi Kallyan Bank Programmer 2019 CMPCT 1157 (ET: AUST)]*
 
 Answer: A **Type 2 hypervisor**, also called a **hosted hypervisor**, is virtualisation software installed as an **ordinary application on top of an existing host operating system**, rather than directly on the hardware.
 
@@ -693,7 +693,7 @@ Answer: A **Type 2 hypervisor**, also called a **hosted hypervisor**, is virtual
 
    ***Type 2** — a **hosted** hypervisor: it runs as an ordinary application on top of an existing operating system (VirtualBox, VMware Workstation). Easy to install and ideal for a laptop or a test bench, but slower, because every guest instruction passes through the host OS as well. **Type 1** sits directly on the hardware with no host OS (ESXi, Hyper-V, Xen) and is what data centres use. (Diagram: GeeksforGeeks, "Hypervisor".)*
 
-## 9. Explain Type 1 and Type 2 hypervisors in virtual machine operating system with figure. *[Agrani Bank Ltd. Senior Officer (IT) 2017 CIT book 1220 (ET: N/A)]*
+## 9. Explain Type 1 and Type 2 hypervisors in virtual machine operating system with figure. *[Agrani Bank Ltd. Senior Officer (IT) 2017 CMPCT 1220 (ET: N/A)]*
 
 Answer: A hypervisor, or Virtual Machine Monitor, is the software that creates and runs virtual machines. There are two types, distinguished by where the hypervisor sits.
 
@@ -873,7 +873,7 @@ Answer: Cloud computing is the delivery of computing services — servers, stora
 
    ***Cloud computing** is the whole service — compute, storage, network, platform, software — delivered on demand over the internet. **Cloud storage** is just one part of it: data kept on the provider's disks and reached over the network. Every cloud storage service is cloud computing; most cloud computing is more than storage. (Diagram: GeeksforGeeks, "Architecture of Cloud Computing".)*
 
-## 5. (খ) Cloud computing কী? উহার বৈশিষ্ট্য ও সুবিধা বর্ণনা করুন । *[17th NTRCA Lecturer (ICT) (CSE): 2023 CIT book 616 (ET: N/A)]*
+## 5. (খ) Cloud computing কী? উহার বৈশিষ্ট্য ও সুবিধা বর্ণনা করুন । *[17th NTRCA Lecturer (ICT) (CSE): 2023 CMPCT 616 (ET: N/A)]*
 
 Answer: Cloud computing is the on-demand delivery of computing services — servers, storage, databases, networking, software and analytics — over the internet, charged according to usage.
 
@@ -900,7 +900,7 @@ Answer: Cloud computing is the on-demand delivery of computing services — serv
 
    *বৈশিষ্ট্য — চাহিদামতো সেবা, যেকোনো জায়গা থেকে প্রবেশাধিকার, সম্পদের সম্মিলিত ব্যবহার, দ্রুত সম্প্রসারণ-সংকোচন এবং ব্যবহার অনুযায়ী বিল। সুবিধা — প্রাথমিক বিনিয়োগ লাগে না, রক্ষণাবেক্ষণের ঝামেলা নেই, স্বয়ংক্রিয় ব্যাকআপ, এবং যেকোনো সময় ক্ষমতা বাড়ানো যায়। (Diagram: GeeksforGeeks, "Architecture of Cloud Computing".)*
 
-## 6. Describe the cloud base database briefly. *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CIT book 677 (ET: N/A)]*
+## 6. Describe the cloud base database briefly. *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 677 (ET: N/A)]*
 
 Answer: A cloud database is a database that runs on cloud infrastructure and is accessed over the internet. The provider handles the hardware, the operating system and usually the database software itself, so the customer works only with the data and the schema.
 
@@ -926,7 +926,7 @@ Answer: A cloud database is a database that runs on cloud infrastructure and is 
    - Vendor lock-in, especially with proprietary engines such as DynamoDB or BigQuery.
    - Ongoing cost grows with data volume and query traffic.
 
-## 7. What is Cloud Computing? Write its adventages and Disadventages? *[NPCBL Junior Assistant Manager (ICT) 2022 CIT book 642 (ET: BUET)]*
+## 7. What is Cloud Computing? Write its adventages and Disadventages? *[NPCBL Junior Assistant Manager (ICT) 2022 CMPCT 642 (ET: BUET)]*
 
 Answer: Cloud computing is the delivery of IT resources — computing power, storage, databases and software — over the internet, on demand and billed by usage, instead of owning physical servers.
 
@@ -977,7 +977,7 @@ Answer:
    | Cost | One powerful expensive machine | Many ordinary machines |
    | Data consistency | Easy — one copy | Hard — needs synchronisation |
 
-## 2. Difference between cluster computing and grid computing. *[BDCCL Assistant Manager (Cloud) 14.10.2022 CIT book 750 (ET: N/A)]*
+## 2. Difference between cluster computing and grid computing. *[BDCCL Assistant Manager (Cloud) 14.10.2022 CMPCT 750 (ET: N/A)]*
 
 Answer: Both connect multiple computers to work as one, but they differ in how similar the machines are and how far apart they sit.
 
@@ -1001,7 +1001,7 @@ Answer: Both connect multiple computers to work as one, but they differ in how s
 
    *A **cluster** is a group of similar machines in **one** location, tightly coupled on a fast local network, usually under one administration, and presenting itself as a single system. A **grid** is a collection of **heterogeneous**, geographically dispersed machines under different administrations, loosely coupled over a WAN and co-operating on a shared task. Cluster = one organisation, one room; grid = many organisations, many places. (Diagram: GeeksforGeeks, "Load Balancing".)*
 
-## 3. Imagine data in a system is green, red, yellow and blue in the system using distributed server in parallel. Design the system using reduce map. *[BDCCL Assistant Manager (Cyber Security) 14.10.2022 CIT book 755 (ET: N/A)]*
+## 3. Imagine data in a system is green, red, yellow and blue in the system using distributed server in parallel. Design the system using reduce map. *[BDCCL Assistant Manager (Cyber Security) 14.10.2022 CMPCT 755 (ET: N/A)]*
 
 Answer: MapReduce processes large data in parallel across many servers in two phases — Map produces key-value pairs, and Reduce aggregates the values for each key. Counting the occurrences of the colours green, red, yellow and blue fits this model exactly.
 
@@ -1073,7 +1073,7 @@ Answer: MapReduce processes large data in parallel across many servers in two ph
    - An optional Combiner running on each mapper (a local reduce) would cut network traffic during the shuffle by pre-summing counts.
    - Implementations: Apache Hadoop MapReduce and Apache Spark.
 
-## 4. (খ) Distributed processing কী? উহার বৈশিষ্ট্য ও সুবিধাগুলো লিখুন। *[16th NTRCA Lecturer (ICT) (ICT): 2019 CIT book 1094 (ET: N/A)]*
+## 4. (খ) Distributed processing কী? উহার বৈশিষ্ট্য ও সুবিধাগুলো লিখুন। *[16th NTRCA Lecturer (ICT) (ICT): 2019 CMPCT 1094 (ET: N/A)]*
 
 Answer: Distributed processing means dividing a computing task among several computers connected by a network, so that they work on it simultaneously and appear to the user as a single system.
 
@@ -1122,7 +1122,7 @@ Answer: Distributed processing means dividing a computing task among several com
 
    ***Horizontal scaling (scale out)** adds more machines behind a load balancer — effectively unlimited, and a failed node simply drops out of the pool. **Vertical scaling (scale up)** makes one machine bigger — simpler, but bounded by the largest machine available and still a single point of failure. For a jump from 10,000 to 50,000 hits, horizontal scaling with auto-scaling is the standard answer. (Diagram: GeeksforGeeks, "Load Balancing".)*
 
-## 2. Difference between elasticity and scalability of resources in the cloud. *[BDCCL Assistant Manager (Cloud) 14.10.2022 CIT book 749 (ET: N/A)]*
+## 2. Difference between elasticity and scalability of resources in the cloud. *[BDCCL Assistant Manager (Cloud) 14.10.2022 CMPCT 749 (ET: N/A)]*
 
 Answer: Both describe growth of capacity, but scalability is about long-term CAPABILITY while elasticity is about short-term AUTOMATIC adjustment.
 
@@ -1155,7 +1155,7 @@ Answer: Both describe growth of capacity, but scalability is about long-term CAP
 
    ***Scalability** is the **capability** of growing — adding servers (horizontal) or a bigger server (vertical) when demand rises. **Elasticity** is doing that **automatically and in both directions**, so capacity follows demand minute by minute and shrinks again afterwards. Scalability is the ability; elasticity is the automation of it. (Diagram: GeeksforGeeks, "Load Balancing".)*
 
-## 3. Server rack digram to draw horizontal and vertical scalling. *[RPGCL Assistant Manager (ICT) 2022 CIT book 655 (ET: BUET)]*
+## 3. Server rack digram to draw horizontal and vertical scalling. *[RPGCL Assistant Manager (ICT) 2022 CMPCT 655 (ET: BUET)]*
 
 Answer: Vertical scaling makes ONE server bigger; horizontal scaling adds MORE servers.
 
@@ -1201,7 +1201,7 @@ Answer: Vertical scaling makes ONE server bigger; horizontal scaling adds MORE s
 
 # Edge Computing & Fog Computing (2)
 
-## 1. What is the need of edge server? *[Bangladesh Oil Gas Mineral Corporation (PetroBangla) Assistant Manager (CSE/IT) 31.06.2024 CIT book 1455 (ET: BUET)]*
+## 1. What is the need of edge server? *[Bangladesh Oil Gas Mineral Corporation (PetroBangla) Assistant Manager (CSE/IT) 31.06.2024 CMPCT 1455 (ET: BUET)]*
 
 Answer: An edge server is a computing node placed close to where the data is produced and consumed, instead of in a distant central data centre. It processes data locally and sends only what is necessary to the cloud.
 
@@ -1363,7 +1363,7 @@ Answer: High availability means the service keeps running even when a component 
 
 # Cloud Security & Compliance (1)
 
-## 1. How do assessment and audit reports help detect vulnerabilities and ensure compliance to cloud security posture? *[Bangladesh Satellite Company Limited Assistant Engineer (CSE) 23.08.2025 CIT book 1431 (ET: BUET)]*
+## 1. How do assessment and audit reports help detect vulnerabilities and ensure compliance to cloud security posture? *[Bangladesh Satellite Company Limited Assistant Engineer (CSE) 23.08.2025 CMPCT 1431 (ET: BUET)]*
 
 Answer: Assessment and audit reports turn the cloud's invisible configuration into a written, checkable record. They are the main evidence that security controls actually exist and work.
 

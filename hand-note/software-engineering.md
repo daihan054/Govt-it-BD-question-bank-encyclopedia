@@ -533,72 +533,72 @@ Testing climbs a ladder from the smallest isolated piece up to the whole system 
 *Source (GfG): Types of Software Testing, White box Testing - Software Engineering, Cyclomatic Complexity, Boundary Value Analysis vs Equivalence Partitioning, Alpha Testing — https://www.geeksforgeeks.org/software-testing/types-software-testing/, https://www.geeksforgeeks.org/software-testing/software-engineering-white-box-testing/, https://www.geeksforgeeks.org/software-engineering/cyclomatic-complexity/, https://www.geeksforgeeks.org/software-testing/software-testing-boundary-value-analysis-vs-equivalence-partitioning/, https://www.geeksforgeeks.org/software-testing/alpha-testing-software-testing/*
 
 **Previous MCQ questions:**
-- **Integration testing is the process of testing the _____ between two software units or modules.** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CIT book xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 CIT book xxii (ET: DU)]*
-- **Which of the following testing strategy is related to the boundary value analysis?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 14 (ET: BIBM)]*
-- **Objective of integration testing is to find _____** *[Combined Bank Officer (IT) 04.10.2024 CIT book 14 (ET: BIBM)]*
-- **______ is a type of software testing where a group of individuals, usually from within the organization, use the software in a simulated or controlled environment to uncover defects.** *[Pubali Bank Limited Software Quality Assurance 18.03.2023 CIT book 42 (ET: N/A)]*
-- **Which of the following testing techniques includes how well the user will understand and interact with the system?** *[Pubali Bank Limited Software Quality Assurance 18.03.2023 CIT book 42 (ET: N/A)]*
-- **______ testing is a testing technique where the actual data verified in the real environment.** *[Pubali Bank Limited Software Quality Assurance 18.03.2023 CIT book 42 (ET: N/A)]*
-- **Which of the below testing is related to Non-functional testing?** *[Pubali Bank Limited Software Quality Assurance 18.03.2023 CIT book 42 (ET: N/A)]*
-- **Which of the following testing is also called Acceptance testing?** *[Pubali Bank Limited Software Quality Assurance 18.03.2023 CIT book 42 (ET: N/A)]*
-- **Which is the correct definition of BUG?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 127 (ET: N/A)]*
-- **Which of the following is the appropriate set of test cases, (A, B) when the part of a program shown is tested by decision condition coverage (branch coverage)?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 89 (ET: N/A)]*
-- **________ is the final stage of the testing process conducted before software release. This is referred as:** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 CIT book 180 (ET: N/A)]*
-- **Software goes through a phase in which errors are verified and studied on simulated user environments. This is referred as-** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 CIT book 183 (ET: N/A)]*
-- **Modified software goes through a phase where it is tested in the user’s site or live environment. This is referred as-** *[Combined 4 Bank Assistant Programmer (AP) 2020 CIT book 149 (ET: DU)]*
-- **________ is an integration testing that is commonly used when software products are being developed. It is designed as a pacing mechanism for time-critical project, allowing the software team to assess its project on a frequent basis.** *[Combined 4 Bank Assistant Programmer (AP) 2020 CIT book 151 (ET: DU)]*
-- **কোন Testing দিয়ে Input-Output ঠিক আছে কিনা বুঝা যায়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CIT book 187 (ET: N/A)], [BPSC Assistant Network Engineer 2019 CIT book 198 (ET: N/A)]*
-- **Testing of software with actual data and in actual environment is known as-** *[Probashi Kallyan Bank Programmer: 2019 CIT book 210 (ET: AUST)]*
-- **A Non-Functional Software testing is done to check if the user interface is easy to use and understand-** *[Probashi Kallyan Bank Programmer: 2019 CIT book 212 (ET: AUST)]*
-- **The name of the testing which is done to make sure the existing features are not affected by new changes** *[Probashi Kallyan Bank Programmer: 2019 CIT book 213 (ET: AUST)]*
-- **Which kind of software testing strategy starts with testing the fundamental components first?** *[Probashi Kallyan Bank Assistant Programmer: 2019 CIT book 216 (ET: AUST)]*
-- **Test case is written by-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 CIT book 249 (ET: N/A)]*
-- **A branch office, location or other data processing centers, where a newly developed system is used under normal operating conditions for several months, to test it, is called:** *[Combined 2 Banks Senior Officer (IT) 2020 CIT book 173 (ET: N/A)]*
-- **Cyclomatic complexity is a software metric used in _____** *[Combined Bank Officer (IT) 04.10.2024 CIT book 14 (ET: BIBM)]*
-- **Assuming the existence of a start and end nodes for a program graph (PG), the total number of Paths is equivalent to _______ set of test data required to test software.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 107 (ET: N/A)]*
+- **Integration testing is the process of testing the _____ between two software units or modules.** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CMPCT xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 CMPCT xxii (ET: DU)]*
+- **Which of the following testing strategy is related to the boundary value analysis?** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 14 (ET: BIBM)]*
+- **Objective of integration testing is to find _____** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 14 (ET: BIBM)]*
+- **______ is a type of software testing where a group of individuals, usually from within the organization, use the software in a simulated or controlled environment to uncover defects.** *[Pubali Bank Limited Software Quality Assurance 18.03.2023 CMPCT 42 (ET: N/A)]*
+- **Which of the following testing techniques includes how well the user will understand and interact with the system?** *[Pubali Bank Limited Software Quality Assurance 18.03.2023 CMPCT 42 (ET: N/A)]*
+- **______ testing is a testing technique where the actual data verified in the real environment.** *[Pubali Bank Limited Software Quality Assurance 18.03.2023 CMPCT 42 (ET: N/A)]*
+- **Which of the below testing is related to Non-functional testing?** *[Pubali Bank Limited Software Quality Assurance 18.03.2023 CMPCT 42 (ET: N/A)]*
+- **Which of the following testing is also called Acceptance testing?** *[Pubali Bank Limited Software Quality Assurance 18.03.2023 CMPCT 42 (ET: N/A)]*
+- **Which is the correct definition of BUG?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CMPCT 127 (ET: N/A)]*
+- **Which of the following is the appropriate set of test cases, (A, B) when the part of a program shown is tested by decision condition coverage (branch coverage)?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CMPCT 89 (ET: N/A)]*
+- **________ is the final stage of the testing process conducted before software release. This is referred as:** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 CMPCT 180 (ET: N/A)]*
+- **Software goes through a phase in which errors are verified and studied on simulated user environments. This is referred as-** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 CMPCT 183 (ET: N/A)]*
+- **Modified software goes through a phase where it is tested in the user’s site or live environment. This is referred as-** *[Combined 4 Bank Assistant Programmer (AP) 2020 CMPCT 149 (ET: DU)]*
+- **________ is an integration testing that is commonly used when software products are being developed. It is designed as a pacing mechanism for time-critical project, allowing the software team to assess its project on a frequent basis.** *[Combined 4 Bank Assistant Programmer (AP) 2020 CMPCT 151 (ET: DU)]*
+- **কোন Testing দিয়ে Input-Output ঠিক আছে কিনা বুঝা যায়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CMPCT 187 (ET: N/A)], [BPSC Assistant Network Engineer 2019 CMPCT 198 (ET: N/A)]*
+- **Testing of software with actual data and in actual environment is known as-** *[Probashi Kallyan Bank Programmer: 2019 CMPCT 210 (ET: AUST)]*
+- **A Non-Functional Software testing is done to check if the user interface is easy to use and understand-** *[Probashi Kallyan Bank Programmer: 2019 CMPCT 212 (ET: AUST)]*
+- **The name of the testing which is done to make sure the existing features are not affected by new changes** *[Probashi Kallyan Bank Programmer: 2019 CMPCT 213 (ET: AUST)]*
+- **Which kind of software testing strategy starts with testing the fundamental components first?** *[Probashi Kallyan Bank Assistant Programmer: 2019 CMPCT 216 (ET: AUST)]*
+- **Test case is written by-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 CMPCT 249 (ET: N/A)]*
+- **A branch office, location or other data processing centers, where a newly developed system is used under normal operating conditions for several months, to test it, is called:** *[Combined 2 Banks Senior Officer (IT) 2020 CMPCT 173 (ET: N/A)]*
+- **Cyclomatic complexity is a software metric used in _____** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 14 (ET: BIBM)]*
+- **Assuming the existence of a start and end nodes for a program graph (PG), the total number of Paths is equivalent to _______ set of test data required to test software.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CMPCT 107 (ET: N/A)]*
 
 **Previous Written questions:**
 - **Explain the difference between Unit Testing and Integration Testing.** [SO IT 25-07-2026]
-- **ফরম্যাটিভ মূল্যায়ন (Formative Evaluation) বলতে কী বুঝায়?** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CIT book 1464 (ET: N/A)]*
-- **Explain Verification and Validation in Software Engineering. Discuss black-box testing and white-box testing with examples.** *[Combined Bank Senior Officer (IT) 17.10.2025 CIT book 1426 (ET: E-Zone)]*
-- **Difference between Alpha tests, Beta test, gamma test in software development.** *[PGCB Assistant Engineer (CSE) 17.05.2024 CIT book 399 (ET: BUET)]*
-- **What do you understand about software quality assurance (SQA)? While purchasing a software system for your company, as a SQA team leader what aspects will you look into for a quality software.** *[Combined Bank Senior Officer (IT) 17.05.2024 CIT book 330 (ET: BIBM)]*
-- **Match the table:** *[BPDB Assistant Engineer (CSE) 10.05.2024 CIT book 396 (ET: BUET)]*
-- **Given scenario of software engineering (Unit test, Regression Test, Smoke Test, Integration testing, Load Testing). Write the name of the testing and whether it is functional? Non-functional or both.** *[Bangladesh Oil Gas Mineral Corporation (PetroBangla) Assistant Manager (CSE/IT) 31.06.2024 CIT book 1456 (ET: BUET)]*
-- **(ক) Software Quality Assurance বলতে কী বোঝায়? উহার Attribute গুলো আলোচনা করুন।** *[18th NTRCA - College Lecturer (ICT) 13.07.2024 CIT book 408 (ET: N/A)]*
+- **ফরম্যাটিভ মূল্যায়ন (Formative Evaluation) বলতে কী বুঝায়?** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CMPCT 1464 (ET: N/A)]*
+- **Explain Verification and Validation in Software Engineering. Discuss black-box testing and white-box testing with examples.** *[Combined Bank Senior Officer (IT) 17.10.2025 CMPCT 1426 (ET: E-Zone)]*
+- **Difference between Alpha tests, Beta test, gamma test in software development.** *[PGCB Assistant Engineer (CSE) 17.05.2024 CMPCT 399 (ET: BUET)]*
+- **What do you understand about software quality assurance (SQA)? While purchasing a software system for your company, as a SQA team leader what aspects will you look into for a quality software.** *[Combined Bank Senior Officer (IT) 17.05.2024 CMPCT 330 (ET: BIBM)]*
+- **Match the table:** *[BPDB Assistant Engineer (CSE) 10.05.2024 CMPCT 396 (ET: BUET)]*
+- **Given scenario of software engineering (Unit test, Regression Test, Smoke Test, Integration testing, Load Testing). Write the name of the testing and whether it is functional? Non-functional or both.** *[Bangladesh Oil Gas Mineral Corporation (PetroBangla) Assistant Manager (CSE/IT) 31.06.2024 CMPCT 1456 (ET: BUET)]*
+- **(ক) Software Quality Assurance বলতে কী বোঝায়? উহার Attribute গুলো আলোচনা করুন।** *[18th NTRCA - College Lecturer (ICT) 13.07.2024 CMPCT 408 (ET: N/A)]*
 - **6.5 Explain the difference between Unit Testing and Integration Testing.** *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)]*
-- **What is Software testing? Difference between Black box testing and White box testing.** *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 CIT book 507 (ET: N/A)]*
-- **Define test plan and Test case.** *[Pubali Bank Limited Software Quality Assurance 18.03.2023 CIT book 567 (ET: N/A)]*
-- **(d) What is the main difference between black box and white box testing?** *[BARC Programmer 04.08.2023 CIT book 598 (ET: N/A)], [Microcredit Regulatory Authority (MRA) Assistant Maintenance Engineer 2022 CIT book 718 (ET: N/A)], [BPSC Assistant Maintenance Engineer (CSE) 2020 CIT book 1019 (ET: N/A)], [Teletalk Assistant Manager (IT) 2023 CIT book 466 (ET: N/A)], [SGFL Assistant General Engineer 2021 CIT book 936 (ET: BUET)]*
-- **Verification and validation are two process areas at CMMI level 3. For both of these areas (a) provide a definition (b) a description of how you can fulfill these areas in your software testing activities.** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 CIT book 444 (ET: BIBM)]*
-- **অথবা, (ক) Software testing কী? উহার গুরুত্ব আলোচনা করুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 CIT book 603 (ET: N/A)]*
-- **অথবা, (ক) Black-box এবং White-box testing এর মধ্যে পার্থক্যগুলো লিখুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CIT book 621 (ET: N/A)]*
-- **What is software testing? Discuss effective and exhaustive testing.** *[BPSC (Ministry of Home Affairs) Assistant Engineer 17.05.2022 CIT book 637 (ET: N/A)]*
-- **How alpha testing is performed in software development?** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 CIT book 670 (ET: N/A)]*
-- **(b) Explain block box testing and white box testing.** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 CIT book 692 (ET: N/A)]*
-- **(a) Explain software validation, Verification and Modularity.** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (ICT) 13.09.2022 CIT book 696 (ET: N/A)]*
-- **(b) Explain the diference between black-box and White-box testing.** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (ICT) 13.09.2022 CIT book 696 (ET: N/A)]*
-- **Software testing কত প্রকার ও কী কী? Testing এর ক্ষেত্রে Boundary Value Analysis (BVA) এবং Equivalence Partitioning কীভাবে কাজ করে?** *[Software Assistant Programmer 13.10.2022 CIT book 708 (ET: N/A)]*
-- **(খ) Quality Control কাকে বলে? Quality review process কীভাবে কাজ করে?** *[Software Assistant Programmer 13.10.2022 CIT book 710 (ET: N/A)]*
-- **What is black box testing? Consider a program which computes the square root of an input integer between 0 and 5000. Determine the equivalence class test cases. Determine the test cases using boundary value analysis also.** *[Petrobangla Assistant Manager (IT) 16.09.2022 CIT book 713 (ET: BUET)]*
-- **Definition of Gray-box testing and Unit testing.** *[EGCB Assistant Engineer (CSE) 2022 CIT book 715 (ET: BUET)]*
-- **Integration testing of pharmaceutical automation software?** *[BIWTA; Assistant Programmer 25.11.2022 CIT book 763 (ET: N/A)]*
-- **(ক) Software এর \alpha-version ও \beta-version কি?** *[BPSC Assistant Programmer (ICT Ministry) 2021 CIT book 767 (ET: N/A)]*
-- **(গ) Unit testing, Integration testing এবং Beta testing বলতে কি বুঝায়?** *[BPSC Assistant Programmer (ICT Ministry) 2021 CIT book 768 (ET: N/A)]*
-- **(i) Black Box testing and White Box testing এর মধ্যে পার্থক্য লিখুন।** *[BPSC Assistant Programmer (Ministry of Commerce) 2021 CIT book 784 (ET: N/A)]*
-- **(a) Distinguish between black box and white box testing. Give examples of both type of testing** *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 CIT book 804 (ET: N/A)]*
-- **Software development এ Black Box Testing বলতে কি বুঝায়?** *[PGCB Sub-Assistant Engineer (CSE) 30.09.2021 CIT book 866 (ET: BUET)]*
-- **Briefly describe Unit testing, Smoke testing and Stress testing in software engineering.** *[BPSC Assistant Programmer (Ministry of Health) 2021 CIT book 914 (ET: N/A)]*
-- **Write different between Alpha and Beta testing.** *[BREB Assistant General Manager (IT) 2021 CIT book 933-934 (ET: N/A)]*
-- **Testing is an activity that is performed to verify correct behavior of a program. Testing should be conducted in all the stages of program development. Describe different types of tests conducted in the implementation stage.** *[Sonali & Janata Bank Officer (IT) 2020 CIT book 980 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
-- **How would you test an ATM in a banking system?** *[Bangladesh Bank Assistant Maintenance Engineer 2019 CIT book 1052 (ET: BUET)]*
-- **Write code to test a sorting algorithm of array?** *[Combined 5 Banks Assistant Maintenance Engineer 2019 CIT book 1056 (ET: AUST)]*
-- **How would you test an ATM in a distributed system?** *[Combined 5 Banks Assistant Maintenance Engineer 2019 CIT book 1058 (ET: AUST)]*
-- **What is Alpha and Beta testing?** *[BREB Assistant Junior Engineer (IT) 2019 CIT book 1123 (ET: BREB)]*
-- **A program sorts an array of integer. Write down the code that tests the sorting algorithm of written in a program.** *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 CIT book 1163-1164 (ET: N/A)]*
-- **Difference between black box and white box testing.** *[Palli Sanchay Bank Programmer 2018 CIT book 1172 (ET: N/A)]*, *[Investment Corporation Bangladesh Assistant Programmer 2017 CIT book 1216 (ET: N/A)]*
-- **A program sorts an array of integer. Write down the code that tests the sorting algorithm of written** *[Bangladesh Development Bank Senior Officer (IT) 2017 CIT book 1219 (ET: N/A)]*
-- **(a) What is penetration testing for a network service? [2 marks]** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [BTBX it book 332]]*
+- **What is Software testing? Difference between Black box testing and White box testing.** *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 CMPCT 507 (ET: N/A)]*
+- **Define test plan and Test case.** *[Pubali Bank Limited Software Quality Assurance 18.03.2023 CMPCT 567 (ET: N/A)]*
+- **(d) What is the main difference between black box and white box testing?** *[BARC Programmer 04.08.2023 CMPCT 598 (ET: N/A)], [Microcredit Regulatory Authority (MRA) Assistant Maintenance Engineer 2022 CMPCT 718 (ET: N/A)], [BPSC Assistant Maintenance Engineer (CSE) 2020 CMPCT 1019 (ET: N/A)], [Teletalk Assistant Manager (IT) 2023 CMPCT 466 (ET: N/A)], [SGFL Assistant General Engineer 2021 CMPCT 936 (ET: BUET)]*
+- **Verification and validation are two process areas at CMMI level 3. For both of these areas (a) provide a definition (b) a description of how you can fulfill these areas in your software testing activities.** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 CMPCT 444 (ET: BIBM)]*
+- **অথবা, (ক) Software testing কী? উহার গুরুত্ব আলোচনা করুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 CMPCT 603 (ET: N/A)]*
+- **অথবা, (ক) Black-box এবং White-box testing এর মধ্যে পার্থক্যগুলো লিখুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 621 (ET: N/A)]*
+- **What is software testing? Discuss effective and exhaustive testing.** *[BPSC (Ministry of Home Affairs) Assistant Engineer 17.05.2022 CMPCT 637 (ET: N/A)]*
+- **How alpha testing is performed in software development?** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 CMPCT 670 (ET: N/A)]*
+- **(b) Explain block box testing and white box testing.** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 CMPCT 692 (ET: N/A)]*
+- **(a) Explain software validation, Verification and Modularity.** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (ICT) 13.09.2022 CMPCT 696 (ET: N/A)]*
+- **(b) Explain the diference between black-box and White-box testing.** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (ICT) 13.09.2022 CMPCT 696 (ET: N/A)]*
+- **Software testing কত প্রকার ও কী কী? Testing এর ক্ষেত্রে Boundary Value Analysis (BVA) এবং Equivalence Partitioning কীভাবে কাজ করে?** *[Software Assistant Programmer 13.10.2022 CMPCT 708 (ET: N/A)]*
+- **(খ) Quality Control কাকে বলে? Quality review process কীভাবে কাজ করে?** *[Software Assistant Programmer 13.10.2022 CMPCT 710 (ET: N/A)]*
+- **What is black box testing? Consider a program which computes the square root of an input integer between 0 and 5000. Determine the equivalence class test cases. Determine the test cases using boundary value analysis also.** *[Petrobangla Assistant Manager (IT) 16.09.2022 CMPCT 713 (ET: BUET)]*
+- **Definition of Gray-box testing and Unit testing.** *[EGCB Assistant Engineer (CSE) 2022 CMPCT 715 (ET: BUET)]*
+- **Integration testing of pharmaceutical automation software?** *[BIWTA; Assistant Programmer 25.11.2022 CMPCT 763 (ET: N/A)]*
+- **(ক) Software এর \alpha-version ও \beta-version কি?** *[BPSC Assistant Programmer (ICT Ministry) 2021 CMPCT 767 (ET: N/A)]*
+- **(গ) Unit testing, Integration testing এবং Beta testing বলতে কি বুঝায়?** *[BPSC Assistant Programmer (ICT Ministry) 2021 CMPCT 768 (ET: N/A)]*
+- **(i) Black Box testing and White Box testing এর মধ্যে পার্থক্য লিখুন।** *[BPSC Assistant Programmer (Ministry of Commerce) 2021 CMPCT 784 (ET: N/A)]*
+- **(a) Distinguish between black box and white box testing. Give examples of both type of testing** *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 CMPCT 804 (ET: N/A)]*
+- **Software development এ Black Box Testing বলতে কি বুঝায়?** *[PGCB Sub-Assistant Engineer (CSE) 30.09.2021 CMPCT 866 (ET: BUET)]*
+- **Briefly describe Unit testing, Smoke testing and Stress testing in software engineering.** *[BPSC Assistant Programmer (Ministry of Health) 2021 CMPCT 914 (ET: N/A)]*
+- **Write different between Alpha and Beta testing.** *[BREB Assistant General Manager (IT) 2021 CMPCT 933-934 (ET: N/A)]*
+- **Testing is an activity that is performed to verify correct behavior of a program. Testing should be conducted in all the stages of program development. Describe different types of tests conducted in the implementation stage.** *[Sonali & Janata Bank Officer (IT) 2020 CMPCT 980 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
+- **How would you test an ATM in a banking system?** *[Bangladesh Bank Assistant Maintenance Engineer 2019 CMPCT 1052 (ET: BUET)]*
+- **Write code to test a sorting algorithm of array?** *[Combined 5 Banks Assistant Maintenance Engineer 2019 CMPCT 1056 (ET: AUST)]*
+- **How would you test an ATM in a distributed system?** *[Combined 5 Banks Assistant Maintenance Engineer 2019 CMPCT 1058 (ET: AUST)]*
+- **What is Alpha and Beta testing?** *[BREB Assistant Junior Engineer (IT) 2019 CMPCT 1123 (ET: BREB)]*
+- **A program sorts an array of integer. Write down the code that tests the sorting algorithm of written in a program.** *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 CMPCT 1163-1164 (ET: N/A)]*
+- **Difference between black box and white box testing.** *[Palli Sanchay Bank Programmer 2018 CMPCT 1172 (ET: N/A)]*, *[Investment Corporation Bangladesh Assistant Programmer 2017 CMPCT 1216 (ET: N/A)]*
+- **A program sorts an array of integer. Write down the code that tests the sorting algorithm of written** *[Bangladesh Development Bank Senior Officer (IT) 2017 CMPCT 1219 (ET: N/A)]*
+- **(a) What is penetration testing for a network service? [2 marks]** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [BTBX 332]]*
 
 ## SDLC Phases & Models (11, 48)
 
@@ -940,67 +940,67 @@ Waterfall walks this exact chain once, start to finish; Agile repeats a small ve
 *Source (GfG): A Complete Guide to SDLC Models, Waterfall vs Agile Development, Software Development Life Cycle (SDLC), Spiral Model, Prototyping Model, Manifesto for Agile Software Development, Scrum Framework — https://www.geeksforgeeks.org/software-engineering/sdlc-models-types-phases-use/, https://www.geeksforgeeks.org/software-engineering/waterfall-vs-agile-software-development-model/, https://www.geeksforgeeks.org/software-engineering/software-development-life-cycle-sdlc/, https://www.geeksforgeeks.org/software-engineering/software-engineering-spiral-model/, https://www.geeksforgeeks.org/software-engineering/software-engineering-prototyping-model/, https://www.geeksforgeeks.org/software-engineering/agile-manifesto-for-software-development/, https://www.geeksforgeeks.org/software-engineering/what-is-scrum/*
 
 **Previous MCQ questions:**
-- **What is the major drawback of waterfall Model?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CIT book xxi (ET: DU)]*
-- **How many steps in waterfall model?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 CIT book 22 (ET: BIBM)]*
-- **Programmers being roughly out the logic they will use in the ________ stage of software SDLC.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CIT book 161 (ET: N/A)]*
-- **The process of making object code form one system work on another type of system is called ________.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CIT book 162 (ET: N/A)]*
-- **________ is natural language statements that look like programming code.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CIT book 163 (ET: N/A)]*
-- **Which of the following requires the most time in SDLC?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CIT book 206 (ET: AUST)], [Sonali Bank Limited Assistant Engineer (IT) 2016 CIT book 249 (ET: N/A)]*
-- **Program background, program functions and computing requirements are part of-** *[Probashi Kallyan Bank Programmer: 2019 CIT book 212 (ET: AUST)]*
-- **Waterfall model phase in which system design is prepared and this system design helps is specifying system requirements and define overall system architecture is-** *[Probashi Kallyan Bank Programmer: 2019 CIT book 214 (ET: AUST)]*
-- **Which of the following is not a Software Development Life Cycle Phase?** *[Probashi Kallyan Bank Programmer: 2019 CIT book 214 (ET: AUST)]*
-- **Method used in writing and design of a program is termed as-** *[Probashi Kallyan Bank Assistant Programmer: 2019 CIT book 215 (ET: AUST)]*
-- **In which model prototype can be developed?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 CIT book 248 (ET: N/A)]*
+- **What is the major drawback of waterfall Model?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CMPCT xxi (ET: DU)]*
+- **How many steps in waterfall model?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 CMPCT 22 (ET: BIBM)]*
+- **Programmers being roughly out the logic they will use in the ________ stage of software SDLC.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CMPCT 161 (ET: N/A)]*
+- **The process of making object code form one system work on another type of system is called ________.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CMPCT 162 (ET: N/A)]*
+- **________ is natural language statements that look like programming code.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CMPCT 163 (ET: N/A)]*
+- **Which of the following requires the most time in SDLC?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CMPCT 206 (ET: AUST)], [Sonali Bank Limited Assistant Engineer (IT) 2016 CMPCT 249 (ET: N/A)]*
+- **Program background, program functions and computing requirements are part of-** *[Probashi Kallyan Bank Programmer: 2019 CMPCT 212 (ET: AUST)]*
+- **Waterfall model phase in which system design is prepared and this system design helps is specifying system requirements and define overall system architecture is-** *[Probashi Kallyan Bank Programmer: 2019 CMPCT 214 (ET: AUST)]*
+- **Which of the following is not a Software Development Life Cycle Phase?** *[Probashi Kallyan Bank Programmer: 2019 CMPCT 214 (ET: AUST)]*
+- **Method used in writing and design of a program is termed as-** *[Probashi Kallyan Bank Assistant Programmer: 2019 CMPCT 215 (ET: AUST)]*
+- **In which model prototype can be developed?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 CMPCT 248 (ET: N/A)]*
 
 **Previous Written questions:**
 - **A software company has been hired to develop an Online Library Management System for a university. The librarian wants the system to be delivered in phases so that feedback from users can be incorporated after each release. As a software developer, identify the most suitable Software Development Life Cycle (SDLC) model for this project. Justify your choice by mentioning two advantages of the selected model.** *[Officer (IT) 31 Jul 2026 bscs 03 (ET: N/A)]*
 - **What are the main phases of the Software Development Life Cycle (SDLC)? Explain each phase briefly.** *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
 - **Critically analyze the limitations of the Waterfall model and explain how Agile methodologies address those limitations.** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*
 - **What is SDLC, Steps of SDLC, in which Step user acceptance assured?** *[BEPRC Assistant Programmer 08.08.2026 (ET: N/A)]*
-- **What is SDLC? Describe the steps of SDLC.** *[IFIC Bank Officer IT 2025 CIT book 1448 (ET: IFIC)], [NPCBL Executive Trainee (Software) 26.05.2023 CIT book 500 (ET: IBA)]*
-- **Why agile model is better than waterfall model?** *[DPDC Assistant Engineer (CSE) 17.10.2025 CIT book 1453 (ET: N/A)]*
-- **a) What are the advantages and disadvantages of the Agile Model compared to the Waterfall Model in software development?** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CIT book 1345 (ET: N/A)]*
-- **Write down the differences between Agile model and Waterfall model in Software development. What is white box testing?** *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 CIT book 1340 (ET: N/A)]*
-- **You are asked to lead a team of software engineers to develop an application software system for your company and deploy it as fast as possible. You need to gather user requirements, design, develop, test and then deploy the system. Between Waterfall Approach and Incremental Approach, which software development approach will you take for your software project? Explain your answer.** *[Combined Bank Senior Officer (IT) 17.05.2024 CIT book 338 (ET: BIBM)]*
-- **(খ) Spiral Model চিত্রসহ ব্যাখ্যা করুন।** *[18th NTRCA - College Lecturer (ICT) 13.07.2024 CIT book 408 (ET: N/A)]*
-- **Write down the step of SDLC?** *[EGCB Sub-Divisional Engineer (ICT) 28.01.2023 CIT book 563 (ET: BUET)], [BRiCM Assistant Maintenance Engineer 24.02.2024 CIT book 404 (ET: N/A)]*
-- **Which SDLC do you prefer between Agile and waterfall model explain with example.** *[Sonali & Janata Bank Officer (IT) 14.10.2023 CIT book 522 (ET: MIST)]*
-- **Define SDLC? Write the steps of SDLC?** *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 CIT book 507 (ET: N/A)]*
-- **What is SDLC? Write the name of 7 phase of SDLC?** *[DESCO Assistant Engineer 20.05.2023 CIT book 581 (ET: DESCO)]*
-- **(a) What do you understand by Agile? Mention its four values.** *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 CIT book 486 (ET: N/A)]*
-- **(a) Write down the steps of Waterfall model.** *[BARC Programmer 04.08.2023 CIT book 598 (ET: N/A)]*
-- **(খ) Software Engineering এর ক্ষেত্রে Waterfall Model বর্ণনা করুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 CIT book 603 (ET: N/A)]*
-- **(খ) Software maintenance এর সাথে কী কী বিষয় জড়িত, তা আলোচনা করুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 CIT book 603 (ET: N/A)]*
-- **(ক) Waterfall model বিস্তারিত বর্ণনা করুন। এই model এর সুবিধা এবং সীমাবদ্ধতাগুলো উল্লেখ করুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CIT book 620 (ET: N/A)]*
-- **How does agile methodology used in software development differ from that of waterfall methodology? Explain in brief.** *[BICIC Assistant Programmer 2022 CIT book 632 (ET: BUET)]*
-- **Software engineering এ ফিজিবিলিটি স্ট্যাড্যির ৭টি ধাপ বর্ণনা কর।** *[BTCL Junior Assistant Manager 2022 CIT book 640 (ET: BUET)]*
-- **Explain software development life cycle (SDLC).** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CIT book 678 (ET: N/A)]*
-- **(b) What is SDLC? Define the activities of the design phase in SDLC.** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 CIT book 690 (ET: N/A)]*
-- **(ক) Software development এর Agile পদ্ধতির মূলনীতিগুলো লিখুন।** *[Software Assistant Programmer 13.10.2022 CIT book 706 (ET: N/A)]*
-- **(খ) Software development এর Waterfall model এর অসুবিধাগুলো কী কী?** *[Software Assistant Programmer 13.10.2022 CIT book 706 (ET: N/A)]*
-- **(খ) System/Model Prototype বলতে কী বুঝায়? Product ও Process এর মধ্যে সম্পর্ক কী?** *[Software Assistant Programmer 13.10.2022 CIT book 710 (ET: N/A)]*
-- **What is full meaning of SDLC?** *[CAAB Assistant Programmer (AP) 2022 CIT book 726 (ET: N/A)]*
-- **Difference between Waterfall Model and Spiral Model.** *[BDCCL Assistant Engineer (Network) 2022 CIT book 741 (ET: N/A)]*
-- **What is the principles of agile method?** *[Pubali Bank Limited; Assistant Engineer (SD) 2022 CIT book 757 (ET: N/A)]*
-- **From the diagram write down the process of prototype development.** *[Pubali Bank Limited; Assistant Engineer (SD) 2022 CIT book 758 (ET: N/A)]*
-- **From the diagram write down the software evolution.** *[Pubali Bank Limited; Assistant Engineer (SD) 2022 CIT book 760 (ET: N/A)]*
-- **(খ) SDLC diagram সহ বর্ণনা করুন। SDLC এর মেজর phases গুলি কী?** *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 CIT book 779 (ET: N/A)]*
-- **(ii) Software development এর Agile Method সম্পর্কে আলোচনা করুন।** *[BPSC Assistant Programmer (Ministry of Commerce) 2021 CIT book 784 (ET: N/A)]*
-- **(a) What is Agile? Mentionits four values.** *[BPSC Workshop Maintenance Engineer (CSE) 2021 CIT book 796 (ET: N/A)]*
-- **What is SDLC? List the stages involed in the SDLC process. Which stages ensures the user acceptance of the system?** *[BTRC Sub-Assistant Director (Technical) 2021 CIT book 811 (ET: IBA)]*
-- **(ii) Software development এর ধাপসমূহ সংক্ষেপে বর্ণনা করুন।** *[BPSC Assistant Network Engineer 2020 CIT book 960 (ET: N/A)]*
-- **What is Agile Methodology? Difference between Agile Model and Waterfall Model.** *[Combined 4 Banks Assistant Programmer 2020 CIT book 1003-1004 (ET: DU)]*
-- **What is SDLC? Write down the step of SDLC.** *[Bangladesh Television Assistant Programmer 2019 CIT book 1066 (ET: N/A)]*
-- **(ক) Software Development Life Cycle (SDLC) এর বিভিন্ন ধাপগুলো উল্লেখ করুন ও সংক্ষেপে বর্ণনা করুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 CIT book 1086 (ET: N/A)]*
-- **(খ) Software Development এর ক্ষেত্রে Agile মডেল সম্পর্কে লিখুন। অন্যান্য মডেলের তুলনায় এ মডেলের সুবিধা কি?** *[16th NTRCA Lecturer (ICT) (ICT): 2019 CIT book 1086 (ET: N/A)]*
-- **What is the SCRUM method in software development?** *[DESCO Assistant Engineer (CSE) 2019 CIT book 1116 (ET: BUET)]*
-- **Show the structure model in software engineering. Phase of water fall life cycle.** *[Probashi Kallyan Bank Programmer 2019 CIT book 1157 (ET: AUST)]*
-- **Write the agile method components for Software development.** *[Pubali Bank Ltd. Senior Officer (SD) 2018 CIT book 1174 (ET: N/A)]*
-- **Explain extreme programming.** *[NESCO Manager (Software) 2018 CIT book 1208 (ET: N/A)]*
-- **Define software engineering according to IEEE. What is SDLC? Describe any two SDLC.** *[ICT Ministry Assistant Programmer 2017 CIT book 1242 (ET: N/A)]*
-- **What is SDLC? Write down the Phases of SDLC?** *[ICB Asset Management Company Ltd Assistant Programmer; Date: 01 January 2024 Exam taker: FBS, DU; Marks: Non:50 Tech:50 [BTBX it book 317-318]]*
-- **(d) Compare Agile model and Waterfall model of software development. [5 marks]** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [BTBX it book 337]]*
-- **Which software development model is more suitable when a company has only a few months to complete a project: Agile or Waterfall? Justify your answer.** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [CIT book 437]]*
+- **What is SDLC? Describe the steps of SDLC.** *[IFIC Bank Officer IT 2025 CMPCT 1448 (ET: IFIC)], [NPCBL Executive Trainee (Software) 26.05.2023 CMPCT 500 (ET: IBA)]*
+- **Why agile model is better than waterfall model?** *[DPDC Assistant Engineer (CSE) 17.10.2025 CMPCT 1453 (ET: N/A)]*
+- **a) What are the advantages and disadvantages of the Agile Model compared to the Waterfall Model in software development?** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CMPCT 1345 (ET: N/A)]*
+- **Write down the differences between Agile model and Waterfall model in Software development. What is white box testing?** *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 CMPCT 1340 (ET: N/A)]*
+- **You are asked to lead a team of software engineers to develop an application software system for your company and deploy it as fast as possible. You need to gather user requirements, design, develop, test and then deploy the system. Between Waterfall Approach and Incremental Approach, which software development approach will you take for your software project? Explain your answer.** *[Combined Bank Senior Officer (IT) 17.05.2024 CMPCT 338 (ET: BIBM)]*
+- **(খ) Spiral Model চিত্রসহ ব্যাখ্যা করুন।** *[18th NTRCA - College Lecturer (ICT) 13.07.2024 CMPCT 408 (ET: N/A)]*
+- **Write down the step of SDLC?** *[EGCB Sub-Divisional Engineer (ICT) 28.01.2023 CMPCT 563 (ET: BUET)], [BRiCM Assistant Maintenance Engineer 24.02.2024 CMPCT 404 (ET: N/A)]*
+- **Which SDLC do you prefer between Agile and waterfall model explain with example.** *[Sonali & Janata Bank Officer (IT) 14.10.2023 CMPCT 522 (ET: MIST)]*
+- **Define SDLC? Write the steps of SDLC?** *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 CMPCT 507 (ET: N/A)]*
+- **What is SDLC? Write the name of 7 phase of SDLC?** *[DESCO Assistant Engineer 20.05.2023 CMPCT 581 (ET: DESCO)]*
+- **(a) What do you understand by Agile? Mention its four values.** *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 CMPCT 486 (ET: N/A)]*
+- **(a) Write down the steps of Waterfall model.** *[BARC Programmer 04.08.2023 CMPCT 598 (ET: N/A)]*
+- **(খ) Software Engineering এর ক্ষেত্রে Waterfall Model বর্ণনা করুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 CMPCT 603 (ET: N/A)]*
+- **(খ) Software maintenance এর সাথে কী কী বিষয় জড়িত, তা আলোচনা করুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 CMPCT 603 (ET: N/A)]*
+- **(ক) Waterfall model বিস্তারিত বর্ণনা করুন। এই model এর সুবিধা এবং সীমাবদ্ধতাগুলো উল্লেখ করুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 620 (ET: N/A)]*
+- **How does agile methodology used in software development differ from that of waterfall methodology? Explain in brief.** *[BICIC Assistant Programmer 2022 CMPCT 632 (ET: BUET)]*
+- **Software engineering এ ফিজিবিলিটি স্ট্যাড্যির ৭টি ধাপ বর্ণনা কর।** *[BTCL Junior Assistant Manager 2022 CMPCT 640 (ET: BUET)]*
+- **Explain software development life cycle (SDLC).** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 678 (ET: N/A)]*
+- **(b) What is SDLC? Define the activities of the design phase in SDLC.** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 CMPCT 690 (ET: N/A)]*
+- **(ক) Software development এর Agile পদ্ধতির মূলনীতিগুলো লিখুন।** *[Software Assistant Programmer 13.10.2022 CMPCT 706 (ET: N/A)]*
+- **(খ) Software development এর Waterfall model এর অসুবিধাগুলো কী কী?** *[Software Assistant Programmer 13.10.2022 CMPCT 706 (ET: N/A)]*
+- **(খ) System/Model Prototype বলতে কী বুঝায়? Product ও Process এর মধ্যে সম্পর্ক কী?** *[Software Assistant Programmer 13.10.2022 CMPCT 710 (ET: N/A)]*
+- **What is full meaning of SDLC?** *[CAAB Assistant Programmer (AP) 2022 CMPCT 726 (ET: N/A)]*
+- **Difference between Waterfall Model and Spiral Model.** *[BDCCL Assistant Engineer (Network) 2022 CMPCT 741 (ET: N/A)]*
+- **What is the principles of agile method?** *[Pubali Bank Limited; Assistant Engineer (SD) 2022 CMPCT 757 (ET: N/A)]*
+- **From the diagram write down the process of prototype development.** *[Pubali Bank Limited; Assistant Engineer (SD) 2022 CMPCT 758 (ET: N/A)]*
+- **From the diagram write down the software evolution.** *[Pubali Bank Limited; Assistant Engineer (SD) 2022 CMPCT 760 (ET: N/A)]*
+- **(খ) SDLC diagram সহ বর্ণনা করুন। SDLC এর মেজর phases গুলি কী?** *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 CMPCT 779 (ET: N/A)]*
+- **(ii) Software development এর Agile Method সম্পর্কে আলোচনা করুন।** *[BPSC Assistant Programmer (Ministry of Commerce) 2021 CMPCT 784 (ET: N/A)]*
+- **(a) What is Agile? Mentionits four values.** *[BPSC Workshop Maintenance Engineer (CSE) 2021 CMPCT 796 (ET: N/A)]*
+- **What is SDLC? List the stages involed in the SDLC process. Which stages ensures the user acceptance of the system?** *[BTRC Sub-Assistant Director (Technical) 2021 CMPCT 811 (ET: IBA)]*
+- **(ii) Software development এর ধাপসমূহ সংক্ষেপে বর্ণনা করুন।** *[BPSC Assistant Network Engineer 2020 CMPCT 960 (ET: N/A)]*
+- **What is Agile Methodology? Difference between Agile Model and Waterfall Model.** *[Combined 4 Banks Assistant Programmer 2020 CMPCT 1003-1004 (ET: DU)]*
+- **What is SDLC? Write down the step of SDLC.** *[Bangladesh Television Assistant Programmer 2019 CMPCT 1066 (ET: N/A)]*
+- **(ক) Software Development Life Cycle (SDLC) এর বিভিন্ন ধাপগুলো উল্লেখ করুন ও সংক্ষেপে বর্ণনা করুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 CMPCT 1086 (ET: N/A)]*
+- **(খ) Software Development এর ক্ষেত্রে Agile মডেল সম্পর্কে লিখুন। অন্যান্য মডেলের তুলনায় এ মডেলের সুবিধা কি?** *[16th NTRCA Lecturer (ICT) (ICT): 2019 CMPCT 1086 (ET: N/A)]*
+- **What is the SCRUM method in software development?** *[DESCO Assistant Engineer (CSE) 2019 CMPCT 1116 (ET: BUET)]*
+- **Show the structure model in software engineering. Phase of water fall life cycle.** *[Probashi Kallyan Bank Programmer 2019 CMPCT 1157 (ET: AUST)]*
+- **Write the agile method components for Software development.** *[Pubali Bank Ltd. Senior Officer (SD) 2018 CMPCT 1174 (ET: N/A)]*
+- **Explain extreme programming.** *[NESCO Manager (Software) 2018 CMPCT 1208 (ET: N/A)]*
+- **Define software engineering according to IEEE. What is SDLC? Describe any two SDLC.** *[ICT Ministry Assistant Programmer 2017 CMPCT 1242 (ET: N/A)]*
+- **What is SDLC? Write down the Phases of SDLC?** *[ICB Asset Management Company Ltd Assistant Programmer; Date: 01 January 2024 Exam taker: FBS, DU; Marks: Non:50 Tech:50 [BTBX 317-318]]*
+- **(d) Compare Agile model and Waterfall model of software development. [5 marks]** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [BTBX 337]]*
+- **Which software development model is more suitable when a company has only a few months to complete a project: Agile or Waterfall? Justify your answer.** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [CMPCT 437]]*
 
 ## Software Architecture & Design Patterns (MVC) (3, 14)
 
@@ -1456,25 +1456,25 @@ The Controller is the only part that talks to both the Model and the View direct
 *Source (GfG): Design Patterns Tutorial, MVC Design Pattern, Singleton Method Design Pattern, Template Method Design Pattern, Types of Software Architecture Patterns — https://www.geeksforgeeks.org/system-design/software-design-patterns/, https://www.geeksforgeeks.org/system-design/mvc-design-pattern/, https://www.geeksforgeeks.org/system-design/singleton-design-pattern/, https://www.geeksforgeeks.org/system-design/template-method-design-pattern/, https://www.geeksforgeeks.org/software-engineering/types-of-software-architecture-patterns/*
 
 **Previous MCQ questions:**
-- **Design pattern for hierarchical structure is ______** *[Bangladesh Bank Assistant Programmer 03.02.2023 CIT book 26 (ET: BIBM)]*
-- **Which of the following is a design pattern?** *[Probashi Kallyan Bank Assistant Programmer: 2019 CIT book 215 (ET: AUST)]*
-- **Which of the following is a design pattern?** *[Probashi Kallyan Bank Assistant Programmer 2018 CIT book 238 (ET: N/A)]*
+- **Design pattern for hierarchical structure is ______** *[Bangladesh Bank Assistant Programmer 03.02.2023 CMPCT 26 (ET: BIBM)]*
+- **Which of the following is a design pattern?** *[Probashi Kallyan Bank Assistant Programmer: 2019 CMPCT 215 (ET: AUST)]*
+- **Which of the following is a design pattern?** *[Probashi Kallyan Bank Assistant Programmer 2018 CMPCT 238 (ET: N/A)]*
 
 **Previous Written questions:**
-- **Why is it essential to maintain proper MVC structure in web applications?** *[Islami Bank PLC Quality Assurance (QA) Engineer 14.03.2025 CIT book 1333 (ET: BUET)]*
-- **What is MVC? Write down the MVC design pattern.** *[WZPGCL Assistant Engineer (CSE) 27.05.2023 CIT book 502 (ET: N/A)]*
-- **Name of few architecture in design pattern.** *[WZPGCL Assistant Engineer (CSE) 27.05.2023 CIT book 503 (ET: N/A)]*
-- **What is software design pattern? What are the advantages?** *[Milk Vita Assistant Manager (CSE/MIS) 2023 CIT book 471 (ET: N/A)]*
-- **Define design pattern. Write about singleton pattern.** *[BREB Assistant Programmer 18.02.2023 CIT book 469 (ET: N/A)]*
-- **We are going to create a Shape interface and concrete classes implementing the Shape interface. A facade class ShapeMaker is defined as a next step. ShapeMaker class uses the concrete classes to delegate user calls to these classes. FacadePatternDemo, our demo class, will use ShapeMaker class to show the results.** *[BPDB Assistant Engineer (CSE) 24.02.2023 CIT book 450 (ET: BUET)]*
-- **Imagine a scenario where new child classes are introduced frequently from a basic class. The method calling sequences for every child class are the same but the implementation is different among the child classes. Here which design pattern would you like to apply? Explain the reasons with examples to support your answer.** *[BPSC (Ministry of Home Affairs) Assistant Engineer 17.05.2022 CIT book 639 (ET: N/A)]*
-- **(ক) 'ATM machine' এর Software Structure আঁকুন।** *[Software Assistant Programmer 13.10.2022 CIT book 710 (ET: N/A)]*
-- **(ii) Design the communication for the user login system for an MVC pattern framework.** *[NESCO Assistant Manager (ICT) 2021 CIT book 907 (ET: BUET)]*
-- **(i) MVC framework কী? এর সুবিধাগুলো লিখুন।** *[BPSC Assistant Network Engineer 2020 CIT book 960 (ET: N/A)]*
-- **MVC framework কী? MVC Framework এর সুবিধাসমূহ লিখুন?** *[BPSC Assistant Maintenance Engineer (CSE) 2020 CIT book 1021 (ET: N/A)]*
-- **What is MVC? Write down the MVC design pattern.** *[Pubali Bank Ltd. Senior Officer (SD) 2018 CIT book 1175-1176 (ET: N/A)]*
-- **Explain desin pattern MVC with appropriate figure.** *[NESCO Manager (Software) 2018 CIT book 1209 (ET: N/A)]*
-- **(b) What is design pattern? List the basic design patterns with example codes. [5 marks]** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [BTBX it book 336]]*
+- **Why is it essential to maintain proper MVC structure in web applications?** *[Islami Bank PLC Quality Assurance (QA) Engineer 14.03.2025 CMPCT 1333 (ET: BUET)]*
+- **What is MVC? Write down the MVC design pattern.** *[WZPGCL Assistant Engineer (CSE) 27.05.2023 CMPCT 502 (ET: N/A)]*
+- **Name of few architecture in design pattern.** *[WZPGCL Assistant Engineer (CSE) 27.05.2023 CMPCT 503 (ET: N/A)]*
+- **What is software design pattern? What are the advantages?** *[Milk Vita Assistant Manager (CSE/MIS) 2023 CMPCT 471 (ET: N/A)]*
+- **Define design pattern. Write about singleton pattern.** *[BREB Assistant Programmer 18.02.2023 CMPCT 469 (ET: N/A)]*
+- **We are going to create a Shape interface and concrete classes implementing the Shape interface. A facade class ShapeMaker is defined as a next step. ShapeMaker class uses the concrete classes to delegate user calls to these classes. FacadePatternDemo, our demo class, will use ShapeMaker class to show the results.** *[BPDB Assistant Engineer (CSE) 24.02.2023 CMPCT 450 (ET: BUET)]*
+- **Imagine a scenario where new child classes are introduced frequently from a basic class. The method calling sequences for every child class are the same but the implementation is different among the child classes. Here which design pattern would you like to apply? Explain the reasons with examples to support your answer.** *[BPSC (Ministry of Home Affairs) Assistant Engineer 17.05.2022 CMPCT 639 (ET: N/A)]*
+- **(ক) 'ATM machine' এর Software Structure আঁকুন।** *[Software Assistant Programmer 13.10.2022 CMPCT 710 (ET: N/A)]*
+- **(ii) Design the communication for the user login system for an MVC pattern framework.** *[NESCO Assistant Manager (ICT) 2021 CMPCT 907 (ET: BUET)]*
+- **(i) MVC framework কী? এর সুবিধাগুলো লিখুন।** *[BPSC Assistant Network Engineer 2020 CMPCT 960 (ET: N/A)]*
+- **MVC framework কী? MVC Framework এর সুবিধাসমূহ লিখুন?** *[BPSC Assistant Maintenance Engineer (CSE) 2020 CMPCT 1021 (ET: N/A)]*
+- **What is MVC? Write down the MVC design pattern.** *[Pubali Bank Ltd. Senior Officer (SD) 2018 CMPCT 1175-1176 (ET: N/A)]*
+- **Explain desin pattern MVC with appropriate figure.** *[NESCO Manager (Software) 2018 CMPCT 1209 (ET: N/A)]*
+- **(b) What is design pattern? List the basic design patterns with example codes. [5 marks]** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [BTBX 336]]*
 
 ## UML Diagrams (Class, Use Case, Sequence) (0, 14)
 
@@ -1855,18 +1855,18 @@ A typical design flow moves from the big picture (what the system must do) down 
 **Previous Written questions:**
 - **An e-commerce platform has Customers, Orders, and Payment methods (Credit Card, Mobile Banking). Draw a Class Diagram showing attributes, methods, and relationships (inheritance, association). [SO IT 25-07-2026]**
 - **Draw a Use Case Diagram for an Online Banking System with two actors: Customer and Bank Admin.**
-- **Draw a class diagram for an E-commerce website where customer can view different products, can pay either by card or cash.** *[PGCB Assistant Engineer (CSE) 17.05.2024 CIT book 401 (ET: BUET)]*
-- **Consider the following buy a product description. Customer browses catalog, selects items to buy and then goes to check out. Customer fills in shipping information (address, receive time). System presents full pricing information and customer fills in credit card information. System authorizes purchase, confirms sale and sends confirming email to customer. Draw a use case diagram for the above system.** *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 CIT book 424 (ET: BIBM)]*
-- **Library management class diagram:** *[BGDCL Assistant Manager (CSE) 15.03.2024 CIT book 380 (ET: BUET)]*
-- **Draw A class diagram. A token-ring based local area network (LAN) is a network consisting of nodes in which network packets are sent around. Every node has a unique name within the network, and refers to its next node. Different kinds of nodes exist: Workstations are originators of messages; servers and printers are network nodes that can receive messages. Packets contain an originator a destination and content, and are sent around on a network. A LAN is a circular configuration of nodes.** *[Bangladesh Bank Assistant Programmer 03.02.2023 CIT book 438 (ET: BIBM)]*
-- **(খ) একটি লাইব্রেরি ব্যবস্থাপনা সিস্টেম এর জন্যে Use Case Diagram অঙ্কন করুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CIT book 621 (ET: N/A)]*
-- **How do you model the following situation with a UML class diagram the car fleet of a car rental contains multiple cars, one car belongs to exactly one car fleet.** *[BIWTA; Assistant Programmer 25.11.2022 CIT book 763 (ET: N/A)]*
-- **(ক) Typical web-based login system এর জন্য sequence diagram আঁকুন।** *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 CIT book 778 (ET: N/A)]*
-- **(c) Explain different type of relationships that are used in a UML diagram.** *[BPSC Assistant Programmer (CSE) 2019 CIT book 1134-1136 (ET: N/A)]*
-- **Write down the use case diagram for ATM.** *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 CIT book 1162-1163 (ET: N/A)]*
-- **Draw UML diagram of composite design pattern.** *[BPDB Assistant Engineer (CSE) 2018 CIT book 1215 (ET: N/A)]*
-- **Write the use cases of withdrawing money for ATM card.** *[Agrani Bank Ltd. Officer (ICT) 2017 CIT book 1223-1224 (ET: N/A)]*
-- **Draw a high level use case diagram: Use case diagram for a visitor who want to login a page by using username password.** *[DESCO Assistant Engineer (CSE) 2016 CIT book 1268 (ET: N/A)]*
+- **Draw a class diagram for an E-commerce website where customer can view different products, can pay either by card or cash.** *[PGCB Assistant Engineer (CSE) 17.05.2024 CMPCT 401 (ET: BUET)]*
+- **Consider the following buy a product description. Customer browses catalog, selects items to buy and then goes to check out. Customer fills in shipping information (address, receive time). System presents full pricing information and customer fills in credit card information. System authorizes purchase, confirms sale and sends confirming email to customer. Draw a use case diagram for the above system.** *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 CMPCT 424 (ET: BIBM)]*
+- **Library management class diagram:** *[BGDCL Assistant Manager (CSE) 15.03.2024 CMPCT 380 (ET: BUET)]*
+- **Draw A class diagram. A token-ring based local area network (LAN) is a network consisting of nodes in which network packets are sent around. Every node has a unique name within the network, and refers to its next node. Different kinds of nodes exist: Workstations are originators of messages; servers and printers are network nodes that can receive messages. Packets contain an originator a destination and content, and are sent around on a network. A LAN is a circular configuration of nodes.** *[Bangladesh Bank Assistant Programmer 03.02.2023 CMPCT 438 (ET: BIBM)]*
+- **(খ) একটি লাইব্রেরি ব্যবস্থাপনা সিস্টেম এর জন্যে Use Case Diagram অঙ্কন করুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 621 (ET: N/A)]*
+- **How do you model the following situation with a UML class diagram the car fleet of a car rental contains multiple cars, one car belongs to exactly one car fleet.** *[BIWTA; Assistant Programmer 25.11.2022 CMPCT 763 (ET: N/A)]*
+- **(ক) Typical web-based login system এর জন্য sequence diagram আঁকুন।** *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 CMPCT 778 (ET: N/A)]*
+- **(c) Explain different type of relationships that are used in a UML diagram.** *[BPSC Assistant Programmer (CSE) 2019 CMPCT 1134-1136 (ET: N/A)]*
+- **Write down the use case diagram for ATM.** *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 CMPCT 1162-1163 (ET: N/A)]*
+- **Draw UML diagram of composite design pattern.** *[BPDB Assistant Engineer (CSE) 2018 CMPCT 1215 (ET: N/A)]*
+- **Write the use cases of withdrawing money for ATM card.** *[Agrani Bank Ltd. Officer (ICT) 2017 CMPCT 1223-1224 (ET: N/A)]*
+- **Draw a high level use case diagram: Use case diagram for a visitor who want to login a page by using username password.** *[DESCO Assistant Engineer (CSE) 2016 CMPCT 1268 (ET: N/A)]*
 
 ## Software Requirements Engineering (1, 10)
 
@@ -2099,19 +2099,19 @@ Requirements engineering is really this cycle repeated until the SRS accurately 
 *Source (GfG): Functional and Non Functional Requirements, Parts of a SRS document - Software Engineering, Requirements Engineering Process in Software Engineering, Classification of Software Requirements, Types of Feasibility Study in Software Project Development, Quality Characteristics of a good SRS — https://www.geeksforgeeks.org/software-engineering/functional-vs-non-functional-requirements/, https://www.geeksforgeeks.org/software-engineering-parts-of-a-srs-document/, https://www.geeksforgeeks.org/software-engineering/software-engineering-requirements-engineering-process/, https://www.geeksforgeeks.org/software-engineering/software-engineering-classification-of-software-requirements/, https://www.geeksforgeeks.org/software-engineering/types-of-feasibility-study-in-software-project-development/, https://www.geeksforgeeks.org/software-engineering/software-engineering-quality-characteristics-of-a-good-srs/*
 
 **Previous MCQ questions:**
-- **If every requirement can be checked by a cost-effective process, then software requirement specification (SRS) is called-** *[Combined Bank Officer (IT) 04.10.2024 CIT book 14 (ET: BIBM)]*
+- **If every requirement can be checked by a cost-effective process, then software requirement specification (SRS) is called-** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 14 (ET: BIBM)]*
 
 **Previous Written questions:**
 - **What is the difference between functional and non-functional requirements? What is requirement validation?** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*
-- **Which of the following are not needed in software Requirement Specifications (SRS)?** *[BCIC Assistant Programmer 14.02.2025 CIT book 1330 (ET: BUET)]*
-- **(b) Which contents shoud be consider when you setup a new system?** *[BARC Programmer 04.08.2023 CIT book 598 (ET: N/A)]*
-- **You have been given a responsibility to elicit requirements from a customer, who tells you that he is too busy to meet with you. What should you do?** *[BPSC (Ministry of Home Affairs) Assistant Engineer 17.05.2022 CIT book 639 (ET: N/A)]*
-- **(ক) Software development এর ক্ষেত্রে কত প্রকার requirements পাওয়া যায়। উদাহরণসহ requirements সমূহ লিখুন।** *[Software Assistant Programmer 13.10.2022 CIT book 707 (ET: N/A)]*
-- **(খ) Software Requirement Specification (SRS) বলতে কি বুঝায়? Software Development এর কোন ধাপে SRS তৈরি করা হয়?** *[BPSC Assistant Programmer (ICT Ministry) 2021 CIT book 768 (ET: N/A)]*
-- **Assume that you are going to implement an ecommerce site of "XYZ" company. The CEO of the company is Mr. X. You have to identify the following: (i) Stakeholder (ii) Functional requirements (iii) Non-functional requirements (iv) Deployment requirements** *[BPSC Workshop Maintenance Engineer (CSE) 2021 CIT book 796 (ET: N/A)]*
-- **Software Requirement Specification (SRS) বলতে কী বোঝেন? Software development -এর কোন স্তরে SRS প্রস্তুত করা হয়?** *[41th BCS 2021 CIT book 881 (ET: N/A)]*
-- **(ক) Feasibility Test কী? সফটওয়্যার উন্নয়নে উহার প্রয়োজনীয়তা বর্ণনা করুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 CIT book 1087 (ET: N/A)]*
-- **(খ) Feasibility Analysis এর বিভিন্ন ধাপসমূহের সংক্ষিপ্ত বিবরণ দিন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 CIT book 1087 (ET: N/A)]*
+- **Which of the following are not needed in software Requirement Specifications (SRS)?** *[BCIC Assistant Programmer 14.02.2025 CMPCT 1330 (ET: BUET)]*
+- **(b) Which contents shoud be consider when you setup a new system?** *[BARC Programmer 04.08.2023 CMPCT 598 (ET: N/A)]*
+- **You have been given a responsibility to elicit requirements from a customer, who tells you that he is too busy to meet with you. What should you do?** *[BPSC (Ministry of Home Affairs) Assistant Engineer 17.05.2022 CMPCT 639 (ET: N/A)]*
+- **(ক) Software development এর ক্ষেত্রে কত প্রকার requirements পাওয়া যায়। উদাহরণসহ requirements সমূহ লিখুন।** *[Software Assistant Programmer 13.10.2022 CMPCT 707 (ET: N/A)]*
+- **(খ) Software Requirement Specification (SRS) বলতে কি বুঝায়? Software Development এর কোন ধাপে SRS তৈরি করা হয়?** *[BPSC Assistant Programmer (ICT Ministry) 2021 CMPCT 768 (ET: N/A)]*
+- **Assume that you are going to implement an ecommerce site of "XYZ" company. The CEO of the company is Mr. X. You have to identify the following: (i) Stakeholder (ii) Functional requirements (iii) Non-functional requirements (iv) Deployment requirements** *[BPSC Workshop Maintenance Engineer (CSE) 2021 CMPCT 796 (ET: N/A)]*
+- **Software Requirement Specification (SRS) বলতে কী বোঝেন? Software development -এর কোন স্তরে SRS প্রস্তুত করা হয়?** *[41th BCS 2021 CMPCT 881 (ET: N/A)]*
+- **(ক) Feasibility Test কী? সফটওয়্যার উন্নয়নে উহার প্রয়োজনীয়তা বর্ণনা করুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 CMPCT 1087 (ET: N/A)]*
+- **(খ) Feasibility Analysis এর বিভিন্ন ধাপসমূহের সংক্ষিপ্ত বিবরণ দিন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 CMPCT 1087 (ET: N/A)]*
 
 ## Software Project Management & Team Organization (1, 7)
 
@@ -2404,16 +2404,16 @@ Jira, Trello, Asana, Microsoft Project, monday.com, ClickUp, Zoho Projects, Smar
 *Source (GfG): Software Project Team Organization, Software Development Team Structure, What Is Scope Creep in Project Management?, What Causes Project Delay & How to Avoid Them?, 12 Project Management Challenges and How To Solve Them?, Common Types of Risk in Project Management, What is Project Management?, Difference Between PERT and CPM, Project Evaluation and Review Technique (PERT), Critical Path Method for Project Management, 10 Qualities of a Good Leader — https://www.geeksforgeeks.org/software-engineering/software-project-team-organization/, https://www.geeksforgeeks.org/software-engineering/software-development-team-structure/, https://www.geeksforgeeks.org/business-studies/what-is-scope-creep-in-project-management/, https://www.geeksforgeeks.org/software-engineering/what-causes-project-delay-how-to-avoid-them/, https://www.geeksforgeeks.org/software-engineering/12-project-management-challenges-and-how-to-solve-them/, https://www.geeksforgeeks.org/software-engineering/common-types-of-risk-in-project-management/, https://www.geeksforgeeks.org/software-engineering/what-is-project-management/, https://www.geeksforgeeks.org/software-engineering/difference-between-pert-and-cpm/, https://www.geeksforgeeks.org/project-evaluation-and-review-technique-pert/, https://www.geeksforgeeks.org/project-mgmt/software-engineering-critical-path-method/, https://www.geeksforgeeks.org/10-qualities-of-a-good-leader/. The closing advice about naming a real project, the PERT expected-time formula and the communication-path formula are (not from GfG).*
 
 **Previous MCQ questions:**
-- **Which of the following is a project scheduling method that can be applied to software development?** *[Probashi Kallyan Bank Assistant Programmer: 2019 CIT book 216 (ET: AUST)]*
+- **Which of the following is a project scheduling method that can be applied to software development?** *[Probashi Kallyan Bank Assistant Programmer: 2019 CMPCT 216 (ET: AUST)]*
 
 **Previous Written questions:**
-- **সংগঠনিক নির্দেশকগুলো কী?** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CIT book 1464 (ET: N/A)]*
-- **Which you build about real life software project? What problems you faced during that time and how to solve this?** *[Combined Bank Assistant Programmer 09.02.2024 CIT book 299 (ET: BIBM)]*
-- **Project management related question (what are the approaches)** *[Combined Bank Senior Officer (IT) 13.10.2023 CIT book 520 (ET: MIST)]*
-- **(খ) User story ও Product backlog কী?** *[Software Assistant Programmer 13.10.2022 CIT book 707 (ET: N/A)]*
-- **Assume you are a project manager and your job is to develop an application which is similar to what you have developed is past only larger and complex. The customer has documented the requirements clearly. What team structure would you choose in this case and why?** *[Pubali Bank Limited; Assistant Engineer (SD) 2022 CIT book 759 (ET: N/A)]*
-- **Qualification of a good team leader.** *[NESCO Manager (Software) 2018 CIT book 1208-1209 (ET: N/A)]*
-- **Write down pros and cons over qualification candidate.** *[NESCO Manager (Software) 2018 CIT book 1210-1211 (ET: N/A)]*
+- **সংগঠনিক নির্দেশকগুলো কী?** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CMPCT 1464 (ET: N/A)]*
+- **Which you build about real life software project? What problems you faced during that time and how to solve this?** *[Combined Bank Assistant Programmer 09.02.2024 CMPCT 299 (ET: BIBM)]*
+- **Project management related question (what are the approaches)** *[Combined Bank Senior Officer (IT) 13.10.2023 CMPCT 520 (ET: MIST)]*
+- **(খ) User story ও Product backlog কী?** *[Software Assistant Programmer 13.10.2022 CMPCT 707 (ET: N/A)]*
+- **Assume you are a project manager and your job is to develop an application which is similar to what you have developed is past only larger and complex. The customer has documented the requirements clearly. What team structure would you choose in this case and why?** *[Pubali Bank Limited; Assistant Engineer (SD) 2022 CMPCT 759 (ET: N/A)]*
+- **Qualification of a good team leader.** *[NESCO Manager (Software) 2018 CMPCT 1208-1209 (ET: N/A)]*
+- **Write down pros and cons over qualification candidate.** *[NESCO Manager (Software) 2018 CMPCT 1210-1211 (ET: N/A)]*
 
 ## Software Design Principles (Coupling & Cohesion) (4, 4)
 
@@ -2632,16 +2632,16 @@ Good design keeps every module focused on doing one thing well internally, while
 *Source (GfG): Coupling and Cohesion - Software Engineering, Module Coupling and Its Types, Modularity and its Properties, ISO/IEC 9126 in Software Engineering, Types of Software Testing — https://www.geeksforgeeks.org/software-engineering/software-engineering-coupling-and-cohesion/, https://www.geeksforgeeks.org/module-coupling-and-its-types/, https://www.geeksforgeeks.org/software-engineering/modularity-and-its-properties/, https://www.geeksforgeeks.org/software-engineering/iso-iec-9126-in-software-engineering/, https://www.geeksforgeeks.org/software-testing/types-software-testing/. Interface types/error classes, memory tricks, the Java example and the cyclomatic formula are (not from GfG).*
 
 **Previous MCQ questions:**
-- **In a class definition with 10 methods, to make the class maximally cohesive number ofconnections required among the methods are-** *[Combined Bank Officer (IT) 04.10.2024 CIT book 14 (ET: BIBM)]*
-- **The degree of interaction between two modules is known as-** *[NPCBL Executive Trainee (Software) 2023 CIT book 40 (ET: N/A)]*
-- **________ is qualitative measure that refers to the number of connections between a ‘calling’ and a ‘called’ module and the complexity of these connections.** *[Combined 4 Bank Assistant Programmer (AP) 2020 CIT book 149 (ET: DU)]*
-- **ISO 9126 quality factors consist of –** *[Combined 4 Bank Assistant Programmer (AP) 2020 CIT book 152 (ET: DU)]*
+- **In a class definition with 10 methods, to make the class maximally cohesive number ofconnections required among the methods are-** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 14 (ET: BIBM)]*
+- **The degree of interaction between two modules is known as-** *[NPCBL Executive Trainee (Software) 2023 CMPCT 40 (ET: N/A)]*
+- **________ is qualitative measure that refers to the number of connections between a ‘calling’ and a ‘called’ module and the complexity of these connections.** *[Combined 4 Bank Assistant Programmer (AP) 2020 CMPCT 149 (ET: DU)]*
+- **ISO 9126 quality factors consist of –** *[Combined 4 Bank Assistant Programmer (AP) 2020 CMPCT 152 (ET: DU)]*
 
 **Previous Written questions:**
-- **Write concepts of Coupling and Cohesion with Example?** *[Bangladesh Satellite Company Limited Assistant Engineer (CSE) 23.08.2025 CIT book 1431 (ET: BUET)]*
-- **Software design table matching.......** *[Titas Gas Assistant Engineer (CSE) 24.05.2024 CIT book 418 (ET: BUET)]*
-- **(ক) Modularization কী? উহার সুবিধা সম্পর্কে লিখুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 CIT book 602 (ET: N/A)]*
-- **(খ) Software interface কত প্রকার ও কী কী? Interfacing এর ক্ষেত্রে কী কী error পাওয়া যেতে পারে?** *[Software Assistant Programmer 13.10.2022 CIT book 710 (ET: N/A)]*
+- **Write concepts of Coupling and Cohesion with Example?** *[Bangladesh Satellite Company Limited Assistant Engineer (CSE) 23.08.2025 CMPCT 1431 (ET: BUET)]*
+- **Software design table matching.......** *[Titas Gas Assistant Engineer (CSE) 24.05.2024 CMPCT 418 (ET: BUET)]*
+- **(ক) Modularization কী? উহার সুবিধা সম্পর্কে লিখুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 CMPCT 602 (ET: N/A)]*
+- **(খ) Software interface কত প্রকার ও কী কী? Interfacing এর ক্ষেত্রে কী কী error পাওয়া যেতে পারে?** *[Software Assistant Programmer 13.10.2022 CMPCT 710 (ET: N/A)]*
 
 ## Software Cost Estimation & Build vs Buy Decisions (1, 4)
 
@@ -2917,13 +2917,13 @@ The same decision — build, buy or modify — trades control and fit against sp
 *Source (GfG): Functional Point (FP) Analysis - Software Engineering, COCOMO Model - Software Engineering, Software Cost Estimation, What is Custom Software Development?, What is Product Pricing? Objectives, Types, and Factors, Cost and efforts of software maintenance — https://www.geeksforgeeks.org/software-engineering/software-engineering-functional-point-fp-analysis/, https://www.geeksforgeeks.org/software-engineering/software-engineering-cocomo-model/, https://www.geeksforgeeks.org/software-engineering/software-cost-estimation/, https://www.geeksforgeeks.org/software-engineering/what-is-custom-software-development/, https://www.geeksforgeeks.org/software-engineering/what-is-product-pricing-objectives-types-and-factors/, https://www.geeksforgeeks.org/software-engineering/cost-and-efforts-of-software-maintenance/. The decision-tree numbers, the full 14-factor list, the rating scale and Sommerville's pricing list are (not from GfG).*
 
 **Previous MCQ questions:**
-- **In software development, value adjustment factors include the following among others:** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 106 (ET: N/A)]*
+- **In software development, value adjustment factors include the following among others:** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CMPCT 106 (ET: N/A)]*
 
 **Previous Written questions:**
-- **If you are CEO of a software company. You need to develop an ERP software from following three options (i) Buy (ii) Build (iii) Open Source Modification** *[NWPGCL Assistant Manager (ICT) 12.01.2024 CIT book 292 (ET: BUET)]*
-- **Given the following values, compute function point when all complexity adjustment factor (CAF) and weighting factors are average.** *[Combined Bank Assistant Programmer 09.06.2023 CIT book 492 (ET: N/A)]*
-- **Your company earn a contract to develop a system for a government agency. The project team is considering whether to build the system from scratch, or reuse existing partial-experience components, or buy an available software product and modify it to meet the requirement. As analyst you have made a decision tree as a figure.** *[BIWTA Assistant Engineer (CSE) 24.02.2023 CIT book 459 (ET: BUET)]*
-- **Which factors are to be consider as software pricing?** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CIT book 678 (ET: N/A)]*
+- **If you are CEO of a software company. You need to develop an ERP software from following three options (i) Buy (ii) Build (iii) Open Source Modification** *[NWPGCL Assistant Manager (ICT) 12.01.2024 CMPCT 292 (ET: BUET)]*
+- **Given the following values, compute function point when all complexity adjustment factor (CAF) and weighting factors are average.** *[Combined Bank Assistant Programmer 09.06.2023 CMPCT 492 (ET: N/A)]*
+- **Your company earn a contract to develop a system for a government agency. The project team is considering whether to build the system from scratch, or reuse existing partial-experience components, or buy an available software product and modify it to meet the requirement. As analyst you have made a decision tree as a figure.** *[BIWTA Assistant Engineer (CSE) 24.02.2023 CMPCT 459 (ET: BUET)]*
+- **Which factors are to be consider as software pricing?** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 678 (ET: N/A)]*
 
 ## IT Governance, Audit & Risk Management (0, 4)
 
@@ -3107,10 +3107,10 @@ Risk management is a cycle, not a one-time task — new risks appear and old one
 *Source (GfG): Risk Management - Software Engineering, How to Become an IT Auditor?, IT Auditor Interview Questions and Answers, Common Types of Risk in Project Management, Difference between Policies and Rules, Difference between Procedures and Rules, Difference between Procedures and Methods, Payment Gateway Testing with Example Test Cases, Different Types of Threat to E-Commerce — https://www.geeksforgeeks.org/software-engineering/risk-management-software-engineering/, https://www.geeksforgeeks.org/gfg-academy/how-to-become-an-it-auditor/, https://www.geeksforgeeks.org/interview-experiences/it-auditor-interview-questions-and-answers/, https://www.geeksforgeeks.org/software-engineering/common-types-of-risk-in-project-management/, https://www.geeksforgeeks.org/difference-between-policies-and-rules/, https://www.geeksforgeeks.org/business-studies/difference-between-procedures-and-rules/, https://www.geeksforgeeks.org/difference-between-procedures-and-methods/, https://www.geeksforgeeks.org/software-testing-payment-gateway-testing-with-example-test-cases/, https://geeksforgeeks.org/different-types-of-threat-to-e-commerce/. Audit-risk model, internal control types, risk exposure, response strategies, the risk matrix and the "Standard" column are (not from GfG).*
 
 **Previous Written questions:**
-- **Difference between: Policy, Guideline, Procedure; why auditor must focus on control as a system? Explain four types of risks auditor faces, Explain each of theme.** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 CIT book 310 (ET: BIBM)]*
-- **A bank has association with two different service providers as their payment gateways. The bank hires Mr. X to audit the payment gateway based on risk and threat detection. Which possible scenarios Mr. X will face?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 CIT book 443 (ET: BIBM)]*
-- **(ক) Software risk কত প্রকার ও কী কী? Risk management process চিত্রের মাধ্যমে বুঝিয়ে লিখুন।** *[Software Assistant Programmer 13.10.2022 CIT book 709 (ET: N/A)]*
-- **Draw risk analysis digram.** *[NESCO Manager (Software) 2018 CIT book 1210 (ET: N/A)]*
+- **Difference between: Policy, Guideline, Procedure; why auditor must focus on control as a system? Explain four types of risks auditor faces, Explain each of theme.** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 CMPCT 310 (ET: BIBM)]*
+- **A bank has association with two different service providers as their payment gateways. The bank hires Mr. X to audit the payment gateway based on risk and threat detection. Which possible scenarios Mr. X will face?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 CMPCT 443 (ET: BIBM)]*
+- **(ক) Software risk কত প্রকার ও কী কী? Risk management process চিত্রের মাধ্যমে বুঝিয়ে লিখুন।** *[Software Assistant Programmer 13.10.2022 CMPCT 709 (ET: N/A)]*
+- **Draw risk analysis digram.** *[NESCO Manager (Software) 2018 CMPCT 1210 (ET: N/A)]*
 
 ## Version Control & Software Maintenance (1, 2)
 
@@ -3300,11 +3300,11 @@ A branch lets a developer experiment freely without touching the main line of hi
 *Source (GfG): What Is Git Version Control?, Version Control Systems, Difference Between "git commit" and "git push", Software Maintenance - Software Engineering, Handling Merge Conflicts in Git, Difference between Update and Upgrade, What is Patch Management?, Introduction to Semantic Versioning, Adaptive maintenance, Perfective Maintenance — https://www.geeksforgeeks.org/git/what-is-git-version-control/, https://www.geeksforgeeks.org/git/version-control-systems/, https://www.geeksforgeeks.org/git/difference-between-git-commit-and-git-push/, https://www.geeksforgeeks.org/software-engineering/software-engineering-software-maintenance/, https://www.geeksforgeeks.org/git/merge-conflicts-and-how-to-handle-them/, https://www.geeksforgeeks.org/operating-systems/difference-between-update-and-upgrade/, https://www.geeksforgeeks.org/ethical-hacking/what-is-patch-management/, https://www.geeksforgeeks.org/software-engineering/introduction-semantic-versioning/, https://www.geeksforgeeks.org/software-engineering/adaptive-maintenance-am-software-engineering/, https://www.geeksforgeeks.org/software-engineering/perfective-maintenance-software-engineering/. Maintenance share percentages, RCS example and conflict-avoidance tips are (not from GfG).*
 
 **Previous MCQ questions:**
-- **Which of the following is an appropriate category of system maintenance performed for the purpose of modifying the system to cope with changes in the software environment?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 CIT book 113 (ET: N/A)]*
+- **Which of the following is an appropriate category of system maintenance performed for the purpose of modifying the system to cope with changes in the software environment?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 CMPCT 113 (ET: N/A)]*
 
 **Previous Written questions:**
-- **a) What is conflict in git? How to resolve it?** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CIT book 1032 (ET: BUET)]*
-- **b) Write down the difference between Patch and Upgrade.** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CIT book 1032 (ET: BUET)]*
+- **a) What is conflict in git? How to resolve it?** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CMPCT 1032 (ET: BUET)]*
+- **b) Write down the difference between Patch and Upgrade.** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CMPCT 1032 (ET: BUET)]*
 
 ## Data Flow Diagrams (DFD) (1, 2)
 
@@ -3482,11 +3482,11 @@ A DFD deliberately leaves out timing and decision logic — it answers only "whe
 *Source (GfG): What is DFD (Data Flow Diagram), Levels in Data Flow Diagrams (DFD) — https://www.geeksforgeeks.org/software-engineering/what-is-dfddata-flow-diagram/, https://www.geeksforgeeks.org/software-engineering/levels-in-data-flow-diagrams-dfd/. Gane–Sarson symbols, black-hole/miracle and balancing rules, originators, and the DFD vs ER table are (not from GfG).*
 
 **Previous MCQ questions:**
-- **DFD stands for-** *[Sonali & Janata Bank Assistant Programmer 2018 CIT book 240 (ET: N/A)]*
+- **DFD stands for-** *[Sonali & Janata Bank Assistant Programmer 2018 CMPCT 240 (ET: N/A)]*
 
 **Previous Written questions:**
-- **(ক) Data Flow diagram (DFD) কী? DFD- তে কী কী Symbols ব্যবহার করা হয়?** *[Software Assistant Programmer 13.10.2022 CIT book 707 (ET: N/A)]*
-- **১ জন ব্যক্তি ১টি Bank Account খোলার জন্য একটি form fillup করেন। এরপর তাতে Manager স্বাক্ষর করেন। এবার উক্ত Account-এ ঐ ব্যক্তি কিছু টাকা Deposit করলে Account সচল হয়। এই Process টি DFD এর মাধ্যমে প্রকাশ করুন।** *[NESCO Junior Assistant Manager (ICT) 2021 CIT book 913 (ET: BUET)]*
+- **(ক) Data Flow diagram (DFD) কী? DFD- তে কী কী Symbols ব্যবহার করা হয়?** *[Software Assistant Programmer 13.10.2022 CMPCT 707 (ET: N/A)]*
+- **১ জন ব্যক্তি ১টি Bank Account খোলার জন্য একটি form fillup করেন। এরপর তাতে Manager স্বাক্ষর করেন। এবার উক্ত Account-এ ঐ ব্যক্তি কিছু টাকা Deposit করলে Account সচল হয়। এই Process টি DFD এর মাধ্যমে প্রকাশ করুন।** *[NESCO Junior Assistant Manager (ICT) 2021 CMPCT 913 (ET: BUET)]*
 
 ## Code Smells & Refactoring (0, 2)
 
@@ -3782,8 +3782,8 @@ Abstraction levels analysed: system, program, component, pattern, statement leve
 *Source (GfG): Code Smells: A General Introduction and Their Types, Refactoring - Introduction and Its Techniques, Reverse Engineering - Software Engineering, Difference between Forward Engineering and Reverse Engineering — https://www.geeksforgeeks.org/blogs/code-smell-a-general-introduction-and-its-type/, https://www.geeksforgeeks.org/software-engineering/refactoring-introduction-and-its-techniques/, https://www.geeksforgeeks.org/software-engineering/software-engineering-reverse-engineering/, https://www.geeksforgeeks.org/software-engineering/difference-between-forward-engineering-and-reverse-engineering/. Feature Envy row, refactoring risks, safe-refactoring steps and re-engineering definition are (not from GfG).*
 
 **Previous Written questions:**
-- **Give examples of the following code smells:** *[DPDC Assistant Manager (ICT) 27.06.2025 CIT book 1366 (ET: BUET)]*
-- **What is reverse engineering and forward engineering?** *[JGTDSL Assistant Engineer (CSE) 08.10.2021 CIT book 860-861 (ET: N/A)]*
+- **Give examples of the following code smells:** *[DPDC Assistant Manager (ICT) 27.06.2025 CMPCT 1366 (ET: BUET)]*
+- **What is reverse engineering and forward engineering?** *[JGTDSL Assistant Engineer (CSE) 08.10.2021 CMPCT 860-861 (ET: N/A)]*
 
 ## Open Source Software & Licensing (0, 2)
 
@@ -3976,8 +3976,8 @@ The core trade-off is transparency and community power versus guaranteed, offici
 *Source (GfG): Difference between Open source Software and Proprietary Software, Licenses of Softwares, Difference between Free Software and Open Source Software — https://www.geeksforgeeks.org/software-engineering/difference-between-open-source-software-and-proprietary-software/, https://www.geeksforgeeks.org/software-engineering/licenses-of-softwares/, https://www.geeksforgeeks.org/software-engineering/difference-between-free-software-and-open-source-software/. Proprietary pros/cons table, freeware/shareware/EULA/public domain, Stallman/GNU and OSI names are (not from GfG).*
 
 **Previous Written questions:**
-- **Write down the advantages and disadvantages of Open source software with example.** *[RAKUB Assistant Network System Engineer 03.11.2023 CIT book 549 (ET: BIBM)]*
-- **Open source এবং Proprietary Software -এর মধ্যে পার্থক্য লিখুন। একটি Open source এবং একটি Proprietary Operating system এর উদাহরণ দিন।** *[41th BCS 2021 CIT book 881-882 (ET: N/A)]*
+- **Write down the advantages and disadvantages of Open source software with example.** *[RAKUB Assistant Network System Engineer 03.11.2023 CMPCT 549 (ET: BIBM)]*
+- **Open source এবং Proprietary Software -এর মধ্যে পার্থক্য লিখুন। একটি Open source এবং একটি Proprietary Operating system এর উদাহরণ দিন।** *[41th BCS 2021 CMPCT 881-882 (ET: N/A)]*
 
 ## UI/UX Design (0, 2)
 
@@ -4168,8 +4168,8 @@ UX decides the *shape* of the experience before UI paints the final visual layer
 *Source (GfG): Principles of UI/UX Design, Difference between UI & UX Design, Best UI/UX Practices for Web Design — https://www.geeksforgeeks.org/techtips/principles-of-ui-ux-design/, https://www.geeksforgeeks.org/blogs/difference-between-ui-and-ux-design/, https://www.geeksforgeeks.org/best-ui-ux-practices-for-web-design/. Design-process ordering, related-terms table, mistakes 8–12 and the bank login example are (not from GfG).*
 
 **Previous Written questions:**
-- **What is the common mistake of UI design?** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CIT book 1036 (ET: BUET)]*
-- **What is UI/UX? What is the difference between them?** *[BREB Assistant Junior Engineer (IT) 2019 CIT book 1123-1124 (ET: BREB)]*
+- **What is the common mistake of UI design?** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CMPCT 1036 (ET: BUET)]*
+- **What is UI/UX? What is the difference between them?** *[BREB Assistant Junior Engineer (IT) 2019 CMPCT 1123-1124 (ET: BREB)]*
 
 ## CI/CD & DevOps Methodologies (0, 1)
 
@@ -4359,7 +4359,7 @@ Improves collaboration between developers and operations teams (DevOps)
 *Source (GfG): Introduction to CI/CD, Introduction to DevOps, DevOps Lifecycle — https://www.geeksforgeeks.org/devops/what-is-ci-cd/, https://www.geeksforgeeks.org/devops/introduction-to-devops/, https://www.geeksforgeeks.org/devops/devops-lifecycle/ (lifecycle phases taken from search summary of this page). GitHub Actions YAML, canary/rolling detail, infinity symbol, Waterfall/Agile/DevOps table and disadvantages are (not from GfG).*
 
 **Previous Written questions:**
-- **What is CI/DI development model?** *[Islami Bank PLC Quality Assurance (QA) Engineer 14.03.2025 CIT book 1333 (ET: BUET)]*
+- **What is CI/DI development model?** *[Islami Bank PLC Quality Assurance (QA) Engineer 14.03.2025 CMPCT 1333 (ET: BUET)]*
 
 ## CMMI & Software Quality Standards (0, 0)
 

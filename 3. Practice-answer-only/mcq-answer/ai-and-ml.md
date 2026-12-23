@@ -11,7 +11,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
 ## Machine Learning & AI Concepts (91)
 
-1. **...... is computer system that can act like or simulate the functioning of the human brain.** *[NP PreliAna clouditorg exam]*  
+1. **...... is computer system that can act like or simulate the functioning of the human brain.** *[NPU PreliAna clouditorg exam]*  
    (a) Neural network  
    (b) Perceptive system  
    (c) Robotics  
@@ -48,7 +48,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-2. **The two most fundamental concerns of AI researchers are:** *[NP PreliAna clouditorg exam]*  
+2. **The two most fundamental concerns of AI researchers are:** *[NPU PreliAna clouditorg exam]*  
    (a) Knowledge Representation and Search  
    (b) Knowledge Representation and Machine learning  
    (c) Search and Expert Systems  
@@ -79,7 +79,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-3. **...... is a process of achieving a specific goal based on the given knowledge.** *[NP PreliAna clouditorg exam]*  
+3. **...... is a process of achieving a specific goal based on the given knowledge.** *[NPU PreliAna clouditorg exam]*  
    (a) Problem Representation  
    (b) Automated Reasoning  
    (c) Planning  
@@ -111,7 +111,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-4. **Which is not the commonly used programming language for AI?** *[NP PreliAna clouditorg exam]*  
+4. **Which is not the commonly used programming language for AI?** *[NPU PreliAna clouditorg exam]*  
    (a) PROLOG  
    (b) Java  
    (c) LISP  
@@ -151,7 +151,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-5. **Who coined the term 'Artificial Intelligence' in 1956?** *[NP PreliAna clouditorg exam]*  
+5. **Who coined the term 'Artificial Intelligence' in 1956?** *[NPU PreliAna clouditorg exam]*  
    (a) Charles Babbage  
    (b) John McCarthy  
    (c) Alan Turing  
@@ -186,7 +186,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-6. **The Turing Test is used to evaluate:** *[NP PreliAna clouditorg exam]*  
+6. **The Turing Test is used to evaluate:** *[NPU PreliAna clouditorg exam]*  
    (a) The memory size of a computer  
    (b) The speed of a processor  
    (c) The accuracy of a compiler  
@@ -219,7 +219,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-7. **In the A\* search algorithm, the evaluation function is:** *[NP PreliAna clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+7. **In the A\* search algorithm, the evaluation function is:** *[NPU PreliAna clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) f(n) = g(n) + h(n)  
    (b) f(n) = g(n) x h(n)  
    (c) f(n) = g(n) - h(n)  
@@ -394,7 +394,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-11. **Which of the following are valid Machine Learning algorithms?** *[NP PreliAna 692], [NP PreliAna 698]*  
+11. **Which of the following are valid Machine Learning algorithms?** *[NPU PreliAna 692], [NPU PreliAna 698]*  
    (a) Linear Regression  
    (b) K-Means Clustering  
    (c) Naive Bayes  
@@ -433,7 +433,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-12. **Which learning type uses labeled input-output pairs?** *[NP PreliAna 693], [NP PreliAna 699]*  
+12. **Which learning type uses labeled input-output pairs?** *[NPU PreliAna 693], [NPU PreliAna 699]*  
    (a) Supervised learning  
    (b) Unsupervised learning  
    (c) Reinforcement learning  
@@ -469,7 +469,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-13. **A self-driving car learning through rewards and penalties uses:** *[NP PreliAna 693], [NP PreliAna 699]*  
+13. **A self-driving car learning through rewards and penalties uses:** *[NPU PreliAna 693], [NPU PreliAna 699]*  
    (a) Supervised learning  
    (b) Unsupervised learning  
    (c) Reinforcement learning  
@@ -501,7 +501,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-14. **Principal Component Analysis (PCA) is used for:** *[NP PreliAna 694], [NP PreliAna 699]*  
+14. **Principal Component Analysis (PCA) is used for:** *[NPU PreliAna 694], [NPU PreliAna 699]*  
    (a) Classification  
    (b) Dimensionality reduction  
    (c) Clustering only  
@@ -533,7 +533,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-15. **Max pooling layers in CNN are primarily used to:** *[NP PreliAna 694], [NP PreliAna 700]*  
+15. **Max pooling layers in CNN are primarily used to:** *[NPU PreliAna 694], [NPU PreliAna 700]*  
    (a) Increase dataset size  
    (b) Reduce spatial dimensions and computation  
    (c) Improve model interpretability  
@@ -579,7 +579,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-16. **Over fitting occurs when:** *[NP PreliAna 694], [NP PreliAna 700]*  
+16. **Over fitting occurs when:** *[NPU PreliAna 694], [NPU PreliAna 700]*  
    (a) The model is too simple  
    (b) The model captures noise and performs poorly on unseen data  
    (c) Training data is insufficient  
@@ -615,7 +615,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-17. **In a confusion matrix, precision measures:** *[NP PreliAna 695], [NP PreliAna 700]*  
+17. **In a confusion matrix, precision measures:** *[NPU PreliAna 695], [NPU PreliAna 700]*  
    (a) The proportion of actual positives correctly predicted  
    (b) The proportion of predicted positives that are correct  
    (c) The proportion of negatives predicted correctly  
@@ -660,7 +660,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-18. **Which technique balances imbalanced datasets by generating synthetic samples?** *[NP PreliAna 695], [NP PreliAna 700]*  
+18. **Which technique balances imbalanced datasets by generating synthetic samples?** *[NPU PreliAna 695], [NPU PreliAna 700]*  
    (a) Under sampling  
    (b) SMOTE (Synthetic Minority Over-sampling Technique)  
    (c) Feature scaling  
@@ -704,7 +704,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-19. **LIME explains model predictions by:** *[NP PreliAna 695], [NP PreliAna 700]*  
+19. **LIME explains model predictions by:** *[NPU PreliAna 695], [NPU PreliAna 700]*  
    (a) Creating a simple interpretable model around a single prediction  
    (b) Reducing dataset size  
    (c) Visualizing feature maps  
@@ -744,7 +744,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-20. **Grad-CAM is mainly used for:** *[NP PreliAna 695], [NP PreliAna 701]*  
+20. **Grad-CAM is mainly used for:** *[NPU PreliAna 695], [NPU PreliAna 701]*  
    (a) Tabular data analysis  
    (b) Highlighting important regions in images in deep learning models  
    (c) Clustering data points  
@@ -781,7 +781,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-21. **Which metric is the harmonic mean of precision and recall?** *[NP PreliAna 695], [NP PreliAna 701]*  
+21. **Which metric is the harmonic mean of precision and recall?** *[NPU PreliAna 695], [NPU PreliAna 701]*  
    (a) Accuracy  
    (b) Recall  
    (c) F1-score  
@@ -816,7 +816,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-22. **Which type of AI learning combines a small amount of labeled data with large unlabeled data?** *[NP PreliAna 696], [NP PreliAna 701]*  
+22. **Which type of AI learning combines a small amount of labeled data with large unlabeled data?** *[NPU PreliAna 696], [NPU PreliAna 701]*  
    (a) Supervised learning  
    (b) Unsupervised learning  
    (c) Semi-supervised learning  
@@ -853,7 +853,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-23. **Pretrained models are used because they:** *[NP PreliAna 696], [NP PreliAna 701]*  
+23. **Pretrained models are used because they:** *[NPU PreliAna 696], [NPU PreliAna 701]*  
    (a) Always reduce model accuracy  
    (b) Reduce training time and require less data  
    (c) Replace the need for testing  
@@ -889,7 +889,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-24. **Which is considered the branch of Artificial Intelligence?** *[NP PreliAna 697], [NP PreliAna 689]*  
+24. **Which is considered the branch of Artificial Intelligence?** *[NPU PreliAna 697], [NPU PreliAna 689]*  
    (a) Cyber Forensics  
    (b) Machine Learning  
    (c) Network Design  
@@ -920,7 +920,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-25. **Customer segmentation without labeled data is an example of:** *[NP PreliAna 699], [NP PreliAna 693]*  
+25. **Customer segmentation without labeled data is an example of:** *[NPU PreliAna 699], [NPU PreliAna 693]*  
    (a) Supervised learning  
    (b) Unsupervised learning  
    (c) Reinforcement learning  
@@ -956,7 +956,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-26. **Which algorithm is commonly used for image classification in supervised learning?** *[NP PreliAna 699], [NP PreliAna 693]*  
+26. **Which algorithm is commonly used for image classification in supervised learning?** *[NPU PreliAna 699], [NPU PreliAna 693]*  
    (a) Linear regression  
    (b) Decision tree  
    (c) k-Nearest Neighbors (k-NN)  
@@ -988,7 +988,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-27. **Which of the following is a reinforcement learning algorithm?** *[NP PreliAna 699], [NP PreliAna 693]*  
+27. **Which of the following is a reinforcement learning algorithm?** *[NPU PreliAna 699], [NPU PreliAna 693]*  
    (a) Q-Learning  
    (b) Linear Regression  
    (c) Logistic Regression  
@@ -1028,7 +1028,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-28. **Which of the following is a generative AI application?** *[NP PreliAna 700], [NP PreliAna 694]*  
+28. **Which of the following is a generative AI application?** *[NPU PreliAna 700], [NPU PreliAna 694]*  
    (a) ChatGPT  
    (b) Random Forest  
    (c) k-Means Clustering  
@@ -1067,7 +1067,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-29. **Decision trees are considered interpretable because:** *[NP PreliAna 701], [NP PreliAna 695]*  
+29. **Decision trees are considered interpretable because:** *[NPU PreliAna 701], [NPU PreliAna 695]*  
    (a) They use ensemble methods  
    (b) They split data into branches using simple if–then–else rules  
    (c) They require large datasets  
@@ -1106,7 +1106,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-30. **Explainable AI (XAI) helps in:** *[NP PreliAna 701], [NP PreliAna 696]*  
+30. **Explainable AI (XAI) helps in:** *[NPU PreliAna 701], [NPU PreliAna 696]*  
    (a) Making black-box models more transparent and interpretable  
    (b) Increasing training dataset size  
    (c) Removing noise from features  
@@ -1144,7 +1144,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-31. **Which of the following produces hypotheses that are easy to read for humans?** *[NP PreliAna 702]*  
+31. **Which of the following produces hypotheses that are easy to read for humans?** *[NPU PreliAna 702]*  
    (a) Machine Learning  
    (b) ILP  
    (c) First-order logic  
@@ -1186,7 +1186,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-32. **Which ML type uses labeled training data?** *[NP PreliAna 765]*  
+32. **Which ML type uses labeled training data?** *[NPU PreliAna 765]*  
    (a) Unsupervised learning  
    (b) Reinforcement learning  
    (c) Supervised learning  
@@ -1225,7 +1225,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-33. **What is the primary goal of Artificial Intelligence?** *[NP PreliAna 689], [NP PreliAna 692], [NP PreliAna 699]*  
+33. **What is the primary goal of Artificial Intelligence?** *[NPU PreliAna 689], [NPU PreliAna 692], [NPU PreliAna 699]*  
    (a) To create systems that require human input to operate  
    (b) To develop systems that simulate human intelligence processes  
    (c) To replace all jobs currently performed by humans  
@@ -1262,7 +1262,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-34. **What is meant by Artificial Intelligence?** *[NP PreliAna 689], [NP PreliAna 697]*  
+34. **What is meant by Artificial Intelligence?** *[NPU PreliAna 689], [NPU PreliAna 697]*  
    (a) A field aiming to make humans more intelligent  
    (b) A field aiming to improve security  
    (c) A field aiming to mine the data  
@@ -1295,7 +1295,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-35. **What is the main aim of Artificial Intelligence?** *[NP PreliAna 690], [NP PreliAna 697]*  
+35. **What is the main aim of Artificial Intelligence?** *[NPU PreliAna 690], [NPU PreliAna 697]*  
    (a) To solve real-world issues  
    (b) To explain different sorts of intelligence  
    (c) To solve artificial problems  
@@ -1331,7 +1331,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-36. **Artificial Intelligence is classified into ____ category processes.** *[NP PreliAna 690], [NP PreliAna 697]*  
+36. **Artificial Intelligence is classified into ____ category processes.** *[NPU PreliAna 690], [NPU PreliAna 697]*  
    (a) 2  
    (b) 5  
    (c) 3  
@@ -1371,7 +1371,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-37. **Which of the following are the proposition symbols in Artificial Intelligence?** *[NP PreliAna 690], [NP PreliAna 697]*  
+37. **Which of the following are the proposition symbols in Artificial Intelligence?** *[NPU PreliAna 690], [NPU PreliAna 697]*  
    (a) true, false, and null  
    (b) true  
    (c) false  
@@ -1409,7 +1409,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-38. **____ is a component of AI.** *[NP PreliAna 690], [NP PreliAna 697]*  
+38. **____ is a component of AI.** *[NPU PreliAna 690], [NPU PreliAna 697]*  
    (a) Training  
    (b) Designing  
    (c) Learning  
@@ -1442,7 +1442,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-39. **____ was originally called ‘the Imitation game’.** *[NP PreliAna 691], [NP PreliAna 698]*  
+39. **____ was originally called ‘the Imitation game’.** *[NPU PreliAna 691], [NPU PreliAna 698]*  
    (a) The Turing Test  
    (b) LISP  
    (c) The Halting Problem  
@@ -1479,7 +1479,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-40. **____ are the compositions for Artificial Intelligence Agents.** *[NP PreliAna 691], [NP PreliAna 698]*  
+40. **____ are the compositions for Artificial Intelligence Agents.** *[NPU PreliAna 691], [NPU PreliAna 698]*  
    (a) Only Program  
    (b) Only Architecture  
    (c) Both Program and Architecture  
@@ -1517,7 +1517,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-41. **____ is an example of an Artificial Intelligence Agent.** *[NP PreliAna 691], [NP PreliAna 698]*  
+41. **____ is an example of an Artificial Intelligence Agent.** *[NPU PreliAna 691], [NPU PreliAna 698]*  
    (a) Human  
    (b) Autonomous spacecraft  
    (c) Robot  
@@ -1555,7 +1555,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-42. **Who is known as the inventor of Artificial Intelligence?** *[NP PreliAna 697], [NP PreliAna 689]*  
+42. **Who is known as the inventor of Artificial Intelligence?** *[NPU PreliAna 697], [NPU PreliAna 689]*  
    (a) Charles Babbage  
    (b) John McCarthy  
    (c) Alan Turing  
@@ -1591,7 +1591,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-43. **____ is the common language for AI.** *[NP PreliAna 697], [NP PreliAna 690]*  
+43. **____ is the common language for AI.** *[NPU PreliAna 697], [NPU PreliAna 690]*  
    (a) Lisp  
    (b) Python  
    (c) PHP  
@@ -1633,7 +1633,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-44. **Which of the following is not the commonly used  programming language for Artificial Intelligence?** *[NP PreliAna 701]*  
+44. **Which of the following is not the commonly used  programming language for Artificial Intelligence?** *[NPU PreliAna 701]*  
    (a) Perl  
    (b) Java  
    (c) PROLOG  
@@ -1669,7 +1669,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-45. **What is the name of the Artificial Intelligence system developed by Daniel Bobrow?** *[NP PreliAna 702]*  
+45. **What is the name of the Artificial Intelligence system developed by Daniel Bobrow?** *[NPU PreliAna 702]*  
    (a) program known as BACON  
    (b) system known as STUDENT  
    (c) program known as SHRDLU  
@@ -1705,7 +1705,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-46. **On which of the following approach A basic line following robot is based?** *[NP PreliAna 702]*  
+46. **On which of the following approach A basic line following robot is based?** *[NPU PreliAna 702]*  
    (a) Applied approach  
    (b) Weak approach  
    (c) Strong approach  
@@ -1741,7 +1741,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-47. **Artificial Intelligence has evolved extremely in all the fields except for ________** *[NP PreliAna 702]*  
+47. **Artificial Intelligence has evolved extremely in all the fields except for ________** *[NPU PreliAna 702]*  
    (a) Web mining  
    (b) Construction of plans in real time dynamic systems  
    (c) Understanding natural language robustly  
@@ -1776,7 +1776,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-48. **Which of the following is an expansion of Artificial Intelligence application?** *[NP PreliAna 702]*  
+48. **Which of the following is an expansion of Artificial Intelligence application?** *[NPU PreliAna 702]*  
    (a) Game Playing  
    (b) Planning and Scheduling  
    (c) Diagnosis  
@@ -1814,7 +1814,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-49. **What is the name of Artificial Intelligence which allows machines to handle vague information with a deftness that mimics human intuition?** *[NP PreliAna 702]*  
+49. **What is the name of Artificial Intelligence which allows machines to handle vague information with a deftness that mimics human intuition?** *[NPU PreliAna 702]*  
    (a) Human intelligence  
    (b) Boolean logic  
    (c) Functional logic  
@@ -1851,7 +1851,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-50. **What is the total number of quantification available in artificial intelligence?** *[NP PreliAna 702]*  
+50. **What is the total number of quantification available in artificial intelligence?** *[NPU PreliAna 702]*  
    (a) 4  
    (b) 3  
    (c) 1  
@@ -1888,7 +1888,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-51. **In case a machine is capable of changing its course of action based on the external environment without any external help then the machine is called ____.** *[NP PreliAna 689], [NP PreliAna 697]*  
+51. **In case a machine is capable of changing its course of action based on the external environment without any external help then the machine is called ____.** *[NPU PreliAna 689], [NPU PreliAna 697]*  
    (a) Intelligent  
    (b) Mobile  
    (c) Both A and B  
@@ -1920,7 +1920,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-52. **____ is considered a type of artificial intelligence agent.** *[NP PreliAna 690], [NP PreliAna 697]*  
+52. **____ is considered a type of artificial intelligence agent.** *[NPU PreliAna 690], [NPU PreliAna 697]*  
    (a) Simple Reflex AI Agent  
    (b) Learning AI Agent  
    (c) Goal-Based AI Agent  
@@ -1959,7 +1959,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-53. **AI agent can interact with its environment by using ____.** *[NP PreliAna 691], [NP PreliAna 698]*  
+53. **AI agent can interact with its environment by using ____.** *[NPU PreliAna 691], [NPU PreliAna 698]*  
    (a) only perceivers  
    (b) only sensors  
    (c) sensors and perceivers  
@@ -1999,7 +1999,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-54. **There are ____ types of observing environments?** *[NP PreliAna 691], [NP PreliAna 698]*  
+54. **There are ____ types of observing environments?** *[NPU PreliAna 691], [NPU PreliAna 698]*  
    (a) 4  
    (b) 3  
    (c) 2  
@@ -2038,7 +2038,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-55. **____ environment is considered strategic.** *[NP PreliAna 691], [NP PreliAna 698]*  
+55. **____ environment is considered strategic.** *[NPU PreliAna 691], [NPU PreliAna 698]*  
    (a) Partial  
    (b) Stochastic  
    (c) Deterministic  
@@ -2075,7 +2075,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-56. **Which of the following is the function of an AI Agent?** *[NP PreliAna 692], [NP PreliAna 698]*  
+56. **Which of the following is the function of an AI Agent?** *[NPU PreliAna 692], [NPU PreliAna 698]*  
    (a) To map the percept sequence to an action  
    (b) To map the goal sequence to an action  
    (c) To work without direct interference from humans  
@@ -2111,7 +2111,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-57. **Which type of AI agent acts only on the current percept without considering the past?** *[NP PreliAna 693], [NP PreliAna 699]*  
+57. **Which type of AI agent acts only on the current percept without considering the past?** *[NPU PreliAna 693], [NPU PreliAna 699]*  
    (a) Model-based agent  
    (b) Simple reflex agent  
    (c) Goal-based agent  
@@ -2145,7 +2145,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-58. **A GPS navigation system is an example of which type of AI agent?** *[NP PreliAna 693], [NP PreliAna 699]*  
+58. **A GPS navigation system is an example of which type of AI agent?** *[NPU PreliAna 693], [NPU PreliAna 699]*  
    (a) Utility-based agent  
    (b) Goal-based agent  
    (c) Simple reflex agent  
@@ -2182,7 +2182,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-59. **In AI, which of the following is an example of a model-based agent?** *[NP PreliAna 695], [NP PreliAna 701]*  
+59. **In AI, which of the following is an example of a model-based agent?** *[NPU PreliAna 695], [NPU PreliAna 701]*  
    (a) Thermostat  
    (b) Robot vacuum cleaner  
    (c) Movie recommendation system  
@@ -2217,7 +2217,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-60. **Which of the following is an example of artificial intelligent agent/agents?** *[NP PreliAna 702]*  
+60. **Which of the following is an example of artificial intelligent agent/agents?** *[NPU PreliAna 702]*  
    (a) Autonomous Spacecraft  
    (b) Human  
    (c) Robot  
@@ -2251,7 +2251,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-61. **On which approach the face recognition system is based?** *[NP PreliAna 690], [NP PreliAna 698]*  
+61. **On which approach the face recognition system is based?** *[NPU PreliAna 690], [NPU PreliAna 698]*  
    (a) Weak AI Approach  
    (b) Cognitive AI Approach  
    (c) Strong AI Approach  
@@ -2285,7 +2285,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-62. **____ is considered the expansion of Artificial intelligence applications.** *[NP PreliAna 691], [NP PreliAna 698]*  
+62. **____ is considered the expansion of Artificial intelligence applications.** *[NPU PreliAna 691], [NPU PreliAna 698]*  
    (a) Planning and Scheduling  
    (b) Diagnosis  
    (c) Game Playing  
@@ -2325,7 +2325,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-63. **Which of the following are valid 3D image processing techniques?** *[NP PreliAna 692], [NP PreliAna 698]*  
+63. **Which of the following are valid 3D image processing techniques?** *[NPU PreliAna 692], [NPU PreliAna 698]*  
    (a) Motion  
    (b) Texture  
    (c) Contour  
@@ -2364,7 +2364,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-64. **____ is not an application of AI.** *[NP PreliAna 697], [NP PreliAna 690]*  
+64. **____ is not an application of AI.** *[NPU PreliAna 697], [NPU PreliAna 690]*  
    (a) Database Management System  
    (b) Digital Assistants  
    (c) Natural Language Processing  
@@ -2397,7 +2397,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-65. **The recognition system in AI is of how many types?** *[NP PreliAna 698], [NP PreliAna 691]*  
+65. **The recognition system in AI is of how many types?** *[NPU PreliAna 698], [NPU PreliAna 691]*  
    (a) 3  
    (b) 1  
    (c) 5  
@@ -2436,7 +2436,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-66. **Which of the following is NOT a common AI application?** *[NP PreliAna 699], [NP PreliAna 693]*  
+66. **Which of the following is NOT a common AI application?** *[NPU PreliAna 699], [NPU PreliAna 693]*  
    (a) Natural Language Processing (NLP)  
    (b) Robotics  
    (c) Spreadsheet calculations  
@@ -2476,7 +2476,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-67. **Which AI concept is focused on analyzing and generating human language?** *[NP PreliAna 701]*  
+67. **Which AI concept is focused on analyzing and generating human language?** *[NPU PreliAna 701]*  
    (a) Expert Systems  
    (b) Machine Learning  
    (c) Generative AI  
@@ -2510,7 +2510,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-68. **What is the function of the system Student?** *[NP PreliAna 702]*  
+68. **What is the function of the system Student?** *[NPU PreliAna 702]*  
    (a) program that can read algebra word problems only  
    (b) system which can solve algebra word problems but not read  
    (c) system which can read and solve algebra word problems  
@@ -2551,7 +2551,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-69. **Which of the following is not an application of artificial intelligence?** *[NP PreliAna 702]*  
+69. **Which of the following is not an application of artificial intelligence?** *[NPU PreliAna 702]*  
    (a) Face recognition system  
    (b) Chatbots  
    (c) LIDAR  
@@ -2582,7 +2582,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-70. **What is Machine Translation?** *[NP PreliAna 703]*  
+70. **What is Machine Translation?** *[NPU PreliAna 703]*  
    (a) Converts one human language to another  
    (b) Converts human language to machine language  
    (c) Converts any human language to English  
@@ -2621,7 +2621,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-71. **Which of the following includes major tasks of NLP?** *[NP PreliAna 703]*  
+71. **Which of the following includes major tasks of NLP?** *[NPU PreliAna 703]*  
    (a) Automatic Summarization  
    (b) Discourse Analysis  
    (c) Machine Translation  
@@ -2662,7 +2662,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-72. **Transfer learning in deep learning:** *[NP PreliAna 694], [NP PreliAna 700]*  
+72. **Transfer learning in deep learning:** *[NPU PreliAna 694], [NPU PreliAna 700]*  
    (a) Trains a model from scratch  
    (b) Reuses knowledge from a pretrained model for a related task  
    (c) Always requires more data than training from scratch  
@@ -2698,7 +2698,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-73. **SHAP values are based on:** *[NP PreliAna 695], [NP PreliAna 701]*  
+73. **SHAP values are based on:** *[NPU PreliAna 695], [NPU PreliAna 701]*  
    (a) Probability theory  
    (b) Game theory  
    (c) Gradient descent  
@@ -2738,7 +2738,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-74. **Which of the following deep learning algorithms is used for generating new data?** *[NP PreliAna 696], [NP PreliAna 701]*  
+74. **Which of the following deep learning algorithms is used for generating new data?** *[NPU PreliAna 696], [NPU PreliAna 701]*  
    (a) CNN  
    (b) RNN  
    (c) GAN  
@@ -2781,7 +2781,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-75. **Which deep learning model is most suitable for sequential data like text or speech?** *[NP PreliAna 699], [NP PreliAna 694]*  
+75. **Which deep learning model is most suitable for sequential data like text or speech?** *[NPU PreliAna 699], [NPU PreliAna 694]*  
    (a) CNN  
    (b) RNN  
    (c) Decision Tree  
@@ -2820,7 +2820,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-76. **Which of the following best describes a Convolutional Neural Network (CNN)?** *[NP PreliAna 700], [NP PreliAna 694]*  
+76. **Which of the following best describes a Convolutional Neural Network (CNN)?** *[NPU PreliAna 700], [NPU PreliAna 694]*  
    (a) Processes sequential data  
    (b) Automatically extracts hierarchical features from grid-like data  
    (c) Learns by trial and error using rewards  
@@ -2861,7 +2861,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-77. **The activation function ReLU in CNN is used to:** *[NP PreliAna 700], [NP PreliAna 694]*  
+77. **The activation function ReLU in CNN is used to:** *[NPU PreliAna 700], [NPU PreliAna 694]*  
    (a) Reduce input dimensions  
    (b) Introduce non-linearity  
    (c) Generate synthetic data  
@@ -2904,7 +2904,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-78. **Which type of Generative AI model works by starting with random noise and gradually refining it into realistic images?** *[NP PreliAna 701]*  
+78. **Which type of Generative AI model works by starting with random noise and gradually refining it into realistic images?** *[NPU PreliAna 701]*  
    (a) Transformers  
    (b) GANs  
    (c) Diffusion Models  
@@ -2945,7 +2945,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-79. **What is perceptron?** *[NP PreliAna 703]*  
+79. **What is perceptron?** *[NPU PreliAna 703]*  
    (a) a single layer feed-forward neural network with pre-processing  
    (b) an auto-associative neural network  
    (c) a double layer auto-associative neural network  
@@ -2979,7 +2979,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-80. **AI systems that use neuron structures to, recognize patterns in data, is** *[NP PreliAna 755]*  
+80. **AI systems that use neuron structures to, recognize patterns in data, is** *[NPU PreliAna 755]*  
    (a) neural network  
    (b) fuzzy logic  
    (c) intelligent agent  
@@ -3013,7 +3013,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-81. **Procedural Domain Knowledge in a rule-based system is classified in the form of ____.** *[NP PreliAna 691], [NP PreliAna 698]*  
+81. **Procedural Domain Knowledge in a rule-based system is classified in the form of ____.** *[NPU PreliAna 691], [NPU PreliAna 698]*  
    (a) Control Rules  
    (b) Production Rules  
    (c) Meta Rules  
@@ -3056,7 +3056,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-82. **What does the Bayesian network provide?** *[NP PreliAna 702], [NP PreliAna 703]*  
+82. **What does the Bayesian network provide?** *[NPU PreliAna 702], [NPU PreliAna 703]*  
    (a) Partial description of the domain  
    (b) Complete description of the problem  
    (c) Complete description of the domain  
@@ -3098,7 +3098,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-83. **How the bayesian network can be used to answer any query?** *[NP PreliAna 703]*  
+83. **How the bayesian network can be used to answer any query?** *[NPU PreliAna 703]*  
    (a) Full distribution  
    (b) Joint distribution  
    (c) Partial distribution  
@@ -3144,7 +3144,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-84. **The room temperature is hot. Here the hot (use of linguistic variable is used) can be represented by _______** *[NP PreliAna 703]*  
+84. **The room temperature is hot. Here the hot (use of linguistic variable is used) can be represented by _______** *[NPU PreliAna 703]*  
    (a) Fuzzy Set  
    (b) Crisp Set  
    (c) Fuzzy & Crisp Set  
@@ -3187,7 +3187,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-85. **Fuzzy Set theory defines fuzzy operators. Choose the fuzzy operators from the following.** *[NP PreliAna 703]*  
+85. **Fuzzy Set theory defines fuzzy operators. Choose the fuzzy operators from the following.** *[NPU PreliAna 703]*  
    (a) AND  
    (b) OR  
    (c) NOT  
@@ -3229,7 +3229,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-86. **Blind Search is used for which of the mentioned situations?** *[NP PreliAna 689], [NP PreliAna 697]*  
+86. **Blind Search is used for which of the mentioned situations?** *[NPU PreliAna 689], [NPU PreliAna 697]*  
    (a) Advanced Game Theory  
    (b) Real-life Simulation  
    (c) Small Search Space  
@@ -3265,7 +3265,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-87. **____ is the informed search method.** *[NP PreliAna 690], [NP PreliAna 697]*  
+87. **____ is the informed search method.** *[NPU PreliAna 690], [NPU PreliAna 697]*  
    (a) Memory Bound Heuristic Search  
    (b) A\* Search  
    (c) Best First Search  
@@ -3302,7 +3302,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-88. **Which of the following are informed search methods?** *[NP PreliAna 692], [NP PreliAna 698]*  
+88. **Which of the following are informed search methods?** *[NPU PreliAna 692], [NPU PreliAna 698]*  
    (a) Best First Search  
    (b) A\* Search  
    (c) Memory Bound Heuristic Search  
@@ -3340,7 +3340,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-89. **In AI, which type of search algorithm is used when agents have opposing goals?** *[NP PreliAna 699], [NP PreliAna 693]*  
+89. **In AI, which type of search algorithm is used when agents have opposing goals?** *[NPU PreliAna 699], [NPU PreliAna 693]*  
    (a) Heuristic search  
    (b) Adversarial search  
    (c) Random search  
@@ -3380,7 +3380,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-90. **Which search is equal to minimax search but eliminates the branches that can’t influence the final decision?** *[NP PreliAna 702]*  
+90. **Which search is equal to minimax search but eliminates the branches that can’t influence the final decision?** *[NPU PreliAna 702]*  
    (a) Depth-first search  
    (b) Breadth-first search  
    (c) Alpha-beta pruning  
@@ -3420,7 +3420,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    </blockquote>
    </details>
 
-91. **Which value is assigned to alpha and beta in the alpha-beta pruning?** *[NP PreliAna 703]*  
+91. **Which value is assigned to alpha and beta in the alpha-beta pruning?** *[NPU PreliAna 703]*  
    (a) Alpha = max  
    (b) Beta = min  
    (c) Beta = max  

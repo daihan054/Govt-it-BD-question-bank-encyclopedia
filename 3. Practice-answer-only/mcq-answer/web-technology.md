@@ -11,7 +11,7 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
 
 ## HTML, XML & Web Fundamentals (11)
 
-1. **Which of the following is a container?** *[NP PreliAna 753]*  
+1. **Which of the following is a container?** *[NPU PreliAna 753]*  
    (a) \<SELECT>  
    (b) \<BODY>  
    (c) \<INPUT>  
@@ -58,7 +58,7 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
    </blockquote>
    </details>
 
-2. **Which of the following tag is used to mark the beginning of a paragraph ?** *[NP PreliAna 753]*  
+2. **Which of the following tag is used to mark the beginning of a paragraph ?** *[NPU PreliAna 753]*  
    (a) \<TD>  
    (b) \<br>  
    (c) \<P>  
@@ -99,7 +99,7 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
    </blockquote>
    </details>
 
-3. **The attribute of \<form> tag** *[NP PreliAna 753]*  
+3. **The attribute of \<form> tag** *[NPU PreliAna 753]*  
    (a) Method  
    (b) Action  
    (c) Both (a)&(b  
@@ -146,7 +146,7 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
    </blockquote>
    </details>
 
-4. **www is based on which model?** *[NP PreliAna 753]*  
+4. **www is based on which model?** *[NPU PreliAna 753]*  
    (a) Local-server  
    (b) Client-server  
    (c) 3-tier  
@@ -185,7 +185,7 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
    </blockquote>
    </details>
 
-5. **Which of the tag is used to creates a number list?** *[NP PreliAna 753]*  
+5. **Which of the tag is used to creates a number list?** *[NPU PreliAna 753]*  
    (a) \<LI>  
    (b) \<OL>  
    (c) \<LI> and \<OL>  
@@ -233,7 +233,7 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
    </blockquote>
    </details>
 
-6. **How can you make an e-mail link?** *[NP PreliAna 753]*  
+6. **How can you make an e-mail link?** *[NPU PreliAna 753]*  
    (a) \<mail href +"xxx@y.com">  
    (b) \<a href ="mail to: xxx@y.com">  
    (c) \<a href = "xxx@y.com">  
@@ -272,7 +272,7 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
    </blockquote>
    </details>
 
-7. **HTML stands for?** *[NP PreliAna 752]*  
+7. **HTML stands for?** *[NPU PreliAna 752]*  
    (a) Hyper Text Markup Language  
    (b) High Text Markup Language  
    (c) Hyper Tabular Markup Language  
@@ -314,7 +314,7 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
    </blockquote>
    </details>
 
-8. **Which of the following statements is not correct ?** *[NP PreliAna 753]*  
+8. **Which of the following statements is not correct ?** *[NPU PreliAna 753]*  
    (a) HTML is not screen precise formatting language.  
    (b) HTML does not specify a logic.  
    (c) DHTML is used for developing highly interactive web pages.  
@@ -351,7 +351,7 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
    </blockquote>
    </details>
 
-9. **How can you open a link in a new browser window?** *[NP PreliAna 753]*  
+9. **How can you open a link in a new browser window?** *[NPU PreliAna 753]*  
    (a) \< a href = "url" target = "new">  
    (b) \<a href = "url" target= "_blank">  
    (c) \<a href = "url".new>  
@@ -392,7 +392,7 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
    </blockquote>
    </details>
 
-10. **What i s the correct HTML for adding a background color?** *[NP PreliAna 753]*  
+10. **What i s the correct HTML for adding a background color?** *[NPU PreliAna 753]*  
    (a) \<background>yellow\<Background>  
    (b) \<body color = "yellow">  
    (c) \<body bg color = "yellow">  
@@ -442,7 +442,7 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
    </blockquote>
    </details>
 
-11. **The web standard allows programmers on many different computer platforms to dispersed format and display the information server. These programs are called** *[NP PreliAna 753]*  
+11. **The web standard allows programmers on many different computer platforms to dispersed format and display the information server. These programs are called** *[NPU PreliAna 753]*  
    (a) Web Browsers  
    (b) HTML  
    (c) Internet Explorer  

@@ -352,66 +352,66 @@ The shell is the middleman: it turns what you type into the low-level requests t
 *Source (GfG): Linux Commands Cheat Sheet: Beginner to Advanced, Basic Linux Commands, chmod command in Linux, Crontab in Linux with Examples, Inode in Operating System, Understanding the /etc/passwd File, Run Levels in Linux — https://www.geeksforgeeks.org/linux-unix/linux-commands-cheat-sheet/, https://www.geeksforgeeks.org/linux-unix/basic-linux-commands/, https://www.geeksforgeeks.org/linux-unix/chmod-command-linux/, https://www.geeksforgeeks.org/linux-unix/crontab-in-linux-with-examples/, https://www.geeksforgeeks.org/operating-systems/inode-in-operating-system/, https://www.geeksforgeeks.org/linux-unix/understanding-the-etc-passwd-file/, https://www.geeksforgeeks.org/run-levels-linux/ (last two summarised from search results)*
 
 **Previous MCQ questions:**
-- **A job which is schedule to run periodically at fixed times or intervals is known as-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 99 (ET: N/A)]*
-- **User passwords in Linux are stored as-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 100 (ET: N/A)]*
-- **Which of the following Linux command has incorrect syntax?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 106 (ET: N/A)]*
-- **What is the maximum size of a file allowed in Linux with the following data Block Size = 4KB, inode data pointer size = 4 byte?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 106 (ET: N/A)]*
-- **Which UNIX/Linux command is used to make all files and sub-directories in the directory "progs" executable by all users?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 107 (ET: N/A)]*
-- **USER150, USER153 can do certain tasks and USER151, USER152 can also do certain tasks as depicted in the picture. For this reason, two ________ have been created.** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 CIT book 179 (ET: N/A)]*
-- **In UNIX, the login prompt can be changed by changing the content of the file-** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CIT book 205 (ET: AUST)]*
-- **Which of the following UNIX commands allows scheduling a program to be executed at specifies time?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CIT book 205 (ET: AUST)]*
-- **What command is used to remove files UNIX?** *[BREB Assistant Junior Engineer (IT) 2019 CIT book 218 (ET: N/A)]*
-- **You need to determine whether IP information has been assigned to your Windows NT. Which utility should you use?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 CIT book 250 (ET: N/A)]*
+- **A job which is schedule to run periodically at fixed times or intervals is known as-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CMPCT 99 (ET: N/A)]*
+- **User passwords in Linux are stored as-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CMPCT 100 (ET: N/A)]*
+- **Which of the following Linux command has incorrect syntax?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CMPCT 106 (ET: N/A)]*
+- **What is the maximum size of a file allowed in Linux with the following data Block Size = 4KB, inode data pointer size = 4 byte?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CMPCT 106 (ET: N/A)]*
+- **Which UNIX/Linux command is used to make all files and sub-directories in the directory "progs" executable by all users?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CMPCT 107 (ET: N/A)]*
+- **USER150, USER153 can do certain tasks and USER151, USER152 can also do certain tasks as depicted in the picture. For this reason, two ________ have been created.** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 CMPCT 179 (ET: N/A)]*
+- **In UNIX, the login prompt can be changed by changing the content of the file-** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CMPCT 205 (ET: AUST)]*
+- **Which of the following UNIX commands allows scheduling a program to be executed at specifies time?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CMPCT 205 (ET: AUST)]*
+- **What command is used to remove files UNIX?** *[BREB Assistant Junior Engineer (IT) 2019 CMPCT 218 (ET: N/A)]*
+- **You need to determine whether IP information has been assigned to your Windows NT. Which utility should you use?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 CMPCT 250 (ET: N/A)]*
 
 **Previous Written questions:**
-- **Write Linux command:** *[Islami Bank PLC Senior Officer (Network/System) 14.03.2025 CIT book 1331 (ET: BUET)]*
-- **Write a Linux command to count the total number of characters and words from the first 10 lines of a file named "wasacustomers.txt".** *[Dhaka WASA Assistant Maintenance Engineer (Network) 04.07.2025 CIT book 1437 (ET: BUET)]*
-- **Linux command:** *[DESCO Sub-Assistant Engineer 20.06.2025 CIT book 1361 (ET: BUET)], [GTCL Assistant Engineer (CSE) 2022 CIT book 685 (ET: BUET)], [PGCB Sub-Assistant Engineer (CSE) 2020 CIT book 1046 (ET: BUET)]*
-- **Write Linux command:** *[BCIC Assistant Programmer 14.02.2025 CIT book 1324 (ET: BUET)]*
-- **ফাইল Rename করার Linux কমান্ড কি?** *[BARI Assistant Maintenance Engineer 15.11.2025 CIT book 1451 (ET: N/A)]*
-- **Which file is need by init to get the default run level?** *[BARI Assistant Maintenance Engineer 15.11.2025 CIT book 1452 (ET: N/A)]*
-- **Show last 10 lines of log file which is continuously updating in Linux command?** *[Titas Gas Assistant Engineer (CSE) 24.05.2024 CIT book 417 (ET: BUET)]*
-- **Linux Command in ownership and group permission.** *[Pubali Bank Limited Hardware Engineer 18.03.2023 CIT book 567 (ET: N/A)]*
-- **UNIX command with example: File move, Change Directory and search from a specific line.** *[NPCBL Executive Trainee (Software) 26.05.2023 CIT book 500 (ET: IBA)]*
+- **Write Linux command:** *[Islami Bank PLC Senior Officer (Network/System) 14.03.2025 CMPCT 1331 (ET: BUET)]*
+- **Write a Linux command to count the total number of characters and words from the first 10 lines of a file named "wasacustomers.txt".** *[Dhaka WASA Assistant Maintenance Engineer (Network) 04.07.2025 CMPCT 1437 (ET: BUET)]*
+- **Linux command:** *[DESCO Sub-Assistant Engineer 20.06.2025 CMPCT 1361 (ET: BUET)], [GTCL Assistant Engineer (CSE) 2022 CMPCT 685 (ET: BUET)], [PGCB Sub-Assistant Engineer (CSE) 2020 CMPCT 1046 (ET: BUET)]*
+- **Write Linux command:** *[BCIC Assistant Programmer 14.02.2025 CMPCT 1324 (ET: BUET)]*
+- **ফাইল Rename করার Linux কমান্ড কি?** *[BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1451 (ET: N/A)]*
+- **Which file is need by init to get the default run level?** *[BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1452 (ET: N/A)]*
+- **Show last 10 lines of log file which is continuously updating in Linux command?** *[Titas Gas Assistant Engineer (CSE) 24.05.2024 CMPCT 417 (ET: BUET)]*
+- **Linux Command in ownership and group permission.** *[Pubali Bank Limited Hardware Engineer 18.03.2023 CMPCT 567 (ET: N/A)]*
+- **UNIX command with example: File move, Change Directory and search from a specific line.** *[NPCBL Executive Trainee (Software) 26.05.2023 CMPCT 500 (ET: IBA)]*
 - **Write appropriate linux command:**
-- **Write Linux command to find out the following question:** *[BTCL Assistant Manager (Technical) 2023 CIT book 592 (ET: BUET)]*
-- **Write down the names of the three users who can access a file on directory on Linux.** *[BPDB Assistant Engineer (CSE) 24.02.2023 CIT book 447 (ET: BUET)]*
-- **You need to find the total number of linux of the .c and .h file in the current directory formulas the linux commands to display this......... (Approximate)** *[BPDB Assistant Engineer (CSE) 24.02.2023 CIT book 448 (ET: BUET)]*
-- **Find the possible path to know how data on the internet treavels from your mechine to the site www.bicic.gov.bd. Write down the necessary command to accomplish this.** *[BICIC Assistant Programmer 2022 CIT book 633 (ET: BUET)]*
-- **You want to run some specific commands at some price schedules time. Which command will have to be used for this.** *[BICIC Assistant Programmer 2022 CIT book 633 (ET: BUET)]*
-- **Linux Command লিখ:** *[BTCL Junior Assistant Manager 2022 CIT book 640 (ET: BUET)]*
-- **UNIX command (directory listing with hidden files).** *[Sonali & Janata Bank Ltd. Assistant Database Administrator 2022 CIT book 662 (ET: N/A)]*
-- **Difference between below 3 linux command: cd, cd usr/desk/home, cd/user/desk/home** *[EGCB Assistant Engineer (CSE) 2022 CIT book 717 (ET: BUET)]*
-- **Linux Command: Write down the linux command: All hidden flies, remove a file, permission of a file, search for a string.** *[Water Supply and Sewerage Authority (WASA); Assistant Programmer 25.11.2022 CIT book 763 (ET: N/A)], [MGMCL Assistant Manager (ICT) 20.05.2022 CIT book 651 (ET: BUET)]*
-- **(b) Write Linux commands to: (i) Make a directory named PSC (ii) Copy a directory with all its Contents into a directory name/home/admin.** *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 CIT book 799 (ET: N/A)]*
-- **In Linux, History is a very useful command to show you all of the last commands that have been recently used. Grep is a Linux command-line tool used to search for a string of characters in a specified file. Write grep and history command to find previous commands in Linux.** *[BCC Assistant Programmer 12.02.2021 CIT book 813 (ET: BUET)]*
-- **Write down a shell script program that would add the line “This is my file” at the top of each file having the extention ‘txt’ in the current directory. Note that all the other contents of the .txt file(s) would remain unchanged and start from the second line.** *[BPDB Assistant Engineer (CSE) 2021 CIT book 818 (ET: BUET)]*
-- **Write the following UNIX command with example: (a) ls (b) grep (c) ssh** *[BITAC Assistant Maintenance Engineer (ICT) 2021 CIT book 820 (ET: BUET)]*
-- **(a) Check if the website of ‘TGTDCL’. (b) How to create folder in sub-directory?** *[Titas Gas Assistant Engineer (CSE) 2021 CIT book 823 (ET: BUET)]*
-- **Write a Linux command to revoke permission from no user but owner from a file “jdcl.txt”.** *[JGTDSL Assistant Engineer (CSE) 08.10.2021 CIT book 859 (ET: N/A)]*
-- **Linux এর ক্ষেত্রে User Creation এর কমান্ড লিখ?** *[PGCB Sub-Assistant Engineer (CSE) 30.09.2021 CIT book 866 (ET: BUET)]*
-- **Write Linux command for following question: a) Create a file apscl.txt in current location. b) Given permission to all read write and execute to the file apscl.txt c) Read first 7 lines from apscl.txt file d) Delete the file apscl.txt** *[APSCL Assistant Engineer (ICT/MIS) 12.11.2021 CIT book 867-868 (ET: BUET)]*
-- **How do you define bash?** *[BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 CIT book 875 (ET: BUET)]*
-- **Linux Command: Write a code for listing home directory files with all details and human readable size got to Home directory, list directory files with 10-15 are display only 10^{\text{th}} to 15^{\text{th}} lines of words of them. Write the instructions in a way that they execute together and shows the result.** *[BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 CIT book 878 (ET: BUET)]*
-- **(i) Linux command for showing all files including the hidden files inside the home directory.** *[NESCO Assistant Manager (ICT) 2021 CIT book 907 (ET: BUET)]*
-- **(ii) Linux command for showing page size, disk space in a human-readable format.** *[NESCO Assistant Manager (ICT) 2021 CIT book 907 (ET: BUET)]*
-- **A home directory called SGFL exists on your computer. Write a Linux command to create a link called “SGFL-Link” in the home directory.** *[SGFL Assistant General Engineer 2021 CIT book 937 (ET: BUET)]*
-- **Write Shell command which make a folder name ‘A’ with read permission access only.** *[Janata Bank Assistant System Administrator 2021 CIT book 938 (ET: N/A)]*
-- **Write Shell command which copy folder ‘A’ all information into folder ‘P’. Folder ‘A’ and folder ‘P’s parent folder is same.** *[Janata Bank Assistant System Administrator 2021 CIT book 938-939 (ET: N/A)]*
-- **৩. লিনাক্স এর প্রিন্ট কমান্ডটি লিখ?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CIT book 941 (ET: N/A)]*
-- **৬. ফোল্ডার রিমুভ করার জন্য নিচেরর কোনটি লিনাক্স কমান্ড হিসেবে ব্যবহৃত হয়?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CIT book 941 (ET: N/A)]*
-- **৭. ফাইল কপি করার জন্য লিনাক্স কমান্ড কোনটি?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CIT book 941 (ET: N/A)]*
-- **ফাইল কপি করার লিনাক্স/ইউনিক্স কমান্ড কি?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CIT book 944 (ET: N/A)]*
-- **২. নেটওয়ার্ক কানেক্টিভিটি টেস্ট করার জন্য লিনাক্স কমান্ড লিখ।** *[PGCL Sub Assistant Engineer (CSE) 2021 CIT book 946 (ET: BUET)]*
-- **৩. IP Address বের করার জন্য লিনাক্স কমান্ড লিখ।** *[PGCL Sub Assistant Engineer (CSE) 2021 CIT book 946 (ET: BUET)]*
-- **Write down Linux command: i. Display current directory folder and file. ii. Create a folder name “DPDC”. iii. Remove a file like as “DPDC2”. iv. A file name is “myFile”; Rename the file name to “DPDC2.txt”. v. Give permission to a file so that anyone can read, write and executive that file.** *[DPDC ( Technical part) JAM (ICT) 2020 CIT book 975 (ET: BUET)]*
-- **A bash shell script using for loop to give output of given pattern:** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CIT book 1035 (ET: BUET)]*
-- **Answer the following linux command:** *[DESCO Assistant Engineer (CSE) 2019 CIT book 1119 (ET: BUET)]*
-- **Write Linux command: (i) File permission (ii) Remove file or folder (iii) Show IP address** *[DESCO Sub-Assistant Engineer (CSE) 2019 CIT book 1119 (ET: BUET)]*
-- **Linux এ file তৈরির জন্য কি কি Command ব্যবহৃত হয়? পূর্ণ Command লিখ।** *[NPCBL Junior Technical Engineer 2019 CIT book 1149 (ET: BUET)]*
-- **A question on Linux file permission commands:** *[BPDB Assistant Engineer (CSE) 2018 CIT book 1214 (ET: N/A)]*
-- **Linux Command:** *[BTCL Assistant Manager (Technical) 2017 CIT book 1255-1256 (ET: N/A)]*
-- **Answer the following Linux Command.** *[BR-Powergen Post: Assistant Engineer Date: 29 March, 2024 Exam Taker: BUET Marks: GK:60; Written: 5\*8=40 [BTBX it book 386]]*
+- **Write Linux command to find out the following question:** *[BTCL Assistant Manager (Technical) 2023 CMPCT 592 (ET: BUET)]*
+- **Write down the names of the three users who can access a file on directory on Linux.** *[BPDB Assistant Engineer (CSE) 24.02.2023 CMPCT 447 (ET: BUET)]*
+- **You need to find the total number of linux of the .c and .h file in the current directory formulas the linux commands to display this......... (Approximate)** *[BPDB Assistant Engineer (CSE) 24.02.2023 CMPCT 448 (ET: BUET)]*
+- **Find the possible path to know how data on the internet treavels from your mechine to the site www.bicic.gov.bd. Write down the necessary command to accomplish this.** *[BICIC Assistant Programmer 2022 CMPCT 633 (ET: BUET)]*
+- **You want to run some specific commands at some price schedules time. Which command will have to be used for this.** *[BICIC Assistant Programmer 2022 CMPCT 633 (ET: BUET)]*
+- **Linux Command লিখ:** *[BTCL Junior Assistant Manager 2022 CMPCT 640 (ET: BUET)]*
+- **UNIX command (directory listing with hidden files).** *[Sonali & Janata Bank Ltd. Assistant Database Administrator 2022 CMPCT 662 (ET: N/A)]*
+- **Difference between below 3 linux command: cd, cd usr/desk/home, cd/user/desk/home** *[EGCB Assistant Engineer (CSE) 2022 CMPCT 717 (ET: BUET)]*
+- **Linux Command: Write down the linux command: All hidden flies, remove a file, permission of a file, search for a string.** *[Water Supply and Sewerage Authority (WASA); Assistant Programmer 25.11.2022 CMPCT 763 (ET: N/A)], [MGMCL Assistant Manager (ICT) 20.05.2022 CMPCT 651 (ET: BUET)]*
+- **(b) Write Linux commands to: (i) Make a directory named PSC (ii) Copy a directory with all its Contents into a directory name/home/admin.** *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 CMPCT 799 (ET: N/A)]*
+- **In Linux, History is a very useful command to show you all of the last commands that have been recently used. Grep is a Linux command-line tool used to search for a string of characters in a specified file. Write grep and history command to find previous commands in Linux.** *[BCC Assistant Programmer 12.02.2021 CMPCT 813 (ET: BUET)]*
+- **Write down a shell script program that would add the line “This is my file” at the top of each file having the extention ‘txt’ in the current directory. Note that all the other contents of the .txt file(s) would remain unchanged and start from the second line.** *[BPDB Assistant Engineer (CSE) 2021 CMPCT 818 (ET: BUET)]*
+- **Write the following UNIX command with example: (a) ls (b) grep (c) ssh** *[BITAC Assistant Maintenance Engineer (ICT) 2021 CMPCT 820 (ET: BUET)]*
+- **(a) Check if the website of ‘TGTDCL’. (b) How to create folder in sub-directory?** *[Titas Gas Assistant Engineer (CSE) 2021 CMPCT 823 (ET: BUET)]*
+- **Write a Linux command to revoke permission from no user but owner from a file “jdcl.txt”.** *[JGTDSL Assistant Engineer (CSE) 08.10.2021 CMPCT 859 (ET: N/A)]*
+- **Linux এর ক্ষেত্রে User Creation এর কমান্ড লিখ?** *[PGCB Sub-Assistant Engineer (CSE) 30.09.2021 CMPCT 866 (ET: BUET)]*
+- **Write Linux command for following question: a) Create a file apscl.txt in current location. b) Given permission to all read write and execute to the file apscl.txt c) Read first 7 lines from apscl.txt file d) Delete the file apscl.txt** *[APSCL Assistant Engineer (ICT/MIS) 12.11.2021 CMPCT 867-868 (ET: BUET)]*
+- **How do you define bash?** *[BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 CMPCT 875 (ET: BUET)]*
+- **Linux Command: Write a code for listing home directory files with all details and human readable size got to Home directory, list directory files with 10-15 are display only 10^{\text{th}} to 15^{\text{th}} lines of words of them. Write the instructions in a way that they execute together and shows the result.** *[BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 CMPCT 878 (ET: BUET)]*
+- **(i) Linux command for showing all files including the hidden files inside the home directory.** *[NESCO Assistant Manager (ICT) 2021 CMPCT 907 (ET: BUET)]*
+- **(ii) Linux command for showing page size, disk space in a human-readable format.** *[NESCO Assistant Manager (ICT) 2021 CMPCT 907 (ET: BUET)]*
+- **A home directory called SGFL exists on your computer. Write a Linux command to create a link called “SGFL-Link” in the home directory.** *[SGFL Assistant General Engineer 2021 CMPCT 937 (ET: BUET)]*
+- **Write Shell command which make a folder name ‘A’ with read permission access only.** *[Janata Bank Assistant System Administrator 2021 CMPCT 938 (ET: N/A)]*
+- **Write Shell command which copy folder ‘A’ all information into folder ‘P’. Folder ‘A’ and folder ‘P’s parent folder is same.** *[Janata Bank Assistant System Administrator 2021 CMPCT 938-939 (ET: N/A)]*
+- **৩. লিনাক্স এর প্রিন্ট কমান্ডটি লিখ?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CMPCT 941 (ET: N/A)]*
+- **৬. ফোল্ডার রিমুভ করার জন্য নিচেরর কোনটি লিনাক্স কমান্ড হিসেবে ব্যবহৃত হয়?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CMPCT 941 (ET: N/A)]*
+- **৭. ফাইল কপি করার জন্য লিনাক্স কমান্ড কোনটি?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CMPCT 941 (ET: N/A)]*
+- **ফাইল কপি করার লিনাক্স/ইউনিক্স কমান্ড কি?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CMPCT 944 (ET: N/A)]*
+- **২. নেটওয়ার্ক কানেক্টিভিটি টেস্ট করার জন্য লিনাক্স কমান্ড লিখ।** *[PGCL Sub Assistant Engineer (CSE) 2021 CMPCT 946 (ET: BUET)]*
+- **৩. IP Address বের করার জন্য লিনাক্স কমান্ড লিখ।** *[PGCL Sub Assistant Engineer (CSE) 2021 CMPCT 946 (ET: BUET)]*
+- **Write down Linux command: i. Display current directory folder and file. ii. Create a folder name “DPDC”. iii. Remove a file like as “DPDC2”. iv. A file name is “myFile”; Rename the file name to “DPDC2.txt”. v. Give permission to a file so that anyone can read, write and executive that file.** *[DPDC ( Technical part) JAM (ICT) 2020 CMPCT 975 (ET: BUET)]*
+- **A bash shell script using for loop to give output of given pattern:** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CMPCT 1035 (ET: BUET)]*
+- **Answer the following linux command:** *[DESCO Assistant Engineer (CSE) 2019 CMPCT 1119 (ET: BUET)]*
+- **Write Linux command: (i) File permission (ii) Remove file or folder (iii) Show IP address** *[DESCO Sub-Assistant Engineer (CSE) 2019 CMPCT 1119 (ET: BUET)]*
+- **Linux এ file তৈরির জন্য কি কি Command ব্যবহৃত হয়? পূর্ণ Command লিখ।** *[NPCBL Junior Technical Engineer 2019 CMPCT 1149 (ET: BUET)]*
+- **A question on Linux file permission commands:** *[BPDB Assistant Engineer (CSE) 2018 CMPCT 1214 (ET: N/A)]*
+- **Linux Command:** *[BTCL Assistant Manager (Technical) 2017 CMPCT 1255-1256 (ET: N/A)]*
+- **Answer the following Linux Command.** *[BR-Powergen Post: Assistant Engineer Date: 29 March, 2024 Exam Taker: BUET Marks: GK:60; Written: 5\*8=40 [BTBX 386]]*
 
 ## CPU Scheduling Algorithms (11, 32)
 
@@ -672,51 +672,51 @@ Every scheduling algorithm is really just a different rule for picking the *next
 *Source (GfG): CPU Scheduling in Operating Systems, CPU Scheduling Criteria, Process Schedulers in Operating System, Preemptive and Non-Preemptive Scheduling — https://www.geeksforgeeks.org/operating-systems/cpu-scheduling-in-operating-systems/, https://www.geeksforgeeks.org/operating-systems/cpu-scheduling-criteria/, https://www.geeksforgeeks.org/operating-systems/process-schedulers-in-operating-system/, https://www.geeksforgeeks.org/operating-systems/preemptive-and-non-preemptive-scheduling/*
 
 **Previous MCQ questions:**
-- **Which of the following scheduling algorithm is non preemptive?** *[NPCBL Executive Trainee (Software) 2023 CIT book 37 (ET: N/A)]*
-- **Time during which a job is processed by the Computer is:** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 56 (ET: N/A)]*
-- **Which of the following Process scheduling algorithm is highly improbable to be implemented?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 107 (ET: N/A)]*
-- **What is the disadvantage of multithreading?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 165 (ET: N/A)]*
-- **The time needs from the process arrival to the completion of that process is called** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 165 (ET: N/A)]*
-- **Which of the following process scheduling algorithm may lead to starvation?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CIT book 206 (ET: AUST)]*
-- **The scheduling queue is generally stored as-** *[BPSC Assistant Maintenance Engineer 2019 CIT book 193 (ET: N/A)]*
-- **What is long term scheduling?** *[Combined 3 Bank Assistant Programmer 2018 CIT book 230 (ET: N/A)]*
-- **When there is a large logical address space, the best way of paging would be ________.** *[Combined 3 Bank Assistant Programmer 2018 CIT book 231 (ET: N/A)]*
-- **What is the mounting of file system?** *[Combined 3 Bank Assistant Programmer 2018 CIT book 231 (ET: N/A)]*
-- **The interval from the time of submission of a process to the time of completion is termed is ________.** *[Janata Bank Limited Assistant Engineer (IT) 2015 CIT book 259 (ET: N/A)]*
+- **Which of the following scheduling algorithm is non preemptive?** *[NPCBL Executive Trainee (Software) 2023 CMPCT 37 (ET: N/A)]*
+- **Time during which a job is processed by the Computer is:** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CMPCT 56 (ET: N/A)]*
+- **Which of the following Process scheduling algorithm is highly improbable to be implemented?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CMPCT 107 (ET: N/A)]*
+- **What is the disadvantage of multithreading?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CMPCT 165 (ET: N/A)]*
+- **The time needs from the process arrival to the completion of that process is called** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CMPCT 165 (ET: N/A)]*
+- **Which of the following process scheduling algorithm may lead to starvation?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CMPCT 206 (ET: AUST)]*
+- **The scheduling queue is generally stored as-** *[BPSC Assistant Maintenance Engineer 2019 CMPCT 193 (ET: N/A)]*
+- **What is long term scheduling?** *[Combined 3 Bank Assistant Programmer 2018 CMPCT 230 (ET: N/A)]*
+- **When there is a large logical address space, the best way of paging would be ________.** *[Combined 3 Bank Assistant Programmer 2018 CMPCT 231 (ET: N/A)]*
+- **What is the mounting of file system?** *[Combined 3 Bank Assistant Programmer 2018 CMPCT 231 (ET: N/A)]*
+- **The interval from the time of submission of a process to the time of completion is termed is ________.** *[Janata Bank Limited Assistant Engineer (IT) 2015 CMPCT 259 (ET: N/A)]*
 
 **Previous Written questions:**
 - **A CPU scheduling algorithm must choose a process from the ready queue to execute.** *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
-- **Five jobs A, B, C, D, and E arrive at a compute center at approximately the same time. Their estimated running times are 10, 6, 2, 4, and 8 minutes, respectively. Their (externally defined) priorities are 3, 5, 2, 1, and 4, respectively, with 5 being the highest priority. For each of the following scheduling algorithms, determine the mean process turnaround time. (Ignore process switching overhead.) (a) Round-robin (quantum = 2 minutes), (b) Priority scheduling, (c) First-come, first-served (run in order 10, 6, 2, 4, 8), (d) Shortest job first.** *[Combined Bank Senior Officer (IT) 17.10.2025 CIT book 1421 (ET: E-Zone)]*
-- **Process CPU burst and Priority given. Calculate Average Waiting time using (i) Preemptive Priority (ii) Non Preemptive priority.** *[DPDC Assistant Engineer (CSE) 17.10.2025 CIT book 1453 (ET: N/A)]*
-- **Calculate Average Waiting time using (i) FCFS (ii) SJF and (iii) RR (Quantum = 2) for the following:** *[BCC Assistant Programmer 18.10.2025 CIT book 1443 (ET: BCC)]*
-- **(a) Consider the following set of process with the length of CPU burst given in milliseconds-** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CIT book 1351 (ET: N/A)]*
-- **a) Define CPU Scheduling. Draw Gantt charts and find average waiting time for: i) FCFS, ii) SJF (Non-preemptive), iii) Preemptive Priority.** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CIT book 1344 (ET: N/A)]*
-- **Process burst time and priority given. Draw Gantt chart and find average waiting time for preemptive priority scheduling.** *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 CIT book 1339 (ET: N/A)]*
-- **Shortest job scheduling (SJF) is a __________.** *[BARI Assistant Maintenance Engineer 15.11.2025 CIT book 1451 (ET: N/A)]*
-- **Round-robin scheduling (RR) is a __________.** *[BARI Assistant Maintenance Engineer 15.11.2025 CIT book 1451 (ET: N/A)]*
-- **(a) FCFS and SJF Scheduling. (b) Find AWT and ATAT.** *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 CIT book 316 (ET: N/A)]*
-- **Advantages of CPU Scheduling Algorithm.** *[BARI Assistant Maintenance Engineer 10.05.2024 CIT book 1460 (ET: N/A)]*
-- **What type of RR Scheduling Algorithm: Preemtive/ Non-Preemtive?** *[BARI Assistant Maintenance Engineer 10.05.2024 CIT book 1461 (ET: N/A)]*
+- **Five jobs A, B, C, D, and E arrive at a compute center at approximately the same time. Their estimated running times are 10, 6, 2, 4, and 8 minutes, respectively. Their (externally defined) priorities are 3, 5, 2, 1, and 4, respectively, with 5 being the highest priority. For each of the following scheduling algorithms, determine the mean process turnaround time. (Ignore process switching overhead.) (a) Round-robin (quantum = 2 minutes), (b) Priority scheduling, (c) First-come, first-served (run in order 10, 6, 2, 4, 8), (d) Shortest job first.** *[Combined Bank Senior Officer (IT) 17.10.2025 CMPCT 1421 (ET: E-Zone)]*
+- **Process CPU burst and Priority given. Calculate Average Waiting time using (i) Preemptive Priority (ii) Non Preemptive priority.** *[DPDC Assistant Engineer (CSE) 17.10.2025 CMPCT 1453 (ET: N/A)]*
+- **Calculate Average Waiting time using (i) FCFS (ii) SJF and (iii) RR (Quantum = 2) for the following:** *[BCC Assistant Programmer 18.10.2025 CMPCT 1443 (ET: BCC)]*
+- **(a) Consider the following set of process with the length of CPU burst given in milliseconds-** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CMPCT 1351 (ET: N/A)]*
+- **a) Define CPU Scheduling. Draw Gantt charts and find average waiting time for: i) FCFS, ii) SJF (Non-preemptive), iii) Preemptive Priority.** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CMPCT 1344 (ET: N/A)]*
+- **Process burst time and priority given. Draw Gantt chart and find average waiting time for preemptive priority scheduling.** *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 CMPCT 1339 (ET: N/A)]*
+- **Shortest job scheduling (SJF) is a __________.** *[BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1451 (ET: N/A)]*
+- **Round-robin scheduling (RR) is a __________.** *[BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1451 (ET: N/A)]*
+- **(a) FCFS and SJF Scheduling. (b) Find AWT and ATAT.** *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 CMPCT 316 (ET: N/A)]*
+- **Advantages of CPU Scheduling Algorithm.** *[BARI Assistant Maintenance Engineer 10.05.2024 CMPCT 1460 (ET: N/A)]*
+- **What type of RR Scheduling Algorithm: Preemtive/ Non-Preemtive?** *[BARI Assistant Maintenance Engineer 10.05.2024 CMPCT 1461 (ET: N/A)]*
 - **(গ) নিচের সারণীটি দেখুন:** *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
 - **Consider the following six processes each having its own unique processing time and arrival time.**
 - **Find average turnaround time and average waiting time using round robin and FCFS algorithm?**
-- **Starvation in SJF, Starvation free scheduling algorithm name. (Question not clear)** *[RPGCL Assistant Manager (ICT) 2022 CIT book 654 (ET: BUET)]*
-- **Consider the processes P1, P2, P3, P4 given in the below table, arrives for execution in the same order, with Arrival Time 0, and given Burst Time, let's find the average waiting time using the FCFS scheduling algorithm.** *[RAKUB Maintenance Engineer (PO) 05.10.2021 CIT book 856 (ET: N/A)]*
-- **Job arrival time and execution time of Operating system tasks table is given, find out- (i) Average waiting time for FCFS (ii) Preemptive SJF (iii) Round Robin (Quantum time: 3) scheduling algorithm** *[Rupali Bank Limited Assistant Network Engineer (ANE) 2021 CIT book 925 (ET: CTI)]*
-- **Calculate The Average Waiting Time of SJF scheduling algorithm.** *[Janata Bank Assistant System Administrator 2021 CIT book 940 (ET: N/A)]*
-- **(a) Define FCFS, SJF and RR algorithm (Quantum=20).** *[National University Assistant Programmer 2020 CIT book 977-978 (ET: DU)]*
-- **(b) Turnaround time of FCFS and SJF** *[National University Assistant Programmer 2020 CIT book 978 (ET: DU)]*
-- **Operating system (OS) scheduling is the key concept of multiprogramming. List and briefly define the major types of OS scheduling.** *[Sonali & Janata Bank Officer (IT) 2020 CIT book 985-986 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
-- **(c) Explain the following Scheduling algorithm: (i) Round Robin (ii) FCFS (iii) Priority scheduling** *[BPSC Assistant Maintenance Engineer (ICT) 2020 CIT book 1026 (ET: N/A)]*
-- **Calculate the average waiting time and total turn around time in: (i) Non Preemptive SJF (ii) Preemptive SJF** *[Sundharban Gas Assistant Programmer 2020 CIT book 1047 (ET: N/A)]*
-- **What is turnaround time of a process? Difference between FAT32 and NTFS?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 CIT book 1279 (ET: N/A)]*
-- **Write various types of CPU scheduling. Describes a CPU scheduling method which has best performance.** *[ICB Asset Management Company Ltd Assistant Programmer; Date: 01 January 2024 Exam taker: FBS, DU; Marks: Non:50 Tech:50 [BTBX it book 320]]*
+- **Starvation in SJF, Starvation free scheduling algorithm name. (Question not clear)** *[RPGCL Assistant Manager (ICT) 2022 CMPCT 654 (ET: BUET)]*
+- **Consider the processes P1, P2, P3, P4 given in the below table, arrives for execution in the same order, with Arrival Time 0, and given Burst Time, let's find the average waiting time using the FCFS scheduling algorithm.** *[RAKUB Maintenance Engineer (PO) 05.10.2021 CMPCT 856 (ET: N/A)]*
+- **Job arrival time and execution time of Operating system tasks table is given, find out- (i) Average waiting time for FCFS (ii) Preemptive SJF (iii) Round Robin (Quantum time: 3) scheduling algorithm** *[Rupali Bank Limited Assistant Network Engineer (ANE) 2021 CMPCT 925 (ET: CTI)]*
+- **Calculate The Average Waiting Time of SJF scheduling algorithm.** *[Janata Bank Assistant System Administrator 2021 CMPCT 940 (ET: N/A)]*
+- **(a) Define FCFS, SJF and RR algorithm (Quantum=20).** *[National University Assistant Programmer 2020 CMPCT 977-978 (ET: DU)]*
+- **(b) Turnaround time of FCFS and SJF** *[National University Assistant Programmer 2020 CMPCT 978 (ET: DU)]*
+- **Operating system (OS) scheduling is the key concept of multiprogramming. List and briefly define the major types of OS scheduling.** *[Sonali & Janata Bank Officer (IT) 2020 CMPCT 985-986 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
+- **(c) Explain the following Scheduling algorithm: (i) Round Robin (ii) FCFS (iii) Priority scheduling** *[BPSC Assistant Maintenance Engineer (ICT) 2020 CMPCT 1026 (ET: N/A)]*
+- **Calculate the average waiting time and total turn around time in: (i) Non Preemptive SJF (ii) Preemptive SJF** *[Sundharban Gas Assistant Programmer 2020 CMPCT 1047 (ET: N/A)]*
+- **What is turnaround time of a process? Difference between FAT32 and NTFS?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 CMPCT 1279 (ET: N/A)]*
+- **Write various types of CPU scheduling. Describes a CPU scheduling method which has best performance.** *[ICB Asset Management Company Ltd Assistant Programmer; Date: 01 January 2024 Exam taker: FBS, DU; Marks: Non:50 Tech:50 [BTBX 320]]*
 - **A system has three processes with the following arrival times and CPU burst times:** *[Officer (IT) 31 Jul 2026 bscs 02 (ET: N/A)]*
-- **(a) নিচের গুলোর Distributed-GPT control and computing এর কার্যকারিতা লিখুন: (b) Clock cycle কী? একটি প্রসেসরের clock speed 3.5 GHz বলতে কী বোঝায়? (c) নিচের সারণীটি দেখুুন:** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CIT book 1464 (ET: N/A)]*
-- **Consider the set of 3 processes whose arrival time and burst time are given below- If the CPU scheduling policy is round robin with time quantum=2, finds out the completion time, turnaround time, waiting time, and response time** *[Cadet College (Combined) Lecturer ICT 11.05.2025 CIT book 1447 (ET: N/A)]*
-- **There are 3 tasks P1, P2, and P3. Apply the round-robin scheduling algorithm with quantum size-20 to schedule the tasks in a single core machine. Calculate the turnaround time for each task.** *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 CIT book 1338 (ET: N/A)]*
-- **Calculate the average waiting time.** *[BCIC Assistant Programmer 14.02.2025 CIT book 1328 (ET: BUET)]*
-- **(খ) CPU Scheduling কী? যে যে কারণে CPU Scheduling করতে হয় সেগুলো লিখুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CIT book 624 (ET: N/A)]*
+- **(a) নিচের গুলোর Distributed-GPT control and computing এর কার্যকারিতা লিখুন: (b) Clock cycle কী? একটি প্রসেসরের clock speed 3.5 GHz বলতে কী বোঝায়? (c) নিচের সারণীটি দেখুুন:** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CMPCT 1464 (ET: N/A)]*
+- **Consider the set of 3 processes whose arrival time and burst time are given below- If the CPU scheduling policy is round robin with time quantum=2, finds out the completion time, turnaround time, waiting time, and response time** *[Cadet College (Combined) Lecturer ICT 11.05.2025 CMPCT 1447 (ET: N/A)]*
+- **There are 3 tasks P1, P2, and P3. Apply the round-robin scheduling algorithm with quantum size-20 to schedule the tasks in a single core machine. Calculate the turnaround time for each task.** *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 CMPCT 1338 (ET: N/A)]*
+- **Calculate the average waiting time.** *[BCIC Assistant Programmer 14.02.2025 CMPCT 1328 (ET: BUET)]*
+- **(খ) CPU Scheduling কী? যে যে কারণে CPU Scheduling করতে হয় সেগুলো লিখুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 624 (ET: N/A)]*
 
 ## OS Concepts & System Software (16, 24)
 
@@ -1029,48 +1029,48 @@ its PCB -> LOAD B's state from its PCB -> Process B running
 *Source (GfG): Introduction to Operating System, Functions of Operating System, Types of Operating Systems, Kernel in Operating System, MBR (Master Boot Record), Multiprogramming vs Multitasking vs Multiprocessing — https://www.geeksforgeeks.org/operating-systems/introduction-of-operating-system-set-1/, https://www.geeksforgeeks.org/operating-systems/functions-of-operating-system/, https://www.geeksforgeeks.org/operating-systems/types-of-operating-systems/, https://www.geeksforgeeks.org/operating-systems/kernel-in-operating-system/, https://www.geeksforgeeks.org/operating-systems/mbr-master-boot-record/, https://www.geeksforgeeks.org/operating-systems/difference-between-multitasking-multithreading-and-multiprocessing/*
 
 **Previous MCQ questions:**
-- **The ______ system may manage a high degree of interaction between processes and is very useful for high speed and real-time processing.** *[Bangladesh Bank Assistant Programmer 03.02.2023 CIT book 25 (ET: BIBM)]*
-- **Which one is an embedded operating system?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 52 (ET: N/A)]*
-- **Which initial program is called at the starting of a computer?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 CIT book 81 (ET: N/A)]*
-- **What is the mean of the Booting in the system?** *[BREB Assistant General Manager (O&M/E&C) 2021 CIT book 137 (ET: N/A)]*
-- **What is LINUX?** *[BREB Assistant Enforcement Coordinator 2021 CIT book 140 (ET: N/A)]*
-- **Where is the Boot strapping program stored?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CIT book 160 (ET: N/A)]*
-- **Which one of the first 64-bit operating system?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CIT book 161 (ET: N/A)]*
-- **In a computer, folder opening is denied by which of the following names?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CIT book 161 (ET: N/A)]*
-- **Which of the following contains configuration information of a window?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CIT book 163 (ET: N/A)]*
-- **Who preside the interface between a process and the OS?** *[BPSC Assistant Maintenance Engineer 2019 CIT book 193 (ET: N/A)]*
-- **Which O/S is recommended for real time system?** *[Combined Bank Maintenance Engineer 2018 CIT book 227 (ET: N/A)]*
-- **Which OS is recommended for real time systems?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 CIT book 247 (ET: N/A)]*
-- **Which one loads first when you boot up your Computer?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 CIT book 247 (ET: N/A)]*
-- **Generally what type of server OS is chosen, where security concern is a great issue?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 CIT book 248 (ET: N/A)]*
-- **The command password issued without an argument with change the password of –** *[Sonali Bank Limited Assistant Engineer (IT) 2016 CIT book 248 (ET: N/A)]*
-- **Multiprogramming systems ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 CIT book 270 (ET: N/A)]*
+- **The ______ system may manage a high degree of interaction between processes and is very useful for high speed and real-time processing.** *[Bangladesh Bank Assistant Programmer 03.02.2023 CMPCT 25 (ET: BIBM)]*
+- **Which one is an embedded operating system?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CMPCT 52 (ET: N/A)]*
+- **Which initial program is called at the starting of a computer?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 CMPCT 81 (ET: N/A)]*
+- **What is the mean of the Booting in the system?** *[BREB Assistant General Manager (O&M/E&C) 2021 CMPCT 137 (ET: N/A)]*
+- **What is LINUX?** *[BREB Assistant Enforcement Coordinator 2021 CMPCT 140 (ET: N/A)]*
+- **Where is the Boot strapping program stored?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CMPCT 160 (ET: N/A)]*
+- **Which one of the first 64-bit operating system?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CMPCT 161 (ET: N/A)]*
+- **In a computer, folder opening is denied by which of the following names?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CMPCT 161 (ET: N/A)]*
+- **Which of the following contains configuration information of a window?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CMPCT 163 (ET: N/A)]*
+- **Who preside the interface between a process and the OS?** *[BPSC Assistant Maintenance Engineer 2019 CMPCT 193 (ET: N/A)]*
+- **Which O/S is recommended for real time system?** *[Combined Bank Maintenance Engineer 2018 CMPCT 227 (ET: N/A)]*
+- **Which OS is recommended for real time systems?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 CMPCT 247 (ET: N/A)]*
+- **Which one loads first when you boot up your Computer?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 CMPCT 247 (ET: N/A)]*
+- **Generally what type of server OS is chosen, where security concern is a great issue?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 CMPCT 248 (ET: N/A)]*
+- **The command password issued without an argument with change the password of –** *[Sonali Bank Limited Assistant Engineer (IT) 2016 CMPCT 248 (ET: N/A)]*
+- **Multiprogramming systems ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 CMPCT 270 (ET: N/A)]*
 
 **Previous Written questions:**
 - **Difference Between Firmware and OS.** *[BEPRC Assistant Programmer 08.08.2026 (ET: N/A)]*
-- **Define: Socket, Kernel, Process, Program, Multiprogramming, Context Switching; Explain Preemptive Priority Scheduling algorithm with illustration; Explain LRU and NRU Page Replacement algorithm.** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 CIT book 302 (ET: BIBM)]*
-- **Explain how can multiprogramming be achieved on a uniprocessor system?** *[BGDCL Assistant Manager (CSE) 15.03.2024 CIT book 379 (ET: BUET)]*
-- **Write the difference between shell and kernel?** *[Bangladesh Oil Gas Mineral Corporation (PetroBangla) Assistant Manager (CSE/IT) 31.06.2024 CIT book 1454 (ET: BUET)]*
-- **DOS কী? অপারেটিং সিস্টেমের কাজ ও প্রকারভেদ ব্যাখ্যা করুন।** *[18th NTRCA Assistant Teacher (ICT) 12.07.2024 CIT book 407 (ET: N/A)]*
-- **Write down the difference between Multitasking and Multiprocessing.** *[DESCO Sub-Assistant Engineer 20.05.2023 CIT book 581 (ET: DESCO)]*
-- **(b) What is the difference between micro kernel and macro kernel in the context of OS?** *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 CIT book 490 (ET: N/A)]*
-- **অথবা, (ক) Blocking এবং Buffering OS এর পার্থক্য লিখুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 CIT book 610 (ET: N/A)]*
-- **(গ) Real Time System বলতে কী বোঝায় ব্যাখ্যা করুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CIT book 625 (ET: N/A)]*
-- **Explain context switching in Operating System.** *[MGMCL Assistant Manager (ICT) 20.05.2022 CIT book 649 (ET: BUET)]*
-- **Which Operating system is considered as an Open source?** *[BARI Assistant Maintenance Engineer 26.08.2022 CIT book 702 (ET: N/A)]*
-- **What is kernel? Write down the objectives of kernel.** *[SPCB Sub-Assistant Programmer 2022 CIT book 740 (ET: N/A)]*
-- **IBM প্রতিষ্ঠান কর্তৃক কোন Operating System প্রস্তুত করা হয়?** *[BPSC Computer Operator 2021 CIT book 781 (ET: N/A)]*
-- **Explain: Kernel, Cache, Virtual Memory and RAID.** *[SPCBL Assistant Maintenance Engineer 20.11.2021 CIT book 872-873 (ET: N/A)]*
-- **(a) Briefly describe the function that measure the efficiency of an operating system.** *[BPSC Assistant Maintenance Engineer (ICT) 2020 CIT book 1025 (ET: N/A)]*
-- **What is the difference between micro kernel and macro kernel? What are the sub components of I/O manager in Windows NT?** *[Bangladesh Bank Assistant Maintenance Engineer 2019 CIT book 1052-1053 (ET: BUET)]*
-- **What is operating System? What are the main components of operating System?** *[Bangladesh Competition Commission Programmer 2019 CIT book 1059 (ET: DU)]*
-- **(গ) Operating System-এর সংগঠন সহ কাজ উল্লেখ করুন।** *[16th NTRCA Lecturer (ICT) (CSE): 2019 CIT book 1067-1068 (ET: N/A)]*
-- **(খ) Time shearing operating system and Real time operating system-এর মধ্যে পার্থক্য লিখুন।** *[16th NTRCA Lecturer (ICT) (CSE): 2019 CIT book 1072 (ET: N/A)]*
-- **(ক) মাল্টি প্রোগ্রামিং অপারেটিং সিস্টেম কী? সচিত্র বর্ণনা করুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 CIT book 1092 (ET: N/A)]*
-- **Discuss the Operating System architecture and how it works?** *[BINA Assistant Programmer 2019 CIT book 1155 (ET: IBA)]*
-- **Difference between Multiprocessing and Multitasking.** *[Palli Sanchay Bank Assistant Database Administrator 2018 CIT book 1169 (ET: N/A)]*
-- **Difference between Multitasking and Multiprogramming.** *[NWPGCL Assistant Engineer (CSE) 2018 CIT book 1213 (ET: N/A)]*
-- **Explain the functionalities of operating system.** *[ICT Ministry Assistant Programmer 2017 CIT book 1239-1240 (ET: N/A)]*
+- **Define: Socket, Kernel, Process, Program, Multiprogramming, Context Switching; Explain Preemptive Priority Scheduling algorithm with illustration; Explain LRU and NRU Page Replacement algorithm.** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 CMPCT 302 (ET: BIBM)]*
+- **Explain how can multiprogramming be achieved on a uniprocessor system?** *[BGDCL Assistant Manager (CSE) 15.03.2024 CMPCT 379 (ET: BUET)]*
+- **Write the difference between shell and kernel?** *[Bangladesh Oil Gas Mineral Corporation (PetroBangla) Assistant Manager (CSE/IT) 31.06.2024 CMPCT 1454 (ET: BUET)]*
+- **DOS কী? অপারেটিং সিস্টেমের কাজ ও প্রকারভেদ ব্যাখ্যা করুন।** *[18th NTRCA Assistant Teacher (ICT) 12.07.2024 CMPCT 407 (ET: N/A)]*
+- **Write down the difference between Multitasking and Multiprocessing.** *[DESCO Sub-Assistant Engineer 20.05.2023 CMPCT 581 (ET: DESCO)]*
+- **(b) What is the difference between micro kernel and macro kernel in the context of OS?** *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 CMPCT 490 (ET: N/A)]*
+- **অথবা, (ক) Blocking এবং Buffering OS এর পার্থক্য লিখুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 CMPCT 610 (ET: N/A)]*
+- **(গ) Real Time System বলতে কী বোঝায় ব্যাখ্যা করুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 625 (ET: N/A)]*
+- **Explain context switching in Operating System.** *[MGMCL Assistant Manager (ICT) 20.05.2022 CMPCT 649 (ET: BUET)]*
+- **Which Operating system is considered as an Open source?** *[BARI Assistant Maintenance Engineer 26.08.2022 CMPCT 702 (ET: N/A)]*
+- **What is kernel? Write down the objectives of kernel.** *[SPCB Sub-Assistant Programmer 2022 CMPCT 740 (ET: N/A)]*
+- **IBM প্রতিষ্ঠান কর্তৃক কোন Operating System প্রস্তুত করা হয়?** *[BPSC Computer Operator 2021 CMPCT 781 (ET: N/A)]*
+- **Explain: Kernel, Cache, Virtual Memory and RAID.** *[SPCBL Assistant Maintenance Engineer 20.11.2021 CMPCT 872-873 (ET: N/A)]*
+- **(a) Briefly describe the function that measure the efficiency of an operating system.** *[BPSC Assistant Maintenance Engineer (ICT) 2020 CMPCT 1025 (ET: N/A)]*
+- **What is the difference between micro kernel and macro kernel? What are the sub components of I/O manager in Windows NT?** *[Bangladesh Bank Assistant Maintenance Engineer 2019 CMPCT 1052-1053 (ET: BUET)]*
+- **What is operating System? What are the main components of operating System?** *[Bangladesh Competition Commission Programmer 2019 CMPCT 1059 (ET: DU)]*
+- **(গ) Operating System-এর সংগঠন সহ কাজ উল্লেখ করুন।** *[16th NTRCA Lecturer (ICT) (CSE): 2019 CMPCT 1067-1068 (ET: N/A)]*
+- **(খ) Time shearing operating system and Real time operating system-এর মধ্যে পার্থক্য লিখুন।** *[16th NTRCA Lecturer (ICT) (CSE): 2019 CMPCT 1072 (ET: N/A)]*
+- **(ক) মাল্টি প্রোগ্রামিং অপারেটিং সিস্টেম কী? সচিত্র বর্ণনা করুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 CMPCT 1092 (ET: N/A)]*
+- **Discuss the Operating System architecture and how it works?** *[BINA Assistant Programmer 2019 CMPCT 1155 (ET: IBA)]*
+- **Difference between Multiprocessing and Multitasking.** *[Palli Sanchay Bank Assistant Database Administrator 2018 CMPCT 1169 (ET: N/A)]*
+- **Difference between Multitasking and Multiprogramming.** *[NWPGCL Assistant Engineer (CSE) 2018 CMPCT 1213 (ET: N/A)]*
+- **Explain the functionalities of operating system.** *[ICT Ministry Assistant Programmer 2017 CMPCT 1239-1240 (ET: N/A)]*
 
 ## Deadlock & Resource Allocation (6, 25)
 
@@ -1295,39 +1295,39 @@ Three basic techniques to control deadlocks:
 *Source (GfG): Conditions for Deadlock in Operating System, Banker's Algorithm in Operating System, Deadlock Prevention, Resource Allocation Graph — https://www.geeksforgeeks.org/conditions-for-deadlock-in-operating-system/, https://www.geeksforgeeks.org/bankers-algorithm-in-operating-system-2/, https://www.geeksforgeeks.org/operating-systems/deadlock-prevention/, https://www.geeksforgeeks.org/operating-systems/resource-allocation-graph-rag-in-operating-system/. Wait-die/wound-wait, textbook snapshot table and S_i sum rule: (not from GfG)*
 
 **Previous MCQ questions:**
-- **A system has 6 identical resources and N processes competing for them. Each process can request at most 2 resources. Which one of the following values of N could lead to a deadlock?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 12 (ET: BIBM)]*
-- **Which one of the following is the deadlock avoidance algorithm?** *[NPCBL Executive Trainee (Software) 2023 CIT book 40 (ET: N/A)]*
-- **Which of the following is not a deadlock handling strategy?** *[NPCBL Executive Trainee (Software) 2023 CIT book 41 (ET: N/A)]*
-- **A system has 12 magnetic tape drives and 3 processes: PO, PI, and P2. Process PO requires 10 tape drives, P1 requires 4 and P2 requires 9 tape drives. The current allocation tape drives of processes P0, PI and P2 is 5, 2, 2, respectively. Which of the following sequence is a safe sequence?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 126 (ET: N/A)]*
-- **A computer system has 6 type drives and each process may need 3 type drives. What is the maximum number of processes than is guaranteed to be deadlock free?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 164 (ET: N/A)]*
-- **The request and release of resources are-** *[BPSC Assistant Maintenance Engineer 2019 CIT book 194 (ET: N/A)]*
+- **A system has 6 identical resources and N processes competing for them. Each process can request at most 2 resources. Which one of the following values of N could lead to a deadlock?** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 12 (ET: BIBM)]*
+- **Which one of the following is the deadlock avoidance algorithm?** *[NPCBL Executive Trainee (Software) 2023 CMPCT 40 (ET: N/A)]*
+- **Which of the following is not a deadlock handling strategy?** *[NPCBL Executive Trainee (Software) 2023 CMPCT 41 (ET: N/A)]*
+- **A system has 12 magnetic tape drives and 3 processes: PO, PI, and P2. Process PO requires 10 tape drives, P1 requires 4 and P2 requires 9 tape drives. The current allocation tape drives of processes P0, PI and P2 is 5, 2, 2, respectively. Which of the following sequence is a safe sequence?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CMPCT 126 (ET: N/A)]*
+- **A computer system has 6 type drives and each process may need 3 type drives. What is the maximum number of processes than is guaranteed to be deadlock free?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CMPCT 164 (ET: N/A)]*
+- **The request and release of resources are-** *[BPSC Assistant Maintenance Engineer 2019 CMPCT 194 (ET: N/A)]*
 
 **Previous Written questions:**
-- **What is Deadlock? Given a scenery and find out the process is face deadlock sitiation?** *[IFIC Bank Officer IT 2025 CIT book 1448 (ET: IFIC)]*
-- **The four conditions that are necessary for a resource deadlock to occur are mutual exclusion, hold and wait, no preemption and circular wait. Give an example to show that these conditions are not sufficient for a resource deadlock to occur.** *[DPDC Assistant Manager (ICT) 27.06.2025 CIT book 1364 (ET: BUET)]*
-- **(a) Define operating system. Why resource allocation graph used for deadlock detection?** *[Cadet College (Combined) Lecturer ICT 11.05.2025 CIT book 1446 (ET: N/A)]*
-- **What is Deadlock? Write Conditions for Deadlock and also write Deadlock.** *[BUET Assistant Programmer 21.06.2025 CIT book 1434 (ET: BUET)]*
-- **Banker's Algorithm: 5 processes P_0 through P_4; 3 resource types A (10 instances), B (5 instances), and C (7 instances). (a) Need matrix (b) Safe state or Unsafe. Snapshot at time T_0.** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CIT book 1321 (ET: DU)]*
-- **(a) Explain Circular wait deadlock.** *[Titas Gas Assistant Engineer (CSE) 24.05.2024 CIT book 415 (ET: BUET)]*
-- **Give the necessary conditions for deadlock to occur. Is it possible to have deadlock involving only a single process? Explain your answer.** *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 CIT book 422 (ET: BIBM)]*
-- **Deadlock এর চারটি শর্ত লিখ।** *[BTCL - JAM ( Technical) 05.04.2024 CIT book 381 (ET: BUET)]*
-- **What is deadlock? Draw its diagram.** *[BKSP Assistant Programmer 13.07.2024 CIT book 1457 (ET: N/A)]*
-- **(ক) Deadlock কী? Deadlock Handling করার বিভিন্ন উপায়সমূহ আলোচনা করুন।** *[18th NTRCA - College Lecturer (ICT) 13.07.2024 CIT book 413 (ET: N/A)]*
-- **What are the four necessary condition of deadlock in an operating system?** *[Milk Vita Assistant Manager (CSE/MIS) 2023 CIT book 472 (ET: N/A)]*
-- **(a) What is deadlock in operating system (OS)? What are the four necessary and sufficient conditions behind deadlock?** *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 CIT book 490 (ET: N/A)]*
-- **(b) A system has P processes each needing a maximum of m resources and a total of r resources available. Which conditions must hold to make the system deadlock free?** *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 CIT book 492 (ET: N/A)]*
-- **Name and define characteristics properties of the Deadlock situation in a computer system.** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CIT book 677 (ET: N/A)]*
-- **(b) What are the conditions for deadlock situations? Explain briefly.** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 CIT book 688 (ET: N/A)]*
-- **Banker's Algorithm: 5 processes P_0 through P_4; 3 resource types A (10 instances), B (5 instances), and C (7 instances). Snapshot at time T_0. Check that Request ≤ Available. Executing safety algorithm shows that sequence ⟨P_1, P_3, P_4, P_0, P_2⟩ satisfies safety requirement.** *[RAKUB Maintenance Engineer (PO) 05.10.2021 CIT book 855 (ET: N/A)]*
-- **(a) What is Artificial Intelligence (AI)? What are the necessary conditions for a deadlock in an operating system?** *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 CIT book 890 (ET: N/A)]*
-- **What is Deadlock? Explain two situations where deadlock condition occurs.** *[Janata Bank Assistant System Administrator 2021 CIT book 938 (ET: N/A)]*
-- **A, B two resources. Two processes (P1 and P2) share these resources. When a process request for a resources, if that resource is free then it will be allocated with that resources. If the resources are not free then the process will halt. Now the scenario is:** *[DPDC ( Technical part) JAM (ICT) 2020 CIT book 973 (ET: BUET)]*
-- **What is Operating Systems Deadlock? কীভাবে Deadlock দূর করা যায়?** *[BPSC Assistant Maintenance Engineer (CSE) 2020 CIT book 1019 (ET: N/A)]*
-- **(d) Define Deadlock. Write down the necessary conditions for deadlock.** *[BPSC Assistant Maintenance Engineer (ICT) 2020 CIT book 1026 (ET: N/A)]*
-- **Four condition of deadlock in Operating System. Suppose, n processes, P_1, P_2...P_n share m identical resource units which can be reserved and released one at a time. The maximum resources request of process P_i is S_i, where S_i>0. Which one is sufficient condition for ensuring that deadlock doesn't occur?** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CIT book 1036 (ET: BUET)]*
-- **(b) What are the conditions for a deadlock situation?** *[BPSC Assistant Programmer (CSE) 2019 CIT book 1130 (ET: N/A)]*
-- **Describe three basic techniques that exist to control deadlocks in databases. (05)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [BTBX it book 312-313]]*
-- **What are the four necessary conditions for a deadlock to occur?** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [CIT book 439]]*
+- **What is Deadlock? Given a scenery and find out the process is face deadlock sitiation?** *[IFIC Bank Officer IT 2025 CMPCT 1448 (ET: IFIC)]*
+- **The four conditions that are necessary for a resource deadlock to occur are mutual exclusion, hold and wait, no preemption and circular wait. Give an example to show that these conditions are not sufficient for a resource deadlock to occur.** *[DPDC Assistant Manager (ICT) 27.06.2025 CMPCT 1364 (ET: BUET)]*
+- **(a) Define operating system. Why resource allocation graph used for deadlock detection?** *[Cadet College (Combined) Lecturer ICT 11.05.2025 CMPCT 1446 (ET: N/A)]*
+- **What is Deadlock? Write Conditions for Deadlock and also write Deadlock.** *[BUET Assistant Programmer 21.06.2025 CMPCT 1434 (ET: BUET)]*
+- **Banker's Algorithm: 5 processes P_0 through P_4; 3 resource types A (10 instances), B (5 instances), and C (7 instances). (a) Need matrix (b) Safe state or Unsafe. Snapshot at time T_0.** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CMPCT 1321 (ET: DU)]*
+- **(a) Explain Circular wait deadlock.** *[Titas Gas Assistant Engineer (CSE) 24.05.2024 CMPCT 415 (ET: BUET)]*
+- **Give the necessary conditions for deadlock to occur. Is it possible to have deadlock involving only a single process? Explain your answer.** *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 CMPCT 422 (ET: BIBM)]*
+- **Deadlock এর চারটি শর্ত লিখ।** *[BTCL - JAM ( Technical) 05.04.2024 CMPCT 381 (ET: BUET)]*
+- **What is deadlock? Draw its diagram.** *[BKSP Assistant Programmer 13.07.2024 CMPCT 1457 (ET: N/A)]*
+- **(ক) Deadlock কী? Deadlock Handling করার বিভিন্ন উপায়সমূহ আলোচনা করুন।** *[18th NTRCA - College Lecturer (ICT) 13.07.2024 CMPCT 413 (ET: N/A)]*
+- **What are the four necessary condition of deadlock in an operating system?** *[Milk Vita Assistant Manager (CSE/MIS) 2023 CMPCT 472 (ET: N/A)]*
+- **(a) What is deadlock in operating system (OS)? What are the four necessary and sufficient conditions behind deadlock?** *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 CMPCT 490 (ET: N/A)]*
+- **(b) A system has P processes each needing a maximum of m resources and a total of r resources available. Which conditions must hold to make the system deadlock free?** *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 CMPCT 492 (ET: N/A)]*
+- **Name and define characteristics properties of the Deadlock situation in a computer system.** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 677 (ET: N/A)]*
+- **(b) What are the conditions for deadlock situations? Explain briefly.** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 CMPCT 688 (ET: N/A)]*
+- **Banker's Algorithm: 5 processes P_0 through P_4; 3 resource types A (10 instances), B (5 instances), and C (7 instances). Snapshot at time T_0. Check that Request ≤ Available. Executing safety algorithm shows that sequence ⟨P_1, P_3, P_4, P_0, P_2⟩ satisfies safety requirement.** *[RAKUB Maintenance Engineer (PO) 05.10.2021 CMPCT 855 (ET: N/A)]*
+- **(a) What is Artificial Intelligence (AI)? What are the necessary conditions for a deadlock in an operating system?** *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 CMPCT 890 (ET: N/A)]*
+- **What is Deadlock? Explain two situations where deadlock condition occurs.** *[Janata Bank Assistant System Administrator 2021 CMPCT 938 (ET: N/A)]*
+- **A, B two resources. Two processes (P1 and P2) share these resources. When a process request for a resources, if that resource is free then it will be allocated with that resources. If the resources are not free then the process will halt. Now the scenario is:** *[DPDC ( Technical part) JAM (ICT) 2020 CMPCT 973 (ET: BUET)]*
+- **What is Operating Systems Deadlock? কীভাবে Deadlock দূর করা যায়?** *[BPSC Assistant Maintenance Engineer (CSE) 2020 CMPCT 1019 (ET: N/A)]*
+- **(d) Define Deadlock. Write down the necessary conditions for deadlock.** *[BPSC Assistant Maintenance Engineer (ICT) 2020 CMPCT 1026 (ET: N/A)]*
+- **Four condition of deadlock in Operating System. Suppose, n processes, P_1, P_2...P_n share m identical resource units which can be reserved and released one at a time. The maximum resources request of process P_i is S_i, where S_i>0. Which one is sufficient condition for ensuring that deadlock doesn't occur?** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CMPCT 1036 (ET: BUET)]*
+- **(b) What are the conditions for a deadlock situation?** *[BPSC Assistant Programmer (CSE) 2019 CMPCT 1130 (ET: N/A)]*
+- **Describe three basic techniques that exist to control deadlocks in databases. (05)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [BTBX 312-313]]*
+- **What are the four necessary conditions for a deadlock to occur?** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [CMPCT 439]]*
 
 ## Virtual Memory & Page Replacement (Thrashing) (10, 17)
 
@@ -1530,35 +1530,35 @@ Handling techniques:
 *Source (GfG): Virtual Memory in Operating System, Page Replacement Algorithms in Operating Systems, Belady's Anomaly in Page Replacement Algorithms, Techniques to handle Thrashing — https://www.geeksforgeeks.org/operating-systems/virtual-memory-in-operating-system/, https://www.geeksforgeeks.org/operating-systems/page-replacement-algorithms-in-operating-systems/, https://www.geeksforgeeks.org/operating-systems/beladys-anomaly-in-page-replacement-algorithms/, https://www.geeksforgeeks.org/operating-systems/techniques-to-handle-thrashing/. Cache note, EAT numeric example and the 15/12/9 counts: (not from GfG, computed by stepping through)*
 
 **Previous MCQ questions:**
-- **Which of the following page replacement algorithms suffers from Belady’s anomaly?** *[Combined Bank Senior Officer (IT) 17.05.2024 CIT book 8 (ET: BIBM)]*
-- **What is the relationship between Paging and Virtual memory?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CIT book 45 (ET: N/A)]*
-- **Consider a virtual memory system with FIFO page replacement policy. For an arbitrary page access pattern, increasing the number of page frames in main memory will–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 127 (ET: N/A)]*
-- **Applying the LRU page replacement to the reference string 1 2 4 5 2 1 2 4. The main memory can accommodate pages and it already has pages and 2. Pape I came in before page 2 How many page faults will court?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 128 (ET: N/A)]*
-- **Consider a virtual memory system where three pages are allocated for real memory. If the page replacement algorithm used is FIFO, how many page replacements take place for the access sequence: 1, 3, 2, 1, 4, 5, 2, 3, 4, 5?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 90 (ET: N/A)]*
-- **Virtual memory located on:** *[Combined 2 Banks Senior Officer (IT) 2020 CIT book 171 (ET: N/A)]*
-- **Virtually memory হিসেবে RAM এর পাশাপাশি কোনটি ব্যবহার হয়?** *[BPSC Assistant Network Engineer 2019 CIT book 196 (ET: N/A)]*
-- **Memory management scheme by which a computer stores and retrieves data from secondary storage for use in main memory is-** *[Combined Bank Senior Officer (IT) 2018 CIT book 223 (ET: DU)]*
-- **Swap space exists in ---** *[Janata Bank Limited Assistant Engineer (IT) 2015 CIT book 260 (ET: N/A)]*
-- **A page fault occurs ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 CIT book 270 (ET: N/A)]*
+- **Which of the following page replacement algorithms suffers from Belady’s anomaly?** *[Combined Bank Senior Officer (IT) 17.05.2024 CMPCT 8 (ET: BIBM)]*
+- **What is the relationship between Paging and Virtual memory?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CMPCT 45 (ET: N/A)]*
+- **Consider a virtual memory system with FIFO page replacement policy. For an arbitrary page access pattern, increasing the number of page frames in main memory will–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CMPCT 127 (ET: N/A)]*
+- **Applying the LRU page replacement to the reference string 1 2 4 5 2 1 2 4. The main memory can accommodate pages and it already has pages and 2. Pape I came in before page 2 How many page faults will court?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CMPCT 128 (ET: N/A)]*
+- **Consider a virtual memory system where three pages are allocated for real memory. If the page replacement algorithm used is FIFO, how many page replacements take place for the access sequence: 1, 3, 2, 1, 4, 5, 2, 3, 4, 5?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CMPCT 90 (ET: N/A)]*
+- **Virtual memory located on:** *[Combined 2 Banks Senior Officer (IT) 2020 CMPCT 171 (ET: N/A)]*
+- **Virtually memory হিসেবে RAM এর পাশাপাশি কোনটি ব্যবহার হয়?** *[BPSC Assistant Network Engineer 2019 CMPCT 196 (ET: N/A)]*
+- **Memory management scheme by which a computer stores and retrieves data from secondary storage for use in main memory is-** *[Combined Bank Senior Officer (IT) 2018 CMPCT 223 (ET: DU)]*
+- **Swap space exists in ---** *[Janata Bank Limited Assistant Engineer (IT) 2015 CMPCT 260 (ET: N/A)]*
+- **A page fault occurs ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 CMPCT 270 (ET: N/A)]*
 
 **Previous Written questions:**
-- **What is Thrashing? How does it impact CPU performance and system efficiency?** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [BTBX it book 228]]*
+- **What is Thrashing? How does it impact CPU performance and system efficiency?** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [BTBX 228]]*
 - **Consider the following page reference string: 7, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3, 2, 1, 2, 0, 1, 7, 0, 1. Assuming a system with 3 page frames initially empty, calculate the number of page faults using the following page replacement algorithms: (i) FIFO (First-In, First-Out), (ii) LRU (Least Recently Used), and (iii) Optimal Page Replacement.** *[BSCCPL AME 21-08-2026 (BUET)]*
-- **Explain the concept of thrashing in an operating system, describing how it occurs in a demand-paged virtual memory system and how it impacts CPU utilization and overall system performance.** *[Combined Bank Senior Officer (IT) 17.10.2025 CIT book 1422 (ET: E-Zone)]*
-- **a) Write about notes on i) Virtual memory, and ii) Cache memory.** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CIT book 1343 (ET: N/A)]*
-- **Consider a reference string 4,7,6,1,2,7,2 the number of frames in the memory is 3. Using page Replacement Algorithm (LRU), find the number of page fault.** *[BPDB Assistant Engineer (CSE) 10.05.2024 CIT book 391 (ET: BUET)]*
-- **Why virtual memory needed?** *[Dhaka Mass Transit Company Limited (DMTCL) Assistant Engineer (ICT) 27.01.2023 CIT book 477 (ET: N/A)]*
-- **Consider page reference string 1, 3, 0, 3, 5, 6, 3 with 3 page frames. Find the number of page faults.** *[Combined Bank Assistant Programmer 09.06.2023 CIT book 493 (ET: N/A)]*
-- **Difference between physical memory and virtual memory, also describe the advantages and disadvantages of virtual memory.** *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 CIT book 553 (ET: BIBM)]*
-- **(c) Define paging and trashing in the context of OS.** *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 CIT book 490 (ET: N/A)]*
-- **What is page fault in computing systems? What does it occur?** *[BICIC Assistant Programmer 2022 CIT book 632 (ET: BUET)]*
-- **Write short note on Virtual Memory and Cache memory.** *[SPCB Sub-Assistant Programmer 2022 CIT book 738 (ET: N/A)]*
-- **(ii) Virtual Memory এর প্রয়োজনীয়তা কি ব্যাখ্যা করুন।** *[BPSC Assistant Programmer (Ministry of Commerce) 2021 CIT book 786 (ET: N/A)]*
-- **A system uses 3 page frames for storing process pages in main memory. It uses the Least Recently Used (LRU) page replacement policy. Assume that all the page frames are initially empty. What is the total number of page faults that will occur while processing the page reference string given below? 4, 7, 6, 1, 7, 6, 1, 2, 7, 2.** *[BPDB Assistant Engineer (CSE) 2021 CIT book 817 (ET: BUET)]*
-- **Briefly explain the concept of ‘Thrashing’ in terms of OS.** *[Titas Gas Assistant Engineer (CSE) 2021 CIT book 822 (ET: BUET)]*
-- **(a) What do you mean by virtual memory?** *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 CIT book 895 (ET: N/A)]*
-- **A system uses 8 page frames to store process pages in main memory. It uses the minimum page replacement policy. Assume that all page frames are initially blank. 64 separate pages were inserted and then the pages were inserted in reverse order. How many pages will be miss?** *[SGFL Assistant General Engineer 2021 CIT book 936 (ET: BUET)]*
-- **(খ) Virtual Memory বলতে কী বোঝায়? এর কার্যপদ্ধতি সংক্ষেপে বর্ণনা করুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 CIT book 1093 (ET: N/A)]*
+- **Explain the concept of thrashing in an operating system, describing how it occurs in a demand-paged virtual memory system and how it impacts CPU utilization and overall system performance.** *[Combined Bank Senior Officer (IT) 17.10.2025 CMPCT 1422 (ET: E-Zone)]*
+- **a) Write about notes on i) Virtual memory, and ii) Cache memory.** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CMPCT 1343 (ET: N/A)]*
+- **Consider a reference string 4,7,6,1,2,7,2 the number of frames in the memory is 3. Using page Replacement Algorithm (LRU), find the number of page fault.** *[BPDB Assistant Engineer (CSE) 10.05.2024 CMPCT 391 (ET: BUET)]*
+- **Why virtual memory needed?** *[Dhaka Mass Transit Company Limited (DMTCL) Assistant Engineer (ICT) 27.01.2023 CMPCT 477 (ET: N/A)]*
+- **Consider page reference string 1, 3, 0, 3, 5, 6, 3 with 3 page frames. Find the number of page faults.** *[Combined Bank Assistant Programmer 09.06.2023 CMPCT 493 (ET: N/A)]*
+- **Difference between physical memory and virtual memory, also describe the advantages and disadvantages of virtual memory.** *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 CMPCT 553 (ET: BIBM)]*
+- **(c) Define paging and trashing in the context of OS.** *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 CMPCT 490 (ET: N/A)]*
+- **What is page fault in computing systems? What does it occur?** *[BICIC Assistant Programmer 2022 CMPCT 632 (ET: BUET)]*
+- **Write short note on Virtual Memory and Cache memory.** *[SPCB Sub-Assistant Programmer 2022 CMPCT 738 (ET: N/A)]*
+- **(ii) Virtual Memory এর প্রয়োজনীয়তা কি ব্যাখ্যা করুন।** *[BPSC Assistant Programmer (Ministry of Commerce) 2021 CMPCT 786 (ET: N/A)]*
+- **A system uses 3 page frames for storing process pages in main memory. It uses the Least Recently Used (LRU) page replacement policy. Assume that all the page frames are initially empty. What is the total number of page faults that will occur while processing the page reference string given below? 4, 7, 6, 1, 7, 6, 1, 2, 7, 2.** *[BPDB Assistant Engineer (CSE) 2021 CMPCT 817 (ET: BUET)]*
+- **Briefly explain the concept of ‘Thrashing’ in terms of OS.** *[Titas Gas Assistant Engineer (CSE) 2021 CMPCT 822 (ET: BUET)]*
+- **(a) What do you mean by virtual memory?** *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 CMPCT 895 (ET: N/A)]*
+- **A system uses 8 page frames to store process pages in main memory. It uses the minimum page replacement policy. Assume that all page frames are initially blank. 64 separate pages were inserted and then the pages were inserted in reverse order. How many pages will be miss?** *[SGFL Assistant General Engineer 2021 CMPCT 936 (ET: BUET)]*
+- **(খ) Virtual Memory বলতে কী বোঝায়? এর কার্যপদ্ধতি সংক্ষেপে বর্ণনা করুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 CMPCT 1093 (ET: N/A)]*
 
 ## Process Management & Process States (11, 14)
 
@@ -1755,33 +1755,33 @@ A process spends its whole life moving between these states, and the PCB is simp
 *Source (GfG): States of a Process in Operating Systems, Process Table and Process Control Block (PCB), Zombie and Orphan Processes in C, fork() System Call — https://www.geeksforgeeks.org/operating-systems/states-of-a-process-in-operating-systems/, https://www.geeksforgeeks.org/operating-systems/process-table-and-process-control-block-pcb/, https://www.geeksforgeeks.org/operating-systems/zombie-and-orphan-processes-in-c/, https://www.geeksforgeeks.org/operating-systems/fork-system-call/. Memory layout, dispatcher, daemon, queueing diagram: (not from GfG)*
 
 **Previous MCQ questions:**
-- **A process needs I/O operations, it switches to _____** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CIT book xix (ET: DU)]*
-- **In Unix operating system, which system call is used for creating a new process?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 126 (ET: N/A)]*
-- **Which one of the following statements is true with respect to Printer Daemon process?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 103 (ET: N/A)]*
-- **Which is not the state of a process in an Operating System?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 166 (ET: N/A)]*
-- **The maximum number of processes that can be in ready state in computer system with n CPU's is—** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CIT book 204 (ET: AUST)]*
-- **In UNIX, processes that have finished execution but have not yet had their status collected are known as-** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CIT book 205 (ET: AUST)]*
-- **A common representation of process scheduling is -** *[BPSC Assistant Maintenance Engineer 2019 CIT book 192 (ET: N/A)]*
-- **To execute a program, an OS creates a number of ________, each one for, running a different program.** *[BPSC Assistant Maintenance Engineer 2019 CIT book 194 (ET: N/A)]*
-- **Multi-Threaded programs are-** *[Combined 3 Bank Assistant Programmer 2018 CIT book 230 (ET: N/A)]*
-- **The main program in an operating system is called:** *[Combined 3 Bank Assistant Programmer 2018 CIT book 232 (ET: N/A)]*
-- **Which of the following is not the state of a process in process Control Block (PCB)?** *[Janata Bank Limited Assistant Engineer (IT) 2015 CIT book 260 (ET: N/A)]*
+- **A process needs I/O operations, it switches to _____** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CMPCT xix (ET: DU)]*
+- **In Unix operating system, which system call is used for creating a new process?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CMPCT 126 (ET: N/A)]*
+- **Which one of the following statements is true with respect to Printer Daemon process?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CMPCT 103 (ET: N/A)]*
+- **Which is not the state of a process in an Operating System?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CMPCT 166 (ET: N/A)]*
+- **The maximum number of processes that can be in ready state in computer system with n CPU's is—** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CMPCT 204 (ET: AUST)]*
+- **In UNIX, processes that have finished execution but have not yet had their status collected are known as-** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CMPCT 205 (ET: AUST)]*
+- **A common representation of process scheduling is -** *[BPSC Assistant Maintenance Engineer 2019 CMPCT 192 (ET: N/A)]*
+- **To execute a program, an OS creates a number of ________, each one for, running a different program.** *[BPSC Assistant Maintenance Engineer 2019 CMPCT 194 (ET: N/A)]*
+- **Multi-Threaded programs are-** *[Combined 3 Bank Assistant Programmer 2018 CMPCT 230 (ET: N/A)]*
+- **The main program in an operating system is called:** *[Combined 3 Bank Assistant Programmer 2018 CMPCT 232 (ET: N/A)]*
+- **Which of the following is not the state of a process in process Control Block (PCB)?** *[Janata Bank Limited Assistant Engineer (IT) 2015 CMPCT 260 (ET: N/A)]*
 
 **Previous Written questions:**
-- **(b) What is process? Describe different states of a process.** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CIT book 1352 (ET: N/A)]*
-- **(c) Define context switch with proper example.** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CIT book 1352 (ET: N/A)]*
-- **(খ) Process কী? বিভিন্ন ধরনের Process state এর কাজ বর্ণনা করুন।** *[18th NTRCA - College Lecturer (ICT) 13.07.2024 CIT book 414 (ET: N/A)]*
-- **Explain the process state.** *[EGCB Sub-Divisional Engineer (ICT) 28.01.2023 CIT book 563 (ET: BUET)]*
-- **(ক) Process কী? একটি Process এর বিভিন্ন ধাপগুলো লিখুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CIT book 623 (ET: N/A)]*
-- **অথবা, (ক) Process Control Block (PCB) কী? এটি একটি Process সংক্রান্ত যে যে তথ্য রাখে সেগুলো লিখুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CIT book 624 (ET: N/A)]*
-- **Write down the name of four information stored in PCB (Process Control Block).** *[RPGCL Assistant Manager (ICT) 2022 CIT book 653 (ET: BUET)]*
-- **Operating System এর Process state diagram অঙ্কন করুন?** *[DESCO Sub-Assistant Engineer (CSE) 16.09.2022 CIT book 698 (ET: DPI)]*
-- **(i) Operating System এর Process State Transition Diagram আঁকুন ও ব্যাখ্যা করুন।** *[BPSC Assistant Programmer (Ministry of Commerce) 2021 CIT book 786 (ET: N/A)]*
-- **Operating System এর ক্ষেত্রে নিম্নোক্ত Process State গুলো ব্যবহার করে State Diagram অংকন করুন। [New, ready, Wait, Run, Terminated]** *[NWPGCL Assistant Manager(ICT) 2020 CIT book 1040 (ET: DPI)]*
-- **(c) What are the difference between process and threads?** *[BPSC Assistant Programmer (CSE) 2019 CIT book 1130 (ET: N/A)]*
-- **(b) What are the difference between process and thread?** *[BPSC Assistant Programmer (ICT) 2019 CIT book 1139 (ET: N/A)]*
-- **(b) What is process? Describe different states of a process.** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [BTBX it book 72-73]]*
-- **What are the five states of a process in an operating system?** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [CIT book 439]]*
+- **(b) What is process? Describe different states of a process.** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CMPCT 1352 (ET: N/A)]*
+- **(c) Define context switch with proper example.** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CMPCT 1352 (ET: N/A)]*
+- **(খ) Process কী? বিভিন্ন ধরনের Process state এর কাজ বর্ণনা করুন।** *[18th NTRCA - College Lecturer (ICT) 13.07.2024 CMPCT 414 (ET: N/A)]*
+- **Explain the process state.** *[EGCB Sub-Divisional Engineer (ICT) 28.01.2023 CMPCT 563 (ET: BUET)]*
+- **(ক) Process কী? একটি Process এর বিভিন্ন ধাপগুলো লিখুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 623 (ET: N/A)]*
+- **অথবা, (ক) Process Control Block (PCB) কী? এটি একটি Process সংক্রান্ত যে যে তথ্য রাখে সেগুলো লিখুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 624 (ET: N/A)]*
+- **Write down the name of four information stored in PCB (Process Control Block).** *[RPGCL Assistant Manager (ICT) 2022 CMPCT 653 (ET: BUET)]*
+- **Operating System এর Process state diagram অঙ্কন করুন?** *[DESCO Sub-Assistant Engineer (CSE) 16.09.2022 CMPCT 698 (ET: DPI)]*
+- **(i) Operating System এর Process State Transition Diagram আঁকুন ও ব্যাখ্যা করুন।** *[BPSC Assistant Programmer (Ministry of Commerce) 2021 CMPCT 786 (ET: N/A)]*
+- **Operating System এর ক্ষেত্রে নিম্নোক্ত Process State গুলো ব্যবহার করে State Diagram অংকন করুন। [New, ready, Wait, Run, Terminated]** *[NWPGCL Assistant Manager(ICT) 2020 CMPCT 1040 (ET: DPI)]*
+- **(c) What are the difference between process and threads?** *[BPSC Assistant Programmer (CSE) 2019 CMPCT 1130 (ET: N/A)]*
+- **(b) What are the difference between process and thread?** *[BPSC Assistant Programmer (ICT) 2019 CMPCT 1139 (ET: N/A)]*
+- **(b) What is process? Describe different states of a process.** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [BTBX 72-73]]*
+- **What are the five states of a process in an operating system?** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [CMPCT 439]]*
 
 ## Memory Management & Paging (3, 17)
 
@@ -1982,28 +1982,28 @@ Difference swapping vs paging: swapping moves a whole process; paging moves indi
 *Source (GfG): Paging in Operating Systems, Memory Management in Operating System, Segmentation in Operating System, Paging vs. Segmentation — https://www.geeksforgeeks.org/operating-systems/paging-in-operating-system/, https://www.geeksforgeeks.org/operating-systems/memory-management-in-operating-system/, https://www.geeksforgeeks.org/operating-systems/segmentation-in-operating-system/, https://www.geeksforgeeks.org/operating-systems/difference-between-paging-and-segmentation/. Memory hierarchy sketch, TLB EAT formula and numeric examples: (not from GfG)*
 
 **Previous MCQ questions:**
-- **To keep track of how many frames have been allocated, how many are there, and how many are available, operating system maintain a—** *[Combined Bank Officer (IT) 04.10.2024 CIT book 12 (ET: BIBM)]*
-- **Logical Memory is broken into blocks of the same size called-** *[NPCBL Executive Trainee (Software) 2023 CIT book 38 (ET: N/A)]*
-- **A CPU generates 32-bit virtual addresses. The page size is 4 KB. The processor has a translation look-aside buffer (TLB) which can hold a total of 128 page table entries and is 4-way set associative. The minimum size of the TLB tag is:** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 CIT book 24 (ET: BIBM)]*
+- **To keep track of how many frames have been allocated, how many are there, and how many are available, operating system maintain a—** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 12 (ET: BIBM)]*
+- **Logical Memory is broken into blocks of the same size called-** *[NPCBL Executive Trainee (Software) 2023 CMPCT 38 (ET: N/A)]*
+- **A CPU generates 32-bit virtual addresses. The page size is 4 KB. The processor has a translation look-aside buffer (TLB) which can hold a total of 128 page table entries and is 4-way set associative. The minimum size of the TLB tag is:** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 CMPCT 24 (ET: BIBM)]*
 
 **Previous Written questions:**
 - **A system uses 16 bit logical address and a page size of 1 KB.**
 - **Consider a logical address space of 512 pages, each of 2-KB page size, mapped onto a physical memory containing 128 frames.**
-- **(a) Consider a computer system with the following specifications:** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CIT book 1351 (ET: N/A)]*
-- **Compare “Paging” and “Segmentation” memory management technique?** *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 CIT book 1340 (ET: N/A)]*
-- **The __________ swaps process in and out of the memory.** *[BARI Assistant Maintenance Engineer 15.11.2025 CIT book 1451 (ET: N/A)]*
-- **Difference between Paging and Segmentation.** *[BTCL - JAM ( Technical) 05.04.2024 CIT book 383 (ET: BUET)]*
-- **(ক) Swapping কী? Internal এবং External Fragmentation এর মধ্যে পার্থক্য লিখুন।** *[18th NTRCA - College Lecturer (ICT) 13.07.2024 CIT book 414 (ET: N/A)]*
-- **Find out total number of pages, when page size 4KB and address space 32 bit.** *[Sylhet Gas Field Limited (SGFL) Assistant Engineer (IT) 2023 CIT book 588 (ET: BUET)]*
-- **(ক) Paging এবং Segmentation এর পার্থক্য লিখুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 CIT book 609 (ET: N/A)]*
-- **(খ) Operating System-এর Memory hierarchy সচিত্র বর্ণনা করুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 CIT book 611 (ET: N/A)]*
-- **(খ) Internal এবং External fragmentation এর মধ্যে পার্থক্য লিখুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CIT book 623 (ET: N/A)]*
-- **(a) What is demand paging?** *[BITAC Assistant Maintenance Engineer (ICT) 2021 CIT book 821 (ET: BUET)]*
-- **In the given example, let us assume the jobs and the memory requirements as the following: Job1=90k, Job2=20k, Job3=50k, Job4=200k. Let the free pace memory allocation blocks are: Block1=50k, Block2=100k, Block3=90k, Block4=200k, Block5=50k.** *[Janata Bank Assistant System Administrator 2021 CIT book 939-940 (ET: N/A)]*
-- **(ক) অপারেটিং সিস্টেম এর ক্ষেত্রে Swapping কী? কোন ক্ষেত্রে এটি ব্যবহৃত হয় লিখুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 CIT book 1094 (ET: N/A)]*
-- **(a) What do you mean by page table for memory management? Explain with example.** *[BPSC Assistant Programmer (CSE) 2019 CIT book 1129 (ET: N/A)]*
-- **Why page are sizes always powers of 2?** *[BCC-4TDC Assistant Programmer 2019 CIT book 1161 (ET: BCC)]*
-- **(a) Consider a computer system with the following specifications: 2+2=4** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [BTBX it book 72]]*
+- **(a) Consider a computer system with the following specifications:** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CMPCT 1351 (ET: N/A)]*
+- **Compare “Paging” and “Segmentation” memory management technique?** *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 CMPCT 1340 (ET: N/A)]*
+- **The __________ swaps process in and out of the memory.** *[BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1451 (ET: N/A)]*
+- **Difference between Paging and Segmentation.** *[BTCL - JAM ( Technical) 05.04.2024 CMPCT 383 (ET: BUET)]*
+- **(ক) Swapping কী? Internal এবং External Fragmentation এর মধ্যে পার্থক্য লিখুন।** *[18th NTRCA - College Lecturer (ICT) 13.07.2024 CMPCT 414 (ET: N/A)]*
+- **Find out total number of pages, when page size 4KB and address space 32 bit.** *[Sylhet Gas Field Limited (SGFL) Assistant Engineer (IT) 2023 CMPCT 588 (ET: BUET)]*
+- **(ক) Paging এবং Segmentation এর পার্থক্য লিখুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 CMPCT 609 (ET: N/A)]*
+- **(খ) Operating System-এর Memory hierarchy সচিত্র বর্ণনা করুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 CMPCT 611 (ET: N/A)]*
+- **(খ) Internal এবং External fragmentation এর মধ্যে পার্থক্য লিখুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 623 (ET: N/A)]*
+- **(a) What is demand paging?** *[BITAC Assistant Maintenance Engineer (ICT) 2021 CMPCT 821 (ET: BUET)]*
+- **In the given example, let us assume the jobs and the memory requirements as the following: Job1=90k, Job2=20k, Job3=50k, Job4=200k. Let the free pace memory allocation blocks are: Block1=50k, Block2=100k, Block3=90k, Block4=200k, Block5=50k.** *[Janata Bank Assistant System Administrator 2021 CMPCT 939-940 (ET: N/A)]*
+- **(ক) অপারেটিং সিস্টেম এর ক্ষেত্রে Swapping কী? কোন ক্ষেত্রে এটি ব্যবহৃত হয় লিখুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 CMPCT 1094 (ET: N/A)]*
+- **(a) What do you mean by page table for memory management? Explain with example.** *[BPSC Assistant Programmer (CSE) 2019 CMPCT 1129 (ET: N/A)]*
+- **Why page are sizes always powers of 2?** *[BCC-4TDC Assistant Programmer 2019 CMPCT 1161 (ET: BCC)]*
+- **(a) Consider a computer system with the following specifications: 2+2=4** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [BTBX 72]]*
 
 ## Concurrency, Threads & Multithreading (0, 12)
 
@@ -2206,17 +2206,17 @@ A "what is the output" question with threads or fork: (1) find where the new thr
 
 **Previous Written questions:**
 - **Multi-threaded processing and distributed computing have become essential.** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*
-- **What is Multithreading programming? Why Multithreading used in programming?** *[Combined Bank Assistant Programmer 09.02.2024 CIT book 296 (ET: BIBM)]*
-- **What is Multithreading System?** *[BARI Assistant Maintenance Engineer 10.05.2024 CIT book 1460 (ET: N/A)]*
-- **What is the output of the following code?** *[BAERA Assistant Engineer (CSE) 2023 CIT book 574 (ET: BUET)]*
-- **অথবা, (ক) Thread এর সংজ্ঞা দিন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CIT book 619 (ET: N/A)]*
-- **Write down the thread life cycle.** *[BDCCL Assistant Manager (Cyber Security) 14.10.2022 CIT book 755 (ET: N/A)]*
-- **What is Multi-threading and multi-tasking? Difference between Multi-threading and Multi-tasking?** *[RAKUB Maintenance Engineer (PO) 05.10.2021 CIT book 854 (ET: N/A)]*
-- **(c) What is thread? Give some benefits of multi-threaded programming.** *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 CIT book 889-890 (ET: N/A)]*
-- **(d) Differentiate between thread and process.** *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 CIT book 891 (ET: N/A)]*
-- **What is multitasking and multithreading? What are the advantage threads over process?** *[Bangladesh Competition Commission Programmer 2019 CIT book 1060 (ET: DU)]*
-- **Define thread cancellation, target thread. Enumerate the different RAID level.** *[Sonali & Janata Bank Officer (IT/ICT) 2019 CIT book 1106-1107 (ET: AUST)]*
-- **Why is multithreading used in programming? Explain the advantages of using multithreads in software development.** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [BTBX it book 354]]*
+- **What is Multithreading programming? Why Multithreading used in programming?** *[Combined Bank Assistant Programmer 09.02.2024 CMPCT 296 (ET: BIBM)]*
+- **What is Multithreading System?** *[BARI Assistant Maintenance Engineer 10.05.2024 CMPCT 1460 (ET: N/A)]*
+- **What is the output of the following code?** *[BAERA Assistant Engineer (CSE) 2023 CMPCT 574 (ET: BUET)]*
+- **অথবা, (ক) Thread এর সংজ্ঞা দিন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 619 (ET: N/A)]*
+- **Write down the thread life cycle.** *[BDCCL Assistant Manager (Cyber Security) 14.10.2022 CMPCT 755 (ET: N/A)]*
+- **What is Multi-threading and multi-tasking? Difference between Multi-threading and Multi-tasking?** *[RAKUB Maintenance Engineer (PO) 05.10.2021 CMPCT 854 (ET: N/A)]*
+- **(c) What is thread? Give some benefits of multi-threaded programming.** *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 CMPCT 889-890 (ET: N/A)]*
+- **(d) Differentiate between thread and process.** *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 CMPCT 891 (ET: N/A)]*
+- **What is multitasking and multithreading? What are the advantage threads over process?** *[Bangladesh Competition Commission Programmer 2019 CMPCT 1060 (ET: DU)]*
+- **Define thread cancellation, target thread. Enumerate the different RAID level.** *[Sonali & Janata Bank Officer (IT/ICT) 2019 CMPCT 1106-1107 (ET: AUST)]*
+- **Why is multithreading used in programming? Explain the advantages of using multithreads in software development.** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [BTBX 354]]*
 
 ## File Systems & Disk Management (4, 7)
 
@@ -2399,19 +2399,19 @@ The inode never stores the file's content or its name — only the metadata and 
 *Source (GfG): Inode in Operating System, File Allocation Methods, Difference Between FAT32 and NTFS — https://www.geeksforgeeks.org/operating-systems/inode-in-operating-system/, https://www.geeksforgeeks.org/operating-systems/file-allocation-methods/, https://www.geeksforgeeks.org/difference-between-fat32-and-ntfs/*
 
 **Previous MCQ questions:**
-- **A system has two IDE hard drives that are each divided into primary and extended partitions, which drive letter is assigned to the primary partition of the second drive?** *[Pubali Bank Limited Hardware Engineer 18.03.2023 CIT book 42 (ET: N/A)]*
-- **Which of the following is not a true statement?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 131 (ET: N/A)]*
-- **Which of the following file name extension suggests that the file is backup of another file?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 CIT book 270 (ET: N/A)]*
-- **"INI" extension refers usually what kind of file?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 CIT book 270 (ET: N/A)]*
+- **A system has two IDE hard drives that are each divided into primary and extended partitions, which drive letter is assigned to the primary partition of the second drive?** *[Pubali Bank Limited Hardware Engineer 18.03.2023 CMPCT 42 (ET: N/A)]*
+- **Which of the following is not a true statement?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CMPCT 131 (ET: N/A)]*
+- **Which of the following file name extension suggests that the file is backup of another file?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 CMPCT 270 (ET: N/A)]*
+- **"INI" extension refers usually what kind of file?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 CMPCT 270 (ET: N/A)]*
 
 **Previous Written questions:**
-- **NTFS stands for __________?** *[BARI Assistant Maintenance Engineer 10.05.2024 CIT book 1462 (ET: N/A)]*
-- **(খ) Unix file system এর প্রকারভেদ বর্ণনা করুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 CIT book 610 (ET: N/A)]*
-- **কোন ড্রাইভে ‘My Document’ রাখা হয় এবং NTFS কী?** *[BPSC Computer Operator 2021 CIT book 780 (ET: N/A)]*
-- **A file system with 300 GB uses a file descriptor with 8 direct block address, 1 indirect block address and 1 doubly indirect block address. The size of each disk block is 128 Bytes and the size of each disk block address is 8 Bytes. The maximum possible file size in this file system.** *[BAUST Assistant Programmer 2021 CIT book 917 (ET: N/A)]*
-- **(খ) Direct or Random Access File-প্রক্রিয়াকরণ চিত্রসহ বর্ণনা করুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 CIT book 1095 (ET: N/A)]*
-- **(a) An I/O system with a simple disk gets an average 50 I/O requests per second and average time for a disk to serve an I/O request is 10ms. Calculate the utilization of I/O system.** *[BPSC Assistant Programmer (CSE) 2019 CIT book 1134-1136 (ET: N/A)]*
-- **Explain inode data structures in Linux OS.** *[Agrani Bank Ltd. Senior Officer (IT) 2017 CIT book 1220-1221 (ET: N/A)]*
+- **NTFS stands for __________?** *[BARI Assistant Maintenance Engineer 10.05.2024 CMPCT 1462 (ET: N/A)]*
+- **(খ) Unix file system এর প্রকারভেদ বর্ণনা করুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 CMPCT 610 (ET: N/A)]*
+- **কোন ড্রাইভে ‘My Document’ রাখা হয় এবং NTFS কী?** *[BPSC Computer Operator 2021 CMPCT 780 (ET: N/A)]*
+- **A file system with 300 GB uses a file descriptor with 8 direct block address, 1 indirect block address and 1 doubly indirect block address. The size of each disk block is 128 Bytes and the size of each disk block address is 8 Bytes. The maximum possible file size in this file system.** *[BAUST Assistant Programmer 2021 CMPCT 917 (ET: N/A)]*
+- **(খ) Direct or Random Access File-প্রক্রিয়াকরণ চিত্রসহ বর্ণনা করুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 CMPCT 1095 (ET: N/A)]*
+- **(a) An I/O system with a simple disk gets an average 50 I/O requests per second and average time for a disk to serve an I/O request is 10ms. Calculate the utilization of I/O system.** *[BPSC Assistant Programmer (CSE) 2019 CMPCT 1134-1136 (ET: N/A)]*
+- **Explain inode data structures in Linux OS.** *[Agrani Bank Ltd. Senior Officer (IT) 2017 CMPCT 1220-1221 (ET: N/A)]*
 
 ## Process Synchronization (Semaphores & Critical Section) (2, 4)
 
@@ -2583,14 +2583,14 @@ Whichever thread's `wait()` succeeds enters; the other waits until `signal()`.
 *Source (GfG): Semaphores in Process Synchronization, Critical Section in Synchronization, Mutex vs Semaphore — https://www.geeksforgeeks.org/operating-systems/semaphores-in-process-synchronization/, https://www.geeksforgeeks.org/operating-systems/critical-section-in-synchronization/, https://www.geeksforgeeks.org/operating-systems/mutex-vs-semaphore/*
 
 **Previous MCQ questions:**
-- **A counting semaphore was initialized to 10. Then 6 wait operations and 4 signal operations were completed on this semaphore. The resulting value of the semaphore is___** *[Combined Bank Officer (IT) 04.10.2024 CIT book 13 (ET: BIBM)]*
-- **A critical section is a program segment-** *[Combined Bank Officer (IT) 04.10.2024 CIT book 13 (ET: BIBM)]*
+- **A counting semaphore was initialized to 10. Then 6 wait operations and 4 signal operations were completed on this semaphore. The resulting value of the semaphore is___** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 13 (ET: BIBM)]*
+- **A critical section is a program segment-** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 13 (ET: BIBM)]*
 
 **Previous Written questions:**
 - **Two independent applications running concurrently attempt to update the same file located at the same file location. Both applications may read and modify the file at nearly the same time, creating a possibility of race conditions, lost updates, or inconsistent data. What type of consistency problem can occur in this situation, and which synchronization technique(s) should be used to ensure that only one application can safely update the file at a time? Explain the mechanism and justify the most appropriate solution.** *[BSCCPL AME 21-08-2026 (BUET)]*
-- **What is Semaphore? How would you improve performance when using semaphores?** *[WZPGCL Assistant Engineer (CSE) 27.05.2023 CIT book 504 (ET: N/A)]*
-- **(গ) Process Synchronization এর ক্ষেত্রে Race condition ব্যাখ্যা করুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CIT book 624 (ET: N/A)]*
-- **(ক) Critical Section Problem কী? ইহা কীভাবে সমাধান করা যায়?** *[Software Assistant Programmer 13.10.2022 CIT book 710 (ET: N/A)]*
+- **What is Semaphore? How would you improve performance when using semaphores?** *[WZPGCL Assistant Engineer (CSE) 27.05.2023 CMPCT 504 (ET: N/A)]*
+- **(গ) Process Synchronization এর ক্ষেত্রে Race condition ব্যাখ্যা করুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 624 (ET: N/A)]*
+- **(ক) Critical Section Problem কী? ইহা কীভাবে সমাধান করা যায়?** *[Software Assistant Programmer 13.10.2022 CMPCT 710 (ET: N/A)]*
 
 ## Windows & System Administration (0, 5)
 
@@ -2713,11 +2713,11 @@ Two or more operating systems on one computer, each normally in its own **partit
 *Source (GfG): What Happens When We Turn on Computer?, Booting and Dual Booting of Operating System, Difference Between Domain and Workgroup — https://www.geeksforgeeks.org/operating-systems/what-happens-when-we-turn-on-computer/, https://www.geeksforgeeks.org/operating-systems/booting-and-dual-booting-of-operating-system/, https://www.geeksforgeeks.org/computer-networks/difference-between-domain-and-workgroup/*
 
 **Previous Written questions:**
-- **How to check the IP address in the Windows Command Prompt?** *[BARI Assistant Maintenance Engineer 15.11.2025 CIT book 1451 (ET: N/A)]*
-- **Assume that an office has three departments and each department has 50 to 70 employees who are using computers with Windows operating systems... (a) What is Active Directory? Do you need an Active Directory for such an office? If yes, briefly explain its use under this circumstance.** *[Combined Bank Senior Officer (IT) 17.05.2024 CIT book 323 (ET: BIBM)]*
-- **Describe the booting process in windows system.** *[Pubali Bank Limited Hardware Engineer 18.03.2023 CIT book 565 (ET: N/A)]*
-- **১৯. বর্তমানে উইন্ডোজ অপারেটিং সিস্টেম এর কত তম ভার্সন বাজারজাত করা হয়েছে?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CIT book 942 (ET: N/A)]*
-- **What is main difference between Domain and Workgroup?** *[Bangladesh Bank Assistant Programmer 2016 CIT book 1265 (ET: N/A)]*
+- **How to check the IP address in the Windows Command Prompt?** *[BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1451 (ET: N/A)]*
+- **Assume that an office has three departments and each department has 50 to 70 employees who are using computers with Windows operating systems... (a) What is Active Directory? Do you need an Active Directory for such an office? If yes, briefly explain its use under this circumstance.** *[Combined Bank Senior Officer (IT) 17.05.2024 CMPCT 323 (ET: BIBM)]*
+- **Describe the booting process in windows system.** *[Pubali Bank Limited Hardware Engineer 18.03.2023 CMPCT 565 (ET: N/A)]*
+- **১৯. বর্তমানে উইন্ডোজ অপারেটিং সিস্টেম এর কত তম ভার্সন বাজারজাত করা হয়েছে?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CMPCT 942 (ET: N/A)]*
+- **What is main difference between Domain and Workgroup?** *[Bangladesh Bank Assistant Programmer 2016 CMPCT 1265 (ET: N/A)]*
 
 ## Disk Scheduling Algorithms (0, 0)
 

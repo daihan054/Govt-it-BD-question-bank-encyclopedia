@@ -265,47 +265,47 @@ A router only climbs up to Layer 3 to read the IP address; the end hosts use all
 *Source (GfG): open-systems-interconnection-model-osi — https://www.geeksforgeeks.org/computer-networks/open-systems-interconnection-model-osi/ ; https://www.geeksforgeeks.org/computer-networks/what-is-ddosdistributed-denial-of-service/ (layer-wise attack names)*
 
 **Previous MCQ questions:**
-- **How many layers are there in the software part of networking framework?** *[Combined Bank Senior Officer (IT) 2018 CIT book 223 (ET: DU)]*
-- **Which of the followings is the Protocol Data Unit (PDU) for the application layer in the Internet stack?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 CIT book 183 (ET: N/A)]*
-- **Major function of a transport layer in the OSI model is to perform** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 105 (ET: N/A)]*
-- **Open System Interconnection (OSI) model has ________ layer.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CIT book 160 (ET: N/A)]*
-- **Which layer of OSI determines the interface of the system with the user?** *[BREB Assistant Junior Engineer (IT) 2019 CIT book 218 (ET: N/A)]*
-- **The end-to-end delivery of the entire message is the responsibility of the ________ layer.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 CIT book 262 (ET: N/A)]*
-- **Which of the following BEST explains the functions of OSI layer 4?** *[Pubali Bank Limited Officer (IT) 2012 CIT book 265 (ET: N/A)]*
-- **Which of the following OSI layers handles the routing of data across segments?** *[Pubali Bank Limited Officer (IT) 2012 CIT book 267 (ET: N/A)]*
+- **How many layers are there in the software part of networking framework?** *[Combined Bank Senior Officer (IT) 2018 CMPCT 223 (ET: DU)]*
+- **Which of the followings is the Protocol Data Unit (PDU) for the application layer in the Internet stack?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 CMPCT 183 (ET: N/A)]*
+- **Major function of a transport layer in the OSI model is to perform** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CMPCT 105 (ET: N/A)]*
+- **Open System Interconnection (OSI) model has ________ layer.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CMPCT 160 (ET: N/A)]*
+- **Which layer of OSI determines the interface of the system with the user?** *[BREB Assistant Junior Engineer (IT) 2019 CMPCT 218 (ET: N/A)]*
+- **The end-to-end delivery of the entire message is the responsibility of the ________ layer.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 CMPCT 262 (ET: N/A)]*
+- **Which of the following BEST explains the functions of OSI layer 4?** *[Pubali Bank Limited Officer (IT) 2012 CMPCT 265 (ET: N/A)]*
+- **Which of the following OSI layers handles the routing of data across segments?** *[Pubali Bank Limited Officer (IT) 2012 CMPCT 267 (ET: N/A)]*
 
 **Previous Written questions:**
 - **Mention the layers of the OSI Model and the function of each layer.** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*
-- **OSI মডেলের ৭টি স্তরের কাজ কি? এই সমগ্র স্তরগুলোর ভূমিকা কি?** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CIT book 1464 (ET: N/A)]*
+- **OSI মডেলের ৭টি স্তরের কাজ কি? এই সমগ্র স্তরগুলোর ভূমিকা কি?** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CMPCT 1464 (ET: N/A)]*
 - **What is the OSI model? Explain the functions of each layer with examples.** *[Senior Officer IT (Job ID: 10225) Date: 22-05-2026 (ET: N/A)]*
 - **(b) Name the OSI layers and give one example of a cyber threat at any tree of those layers.** *[NPCBL Sub Assistant Engineer: Cyber Security Analyst Date: 11 July 2026 (ET: N/A)]*
-- **Write bottom to top OSI reference Model.** *[National Legal Aid Services Organization Assistant Maintenance Engineer 18.10.2025 CIT book 1449 (ET: N/A)]*
-- **How many Layers of OSI?** *[BARI Assistant Maintenance Engineer 15.11.2025 CIT book 1450 (ET: N/A)]*
-- **রাউটার OSI এর কোন লেয়ারে থাকে?** *[BARI Assistant Maintenance Engineer 15.11.2025 CIT book 1450 (ET: N/A)]*
-- **Write the name of OSI layers.** *[NSDA Assistant Maintenance Engineer 11.05.2024 CIT book 384 (ET: N/A)]*
-- **Write the name of OSI layers protocol for every layers.** *[NSDA Assistant Maintenance Engineer 11.05.2024 CIT book 384 (ET: N/A)]*
-- **Write down the OSI model.** *[BRiCM Assistant Maintenance Engineer 24.02.2024 CIT book 404 (ET: N/A)]*
-- **What is OSI Model? Write all layer name sequence should be top to bottom or bottom to top.** *[DESCO Assistant Engineer 20.05.2023 CIT book 581 (ET: DESCO)]*
-- **(a) List down the layers of OSI model in top-down manner.** *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 CIT book 480 (ET: N/A)]*
-- **Which layer is used to link the network support layers and user support layers?** *[BCC Assistant Programmer 11.11.2023 CIT book 547 (ET: N/A)]*
-- **What is the number for the Network layer and the support layer?** *[BCC Assistant Programmer 11.11.2023 CIT book 548 (ET: N/A)]*
-- **(c) Write the all layers of OSI model.** *[BARC Programmer 04.08.2023 CIT book 598 (ET: N/A)]*
-- **In order to prevent that the company decided to add end to end encryption techniques which layer of the OSI model is suitable to work in considering parameters like development time, software maintainability and development cost, Give reasons for your concepts.** *[Bangladesh Bank Assistant Programmer 03.02.2023 CIT book 438 (ET: BIBM)]*
-- **(a) What is OSI model? Explain how two computers can exchange information using the OSI model.** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (ICT) 13.09.2022 CIT book 694 (ET: N/A)]*
-- **What is OSI model? Write different layers of OSI model.** *[DESCO Assistant Engineer (CSE) 10.09.2022 CIT book 699 (ET: BUET)]*
-- **(খ) Computer network এর OSI 7-Layer গুলো উদাহরণসহ লিখুন।** *[BPSC Assistant Programmer (ICT Ministry) 2021 CIT book 767 (ET: N/A)]*
-- **Computer Network এ OSI Model এর Layer কয়টি?** *[BPSC Computer Operator 2021 CIT book 781 (ET: N/A)]*
-- **OSI Model এর কাজ কী? এর লেয়ারসমূহ কী কী?** *[BTRC Sub-Assistant Director (Technical) 2021 CIT book 811 (ET: IBA)]*
-- **What is OSI model? Write down the name of OSI model layer.** *[RAKUB Network System Engineer (PO) 10.10.2021 CIT book 837 (ET: N/A)]*
-- **Write down the functionality of OSI model.** *[Combined 4 Banks Assistant Programmer 2020 CIT book 1007-1008 (ET: DU)]*
-- **OSI Model এর Layer গুলো বর্ণনা করুন।** *[BPSC Assistant Maintenance Engineer (CSE) 2020 CIT book 1019 (ET: N/A)]*
-- **(ক) OSI Model (Layer) এর সাতটি Layer কী কী? প্রথম দুটি সংক্ষেপে বর্ণনা করুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 CIT book 1097-1098 (ET: N/A)]*
-- **Describe the OSI layers. Draw a diagram to show the hierarchy when the data is transmitted or received.** *[Combined Bank Senior Officer (IT/ICT) 2019 CIT book 1114 (ET: DU)]*
-- **OSI model এর layer গুলোর নাম লিখ।** *[NPCBL Junior Technical Engineer 2019 CIT book 1148 (ET: BUET)]*
-- **What is OSI model? Which layers are important for data transfer and user interaction?** *[Bangladesh Water Development Board Assistant Programmer 2018 CIT book 1189 (ET: N/A)]*
-- **Name OSI layer that transmitted bit stream to frames.** *[NWPGCL Assistant Engineer (CSE) 2018 CIT book 1213-1214 (ET: N/A)]*
-- **Fill up the following protocol table by work at which layer?** *[BPDB Assistant Engineer (CSE) 24.02.2023 CIT book 452 (ET: BUET)]*
-- **What is PDU?** *[BARC Data Entry Officer 10.09.2022 CIT book 702 (ET: N/A)]*
+- **Write bottom to top OSI reference Model.** *[National Legal Aid Services Organization Assistant Maintenance Engineer 18.10.2025 CMPCT 1449 (ET: N/A)]*
+- **How many Layers of OSI?** *[BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1450 (ET: N/A)]*
+- **রাউটার OSI এর কোন লেয়ারে থাকে?** *[BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1450 (ET: N/A)]*
+- **Write the name of OSI layers.** *[NSDA Assistant Maintenance Engineer 11.05.2024 CMPCT 384 (ET: N/A)]*
+- **Write the name of OSI layers protocol for every layers.** *[NSDA Assistant Maintenance Engineer 11.05.2024 CMPCT 384 (ET: N/A)]*
+- **Write down the OSI model.** *[BRiCM Assistant Maintenance Engineer 24.02.2024 CMPCT 404 (ET: N/A)]*
+- **What is OSI Model? Write all layer name sequence should be top to bottom or bottom to top.** *[DESCO Assistant Engineer 20.05.2023 CMPCT 581 (ET: DESCO)]*
+- **(a) List down the layers of OSI model in top-down manner.** *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 CMPCT 480 (ET: N/A)]*
+- **Which layer is used to link the network support layers and user support layers?** *[BCC Assistant Programmer 11.11.2023 CMPCT 547 (ET: N/A)]*
+- **What is the number for the Network layer and the support layer?** *[BCC Assistant Programmer 11.11.2023 CMPCT 548 (ET: N/A)]*
+- **(c) Write the all layers of OSI model.** *[BARC Programmer 04.08.2023 CMPCT 598 (ET: N/A)]*
+- **In order to prevent that the company decided to add end to end encryption techniques which layer of the OSI model is suitable to work in considering parameters like development time, software maintainability and development cost, Give reasons for your concepts.** *[Bangladesh Bank Assistant Programmer 03.02.2023 CMPCT 438 (ET: BIBM)]*
+- **(a) What is OSI model? Explain how two computers can exchange information using the OSI model.** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (ICT) 13.09.2022 CMPCT 694 (ET: N/A)]*
+- **What is OSI model? Write different layers of OSI model.** *[DESCO Assistant Engineer (CSE) 10.09.2022 CMPCT 699 (ET: BUET)]*
+- **(খ) Computer network এর OSI 7-Layer গুলো উদাহরণসহ লিখুন।** *[BPSC Assistant Programmer (ICT Ministry) 2021 CMPCT 767 (ET: N/A)]*
+- **Computer Network এ OSI Model এর Layer কয়টি?** *[BPSC Computer Operator 2021 CMPCT 781 (ET: N/A)]*
+- **OSI Model এর কাজ কী? এর লেয়ারসমূহ কী কী?** *[BTRC Sub-Assistant Director (Technical) 2021 CMPCT 811 (ET: IBA)]*
+- **What is OSI model? Write down the name of OSI model layer.** *[RAKUB Network System Engineer (PO) 10.10.2021 CMPCT 837 (ET: N/A)]*
+- **Write down the functionality of OSI model.** *[Combined 4 Banks Assistant Programmer 2020 CMPCT 1007-1008 (ET: DU)]*
+- **OSI Model এর Layer গুলো বর্ণনা করুন।** *[BPSC Assistant Maintenance Engineer (CSE) 2020 CMPCT 1019 (ET: N/A)]*
+- **(ক) OSI Model (Layer) এর সাতটি Layer কী কী? প্রথম দুটি সংক্ষেপে বর্ণনা করুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 CMPCT 1097-1098 (ET: N/A)]*
+- **Describe the OSI layers. Draw a diagram to show the hierarchy when the data is transmitted or received.** *[Combined Bank Senior Officer (IT/ICT) 2019 CMPCT 1114 (ET: DU)]*
+- **OSI model এর layer গুলোর নাম লিখ।** *[NPCBL Junior Technical Engineer 2019 CMPCT 1148 (ET: BUET)]*
+- **What is OSI model? Which layers are important for data transfer and user interaction?** *[Bangladesh Water Development Board Assistant Programmer 2018 CMPCT 1189 (ET: N/A)]*
+- **Name OSI layer that transmitted bit stream to frames.** *[NWPGCL Assistant Engineer (CSE) 2018 CMPCT 1213-1214 (ET: N/A)]*
+- **Fill up the following protocol table by work at which layer?** *[BPDB Assistant Engineer (CSE) 24.02.2023 CMPCT 452 (ET: BUET)]*
+- **What is PDU?** *[BARC Data Entry Officer 10.09.2022 CMPCT 702 (ET: N/A)]*
 
 ---
 
@@ -490,24 +490,24 @@ Data starts at the Application layer and each lower layer adds its own header be
 *Source (GfG): tcp-ip-model, difference-between-traditional-firewall-and-next-generation-firewall, types-of-network-firewall — https://www.geeksforgeeks.org/computer-networks/tcp-ip-model/ ; https://www.geeksforgeeks.org/computer-networks/difference-between-traditional-firewall-and-next-generation-firewall/ ; https://www.geeksforgeeks.org/computer-networks/types-of-network-firewall/*
 
 **Previous MCQ questions:**
-- **How many layer internet protocol suites?** *[Combined Bank Maintenance Engineer 2018 CIT book 226 (ET: N/A)]*
-- **How many layers Internet protocol suite?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 CIT book 247 (ET: N/A)]*
-- **In TCP/IP model, which one is not a valid layer?** *[Janata Bank Limited Assistant Engineer (IT) 2015 CIT book 258 (ET: N/A)]*
+- **How many layer internet protocol suites?** *[Combined Bank Maintenance Engineer 2018 CMPCT 226 (ET: N/A)]*
+- **How many layers Internet protocol suite?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 CMPCT 247 (ET: N/A)]*
+- **In TCP/IP model, which one is not a valid layer?** *[Janata Bank Limited Assistant Engineer (IT) 2015 CMPCT 258 (ET: N/A)]*
 
 **Previous Written questions:**
-- **In the TCP/IP model, how is data known in the different layers?** *[DPDC Assistant Engineer (CSE) 17.10.2025 CIT book 1453 (ET: N/A)]*
-- **(b) Explain the TCP/IP protocol switch layers.** *[Cadet College (Combined) Lecturer ICT 11.05.2025 CIT book 1444 (ET: N/A)]*
-- **(b) Draw the diagram of TCP/IP protocol suite and mention the name of protocols used in different layers of TCP/IP.** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CIT book 1352 (ET: N/A)]*
-- **Tabular representation of TCP/IP layer, functions of each layer, Associate protocols, device, and software in each layer. Different types of network firewalls. Explain NGFW compared to traditional firewall.** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 CIT book 301 (ET: BIBM)]*
-- **Explain TCP/IP model and its protocol and device.** *[BRiCM Assistant Maintenance Engineer 24.02.2024 CIT book 404 (ET: N/A)]*
-- **How many TCP/IP layer? Write its Layer name?** *[BARI Assistant Maintenance Engineer 10.05.2024 CIT book 1461 (ET: N/A)]*
-- **What is TCP/IP model? Briefly explain TCP/IP model.** *[RAKUB Network System Engineer (PO) 10.10.2021 CIT book 837 (ET: N/A)], [EGCB Sub-Divisional Engineer (ICT) 28.01.2023 CIT book 563 (ET: BUET)]*
-- **TCP/IP model এর Layer গুলোর কাজ লিখুন।** *[DESCO Sub-Assistant Engineer (CSE) 16.09.2022 CIT book 698 (ET: DPI)]*
-- **TCP/IP protocol suite -এর বিভিন্ন স্তরের নাম লিখুন? HTTPs কী? এর ব্যবহারের প্রয়োজনীয়তা সংক্ষেপে বর্ণনা করুন?** *[41th BCS 2021 CIT book 882 (ET: N/A)]*
-- **বর্তমানে Hybrid network model জনপ্রিয় একটি মডেল। এই মডেলের পাঁচটি Layer হচ্ছে, Application, Transport, Physical, Data link and Network Layer। এদের কাজ দেওয়া আছে বামপাশের কলামে, ডানপাশের কলামে কাজ অনুসারে Layer গুলোর নাম লিখুন।** *[DPDC ( Technical part) JAM (ICT) 2020 CIT book 975-976 (ET: BUET)]*
-- **TCP/IP মডেলের Layers সমূহের কাজ সংক্ষেপে লিখুন।** *[NWPGCL Assistant Manager(ICT) 2020 CIT book 1042-1043 (ET: DPI)]*
-- **(খ) TCP/IP প্রোটোকল কী কাজ করে তা বর্ণনা করুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 CIT book 1098 (ET: N/A)]*
-- **(b) Draw the diagram of TCP/IP protocol suite and mention the name of protocols used in different layers of TCP/IP.** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [BTBX it book 71]]*
+- **In the TCP/IP model, how is data known in the different layers?** *[DPDC Assistant Engineer (CSE) 17.10.2025 CMPCT 1453 (ET: N/A)]*
+- **(b) Explain the TCP/IP protocol switch layers.** *[Cadet College (Combined) Lecturer ICT 11.05.2025 CMPCT 1444 (ET: N/A)]*
+- **(b) Draw the diagram of TCP/IP protocol suite and mention the name of protocols used in different layers of TCP/IP.** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CMPCT 1352 (ET: N/A)]*
+- **Tabular representation of TCP/IP layer, functions of each layer, Associate protocols, device, and software in each layer. Different types of network firewalls. Explain NGFW compared to traditional firewall.** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 CMPCT 301 (ET: BIBM)]*
+- **Explain TCP/IP model and its protocol and device.** *[BRiCM Assistant Maintenance Engineer 24.02.2024 CMPCT 404 (ET: N/A)]*
+- **How many TCP/IP layer? Write its Layer name?** *[BARI Assistant Maintenance Engineer 10.05.2024 CMPCT 1461 (ET: N/A)]*
+- **What is TCP/IP model? Briefly explain TCP/IP model.** *[RAKUB Network System Engineer (PO) 10.10.2021 CMPCT 837 (ET: N/A)], [EGCB Sub-Divisional Engineer (ICT) 28.01.2023 CMPCT 563 (ET: BUET)]*
+- **TCP/IP model এর Layer গুলোর কাজ লিখুন।** *[DESCO Sub-Assistant Engineer (CSE) 16.09.2022 CMPCT 698 (ET: DPI)]*
+- **TCP/IP protocol suite -এর বিভিন্ন স্তরের নাম লিখুন? HTTPs কী? এর ব্যবহারের প্রয়োজনীয়তা সংক্ষেপে বর্ণনা করুন?** *[41th BCS 2021 CMPCT 882 (ET: N/A)]*
+- **বর্তমানে Hybrid network model জনপ্রিয় একটি মডেল। এই মডেলের পাঁচটি Layer হচ্ছে, Application, Transport, Physical, Data link and Network Layer। এদের কাজ দেওয়া আছে বামপাশের কলামে, ডানপাশের কলামে কাজ অনুসারে Layer গুলোর নাম লিখুন।** *[DPDC ( Technical part) JAM (ICT) 2020 CMPCT 975-976 (ET: BUET)]*
+- **TCP/IP মডেলের Layers সমূহের কাজ সংক্ষেপে লিখুন।** *[NWPGCL Assistant Manager(ICT) 2020 CMPCT 1042-1043 (ET: DPI)]*
+- **(খ) TCP/IP প্রোটোকল কী কাজ করে তা বর্ণনা করুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 CMPCT 1098 (ET: N/A)]*
+- **(b) Draw the diagram of TCP/IP protocol suite and mention the name of protocols used in different layers of TCP/IP.** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [BTBX 71]]*
 
 ---
 
@@ -619,14 +619,14 @@ Seven OSI layers fold into four TCP/IP layers. The top three OSI layers become o
 *Source (GfG): difference-between-osi-model-and-tcp-ip-model, tcp-ip-model — https://www.geeksforgeeks.org/computer-networks/difference-between-osi-model-and-tcp-ip-model/. The MAC-layer function list and encapsulation wording are standard knowledge (not from GfG).*
 
 **Previous Written questions:**
-- **Differentiate between OSI Model and TCP/IP Model. Draw the diagram of 4 Layers of TCP/IP Model including the main function of each layer and related protocols. List some basic functions performed at MAC layer.** *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 CIT book 530 (ET: MIST)]*
-- **Difference between OSI model and TCP/IP model. Relation between Data, Segment, Packet and Bit in OSI model.** *[Combined Bank Senior Officer (IT) 13.10.2023 CIT book 510 (ET: MIST)]*
-- **What is the difference between DOD and OSI model?** *[DESCO Assistant Engineer (CSE) 10.09.2022 CIT book 700 (ET: BUET)]*
-- **What is OSI and TCP/IP model and briefly explain?** *[SPCBL Assistant Maintenance Engineer 20.11.2021 CIT book 870-872 (ET: N/A)]*
-- **(d) What do you mean by network protocol? Compare TCP/IP protocol suite and OSI reference model.** *[BPSC Assistant Maintenance Engineer (ICT) 2020 CIT book 1028 (ET: N/A)]*
-- **How many layers are used in OSI and TCP/IP model? Draw the layer.** *[WZPDCL Assistant Engineer (CSE) 2019 CIT book 1152 (ET: KUET)]*
-- **Explain: ISO, OSI and TCP/IP model with figure.** *[ICT Ministry Assistant Programmer 2017 CIT book 1241-1242 (ET: N/A)]*
-- **b) Draw the TCP/IP and OSI reference Model diagram.** *[National Skills Development Authority – NSDA Post: Assistant Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:100 GK:60, T:40 [BTBX it book 379]]*
+- **Differentiate between OSI Model and TCP/IP Model. Draw the diagram of 4 Layers of TCP/IP Model including the main function of each layer and related protocols. List some basic functions performed at MAC layer.** *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 CMPCT 530 (ET: MIST)]*
+- **Difference between OSI model and TCP/IP model. Relation between Data, Segment, Packet and Bit in OSI model.** *[Combined Bank Senior Officer (IT) 13.10.2023 CMPCT 510 (ET: MIST)]*
+- **What is the difference between DOD and OSI model?** *[DESCO Assistant Engineer (CSE) 10.09.2022 CMPCT 700 (ET: BUET)]*
+- **What is OSI and TCP/IP model and briefly explain?** *[SPCBL Assistant Maintenance Engineer 20.11.2021 CMPCT 870-872 (ET: N/A)]*
+- **(d) What do you mean by network protocol? Compare TCP/IP protocol suite and OSI reference model.** *[BPSC Assistant Maintenance Engineer (ICT) 2020 CMPCT 1028 (ET: N/A)]*
+- **How many layers are used in OSI and TCP/IP model? Draw the layer.** *[WZPDCL Assistant Engineer (CSE) 2019 CMPCT 1152 (ET: KUET)]*
+- **Explain: ISO, OSI and TCP/IP model with figure.** *[ICT Ministry Assistant Programmer 2017 CMPCT 1241-1242 (ET: N/A)]*
+- **b) Draw the TCP/IP and OSI reference Model diagram.** *[National Skills Development Authority – NSDA Post: Assistant Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:100 GK:60, T:40 [BTBX 379]]*
 
 ---
 
@@ -851,28 +851,28 @@ Cached data can be outdated for a while; DNS can be attacked (**spoofing, cache 
 *Source (GfG): domain-name-system-dns-in-application-layer, details-on-dns, working-of-domain-name-system-dns-server — https://www.geeksforgeeks.org/computer-networks/domain-name-system-dns-in-application-layer/ ; https://www.geeksforgeeks.org/computer-networks/why-does-dns-use-udp-and-not-tcp/*
 
 **Previous MCQ questions:**
-- **Who is controlling "Domain" in the world?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 56 (ET: N/A)]*
-- **A DNS client is called a ____________** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 CIT book 116 (ET: N/A)]*
-- **A DNS response is classified as ____ if the information comes from a cache memory.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 104 (ET: N/A)]*
-- **Domain Name থেকে IP-mapping করতে কোনটি কাজ করে?** *[BPSC Assistant Network Engineer 2019 CIT book 195 (ET: N/A)]*
-- **Domain name to IP address mapping is done by-** *[Combined Bank Maintenance Engineer 2018 CIT book 228 (ET: N/A)]*
-- **What does DNS database contain?** *[Janata Bank Limited Assistant Engineer (IT) 2015 CIT book 259 (ET: N/A)]*
+- **Who is controlling "Domain" in the world?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CMPCT 56 (ET: N/A)]*
+- **A DNS client is called a ____________** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 CMPCT 116 (ET: N/A)]*
+- **A DNS response is classified as ____ if the information comes from a cache memory.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CMPCT 104 (ET: N/A)]*
+- **Domain Name থেকে IP-mapping করতে কোনটি কাজ করে?** *[BPSC Assistant Network Engineer 2019 CMPCT 195 (ET: N/A)]*
+- **Domain name to IP address mapping is done by-** *[Combined Bank Maintenance Engineer 2018 CMPCT 228 (ET: N/A)]*
+- **What does DNS database contain?** *[Janata Bank Limited Assistant Engineer (IT) 2015 CMPCT 259 (ET: N/A)]*
 
 **Previous Written questions:**
-- **Define the states of the DNS (Domain Name System). How does DNS resolve a domain name into an IP address?** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [BTBX it book 224-225]]*
+- **Define the states of the DNS (Domain Name System). How does DNS resolve a domain name into an IP address?** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [BTBX 224-225]]*
 - **** [http://BSCPL.bd.gov](http://BSCPL.bd.gov) is connected to multiple international ISPs, and users can successfully access other websites, but they are unable to access the [http://BSCPL.bd.gov](http://BSCPL.bd.gov) website. The network uses essential services such as DNS, DHCP, and HTTPS, each performing different functions in the communication proce…
-- **Write down the DNS function.** *[National Legal Aid Services Organization Assistant Maintenance Engineer 18.10.2025 CIT book 1449 (ET: N/A)]*
-- **Why does the Domain Name System (DNS) primarily use UDP as its transport layer protocol instead of TCP? Describe the sequence of events that take place during the DNS name resolution process when a user enters www.companybd.com into a web browser and presses Enter.** *[Combined Bank Senior Officer (IT) 17.10.2025 CIT book 1421 (ET: E-Zone)]*
-- **SMTP, DNS, DHCP, NAT এর কাজ কি লিখ?** *[BTCL Junior Assistant Manager 2022 CIT book 639 (ET: BUET)]*
-- **What is DNS? What is forward and reverse lookup DNS?** *[NSDA Assistant Maintenance Engineer Date: 04-03-2022 CIT book 658 (ET: N/A)]*
-- **Write a command how to find DNS www.egcb.gov.bd and which protocol uses?** *[EGCB Assistant Engineer (CSE) 2022 CIT book 716 (ET: BUET)]*
-- **(a) How does a browser retrieve IP address from URL?** *[BPSC Workshop Maintenance Engineer (CSE) 2021 CIT book 794 (ET: N/A)]*
-- **(d) What is DNS? “TCP/IP is used in DNS”- justify the statement.** *[BPSC Workshop Maintenance Engineer (CSE) 2021 CIT book 795 (ET: N/A)]*
-- **(b) How is Hierarchical DNS resolution done in Domain Naming System? Give an example resolution for xyz.uv.gov.bd domain name.** *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 CIT book 802 (ET: N/A)]*
-- **What is DNS Resolver?** *[Sonali Bank Ltd. Officer IT 2021 CIT book 908-909 (ET: N/A)]*
-- **DNS server এবং DHCP server এর কাজ কী?** *[NESCO Junior Assistant Manager (ICT) 2021 CIT book 911 (ET: BUET)]*
-- **(a) Differentiate between DNS server and caches.** *[BPSC Assistant Programmer (ICT) 2019 CIT book 1142 (ET: N/A)]*
-- **What is the difference between DNS server and caches? What is the importance of DNS cache in World Wide Web?** *[Bangladesh Water Development Board Assistant Programmer 2018 CIT book 1189 (ET: N/A)]*
+- **Write down the DNS function.** *[National Legal Aid Services Organization Assistant Maintenance Engineer 18.10.2025 CMPCT 1449 (ET: N/A)]*
+- **Why does the Domain Name System (DNS) primarily use UDP as its transport layer protocol instead of TCP? Describe the sequence of events that take place during the DNS name resolution process when a user enters www.companybd.com into a web browser and presses Enter.** *[Combined Bank Senior Officer (IT) 17.10.2025 CMPCT 1421 (ET: E-Zone)]*
+- **SMTP, DNS, DHCP, NAT এর কাজ কি লিখ?** *[BTCL Junior Assistant Manager 2022 CMPCT 639 (ET: BUET)]*
+- **What is DNS? What is forward and reverse lookup DNS?** *[NSDA Assistant Maintenance Engineer Date: 04-03-2022 CMPCT 658 (ET: N/A)]*
+- **Write a command how to find DNS www.egcb.gov.bd and which protocol uses?** *[EGCB Assistant Engineer (CSE) 2022 CMPCT 716 (ET: BUET)]*
+- **(a) How does a browser retrieve IP address from URL?** *[BPSC Workshop Maintenance Engineer (CSE) 2021 CMPCT 794 (ET: N/A)]*
+- **(d) What is DNS? “TCP/IP is used in DNS”- justify the statement.** *[BPSC Workshop Maintenance Engineer (CSE) 2021 CMPCT 795 (ET: N/A)]*
+- **(b) How is Hierarchical DNS resolution done in Domain Naming System? Give an example resolution for xyz.uv.gov.bd domain name.** *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 CMPCT 802 (ET: N/A)]*
+- **What is DNS Resolver?** *[Sonali Bank Ltd. Officer IT 2021 CMPCT 908-909 (ET: N/A)]*
+- **DNS server এবং DHCP server এর কাজ কী?** *[NESCO Junior Assistant Manager (ICT) 2021 CMPCT 911 (ET: BUET)]*
+- **(a) Differentiate between DNS server and caches.** *[BPSC Assistant Programmer (ICT) 2019 CMPCT 1142 (ET: N/A)]*
+- **What is the difference between DNS server and caches? What is the importance of DNS cache in World Wide Web?** *[Bangladesh Water Development Board Assistant Programmer 2018 CMPCT 1189 (ET: N/A)]*
 
 ---
 
@@ -1073,31 +1073,31 @@ DHCP gives IP settings to a device; DNS turns names into IPs. Both are Applicati
 *Source (GfG): dynamic-host-configuration-protocol-dhcp, dynamic-host-configuration-protocol-dhcp-vs-static-ip-assignment, what-is-apipa-automatic-private-ip-addressing — https://www.geeksforgeeks.org/computer-networks/dynamic-host-configuration-protocol-dhcp/ , https://www.geeksforgeeks.org/what-is-apipa-automatic-private-ip-addressing/*
 
 **Previous MCQ questions:**
-- **Which protocol assigns IP address to the client connected in the internet?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CIT book 45 (ET: N/A)]*
-- **DHCP is–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 130 (ET: N/A)]*
-- **_______ is a client-server program that provides and IP address, subnet mask, IP address of a router, and IP address of a name server to a computer.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 104 (ET: N/A)]*
-- **Which protocol dynamically assigns IP addresses in a TCP/IP network?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 88 (ET: N/A)], [Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 CIT book 175 (ET: N/A)]*
-- **DHCP means?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 CIT book 181 (ET: N/A)]*
-- **Which server can you use to dynamically assign IP addresses to the PCs in a LAN?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CIT book 207 (ET: AUST)]*
-- **What can greatly reduce TCP/IP configuration problem?** *[BREB Assistant Junior Engineer (IT) 2019 CIT book 219 (ET: N/A)]*
-- **DHCP discover message টি কোন ধরনের?** *[BPSC Assistant Network Engineer 2019 CIT book 197 (ET: N/A)]*
-- **A reserved set of IP addresses in a DHCP scope is commonly assigned to which of the following network devices?** *[Pubali Bank Limited Officer (IT) 2012 CIT book 265 (ET: N/A)]*
-- **Two networks in different offices have been using DHCP set up for 192.168.00/24. After consolidating the offices networks, they have run out of IP Addresses. Which of the following is the MOST cost effect solution?** *[Pubali Bank Limited Officer (IT) 2012 CIT book 265 (ET: N/A)]*
+- **Which protocol assigns IP address to the client connected in the internet?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CMPCT 45 (ET: N/A)]*
+- **DHCP is–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CMPCT 130 (ET: N/A)]*
+- **_______ is a client-server program that provides and IP address, subnet mask, IP address of a router, and IP address of a name server to a computer.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CMPCT 104 (ET: N/A)]*
+- **Which protocol dynamically assigns IP addresses in a TCP/IP network?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CMPCT 88 (ET: N/A)], [Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 CMPCT 175 (ET: N/A)]*
+- **DHCP means?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 CMPCT 181 (ET: N/A)]*
+- **Which server can you use to dynamically assign IP addresses to the PCs in a LAN?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CMPCT 207 (ET: AUST)]*
+- **What can greatly reduce TCP/IP configuration problem?** *[BREB Assistant Junior Engineer (IT) 2019 CMPCT 219 (ET: N/A)]*
+- **DHCP discover message টি কোন ধরনের?** *[BPSC Assistant Network Engineer 2019 CMPCT 197 (ET: N/A)]*
+- **A reserved set of IP addresses in a DHCP scope is commonly assigned to which of the following network devices?** *[Pubali Bank Limited Officer (IT) 2012 CMPCT 265 (ET: N/A)]*
+- **Two networks in different offices have been using DHCP set up for 192.168.00/24. After consolidating the offices networks, they have run out of IP Addresses. Which of the following is the MOST cost effect solution?** *[Pubali Bank Limited Officer (IT) 2012 CMPCT 265 (ET: N/A)]*
 
 **Previous Written questions:**
-- **What is DHCP?** *[BCC Assistant Network Engineer 18.10.2025 CIT book 1441 (ET: BCC)]*
-- **Which server can be used to dinamically assign IP address to the PCs is a LAN?** *[BARI Assistant Maintenance Engineer 15.11.2025 CIT book 1452 (ET: N/A)]*
-- **Explain how do DHCP work?** *[Pubali Bank Limited Hardware Engineer 18.03.2023 CIT book 565 (ET: N/A)], [BREB Assistant Programmer (AP) 21.02.2025 CIT book 1335 (ET: N/A)]*
-- **Write short notes on DHCP and SMTP.** *[Bangladesh Bank Assistant Maintenance Engineer 2017 CIT book 1227 (ET: N/A)]*
-- **What is the DHCP in computer networking?** *[BRiCM Assistant Maintenance Engineer 24.02.2024 CIT book 405 (ET: N/A)]*
-- **Which two services are required to enable a computer to receive dynamic IP address and access internet using domain names?** *[BPSC (Ministry of Home Affairs) Assistant Engineer 17.05.2022 CIT book 634 (ET: N/A)]*
-- **What is DHCP Server and why it is needed in a computer network.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 CIT book 670 (ET: N/A)]*
-- **(b) Explain the message flow between a DHCP server and client. Show necessary timing diagram.** *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 CIT book 799 (ET: N/A)]*
-- **What is APIPA?** *[RAKUB Network System Engineer (PO) 10.10.2021 CIT book 840 (ET: N/A)]*
-- **What do you mean by DHCP server? Explain the benefits of using dedicated DHCP server. Briefly describe the main benefits of using IPv6 protocol.** *[BPSC Assistant Programmer (Ministry of Health) 2021 CIT book 914 (ET: N/A)]*
-- **১৬. DHCP uses UDP port _____ for sending data to the server.** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CIT book 942 (ET: N/A)]*
-- **DHCP কি? DHCP কিভাবে কাজ করে লিখুন।** *[NWPGCL Assistant Manager(ICT) 2020 CIT book 1043 (ET: DPI)]*
-- **Write the disadvantage of manual IP. Name the protocol of dynamic IP assigning. DHCP how works?** *[BTCL Assistant Manager (Technical) 2017 CIT book 1255 (ET: N/A)]*
+- **What is DHCP?** *[BCC Assistant Network Engineer 18.10.2025 CMPCT 1441 (ET: BCC)]*
+- **Which server can be used to dinamically assign IP address to the PCs is a LAN?** *[BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1452 (ET: N/A)]*
+- **Explain how do DHCP work?** *[Pubali Bank Limited Hardware Engineer 18.03.2023 CMPCT 565 (ET: N/A)], [BREB Assistant Programmer (AP) 21.02.2025 CMPCT 1335 (ET: N/A)]*
+- **Write short notes on DHCP and SMTP.** *[Bangladesh Bank Assistant Maintenance Engineer 2017 CMPCT 1227 (ET: N/A)]*
+- **What is the DHCP in computer networking?** *[BRiCM Assistant Maintenance Engineer 24.02.2024 CMPCT 405 (ET: N/A)]*
+- **Which two services are required to enable a computer to receive dynamic IP address and access internet using domain names?** *[BPSC (Ministry of Home Affairs) Assistant Engineer 17.05.2022 CMPCT 634 (ET: N/A)]*
+- **What is DHCP Server and why it is needed in a computer network.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 CMPCT 670 (ET: N/A)]*
+- **(b) Explain the message flow between a DHCP server and client. Show necessary timing diagram.** *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 CMPCT 799 (ET: N/A)]*
+- **What is APIPA?** *[RAKUB Network System Engineer (PO) 10.10.2021 CMPCT 840 (ET: N/A)]*
+- **What do you mean by DHCP server? Explain the benefits of using dedicated DHCP server. Briefly describe the main benefits of using IPv6 protocol.** *[BPSC Assistant Programmer (Ministry of Health) 2021 CMPCT 914 (ET: N/A)]*
+- **১৬. DHCP uses UDP port _____ for sending data to the server.** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CMPCT 942 (ET: N/A)]*
+- **DHCP কি? DHCP কিভাবে কাজ করে লিখুন।** *[NWPGCL Assistant Manager(ICT) 2020 CMPCT 1043 (ET: DPI)]*
+- **Write the disadvantage of manual IP. Name the protocol of dynamic IP assigning. DHCP how works?** *[BTCL Assistant Manager (Technical) 2017 CMPCT 1255 (ET: N/A)]*
 
 ---
 
@@ -1281,20 +1281,20 @@ IPv6 has so many addresses (2^128) that NAT is **not needed** — every device c
 
 **Previous Written questions:**
 - **Network Address Translation (NAT) maps internal networks to the public internet.**
-- **Connection between Public IP to Private IP is called __________.** *[BARI Assistant Maintenance Engineer 15.11.2025 CIT book 1451 (ET: N/A)]*
-- **What is NAT? Explain with topological diagram.** *[Sylhet Gas Field Limited (SGFL) Assistant Engineer (IT) 2023 CIT book 589 (ET: BUET)]*
-- **Explain NAT? Differenc between IPv4 and IPv6.** *[RAKUB Assistant Network System Engineer 03.11.2023 CIT book 549 (ET: BIBM)]*
-- **What is NAT? Write down the list of private IP address.** *[Telephone Shilpa Sangstha Ltd. (TSS) Assistant Programmer 2022 CIT book 717 (ET: N/A)]*
-- **Briefly explain Network Address Translation (NAT).** *[IDRA Assistant Network Administrator 2022 CIT book 727 (ET: N/A)]*
-- **(i) Network Address Translation (NAT) ছবি সহ ব্যাখ্যা করুন।** *[BPSC Assistant Programmer (Ministry of Commerce) 2021 CIT book 787 (ET: N/A)]*
-- **(b) What is NAT? Mention its advantages.** *[BPSC Workshop Maintenance Engineer (CSE) 2021 CIT book 794 (ET: N/A)]*
-- **(a) Why do we need NAT? What are its advantages? Draw a topology diagram to explain NAT.** *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 CIT book 799 (ET: N/A)]*
-- **Why do we need NAT? Draw a topology diagram to explain NAT.** *[RAKUB Network System Engineer (PO) 10.10.2021 CIT book 841 (ET: N/A)]*
-- **What is PAT? How does a network PAT work?** *[RAKUB Network System Engineer (PO) 10.10.2021 CIT book 841 (ET: N/A)]*
-- **What is NAT?** *[BREB Assistant Hardware & Network Engineer 2019 CIT book 1124 (ET: BREB)]*
-- **Show the translation process of a NAT Box.** *[Agrani Bank Ltd. Officer (ICT) 2017 CIT book 1224 (ET: N/A)]*
-- **What is the NAT in Computer networking?** *[BRiCM Assistant Maintenance Engineer 24.02.2024 CIT book 405 (ET: N/A)]*
-- **NAT Stands for __________?** *[BARI Assistant Maintenance Engineer 10.05.2024 CIT book 1461 (ET: N/A)]*
+- **Connection between Public IP to Private IP is called __________.** *[BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1451 (ET: N/A)]*
+- **What is NAT? Explain with topological diagram.** *[Sylhet Gas Field Limited (SGFL) Assistant Engineer (IT) 2023 CMPCT 589 (ET: BUET)]*
+- **Explain NAT? Differenc between IPv4 and IPv6.** *[RAKUB Assistant Network System Engineer 03.11.2023 CMPCT 549 (ET: BIBM)]*
+- **What is NAT? Write down the list of private IP address.** *[Telephone Shilpa Sangstha Ltd. (TSS) Assistant Programmer 2022 CMPCT 717 (ET: N/A)]*
+- **Briefly explain Network Address Translation (NAT).** *[IDRA Assistant Network Administrator 2022 CMPCT 727 (ET: N/A)]*
+- **(i) Network Address Translation (NAT) ছবি সহ ব্যাখ্যা করুন।** *[BPSC Assistant Programmer (Ministry of Commerce) 2021 CMPCT 787 (ET: N/A)]*
+- **(b) What is NAT? Mention its advantages.** *[BPSC Workshop Maintenance Engineer (CSE) 2021 CMPCT 794 (ET: N/A)]*
+- **(a) Why do we need NAT? What are its advantages? Draw a topology diagram to explain NAT.** *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 CMPCT 799 (ET: N/A)]*
+- **Why do we need NAT? Draw a topology diagram to explain NAT.** *[RAKUB Network System Engineer (PO) 10.10.2021 CMPCT 841 (ET: N/A)]*
+- **What is PAT? How does a network PAT work?** *[RAKUB Network System Engineer (PO) 10.10.2021 CMPCT 841 (ET: N/A)]*
+- **What is NAT?** *[BREB Assistant Hardware & Network Engineer 2019 CMPCT 1124 (ET: BREB)]*
+- **Show the translation process of a NAT Box.** *[Agrani Bank Ltd. Officer (ICT) 2017 CMPCT 1224 (ET: N/A)]*
+- **What is the NAT in Computer networking?** *[BRiCM Assistant Maintenance Engineer 24.02.2024 CMPCT 405 (ET: N/A)]*
+- **NAT Stands for __________?** *[BARI Assistant Maintenance Engineer 10.05.2024 CMPCT 1461 (ET: N/A)]*
 
 ---
 
@@ -1488,24 +1488,24 @@ Only the owner of the asked IP answers. Host A saves that MAC and then sends fra
 *Source (GfG): arp-protocol, what-is-rarp, network-layer-protocols, mac-address-in-computer-network, internet-control-message-protocol-icmp — https://www.geeksforgeeks.org/computer-networks/arp-protocol/ ; https://www.geeksforgeeks.org/computer-networks/mac-address-in-computer-network/ ; https://www.geeksforgeeks.org/computer-networks/internet-control-message-protocol-icmp/*
 
 **Previous MCQ questions:**
-- **When a host on network A sends a message to a host on network B, which address does the router look at?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 CIT book 24 (ET: BIBM)]*
-- **Mapping of a known IP address to a MAC layer address is done by which of the following protocols?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 128 (ET: N/A)]*
-- **The address resolution protocol (ARP) is used for-** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 CIT book 79 (ET: N/A)]*
-- **IP address থেকে MAC address আনার protocol কোনটি?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CIT book 188 (ET: N/A)], [BPSC Assistant Network Engineer 2019 CIT book 195 (ET: N/A)]*
-- **Which protocol is used to send a destination network unknown message back to the originating host?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 CIT book 76 (ET: N/A)]*
+- **When a host on network A sends a message to a host on network B, which address does the router look at?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 CMPCT 24 (ET: BIBM)]*
+- **Mapping of a known IP address to a MAC layer address is done by which of the following protocols?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CMPCT 128 (ET: N/A)]*
+- **The address resolution protocol (ARP) is used for-** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 CMPCT 79 (ET: N/A)]*
+- **IP address থেকে MAC address আনার protocol কোনটি?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CMPCT 188 (ET: N/A)], [BPSC Assistant Network Engineer 2019 CMPCT 195 (ET: N/A)]*
+- **Which protocol is used to send a destination network unknown message back to the originating host?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 CMPCT 76 (ET: N/A)]*
 
 **Previous Written questions:**
 - **(a) IP address এবং MAC/MU এর পার্থক্য লেখ।**
-- **Mapping between MAC to IP address?** *[BARI Assistant Maintenance Engineer 15.11.2025 CIT book 1451 (ET: N/A)]*
-- **How many bits are in a MAC address?** *[BARI Assistant Maintenance Engineer 15.11.2025 CIT book 1451 (ET: N/A)]*
+- **Mapping between MAC to IP address?** *[BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1451 (ET: N/A)]*
+- **How many bits are in a MAC address?** *[BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1451 (ET: N/A)]*
 - **(ক) IP address এবং MAC Address- এর মাঝে তুলনা করুন।** *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
-- **(খ) Address গুলির সংক্ষিপ্ত বর্ণনা দিন। (i) Port Number (ii) IP অ্যাড্রেস (iii) MAC অ্যাড্রেস।** *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 CIT book 775 (ET: N/A)]*
-- **(i) নিচের MAC Address গুলো কোন ধরনের বের করুন। (a) 4C:23:10:4A:1A:2A (b) 45:24:56:2B:24:12 (c) FF:FF:FF:FF:FF:FF** *[BPSC Assistant Programmer (Ministry of Commerce) 2021 CIT book 788 (ET: N/A)]*
-- **What is difference between MAC Address and IP Address?** *[BPSC Assistant Maintenance Engineer (CSE) 2020 CIT book 1018-1019 (ET: N/A)]*
-- **b) Two IP address map to same Ethernet address. Will both of them receive packets?** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CIT book 1033 (ET: BUET)]*
-- **What is MAC address?** *[BREB Assistant Hardware & Network Engineer 2019 CIT book 1124 (ET: BREB)]*
-- **(a) Discuss the main role of Address Resolution Protocol (ARP) in the network layer of TCP/IP protocol suite.** *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 CIT book 490 (ET: N/A)]*
-- **What is ARP? Briefly explain ARP.** *[RAKUB Network System Engineer (PO) 10.10.2021 CIT book 841-842 (ET: N/A)]*
+- **(খ) Address গুলির সংক্ষিপ্ত বর্ণনা দিন। (i) Port Number (ii) IP অ্যাড্রেস (iii) MAC অ্যাড্রেস।** *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 CMPCT 775 (ET: N/A)]*
+- **(i) নিচের MAC Address গুলো কোন ধরনের বের করুন। (a) 4C:23:10:4A:1A:2A (b) 45:24:56:2B:24:12 (c) FF:FF:FF:FF:FF:FF** *[BPSC Assistant Programmer (Ministry of Commerce) 2021 CMPCT 788 (ET: N/A)]*
+- **What is difference between MAC Address and IP Address?** *[BPSC Assistant Maintenance Engineer (CSE) 2020 CMPCT 1018-1019 (ET: N/A)]*
+- **b) Two IP address map to same Ethernet address. Will both of them receive packets?** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CMPCT 1033 (ET: BUET)]*
+- **What is MAC address?** *[BREB Assistant Hardware & Network Engineer 2019 CMPCT 1124 (ET: BREB)]*
+- **(a) Discuss the main role of Address Resolution Protocol (ARP) in the network layer of TCP/IP protocol suite.** *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 CMPCT 490 (ET: N/A)]*
+- **What is ARP? Briefly explain ARP.** *[RAKUB Network System Engineer (PO) 10.10.2021 CMPCT 841-842 (ET: N/A)]*
 
 ---
 
@@ -1785,56 +1785,56 @@ PCs in one LAN talk through the switch by MAC address. Traffic to another networ
 *Source (GfG): network-devices-hub-repeater-bridge-switch-router-gateways, difference-between-hub-switch-and-router — https://www.geeksforgeeks.org/computer-networks/network-devices-hub-repeater-bridge-switch-router-gateways/ ; https://www.geeksforgeeks.org/computer-networks/what-is-bridge-in-computer-network-types-uses-functions-differences/ ; https://www.geeksforgeeks.org/computer-networks/difference-between-router-and-switch/*
 
 **Previous MCQ questions:**
-- **What is the primary function of a Repeater in a computer network?** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [BTBX it book 217]]*
-- **Which command loads a new version of the Cisco IOS into a router** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 CIT book 24 (ET: BIBM)]*
-- **Which device converts digital to analog signal?** *[BREB Assistant Programmer 2023 CIT book 31 (ET: N/A)]*
-- **নিচের কোনটি নেটওয়ার্ক ডিভাইস নয়? **Ans: Wi-Fi**** *[EGCB Assistant Engineer (ICT) 2022 CIT book 72 (ET: BUET)]*
-- **NIC Stands for–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 126 (ET: N/A)]*
-- **Which of the following is a device that is used to connect a number of LANs?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 127 (ET: N/A)]*
-- **A proxy server is used as the computer–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 128 (ET: N/A)]*
-- **A single switch port is considered as-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 106 (ET: N/A)]*
-- **Which of the following statements is FALSE regarding a bridge?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 CIT book 77 (ET: N/A)]*
-- **Which of the following devices takes data sent from one network device and forward it to the destination node based on MAC address?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 CIT book 77 (ET: N/A)]*
-- **Which layer 1 devices can be used to enlarge the area covered by a single LAN segment?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 CIT book 81 (ET: N/A)]*
-- **Using Loopbacks (plug) which task can be done from the given list?** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 CIT book 176 (ET: N/A)]*
-- **Which information is wrong for Switch?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 165 (ET: N/A)]*
-- **Which of the following statements about connecting device between LANs is accurate?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 CIT book 184 (ET: N/A)]*
+- **What is the primary function of a Repeater in a computer network?** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [BTBX 217]]*
+- **Which command loads a new version of the Cisco IOS into a router** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 CMPCT 24 (ET: BIBM)]*
+- **Which device converts digital to analog signal?** *[BREB Assistant Programmer 2023 CMPCT 31 (ET: N/A)]*
+- **নিচের কোনটি নেটওয়ার্ক ডিভাইস নয়? **Ans: Wi-Fi**** *[EGCB Assistant Engineer (ICT) 2022 CMPCT 72 (ET: BUET)]*
+- **NIC Stands for–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CMPCT 126 (ET: N/A)]*
+- **Which of the following is a device that is used to connect a number of LANs?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CMPCT 127 (ET: N/A)]*
+- **A proxy server is used as the computer–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CMPCT 128 (ET: N/A)]*
+- **A single switch port is considered as-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CMPCT 106 (ET: N/A)]*
+- **Which of the following statements is FALSE regarding a bridge?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 CMPCT 77 (ET: N/A)]*
+- **Which of the following devices takes data sent from one network device and forward it to the destination node based on MAC address?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 CMPCT 77 (ET: N/A)]*
+- **Which layer 1 devices can be used to enlarge the area covered by a single LAN segment?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 CMPCT 81 (ET: N/A)]*
+- **Using Loopbacks (plug) which task can be done from the given list?** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 CMPCT 176 (ET: N/A)]*
+- **Which information is wrong for Switch?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CMPCT 165 (ET: N/A)]*
+- **Which of the following statements about connecting device between LANs is accurate?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 CMPCT 184 (ET: N/A)]*
 - **A system connects a server, two clients and a printer via LAN as shown in the figure below. This system provides access to the data stored in the server from the printer based on the commands issued by a client. If the availability of the server, each of the client and the printer is a, b and c, respectively, what is the availability of the system?** *[…
-- **How many pairs of stations can simultaneously communicate on Ethernet LAN?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CIT book 206 (ET: AUST)], [Sonali Bank Limited Assistant Engineer (IT) 2016 CIT book 250 (ET: N/A)]*
-- **Device which converts digital signals into sound and sound from telephone handset into digital signals is classified as-** *[Probashi Kallyan Bank Programmer: 2019 CIT book 211 (ET: AUST)]*
-- **Any hardware or software which is used to connect two devices by enabling them to communicate is classified as-** *[Probashi Kallyan Bank Programmer: 2019 CIT book 213 (ET: AUST)]*
-- **What device separates a single network into two segments but lets the two segments appear as one to higher protocols?** *[BREB Assistant Junior Engineer (IT) 2019 CIT book 219 (ET: N/A)]*
-- **কোন device টি Broadcast traffic আটকাতে পারে?** *[BPSC Assistant Network Engineer 2019 CIT book 195 (ET: N/A)]*
-- **Bridge is a ________ device.** *[BPSC Assistant Maintenance Engineer 2019 CIT book 190 (ET: N/A)]*
-- **Server machine is connected to—** *[Bangladesh Bank Assistant Programmer 2016 CIT book 245 (ET: N/A)]*
-- **Which of the following devices can be used to break-up a broadcast domain?** *[Pubali Bank Limited Officer (IT) 2012 CIT book 262 (ET: N/A)]*
-- **A media converter is also known as a-** *[Pubali Bank Limited Officer (IT) 2012 CIT book 262 (ET: N/A)]*
-- **A new LAN switch is installed with on fiber ports. Which of the following would a technician need on the new switch to allow compatibility to the existing fiber network?** *[Pubali Bank Limited Officer (IT) 2012 CIT book 265 (ET: N/A)]*
-- **The task of replacing hubs with switches reduces retransmissions by increasing which of the following?** *[Pubali Bank Limited Officer (IT) 2012 CIT book 266 (ET: N/A)]*
-- **Which of the following devices will segment a network and help cut down on network congestion?** *[Pubali Bank Limited Officer (IT) 2012 CIT book 268 (ET: N/A)]*
-- **Which of the following devices is used to extend the signal strength on network segment?** *[Pubali Bank Limited Officer (IT) 2012 CIT book 268 (ET: N/A)]*
-- **Which of following statements is connected with managed switch?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CIT book 48 (ET: N/A)]*
-- **In a comparatively small organization if you want data forwarding among departments based on IP address which one of the following will be a better bet for networking?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 CIT book 115 (ET: N/A)]*
+- **How many pairs of stations can simultaneously communicate on Ethernet LAN?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CMPCT 206 (ET: AUST)], [Sonali Bank Limited Assistant Engineer (IT) 2016 CMPCT 250 (ET: N/A)]*
+- **Device which converts digital signals into sound and sound from telephone handset into digital signals is classified as-** *[Probashi Kallyan Bank Programmer: 2019 CMPCT 211 (ET: AUST)]*
+- **Any hardware or software which is used to connect two devices by enabling them to communicate is classified as-** *[Probashi Kallyan Bank Programmer: 2019 CMPCT 213 (ET: AUST)]*
+- **What device separates a single network into two segments but lets the two segments appear as one to higher protocols?** *[BREB Assistant Junior Engineer (IT) 2019 CMPCT 219 (ET: N/A)]*
+- **কোন device টি Broadcast traffic আটকাতে পারে?** *[BPSC Assistant Network Engineer 2019 CMPCT 195 (ET: N/A)]*
+- **Bridge is a ________ device.** *[BPSC Assistant Maintenance Engineer 2019 CMPCT 190 (ET: N/A)]*
+- **Server machine is connected to—** *[Bangladesh Bank Assistant Programmer 2016 CMPCT 245 (ET: N/A)]*
+- **Which of the following devices can be used to break-up a broadcast domain?** *[Pubali Bank Limited Officer (IT) 2012 CMPCT 262 (ET: N/A)]*
+- **A media converter is also known as a-** *[Pubali Bank Limited Officer (IT) 2012 CMPCT 262 (ET: N/A)]*
+- **A new LAN switch is installed with on fiber ports. Which of the following would a technician need on the new switch to allow compatibility to the existing fiber network?** *[Pubali Bank Limited Officer (IT) 2012 CMPCT 265 (ET: N/A)]*
+- **The task of replacing hubs with switches reduces retransmissions by increasing which of the following?** *[Pubali Bank Limited Officer (IT) 2012 CMPCT 266 (ET: N/A)]*
+- **Which of the following devices will segment a network and help cut down on network congestion?** *[Pubali Bank Limited Officer (IT) 2012 CMPCT 268 (ET: N/A)]*
+- **Which of the following devices is used to extend the signal strength on network segment?** *[Pubali Bank Limited Officer (IT) 2012 CMPCT 268 (ET: N/A)]*
+- **Which of following statements is connected with managed switch?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CMPCT 48 (ET: N/A)]*
+- **In a comparatively small organization if you want data forwarding among departments based on IP address which one of the following will be a better bet for networking?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 CMPCT 115 (ET: N/A)]*
 
 **Previous Written questions:**
 - **Describe the functions of a Switch and a Router and explain two key differences between these networking devices.** *[Officer (IT) 31 Jul 2026 bscs 02 (ET: N/A)]*
-- **Briefly describe the following network devices: Repeater, Hub, Bridge, Switch and Router.** *[Combined Bank Senior Officer (IT) 17.05.2024 CIT book 325 (ET: BIBM)]*
-- **How many collision domians are created when you segment a network with a 12-port switch?** *[BARI Assistant Maintenance Engineer 10.05.2024 CIT book 1461 (ET: N/A)]*
-- **Difference among Switch, Bridge and Router.** *[Sonali & Janata Bank Officer (IT) 14.10.2023 CIT book 524 (ET: MIST)]*
-- **Differentiate between Collision Domain and Broadcast Domain in computer network. What is the function of DNS and DHCP?** *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 CIT book 535 (ET: MIST)]*
-- **What is gateway? Is router and gateway have any difference?** *[BEPZA Programmer 03.11.2023 CIT book 562 (ET: N/A)]*
-- **অথবা, (ক) ডেটা ট্রান্সমিশনে Router ও Gateway এর মধ্যে কোনটি অধিকতর সুবিধাজনক-মতামত ব্যক্ত করুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 CIT book 615 (ET: N/A)]*
-- **Write the Difference among Network Switch, Hub and Router.** *[BPSC Assistant Maintenance Engineer (ICT) 2020 CIT book 1023 (ET: N/A)], [DESCO Sub-Assistant Engineer 20.05.2023 CIT book 581 (ET: DESCO)], [BMA Signal Assistant Engineer (Computer) 2021 CIT book 933 (ET: BUET)]*
-- **(iii) Router and Gateway এর ফাংশন লিখুন।** *[BPSC Assistant Programmer (Ministry of Commerce) 2021 CIT book 789 (ET: N/A)]*
-- **Write down the difference between Hub and Switch.** *[DMLC Assistant Teacher (ICT) 2021 CIT book 825 (ET: N/A)]*
-- **Wi-Fi access point বলতে কী বুঝানো হয়? Router and Switch -এর মধ্যে পার্থক্য লিখুন।** *[41th BCS 2021 CIT book 883 (ET: N/A)]*
-- **হাব, সুইচ ও রাউটার এর মধ্যে পার্থক্য লিখ।** *[PGCL Sub Assistant Engineer (CSE) 2021 CIT book 947 (ET: BUET)]*
-- **(c) Briefly describe three devices using which different LANs can be connected.** *[BPSC Assistant Maintenance Engineer (ICT) 2020 CIT book 1030 (ET: N/A)]*
-- **(ক) Hub এবং Switch কী? কোনটির ব্যবহার সুবিধাজনক সপক্ষে যুক্তি দিন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 CIT book 1098 (ET: N/A)]*
-- **Difference among HUB, Switch and Router.** *[DESCO Assistant Engineer (CSE) 2019 CIT book 1119 (ET: BUET)]*
-- **(a) What are the difference among Hub, Switch and Routers?** *[BPSC Assistant Programmer (ICT) 2019 CIT book 1144 (ET: N/A)]*
-- **Difference between Router and Switch.** *[WZPDCL Assistant Engineer (CSE) 2019 CIT book 1151 (ET: KUET)]*
-- **Describe about Hub, Switch and Router.** *[BPDB Assistant Engineer (CSE) 2018 CIT book 1214 (ET: N/A)]*
+- **Briefly describe the following network devices: Repeater, Hub, Bridge, Switch and Router.** *[Combined Bank Senior Officer (IT) 17.05.2024 CMPCT 325 (ET: BIBM)]*
+- **How many collision domians are created when you segment a network with a 12-port switch?** *[BARI Assistant Maintenance Engineer 10.05.2024 CMPCT 1461 (ET: N/A)]*
+- **Difference among Switch, Bridge and Router.** *[Sonali & Janata Bank Officer (IT) 14.10.2023 CMPCT 524 (ET: MIST)]*
+- **Differentiate between Collision Domain and Broadcast Domain in computer network. What is the function of DNS and DHCP?** *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 CMPCT 535 (ET: MIST)]*
+- **What is gateway? Is router and gateway have any difference?** *[BEPZA Programmer 03.11.2023 CMPCT 562 (ET: N/A)]*
+- **অথবা, (ক) ডেটা ট্রান্সমিশনে Router ও Gateway এর মধ্যে কোনটি অধিকতর সুবিধাজনক-মতামত ব্যক্ত করুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 CMPCT 615 (ET: N/A)]*
+- **Write the Difference among Network Switch, Hub and Router.** *[BPSC Assistant Maintenance Engineer (ICT) 2020 CMPCT 1023 (ET: N/A)], [DESCO Sub-Assistant Engineer 20.05.2023 CMPCT 581 (ET: DESCO)], [BMA Signal Assistant Engineer (Computer) 2021 CMPCT 933 (ET: BUET)]*
+- **(iii) Router and Gateway এর ফাংশন লিখুন।** *[BPSC Assistant Programmer (Ministry of Commerce) 2021 CMPCT 789 (ET: N/A)]*
+- **Write down the difference between Hub and Switch.** *[DMLC Assistant Teacher (ICT) 2021 CMPCT 825 (ET: N/A)]*
+- **Wi-Fi access point বলতে কী বুঝানো হয়? Router and Switch -এর মধ্যে পার্থক্য লিখুন।** *[41th BCS 2021 CMPCT 883 (ET: N/A)]*
+- **হাব, সুইচ ও রাউটার এর মধ্যে পার্থক্য লিখ।** *[PGCL Sub Assistant Engineer (CSE) 2021 CMPCT 947 (ET: BUET)]*
+- **(c) Briefly describe three devices using which different LANs can be connected.** *[BPSC Assistant Maintenance Engineer (ICT) 2020 CMPCT 1030 (ET: N/A)]*
+- **(ক) Hub এবং Switch কী? কোনটির ব্যবহার সুবিধাজনক সপক্ষে যুক্তি দিন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 CMPCT 1098 (ET: N/A)]*
+- **Difference among HUB, Switch and Router.** *[DESCO Assistant Engineer (CSE) 2019 CMPCT 1119 (ET: BUET)]*
+- **(a) What are the difference among Hub, Switch and Routers?** *[BPSC Assistant Programmer (ICT) 2019 CMPCT 1144 (ET: N/A)]*
+- **Difference between Router and Switch.** *[WZPDCL Assistant Engineer (CSE) 2019 CMPCT 1151 (ET: KUET)]*
+- **Describe about Hub, Switch and Router.** *[BPDB Assistant Engineer (CSE) 2018 CMPCT 1214 (ET: N/A)]*
 
 ---
 
@@ -1966,17 +1966,17 @@ The receiver repeats the same division. A zero remainder means the data most lik
 *Source (GfG): error-detection-in-computer-networks, error-detection-code-checksum, error-detection-codes-parity-bit-method, how-does-crc-in-a-frame-determine-if-data-is-intact, difference-between-checksum-and-crc — https://www.geeksforgeeks.org/computer-networks/error-detection-in-computer-networks/. The CRC remainders, the ASCII parity table and the capacity/throughput calculations were computed by us (not from GfG).*
 
 **Previous MCQ questions:**
-- **Full meaning of CRC is-** *[BREB Assistant Programmer 2023 CIT book 32 (ET: N/A)]*
-- **Which error detection method involves the use of parity bits?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 104 (ET: N/A)]*
-- **Type of error which occurs when data is transferred from one device to another is classified as-** *[Probashi Kallyan Bank Programmer: 2019 CIT book 212 (ET: AUST)]*
+- **Full meaning of CRC is-** *[BREB Assistant Programmer 2023 CMPCT 32 (ET: N/A)]*
+- **Which error detection method involves the use of parity bits?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CMPCT 104 (ET: N/A)]*
+- **Type of error which occurs when data is transferred from one device to another is classified as-** *[Probashi Kallyan Bank Programmer: 2019 CMPCT 212 (ET: AUST)]*
 
 **Previous Written questions:**
-- **CRC is a redundancy error technique used to determine the error. Suppose the original data is 11100 and divisor is 1001.** *[Combined Bank Assistant Programmer 09.06.2023 CIT book 493 (ET: N/A)]*
-- **A telephone line normally has a bandwidth of 3000 Hz (300 to 3300 Hz) assigned for data communication. The SNR is usually 3162. What will be the capacity for this channel?** *[Combined Bank Assistant Programmer 09.06.2023 CIT book 497 (ET: N/A)]*
-- **Which technique is used for binary division check in network?** *[BCC Assistant Programmer 11.11.2023 CIT book 548 (ET: N/A)]*
+- **CRC is a redundancy error technique used to determine the error. Suppose the original data is 11100 and divisor is 1001.** *[Combined Bank Assistant Programmer 09.06.2023 CMPCT 493 (ET: N/A)]*
+- **A telephone line normally has a bandwidth of 3000 Hz (300 to 3300 Hz) assigned for data communication. The SNR is usually 3162. What will be the capacity for this channel?** *[Combined Bank Assistant Programmer 09.06.2023 CMPCT 497 (ET: N/A)]*
+- **Which technique is used for binary division check in network?** *[BCC Assistant Programmer 11.11.2023 CMPCT 548 (ET: N/A)]*
 - **Explain parity method for error detection. Write down the bit strings of “Delta” using ASCII.** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 (ET: BIBM)]*
-- **An end system sends 50 packets per second using the User Datagram Protocol (UDP) over a full duplex 100 Mbps ethernet LAN connection. Each packet consists 1500B of ethernet frame payload data. What is the throughput, when measured at the UDP layer?** *[Microcredit Regulatory Authority (MRA) Assistant Maintenance Engineer 2022 CIT book 718 (ET: N/A)]*
-- **The message 11001001 is to be transmitted using the CRC polynomial x^3+1 to protect it from the errors. Now find out the message that should be transmitted.** *[BAUST Assistant Programmer 2021 CIT book 917-918 (ET: N/A)]*
+- **An end system sends 50 packets per second using the User Datagram Protocol (UDP) over a full duplex 100 Mbps ethernet LAN connection. Each packet consists 1500B of ethernet frame payload data. What is the throughput, when measured at the UDP layer?** *[Microcredit Regulatory Authority (MRA) Assistant Maintenance Engineer 2022 CMPCT 718 (ET: N/A)]*
+- **The message 11001001 is to be transmitted using the CRC polynomial x^3+1 to protect it from the errors. Now find out the message that should be transmitted.** *[BAUST Assistant Programmer 2021 CMPCT 917-918 (ET: N/A)]*
 
 ---
 
@@ -2206,26 +2206,26 @@ Media access in classic Ethernet/Internet LANs → **CSMA/CD**.
 *Source (GfG): flow-control-in-data-link-layer, data-link-layer-services, stop-and-wait-arq, congestion-control-in-computer-networks, sliding-window-protocol-set-1, GATE 2003 flow control question — https://www.geeksforgeeks.org/computer-networks/flow-control-in-data-link-layer/ ; https://www.geeksforgeeks.org/computer-networks/congestion-control-in-computer-networks/ ; https://www.geeksforgeeks.org/computer-networks/sliding-window-protocol-set-1/ ; https://www.geeksforgeeks.org/questions/host-a-is-sending-data-to-host-b-over/*
 
 **Previous MCQ questions:**
-- **Which of the following is not standard synchronous communication protocol?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CIT book 205 (ET: AUST)]*
-- **Which of the following is not a standard synchronous communication protocol?** *[Probashi Kallyan Bank Assistant Programmer: 2019 CIT book 217 (ET: AUST)]*
-- **Which of the following is not a standard synchronous communication protocol?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 CIT book 250 (ET: N/A)]*
-- **ইন্টারনেটে নেটওয়ার্কে Media Access করার জন্য কোন পদ্ধতি ব্যবহৃত হয়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CIT book 188 (ET: N/A)], [BPSC Assistant Network Engineer 2019 CIT book 196 (ET: N/A)]*
-- **Congestion Control কোন layer-এ করা হয়?** *[BPSC Assistant Network Engineer 2019 CIT book 196 (ET: N/A)]*
-- **Which is not work of Data link layer?** *[Bangladesh Bank Assistant Programmer 2016 CIT book 244 (ET: N/A)]*
+- **Which of the following is not standard synchronous communication protocol?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CMPCT 205 (ET: AUST)]*
+- **Which of the following is not a standard synchronous communication protocol?** *[Probashi Kallyan Bank Assistant Programmer: 2019 CMPCT 217 (ET: AUST)]*
+- **Which of the following is not a standard synchronous communication protocol?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 CMPCT 250 (ET: N/A)]*
+- **ইন্টারনেটে নেটওয়ার্কে Media Access করার জন্য কোন পদ্ধতি ব্যবহৃত হয়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CMPCT 188 (ET: N/A)], [BPSC Assistant Network Engineer 2019 CMPCT 196 (ET: N/A)]*
+- **Congestion Control কোন layer-এ করা হয়?** *[BPSC Assistant Network Engineer 2019 CMPCT 196 (ET: N/A)]*
+- **Which is not work of Data link layer?** *[Bangladesh Bank Assistant Programmer 2016 CMPCT 244 (ET: N/A)]*
 
 **Previous Written questions:**
-- **Differentiate the following terms in tabular form:** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 CIT book 300 (ET: BIBM)]*
-- **Using an explanation of the difference between flow-control and congestion control, discuss the impact of a stable end-to-end latency.** *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 CIT book 424 (ET: BIBM)]*
-- **(খ) Congestion কী? Network-এ কীভাবে Congestion নিয়ন্ত্রণ করা যায়? আলোচনা করুন।** *[18th NTRCA - College Lecturer (ICT) 13.07.2024 CIT book 415 (ET: N/A)]*
-- **Unit of data link layer?** *[BCC Assistant Programmer 11.11.2023 CIT book 547 (ET: N/A)]*
-- **(ক) নেটওয়ার্কে ডাটা প্যাকেটে trailer কোথায় এবং কেন ব্যবহার করা হয়? উদাহরণ দিন।** *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 CIT book 775 (ET: N/A)]*
-- **How STP works? Explain congestion control algorithm.** *[RAKUB Network System Engineer (PO) 10.10.2021 CIT book 842-843 (ET: N/A)]*
+- **Differentiate the following terms in tabular form:** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 CMPCT 300 (ET: BIBM)]*
+- **Using an explanation of the difference between flow-control and congestion control, discuss the impact of a stable end-to-end latency.** *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 CMPCT 424 (ET: BIBM)]*
+- **(খ) Congestion কী? Network-এ কীভাবে Congestion নিয়ন্ত্রণ করা যায়? আলোচনা করুন।** *[18th NTRCA - College Lecturer (ICT) 13.07.2024 CMPCT 415 (ET: N/A)]*
+- **Unit of data link layer?** *[BCC Assistant Programmer 11.11.2023 CMPCT 547 (ET: N/A)]*
+- **(ক) নেটওয়ার্কে ডাটা প্যাকেটে trailer কোথায় এবং কেন ব্যবহার করা হয়? উদাহরণ দিন।** *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 CMPCT 775 (ET: N/A)]*
+- **How STP works? Explain congestion control algorithm.** *[RAKUB Network System Engineer (PO) 10.10.2021 CMPCT 842-843 (ET: N/A)]*
 - **Host A is sending data to Host B over a full duplex link. A and B are using the sliding window protocol for flow control. The send and receive window size are 5 packets each. Data packets (sent only from A to B) are all 1000 bytes long and transmission time for such a packet is 50\mu\text{s}. Acknowledgement packets (sent only from B to A) are very smal…
-- **What is the piggybacking and MAC Address?** *[BOF Assistant Engineer (EEE/ME/CSE) 2021 CIT book 921 (ET: N/A)]*
-- **(i) Congestion Control কী? কী কী ভাবে Congestion Control করা যায়?** *[BPSC Assistant Network Engineer 2020 CIT book 950 (ET: N/A)]*
-- **Two OSI layers which known as “flow Control” which are those? Write them and explain.** *[Bangladesh Bank Assistant Programmer 2019 CIT book 1156 (ET: DU)]*
-- **What is piggybacking in Networking? Difference among Hub, Switch and Router.** *[BCC-4TDC Assistant Programmer 2019 CIT book 1161 (ET: BCC)]*
-- **Explain IEEE 802.3 frame format.** *[Multiple Ministry Assistant Programmer 2017 CIT book 1233 (ET: N/A)]*
+- **What is the piggybacking and MAC Address?** *[BOF Assistant Engineer (EEE/ME/CSE) 2021 CMPCT 921 (ET: N/A)]*
+- **(i) Congestion Control কী? কী কী ভাবে Congestion Control করা যায়?** *[BPSC Assistant Network Engineer 2020 CMPCT 950 (ET: N/A)]*
+- **Two OSI layers which known as “flow Control” which are those? Write them and explain.** *[Bangladesh Bank Assistant Programmer 2019 CMPCT 1156 (ET: DU)]*
+- **What is piggybacking in Networking? Difference among Hub, Switch and Router.** *[BCC-4TDC Assistant Programmer 2019 CMPCT 1161 (ET: BCC)]*
+- **Explain IEEE 802.3 frame format.** *[Multiple Ministry Assistant Programmer 2017 CMPCT 1233 (ET: N/A)]*
 
 ---
 
@@ -2486,55 +2486,55 @@ The class (or the CIDR mask) decides where the line between network and host fal
 *Source (GfG): introduction-of-classful-ip-addressing, private-ip-addresses-in-networking, what-is-a-loopback-address, structure-and-types-of-ip-address — https://www.geeksforgeeks.org/computer-networks/introduction-of-classful-ip-addressing/ ; https://www.geeksforgeeks.org/computer-networks/what-is-a-loopback-address/ ; https://www.geeksforgeeks.org/classful-vs-classless-addressing/*
 
 **Previous MCQ questions:**
-- **Which of the following defines the addressing capabilities of the networking?** *[Combined Bank Senior Officer (IT) 2018 CIT book 223 (ET: DU)]*
-- **From the given table of IP addresses, identify which address is a Loopback address. Explain the reason behind your answer and mention the standard range of loopback addresses.** *[Bakhrabad Gas Distribution Company limited (BGDCL) Post: Assistant Engineer Date: 15 March, 2024 Exam Taker: BUET Marks: 20 MCQ; Written: 5\*8=40 [BTBX it book 382]]*
-- **Which of the following TCP/IP address constitute the loopback address?** *[Probashi Kallyan Bank Assistant Programmer 2018 CIT book 236 (ET: N/A)]*
-- **Which of the following TCP/IP address constitute the loopback address?** *[Sonali Bank Limited Assistant Programmer 2016 CIT book 252 (ET: N/A)]*
-- **Which of the following cannot be used as a public IP address?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 CIT book 24 (ET: BIBM)], [Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 CIT book 76 (ET: N/A)]*
-- **Which one is Private IP address?** *[BREB Assistant Programmer 2023 CIT book 31 (ET: N/A)]*
-- **Which of the following is a private IP address?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CIT book 45 (ET: N/A)]*
-- **Which one is the loopback address?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 131 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 CIT book 181 (ET: N/A)]*
-- **Which of the following is not a valid IP address?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 CIT book 77 (ET: N/A)]*
-- **How many IP addresses can be assigned using IPv4 techniques?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 167 (ET: N/A)]*
-- **Class C IP address is for ________ bit network.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CIT book 159 (ET: N/A)]*
-- **উল্লেখিত কোনটি Private IP address?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CIT book 188 (ET: N/A)], [BPSC Assistant Network Engineer 2019 CIT book 197 (ET: N/A)]*
-- **Which of the following TCP/IP addresses constitute the loopback address?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CIT book 208 (ET: AUST)]*
-- **192.168.1.100 এই IP address টি কোন class এর অন্তর্ভুক্ত?** *[BPSC Assistant Network Engineer 2019 CIT book 194 (ET: N/A)]*
-- **Which class of IP address provides a maximum of only 254 host address per network ID?** *[BPSC Assistant Maintenance Engineer 2019 CIT book 192 (ET: N/A)]*
-- **Which of the following classes is the address 208.177.23.1?** *[Pubali Bank Limited Officer (IT) 2012 CIT book 265 (ET: N/A)]*
+- **Which of the following defines the addressing capabilities of the networking?** *[Combined Bank Senior Officer (IT) 2018 CMPCT 223 (ET: DU)]*
+- **From the given table of IP addresses, identify which address is a Loopback address. Explain the reason behind your answer and mention the standard range of loopback addresses.** *[Bakhrabad Gas Distribution Company limited (BGDCL) Post: Assistant Engineer Date: 15 March, 2024 Exam Taker: BUET Marks: 20 MCQ; Written: 5\*8=40 [BTBX 382]]*
+- **Which of the following TCP/IP address constitute the loopback address?** *[Probashi Kallyan Bank Assistant Programmer 2018 CMPCT 236 (ET: N/A)]*
+- **Which of the following TCP/IP address constitute the loopback address?** *[Sonali Bank Limited Assistant Programmer 2016 CMPCT 252 (ET: N/A)]*
+- **Which of the following cannot be used as a public IP address?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 CMPCT 24 (ET: BIBM)], [Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 CMPCT 76 (ET: N/A)]*
+- **Which one is Private IP address?** *[BREB Assistant Programmer 2023 CMPCT 31 (ET: N/A)]*
+- **Which of the following is a private IP address?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CMPCT 45 (ET: N/A)]*
+- **Which one is the loopback address?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CMPCT 131 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 CMPCT 181 (ET: N/A)]*
+- **Which of the following is not a valid IP address?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 CMPCT 77 (ET: N/A)]*
+- **How many IP addresses can be assigned using IPv4 techniques?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CMPCT 167 (ET: N/A)]*
+- **Class C IP address is for ________ bit network.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CMPCT 159 (ET: N/A)]*
+- **উল্লেখিত কোনটি Private IP address?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CMPCT 188 (ET: N/A)], [BPSC Assistant Network Engineer 2019 CMPCT 197 (ET: N/A)]*
+- **Which of the following TCP/IP addresses constitute the loopback address?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CMPCT 208 (ET: AUST)]*
+- **192.168.1.100 এই IP address টি কোন class এর অন্তর্ভুক্ত?** *[BPSC Assistant Network Engineer 2019 CMPCT 194 (ET: N/A)]*
+- **Which class of IP address provides a maximum of only 254 host address per network ID?** *[BPSC Assistant Maintenance Engineer 2019 CMPCT 192 (ET: N/A)]*
+- **Which of the following classes is the address 208.177.23.1?** *[Pubali Bank Limited Officer (IT) 2012 CMPCT 265 (ET: N/A)]*
 
 **Previous Written questions:**
-- **Check the valid IP address from the following table.** *[BREB Assistant Programmer (AP) 21.02.2025 CIT book 1335 (ET: N/A)]*
-- **Write down the private IP address rang for class B?** *[BCC Assistant Programmer 18.10.2025 CIT book 1442 (ET: BCC)]*
-- **Write range of private IP address Class A, B and C.** *[BCC Assistant Network Engineer 18.10.2025 CIT book 1441 (ET: BCC)]*
-- **What are the private IP Ranges for the following IP classes? Class A, Class B and Class C** *[BBA Assistant Maintenance Engineer 12.07.2025 CIT book 1431 (ET: BUET)]*
-- **Which is Class C Default Subnet Mask?** *[BARI Assistant Maintenance Engineer 15.11.2025 CIT book 1451 (ET: N/A)]*
-- **What is the primary motivation for classful IP address to classless IP addressing?** *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 CIT book 316 (ET: N/A)]*
-- **Write down the Public and Private IPv4 address for Class A, Class B and Class C.** *[NSDA Assistant Maintenance Engineer 11.05.2024 CIT book 384 (ET: N/A)]*
-- **Write Class A private IP range.** *[BARI Assistant Maintenance Engineer 10.05.2024 CIT book 1461 (ET: N/A)]*
+- **Check the valid IP address from the following table.** *[BREB Assistant Programmer (AP) 21.02.2025 CMPCT 1335 (ET: N/A)]*
+- **Write down the private IP address rang for class B?** *[BCC Assistant Programmer 18.10.2025 CMPCT 1442 (ET: BCC)]*
+- **Write range of private IP address Class A, B and C.** *[BCC Assistant Network Engineer 18.10.2025 CMPCT 1441 (ET: BCC)]*
+- **What are the private IP Ranges for the following IP classes? Class A, Class B and Class C** *[BBA Assistant Maintenance Engineer 12.07.2025 CMPCT 1431 (ET: BUET)]*
+- **Which is Class C Default Subnet Mask?** *[BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1451 (ET: N/A)]*
+- **What is the primary motivation for classful IP address to classless IP addressing?** *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 CMPCT 316 (ET: N/A)]*
+- **Write down the Public and Private IPv4 address for Class A, Class B and Class C.** *[NSDA Assistant Maintenance Engineer 11.05.2024 CMPCT 384 (ET: N/A)]*
+- **Write Class A private IP range.** *[BARI Assistant Maintenance Engineer 10.05.2024 CMPCT 1461 (ET: N/A)]*
 - **(খ) Classful এবং Classless IP address এর পার্থক্য কী? নিচের IP গুলোর Class নির্ণয় করুন।** *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
 - **Write down the basic differences of the following:**
-- **Convert the decimal IP address 192.168.101.5 into binary IP address. Fill-up the following in tabular form:** *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 CIT book 539 (ET: MIST)]*
-- **What is IP address? Explain the necessity of IP address in network?** *[Pubali Bank Limited Hardware Engineer 18.03.2023 CIT book 564 (ET: N/A)]*
-- **What is private IP range class A, B and C with maximum host of each class?** *[BREB Assistant Programmer 18.02.2023 CIT book 470 (ET: N/A)]*
-- **In IPv4 show the network address and host address range of class A, B and C.** *[NSDA Assistant Programmer Date: 04-03-2022 CIT book 656 (ET: N/A)]*
-- **Mention the maximum number of networks and hosts used in Class A, B and C networks.** *[NSDA Assistant Maintenance Engineer Date: 04-03-2022 CIT book 659 (ET: N/A)]*
-- **What is the range of IPv4 address class A, B and C?** *[DESCO Assistant Engineer (CSE) 10.09.2022 CIT book 699 (ET: BUET)]*
-- **What is default subnet mask?** *[BARC Data Entry Officer 10.09.2022 CIT book 702 (ET: N/A)]*
-- **What is Public and Private IP?** *[IDRA Assistant Network Administrator 2022 CIT book 728 (ET: N/A)]*
-- **৯. ক্লাস C এর ডিফল্ট সাবনেট মাস্ক কত?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CIT book 941 (ET: N/A)]*
-- **What is private IP? List the class B private IP.** *[Bangladesh Television Assistant Programmer 2019 CIT book 1066 (ET: N/A)]*
-- **Identify the IP address: (i) 192.168.1.1 (ii) 1.1.191.168** *[DESCO Sub-Assistant Engineer (CSE) 2019 CIT book 1119 (ET: BUET)]*
-- **Write 3 private IP address range.** *[Dutch Bangla Bank Assistant Network/Hardware Engineer 2019 CIT book 1160 (ET: BUET)]*
-- **Write down the Private IP address ranges of Class A, Class B, and Class C.** *[Bangladesh Computer Council (BCC) Post: AP/Technical Writer (TW), ANE Marks: 80; Date: 18 Oct 2025 [BTBX it book 240]]*
-- **Mention the public and private address ranges of IPv4 for class A, class B and class C.** *[National Skills Development Authority – NSDA Post: Assistant Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:100 GK:60, T:40 [BTBX it book 378]]*
-- **Local loopback address কি? কোন কমান্ড ব্যবহার করে কানেক্টিভিটি টেস্ট করা হয়?** *[BTCL - JAM ( Technical) 05.04.2024 CIT book 383 (ET: BUET)]*
-- **How many bits need to identify an IP address in IPv4?** *[BARI Assistant Maintenance Engineer 26.08.2022 CIT book 702 (ET: N/A)]*
+- **Convert the decimal IP address 192.168.101.5 into binary IP address. Fill-up the following in tabular form:** *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 CMPCT 539 (ET: MIST)]*
+- **What is IP address? Explain the necessity of IP address in network?** *[Pubali Bank Limited Hardware Engineer 18.03.2023 CMPCT 564 (ET: N/A)]*
+- **What is private IP range class A, B and C with maximum host of each class?** *[BREB Assistant Programmer 18.02.2023 CMPCT 470 (ET: N/A)]*
+- **In IPv4 show the network address and host address range of class A, B and C.** *[NSDA Assistant Programmer Date: 04-03-2022 CMPCT 656 (ET: N/A)]*
+- **Mention the maximum number of networks and hosts used in Class A, B and C networks.** *[NSDA Assistant Maintenance Engineer Date: 04-03-2022 CMPCT 659 (ET: N/A)]*
+- **What is the range of IPv4 address class A, B and C?** *[DESCO Assistant Engineer (CSE) 10.09.2022 CMPCT 699 (ET: BUET)]*
+- **What is default subnet mask?** *[BARC Data Entry Officer 10.09.2022 CMPCT 702 (ET: N/A)]*
+- **What is Public and Private IP?** *[IDRA Assistant Network Administrator 2022 CMPCT 728 (ET: N/A)]*
+- **৯. ক্লাস C এর ডিফল্ট সাবনেট মাস্ক কত?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CMPCT 941 (ET: N/A)]*
+- **What is private IP? List the class B private IP.** *[Bangladesh Television Assistant Programmer 2019 CMPCT 1066 (ET: N/A)]*
+- **Identify the IP address: (i) 192.168.1.1 (ii) 1.1.191.168** *[DESCO Sub-Assistant Engineer (CSE) 2019 CMPCT 1119 (ET: BUET)]*
+- **Write 3 private IP address range.** *[Dutch Bangla Bank Assistant Network/Hardware Engineer 2019 CMPCT 1160 (ET: BUET)]*
+- **Write down the Private IP address ranges of Class A, Class B, and Class C.** *[Bangladesh Computer Council (BCC) Post: AP/Technical Writer (TW), ANE Marks: 80; Date: 18 Oct 2025 [BTBX 240]]*
+- **Mention the public and private address ranges of IPv4 for class A, class B and class C.** *[National Skills Development Authority – NSDA Post: Assistant Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:100 GK:60, T:40 [BTBX 378]]*
+- **Local loopback address কি? কোন কমান্ড ব্যবহার করে কানেক্টিভিটি টেস্ট করা হয়?** *[BTCL - JAM ( Technical) 05.04.2024 CMPCT 383 (ET: BUET)]*
+- **How many bits need to identify an IP address in IPv4?** *[BARI Assistant Maintenance Engineer 26.08.2022 CMPCT 702 (ET: N/A)]*
 - **Select the correct answer: (i) Which cannot IP address 172.16.28.0/16- (a) .0 (b) .1 (c) .255 (d) All (ii) Which at the follow Dynamically Assign Protocol? (a) DHCP (b) ARP (c) ICMP (d) TCP (iii) Which one is Private IP address? (a) 10.10.10.10 (b) 172.172.172.172 (c) 192.192.192.192 (d) All (iv) SSH Protocol port number is _____. (v) Which is the name…
-- **Define IP 127.0.0.1, what is localhost?** *[BMA Signal Assistant Engineer (Computer) 2021 CIT book 932 (ET: BUET)]*
-- **What is static IP Address and dynamic IP Address?** *[BMA Signal Assistant Engineer (Computer) 2021 CIT book 932 (ET: BUET)]*
-- **১১. নিচের কোনটি লুপ ব্যাক আইপি এড্রেস?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CIT book 941 (ET: N/A)]*
-- **(c) What is loopback address of a computer?** *[BPSC Assistant Programmer (ICT) 2019 CIT book 1143 (ET: N/A)]*
+- **Define IP 127.0.0.1, what is localhost?** *[BMA Signal Assistant Engineer (Computer) 2021 CMPCT 932 (ET: BUET)]*
+- **What is static IP Address and dynamic IP Address?** *[BMA Signal Assistant Engineer (Computer) 2021 CMPCT 932 (ET: BUET)]*
+- **১১. নিচের কোনটি লুপ ব্যাক আইপি এড্রেস?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CMPCT 941 (ET: N/A)]*
+- **(c) What is loopback address of a computer?** *[BPSC Assistant Programmer (ICT) 2019 CMPCT 1143 (ET: N/A)]*
 
 ---
 
@@ -2737,34 +2737,34 @@ IPv4 and IPv6 **cannot talk to each other directly** (no backward compatibility)
 *Source (GfG): what-is-ipv6, internet-protocol-version-6-ipv6, ipv6-addressing-format-and-conventions, differences-between-ipv4-and-ipv6, internet-protocol-version-6-ipv6-header, what-is-ipv6-stateless-address-autoconfiguration, ipv6-eui-64-extended-unique-identifier, link-local-address — https://www.geeksforgeeks.org/computer-networks/what-is-ipv6/ , https://www.geeksforgeeks.org/computer-networks/internet-protocol-version-6-ipv6/ , https://www.geeksforgeeks.org/computer-networks/what-is-ipv6-stateless-address-autoconfiguration/ , https://www.geeksforgeeks.org/computer-networks/ipv6-eui-64-extended-unique-identifier/*
 
 **Previous MCQ questions:**
-- **How long is an IPv6 address?** *[Combined Bank Senior Officer (IT) 17.05.2024 CIT book 6 (ET: BIBM)]*
-- **IPv6 does not support which of the following addressing modes?** *[Combined Bank Assistant Programmer 09.02.2024 CIT book 21 (ET: BIBM)]*
-- **The IPv4 is encapsulated to IPv6 which is known as ______.** *[Bangladesh Bank Assistant Programmer 03.02.2023 CIT book 27 (ET: BIBM)]*
-- **How many bits of IPv6 address?** *[BREB Assistant Programmer 2023 CIT book 31 (ET: N/A)]*
-- **IPv6 is how many bits?** *[BCC Assistant Programmer 11.11.2023 CIT book 35 (ET: N/A)]*
-- **How long is an IPv6 address?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CIT book 43 (ET: N/A)]*
-- **How many bits in IPv6?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 131 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 CIT book 181 (ET: N/A)]*
-- **An IPv6 basic header is fixed as-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 105 (ET: N/A)]*
-- **How many bit addresses of IPv6 version?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CIT book 159 (ET: N/A)]*
-- **একটি IPv6 address এর দৈর্ঘ্য কত?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CIT book 187 (ET: N/A)]*
-- **What is not the advantage of IPv6 over IPv4?** *[Probashi Kallyan Bank Programmer: 2019 CIT book 210 (ET: AUST)], [Sonali Bank Limited Assistant Engineer (IT) 2016 CIT book 251 (ET: N/A)]*
-- **How long is an IPv6 address?** *[BPSC Assistant Maintenance Engineer 2019 CIT book 192 (ET: N/A)]*
-- **Which of the following is the number of bits used for IPv6?** *[Pubali Bank Limited Officer (IT) 2012 CIT book 267 (ET: N/A)]*
+- **How long is an IPv6 address?** *[Combined Bank Senior Officer (IT) 17.05.2024 CMPCT 6 (ET: BIBM)]*
+- **IPv6 does not support which of the following addressing modes?** *[Combined Bank Assistant Programmer 09.02.2024 CMPCT 21 (ET: BIBM)]*
+- **The IPv4 is encapsulated to IPv6 which is known as ______.** *[Bangladesh Bank Assistant Programmer 03.02.2023 CMPCT 27 (ET: BIBM)]*
+- **How many bits of IPv6 address?** *[BREB Assistant Programmer 2023 CMPCT 31 (ET: N/A)]*
+- **IPv6 is how many bits?** *[BCC Assistant Programmer 11.11.2023 CMPCT 35 (ET: N/A)]*
+- **How long is an IPv6 address?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CMPCT 43 (ET: N/A)]*
+- **How many bits in IPv6?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CMPCT 131 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 CMPCT 181 (ET: N/A)]*
+- **An IPv6 basic header is fixed as-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CMPCT 105 (ET: N/A)]*
+- **How many bit addresses of IPv6 version?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CMPCT 159 (ET: N/A)]*
+- **একটি IPv6 address এর দৈর্ঘ্য কত?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CMPCT 187 (ET: N/A)]*
+- **What is not the advantage of IPv6 over IPv4?** *[Probashi Kallyan Bank Programmer: 2019 CMPCT 210 (ET: AUST)], [Sonali Bank Limited Assistant Engineer (IT) 2016 CMPCT 251 (ET: N/A)]*
+- **How long is an IPv6 address?** *[BPSC Assistant Maintenance Engineer 2019 CMPCT 192 (ET: N/A)]*
+- **Which of the following is the number of bits used for IPv6?** *[Pubali Bank Limited Officer (IT) 2012 CMPCT 267 (ET: N/A)]*
 
 **Previous Written questions:**
 - 4B:30:10:21:2A:1B, 4C:20:1B:2E:08:E7 Identify which of the given IPv6 addresses represent Unicast and Multicast communication, and determine whether any of them represents a Broadcast address. Explain your answer based on the IPv6 addressing rules. [BSCCPL AME 21-08-2026 (BUET)]
 - A host is connected to an IPv6 network and needs to configure its own IPv6 address automatically using Stateless Address Autoconfiguration (SLAAC). Arrange the steps in the correct order and explain the purpose of each step. [BSCCPL AME 21-08-2026 (BUET)]
 - **(a) What are the differences between IPv4 and IPv6, and why is IPv6 considered more secure?** *[NPCBL Sub Assistant Engineer: Cyber Security Analyst Date: 11 July 2026 (ET: N/A)]*
-- **How many bits in IPv4 and IPv6 address? Why NAT is not required in IPv6?** *[PGCB Assistant Engineer (CSE) 17.05.2024 CIT book 398 (ET: BUET)]*
-- **(ক) IP Address কী? IPv4 এবং IPv6 এর মধ্যে চারটি প্রধান পার্থক্য লিখুন।** *[18th NTRCA - College Lecturer (ICT) 13.07.2024 CIT book 415 (ET: N/A)]*
-- **(a) Differentiate between IPV4 and IPV6.** *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 CIT book 896 (ET: N/A)], [BREB Assistant General Manager (IT) 2021 CIT book 934 (ET: N/A)], [WZPGCL Assistant Engineer (CSE) 27.05.2023 CIT book 501 (ET: N/A)], [BMA Signal Assistant Engineer (Computer) 2021 CIT book 932 (ET:…
-- **IPv4 and IPv6 how many bits and Why is NAT not needed in IPv6?** *[RPGCL Assistant Manager (ICT) 2022 CIT book 652 (ET: BUET)]*
-- **IPv6 address কত বিটের?** *[BPSC Computer Operator 2021 CIT book 781 (ET: N/A)]*
-- **What is the difference between stateful DHCPv6 and stateless DHCPv6?** *[RAKUB Network System Engineer (PO) 10.10.2021 CIT book 840-841 (ET: N/A)]*
-- **What is DHCPv6?** *[RAKUB Network System Engineer (PO) 10.10.2021 CIT book 841 (ET: N/A)]*
-- **Explain IPv6 link local address and multicast address.** *[RAKUB Network System Engineer (PO) 10.10.2021 CIT book 843 (ET: N/A)]*
-- **Write down the difference between IPv4 and IPv6.** *[BREB Assistant Junior Engineer (IT) 2019 CIT book 1122-1123 (ET: BREB)]*
-- **How many bits for IPv6? Write an example IPv6?** *[WZPDCL Assistant Engineer (CSE) 2019 CIT book 1150 (ET: KUET)]*
+- **How many bits in IPv4 and IPv6 address? Why NAT is not required in IPv6?** *[PGCB Assistant Engineer (CSE) 17.05.2024 CMPCT 398 (ET: BUET)]*
+- **(ক) IP Address কী? IPv4 এবং IPv6 এর মধ্যে চারটি প্রধান পার্থক্য লিখুন।** *[18th NTRCA - College Lecturer (ICT) 13.07.2024 CMPCT 415 (ET: N/A)]*
+- **(a) Differentiate between IPV4 and IPV6.** *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 CMPCT 896 (ET: N/A)], [BREB Assistant General Manager (IT) 2021 CMPCT 934 (ET: N/A)], [WZPGCL Assistant Engineer (CSE) 27.05.2023 CMPCT 501 (ET: N/A)], [BMA Signal Assistant Engineer (Computer) 2021 CMPCT 932 (ET:…
+- **IPv4 and IPv6 how many bits and Why is NAT not needed in IPv6?** *[RPGCL Assistant Manager (ICT) 2022 CMPCT 652 (ET: BUET)]*
+- **IPv6 address কত বিটের?** *[BPSC Computer Operator 2021 CMPCT 781 (ET: N/A)]*
+- **What is the difference between stateful DHCPv6 and stateless DHCPv6?** *[RAKUB Network System Engineer (PO) 10.10.2021 CMPCT 840-841 (ET: N/A)]*
+- **What is DHCPv6?** *[RAKUB Network System Engineer (PO) 10.10.2021 CMPCT 841 (ET: N/A)]*
+- **Explain IPv6 link local address and multicast address.** *[RAKUB Network System Engineer (PO) 10.10.2021 CMPCT 843 (ET: N/A)]*
+- **Write down the difference between IPv4 and IPv6.** *[BREB Assistant Junior Engineer (IT) 2019 CMPCT 1122-1123 (ET: BREB)]*
+- **How many bits for IPv6? Write an example IPv6?** *[WZPDCL Assistant Engineer (CSE) 2019 CMPCT 1150 (ET: KUET)]*
 
 ---
 
@@ -3065,28 +3065,28 @@ Router(config)# ip route 0.0.0.0 0.0.0.0 Serial0/0/0
 *Source (GfG): introduction-to-subnetting, introduction-of-variable-length-subnet-mask-vlsm, how-to-calculate-number-of-host-in-a-subnet, role-of-subnet-mask — https://www.geeksforgeeks.org/computer-networks/introduction-to-subnetting/ ; https://www.geeksforgeeks.org/computer-networks/classless-inter-domain-routing-cidr/ ; https://www.geeksforgeeks.org/computer-networks/ipv4-classless-subnet-equation/ ; https://www.geeksforgeeks.org/computer-networks/supernetting-in-network-layer/*
 
 **Previous MCQ questions:**
-- **You are given the IP address 192.168.10.100/26. Answer the following question.** *[National Skills Development Authority – NSDA Post: Assistant Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:100 GK:60, T:40 [BTBX it book 378]]*
-- **Given, IP address: 102.168.1.50 and Subnet Mask: 255.255.255.240** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [CIT book 397]]*
-- **An IP address is given 192.168.3.0, need to 254 useable host. What is the CIDR value and subnet mask?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CIT book xxii (ET: DU)]*
-- **What is IP class and number of sub-networks if the subnet mask is 255.224.0.0?** *[Combined Bank Assistant Programmer 09.02.2024 CIT book 21 (ET: BIBM)]*
-- **What is the maximum number of IP addresses that can be assigned to be the host on a local subnet that uses the 255.255.255.224 subnet mask?** *[NPCBL Executive Trainee (Software) 2023 CIT book 38 (ET: N/A)]*
-- **How many address is there 200.10.10.10/20** *[Bangladesh Bank Assistant Programmer 03.02.2023 CIT book 25 (ET: BIBM)]*
-- **Which is suitable subnet mask for 200 host?** *[Bangladesh Bank Assistant Programmer 03.02.2023 CIT book 26 (ET: BIBM)]*
-- **An organization is granted a block; one address is 2.2.2.64/20. The organization needs 10 subnets. What is the subnet prefix length?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CIT book 45 (ET: N/A)]*
-- **What is the network address for the IP address 178.112.13.10/8?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 126 (ET: N/A)]*
-- **On a class B network, how many hosts are available at each site with subnet mask of 248?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 100 (ET: N/A)]*
-- **Suppose you need to assign IPv4 address to two computers of your company so that the both computers belong to the subnet. 255.255.255.240. Which of the following is a valid assignment?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 CIT book 81 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 CIT book 185 (ET: N/A)]*
-- **Network 10.20.30.0 was assigned to the ITGod company to connect its ISP. The administrator of ITGod would like to configure one router with commands to access the internet. Which commands could be configured on the Gateway Router to allow internet access to the center network?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 CIT book 82 (ET:…
-- **Classless Inter Domain Routing (CIDR) receives a packet with address 131.23.151.76. The routers routing table has the following entries** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 CIT book 82 (ET: N/A)]*
-- **Suppose, a Class C network address is 192.168.10.0 and subnet mask is 255.255.255.192. How many valid hosts per subnet can be obtainable?** *[Combined 4 Bank Assistant Programmer (AP) 2020 CIT book 153 (ET: DU)]*
-- **To divide a class C network into a maximum of 14 subnets – each capable of having up to 14 hosts, the subnet mask used should be:** *[Probashi Kallyan Bank Programmer: 2019 CIT book 209 (ET: AUST)]*
-- **To divide a class C network into a maximum of 14 subnets- each capable of having up to 14 hosts. The subnet mask used should be ____** *[Combined Bank Maintenance Engineer 2018 CIT book 225 (ET: N/A)]*
-- **To divide a class C network into a maximum of 14 subnets – each capable of having up to 14 hosts, the subnet mask use should be-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 CIT book 246 (ET: N/A)]*
-- **What is the maximum number of IP addresses that can be assigned to hosts on a local subnet that uses the 255.255.255.224 subnet mask?** *[Pubali Bank Limited Officer (IT) 2012 CIT book 263 (ET: N/A)]*
-- **You need to subnet a network that has 5 subnets, each with at least 16 hosts. Which classful subnet mask you use?** *[Pubali Bank Limited Officer (IT) 2012 CIT book 264 (ET: N/A)]*
-- **The network address of 172.16.0.0/19 provides how many subnets and hosts?** *[Pubali Bank Limited Officer (IT) 2012 CIT book 264 (ET: N/A)]*
-- **What is the subnetwork number of a host with an IP address of 172.16.66.0/21?** *[Pubali Bank Limited Officer (IT) 2012 CIT book 264 (ET: N/A)]*
-- **Which of the following subnet masks identifies 192.168.7.1 and 192.168.8.1 as being on the same subnet?** *[Pubali Bank Limited Officer (IT) 2012 CIT book 266 (ET: N/A)]*
+- **You are given the IP address 192.168.10.100/26. Answer the following question.** *[National Skills Development Authority – NSDA Post: Assistant Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:100 GK:60, T:40 [BTBX 378]]*
+- **Given, IP address: 102.168.1.50 and Subnet Mask: 255.255.255.240** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [CMPCT 397]]*
+- **An IP address is given 192.168.3.0, need to 254 useable host. What is the CIDR value and subnet mask?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CMPCT xxii (ET: DU)]*
+- **What is IP class and number of sub-networks if the subnet mask is 255.224.0.0?** *[Combined Bank Assistant Programmer 09.02.2024 CMPCT 21 (ET: BIBM)]*
+- **What is the maximum number of IP addresses that can be assigned to be the host on a local subnet that uses the 255.255.255.224 subnet mask?** *[NPCBL Executive Trainee (Software) 2023 CMPCT 38 (ET: N/A)]*
+- **How many address is there 200.10.10.10/20** *[Bangladesh Bank Assistant Programmer 03.02.2023 CMPCT 25 (ET: BIBM)]*
+- **Which is suitable subnet mask for 200 host?** *[Bangladesh Bank Assistant Programmer 03.02.2023 CMPCT 26 (ET: BIBM)]*
+- **An organization is granted a block; one address is 2.2.2.64/20. The organization needs 10 subnets. What is the subnet prefix length?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CMPCT 45 (ET: N/A)]*
+- **What is the network address for the IP address 178.112.13.10/8?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CMPCT 126 (ET: N/A)]*
+- **On a class B network, how many hosts are available at each site with subnet mask of 248?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CMPCT 100 (ET: N/A)]*
+- **Suppose you need to assign IPv4 address to two computers of your company so that the both computers belong to the subnet. 255.255.255.240. Which of the following is a valid assignment?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 CMPCT 81 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 CMPCT 185 (ET: N/A)]*
+- **Network 10.20.30.0 was assigned to the ITGod company to connect its ISP. The administrator of ITGod would like to configure one router with commands to access the internet. Which commands could be configured on the Gateway Router to allow internet access to the center network?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 CMPCT 82 (ET:…
+- **Classless Inter Domain Routing (CIDR) receives a packet with address 131.23.151.76. The routers routing table has the following entries** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 CMPCT 82 (ET: N/A)]*
+- **Suppose, a Class C network address is 192.168.10.0 and subnet mask is 255.255.255.192. How many valid hosts per subnet can be obtainable?** *[Combined 4 Bank Assistant Programmer (AP) 2020 CMPCT 153 (ET: DU)]*
+- **To divide a class C network into a maximum of 14 subnets – each capable of having up to 14 hosts, the subnet mask used should be:** *[Probashi Kallyan Bank Programmer: 2019 CMPCT 209 (ET: AUST)]*
+- **To divide a class C network into a maximum of 14 subnets- each capable of having up to 14 hosts. The subnet mask used should be ____** *[Combined Bank Maintenance Engineer 2018 CMPCT 225 (ET: N/A)]*
+- **To divide a class C network into a maximum of 14 subnets – each capable of having up to 14 hosts, the subnet mask use should be-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 CMPCT 246 (ET: N/A)]*
+- **What is the maximum number of IP addresses that can be assigned to hosts on a local subnet that uses the 255.255.255.224 subnet mask?** *[Pubali Bank Limited Officer (IT) 2012 CMPCT 263 (ET: N/A)]*
+- **You need to subnet a network that has 5 subnets, each with at least 16 hosts. Which classful subnet mask you use?** *[Pubali Bank Limited Officer (IT) 2012 CMPCT 264 (ET: N/A)]*
+- **The network address of 172.16.0.0/19 provides how many subnets and hosts?** *[Pubali Bank Limited Officer (IT) 2012 CMPCT 264 (ET: N/A)]*
+- **What is the subnetwork number of a host with an IP address of 172.16.66.0/21?** *[Pubali Bank Limited Officer (IT) 2012 CMPCT 264 (ET: N/A)]*
+- **Which of the following subnet masks identifies 192.168.7.1 and 192.168.8.1 as being on the same subnet?** *[Pubali Bank Limited Officer (IT) 2012 CMPCT 266 (ET: N/A)]*
 
 **Previous Written questions:**
 - **An organization is granted the IPv4 network block 14.24.74.0/24 and needs to segment it into two subnets: Subnet A (requires 120 addresses) and Subnet B (requires 60 addresses). Allocating sequentially from the requirement first to maximize remaining address space, state only the Network Address (with its CIDR mask) and the Broadcast Address for both su…
@@ -3095,83 +3095,83 @@ Router(config)# ip route 0.0.0.0 0.0.0.0 Serial0/0/0
 - **Network Address, Broadcast Address, Subnet Mask and Usable Host IP Range of: 10.0.0.0/30, 192.168.0.0/23, 172.16.1.0/24.** *[BEPRC Assistant Programmer 08.08.2026 (ET: N/A)]*
 - **A bank has the network block 192.168.10.0/24. The IT manager wants to divide this into 4 equal subnets.** *[Senior Officer IT (Job ID: 10225) Date: 22-05-2026 (ET: N/A)]*
 - **What is subnetting? For the network 192.168.1.0/22, how many usable host addresses does it have?** *[NPCBL Sub Assistant Engineer: Cyber Security Analyst Date: 11 July 2026 (ET: N/A)]*
-- **Given IP address 10.0.0.100 and Subnet mask 255.255.240.0 which is network address?** *[National Legal Aid Services Organization Assistant Maintenance Engineer 18.10.2025 CIT book 1449 (ET: N/A)]*
-- **Given IP address 10.10.0.0/16, you have divide the network into eight equal subnets. Find the subnet mask in dotted decimal and CIDR notation. Also find the first and last usable IP addresses of third subnet.** *[DPDC Assistant Manager (ICT) 27.06.2025 CIT book 1362 (ET: BUET)], [DPDC Junior Assistant Manager (JAM) 27.06.2025 CIT book 1440 (ET: BUET)]*
-- **Subnet mask & Total host calculation.** *[DPDC Assistant Engineer (CSE) 17.10.2025 CIT book 1453 (ET: N/A)]*
+- **Given IP address 10.0.0.100 and Subnet mask 255.255.240.0 which is network address?** *[National Legal Aid Services Organization Assistant Maintenance Engineer 18.10.2025 CMPCT 1449 (ET: N/A)]*
+- **Given IP address 10.10.0.0/16, you have divide the network into eight equal subnets. Find the subnet mask in dotted decimal and CIDR notation. Also find the first and last usable IP addresses of third subnet.** *[DPDC Assistant Manager (ICT) 27.06.2025 CMPCT 1362 (ET: BUET)], [DPDC Junior Assistant Manager (JAM) 27.06.2025 CMPCT 1440 (ET: BUET)]*
+- **Subnet mask & Total host calculation.** *[DPDC Assistant Engineer (CSE) 17.10.2025 CMPCT 1453 (ET: N/A)]*
 - **Given the network 245.248.128.0/20, divide the address space among three departments as follows:**
-- **Find out the network address and Broadcast address of the address: 192.168.0.0/28** *[DESCO Sub-Assistant Engineer 20.06.2025 CIT book 1360 (ET: BUET)]*
+- **Find out the network address and Broadcast address of the address: 192.168.0.0/28** *[DESCO Sub-Assistant Engineer 20.06.2025 CMPCT 1360 (ET: BUET)]*
 - **(a) An organization wants to divide its LAN IP address 192.168.0.0/24 into 4 subnets according to buildings. The buildings IP address creiteria are given below.**
-- **(a) A network has been assigned the IP address 200.1.2.0/24. It has 3 subnets. Determine the following for each subnet:** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CIT book 1352 (ET: N/A)]*
-- **The IP address of a device in a network is 172.16.128.123/22. Answer the following questions:** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CIT book 1343 (ET: N/A)]*
-- **Find the network address, subnet mask, broadcast address, and usable host IP range for the following IP address: 192.9.205.31/16.** *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 CIT book 1339 (ET: N/A)]*
-- **What is the CIDR Prefixes exactly represents the range of IP addresses 10.12.2.0 to 10.12.3.255?** *[BCIC Assistant Programmer 14.02.2025 CIT book 1328 (ET: BUET)]*
-- **Given IP address 192.168.0.0/28, determine Network address, Broadcast address, First usable IP, Last usable IP.** *[BCC Assistant Network Engineer 18.10.2025 CIT book 1441 (ET: BCC)]*
-- **Given an IP address 192.168.111.169/28. Then Determine the (i) Network address (ii) Broadcast address (iii) First usable Host (iv) Last usable Host.** *[BBA Assistant Maintenance Engineer 12.07.2025 CIT book 1431 (ET: BUET)]*
-- **What is the maximum number of valid hosts in a network?** *[BARI Assistant Maintenance Engineer 15.11.2025 CIT book 1451 (ET: N/A)]*
-- **Given IP address 10.2.3.20/22 find the Total valid Host address in this IP?** *[BARI Assistant Maintenance Engineer 15.11.2025 CIT book 1451 (ET: N/A)]*
-- **Given IP address 192.168.1.50, Subnet Mask: 255.255.255.240. Find the valid IP range. Also find Network address and Broadcast address.** *[NWPGCL Assistant Manager (ICT) 12.01.2024 CIT book 292 (ET: BUET)], [BTCL Assistant Manager (Technical) 2023 CIT book 594 (ET: BUET)], [BPDB Assistant Engineer (CSE) 10.05.2024 CIT book 389 (ET: BUET)], [BIWTA…
-- **Given IP Address: 192.168.5.154/27, Calculate a) Network Address b) First valid host c) Last valid host d) Broadcast address e) Subnet mask** *[NSDA Assistant Maintenance Engineer 11.05.2024 CIT book 383 (ET: N/A)]*
-- **Given IP address 192.168. 2.0/ 24; Determine to network address and broadcast address.** *[BRiCM Assistant Maintenance Engineer 24.02.2024 CIT book 405 (ET: N/A)]*
-- **Given a (slash) /26 based network address. Find Subnet mask, broadcast address, number of host, Number of valid host and number of subnet.** *[BKSP Assistant Programmer 13.07.2024 CIT book 1459 (ET: N/A)]*
-- **(a) Given 4 Network interface in a table and find which of the following network is on which network.** *[Bangladesh Submarine Cables PLC (BSCPLC) Assistant Manager (Engineering) 13.12.2024 CIT book 433 (ET: BUET)]*
+- **(a) A network has been assigned the IP address 200.1.2.0/24. It has 3 subnets. Determine the following for each subnet:** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CMPCT 1352 (ET: N/A)]*
+- **The IP address of a device in a network is 172.16.128.123/22. Answer the following questions:** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CMPCT 1343 (ET: N/A)]*
+- **Find the network address, subnet mask, broadcast address, and usable host IP range for the following IP address: 192.9.205.31/16.** *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 CMPCT 1339 (ET: N/A)]*
+- **What is the CIDR Prefixes exactly represents the range of IP addresses 10.12.2.0 to 10.12.3.255?** *[BCIC Assistant Programmer 14.02.2025 CMPCT 1328 (ET: BUET)]*
+- **Given IP address 192.168.0.0/28, determine Network address, Broadcast address, First usable IP, Last usable IP.** *[BCC Assistant Network Engineer 18.10.2025 CMPCT 1441 (ET: BCC)]*
+- **Given an IP address 192.168.111.169/28. Then Determine the (i) Network address (ii) Broadcast address (iii) First usable Host (iv) Last usable Host.** *[BBA Assistant Maintenance Engineer 12.07.2025 CMPCT 1431 (ET: BUET)]*
+- **What is the maximum number of valid hosts in a network?** *[BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1451 (ET: N/A)]*
+- **Given IP address 10.2.3.20/22 find the Total valid Host address in this IP?** *[BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1451 (ET: N/A)]*
+- **Given IP address 192.168.1.50, Subnet Mask: 255.255.255.240. Find the valid IP range. Also find Network address and Broadcast address.** *[NWPGCL Assistant Manager (ICT) 12.01.2024 CMPCT 292 (ET: BUET)], [BTCL Assistant Manager (Technical) 2023 CMPCT 594 (ET: BUET)], [BPDB Assistant Engineer (CSE) 10.05.2024 CMPCT 389 (ET: BUET)], [BIWTA…
+- **Given IP Address: 192.168.5.154/27, Calculate a) Network Address b) First valid host c) Last valid host d) Broadcast address e) Subnet mask** *[NSDA Assistant Maintenance Engineer 11.05.2024 CMPCT 383 (ET: N/A)]*
+- **Given IP address 192.168. 2.0/ 24; Determine to network address and broadcast address.** *[BRiCM Assistant Maintenance Engineer 24.02.2024 CMPCT 405 (ET: N/A)]*
+- **Given a (slash) /26 based network address. Find Subnet mask, broadcast address, number of host, Number of valid host and number of subnet.** *[BKSP Assistant Programmer 13.07.2024 CMPCT 1459 (ET: N/A)]*
+- **(a) Given 4 Network interface in a table and find which of the following network is on which network.** *[Bangladesh Submarine Cables PLC (BSCPLC) Assistant Manager (Engineering) 13.12.2024 CMPCT 433 (ET: BUET)]*
 - **6.10 An organization is granted the IPv4 network block 14.24.74.0/24 and needs to segment it into two subnets: Subnet A (requires 120 addresses) and Subnet B (requires 60 addresses). Allocating sequentially from the requirement first to maximize remaining address space, state only the Network Address (with its CIDR mask) and the Broadcast Address for bo…
-- **An IP address subnet mask is 255.255.255.224 which is the subnet address in this block?** *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 CIT book 507 (ET: N/A)]*
-- **What do you mean by Subnet and Subnet Mask? The network address of 172.16.0.0/19 provides how many subnets and hosts? What is the function of OSPF?** *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 CIT book 536 (ET: MIST)]*
+- **An IP address subnet mask is 255.255.255.224 which is the subnet address in this block?** *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 CMPCT 507 (ET: N/A)]*
+- **What do you mean by Subnet and Subnet Mask? The network address of 172.16.0.0/19 provides how many subnets and hosts? What is the function of OSPF?** *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 CMPCT 536 (ET: MIST)]*
 - **In HR department have 12 IP enable devices are available in our office and have a big IP block 172.16.5.0/24. To consider your HR department find a suitable IP block than also answer the following question.**
-- **(b) Find out the default mask, network address and broadcast address of the classful IPv4 address: 172.16.99.45** *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 CIT book 480 (ET: N/A)]*
-- **Identify the class, network IP address, direct broadcast address and limited broadcast address of the following IP address: (i) 1.2.3.4 (ii) 130.1.2.3 (iii) 220.15.1.10 (iv) 200.1.10.100** *[BPSC (Ministry of Home Affairs) Assistant Engineer 17.05.2022 CIT book 637 (ET: N/A)]*
-- **What is the subnet mask in 10.2.1.3/22 network?** *[BPSC (Ministry of Home Affairs) Assistant Engineer 17.05.2022 CIT book 637 (ET: N/A)]*
-- **Given IP Address: 192.168.5.154/26, Calculate network address and subnet mask.** *[NSDA Assistant Programmer Date: 04-03-2022 CIT book 657 (ET: N/A)]*
-- **Which subnet mask would be appropriate for address range to submit for up to LANs, with each LAN contains 5 to 26 hosts?** *[NSDA Assistant Maintenance Engineer Date: 04-03-2022 CIT book 659 (ET: N/A)]*
-- **Given IP Address: 192.168.19.24/29, find out the following IP Class & type, Number of Host, Network address, Broadcast address, Wildcard, and Subnet mask.** *[NSDA Assistant Maintenance Engineer Date: 04-03-2022 CIT book 659 (ET: N/A)]*
-- **Find network address, subnet mask, broadcast address and IP host range of 192.168.100.128/26** *[GTCL Assistant Engineer (CSE) 2022 CIT book 685 (ET: BUET)]*
-- **What is subnet mask? Given IP address 192.168.0.0/29 find 10^{\text{th}} and 22^{\text{th}} subnet first host address and last host address.** *[DESCO Assistant Engineer (CSE) 10.09.2022 CIT book 701 (ET: BUET)]*
-- **Given IP: 168.20.96.63, Subnet mask: 255.255.192.0 Find network address, broadcast address and number of host.** *[Petrobangla Assistant Manager (IT) 16.09.2022 CIT book 712 (ET: BUET)]*
-- **An IP address is: 172.162.100.25/27, Find out the following: (a) Network Address (b) IP class (c) Subnet mask (d) Broadcast address (e) Hosts per subnet** *[IDRA Assistant Network Administrator 2022 CIT book 727 (ET: N/A)]*
-- **A network IP address is 172.16.236.92/27. Find out the: (a) Subnet mask (b) Network Address (c) Broadcast Address** *[NWPGCL Junior Assistant Manager (IT) 2022 CIT book 731 (ET: N/A)]*
-- **Given IP address 172.3.16.156/23 and find out the following answer: (i) Network address (ii) Subnet mask (iii) Number of host** *[BOF Assistant Programmer 2022 CIT book 733 (ET: MIST)]*
-- **Answer the following: (i) 192.168.10.0/23, How many usable address? (ii) 192.168.10.0/23, Find subnet mask. (iii) 192.168.10.0/23, Find Broadcast Address. (iv) 192.168.10.0/23, What is last usable host?** *[BTCL Assistant Manager (Technical) 2021 CIT book 764 (ET: BUET)]*
-- **(ii) CIDR কী? 192.168.100.9/26 IP address থেকে (a) Total subnets (b) Block size (c) Valid Hosts (d) Total hosts বের করুন।** *[BPSC Assistant Programmer (Ministry of Commerce) 2021 CIT book 788 (ET: N/A)]*
+- **(b) Find out the default mask, network address and broadcast address of the classful IPv4 address: 172.16.99.45** *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 CMPCT 480 (ET: N/A)]*
+- **Identify the class, network IP address, direct broadcast address and limited broadcast address of the following IP address: (i) 1.2.3.4 (ii) 130.1.2.3 (iii) 220.15.1.10 (iv) 200.1.10.100** *[BPSC (Ministry of Home Affairs) Assistant Engineer 17.05.2022 CMPCT 637 (ET: N/A)]*
+- **What is the subnet mask in 10.2.1.3/22 network?** *[BPSC (Ministry of Home Affairs) Assistant Engineer 17.05.2022 CMPCT 637 (ET: N/A)]*
+- **Given IP Address: 192.168.5.154/26, Calculate network address and subnet mask.** *[NSDA Assistant Programmer Date: 04-03-2022 CMPCT 657 (ET: N/A)]*
+- **Which subnet mask would be appropriate for address range to submit for up to LANs, with each LAN contains 5 to 26 hosts?** *[NSDA Assistant Maintenance Engineer Date: 04-03-2022 CMPCT 659 (ET: N/A)]*
+- **Given IP Address: 192.168.19.24/29, find out the following IP Class & type, Number of Host, Network address, Broadcast address, Wildcard, and Subnet mask.** *[NSDA Assistant Maintenance Engineer Date: 04-03-2022 CMPCT 659 (ET: N/A)]*
+- **Find network address, subnet mask, broadcast address and IP host range of 192.168.100.128/26** *[GTCL Assistant Engineer (CSE) 2022 CMPCT 685 (ET: BUET)]*
+- **What is subnet mask? Given IP address 192.168.0.0/29 find 10^{\text{th}} and 22^{\text{th}} subnet first host address and last host address.** *[DESCO Assistant Engineer (CSE) 10.09.2022 CMPCT 701 (ET: BUET)]*
+- **Given IP: 168.20.96.63, Subnet mask: 255.255.192.0 Find network address, broadcast address and number of host.** *[Petrobangla Assistant Manager (IT) 16.09.2022 CMPCT 712 (ET: BUET)]*
+- **An IP address is: 172.162.100.25/27, Find out the following: (a) Network Address (b) IP class (c) Subnet mask (d) Broadcast address (e) Hosts per subnet** *[IDRA Assistant Network Administrator 2022 CMPCT 727 (ET: N/A)]*
+- **A network IP address is 172.16.236.92/27. Find out the: (a) Subnet mask (b) Network Address (c) Broadcast Address** *[NWPGCL Junior Assistant Manager (IT) 2022 CMPCT 731 (ET: N/A)]*
+- **Given IP address 172.3.16.156/23 and find out the following answer: (i) Network address (ii) Subnet mask (iii) Number of host** *[BOF Assistant Programmer 2022 CMPCT 733 (ET: MIST)]*
+- **Answer the following: (i) 192.168.10.0/23, How many usable address? (ii) 192.168.10.0/23, Find subnet mask. (iii) 192.168.10.0/23, Find Broadcast Address. (iv) 192.168.10.0/23, What is last usable host?** *[BTCL Assistant Manager (Technical) 2021 CMPCT 764 (ET: BUET)]*
+- **(ii) CIDR কী? 192.168.100.9/26 IP address থেকে (a) Total subnets (b) Block size (c) Valid Hosts (d) Total hosts বের করুন।** *[BPSC Assistant Programmer (Ministry of Commerce) 2021 CMPCT 788 (ET: N/A)]*
 - **(a) What is the usable number of host IP addresses available on a network that has a /26 mask? Write down the subset mask of this network. Write down the first and the last IP address that can be assigned to host PCs if the network address is 192.168.30.128/26. What address should be used for broadcast purpose in this Network?** *[BPSC Sub-Assistant Eng…
-- **Answer the following: (i) 192.168.10.2/28, Find subnet mask. (ii) 192.168.10.2/28, Find Network Address. (iii) 192.168.10.2/28, Find IP Address of the first host? (iv) 192.168.10.2/28, Find IP Address of the last host? (v) 192.168.10.2/28, Find Broadcast Address.** *[BCC Assistant Programmer 12.02.2021 CIT book 812 (ET: BUET)]*
-- **A network address is given 172.18.10.0/23, divide this network address into 4 subnets and find every subnet address, start address, subnet mask, broadcast address etc.** *[RAKUB Network System Engineer (PO) 10.10.2021 CIT book 843-844 (ET: N/A)]*
-- **A network address is given 172.168.0.0/28, divide this network address into 4 subnets and find every subnet address, start address, subnet mask, broadcast address etc.** *[RAKUB Maintenance Engineer (PO) 05.10.2021 CIT book 856 (ET: N/A)]*
-- **In a “Class A” network total 20 subnets are needed with maximum 260 hosts per subnets. Can 255.255.255.0 subnet mask be used in this?** *[PGCB Assistant Engineer (CSE) 30.09.2021 CIT book 862 (ET: BUET)]*
-- **Find Network address, Valid Host, Subnet mask and Broadcast address from 172.16.128.120/25.** *[APSCL Assistant Engineer (ICT/MIS) 12.11.2021 CIT book 867 (ET: BUET)]*
-- **What is the range of class C IPv4 address? Suppose, Class C network has four subnets. How many usable PC needed each subnet?** *[BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 CIT book 875-876 (ET: BUET)]*
-- **(a) What is the subnet mask of 10.2.1.3/26 and What is the usable number of IP address on network that has a 26 mask?** *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 CIT book 886 (ET: N/A)]*
-- **172.168.128.0/20 এর Broadcast Address বের কর এবং কতগুলো Computer (Host) Connect করা যাবে?** *[NESCO Junior Assistant Manager (ICT) 2021 CIT book 913 (ET: BUET)]*
-- **Suppose a network with IP address 192.16.0.0 is divided into 2 subnets, find number of hosts per subnet. Also for the first subnet, find- (i) First Subnet address (ii) First host address (iii) Last host address (iv) Broadcast address** *[BAUST Assistant Programmer 2021 CIT book 919 (ET: N/A)]*
-- **Find the Subnet mask from the following IP: 192.168.3.0/22** *[BOF Assistant Engineer (EEE/ME/CSE) 2021 CIT book 922 (ET: N/A)]*
-- **VLSM Subnetting. Given an IP address, 192.168.0.0/20 For creating 4 subnets department of A, B, C, D with 2000, 1000, 6000 and 8000 hosts, find out every department first and last IP address. Also write the subnet mask of q.x.y.z/notation.** *[Rupali Bank Limited Assistant Network Engineer (ANE) 2021 CIT book 927 (ET: CTI)]*
-- **You are given a IP address 172.16.20.0/25 have four subnets. For each department find the following information. (CSE, EEE, IPE, PME)** *[NRCC Assistant Programmer 2021 CIT book 931 (ET: N/A)]*
-- **Using the IP address 192.168.10.0/23 find out- (i) Subnet/First address (ii) Last Address (iii) Subnet mask** *[SGFL Assistant General Engineer 2021 CIT book 936 (ET: BUET)]*
-- **Consider the IP address 10.20.30.0/25 now answer the below question: (i) What is the subnet mask of the above IP address? (ii) How many host per subnet have? (iii) What is the Broadcast address of this 10.20.30.0/3 IP address?** *[Janata Bank Assistant System Administrator 2021 CIT book 938 (ET: N/A)]*
-- **২. 192.168.10.0/28 এর জন্য সাবনেট মাস্ক হবে কোনটি?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CIT book 941 (ET: N/A)]*
-- **A IP Address is: 172.16.128.120/25 now answers the following questions: (i) What is the network address of this IP? (ii) What is the subnet mask? (iii) What is the broadcast address? (iv) How many connection is possible in this network?** *[DPDC ( Technical part) JAM (ICT) 2020 CIT book 975 (ET: BUET)]*
-- **(a) A IP address is 172.20.0.0/27. How many subnets and hosts per subnet?** *[National University Assistant Programmer 2020 CIT book 977 (ET: DU)]*
-- **Given IP address 172.16.128.120/25 what is the subnet mask, network address, broadcast address and total usable host in this network?** *[NACTAR Assistant Instructor (ICT) 2020 CIT book 991 (ET: N/A)]*
-- **Given IP address is 172.168.10.0/24, administrator wants to create 32 subnets, then find out sub netmask, number of address of each subnet, first and last address of subnet 1, first and last address of subnet 32.** *[Combined 4 Banks Assistant Programmer 2020 CIT book 1012 (ET: DU)]*
-- **Given IP Address 180.79.35.5/24, Find the (i) Network address (ii) Broadcast address (iii) Subnet mask (iv) Total valid host (v) IP address class** *[PGCB Sub-Assistant Engineer (CSE) 2020 CIT book 1043 (ET: BUET)]*
-- **(b) Find subnet of 172.16.2.1/22 which will be applicable for your office room having 50 and 23 PCs. Also find the first and last usable ip addresses along with board cast address.** *[BPSC Assistant Programmer (ICT) 2019 CIT book 1141 (ET: N/A)]*
-- **Find the subnet and host number of 255.255.240.0** *[Dutch Bangla Bank Assistant Network/Hardware Engineer 2019 CIT book 1160 (ET: BUET)]*
-- **Find subnet mask and number of host on each subnet mask at a class B IP address is 172.16.2.1/23.** *[Palli Sanchay Bank Assistant Programmer 2018 CIT book 1168 (ET: N/A)]*
-- **Find Network Address, Broadcast Address, Net mask, valid host of the IP address is: 192.16.13.0/30** *[NESCO Assistant Manager (MIS & ICT) 2018 CIT book 1176-1177 (ET: N/A)]*
-- **Given an IP address is 240.133.10.20/8 Find out network address, number of host and subnet mask.** *[Bangladesh Water Development Board Assistant Programmer 2018 CIT book 1192 (ET: N/A)]*
-- **Calculate subnet mask and network address from the given IP address 192.168.5.44/26.** *[Jiban Bima Corporation Assistant Programmer 2018 CIT book 1212 (ET: N/A)]*
-- **How many subnets and hosts per subnet can you get from the network 172.20.0.0/27?** *[Bangladesh Bank Assistant Maintenance Engineer 2017 CIT book 1226 (ET: N/A)]*
-- **A block address is granted to a small organization. If one of the addresses is 205.16.37.39/28, what is the first and last address of the block?** *[Multiple Ministry Assistant Programmer 2017 CIT book 1230 (ET: N/A)]*
-- **Given an IP address 10.2.3.20/22, Find out the number of host and subnet mask.** *[BTCL Assistant Manager (Technical) 2017 CIT book 1254 (ET: N/A)]*
-- **(a) A network has been assigned to the IP address 200.1.2.0/24 It has 3 subnets. Determine the following for each subnet:** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [BTBX it book 71]]*
-- **Given IP address 10.10.0.0/16, you have divided the network into eight equal subnets. Find the subnet mask in dotted decimal and CIDR notation. Also find the first and last usable IP address of the third subnet.** *[Dhaka Power Distribution Company (DPDC) Post: Junior Assistant Manager Exam Taker: BUET Date: 27.06.2025 [BTBX it book 83]]*
-- **Calculate the Network address, Broadcast address, Minimum host address, and Maximum host address of the following IP: 192.168.111.165/28** *[Bangladesh Computer Council (BCC) Post: AP/Technical Writer (TW), ANE Marks: 80; Date: 18 Oct 2025 [BTBX it book 239]]*
-- **A device in a network has an IP Address 172.16.128.120/25. Based on this information answer the following: [5 marks]** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [BTBX it book 335]]*
-- **Given a Sub net mask 255.255.255.240 and IP address 192.168.1.50. Then find the network address, usable host range and broadcast address.** *[North-West Power Generation Company Limited Assistant Manager (ICT); Date: 24 Feburary, 2024 Exam taker: BUET; GK:60, Written:40 [BTBX it book 372]]*
-- **Given the IP address 192.2.1.0/24** *[BR-Powergen Post: Assistant Engineer Date: 29 March, 2024 Exam Taker: BUET Marks: GK:60; Written: 5*8=40 [BTBX it book 386-387]]*
-- **Given an IP address: 212.15.180.0/24 and wants to divide into 16 subnet.** *[Financial Reporting Council Bangladesh Assistant Programmer; Date: 10 May, 2024 Exam taker: FRCB; Marks: Non:60 Tech:40 [CIT book 401]]*
-- **(b) What is a subnet? What benefits will you get using subnets for this office?** *[Combined Bank Senior Officer (IT) 17.05.2024 CIT book 324 (ET: BIBM)]*
-- **What is subnet mask? Why it is used?** *[Mongla Port Authority Assistant Programmer 2023 CIT book 573 (ET: N/A)]*
-- **Explain why subnet mask is used?** *[Multiple Ministry Assistant Programmer 2017 CIT book 1232-1233 (ET: N/A)]*
+- **Answer the following: (i) 192.168.10.2/28, Find subnet mask. (ii) 192.168.10.2/28, Find Network Address. (iii) 192.168.10.2/28, Find IP Address of the first host? (iv) 192.168.10.2/28, Find IP Address of the last host? (v) 192.168.10.2/28, Find Broadcast Address.** *[BCC Assistant Programmer 12.02.2021 CMPCT 812 (ET: BUET)]*
+- **A network address is given 172.18.10.0/23, divide this network address into 4 subnets and find every subnet address, start address, subnet mask, broadcast address etc.** *[RAKUB Network System Engineer (PO) 10.10.2021 CMPCT 843-844 (ET: N/A)]*
+- **A network address is given 172.168.0.0/28, divide this network address into 4 subnets and find every subnet address, start address, subnet mask, broadcast address etc.** *[RAKUB Maintenance Engineer (PO) 05.10.2021 CMPCT 856 (ET: N/A)]*
+- **In a “Class A” network total 20 subnets are needed with maximum 260 hosts per subnets. Can 255.255.255.0 subnet mask be used in this?** *[PGCB Assistant Engineer (CSE) 30.09.2021 CMPCT 862 (ET: BUET)]*
+- **Find Network address, Valid Host, Subnet mask and Broadcast address from 172.16.128.120/25.** *[APSCL Assistant Engineer (ICT/MIS) 12.11.2021 CMPCT 867 (ET: BUET)]*
+- **What is the range of class C IPv4 address? Suppose, Class C network has four subnets. How many usable PC needed each subnet?** *[BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 CMPCT 875-876 (ET: BUET)]*
+- **(a) What is the subnet mask of 10.2.1.3/26 and What is the usable number of IP address on network that has a 26 mask?** *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 CMPCT 886 (ET: N/A)]*
+- **172.168.128.0/20 এর Broadcast Address বের কর এবং কতগুলো Computer (Host) Connect করা যাবে?** *[NESCO Junior Assistant Manager (ICT) 2021 CMPCT 913 (ET: BUET)]*
+- **Suppose a network with IP address 192.16.0.0 is divided into 2 subnets, find number of hosts per subnet. Also for the first subnet, find- (i) First Subnet address (ii) First host address (iii) Last host address (iv) Broadcast address** *[BAUST Assistant Programmer 2021 CMPCT 919 (ET: N/A)]*
+- **Find the Subnet mask from the following IP: 192.168.3.0/22** *[BOF Assistant Engineer (EEE/ME/CSE) 2021 CMPCT 922 (ET: N/A)]*
+- **VLSM Subnetting. Given an IP address, 192.168.0.0/20 For creating 4 subnets department of A, B, C, D with 2000, 1000, 6000 and 8000 hosts, find out every department first and last IP address. Also write the subnet mask of q.x.y.z/notation.** *[Rupali Bank Limited Assistant Network Engineer (ANE) 2021 CMPCT 927 (ET: CTI)]*
+- **You are given a IP address 172.16.20.0/25 have four subnets. For each department find the following information. (CSE, EEE, IPE, PME)** *[NRCC Assistant Programmer 2021 CMPCT 931 (ET: N/A)]*
+- **Using the IP address 192.168.10.0/23 find out- (i) Subnet/First address (ii) Last Address (iii) Subnet mask** *[SGFL Assistant General Engineer 2021 CMPCT 936 (ET: BUET)]*
+- **Consider the IP address 10.20.30.0/25 now answer the below question: (i) What is the subnet mask of the above IP address? (ii) How many host per subnet have? (iii) What is the Broadcast address of this 10.20.30.0/3 IP address?** *[Janata Bank Assistant System Administrator 2021 CMPCT 938 (ET: N/A)]*
+- **২. 192.168.10.0/28 এর জন্য সাবনেট মাস্ক হবে কোনটি?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CMPCT 941 (ET: N/A)]*
+- **A IP Address is: 172.16.128.120/25 now answers the following questions: (i) What is the network address of this IP? (ii) What is the subnet mask? (iii) What is the broadcast address? (iv) How many connection is possible in this network?** *[DPDC ( Technical part) JAM (ICT) 2020 CMPCT 975 (ET: BUET)]*
+- **(a) A IP address is 172.20.0.0/27. How many subnets and hosts per subnet?** *[National University Assistant Programmer 2020 CMPCT 977 (ET: DU)]*
+- **Given IP address 172.16.128.120/25 what is the subnet mask, network address, broadcast address and total usable host in this network?** *[NACTAR Assistant Instructor (ICT) 2020 CMPCT 991 (ET: N/A)]*
+- **Given IP address is 172.168.10.0/24, administrator wants to create 32 subnets, then find out sub netmask, number of address of each subnet, first and last address of subnet 1, first and last address of subnet 32.** *[Combined 4 Banks Assistant Programmer 2020 CMPCT 1012 (ET: DU)]*
+- **Given IP Address 180.79.35.5/24, Find the (i) Network address (ii) Broadcast address (iii) Subnet mask (iv) Total valid host (v) IP address class** *[PGCB Sub-Assistant Engineer (CSE) 2020 CMPCT 1043 (ET: BUET)]*
+- **(b) Find subnet of 172.16.2.1/22 which will be applicable for your office room having 50 and 23 PCs. Also find the first and last usable ip addresses along with board cast address.** *[BPSC Assistant Programmer (ICT) 2019 CMPCT 1141 (ET: N/A)]*
+- **Find the subnet and host number of 255.255.240.0** *[Dutch Bangla Bank Assistant Network/Hardware Engineer 2019 CMPCT 1160 (ET: BUET)]*
+- **Find subnet mask and number of host on each subnet mask at a class B IP address is 172.16.2.1/23.** *[Palli Sanchay Bank Assistant Programmer 2018 CMPCT 1168 (ET: N/A)]*
+- **Find Network Address, Broadcast Address, Net mask, valid host of the IP address is: 192.16.13.0/30** *[NESCO Assistant Manager (MIS & ICT) 2018 CMPCT 1176-1177 (ET: N/A)]*
+- **Given an IP address is 240.133.10.20/8 Find out network address, number of host and subnet mask.** *[Bangladesh Water Development Board Assistant Programmer 2018 CMPCT 1192 (ET: N/A)]*
+- **Calculate subnet mask and network address from the given IP address 192.168.5.44/26.** *[Jiban Bima Corporation Assistant Programmer 2018 CMPCT 1212 (ET: N/A)]*
+- **How many subnets and hosts per subnet can you get from the network 172.20.0.0/27?** *[Bangladesh Bank Assistant Maintenance Engineer 2017 CMPCT 1226 (ET: N/A)]*
+- **A block address is granted to a small organization. If one of the addresses is 205.16.37.39/28, what is the first and last address of the block?** *[Multiple Ministry Assistant Programmer 2017 CMPCT 1230 (ET: N/A)]*
+- **Given an IP address 10.2.3.20/22, Find out the number of host and subnet mask.** *[BTCL Assistant Manager (Technical) 2017 CMPCT 1254 (ET: N/A)]*
+- **(a) A network has been assigned to the IP address 200.1.2.0/24 It has 3 subnets. Determine the following for each subnet:** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [BTBX 71]]*
+- **Given IP address 10.10.0.0/16, you have divided the network into eight equal subnets. Find the subnet mask in dotted decimal and CIDR notation. Also find the first and last usable IP address of the third subnet.** *[Dhaka Power Distribution Company (DPDC) Post: Junior Assistant Manager Exam Taker: BUET Date: 27.06.2025 [BTBX 83]]*
+- **Calculate the Network address, Broadcast address, Minimum host address, and Maximum host address of the following IP: 192.168.111.165/28** *[Bangladesh Computer Council (BCC) Post: AP/Technical Writer (TW), ANE Marks: 80; Date: 18 Oct 2025 [BTBX 239]]*
+- **A device in a network has an IP Address 172.16.128.120/25. Based on this information answer the following: [5 marks]** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [BTBX 335]]*
+- **Given a Sub net mask 255.255.255.240 and IP address 192.168.1.50. Then find the network address, usable host range and broadcast address.** *[North-West Power Generation Company Limited Assistant Manager (ICT); Date: 24 Feburary, 2024 Exam taker: BUET; GK:60, Written:40 [BTBX 372]]*
+- **Given the IP address 192.2.1.0/24** *[BR-Powergen Post: Assistant Engineer Date: 29 March, 2024 Exam Taker: BUET Marks: GK:60; Written: 5*8=40 [BTBX 386-387]]*
+- **Given an IP address: 212.15.180.0/24 and wants to divide into 16 subnet.** *[Financial Reporting Council Bangladesh Assistant Programmer; Date: 10 May, 2024 Exam taker: FRCB; Marks: Non:60 Tech:40 [CMPCT 401]]*
+- **(b) What is a subnet? What benefits will you get using subnets for this office?** *[Combined Bank Senior Officer (IT) 17.05.2024 CMPCT 324 (ET: BIBM)]*
+- **What is subnet mask? Why it is used?** *[Mongla Port Authority Assistant Programmer 2023 CMPCT 573 (ET: N/A)]*
+- **Explain why subnet mask is used?** *[Multiple Ministry Assistant Programmer 2017 CMPCT 1232-1233 (ET: N/A)]*
 
 ---
 
@@ -3406,46 +3406,46 @@ Transmission time is how long it takes to push all bits onto the link. Propagati
 *Source (GfG): maximum-data-rate-channel-capacity-for-noiseless-and-noisy-channels — https://www.geeksforgeeks.org/computer-networks/maximum-data-rate-channel-capacity-for-noiseless-and-noisy-channels/ ; https://www.geeksforgeeks.org/computer-networks/performance-of-a-network/ ; https://www.geeksforgeeks.org/computer-networks/transmission-impairment-in-data-communication/*
 
 **Previous MCQ questions:**
-- **In a network, the response and transit time is used to assess-** *[Combined Bank Officer (IT) 04.10.2024 CIT book 13 (ET: BIBM)]*
-- **The abbreviation of bps stands for-** *[BTRC Sub-Assistant Director (Technical) 2019 CIT book 199 (ET: IBA)]*
-- **In a network, the response and transit time is used to assess—[ নেটওয়ার্কে রেসপন্স এবং ট্রানজিট টাইম কী মূল্যায়নের জন্য ব্যবহৃত হয়? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [BTBX it book 502]]*
-- **If the frequency spectrum of a signal has a bandwidth of 500Hz with the highest frequency is 600Hz. What should be the sampling rate according to the Nyquist theorem?** *[BPSC Assistant Maintenance Engineer 2019 CIT book 192 (ET: N/A)]*
-- **Assume we need to download text documents at the rate of 100 pages per second. A page is an average of 24 lines with 80 characters in each line and one character requires 8 bits. What is the required bit rate of the channel?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 130 (ET: N/A)]*
-- **What is the propagation time for a 2.5-kbyte message (an e-mail) if the bandwidth of the network is 1Gbps? Assume that the distance between the sender and the receiver is 12,000 km and that light travels at 2.4 \times 10^8\text{ m/s}.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 100 (ET: N/A)]*
-- **What is the maximum data rate of a channel with a bandwidth of 200 KHz if we use four levels of digital signaling?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 102 (ET: N/A)]*
-- **Suppose we want to download text documents at the rate of 100 pages per second. Assume that a page consists of an average of 24 lines with 80 characters in each line. What is the required bit rate of the channel?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 CIT book 77 (ET: N/A)]*
-- **Consider a 50 Mbps satellite channel with a 500 milliseconds round top propagation delay. If the sender wants to transmit 1000 bit frames, how much time will it take for the receiver to receive the frame?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 CIT book 79 (ET: N/A)]*
-- **Assume we need to download text documents at the rate of 100 pages per sec. Each page contains an average of 24 lines with 80 characters in each line. If we assume that one character requires 8 bit, what is the required bit rate of the channel?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 CIT book 182 (ET: N/A)]*
-- **Consider an extremely noisy channel in which the value of the signal-to-noise ratio is almost zero. For this channel, is the bandwidth is B then what is the channel capacity?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 CIT book 182 (ET: N/A)]*
-- **The bandwidth of a channel is 1MHz. The SNR for this channel is 63. What is the bit rate?** *[BPSC Assistant Maintenance Engineer 2019 CIT book 190 (ET: N/A)]*
-- **Maximum speed of voice band is ---** *[BREB Assistant General Manager (IT) 2016 CIT book 253 (ET: N/A)]*
+- **In a network, the response and transit time is used to assess-** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 13 (ET: BIBM)]*
+- **The abbreviation of bps stands for-** *[BTRC Sub-Assistant Director (Technical) 2019 CMPCT 199 (ET: IBA)]*
+- **In a network, the response and transit time is used to assess—[ নেটওয়ার্কে রেসপন্স এবং ট্রানজিট টাইম কী মূল্যায়নের জন্য ব্যবহৃত হয়? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [BTBX 502]]*
+- **If the frequency spectrum of a signal has a bandwidth of 500Hz with the highest frequency is 600Hz. What should be the sampling rate according to the Nyquist theorem?** *[BPSC Assistant Maintenance Engineer 2019 CMPCT 192 (ET: N/A)]*
+- **Assume we need to download text documents at the rate of 100 pages per second. A page is an average of 24 lines with 80 characters in each line and one character requires 8 bits. What is the required bit rate of the channel?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CMPCT 130 (ET: N/A)]*
+- **What is the propagation time for a 2.5-kbyte message (an e-mail) if the bandwidth of the network is 1Gbps? Assume that the distance between the sender and the receiver is 12,000 km and that light travels at 2.4 \times 10^8\text{ m/s}.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CMPCT 100 (ET: N/A)]*
+- **What is the maximum data rate of a channel with a bandwidth of 200 KHz if we use four levels of digital signaling?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CMPCT 102 (ET: N/A)]*
+- **Suppose we want to download text documents at the rate of 100 pages per second. Assume that a page consists of an average of 24 lines with 80 characters in each line. What is the required bit rate of the channel?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 CMPCT 77 (ET: N/A)]*
+- **Consider a 50 Mbps satellite channel with a 500 milliseconds round top propagation delay. If the sender wants to transmit 1000 bit frames, how much time will it take for the receiver to receive the frame?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 CMPCT 79 (ET: N/A)]*
+- **Assume we need to download text documents at the rate of 100 pages per sec. Each page contains an average of 24 lines with 80 characters in each line. If we assume that one character requires 8 bit, what is the required bit rate of the channel?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 CMPCT 182 (ET: N/A)]*
+- **Consider an extremely noisy channel in which the value of the signal-to-noise ratio is almost zero. For this channel, is the bandwidth is B then what is the channel capacity?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 CMPCT 182 (ET: N/A)]*
+- **The bandwidth of a channel is 1MHz. The SNR for this channel is 63. What is the bit rate?** *[BPSC Assistant Maintenance Engineer 2019 CMPCT 190 (ET: N/A)]*
+- **Maximum speed of voice band is ---** *[BREB Assistant General Manager (IT) 2016 CMPCT 253 (ET: N/A)]*
 
 **Previous Written questions:**
 - **(ক) সংজ্ঞা লিখুন: (i) Propagation delay, (ii) Transmission delay.** *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
-- **(b) List the factors that affect the performance of a network.** *[BPSC Assistant Maintenance Engineer (ICT) 2020 CIT book 1027 (ET: N/A)]*
+- **(b) List the factors that affect the performance of a network.** *[BPSC Assistant Maintenance Engineer (ICT) 2020 CMPCT 1027 (ET: N/A)]*
 - **ব্যান্ডউইথ (Bandwidth) বলতে কী বুঝায়?** *[সাধারণ জ্ঞান: বিজ্ঞান ও প্রযুক্তি, বিষয় কোড: ১০৪, মান: ৪০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
 - **What are the propagation time and the transmission time for a 2.5-Kbyte message and if the bandwidth of the network is 1Gbps? Assume that the distance between the sender and the receiver is 12,000 km and that light travels at 2.4*10^8 m/s.** *[ICB Asset Management Company Ltd Assistant Programmer; Date: 01 January 2024 Exam taker: FBS, DU; Marks: Non:50…
-- **Briefly mention the main रणनीति impairments in telecommunication channel. Considering these impairments explain which communication is better between analog and digital communication systems?** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 CIT book 674 (ET: N/A)]*
-- **Nyquist math: See in Data Communication & Networking Chapter** *[Bangladesh Livestock Research Institute Assistant Maintenance Engineer 20.05.2023 CIT book 499 (ET: N/A)]*
+- **Briefly mention the main रणनीति impairments in telecommunication channel. Considering these impairments explain which communication is better between analog and digital communication systems?** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 CMPCT 674 (ET: N/A)]*
+- **Nyquist math: See in Data Communication & Networking Chapter** *[Bangladesh Livestock Research Institute Assistant Maintenance Engineer 20.05.2023 CMPCT 499 (ET: N/A)]*
 - **Suppose that a digitized TV picture is to be transmitted from a source that uses a matrix of 480 × 500 picture elements (pixels), where each pixel can take on one of 32 intensity values. Assume that 30 pictures are sent per second. (This digital source is roughly equivalent to broadcast TV standards that have been adopted). Find the source rate R (bps).…
 - **One of the drawbacks of a small packet size is that a large function of link bandwidth is consumed by overhead bytes. To this end, supposed that the packet consists of P bytes and 5 bytes of header. Consider sending a digitally encoded voice source directly. Suppose the source is encoded a constant rate of 128 kbps. Assume each packet is entirely filled…
-- **(ক) Bandwidth এবং Through put এর মধ্যে পার্থক্য কী?** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CIT book 628 (ET: N/A)]*
-- **The power of signal is 10\text{mW} and the power of the noise is 1\mu\text{W}; What are the values of \text{SNR} and \text{SNR}_{\text{dB}}?** *[MGMCL Assistant Manager (ICT) 20.05.2022 CIT book 651 (ET: BUET)]*
-- **We need to send 265\text{ kbps} over a noiseless channel with a bandwidth of 20\text{kHz}. How many signal levels do we need?** *[MGMCL Assistant Manager (ICT) 20.05.2022 CIT book 652 (ET: BUET)]*
-- **A telephone line normally has a bandwidth of 3000\text{ Hz} (300\text{ to } 3300\text{ Hz}) assigned foe data communications. The signal-to-noise ratio is usually 3162. Calculate the capacity for this channel?** *[RPGCL Assistant Manager (ICT) 2022 CIT book 656 (ET: BUET)]*
-- **Consider that a signal is transmitted over a channel of bandwidth 200kHz and the total path loss in the channel is found to be 60dB. The noise power per hertz at the receiver is- 100 dBm. Determine the required transmit power to achieve data rate of 40kb/s.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 CIT book 675 (E…
-- **(গ) নিম্নে উল্লিখিত ডাটা ট্রান্সফার রেট গুলিকে bit/sec এর পরিণত করুন 50Mb/S; 10KB/S; 20MB/S; 10Kb/S.** *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 CIT book 704 (ET: N/A)]*
-- **What is the channel capacity for a teleprinter channel with a 300 Hz bandwidth and a signal-to-noise ratio of 3 dB?** *[Microcredit Regulatory Authority (MRA) Assistant Maintenance Engineer 2022 CIT book 719 (ET: N/A)]*
-- **Using the Nyquist theorem, we can sample 12 million times/sec. Four–level signals provide 2 bits per sample, for a total data rate of 24 Mbps.** *[NESCO Assistant Manager (ICT) 2021 CIT book 908 (ET: BUET)]*
-- **In serial communication employing 8 data bits, a parity bit and 2 stop bits. What is the minimum band rate requested to sustain a transfer rate of 300 characters per second?** *[BAUST Assistant Programmer 2021 CIT book 918 (ET: N/A)]*
-- **Find signal bit per second bound rate 1000 and 16-QAM signal.** *[BREB Assistant General Manager (IT) 2021 CIT book 934 (ET: N/A)]*
-- **Channel capacity related math. (প্রশ্ন সংগ্রহ করা সম্ভব হয়নি)** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CIT book 1038 (ET: BUET)]*
-- **Consider a noiseless channel with a bandwidth of 3 KHz transmitting a signal with two signal levels. What is the maximum bit rate?** *[Multiple Ministry Assistant Programmer 2017 CIT book 1232 (ET: N/A)]*
-- **Data communication mathematical problems.** *[DPDC Assistant Manager (ICT) 27.06.2025 CIT book 1368 (ET: BUET)]*
-- **Question on data communication transmission and signal related math.** *[DPDC Junior Assistant Manager (JAM) 27.06.2025 CIT book 1441 (ET: BUET)]*
-- **10Mbps bandwidth, average packet length 1500 bytes what is maximum packet arrival rate support without causing congestion.** *[Bangladesh Satellite Company Limited Assistant Engineer (CSE) 23.08.2025 CIT book 1430 (ET: BUET)]*
-- **What is Total Latency for a 3-kbyte message (an e-mail) if the bandwidth of the network is 1Gbps? Assume that the distance between the sender and the receiver is 300\text{ km} and that light travels at 2 \times 10^8\text{ m/s}. Round Trip Time 50ms Queuing Time 5ms?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CIT book 1320 (ET: DU)]*
-- **Two math from data communication.** *[BRiCM Assistant Maintenance Engineer 24.02.2024 CIT book 405 (ET: N/A)]*
+- **(ক) Bandwidth এবং Through put এর মধ্যে পার্থক্য কী?** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 628 (ET: N/A)]*
+- **The power of signal is 10\text{mW} and the power of the noise is 1\mu\text{W}; What are the values of \text{SNR} and \text{SNR}_{\text{dB}}?** *[MGMCL Assistant Manager (ICT) 20.05.2022 CMPCT 651 (ET: BUET)]*
+- **We need to send 265\text{ kbps} over a noiseless channel with a bandwidth of 20\text{kHz}. How many signal levels do we need?** *[MGMCL Assistant Manager (ICT) 20.05.2022 CMPCT 652 (ET: BUET)]*
+- **A telephone line normally has a bandwidth of 3000\text{ Hz} (300\text{ to } 3300\text{ Hz}) assigned foe data communications. The signal-to-noise ratio is usually 3162. Calculate the capacity for this channel?** *[RPGCL Assistant Manager (ICT) 2022 CMPCT 656 (ET: BUET)]*
+- **Consider that a signal is transmitted over a channel of bandwidth 200kHz and the total path loss in the channel is found to be 60dB. The noise power per hertz at the receiver is- 100 dBm. Determine the required transmit power to achieve data rate of 40kb/s.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 CMPCT 675 (E…
+- **(গ) নিম্নে উল্লিখিত ডাটা ট্রান্সফার রেট গুলিকে bit/sec এর পরিণত করুন 50Mb/S; 10KB/S; 20MB/S; 10Kb/S.** *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 CMPCT 704 (ET: N/A)]*
+- **What is the channel capacity for a teleprinter channel with a 300 Hz bandwidth and a signal-to-noise ratio of 3 dB?** *[Microcredit Regulatory Authority (MRA) Assistant Maintenance Engineer 2022 CMPCT 719 (ET: N/A)]*
+- **Using the Nyquist theorem, we can sample 12 million times/sec. Four–level signals provide 2 bits per sample, for a total data rate of 24 Mbps.** *[NESCO Assistant Manager (ICT) 2021 CMPCT 908 (ET: BUET)]*
+- **In serial communication employing 8 data bits, a parity bit and 2 stop bits. What is the minimum band rate requested to sustain a transfer rate of 300 characters per second?** *[BAUST Assistant Programmer 2021 CMPCT 918 (ET: N/A)]*
+- **Find signal bit per second bound rate 1000 and 16-QAM signal.** *[BREB Assistant General Manager (IT) 2021 CMPCT 934 (ET: N/A)]*
+- **Channel capacity related math. (প্রশ্ন সংগ্রহ করা সম্ভব হয়নি)** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CMPCT 1038 (ET: BUET)]*
+- **Consider a noiseless channel with a bandwidth of 3 KHz transmitting a signal with two signal levels. What is the maximum bit rate?** *[Multiple Ministry Assistant Programmer 2017 CMPCT 1232 (ET: N/A)]*
+- **Data communication mathematical problems.** *[DPDC Assistant Manager (ICT) 27.06.2025 CMPCT 1368 (ET: BUET)]*
+- **Question on data communication transmission and signal related math.** *[DPDC Junior Assistant Manager (JAM) 27.06.2025 CMPCT 1441 (ET: BUET)]*
+- **10Mbps bandwidth, average packet length 1500 bytes what is maximum packet arrival rate support without causing congestion.** *[Bangladesh Satellite Company Limited Assistant Engineer (CSE) 23.08.2025 CMPCT 1430 (ET: BUET)]*
+- **What is Total Latency for a 3-kbyte message (an e-mail) if the bandwidth of the network is 1Gbps? Assume that the distance between the sender and the receiver is 300\text{ km} and that light travels at 2 \times 10^8\text{ m/s}. Round Trip Time 50ms Queuing Time 5ms?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CMPCT 1320 (ET: DU)]*
+- **Two math from data communication.** *[BRiCM Assistant Maintenance Engineer 24.02.2024 CMPCT 405 (ET: N/A)]*
 - **(গ) Data communication-এর সাপেক্ষে bandwidth এবং troughput এর সংজ্ঞা লিখুন।** *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
 
 ---
@@ -3738,30 +3738,30 @@ These share a channel among **different users** in different places (mobile phon
 *Source (GfG): types-of-multiplexing-in-data-communications, frequency-division-and-time-division-multiplexing, difference-between-fdmtdm-and-wdm, difference-between-fdma-tdma-and-cdma — https://www.geeksforgeeks.org/computer-networks/types-of-multiplexing-in-data-communications/ ; https://www.geeksforgeeks.org/computer-networks/difference-between-synchronous-tdm-and-statistical-tdm/ ; https://www.geeksforgeeks.org/multiplexing-channel-sharing-in-computer-network/*
 
 **Previous MCQ questions:**
-- **A device that allows one of several analog or digital input signals which are to be selected and transmits input that is selected into a single medium is called-** *[Probashi Kallyan Bank Programmer: 2019 CIT book 213 (ET: AUST)]*
-- **If link transmits 4000 frames per second and each slot has 8 bits, the transmission rate of circuit of this TDM is _____** *[Combined Bank Senior Officer (IT) 17.05.2024 CIT book 8 (ET: BIBM)]*
-- **Five channels, each with a 100-kHz bandwidth, are to be multiplexed together. What is the minimum bandwidth of the link if there is a need for a guard band of 5 kHz between the channels to prevent interference?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 CIT book 182 (ET: N/A)]*
-- **A number of signal can be carried simultaneously if each signal is modulated that a different carried frequency called:** *[Combined 2 Banks Senior Officer (IT) 2020 CIT book 172 (ET: N/A)]*
-- **Which multiplexing technique transmits digital signals?** *[BPSC Assistant Maintenance Engineer 2019 CIT book 190 (ET: N/A)]*
+- **A device that allows one of several analog or digital input signals which are to be selected and transmits input that is selected into a single medium is called-** *[Probashi Kallyan Bank Programmer: 2019 CMPCT 213 (ET: AUST)]*
+- **If link transmits 4000 frames per second and each slot has 8 bits, the transmission rate of circuit of this TDM is _____** *[Combined Bank Senior Officer (IT) 17.05.2024 CMPCT 8 (ET: BIBM)]*
+- **Five channels, each with a 100-kHz bandwidth, are to be multiplexed together. What is the minimum bandwidth of the link if there is a need for a guard band of 5 kHz between the channels to prevent interference?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 CMPCT 182 (ET: N/A)]*
+- **A number of signal can be carried simultaneously if each signal is modulated that a different carried frequency called:** *[Combined 2 Banks Senior Officer (IT) 2020 CMPCT 172 (ET: N/A)]*
+- **Which multiplexing technique transmits digital signals?** *[BPSC Assistant Maintenance Engineer 2019 CMPCT 190 (ET: N/A)]*
 
 **Previous Written questions:**
 - **Five channels, each with a 100-kHz bandwidth, are to be multiplexed together. What is the minimum bandwidth of the link if there is a need for a guard band of 10 kHz between the channels to prevent interference?** [SO IT 25-07-2026]
 - **6.9 Five channels, each with a 100-kHz bandwidth, are to be multiplexed together. What is the minimum bandwidth of the link if there is a need for a guard band of 10 kHz between the channels to prevent interference?** *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)]*
-- **Differentiate among TDM, FDM and WDM. How does working process in TDM?** *[Combined Bank Senior Officer (IT) 13.10.2023 CIT book 511 (ET: MIST)]*
-- **Describe the different types of Multiplexing.** *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 CIT book 554 (ET: BIBM)]*
-- **What technique allows simultaneous transmission of multiple signals across a single data link?** *[BCC Assistant Programmer 11.11.2023 CIT book 548 (ET: N/A)]*
-- **(খ) FDM এবং TDM এর পার্থক্য লিখুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 CIT book 615 (ET: N/A)]*
-- **Show that the data rate of T-1 carrier is 1.544 Mbps.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 CIT book 675 (ET: N/A)]*
+- **Differentiate among TDM, FDM and WDM. How does working process in TDM?** *[Combined Bank Senior Officer (IT) 13.10.2023 CMPCT 511 (ET: MIST)]*
+- **Describe the different types of Multiplexing.** *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 CMPCT 554 (ET: BIBM)]*
+- **What technique allows simultaneous transmission of multiple signals across a single data link?** *[BCC Assistant Programmer 11.11.2023 CMPCT 548 (ET: N/A)]*
+- **(খ) FDM এবং TDM এর পার্থক্য লিখুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 CMPCT 615 (ET: N/A)]*
+- **Show that the data rate of T-1 carrier is 1.544 Mbps.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 CMPCT 675 (ET: N/A)]*
 - **Suppose you are appointed as an Assistant Engineer in a Government organization. The number of telephone connections required for the organization is 1000. The per year increment of telephone connection is 100. Considering the life time of telephone equipment is to be 15 years, design a T-carrier based TDM system for the organization.** *[BPSC (Ministry…
-- **Compare between TDM and TDMA techniques.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 CIT book 676 (ET: N/A)]*
-- **Assume a TDMA based communication system having 8 transmission receiver pairs. Each source is sampled at 8KHz. That generates 16bits per sample if two synchronization bits are added to each frame calculate the data rate of TDMA line.** *[BDCCL Assistant Engineer (Network) 2022 CIT book 742 (ET: N/A)], [Water Supply and Sewerage Authority (WASA); Assis…
+- **Compare between TDM and TDMA techniques.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 CMPCT 676 (ET: N/A)]*
+- **Assume a TDMA based communication system having 8 transmission receiver pairs. Each source is sampled at 8KHz. That generates 16bits per sample if two synchronization bits are added to each frame calculate the data rate of TDMA line.** *[BDCCL Assistant Engineer (Network) 2022 CMPCT 742 (ET: N/A)], [Water Supply and Sewerage Authority (WASA); Assis…
 - **Two channels, one with a bit rate of 190kbps and another with a bit rate 180 kbps are to be multiplexed using pulse stuffing TDM with no synchronization bits. Answer the following questions: (a) What is the size of a frame in bits? (b) What is the frame rate? (c) What is the duration of a frame? (d) What is the date rate?** *[RAKUB Maintenance Engineer…
-- **What is Multiplexing? Write about Time division Multiplexing.** *[SPCBL Assistant Maintenance Engineer 20.11.2021 CIT book 870 (ET: N/A)]*
-- **(a) Distinguish between Frequency Division Multiplexing (FDM) and Time Division Multiplexing (TDM).** *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 CIT book 888 (ET: N/A)]*
-- **TDM math: rate= 1.536 Mbps, message size= 960000, Slot=32, end to end circuit Switch time=800ms, calculate transfer time.** *[Sonali Bank Ltd. Officer IT 2021 CIT book 910 (ET: N/A)]*
-- **A want to send 2 files the size of each file is 500000 bit's data to B through TDM channel which has slot 16 channel bit rate 1.5 Mbps and 30 millisecond delay time, if no propagation delay; find out time to send the data.** *[Rupali Bank Limited Assistant Network Engineer (ANE) 2021 CIT book 925 (ET: CTI)]*
-- **We have four sources, each creating 250 characters per second. If the interleaved unit is a character and 1 synchronizing bit is added to each frame. Now find- (a) the data rate of each source. (b) the duration of each character in each source.** *[BREB Assistant General Manager (IT) 2021 CIT book 934 (ET: N/A)]*
-- **Figure shows synchronous TOM with a data stream for each input and one data stream for the output. The unit of data is 1bit. Find (a) the input bit duration (b) the output bit duration (c) the output bit rate and (d) the output frame rate.** *[Janata Bank Ltd SO ( Assistant Network Engineer) 2020 CIT book 1009 (ET: N/A)]*
+- **What is Multiplexing? Write about Time division Multiplexing.** *[SPCBL Assistant Maintenance Engineer 20.11.2021 CMPCT 870 (ET: N/A)]*
+- **(a) Distinguish between Frequency Division Multiplexing (FDM) and Time Division Multiplexing (TDM).** *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 CMPCT 888 (ET: N/A)]*
+- **TDM math: rate= 1.536 Mbps, message size= 960000, Slot=32, end to end circuit Switch time=800ms, calculate transfer time.** *[Sonali Bank Ltd. Officer IT 2021 CMPCT 910 (ET: N/A)]*
+- **A want to send 2 files the size of each file is 500000 bit's data to B through TDM channel which has slot 16 channel bit rate 1.5 Mbps and 30 millisecond delay time, if no propagation delay; find out time to send the data.** *[Rupali Bank Limited Assistant Network Engineer (ANE) 2021 CMPCT 925 (ET: CTI)]*
+- **We have four sources, each creating 250 characters per second. If the interleaved unit is a character and 1 synchronizing bit is added to each frame. Now find- (a) the data rate of each source. (b) the duration of each character in each source.** *[BREB Assistant General Manager (IT) 2021 CMPCT 934 (ET: N/A)]*
+- **Figure shows synchronous TOM with a data stream for each input and one data stream for the output. The unit of data is 1bit. Find (a) the input bit duration (b) the output bit duration (c) the output bit rate and (d) the output frame rate.** *[Janata Bank Ltd SO ( Assistant Network Engineer) 2020 CMPCT 1009 (ET: N/A)]*
 
 ---
 
@@ -3890,16 +3890,16 @@ The smooth wave is measured, rounded to levels, and written as binary numbers.
 *Source (GfG): analog-to-digital-conversion, difference-between-pulse-code-modulation-pcm-and-delta-modulation-dm, pulse-amplitude-modulation, nyquist-sampling-theorem — https://www.geeksforgeeks.org/analog-to-digital-conversion ; https://www.geeksforgeeks.org/difference-between-pulse-code-modulation-pcm-and-delta-modulation-dm ; https://www.geeksforgeeks.org/nyquist-sampling-theorem. Worked-example formulas (slope overload, quantization noise d^2/12) are standard textbook results (not from GfG).*
 
 **Previous MCQ questions:**
-- **The technique that is used to digitize analog signal by a codec is called-** *[BPSC Assistant Maintenance Engineer 2019 CIT book 191 (ET: N/A)]*
-- **A complex bandpass signal has a bandwidth of 300kHz. What is the minimum sampling rate for this signal?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 CIT book 181 (ET: N/A)]*
-- **The human voice normally contains frequencies from 0 to 4000Hz. If bits per sample?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 CIT book 181 (ET: N/A)]*
-- **Which of the following is strictly used to convert analog to digital signals?** *[Pubali Bank Limited Officer (IT) 2012 CIT book 267 (ET: N/A)]*
+- **The technique that is used to digitize analog signal by a codec is called-** *[BPSC Assistant Maintenance Engineer 2019 CMPCT 191 (ET: N/A)]*
+- **A complex bandpass signal has a bandwidth of 300kHz. What is the minimum sampling rate for this signal?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 CMPCT 181 (ET: N/A)]*
+- **The human voice normally contains frequencies from 0 to 4000Hz. If bits per sample?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 CMPCT 181 (ET: N/A)]*
+- **Which of the following is strictly used to convert analog to digital signals?** *[Pubali Bank Limited Officer (IT) 2012 CMPCT 267 (ET: N/A)]*
 
 **Previous Written questions:**
-- **a) Determine the Nyquist sampling rate and the Nyquist sampling interval for the signal $X(t) = \sin(2100\pi t)$** *[38th BCS 2018 CIT book 1177 (ET: N/A)]*
-- **A PCM system have step resolution of 2V. Sinusoidal signal amplitude 10V. SNR=? And total number of bits=?** *[DPDC Assistant Engineer (CSE) 17.10.2025 CIT book 1453 (ET: N/A)], [BTCL Assistant Manager (Technical) 2021 CIT book 765 (ET: BUET)]*
-- **Draw Delta modulation figure and math. (Approximate)** *[NPCBL Executive Trainee (IT) 2022 CIT book 648 (ET: BUET)]*
-- **A singla-tone message signal of bandwidth 4KHZ and amplitude 10V is transmitted by \Delta-modulation with step size 2V. Determine the data rate so that slope overloading noise is the minimum.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 CIT book 675 (ET: N/A)]*
+- **a) Determine the Nyquist sampling rate and the Nyquist sampling interval for the signal $X(t) = \sin(2100\pi t)$** *[38th BCS 2018 CMPCT 1177 (ET: N/A)]*
+- **A PCM system have step resolution of 2V. Sinusoidal signal amplitude 10V. SNR=? And total number of bits=?** *[DPDC Assistant Engineer (CSE) 17.10.2025 CMPCT 1453 (ET: N/A)], [BTCL Assistant Manager (Technical) 2021 CMPCT 765 (ET: BUET)]*
+- **Draw Delta modulation figure and math. (Approximate)** *[NPCBL Executive Trainee (IT) 2022 CMPCT 648 (ET: BUET)]*
+- **A singla-tone message signal of bandwidth 4KHZ and amplitude 10V is transmitted by \Delta-modulation with step size 2V. Determine the data rate so that slope overloading noise is the minimum.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 CMPCT 675 (ET: N/A)]*
 - **A single-tone message signal of bandwidth 4 KHZ is sampled by using a pulse train of frequency 200% higher than the Nyquist rate of the message signal to obtain PAM signal. The duty cycle of the pulse train is 20%. By drawing the amplitude spectrum of the PAM signal, determine its bandwidth.** *[BPSC (Ministry of Home Affairs) Assistant Database Adminis…
-- **Define pulse amplitude modulation. Explaine the different type of computer network.** *[Sonali & Janata Bank Officer (IT/ICT) 2019 CIT book 1107 (ET: AUST)]*
-- **Consider an audio signal with spectral component limited to the frequency band to 3300Hz. Assume that a sampling rate of 8000s/s with be used to generate a signal power to average needs to be 30dB.** *[NWPGCL Assistant Engineer (CSE) 2019 CIT book 1154 (ET: RUET)]*
+- **Define pulse amplitude modulation. Explaine the different type of computer network.** *[Sonali & Janata Bank Officer (IT/ICT) 2019 CMPCT 1107 (ET: AUST)]*
+- **Consider an audio signal with spectral component limited to the frequency band to 3300Hz. Assume that a sampling rate of 8000s/s with be used to generate a signal power to average needs to be 30dB.** *[NWPGCL Assistant Engineer (CSE) 2019 CMPCT 1154 (ET: RUET)]*

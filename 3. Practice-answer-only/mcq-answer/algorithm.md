@@ -19,7 +19,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
 
 ## Sorting Algorithms (68)
 
-1. **The binary tree sort implemented using a self–balancing binary search tree takes ____ time is worst case.** *[NP PreliAna 132]*  
+1. **The binary tree sort implemented using a self–balancing binary search tree takes ____ time is worst case.** *[NPU PreliAna 132]*  
    (a) O(nlogn)  
    (b) O(n)  
    (c) O(n²)  
@@ -56,7 +56,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-2. **Sorting is useful for** *[NP PreliAna 151]*  
+2. **Sorting is useful for** *[NPU PreliAna 151]*  
    (a) Report generation  
    (b) Minimizing the storage needed and responding to queries easily  
    (c) Making searching easier and efficient  
@@ -88,7 +88,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-3. **Which of the following sorting algorithms is the fastest for sorting small arrays?** *[NP PreliAna 154]*  
+3. **Which of the following sorting algorithms is the fastest for sorting small arrays?** *[NPU PreliAna 154]*  
    (a) Quick sort  
    (b) Shell sort  
    (c) Insertion sort  
@@ -123,7 +123,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-4. **Which of the following sorting algorithm does not use recursion?** *[NP PreliAna 154]*  
+4. **Which of the following sorting algorithm does not use recursion?** *[NPU PreliAna 154]*  
    (a) bottom up merge sort  
    (b) merge sort  
    (c) heap sort  
@@ -158,7 +158,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-5. **Which of the following sorting algorithms is the fastest?** *[NP PreliAna 154]*  
+5. **Which of the following sorting algorithms is the fastest?** *[NPU PreliAna 154]*  
    (a) Merge sort  
    (b) Shell sort  
    (c) Insertion sort  
@@ -197,7 +197,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-6. **For merging two sorted lists of sizes m and n into a sorted list of size m+ n. Find out the time complexity of this merging process.** *[NP PreliAna 155]*  
+6. **For merging two sorted lists of sizes m and n into a sorted list of size m+ n. Find out the time complexity of this merging process.** *[NPU PreliAna 155]*  
    (a) O(m)  
    (b) O(n)  
    (c) O(m + n)  
@@ -228,7 +228,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-7. **A machine needs a minimum of 100 sec to sort 1000 names by quick sort. The minimum time needed to sort 100 names will be approximately** *[NP PreliAna 155], [NP PreliAna 170]*  
+7. **A machine needs a minimum of 100 sec to sort 1000 names by quick sort. The minimum time needed to sort 100 names will be approximately** *[NPU PreliAna 155], [NPU PreliAna 170]*  
    (a) 50.2 sec  
    (b) 6.7 sec  
    (c) 72.7 sec  
@@ -268,7 +268,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-8. **A machine took 200 sec to sort 200 names, using bubble sort. In 800 sec, it can approximately sort.** *[NP PreliAna 155]*  
+8. **A machine took 200 sec to sort 200 names, using bubble sort. In 800 sec, it can approximately sort.** *[NPU PreliAna 155]*  
    (a) 400 names  
    (b) 800 names  
    (c) 750 names  
@@ -303,7 +303,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-9. **Which sort will operate in quadratic time relative to the number of elements in the array (on the average)?** *[NP PreliAna 155]*  
+9. **Which sort will operate in quadratic time relative to the number of elements in the array (on the average)?** *[NPU PreliAna 155]*  
    (a) Quick sort  
    (b) Bubble sort  
    (c) Heap sort  
@@ -340,7 +340,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-10. **If one uses straight two-way merge sort algorithm to sort the following elements in ascending order: 20, 47, 15,8,9,4, 40, 30, 12, 17 Then the order of these elements after the 2nd pass of the algorithm is** *[NP PreliAna 156]*  
+10. **If one uses straight two-way merge sort algorithm to sort the following elements in ascending order: 20, 47, 15,8,9,4, 40, 30, 12, 17 Then the order of these elements after the 2nd pass of the algorithm is** *[NPU PreliAna 156]*  
    (a) 8, 9, 15, 20, 47, 4, 12, 17, 30, 40  
    (b) 8, 15, 20, 47, 4, 9, 30, 40, 12, 17  
    (c) 15, 20, 47, 4, 8, 9, 12, 30, 40, 17  
@@ -380,7 +380,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-11. **The way a card game player arranges his cards as he picks them up one by one, is an example of** *[NP PreliAna 156]*  
+11. **The way a card game player arranges his cards as he picks them up one by one, is an example of** *[NPU PreliAna 156]*  
    (a) Bubble sort  
    (b) Selection sort  
    (c) Insertion sort  
@@ -415,7 +415,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-12. **You want to check whether a given set of items is sorted. Which of the following sorting methods will be the most efficient if it is already is sorted order?** *[NP PreliAna 156]*  
+12. **You want to check whether a given set of items is sorted. Which of the following sorting methods will be the most efficient if it is already is sorted order?** *[NPU PreliAna 156]*  
    (a) Bubble sort  
    (b) Selection sort  
    (c) Insertion sort  
@@ -451,7 +451,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-13. **Which of the following sorting methods will be the best if number of swapping done, is the only measure of efficiency?** *[NP PreliAna 156]*  
+13. **Which of the following sorting methods will be the best if number of swapping done, is the only measure of efficiency?** *[NPU PreliAna 156]*  
    (a) Bubble sort  
    (b) Selection sort  
    (c) Insertion sort  
@@ -488,7 +488,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-14. **You are asked to sort 15 randomly generated numbers. You should prefer** *[NP PreliAna 156]*  
+14. **You are asked to sort 15 randomly generated numbers. You should prefer** *[NPU PreliAna 156]*  
    (a) Bubble sort  
    (b) Selection sort  
    (c) Insertion sort  
@@ -520,7 +520,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-15. **As part of the maintenance work, you are entrusted with the work of rearranging the library books in a shelf in proper order, at the end of each day. The ideal choice will be** *[NP PreliAna 156]*  
+15. **As part of the maintenance work, you are entrusted with the work of rearranging the library books in a shelf in proper order, at the end of each day. The ideal choice will be** *[NPU PreliAna 156]*  
    (a) Bubble sort  
    (b) Insertion sort  
    (c) Selection sort  
@@ -550,7 +550,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-16. **Which of the following algorithms exhibits the unnatural behaviour that, minimum number of comparisons are needed if the list to be sorted is in the reverse order and maximum number of comparisons are needed if they are already in sorted order?** *[NP PreliAna 156]*  
+16. **Which of the following algorithms exhibits the unnatural behaviour that, minimum number of comparisons are needed if the list to be sorted is in the reverse order and maximum number of comparisons are needed if they are already in sorted order?** *[NPU PreliAna 156]*  
    (a) Heap sort  
    (b) Radix sort  
    (c) Binary insertion sort  
@@ -583,7 +583,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-17. **Which of the following algorithm design technique is used in the quick sort algorithm?** *[NP PreliAna 156]*  
+17. **Which of the following algorithm design technique is used in the quick sort algorithm?** *[NPU PreliAna 156]*  
    (a) Dynamic programming  
    (b) Backtracking  
    (c) Divide and conquer  
@@ -621,7 +621,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-18. **Which of the following also called "diminishing increment sort"?** *[NP PreliAna 157]*  
+18. **Which of the following also called "diminishing increment sort"?** *[NPU PreliAna 157]*  
    (a) Quick sort  
    (b) Heap sort  
    (c) Merge sort  
@@ -654,7 +654,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-19. **Which of the following is useful in increment quick sort?** *[NP PreliAna 157]*  
+19. **Which of the following is useful in increment quick sort?** *[NPU PreliAna 157]*  
    (a) Stack  
    (b) Set  
    (c) List  
@@ -689,7 +689,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-20. **Following algorithm (s) can be used to sort n integers in the range [1... n³] in O(n) time?** *[NP PreliAna 157]*  
+20. **Following algorithm (s) can be used to sort n integers in the range [1... n³] in O(n) time?** *[NPU PreliAna 157]*  
    (a) Heap sort  
    (b) Quick sort  
    (c) Merge sort  
@@ -724,7 +724,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-21. **For merging two sorted lists of sizes m and n into a sorted list of size m + n, we required comparisons of** *[NP PreliAna 157]*  
+21. **For merging two sorted lists of sizes m and n into a sorted list of size m + n, we required comparisons of** *[NPU PreliAna 157]*  
    (a) O(m)  
    (b) O(n)  
    (c) O(m+ n)  
@@ -757,7 +757,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-22. **Quicksort is run on two inputs shown below to sort in ascending order:** *[NP PreliAna 158]*  
+22. **Quicksort is run on two inputs shown below to sort in ascending order:** *[NPU PreliAna 158]*  
    (i) 1, 2, 3... n
 
    (ii) n, n – 1, n – 2, n,
@@ -800,7 +800,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-23. **A sorting technique is called stable if** *[NP PreliAna 158]*  
+23. **A sorting technique is called stable if** *[NPU PreliAna 158]*  
    (a) It takes O(nlogn) time  
    (b) It maintains the relative order of occurrence of non-distinct elements  
    (c) It uses divide and conquer paradigm  
@@ -837,7 +837,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-24. **If one uses straight two-way merge sort algorithm to sort the following elements ascending order: 20, 47, 15, 8, 9, 4, 40, 30, 12, 17 Then the order of these elements after sect pass of the algorithm is** *[NP PreliAna 158]*  
+24. **If one uses straight two-way merge sort algorithm to sort the following elements ascending order: 20, 47, 15, 8, 9, 4, 40, 30, 12, 17 Then the order of these elements after sect pass of the algorithm is** *[NPU PreliAna 158]*  
    (a) 8, 9, 15, 20, 47, 4, 12, 17, 30, 40  
    (b) 8, 15, 20, 47, 4, 9, 30, 40, 12, 17  
    (c) 15, 20, 47, 4, 8, 9, 12, 30, 40, 17  
@@ -877,7 +877,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-25. **The number of swap's needed to sort numbers 8,22,7,9,31, 5, 13 in ascending order using bubble sort is** *[NP PreliAna 158]*  
+25. **The number of swap's needed to sort numbers 8,22,7,9,31, 5, 13 in ascending order using bubble sort is** *[NPU PreliAna 158]*  
    (a) 11  
    (b) 12  
    (c) 13  
@@ -929,7 +929,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-26. **Given two sorted list of size 'm' and 'n' respective. The number of comparisons needed in the worst case by the merge sort algorithm will be** *[NP PreliAna 158]*  
+26. **Given two sorted list of size 'm' and 'n' respective. The number of comparisons needed in the worst case by the merge sort algorithm will be** *[NPU PreliAna 158]*  
    (a) m × n  
    (b) maximum of m, n  
    (c) minimum of m, n  
@@ -964,7 +964,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-27. **Quick Sort relies on which key element to partition an array into smaller and larger subsets?** *[NP PreliAna 159]*  
+27. **Quick Sort relies on which key element to partition an array into smaller and larger subsets?** *[NPU PreliAna 159]*  
    (a) Median  
    (b) Midpoint  
    (c) Pivot  
@@ -1002,7 +1002,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-28. **one uses straight two-way merge sort algorithm to sort the following elements in ascending order: 20, 47, 15, 8, 9, 4, 40, 30, 12, 17 Then the order of these elements after second pass of the algorithm is** *[NP PreliAna 171]*  
+28. **one uses straight two-way merge sort algorithm to sort the following elements in ascending order: 20, 47, 15, 8, 9, 4, 40, 30, 12, 17 Then the order of these elements after second pass of the algorithm is** *[NPU PreliAna 171]*  
    (a) 8, 9, 15, 20, 47, 4, 12, 17, 30, 40  
    (b) 8, 15, 20, 47, 4, 9, 30, 40, 12, 17  
    (c) 15, 20, 47, 4, 8, 9, 12, 30, 40, 17  
@@ -1042,7 +1042,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-29. **Consider the following sorting algorithms: 1. Quicksort, 2. Heapsort, 3. Mergesort Which of them perform in least time in the worst case?** *[NP PreliAna 171]*  
+29. **Consider the following sorting algorithms: 1. Quicksort, 2. Heapsort, 3. Mergesort Which of them perform in least time in the worst case?** *[NPU PreliAna 171]*  
    (a) 1 and 2 only  
    (b) 2 and 3 only  
    (c) 3 only  
@@ -1081,7 +1081,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-30. **What is the advantage of counting sort over quick sort?** *[NP PreliAna 174]*  
+30. **What is the advantage of counting sort over quick sort?** *[NPU PreliAna 174]*  
    (a) counting sort has lesser time complexity when range is comparable to number of input elements  
    (b) counting sort has lesser space complexity  
    (c) counting sort is not a comparison based sorting technique  
@@ -1116,7 +1116,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-31. **Which of the following sorting algorithms is closely related to shell sort?** *[NP PreliAna 174]*  
+31. **Which of the following sorting algorithms is closely related to shell sort?** *[NPU PreliAna 174]*  
    (a) Selection sort  
    (b) Merge sort  
    (c) Insertion sort  
@@ -1158,7 +1158,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-32. **Which of the following is not true about comparison-based sorting algorithms?** *[NP PreliAna 174], [NP PreliAna 734]*  
+32. **Which of the following is not true about comparison-based sorting algorithms?** *[NPU PreliAna 174], [NPU PreliAna 734]*  
    (a) The minimum possible time complexity of a comparison-based sorting algorithm is O(n(log(n)) for a random input array  
    (b) Any comparison based sorting algorithm can be made stable by using position as a criteria when two elements are compared  
    (c) Counting Sort is not a comparison based sorting algorithm  
@@ -1194,7 +1194,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-33. **The worst-case time complexity of Quick Sort occurs when:** *[NP PreliAna 175]*  
+33. **The worst-case time complexity of Quick Sort occurs when:** *[NPU PreliAna 175]*  
    (a) The pivot is always the middle element  
    (b) The pivot divides the array into two equal parts  
    (c) The pivot is always the smallest or largest element  
@@ -1234,7 +1234,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-34. **Who invented the shell sort algorithm?** *[NP PreliAna 178]*  
+34. **Who invented the shell sort algorithm?** *[NPU PreliAna 178]*  
    (a) John Von Neumann  
    (b) Donald Shell  
    (c) Tony Hoare  
@@ -1269,7 +1269,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-35. **Shell sort algorithm is an example of?** *[NP PreliAna 178]*  
+35. **Shell sort algorithm is an example of?** *[NPU PreliAna 178]*  
    (a) External sorting  
    (b) Internal sorting  
    (c) In-place sorting  
@@ -1306,7 +1306,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-36. **The number of swaps bubble sort performs on 5, 1, 4, 2, 8 is** *[NP PreliAna clouditorg exam]*  
+36. **The number of swaps bubble sort performs on 5, 1, 4, 2, 8 is** *[NPU PreliAna clouditorg exam]*  
    (a) 3  
    (b) 4  
    (c) 5  
@@ -1347,7 +1347,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-37. **The number of element shifts insertion sort needs for 4, 3, 2, 1 is** *[NP PreliAna clouditorg exam]*  
+37. **The number of element shifts insertion sort needs for 4, 3, 2, 1 is** *[NPU PreliAna clouditorg exam]*  
    (a) 6  
    (b) 10  
    (c) 4  
@@ -1386,7 +1386,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-38. **Selection sort is run on 64, 25, 12, 22, 11. The array after two passes is** *[NP PreliAna clouditorg exam]*  
+38. **Selection sort is run on 64, 25, 12, 22, 11. The array after two passes is** *[NPU PreliAna clouditorg exam]*  
    (a) 12, 11, 25, 22, 64  
    (b) 11, 12, 22, 25, 64  
    (c) 11, 25, 12, 22, 64  
@@ -1423,7 +1423,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-39. **Lomuto partition with the last element as pivot is applied to 10, 80, 30, 90, 40, 50, 70. The final index of the pivot 70 is** *[NP PreliAna clouditorg exam]*  
+39. **Lomuto partition with the last element as pivot is applied to 10, 80, 30, 90, 40, 50, 70. The final index of the pivot 70 is** *[NPU PreliAna clouditorg exam]*  
    (a) 3  
    (b) 4  
    (c) 5  
@@ -1473,7 +1473,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-40. **What is the minimum number of comparisons any comparison-based algorithm needs, in the worst case, to sort 5 distinct elements?** *[NP PreliAna clouditorg exam]*  
+40. **What is the minimum number of comparisons any comparison-based algorithm needs, in the worst case, to sort 5 distinct elements?** *[NPU PreliAna clouditorg exam]*  
    (a) 10  
    (b) 7  
    (c) 5  
@@ -1515,7 +1515,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-41. **Which input makes quick sort with the last element as pivot run in O(n²) time?** *[NP PreliAna clouditorg exam]*  
+41. **Which input makes quick sort with the last element as pivot run in O(n²) time?** *[NPU PreliAna clouditorg exam]*  
    (a) An already sorted array  
    (b) A random array  
    (c) An array of distinct random values  
@@ -1547,7 +1547,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-42. **A machine needs a minimum of 120 sec to sort 2000 names by quick sort. The minimum time needed to sort 200 names will be approximately** *[NP PreliAna clouditorg exam]*  
+42. **A machine needs a minimum of 120 sec to sort 2000 names by quick sort. The minimum time needed to sort 200 names will be approximately** *[NPU PreliAna clouditorg exam]*  
    (a) 24 sec  
    (b) 6.0 sec  
    (c) 8.4 sec  
@@ -1587,7 +1587,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-43. **A machine took 100 sec to sort 100 names using bubble sort. In 400 sec, it can approximately sort** *[NP PreliAna clouditorg exam]*  
+43. **A machine took 100 sec to sort 100 names using bubble sort. In 400 sec, it can approximately sort** *[NPU PreliAna clouditorg exam]*  
    (a) 150 names  
    (b) 400 names  
    (c) 200 names  
@@ -1627,7 +1627,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-44. **The number of swaps needed to sort the numbers 9, 3, 12, 5, 20, 1, 14 in ascending order using bubble sort is** *[NP PreliAna clouditorg exam]*  
+44. **The number of swaps needed to sort the numbers 9, 3, 12, 5, 20, 1, 14 in ascending order using bubble sort is** *[NPU PreliAna clouditorg exam]*  
    (a) 7  
    (b) 11  
    (c) 9  
@@ -1678,7 +1678,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-45. **How many swaps are required in bubble sort when N = 12 elements are sorted from reverse order?** *[NP PreliAna clouditorg exam]*  
+45. **How many swaps are required in bubble sort when N = 12 elements are sorted from reverse order?** *[NPU PreliAna clouditorg exam]*  
    (a) 144  
    (b) 66  
    (c) 132  
@@ -1715,7 +1715,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-46. **If one uses straight two-way merge sort to sort 31, 7, 22, 15, 4, 18, 50, 9, 26, 12 in ascending order, the order of the elements after the 2nd pass is** *[NP PreliAna clouditorg exam]*  
+46. **If one uses straight two-way merge sort to sort 31, 7, 22, 15, 4, 18, 50, 9, 26, 12 in ascending order, the order of the elements after the 2nd pass is** *[NPU PreliAna clouditorg exam]*  
    (a) 4, 7, 9, 15, 18, 22, 31, 50, 12, 26  
    (b) 7, 22, 31, 4, 15, 18, 50, 9, 12, 26  
    (c) 7, 15, 22, 31, 4, 9, 18, 50, 12, 26  
@@ -1766,7 +1766,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-47. **Given two sorted lists of sizes m = 12 and n = 9, the number of comparisons needed in the worst case to merge them is** *[NP PreliAna clouditorg exam]*  
+47. **Given two sorted lists of sizes m = 12 and n = 9, the number of comparisons needed in the worst case to merge them is** *[NPU PreliAna clouditorg exam]*  
    (a) 108  
    (b) 21  
    (c) 9  
@@ -1806,7 +1806,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-48. **What is the worst-case time complexity of merge sort?** *[NP PreliAna clouditorg exam]*  
+48. **What is the worst-case time complexity of merge sort?** *[NPU PreliAna clouditorg exam]*  
    (a) O(n log n)  
    (b) O(log n)  
    (c) O(n^2)  
@@ -1845,7 +1845,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-49. **What is the worst-case time complexity of quick sort?** *[NP PreliAna clouditorg exam]*  
+49. **What is the worst-case time complexity of quick sort?** *[NPU PreliAna clouditorg exam]*  
    (a) O(n^2)  
    (b) O(n log n)  
    (c) O(n)  
@@ -1877,7 +1877,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-50. **Which of the following in-place sorting algorithms needs the minimum number of swaps?** *[NP PreliAna clouditorg exam]*  
+50. **Which of the following in-place sorting algorithms needs the minimum number of swaps?** *[NPU PreliAna clouditorg exam]*  
    (a) Quick sort  
    (b) Insertion sort  
    (c) Heap sort  
@@ -1913,7 +1913,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-51. **Which of the following sorting algorithms has the lowest worst-case time complexity?** *[NP PreliAna clouditorg exam]*  
+51. **Which of the following sorting algorithms has the lowest worst-case time complexity?** *[NPU PreliAna clouditorg exam]*  
    (a) Merge sort  
    (b) Bubble sort  
    (c) Quick sort  
@@ -1950,7 +1950,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-52. **What is the best-case complexity of Merge Sort?** *[NP PreliAna clouditorg exam]*  
+52. **What is the best-case complexity of Merge Sort?** *[NPU PreliAna clouditorg exam]*  
    (a) O(n)  
    (b) O(log n)  
    (c) O(n log n)  
@@ -1986,7 +1986,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-53. **Which sorting algorithm is stable?** *[NP PreliAna clouditorg exam]*  
+53. **Which sorting algorithm is stable?** *[NPU PreliAna clouditorg exam]*  
    (a) Heap Sort  
    (b) Quick Sort  
    (c) Merge Sort  
@@ -2025,7 +2025,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-54. **Which sorting algorithm has the best average-case time complexity?** *[NP PreliAna clouditorg exam]*  
+54. **Which sorting algorithm has the best average-case time complexity?** *[NPU PreliAna clouditorg exam]*  
    (a) Bubble Sort  
    (b) Selection Sort  
    (c) Merge Sort  
@@ -2062,7 +2062,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-55. **Which sorting algorithm repeatedly swaps adjacent elements if they are in wrong order?** *[NP PreliAna clouditorg exam]*  
+55. **Which sorting algorithm repeatedly swaps adjacent elements if they are in wrong order?** *[NPU PreliAna clouditorg exam]*  
    (a) Selection Sort  
    (b) Bubble Sort  
    (c) Quick Sort  
@@ -2391,7 +2391,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-63. **Which sorting algorithm is a comparison-based sort and typically uses a divide-and-conquer approach?** *[NP PreliAna 735]*  
+63. **Which sorting algorithm is a comparison-based sort and typically uses a divide-and-conquer approach?** *[NPU PreliAna 735]*  
    (a) Bubble Sort  
    (b) Selection Sort  
    (c) Insertion Sort  
@@ -2437,8 +2437,8 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-64. **Merge Sort is generally stable, while standard Quick Sort is generally not stable.** *[NP PreliAna 735]*  
-   Which of the following options is correct? [NP PreliAna 735]
+64. **Merge Sort is generally stable, while standard Quick Sort is generally not stable.** *[NPU PreliAna 735]*  
+   Which of the following options is correct? [NPU PreliAna 735]
 
    (a) 1, 2 and 3 only  
    (b) 1, 2, 3 and 5 only  
@@ -2480,7 +2480,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-65. **Which of the following sorting algorithms is typically NOT considered 'in-place'?** *[NP PreliAna 734]*  
+65. **Which of the following sorting algorithms is typically NOT considered 'in-place'?** *[NPU PreliAna 734]*  
    (a) Selection Sort  
    (b) Heap Sort  
    (c) Merge Sort  
@@ -2523,7 +2523,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-66. **Which of the following sorting algorithms is considered 'stable'?** *[NP PreliAna 735]*  
+66. **Which of the following sorting algorithms is considered 'stable'?** *[NPU PreliAna 735]*  
    (a) Quick Sort  
    (b) Heap Sort  
    (c) Insertion Sort  
@@ -2565,7 +2565,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-67. **Assume that we use Bubble Sort to sort n distinct elements in ascending order. When does the best case of Bubble Sort occur?** *[NP PreliAna 734]*  
+67. **Assume that we use Bubble Sort to sort n distinct elements in ascending order. When does the best case of Bubble Sort occur?** *[NPU PreliAna 734]*  
    (a) When elements are sorted in ascending order  
    (b) When elements are sorted in descending order  
    (c) When elements are not sorted by any order  
@@ -2607,8 +2607,8 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-68. **Merge Sort follows the divide-and-conquer strategy.** *[NP PreliAna 736]*  
-   Which of the following is correct? [NP PreliAna 736]
+68. **Merge Sort follows the divide-and-conquer strategy.** *[NPU PreliAna 736]*  
+   Which of the following is correct? [NPU PreliAna 736]
 
    (a) 1, 2 and 4 only  
    (b) 1, 2, 4 and 5 only  
@@ -2652,7 +2652,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
 
 ## Complexity & Analysis (52)
 
-1. **The Complexity of an algorithm depends upon ________** *[NP PreliAna 143]*  
+1. **The Complexity of an algorithm depends upon ________** *[NPU PreliAna 143]*  
    (a) Time only  
    (b) Space only  
    (c) Both Time and Space  
@@ -2689,7 +2689,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-2. **Which of the following best describes time complexity?** *[NP PreliAna 144], [NP PreliAna clouditorg exam]*  
+2. **Which of the following best describes time complexity?** *[NPU PreliAna 144], [NPU PreliAna clouditorg exam]*  
    (a) The amount of memory an algorithm uses.  
    (b) The number of lines of code in an algorithm.  
    (c) The rate at which the runtime of an algorithm grows as the input size increases.  
@@ -2729,7 +2729,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-3. **Which of the following case does not exist in complexity theory?** *[NP PreliAna 144], [NP PreliAna 726]*  
+3. **Which of the following case does not exist in complexity theory?** *[NPU PreliAna 144], [NPU PreliAna 726]*  
    (a) Best case  
    (b) Worst case  
    (c) Average case  
@@ -2773,7 +2773,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-4. **The order of an algorithm that finds whether a given Boolean function of 'n' variables, produces a 1 is** *[NP PreliAna 145]*  
+4. **The order of an algorithm that finds whether a given Boolean function of 'n' variables, produces a 1 is** *[NPU PreliAna 145]*  
    (a) Constant  
    (b) Logarithmic  
    (c) Linear  
@@ -2811,7 +2811,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-5. **The concept of order (Big O) is important because-** *[NP PreliAna 145]*  
+5. **The concept of order (Big O) is important because-** *[NPU PreliAna 145]*  
    (a) It can be used to decide the best algorithm that solves a given problem  
    (b) It determines the maximum size of a problem that can be solved in a given amount of time  
    (c) it is the lower bound of the growth rate of algorithm  
@@ -2852,7 +2852,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-6. **Consider the following two functions:** *[NP PreliAna 145]*  
+6. **Consider the following two functions:** *[NPU PreliAna 145]*  
    $$f(n) = \begin{cases} n^3, & \text{if } 0 \le n < 10{,}000 \\ n^2, & \text{otherwise} \end{cases}$$
 
    $$g(n) = \begin{cases} n, & \text{if } 0 \le n < 100 \\ n^2 + 5n, & \text{otherwise} \end{cases}$$
@@ -2908,7 +2908,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-7. **Suppose f, g, h, k: N→ N. If f= O(h) and g = O(k), then** *[NP PreliAna 145]*  
+7. **Suppose f, g, h, k: N→ N. If f= O(h) and g = O(k), then** *[NPU PreliAna 145]*  
    (a) f+g= O(h+ k)  
    (b) fg = O(hk)  
    (c) Both (a) and (b) above  
@@ -2956,7 +2956,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-8. **Each of the function $2^{\sqrt{n}}$ and $n^{\log n}$ has a growth rate....than that of any polynomial.** *[NP PreliAna 146]*  
+8. **Each of the function $2^{\sqrt{n}}$ and $n^{\log n}$ has a growth rate....than that of any polynomial.** *[NPU PreliAna 146]*  
    (a) Greater  
    (b) Less  
    (c) Equal to  
@@ -3002,7 +3002,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-9. **Time complexity of an algorithm T(n), where n is the input size is given by** *[NP PreliAna 146]*  
+9. **Time complexity of an algorithm T(n), where n is the input size is given by** *[NPU PreliAna 146]*  
    $$T(n) = T(n-1) + 1/n, \quad \text{if } n > 1$$
 
    $$= 1, \quad \text{otherwise}$$
@@ -3058,7 +3058,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-10. **The recurrence relation:** *[NP PreliAna 146]*  
+10. **The recurrence relation:** *[NPU PreliAna 146]*  
    T(1) = 2
 
    $T(n) = 3T\left(\frac{n}{4}\right) + n$, has the solution T(n) equal to
@@ -3108,7 +3108,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-11. **Solve the recurrence relation to find:** *[NP PreliAna 147]*  
+11. **Solve the recurrence relation to find:** *[NPU PreliAna 147]*  
    T(n), $T(n) = 4T\left(\frac{n}{2}\right) + n$
 
    (a) Θ(log₂n)  
@@ -3154,7 +3154,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-12. **Let T(n) be the function defined by T(1) = 1,** *[NP PreliAna 147]*  
+12. **Let T(n) be the function defined by T(1) = 1,** *[NPU PreliAna 147]*  
    $T(n) = T\left(\frac{n}{2}\right) + \sqrt{n}$ for n≥2
 
    Which of the following statements is true?
@@ -3211,7 +3211,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-13. **Solve $T(n) = 4T\left(\frac{n}{2}\right) + n^2$** *[NP PreliAna 147]*  
+13. **Solve $T(n) = 4T\left(\frac{n}{2}\right) + n^2$** *[NPU PreliAna 147]*  
    (a) Θ(n²)  
    (b) (n²log₂n)  
    (c) Θ(n²log₂n)  
@@ -3257,7 +3257,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-14. **Solve $T(n) = 2T\left(\frac{n}{2}\right) + n^3$** *[NP PreliAna 148]*  
+14. **Solve $T(n) = 2T\left(\frac{n}{2}\right) + n^3$** *[NPU PreliAna 148]*  
    (a) Θ(n³)  
    (b) Θ (n³log₂n)  
    (c) Θ(nlogn₂n)  
@@ -3303,7 +3303,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-15. **Consider the following functions:** *[NP PreliAna 148]*  
+15. **Consider the following functions:** *[NPU PreliAna 148]*  
    $f(n) = 3n^{\sqrt{n}}$
 
    $g(n) = 2^{\sqrt{n}\log_2 n}$
@@ -3348,7 +3348,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-16. **f(n) = 3n² + 4n+ 2 which will be the exact value for f(n)?** *[NP PreliAna 148]*  
+16. **f(n) = 3n² + 4n+ 2 which will be the exact value for f(n)?** *[NPU PreliAna 148]*  
    (a) θ(n²)  
    (b) O(n)  
    (c) O(n³)  
@@ -3391,7 +3391,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-17. **Consider the following two functions:** *[NP PreliAna 148]*  
+17. **Consider the following two functions:** *[NPU PreliAna 148]*  
    $$g_1(n) = \begin{cases} n^3 & \text{for } 0 \le n \le 10{,}000 \\ n^2 & \text{for } n \ge 10{,}000 \end{cases}$$
 
    $$g_2(n) = \begin{cases} n & \text{for } 0 \le n \le 100 \\ n^3 & \text{for } n > 100 \end{cases}$$
@@ -3436,7 +3436,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-18. **Which one of the following is true?** *[NP PreliAna 149]*  
+18. **Which one of the following is true?** *[NPU PreliAna 149]*  
    1. a.n = O(n²) (small oh) a≥0
 
    2. a.n²=O(n²) (big oh) a > 0
@@ -3486,7 +3486,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-19. **1. $\frac{1}{2}n^2 = \omega(n)$, 2. $\frac{1}{2}n^2 = \omega(n^2)$** *[NP PreliAna 149]*  
+19. **1. $\frac{1}{2}n^2 = \omega(n)$, 2. $\frac{1}{2}n^2 = \omega(n^2)$** *[NPU PreliAna 149]*  
    Which of the following is true?
 
    (a) 1 is correct  
@@ -3533,7 +3533,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-20. **f(n) = O(g(n)) If and only if** *[NP PreliAna 149]*  
+20. **f(n) = O(g(n)) If and only if** *[NPU PreliAna 149]*  
    (a) g(n) = O(f(n))  
    (b) g(n) = ω(f(n))  
    (c) g(n) = Ω(f(n))  
@@ -3579,7 +3579,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-21. **Let T(n) be the function defined by T(1)= 1, $T(n) = 2T\left(\left\lfloor\frac{n}{2}\right\rfloor\right) + \sqrt{n}$ for n≥2. Which of the following statements is true?** *[NP PreliAna 158]*  
+21. **Let T(n) be the function defined by T(1)= 1, $T(n) = 2T\left(\left\lfloor\frac{n}{2}\right\rfloor\right) + \sqrt{n}$ for n≥2. Which of the following statements is true?** *[NPU PreliAna 158]*  
    (a) T(n) = O(√n)  
    (b) T(n) = O(n)  
    (c) T(n) = O(log n)  
@@ -3625,7 +3625,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-22. **Consider the polynominal p(x) = a₀ + a₁x+a₂x²+a₃x³, where aᵢ≠ 0, ∀ᵢ. The minimum number of multiplications needed to evaluate p on an input x is** *[NP PreliAna 163]*  
+22. **Consider the polynominal p(x) = a₀ + a₁x+a₂x²+a₃x³, where aᵢ≠ 0, ∀ᵢ. The minimum number of multiplications needed to evaluate p on an input x is** *[NPU PreliAna 163]*  
    (a) 3  
    (b) 4  
    (c) 6  
@@ -3674,7 +3674,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-23. **Consider the following recurrence:** *[NP PreliAna 169]*  
+23. **Consider the following recurrence:** *[NPU PreliAna 169]*  
    T(n) = 2T (√n)+1,T(1)=1
 
    Which one of the following is true?
@@ -3720,7 +3720,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-24. **The time complexity of the following C function is (assume n > 0)** *[NP PreliAna 170]*  
+24. **The time complexity of the following C function is (assume n > 0)** *[NPU PreliAna 170]*  
    ```c
    int recursive (int n)
    {
@@ -3774,7 +3774,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-25. **Consider the following algorithm for calculating the nth Fibonacci number: function fib(n): if n <= 1 return n else return fib(n-1) + fib(n-2). What is the time complexity of this algorithm?** *[NP PreliAna 174]*  
+25. **Consider the following algorithm for calculating the nth Fibonacci number: function fib(n): if n <= 1 return n else return fib(n-1) + fib(n-2). What is the time complexity of this algorithm?** *[NPU PreliAna 174]*  
    (a) O(n)  
    (b) O(log n)  
    (c) O(n$^2$)  
@@ -3812,7 +3812,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-26. **In Big O notation, what does O(log n) typically represent?** *[NP PreliAna 174]*  
+26. **In Big O notation, what does O(log n) typically represent?** *[NPU PreliAna 174]*  
    (a) The time complexity of binary search  
    (b) The time complexity of linear search  
    (c) The space complexity of sorting algorithms  
@@ -3848,7 +3848,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-27. **The time complexity of f(n) = 3n² + 10n + 5 is** *[NP PreliAna clouditorg exam]*  
+27. **The time complexity of f(n) = 3n² + 10n + 5 is** *[NPU PreliAna clouditorg exam]*  
    (a) Θ(n³)  
    (b) Θ(n²)  
    (c) Θ(10n)  
@@ -3884,7 +3884,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-28. **The time complexity of: for (i = 1; i \< n; i \*= 2) { ... } is** *[NP PreliAna clouditorg exam]*  
+28. **The time complexity of: for (i = 1; i \< n; i \*= 2) { ... } is** *[NPU PreliAna clouditorg exam]*  
    (a) O(n)  
    (b) O(√n)  
    (c) O(log n)  
@@ -3921,7 +3921,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-29. **The time complexity of: for (i = 1; i \<= n; i++) for (j = 1; j \<= n; j += i) { ... } is** *[NP PreliAna clouditorg exam]*  
+29. **The time complexity of: for (i = 1; i \<= n; i++) for (j = 1; j \<= n; j += i) { ... } is** *[NPU PreliAna clouditorg exam]*  
    (a) O(n log n)  
    (b) O(log n)  
    (c) O(n²)  
@@ -3963,7 +3963,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-30. **Solve T(n) = 2T(n/2) + n².** *[NP PreliAna clouditorg exam]*  
+30. **Solve T(n) = 2T(n/2) + n².** *[NPU PreliAna clouditorg exam]*  
    (a) Θ(n²)  
    (b) Θ(n³)  
    (c) Θ(n² log n)  
@@ -4010,7 +4010,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-31. **Solve T(n) = 4T(n/2) + n log n.** *[NP PreliAna clouditorg exam]*  
+31. **Solve T(n) = 4T(n/2) + n log n.** *[NPU PreliAna clouditorg exam]*  
    (a) Θ(n³)  
    (b) Θ(n² log n)  
    (c) Θ(n²)  
@@ -4053,7 +4053,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-32. **Solve T(n) = 9T(n/3) + n^2.** *[NP PreliAna clouditorg exam]*  
+32. **Solve T(n) = 9T(n/3) + n^2.** *[NPU PreliAna clouditorg exam]*  
    (a) Θ(n²)  
    (b) Θ(n log n)  
    (c) Θ(n² log n)  
@@ -4096,7 +4096,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-33. **Solve T(n) = 3T(n/2) + n³.** *[NP PreliAna clouditorg exam]*  
+33. **Solve T(n) = 3T(n/2) + n³.** *[NPU PreliAna clouditorg exam]*  
    (a) Θ(n³ log n)  
    (b) Θ(n²)  
    (c) Θ(n^1.58)  
@@ -4141,7 +4141,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-34. **Solve T(n) = 8T(n/2) + n².** *[NP PreliAna clouditorg exam]*  
+34. **Solve T(n) = 8T(n/2) + n².** *[NPU PreliAna clouditorg exam]*  
    (a) Θ(n²)  
    (b) Θ(n³)  
    (c) Θ(n⁴)  
@@ -4184,7 +4184,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-35. **An element of an array X is called a leader if it is greater than all elements to its right. The best algorithm to find all leaders** *[NP PreliAna clouditorg exam]*  
+35. **An element of an array X is called a leader if it is greater than all elements to its right. The best algorithm to find all leaders** *[NPU PreliAna clouditorg exam]*  
    (a) Solves it in linear time using a left-to-right pass  
    (b) Solves it in linear time using a right-to-left pass  
    (c) Solves it using divide and conquer in Θ(n log n) time  
@@ -4225,7 +4225,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-36. **Consider this C fragment, where i, j and n are integers:** *[NP PreliAna clouditorg exam]*  
+36. **Consider this C fragment, where i, j and n are integers:** *[NPU PreliAna clouditorg exam]*  
    ```c
    for (i = n, j = 0; i > 0; i /= 2, j += i);
    Let val(j) be the value of j after the loop ends. Which is true?
@@ -4275,7 +4275,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-37. **What is the time complexity of the nested for-loop code?** *[NP PreliAna clouditorg exam]*  
+37. **What is the time complexity of the nested for-loop code?** *[NPU PreliAna clouditorg exam]*  
    (a) O(n)  
    (b) O(n log n)  
    (c) O(n²)  
@@ -4408,7 +4408,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-40. **How is time complexity measured?** *[NP PreliAna 726]*  
+40. **How is time complexity measured?** *[NPU PreliAna 726]*  
    (a) By counting the number of statements in an algorithm  
    (b) By counting the number of primitive operations performed by the algorithm on a given input size  
    (c) By counting the size of data input to the algorithm  
@@ -4442,7 +4442,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-41. **What is the Big O time complexity of the following?** *[NP PreliAna 726]*  
+41. **What is the Big O time complexity of the following?** *[NPU PreliAna 726]*  
    ```c
    for(var i=0;i<n;i++)
    for(var j=0;j<m;j++)
@@ -4489,7 +4489,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-42. **Algorithm A and B have a worst-case running time of O(n)O(n)O(n) and O(logn)O(log n)O(logn), respectively. Therefore, algorithm B always runs faster than the algorithm A.** *[NP PreliAna 726]*  
+42. **Algorithm A and B have a worst-case running time of O(n)O(n)O(n) and O(logn)O(log n)O(logn), respectively. Therefore, algorithm B always runs faster than the algorithm A.** *[NPU PreliAna 726]*  
    (a) True  
    (b) False
 
@@ -4521,7 +4521,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-43. **What is the time complexity of following code:** *[NP PreliAna 727]*  
+43. **What is the time complexity of following code:** *[NPU PreliAna 727]*  
    ```c
    int i, j, k = 0;
    for (i = n / 2; i<= n; i++) {
@@ -4569,7 +4569,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-44. **Which is used to measure the Time complexity of an algorithm Big O notation?** *[NP PreliAna 727]*  
+44. **Which is used to measure the Time complexity of an algorithm Big O notation?** *[NPU PreliAna 727]*  
    (a) describes limiting behaviour of the function  
    (b) characterises a function based on growth of function  
    (c) upper bound on growth rate of the function  
@@ -4606,7 +4606,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-45. **If for an algorithm time complexity is given by O(n) then the complexity of it is** *[NP PreliAna 727]*  
+45. **If for an algorithm time complexity is given by O(n) then the complexity of it is** *[NPU PreliAna 727]*  
    (a) constant  
    (b) linear  
    (c) exponential  
@@ -4644,7 +4644,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-46. **If for an algorithm time complexity is given by O((³⁄₂)ⁿ) then complexity will be** *[NP PreliAna 727]*  
+46. **If for an algorithm time complexity is given by O((³⁄₂)ⁿ) then complexity will be** *[NPU PreliAna 727]*  
    (a) constant  
    (b) quardratic  
    (c) exponential  
@@ -4676,7 +4676,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-47. **The time complexity of binary search is given by ______** *[NP PreliAna 728]*  
+47. **The time complexity of binary search is given by ______** *[NPU PreliAna 728]*  
    (a) constant  
    (b) quardratic  
    (c) exponential  
@@ -4712,7 +4712,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-48. **Which one in the following is false?** *[NP PreliAna 735]*  
+48. **Which one in the following is false?** *[NPU PreliAna 735]*  
    (a) Merge Sort is often used in combination with Insertion Sort to form hybrid sorting algorithms  
    (b) Worst case time complexity is T(N) = T(N-1) + O(N)  
    (c) Counting Sort is efficient when the range of input values (k) is not significantly larger than N.  
@@ -4748,7 +4748,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-49. **The space factor when determining the efficiency of algorithm is measured by** *[NP PreliAna 728]*  
+49. **The space factor when determining the efficiency of algorithm is measured by** *[NPU PreliAna 728]*  
    (a) Counting the maximum memory needed by the algorithm  
    (b) Counting the minimum memory needed by the algorithm  
    (c) Counting the average memory needed by the algorithm  
@@ -4785,7 +4785,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-50. **Which of the following best describes the useful criterion for comparing the efficiency of algorithms?** *[NP PreliAna 726]*  
+50. **Which of the following best describes the useful criterion for comparing the efficiency of algorithms?** *[NPU PreliAna 726]*  
    (a) Time  
    (b) Memory  
    (c) Both of the above  
@@ -4819,7 +4819,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-51. **Which of the following does NOT belong to the family of notations?** *[NP PreliAna 726]*  
+51. **Which of the following does NOT belong to the family of notations?** *[NPU PreliAna 726]*  
    (a) Big (O)  
    (b) Big (Ω)  
    (c) Big (θ)  
@@ -4860,7 +4860,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-52. **Which of the following covers the ‘worst’ case scenario?** *[NP PreliAna 726]*  
+52. **Which of the following covers the ‘worst’ case scenario?** *[NPU PreliAna 726]*  
    (a) Big (O)  
    (b) Big (Ω)  
    (c) Big (θ)  
@@ -4905,7 +4905,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
 
 ## Graph Algorithms (46)
 
-1. **Which traversal method uses a queue?** *[NP PreliAna 122]*  
+1. **Which traversal method uses a queue?** *[NPU PreliAna 122]*  
    (a) DFS  
    (b) BFS  
    (c) Dijkstra  
@@ -4942,7 +4942,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-2. **In a depth-first traversal of a graph G with n vertices, k edges are marked as tree edges. The number of connected components in G is** *[NP PreliAna 129]*  
+2. **In a depth-first traversal of a graph G with n vertices, k edges are marked as tree edges. The number of connected components in G is** *[NPU PreliAna 129]*  
    (a) k  
    (b) k + 1  
    (c) n – k – 1  
@@ -4981,7 +4981,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-3. **Which traversal method is used in Topological Sorting?** *[NP PreliAna 129]*  
+3. **Which traversal method is used in Topological Sorting?** *[NPU PreliAna 129]*  
    (a) BFS  
    (b) DFS  
    (c) Inorder  
@@ -5014,7 +5014,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-4. **What is the largest integer m such that every simple connected graph with n vertices and n edges contains at least m different spanning trees?** *[NP PreliAna 129]*  
+4. **What is the largest integer m such that every simple connected graph with n vertices and n edges contains at least m different spanning trees?** *[NPU PreliAna 129]*  
    (a) 1  
    (b) 2  
    (c) 3  
@@ -5047,7 +5047,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-5. **The most efficient algorithm for finding the number of connected components in an undirected graph on n vertices and medges has time complexity.** *[NP PreliAna 129]*  
+5. **The most efficient algorithm for finding the number of connected components in an undirected graph on n vertices and medges has time complexity.** *[NPU PreliAna 129]*  
    (a) Θ(n)  
    (b) Θ(m)  
    (c) Θ(m + n)  
@@ -5080,7 +5080,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-6. **Let G of be a graph with n vertices and medges. What is the tightest upper bound on the running time of Depth First Search on G, when G is represented as an adjacency matrix?** *[NP PreliAna 130]*  
+6. **Let G of be a graph with n vertices and medges. What is the tightest upper bound on the running time of Depth First Search on G, when G is represented as an adjacency matrix?** *[NPU PreliAna 130]*  
    (a) Θ(n)  
    (b) Θ(n + m)  
    (c) Θ(n²)  
@@ -5114,7 +5114,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-7. **Which one of the following statements is false?** *[NP PreliAna 157]*  
+7. **Which one of the following statements is false?** *[NPU PreliAna 157]*  
    (a) Optimal binary search tree construction can be performed efficiently using dynamic programming.  
    (b) Breadth-first search cannot be used to find connected components of a graph.  
    (c) Given the prefix and postfix walks over a binary tree, the binary tree cannot be uniquely constructed.  
@@ -5143,7 +5143,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-8. **Which of the following algorithms solves the all pair shortest path problem?** *[NP PreliAna 161]*  
+8. **Which of the following algorithms solves the all pair shortest path problem?** *[NPU PreliAna 161]*  
    (a) Dijkstra's algorithm  
    (b) Floyd's algorithm  
    (c) Prim's algorithm  
@@ -5177,7 +5177,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-9. **Consider the graph in figure:** *[NP PreliAna 161]*  
+9. **Consider the graph in figure:** *[NPU PreliAna 161]*  
    Which of the following is a valid topological sorting?
 
    (a) ABCD  
@@ -5219,7 +5219,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-10. **Kruskal's algorithm for finding a minimum spanning tree of a weighted graph G with vertices and m edges has the time complexity of** *[NP PreliAna 161]*  
+10. **Kruskal's algorithm for finding a minimum spanning tree of a weighted graph G with vertices and m edges has the time complexity of** *[NPU PreliAna 161]*  
    (a) O(n²)  
    (b) O(mn)  
    (c) O(m+ n)  
@@ -5260,7 +5260,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-11. **Let G be an undirected connected graph with distinct edge weights. Let e_max be the edge with maximum weight and e_min the edge with minimum weight. Which of the following statements is false?** *[NP PreliAna 162]*  
+11. **Let G be an undirected connected graph with distinct edge weights. Let e_max be the edge with maximum weight and e_min the edge with minimum weight. Which of the following statements is false?** *[NPU PreliAna 162]*  
    (a) Every minimum spanning tree of G must contain e_min  
    (b) If e_max is in a minimum spanning tree, then its removal must disconnect G  
    (c) No minimum spanning tree contains e_max  
@@ -5291,7 +5291,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-12. **Consider the undirected graph below:** *[NP PreliAna 162]*  
+12. **Consider the undirected graph below:** *[NPU PreliAna 162]*  
    Using Prim's algorithm to construct a minimum spanning tree starting with node A, which one of the following sequences of edges represents a possible order in which the edges would be added to construct the minimum spanning tree?
 
    (a) (E,G), (C,F), (F,G), (A,D), (A,B), (A,C)  
@@ -5336,7 +5336,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-13. **In the following table, the left column contains the names of standard graph algorithms and the right column contains the time complexities of the algorithms. Match each algorithm with its time complexity.** *[NP PreliAna 162]*  
+13. **In the following table, the left column contains the names of standard graph algorithms and the right column contains the time complexities of the algorithms. Match each algorithm with its time complexity.** *[NPU PreliAna 162]*  
    List-I
 
    1. Bellman-Ford algorithm
@@ -5396,7 +5396,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-14. **Let G(V, E) an undirected graph with positive edge weights. Dijkstra's single source-shortest path algorithm can be implemented using the binary heap data structure with time complexity?** *[NP PreliAna 163]*  
+14. **Let G(V, E) an undirected graph with positive edge weights. Dijkstra's single source-shortest path algorithm can be implemented using the binary heap data structure with time complexity?** *[NPU PreliAna 163]*  
    (a) O(|V|²)  
    (b) O(|E|+|V|log |V|)  
    (c) O(|V|log|V|)  
@@ -5436,7 +5436,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-15. **Consider a weighted complete graph G on the vertex set {v₁, v₂, ... vₙ} such that the weight of the edge (vᵢ, vⱼ) is 2|ᵢ – ⱼ|. The weight of a minimum spanning tree of G is** *[NP PreliAna 163]*  
+15. **Consider a weighted complete graph G on the vertex set {v₁, v₂, ... vₙ} such that the weight of the edge (vᵢ, vⱼ) is 2|ᵢ – ⱼ|. The weight of a minimum spanning tree of G is** *[NPU PreliAna 163]*  
    (a) n – 1  
    (b) 2n – 2  
    (c) $\binom{n}{2}$  
@@ -5470,7 +5470,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-16. **Which one of the following statements is false?** *[NP PreliAna 168]*  
+16. **Which one of the following statements is false?** *[NPU PreliAna 168]*  
    (a) Optimal binary search tree construction can be performed efficiently using dynamic programming.  
    (b) Breadth-first search cannot be used to find connected components of a graph  
    (c) Given the prefix and postfix walks of a binary tree. the binary tree cannot be uniquely reconstructed.  
@@ -5499,7 +5499,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-17. **The number of spanning trees for a complete graph with seven vertices is** *[NP PreliAna 170]*  
+17. **The number of spanning trees for a complete graph with seven vertices is** *[NPU PreliAna 170]*  
    (a) 2$^5$  
    (b) 7$^5$  
    (c) 3$^5$  
@@ -5536,7 +5536,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-18. **What type of graph edges does Dijkstra's Algorithm not handle correctly?** *[NP PreliAna 174]*  
+18. **What type of graph edges does Dijkstra's Algorithm not handle correctly?** *[NPU PreliAna 174]*  
    (a) Parallel edges  
    (b) Negative weights  
    (c) Zero-weight edges  
@@ -5568,7 +5568,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-19. **The data structure primarily used to implement Dijkstra's Algorithm is ____.** *[NP PreliAna 176]*  
+19. **The data structure primarily used to implement Dijkstra's Algorithm is ____.** *[NPU PreliAna 176]*  
    (a) Stack  
    (b) ArrayList  
    (c) Priority Queue  
@@ -5609,7 +5609,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-20. **The best-case time complexity of Dijkstra's Algorithm is ____.** *[NP PreliAna 176]*  
+20. **The best-case time complexity of Dijkstra's Algorithm is ____.** *[NPU PreliAna 176]*  
    (a) O(V^2)  
    (b) O(E + V)  
    (c) O(V + E log V)  
@@ -5646,7 +5646,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-21. **One of the best applications of Dijkstra's Algorithm is____.** *[NP PreliAna 176]*  
+21. **One of the best applications of Dijkstra's Algorithm is____.** *[NPU PreliAna 176]*  
    (a) Google Maps  
    (b) Predicting weather patterns  
    (c) Sorting a list of numbers  
@@ -5676,7 +5676,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-22. **What is the primary goal of Kruskal's Algorithm?** *[NP PreliAna 176]*  
+22. **What is the primary goal of Kruskal's Algorithm?** *[NPU PreliAna 176]*  
    (a) To find the shortest path between two vertices  
    (b) To find the minimum spanning tree for a connected weighted graph  
    (c) To sort all edges of a graph in descending order  
@@ -5709,7 +5709,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-23. **Kruskal algorithm is considered a ____.** *[NP PreliAna 177]*  
+23. **Kruskal algorithm is considered a ____.** *[NPU PreliAna 177]*  
    (a) Greedy algorithm  
    (b) Brute force approach  
    (c) Two-pointer approach  
@@ -5745,7 +5745,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-24. **What happens if adding an edge creates a cycle in the spanning tree?** *[NP PreliAna 177]*  
+24. **What happens if adding an edge creates a cycle in the spanning tree?** *[NPU PreliAna 177]*  
    (a) The edge is added to the spanning tree  
    (b) The algorithm restarts  
    (c) The edge is discarded  
@@ -5780,7 +5780,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-25. **In BFS, what condition indicates the presence of a cycle in an undirected graph?** *[NP PreliAna 177]*  
+25. **In BFS, what condition indicates the presence of a cycle in an undirected graph?** *[NPU PreliAna 177]*  
    (a) If a node is visited twice during traversal.  
    (b) If the graph is connected.  
    (c) If the graph has more edges than vertices.  
@@ -5813,7 +5813,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-26. **Fill in the blank: BFS is particularly useful for finding the ____ in an unweighted graph.** *[NP PreliAna 177]*  
+26. **Fill in the blank: BFS is particularly useful for finding the ____ in an unweighted graph.** *[NPU PreliAna 177]*  
    (a) Shortest path  
    (b) Longest path  
    (c) Minimal spanning tree  
@@ -5848,7 +5848,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-27. **Which of the following is NOT an application of Breadth-First Search (BFS)?** *[NP PreliAna 177]*  
+27. **Which of the following is NOT an application of Breadth-First Search (BFS)?** *[NPU PreliAna 177]*  
    (a) Shortest path finding in an unweighted graph  
    (b) Topological sorting in a directed acyclic graph  
    (c) Level order traversal of a binary tree  
@@ -5877,7 +5877,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-28. **What is the primary purpose of the Floyd-Warshall algorithm?** *[NP PreliAna 177]*  
+28. **What is the primary purpose of the Floyd-Warshall algorithm?** *[NPU PreliAna 177]*  
    (a) To find the shortest path from a single source to all other nodes  
    (b) To find the shortest path from a single source to a single destination  
    (c) To find the shortest paths between all pairs of nodes  
@@ -5916,7 +5916,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-29. **Which algorithm is commonly used for finding the shortest path in a graph with negative edge weights?** *[NP PreliAna 177]*  
+29. **Which algorithm is commonly used for finding the shortest path in a graph with negative edge weights?** *[NPU PreliAna 177]*  
    (a) Dijkstra's Algorithm  
    (b) Bellman-Ford Algorithm  
    (c) Kruskal's Algorithm  
@@ -5952,7 +5952,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-30. **Prim's algorithm starts with an arbitrary vertex and grows the MST by adding the ____ edge that connects a vertex in the MST to a vertex outside the MST.** *[NP PreliAna 177]*  
+30. **Prim's algorithm starts with an arbitrary vertex and grows the MST by adding the ____ edge that connects a vertex in the MST to a vertex outside the MST.** *[NPU PreliAna 177]*  
    (a) Longest  
    (b) Shortest  
    (c) Heaviest  
@@ -5987,7 +5987,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-31. **What is the time complexity of Kruskal's algorithm?** *[NP PreliAna 178]*  
+31. **What is the time complexity of Kruskal's algorithm?** *[NPU PreliAna 178]*  
    (a) O(log V)  
    (b) O(E log V)  
    (c) O(E$^2$)  
@@ -6031,7 +6031,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-32. **How many times the for loop in the Bellman Ford Algorithm gets executed?** *[NP PreliAna 179]*  
+32. **How many times the for loop in the Bellman Ford Algorithm gets executed?** *[NPU PreliAna 179]*  
    (a) V times  
    (b) V-1  
    (c) E  
@@ -6067,7 +6067,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-33. **Prim's algorithm is also known as ______** *[NP PreliAna 179]*  
+33. **Prim's algorithm is also known as ______** *[NPU PreliAna 179]*  
    (a) Dijkstra–Scholten algorithm  
    (b) Borůvka's algorithm  
    (c) Floyd–Warshall algorithm  
@@ -6105,7 +6105,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-34. **Undirected weighted graph: AB=4, AC=1, BC=2, BD=5, CD=8, CE=10, DE=3. The weight of its minimum spanning tree is** *[NP PreliAna clouditorg exam]*  
+34. **Undirected weighted graph: AB=4, AC=1, BC=2, BD=5, CD=8, CE=10, DE=3. The weight of its minimum spanning tree is** *[NPU PreliAna clouditorg exam]*  
    (a) 10  
    (b) 13  
    (c) 12  
@@ -6147,7 +6147,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-35. **In the same graph (AB=4, AC=1, BC=2, BD=5, CD=8, CE=10, DE=3), the shortest distance from A to E is** *[NP PreliAna clouditorg exam]*  
+35. **In the same graph (AB=4, AC=1, BC=2, BD=5, CD=8, CE=10, DE=3), the shortest distance from A to E is** *[NPU PreliAna clouditorg exam]*  
    (a) 11  
    (b) 10  
    (c) 12  
@@ -6189,7 +6189,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-36. **Prim's algorithm with a binary heap and adjacency lists runs in** *[NP PreliAna clouditorg exam]*  
+36. **Prim's algorithm with a binary heap and adjacency lists runs in** *[NPU PreliAna clouditorg exam]*  
    (a) O(V³)  
    (b) O(E log V)  
    (c) O(V + E)  
@@ -6230,7 +6230,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-37. **Kahn's algorithm for topological sorting repeatedly removes vertices with in-degree zero using a** *[NP PreliAna clouditorg exam]*  
+37. **Kahn's algorithm for topological sorting repeatedly removes vertices with in-degree zero using a** *[NPU PreliAna clouditorg exam]*  
    (a) Priority queue by weight  
    (b) Hash table of paths  
    (c) Queue  
@@ -6271,7 +6271,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-38. **Dijkstra's algorithm is used to find:** *[NP PreliAna clouditorg exam]*  
+38. **Dijkstra's algorithm is used to find:** *[NPU PreliAna clouditorg exam]*  
    (a) Maximum flow  
    (b) Topological order  
    (c) Minimum spanning tree  
@@ -6311,7 +6311,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-39. **Which is the odd one out?** *[NP PreliAna clouditorg exam]*  
+39. **Which is the odd one out?** *[NPU PreliAna clouditorg exam]*  
    (a) Prim's minimum spanning tree algorithm  
    (b) Kruskal's minimum spanning tree algorithm  
    (c) Floyd-Warshall all-pairs shortest path algorithm  
@@ -6355,7 +6355,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-40. **What is the time complexity of depth-first search (DFS) on a graph stored as an adjacency list? (V = number of vertices, E = number of edges)** *[NP PreliAna clouditorg exam]*  
+40. **What is the time complexity of depth-first search (DFS) on a graph stored as an adjacency list? (V = number of vertices, E = number of edges)** *[NPU PreliAna clouditorg exam]*  
    (a) O(V)  
    (b) O(V + E)  
    (c) O(E)  
@@ -6397,7 +6397,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-41. **Which algorithm is used to find shortest path in weighted graph without negative edges?** *[NP PreliAna clouditorg exam]*  
+41. **Which algorithm is used to find shortest path in weighted graph without negative edges?** *[NPU PreliAna clouditorg exam]*  
    (a) DFS  
    (b) BFS  
    (c) Dijkstra  
@@ -6435,7 +6435,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-42. **Dijkstra's shortest path algorithm is NOT guaranteed to work correctly for graphs that contain:** *[NP PreliAna clouditorg exam]*  
+42. **Dijkstra's shortest path algorithm is NOT guaranteed to work correctly for graphs that contain:** *[NPU PreliAna clouditorg exam]*  
    (a) Cycles  
    (b) Directed edges  
    (c) Negative weight edges  
@@ -6470,7 +6470,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-43. **Which algorithm finds Minimum Spanning Tree?** *[NP PreliAna clouditorg exam]*  
+43. **Which algorithm finds Minimum Spanning Tree?** *[NPU PreliAna clouditorg exam]*  
    (a) Kruskal  
    (b) Dijkstra  
    (c) Bellman-Ford  
@@ -6641,7 +6641,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
 
 ## Dynamic Programming & Greedy (38)
 
-1. **An algorithm which uses the past results and uses them to find the new results is ____** *[NP PreliAna 143]*  
+1. **An algorithm which uses the past results and uses them to find the new results is ____** *[NPU PreliAna 143]*  
    (a) Brute Force  
    (b) Divide and Conquer  
    (c) Dynamic programming algorithms  
@@ -6681,7 +6681,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-2. **6 files F1, F2, F3, F4, F5 and F6 have 100, 200, 50, 80, 120, 150 records respectively. In what order should they be stored so as to optimize access. Assume each file is accessed with the same frequency.** *[NP PreliAna 161]*  
+2. **6 files F1, F2, F3, F4, F5 and F6 have 100, 200, 50, 80, 120, 150 records respectively. In what order should they be stored so as to optimize access. Assume each file is accessed with the same frequency.** *[NPU PreliAna 161]*  
    (a) F3, F4, F1, F5, F6, F2  
    (b) F2, F6, F5, F1, F4, F3  
    (c) F1, F2, F3, F4, F5, F6  
@@ -6719,7 +6719,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-3. **Six files F1, F2, F3, F4, F5 and F6 have 100, 200, 50, 80, 120, 150 records respectively. In what order should they be stored so as to optimize access. Assume each file is accessed with the same frequency** *[NP PreliAna 170]*  
+3. **Six files F1, F2, F3, F4, F5 and F6 have 100, 200, 50, 80, 120, 150 records respectively. In what order should they be stored so as to optimize access. Assume each file is accessed with the same frequency** *[NPU PreliAna 170]*  
    (a) F3, F4, F1, F5, F6, F2  
    (b) F2, F6, F5, F1, F4, F3  
    (c) F1, F2, F3, F4, F5, F6  
@@ -6758,7 +6758,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-4. **The Knapsack Problem can be solved using which technique(s)?** *[NP PreliAna 174]*  
+4. **The Knapsack Problem can be solved using which technique(s)?** *[NPU PreliAna 174]*  
    (a) Dynamic Programming  
    (b) Greedy Algorithm  
    (c) Both a and b  
@@ -6795,7 +6795,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-5. **Which of the following problems is best solved using Dynamic Programming?** *[NP PreliAna 175], [NP PreliAna clouditorg exam]*  
+5. **Which of the following problems is best solved using Dynamic Programming?** *[NPU PreliAna 175], [NPU PreliAna clouditorg exam]*  
    (a) Binary Search  
    (b) Fibonacci Sequence  
    (c) Kruskal's MST  
@@ -6845,7 +6845,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-6. **Dynamic Programming is mainly used when the problem has:** *[NP PreliAna 175]*  
+6. **Dynamic Programming is mainly used when the problem has:** *[NPU PreliAna 175]*  
    (a) Only Greedy choice property  
    (b) Only Optimal substructure  
    (c) Both Optimal substructure and Overlapping subproblems  
@@ -6884,7 +6884,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-7. **Which of the following problems can be solved using Dynamic Programming?** *[NP PreliAna 175]*  
+7. **Which of the following problems can be solved using Dynamic Programming?** *[NPU PreliAna 175]*  
    (a) Longest Common Subsequence  
    (b) Matrix Chain Multiplication  
    (c) 0/1 Knapsack  
@@ -6924,7 +6924,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-8. **Time complexity of Dynamic Programming solution for Matrix Chain Multiplication is:** *[NP PreliAna 175]*  
+8. **Time complexity of Dynamic Programming solution for Matrix Chain Multiplication is:** *[NPU PreliAna 175]*  
    (a) O(n$^2$)  
    (b) O(n$^3$)  
    (c) O(n log n)  
@@ -6967,7 +6967,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-9. **Which of the following statements about DP is NOT true?** *[NP PreliAna 175]*  
+9. **Which of the following statements about DP is NOT true?** *[NPU PreliAna 175]*  
    (a) DP can be implemented using recursion + memoization  
    (b) DP can be implemented using iterative tabulation  
    (c) DP is always faster than Greedy algorithms  
@@ -7005,7 +7005,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-10. **Bellman-Ford Algorithm can be considered a DP algorithm because:** *[NP PreliAna 175]*  
+10. **Bellman-Ford Algorithm can be considered a DP algorithm because:** *[NPU PreliAna 175]*  
    (a) It uses Greedy choices  
    (b) It solves subproblems and reuses solutions  
    (c) It only works with DAGs  
@@ -7043,7 +7043,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-11. **In Huffman coding, data in a tree always occur?** *[NP PreliAna 175]*  
+11. **In Huffman coding, data in a tree always occur?** *[NPU PreliAna 175]*  
    (a) roots  
    (b) leaves  
    (c) left sub trees  
@@ -7082,7 +7082,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-12. **Which of the following algorithms is based on the Greedy method?** *[NP PreliAna 176]*  
+12. **Which of the following algorithms is based on the Greedy method?** *[NPU PreliAna 176]*  
    (a) Dijkstra's Algorithm  
    (b) Kruskal's Algorithm  
    (c) Prim's Algorithm  
@@ -7122,7 +7122,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-13. **Huffman Coding is an example of which technique?** *[NP PreliAna 176]*  
+13. **Huffman Coding is an example of which technique?** *[NPU PreliAna 176]*  
    (a) Dynamic Programming  
    (b) Backtracking  
    (c) Greedy Algorithm  
@@ -7161,7 +7161,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-14. **Which problem CANNOT be solved using Greedy Algorithm always?** *[NP PreliAna 176]*  
+14. **Which problem CANNOT be solved using Greedy Algorithm always?** *[NPU PreliAna 176]*  
    (a) Minimum Spanning Tree (MST)  
    (b) Fractional Knapsack Problem  
    (c) 0/1 Knapsack Problem  
@@ -7208,7 +7208,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-15. **In Job Sequencing with Deadlines (Greedy), the main goal is to:** *[NP PreliAna 176]*  
+15. **In Job Sequencing with Deadlines (Greedy), the main goal is to:** *[NPU PreliAna 176]*  
    (a) Minimize the completion time  
    (b) Maximize profit  
    (c) Minimize number of jobs  
@@ -7250,7 +7250,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-16. **Which property is necessary for Greedy Algorithms to work correctly?** *[NP PreliAna 176]*  
+16. **Which property is necessary for Greedy Algorithms to work correctly?** *[NPU PreliAna 176]*  
    (a) Overlapping Subproblems  
    (b) Optimal Substructure + Greedy Choice Property  
    (c) Backtracking Property  
@@ -7291,7 +7291,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-17. **The Fractional Knapsack Problem using Greedy method has time complexity:** *[NP PreliAna 176]*  
+17. **The Fractional Knapsack Problem using Greedy method has time complexity:** *[NPU PreliAna 176]*  
    (a) O(n log n)  
    (b) O(n$^2$)  
    (c) O(nW)  
@@ -7333,7 +7333,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-18. **Which type of algorithm is Huffman Coding?** *[NP PreliAna 177]*  
+18. **Which type of algorithm is Huffman Coding?** *[NPU PreliAna 177]*  
    (a) Greedy  
    (b) Backtracking  
    (c) Divide and Conquer  
@@ -7372,7 +7372,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-19. **Which of the following algorithms is the best approach for solving Huffman codes?** *[NP PreliAna 179]*  
+19. **Which of the following algorithms is the best approach for solving Huffman codes?** *[NPU PreliAna 179]*  
    (a) exhaustive search  
    (b) greedy algorithm  
    (c) brute force algorithm  
@@ -7409,7 +7409,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-20. **Activities (start, finish): (1,4), (3,5), (0,6), (5,7), (3,9), (5,9), (8,11), (6,10), (8,12), (2,14), (12,16). The maximum number of mutually compatible activities is** *[NP PreliAna clouditorg exam]*  
+20. **Activities (start, finish): (1,4), (3,5), (0,6), (5,7), (3,9), (5,9), (8,11), (6,10), (8,12), (2,14), (12,16). The maximum number of mutually compatible activities is** *[NPU PreliAna clouditorg exam]*  
    (a) 3  
    (b) 5  
    (c) 4  
@@ -7458,7 +7458,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-21. **Huffman coding is applied to frequencies a:5, b:9, c:12, d:13, e:16, f:45. The total weighted code length (sum of frequency x code length) is** *[NP PreliAna clouditorg exam]*  
+21. **Huffman coding is applied to frequencies a:5, b:9, c:12, d:13, e:16, f:45. The total weighted code length (sum of frequency x code length) is** *[NPU PreliAna clouditorg exam]*  
    (a) 232  
    (b) 210  
    (c) 245  
@@ -7510,7 +7510,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-22. **Fractional knapsack: items (value, weight) = (60,10), (100,20), (120,30) and capacity 50. The maximum value is** *[NP PreliAna clouditorg exam]*  
+22. **Fractional knapsack: items (value, weight) = (60,10), (100,20), (120,30) and capacity 50. The maximum value is** *[NPU PreliAna clouditorg exam]*  
    (a) 200  
    (b) 240  
    (c) 220  
@@ -7558,7 +7558,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-23. **0/1 knapsack with the same items (60,10), (100,20), (120,30) and capacity 50 has maximum value** *[NP PreliAna clouditorg exam]*  
+23. **0/1 knapsack with the same items (60,10), (100,20), (120,30) and capacity 50 has maximum value** *[NPU PreliAna clouditorg exam]*  
    (a) 220  
    (b) 160  
    (c) 180  
@@ -7602,7 +7602,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-24. **Coins of {1, 3, 4} are available. The minimum number of coins needed to make 6 is** *[NP PreliAna clouditorg exam]*  
+24. **Coins of {1, 3, 4} are available. The minimum number of coins needed to make 6 is** *[NPU PreliAna clouditorg exam]*  
    (a) 1  
    (b) 2  
    (c) 4  
@@ -7643,7 +7643,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-25. **The length of the longest common subsequence of ABCBDAB and BDCABA is** *[NP PreliAna clouditorg exam]*  
+25. **The length of the longest common subsequence of ABCBDAB and BDCABA is** *[NPU PreliAna clouditorg exam]*  
    (a) 6  
    (b) 3  
    (c) 5  
@@ -7687,7 +7687,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-26. **The minimum edit distance between "sunday" and "saturday" is** *[NP PreliAna clouditorg exam]*  
+26. **The minimum edit distance between "sunday" and "saturday" is** *[NPU PreliAna clouditorg exam]*  
    (a) 4  
    (b) 3  
    (c) 2  
@@ -7729,7 +7729,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-27. **The length of the longest increasing subsequence of 10, 9, 2, 5, 3, 7, 101, 18 is** *[NP PreliAna clouditorg exam]*  
+27. **The length of the longest increasing subsequence of 10, 9, 2, 5, 3, 7, 101, 18 is** *[NPU PreliAna clouditorg exam]*  
    (a) 3  
    (b) 5  
    (c) 6  
@@ -7773,7 +7773,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-28. **Matrices A (10x20), B (20x30), C (30x40) are multiplied. The minimum number of scalar multiplications is** *[NP PreliAna clouditorg exam]*  
+28. **Matrices A (10x20), B (20x30), C (30x40) are multiplied. The minimum number of scalar multiplications is** *[NPU PreliAna clouditorg exam]*  
    (a) 24000  
    (b) 18000  
    (c) 20000  
@@ -7820,7 +7820,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-29. **A problem has both optimal substructure and overlapping sub-problems. Which technique is most appropriate?** *[NP PreliAna clouditorg exam]*  
+29. **A problem has both optimal substructure and overlapping sub-problems. Which technique is most appropriate?** *[NPU PreliAna clouditorg exam]*  
    (a) Divide and conquer  
    (b) Brute force  
    (c) Randomised algorithm  
@@ -7861,7 +7861,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-30. **You have coins of denominations 1, 3 and 4. A greedy algorithm always picks the largest coin that is not greater than the remaining sum. For which sum does the greedy algorithm give an optimal answer?** *[NP PreliAna clouditorg exam]*  
+30. **You have coins of denominations 1, 3 and 4. A greedy algorithm always picks the largest coin that is not greater than the remaining sum. For which sum does the greedy algorithm give an optimal answer?** *[NPU PreliAna clouditorg exam]*  
    (a) 10  
    (b) 6  
    (c) 14  
@@ -7901,7 +7901,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-31. **Dijkstra's algorithm is a prime example of** *[NP PreliAna clouditorg exam]*  
+31. **Dijkstra's algorithm is a prime example of** *[NPU PreliAna clouditorg exam]*  
    (a) Dynamic programming  
    (b) Backtracking  
    (c) Branch and bound  
@@ -7942,7 +7942,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-32. **Which algorithmic approach does the Floyd-Warshall algorithm use to find the all-pairs shortest path?** *[NP PreliAna clouditorg exam]*  
+32. **Which algorithmic approach does the Floyd-Warshall algorithm use to find the all-pairs shortest path?** *[NPU PreliAna clouditorg exam]*  
    (a) Greedy Method  
    (b) Divide and Conquer  
    (c) Dynamic Programming  
@@ -7986,7 +7986,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-33. **Which technique stores solutions of overlapping subproblems?** *[NP PreliAna clouditorg exam]*  
+33. **Which technique stores solutions of overlapping subproblems?** *[NPU PreliAna clouditorg exam]*  
    (a) Greedy  
    (b) Backtracking  
    (c) Dynamic Programming  
@@ -8026,7 +8026,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-34. **What is the main idea of Dynamic Programming?** *[NP PreliAna clouditorg exam]*  
+34. **What is the main idea of Dynamic Programming?** *[NPU PreliAna clouditorg exam]*  
    (a) Divide problem into unrelated subproblems  
    (b) Solve problems using recursion only  
    (c) Solve overlapping subproblems and store results  
@@ -8236,7 +8236,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
 
 ## Algorithm Design Paradigms (29)
 
-1. **An algorithm in which we divide the problem into subproblems and then we combine the subsolutions to form a solution to is known as ____________** *[NP PreliAna 142]*  
+1. **An algorithm in which we divide the problem into subproblems and then we combine the subsolutions to form a solution to is known as ____________** *[NPU PreliAna 142]*  
    (a) Brute Force  
    (b) Divide and Conquer  
    (c) Greedy Algorithm  
@@ -8279,7 +8279,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-2. **An algorithm which tries all the possibilities until a satisfactory result is found and is generally time consuming ________** *[NP PreliAna 143]*  
+2. **An algorithm which tries all the possibilities until a satisfactory result is found and is generally time consuming ________** *[NPU PreliAna 143]*  
    (a) Brute Force  
    (b) Divide and Conquer  
    (c) Dynamic programming algorithms  
@@ -8318,7 +8318,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-3. **For a recursive algorithm ________** *[NP PreliAna 143]*  
+3. **For a recursive algorithm ________** *[NPU PreliAna 143]*  
    (a) a base case is necessary and is solved without recursion.  
    (b) a base case is not necessary  
    (c) doesnot solve a base case directly  
@@ -8362,7 +8362,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-4. **Match the following with respect to algorithm paradigms:** *[NP PreliAna 143]*  
+4. **Match the following with respect to algorithm paradigms:** *[NPU PreliAna 143]*  
    List-I
 
    A. Merge sort
@@ -8430,7 +8430,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-5. **Merge sort uses** *[NP PreliAna 157]*  
+5. **Merge sort uses** *[NPU PreliAna 157]*  
    (a) Divide and conquer strategy  
    (b) Backtracking approach  
    (c) Heuristic search  
@@ -8473,7 +8473,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-6. **What is the main idea behind the Divide and Conquer approach?** *[NP PreliAna 159]*  
+6. **What is the main idea behind the Divide and Conquer approach?** *[NPU PreliAna 159]*  
    (a) Iteratively solving a problem.  
    (b) Dividing a problem into smaller subproblems, solving them independently, and combining the solutions.  
    (c) Using a greedy approach to find the optimal solution.  
@@ -8511,7 +8511,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-7. **Which problem is NOT typically solved using Divide and Conquer?** *[NP PreliAna 160]*  
+7. **Which problem is NOT typically solved using Divide and Conquer?** *[NPU PreliAna 160]*  
    (a) Quick Sort  
    (b) Linear Search  
    (c) Merge Sort  
@@ -8550,7 +8550,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-8. **Divide and Conquer algorithms generally have which time complexity?** *[NP PreliAna 160]*  
+8. **Divide and Conquer algorithms generally have which time complexity?** *[NPU PreliAna 160]*  
    (a) O(n²)  
    (b) O(log n)  
    (c) O(n log n)  
@@ -8587,7 +8587,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-9. **What is a common disadvantage of Divide and Conquer algorithms?** *[NP PreliAna 160]*  
+9. **What is a common disadvantage of Divide and Conquer algorithms?** *[NPU PreliAna 160]*  
    (a) Simple implementation  
    (b) High memory usage for recursion  
    (c) Always unstable  
@@ -8619,7 +8619,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-10. **Algorithm design technique used in quick sort algorithm is** *[NP PreliAna 169]*  
+10. **Algorithm design technique used in quick sort algorithm is** *[NPU PreliAna 169]*  
    (a) Dynamic programming  
    (b) Backtracking  
    (c) Divide and conquer  
@@ -8659,7 +8659,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-11. **Match List-I with List-II and select the correct answer using the codes given below the lists:** *[NP PreliAna 171]*  
+11. **Match List-I with List-II and select the correct answer using the codes given below the lists:** *[NPU PreliAna 171]*  
    List-I
 
    A. All pairs shortest path
@@ -8720,7 +8720,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-12. **Which of the following is NOT based on Divide and Conquer?** *[NP PreliAna 175]*  
+12. **Which of the following is NOT based on Divide and Conquer?** *[NPU PreliAna 175]*  
    (a) Binary Search  
    (b) Strassen's Matrix Multiplication  
    (c) Euclidean Algorithm for GCD  
@@ -8750,7 +8750,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-13. **Strassen's Matrix Multiplication algorithm improves over classical matrix multiplication by:** *[NP PreliAna 175]*  
+13. **Strassen's Matrix Multiplication algorithm improves over classical matrix multiplication by:** *[NPU PreliAna 175]*  
    (a) Using Greedy strategy  
    (b) Reducing number of recursive multiplications  
    (c) Avoiding recursion  
@@ -8790,7 +8790,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-14. **Which property makes a problem suitable for Divide and Conquer?** *[NP PreliAna 176]*  
+14. **Which property makes a problem suitable for Divide and Conquer?** *[NPU PreliAna 176]*  
    (a) Overlapping subproblems  
    (b) Subproblems can be solved independently  
    (c) Uses heuristic  
@@ -8827,7 +8827,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-15. **Branch and Bound is mainly used for solving:** *[NP PreliAna 178]*  
+15. **Branch and Bound is mainly used for solving:** *[NPU PreliAna 178]*  
    (a) Sorting problems  
    (b) Optimization problems  
    (c) String matching problems  
@@ -8867,7 +8867,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-16. **Which of the following is typically solved using Branch and Bound?** *[NP PreliAna 178]*  
+16. **Which of the following is typically solved using Branch and Bound?** *[NPU PreliAna 178]*  
    (a) TSP (Travelling Salesman Problem)  
    (b) Minimum Spanning Tree  
    (c) Fibonacci Series  
@@ -8904,7 +8904,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-17. **What is the objective of tower of hanoi puzzle?** *[NP PreliAna 179]*  
+17. **What is the objective of tower of hanoi puzzle?** *[NPU PreliAna 179]*  
    (a) To move all disks to some other rod by following rules  
    (b) To divide the disks equally among the three rods by following rules  
    (c) To move all disks to some other rod in random order  
@@ -8942,7 +8942,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-18. **Which Divide and Conquer algorithm is used to multiply large numbers faster than O(n$^2$)?** *[NP PreliAna 179]*  
+18. **Which Divide and Conquer algorithm is used to multiply large numbers faster than O(n$^2$)?** *[NPU PreliAna 179]*  
    (a) Rabin-Karp  
    (b) Karatsuba Algorithm  
    (c) Bellman-Ford  
@@ -8979,7 +8979,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-19. **Which algorithm uses divide and conquer?** *[NP PreliAna clouditorg exam]*  
+19. **Which algorithm uses divide and conquer?** *[NPU PreliAna clouditorg exam]*  
    (a) Bubble sort  
    (b) Selection sort  
    (c) Merge sort  
@@ -9021,7 +9021,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-20. **The number of distinct solutions of the 6-Queens problem is** *[NP PreliAna clouditorg exam]*  
+20. **The number of distinct solutions of the 6-Queens problem is** *[NPU PreliAna clouditorg exam]*  
    (a) 10  
    (b) 2  
    (c) 4  
@@ -9059,7 +9059,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-21. **Match algorithms with techniques: Prim, Floyd-Warshall, Mergesort, Hamiltonian circuit** *[NP PreliAna clouditorg exam]*  
+21. **Match algorithms with techniques: Prim, Floyd-Warshall, Mergesort, Hamiltonian circuit** *[NPU PreliAna clouditorg exam]*  
    (a) P-ii, Q-iii, R-iv, S-i  
    (b) P-iii, Q-ii, R-i, S-iv  
    (c) P-i, Q-ii, R-iii, S-iv  
@@ -9098,7 +9098,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-22. **The word ____________comes from the name of a Persian mathematician Abu Ja'far Mohammed ibn-i Musa al Khowarizmi.** *[NP PreliAna 142]*  
+22. **The word ____________comes from the name of a Persian mathematician Abu Ja'far Mohammed ibn-i Musa al Khowarizmi.** *[NPU PreliAna 142]*  
    (a) Flowchart  
    (b) Flow  
    (c) Algorithm  
@@ -9128,7 +9128,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-23. **An Algorithm is ____________** *[NP PreliAna 142]*  
+23. **An Algorithm is ____________** *[NPU PreliAna 142]*  
    (a) A procedure for solving a problem  
    (b) A problem  
    (c) A real life mathematical problem  
@@ -9160,7 +9160,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-24. **Which category does the Euclidean Algorithm for GCD fall under?** *[NP PreliAna 177]*  
+24. **Which category does the Euclidean Algorithm for GCD fall under?** *[NPU PreliAna 177]*  
    (a) Graph Algorithm  
    (b) Mathematical Algorithm  
    (c) Greedy Algorithm  
@@ -9191,7 +9191,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-25. **Which of the following is a characteristic of an efficient algorithm?** *[NP PreliAna 178]*  
+25. **Which of the following is a characteristic of an efficient algorithm?** *[NPU PreliAna 178]*  
    (a) Uses minimal CPU time  
    (b) Uses minimal memory  
    (c) Is easy to implement  
@@ -9223,7 +9223,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-26. **What is the primary purpose of pseudo code?** *[NP PreliAna 178]*  
+26. **What is the primary purpose of pseudo code?** *[NPU PreliAna 178]*  
    (a) To document algorithms in natural language  
    (b) To compile and execute algorithms  
    (c) To debug code  
@@ -9267,7 +9267,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-27. **Euclid's algorithm is used for finding ______** *[NP PreliAna 179]*  
+27. **Euclid's algorithm is used for finding ______** *[NPU PreliAna 179]*  
    (a) GCD of two numbers  
    (b) GCD of more than three numbers  
    (c) LCM of two numbers  
@@ -9303,7 +9303,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-28. **Which of the following counts the number of integers between 1 and N, which are relatively prime to N?** *[NP PreliAna 179]*  
+28. **Which of the following counts the number of integers between 1 and N, which are relatively prime to N?** *[NPU PreliAna 179]*  
    (a) Euler's totient function  
    (b) Catalan numbers  
    (c) Factorial of a number  
@@ -9374,7 +9374,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
 
 ## Searching Algorithms (15)
 
-1. **Where is linear searching used?** *[NP PreliAna 150]*  
+1. **Where is linear searching used?** *[NPU PreliAna 150]*  
    (a) Used all the time  
    (b) When the list has only a few elements  
    (c) When performing a single search in an unordered list  
@@ -9410,7 +9410,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-2. **The recurrence relation that arises in relation with the complexity of binary search is** *[NP PreliAna 151]*  
+2. **The recurrence relation that arises in relation with the complexity of binary search is** *[NPU PreliAna 151]*  
    (a) T(n) = T(n/2)+k, where k is a constant  
    (b) T(n) = 2T(n/2)+k, where k is a constant  
    (c) T(n) = T(n/2) + log(n)  
@@ -9453,7 +9453,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-3. **Which of the following searching algorithm is fastest?** *[NP PreliAna 154]*  
+3. **Which of the following searching algorithm is fastest?** *[NPU PreliAna 154]*  
    (a) binary search  
    (b) linear search  
    (c) jump search  
@@ -9494,7 +9494,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-4. **Which of the following is the average number of key comparisons done by sequential search in the successful case?** *[NP PreliAna 155]*  
+4. **Which of the following is the average number of key comparisons done by sequential search in the successful case?** *[NPU PreliAna 155]*  
    (a) $\frac{(n+1)}{2}$  
    (b) $\frac{n}{2}$  
    (c) (n + 1)  
@@ -9533,7 +9533,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-5. **The average successful search time taken by balanced binary search on a sorted array of 10 items is** *[NP PreliAna 159]*  
+5. **The average successful search time taken by balanced binary search on a sorted array of 10 items is** *[NPU PreliAna 159]*  
    (a) 2.6  
    (b) 2.7  
    (c) 2.8  
@@ -9577,7 +9577,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-6. **The searching technique in which there are no unnecessary comparisons is called.** *[NP PreliAna 159]*  
+6. **The searching technique in which there are no unnecessary comparisons is called.** *[NPU PreliAna 159]*  
    (a) Binary searching  
    (b) Sequential searching  
    (c) Hashing  
@@ -9614,7 +9614,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-7. **The average number of key comparisons required for a successful search for sequential search on n items is** *[NP PreliAna 169]*  
+7. **The average number of key comparisons required for a successful search for sequential search on n items is** *[NPU PreliAna 169]*  
    (a) $\frac{n}{2}$  
    (b) $\frac{n-1}{2}$  
    (c) $\frac{n+1}{2}$  
@@ -9650,7 +9650,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-8. **For a linear search in an unsorted array of n elements, what is the average case time complexity?** *[NP PreliAna 174]*  
+8. **For a linear search in an unsorted array of n elements, what is the average case time complexity?** *[NPU PreliAna 174]*  
    (a) O(1)  
    (b) O(n)  
    (c) O(log n)  
@@ -9685,7 +9685,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-9. **Time complexity of binary search is** *[NP PreliAna clouditorg exam]*  
+9. **Time complexity of binary search is** *[NPU PreliAna clouditorg exam]*  
    (a) O(n)  
    (b) O(log n)  
    (c) O(n log n)  
@@ -9722,7 +9722,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-10. **What is the maximum number of comparisons binary search makes on a sorted array of 4096 elements?** *[NP PreliAna clouditorg exam]*  
+10. **What is the maximum number of comparisons binary search makes on a sorted array of 4096 elements?** *[NPU PreliAna clouditorg exam]*  
    (a) 11  
    (b) 4096  
    (c) 12  
@@ -9766,7 +9766,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-11. **The average successful search time taken by binary search on a sorted array of 14 items (balanced search tree, comparisons per level) is approximately** *[NP PreliAna clouditorg exam]*  
+11. **The average successful search time taken by binary search on a sorted array of 14 items (balanced search tree, comparisons per level) is approximately** *[NPU PreliAna clouditorg exam]*  
    (a) 3.6  
    (b) 3.0  
    (c) 3.21  
@@ -9803,7 +9803,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-12. **Which is the average number of key comparisons done by sequential search in the successful case for n = 99 items?** *[NP PreliAna clouditorg exam]*  
+12. **Which is the average number of key comparisons done by sequential search in the successful case for n = 99 items?** *[NPU PreliAna clouditorg exam]*  
    (a) 49  
    (b) 99  
    (c) 100  
@@ -9844,7 +9844,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-13. **Which search works efficiently on sorted linked list?** *[NP PreliAna clouditorg exam]*  
+13. **Which search works efficiently on sorted linked list?** *[NPU PreliAna clouditorg exam]*  
    (a) Binary Search  
    (b) Linear Search  
    (c) Jump Search  
@@ -9877,7 +9877,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-14. **The Worst case occur in linear search algorithm when ______** *[NP PreliAna 727]*  
+14. **The Worst case occur in linear search algorithm when ______** *[NPU PreliAna 727]*  
    (a) Item is somewhere in the middle of the array  
    (b) Item is not in the array at all  
    (c) Item is the last element in the array  
@@ -9917,7 +9917,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-15. **Match the following:** *[NP PreliAna 734]*  
+15. **Match the following:** *[NPU PreliAna 734]*  
    | List - I | List - II |
    |---|---|
    | (a) Sequential Search | (i) Dynamic programming principle |
@@ -9972,7 +9972,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
 
 ## NP-Completeness & Computability (6)
 
-1. **A problem in NP is NP-complete if** *[NP PreliAna 164]*  
+1. **A problem in NP is NP-complete if** *[NPU PreliAna 164]*  
    (a) It can be reduced to the 3-SAT problem in polynomial time.  
    (b) The 3-SAT problem can be reduced to it in polynomial time.  
    (c) It can be reduced to any other problem in NP in polynomial time.  
@@ -10005,7 +10005,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-2. **For problems X and Y, Y is NP-complete and X reduces to Y in polynomial time. Which of the following is TRUE?** *[NP PreliAna 165]*  
+2. **For problems X and Y, Y is NP-complete and X reduces to Y in polynomial time. Which of the following is TRUE?** *[NPU PreliAna 165]*  
    (a) If X can be solved in polynomial time, then so can Y  
    (b) X is NP-complete  
    (c) X is NP-hard  
@@ -10042,7 +10042,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-3. **Let $\pi_A$ be a problem that belongs to the class NP. Then which one of the following is TRUE?** *[NP PreliAna 165]*  
+3. **Let $\pi_A$ be a problem that belongs to the class NP. Then which one of the following is TRUE?** *[NPU PreliAna 165]*  
    (a) There is no polynomial time algorithm for A  
    (b) If A can be solved deterministically in polynomial time, then P = NP  
    (c) If A NP-hard, then it is NP-complete  
@@ -10075,7 +10075,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-4. **Which of the following problems can be solved in polynomial time?** *[NP PreliAna clouditorg exam]*  
+4. **Which of the following problems can be solved in polynomial time?** *[NPU PreliAna clouditorg exam]*  
    (a) Deciding whether a graph is 2-colourable  
    (b) Deciding whether a graph is 3-colourable  
    (c) Hamiltonian cycle  
@@ -10111,7 +10111,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-5. **If problem A is polynomial-time reducible to problem B and B is in P, then** *[NP PreliAna clouditorg exam]*  
+5. **If problem A is polynomial-time reducible to problem B and B is in P, then** *[NPU PreliAna clouditorg exam]*  
    (a) A is NP-complete  
    (b) A is in P  
    (c) A is undecidable  
@@ -10150,7 +10150,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-6. **Which of the following is true about NP-Complete and NP-Hard problems.** *[NP PreliAna 735]*  
+6. **Which of the following is true about NP-Complete and NP-Hard problems.** *[NPU PreliAna 735]*  
    (a) If we want to prove that a problem X is NP-Hard, we take a known NP-Hard problem Y and reduce Y to X  
    (b) The first problem that was proved as NP-complete was the circuit satisfiability problem.  
    (c) NP-complete is a subset of NP Hard  
@@ -10191,7 +10191,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
 
 ## String Matching & Computational Geometry (4)
 
-1. **Which of the following is NOT a string matching algorithm?** *[NP PreliAna 178]*  
+1. **Which of the following is NOT a string matching algorithm?** *[NPU PreliAna 178]*  
    (a) Rabin-Karp  
    (b) Knuth-Morris-Pratt (KMP)  
    (c) Boyer-Moore  
@@ -10229,7 +10229,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-2. **Rabin-Karp algorithm uses which technique for matching?** *[NP PreliAna 178]*  
+2. **Rabin-Karp algorithm uses which technique for matching?** *[NPU PreliAna 178]*  
    (a) Dynamic Programming  
    (b) Hashing  
    (c) Divide and Conquer  
@@ -10261,7 +10261,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-3. **Which of the following is solved using computational geometry algorithms?** *[NP PreliAna 178]*  
+3. **Which of the following is solved using computational geometry algorithms?** *[NPU PreliAna 178]*  
    (a) Convex Hull Problem  
    (b) Longest Common Subsequence  
    (c) Matrix Chain Multiplication  
@@ -10301,7 +10301,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-4. **The time complexity of Graham's Scan for Convex Hull is:** *[NP PreliAna 178]*  
+4. **The time complexity of Graham's Scan for Convex Hull is:** *[NPU PreliAna 178]*  
    (a) O(n$^2$)  
    (b) O(n log n)  
    (c) O(n)  
@@ -10343,7 +10343,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
 
 ## Parallel Algorithms & Speedup (3)
 
-1. **Which of the following problems is often solved using parallel algorithms?** *[NP PreliAna 178]*  
+1. **Which of the following problems is often solved using parallel algorithms?** *[NPU PreliAna 178]*  
    (a) Matrix Multiplication  
    (b) Fibonacci Series  
    (c) Linear Search  
@@ -10376,7 +10376,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-2. **Speedup in parallel algorithms is defined as:** *[NP PreliAna 178]*  
+2. **Speedup in parallel algorithms is defined as:** *[NPU PreliAna 178]*  
    (a) Ratio of parallel time / sequential time  
    (b) Ratio of sequential time / parallel time  
    (c) Parallel time × Sequential time  
@@ -10412,7 +10412,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    </blockquote>
    </details>
 
-3. **Amdahl's Law is related to:** *[NP PreliAna 179]*  
+3. **Amdahl's Law is related to:** *[NPU PreliAna 179]*  
    (a) Maximum flow problem  
    (b) Limit of speedup in parallel computing  
    (c) String matching  

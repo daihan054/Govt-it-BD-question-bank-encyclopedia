@@ -24,7 +24,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
 
 ## Numerical Methods (50)
 
-1. **The main goal of numerical analysis is:** *[NP PreliAna 676]*  
+1. **The main goal of numerical analysis is:** *[NPU PreliAna 676]*  
    (a) Exact solution  
    (b) Approximate solution  
    (c) Avoid math  
@@ -63,7 +63,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-2. **Round-off error occurs due to:** *[NP PreliAna 675]*  
+2. **Round-off error occurs due to:** *[NPU PreliAna 675]*  
    (a) Approximations in number storage  
    (b) Formula  
    (c) Algorithm  
@@ -97,7 +97,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-3. **Gaussian elimination is used to:** *[NP PreliAna 672]*  
+3. **Gaussian elimination is used to:** *[NPU PreliAna 672]*  
    (a) Solve linear equations  
    (b) Differentiate functions  
    (c) Integrate functions  
@@ -139,7 +139,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-4. **Pivoting in Gaussian elimination helps to:** *[NP PreliAna 672]*  
+4. **Pivoting in Gaussian elimination helps to:** *[NPU PreliAna 672]*  
    (a) Reduce speed  
    (b) Avoid division by zero  
    (c) Simplify integration  
@@ -176,7 +176,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-5. **Gauss-Jordan method reduces the matrix to:** *[NP PreliAna 672]*  
+5. **Gauss-Jordan method reduces the matrix to:** *[NPU PreliAna 672]*  
    (a) Upper triangular  
    (b) Row echelon form  
    (c) Identity matrix  
@@ -216,7 +216,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-6. **Complexity of Gaussian elimination is:** *[NP PreliAna 672]*  
+6. **Complexity of Gaussian elimination is:** *[NPU PreliAna 672]*  
    (a) O(n²)  
    (b) O(n³)  
    (c) O(2ⁿ)  
@@ -257,7 +257,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-7. **Gauss-Jordan elimination is:** *[NP PreliAna 672]*  
+7. **Gauss-Jordan elimination is:** *[NPU PreliAna 672]*  
    (a) Faster than Gaussian  
    (b) Slower but more stable  
    (c) Same speed  
@@ -294,7 +294,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-8. **Lagrange interpolation is based on:** *[NP PreliAna 672]*  
+8. **Lagrange interpolation is based on:** *[NPU PreliAna 672]*  
    (a) Difference tables  
    (b) Polynomial basis functions  
    (c) Integration formulas  
@@ -336,7 +336,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-9. **Degree of polynomial for n points is:** *[NP PreliAna 672]*  
+9. **Degree of polynomial for n points is:** *[NPU PreliAna 672]*  
    (a) n  
    (b) n−1  
    (c) n+1  
@@ -374,7 +374,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-10. **Newton’s divided difference method works for:** *[NP PreliAna 672]*  
+10. **Newton’s divided difference method works for:** *[NPU PreliAna 672]*  
    (a) Equally spaced points  
    (b) Unequally spaced points  
    (c) Only 2 points  
@@ -415,7 +415,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-11. **Newton forward difference is best for:** *[NP PreliAna 672]*  
+11. **Newton forward difference is best for:** *[NPU PreliAna 672]*  
    (a) Middle values  
    (b) First values  
    (c) Last values  
@@ -458,7 +458,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-12. **Central difference formula is:** *[NP PreliAna 672]*  
+12. **Central difference formula is:** *[NPU PreliAna 672]*  
    (a) Less accurate  
    (b) More accurate  
    (c) Same as forward  
@@ -504,7 +504,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-13. **Numerical differentiation is obtained from:** *[NP PreliAna 672]*  
+13. **Numerical differentiation is obtained from:** *[NPU PreliAna 672]*  
    (a) Interpolation polynomial  
    (b) Integration rules  
    (c) Gaussian elimination  
@@ -545,7 +545,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-14. **Forward difference formula is suitable near:** *[NP PreliAna 673]*  
+14. **Forward difference formula is suitable near:** *[NPU PreliAna 673]*  
    (a) Middle values  
    (b) End values  
    (c) Starting values  
@@ -582,7 +582,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-15. **Backward difference formula is suitable near:** *[NP PreliAna 673]*  
+15. **Backward difference formula is suitable near:** *[NPU PreliAna 673]*  
    (a) Beginning  
    (b) End  
    (c) Middle  
@@ -623,7 +623,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-16. **Central difference formula for first derivative is:** *[NP PreliAna 673]*  
+16. **Central difference formula for first derivative is:** *[NPU PreliAna 673]*  
    (a) (f(x+h) − f(x))/h  
    (b) (f(x+h) − f(x−h))/(2h)  
    (c) (f(x+h) + f(x−h))/2  
@@ -664,7 +664,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-17. **Error in forward difference is proportional to:** *[NP PreliAna 673]*  
+17. **Error in forward difference is proportional to:** *[NPU PreliAna 673]*  
    (a) h  
    (b) h²  
    (c) h³  
@@ -706,7 +706,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-18. **Trapezoidal rule approximates function by:** *[NP PreliAna 673]*  
+18. **Trapezoidal rule approximates function by:** *[NPU PreliAna 673]*  
    (a) Straight line  
    (b) Quadratic curve  
    (c) Cubic curve  
@@ -752,7 +752,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-19. **Simpson’s 1/3 rule uses:** *[NP PreliAna 673]*  
+19. **Simpson’s 1/3 rule uses:** *[NPU PreliAna 673]*  
    (a) 2 intervals  
    (b) 3 intervals  
    (c) 1 interval  
@@ -793,7 +793,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-20. **Simpson’s 3/8 rule uses:** *[NP PreliAna 673]*  
+20. **Simpson’s 3/8 rule uses:** *[NPU PreliAna 673]*  
    (a) 2 points  
    (b) 3 points  
    (c) 4 points  
@@ -837,7 +837,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-21. **Error in trapezoidal rule is proportional to:** *[NP PreliAna 673]*  
+21. **Error in trapezoidal rule is proportional to:** *[NPU PreliAna 673]*  
    (a) h²  
    (b) h³  
    (c) h⁴  
@@ -879,7 +879,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-22. **Romberg integration is based on:** *[NP PreliAna 673]*  
+22. **Romberg integration is based on:** *[NPU PreliAna 673]*  
    (a) Newton forward difference  
    (b) Richardson extrapolation  
    (c) Lagrange polynomial  
@@ -916,7 +916,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-23. **Bisection method is:** *[NP PreliAna 673]*  
+23. **Bisection method is:** *[NPU PreliAna 673]*  
    (a) Iterative  
    (b) Direct  
    (c) Exact  
@@ -955,7 +955,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-24. **Condition for applying bisection method is:** *[NP PreliAna 673]*  
+24. **Condition for applying bisection method is:** *[NPU PreliAna 673]*  
    (a) f(a)f(b) > 0  
    (b) f(a)f(b) < 0  
    (c) f(a) = f(b)  
@@ -991,7 +991,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-25. **Newton-Raphson method formula is:** *[NP PreliAna 673]*  
+25. **Newton-Raphson method formula is:** *[NPU PreliAna 673]*  
    (a) $x_{n+1} = x_n - f(x_n)/f'(x_n)$  
    (b) $x_{n+1} = (a+b)/2$  
    (c) $x_{n+1} = f(x_n)$  
@@ -1031,7 +1031,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-26. **Convergence of Newton-Raphson method is:** *[NP PreliAna 674]*  
+26. **Convergence of Newton-Raphson method is:** *[NPU PreliAna 674]*  
    (a) Linear  
    (b) Quadratic  
    (c) Cubic  
@@ -1073,7 +1073,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-27. **Secant method does not require:** *[NP PreliAna 674]*  
+27. **Secant method does not require:** *[NPU PreliAna 674]*  
    (a) Initial guess  
    (b) Derivative  
    (c) Function value  
@@ -1112,7 +1112,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-28. **Euler’s method is:** *[NP PreliAna 674]*  
+28. **Euler’s method is:** *[NPU PreliAna 674]*  
    (a) First-order method  
    (b) Second-order method  
    (c) Fourth-order method  
@@ -1158,7 +1158,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-29. **Modified Euler’s method is also called:** *[NP PreliAna 674]*  
+29. **Modified Euler’s method is also called:** *[NPU PreliAna 674]*  
    (a) Runge-Kutta 2nd order  
    (b) Runge-Kutta 4th order  
    (c) Trapezoidal rule  
@@ -1196,7 +1196,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-30. **Runge-Kutta 4th order is popular because:** *[NP PreliAna 674]*  
+30. **Runge-Kutta 4th order is popular because:** *[NPU PreliAna 674]*  
    (a) High accuracy  
    (b) Low cost  
    (c) Both  
@@ -1234,7 +1234,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-31. **Local truncation error in Euler’s method is:** *[NP PreliAna 674]*  
+31. **Local truncation error in Euler’s method is:** *[NPU PreliAna 674]*  
    (a) O(h²)  
    (b) O(h)  
    (c) O(h³)  
@@ -1278,7 +1278,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-32. **Runge-Kutta 4th order local error is:** *[NP PreliAna 674]*  
+32. **Runge-Kutta 4th order local error is:** *[NPU PreliAna 674]*  
    (a) O(h²)  
    (b) O(h³)  
    (c) O(h⁴)  
@@ -1318,7 +1318,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-33. **Least square method is used to:** *[NP PreliAna 674]*  
+33. **Least square method is used to:** *[NPU PreliAna 674]*  
    (a) Differentiate  
    (b) Integrate  
    (c) Curve fitting  
@@ -1352,7 +1352,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-34. **The normal equation in least square comes from:** *[NP PreliAna 674]*  
+34. **The normal equation in least square comes from:** *[NPU PreliAna 674]*  
    (a) Minimizing sum of residuals  
    (b) Minimizing sum of squared residuals  
    (c) Maximizing residuals  
@@ -1398,7 +1398,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-35. **Least square fitting of straight line is:** *[NP PreliAna 674]*  
+35. **Least square fitting of straight line is:** *[NPU PreliAna 674]*  
    (a) y = ax+b  
    (b) y = ax²+bx+c  
    (c) y = ae^x  
@@ -1446,7 +1446,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-36. **Least square fitting of exponential y=ae^bx is converted into:** *[NP PreliAna 674]*  
+36. **Least square fitting of exponential y=ae^bx is converted into:** *[NPU PreliAna 674]*  
    (a) Linear form  
    (b) Quadratic form  
    (c) Cubic form  
@@ -1494,7 +1494,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-37. **Advantage of least squares is:** *[NP PreliAna 674]*  
+37. **Advantage of least squares is:** *[NPU PreliAna 674]*  
    (a) Reduces random error effect  
    (b) Increases error  
    (c) Approximate only  
@@ -1529,7 +1529,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-38. **Which method always converges?** *[NP PreliAna 675]*  
+38. **Which method always converges?** *[NPU PreliAna 675]*  
    (a) Bisection  
    (b) Newton-Raphson  
    (c) Secant  
@@ -1573,7 +1573,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-39. **Condition for stability in numerical ODE:** *[NP PreliAna 675]*  
+39. **Condition for stability in numerical ODE:** *[NPU PreliAna 675]*  
    (a) Step size is very large  
    (b) Step size small  
    (c) Any step size  
@@ -1611,7 +1611,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-40. **Condition number of a matrix measures:** *[NP PreliAna 675]*  
+40. **Condition number of a matrix measures:** *[NPU PreliAna 675]*  
    (a) Accuracy  
    (b) Stability  
    (c) Sensitivity of solution  
@@ -1652,7 +1652,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-41. **Ill-conditioned system means:** *[NP PreliAna 675]*  
+41. **Ill-conditioned system means:** *[NPU PreliAna 675]*  
    (a) Large condition number  
    (b) Small condition number  
    (c) No solution  
@@ -1687,7 +1687,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-42. **Numerical method is said to be consistent if:** *[NP PreliAna 675]*  
+42. **Numerical method is said to be consistent if:** *[NPU PreliAna 675]*  
    (a) Error → 0 when h → 0  
    (b) Error grows  
    (c) Stable always  
@@ -1724,7 +1724,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-43. **Numerical method is stable if:** *[NP PreliAna 675]*  
+43. **Numerical method is stable if:** *[NPU PreliAna 675]*  
    (a) Error grows rapidly  
    (b) Error does not grow  
    (c) Error is ignored  
@@ -1756,7 +1756,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-44. **Order of accuracy of trapezoidal rule is:** *[NP PreliAna 675]*  
+44. **Order of accuracy of trapezoidal rule is:** *[NPU PreliAna 675]*  
    (a) First order  
    (b) Second order  
    (c) Third order  
@@ -1797,7 +1797,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-45. **Order of accuracy of Simpson’s 1/3 rule is:** *[NP PreliAna 675]*  
+45. **Order of accuracy of Simpson’s 1/3 rule is:** *[NPU PreliAna 675]*  
    (a) O(h²)  
    (b) O(h³)  
    (c) O(h⁴)  
@@ -1835,7 +1835,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-46. **Advantage of bisection method:** *[NP PreliAna 675]*  
+46. **Advantage of bisection method:** *[NPU PreliAna 675]*  
    (a) Very fast  
    (b) Guaranteed convergence  
    (c) Uses derivative  
@@ -1871,7 +1871,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-47. **Newton-Raphson may fail if:** *[NP PreliAna 675]*  
+47. **Newton-Raphson may fail if:** *[NPU PreliAna 675]*  
    (a) Initial guess is poor  
    (b) Derivative is zero  
    (c) Function not continuous  
@@ -1911,7 +1911,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-48. **Iterative methods are preferred for:** *[NP PreliAna 676]*  
+48. **Iterative methods are preferred for:** *[NPU PreliAna 676]*  
    (a) Small systems  
    (b) Large systems  
    (c) Both  
@@ -1949,7 +1949,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-49. **Least square method minimizes:** *[NP PreliAna 676]*  
+49. **Least square method minimizes:** *[NPU PreliAna 676]*  
    (a) Absolute error  
    (b) Maximum error  
    (c) Sum of squared error  
@@ -1995,7 +1995,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-50. **Truncation error arises due to:** *[NP PreliAna 675]*  
+50. **Truncation error arises due to:** *[NPU PreliAna 675]*  
    (a) Approximating infinite series  
    (b) Limited storage  
    (c) Data loss  
@@ -2041,7 +2041,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
 
 ## Mathematical Logic (26)
 
-1. **Which of the following is/are tautology:** *[NP PreliAna 650]*  
+1. **Which of the following is/are tautology:** *[NPU PreliAna 650]*  
    (a) (a ∨ b) → (b ∧ c)  
    (b) (a ∧ b) → (b ∨ c)  
    (c) (a ∨ b) → (b → c)  
@@ -2083,7 +2083,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-2. **Let a. b. c. d be propositions. Assume that the equivalence a ↔ (b∨ ¬ b) and b ↔ c hold. Then the truth-value of the formula (a ∧ b) → (a ∧ c) ∨ d is always** *[NP PreliAna 651]*  
+2. **Let a. b. c. d be propositions. Assume that the equivalence a ↔ (b∨ ¬ b) and b ↔ c hold. Then the truth-value of the formula (a ∧ b) → (a ∧ c) ∨ d is always** *[NPU PreliAna 651]*  
    (a) True  
    (b) Faise  
    (c) Same as the truth-value of b  
@@ -2122,7 +2122,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-3. **The following propositional statement is (P → (Q ∨ R)) ((P ∧ Q) → R)** *[NP PreliAna 651]*  
+3. **The following propositional statement is (P → (Q ∨ R)) ((P ∧ Q) → R)** *[NPU PreliAna 651]*  
    (a) Satisfiable but not valid  
    (b) Valid  
    (c) A contradiction  
@@ -2167,7 +2167,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-4. **Consider the following well-formed formulae:** *[NP PreliAna 653]*  
+4. **Consider the following well-formed formulae:** *[NPU PreliAna 653]*  
    I. ∀x (P(x))
    II. ¬∃x (P(x))
    III. ¬∃x(¬P(x))
@@ -2219,7 +2219,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-5. **Which one of the following is NOT logically equivalent to ¬∃x(∀y(α) ∀z(β))** *[NP PreliAna 654]*  
+5. **Which one of the following is NOT logically equivalent to ¬∃x(∀y(α) ∀z(β))** *[NPU PreliAna 654]*  
    (a) ∀x(∃z(¬β) → ∀y(α))  
    (b) ∀x(∃z(β) → ∃y(¬α))  
    (c) ∀x(∀y(α) → ∀z(¬β))  
@@ -2255,7 +2255,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-6. **The CORRECT formula for the sentence, "not all rainy days are cold" is** *[NP PreliAna 654]*  
+6. **The CORRECT formula for the sentence, "not all rainy days are cold" is** *[NPU PreliAna 654]*  
    (a) ∃d(Rainy (d)∧~Cold (d))  
    (b) ∀d(~Rainy (d)→Cold (d))  
    (c) ∃d(~Rainy (d)→ Cold (d))  
@@ -2299,7 +2299,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-7. **Which one of the following is Not equivalent to p ↔ q?** *[NP PreliAna 654]*  
+7. **Which one of the following is Not equivalent to p ↔ q?** *[NPU PreliAna 654]*  
    (a) (¬p ∨ q) ∧ (p∨ ¬q)  
    (b) (¬p ∨ q) ∧ (p → q)  
    (c) (¬p ∧ q) ∨ (p∧ ¬q)  
@@ -2338,7 +2338,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-8. **Consider the first-order logic sentence F: ∀x(∃y R(x, y)). Assuming non-empty logical domains, which of the sentences below are implied by F?** *[NP PreliAna 655]*  
+8. **Consider the first-order logic sentence F: ∀x(∃y R(x, y)). Assuming non-empty logical domains, which of the sentences below are implied by F?** *[NPU PreliAna 655]*  
    I. ∃y(∃x R(x, y))
    II. ∃y(∀x R(x, y))
    III. ∀y(∃x R(x, y))
@@ -2377,7 +2377,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-9. **Let p, q and r be propositions and the expression (p → q) → r be a contradiction. Then, the expression (r → p) → g is** *[NP PreliAna 655]*  
+9. **Let p, q and r be propositions and the expression (p → q) → r be a contradiction. Then, the expression (r → p) → g is** *[NPU PreliAna 655]*  
    (a) A tautology  
    (b) A contradiction  
    (c) Always TRUE when p is FALSE  
@@ -2424,7 +2424,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-10. **Which of the following propositions is tautology?** *[NP PreliAna 752]*  
+10. **Which of the following propositions is tautology?** *[NPU PreliAna 752]*  
    (a) (p v q)→q  
    (b) p v (q→p)  
    (c) p v (p→q)  
@@ -2471,7 +2471,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-11. **Which of the proposition is p^ (~ p v q) is** *[NP PreliAna 752]*  
+11. **Which of the proposition is p^ (~ p v q) is** *[NPU PreliAna 752]*  
    (a) A tautology  
    (b) A contradiction  
    (c) Logically equivalent to p ^ q  
@@ -2518,7 +2518,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-12. **Which of the following is/are tautology?** *[NP PreliAna 752]*  
+12. **Which of the following is/are tautology?** *[NPU PreliAna 752]*  
    (a) a v b → b ^ c  
    (b) a ^ b → b v c  
    (c) a v b → (b → c)  
@@ -2553,8 +2553,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-13. **What can we correctly say about proposition P1:** *[NP PreliAna 752]*  
-   P1 : (p v ˥q) ^ (q →r) v (r v p) [NP PreliAna 752]
+13. **What can we correctly say about proposition P1:** *[NPU PreliAna 752]*  
+   P1 : (p v ˥q) ^ (q →r) v (r v p) [NPU PreliAna 752]
 
    (a) P1 is tautology  
    (b) P1 is satisfiable  
@@ -2604,7 +2604,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-14. **˥(P → Q) is equivalent to** *[NP PreliAna 752]*  
+14. **˥(P → Q) is equivalent to** *[NPU PreliAna 752]*  
    (a) P ^ ˥Q  
    (b) P ^ Q  
    (c) ˥P v Q  
@@ -2649,7 +2649,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-15. **In propositional logic , which of the following is equivalent to p → q?** *[NP PreliAna 752]*  
+15. **In propositional logic , which of the following is equivalent to p → q?** *[NPU PreliAna 752]*  
    (a) ~p → q  
    (b) ~p v q  
    (c) ~p v~ q  
@@ -2697,7 +2697,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-16. **Which of the following is TRUE about formulae in Conjunctive Normal Form?** *[NP PreliAna 652]*  
+16. **Which of the following is TRUE about formulae in Conjunctive Normal Form?** *[NPU PreliAna 652]*  
    (a) For any formula, there is a truth assignment for which at least half the clauses evaluate to true.  
    (b) For any formula, there is a truth assignment for a which all the clauses evaluate to true.  
    (c) There is a formula such that for each truth assignment at most one-fourth of the clauses evaluate to true.  
@@ -2739,7 +2739,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-17. **If the proposition ¬p ⇒ q is true, then the truth value of the proposition ¬ p ∨ (p ⇒ q), where ¬ is negation, '∨' is inclusive or and '⇒' is implication, is** *[NP PreliAna 650]*  
+17. **If the proposition ¬p ⇒ q is true, then the truth value of the proposition ¬ p ∨ (p ⇒ q), where ¬ is negation, '∨' is inclusive or and '⇒' is implication, is** *[NPU PreliAna 650]*  
    (a) True  
    (b) Multiple valued  
    (c) False  
@@ -2784,7 +2784,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-18. **A logical binary relation, is defined as follows:** *[NP PreliAna 652]*  
+18. **A logical binary relation, is defined as follows:** *[NPU PreliAna 652]*  
    | A | B | A ⊕ B |
    |---|---|---|
    | True | True | True |
@@ -2840,7 +2840,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-19. **The binary operation is defined as follows:** *[NP PreliAna 653]*  
+19. **The binary operation is defined as follows:** *[NPU PreliAna 653]*  
    | P | Q | P → B |
    |---|---|---|
    | True | True | True |
@@ -2890,7 +2890,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-20. **Let P: We should be honest., Q: We should be dedicated., R: We should be overconfident. Then ‘We should be honest or dedicated but not overconfident.’ is best represented by?** *[NP PreliAna 661]*  
+20. **Let P: We should be honest., Q: We should be dedicated., R: We should be overconfident. Then ‘We should be honest or dedicated but not overconfident.’ is best represented by?** *[NPU PreliAna 661]*  
    (a) ~P V ~Q V R  
    (b) P ∧ ~Q ∧ R  
    (c) P V Q ∧ R  
@@ -2940,7 +2940,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-21. **Which of the following is De-Morgan’s law?** *[NP PreliAna 661]*  
+21. **Which of the following is De-Morgan’s law?** *[NPU PreliAna 661]*  
    (a) P ∧ (Q v R) Ξ (P ∧ Q) v (P ∧ R)  
    (b) ~(P ∧ R) Ξ ~P v ~R, ~(P v R) Ξ ~P ∧ ~R  
    (c) P v ~P Ξ True, P ∧ ~P Ξ False  
@@ -2991,7 +2991,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-22. **If P is always against the testimony of Q, then the compound statement P→(P v ~Q) is a ______** *[NP PreliAna 661]*  
+22. **If P is always against the testimony of Q, then the compound statement P→(P v ~Q) is a ______** *[NPU PreliAna 661]*  
    (a) Tautology  
    (b) Contradiction  
    (c) Contingency  
@@ -3038,7 +3038,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-23. **Which of the following satisfies commutative law?** *[NP PreliAna 661]*  
+23. **Which of the following satisfies commutative law?** *[NPU PreliAna 661]*  
    (a) ∧  
    (b) v  
    (c) ↔  
@@ -3082,7 +3082,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-24. **The statement,” Every comedian is funny” where C(x) is “x is a comedian” and F (x) is “x is funny” and the domain consists of all people.** *[NP PreliAna 661]*  
+24. **The statement,” Every comedian is funny” where C(x) is “x is a comedian” and F (x) is “x is funny” and the domain consists of all people.** *[NPU PreliAna 661]*  
    (a) ∃ x(C(x) ∧ F (x))  
    (b) ∀ x(C(x) ∧ F (x))  
    (c) ∃ x(C(x) → F (x))  
@@ -3123,7 +3123,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-25. **“Everyone wants to learn cosmology.” This argument may be true for which domains?** *[NP PreliAna 661]*  
+25. **“Everyone wants to learn cosmology.” This argument may be true for which domains?** *[NPU PreliAna 661]*  
    (a) All students in your cosmology class  
    (b) All the cosmology learning students in the world  
    (c) Both of the mentioned  
@@ -3163,7 +3163,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-26. **(A V ¬(A) V (q V T) is a __________** *[NP PreliAna 661]*  
+26. **(A V ¬(A) V (q V T) is a __________** *[NPU PreliAna 661]*  
    (a) Tautology  
    (b) Contradiction  
    (c) Contingency  
@@ -3207,7 +3207,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
 
 ## Set Theory (11)
 
-1. **Let S be an infinite set and S₁, S₂, ..... Sₙ be sets such that S₁ ∪ S₂ ∪ ..... ∪Sₙ = S. Then** *[NP PreliAna 656]*  
+1. **Let S be an infinite set and S₁, S₂, ..... Sₙ be sets such that S₁ ∪ S₂ ∪ ..... ∪Sₙ = S. Then** *[NPU PreliAna 656]*  
    (a) At least one of the sets S₁ is a finite set.  
    (b) Not more than one of the sets S₁ can be finite.  
    (c) At least one of sets S₁ is infinite.  
@@ -3243,7 +3243,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-2. **Let A be a finite set of size n. The number of elements in the power set of A × A is** *[NP PreliAna 656]*  
+2. **Let A be a finite set of size n. The number of elements in the power set of A × A is** *[NPU PreliAna 656]*  
    (a) 2^(2^n)  
    (b) 2^(n²)  
    (c) 2n  
@@ -3287,7 +3287,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-3. **The number of elements in the power set P(S) of the set S {(ϕ), 1, (2, 3)} is:** *[NP PreliAna 656]*  
+3. **The number of elements in the power set P(S) of the set S {(ϕ), 1, (2, 3)} is:** *[NPU PreliAna 656]*  
    (a) 2  
    (b) 4  
    (c) 8  
@@ -3335,7 +3335,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-4. **Suppose X and Yare sets and |X| and |Y| are their respective cardinalities. It is given that there are exactly 97 functions from X to Y. From this one can conclude that** *[NP PreliAna 656]*  
+4. **Suppose X and Yare sets and |X| and |Y| are their respective cardinalities. It is given that there are exactly 97 functions from X to Y. From this one can conclude that** *[NPU PreliAna 656]*  
    (a) |X| = 1, |Y| = 97  
    (b) |X| = 97, |Y| = 1  
    (c) |X| = 97, |Y| = 97  
@@ -3380,7 +3380,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-5. **Suppose A is a finite set with n elements. The number of elements in the Largest equivalence relation of A is** *[NP PreliAna 657]*  
+5. **Suppose A is a finite set with n elements. The number of elements in the Largest equivalence relation of A is** *[NPU PreliAna 657]*  
    (a) n  
    (b) n²  
    (c) 1  
@@ -3425,7 +3425,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-6. **The number of functions from an m element set to an n element set is** *[NP PreliAna 657]*  
+6. **The number of functions from an m element set to an n element set is** *[NPU PreliAna 657]*  
    (a) m + n  
    (b) mⁿ  
    (c) nᵐ  
@@ -3466,7 +3466,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-7. **The number of binary relations on a set with n elements is** *[NP PreliAna 657]*  
+7. **The number of binary relations on a set with n elements is** *[NPU PreliAna 657]*  
    (a) n²  
    (b) 2n  
    (c) 2^(2^n)  
@@ -3515,7 +3515,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-8. **The binary relation S = f(empty set) on set A = {1, 2, 3} is** *[NP PreliAna 657]*  
+8. **The binary relation S = f(empty set) on set A = {1, 2, 3} is** *[NPU PreliAna 657]*  
    (a) Neither reflexive nor symmetric  
    (b) Symmetric and reflexive  
    (c) Transitive and reflexive  
@@ -3562,7 +3562,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-9. **What is the cardinality of the set of integers X defined below? X = |n| 1 ≤ n ≤ 123, n is not divisible by 2, 3 or 51** *[NP PreliAna 658]*  
+9. **What is the cardinality of the set of integers X defined below? X = |n| 1 ≤ n ≤ 123, n is not divisible by 2, 3 or 51** *[NPU PreliAna 658]*  
    (a) 28  
    (b) 33  
    (c) 37  
@@ -3619,7 +3619,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-10. **Let S be a set of n elements. The number of ordered pairs in the largest and the smallest equivalence relations on Sare** *[NP PreliAna 658]*  
+10. **Let S be a set of n elements. The number of ordered pairs in the largest and the smallest equivalence relations on Sare** *[NPU PreliAna 658]*  
    (a) n and n  
    (b) n² and n  
    (c) n² and 0  
@@ -3658,7 +3658,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-11. **If set A and B have 3 and 4 elements respectively then the number of subsets of set (A X B) is?** *[NP PreliAna 661]*  
+11. **If set A and B have 3 and 4 elements respectively then the number of subsets of set (A X B) is?** *[NPU PreliAna 661]*  
    (a) 1024  
    (b) 2048  
    (c) 512  
@@ -3699,7 +3699,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
 
 ## Permutation, Combination & Probability (11)
 
-1. **If a task can be done in m ways and another independent task can be done in n ways, how many total ways can both tasks be done?** *[NP PreliAna 660]*  
+1. **If a task can be done in m ways and another independent task can be done in n ways, how many total ways can both tasks be done?** *[NPU PreliAna 660]*  
    (a) m + n  
    (b) m × n  
    (c) m – n  
@@ -3737,7 +3737,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-2. **How many 3-letter words (no meaning needed) can be formed from the letters A, B, C if repetition is allowed?** *[NP PreliAna 660]*  
+2. **How many 3-letter words (no meaning needed) can be formed from the letters A, B, C if repetition is allowed?** *[NPU PreliAna 660]*  
    (a) 6  
    (b) 9  
    (c) 27  
@@ -3783,7 +3783,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-3. **How many 3-digit numbers can be formed using digits 1 to 5 without repetition?** *[NP PreliAna 660]*  
+3. **How many 3-digit numbers can be formed using digits 1 to 5 without repetition?** *[NPU PreliAna 660]*  
    (a) 60  
    (b) 125  
    (c) 20  
@@ -3823,7 +3823,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-4. **Let A and B be any two arbitrary events, then, which one of the following is true?** *[NP PreliAna 659]*  
+4. **Let A and B be any two arbitrary events, then, which one of the following is true?** *[NPU PreliAna 659]*  
    (a) P(A ∩ B) = P(A) P(B)  
    (b) P(A ∪ B) = P(A) + P(B)  
    (c) P(A|B) = P(A ∩n B)/P(B)  
@@ -3864,7 +3864,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-5. **A bag contains 10 white balls and 15 black balls. Two balls are drawn in succession. The probability that one of them is black and the other is white is** *[NP PreliAna 659]*  
+5. **A bag contains 10 white balls and 15 black balls. Two balls are drawn in succession. The probability that one of them is black and the other is white is** *[NPU PreliAna 659]*  
    (a) 2/3  
    (b) 4/5  
    (c) 1/2  
@@ -3911,7 +3911,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-6. **Two dice are thrown simultaneously. The probability that at least one of them will have 6 facing up is** *[NP PreliAna 659]*  
+6. **Two dice are thrown simultaneously. The probability that at least one of them will have 6 facing up is** *[NPU PreliAna 659]*  
    (a) 1/36  
    (b) 1/3  
    (c) 25/36  
@@ -3958,7 +3958,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-7. **The probability that top and bottom cards of a randomly shuffled deck are both aces is** *[NP PreliAna 659]*  
+7. **The probability that top and bottom cards of a randomly shuffled deck are both aces is** *[NPU PreliAna 659]*  
    (a) 4/52 × 4/52  
    (b) 4/52 × 3/52  
    (c) 4/52 × 3/51  
@@ -3998,7 +3998,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-8. **E, and E, are events in a probability space satisfying the following constraints:** *[NP PreliAna 659]*  
+8. **E, and E, are events in a probability space satisfying the following constraints:** *[NPU PreliAna 659]*  
    - Pr(E₁) = Pr(E₂)
    - Pr(E₁ ∪ E₂) = 1
    - E₁ and E₂ are independent
@@ -4046,7 +4046,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-9. **In how many ways can you choose 2 shirts from 5 shirts?** *[NP PreliAna 660]*  
+9. **In how many ways can you choose 2 shirts from 5 shirts?** *[NPU PreliAna 660]*  
    (a) 10  
    (b) 25  
    (c) 5  
@@ -4089,7 +4089,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-10. **If in a bits string of {0,1}, of length 4, such that no two ones are together. Then the total number of such possible strings are?** *[NP PreliAna 661]*  
+10. **If in a bits string of {0,1}, of length 4, such that no two ones are together. Then the total number of such possible strings are?** *[NPU PreliAna 661]*  
    (a) 1  
    (b) 5  
    (c) 7  
@@ -4138,7 +4138,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-11. **Two unbiased coins are tossed. Probability of getting at least one Head?** *[NP PreliAna 764]*  
+11. **Two unbiased coins are tossed. Probability of getting at least one Head?** *[NPU PreliAna 764]*  
    (a) 1/4  
    (b) 1/2  
    (c) 3/4  
@@ -4181,7 +4181,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
 
 ## Basic Arithmetic (9)
 
-1. **Find the value of (0.2 \* 0.2 \* 0.2).** *[NP PreliAna clouditorg exam]*  
+1. **Find the value of (0.2 \* 0.2 \* 0.2).** *[NPU PreliAna clouditorg exam]*  
    (a) 0.8  
    (b) 0.08  
    (c) 0.008  
@@ -4221,7 +4221,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-2. **What is the LCM of 12, 18, and 24?** *[NP PreliAna clouditorg exam]*  
+2. **What is the LCM of 12, 18, and 24?** *[NPU PreliAna clouditorg exam]*  
    (a) 36  
    (b) 48  
    (c) 72  
@@ -4261,7 +4261,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-3. **Which of the following is a prime number?** *[NP PreliAna clouditorg exam]*  
+3. **Which of the following is a prime number?** *[NPU PreliAna clouditorg exam]*  
    (a) 51  
    (b) 87  
    (c) 91  
@@ -4302,7 +4302,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-4. **Solve: 5 + 5 / 5 \* 5 - 5** *[NP PreliAna clouditorg exam]*  
+4. **Solve: 5 + 5 / 5 \* 5 - 5** *[NPU PreliAna clouditorg exam]*  
    (a) 0  
    (b) 5  
    (c) 25  
@@ -4341,7 +4341,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-5. **What is the square root of 0.0016?** *[NP PreliAna clouditorg exam]*  
+5. **What is the square root of 0.0016?** *[NPU PreliAna clouditorg exam]*  
    (a) 0.4  
    (b) 0.04  
    (c) 0.004  
@@ -4379,7 +4379,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-6. **How many minutes are there in 2/5 of an hour?** *[NP PreliAna clouditorg exam]*  
+6. **How many minutes are there in 2/5 of an hour?** *[NPU PreliAna clouditorg exam]*  
    (a) 12  
    (b) 20  
    (c) 24  
@@ -4419,7 +4419,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-7. **Which of the following is a prime number?** *[NP PreliAna 659]*  
+7. **Which of the following is a prime number?** *[NPU PreliAna 659]*  
    (a) 4  
    (b) 6  
    (c) 9  
@@ -4454,7 +4454,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-8. **What is Euler's Totient Function φ(9)?** *[NP PreliAna 660]*  
+8. **What is Euler's Totient Function φ(9)?** *[NPU PreliAna 660]*  
    (φ(n) = count of numbers < n that are relatively prime to n)
 
    (a) 3  
@@ -4502,7 +4502,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-9. **What is the greatest common divisor (GCD) of 12 and 18?** *[NP PreliAna 660]*  
+9. **What is the greatest common divisor (GCD) of 12 and 18?** *[NPU PreliAna 660]*  
    (a) 6  
    (b) 12  
    (c) 3  
@@ -4541,7 +4541,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
 
 ## Analytical Reasoning (7)
 
-1. **Book : Cover :: Painting : ?** *[NP PreliAna clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+1. **Book : Cover :: Painting : ?** *[NPU PreliAna clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) Example  
    (b) Wall  
    (c) Color  
@@ -4580,7 +4580,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-2. **12 : 144 :: 15 : ?** *[NP PreliAna clouditorg exam]*  
+2. **12 : 144 :: 15 : ?** *[NPU PreliAna clouditorg exam]*  
    (a) 215  
    (b) 250  
    (c) 195  
@@ -4822,7 +4822,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
 
 ## Algebra (5)
 
-1. **The Newton-Raphson iteration formula is:** *[NP PreliAna clouditorg exam]*  
+1. **The Newton-Raphson iteration formula is:** *[NPU PreliAna clouditorg exam]*  
    (a) x1 = x0 + f(x0)/f'(x0)  
    (b) x1 = x0 - f(x0)/f'(x0)  
    (c) x1 = f(x0)/f'(x0)  
@@ -4870,7 +4870,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-2. **The bisection method requires that f(a) and f(b):** *[NP PreliAna clouditorg exam]*  
+2. **The bisection method requires that f(a) and f(b):** *[NPU PreliAna clouditorg exam]*  
    (a) Are equal  
    (b) Are both positive  
    (c) Have opposite signs  
@@ -4914,7 +4914,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-3. **Simpson's 1/3 rule requires the number of sub-intervals to be:** *[NP PreliAna clouditorg exam]*  
+3. **Simpson's 1/3 rule requires the number of sub-intervals to be:** *[NPU PreliAna clouditorg exam]*  
    (a) Odd  
    (b) A multiple of 3  
    (c) Even  
@@ -4959,7 +4959,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-4. **If x + y = 12 and x - y = 2, what is the value of xy?** *[NP PreliAna clouditorg exam]*  
+4. **If x + y = 12 and x - y = 2, what is the value of xy?** *[NPU PreliAna clouditorg exam]*  
    (a) 35  
    (b) 30  
    (c) 25  
@@ -5000,7 +5000,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-5. **The set (1, 2, 3, 5, 7, 8, 9) under multiplication modulo 10 is not a group. Given below are four possible reasons. Which one of them is false?** *[NP PreliAna 657]*  
+5. **The set (1, 2, 3, 5, 7, 8, 9) under multiplication modulo 10 is not a group. Given below are four possible reasons. Which one of them is false?** *[NPU PreliAna 657]*  
    (a) It is not closed  
    (b) 2 does not have an inverse  
    (c) 3 does not have an inverse  
@@ -5048,7 +5048,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
 
 ## Geometry (4)
 
-1. **If the radius of a circle is doubled, its area becomes how many times?** *[NP PreliAna clouditorg exam]*  
+1. **If the radius of a circle is doubled, its area becomes how many times?** *[NPU PreliAna clouditorg exam]*  
    (a) 2 times  
    (b) 3 times  
    (c) 4 times  
@@ -5087,7 +5087,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-2. **The sum of the interior angles of a triangle is:** *[NP PreliAna clouditorg exam]*  
+2. **The sum of the interior angles of a triangle is:** *[NPU PreliAna clouditorg exam]*  
    (a) 90°  
    (b) 180°  
    (c) 270°  
@@ -5125,7 +5125,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-3. **A rectangle has a length of 10cm and width of 5cm. What is its perimeter?** *[NP PreliAna clouditorg exam]*  
+3. **A rectangle has a length of 10cm and width of 5cm. What is its perimeter?** *[NPU PreliAna clouditorg exam]*  
    (a) 15cm  
    (b) 30cm  
    (c) 50cm  
@@ -5166,7 +5166,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-4. **The base and height of a triangle are 12cm and 8cm respectively. Find the area.** *[NP PreliAna clouditorg exam]*  
+4. **The base and height of a triangle are 12cm and 8cm respectively. Find the area.** *[NPU PreliAna clouditorg exam]*  
    (a) 96 sq cm  
    (b) 48 sq cm  
    (c) 24 sq cm  
@@ -5207,7 +5207,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
 
 ## Percentage, Profit & Loss (3)
 
-1. **A person buys a product for 500 TK and sells it for 600 TK. What is the percentage of profit?** *[NP PreliAna clouditorg exam]*  
+1. **A person buys a product for 500 TK and sells it for 600 TK. What is the percentage of profit?** *[NPU PreliAna clouditorg exam]*  
    (a) 10%  
    (b) 15%  
    (c) 20%  
@@ -5247,7 +5247,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-2. **What is 25% of 25% of 400?** *[NP PreliAna clouditorg exam]*  
+2. **What is 25% of 25% of 400?** *[NPU PreliAna clouditorg exam]*  
    (a) 25  
    (b) 50  
    (c) 75  
@@ -5285,7 +5285,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-3. **Convert 3/4 into percentage.** *[NP PreliAna clouditorg exam]*  
+3. **Convert 3/4 into percentage.** *[NPU PreliAna clouditorg exam]*  
    (a) 30%  
    (b) 40%  
    (c) 75%  
@@ -5327,7 +5327,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
 
 ## Ratio & Proportion (2)
 
-1. **The ratio of two numbers is 5:8 and their difference is 69. What is the value of the smaller number?** *[NP PreliAna clouditorg exam]*  
+1. **The ratio of two numbers is 5:8 and their difference is 69. What is the value of the smaller number?** *[NPU PreliAna clouditorg exam]*  
    (a) 105  
    (b) 115  
    (c) 125  
@@ -5365,7 +5365,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    </blockquote>
    </details>
 
-2. **If a:b = 2:3 and b:c = 4:5, then a:c = ?** *[NP PreliAna clouditorg exam]*  
+2. **If a:b = 2:3 and b:c = 4:5, then a:c = ?** *[NPU PreliAna clouditorg exam]*  
    (a) 8:15  
    (b) 2:5  
    (c) 6:15  
@@ -5405,7 +5405,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
 
 ## Time & Work (1)
 
-1. **If 15 men can complete a work in 20 days, how many days will it take for 10 men to complete the same work?** *[NP PreliAna clouditorg exam]*  
+1. **If 15 men can complete a work in 20 days, how many days will it take for 10 men to complete the same work?** *[NPU PreliAna clouditorg exam]*  
    (a) 25  
    (b) 30  
    (c) 35  
@@ -5445,7 +5445,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
 
 ## Average & Age Problems (1)
 
-1. **The average age of 3 boys is 15 years. If their ages are in the ratio 3:5:7, what is the age of the youngest boy?** *[NP PreliAna clouditorg exam]*  
+1. **The average age of 3 boys is 15 years. If their ages are in the ratio 3:5:7, what is the age of the youngest boy?** *[NPU PreliAna clouditorg exam]*  
    (a) 7  
    (b) 8  
    (c) 9  
@@ -5486,7 +5486,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
 
 ## Speed, Time & Distance (1)
 
-1. **A train 150m long is running at 54 km/hr. How much time will it take to pass a pole?** *[NP PreliAna clouditorg exam]*  
+1. **A train 150m long is running at 54 km/hr. How much time will it take to pass a pole?** *[NPU PreliAna clouditorg exam]*  
    (a) 8 sec  
    (b) 10 sec  
    (c) 12 sec  
@@ -5529,7 +5529,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
 
 ## Matrix & Determinant (1)
 
-1. **The number of different nxn symmetric matrices with each element being either 0 or 1 is:** *[NP PreliAna 657]*  
+1. **The number of different nxn symmetric matrices with each element being either 0 or 1 is:** *[NPU PreliAna 657]*  
    [Note: power (2,x) is same as 2*]
 
    (a) power(2, n)  

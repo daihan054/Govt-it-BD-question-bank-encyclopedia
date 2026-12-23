@@ -133,39 +133,39 @@
 *Source: own knowledge (standard Bangladesh power-sector reference facts, cross-checked against this bank's own sourced answers)*
 
 **Previous MCQ questions:**
-- **ইজিসিবি'র মোট বিদ্যুৎ ক্ষমতা প্রায় কত মেগাওয়াট (প্রায়)?** *[EGCB Sub-Assistant Engineer (ICT) 2022 CIT book 63 (ET: BUET)]*
-- **সর্বশেষ কোন বিদ্যুৎ বিতরণ প্রতিষ্ঠানের আত্মপ্রকাশ ঘটে?** *[EGCB Sub-Assistant Engineer (ICT) 2022 CIT book 64 (ET: BUET)]*
-- **দেশে সর্বশেষ বিদ্যুৎ বিপর্যয় ঘটে কোন অঞ্চলে?** *[EGCB Sub-Assistant Engineer (ICT) 2022 CIT book 64 (ET: BUET)]*
-- **ইজিসিবি'র পাওয়ার প্লান্ট কোথায় আছে?** *[EGCB Sub-Assistant Engineer (ICT) 2022 CIT book 64 (ET: BUET)]*
-- **ইজিসিবি'র কোন ধরণের কোম্পানী?** *[EGCB Sub-Assistant Engineer (ICT) 2022 CIT book 64 (ET: BUET)]*
-- **বাংলাদেশে সর্বোচ্চ বিদ্যুৎ পিক আওয়ার কোন সময়কে ধরা হয়?** *[EGCB Sub-Assistant Engineer (ICT) 2022 CIT book 64 (ET: BUET)]*
-- **একটি পল্লি বিদ্যুৎ সমিতির অফিস প্রধানের পদবী কী?** *[EGCB Sub-Assistant Engineer (ICT) 2022 CIT book 64 (ET: BUET)]*
-- **পিজিসিবি এর ক্ষমতা কত? **Ans: 950MW**** *[EGCB Assistant Engineer (ICT) 2022 CIT book 72 (ET: BUET)]*
-- **ইজিসিবি কোন ধরনের কোম্পানী? **Ans: পাবলিক**** *[EGCB Assistant Engineer (ICT) 2022 CIT book 72 (ET: BUET)]*
-- **নিচের কোনটি সর্বশেষ প্রতিষ্ঠিত হয়েছে? **Ans: NESCO (2016)**** *[EGCB Assistant Engineer (ICT) 2022 CIT book 72 (ET: BUET)]*
-- **সর্বশেষ কোথায় গ্রীড বিপর্যয় হয়? **Ans: Eastern**** *[EGCB Assistant Engineer (ICT) 2022 CIT book 72 (ET: BUET)]*
-- **পিক আওয়ার কখন ঘটে? **Ans: 5pm**** *[EGCB Assistant Engineer (ICT) 2022 CIT book 72 (ET: BUET)]*
-- **What will be the generation capacity target by 2041 in Bangladesh?** *[BCPCL Assistant Engineer 07/01/2022 CIT book 74 (ET: N/A)], [BCPCL Assistant Engineer 07/01/2022 CIT book 75 (ET: N/A)]*
-- **বাংলাদেশের কত শতাংশ এলাকা বিদ্যুতায়িত হয়েছে?** *[BREB Assistant General Manager (O&M/E&C) 2021 CIT book 134 (ET: N/A)]*
-- **পল্লীবিদ্যুৎ এর গ্রাহক সংখ্যা কত?** *[BREB Assistant General Manager (O&M/E&C) 2021 CIT book 135 (ET: N/A)]*
-- **বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড কত পার্সেন্ট বিদ্যুৎ শেয়ার করে?** *[BREB Assistant General Manager (O&M/E&C) 2021 CIT book 135 (ET: N/A)]*
-- **How Many Number of 33/11KV Sub-station?** *[BREB Assistant General Manager (O&M/E&C) 2021 CIT book 137 (ET: N/A)]*
-- **What is the peak demand of BREB?** *[BREB Assistant General Manager (O&M/E&C) 2021 CIT book 137 (ET: N/A)]*
-- **Sources its produce electricity in Bangladesh;** *[BREB Assistant Enforcement Coordinator 2021 CIT book 139 (ET: N/A)]*
-- **SDG-30 এর কত নম্বর Goal এ বিদ্যুতের বর্ণনা রয়েছে?** *[BREB Assistant Enforcement Coordinator 2021 CIT book 140 (ET: N/A)]*
-- **The urgency of rural electrification is described in which article of constitution?** *[BREB Assistant Enforcement Coordinator 2021 CIT book 140 (ET: N/A)]*
-- **What is the maximum operating transmission voltage (KV) in Bangladesh?** *[BREB Assistant Enforcement Coordinator 2021 CIT book 141 (ET: N/A)]*
-- **The nature of electricity being produced using sun rays is;** *[BREB Assistant Enforcement Coordinator 2021 CIT book 141 (ET: N/A)]*
-- **Function of distribution sub-station is to;** *[BREB Assistant Enforcement Coordinator 2021 CIT book 141 (ET: N/A)]*
-- **BREB has about ________ consumers of the country in its load.** *[BREB Assistant Enforcement Coordinator 2021 CIT book 141 (ET: N/A)]*
+- **ইজিসিবি'র মোট বিদ্যুৎ ক্ষমতা প্রায় কত মেগাওয়াট (প্রায়)?** *[EGCB Sub-Assistant Engineer (ICT) 2022 CMPCT 63 (ET: BUET)]*
+- **সর্বশেষ কোন বিদ্যুৎ বিতরণ প্রতিষ্ঠানের আত্মপ্রকাশ ঘটে?** *[EGCB Sub-Assistant Engineer (ICT) 2022 CMPCT 64 (ET: BUET)]*
+- **দেশে সর্বশেষ বিদ্যুৎ বিপর্যয় ঘটে কোন অঞ্চলে?** *[EGCB Sub-Assistant Engineer (ICT) 2022 CMPCT 64 (ET: BUET)]*
+- **ইজিসিবি'র পাওয়ার প্লান্ট কোথায় আছে?** *[EGCB Sub-Assistant Engineer (ICT) 2022 CMPCT 64 (ET: BUET)]*
+- **ইজিসিবি'র কোন ধরণের কোম্পানী?** *[EGCB Sub-Assistant Engineer (ICT) 2022 CMPCT 64 (ET: BUET)]*
+- **বাংলাদেশে সর্বোচ্চ বিদ্যুৎ পিক আওয়ার কোন সময়কে ধরা হয়?** *[EGCB Sub-Assistant Engineer (ICT) 2022 CMPCT 64 (ET: BUET)]*
+- **একটি পল্লি বিদ্যুৎ সমিতির অফিস প্রধানের পদবী কী?** *[EGCB Sub-Assistant Engineer (ICT) 2022 CMPCT 64 (ET: BUET)]*
+- **পিজিসিবি এর ক্ষমতা কত? **Ans: 950MW**** *[EGCB Assistant Engineer (ICT) 2022 CMPCT 72 (ET: BUET)]*
+- **ইজিসিবি কোন ধরনের কোম্পানী? **Ans: পাবলিক**** *[EGCB Assistant Engineer (ICT) 2022 CMPCT 72 (ET: BUET)]*
+- **নিচের কোনটি সর্বশেষ প্রতিষ্ঠিত হয়েছে? **Ans: NESCO (2016)**** *[EGCB Assistant Engineer (ICT) 2022 CMPCT 72 (ET: BUET)]*
+- **সর্বশেষ কোথায় গ্রীড বিপর্যয় হয়? **Ans: Eastern**** *[EGCB Assistant Engineer (ICT) 2022 CMPCT 72 (ET: BUET)]*
+- **পিক আওয়ার কখন ঘটে? **Ans: 5pm**** *[EGCB Assistant Engineer (ICT) 2022 CMPCT 72 (ET: BUET)]*
+- **What will be the generation capacity target by 2041 in Bangladesh?** *[BCPCL Assistant Engineer 07/01/2022 CMPCT 74 (ET: N/A)], [BCPCL Assistant Engineer 07/01/2022 CMPCT 75 (ET: N/A)]*
+- **বাংলাদেশের কত শতাংশ এলাকা বিদ্যুতায়িত হয়েছে?** *[BREB Assistant General Manager (O&M/E&C) 2021 CMPCT 134 (ET: N/A)]*
+- **পল্লীবিদ্যুৎ এর গ্রাহক সংখ্যা কত?** *[BREB Assistant General Manager (O&M/E&C) 2021 CMPCT 135 (ET: N/A)]*
+- **বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড কত পার্সেন্ট বিদ্যুৎ শেয়ার করে?** *[BREB Assistant General Manager (O&M/E&C) 2021 CMPCT 135 (ET: N/A)]*
+- **How Many Number of 33/11KV Sub-station?** *[BREB Assistant General Manager (O&M/E&C) 2021 CMPCT 137 (ET: N/A)]*
+- **What is the peak demand of BREB?** *[BREB Assistant General Manager (O&M/E&C) 2021 CMPCT 137 (ET: N/A)]*
+- **Sources its produce electricity in Bangladesh;** *[BREB Assistant Enforcement Coordinator 2021 CMPCT 139 (ET: N/A)]*
+- **SDG-30 এর কত নম্বর Goal এ বিদ্যুতের বর্ণনা রয়েছে?** *[BREB Assistant Enforcement Coordinator 2021 CMPCT 140 (ET: N/A)]*
+- **The urgency of rural electrification is described in which article of constitution?** *[BREB Assistant Enforcement Coordinator 2021 CMPCT 140 (ET: N/A)]*
+- **What is the maximum operating transmission voltage (KV) in Bangladesh?** *[BREB Assistant Enforcement Coordinator 2021 CMPCT 141 (ET: N/A)]*
+- **The nature of electricity being produced using sun rays is;** *[BREB Assistant Enforcement Coordinator 2021 CMPCT 141 (ET: N/A)]*
+- **Function of distribution sub-station is to;** *[BREB Assistant Enforcement Coordinator 2021 CMPCT 141 (ET: N/A)]*
+- **BREB has about ________ consumers of the country in its load.** *[BREB Assistant Enforcement Coordinator 2021 CMPCT 141 (ET: N/A)]*
 
 **Previous Written questions:**
-- **মাথাপিছু বিদ্যুৎ শক্তির ফর্মুলা লিখুন।** *[PGCB Assistant Engineer (CSE) 17.05.2024 CIT book 402 (ET: BUET)]*
-- **দেশে বর্তমানে মাথাপিছু বিদ্যুৎ শক্তি কত?** *[PGCB Assistant Engineer (CSE) 17.05.2024 CIT book 402 (ET: BUET)]*
-- **বাংলাদেশ ভারত থেকে কত মেগাওয়াট বিদ্যুৎ আমদানি করে এবং সেটি দেশে কোন দিক দিয়ে প্রবেশ করে?** *[PGCB Assistant Engineer (CSE) 17.05.2024 CIT book 402 (ET: BUET)]*
-- **দেশের সর্বোচ্চ বিদ্যুৎ উৎপাদন কত এবং সেটি কবে হয়েছে?** *[PGCB Assistant Engineer (CSE) 17.05.2024 CIT book 402 (ET: BUET)]*
-- **বাংলাদেশের বিদ্যুৎ বিতরণ কোম্পানি গুলোর নাম লিখ?** *[PGCB Assistant Engineer (CSE) 17.05.2024 CIT book 402 (ET: BUET)]*
-- **In which year did the first coal-fired Ultra Super Critical Thermal Power Plant start the commercial power supply to the national grid of Bangladesh?** *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 CIT book 429 (ET: BIBM)]*
+- **মাথাপিছু বিদ্যুৎ শক্তির ফর্মুলা লিখুন।** *[PGCB Assistant Engineer (CSE) 17.05.2024 CMPCT 402 (ET: BUET)]*
+- **দেশে বর্তমানে মাথাপিছু বিদ্যুৎ শক্তি কত?** *[PGCB Assistant Engineer (CSE) 17.05.2024 CMPCT 402 (ET: BUET)]*
+- **বাংলাদেশ ভারত থেকে কত মেগাওয়াট বিদ্যুৎ আমদানি করে এবং সেটি দেশে কোন দিক দিয়ে প্রবেশ করে?** *[PGCB Assistant Engineer (CSE) 17.05.2024 CMPCT 402 (ET: BUET)]*
+- **দেশের সর্বোচ্চ বিদ্যুৎ উৎপাদন কত এবং সেটি কবে হয়েছে?** *[PGCB Assistant Engineer (CSE) 17.05.2024 CMPCT 402 (ET: BUET)]*
+- **বাংলাদেশের বিদ্যুৎ বিতরণ কোম্পানি গুলোর নাম লিখ?** *[PGCB Assistant Engineer (CSE) 17.05.2024 CMPCT 402 (ET: BUET)]*
+- **In which year did the first coal-fired Ultra Super Critical Thermal Power Plant start the commercial power supply to the national grid of Bangladesh?** *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 CMPCT 429 (ET: BIBM)]*
 
 ---
 
@@ -292,9 +292,9 @@
 **Previous Written questions:**
 - **What is the full form of NPSB in the banking sector of Bangladesh?** [SO IT 25-07-2026]
 - **(b) Write the full forms of OTP and VPN.** *[NPCBL Sub Assistant Engineer: Cyber Security Analyst Date: 11 July 2026 (ET: N/A)]*
-- **Full meaning: ASEAN, SPARRSO, BERC** *[BREB Assistant Programmer (AP) 21.02.2025 CIT book 1336 (ET: N/A)]*
-- **পূর্ণরূপ লিখুন: a) DFOF b) THAAD c) BIMSTEC** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CIT book 1349 (ET: N/A)]*
-- **NATA এর পূর্ণ রূপ কি?** *[BARI Assistant Maintenance Engineer 15.11.2025 CIT book 1450 (ET: N/A)]*
+- **Full meaning: ASEAN, SPARRSO, BERC** *[BREB Assistant Programmer (AP) 21.02.2025 CMPCT 1336 (ET: N/A)]*
+- **পূর্ণরূপ লিখুন: a) DFOF b) THAAD c) BIMSTEC** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CMPCT 1349 (ET: N/A)]*
+- **NATA এর পূর্ণ রূপ কি?** *[BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1450 (ET: N/A)]*
 - **5.1 What is the full form of NPSB in the banking sector of Bangladesh?** *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)]*
-- **What Is RTGS related to?** *[Combined Bank Senior Officer (IT) 13.10.2023 CIT book 521 (ET: MIST)]*
-- **What is the full form BDCCL?** *[BCC Assistant Programmer 11.11.2023 CIT book 547 (ET: N/A)]*
+- **What Is RTGS related to?** *[Combined Bank Senior Officer (IT) 13.10.2023 CMPCT 521 (ET: MIST)]*
+- **What is the full form BDCCL?** *[BCC Assistant Programmer 11.11.2023 CMPCT 547 (ET: N/A)]*

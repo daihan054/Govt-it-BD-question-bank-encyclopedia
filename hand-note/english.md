@@ -300,131 +300,131 @@ non-, mis-* — possible → impossible, legal → illegal. The famous exception
 *Source: own knowledge (standard English usage/idiom reference)*
 
 **Previous MCQ questions:**
-- **Rahima carry ______ his language.** *[NPCBL Assistant Engineer 07/01/2022 CIT book 75 (ET: N/A)]*
-- **The tiger fell ______ prey. **Ans: Upon**** *[EGCB Assistant Engineer (ICT) 2022 CIT book 72 (ET: BUET)]*
-- **Do not sit on a ______ chair. **Ans: broken**** *[EGCB Assistant Engineer (ICT) 2022 CIT book 72 (ET: BUET)]*
-- **The meeting has been ______ due to the demise of the Minister.** *[BTCL Junior Assistant Manager (JAM) 2022 CIT book 59 (ET: BUET)]*
-- **পাখি আকাশে ওড়ে- Correct translation of this sentence is :** *[BPSC Instructor 31.10.2022 CIT book 68 (ET: N/A)]*
-- **Fill in the blank: ‘Smita was so sound asleep that it was most difficult to ______ her.’** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 52 (ET: N/A)]*
-- **Put the right word in the following gap: Climate is ______ of environment.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CIT book 49 (ET: N/A)]*
-- **'Put up with' means ______.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CIT book 49 (ET: N/A)]*
-- **Every man will fall a ______ to death.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CIT book 50 (ET: N/A)]*
-- **First language means ______ language.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CIT book 50 (ET: N/A)]*
-- **The Showing ______** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 CIT book 73 (ET: N/A)]*
-- **BCIC is looking ______ engineers for recruitment.** *[BCIC Assistant Programmer 2022 CIT book 63 (ET: BUET)]*
-- **After see that he told, ______ for tat."** *[BCIC Assistant Programmer 2022 CIT book 63 (ET: BUET)]*
-- **Karim memorizing carry ______ the holy Quran?** *[BCIC Assistant Programmer 2022 CIT book 63 (ET: BUET)]*
-- **It works hard, we are ______ progress.** *[BCIC Assistant Programmer 2022 CIT book 63 (ET: BUET)]*
-- **While living in poverty, the poet had to a great deal of suffering.** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 132 (ET: N/A)]*
-- **If a part of a speech or writing breaks the theme, it is called-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 109 (ET: N/A)]*
-- **The comparison of unlike things using the words like on as is known to be –** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 110 (ET: N/A)]*
-- **In English grammar, _______ deals with formation of sentences.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 110 (ET: N/A)]*
-- **Choose the correct translation of the sentence- “You should fight shy of an evil company”.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CIT book 123 (ET: N/A)]*
-- **Look ________ the word in the dictionary (preposition)** *[BREB Assistant General Manager (O&M/E&C) 2021 CIT book 135 (ET: N/A)]*
-- **A misconception frequently held by novice writers is that sentence structure mirrors thought: the more convoluted the structure, the more ________ the ideas** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 169 (ET: N/A)]*
-- **What is the antonym of 'famous '?** *[PGCB Assistant Engineer (CSE) 05.04.2024 CIT book 4 (ET: BUET)]*
-- **What is the synonym of 'bona fide'?** *[PGCB Assistant Engineer (CSE) 05.04.2024 CIT book 4 (ET: BUET)]*
-- **The word 'precedence' means.** *[PGCB Assistant Engineer (CSE) 05.04.2024 CIT book 5 (ET: BUET)]*
-- **What does "Epistemology" mean?** *[Combined Bank Senior Officer (IT) 17.05.2024 CIT book 9 (ET: BIBM)]*
-- **What is the antonym of 'transparent'?** *[Combined Bank Senior Officer (IT) 17.05.2024 CIT book 9 (ET: BIBM)]*
-- **Which of the following resembles OATH: PROMISE?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 10 (ET: BIBM)]*
-- **Which of the following is the opposite of the word INGENIOUS?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 10 (ET: BIBM)]*
-- **The synonym of ENIGMA is** *[Combined Bank Officer (IT) 04.10.2024 CIT book 10 (ET: BIBM)]*
-- **Antonym of word ‘Stiff’** *[BPDB Assistant Engineer (CSE) 24.02.2023 CIT book 29 (ET: BUET)]*
-- **Write is related to reader in the same way as producer is related to ______** *[RPGCL Assistant Engineer 2022 CIT book 37 (ET: MIST)]*
-- **Nearest meaning of ‘AUGUST’** *[RPGCL Assistant Engineer 2022 CIT book 37 (ET: MIST)]*
-- **Synonym of ‘EXTRANEOUS’** *[RPGCL Assistant Engineer 2022 CIT book 37 (ET: MIST)]*
-- **Plagiarism means- **Ans: Theft of Idea**** *[EGCB Assistant Engineer (ICT) 2022 CIT book 72 (ET: BUET)]*
-- **Could: Rain :: Vapour : **Ans: Moistrue**** *[EGCB Assistant Engineer (ICT) 2022 CIT book 72 (ET: BUET)]*
-- **Select the pair which has the same relationship. ORTHOPEDIC: BONE** *[BTCL Junior Assistant Manager (JAM) 2022 CIT book 58 (ET: BUET)]*
-- **Choose the word which is most opposite in meaning to the word EMBRACE** *[BTCL Junior Assistant Manager (JAM) 2022 CIT book 58 (ET: BUET)]*
-- **The suitable synonym of the word honest is.** *[BTCL Junior Assistant Manager (JAM) 2022 CIT book 59 (ET: BUET)]*
-- **The suitable antonym of the word feasible is.** *[BTCL Junior Assistant Manager (JAM) 2022 CIT book 59 (ET: BUET)]*
-- **The abbreviation of a.m is –** *[BPSC Instructor 31.10.2022 CIT book 66 (ET: N/A)]*
-- **I could not read the words because they were too blurry. Here ‘blurry’ means :** *[BPSC Instructor 31.10.2022 CIT book 67 (ET: N/A)]*
-- **What is the meaning of the word "lately"?** *[BPSC Instructor 31.10.2022 CIT book 68 (ET: N/A)]*
-- **Which is the correct synonym of the word INDISPENSABLE?** *[BPSC Instructor 31.10.2022 CIT book 68 (ET: N/A)]*
-- **What is the opposite word of facilitate?** *[BPSC Instructor 31.10.2022 CIT book 68 (ET: N/A)]*
-- **IELTS stands for-** *[BPSC Instructor 31.10.2022 CIT book 69 (ET: N/A)]*
-- **The antonym of the word copious’ is ______** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 52 (ET: N/A)]*
-- **The Synonym of the word 'docile' is-** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 53 (ET: N/A)]*
-- **A large building in which aircraft are kept is called –** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 54 (ET: N/A)]*
-- **A doctor who treats kidney patients is known as a/an ______.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 57 (ET: N/A)]*
-- **'Quarterly' শব্দের অর্থ কী?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CIT book 48 (ET: N/A)]*
-- **What is the correct antonym of 'Panic'?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CIT book 50 (ET: N/A)]*
-- **A song expressing grief is called ______** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CIT book 51 (ET: N/A)]*
-- **The word ‘Imbibe’ means-** *[BDCCL Assistant Manager (Transmission) 2022 CIT book 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 CIT book 34 (ET: BUET)]*
-- **Synonym of "Reverently" is ______ ?** *[BCIC Assistant Programmer 2022 CIT book 63 (ET: BUET)]*
-- **"Proportion" means ______ ?** *[BCIC Assistant Programmer 2022 CIT book 63 (ET: BUET)]*
-- **Which one word is closest in meaning to 'Franchise'?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 132 (ET: N/A)]*
-- **The people who carry a coffin at a funeral are called ________** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 132 (ET: N/A)]*
-- **Which phrase contains words opposed to each other in meaning?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 133 (ET: N/A)]*
-- **The ________ of the forest will result in the ________ of many animal species.** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 133 (ET: N/A)]*
-- **Love for the whole world is called ______ .** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 CIT book 119 (ET: N/A)]*
-- **Misanthropist means-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 CIT book 119 (ET: N/A)]*
-- **Choose the pair of words that expresses a relationship similar to that of “Harm:Damage”=** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 109 (ET: N/A)]*
-- **Give the antonym of the word 'transitory'.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 110 (ET: N/A)]*
-- **What is the antonym of “Segregate”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CIT book 122 (ET: N/A)]*
-- **What is the synonym of the word “Erudite”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CIT book 123 (ET: N/A)]*
-- **Our Fates Seemed Intertwined. Which one is similar to the underlined word?** *[BTRC Sub-Assistant Director (Tech.) 2021 CIT book 147 (ET: IBA)]*
-- **Find the synonym of the word Morose.** *[BTRC Sub-Assistant Director (Tech.) 2021 CIT book 147 (ET: IBA)]*
-- **The antonym of the word Terrible is:** *[BTRC Sub-Assistant Director (Tech.) 2021 CIT book 147 (ET: IBA)]*
-- **A legal authorization of debtors to postpone payment is known as:** *[BTRC Sub-Assistant Director (Tech.) 2021 CIT book 147 (ET: IBA)]*
-- **Initiative এর বিপরীত শব্দ কোনটি?** *[BREB Assistant General Manager (O&M/E&C) 2021 CIT book 135 (ET: N/A)]*
-- **Obligate এর adjective form কোনটি?** *[BREB Assistant General Manager (O&M/E&C) 2021 CIT book 135 (ET: N/A)]*
-- **To do away with meaning.** *[BREB Assistant General Manager (O&M/E&C) 2021 CIT book 135 (ET: N/A)]*
-- **Spring এর past form.** *[BREB Assistant General Manager (O&M/E&C) 2021 CIT book 136 (ET: N/A)]*
-- **Brochure means;** *[BREB Assistant Enforcement Coordinator 2021 CIT book 141 (ET: N/A)]*
-- **What is the synonym of 'Incite'?** *[BREB Assistant Enforcement Coordinator 2021 CIT book 141 (ET: N/A)]*
-- **What is the antonym of 'noble'?** *[BPSC Senior Instructor (MEW) 2021 CIT book 146 (ET: N/A)]*
-- **What is the synonym of 'pardon'?** *[BPSC Senior Instructor (MEW) 2021 CIT book 147 (ET: N/A)]*
-- **Synonym of "Bargain" is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 91 (ET: N/A)]*
-- **Make sentences with meaning: (03)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [BTBX it book 316]]*
-- **'Cut and dry' means:** *[PGCB Assistant Engineer (CSE) 05.04.2024 CIT book 4 (ET: BUET)]*
-- **'Come to light' means?** *[PGCB Assistant Engineer (CSE) 05.04.2024 CIT book 4 (ET: BUET)]*
-- **The phrase 'Prima facie' means-** *[Combined Bank Officer (IT) 04.10.2024 CIT book 10 (ET: BIBM)]*
-- **Select the correct English translation of: The boy takes after his father.** *[NPCBL Executive Trainee (Software) 2023 CIT book 38 (ET: N/A)]*
-- **Prima facie ______ means.** *[BPDB Assistant Engineer (CSE) 24.02.2023 CIT book 30 (ET: BUET)]*
-- **The blow off some steam means ______** *[BPDB Assistant Engineer (CSE) 24.02.2023 CIT book 31 (ET: BUET)]*
-- **‘End in smoke’ means-** *[RPGCL Assistant Engineer 2022 CIT book 36 (ET: MIST)]*
-- **What is the meaning of 'to bell the cat'?** *[NPCBL Assistant Engineer 07/01/2022 CIT book 75 (ET: N/A)]*
-- **To bring of - অর্থ কি?** *[BTRC Assistant Director (Technical) 2022 CIT book 65 (ET: MIST)]*
-- **What is the meaning of the phrase ‘sine die’?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 54 (ET: N/A)]*
-- **'A cook and bull story' means —** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CIT book 48 (ET: N/A)]*
-- **The phrase 'an apple of discord' means ______.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CIT book 50 (ET: N/A)]*
-- **The visit his mother off and on. Here "off and on" means?** *[BCIC Assistant Programmer 2022 CIT book 62 (ET: BUET)]*
-- **Leaders should not only make speeches they should also be prepared to bell the cat.** *[BCIC Assistant Programmer 2022 CIT book 62 (ET: BUET)]*
-- **Which Idiom means 'try every possible course of action in order to achieve something'?** *[BCIC Assistant Programmer 2022 CIT book 63 (ET: BUET)]*
-- **What is the meaning of “White Elephant”?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 CIT book 118 (ET: N/A)]*
-- **Choose the appropriate meaning of the idiom ‘swan song’** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 CIT book 119 (ET: N/A)]*
-- **I am feeling under the water. What does the underlined phrase mean?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CIT book 123 (ET: N/A)]*
-- **'Enough is enough' is used to mean;** *[BREB Assistant Enforcement Coordinator 2021 CIT book 141 (ET: N/A)]*
-- **"Once in a blue moon" means:** *[BREB Assistant Enforcement Coordinator 2021 CIT book 141 (ET: N/A)]*
-- **The phrase ‘Baker’s dozen’ means ________** *[BPSC Senior Instructor (MEW) 2021 CIT book 143 (ET: N/A)]*
-- **What is the meaning of the phrase, 'of late'?** *[BPSC Senior Instructor (MEW) 2021 CIT book 146 (ET: N/A)]*
-- **'Every now and then' means-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 91 (ET: N/A)]*
-- **His evidence bears out, the evidence of the first witness. Here bears out means** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 168 (ET: N/A)]*
-- **Phrase and idioms:** *[National Skills Development Authority – NSDA Post: Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:90 GK:60, T:30 [BTBX it book 376]]*
-- **The phrase ‘Prima facie’ means— [ ‘Prima facie’ বাক্যাংশটির অর্থ কী? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [BTBX it book 494]]*
+- **Rahima carry ______ his language.** *[NPCBL Assistant Engineer 07/01/2022 CMPCT 75 (ET: N/A)]*
+- **The tiger fell ______ prey. **Ans: Upon**** *[EGCB Assistant Engineer (ICT) 2022 CMPCT 72 (ET: BUET)]*
+- **Do not sit on a ______ chair. **Ans: broken**** *[EGCB Assistant Engineer (ICT) 2022 CMPCT 72 (ET: BUET)]*
+- **The meeting has been ______ due to the demise of the Minister.** *[BTCL Junior Assistant Manager (JAM) 2022 CMPCT 59 (ET: BUET)]*
+- **পাখি আকাশে ওড়ে- Correct translation of this sentence is :** *[BPSC Instructor 31.10.2022 CMPCT 68 (ET: N/A)]*
+- **Fill in the blank: ‘Smita was so sound asleep that it was most difficult to ______ her.’** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CMPCT 52 (ET: N/A)]*
+- **Put the right word in the following gap: Climate is ______ of environment.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CMPCT 49 (ET: N/A)]*
+- **'Put up with' means ______.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CMPCT 49 (ET: N/A)]*
+- **Every man will fall a ______ to death.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CMPCT 50 (ET: N/A)]*
+- **First language means ______ language.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CMPCT 50 (ET: N/A)]*
+- **The Showing ______** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 CMPCT 73 (ET: N/A)]*
+- **BCIC is looking ______ engineers for recruitment.** *[BCIC Assistant Programmer 2022 CMPCT 63 (ET: BUET)]*
+- **After see that he told, ______ for tat."** *[BCIC Assistant Programmer 2022 CMPCT 63 (ET: BUET)]*
+- **Karim memorizing carry ______ the holy Quran?** *[BCIC Assistant Programmer 2022 CMPCT 63 (ET: BUET)]*
+- **It works hard, we are ______ progress.** *[BCIC Assistant Programmer 2022 CMPCT 63 (ET: BUET)]*
+- **While living in poverty, the poet had to a great deal of suffering.** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CMPCT 132 (ET: N/A)]*
+- **If a part of a speech or writing breaks the theme, it is called-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CMPCT 109 (ET: N/A)]*
+- **The comparison of unlike things using the words like on as is known to be –** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CMPCT 110 (ET: N/A)]*
+- **In English grammar, _______ deals with formation of sentences.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CMPCT 110 (ET: N/A)]*
+- **Choose the correct translation of the sentence- “You should fight shy of an evil company”.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CMPCT 123 (ET: N/A)]*
+- **Look ________ the word in the dictionary (preposition)** *[BREB Assistant General Manager (O&M/E&C) 2021 CMPCT 135 (ET: N/A)]*
+- **A misconception frequently held by novice writers is that sentence structure mirrors thought: the more convoluted the structure, the more ________ the ideas** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CMPCT 169 (ET: N/A)]*
+- **What is the antonym of 'famous '?** *[PGCB Assistant Engineer (CSE) 05.04.2024 CMPCT 4 (ET: BUET)]*
+- **What is the synonym of 'bona fide'?** *[PGCB Assistant Engineer (CSE) 05.04.2024 CMPCT 4 (ET: BUET)]*
+- **The word 'precedence' means.** *[PGCB Assistant Engineer (CSE) 05.04.2024 CMPCT 5 (ET: BUET)]*
+- **What does "Epistemology" mean?** *[Combined Bank Senior Officer (IT) 17.05.2024 CMPCT 9 (ET: BIBM)]*
+- **What is the antonym of 'transparent'?** *[Combined Bank Senior Officer (IT) 17.05.2024 CMPCT 9 (ET: BIBM)]*
+- **Which of the following resembles OATH: PROMISE?** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 10 (ET: BIBM)]*
+- **Which of the following is the opposite of the word INGENIOUS?** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 10 (ET: BIBM)]*
+- **The synonym of ENIGMA is** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 10 (ET: BIBM)]*
+- **Antonym of word ‘Stiff’** *[BPDB Assistant Engineer (CSE) 24.02.2023 CMPCT 29 (ET: BUET)]*
+- **Write is related to reader in the same way as producer is related to ______** *[RPGCL Assistant Engineer 2022 CMPCT 37 (ET: MIST)]*
+- **Nearest meaning of ‘AUGUST’** *[RPGCL Assistant Engineer 2022 CMPCT 37 (ET: MIST)]*
+- **Synonym of ‘EXTRANEOUS’** *[RPGCL Assistant Engineer 2022 CMPCT 37 (ET: MIST)]*
+- **Plagiarism means- **Ans: Theft of Idea**** *[EGCB Assistant Engineer (ICT) 2022 CMPCT 72 (ET: BUET)]*
+- **Could: Rain :: Vapour : **Ans: Moistrue**** *[EGCB Assistant Engineer (ICT) 2022 CMPCT 72 (ET: BUET)]*
+- **Select the pair which has the same relationship. ORTHOPEDIC: BONE** *[BTCL Junior Assistant Manager (JAM) 2022 CMPCT 58 (ET: BUET)]*
+- **Choose the word which is most opposite in meaning to the word EMBRACE** *[BTCL Junior Assistant Manager (JAM) 2022 CMPCT 58 (ET: BUET)]*
+- **The suitable synonym of the word honest is.** *[BTCL Junior Assistant Manager (JAM) 2022 CMPCT 59 (ET: BUET)]*
+- **The suitable antonym of the word feasible is.** *[BTCL Junior Assistant Manager (JAM) 2022 CMPCT 59 (ET: BUET)]*
+- **The abbreviation of a.m is –** *[BPSC Instructor 31.10.2022 CMPCT 66 (ET: N/A)]*
+- **I could not read the words because they were too blurry. Here ‘blurry’ means :** *[BPSC Instructor 31.10.2022 CMPCT 67 (ET: N/A)]*
+- **What is the meaning of the word "lately"?** *[BPSC Instructor 31.10.2022 CMPCT 68 (ET: N/A)]*
+- **Which is the correct synonym of the word INDISPENSABLE?** *[BPSC Instructor 31.10.2022 CMPCT 68 (ET: N/A)]*
+- **What is the opposite word of facilitate?** *[BPSC Instructor 31.10.2022 CMPCT 68 (ET: N/A)]*
+- **IELTS stands for-** *[BPSC Instructor 31.10.2022 CMPCT 69 (ET: N/A)]*
+- **The antonym of the word copious’ is ______** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CMPCT 52 (ET: N/A)]*
+- **The Synonym of the word 'docile' is-** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CMPCT 53 (ET: N/A)]*
+- **A large building in which aircraft are kept is called –** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CMPCT 54 (ET: N/A)]*
+- **A doctor who treats kidney patients is known as a/an ______.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CMPCT 57 (ET: N/A)]*
+- **'Quarterly' শব্দের অর্থ কী?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CMPCT 48 (ET: N/A)]*
+- **What is the correct antonym of 'Panic'?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CMPCT 50 (ET: N/A)]*
+- **A song expressing grief is called ______** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CMPCT 51 (ET: N/A)]*
+- **The word ‘Imbibe’ means-** *[BDCCL Assistant Manager (Transmission) 2022 CMPCT 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 CMPCT 34 (ET: BUET)]*
+- **Synonym of "Reverently" is ______ ?** *[BCIC Assistant Programmer 2022 CMPCT 63 (ET: BUET)]*
+- **"Proportion" means ______ ?** *[BCIC Assistant Programmer 2022 CMPCT 63 (ET: BUET)]*
+- **Which one word is closest in meaning to 'Franchise'?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CMPCT 132 (ET: N/A)]*
+- **The people who carry a coffin at a funeral are called ________** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CMPCT 132 (ET: N/A)]*
+- **Which phrase contains words opposed to each other in meaning?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CMPCT 133 (ET: N/A)]*
+- **The ________ of the forest will result in the ________ of many animal species.** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CMPCT 133 (ET: N/A)]*
+- **Love for the whole world is called ______ .** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 CMPCT 119 (ET: N/A)]*
+- **Misanthropist means-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 CMPCT 119 (ET: N/A)]*
+- **Choose the pair of words that expresses a relationship similar to that of “Harm:Damage”=** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CMPCT 109 (ET: N/A)]*
+- **Give the antonym of the word 'transitory'.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CMPCT 110 (ET: N/A)]*
+- **What is the antonym of “Segregate”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CMPCT 122 (ET: N/A)]*
+- **What is the synonym of the word “Erudite”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CMPCT 123 (ET: N/A)]*
+- **Our Fates Seemed Intertwined. Which one is similar to the underlined word?** *[BTRC Sub-Assistant Director (Tech.) 2021 CMPCT 147 (ET: IBA)]*
+- **Find the synonym of the word Morose.** *[BTRC Sub-Assistant Director (Tech.) 2021 CMPCT 147 (ET: IBA)]*
+- **The antonym of the word Terrible is:** *[BTRC Sub-Assistant Director (Tech.) 2021 CMPCT 147 (ET: IBA)]*
+- **A legal authorization of debtors to postpone payment is known as:** *[BTRC Sub-Assistant Director (Tech.) 2021 CMPCT 147 (ET: IBA)]*
+- **Initiative এর বিপরীত শব্দ কোনটি?** *[BREB Assistant General Manager (O&M/E&C) 2021 CMPCT 135 (ET: N/A)]*
+- **Obligate এর adjective form কোনটি?** *[BREB Assistant General Manager (O&M/E&C) 2021 CMPCT 135 (ET: N/A)]*
+- **To do away with meaning.** *[BREB Assistant General Manager (O&M/E&C) 2021 CMPCT 135 (ET: N/A)]*
+- **Spring এর past form.** *[BREB Assistant General Manager (O&M/E&C) 2021 CMPCT 136 (ET: N/A)]*
+- **Brochure means;** *[BREB Assistant Enforcement Coordinator 2021 CMPCT 141 (ET: N/A)]*
+- **What is the synonym of 'Incite'?** *[BREB Assistant Enforcement Coordinator 2021 CMPCT 141 (ET: N/A)]*
+- **What is the antonym of 'noble'?** *[BPSC Senior Instructor (MEW) 2021 CMPCT 146 (ET: N/A)]*
+- **What is the synonym of 'pardon'?** *[BPSC Senior Instructor (MEW) 2021 CMPCT 147 (ET: N/A)]*
+- **Synonym of "Bargain" is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CMPCT 91 (ET: N/A)]*
+- **Make sentences with meaning: (03)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [BTBX 316]]*
+- **'Cut and dry' means:** *[PGCB Assistant Engineer (CSE) 05.04.2024 CMPCT 4 (ET: BUET)]*
+- **'Come to light' means?** *[PGCB Assistant Engineer (CSE) 05.04.2024 CMPCT 4 (ET: BUET)]*
+- **The phrase 'Prima facie' means-** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 10 (ET: BIBM)]*
+- **Select the correct English translation of: The boy takes after his father.** *[NPCBL Executive Trainee (Software) 2023 CMPCT 38 (ET: N/A)]*
+- **Prima facie ______ means.** *[BPDB Assistant Engineer (CSE) 24.02.2023 CMPCT 30 (ET: BUET)]*
+- **The blow off some steam means ______** *[BPDB Assistant Engineer (CSE) 24.02.2023 CMPCT 31 (ET: BUET)]*
+- **‘End in smoke’ means-** *[RPGCL Assistant Engineer 2022 CMPCT 36 (ET: MIST)]*
+- **What is the meaning of 'to bell the cat'?** *[NPCBL Assistant Engineer 07/01/2022 CMPCT 75 (ET: N/A)]*
+- **To bring of - অর্থ কি?** *[BTRC Assistant Director (Technical) 2022 CMPCT 65 (ET: MIST)]*
+- **What is the meaning of the phrase ‘sine die’?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CMPCT 54 (ET: N/A)]*
+- **'A cook and bull story' means —** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CMPCT 48 (ET: N/A)]*
+- **The phrase 'an apple of discord' means ______.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CMPCT 50 (ET: N/A)]*
+- **The visit his mother off and on. Here "off and on" means?** *[BCIC Assistant Programmer 2022 CMPCT 62 (ET: BUET)]*
+- **Leaders should not only make speeches they should also be prepared to bell the cat.** *[BCIC Assistant Programmer 2022 CMPCT 62 (ET: BUET)]*
+- **Which Idiom means 'try every possible course of action in order to achieve something'?** *[BCIC Assistant Programmer 2022 CMPCT 63 (ET: BUET)]*
+- **What is the meaning of “White Elephant”?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 CMPCT 118 (ET: N/A)]*
+- **Choose the appropriate meaning of the idiom ‘swan song’** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 CMPCT 119 (ET: N/A)]*
+- **I am feeling under the water. What does the underlined phrase mean?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CMPCT 123 (ET: N/A)]*
+- **'Enough is enough' is used to mean;** *[BREB Assistant Enforcement Coordinator 2021 CMPCT 141 (ET: N/A)]*
+- **"Once in a blue moon" means:** *[BREB Assistant Enforcement Coordinator 2021 CMPCT 141 (ET: N/A)]*
+- **The phrase ‘Baker’s dozen’ means ________** *[BPSC Senior Instructor (MEW) 2021 CMPCT 143 (ET: N/A)]*
+- **What is the meaning of the phrase, 'of late'?** *[BPSC Senior Instructor (MEW) 2021 CMPCT 146 (ET: N/A)]*
+- **'Every now and then' means-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CMPCT 91 (ET: N/A)]*
+- **His evidence bears out, the evidence of the first witness. Here bears out means** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CMPCT 168 (ET: N/A)]*
+- **Phrase and idioms:** *[National Skills Development Authority – NSDA Post: Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:90 GK:60, T:30 [BTBX 376]]*
+- **The phrase ‘Prima facie’ means— [ ‘Prima facie’ বাক্যাংশটির অর্থ কী? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [BTBX 494]]*
 
 **Previous Written questions:**
-- **what is the verb of habit?** *[PGCB Assistant Engineer (CSE) 17.05.2024 CIT book 401 (ET: BUET)]*
-- **Write sentence with meaning from the following phrase and idioms: Break the ice, A pain in the neck, Fit as a fiddle, Burn bridges, So far so good** *[Sheikh Kamal IT Training & Incubation Center Assistant Programmer/Instructor 04.08.2023 CIT book 599 (ET: N/A)]*
-- **১০. Since we grow the locally, we need not to _____ it.** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CIT book 945 (ET: N/A)]*
-- **What is the meaning of “see eye to eye”?** *[BCC Assistant Programmer 11.11.2023 CIT book 548 (ET: N/A)]*
-- **Make sentences with the following (any five): (a) keep pace with (b) make up one's mind (c) put up with (d) take after (e) well off (f) on the sly (g) in case of.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CIT book 669 (ET: N/A)]*
-- **অর্থসহ বাক্য রচনা করুন: A Black Sheep, Crocodile tears, Straw Vote, Bed of roses, Hard and fast.** *[BARC Data Entry Officer 10.09.2022 CIT book 703 (ET: N/A)]*
-- **Make sentences with the following: (a) Play fast and loose. (b) A piece of cake. (c) Beat around the bush. (d) Back against the wall. (e) Eat like a horse.** *[Software Assistant Programmer 13.10.2022 CIT book 712 (ET: N/A)]*
-- **Make sentence: (a) A dark horse (b) Ever and anon.** *[BOF Assistant Programmer 2022 CIT book 735 (ET: MIST)]*
-- **“Run with the hare and hunt with the hounds: - কথাটির বাংলা প্রবাদ কী?** *[BWMRI Assistant Maintenance Engineer 2022 CIT book 736 (ET: N/A)]*
-- **What is the meaning of the phrase “Carry the day”?** *[BWMRI Assistant Maintenance Engineer 2022 CIT book 736 (ET: N/A)]*
-- **৪. অর্থসহ বাক্য রচনা কর: (a) Blue Blood (b) Baker's dozen** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CIT book 943 (ET: N/A)]*
-- **৬. Phrases and Idioms : Eleventh Hours.** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CIT book 945 (ET: N/A)]*
-- **What is the Opposite word of Transparent?** *[PGCB Assistant Engineer (CSE) 17.05.2024 CIT book 402 (ET: BUET)]*
-- **Antonym of “fantasy”:** *[BCC Assistant Programmer 11.11.2023 CIT book 547 (ET: N/A)]*
-- **When the writer uses the word “prosperous” to describe the voyage, what does he mean?** *[BWMRI Assistant Maintenance Engineer 2022 CIT book 736 (ET: N/A)]*
-- **What 2 synonyms of the word “Accordingly”?** *[BWMRI Assistant Maintenance Engineer 2022 CIT book 736 (ET: N/A)]*
-- **১. What is the synonym of Certainly?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CIT book 945 (ET: N/A)]*
+- **what is the verb of habit?** *[PGCB Assistant Engineer (CSE) 17.05.2024 CMPCT 401 (ET: BUET)]*
+- **Write sentence with meaning from the following phrase and idioms: Break the ice, A pain in the neck, Fit as a fiddle, Burn bridges, So far so good** *[Sheikh Kamal IT Training & Incubation Center Assistant Programmer/Instructor 04.08.2023 CMPCT 599 (ET: N/A)]*
+- **১০. Since we grow the locally, we need not to _____ it.** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CMPCT 945 (ET: N/A)]*
+- **What is the meaning of “see eye to eye”?** *[BCC Assistant Programmer 11.11.2023 CMPCT 548 (ET: N/A)]*
+- **Make sentences with the following (any five): (a) keep pace with (b) make up one's mind (c) put up with (d) take after (e) well off (f) on the sly (g) in case of.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CMPCT 669 (ET: N/A)]*
+- **অর্থসহ বাক্য রচনা করুন: A Black Sheep, Crocodile tears, Straw Vote, Bed of roses, Hard and fast.** *[BARC Data Entry Officer 10.09.2022 CMPCT 703 (ET: N/A)]*
+- **Make sentences with the following: (a) Play fast and loose. (b) A piece of cake. (c) Beat around the bush. (d) Back against the wall. (e) Eat like a horse.** *[Software Assistant Programmer 13.10.2022 CMPCT 712 (ET: N/A)]*
+- **Make sentence: (a) A dark horse (b) Ever and anon.** *[BOF Assistant Programmer 2022 CMPCT 735 (ET: MIST)]*
+- **“Run with the hare and hunt with the hounds: - কথাটির বাংলা প্রবাদ কী?** *[BWMRI Assistant Maintenance Engineer 2022 CMPCT 736 (ET: N/A)]*
+- **What is the meaning of the phrase “Carry the day”?** *[BWMRI Assistant Maintenance Engineer 2022 CMPCT 736 (ET: N/A)]*
+- **৪. অর্থসহ বাক্য রচনা কর: (a) Blue Blood (b) Baker's dozen** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CMPCT 943 (ET: N/A)]*
+- **৬. Phrases and Idioms : Eleventh Hours.** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CMPCT 945 (ET: N/A)]*
+- **What is the Opposite word of Transparent?** *[PGCB Assistant Engineer (CSE) 17.05.2024 CMPCT 402 (ET: BUET)]*
+- **Antonym of “fantasy”:** *[BCC Assistant Programmer 11.11.2023 CMPCT 547 (ET: N/A)]*
+- **When the writer uses the word “prosperous” to describe the voyage, what does he mean?** *[BWMRI Assistant Maintenance Engineer 2022 CMPCT 736 (ET: N/A)]*
+- **What 2 synonyms of the word “Accordingly”?** *[BWMRI Assistant Maintenance Engineer 2022 CMPCT 736 (ET: N/A)]*
+- **১. What is the synonym of Certainly?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CMPCT 945 (ET: N/A)]*
 
 ## Essay, Paragraph & Focus Writing (0, 37)
 
@@ -600,42 +600,42 @@ In conclusion, a cashless Bangladesh is possible only when every citizen becomes
 
 **Previous Written questions:**
 - **Focus Writing in English: "The Role of Sustainable Banking in Achieving the UN Sustainable Development Goals (SDGs) in Bangladesh."** *[Officer (IT) 31 Jul 2026 bscs 01 (ET: N/A)]*
-- **Write an essay on “Digital Citizenship on Social Media” using the following hints:** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CIT book 1463 (ET: N/A)], [ENGLISH, Subject Code: 102, Marks: 40 - Passport Office Assistant Programmer 2024 (ET: N/A)]*
+- **Write an essay on “Digital Citizenship on Social Media” using the following hints:** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CMPCT 1463 (ET: N/A)], [ENGLISH, Subject Code: 102, Marks: 40 - Passport Office Assistant Programmer 2024 (ET: N/A)]*
 - **(e) Write a short paragraph arguing for or against the statement "AI will eventually replace human workers in most professions."** *[NPCBL Sub Assistant Engineer: Cyber Security Analyst Date: 11 July 2026 (ET: N/A)]*
-- **Paragraph on: Three Zero theory** *[BREB Assistant Programmer (AP) 21.02.2025 CIT book 1336 (ET: N/A)]*
-- **Write an essay on "Corruption in the ICT Sector in Bangladesh" using the hints given below: [Hints: Introduction- Types of corruption- Causes of corruption- Effects of corruption-Remedies- Conclusion]** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CIT book 1357 (ET: N/A)]*
-- **Write an essay on 'The Internet' using the hints given below:** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CIT book 1348 (ET: N/A)]*
-- **Write short note on:** "The role of AI and machine language mitigate challenges of cyber attack on banking system" 100 to 150 Words. *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CIT book 1324 (ET: DU)]*
-- **Roadside tree plantation in reducing noise pollution.** *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 CIT book 312 (ET: N/A)]*
-- **Write an essay on 'Modern Technology and Its Effect on Student Academic Achievements' within 150 (+/- 10% ) words.** *[Combined Bank Senior Officer (IT) 17.05.2024 CIT book 322 (ET: BIBM)]*
-- **Write a short composition "The Role of computer on education system in Bangladesh".** *[Combined Bank Assistant Programmer 09.02.2024 CIT book 299 (ET: BIBM)]*
-- **Focus in English: “Impacts of air pollution on human health” within 150 (+-10%) word.** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 CIT book 312 (ET: BIBM)]*
-- **Focus Writing in English** *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 CIT book 431 (ET: BIBM)]*
+- **Paragraph on: Three Zero theory** *[BREB Assistant Programmer (AP) 21.02.2025 CMPCT 1336 (ET: N/A)]*
+- **Write an essay on "Corruption in the ICT Sector in Bangladesh" using the hints given below: [Hints: Introduction- Types of corruption- Causes of corruption- Effects of corruption-Remedies- Conclusion]** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CMPCT 1357 (ET: N/A)]*
+- **Write an essay on 'The Internet' using the hints given below:** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CMPCT 1348 (ET: N/A)]*
+- **Write short note on:** "The role of AI and machine language mitigate challenges of cyber attack on banking system" 100 to 150 Words. *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CMPCT 1324 (ET: DU)]*
+- **Roadside tree plantation in reducing noise pollution.** *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 CMPCT 312 (ET: N/A)]*
+- **Write an essay on 'Modern Technology and Its Effect on Student Academic Achievements' within 150 (+/- 10% ) words.** *[Combined Bank Senior Officer (IT) 17.05.2024 CMPCT 322 (ET: BIBM)]*
+- **Write a short composition "The Role of computer on education system in Bangladesh".** *[Combined Bank Assistant Programmer 09.02.2024 CMPCT 299 (ET: BIBM)]*
+- **Focus in English: “Impacts of air pollution on human health” within 150 (+-10%) word.** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 CMPCT 312 (ET: BIBM)]*
+- **Focus Writing in English** *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 CMPCT 431 (ET: BIBM)]*
 - **Focus Writing in English: The Importance of Digital Literacy in Expanding Cashless Transactions in Bangladesh: Discuss how digital skills influence financial inclusion, the adoption of digital payment systems, and the challenges of building a cashless economy.** *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)]*
-- **The role of ICT in education sector** *[Sonali & Janata Bank Officer (IT) 14.10.2023 CIT book 529 (ET: MIST)]*
-- **Write an essay on 'Women's Empowerment and Gender Equality in Bangladesh' within 200 (+/- 10%) words.** *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 CIT book 530 (ET: MIST)]*
-- **Essay on "Digital Financial Literacy"** *[Combined Bank Assistant Programmer 09.06.2023 CIT book 497 (ET: N/A)]*
-- **Focus writing in English: Metro Rail Equal Opportunity** *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 CIT book 559 (ET: BIBM)]*
+- **The role of ICT in education sector** *[Sonali & Janata Bank Officer (IT) 14.10.2023 CMPCT 529 (ET: MIST)]*
+- **Write an essay on 'Women's Empowerment and Gender Equality in Bangladesh' within 200 (+/- 10%) words.** *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 CMPCT 530 (ET: MIST)]*
+- **Essay on "Digital Financial Literacy"** *[Combined Bank Assistant Programmer 09.06.2023 CMPCT 497 (ET: N/A)]*
+- **Focus writing in English: Metro Rail Equal Opportunity** *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 CMPCT 559 (ET: BIBM)]*
 - **Write a composition: E-commerce in Bangladesh** *[BREB Assistant Programmer 18.02.2023 (ET: N/A)]*
-- **Growing use to technology in the Financial Service Industry.** *[Bangladesh Bank Assistant Programmer 03.02.2023 CIT book 439 (ET: BIBM)]*
-- **Focus English (Harm of durg)** *[Sonali & Janata Bank Ltd. Assistant Database Administrator 2022 CIT book 663 (ET: N/A)]*
-- **Write an essay on any one of the following using the hints given below: a) Technical Education. [Hints: Introduction — What technical education is — importance — Role of the government — Conclusion.] b) Environment Pollution. [Hints: Introduction — What environment polluton is — Sources of pollution — Effects on environment — impacts of human health — How to prevent the pollution — Conclusion.]** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CIT book 668 (ET: N/A)]*
-- **Write an essay on safe Environment/ [Hints : Introduction – relation between life and environment – actions taken by the government to protect environment – individual actions to ensure safe environment – conclusion]** *[Software Assistant Programmer 13.10.2022 CIT book 711 (ET: N/A)]*
-- **Write brief paragraph on “Patience is the mother of success.”** *[BOF Assistant Programmer 2022 CIT book 735 (ET: MIST)]*
-- **Write an eassy on the “Role of Telecommunications in supporting economic and business activities during three Covid-19 pandemic situations.”** *[BTRC Sub-Assistant Director (Technical) 2021 CIT book 811 (ET: IBA)]*
-- **English Focus: Bhasan Char- A Safe Home for Rohingya Refugees.** *[6 Banks & Financial Institutions Assistant Programmer 2021 CIT book 837 (ET: N/A)]*
-- **Composition: English** *[RAKUB Network System Engineer (PO) 10.10.2021 CIT book 844 (ET: N/A)]*
-- **Write a composition: Edge Computing** *[RAKUB Programmer (PO) 12.10.2021 CIT book 854 (ET: N/A)]*
-- **Write a composition: “Block chain technology”** *[RAKUB Maintenance Engineer (PO) 05.10.2021 CIT book 858 (ET: N/A)]*
-- **Write a Composition in English: “Social Media Platform” are now the greatest threat to Democracy.** *[BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 CIT book 875 (ET: BUET)]*
-- **English focus: Telecommunication in Developing Economic sector.** *[Sonali Bank Ltd. Officer IT 2021 CIT book 910 (ET: N/A)]*
-- **Write a short note on “Digital Bangladesh”** *[BOF Assistant Engineer (EEE/ME/CSE) 2021 CIT book 923 (ET: N/A)]*
-- **English: Confront the Rumors of Social Media.** *[Rupali Bank Limited Assistant Network Engineer (ANE) 2021 CIT book 930 (ET: CTI)]*
-- **Some people may think that long-term imprisonment is helpful in reducing crime, and some people think that there are other options to reduce crime. Discuss both vies and your opinion with an example?** *[BSEC Assistant Director (MIS) 2021 CIT book 938 (ET: IBA)]*
-- **Write an Essay: Climate change Impact in Bangladesh.** *[Janata Bank Assistant System Administrator 2021 CIT book 940 (ET: N/A)]*
+- **Growing use to technology in the Financial Service Industry.** *[Bangladesh Bank Assistant Programmer 03.02.2023 CMPCT 439 (ET: BIBM)]*
+- **Focus English (Harm of durg)** *[Sonali & Janata Bank Ltd. Assistant Database Administrator 2022 CMPCT 663 (ET: N/A)]*
+- **Write an essay on any one of the following using the hints given below: a) Technical Education. [Hints: Introduction — What technical education is — importance — Role of the government — Conclusion.] b) Environment Pollution. [Hints: Introduction — What environment polluton is — Sources of pollution — Effects on environment — impacts of human health — How to prevent the pollution — Conclusion.]** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CMPCT 668 (ET: N/A)]*
+- **Write an essay on safe Environment/ [Hints : Introduction – relation between life and environment – actions taken by the government to protect environment – individual actions to ensure safe environment – conclusion]** *[Software Assistant Programmer 13.10.2022 CMPCT 711 (ET: N/A)]*
+- **Write brief paragraph on “Patience is the mother of success.”** *[BOF Assistant Programmer 2022 CMPCT 735 (ET: MIST)]*
+- **Write an eassy on the “Role of Telecommunications in supporting economic and business activities during three Covid-19 pandemic situations.”** *[BTRC Sub-Assistant Director (Technical) 2021 CMPCT 811 (ET: IBA)]*
+- **English Focus: Bhasan Char- A Safe Home for Rohingya Refugees.** *[6 Banks & Financial Institutions Assistant Programmer 2021 CMPCT 837 (ET: N/A)]*
+- **Composition: English** *[RAKUB Network System Engineer (PO) 10.10.2021 CMPCT 844 (ET: N/A)]*
+- **Write a composition: Edge Computing** *[RAKUB Programmer (PO) 12.10.2021 CMPCT 854 (ET: N/A)]*
+- **Write a composition: “Block chain technology”** *[RAKUB Maintenance Engineer (PO) 05.10.2021 CMPCT 858 (ET: N/A)]*
+- **Write a Composition in English: “Social Media Platform” are now the greatest threat to Democracy.** *[BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 CMPCT 875 (ET: BUET)]*
+- **English focus: Telecommunication in Developing Economic sector.** *[Sonali Bank Ltd. Officer IT 2021 CMPCT 910 (ET: N/A)]*
+- **Write a short note on “Digital Bangladesh”** *[BOF Assistant Engineer (EEE/ME/CSE) 2021 CMPCT 923 (ET: N/A)]*
+- **English: Confront the Rumors of Social Media.** *[Rupali Bank Limited Assistant Network Engineer (ANE) 2021 CMPCT 930 (ET: CTI)]*
+- **Some people may think that long-term imprisonment is helpful in reducing crime, and some people think that there are other options to reduce crime. Discuss both vies and your opinion with an example?** *[BSEC Assistant Director (MIS) 2021 CMPCT 938 (ET: IBA)]*
+- **Write an Essay: Climate change Impact in Bangladesh.** *[Janata Bank Assistant System Administrator 2021 CMPCT 940 (ET: N/A)]*
 - **Write a paragraph on “Post-corona Green Recovery Plans and Progress in Bangladesh” in English.** *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
-- **Write a paragraph on “Importance of Information Technology” in the economic development of Bangladesh.** *[Combined Bank Senior Officer (IT/ICT) 2019 CIT book 1116 (ET: DU)]*
-- **Focus Writing: Impact of ICT in Banking.** *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 CIT book 1165 (ET: N/A)]*
+- **Write a paragraph on “Importance of Information Technology” in the economic development of Bangladesh.** *[Combined Bank Senior Officer (IT/ICT) 2019 CMPCT 1116 (ET: DU)]*
+- **Focus Writing: Impact of ICT in Banking.** *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 CMPCT 1165 (ET: N/A)]*
 
 ## Prepositions (27, 8)
 
@@ -812,43 +812,43 @@ reach* — “*discuss about the matter*” is wrong.
 *Source: own knowledge (standard English preposition usage)*
 
 **Previous MCQ questions:**
-- **Fill in the blank: The scientist looked _____ the microscope.** *[DPDC Assistant Manager (ICT) 27.06.2025 CIT book 1 (ET: BUET)]*
-- **The concert was cancelled _____ the heavy rain.** *[DPDC Assistant Manager (ICT) 27.06.2025 CIT book 1 (ET: BUET)]*
-- **They went _____ the rain.** *[PGCB Assistant Engineer (CSE) 05.04.2024 CIT book 4 (ET: BUET)]*
-- **Credit Tk. 6000 _____ my account.** *[PGCB Assistant Engineer (CSE) 05.04.2024 CIT book 5 (ET: BUET)]*
-- **Pick appropriate preposition and complete: 'The man is absorbed _____ meditation.'** *[Combined Bank Officer (IT) 04.10.2024 CIT book 10 (ET: BIBM)]*
-- **Fill in the blank with right option: 'I am looking forward-you.'** *[Combined Bank Officer (IT) 04.10.2024 CIT book 10 (ET: BIBM)]*
-- **Put appropriate preposition for the sentence below:- Some writer sink ______ oblivion in course of time.** *[BPDB Assistant Engineer (CSE) 24.02.2023 CIT book 30 (ET: BUET)]*
-- **BPDB look ______** *[BPDB Assistant Engineer (CSE) 24.02.2023 CIT book 31 (ET: BUET)]*
-- **He complied ______ my request.** *[BTRC Assistant Director (Technical) 2022 CIT book 64 (ET: MIST)]*
-- **I haven't seen you ______ a week.** *[BTCL Junior Assistant Manager (JAM) 2022 CIT book 58 (ET: BUET)]*
-- **Her proposal ______ the new ICT policy seems more suitable than any of the others.** *[BTCL Junior Assistant Manager (JAM) 2022 CIT book 59 (ET: BUET)]*
-- **______ the forthcoming training, we able to find the skilled engineers.** *[BTCL Junior Assistant Manager (JAM) 2022 CIT book 59 (ET: BUET)]*
-- **Choose the appropriate preposition: Average price of food decreased ______ 13%** *[BPSC Instructor 31.10.2022 CIT book 67 (ET: N/A)]*
-- **Choose the right preposition: Rice sells ______ 50 TK a kg.** *[BPSC Instructor 31.10.2022 CIT book 70 (ET: N/A)]*
-- **Choose the right option: ‘The engineer insists on ______ good materials.’** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 52 (ET: N/A)]*
-- **Fill in the blank with appropriate preposition: ‘Don't worry ______ me. i'll be alright.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 55 (ET: N/A)]*
-- **Swimming is conducive ______ health.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CIT book 49 (ET: N/A)]*
-- **He was guilty ______ contempt of court.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CIT book 50 (ET: N/A)]*
-- **The police were informed ______ the matter.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CIT book 50 (ET: N/A)]*
-- **I differ ____ you ____ this question.** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 133 (ET: N/A)]*
-- **Fill in the blank with correct preposition. He is devoid ______ Commonsense.** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 CIT book 118 (ET: N/A)]*
-- **________ opportunity comes responsibility.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CIT book 122 (ET: N/A)]*
-- **________ the year 2014 and 2019, I was a student of University of Dhaka.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CIT book 122 (ET: N/A)]*
-- **Choose the correct preposition for the sentence: I reminded him ________ his appointment.** *[BPSC Senior Instructor (MEW) 2021 CIT book 142 (ET: N/A)]*
-- **Choose the correct preposition: Be aware ________ lies.** *[BPSC Senior Instructor (MEW) 2021 CIT book 145 (ET: N/A)]*
-- **Reading is very good ________ children’s intellectual development** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 169 (ET: N/A)]*
-- **Pick appropriate preposition and complete: [ উপযুক্ত preposition বসিয়ে বাক্যটি সম্পূর্ণ করো— ] ‘The man is absorbed ___ meditation.’** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [BTBX it book 494]]*
+- **Fill in the blank: The scientist looked _____ the microscope.** *[DPDC Assistant Manager (ICT) 27.06.2025 CMPCT 1 (ET: BUET)]*
+- **The concert was cancelled _____ the heavy rain.** *[DPDC Assistant Manager (ICT) 27.06.2025 CMPCT 1 (ET: BUET)]*
+- **They went _____ the rain.** *[PGCB Assistant Engineer (CSE) 05.04.2024 CMPCT 4 (ET: BUET)]*
+- **Credit Tk. 6000 _____ my account.** *[PGCB Assistant Engineer (CSE) 05.04.2024 CMPCT 5 (ET: BUET)]*
+- **Pick appropriate preposition and complete: 'The man is absorbed _____ meditation.'** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 10 (ET: BIBM)]*
+- **Fill in the blank with right option: 'I am looking forward-you.'** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 10 (ET: BIBM)]*
+- **Put appropriate preposition for the sentence below:- Some writer sink ______ oblivion in course of time.** *[BPDB Assistant Engineer (CSE) 24.02.2023 CMPCT 30 (ET: BUET)]*
+- **BPDB look ______** *[BPDB Assistant Engineer (CSE) 24.02.2023 CMPCT 31 (ET: BUET)]*
+- **He complied ______ my request.** *[BTRC Assistant Director (Technical) 2022 CMPCT 64 (ET: MIST)]*
+- **I haven't seen you ______ a week.** *[BTCL Junior Assistant Manager (JAM) 2022 CMPCT 58 (ET: BUET)]*
+- **Her proposal ______ the new ICT policy seems more suitable than any of the others.** *[BTCL Junior Assistant Manager (JAM) 2022 CMPCT 59 (ET: BUET)]*
+- **______ the forthcoming training, we able to find the skilled engineers.** *[BTCL Junior Assistant Manager (JAM) 2022 CMPCT 59 (ET: BUET)]*
+- **Choose the appropriate preposition: Average price of food decreased ______ 13%** *[BPSC Instructor 31.10.2022 CMPCT 67 (ET: N/A)]*
+- **Choose the right preposition: Rice sells ______ 50 TK a kg.** *[BPSC Instructor 31.10.2022 CMPCT 70 (ET: N/A)]*
+- **Choose the right option: ‘The engineer insists on ______ good materials.’** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CMPCT 52 (ET: N/A)]*
+- **Fill in the blank with appropriate preposition: ‘Don't worry ______ me. i'll be alright.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CMPCT 55 (ET: N/A)]*
+- **Swimming is conducive ______ health.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CMPCT 49 (ET: N/A)]*
+- **He was guilty ______ contempt of court.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CMPCT 50 (ET: N/A)]*
+- **The police were informed ______ the matter.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CMPCT 50 (ET: N/A)]*
+- **I differ ____ you ____ this question.** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CMPCT 133 (ET: N/A)]*
+- **Fill in the blank with correct preposition. He is devoid ______ Commonsense.** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 CMPCT 118 (ET: N/A)]*
+- **________ opportunity comes responsibility.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CMPCT 122 (ET: N/A)]*
+- **________ the year 2014 and 2019, I was a student of University of Dhaka.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CMPCT 122 (ET: N/A)]*
+- **Choose the correct preposition for the sentence: I reminded him ________ his appointment.** *[BPSC Senior Instructor (MEW) 2021 CMPCT 142 (ET: N/A)]*
+- **Choose the correct preposition: Be aware ________ lies.** *[BPSC Senior Instructor (MEW) 2021 CMPCT 145 (ET: N/A)]*
+- **Reading is very good ________ children’s intellectual development** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CMPCT 169 (ET: N/A)]*
+- **Pick appropriate preposition and complete: [ উপযুক্ত preposition বসিয়ে বাক্যটি সম্পূর্ণ করো— ] ‘The man is absorbed ___ meditation.’** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [BTBX 494]]*
 
 **Previous Written questions:**
-- **Fill in the blank: The scientist looked _______ the microscope.** *[DPDC Assistant Manager (ICT) 27.06.2025 CIT book 1368 (ET: BUET)]*
-- **Preposition: 2** *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 CIT book 508 (ET: N/A)]*
-- **Fill in the gap with appropriate preposition: A Citizen enjoys a lot of rights in times of peace. But sometimes he has to give (a) _____ some of his rights and privileges voluntarily in order (b) _____ keep the independence of his country secure. When his country is (c) _____ war his only duty is to switch (d) _____ all his efforts to the defense of his country.** *[BOF Assistant Programmer 2022 CIT book 735 (ET: MIST)]*
-- **Fill in the blanks with appropriate phrase; “He refused to attend the meeting _____ his illness.** *[BWMRI Assistant Maintenance Engineer 2022 CIT book 736 (ET: N/A)]*
-- **Fill in the blank: I count _____ your help.** *[BWMRI Assistant Maintenance Engineer 2022 CIT book 736 (ET: N/A)]*
-- **Filling the gaps with appropriate word: a) I started _____ Chattogram. b) She has no ability _____ painting. c) Every member of my _____ family d) They as well as he _____ wrong. e) Time and tide _____ for none.** *[BOF Assistant Engineer (EEE/ME/CSE) 2021 CIT book 923 (ET: N/A)]*
-- **৫. Fill in the Gap: (a) I am sorry _____ the mistake. (b) _____ his being innocent of the crime, the judge sentenced him to one year imprison.** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CIT book 943 (ET: N/A)]*
-- **৮. What's the time _____ your watch?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CIT book 945 (ET: N/A)]*
+- **Fill in the blank: The scientist looked _______ the microscope.** *[DPDC Assistant Manager (ICT) 27.06.2025 CMPCT 1368 (ET: BUET)]*
+- **Preposition: 2** *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 CMPCT 508 (ET: N/A)]*
+- **Fill in the gap with appropriate preposition: A Citizen enjoys a lot of rights in times of peace. But sometimes he has to give (a) _____ some of his rights and privileges voluntarily in order (b) _____ keep the independence of his country secure. When his country is (c) _____ war his only duty is to switch (d) _____ all his efforts to the defense of his country.** *[BOF Assistant Programmer 2022 CMPCT 735 (ET: MIST)]*
+- **Fill in the blanks with appropriate phrase; “He refused to attend the meeting _____ his illness.** *[BWMRI Assistant Maintenance Engineer 2022 CMPCT 736 (ET: N/A)]*
+- **Fill in the blank: I count _____ your help.** *[BWMRI Assistant Maintenance Engineer 2022 CMPCT 736 (ET: N/A)]*
+- **Filling the gaps with appropriate word: a) I started _____ Chattogram. b) She has no ability _____ painting. c) Every member of my _____ family d) They as well as he _____ wrong. e) Time and tide _____ for none.** *[BOF Assistant Engineer (EEE/ME/CSE) 2021 CMPCT 923 (ET: N/A)]*
+- **৫. Fill in the Gap: (a) I am sorry _____ the mistake. (b) _____ his being innocent of the crime, the judge sentenced him to one year imprison.** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CMPCT 943 (ET: N/A)]*
+- **৮. What's the time _____ your watch?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CMPCT 945 (ET: N/A)]*
 
 ## Sentence Correction, Transformation & Structure (24, 10)
 
@@ -1015,42 +1015,42 @@ Steps: (1) find the two ideas; (2) choose the joiner that keeps the same meaning
 *Source: own knowledge (standard English grammar/sentence-structure rules)*
 
 **Previous MCQ questions:**
-- **Which underlined part of the following sentence is incorrect?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 10 (ET: BIBM)]*
-- **Select the correct sentence from the following options.** *[Combined Bank Officer (IT) 04.10.2024 CIT book 10 (ET: BIBM)]*
-- **Choose the correct sentence:** *[Petrobangla; Assistant Engineer 16/12/2022 CIT book 72 (ET: N/A)]*
-- **Fill in the blank. His brother is – he looks.** *[BPSC Instructor 31.10.2022 CIT book 68 (ET: N/A)]*
-- **Fill the blank: No Sooner had I reached the station ______ the train left** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 52 (ET: N/A)]*
-- **Add correct question tag to it: 'He excelled in sports ______?'** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 56 (ET: N/A)]*
-- **Choose the correct sentence:** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 58 (ET: N/A)]*
-- **Alice is one of the tallest girls (make it comparative)** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CIT book 48 (ET: N/A)]*
-- **The complex form of 'A rolling stone gathers no moss' is** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 132 (ET: N/A)]*
-- **Which statement is correct?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 133 (ET: N/A)]*
-- **“A rolling stone gathers no moss” The complex form of the sentence is-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 109 (ET: N/A)]*
-- **Which is the correct sentence?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 109 (ET: N/A)]*
-- **Choose the right sentence.** *[PGCB Sub-Assistant Engineer (Computer) 2021 CIT book 138 (ET: BUET)]*
-- **Choose the correct sentence.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CIT book 122 (ET: N/A)]*
-- **Choose the correct sentence.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CIT book 123 (ET: N/A)]*
-- **Choose the correct sentence.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CIT book 123 (ET: N/A)]*
-- **Fill in the blank of, A seventeen years old is not ________ to vote in an electron.** *[BREB Assistant Enforcement Coordinator 2021 CIT book 141 (ET: N/A)]*
-- **Which of the following is a compound sentence?** *[BPSC Senior Instructor (MEW) 2021 CIT book 144 (ET: N/A)]*
-- **Choose the correct option: You will help me ________ you?** *[BPSC Senior Instructor (MEW) 2021 CIT book 145 (ET: N/A)]*
-- **Which one of the following in an incorrect sentence?** *[BPSC Senior Instructor (MEW) 2021 CIT book 145 (ET: N/A)]*
-- **Choose the correct Option: ________ are present at the metting.** *[BPSC Senior Instructor (MEW) 2021 CIT book 146 (ET: N/A)]*
-- **He never thought what might come out of it, ____?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 91 (ET: N/A)]*
-- **The person with ________ you should ________ registering your complaint is the manager but he’s unavailable ________ the moment.** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 168 (ET: N/A)]*
-- **He really can’t work out, ________ he has to go to get ________ information he needs** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 169 (ET: N/A)]*
+- **Which underlined part of the following sentence is incorrect?** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 10 (ET: BIBM)]*
+- **Select the correct sentence from the following options.** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 10 (ET: BIBM)]*
+- **Choose the correct sentence:** *[Petrobangla; Assistant Engineer 16/12/2022 CMPCT 72 (ET: N/A)]*
+- **Fill in the blank. His brother is – he looks.** *[BPSC Instructor 31.10.2022 CMPCT 68 (ET: N/A)]*
+- **Fill the blank: No Sooner had I reached the station ______ the train left** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CMPCT 52 (ET: N/A)]*
+- **Add correct question tag to it: 'He excelled in sports ______?'** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CMPCT 56 (ET: N/A)]*
+- **Choose the correct sentence:** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CMPCT 58 (ET: N/A)]*
+- **Alice is one of the tallest girls (make it comparative)** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CMPCT 48 (ET: N/A)]*
+- **The complex form of 'A rolling stone gathers no moss' is** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CMPCT 132 (ET: N/A)]*
+- **Which statement is correct?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CMPCT 133 (ET: N/A)]*
+- **“A rolling stone gathers no moss” The complex form of the sentence is-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CMPCT 109 (ET: N/A)]*
+- **Which is the correct sentence?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CMPCT 109 (ET: N/A)]*
+- **Choose the right sentence.** *[PGCB Sub-Assistant Engineer (Computer) 2021 CMPCT 138 (ET: BUET)]*
+- **Choose the correct sentence.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CMPCT 122 (ET: N/A)]*
+- **Choose the correct sentence.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CMPCT 123 (ET: N/A)]*
+- **Choose the correct sentence.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CMPCT 123 (ET: N/A)]*
+- **Fill in the blank of, A seventeen years old is not ________ to vote in an electron.** *[BREB Assistant Enforcement Coordinator 2021 CMPCT 141 (ET: N/A)]*
+- **Which of the following is a compound sentence?** *[BPSC Senior Instructor (MEW) 2021 CMPCT 144 (ET: N/A)]*
+- **Choose the correct option: You will help me ________ you?** *[BPSC Senior Instructor (MEW) 2021 CMPCT 145 (ET: N/A)]*
+- **Which one of the following in an incorrect sentence?** *[BPSC Senior Instructor (MEW) 2021 CMPCT 145 (ET: N/A)]*
+- **Choose the correct Option: ________ are present at the metting.** *[BPSC Senior Instructor (MEW) 2021 CMPCT 146 (ET: N/A)]*
+- **He never thought what might come out of it, ____?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CMPCT 91 (ET: N/A)]*
+- **The person with ________ you should ________ registering your complaint is the manager but he’s unavailable ________ the moment.** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CMPCT 168 (ET: N/A)]*
+- **He really can’t work out, ________ he has to go to get ________ information he needs** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CMPCT 169 (ET: N/A)]*
 
 **Previous Written questions:**
-- **Answer the following questions.** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CIT book 1463 (ET: N/A)], [ENGLISH, Subject Code: 102, Marks: 40 - Passport Office Assistant Programmer 2024 (ET: N/A)]*
+- **Answer the following questions.** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CMPCT 1463 (ET: N/A)], [ENGLISH, Subject Code: 102, Marks: 40 - Passport Office Assistant Programmer 2024 (ET: N/A)]*
 - **(d) Correct the sentence:** *[NPCBL Sub Assistant Engineer: Cyber Security Analyst Date: 11 July 2026 (ET: N/A)]*
-- **Rewrite the following sentences using the instruction given in the brackets:** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CIT book 1358 (ET: N/A)]*
-- **Rewrite the following sentences and use the idiom as directed:** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CIT book 1348 (ET: N/A)]*
-- **Correct the sentence : He joined army** *[PGCB Assistant Engineer (CSE) 17.05.2024 CIT book 402 (ET: BUET)]*
-- **Change right sentence compund, intrrogative, exclamatory** *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 CIT book 508 (ET: N/A)]*
-- **Sentence correction: 2** *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 CIT book 508 (ET: N/A)]*
-- **English Transformation of Sentence (Voice change, Simple to complex, Superlative to comparative etc)** *[NSDA Assistant Programmer Date: 04-03-2022 CIT book 658 (ET: N/A)]*
-- **Correct the following sentence: (a) He is very popular among the villagers. (b) My father was died in 1995 (c) Give me a hot cup of tea. (d) Rifat will visit us recently. (e) My best friend had left this town last Sunday.** *[Software Assistant Programmer 13.10.2022 CIT book 712 (ET: N/A)]*
-- **৪. Which sentence is correct?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CIT book 945 (ET: N/A)]*
+- **Rewrite the following sentences using the instruction given in the brackets:** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CMPCT 1358 (ET: N/A)]*
+- **Rewrite the following sentences and use the idiom as directed:** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CMPCT 1348 (ET: N/A)]*
+- **Correct the sentence : He joined army** *[PGCB Assistant Engineer (CSE) 17.05.2024 CMPCT 402 (ET: BUET)]*
+- **Change right sentence compund, intrrogative, exclamatory** *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 CMPCT 508 (ET: N/A)]*
+- **Sentence correction: 2** *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 CMPCT 508 (ET: N/A)]*
+- **English Transformation of Sentence (Voice change, Simple to complex, Superlative to comparative etc)** *[NSDA Assistant Programmer Date: 04-03-2022 CMPCT 658 (ET: N/A)]*
+- **Correct the following sentence: (a) He is very popular among the villagers. (b) My father was died in 1995 (c) Give me a hot cup of tea. (d) Rifat will visit us recently. (e) My best friend had left this town last Sunday.** *[Software Assistant Programmer 13.10.2022 CMPCT 712 (ET: N/A)]*
+- **৪. Which sentence is correct?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CMPCT 945 (ET: N/A)]*
 
 ## Tenses, Verb Forms & Conditionals (23, 2)
 
@@ -1237,33 +1237,33 @@ and the inverted form **Had I known…** (= *If I had known…*).
 *Source: own knowledge (standard English tense and conditional rules)*
 
 **Previous MCQ questions:**
-- **You should not _____ back with your teachers.** *[DPDC Assistant Manager (ICT) 27.06.2025 CIT book 1 (ET: BUET)]*
-- **I would ______ left the job than** *[BPDB Assistant Engineer (CSE) 24.02.2023 CIT book 29 (ET: BUET)]*
-- **My doctor knew that I would eventually recover and to kind of work ______ before.** *[RPGCL Assistant Engineer 2022 CIT book 37 (ET: MIST)]*
-- **It ______ I would not lose temper.** *[BTCL Junior Assistant Manager (JAM) 2022 CIT book 58 (ET: BUET)]*
-- **The price of gold as well as silver ______ risen.** *[BTCL Junior Assistant Manager (JAM) 2022 CIT book 58 (ET: BUET)]*
-- **Shariful ______ overtime for the last two weeks.** *[BTCL Junior Assistant Manager (JAM) 2022 CIT book 58 (ET: BUET)]*
-- **Big Ship Ltd. set up a cold storage in Rajshahi for preserving agricultural products, but so far the company ______ the clearance from the Agriculture Ministry.** *[BTCL Junior Assistant Manager (JAM) 2022 CIT book 59 (ET: BUET)]*
-- **We hope that, by the end of this month, the cost of the maintenance of the tower ______.** *[BTCL Junior Assistant Manager (JAM) 2022 CIT book 59 (ET: BUET)]*
-- **Choose the correct form of verb: I (watch) an English movie last night.** *[BPSC Instructor 31.10.2022 CIT book 66 (ET: N/A)]*
-- **Would you mind ______ a folk song?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CIT book 51 (ET: N/A)]*
-- **If I had another pen, I ______ you.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CIT book 51 (ET: N/A)]*
-- **Complete the following sentence ‘Had I known you were waiting outside, I ______** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 CIT book 118 (ET: N/A)]*
-- **I wish you ________ the problem.** *[PGCB Sub-Assistant Engineer (Computer) 2021 CIT book 138 (ET: BUET)]*
-- **He speaks as if he ________ a leader.** *[PGCB Sub-Assistant Engineer (Computer) 2021 CIT book 138 (ET: BUET)]*
-- **Are you sure that you ________ the killer before?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CIT book 122 (ET: N/A)]*
-- **The Children were too flabbergasted ________.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CIT book 122 (ET: N/A)]*
-- **Good morning, ________ see the manager, please.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CIT book 122 (ET: N/A)]*
-- **You have been working since morning ________. (You have) your lunch yet?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CIT book 122 (ET: N/A)]*
-- **I would have made sure Rana was here ______ were coming.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CIT book 123 (ET: N/A)]*
-- **Use the right form of verb is the following sentence: I wish I ________ a car.** *[BPSC Senior Instructor (MEW) 2021 CIT book 142 (ET: N/A)]*
-- **Fill in the blank with the right option: The poor ________ born to suffer.** *[BPSC Senior Instructor (MEW) 2021 CIT book 143 (ET: N/A)]*
-- **Choose the correct option: Would you mind ________ the door?** *[BPSC Senior Instructor (MEW) 2021 CIT book 146 (ET: N/A)]*
-- **If you had come earlier, you would ________ found a good seat** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 168 (ET: N/A)]*
+- **You should not _____ back with your teachers.** *[DPDC Assistant Manager (ICT) 27.06.2025 CMPCT 1 (ET: BUET)]*
+- **I would ______ left the job than** *[BPDB Assistant Engineer (CSE) 24.02.2023 CMPCT 29 (ET: BUET)]*
+- **My doctor knew that I would eventually recover and to kind of work ______ before.** *[RPGCL Assistant Engineer 2022 CMPCT 37 (ET: MIST)]*
+- **It ______ I would not lose temper.** *[BTCL Junior Assistant Manager (JAM) 2022 CMPCT 58 (ET: BUET)]*
+- **The price of gold as well as silver ______ risen.** *[BTCL Junior Assistant Manager (JAM) 2022 CMPCT 58 (ET: BUET)]*
+- **Shariful ______ overtime for the last two weeks.** *[BTCL Junior Assistant Manager (JAM) 2022 CMPCT 58 (ET: BUET)]*
+- **Big Ship Ltd. set up a cold storage in Rajshahi for preserving agricultural products, but so far the company ______ the clearance from the Agriculture Ministry.** *[BTCL Junior Assistant Manager (JAM) 2022 CMPCT 59 (ET: BUET)]*
+- **We hope that, by the end of this month, the cost of the maintenance of the tower ______.** *[BTCL Junior Assistant Manager (JAM) 2022 CMPCT 59 (ET: BUET)]*
+- **Choose the correct form of verb: I (watch) an English movie last night.** *[BPSC Instructor 31.10.2022 CMPCT 66 (ET: N/A)]*
+- **Would you mind ______ a folk song?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CMPCT 51 (ET: N/A)]*
+- **If I had another pen, I ______ you.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CMPCT 51 (ET: N/A)]*
+- **Complete the following sentence ‘Had I known you were waiting outside, I ______** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 CMPCT 118 (ET: N/A)]*
+- **I wish you ________ the problem.** *[PGCB Sub-Assistant Engineer (Computer) 2021 CMPCT 138 (ET: BUET)]*
+- **He speaks as if he ________ a leader.** *[PGCB Sub-Assistant Engineer (Computer) 2021 CMPCT 138 (ET: BUET)]*
+- **Are you sure that you ________ the killer before?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CMPCT 122 (ET: N/A)]*
+- **The Children were too flabbergasted ________.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CMPCT 122 (ET: N/A)]*
+- **Good morning, ________ see the manager, please.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CMPCT 122 (ET: N/A)]*
+- **You have been working since morning ________. (You have) your lunch yet?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CMPCT 122 (ET: N/A)]*
+- **I would have made sure Rana was here ______ were coming.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CMPCT 123 (ET: N/A)]*
+- **Use the right form of verb is the following sentence: I wish I ________ a car.** *[BPSC Senior Instructor (MEW) 2021 CMPCT 142 (ET: N/A)]*
+- **Fill in the blank with the right option: The poor ________ born to suffer.** *[BPSC Senior Instructor (MEW) 2021 CMPCT 143 (ET: N/A)]*
+- **Choose the correct option: Would you mind ________ the door?** *[BPSC Senior Instructor (MEW) 2021 CMPCT 146 (ET: N/A)]*
+- **If you had come earlier, you would ________ found a good seat** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CMPCT 168 (ET: N/A)]*
 
 **Previous Written questions:**
-- **Right forms of verb.** *[NSDA Assistant Maintenance Engineer Date: 04-03-2022 CIT book 659 (ET: N/A)]*
-- **Use the correct form of verbs within brackets: (a) Medha walks fast lest she (be) late. (b) Why you (not attend) the meeting yesterday? (c) You had better (to speak) the truth. (d) The poor (to be) born to suffer. (e) The rose (call) the queen of all flowers.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CIT book 669 (ET: N/A)]*
+- **Right forms of verb.** *[NSDA Assistant Maintenance Engineer Date: 04-03-2022 CMPCT 659 (ET: N/A)]*
+- **Use the correct form of verbs within brackets: (a) Medha walks fast lest she (be) late. (b) Why you (not attend) the meeting yesterday? (c) You had better (to speak) the truth. (d) The poor (to be) born to suffer. (e) The rose (call) the queen of all flowers.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CMPCT 669 (ET: N/A)]*
 
 ## Parts of Speech & Sentence Elements (19, 2)
 
@@ -1426,29 +1426,29 @@ describing *English*) but *He speaks English **well*** (adverb describing *speak
 *Source: own knowledge (standard English grammar — parts of speech)*
 
 **Previous MCQ questions:**
-- **A clause must have.** *[PGCB Assistant Engineer (CSE) 05.04.2024 CIT book 5 (ET: BUET)]*
-- **It makes me nostalgic. Here nostalgic is a/an-** *[BPSC Instructor 31.10.2022 CIT book 68 (ET: N/A)]*
-- **‘Look before you leap.’ Here, before ‘ is used as a/an —** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 54 (ET: N/A)]*
-- **‘The door opened automatically.’ The verb in this sentence is –** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 54 (ET: N/A)]*
-- **'Do you enjoy teaching?' Here 'teaching' is a/an-** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 57 (ET: N/A)]*
-- **Survival is a/an ______.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CIT book 51 (ET: N/A)]*
-- **We are waiting for the bus The underlined part is ______.** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 CIT book 118 (ET: N/A)]*
-- **The warning of the authority falls on deaf ears. Here warning does the function of-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 109 (ET: N/A)]*
-- **Education is enlightening. Here 'enlightening' is:** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 110 (ET: N/A)]*
-- **The word “beautiful” is ________?** *[PGCB Sub-Assistant Engineer (Computer) 2021 CIT book 138 (ET: BUET)]*
-- **Girl কোন ধরনের noun?** *[BREB Assistant General Manager (O&M/E&C) 2021 CIT book 135 (ET: N/A)]*
-- **What type of noun is 'Kindness'?** *[BREB Assistant Enforcement Coordinator 2021 CIT book 142 (ET: N/A)]*
-- **A barking dog seldom bites. In the sentence, 'barking' is ________** *[BPSC Senior Instructor (MEW) 2021 CIT book 142 (ET: N/A)]*
-- **Choose the verb phrase:** *[BPSC Senior Instructor (MEW) 2021 CIT book 146 (ET: N/A)]*
-- **Fill in the blank with the right option: River is a/an ________ noun.** *[BPSC Senior Instructor (MEW) 2021 CIT book 146 (ET: N/A)]*
-- **Please come in. Here 'in' is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 91 (ET: N/A)]*
-- **They while their evenings with books and games. Here while is-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 168 (ET: N/A)]*
-- **People who pay their debts are trusted. Here who pay their debts is** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 168 (ET: N/A)]*
-- **I’ve got a week to finish this, ________ is just about long enough** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 169 (ET: N/A)]*
+- **A clause must have.** *[PGCB Assistant Engineer (CSE) 05.04.2024 CMPCT 5 (ET: BUET)]*
+- **It makes me nostalgic. Here nostalgic is a/an-** *[BPSC Instructor 31.10.2022 CMPCT 68 (ET: N/A)]*
+- **‘Look before you leap.’ Here, before ‘ is used as a/an —** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CMPCT 54 (ET: N/A)]*
+- **‘The door opened automatically.’ The verb in this sentence is –** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CMPCT 54 (ET: N/A)]*
+- **'Do you enjoy teaching?' Here 'teaching' is a/an-** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CMPCT 57 (ET: N/A)]*
+- **Survival is a/an ______.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CMPCT 51 (ET: N/A)]*
+- **We are waiting for the bus The underlined part is ______.** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 CMPCT 118 (ET: N/A)]*
+- **The warning of the authority falls on deaf ears. Here warning does the function of-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CMPCT 109 (ET: N/A)]*
+- **Education is enlightening. Here 'enlightening' is:** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CMPCT 110 (ET: N/A)]*
+- **The word “beautiful” is ________?** *[PGCB Sub-Assistant Engineer (Computer) 2021 CMPCT 138 (ET: BUET)]*
+- **Girl কোন ধরনের noun?** *[BREB Assistant General Manager (O&M/E&C) 2021 CMPCT 135 (ET: N/A)]*
+- **What type of noun is 'Kindness'?** *[BREB Assistant Enforcement Coordinator 2021 CMPCT 142 (ET: N/A)]*
+- **A barking dog seldom bites. In the sentence, 'barking' is ________** *[BPSC Senior Instructor (MEW) 2021 CMPCT 142 (ET: N/A)]*
+- **Choose the verb phrase:** *[BPSC Senior Instructor (MEW) 2021 CMPCT 146 (ET: N/A)]*
+- **Fill in the blank with the right option: River is a/an ________ noun.** *[BPSC Senior Instructor (MEW) 2021 CMPCT 146 (ET: N/A)]*
+- **Please come in. Here 'in' is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CMPCT 91 (ET: N/A)]*
+- **They while their evenings with books and games. Here while is-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CMPCT 168 (ET: N/A)]*
+- **People who pay their debts are trusted. Here who pay their debts is** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CMPCT 168 (ET: N/A)]*
+- **I’ve got a week to finish this, ________ is just about long enough** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CMPCT 169 (ET: N/A)]*
 
 **Previous Written questions:**
-- **I had a talk with him. Write the name of 'parts of speech' of the underlined word.** *[BWMRI Assistant Maintenance Engineer 2022 CIT book 736 (ET: N/A)]*
-- **২. Which one is collective noun? (a) Boy (b) Wood (c) Herd (d) Infancy** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CIT book 942 (ET: N/A)]*
+- **I had a talk with him. Write the name of 'parts of speech' of the underlined word.** *[BWMRI Assistant Maintenance Engineer 2022 CMPCT 736 (ET: N/A)]*
+- **২. Which one is collective noun? (a) Boy (b) Wood (c) Herd (d) Infancy** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CMPCT 942 (ET: N/A)]*
 
 ## Translation (Bangla ↔ English) (0, 19)
 
@@ -1632,24 +1632,24 @@ mirroring English structure — examiners reward fluency, not literalness.
 
 **Previous Written questions:**
 - **Translate the following passage into English:**
-- **Translation English to Bangla:** *[BREB Assistant Programmer (AP) 21.02.2025 CIT book 1336 (ET: N/A)]*
-- **Bengali to English:** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CIT book 1324 (ET: DU)]*
-- **Earth Day inspires green innovation through participatory and collective action and encourages the adoption of ho sustainable practices across the financial system. It, therefore, serves as an opportunity for financial institutions to engage with their stakeholders and demonstrates their commitment to sustainable practices. Thus, Earth Day carries a deep significance in proproting sustainable and responsible financing which is an example of environmentally conscious investment practices, Positive environmental outcomes will be easily achieved if all financial sectors, stakeholders and investors alike are part of a long-term plan to improve the environmental health of this planet, along with the financial and human health. We celebrate Earth Day around the world, let us reaffirm our commitment towards building a greener, more tolerant, liveable and sustainable future for our next generations.** *[Combined Bank Senior Officer (IT) 17.05.2024 CIT book 322 (ET: BIBM)]*
-- **Translation Bangla to English** *[Combined Bank Assistant Programmer 09.02.2024 CIT book 299 (ET: BIBM)], [NSDA Assistant Maintenance Engineer Date: 04-03-2022 CIT book 660 (ET: N/A)], [Bangladesh Bank Assistant Programmer 03.02.2023 CIT book 439 (ET: BIBM)], [Sonali Bank Ltd. Officer IT 2021 CIT book 910 (ET: N/A)], [Sonali & Janata Bank Officer (IT) 14.10.2023 CIT book 529 (ET: MIST)], [RAKUB Network System Engineer (PO) 10.10.2021 CIT book 844 (ET: N/A)], [RAKUB Programmer (PO) 12.10.2021 CIT book 854 (ET: N/A)], [RAKUB Maintenance Engineer (PO) 05.10.2021 CIT book 858 (ET: N/A)], [BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 CIT book 875 (ET: BUET)], [BREB Assistant General Manager (IT) 2021 CIT book 935 (ET: N/A)], [Janata Bank Assistant System Administrator 2021 CIT book 940 (ET: N/A)]*
-- **Bengali to English Translation:** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 CIT book 312 (ET: BIBM)]*
-- **Translation [Bangla to English]** *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 CIT book 431 (ET: BIBM)]*
+- **Translation English to Bangla:** *[BREB Assistant Programmer (AP) 21.02.2025 CMPCT 1336 (ET: N/A)]*
+- **Bengali to English:** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CMPCT 1324 (ET: DU)]*
+- **Earth Day inspires green innovation through participatory and collective action and encourages the adoption of ho sustainable practices across the financial system. It, therefore, serves as an opportunity for financial institutions to engage with their stakeholders and demonstrates their commitment to sustainable practices. Thus, Earth Day carries a deep significance in proproting sustainable and responsible financing which is an example of environmentally conscious investment practices, Positive environmental outcomes will be easily achieved if all financial sectors, stakeholders and investors alike are part of a long-term plan to improve the environmental health of this planet, along with the financial and human health. We celebrate Earth Day around the world, let us reaffirm our commitment towards building a greener, more tolerant, liveable and sustainable future for our next generations.** *[Combined Bank Senior Officer (IT) 17.05.2024 CMPCT 322 (ET: BIBM)]*
+- **Translation Bangla to English** *[Combined Bank Assistant Programmer 09.02.2024 CMPCT 299 (ET: BIBM)], [NSDA Assistant Maintenance Engineer Date: 04-03-2022 CMPCT 660 (ET: N/A)], [Bangladesh Bank Assistant Programmer 03.02.2023 CMPCT 439 (ET: BIBM)], [Sonali Bank Ltd. Officer IT 2021 CMPCT 910 (ET: N/A)], [Sonali & Janata Bank Officer (IT) 14.10.2023 CMPCT 529 (ET: MIST)], [RAKUB Network System Engineer (PO) 10.10.2021 CMPCT 844 (ET: N/A)], [RAKUB Programmer (PO) 12.10.2021 CMPCT 854 (ET: N/A)], [RAKUB Maintenance Engineer (PO) 05.10.2021 CMPCT 858 (ET: N/A)], [BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 CMPCT 875 (ET: BUET)], [BREB Assistant General Manager (IT) 2021 CMPCT 935 (ET: N/A)], [Janata Bank Assistant System Administrator 2021 CMPCT 940 (ET: N/A)]*
+- **Bengali to English Translation:** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 CMPCT 312 (ET: BIBM)]*
+- **Translation [Bangla to English]** *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 CMPCT 431 (ET: BIBM)]*
 - **Translate the following passage into English:** *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)]*
 - **Translation (Bangla to English)**
-- **Bangla to English Translation (Bank, Economy Related)** *[Combined Bank Assistant Programmer 09.06.2023 CIT book 497 (ET: N/A)]*
-- **Translate Bangla to English:** *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 CIT book 559 (ET: BIBM)]*
-- **বাংলা থেকে ইংরেজিতে অনুবাদ।** *[NSDA Assistant Programmer Date: 04-03-2022 CIT book 658 (ET: N/A)]*
-- **ইংরেজিতে অনুবাদ করুন: অভাবে স্বভাব নষ্ট, তেল এর চেয়ে পানি ভারী, তুমি আমাকে কেন এড়িয়ে চলছো?, তিনি এতোক্ষণে ঢাকায় পৌঁছে থাকবেন, আমি তাকে উপহাস করিনি।** *[BARC Data Entry Officer 10.09.2022 CIT book 703 (ET: N/A)]*
-- **Translate into English: (a) আমি যদি পরীক্ষায় প্রথম হতাম (b) পাপের ধন প্রায়শ্চিত্তে যায়। (c) আয় বুঝে ব্যয় কর। (d) যেমন বাপ, তেমন ব্যাটা।** *[BOF Assistant Programmer 2022 CIT book 735 (ET: MIST)]*
-- **৩. অনুবাদ কর: (a) তুমি কি গাড়ী চালাতে পারো? (b) মিথ্যা বলি ওনা।** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CIT book 943 (ET: N/A)]*
-- **৯. মহিলা ও শিশু বিষয়ক মন্ত্রণালয়ের নাম ইংরেজিতে লিখ।** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CIT book 945 (ET: N/A)]*
-- **বঙ্গবন্ধুকে নিয়ে চারটি বাংলা বাক্য ছিলো, সেগুলোর ইংরেজিতে ট্রান্সলেশন।** *[BREB Junior Assistant Manager (ICT) 2021 CIT book 949 (ET: N/A)]*
+- **Bangla to English Translation (Bank, Economy Related)** *[Combined Bank Assistant Programmer 09.06.2023 CMPCT 497 (ET: N/A)]*
+- **Translate Bangla to English:** *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 CMPCT 559 (ET: BIBM)]*
+- **বাংলা থেকে ইংরেজিতে অনুবাদ।** *[NSDA Assistant Programmer Date: 04-03-2022 CMPCT 658 (ET: N/A)]*
+- **ইংরেজিতে অনুবাদ করুন: অভাবে স্বভাব নষ্ট, তেল এর চেয়ে পানি ভারী, তুমি আমাকে কেন এড়িয়ে চলছো?, তিনি এতোক্ষণে ঢাকায় পৌঁছে থাকবেন, আমি তাকে উপহাস করিনি।** *[BARC Data Entry Officer 10.09.2022 CMPCT 703 (ET: N/A)]*
+- **Translate into English: (a) আমি যদি পরীক্ষায় প্রথম হতাম (b) পাপের ধন প্রায়শ্চিত্তে যায়। (c) আয় বুঝে ব্যয় কর। (d) যেমন বাপ, তেমন ব্যাটা।** *[BOF Assistant Programmer 2022 CMPCT 735 (ET: MIST)]*
+- **৩. অনুবাদ কর: (a) তুমি কি গাড়ী চালাতে পারো? (b) মিথ্যা বলি ওনা।** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CMPCT 943 (ET: N/A)]*
+- **৯. মহিলা ও শিশু বিষয়ক মন্ত্রণালয়ের নাম ইংরেজিতে লিখ।** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CMPCT 945 (ET: N/A)]*
+- **বঙ্গবন্ধুকে নিয়ে চারটি বাংলা বাক্য ছিলো, সেগুলোর ইংরেজিতে ট্রান্সলেশন।** *[BREB Junior Assistant Manager (ICT) 2021 CMPCT 949 (ET: N/A)]*
 - **Translate the following passage into English.** *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
-- **Translate into English: "আমি কাজটি অবশ্যই করায় নিব।"** *[Bangladesh Computer Council (BCC) Post: AP/Technical Writer (TW), ANE Marks: 80; Date: 18 Oct 2025 [BTBX it book 238]]*
+- **Translate into English: "আমি কাজটি অবশ্যই করায় নিব।"** *[Bangladesh Computer Council (BCC) Post: AP/Technical Writer (TW), ANE Marks: 80; Date: 18 Oct 2025 [BTBX 238]]*
 
 ## Spelling (17, 2)
 
@@ -1809,27 +1809,27 @@ bureaucracy, entrepreneur, committee, parallel, liaison, rhythm*.
 *Source: own knowledge (standard English spelling rules)*
 
 **Previous MCQ questions:**
-- **Choose the word that is correctly spelt:** *[DPDC Assistant Manager (ICT) 27.06.2025 CIT book 1 (ET: BUET)]*
-- **Which one is correct?** *[PGCB Assistant Engineer (CSE) 05.04.2024 CIT book 5 (ET: BUET)]*
-- **Identify the word with correct spelling from the following options.** *[Combined Bank Officer (IT) 04.10.2024 CIT book 10 (ET: BIBM)]*
-- **Choose the correct spelling** *[NPCBL Executive Trainee (Software) 2023 CIT book 40 (ET: N/A)]*
-- **Which is the correct spelling?** *[BPDB Assistant Engineer (CSE) 24.02.2023 CIT book 30 (ET: BUET)]*
-- **Find out the correct spelling.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 57 (ET: N/A)]*
-- **Select correct spelling?** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 CIT book 73 (ET: N/A)]*
-- **Which one is correct?** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 CIT book 73 (ET: N/A)]*
-- **Which spell is correct word (s)?** *[BCIC Assistant Programmer 2022 CIT book 63 (ET: BUET)]*
-- **Which word is spelt correctly?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 132 (ET: N/A)]*
-- **Choose the correct spelling-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 CIT book 119 (ET: N/A)]*
-- **Which of the following has the similar sound of the word “won”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CIT book 122 (ET: N/A)]*
-- **Choose the correct spelling.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CIT book 123 (ET: N/A)]*
-- **Find the correctly spelt word.** *[BTRC Sub-Assistant Director (Tech.) 2021 CIT book 147 (ET: IBA)]*
-- **Which of the following is correct spelt?** *[BPSC Senior Instructor (MEW) 2021 CIT book 145 (ET: N/A)]*
-- **Which one is the correct spelling?** *[BPSC Senior Instructor (MEW) 2021 CIT book 146 (ET: N/A)]*
-- **The correct spelling is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 91 (ET: N/A)]*
+- **Choose the word that is correctly spelt:** *[DPDC Assistant Manager (ICT) 27.06.2025 CMPCT 1 (ET: BUET)]*
+- **Which one is correct?** *[PGCB Assistant Engineer (CSE) 05.04.2024 CMPCT 5 (ET: BUET)]*
+- **Identify the word with correct spelling from the following options.** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 10 (ET: BIBM)]*
+- **Choose the correct spelling** *[NPCBL Executive Trainee (Software) 2023 CMPCT 40 (ET: N/A)]*
+- **Which is the correct spelling?** *[BPDB Assistant Engineer (CSE) 24.02.2023 CMPCT 30 (ET: BUET)]*
+- **Find out the correct spelling.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CMPCT 57 (ET: N/A)]*
+- **Select correct spelling?** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 CMPCT 73 (ET: N/A)]*
+- **Which one is correct?** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 CMPCT 73 (ET: N/A)]*
+- **Which spell is correct word (s)?** *[BCIC Assistant Programmer 2022 CMPCT 63 (ET: BUET)]*
+- **Which word is spelt correctly?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CMPCT 132 (ET: N/A)]*
+- **Choose the correct spelling-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 CMPCT 119 (ET: N/A)]*
+- **Which of the following has the similar sound of the word “won”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CMPCT 122 (ET: N/A)]*
+- **Choose the correct spelling.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CMPCT 123 (ET: N/A)]*
+- **Find the correctly spelt word.** *[BTRC Sub-Assistant Director (Tech.) 2021 CMPCT 147 (ET: IBA)]*
+- **Which of the following is correct spelt?** *[BPSC Senior Instructor (MEW) 2021 CMPCT 145 (ET: N/A)]*
+- **Which one is the correct spelling?** *[BPSC Senior Instructor (MEW) 2021 CMPCT 146 (ET: N/A)]*
+- **The correct spelling is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CMPCT 91 (ET: N/A)]*
 
 **Previous Written questions:**
-- **১. নিচের কোনটি লেফটেনেন্ট এর সঠিক Spelling? (a) Lieutenant (b) Leptenant (c) Lieutenand (d) Lieftenant** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CIT book 942 (ET: N/A)]*
-- **৫. Spelling Correction: Tsunami, Commission, Laughping, hetarogineous.** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CIT book 945 (ET: N/A)]*
+- **১. নিচের কোনটি লেফটেনেন্ট এর সঠিক Spelling? (a) Lieutenant (b) Leptenant (c) Lieutenand (d) Lieftenant** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CMPCT 942 (ET: N/A)]*
+- **৫. Spelling Correction: Tsunami, Commission, Laughping, hetarogineous.** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CMPCT 945 (ET: N/A)]*
 
 ## English Literature & Authors (17, 1)
 
@@ -2024,26 +2024,26 @@ Puritan, Wordsworth → Romantic, Dickens → Victorian, Eliot → Modern.
 *Source: own knowledge (standard English literature reference facts)*
 
 **Previous MCQ questions:**
-- **Who is the author of the drama 'You Never Can Tell'?** *[PGCB Assistant Engineer (CSE) 05.04.2024 CIT book 4 (ET: BUET)]*
-- **Shakespeare was born in the year-** *[PGCB Assistant Engineer (CSE) 05.04.2024 CIT book 4 (ET: BUET)]*
-- **Romantic period of English literature-** *[PGCB Assistant Engineer (CSE) 05.04.2024 CIT book 4 (ET: BUET)]*
-- **'The Sun Also Rises' is written by-** *[PGCB Assistant Engineer (CSE) 05.04.2024 CIT book 4 (ET: BUET)]*
-- **What is an Epic?** *[PGCB Assistant Engineer (CSE) 05.04.2024 CIT book 4 (ET: BUET)]*
-- **Who is 'Poet of Nature'?** *[PGCB Assistant Engineer (CSE) 05.04.2024 CIT book 4 (ET: BUET)]*
-- **Who was both a poet & painter?** *[PGCB Assistant Engineer (CSE) 05.04.2024 CIT book 4 (ET: BUET)]*
-- **The very first English Dictionary was complied by-** *[PGCB Assistant Engineer (CSE) 05.04.2024 CIT book 4 (ET: BUET)]*
-- **Poet of Nature এর লেখক কে?** *[BTRC Assistant Director (Technical) 2022 CIT book 64 (ET: MIST)]*
-- **The author of the story "The Luncheon" is -** *[BPSC Instructor 31.10.2022 CIT book 68 (ET: N/A)]*
-- **Who wrote 'arms and the Man'?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CIT book 48 (ET: N/A)]*
-- **Who wrote "The Solitary Reaper"?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CIT book 49 (ET: N/A)]*
-- **Who did write first English dictionary?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 CIT book 119 (ET: N/A)]*
-- **"Glimpes of world history " was written by** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 CIT book 137 (ET: BUET)]*
-- **The famous quote "It matters not what someone is born but what they grow to be" was written in novel by the author-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 91 (ET: N/A)]*
-- **'Playing It My Way' is written by-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 93 (ET: N/A)]*
-- **The quote “All the glitters is not gold” is from which play of Shakespeare?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 169 (ET: N/A)]*
+- **Who is the author of the drama 'You Never Can Tell'?** *[PGCB Assistant Engineer (CSE) 05.04.2024 CMPCT 4 (ET: BUET)]*
+- **Shakespeare was born in the year-** *[PGCB Assistant Engineer (CSE) 05.04.2024 CMPCT 4 (ET: BUET)]*
+- **Romantic period of English literature-** *[PGCB Assistant Engineer (CSE) 05.04.2024 CMPCT 4 (ET: BUET)]*
+- **'The Sun Also Rises' is written by-** *[PGCB Assistant Engineer (CSE) 05.04.2024 CMPCT 4 (ET: BUET)]*
+- **What is an Epic?** *[PGCB Assistant Engineer (CSE) 05.04.2024 CMPCT 4 (ET: BUET)]*
+- **Who is 'Poet of Nature'?** *[PGCB Assistant Engineer (CSE) 05.04.2024 CMPCT 4 (ET: BUET)]*
+- **Who was both a poet & painter?** *[PGCB Assistant Engineer (CSE) 05.04.2024 CMPCT 4 (ET: BUET)]*
+- **The very first English Dictionary was complied by-** *[PGCB Assistant Engineer (CSE) 05.04.2024 CMPCT 4 (ET: BUET)]*
+- **Poet of Nature এর লেখক কে?** *[BTRC Assistant Director (Technical) 2022 CMPCT 64 (ET: MIST)]*
+- **The author of the story "The Luncheon" is -** *[BPSC Instructor 31.10.2022 CMPCT 68 (ET: N/A)]*
+- **Who wrote 'arms and the Man'?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CMPCT 48 (ET: N/A)]*
+- **Who wrote "The Solitary Reaper"?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CMPCT 49 (ET: N/A)]*
+- **Who did write first English dictionary?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 CMPCT 119 (ET: N/A)]*
+- **"Glimpes of world history " was written by** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 CMPCT 137 (ET: BUET)]*
+- **The famous quote "It matters not what someone is born but what they grow to be" was written in novel by the author-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CMPCT 91 (ET: N/A)]*
+- **'Playing It My Way' is written by-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CMPCT 93 (ET: N/A)]*
+- **The quote “All the glitters is not gold” is from which play of Shakespeare?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CMPCT 169 (ET: N/A)]*
 
 **Previous Written questions:**
-- **Who is the writer of “Gulliver's Travels”?** *[BWMRI Assistant Maintenance Engineer 2022 CIT book 736 (ET: N/A)]*
+- **Who is the writer of “Gulliver's Travels”?** *[BWMRI Assistant Maintenance Engineer 2022 CMPCT 736 (ET: N/A)]*
 
 ## Articles & Determiners (13, 2)
 
@@ -2190,23 +2190,23 @@ best policy*).
 *Source: own knowledge (standard English article/determiner rules)*
 
 **Previous MCQ questions:**
-- **_____ sugar do you want in your tea?** *[DPDC Assistant Manager (ICT) 27.06.2025 CIT book 1 (ET: BUET)]*
-- **There is _____ milk in the bottle.** *[PGCB Assistant Engineer (CSE) 05.04.2024 CIT book 4 (ET: BUET)]*
-- **Indicate the correct sentence ______** *[BPDB Assistant Engineer (CSE) 24.02.2023 CIT book 30 (ET: BUET)]*
-- **There is ______ on the roads today.** *[Petrobangla; Assistant Engineer 16/12/2022 CIT book 72 (ET: N/A)]*
-- **There are ______ opportunities to learn from this excellent project.** *[BTCL Junior Assistant Manager (JAM) 2022 CIT book 59 (ET: BUET)]*
-- **As ______ of the students can afford this high tuition fee, will need scholarships.** *[BTCL Junior Assistant Manager (JAM) 2022 CIT book 59 (ET: BUET)]*
-- **Which is the correct article? metre is ______ unit of length.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 55 (ET: N/A)]*
-- **Choose the right determined: ‘You can park on ______ side of the street’.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 55 (ET: N/A)]*
-- **Choose the correct answer ______** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CIT book 51 (ET: N/A)]*
-- **Which word is the determiner in the sentence “Will it take much time?”** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 109 (ET: N/A)]*
-- **I have enrolled of ________ European University.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CIT book 122 (ET: N/A)]*
-- **____ sun came out right after ____ rain and there was ____ beautiful rainbow in ____ sky.** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 91 (ET: N/A)]*
-- **"Why do you always buy five loaves, no ____ and ____?"** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 91 (ET: N/A)]*
+- **_____ sugar do you want in your tea?** *[DPDC Assistant Manager (ICT) 27.06.2025 CMPCT 1 (ET: BUET)]*
+- **There is _____ milk in the bottle.** *[PGCB Assistant Engineer (CSE) 05.04.2024 CMPCT 4 (ET: BUET)]*
+- **Indicate the correct sentence ______** *[BPDB Assistant Engineer (CSE) 24.02.2023 CMPCT 30 (ET: BUET)]*
+- **There is ______ on the roads today.** *[Petrobangla; Assistant Engineer 16/12/2022 CMPCT 72 (ET: N/A)]*
+- **There are ______ opportunities to learn from this excellent project.** *[BTCL Junior Assistant Manager (JAM) 2022 CMPCT 59 (ET: BUET)]*
+- **As ______ of the students can afford this high tuition fee, will need scholarships.** *[BTCL Junior Assistant Manager (JAM) 2022 CMPCT 59 (ET: BUET)]*
+- **Which is the correct article? metre is ______ unit of length.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CMPCT 55 (ET: N/A)]*
+- **Choose the right determined: ‘You can park on ______ side of the street’.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CMPCT 55 (ET: N/A)]*
+- **Choose the correct answer ______** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CMPCT 51 (ET: N/A)]*
+- **Which word is the determiner in the sentence “Will it take much time?”** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CMPCT 109 (ET: N/A)]*
+- **I have enrolled of ________ European University.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CMPCT 122 (ET: N/A)]*
+- **____ sun came out right after ____ rain and there was ____ beautiful rainbow in ____ sky.** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CMPCT 91 (ET: N/A)]*
+- **"Why do you always buy five loaves, no ____ and ____?"** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CMPCT 91 (ET: N/A)]*
 
 **Previous Written questions:**
-- **৬. Fill in the Gap with appropriate articles: (a) Football is (a) _____ popular game in our country. (b) Money cannot buy (a) _____ happiness.** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CIT book 943 (ET: N/A)]*
-- **৭. I saw _____ one eyed man.** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CIT book 945 (ET: N/A)]*
+- **৬. Fill in the Gap with appropriate articles: (a) Football is (a) _____ popular game in our country. (b) Money cannot buy (a) _____ happiness.** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CMPCT 943 (ET: N/A)]*
+- **৭. I saw _____ one eyed man.** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CMPCT 945 (ET: N/A)]*
 
 ## Active & Passive Voice (11, 2)
 
@@ -2356,21 +2356,21 @@ is no object to promote.
 *Source: own knowledge (standard English active/passive voice rules)*
 
 **Previous MCQ questions:**
-- **Who taught her such things?** *[Combined Bank Assistant Programmer 09.02.2024 CIT book 19 (ET: BIBM)]*
-- **We hope that we shall win the match.** *[Combined Bank Assistant Programmer 09.02.2024 CIT book 19 (ET: BIBM)]*
-- **The passive form of the sentence ‘He wrote a letter to me’-is-** *[BPSC Instructor 31.10.2022 CIT book 65 (ET: N/A)]*
-- **I know you- the correct passive form is –** *[BPSC Instructor 31.10.2022 CIT book 67 (ET: N/A)]*
-- **Which one is the correct passive form of "He has done a great job?"** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CIT book 49 (ET: N/A)]*
-- **It is time to shut up the shop. (Passive)** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 133 (ET: N/A)]*
-- **There was somebody waling behind us. I thought we ________.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CIT book 122 (ET: N/A)]*
-- **Change the voice of, who is calling me?** *[BREB Assistant Enforcement Coordinator 2021 CIT book 141 (ET: N/A)]*
-- **What is the Active voice of – "What she thinks was known to us"** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 91 (ET: N/A)]*
-- **Who taught her such things? [ (Passive Voice) ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [BTBX it book 343]]*
-- **We hope that we shall win the match. (Passive Voice)** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [BTBX it book 343]]*
+- **Who taught her such things?** *[Combined Bank Assistant Programmer 09.02.2024 CMPCT 19 (ET: BIBM)]*
+- **We hope that we shall win the match.** *[Combined Bank Assistant Programmer 09.02.2024 CMPCT 19 (ET: BIBM)]*
+- **The passive form of the sentence ‘He wrote a letter to me’-is-** *[BPSC Instructor 31.10.2022 CMPCT 65 (ET: N/A)]*
+- **I know you- the correct passive form is –** *[BPSC Instructor 31.10.2022 CMPCT 67 (ET: N/A)]*
+- **Which one is the correct passive form of "He has done a great job?"** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CMPCT 49 (ET: N/A)]*
+- **It is time to shut up the shop. (Passive)** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CMPCT 133 (ET: N/A)]*
+- **There was somebody waling behind us. I thought we ________.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CMPCT 122 (ET: N/A)]*
+- **Change the voice of, who is calling me?** *[BREB Assistant Enforcement Coordinator 2021 CMPCT 141 (ET: N/A)]*
+- **What is the Active voice of – "What she thinks was known to us"** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CMPCT 91 (ET: N/A)]*
+- **Who taught her such things? [ (Passive Voice) ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [BTBX 343]]*
+- **We hope that we shall win the match. (Passive Voice)** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [BTBX 343]]*
 
 **Previous Written questions:**
-- **Write the passive voice of “Did you do the sum?”** *[BWMRI Assistant Maintenance Engineer 2022 CIT book 736 (ET: N/A)]*
-- **২. How did you do it? (Change the Voice)** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CIT book 945 (ET: N/A)]*
+- **Write the passive voice of “Did you do the sum?”** *[BWMRI Assistant Maintenance Engineer 2022 CMPCT 736 (ET: N/A)]*
+- **২. How did you do it? (Change the Voice)** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CMPCT 945 (ET: N/A)]*
 
 ## Number, Plural & Gender (12, 0)
 
@@ -2533,18 +2533,18 @@ economics* — *The news **is** good.* And *scissors, trousers, spectacles* are 
 *Source: own knowledge (standard English number/plural/gender rules)*
 
 **Previous MCQ questions:**
-- **What is the plural number of 'Ovum'?** *[PGCB Assistant Engineer (CSE) 05.04.2024 CIT book 4 (ET: BUET)]*
-- **Masculine gender of 'deer'.....** *[PGCB Assistant Engineer (CSE) 05.04.2024 CIT book 5 (ET: BUET)]*
-- **Which of the following has no plural form?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 53 (ET: N/A)]*
-- **Identify the feminine gender.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 56 (ET: N/A)]*
-- **Which is not plural?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CIT book 50 (ET: N/A)]*
-- **Which one of the following words is masculine?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 CIT book 119 (ET: N/A)]*
-- **The plural form of index is?** *[PGCB Sub-Assistant Engineer (Computer) 2021 CIT book 138 (ET: BUET)]*
-- **Which is plural –** *[BREB Assistant General Manager (O&M/E&C) 2021 CIT book 135 (ET: N/A)]*
-- **Which one is masculine word?** *[BREB Assistant Enforcement Coordinator 2021 CIT book 141 (ET: N/A)]*
-- **Which word remains same in plural form?** *[BREB Assistant Enforcement Coordinator 2021 CIT book 141 (ET: N/A)]*
-- **'Alumni' is the plural of:** *[BREB Assistant Enforcement Coordinator 2021 CIT book 142 (ET: N/A)]*
-- **Which one of the following is singular number?** *[BPSC Senior Instructor (MEW) 2021 CIT book 147 (ET: N/A)]*
+- **What is the plural number of 'Ovum'?** *[PGCB Assistant Engineer (CSE) 05.04.2024 CMPCT 4 (ET: BUET)]*
+- **Masculine gender of 'deer'.....** *[PGCB Assistant Engineer (CSE) 05.04.2024 CMPCT 5 (ET: BUET)]*
+- **Which of the following has no plural form?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CMPCT 53 (ET: N/A)]*
+- **Identify the feminine gender.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CMPCT 56 (ET: N/A)]*
+- **Which is not plural?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CMPCT 50 (ET: N/A)]*
+- **Which one of the following words is masculine?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 CMPCT 119 (ET: N/A)]*
+- **The plural form of index is?** *[PGCB Sub-Assistant Engineer (Computer) 2021 CMPCT 138 (ET: BUET)]*
+- **Which is plural –** *[BREB Assistant General Manager (O&M/E&C) 2021 CMPCT 135 (ET: N/A)]*
+- **Which one is masculine word?** *[BREB Assistant Enforcement Coordinator 2021 CMPCT 141 (ET: N/A)]*
+- **Which word remains same in plural form?** *[BREB Assistant Enforcement Coordinator 2021 CMPCT 141 (ET: N/A)]*
+- **'Alumni' is the plural of:** *[BREB Assistant Enforcement Coordinator 2021 CMPCT 142 (ET: N/A)]*
+- **Which one of the following is singular number?** *[BPSC Senior Instructor (MEW) 2021 CMPCT 147 (ET: N/A)]*
 
 ## Narration (Direct & Indirect Speech) (9, 0)
 
@@ -2684,15 +2684,15 @@ round the sun* — not *moved*.
 *Source: own knowledge (standard English direct/indirect speech rules)*
 
 **Previous MCQ questions:**
-- **Pick appropriate word and complete the sentence: 'We asked him why he telephoned earlier.'** *[Combined Bank Officer (IT) 04.10.2024 CIT book 10 (ET: BIBM)]*
-- **The Manager said, "Well, what can I do for you?"** *[Combined Bank Assistant Programmer 09.02.2024 CIT book 19 (ET: BIBM)]*
-- **He said, "Can you sing?" And I said, "No"** *[Combined Bank Assistant Programmer 09.02.2024 CIT book 19 (ET: BIBM)]*
-- **He said, "Will you listen to such a man?"** *[Combined Bank Assistant Programmer 09.02.2024 CIT book 19 (ET: BIBM)]*
-- **He said to me, “Do read the holy Quran daily.”** *[BPDB Assistant Engineer (CSE) 24.02.2023 CIT book 30 (ET: BUET)]*
-- **He told me that he ______ watching the movie.** *[BTCL Junior Assistant Manager (JAM) 2022 CIT book 58 (ET: BUET)]*
-- **He said to me “What a nice man you are, sir” The correct indirect speech of this sentence is:** *[BPSC Instructor 31.10.2022 CIT book 65 (ET: N/A)]*
-- **Find out the correct indirect speech of the following sentence: He said to me, “Thank you.”** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 58 (ET: N/A)]*
-- **I said "If I were you, I wouldn't go". The indirect speech should be ____?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 91 (ET: N/A)]*
+- **Pick appropriate word and complete the sentence: 'We asked him why he telephoned earlier.'** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 10 (ET: BIBM)]*
+- **The Manager said, "Well, what can I do for you?"** *[Combined Bank Assistant Programmer 09.02.2024 CMPCT 19 (ET: BIBM)]*
+- **He said, "Can you sing?" And I said, "No"** *[Combined Bank Assistant Programmer 09.02.2024 CMPCT 19 (ET: BIBM)]*
+- **He said, "Will you listen to such a man?"** *[Combined Bank Assistant Programmer 09.02.2024 CMPCT 19 (ET: BIBM)]*
+- **He said to me, “Do read the holy Quran daily.”** *[BPDB Assistant Engineer (CSE) 24.02.2023 CMPCT 30 (ET: BUET)]*
+- **He told me that he ______ watching the movie.** *[BTCL Junior Assistant Manager (JAM) 2022 CMPCT 58 (ET: BUET)]*
+- **He said to me “What a nice man you are, sir” The correct indirect speech of this sentence is:** *[BPSC Instructor 31.10.2022 CMPCT 65 (ET: N/A)]*
+- **Find out the correct indirect speech of the following sentence: He said to me, “Thank you.”** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CMPCT 58 (ET: N/A)]*
+- **I said "If I were you, I wouldn't go". The indirect speech should be ____?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CMPCT 91 (ET: N/A)]*
 
 ## Letter & Application Writing (0, 6)
 
@@ -2833,12 +2833,12 @@ On behalf of the residents of Section-10, Mirpur, Dhaka
 *Source: own knowledge (standard formal letter/application format)*
 
 **Previous Written questions:**
-- **Write a letter to the editor of a Newspaper drawing public attention against the ‘Wide spread of corruption’ in every sphere of life.** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CIT book 1463 (ET: N/A)], [ENGLISH, Subject Code: 102, Marks: 40 - Passport Office Assistant Programmer 2024 (ET: N/A)]*
-- **Imagine that you have purchased a laptop from a local showroom a week back. The warranty period is on and the laptop is not functioning well. Write a letter of complaint to the manager of the showroom about it. Your letter should contain information about the problem and what you want.** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CIT book 1357 (ET: N/A)]*
-- **Write a letter to the officer-in-charge of your police station to provide regular police patrol in your locality to prevent crimes.** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CIT book 1348 (ET: N/A)]*
-- **Write a Letter to your younger brother about Importance of professional vocational training.** *[Combined Bank Assistant Programmer 09.02.2024 CIT book 299 (ET: BIBM)]*
-- **(a) Write a letter to your friend condoling the death of his/her mother. Or, (b) Write an application to the Upazila Nirbahi Officer for taking steps to repair damaged road in your locality.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CIT book 668 (ET: N/A)]*
-- **Write an application to the Mayor of Dhaka south City Corporation (DSCC) to take measures against illegal chemical storages in your locality.** *[Software Assistant Programmer 13.10.2022 CIT book 711 (ET: N/A)]*
+- **Write a letter to the editor of a Newspaper drawing public attention against the ‘Wide spread of corruption’ in every sphere of life.** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CMPCT 1463 (ET: N/A)], [ENGLISH, Subject Code: 102, Marks: 40 - Passport Office Assistant Programmer 2024 (ET: N/A)]*
+- **Imagine that you have purchased a laptop from a local showroom a week back. The warranty period is on and the laptop is not functioning well. Write a letter of complaint to the manager of the showroom about it. Your letter should contain information about the problem and what you want.** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CMPCT 1357 (ET: N/A)]*
+- **Write a letter to the officer-in-charge of your police station to provide regular police patrol in your locality to prevent crimes.** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CMPCT 1348 (ET: N/A)]*
+- **Write a Letter to your younger brother about Importance of professional vocational training.** *[Combined Bank Assistant Programmer 09.02.2024 CMPCT 299 (ET: BIBM)]*
+- **(a) Write a letter to your friend condoling the death of his/her mother. Or, (b) Write an application to the Upazila Nirbahi Officer for taking steps to repair damaged road in your locality.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CMPCT 668 (ET: N/A)]*
+- **Write an application to the Mayor of Dhaka south City Corporation (DSCC) to take measures against illegal chemical storages in your locality.** *[Software Assistant Programmer 13.10.2022 CMPCT 711 (ET: N/A)]*
 
 ## Word Formation (Noun, Verb & Adjective Derivatives) (5, 0)
 
@@ -2984,11 +2984,11 @@ blank needs first**, then pick the suffix.
 *Source: own knowledge (standard English word-formation/suffix rules)*
 
 **Previous MCQ questions:**
-- **Which is the noun form of ‘Waste’?** *[BREB Assistant Programmer 2023 CIT book 33 (ET: N/A)]*
-- **Which is the Verb form of ‘Short’?** *[BREB Assistant Programmer 2023 CIT book 33 (ET: N/A)]*
-- **The verb form of the word 'deep' is-** *[BPSC Instructor 31.10.2022 CIT book 68 (ET: N/A)]*
-- **What is the noun form the word “defer”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CIT book 122 (ET: N/A)]*
-- **What is the verb form of the word “Acquisition”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CIT book 122 (ET: N/A)]*
+- **Which is the noun form of ‘Waste’?** *[BREB Assistant Programmer 2023 CMPCT 33 (ET: N/A)]*
+- **Which is the Verb form of ‘Short’?** *[BREB Assistant Programmer 2023 CMPCT 33 (ET: N/A)]*
+- **The verb form of the word 'deep' is-** *[BPSC Instructor 31.10.2022 CMPCT 68 (ET: N/A)]*
+- **What is the noun form the word “defer”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CMPCT 122 (ET: N/A)]*
+- **What is the verb form of the word “Acquisition”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 CMPCT 122 (ET: N/A)]*
 
 ## Reading Comprehension (0, 5)
 
@@ -3113,11 +3113,11 @@ options containing **always, never, all, only** — absolute words are usually t
 *Source: own knowledge (standard reading-comprehension technique)*
 
 **Previous Written questions:**
-- **Read the passage and answer the questions that follow:** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CIT book 1463 (ET: N/A)], [ENGLISH, Subject Code: 102, Marks: 40 - Passport Office Assistant Programmer 2024 (ET: N/A)]*
-- **Read the following passage and answer the questions that follow:** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CIT book 1357 (ET: N/A)]*
-- **Read the following passage and then answer the questions that follow:** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CIT book 1348 (ET: N/A)]*
-- **Read the following passage and then answer the questions given below: War is the worst of all evils of human civilisation. It is an ancient institution which has existed for at least six thousand years. It was always wicked and usually foolish, but in the past, human race managed to live with it. Modern ingenuity has changed this drastically. Either man will abolish war or war will abolish man. In the present, it is nuclear weapons that cause the gravest danger, but bacteriological or chemical weapons may, before long, offer an even greater threat. If we succeed at any cost in abolishing nuclear weapons, our work will not be done completely. It will never be completed until we have succeeded in abolishing war for ever. To do this, we need to persuade mankind to look upon international disputes in a new intellectual and mutual way, not as contest of force or power, in which the victory goes to the side which is the most skillful in massacre, but by arbitration in accordance with agreed principles of law. It is not easy to change age-old mental habits, but this is what must be attempted. It is the destructive war that must be checked for the existence of life on earth. Questions: a) Why should we avoid war? b) Why is war more dangerous at present? c) What should we do to abolish war forever? d) How should all international problems be solved? e) Why should we check the destructive war at any cost?** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CIT book 668 (ET: N/A)]*
-- **Read the following passage crefully and answer the questions below in your words : “To be good is noble, but to teach others how to be good is nobler - and no trouble” said a well known writer. This may explain why in this world there is more of preaching than of practice. We do not mean the preaching which are get in church, but that which is given freely and without stint, on buses, in the streets and even in the homes of our land. Where is the parent who does not discover himself telling his child to do just what he himself does regularly? How many people are there who are certain that they have never made anything but financial mistakes? The man who never swam a stroke feels perfectly competent to tell another how to swim. The man who can not find his way to modest livelihood pretends to know just how to save the nation from all economic ills. It is no trouble to preach. But it is a considerable trouble to carry out what we preach. This is so the man who is striving to climb the loftiest heights know just how difficult is the way. Questions: (a) What does the quoted expression mean? (b) Why is practicing more difficult than preaching? (c) What does the writer mean by preaching? (d) What do the parents tell their children to do? (e) How does the honest preacher preach to himself?** *[Software Assistant Programmer 13.10.2022 CIT book 711 (ET: N/A)]*
+- **Read the passage and answer the questions that follow:** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CMPCT 1463 (ET: N/A)], [ENGLISH, Subject Code: 102, Marks: 40 - Passport Office Assistant Programmer 2024 (ET: N/A)]*
+- **Read the following passage and answer the questions that follow:** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CMPCT 1357 (ET: N/A)]*
+- **Read the following passage and then answer the questions that follow:** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CMPCT 1348 (ET: N/A)]*
+- **Read the following passage and then answer the questions given below: War is the worst of all evils of human civilisation. It is an ancient institution which has existed for at least six thousand years. It was always wicked and usually foolish, but in the past, human race managed to live with it. Modern ingenuity has changed this drastically. Either man will abolish war or war will abolish man. In the present, it is nuclear weapons that cause the gravest danger, but bacteriological or chemical weapons may, before long, offer an even greater threat. If we succeed at any cost in abolishing nuclear weapons, our work will not be done completely. It will never be completed until we have succeeded in abolishing war for ever. To do this, we need to persuade mankind to look upon international disputes in a new intellectual and mutual way, not as contest of force or power, in which the victory goes to the side which is the most skillful in massacre, but by arbitration in accordance with agreed principles of law. It is not easy to change age-old mental habits, but this is what must be attempted. It is the destructive war that must be checked for the existence of life on earth. Questions: a) Why should we avoid war? b) Why is war more dangerous at present? c) What should we do to abolish war forever? d) How should all international problems be solved? e) Why should we check the destructive war at any cost?** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CMPCT 668 (ET: N/A)]*
+- **Read the following passage crefully and answer the questions below in your words : “To be good is noble, but to teach others how to be good is nobler - and no trouble” said a well known writer. This may explain why in this world there is more of preaching than of practice. We do not mean the preaching which are get in church, but that which is given freely and without stint, on buses, in the streets and even in the homes of our land. Where is the parent who does not discover himself telling his child to do just what he himself does regularly? How many people are there who are certain that they have never made anything but financial mistakes? The man who never swam a stroke feels perfectly competent to tell another how to swim. The man who can not find his way to modest livelihood pretends to know just how to save the nation from all economic ills. It is no trouble to preach. But it is a considerable trouble to carry out what we preach. This is so the man who is striving to climb the loftiest heights know just how difficult is the way. Questions: (a) What does the quoted expression mean? (b) Why is practicing more difficult than preaching? (c) What does the writer mean by preaching? (d) What do the parents tell their children to do? (e) How does the honest preacher preach to himself?** *[Software Assistant Programmer 13.10.2022 CMPCT 711 (ET: N/A)]*
 
 ## One-Word Substitution (0, 0)
 

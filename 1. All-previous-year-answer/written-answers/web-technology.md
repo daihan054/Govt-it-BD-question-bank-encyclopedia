@@ -20,7 +20,7 @@
 
 ## HTML & Web Fundamentals (30)
 
-### 1. What is HTML Image tag? *[BARI Assistant Maintenance Engineer 15.11.2025 CIT book 1451 (ET: N/A)]*
+### 1. What is HTML Image tag? *[BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1451 (ET: N/A)]*
 
 Answer: The HTML image tag is `<img>`. It embeds an image in a web page.
    ```html
@@ -72,7 +72,7 @@ Answer: The HTML image tag is `<img>`. It embeds an image in a web page.
    - Supported formats: `JPG` for photographs, `PNG` for images needing transparency, `GIF` for simple animation, `SVG` for logos and icons that must scale, and `WebP` for smaller files at the same quality.
    - The point worth stating: `alt` is not optional in practice. Without it a blind user hears nothing, the page fails accessibility rules, and nothing is shown if the file is missing. A purely decorative image should carry `alt=""` — an empty value, which tells the screen reader to skip it — not no attribute at all.
 
-### 2. What is URL? Give an Example. *[BKSP Assistant Programmer 13.07.2024 CIT book 1457 (ET: N/A)]*
+### 2. What is URL? Give an Example. *[BKSP Assistant Programmer 13.07.2024 CMPCT 1457 (ET: N/A)]*
 
 Answer: What a URL is
    - `URL` stands for `Uniform Resource Locator`. It is the complete address that identifies `where a resource is on the internet and how to fetch it`.
@@ -131,7 +131,7 @@ Answer: What a URL is
    - How a URL is resolved: the browser reads the `domain`, asks `DNS` for its IP address, opens a `TCP` connection to that IP on the given `port`, and sends an HTTP request for the `path` and `query string`. The `fragment` is applied locally after the page arrives.
    - One practical note: characters that are not allowed in a URL must be `percent-encoded` — a space becomes `%20`, and an `&` inside a value becomes `%26`. Failing to encode a query value is a common source of broken links and of `injection` vulnerabilities.
 
-### 3. (খ) নিচের টেবিলটি তৈরি করার জন্য HTML কোড লিখুন : *[18th NTRCA - College Lecturer (ICT) 13.07.2024 CIT book 413 (ET: N/A)]*
+### 3. (খ) নিচের টেবিলটি তৈরি করার জন্য HTML কোড লিখুন : *[18th NTRCA - College Lecturer (ICT) 13.07.2024 CMPCT 413 (ET: N/A)]*
 
 | Std name | Compulsory | Compulsory | Compulsory | Optional |
 |---|---|---|---|---|
@@ -372,7 +372,7 @@ Answer: (Answered in English, as required for IT topics.) What web design is
 
    - When each is the right choice: `static` suits a small brochure, portfolio or documentation — fast, cheap, almost impossible to attack. `Dynamic` is necessary once content changes often, users must log in, or the same page must show different data to different people.
 
-### 6. What is the popular way of linking many documents? *[BCC Assistant Programmer 11.11.2023 CIT book 547 (ET: N/A)]*
+### 6. What is the popular way of linking many documents? *[BCC Assistant Programmer 11.11.2023 CMPCT 547 (ET: N/A)]*
 
 Answer: The popular way of linking many documents is the `hyperlink`, created with the anchor tag `<a>` and its `href` attribute.
    ```html
@@ -455,7 +455,7 @@ Answer: The popular way of linking many documents is the `hyperlink`, created wi
    ```
    - The related mechanism, worth one line: a `sitemap.xml` lists every document on the site for search engines, and a `<link>` tag in the `<head>` links a document to a `stylesheet` or an icon. But for linking one document to another, `<a href="...">` is the answer.
 
-### 7. Which tag is used for creating button in html? *[BCC Assistant Programmer 11.11.2023 CIT book 547 (ET: N/A)]*
+### 7. Which tag is used for creating button in html? *[BCC Assistant Programmer 11.11.2023 CMPCT 547 (ET: N/A)]*
 
 Answer: The `<button>` tag is used to create a button in HTML.
    ```html
@@ -529,7 +529,7 @@ Answer: The `<button>` tag is used to create a button in HTML.
    ```
    - One accessibility point: a `<div>` styled to look like a button is not a button. A real `<button>` is reachable by the `Tab` key, activates on `Enter` and `Space`, and is announced as a button by a screen reader. A styled `<div>` does none of these unless every one of them is added by hand — which is why the correct tag matters.
 
-### 8. (ক) HTML Element কী? উদাহরণসহ বর্ণনা করুন। *[17th NTRCA Lecturer (ICT) (CSE): 2023 CIT book 607 (ET: N/A)]*
+### 8. (ক) HTML Element কী? উদাহরণসহ বর্ণনা করুন। *[17th NTRCA Lecturer (ICT) (CSE): 2023 CMPCT 607 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) What an HTML element is
    - An `HTML element` is a complete unit of an HTML document. It normally consists of a `start tag`, the `content`, and an `end tag`.
@@ -636,7 +636,7 @@ Answer: (Answered in English, as required for IT topics.) What an HTML element i
 
    *একটি **element** = শুরুর ট্যাগ + ভেতরের কনটেন্ট + শেষের ট্যাগ, যেমন `<p>Hello</p>`। কিছু element-এর কনটেন্ট থাকে না (`<br>`, `<img>`) — এদের বলে **empty** বা **void element**। (Diagram: GeeksforGeeks, "DOM (Document Object Model)".)*
 
-### 9. (খ) Static ও Dynamic ওয়েবসাইটের মধ্যে পার্থক্য লিখুন। *[17th NTRCA Lecturer (ICT) (CSE): 2023 CIT book 607 (ET: N/A)]*
+### 9. (খ) Static ও Dynamic ওয়েবসাইটের মধ্যে পার্থক্য লিখুন। *[17th NTRCA Lecturer (ICT) (CSE): 2023 CMPCT 607 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Difference between static and dynamic websites
 
@@ -709,7 +709,7 @@ Answer: (Answered in English, as required for IT topics.) Difference between sta
    ```
    - Two modern qualifications. A `static site generator` such as Jekyll or Hugo builds plain HTML from templates and content files, giving a dynamic site's maintainability with a static site's speed and security. And a `single-page application` blurs the line completely — the HTML file itself is static, but it fetches data from an `API` and rewrites the page in the browser, so the page is dynamic while the file is not.
 
-### 10. অথবা, (ক) উদাহরণসহ HTML webpage এর গঠন ব্যাখ্যা করুন। *[17th NTRCA Lecturer (ICT) (CSE): 2023 CIT book 608 (ET: N/A)]*
+### 10. অথবা, (ক) উদাহরণসহ HTML webpage এর গঠন ব্যাখ্যা করুন। *[17th NTRCA Lecturer (ICT) (CSE): 2023 CMPCT 608 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Structure of an HTML web page
     - Every HTML page has the same skeleton: a `doctype`, a root `<html>` element, and inside it exactly two children — `<head>` for information `about` the page, and `<body>` for the content that is `displayed`.
@@ -825,7 +825,7 @@ Answer: (Answered in English, as required for IT topics.) Structure of an HTML w
 
    *প্রতিটি HTML পেজের কাঠামো একই — সবচেয়ে বাইরে **root element** `<html>`, তার ভেতরে দুটি অংশ: `<head>` (title, meta, CSS লিংক — ব্রাউজারের জন্য তথ্য) এবং `<body>` (যা পর্দায় দেখা যায়)। ভেতরের ট্যাগগুলো **container** ও **child element** হিসেবে একটির ভেতরে আরেকটি বসে। (Diagram: GeeksforGeeks, "DOM (Document Object Model)".)*
 
-### 11. (খ) নিচের লিস্টটি তৈরি করার জন্য HTML কোড লিখুন : *[17th NTRCA Lecturer (ICT) (CSE): 2023 CIT book 609 (ET: N/A)]*
+### 11. (খ) নিচের লিস্টটি তৈরি করার জন্য HTML কোড লিখুন : *[17th NTRCA Lecturer (ICT) (CSE): 2023 CMPCT 609 (ET: N/A)]*
     1. Fruits
        (a) Mango
        (b) Orange
@@ -933,7 +933,7 @@ Answer: The list requires an ordered list (`<ol>`) at the outer level, with a ne
     ```
     - The modern practice: use `CSS` for the marker style — `list-style-type: lower-alpha` — rather than the `type` attribute, which is a presentational hold-over. The `type` attribute still works in every browser, so either answer is acceptable in an exam.
 
-### 12. অথবা, নিম্নোক্ত উপাদানগুলোসহ একটি HTML page লিখুন। Hyperlink, Ordered list, Unordered list, Form (Tent box, Check box, Option Button). *[17th NTRCA Lecturer (ICT) (ICT): 2023 CIT book 623 (ET: N/A)]*
+### 12. অথবা, নিম্নোক্ত উপাদানগুলোসহ একটি HTML page লিখুন। Hyperlink, Ordered list, Unordered list, Form (Tent box, Check box, Option Button). *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 623 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) The page below contains a `hyperlink`, an `ordered list`, an `unordered list`, and a `form` with a text box, check boxes and radio (option) buttons.
 
@@ -1076,7 +1076,7 @@ Answer: (Answered in English, as required for IT topics.) The page below contain
 
    *Write the skeleton first, then drop the hyperlink, the ordered list, the unordered list and the table inside `<body>` — that order avoids forgetting a closing tag. (Diagram: GeeksforGeeks, "DOM (Document Object Model)".)*
 
-### 13. (ক) HTML এবং CSS কী? সংক্ষেপে ব্যাখ্যা করুন। শুধুমাত্র HTML এবং CSS ব্যবহার করে Web Site তৈরির ক্ষেত্রে সীমাবদ্ধতা আলোচনা করুন। *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 CIT book 705 (ET: N/A)]*
+### 13. (ক) HTML এবং CSS কী? সংক্ষেপে ব্যাখ্যা করুন। শুধুমাত্র HTML এবং CSS ব্যবহার করে Web Site তৈরির ক্ষেত্রে সীমাবদ্ধতা আলোচনা করুন। *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 CMPCT 705 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) What HTML is
     - `HTML` stands for `HyperText Markup Language`. It provides the `structure and content` of a web page — headings, paragraphs, images, links, tables and forms. It is a `markup` language, not a programming language: it has no variables, no conditions and no loops.
@@ -1145,7 +1145,7 @@ Answer: (Answered in English, as required for IT topics.) What HTML is
             management and templates
     ```
 
-### 14. (খ) Static Web Page এবং Dynamic Web Page এর মধ্যে পার্থক্য আলোচনা করুন। *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 CIT book 705 (ET: N/A)]*
+### 14. (খ) Static Web Page এবং Dynamic Web Page এর মধ্যে পার্থক্য আলোচনা করুন। *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 CMPCT 705 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Difference between a static web page and a dynamic web page
 
@@ -1216,7 +1216,7 @@ Answer: (Answered in English, as required for IT topics.) Difference between a s
     - Which to choose: a `static` page is right when the content rarely changes, there is no login, and speed and security matter most. A `dynamic` page becomes necessary the moment users must log in, content changes often, or the same page must show different data to different visitors.
     - Two modern qualifications: a `static site generator` such as Jekyll or Hugo compiles templates and content into plain HTML, giving a static page the maintainability of a dynamic one; and a `single-page application` serves one static HTML file that then fetches data from an `API` and rewrites itself — a static file producing a fully dynamic page.
 
-### 15. (ক) কোন প্রতিষ্ঠানের Web page development এ HTML এবং CSS এর ভূমিকা কি? শুধুমাত্র HTML এবং CSS ব্যবহার করে কোন ধরনের Web Page Development করা যেতে পারে? *[BPSC Assistant Programmer (ICT Ministry) 2021 CIT book 771 (ET: N/A)]*
+### 15. (ক) কোন প্রতিষ্ঠানের Web page development এ HTML এবং CSS এর ভূমিকা কি? শুধুমাত্র HTML এবং CSS ব্যবহার করে কোন ধরনের Web Page Development করা যেতে পারে? *[BPSC Assistant Programmer (ICT Ministry) 2021 CMPCT 771 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) The role of HTML and CSS in an organisation's web page development
 
@@ -1311,7 +1311,7 @@ Answer: (Answered in English, as required for IT topics.) The role of HTML and C
     ```
     - The practical judgement for an organisation: `HTML and CSS are enough for a site that publishes information`, and such a site is fast, cheap, secure and easy to host. The moment the organisation needs `citizens to submit applications`, `staff to log in`, or `non-technical officers to publish notices themselves`, a server-side language, a database and usually a `CMS` become necessary.
 
-### 16. (ii) HTML ও CSS কী? *[BPSC Assistant Network Engineer 2020 CIT book 950-951 (ET: N/A)]*
+### 16. (ii) HTML ও CSS কী? *[BPSC Assistant Network Engineer 2020 CMPCT 950-951 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) HTML
     - `HTML` stands for `HyperText Markup Language`. It is the standard language used to create the `structure and content` of a web page — headings, paragraphs, images, links, lists, tables and forms.
@@ -1381,7 +1381,7 @@ Answer: (Answered in English, as required for IT topics.) HTML
     ```
     - Why the separation matters: one external CSS file restyles a thousand pages at once; the HTML stays readable; the same content can be presented differently on a phone, a desktop and a printer; and the stylesheet is `cached` by the browser, so pages after the first load faster.
 
-### 17. একটি Image ও একটি Web site URL HTML প্রদর্শন করার জন্য প্রয়োজনীয় code লিখুন? *[BPSC Assistant Maintenance Engineer (ICT) 2020 CIT book 1022 (ET: N/A)]*
+### 17. একটি Image ও একটি Web site URL HTML প্রদর্শন করার জন্য প্রয়োজনীয় code লিখুন? *[BPSC Assistant Maintenance Engineer (ICT) 2020 CMPCT 1022 (ET: N/A)]*
 
 Answer: The code needed to display an image and a website URL (a hyperlink).
     ```html
@@ -1460,7 +1460,7 @@ Answer: The code needed to display an image and a website URL (a hyperlink).
     ```
     - Note the difference between the two tags: `<img>` is an `empty` element with no closing tag, while `<a>` is a `container` element whose content is the clickable text or image. Both are `inline` elements, so they sit within a line of text rather than starting a new one.
 
-### 18. Write down the description of `<header>`, `<footer>`, `<section>` and `<article>` tag of new HTML5. *[Combined 5 Banks Assistant Maintenance Engineer 2019 CIT book 1057 (ET: AUST)]*
+### 18. Write down the description of `<header>`, `<footer>`, `<section>` and `<article>` tag of new HTML5. *[Combined 5 Banks Assistant Maintenance Engineer 2019 CMPCT 1057 (ET: AUST)]*
 
 Answer: These are four of the `semantic` elements introduced in HTML5. They replace anonymous `<div>` containers with tags that state `what the content is`.
 
@@ -1587,7 +1587,7 @@ Answer: These are four of the `semantic` elements introduced in HTML5. They repl
     ```
     - Why semantic tags matter rather than plain `<div>`s: a `screen reader` can jump straight to `<main>` or list the page's sections, which a page of anonymous divs cannot offer; `search engines` use the structure to understand what the page is about; and the markup is far easier for a person to read and maintain. Visually, `<header>` and `<div>` render identically — the whole benefit is in the `meaning`.
 
-### 19. (ক) Web portal ও Web hosting কী? Web hosting এর প্রয়োজনীয়তা ব্যাখ্যা করুন। *[16th NTRCA Lecturer (ICT) (ICT): 2019 CIT book 1089-1090 (ET: N/A)]*
+### 19. (ক) Web portal ও Web hosting কী? Web hosting এর প্রয়োজনীয়তা ব্যাখ্যা করুন। *[16th NTRCA Lecturer (ICT) (ICT): 2019 CMPCT 1089-1090 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) What a web portal is
     - A `web portal` is a website that acts as a `single gateway` to many different services, applications and sources of information, usually personalised for the logged-in user.
@@ -1698,7 +1698,7 @@ Answer: (Answered in English, as required for IT topics.) What a web portal is
     ```
     - The two things that must go together: `hosting` provides the space, and a `domain name` provides the address. Hosting without a domain is reachable only by IP address; a domain without hosting points at nothing. Both are rented, and both must be `renewed` — a site that vanishes is very often a domain nobody renewed.
 
-### 20. (ক) Web site কি? Linear/Sequential structure and Tree/Hierarchical structure সচিত্র বর্ণনা করুন। *[16th NTRCA Lecturer (ICT) (ICT): 2019 CIT book 1091 (ET: N/A)]*
+### 20. (ক) Web site কি? Linear/Sequential structure and Tree/Hierarchical structure সচিত্র বর্ণনা করুন। *[16th NTRCA Lecturer (ICT) (ICT): 2019 CMPCT 1091 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) What a website is
     - A `website` is a collection of `related web pages`, stored on a web server under one `domain name`, and reachable over the internet. The entry page is called the `home page`.
@@ -1826,7 +1826,7 @@ Answer: (Answered in English, as required for IT topics.) What a website is
     ```
     - The two other structures worth naming in one line: the `webbed` or `network` structure, where every page links to many others, as Wikipedia does — flexible, but the visitor can easily get lost; and the `hybrid`, which most real sites actually use — a tree for the overall site with a linear sequence inside a checkout or registration flow.
 
-### 21. (খ) নিচের টেবিলটি তৈরি করার জন্য HTML কোড লিখুন। *[16th NTRCA Lecturer (ICT) (ICT): 2019 CIT book 1091 (ET: N/A)]*
+### 21. (খ) নিচের টেবিলটি তৈরি করার জন্য HTML কোড লিখুন। *[16th NTRCA Lecturer (ICT) (ICT): 2019 CMPCT 1091 (ET: N/A)]*
 
 | Customer Name | Product Name |  |  | Product Manufacturer |
 |---|---|---|---|---|
@@ -1950,7 +1950,7 @@ Answer: (Answered in English, as required for IT topics.) What a website is
        it is the single commonest mistake with rowspan.
     ```
 
-### 22. (b) Explain `<div>`.............`</div>` tag of HTML with an example. *[BPSC Assistant Programmer (ICT) 2019 CIT book 1143-1144 (ET: N/A)]*
+### 22. (b) Explain `<div>`.............`</div>` tag of HTML with an example. *[BPSC Assistant Programmer (ICT) 2019 CMPCT 1143-1144 (ET: N/A)]*
 
 Answer: What `<div>` is
     - `<div>` is a `block-level container` with no meaning of its own. It groups other elements so they can be styled or positioned together, or manipulated as a unit by JavaScript. The name is short for `division`.
@@ -2058,7 +2058,7 @@ Answer: What `<div>` is
     - When `<div>` is still the right choice: purely for `styling or layout`, where no semantic element fits — a flexbox wrapper, a grid cell, a modal container. When it is the wrong choice: where a semantic element exists. Using `<div>` for a page header, a navigation menu or a button is worse markup for no benefit.
     - One accessibility warning: a `<div>` styled to look like a button is `not` a button. A real `<button>` is reachable by `Tab`, activates on `Enter` and `Space`, and is announced as a button. A styled `<div>` does none of those unless each is added by hand.
 
-### 23. Write HTML5 media tags name. *[Probashi Kallyan Bank Programmer 2019 CIT book 1158 (ET: AUST)]*
+### 23. Write HTML5 media tags name. *[Probashi Kallyan Bank Programmer 2019 CMPCT 1158 (ET: AUST)]*
 
 Answer: The HTML5 media tags are:
     ```
@@ -2146,7 +2146,7 @@ Answer: The HTML5 media tags are:
     ```
     - Two practical points. `autoplay` with sound is blocked by every modern browser, so an autoplaying video must also be `muted`. And the media tags come with a full `JavaScript API` — `play()`, `pause()`, `currentTime`, `volume`, and events such as `ended` and `timeupdate` — which is what allows a custom player to be built without any plug-in.
 
-### 24. Write down the proper use of these semantics in HTML-`<header>`, `<footer>`, `<article>` and `<section>`. *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 CIT book 1162 (ET: N/A)]*, *[Agrani Bank Ltd. Officer (ICT) 2017 CIT book 1224 (ET: N/A)]*
+### 24. Write down the proper use of these semantics in HTML-`<header>`, `<footer>`, `<article>` and `<section>`. *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 CMPCT 1162 (ET: N/A)]*, *[Agrani Bank Ltd. Officer (ICT) 2017 CMPCT 1224 (ET: N/A)]*
 
 Answer: These four `semantic` elements from HTML5 replace anonymous `<div>` containers with tags that state what the content `is`.
 
@@ -2267,7 +2267,7 @@ Answer: These four `semantic` elements from HTML5 replace anonymous `<div>` cont
     - Common misuses to avoid: using `<section>` merely to wrap something for styling, when a `<div>` is meant; using `<article>` for a page fragment that could not stand alone; and putting a page's only `<h1>` inside an `<article>` rather than in the page `<header>`.
     - Why the semantic tags matter at all: they render `identically` to a `<div>`. The benefit is entirely in the `meaning` — a screen reader can jump straight to `<main>` or list the page's sections, and a search engine can tell an article's content from the navigation around it. Neither is possible with a page of anonymous divs.
 
-### 25. Write down the name of some HTML5 media tag. *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 CIT book 1162 (ET: N/A)]*
+### 25. Write down the name of some HTML5 media tag. *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 CMPCT 1162 (ET: N/A)]*
 
 Answer: The HTML5 media tags are:
     ```
@@ -2328,7 +2328,7 @@ Answer: The HTML5 media tags are:
     ```
     - Two practical points: `autoplay` with sound is blocked by every modern browser, so an autoplaying video must also be `muted`; and both tags come with a full `JavaScript API` — `play()`, `pause()`, `currentTime`, `volume`, and events such as `ended` and `timeupdate` — which is how a custom player is built with no plug-in at all.
 
-### 26. What is canvas HTML? What is difference between HTML canvas and SVG? *[Investment Corporation Bangladesh Assistant Programmer 2017 CIT book 1216 (ET: N/A)]*
+### 26. What is canvas HTML? What is difference between HTML canvas and SVG? *[Investment Corporation Bangladesh Assistant Programmer 2017 CMPCT 1216 (ET: N/A)]*
 
 Answer: What HTML canvas is
     - `<canvas>` is an HTML5 element that provides a `blank rectangular drawing area` on which graphics are drawn `with JavaScript`. The tag itself draws nothing — it only reserves the space.
@@ -2418,7 +2418,7 @@ Answer: What HTML canvas is
     - How to choose: `SVG` for anything that must scale, be styled, be clicked, be searched or be printed — logos, icons, maps, dashboards and ordinary charts. `Canvas` for games, real-time visualisation of very large data sets, image manipulation and video processing.
     - The related third option worth naming: `WebGL`, obtained with `getContext("webgl")`, which uses the GPU for hardware-accelerated 3D on the same `<canvas>` element.
 
-### 27. What are the uses of `<header>`, `<article>`, `<section>` and `<footer>` in html? *[Bangladesh Development Bank Senior Officer (IT) 2017 CIT book 1217 (ET: N/A)]*
+### 27. What are the uses of `<header>`, `<article>`, `<section>` and `<footer>` in html? *[Bangladesh Development Bank Senior Officer (IT) 2017 CMPCT 1217 (ET: N/A)]*
 
 Answer: These are four `semantic` elements from HTML5. They render exactly like a `<div>` — their value is that they state `what the content is`.
 
@@ -2519,7 +2519,7 @@ Answer: These are four `semantic` elements from HTML5. They render exactly like 
     ```
     - Why they are used instead of `<div>`: a `screen reader` can jump straight to `<main>` or list the page's sections, which anonymous divs cannot offer; `search engines` use the structure to tell an article's content from the navigation around it; and the markup is far easier for a person to read. Visually nothing changes — the entire benefit is `meaning`.
 
-### 28. What is HTML Canvas? Differentiate between canvas and SVG. *[Bangladesh Development Bank Senior Officer (IT) 2017 CIT book 1219 (ET: N/A)]*
+### 28. What is HTML Canvas? Differentiate between canvas and SVG. *[Bangladesh Development Bank Senior Officer (IT) 2017 CMPCT 1219 (ET: N/A)]*
 
 Answer: What HTML Canvas is
     - `<canvas>` is an HTML5 element that provides a `blank rectangular drawing area` on which graphics are drawn `with JavaScript`. The tag itself draws nothing — it only reserves the space.
@@ -2609,7 +2609,7 @@ Answer: What HTML Canvas is
     - How to choose: `SVG` for anything that must scale, be styled, be clicked, be searched or be printed — logos, icons, maps, dashboards and ordinary charts. `Canvas` for games, real-time visualisation of very large data sets, image manipulation and video processing.
     - One point worth adding: they can be `combined`. A common pattern is a canvas for the heavy pixel work with an SVG or HTML layer above it for the labels, buttons and tooltips — which gives canvas's speed together with SVG's interactivity and accessibility.
 
-### 29. What is local Storage and session Storage in HTML5? *[Agrani Bank Ltd. Officer (ICT) 2017 CIT book 1224 (ET: N/A)]*
+### 29. What is local Storage and session Storage in HTML5? *[Agrani Bank Ltd. Officer (ICT) 2017 CMPCT 1224 (ET: N/A)]*
 
 Answer: `localStorage` and `sessionStorage` are the two parts of the HTML5 `Web Storage API`. Both store data as `key–value pairs` in the browser, on the client side, with no server involvement.
 
@@ -2681,7 +2681,7 @@ Answer: `localStorage` and `sessionStorage` are the two parts of the HTML5 `Web 
     ```
     - The third member of the family, worth naming: `IndexedDB`, a full asynchronous client-side database for large structured data, used where Web Storage's 5 MB and synchronous API are inadequate.
 
-### 30. What are the minimum HTML Tags is used web pages? How can your comments at web pages so that browser not read this? *[Bangladesh Bank Assistant Programmer 2016 CIT book 1266 (ET: N/A)]*
+### 30. What are the minimum HTML Tags is used web pages? How can your comments at web pages so that browser not read this? *[Bangladesh Bank Assistant Programmer 2016 CMPCT 1266 (ET: N/A)]*
 
 Answer: The minimum HTML tags used in a web page
     ```html
@@ -2804,7 +2804,7 @@ Answer: The minimum HTML tags used in a web page
 
 ## Web Services (SOAP vs REST) (1)
 
-### 1. What are SOAP and RESTful APIs? Discuss the differences between them in terms of architecture, format, and usage. *[Senior Officer (IT) 17.10.2015 BTBX it book 223]*
+### 1. What are SOAP and RESTful APIs? Discuss the differences between them in terms of architecture, format, and usage. *[Senior Officer (IT) 17.10.2015 BTBX 223]*
 
 Answer:
     - SOAP (Simple Object Access Protocol): A standardized, contract-based XML communication protocol that strictly relies on WSDL (Web Services Description Language) definitions and WS-Security specifications.
@@ -2829,7 +2829,7 @@ Answer:
 
 ## General English Translation (1)
 
-### 1. Translation [Bangla to English] *[CIT book 522]*
+### 1. Translation [Bangla to English] *[CMPCT 522]*
 Capacity development in banking is crucial as the industry faces evolving challenges and opportunities in a rapidly changing landscape. It encompasses enhancing the knowledge, skills, and capabilities of banking professionals to effectively navigate complex financial environments. This includes training in areas such as financial literacy, risk management, regulatory compliance, and technological proficiency. As banks integrate advanced technologies, and digital banking solutions, there is a growing need for specialized expertise to harness these tools for operational efficiency and customer service enhancement. Capacity development initiatives also focus on leadership development, fostering strategic thinking and decision-making abilities among senior executives to steer banks through economic uncertainties and competitive pressures.
 
 Answer:
@@ -2838,7 +2838,7 @@ Answer:
 
 # JavaScript & jQuery (DOM & Validation) (16)
 
-## 1. Jquery for email validation *[DPDC Assistant Engineer (CSE) 17.10.2025 CIT book 1453 (ET: N/A)]*
+## 1. Jquery for email validation *[DPDC Assistant Engineer (CSE) 17.10.2025 CMPCT 1453 (ET: N/A)]*
 
 Answer: jQuery email validation
    ```html
@@ -2953,7 +2953,7 @@ Answer: jQuery email validation
    - The point that must be stated: `client-side validation is for the user's convenience, never for security`. Anyone can disable JavaScript or send the request directly, so the `email must be validated again on the server`. Client-side checks catch typing mistakes; server-side checks are what actually protect the application.
    - And no regular expression can prove an address `exists`. The only real test is to `send a confirmation email` and require the user to click the link — which is why every registration system does exactly that.
 
-## 2. Write Javascript code to check NID validity? *[DESCO Sub-Assistant Engineer 20.06.2025 CIT book 1359 (ET: BUET)]*
+## 2. Write Javascript code to check NID validity? *[DESCO Sub-Assistant Engineer 20.06.2025 CMPCT 1359 (ET: BUET)]*
 
 Answer: A Bangladeshi `NID` (National ID) number is `10`, `13` or `17` digits long. The 17-digit form begins with a 4-digit year of birth, and the older forms are 13 and 10 digits.
    ```javascript
@@ -3081,7 +3081,7 @@ Answer: A Bangladeshi `NID` (National ID) number is `10`, `13` or `17` digits lo
    - What this validation can and cannot do: it checks the `format` only. Whether the number actually belongs to a real person can be confirmed only by querying the `Election Commission NID verification service`, which is what banks do during account opening.
    - And as always: `client-side validation is for the user's convenience, not for security`. The NID must be validated again on the `server`, because anyone can disable JavaScript or post the request directly.
 
-## 3. Which tag is used to write JavaScript in html? *[BCC Assistant Programmer 11.11.2023 CIT book 547 (ET: N/A)]*
+## 3. Which tag is used to write JavaScript in html? *[BCC Assistant Programmer 11.11.2023 CMPCT 547 (ET: N/A)]*
 
 Answer: The `<script>` tag is used to write JavaScript in HTML.
    ```html
@@ -3157,7 +3157,7 @@ Answer: The `<script>` tag is used to write JavaScript in HTML.
    ```
    - The practice worth stating: keep JavaScript in an `external file` rather than inline. The browser then `caches` it, one file serves every page, the HTML stays readable, and behaviour is separated from structure — the same argument that puts CSS in its own file.
 
-## 4. Explain hoisting in JavaScript? *[BIWTA; Assistant Programmer 25.11.2022 CIT book 761 (ET: N/A)]*
+## 4. Explain hoisting in JavaScript? *[BIWTA; Assistant Programmer 25.11.2022 CMPCT 761 (ET: N/A)]*
 
 Answer: What hoisting is
    - `Hoisting` is JavaScript's behaviour of moving `declarations` to the top of their scope before the code runs. The `declaration` is hoisted; the `assignment` is not.
@@ -3262,7 +3262,7 @@ Answer: What hoisting is
    ```
    - The practical conclusion: use `let` and `const` rather than `var`. Their `temporal dead zone` turns a silent `undefined` into a loud `ReferenceError`, so a variable used before its declaration becomes an error the developer sees instead of a bug the user finds. Declaring variables at the top of the scope makes hoisting irrelevant, which is the real remedy.
 
-## 5. Display element by id in JavaScript? *[BIWTA; Assistant Programmer 25.11.2022 CIT book 762 (ET: N/A)]*
+## 5. Display element by id in JavaScript? *[BIWTA; Assistant Programmer 25.11.2022 CMPCT 762 (ET: N/A)]*
 
 Answer: An element is fetched by its `id` with `document.getElementById()`, and its content is displayed or changed through `innerHTML` or `textContent`.
    ```html
@@ -3381,7 +3381,7 @@ Answer: An element is fetched by its `id` with `document.getElementById()`, and 
 
    *`document.getElementById("id")` jumps straight to one node; `getElementsByClassName`, `getElementsByTagName` and `querySelectorAll` return collections. (Diagram: GeeksforGeeks, "DOM (Document Object Model)".)*
 
-## 6. Write Javascript function to validate a customer number where the customer number in 3 uppercase letter and district code followed by 8 digits. *[BICIC Assistant Programmer 2022 CIT book 630 (ET: BUET)]*
+## 6. Write Javascript function to validate a customer number where the customer number in 3 uppercase letter and district code followed by 8 digits. *[BICIC Assistant Programmer 2022 CMPCT 630 (ET: BUET)]*
 
 Answer: The customer number is `3 uppercase letters` — the district code — followed by `8 digits`, giving a total length of 11 characters.
    ```javascript
@@ -3512,7 +3512,7 @@ Answer: The customer number is `3 uppercase letters` — the district code — f
    - Two useful touches in the form: `text-transform:uppercase` in CSS displays the input in capitals, and `input.value.toUpperCase()` actually converts it — the CSS alone changes only the appearance, so the value sent would still be lower case. And `maxlength="11"` stops over-typing before validation is even needed.
    - If the letters must be one of a fixed list of district codes, the pattern is extended: `/^(DHA|CTG|SYL|KHU|RAJ|BAR|RAN|MYM)\d{8}$/`. And as always, the same check must be repeated on the `server` — client-side validation is for the user's convenience, not for security.
 
-## 7. Write HTML and Javascript code of following box. *[EGCB Assistant Engineer (CSE) 2022 CIT book 716 (ET: BUET)]*
+## 7. Write HTML and Javascript code of following box. *[EGCB Assistant Engineer (CSE) 2022 CMPCT 716 (ET: BUET)]*
 
 Answer: The question is `incomplete` — the figure of the box was not captured with it, so the exact layout cannot be reproduced. The two forms such a question normally asks for are given below, and either can be adapted to whatever box the figure shows.
 
@@ -3652,7 +3652,7 @@ Answer: The question is `incomplete` — the figure of the box was not captured 
    - The mistake this example is designed to show: `input.value is always a string`. Without `Number()` or `parseInt()`, `"2" + "3"` produces `"23"` rather than `5`. Subtraction, multiplication and division convert automatically; only `+` does not, because `+` also means string concatenation.
    - If the figure showed a `modal` dialogue rather than a plain box, the same HTML is used inside a fixed-position overlay `<div>`, shown and hidden by setting `style.display` — or, in modern HTML, with the `<dialog>` element and its `showModal()` method.
 
-## 8. if-else ব্যবহার করে Javascript দিয়ে নিচের কোডটি সম্পন্ন কর, যেন Output ডান পাশের মত আসে। *[PGCB Sub-Assistant Engineer (CSE) 30.09.2021 CIT book 865 (ET: BUET)]*
+## 8. if-else ব্যবহার করে Javascript দিয়ে নিচের কোডটি সম্পন্ন কর, যেন Output ডান পাশের মত আসে। *[PGCB Sub-Assistant Engineer (CSE) 30.09.2021 CMPCT 865 (ET: BUET)]*
 ```html
 <html>
 <body>
@@ -3781,7 +3781,7 @@ Answer: The question is `incomplete` — the figure of the box was not captured 
    ```
    - Two details worth stating. `let` should be preferred to `var` for the loop counter: `var` is function-scoped, so `x` still exists after the loop and equals 10, whereas `let` is block-scoped and confined to the loop. And `===` should be preferred to `==`: `==` performs type coercion, so `"0" == 0` is true, while `===` compares type as well and avoids a whole class of silent bugs.
 
-## 9. Differentiate among $.ajax(), $.get() and $.load() function of jQuery with necessary example. *[Combined 5 Banks Assistant Maintenance Engineer 2019 CIT book 1058 (ET: AUST)]*, *[Probashi Kallyan Bank Programmer 2019 CIT book 1158 (ET: AUST)]*
+## 9. Differentiate among $.ajax(), $.get() and $.load() function of jQuery with necessary example. *[Combined 5 Banks Assistant Maintenance Engineer 2019 CMPCT 1058 (ET: AUST)]*, *[Probashi Kallyan Bank Programmer 2019 CMPCT 1158 (ET: AUST)]*
 
 Answer: All three are jQuery AJAX methods, but they differ in `flexibility` and in `what they do with the response`.
 
@@ -3909,7 +3909,7 @@ Answer: All three are jQuery AJAX methods, but they differ in `flexibility` and 
 
    *All three are AJAX wrappers of different widths: **`$.ajax()`** is the full, configurable call; **`$.get()`** is a shorthand for a GET request; **`$.load()`** fetches HTML and injects it straight into a selected element. (Diagram: GeeksforGeeks, "What is AJAX?".)*
 
-## 10. How do you change the value of a HTML element using HTML DOM? *[Combined 5 Banks Assistant Maintenance Engineer 2019 CIT book 1058 (ET: AUST)]*
+## 10. How do you change the value of a HTML element using HTML DOM? *[Combined 5 Banks Assistant Maintenance Engineer 2019 CMPCT 1058 (ET: AUST)]*
 
 Answer: The value of an HTML element is changed through the DOM by selecting the element and then assigning to the appropriate property. `Which` property depends on the kind of element.
     ```javascript
@@ -4040,7 +4040,7 @@ Answer: The value of an HTML element is changed through the DOM by selecting the
 
    *The browser turns the HTML text into a **tree of objects**. JavaScript never edits the file — it edits that tree, and the browser repaints. `document.getElementById("x").innerHTML = "new"` walks to a node and replaces its content. (Diagram: GeeksforGeeks, "DOM (Document Object Model)".)*
 
-## 11. Difference among $.ajax(), $.load() and $.get(). *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 CIT book 1162 (ET: N/A)]*
+## 11. Difference among $.ajax(), $.load() and $.get(). *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 CMPCT 1162 (ET: N/A)]*
 
 Answer: The three are all jQuery AJAX methods, differing in `flexibility` and in `what they do with the response`.
 
@@ -4137,7 +4137,7 @@ Answer: The three are all jQuery AJAX methods, differing in `flexibility` and in
 
    *Power versus convenience: `$.ajax()` gives every option, `$.get()` gives a one-line GET, `$.load()` gives a one-line "fetch and insert". (Diagram: GeeksforGeeks, "What is AJAX?".)*
 
-## 12. How to change html attribute through html DOM? *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 CIT book 1163 (ET: N/A)]*, *[Investment Corporation Bangladesh Assistant Programmer 2017 CIT book 1216 (ET: N/A)]*
+## 12. How to change html attribute through html DOM? *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 CMPCT 1163 (ET: N/A)]*, *[Investment Corporation Bangladesh Assistant Programmer 2017 CMPCT 1216 (ET: N/A)]*
 
 Answer: An attribute is changed through the DOM either by assigning to the matching `property` or by calling `setAttribute()`.
     ```javascript
@@ -4275,7 +4275,7 @@ Answer: An attribute is changed through the DOM either by assigning to the match
 
    *Content is changed with `innerHTML`, attributes with `setAttribute()` or direct property access (`img.src = "..."`), and style with `element.style.property`. All three reach into the same tree. (Diagram: GeeksforGeeks, "DOM (Document Object Model)".)*
 
-## 13. Suppose you've a javaScript code name as “bankScript” write the code for loading in HTML using JS. *[Pubali Bank Ltd. Senior Officer (SD) 2018 CIT book 1173 (ET: N/A)]*
+## 13. Suppose you've a javaScript code name as “bankScript” write the code for loading in HTML using JS. *[Pubali Bank Ltd. Senior Officer (SD) 2018 CMPCT 1173 (ET: N/A)]*
 
 Answer: An external JavaScript file named `bankScript` is loaded with the `<script>` tag and its `src` attribute.
     ```html
@@ -4398,7 +4398,7 @@ Answer: An external JavaScript file named `bankScript` is loaded with the `<scri
     - Modules are `deferred by default` and have their own scope, so nothing leaks into the global namespace. They must be served over `http` or `https`, not opened as a `file://` page.
     - Why external files are preferred to inline script: the browser `caches` the file, so it is downloaded once and reused on every page; one file serves the whole site; the HTML stays readable; and behaviour is separated from structure — the same argument that puts CSS in its own file.
 
-## 14. What is closure in JavaScript? Explain with an example? *[Bangladesh Development Bank Senior Officer (IT) 2017 CIT book 1217 (ET: N/A)]*
+## 14. What is closure in JavaScript? Explain with an example? *[Bangladesh Development Bank Senior Officer (IT) 2017 CMPCT 1217 (ET: N/A)]*
 
 Answer: What a closure is
     - A `closure` is a function that `remembers the variables of the scope in which it was created`, and can still use them even after that outer function has finished executing.
@@ -4542,7 +4542,7 @@ Answer: What a closure is
     ```
     - The definition to give in one sentence: `a closure is the combination of a function and the lexical environment in which it was declared`. Every JavaScript function is technically a closure; the term is used when the surrounding variables actually outlive the call that created them.
 
-## 15. Difference among $.ajax(), $.load(), $.get(). *[Bangladesh Development Bank Senior Officer (IT) 2017 CIT book 1217 (ET: N/A)]*
+## 15. Difference among $.ajax(), $.load(), $.get(). *[Bangladesh Development Bank Senior Officer (IT) 2017 CMPCT 1217 (ET: N/A)]*
 
 Answer: The three are jQuery AJAX methods, differing in `flexibility` and in `what they do with the response`.
 
@@ -4637,7 +4637,7 @@ Answer: The three are jQuery AJAX methods, differing in `flexibility` and in `wh
     - Which to use: `$.ajax()` for a POST, a timeout, custom headers or real error handling; `$.get()` or `$.getJSON()` for a quick data fetch; `.load()` to drop a block of HTML into a container.
     - The modern replacement: the browser's own `fetch()` with `async/await` needs no library. One difference to note — `fetch()` does `not` treat a `404` or `500` as an error, so `res.ok` must be checked by hand, whereas `$.ajax()` calls its `error` handler automatically.
 
-## 16. What is the working procedure of AJAX? *[Agrani Bank Ltd. Senior Officer (IT) 2017 CIT book 1221-1222 (ET: N/A)]*
+## 16. What is the working procedure of AJAX? *[Agrani Bank Ltd. Senior Officer (IT) 2017 CMPCT 1221-1222 (ET: N/A)]*
 
 Answer: What AJAX is
     - `AJAX` stands for `Asynchronous JavaScript and XML`. It is a technique that lets a web page `exchange data with the server and update part of itself, without reloading the whole page`.
@@ -5086,7 +5086,7 @@ Answer: The three codes with their exact standard reason phrases.
    - The first digit carries the meaning, and the rule is worth remembering directly: `2 = it worked`, `3 = look elsewhere`, `4 = your mistake`, `5 = our mistake`.
    - One practical note: `403` is sometimes returned deliberately in place of `404` so that an attacker cannot tell whether a resource exists. Conversely, some sites return `404` where `403` would be correct, for the same reason — hiding the existence of a resource is itself a security measure.
 
-## 5. (ক) ফর্ম জমা দেয়ার পদ্ধতি GET এবং POST এর মধ্যে পার্থক্য কী, কখন কোন পদ্ধতি ব্যবহার করতে হয় উদাহরণসহ ব্যাখ্যা করুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 CIT book 623 (ET: N/A)]*
+## 5. (ক) ফর্ম জমা দেয়ার পদ্ধতি GET এবং POST এর মধ্যে পার্থক্য কী, কখন কোন পদ্ধতি ব্যবহার করতে হয় উদাহরণসহ ব্যাখ্যা করুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 623 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Difference between the GET and POST form submission methods
 
@@ -5199,7 +5199,7 @@ Answer: (Answered in English, as required for IT topics.) Difference between the
 
    ***GET** — ডেটা URL-এর সঙ্গে যায় (`?name=value`), তাই ঠিকানায় দেখা যায় ও বুকমার্ক করা যায়; অনুসন্ধান বা পেজ আনার জন্য। **POST** — ডেটা request body-তে যায়, URL-এ দেখা যায় না; লগইন, ফাইল আপলোড বা ডেটা পরিবর্তনের জন্য। (Diagram: GeeksforGeeks, "HTTP Full Form".)*
 
-## 6. (গ) URL কী? একটি URL ক্লিক করার পর Web Page Show করার পূর্ব পর্যন্ত যে কয়টি Step হয় সেগুলির নাম লিখুন। *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 CIT book 705 (ET: N/A)]*
+## 6. (গ) URL কী? একটি URL ক্লিক করার পর Web Page Show করার পূর্ব পর্যন্ত যে কয়টি Step হয় সেগুলির নাম লিখুন। *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 CMPCT 705 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) What a URL is
    - `URL` stands for `Uniform Resource Locator`. It is the complete address saying `where a resource is and how to fetch it`.
@@ -5338,7 +5338,7 @@ Answer: (Answered in English, as required for IT topics.) What a URL is
 
    ***Steps 2–4 — connect, request, render.** TCP handshake (plus TLS for HTTPS), then the HTTP request, then the response — and the browser parses the HTML into a DOM tree, fetches the CSS, JS and images, and paints the page. (Diagram: GeeksforGeeks, "HTTP Full Form".)*
 
-## 7. What is the difference between http and https? *[MGMCL Assistant Manager (ICT) 20.05.2022 CIT book 648 (ET: BUET)], [BPSC Workshop Maintenance Engineer (CSE) 2021 CIT book 796 (ET: N/A)]*
+## 7. What is the difference between http and https? *[MGMCL Assistant Manager (ICT) 20.05.2022 CMPCT 648 (ET: BUET)], [BPSC Workshop Maintenance Engineer (CSE) 2021 CMPCT 796 (ET: N/A)]*
 
 Answer: Difference between HTTP and HTTPS
 
@@ -5448,7 +5448,7 @@ Answer: Difference between HTTP and HTTPS
 
    *HTTPS **is** HTTP — with TLS underneath it. The request and response are encrypted, the server's certificate proves its identity, and the default port moves from **80** to **443**. (Diagram: GeeksforGeeks, "HTTP Full Form".)*
 
-## 8. What is cookie? What is its purpose? *[BPSC (Ministry of Home Affairs) Assistant Engineer 17.05.2022 CIT book 637 (ET: N/A)]*
+## 8. What is cookie? What is its purpose? *[BPSC (Ministry of Home Affairs) Assistant Engineer 17.05.2022 CMPCT 637 (ET: N/A)]*
 
 Answer: What a cookie is
    - A `cookie` is a small piece of data — a name and a value, usually under `4 KB` — that a web server sends to the browser, and that the browser then `stores and sends back with every subsequent request` to that site.
@@ -5561,7 +5561,7 @@ Answer: What a cookie is
    ```
    - The distinction from `Web Storage`: `localStorage` and `sessionStorage` hold far more (5–10 MB) and are `never sent to the server`. That makes them better for client-side preferences, but useless for session authentication — only a `cookie` is transmitted automatically, and only a cookie can be marked `HttpOnly`, which is exactly why sessions still use cookies.
 
-## 9. (c) Explain the difference between Stateless and Stateful protocols. Which type of protocol http is? *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 CIT book 885-886 (ET: N/A)]*
+## 9. (c) Explain the difference between Stateless and Stateful protocols. Which type of protocol http is? *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 CMPCT 885-886 (ET: N/A)]*
 
 Answer: Stateless and stateful protocols
 
@@ -5659,7 +5659,7 @@ Answer: Stateless and stateful protocols
 
    *HTTP keeps no memory between requests — every request must carry everything the server needs. Cookies, sessions and tokens exist precisely to bolt state onto a stateless protocol. (Diagram: GeeksforGeeks, "HTTP Full Form".)*
 
-## 10. What is the difference between http session and http cookies? *[NESCO Junior Assistant Manager (ICT) 2021 CIT book 911 (ET: BUET)]*
+## 10. What is the difference between http session and http cookies? *[NESCO Junior Assistant Manager (ICT) 2021 CMPCT 911 (ET: BUET)]*
 
 Answer: Difference between an HTTP session and HTTP cookies
 
@@ -5777,7 +5777,7 @@ Answer: Difference between an HTTP session and HTTP cookies
    - Two security attributes the session cookie must carry: `HttpOnly`, so JavaScript cannot read it — this is what limits the damage of an XSS flaw — and `Secure`, so it is sent only over HTTPS. Adding `SameSite=Strict` is the main defence against `CSRF`.
    - The scalability problem worth naming: because the session lives on `one` server, a load balancer must send that user's requests back to the same machine (`sticky sessions`), or the sessions must be held in shared storage such as `Redis`. The alternative modern approach is a `JWT` — a signed token the client holds, which carries the identity itself, so the server keeps no session at all.
 
-## 11. It is a small price of data stored on a user's computer by the web browser while browsing a website. What we are talking about? *[Sadharan Bima Corporation Programmer/ Assistant Programmer/Assistant Maintenance Engineer 2020 CIT book 1002 (ET: DU)], [BSEC Assistant Director (MIS) 2021 CIT book 938 (ET: IBA)]*
+## 11. It is a small price of data stored on a user's computer by the web browser while browsing a website. What we are talking about? *[Sadharan Bima Corporation Programmer/ Assistant Programmer/Assistant Maintenance Engineer 2020 CMPCT 1002 (ET: DU)], [BSEC Assistant Director (MIS) 2021 CMPCT 938 (ET: IBA)]*
 
 Answer: The answer is a `cookie` — more precisely an `HTTP cookie`, also called a web cookie or browser cookie.
     ```
@@ -5862,7 +5862,7 @@ Answer: The answer is a `cookie` — more precisely an `HTTP cookie`, also calle
 
 # Web Services & APIs (SOAP vs REST) (8)
 
-## 1. What is API? *[BCC Assistant Programmer 18.10.2025 CIT book 1442 (ET: BCC)]*
+## 1. What is API? *[BCC Assistant Programmer 18.10.2025 CMPCT 1442 (ET: BCC)]*
 
 Answer: What an API is
    - `API` stands for `Application Programming Interface`. It is a defined set of rules through which `one piece of software communicates with another` — stating what requests may be made, in what format, and what will be returned, while `hiding how the work is done`.
@@ -5935,7 +5935,7 @@ Answer: What an API is
 
    *An **API** is a contract between two pieces of software: "send me a request in this shape and I will send back a response in that shape." The caller never sees the database or the code behind it — only the agreed interface. (Diagram: GeeksforGeeks, "REST API Introduction".)*
 
-## 2. What are SOAP and RESTful APIs in web services? State one main difference between SOAP and REST in terms of how they exchange data. *[Combined Bank Senior Officer (IT) 17.10.2025 CIT book 1426 (ET: E-Zone)]*
+## 2. What are SOAP and RESTful APIs in web services? State one main difference between SOAP and REST in terms of how they exchange data. *[Combined Bank Senior Officer (IT) 17.10.2025 CMPCT 1426 (ET: E-Zone)]*
 
 Answer: What SOAP is
    - `SOAP (Simple Object Access Protocol)` is a `protocol` for exchanging structured messages between applications. Every message is an `XML envelope` with a strictly defined format, and the service is described by a `WSDL` file.
@@ -6013,7 +6013,7 @@ Answer: What SOAP is
    ```
    - The reason banks still run SOAP: `WS-Security` signs and encrypts the `message` rather than the connection, so it stays protected as it passes through intermediaries, and `WS-AtomicTransaction` gives a distributed two-phase commit. REST has no equivalent of either, and for a funds transfer crossing several systems those guarantees are what matter.
 
-## 3. What is an API? *[BBA Assistant Programmer 12.07.2025 CIT book 1432 (ET: BUET)]*
+## 3. What is an API? *[BBA Assistant Programmer 12.07.2025 CMPCT 1432 (ET: BUET)]*
 
 Answer: What an API is
    - `API` stands for `Application Programming Interface`. It is a defined set of rules through which `one piece of software communicates with another` — stating what requests may be made, in what format, and what will be returned, while `hiding how the work is done`.
@@ -6093,7 +6093,7 @@ Answer: What an API is
    ```
    - The security point that must be stated: an API endpoint is a `public URL`. Anyone can call it directly with `curl`, without your application. So `authentication` (an API key or `OAuth 2.0`), `authorisation`, `input validation` and `rate limiting` all have to be enforced `on the server` — the fact that only your own app is meant to call it proves nothing.
 
-## 4. Write difference between REST API and SOAP API. *[BKSP Assistant Programmer 13.07.2024 CIT book 1460 (ET: N/A)]*
+## 4. Write difference between REST API and SOAP API. *[BKSP Assistant Programmer 13.07.2024 CMPCT 1460 (ET: N/A)]*
 
 Answer: Difference between a REST API and a SOAP API
 
@@ -6180,7 +6180,7 @@ Answer: Difference between a REST API and a SOAP API
 
    ***REST** is an architectural style over plain HTTP — resources in the URL, verbs as HTTP methods (GET, POST, PUT, DELETE), usually JSON, stateless, light. **SOAP** is a strict protocol — XML only, a WSDL contract, built-in standards for security and transactions, heavier but stronger guarantees. (Diagram: GeeksforGeeks, "REST API Introduction".)*
 
-## 5. What is API? Explain with example. *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CIT book 679 (ET: N/A)]*
+## 5. What is API? Explain with example. *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 679 (ET: N/A)]*
 
 Answer: What an API is
    - `API` stands for `Application Programming Interface`. It is a defined set of rules through which `one piece of software talks to another` — stating what requests may be made, in what format, and what will be returned, while `hiding how the work is done`.
@@ -6287,7 +6287,7 @@ Answer: What an API is
 
    *A everyday example: a weather app calls `GET /weather?city=Dhaka` on a weather service and receives `{"temp": 31, "humidity": 78}`. The app knows nothing about how that number was produced. (Diagram: GeeksforGeeks, "REST API Introduction".)*
 
-## 6. What is the two prime advantages of RESTful API? *[Pubali Bank Limited; Assistant Engineer (SD) 2022 CIT book 756 (ET: N/A)]*
+## 6. What is the two prime advantages of RESTful API? *[Pubali Bank Limited; Assistant Engineer (SD) 2022 CMPCT 756 (ET: N/A)]*
 
 Answer: The two prime advantages of a RESTful API are `statelessness`, which gives scalability, and its `uniform interface over standard HTTP`, which gives simplicity and interoperability.
 
@@ -6381,7 +6381,7 @@ Answer: The two prime advantages of a RESTful API are `statelessness`, which giv
 
    *Two advantages above all: it is **light and fast** (JSON over ordinary HTTP, no envelope), and it is **stateless and cacheable**, so it scales horizontally without sticky sessions. (Diagram: GeeksforGeeks, "REST API Introduction".)*
 
-## 7. What is API? *[PGCB Sub-Assistant Engineer (CSE) 30.09.2021 CIT book 865 (ET: BUET)]*
+## 7. What is API? *[PGCB Sub-Assistant Engineer (CSE) 30.09.2021 CMPCT 865 (ET: BUET)]*
 
 Answer: What an API is
    - `API` stands for `Application Programming Interface`. It is a defined set of rules through which `one piece of software communicates with another` — stating what requests may be made, in what format, and what will be returned, while `hiding how the work is done`.
@@ -6449,7 +6449,7 @@ Answer: What an API is
    ```
    - The security point worth stating: an API endpoint is a `public URL`. Anyone can call it directly with `curl`, without your application, so `authentication` (an API key or `OAuth 2.0`), `authorisation`, `input validation` and `rate limiting` all have to be enforced on the `server`.
 
-## 8. What is SOAP? *[Bangladesh Bank Assistant Programmer 2019 CIT book 1157 (ET: DU)]*
+## 8. What is SOAP? *[Bangladesh Bank Assistant Programmer 2019 CMPCT 1157 (ET: DU)]*
 
 Answer: What SOAP is
    - `SOAP` stands for `Simple Object Access Protocol`. It is a `W3C standard protocol` for exchanging structured information between applications. Every message is an `XML document` wrapped in a mandatory `envelope`, and the service is described by a `WSDL` file.
@@ -6589,7 +6589,7 @@ Answer: What SOAP is
    - Always convert minutes to seconds before dividing by server capacity (`requests/sec`).
    - Always round server counts **up** (`ceiling`)—rounding down would overload the servers at peak time.
 
-## 2. Write appropriate program client and database using any language and a login page using ID and password. [Approximate Web page login code] *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 CIT book 320 (ET: N/A)]*
+## 2. Write appropriate program client and database using any language and a login page using ID and password. [Approximate Web page login code] *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 CMPCT 320 (ET: N/A)]*
 
 Answer: A login page with a client side, a server side and a database. `PHP` and `MySQL` are used, and the same structure applies in any language.
 
@@ -6820,7 +6820,7 @@ Answer: A login page with a client side, a server side and a database. `PHP` and
    ```
    - The complete flow: `login.html` → POST → `login.php` verifies against the database → creates a `session` → redirects to `dashboard.php`, which checks the session on every request. The `POST-redirect-GET` pattern in step 3 is what stops the browser re-submitting the login when the user presses refresh.
 
-## 3. (খ) Client-side scripting এর তুলনায় Server-side scripting এর সুবিধাগুলো কী কী? *[Software Assistant Programmer 13.10.2022 CIT book 709 (ET: N/A)]*
+## 3. (খ) Client-side scripting এর তুলনায় Server-side scripting এর সুবিধাগুলো কী কী? *[Software Assistant Programmer 13.10.2022 CMPCT 709 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) The distinction
    ```
@@ -6920,7 +6920,7 @@ Answer: (Answered in English, as required for IT topics.) The distinction
 
    *Client-side scripting runs in the **browser** — instant feedback, no round trip, but fully visible and alterable by the user. Server-side scripting runs on the **server** — the source stays hidden, it can reach the database, and it is the only place security decisions may be made. (Diagram: GeeksforGeeks, "Three-Tier Architecture".)*
 
-## 4. Apache কোন ধরনের Server এক কথায় লিখ? *[PGCB Sub-Assistant Engineer (CSE) 30.09.2021 CIT book 866 (ET: BUET)]*
+## 4. Apache কোন ধরনের Server এক কথায় লিখ? *[PGCB Sub-Assistant Engineer (CSE) 30.09.2021 CMPCT 866 (ET: BUET)]*
 
 Answer: `Apache` is a `web server`.
    ```
@@ -6993,7 +6993,7 @@ Answer: `Apache` is a `web server`.
    ```
    - The distinction worth adding in one line: a `web server` serves HTTP content and hands dynamic requests to an interpreter; an `application server` such as Tomcat runs the application code itself and provides services like transactions and connection pooling. Apache is the former — though with `mod_php` loaded it performs part of the latter's job, which is why the two terms are often blurred in practice.
 
-## 5. (খ) PHP কি? Web Development এ Java Script এর প্রয়োজনীয়তা সম্পর্কে বিবরণ দিন। *[BPSC Assistant Programmer (ICT Ministry) 2021 CIT book 771 (ET: N/A)]*
+## 5. (খ) PHP কি? Web Development এ Java Script এর প্রয়োজনীয়তা সম্পর্কে বিবরণ দিন। *[BPSC Assistant Programmer (ICT Ministry) 2021 CMPCT 771 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) What PHP is
    - `PHP` stands for `PHP: Hypertext Preprocessor` — a recursive acronym; the original name was Personal Home Page. It is a `server-side scripting language` designed for web development. The code runs on the `server`, and only its `output` — plain HTML — is sent to the browser.
@@ -7101,7 +7101,7 @@ Answer: (Answered in English, as required for IT topics.) What PHP is
    ```
    - The division: `PHP is authoritative, JavaScript is advisory`. Every decision that matters — who is logged in, what price is charged, what may be deleted — is made in PHP, because the user can disable JavaScript. JavaScript makes the application `responsive`, not `correct`.
 
-## 6. (b) What are the resources you need to access a web enabled application? *[BPSC Workshop Maintenance Engineer (CSE) 2021 CIT book 796 (ET: N/A)]*
+## 6. (b) What are the resources you need to access a web enabled application? *[BPSC Workshop Maintenance Engineer (CSE) 2021 CMPCT 796 (ET: N/A)]*
 
 Answer: The resources needed to access a web-enabled application, grouped by layer.
 
@@ -7222,7 +7222,7 @@ Answer: The resources needed to access a web-enabled application, grouped by lay
 
    *Resources in layers: a **client** (browser), a **network** connection, a **web server**, an **application runtime** (PHP, Node, Java), a **database**, plus a domain name, DNS and hosting to make it reachable. (Diagram: GeeksforGeeks, "Three-Tier Architecture".)*
 
-## 7. Discuss the necessary of using application framework in web application development. *[Bangladesh Bank Assistant Maintenance Engineer 2019 CIT book 1053 (ET: BUET)]*
+## 7. Discuss the necessary of using application framework in web application development. *[Bangladesh Bank Assistant Maintenance Engineer 2019 CMPCT 1053 (ET: BUET)]*
 
 Answer: What an application framework is
    - An `application framework` is a ready-made skeleton for an application. It provides the routing, request handling, database layer, templating and security, so the developer writes only the parts specific to the application.
@@ -7339,7 +7339,7 @@ Answer: What an application framework is
 
    *A framework hands you the structure — usually **MVC** — plus routing, templating, database access, session handling, validation and protection against common attacks. Without one, every project rewrites the same plumbing and gets the security details wrong in a new way each time. (Diagram: GeeksforGeeks, "MVC Framework Introduction".)*
 
-## 8. (b) Draw three tier architecture of web technology. *[BPSC Assistant Programmer (ICT) 2019 CIT book 1142 (ET: N/A)]*
+## 8. (b) Draw three tier architecture of web technology. *[BPSC Assistant Programmer (ICT) 2019 CMPCT 1142 (ET: N/A)]*
 
 Answer: Three-tier architecture of web technology
    ```
@@ -7483,7 +7483,7 @@ Answer: Three-tier architecture of web technology
 
 # CSS & Styling (Inline, Internal, External) (4)
 
-## 1. (ক) CSS কী? CSS এর প্রকারভেদসমূহ উদাহরণসহ আলোচনা করুন। *[18th NTRCA - College Lecturer (ICT) 13.07.2024 CIT book 411 (ET: N/A)]*
+## 1. (ক) CSS কী? CSS এর প্রকারভেদসমূহ উদাহরণসহ আলোচনা করুন। *[18th NTRCA - College Lecturer (ICT) 13.07.2024 CMPCT 411 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) What CSS is
    - `CSS` stands for `Cascading Style Sheets`. It controls the `presentation` of an HTML document — colours, fonts, spacing, borders, backgrounds and layout. It separates how a page `looks` from what it `contains`.
@@ -7610,7 +7610,7 @@ Answer: (Answered in English, as required for IT topics.) What CSS is
 
    *CSS-এর প্রতিটি উপাদানকে একটি **বাক্স** হিসেবে ধরা হয়, আর সেই বাক্সের চারটি স্তর — content, padding, border, margin। লেআউটের প্রায় সব সমস্যা এই মডেলটি বুঝলেই মিটে যায়। (Diagram: GeeksforGeeks, "CSS Box Model".)*
 
-## 2. What is CSS? What is CSS framework? Write down 3 CSS framework name? *[BEPZA Programmer 03.11.2023 CIT book 562 (ET: N/A)]*
+## 2. What is CSS? What is CSS framework? Write down 3 CSS framework name? *[BEPZA Programmer 03.11.2023 CMPCT 562 (ET: N/A)]*
 
 Answer: What CSS is
    - `CSS` stands for `Cascading Style Sheets`. It controls the `presentation` of an HTML document — colours, fonts, spacing, borders, backgrounds and layout — keeping how a page `looks` separate from what it `contains`.
@@ -7684,7 +7684,7 @@ Answer: What CSS is
 
    - Which to choose: `Bootstrap` where speed and a familiar component set matter, and where the team is not primarily front-end; `Tailwind` where a distinctive design is wanted and the team is comfortable composing utilities; and `no framework at all` for a small site, since modern `Flexbox` and `CSS Grid` do natively what frameworks were originally invented to work around.
 
-## 3. (খ) CSS Box Model এ ‘Padding’ এবং ‘Margin’ এরিয়ার মধ্যে পার্থক্য লিখুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 CIT book 623 (ET: N/A)]*
+## 3. (খ) CSS Box Model এ ‘Padding’ এবং ‘Margin’ এরিয়ার মধ্যে পার্থক্য লিখুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 623 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) The CSS box model
    - Every element is a rectangular box built of `four` areas, from the inside out.
@@ -7815,7 +7815,7 @@ Answer: (Answered in English, as required for IT topics.) The CSS box model
 
    ***Padding* সীমানার **ভেতরে** — কনটেন্ট ও বর্ডারের মাঝের ফাঁকা জায়গা, তাই উপাদানের ব্যাকগ্রাউন্ড রং এখানেও দেখা যায়। **Margin** সীমানার **বাইরে** — এই উপাদান ও পাশের উপাদানের মাঝের ফাঁক, যা সব সময় স্বচ্ছ। ক্রমটি মনে রাখুন: **content → padding → border → margin**। (Diagram: GeeksforGeeks, "CSS Box Model".)*
 
-## 4. (খ) CSS কী? কতভাবে একজন Website develop কারী তার page-এ CSS ব্যবহার করতে পারে। *[Software Assistant Programmer 13.10.2022 CIT book 708 (ET: N/A)]*
+## 4. (খ) CSS কী? কতভাবে একজন Website develop কারী তার page-এ CSS ব্যবহার করতে পারে। *[Software Assistant Programmer 13.10.2022 CMPCT 708 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) What CSS is
    - `CSS` stands for `Cascading Style Sheets`. It controls the `presentation` of an HTML document — colours, fonts, spacing, borders, backgrounds and layout — keeping how a page `looks` separate from what it `contains`.
@@ -7927,7 +7927,7 @@ Answer: (Answered in English, as required for IT topics.) What CSS is
 
 # Web Security & Browser Same-Origin Policy (Iframe) (2)
 
-## 1. A & B two frames in a browser loaded from different origins. Why is it a reasonable security policy to allow A to navigate B to another origin base only on whether the display area of A contains dis-pare of B and A has the control over area. *[Combined Bank Assistant Programmer 09.06.2023 CIT book 494 (ET: N/A)]*
+## 1. A & B two frames in a browser loaded from different origins. Why is it a reasonable security policy to allow A to navigate B to another origin base only on whether the display area of A contains dis-pare of B and A has the control over area. *[Combined Bank Assistant Programmer 09.06.2023 CMPCT 494 (ET: N/A)]*
 
 Answer: The question, restated
    - Two frames `A` and `B` are loaded from `different origins`. The browser permits `A` to navigate `B` to another URL, and the stated justification is that `A's display area contains B's display area, and A controls that area`. The question asks why that is a reasonable security policy.
@@ -8047,7 +8047,7 @@ Answer: The question, restated
    ```
    - The principle underlying the whole policy, stated plainly: `the same-origin policy protects data, not layout`. Reading another origin's content is forbidden because it leaks `information`; navigating a frame you embedded is permitted because it changes only `what is displayed in your own area` — and the site being framed retains the power to refuse framing entirely through `X-Frame-Options` or `frame-ancestors`.
 
-## 2. What is CORS in web development? *[BIWTA; Assistant Programmer 25.11.2022 CIT book 761 (ET: N/A)]*
+## 2. What is CORS in web development? *[BIWTA; Assistant Programmer 25.11.2022 CMPCT 761 (ET: N/A)]*
 
 Answer: What CORS is
    - `CORS` stands for `Cross-Origin Resource Sharing`. It is a browser mechanism that lets a server `explicitly permit` a web page from one origin to make requests to a different origin — relaxing the `same-origin policy` in a controlled way.

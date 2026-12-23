@@ -215,16 +215,16 @@ zero**, which is how the two diagrams are linked.
 *Source (GfG): Modulus of Rigidity, Stress-Strain Curve, Lami's Theorem, Poisson's Ratio, Modulus of Elasticity — https://www.geeksforgeeks.org/modulus-of-rigidity/ , https://www.geeksforgeeks.org/physics/stress-strain-curve/ , https://www.geeksforgeeks.org/physics/lamis-theorem/ , https://www.geeksforgeeks.org/physics/poissons-ratio/ , https://www.geeksforgeeks.org/physics/modulus-of-elasticity/ . Beam, torsion, principal-plane and DOF formulas are standard textbook facts (not from GfG pages fetched; DOF/Grubler from a general web search).*
 
 **Previous MCQ questions:**
-- **Moment of Inertia এর একক হলো-** *[BPSC Senior Instructor (MEW) 2021 CIT book 142 (ET: N/A)]*
-- **শিয়ার পীড়ন ও শিয়ার বিকৃতি এর অনুপাত হলো–** *[BPSC Senior Instructor (MEW) 2021 CIT book 143 (ET: N/A)]*
-- **Degree of freedom কতটি?** *[BPSC Senior Instructor (MEW) 2021 CIT book 143 (ET: N/A)]*
-- **Lami's Theorem কি ধরনের বলের ক্ষেত্রে প্রযোজ্য?** *[BPSC Senior Instructor (MEW) 2021 CIT book 143 (ET: N/A)]*
-- **রেডিয়াস অফ জাইরেশন (k) হলো-** *[BPSC Senior Instructor (MEW) 2021 CIT book 143 (ET: N/A)]*
-- **D ব্যাস বিশিষ্ট একটি সলিড শ্যাফটের সেকশন মডুলাস হল-** *[BPSC Senior Instructor (MEW) 2021 CIT book 144 (ET: N/A)]*
-- **কিসের ভিত্তিতে শ্যাফট ডিজাইন করা হয়?** *[BPSC Senior Instructor (MEW) 2021 CIT book 144 (ET: N/A)]*
-- **প্রধান তলে শিয়ার স্ট্রেস হল-** *[BPSC Senior Instructor (MEW) 2021 CIT book 144 (ET: N/A)]*
-- **একটি বস্তুর দূরত্ব পরিবর্তন হারকে বলা হয়-** *[BPSC Senior Instructor (MEW) 2021 CIT book 144 (ET: N/A)]*
-- **একটি সেকশনের যখন শেয়ার ফোর্স শূন্য তখন বেন্ডিং মোমেন্ট।** *[BPSC Senior Instructor (MEW) 2021 CIT book 145 (ET: N/A)]*
+- **Moment of Inertia এর একক হলো-** *[BPSC Senior Instructor (MEW) 2021 CMPCT 142 (ET: N/A)]*
+- **শিয়ার পীড়ন ও শিয়ার বিকৃতি এর অনুপাত হলো–** *[BPSC Senior Instructor (MEW) 2021 CMPCT 143 (ET: N/A)]*
+- **Degree of freedom কতটি?** *[BPSC Senior Instructor (MEW) 2021 CMPCT 143 (ET: N/A)]*
+- **Lami's Theorem কি ধরনের বলের ক্ষেত্রে প্রযোজ্য?** *[BPSC Senior Instructor (MEW) 2021 CMPCT 143 (ET: N/A)]*
+- **রেডিয়াস অফ জাইরেশন (k) হলো-** *[BPSC Senior Instructor (MEW) 2021 CMPCT 143 (ET: N/A)]*
+- **D ব্যাস বিশিষ্ট একটি সলিড শ্যাফটের সেকশন মডুলাস হল-** *[BPSC Senior Instructor (MEW) 2021 CMPCT 144 (ET: N/A)]*
+- **কিসের ভিত্তিতে শ্যাফট ডিজাইন করা হয়?** *[BPSC Senior Instructor (MEW) 2021 CMPCT 144 (ET: N/A)]*
+- **প্রধান তলে শিয়ার স্ট্রেস হল-** *[BPSC Senior Instructor (MEW) 2021 CMPCT 144 (ET: N/A)]*
+- **একটি বস্তুর দূরত্ব পরিবর্তন হারকে বলা হয়-** *[BPSC Senior Instructor (MEW) 2021 CMPCT 144 (ET: N/A)]*
+- **একটি সেকশনের যখন শেয়ার ফোর্স শূন্য তখন বেন্ডিং মোমেন্ট।** *[BPSC Senior Instructor (MEW) 2021 CMPCT 145 (ET: N/A)]*
 
 ## Thermodynamics & Heat Transfer (8, 0)
 
@@ -395,14 +395,14 @@ the sun's heat reaches the earth.
 *Source (GfG): First Law of Thermodynamics, Thermodynamic Processes, Heat Conduction Formula, Refrigeration and Air Conditioning — https://www.geeksforgeeks.org/physics/first-law-of-thermodynamics/ , https://www.geeksforgeeks.org/thermodynamic-processes/ , https://www.geeksforgeeks.org/heat-conduction-formula/ , https://www.geeksforgeeks.org/electrical-engineering/refrigeration-and-air-conditioning/ . Boiler fittings, compressor classes, COP formulas, Carnot and radiation formulas are standard textbook facts (not from the fetched GfG pages).*
 
 **Previous MCQ questions:**
-- **একটি হিমায়ন চক্রের হিমায়ক কর্তৃক তাপ শোষিত হয়** *[BPSC Senior Instructor (MEW) 2021 CIT book 142 (ET: N/A)]*
-- **এক বায়ুমন্ডলীয় চাপ সমান-** *[BPSC Senior Instructor (MEW) 2021 CIT book 142 (ET: N/A)]*
-- **IC ইঞ্জিনের জ্বালানী দহন ঘটে-** *[BPSC Senior Instructor (MEW) 2021 CIT book 143 (ET: N/A)]*
-- **যে কোন মুহূর্তে বয়লারের পানির সঠিক লেভেল জানা যায় যে যন্ত্রের সাহায্যে সেটি হল-** *[BPSC Senior Instructor (MEW) 2021 CIT book 143 (ET: N/A)]*
-- **ডোমেস্টিক রেফ্রিজারেটরের কো-এফিসিয়েন্ট অফ পারফরমেন্স (COP) হলো-** *[BPSC Senior Instructor (MEW) 2021 CIT book 143 (ET: N/A)]*
-- **কোনটি নন-পজিটিভ ডিসপ্লেসমেন্ট কম্প্রেসর** *[BPSC Senior Instructor (MEW) 2021 CIT book 144 (ET: N/A)]*
-- **থার্মোডাইনামিক্স এর প্রথম সূত্রটি কোন সমীকরণ দ্বারা প্রকাশ করা হয়।** *[BPSC Senior Instructor (MEW) 2021 CIT book 146 (ET: N/A)]*
-- **একটি গ্যাসের রুদ্ধতাপীয় প্রসারণ কোন সূত্র দ্বারা প্রকাশ করা হয়-** *[BPSC Senior Instructor (MEW) 2021 CIT book 147 (ET: N/A)]*
+- **একটি হিমায়ন চক্রের হিমায়ক কর্তৃক তাপ শোষিত হয়** *[BPSC Senior Instructor (MEW) 2021 CMPCT 142 (ET: N/A)]*
+- **এক বায়ুমন্ডলীয় চাপ সমান-** *[BPSC Senior Instructor (MEW) 2021 CMPCT 142 (ET: N/A)]*
+- **IC ইঞ্জিনের জ্বালানী দহন ঘটে-** *[BPSC Senior Instructor (MEW) 2021 CMPCT 143 (ET: N/A)]*
+- **যে কোন মুহূর্তে বয়লারের পানির সঠিক লেভেল জানা যায় যে যন্ত্রের সাহায্যে সেটি হল-** *[BPSC Senior Instructor (MEW) 2021 CMPCT 143 (ET: N/A)]*
+- **ডোমেস্টিক রেফ্রিজারেটরের কো-এফিসিয়েন্ট অফ পারফরমেন্স (COP) হলো-** *[BPSC Senior Instructor (MEW) 2021 CMPCT 143 (ET: N/A)]*
+- **কোনটি নন-পজিটিভ ডিসপ্লেসমেন্ট কম্প্রেসর** *[BPSC Senior Instructor (MEW) 2021 CMPCT 144 (ET: N/A)]*
+- **থার্মোডাইনামিক্স এর প্রথম সূত্রটি কোন সমীকরণ দ্বারা প্রকাশ করা হয়।** *[BPSC Senior Instructor (MEW) 2021 CMPCT 146 (ET: N/A)]*
+- **একটি গ্যাসের রুদ্ধতাপীয় প্রসারণ কোন সূত্র দ্বারা প্রকাশ করা হয়-** *[BPSC Senior Instructor (MEW) 2021 CMPCT 147 (ET: N/A)]*
 
 ## Engineering Materials & Manufacturing (7, 0)
 
@@ -549,13 +549,13 @@ and **normalising** refines the grain.
 *Source (GfG): Mechanical Properties of Engineering Materials — https://www.geeksforgeeks.org/electrical-engineering/mechanical-properties-of-engineering-materials/ . No GfG page was found for cupola furnace, cast iron types, pattern types or investment casting (searches returned non-GfG results), so those parts are (not from GfG): standard workshop-technology facts supported by a general web search.*
 
 **Previous MCQ questions:**
-- **গিয়ার তৈরিতে সাধারণত ব্যবহৃত হয়-** *[BPSC Senior Instructor (MEW) 2021 CIT book 142 (ET: N/A)]*
-- **ধাতুর যে ধর্মের কারনে পিটিয়ে পাত (sheet) এ পরিণত করা যায় তা হল-** *[BPSC Senior Instructor (MEW) 2021 CIT book 143 (ET: N/A)]*
-- **Cast Iron তৈরিতে ব্যবহৃত ফার্নেস হল-** *[BPSC Senior Instructor (MEW) 2021 CIT book 144 (ET: N/A)]*
-- **Investment casting ব্যবহৃত হয় কোন Pattern?** *[BPSC Senior Instructor (MEW) 2021 CIT book 144 (ET: N/A)]*
-- **Rubber এর অপর নাম-** *[BPSC Senior Instructor (MEW) 2021 CIT book 144 (ET: N/A)]*
-- **কান ধাতুর Duetility সর্বোচ্চ?** *[BPSC Senior Instructor (MEW) 2021 CIT book 146 (ET: N/A)]*
-- **কোনটি Mechanical Property?** *[BPSC Senior Instructor (MEW) 2021 CIT book 146 (ET: N/A)]*
+- **গিয়ার তৈরিতে সাধারণত ব্যবহৃত হয়-** *[BPSC Senior Instructor (MEW) 2021 CMPCT 142 (ET: N/A)]*
+- **ধাতুর যে ধর্মের কারনে পিটিয়ে পাত (sheet) এ পরিণত করা যায় তা হল-** *[BPSC Senior Instructor (MEW) 2021 CMPCT 143 (ET: N/A)]*
+- **Cast Iron তৈরিতে ব্যবহৃত ফার্নেস হল-** *[BPSC Senior Instructor (MEW) 2021 CMPCT 144 (ET: N/A)]*
+- **Investment casting ব্যবহৃত হয় কোন Pattern?** *[BPSC Senior Instructor (MEW) 2021 CMPCT 144 (ET: N/A)]*
+- **Rubber এর অপর নাম-** *[BPSC Senior Instructor (MEW) 2021 CMPCT 144 (ET: N/A)]*
+- **কান ধাতুর Duetility সর্বোচ্চ?** *[BPSC Senior Instructor (MEW) 2021 CMPCT 146 (ET: N/A)]*
+- **কোনটি Mechanical Property?** *[BPSC Senior Instructor (MEW) 2021 CMPCT 146 (ET: N/A)]*
 
 ## Machining & Workshop Practice (6, 0)
 
@@ -706,12 +706,12 @@ are **HSS → carbide → ceramic → diamond**.
 *Source: no GfG page covers lathe, drilling, planer, tool materials or thread terms. Direct GfG URL tries (lathe-machine, drilling-machine, shaper-planer) returned 404 and domain-filtered searches returned unrelated pages, so this topic is from top web results and standard workshop-technology facts (not from GfG): https://testbook.com/mechanical-engineering/difference-between-shaper-and-planer-machine , https://en.wikipedia.org/wiki/Lathe_center , https://www.boltscience.com/pages/screw3.htm . The previous GfG-style summary in the old note was kept in meaning.*
 
 **Previous MCQ questions:**
-- **ডিলিং মেসিন কর্তৃক কোন অপারেশন সম্পন্ন করা হয়-** *[BPSC Senior Instructor (MEW) 2021 CIT book 142 (ET: N/A)]*
-- **টুল ম্যাটেরিয়াল হিসেবে ব্যবহৃত হয়-** *[BPSC Senior Instructor (MEW) 2021 CIT book 143 (ET: N/A)]*
-- **Screw thread Gi Major Dia. I Minor dia. এর পার্থক্য-** *[BPSC Senior Instructor (MEW) 2021 CIT book 144 (ET: N/A)]*
-- **Planer Machine এ কার্যবস্তু-** *[BPSC Senior Instructor (MEW) 2021 CIT book 145 (ET: N/A)]*
-- **নাট ও বোল্ট কর্তৃক গঠিত জোড়া হলো-** *[BPSC Senior Instructor (MEW) 2021 CIT book 145 (ET: N/A)]*
-- **Dead centre কোন মেশিনে থাকে?** *[BPSC Senior Instructor (MEW) 2021 CIT book 147 (ET: N/A)]*
+- **ডিলিং মেসিন কর্তৃক কোন অপারেশন সম্পন্ন করা হয়-** *[BPSC Senior Instructor (MEW) 2021 CMPCT 142 (ET: N/A)]*
+- **টুল ম্যাটেরিয়াল হিসেবে ব্যবহৃত হয়-** *[BPSC Senior Instructor (MEW) 2021 CMPCT 143 (ET: N/A)]*
+- **Screw thread Gi Major Dia. I Minor dia. এর পার্থক্য-** *[BPSC Senior Instructor (MEW) 2021 CMPCT 144 (ET: N/A)]*
+- **Planer Machine এ কার্যবস্তু-** *[BPSC Senior Instructor (MEW) 2021 CMPCT 145 (ET: N/A)]*
+- **নাট ও বোল্ট কর্তৃক গঠিত জোড়া হলো-** *[BPSC Senior Instructor (MEW) 2021 CMPCT 145 (ET: N/A)]*
+- **Dead centre কোন মেশিনে থাকে?** *[BPSC Senior Instructor (MEW) 2021 CMPCT 147 (ET: N/A)]*
 
 ## Industrial & Production Engineering (3, 0)
 
@@ -841,9 +841,9 @@ sales
 *Source (GfG): Product Life Cycle Management (PLM) — https://www.geeksforgeeks.org/product-life-cycle-management-definition-and-stages/ . A GfG-domain search for work study and productivity returned nothing relevant, so method study, work measurement, productivity types, layouts and EOQ are standard facts (not from GfG); Therblig facts are from a general web search (https://en.wikipedia.org/wiki/Therblig).*
 
 **Previous MCQ questions:**
-- **Motion study chart I Therbligs symbol হল-** *[BPSC Senior Instructor (MEW) 2021 CIT book 144 (ET: N/A)]*
-- **Product life cycle এর পর্যায় কতটি?** *[BPSC Senior Instructor (MEW) 2021 CIT book 144 (ET: N/A)]*
-- **উৎপাদন এর ক্ষেত্রে কোন নির্দিষ্ট সময়ে Output/Input এর অনুপাতকে বলে-** *[BPSC Senior Instructor (MEW) 2021 CIT book 147 (ET: N/A)]*
+- **Motion study chart I Therbligs symbol হল-** *[BPSC Senior Instructor (MEW) 2021 CMPCT 144 (ET: N/A)]*
+- **Product life cycle এর পর্যায় কতটি?** *[BPSC Senior Instructor (MEW) 2021 CMPCT 144 (ET: N/A)]*
+- **উৎপাদন এর ক্ষেত্রে কোন নির্দিষ্ট সময়ে Output/Input এর অনুপাতকে বলে-** *[BPSC Senior Instructor (MEW) 2021 CMPCT 147 (ET: N/A)]*
 
 ## Engineering Drawing (1, 0)
 
@@ -967,7 +967,7 @@ through them. The three principal orthographic views are **front, top and side**
 *Source (GfG): Difference Between First Angle Projection and Third Angle Projection — https://www.geeksforgeeks.org/difference-between-first-angle-projection-and-third-angle-projection/ . GfG has no engineering-drawing scale page (search returned map-scale and graphics scaling pages: https://www.geeksforgeeks.org/maths/scale-factor/ was only used for the general idea of reducing, enlarging and full scale). Line types, sheet sizes and isometric facts are standard drafting facts (not from GfG).*
 
 **Previous MCQ questions:**
-- **কোন Technical drawing এর ক্ষেত্রে উর্ধ্বরিহম এ দৈর্ঘ্য ও বস্তুর প্রকৃত দৈর্ঘ্যের অনুপাতকে বলে-** *[BPSC Senior Instructor (MEW) 2021 CIT book 142 (ET: N/A)]*
+- **কোন Technical drawing এর ক্ষেত্রে উর্ধ্বরিহম এ দৈর্ঘ্য ও বস্তুর প্রকৃত দৈর্ঘ্যের অনুপাতকে বলে-** *[BPSC Senior Instructor (MEW) 2021 CMPCT 142 (ET: N/A)]*
 
 ## Fluid Mechanics (1, 0)
 
@@ -1088,7 +1088,7 @@ incompressible with **zero viscosity** — a useful fiction, since every real fl
 *Source (GfG): Fundamentals of Fluid Mechanics, Bernoulli's Principle — https://www.geeksforgeeks.org/physics/fluid-mechanics/ , https://www.geeksforgeeks.org/physics/bernoullis-principle/ . Viscosity, Newtonian fluids and Reynolds number thresholds are standard fluid-mechanics facts (a GfG search for viscosity returned no GfG page), marked (not from GfG).*
 
 **Previous MCQ questions:**
-- **স্থির তরলের ক্ষেত্রে শেয়ার পীড়ন হল:** *[BPSC Senior Instructor (MEW) 2021 CIT book 145 (ET: N/A)]*
+- **স্থির তরলের ক্ষেত্রে শেয়ার পীড়ন হল:** *[BPSC Senior Instructor (MEW) 2021 CMPCT 145 (ET: N/A)]*
 
 ## Fluid Statics, Bernoulli's Theorem & Flow Measurement (0, 0)
 

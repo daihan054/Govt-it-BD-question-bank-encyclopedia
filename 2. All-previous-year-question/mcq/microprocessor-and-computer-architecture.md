@@ -28,205 +28,205 @@
    C) Virtual memory  
    D) Overclocking
 
-2. **Communication between processors using a common system bus and common memory takes place in ______** *[NP PreliAna 278], [Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 NP PreliAna 792]*  
+2. **Communication between processors using a common system bus and common memory takes place in ______** *[NPU PreliAna 278], [Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 NPU PreliAna 792]*  
    (a) loosely coupled system  
    (b) tightly coupled system  
    (c) tightly and loosely coupled system  
    (d) none of the mentioned
 
-3. **During which specific CPU operational phase does the Program Counter (PC) copy its contents over to the Memory Address Register (MAR)?** *[Combined Bank Officer (IT) 27.07.2026 NP PreliAna 808]*  
+3. **During which specific CPU operational phase does the Program Counter (PC) copy its contents over to the Memory Address Register (MAR)?** *[Combined Bank Officer (IT) 27.07.2026 NPU PreliAna 808]*  
    (a) Execution Cycle  
    (b) Fetch Cycle  
    (c) Decode Cycle  
    (d) Reset Sequence
 
-4. **Context switching occurs in:** *[Officer (IT) 2026 NP PreliAna 265], [Officer (IT) 2026 Preliminary Exam NP PreliAna 870]*  
+4. **Context switching occurs in:** *[Officer (IT) 2026 NPU PreliAna 265], [Officer (IT) 2026 Preliminary Exam NPU PreliAna 870]*  
    (a) Compiler  
    (b) Memory  
    (c) CPU  
    (d) I/O device
 
-5. **Which component is often referred to as the "brain" of the computer?** *[Officer (IT) 2026 NP PreliAna 264], [Officer (IT) 2026 Preliminary Exam NP PreliAna 862]*  
+5. **Which component is often referred to as the "brain" of the computer?** *[Officer (IT) 2026 NPU PreliAna 264], [Officer (IT) 2026 Preliminary Exam NPU PreliAna 862]*  
    (a) Hard Drive  
    (b) Central Processing Unit (CPU)  
    (c) RAM  
    (d) Power Supply Unit
 
-6. **In a CPU, which of the following is a special register that contains the address of the next instruction to be fetched?** *[Combined Bank Senior Officer (IT) 23.10.2025 NP PreliAna 873]*  
+6. **In a CPU, which of the following is a special register that contains the address of the next instruction to be fetched?** *[Combined Bank Senior Officer (IT) 23.10.2025 NPU PreliAna 873]*  
    (a) Accumulator  
    (b) Index register  
    (c) Instruction register  
    (d) Program counter
 
-7. **Von-Neumann architecture uses memory for data and instructions.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 NP PreliAna 855]*  
+7. **Von-Neumann architecture uses memory for data and instructions.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 NPU PreliAna 855]*  
    (a) separate  
    (b) same  
    (c) no  
    (d) None of the above
 
-8. **Which of the following is not a main component of a CPU?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 NP PreliAna 856]*  
+8. **Which of the following is not a main component of a CPU?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 NPU PreliAna 856]*  
    (a) Control unit  
    (b) ALU  
    (c) Cache  
    (d) Registers
 
-9. **The execution time (in sec) to execute $10^9$ instructions with CPI 2 and clock frequency = 1GHz is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 NP PreliAna 857]*  
+9. **The execution time (in sec) to execute $10^9$ instructions with CPI 2 and clock frequency = 1GHz is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 NPU PreliAna 857]*  
    (a) 0.5  
    (b) 1  
    (c) 2  
    (d) 3
 
-10. **Which of the following is temporary storage used to hold data that is used for arithmetic and logical operations and storing its results?** *[Pubali Bank Limited Hardware Engineer 18.03.2023 CIT book 41 (ET: N/A)]*  
+10. **Which of the following is temporary storage used to hold data that is used for arithmetic and logical operations and storing its results?** *[Pubali Bank Limited Hardware Engineer 18.03.2023 CMPCT 41 (ET: N/A)]*  
    (a) ALU  
    (b) PC (Program counter)  
    (c) Accumulator  
    (d) IR (Instruction Register)
 
-11. **______ are used to quickly accept, store and transfer data and instructions that are being used immediately by the CPU.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 53 (ET: N/A)]*  
+11. **______ are used to quickly accept, store and transfer data and instructions that are being used immediately by the CPU.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CMPCT 53 (ET: N/A)]*  
    (ক) Graphics  
    (খ) RAMs  
    (গ) Caches  
    (ঘ) Registers
 
-12. **Which feature is not applicable for memory mapped I/O?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 CIT book 127 (ET: N/A)]*  
+12. **Which feature is not applicable for memory mapped I/O?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 CMPCT 127 (ET: N/A)]*  
    a) Device registers can be accessed with any instructions  
    b) System memory address space is used up for ports  
    c) New instructions are required to access the device registers  
    d) Arithmetic and logical operation can be performed directly on data
 
-13. **Which of the following registers is loaded with the contents of the memory location pointed by the PC?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 CIT book 128 (ET: N/A)]*  
+13. **Which of the following registers is loaded with the contents of the memory location pointed by the PC?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 CMPCT 128 (ET: N/A)]*  
    a) Memory address registers  
    b) Instruction register  
    c) Memory data stores  
    d) Program counter
 
-14. **Which one is not the flag of the 8086 Microprocessor?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 CIT book 129 (ET: N/A)]*  
+14. **Which one is not the flag of the 8086 Microprocessor?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 CMPCT 129 (ET: N/A)]*  
    a) Carry Flag  
    b) Parity Flag  
    c) Zero Flag  
    d) State Plag
 
-15. **Which of the following statements is false?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 103 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 NP PreliAna 931]*  
+15. **Which of the following statements is false?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CMPCT 103 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 NPU PreliAna 931]*  
    (a) 64-bit processor is more capable than a 32-bit processor because it can handle more data at once  
    (b) A Computer works with Hexa-Decimal number system  
    (c) A 32-bit system can access 232 memory addresses  
    (d) None of the above statements is false
 
-16. **In a memory-mapped I/O system, which one is not present?** *[BTRC Sub-Assistant Director (Tech.) 2021 CIT book 148 (ET: IBA)]*  
+16. **In a memory-mapped I/O system, which one is not present?** *[BTRC Sub-Assistant Director (Tech.) 2021 CMPCT 148 (ET: IBA)]*  
    A. LDA  
    B. IN  
    C. ADD  
    D. OUT
 
-17. **Which is not pipeline hazard?** *[Combined 2 Banks Senior Officer (IT) 2020 CIT book 173 (ET: N/A)]*  
+17. **Which is not pipeline hazard?** *[Combined 2 Banks Senior Officer (IT) 2020 CMPCT 173 (ET: N/A)]*  
    a) Resource hazard  
    b) Control hazard  
    c) Address hazard  
    d) Data hazard
 
-18. **The processor reads an instruction from memory is called:** *[Combined 2 Banks Senior Officer (IT) 2020 CIT book 173 (ET: N/A)]*  
+18. **The processor reads an instruction from memory is called:** *[Combined 2 Banks Senior Officer (IT) 2020 CMPCT 173 (ET: N/A)]*  
    a) Interpret instruction  
    b) Fetch instruction  
    c) Read instruction  
    d) Fetch data
 
-19. **Microprocessor reference that are available in the cache are called ________:** *[Combined 2 Banks Senior Officer (IT) 2020 CIT book 173 (ET: N/A)]*  
+19. **Microprocessor reference that are available in the cache are called ________:** *[Combined 2 Banks Senior Officer (IT) 2020 CMPCT 173 (ET: N/A)]*  
    a) Cache hits  
    b) Cache line  
    c) Cache memory  
    d) All of these
 
-20. **Microprocessor এর কোন অংশে ALU থাকে?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CIT book 188 (ET: N/A)], [BPSC Assistant Programmer 2020 NP PreliAna 123]*  
+20. **Microprocessor এর কোন অংশে ALU থাকে?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CMPCT 188 (ET: N/A)], [BPSC Assistant Programmer 2020 NPU PreliAna 123]*  
    A) Fetch unit  
    B) Control Unit  
    C) Processing Unit  
    D) Flags Unit
 
-21. **নিচের কোন Operation টি CPU তে দ্রুত কাজ করে?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CIT book 188 (ET: N/A)], [BPSC Assistant Network Engineer 2019 CIT book 197 (ET: N/A)], [BPSC Assistant Programmer 2020 NP PreliAna 483]*  
+21. **নিচের কোন Operation টি CPU তে দ্রুত কাজ করে?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CMPCT 188 (ET: N/A)], [BPSC Assistant Network Engineer 2019 CMPCT 197 (ET: N/A)], [BPSC Assistant Programmer 2020 NPU PreliAna 483]*  
    A) Multiplication  
    B) Bitwise OR  
    C) Addition  
    D) Division
 
-22. **Sequence Control Register আর কি নামে পরিচিত?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CIT book 187 (ET: N/A)], [BPSC Assistant Programmer 2020 NP PreliAna 482], [NP PreliAna clouditorg exam]*  
+22. **Sequence Control Register আর কি নামে পরিচিত?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CMPCT 187 (ET: N/A)], [BPSC Assistant Programmer 2020 NPU PreliAna 482], [NPU PreliAna clouditorg exam]*  
    A) Program Counter  
    B) Instruction Counter  
    C) Sequence Register  
    D) Controlling Register
 
-23. **Suppose, the operating clock frequency of a typical CPU is 700 MHz and the number of clocks required for execution of three different instruction types are 4, 8, and 10. If the corresponding appearance rate of the instructions are 30%, 60% and 10%, respectively, how many MIPS does this CPU perform?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 CIT book 186 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 NP PreliAna 993]*  
+23. **Suppose, the operating clock frequency of a typical CPU is 700 MHz and the number of clocks required for execution of three different instruction types are 4, 8, and 10. If the corresponding appearance rate of the instructions are 30%, 60% and 10%, respectively, how many MIPS does this CPU perform?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 CMPCT 186 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 NPU PreliAna 993]*  
    a) 10  
    b) 50  
    c) 70  
    d) 100
 
-24. **A hardware device that is capable of executing a sequence of instructions is known as:** *[BREB Assistant Junior Engineer (IT) 2019 CIT book 217 (ET: N/A)]*  
+24. **A hardware device that is capable of executing a sequence of instructions is known as:** *[BREB Assistant Junior Engineer (IT) 2019 CMPCT 217 (ET: N/A)]*  
    A) CPU  
    B) ALU  
    C) CU  
    D) Processor
 
-25. **Intel 8086 মাইক্রোপ্রসেসর কত বিট রেজিস্টার থাকে?** *[BPSC Assistant Network Engineer 2019 CIT book 194 (ET: N/A)]*  
+25. **Intel 8086 মাইক্রোপ্রসেসর কত বিট রেজিস্টার থাকে?** *[BPSC Assistant Network Engineer 2019 CMPCT 194 (ET: N/A)]*  
    A) 4  
    B) 8  
    C) 14  
    D) 16
 
-26. **START:MOV AX, BX একটি assembly language instruction এখানে MOV হলো-** *[BPSC Assistant Network Engineer 2019 CIT book 195 (ET: N/A)]*  
+26. **START:MOV AX, BX একটি assembly language instruction এখানে MOV হলো-** *[BPSC Assistant Network Engineer 2019 CMPCT 195 (ET: N/A)]*  
    A) লেবেল  
    B) সোর্স  
    C) Opcode  
    D) ডেস্টিনেশন
 
-27. **Register circuit is not use in-** *[Probashi Kallyan Bank Assistant Programmer 2018 CIT book 237 (ET: N/A)]*  
+27. **Register circuit is not use in-** *[Probashi Kallyan Bank Assistant Programmer 2018 CMPCT 237 (ET: N/A)]*  
    A) Digital clocks  
    B) Components  
    C) RAM  
    D) Amplifier
 
-28. **CPU fetches the instruction from memory according to value of-** *[Combined 3 Bank Assistant Programmer 2018 CIT book 231 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 NP PreliAna 1020]*  
+28. **CPU fetches the instruction from memory according to value of-** *[Combined 3 Bank Assistant Programmer 2018 CMPCT 231 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 NPU PreliAna 1020]*  
    A) Program counter  
    B) status register  
    C) instruction register  
    D) program status word
 
-29. **ALU stores the computed result immediately in** *[Sonali Bank Limited Assistant Engineer (IT) 2016 CIT book 246 (ET: N/A)], [Sonali Bank Limited Assistant Engineer (IT) 2016 NP PreliAna 1042]*  
+29. **ALU stores the computed result immediately in** *[Sonali Bank Limited Assistant Engineer (IT) 2016 CMPCT 246 (ET: N/A)], [Sonali Bank Limited Assistant Engineer (IT) 2016 NPU PreliAna 1042]*  
    A) Memory Address registers  
    B) PC  
    C) General registers  
    D) Accumulator
 
-30. **The word length of a computer is measured in-** *[Bangladesh Bank Assistant Director (IT) 2016 CIT book 241 (ET: N/A)], [NP PreliAna clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One], [Bangladesh Bank Assistant Director (IT) 2016 NP PreliAna 1047]*  
+30. **The word length of a computer is measured in-** *[Bangladesh Bank Assistant Director (IT) 2016 CMPCT 241 (ET: N/A)], [NPU PreliAna clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One], [Bangladesh Bank Assistant Director (IT) 2016 NPU PreliAna 1047]*  
    A) Bytes  
    B) Millimeters  
    C) Metes  
    D) Bits
 
-31. **Central Processing Unit is combination of-** *[Bangladesh Bank Assistant Director (IT) 2016 CIT book 242 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 NP PreliAna 1048]*  
+31. **Central Processing Unit is combination of-** *[Bangladesh Bank Assistant Director (IT) 2016 CMPCT 242 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 NPU PreliAna 1048]*  
    A) Control Storage  
    B) Control and output unit  
    C) Arithmetic Logic and Input Unit  
    D) Arithmetic logic and control unit
 
-32. **The control unit of a microprocessor-** *[Bangladesh Bank Assistant Director (IT) 2016 CIT book 243 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 NP PreliAna 1049]*  
+32. **The control unit of a microprocessor-** *[Bangladesh Bank Assistant Director (IT) 2016 CMPCT 243 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 NPU PreliAna 1049]*  
    A) Stores data in the memory  
    B) accepts input data from keyboard  
    C) Performs arithmetic/logic function  
    D) None of the above
 
-33. **Which register in a CPU points to the next instruction to be executed?** *[49th Special BCS NP PreliAna 264]*  
+33. **Which register in a CPU points to the next instruction to be executed?** *[49th Special BCS NPU PreliAna 264]*  
    (a) Accumulator  
    (b) Flags  
    (c) Stack Pointer (SP)  
    (d) Program Counter (PC)
 
-34. **Which register in a CPU points to the next instruction to be executed?** *[49th Special BCS (Computer Science) NP PreliAna 835]*  
+34. **Which register in a CPU points to the next instruction to be executed?** *[49th Special BCS (Computer Science) NPU PreliAna 835]*  
    (a) Accumulator  
    (b) Flags  
    (c) SP  
    (d) PC
 
-35. **The register SP in a microprocessor:** *[49th Special BCS (Computer Science) NP PreliAna 843]*  
+35. **The register SP in a microprocessor:** *[49th Special BCS (Computer Science) NPU PreliAna 843]*  
    (a) points to the first instruction  
    (b) Points to the top of the stack  
    (c) holds the base address of the memory  
@@ -240,79 +240,79 @@
    C) PCIe  
    D) IDE
 
-2. **How many address lines are multiplexed with the data lines in Intel 8086?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 NP PreliAna 854]*  
+2. **How many address lines are multiplexed with the data lines in Intel 8086?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 NPU PreliAna 854]*  
    (a) 8  
    (b) 32  
    (c) 64  
    (d) 16
 
-3. **The address bus flow in——** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 CIT book 128 (ET: N/A)]*  
+3. **The address bus flow in——** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 CMPCT 128 (ET: N/A)]*  
    a) Unidirectional  
    b) Bidirectional  
    c) Multidirectional  
    d) Circular
 
-4. **What is the typical speed of USB version 3.0?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 102 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 NP PreliAna 927]*  
+4. **What is the typical speed of USB version 3.0?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CMPCT 102 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 NPU PreliAna 927]*  
    (a) 4.8G bits per second  
    (b) 610 Mbps  
    (c) 6Gbps  
    (d) Both a and b
 
-5. **Communication path between a computer microprocessor and main memory is called:** *[Combined 2 Banks Senior Officer (IT) 2020 CIT book 172 (ET: N/A)]*  
+5. **Communication path between a computer microprocessor and main memory is called:** *[Combined 2 Banks Senior Officer (IT) 2020 CMPCT 172 (ET: N/A)]*  
    a) System bus  
    b) ISA bus  
    c) PCI bus  
    d) Local bus
 
-6. **Intel 8086 microprocessor এর বহিঃস্থ Address bus এর width কত bit হয়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CIT book 187 (ET: N/A)], [BPSC Assistant Programmer 2020 NP PreliAna 483]*  
+6. **Intel 8086 microprocessor এর বহিঃস্থ Address bus এর width কত bit হয়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CMPCT 187 (ET: N/A)], [BPSC Assistant Programmer 2020 NPU PreliAna 483]*  
    A) 8-bit  
    B) 16-bit  
    C) 20-bit  
    D) 32-bit
 
-7. **What is the Address bit for an 8-bit Microprocessor?** *[BREB Assistant Junior Engineer (IT) 2019 CIT book 218 (ET: N/A)]*  
+7. **What is the Address bit for an 8-bit Microprocessor?** *[BREB Assistant Junior Engineer (IT) 2019 CMPCT 218 (ET: N/A)]*  
    A) 4  
    B) 8  
    C) 16  
    D) None
 
-8. **Physical connection between Microprocessor Memory and other parts is called-** *[Sonali & Janata Bank Assistant Programmer 2018 CIT book 240 (ET: N/A)]*  
+8. **Physical connection between Microprocessor Memory and other parts is called-** *[Sonali & Janata Bank Assistant Programmer 2018 CMPCT 240 (ET: N/A)]*  
    A) Address bus  
    B) Data Bus  
    C) path  
    D) Hub
 
-9. **USB stands for-** *[Combined Bank Senior Officer (IT) 2018 CIT book 224 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 NP PreliAna 1030]*  
+9. **USB stands for-** *[Combined Bank Senior Officer (IT) 2018 CMPCT 224 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 NPU PreliAna 1030]*  
    A) Universal Serial Bus  
    B) Universal Series Bus  
    C) Universal Serial Bits  
    D) Universal Series Bits
 
-10. **A single communication system that transfers and connects the data between major components inside a computer is-** *[Combined Bank Senior Officer (IT) 2018 CIT book 223 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 NP PreliAna 1030]*  
+10. **A single communication system that transfers and connects the data between major components inside a computer is-** *[Combined Bank Senior Officer (IT) 2018 CMPCT 223 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 NPU PreliAna 1030]*  
    A) Address Bus  
    B) Data Bus  
    C) System Bus  
    D) Control Bus
 
-11. **Which bus used to connect the monitor to the CPU?** *[Janata Bank Limited Assistant Engineer (IT) 2015 CIT book 261 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 NP PreliAna 1053]*  
+11. **Which bus used to connect the monitor to the CPU?** *[Janata Bank Limited Assistant Engineer (IT) 2015 CMPCT 261 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 NPU PreliAna 1053]*  
    A) PCI bus  
    B) STE bus  
    C) Memory bus  
    D) SCSI bus
 
-12. **What does the term SCSI stand for?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 NP PreliAna 1055]*  
+12. **What does the term SCSI stand for?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 NPU PreliAna 1055]*  
    (a) Small Computer Software Interface  
    (b) Small Computer System Interface  
    (c) Small Computer Storage Interface  
    (d) Small Computer Storage Interface
 
-13. **Intel 8086 (16-bit) microprocessor has a —— bit address bus.** *[49th Special BCS (Computer Science) NP PreliAna 835]*  
+13. **Intel 8086 (16-bit) microprocessor has a —— bit address bus.** *[49th Special BCS (Computer Science) NPU PreliAna 835]*  
    (a) 8  
    (b) 16  
    (c) 20  
    (d) 32
 
-14. **A 16-bit address bus can address a maximum of KB memory.** *[49th Special BCS (Computer Science) NP PreliAna 841]*  
+14. **A 16-bit address bus can address a maximum of KB memory.** *[49th Special BCS (Computer Science) NPU PreliAna 841]*  
    (a) 16  
    (b) 32  
    (c) 64  
@@ -320,61 +320,61 @@
 
 ### Processor Generations & RISC vs CISC (10)
 
-1. **Which of the following is NOT a feature of modern microprocessors?** *[Combined Bank Officer (IT) 27.07.2026 NP PreliAna 811]*  
+1. **Which of the following is NOT a feature of modern microprocessors?** *[Combined Bank Officer (IT) 27.07.2026 NPU PreliAna 811]*  
    (a) Multi-core architecture  
    (b) Cache memory support  
    (c) Parallel processing capability  
    (d) Mechanical storage of instructions
 
-2. **Intel 4004, the first microprocessor (introduced in 1971), was a:** *[NP PreliAna clouditorg exam], [Combined Bank Officer (IT) 27.07.2026 NP PreliAna 808]*  
+2. **Intel 4004, the first microprocessor (introduced in 1971), was a:** *[NPU PreliAna clouditorg exam], [Combined Bank Officer (IT) 27.07.2026 NPU PreliAna 808]*  
    (a) 4-bit processor  
    (b) 8-bit processor  
    (c) 16-bit processor  
    (d) 32-bit processor
 
-3. **Which of the following is a computer architecture in which a processor executes the same instruction on multiple data?** *[Senior Officer (IT) 2025 (2022 based) NP PreliAna 266], [Combined Bank Senior Officer (IT) 23.10.2025 NP PreliAna 873]*  
+3. **Which of the following is a computer architecture in which a processor executes the same instruction on multiple data?** *[Senior Officer (IT) 2025 (2022 based) NPU PreliAna 266], [Combined Bank Senior Officer (IT) 23.10.2025 NPU PreliAna 873]*  
    (a) MIMD  
    (b) MISD  
    (c) SIMD  
    (d) SISD
 
-4. **How many core/threads does the Intel Core i7-9700K processor have?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 107 (ET: N/A)], [NP PreliAna 236], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 NP PreliAna 939]*  
+4. **How many core/threads does the Intel Core i7-9700K processor have?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CMPCT 107 (ET: N/A)], [NPU PreliAna 236], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 NPU PreliAna 939]*  
    (a) 6/12  
    (b) 4/8  
    (c) 8/8  
    (d) 8/16
 
-5. **Ice Lake CPU is intel’s code name for the processor of:** *[Combined 2 Banks Senior Officer (IT) 2020 CIT book 172 (ET: N/A)]*  
+5. **Ice Lake CPU is intel’s code name for the processor of:** *[Combined 2 Banks Senior Officer (IT) 2020 CMPCT 172 (ET: N/A)]*  
    a) 11^{\text{th}} generation  
    b) 8^{\text{th}} generation  
    c) 9^{\text{th}} generation  
    d) 10^{\text{th}} generation
 
-6. **In core i7-8650U processor, here U means:** *[Combined 2 Banks Senior Officer (IT) 2020 CIT book 173 (ET: N/A)]*  
+6. **In core i7-8650U processor, here U means:** *[Combined 2 Banks Senior Officer (IT) 2020 CMPCT 173 (ET: N/A)]*  
    a) Ultra low power  
    b) Ultra high power  
    c) Upgrade version  
    d) Upgrade processor
 
-7. **Which one is the 7$^{th}$ Generation intel processor?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CIT book 158 (ET: N/A)], [Combined Bank Officer (IT) 2020 NP PreliAna 962], [Sonali & Janata Bank Ltd. Officer (IT) 2020 NP PreliAna 998]*  
+7. **Which one is the 7$^{th}$ Generation intel processor?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CMPCT 158 (ET: N/A)], [Combined Bank Officer (IT) 2020 NPU PreliAna 962], [Sonali & Janata Bank Ltd. Officer (IT) 2020 NPU PreliAna 998]*  
    A) Intel core i7-9850HL  
    B) Intel core i5-7200U  
    C) Intel core i5-9400H  
    D) Intel core i9-10900K
 
-8. **Compared to CISC and RISC, processors (at the same clock) are -----** *[Combined Bank Maintenance Engineer 2018 CIT book 227 (ET: N/A)], [Sonali Bank Limited Assistant Engineer (IT) 2016 CIT book 249 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 NP PreliAna 1025]*  
+8. **Compared to CISC and RISC, processors (at the same clock) are -----** *[Combined Bank Maintenance Engineer 2018 CMPCT 227 (ET: N/A)], [Sonali Bank Limited Assistant Engineer (IT) 2016 CMPCT 249 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 NPU PreliAna 1025]*  
    A) Faster  
    B) slower  
    C) similar  
    D) undefined
 
-9. **At the same clock speed compared to CISC, RISC processor works ________.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 CIT book 261 (ET: N/A)]*  
+9. **At the same clock speed compared to CISC, RISC processor works ________.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 CMPCT 261 (ET: N/A)]*  
    a. faster  
    b. Slower  
    c. at same speed  
    d. none
 
-10. **Intel 8085 microprocessor is a ______ bit microprocessor.** *[49th Special BCS (Computer Science) NP PreliAna 840]*  
+10. **Intel 8085 microprocessor is a ______ bit microprocessor.** *[49th Special BCS (Computer Science) NPU PreliAna 840]*  
    (a) 8  
    (b) 16  
    (c) 32  
@@ -388,293 +388,293 @@
    C) ECC RAM  
    D) VRAM
 
-2. **Which of the following is the fastest storage location?** *[Combined Bank Assistant Programmer 31.10.2026 NP PreliAna 769]*  
+2. **Which of the following is the fastest storage location?** *[Combined Bank Assistant Programmer 31.10.2026 NPU PreliAna 769]*  
    (a) L2 cache  
    (b) CPU register  
    (c) RAM  
    (d) Hard disk
 
-3. **Which cache mapping technique allows a main-memory block to be placed in any cache line?** *[Combined Bank Assistant Programmer 31.10.2026 NP PreliAna 766]*  
+3. **Which cache mapping technique allows a main-memory block to be placed in any cache line?** *[Combined Bank Assistant Programmer 31.10.2026 NPU PreliAna 766]*  
    (a) Direct mapping  
    (b) Set-associative mapping  
    (c) Fully associative map  
    (d) Fixed mapping
 
-4. **Which type of memory is generally the fastest among the following?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 NP PreliAna 789]*  
+4. **Which type of memory is generally the fastest among the following?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 NPU PreliAna 789]*  
    (a) Hard disk  
    (b) RAM  
    (c) L3 cache  
    (d) CPU registers
 
-5. **The dirty bit(D) is set, before which operation is carried out** *[NP PreliAna 274], [Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 NP PreliAna 787]*  
+5. **The dirty bit(D) is set, before which operation is carried out** *[NPU PreliAna 274], [Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 NPU PreliAna 787]*  
    (a) write  
    (b) read  
    (c) initialization  
    (d) none of the mentioned
 
-6. **Which type of memory is commonly used to store firmware such as the BIOS?** *[Officer (IT) 2026 NP PreliAna 264], [Officer (IT) 2026 NP PreliAna 243], [Combined Bank Officer (IT) 27.07.2026 NP PreliAna 808]*  
+6. **Which type of memory is commonly used to store firmware such as the BIOS?** *[Officer (IT) 2026 NPU PreliAna 264], [Officer (IT) 2026 NPU PreliAna 243], [Combined Bank Officer (IT) 27.07.2026 NPU PreliAna 808]*  
    (a) RAM  
    (b) Cache  
    (c) ROM  
    (d) Register
 
-7. **Which of the following memories is the fastest?** *[Combined Bank Officer (IT) 27.07.2026 NP PreliAna 808]*  
+7. **Which of the following memories is the fastest?** *[Combined Bank Officer (IT) 27.07.2026 NPU PreliAna 808]*  
    (a) Hard Disk  
    (b) RAM  
    (c) Register  
    (d) Cache
 
-8. **Which storage device generally provides the fastest data access?** *[Officer (IT) 2026 NP PreliAna 243], [Combined Bank Officer (IT) 27.07.2026 NP PreliAna 804]*  
+8. **Which storage device generally provides the fastest data access?** *[Officer (IT) 2026 NPU PreliAna 243], [Combined Bank Officer (IT) 27.07.2026 NPU PreliAna 804]*  
    (a) DVD  
    (b) HDD  
    (c) SSD  
    (d) USB Flash Drive
 
-9. **The memory that is allocated for any object is** *[Officer (IT) 2026 NP PreliAna 265], [Officer (IT) 2026 Preliminary Exam NP PreliAna 866]*  
+9. **The memory that is allocated for any object is** *[Officer (IT) 2026 NPU PreliAna 265], [Officer (IT) 2026 Preliminary Exam NPU PreliAna 866]*  
    (a) Cache  
    (b) HDD  
    (c) ROM  
    (d) RAM
 
-10. **Which storage has fastest access speed?** *[Officer (IT) 2026 NP PreliAna 264], [Officer (IT) 2026 Preliminary Exam NP PreliAna 862]*  
+10. **Which storage has fastest access speed?** *[Officer (IT) 2026 NPU PreliAna 264], [Officer (IT) 2026 Preliminary Exam NPU PreliAna 862]*  
    (a) HDD  
    (b) SSD  
    (c) Cache  
    (d) DVD
 
-11. **Which of the following is a type of memory that retains its contents even when the power is turned off?** *[Officer (IT) 2026 NP PreliAna 265], [Officer (IT) 2026 Preliminary Exam NP PreliAna 867]*  
+11. **Which of the following is a type of memory that retains its contents even when the power is turned off?** *[Officer (IT) 2026 NPU PreliAna 265], [Officer (IT) 2026 Preliminary Exam NPU PreliAna 867]*  
    (a) RAM  
    (b) ROM  
    (c) Cache memory  
    (d) Register
 
-12. **Which of the following is the technique that minimizes the number of write operations to main memory by updating data only in the cache memory and writing to main memory later?** *[Senior Officer (IT) 2025 NP PreliAna 581], [Combined Bank Senior Officer (IT) 23.10.2025 NP PreliAna 872]*  
+12. **Which of the following is the technique that minimizes the number of write operations to main memory by updating data only in the cache memory and writing to main memory later?** *[Senior Officer (IT) 2025 NPU PreliAna 581], [Combined Bank Senior Officer (IT) 23.10.2025 NPU PreliAna 872]*  
    (a) Overlay  
    (b) Write back  
    (c) Write protected  
    (d) Write through
 
-13. **Which of the following is an appropriate CPU operation associated with cache memory?** *[Senior Officer (IT) 2025 (2022 based) NP PreliAna 265], [Combined Bank Senior Officer (IT) 23.10.2025 NP PreliAna 873], [Combined Bank Senior Officer (IT) 17.10.2025 BTBX it book 213]*  
+13. **Which of the following is an appropriate CPU operation associated with cache memory?** *[Senior Officer (IT) 2025 (2022 based) NPU PreliAna 265], [Combined Bank Senior Officer (IT) 23.10.2025 NPU PreliAna 873], [Combined Bank Senior Officer (IT) 17.10.2025 BTBX 213]*  
    (a) When a cache hit occurs, the CPU fetches data from ROM.  
    (b) When a cache hit occurs, the CPU fetches data from main memory.  
    (c) When a cache miss occurs, the CPU fetches data from cache memory.  
    (d) When a cache miss occurs, the CPU fetches data from main memory.
 
-14. **Which of the following statements about SRAM and DRAM is correct?** *[Senior Officer (IT) 2025 (2022 based) NP PreliAna 266], [Combined Bank Senior Officer (IT) 23.10.2025 NP PreliAna 876], [Combined Bank Senior Officer (IT) 17.10.2025 BTBX it book 214]*  
+14. **Which of the following statements about SRAM and DRAM is correct?** *[Senior Officer (IT) 2025 (2022 based) NPU PreliAna 266], [Combined Bank Senior Officer (IT) 23.10.2025 NPU PreliAna 876], [Combined Bank Senior Officer (IT) 17.10.2025 BTBX 214]*  
    (a) SRAM consumes less power than DRAM while idle  
    (b) SRAM requires fewer transistors per bit than DRAM  
    (c) SRAM does not need refreshing while DRAM does  
    (d) SRAM stores data in capacitors while DRAM uses flip-flops
 
-15. **Which of the following statements about flash memory is correct?** *[Senior Officer (IT) 2025 (2022 based) NP PreliAna 266], [Combined Bank Senior Officer (IT) 23.10.2025 NP PreliAna 876], [Combined Bank Senior Officer (IT) 17.10.2025 BTBX it book 215]*  
+15. **Which of the following statements about flash memory is correct?** *[Senior Officer (IT) 2025 (2022 based) NPU PreliAna 266], [Combined Bank Senior Officer (IT) 23.10.2025 NPU PreliAna 876], [Combined Bank Senior Officer (IT) 17.10.2025 BTBX 215]*  
    (a) Its content can be erased electrically in blocks.  
    (b) It requires periodic rewriting of data.  
    (c) It can be rewritten at high speed and used as CPU cache.  
    (d) Its entire content is erased by ultraviolet light.
 
-16. **____ mapping is not a useful cache mapping technique.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 NP PreliAna 859]*  
+16. **____ mapping is not a useful cache mapping technique.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 NPU PreliAna 859]*  
    (a) Direct  
    (b) Set associative  
    (c) Fully associative  
    (d) Random
 
-17. **Considering computer memory speed, which one is correct order from highest to lowest?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 12 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 NP PreliAna 893]*  
+17. **Considering computer memory speed, which one is correct order from highest to lowest?** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 12 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 NPU PreliAna 893]*  
    (a) RAM>Cache>Register SSD HDD  
    (b) Cache RAM>SSD>HDD>Register  
    (c) RAM>SSD>Cache>HDD>Register  
    (d) Register>Cache>RAM>SSD HDD
 
-18. **Out of all the following, which one isn't a form of memory?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 13 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 NP PreliAna 895]*  
+18. **Out of all the following, which one isn't a form of memory?** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 13 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 NPU PreliAna 895]*  
    (a) translation lookaside buffer  
    (b) instruction opcode  
    (c) instruction register  
    (d) instruction cachenss
 
-19. **An increase in a computer's RAM leads to a typical improvement in performance because:** *[Combined Bank Officer (IT) 04.10.2024 CIT book 13 (ET: BIBM)], [Combined Bank Officer (IT) 2024 NP PreliAna 583], [Combined Bank Officer (IT) 04.10.2024 NP PreliAna 895], [Combined Bank Senior Officer (IT) 04.10.2024 BTBX it book 501 (ET: ANZA)]*  
+19. **An increase in a computer's RAM leads to a typical improvement in performance because:** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 13 (ET: BIBM)], [Combined Bank Officer (IT) 2024 NPU PreliAna 583], [Combined Bank Officer (IT) 04.10.2024 NPU PreliAna 895], [Combined Bank Senior Officer (IT) 04.10.2024 BTBX 501 (ET: ANZA)]*  
    (a) Virtual memory increases  
    (b) Fewer segmentation faults occur  
    (c) A larger RAM is faster  
    (d) Fewer page faults occur
 
-20. **Considering computer memory speed, which one is correct order from highest to lowest?[ কম্পিউটার মেমোরির গতির দিক থেকে (speed) সর্বোচ্চ থেকে সর্বনিম্ন কোন ক্রমটি সঠিক? ]** *[Combined Bank Senior Officer (IT) 04.10.2024 BTBX it book 499 (ET: ANZA)]*  
+20. **Considering computer memory speed, which one is correct order from highest to lowest?[ কম্পিউটার মেমোরির গতির দিক থেকে (speed) সর্বোচ্চ থেকে সর্বনিম্ন কোন ক্রমটি সঠিক? ]** *[Combined Bank Senior Officer (IT) 04.10.2024 BTBX 499 (ET: ANZA)]*  
    (a) RAM > Cache > SSD > HDD  
    (b) Cache > RAM > SSD > HDD  
    (c) RAM > SSD > Cache > HDD  
    (d) Cache > RAM > HDD > SSD
 
-21. **Cache মেমোরি কি? Cache মেমোরি কম্পিউটারের কোন অংশে আছে? Cache মেমোরি ছোটো হলে অসুবিধা কি?** *[Petrobangla Sub-Assistant Engineer 07.06.2024 CIT book 476 (ET: BUET)]*
+21. **Cache মেমোরি কি? Cache মেমোরি কম্পিউটারের কোন অংশে আছে? Cache মেমোরি ছোটো হলে অসুবিধা কি?** *[Petrobangla Sub-Assistant Engineer 07.06.2024 CMPCT 476 (ET: BUET)]*
 
-22. **a) নিম্নোক্ত মেমোরিগুলোকে গতির দ্রুততার ভিত্তিতে ক্রমানুসারে সাজিয়ে লিখুন।** *[Titas Gas Sub-Assistant Engineer 24.05.2024 CIT book 450 (ET: BUET)]*
+22. **a) নিম্নোক্ত মেমোরিগুলোকে গতির দ্রুততার ভিত্তিতে ক্রমানুসারে সাজিয়ে লিখুন।** *[Titas Gas Sub-Assistant Engineer 24.05.2024 CMPCT 450 (ET: BUET)]*
 
-23. **Which among the following is the fastest memory in a computer that holds information?** *[Pubali Bank Limited Hardware Engineer 18.03.2023 CIT book 41 (ET: N/A)]*  
+23. **Which among the following is the fastest memory in a computer that holds information?** *[Pubali Bank Limited Hardware Engineer 18.03.2023 CMPCT 41 (ET: N/A)]*  
    (a) Register  
    (b) Cache  
    (c) Main memory  
    (d) RAM
 
-24. **Which mode of memory access is the fastest?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CIT book 47 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 NP PreliAna 916]*  
+24. **Which mode of memory access is the fastest?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CMPCT 47 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 NPU PreliAna 916]*  
    (ক) Reference  
    (খ) Pointer  
    (গ) Double pointer  
    (ঘ) DMA
 
-25. **Which of the following causes the average memory access time to increase in a memory system with cache memory?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 CIT book 127 (ET: N/A)]*  
+25. **Which of the following causes the average memory access time to increase in a memory system with cache memory?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 CMPCT 127 (ET: N/A)]*  
    a) Reduction of access time to cache memory  
    b) Decrease in hit ratio  
    c) Reduction of miss penalty  
    d) Decrease in miss ratio
 
-26. **Which of the following is not a nonvolatile storage device?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 CIT book 116 (ET: N/A)]*  
+26. **Which of the following is not a nonvolatile storage device?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 CMPCT 116 (ET: N/A)]*  
    a) Memory Stick  
    b) Hard Disk  
    c) Random Access Memory  
    d) NVRAM
 
-27. **The term LPDDR means-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 105 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 NP PreliAna 934]*  
+27. **The term LPDDR means-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CMPCT 105 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 NPU PreliAna 934]*  
    (a) Low-Power Discrete Data Rate  
    (b) Low-processing Double Data Rate  
    (c) Low-Programmable Double Data Rate  
    (d) None of the above
 
-28. **Which one of the following statements is true?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 104 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 NP PreliAna 931]*  
+28. **Which one of the following statements is true?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CMPCT 104 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 NPU PreliAna 931]*  
    (a) Cache memory is a small amount of memory which is a part of the Random-Access memory  
    (b) Cache memory is used to temporarily hold instructions and data that the CPU is likely to reuse  
    (c) Cache Memory is cheaper memory  
    (d) All of the above statements are true
 
-29. **In a two-level memory hierarchy, the access time of the memory is 12 nanoseconds, and the access time of the main memory is 1.5 microseconds. The hit ratio is 0.98. What is the average access time of the two-level memory system?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 106 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 NP PreliAna 937]*  
+29. **In a two-level memory hierarchy, the access time of the memory is 12 nanoseconds, and the access time of the main memory is 1.5 microseconds. The hit ratio is 0.98. What is the average access time of the two-level memory system?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CMPCT 106 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 NPU PreliAna 937]*  
    (a) 13.5 nsec  
    (b) 42 nsec  
    (c) 7.56 nsec  
    (d) 76 nsec
 
-30. **SSDs are more durable than HDDs in extreme and harsh environments because** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 102 (ET: N/A)], [Senior Officer (IT) 2021 NP PreliAna 243], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 NP PreliAna 929]*  
+30. **SSDs are more durable than HDDs in extreme and harsh environments because** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CMPCT 102 (ET: N/A)], [Senior Officer (IT) 2021 NPU PreliAna 243], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 NPU PreliAna 929]*  
    (a) They don't have actuator arms  
    (b) They use fast electronics Memory  
    (c) They do not use 0/1 as data storage unit which is prone to crash  
    (d) All of the above statements are true
 
-31. **Which of the following uses the flip-flop circuit in a memory cell?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 CIT book 82 (ET: N/A)], [NP PreliAna clouditorg exam]*  
+31. **Which of the following uses the flip-flop circuit in a memory cell?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 CMPCT 82 (ET: N/A)], [NPU PreliAna clouditorg exam]*  
    a. DRAM  
    b. EEPROM  
    c. SDRAM  
    d. SRAM
 
-32. **কোন বৈশিষ্ট্যের কারণে RAM স্থায়ী স্মৃতি-স্টোরেজ হিসেবে ব্যবহার অনুপযোগী?** *[BTRC Sub-Assistant Director (Tech.) 2021 CIT book 148 (ET: IBA)]*  
+32. **কোন বৈশিষ্ট্যের কারণে RAM স্থায়ী স্মৃতি-স্টোরেজ হিসেবে ব্যবহার অনুপযোগী?** *[BTRC Sub-Assistant Director (Tech.) 2021 CMPCT 148 (ET: IBA)]*  
    A. Too Slow  
    B. Unreliable  
    C. Volatility  
    D. Too Bulky
 
-33. **নিচের কোনটি সবচেয়ে দ্রুত Data transfer করতে পারে?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CIT book 187 (ET: N/A)], [BPSC Assistant Network Engineer 2019 CIT book 197 (ET: N/A)]*  
+33. **নিচের কোনটি সবচেয়ে দ্রুত Data transfer করতে পারে?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CMPCT 187 (ET: N/A)], [BPSC Assistant Network Engineer 2019 CMPCT 197 (ET: N/A)]*  
    A) RAM  
    B) Hard disk  
    C) CD ROM  
    D) Cache Memory
 
-34. **Arithmetic and Logical operation এর ডাটা কাজের সময় কোথায় রাখা হয়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CIT book 188 (ET: N/A)]*  
+34. **Arithmetic and Logical operation এর ডাটা কাজের সময় কোথায় রাখা হয়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CMPCT 188 (ET: N/A)]*  
    A) Arithmetic Register  
    B) Accumulator  
    C) Logical Register  
    D) Controller
 
-35. **Main Memory কোনটি?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CIT book 186 (ET: N/A)], [BPSC Assistant Programmer 2020 NP PreliAna 482], [NP PreliAna clouditorg exam]*  
+35. **Main Memory কোনটি?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CMPCT 186 (ET: N/A)], [BPSC Assistant Programmer 2020 NPU PreliAna 482], [NPU PreliAna clouditorg exam]*  
    A) RAM  
    B) ROM  
    C) HDD  
    D) Floppy
 
-36. **Which factor is not affecting the processing speed of a computer system?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CIT book 159 (ET: N/A)], [Combined Bank Officer (IT) 2020 NP PreliAna 962], [Sonali & Janata Bank Ltd. Officer (IT) 2020 NP PreliAna 999]*  
+36. **Which factor is not affecting the processing speed of a computer system?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CMPCT 159 (ET: N/A)], [Combined Bank Officer (IT) 2020 NPU PreliAna 962], [Sonali & Janata Bank Ltd. Officer (IT) 2020 NPU PreliAna 999]*  
    A) Cache memory  
    B) Clock speed  
    C) Monitor  
    D) RAM
 
-37. **There is a RAM issue on a PC/laptop. Which of the following symptom(s) might be an indication of RAM issue?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 CIT book 178 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 NP PreliAna 976], [Sonali & Janata Bank Ltd. Officer (IT) 2020 NP PreliAna 1006]*  
+37. **There is a RAM issue on a PC/laptop. Which of the following symptom(s) might be an indication of RAM issue?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 CMPCT 178 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 NPU PreliAna 976], [Sonali & Janata Bank Ltd. Officer (IT) 2020 NPU PreliAna 1006]*  
    a) PC frequently freezes, reboots  
    b) Wrong BIOS time  
    c) Function keys are not working properly  
    d) All of them
 
-38. **A solid-state drive (SSD) is a newer, faster type of device that stores data on instantly-accessible ________.** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 CIT book 178 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 NP PreliAna 977], [Sonali & Janata Bank Ltd. Officer (IT) 2020 NP PreliAna 1007]*  
+38. **A solid-state drive (SSD) is a newer, faster type of device that stores data on instantly-accessible ________.** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 CMPCT 178 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 NPU PreliAna 977], [Sonali & Janata Bank Ltd. Officer (IT) 2020 NPU PreliAna 1007]*  
    a) Ultra Magnetic Chip  
    b) Integrated Circuit  
    c) Random Access Memory  
    d) High Bandwidth memory
 
-39. **Which of the following memory devices is not reprogrammable?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 CIT book 174 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 NP PreliAna 972], [Sonali & Janata Bank Ltd. Officer (IT) 2020 NP PreliAna 1002]*  
+39. **Which of the following memory devices is not reprogrammable?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 CMPCT 174 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 NPU PreliAna 972], [Sonali & Janata Bank Ltd. Officer (IT) 2020 NPU PreliAna 1002]*  
    a) Flash memory  
    b) ROM  
    c) EPROM  
    d) EEPROM
 
-40. **Which one can be used for read only?** *[BREB Assistant Junior Engineer (IT) 2019 CIT book 218 (ET: N/A)], [BREB Assistant Junior Engineer 2019 NP PreliAna 237]*  
+40. **Which one can be used for read only?** *[BREB Assistant Junior Engineer (IT) 2019 CMPCT 218 (ET: N/A)], [BREB Assistant Junior Engineer 2019 NPU PreliAna 237]*  
    A) RAM  
    B) ROM  
    C) Both A & B  
    D) None
 
-41. **Which memory is called as primary memory?** *[BREB Assistant General Manager (IT) 2016 CIT book 254 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 NP PreliAna 1038]*  
+41. **Which memory is called as primary memory?** *[BREB Assistant General Manager (IT) 2016 CMPCT 254 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 NPU PreliAna 1038]*  
    A) Hard Disk  
    B) Pen Drive  
    C) Rom  
    D) RAM
 
-42. **Which unit holds data permanently?** *[Bangladesh Bank Assistant Director (IT) 2016 CIT book 241 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 NP PreliAna 1047]*  
+42. **Which unit holds data permanently?** *[Bangladesh Bank Assistant Director (IT) 2016 CMPCT 241 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 NPU PreliAna 1047]*  
    A) Input unit  
    B) Secondary storage unit  
    C) Output unit  
    D) Primary Memory unit
 
-43. **Magnetic tape can serve as—** *[Bangladesh Bank Assistant Director (IT) 2016 CIT book 241 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 NP PreliAna 1048]*  
+43. **Magnetic tape can serve as—** *[Bangladesh Bank Assistant Director (IT) 2016 CMPCT 241 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 NPU PreliAna 1048]*  
    A) Secondary storage media  
    B) Output media  
    C) Input media  
    D) All of them
 
-44. **Which is the faster memory?** *[DESCO Assistant Engineer (CSE) 2016 CIT book 257 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 CIT book 253 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 NP PreliAna 1038]*  
+44. **Which is the faster memory?** *[DESCO Assistant Engineer (CSE) 2016 CMPCT 257 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 CMPCT 253 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 NPU PreliAna 1038]*  
    a. RAM  
    b. Secondary memory  
    c. DRAM  
    d. Cache
 
-45. **Which of the following terms is the most closely related to main memory?** *[Bangladesh Bank Assistant Director (IT) 2016 CIT book 240 (ET: N/A)], [Bangladesh Bank (IT) 2016 NP PreliAna 237], [Bangladesh Bank Assistant Director (IT) 2016 NP PreliAna 1047], [NP PreliAna 719]*  
+45. **Which of the following terms is the most closely related to main memory?** *[Bangladesh Bank Assistant Director (IT) 2016 CMPCT 240 (ET: N/A)], [Bangladesh Bank (IT) 2016 NPU PreliAna 237], [Bangladesh Bank Assistant Director (IT) 2016 NPU PreliAna 1047], [NPU PreliAna 719]*  
    A) Non-volatile  
    B) Permanent  
    C) Control unit  
    D) Temporary
 
-46. **Which of the following is internal memory?** *[Bangladesh Bank Assistant Director (IT) 2016 CIT book 243 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 NP PreliAna 1048]*  
+46. **Which of the following is internal memory?** *[Bangladesh Bank Assistant Director (IT) 2016 CMPCT 243 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 NPU PreliAna 1048]*  
    A) Disks  
    B) Pen Drives  
    C) RAM  
    D) CDs
 
-47. **Which of the following memories needs refreshing?** *[Bangladesh Bank Assistant Director (IT) 2016 CIT book 243 (ET: N/A)], [NP PreliAna clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One], [Bangladesh Bank Assistant Director (IT) 2016 NP PreliAna 1049]*  
+47. **Which of the following memories needs refreshing?** *[Bangladesh Bank Assistant Director (IT) 2016 CMPCT 243 (ET: N/A)], [NPU PreliAna clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One], [Bangladesh Bank Assistant Director (IT) 2016 NPU PreliAna 1049]*  
    A) SRAM  
    B) DRAM  
    C) ROM  
    D) All of them
 
-48. **Which type of ROM is used in pen drive?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 NP PreliAna 1054]*  
+48. **Which type of ROM is used in pen drive?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 NPU PreliAna 1054]*  
    (a) Mask ROM  
    (b) EPROM  
    (c) CD ROM  
    (d) EEPROM
 
-49. **A RAM chip is labeled as "2M x 16". What is the word size of the RAM?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 NP PreliAna 1054]*  
+49. **A RAM chip is labeled as "2M x 16". What is the word size of the RAM?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 NPU PreliAna 1054]*  
    (a) 2 Bytes  
    (b) 16 Bytes  
    (c) 2x16MB  
    (d) 8 Bits
 
-50. **Cache hit rate = 80%; cache access time = 5 ns; memory access time = 50 ns. Effective access time (ns) is:** *[49th Special BCS (Computer Science) NP PreliAna 829]*  
+50. **Cache hit rate = 80%; cache access time = 5 ns; memory access time = 50 ns. Effective access time (ns) is:** *[49th Special BCS (Computer Science) NPU PreliAna 829]*  
    (a) 15  
    (b) 45  
    (c) 50  
    (d) 55
 
-51. **The Principle of Locality in memory systems helps to:** *[49th Special BCS (Computer Science) NP PreliAna 845]*  
+51. **The Principle of Locality in memory systems helps to:** *[49th Special BCS (Computer Science) NPU PreliAna 845]*  
    (a) reduce CPU clock cycles  
    (b) Improve cache performance  
    (c) increase instruction length  
@@ -694,73 +694,73 @@
    C) 6 TB  
    D) 2 TB
 
-3. **Which RAID level uses block-level striping with distributed parity and can tolerate one disk failure?** *[Combined Bank Assistant Programmer 31.10.2026 NP PreliAna 767]*  
+3. **Which RAID level uses block-level striping with distributed parity and can tolerate one disk failure?** *[Combined Bank Assistant Programmer 31.10.2026 NPU PreliAna 767]*  
    (a) RAID 0  
    (b) RAID 1  
    (c) RAID 5  
    (d) RAID 6
 
-4. **What is RAID 10?** *[Combined Bank Senior Officer (IT) 22.05.2026 NP PreliAna 823]*  
+4. **What is RAID 10?** *[Combined Bank Senior Officer (IT) 22.05.2026 NPU PreliAna 823]*  
    (a) A combination of RAID 0 and RAID 1 (Striping + Mirroring)  
    (b) A combination of RAID I and RAID 5  
    (c) A single disk storage technology  
    (d) A backup software system
 
-5. **Which of the following RAID levels allows data recovery if one disk fails?** *[Senior Officer (IT) 2025 (2022 based) NP PreliAna 365], [NP PreliAna clouditorg exam], [Combined Bank Senior Officer (IT) 23.10.2025 NP PreliAna 876]*  
+5. **Which of the following RAID levels allows data recovery if one disk fails?** *[Senior Officer (IT) 2025 (2022 based) NPU PreliAna 365], [NPU PreliAna clouditorg exam], [Combined Bank Senior Officer (IT) 23.10.2025 NPU PreliAna 876]*  
    (a) RAID 0  
    (b) RAID 1  
    (c) RAID 5  
    (d) RAID 6
 
-6. **Which of the following in the RAID configuration for achieving the highest-speed disk access at the cost I reliability?** *[Senior Officer (IT) 2025 (2022 based) NP PreliAna 364], [NP PreliAna clouditorg exam], [Combined Bank Senior Officer (IT) 23.10.2025 NP PreliAna 872], [Combined Bank Senior Officer (IT) 17.10.2025 BTBX it book 213]*  
+6. **Which of the following in the RAID configuration for achieving the highest-speed disk access at the cost I reliability?** *[Senior Officer (IT) 2025 (2022 based) NPU PreliAna 364], [NPU PreliAna clouditorg exam], [Combined Bank Senior Officer (IT) 23.10.2025 NPU PreliAna 872], [Combined Bank Senior Officer (IT) 17.10.2025 BTBX 213]*  
    (a) RAID 0  
    (b) RAID 1  
    (c) RAID S  
    (d) RAID 6
 
-7. **Which of the following correctly describes RAID 5?** *[Senior Officer (IT) 2025 (2022 based) NP PreliAna 365], [NP PreliAna 374], [Combined Bank Senior Officer (IT) 23.10.2025 NP PreliAna 878], [Combined Bank Senior Officer (IT) 17.10.2025 BTBX it book 217]*  
+7. **Which of the following correctly describes RAID 5?** *[Senior Officer (IT) 2025 (2022 based) NPU PreliAna 365], [NPU PreliAna 374], [Combined Bank Senior Officer (IT) 23.10.2025 NPU PreliAna 878], [Combined Bank Senior Officer (IT) 17.10.2025 BTBX 217]*  
    (a) Bit-level striping with a dedicated parity disk  
    (b) Block-level striping with a dedicated parity disk  
    (c) Block-level striping with distributed parity disks  
    (d) Byte-level striping with a dedicated parity disk
 
-8. **Which of the following RAID levels allows data recovery if one disk fails? [ নিচের কোন RAID level এ এক ডিস্ক ব্যর্থ হলে ডাটা পুনরুদ্ধার সম্ভব?]** *[Combined Bank Senior Officer (IT) 17.10.2025 BTBX it book 214]*  
+8. **Which of the following RAID levels allows data recovery if one disk fails? [ নিচের কোন RAID level এ এক ডিস্ক ব্যর্থ হলে ডাটা পুনরুদ্ধার সম্ভব?]** *[Combined Bank Senior Officer (IT) 17.10.2025 BTBX 214]*  
    (a) RAID 0  
    (b) RAID 1  
    (c) RAID 6  
    (d) RAID 5
 
-9. **Which RAID level creates a mirror of all disks for storing data?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 CIT book 126 (ET: N/A)]*  
+9. **Which RAID level creates a mirror of all disks for storing data?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 CMPCT 126 (ET: N/A)]*  
    a) RAID Level 0  
    b) RAID Level 1  
    c) RAID Level 2  
    d) RAID Level 3
 
-10. **The fastest read/write time and most efficient data storage of any disk array type is:** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 CIT book 114 (ET: N/A)], [NP PreliAna clouditorg exam]*  
+10. **The fastest read/write time and most efficient data storage of any disk array type is:** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 CMPCT 114 (ET: N/A)], [NPU PreliAna clouditorg exam]*  
    a) RAID-0  
    b) RAID-1  
    c) RAID-2  
    d) RAID-3
 
-11. **How does RAID provide data protection?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 CIT book 116 (ET: N/A)]*  
+11. **How does RAID provide data protection?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 CMPCT 116 (ET: N/A)]*  
    a) Using either data mirroring or parity  
    b) Using either data mirroring or striping  
    c) Using high quality disk drives  
    d) Using dedicated data protection hardware
 
-12. **What is the name of below RAID?** *[Combined 4 Bank Assistant Programmer (AP) 2020 CIT book 150 (ET: DU)]*  
+12. **What is the name of below RAID?** *[Combined 4 Bank Assistant Programmer (AP) 2020 CMPCT 150 (ET: DU)]*  
    a) RAID 0+1  
    b) RAID 1+0  
    c) RAID 01  
    d) RAID 10
 
-13. **Why RAID is used in database storage?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 168 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 NP PreliAna 953], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 NP PreliAna 979], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 NP PreliAna 986]*  
+13. **Why RAID is used in database storage?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CMPCT 168 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 NPU PreliAna 953], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 NPU PreliAna 979], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 NPU PreliAna 986]*  
    a) Improve performance  
    b) Reduce Cost  
    c) Both a & b  
    d) None
 
-14. **What is the name of the RAID shown below?** *[Combined 4 Bank Assistant Programmer (AP) 2020 NP PreliAna 966]*
+14. **What is the name of the RAID shown below?** *[Combined 4 Bank Assistant Programmer (AP) 2020 NPU PreliAna 966]*
    ```
                        RAID 0
              +----------+----------+
@@ -786,85 +786,85 @@
 
 ## Secondary Storage (HDD & Disk Organization) (14)
 
-1. **Which interface is primarily used to connect an internal HDD or SSD to the motherboard?** *[Officer (IT) 2026 NP PreliAna 244], [Combined Bank Officer (IT) 27.07.2026 NP PreliAna 807]*  
+1. **Which interface is primarily used to connect an internal HDD or SSD to the motherboard?** *[Officer (IT) 2026 NPU PreliAna 244], [Combined Bank Officer (IT) 27.07.2026 NPU PreliAna 807]*  
    (a) USB  
    (b) HDMI  
    (c) SATA  
    (d) VGA
 
-2. **Which are not performance characteristics of hard disk?** *[Sonali & Janata Bank Assistant Programmer 2018 CIT book 239 (ET: N/A)], [Combined Bank Senior Officer (IT) 25.07.2026 NP PreliAna 818]*  
+2. **Which are not performance characteristics of hard disk?** *[Sonali & Janata Bank Assistant Programmer 2018 CMPCT 239 (ET: N/A)], [Combined Bank Senior Officer (IT) 25.07.2026 NPU PreliAna 818]*  
    A) data transfer time  
    B) response time  
    C) power consumption  
    D) shelf life
 
-3. **A hard disk is divided into tracks which are further subdivided into ______** *[Pubali Bank Limited Hardware Engineer 18.03.2023 CIT book 41 (ET: N/A)]*  
+3. **A hard disk is divided into tracks which are further subdivided into ______** *[Pubali Bank Limited Hardware Engineer 18.03.2023 CMPCT 41 (ET: N/A)]*  
    (a) Vectors  
    (b) Clusters  
    (c) Sectors  
    (d) None of the above
 
-4. **Consider a magnetic disk packed with 32 surfaces. Each surface is divided into 128 tracks while 256 sectors per track. If the size of a sector is 1024 bytes, then what is the total capacity of the disk?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 CIT book 127 (ET: N/A)]*  
+4. **Consider a magnetic disk packed with 32 surfaces. Each surface is divided into 128 tracks while 256 sectors per track. If the size of a sector is 1024 bytes, then what is the total capacity of the disk?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 CMPCT 127 (ET: N/A)]*  
    a) 2³⁰ bytes  
    b) 2³³ bytes  
    c) 2²⁷ bytes  
    d) 2²⁰ bytes
 
-5. **DVD এর চেয়ে বেশী Data store করা যায় কোনটিতে?** *[BPSC Senior Instructor (MEW) 2021 CIT book 145 (ET: N/A)]*  
+5. **DVD এর চেয়ে বেশী Data store করা যায় কোনটিতে?** *[BPSC Senior Instructor (MEW) 2021 CMPCT 145 (ET: N/A)]*  
    (a) CD Rom  
    (b) Floppy  
    (c) Blue Ray disk  
    (d) Red Ray disk
 
-6. **Place where large amount of data is stored outside central processing unit is called** *[Probashi Kallyan Bank Assistant Programmer: 2019 CIT book 215 (ET: AUST)]*  
+6. **Place where large amount of data is stored outside central processing unit is called** *[Probashi Kallyan Bank Assistant Programmer: 2019 CMPCT 215 (ET: AUST)]*  
    A) Peripherals  
    B) Control unit  
    C) AI unit  
    D) Backing store
 
-7. **Which of the following is major part of time taken when accessing data on the disk?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CIT book 205 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 NP PreliAna 583], [Combined Bank Officer (IT/ICT) 2019 NP PreliAna 1015]*  
+7. **Which of the following is major part of time taken when accessing data on the disk?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CMPCT 205 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 NPU PreliAna 583], [Combined Bank Officer (IT/ICT) 2019 NPU PreliAna 1015]*  
    A) Settle time  
    B) Rotational delay  
    C) Waiting time  
    D) Seek time
 
-8. **Which technology is used in Compact disks?** *[Bangladesh Bank Assistant Director (IT) 2016 CIT book 241 (ET: N/A)], [NP PreliAna clouditorg exam], [Bangladesh Bank Assistant Director (IT) 2016 NP PreliAna 1048]*  
+8. **Which technology is used in Compact disks?** *[Bangladesh Bank Assistant Director (IT) 2016 CMPCT 241 (ET: N/A)], [NPU PreliAna clouditorg exam], [Bangladesh Bank Assistant Director (IT) 2016 NPU PreliAna 1048]*  
    A) Mechanical  
    B) Electrical  
    C) Electromagnetic  
    D) Laser
 
-9. **Which of the following is a storage device?** *[Bangladesh Bank Assistant Director (IT) 2016 CIT book 241 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 NP PreliAna 1048]*  
+9. **Which of the following is a storage device?** *[Bangladesh Bank Assistant Director (IT) 2016 CMPCT 241 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 NPU PreliAna 1048]*  
    A) Tape  
    B) Hard Disk  
    C) Floppy Disk  
    D) All of them
 
-10. **What does the disk drive of computer do?** *[Bangladesh Bank Assistant Director (IT) 2016 CIT book 242 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 NP PreliAna 1048]*  
+10. **What does the disk drive of computer do?** *[Bangladesh Bank Assistant Director (IT) 2016 CMPCT 242 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 NPU PreliAna 1048]*  
    A) Rotate the Disk  
    B) Read the disk  
    C) Load a program form the disk into the memory  
    D) Both B and C
 
-11. **Which of the items below are considered removable storage media?** *[Bangladesh Bank Assistant Director (IT) 2016 CIT book 242 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 NP PreliAna 1049]*  
+11. **Which of the items below are considered removable storage media?** *[Bangladesh Bank Assistant Director (IT) 2016 CMPCT 242 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 NPU PreliAna 1049]*  
    A) Removable hard disk cartridges  
    B) (Magneto-optical) disk  
    C) Flexible disks cartridges  
    D) All of them
 
-12. **Before a disk can be used to store data, it must be-** *[Bangladesh Bank Assistant Director (IT) 2016 CIT book 241 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 NP PreliAna 1047]*  
+12. **Before a disk can be used to store data, it must be-** *[Bangladesh Bank Assistant Director (IT) 2016 CMPCT 241 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 NPU PreliAna 1047]*  
    A) Formatted  
    B) Reformatted  
    C) Addressed  
    D) None
 
-13. **A hard disk is divided into tracks which are further subdivided into ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 CIT book 270 (ET: N/A)]*  
+13. **A hard disk is divided into tracks which are further subdivided into ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 CMPCT 270 (ET: N/A)]*  
    a. Clusters  
    b. Sectors  
    c. Vectors  
    d. Heads
 
-14. **Garbage collection is required in SSD, because:** *[49th Special BCS (Computer Science) NP PreliAna 839]*  
+14. **Garbage collection is required in SSD, because:** *[49th Special BCS (Computer Science) NPU PreliAna 839]*  
    (a) SSD cells must be erased before being written  
    (b) SSDs cannot store large files  
    (c) SSDs do not support random access  
@@ -872,19 +872,19 @@
 
 ## Assembly Language & Machine Code (6)
 
-1. **MOV AX, BX:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 NP PreliAna 859]*  
+1. **MOV AX, BX:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 NPU PreliAna 859]*  
    (a) copies content of AX to BX  
    (b) copies content of BX to AX  
    (c) erases content of both AX and BX  
    (d) is a wrong instruction
 
-2. **In which addressing mode, the effective address of the operand is generated by adding a constant value to the contents of the register?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 CIT book 131 (ET: N/A)], [NP PreliAna 254]*  
+2. **In which addressing mode, the effective address of the operand is generated by adding a constant value to the contents of the register?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 CMPCT 131 (ET: N/A)], [NPU PreliAna 254]*  
    a) Absolute mode  
    b) Indirect mode  
    c) Immediate mode  
    d) Index mode
 
-3. **Consider the following program fragment in assembly language:** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 107 (ET: N/A)]*
+3. **Consider the following program fragment in assembly language:** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CMPCT 107 (ET: N/A)]*
    ```assembly
    mov ax, 0h
    mov cx, 0A h
@@ -898,7 +898,7 @@
    (c) ax=FFF7 h and cx=A h  
    (d) ax=FFF5 h and cx=0A h
 
-4. **Consider the following program fragment in assembly language. After completing the loop, what are the values of the ax and cx registers?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 NP PreliAna 938]*
+4. **Consider the following program fragment in assembly language. After completing the loop, what are the values of the ax and cx registers?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 NPU PreliAna 938]*
    ```asm
        mov ax, 0h
        mov cx, 0Ah
@@ -912,7 +912,7 @@
    (c) ax = FFF7h and cx = 0Ah  
    (d) ax = FFF5h and cx = 0Ah
 
-5. **Which is the immediate addressing mode in an 8086 microprocessor?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 164 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 NP PreliAna 954], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 NP PreliAna 980], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 NP PreliAna 986]*  
+5. **Which is the immediate addressing mode in an 8086 microprocessor?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CMPCT 164 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 NPU PreliAna 954], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 NPU PreliAna 980], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 NPU PreliAna 986]*  
    a) MOV, AX, BX  
    b) MOV, AX, [BX]  
    c) MOV AX, 1000  
@@ -929,13 +929,13 @@
    | \quad zip |  
    | birth_date |  
    | age() |  
-   Which is the composite attribute in the “employee” relation? *[Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 164 (ET: N/A)]*  
+   Which is the composite attribute in the “employee” relation? *[Sonali Bank Ltd. Assistant Database Administrator 2020 CMPCT 164 (ET: N/A)]*  
    a) age, ID  
    b) birth_date  
    c) name, address  
    d) name, age
 
-6. **What is the difference between mnemonic codes & machine codes?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 CIT book 270 (ET: N/A)]*  
+6. **What is the difference between mnemonic codes & machine codes?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 CMPCT 270 (ET: N/A)]*  
    a. Machine codes are in shorthand English & Mnemonic codes are high level language  
    b. Machine codes are in Binary & Mnemonic codes are in shorthand English  
    c. Mnemonic codes are in Binary & Machine codes are in shorthand English  
@@ -943,37 +943,37 @@
 
 ## Interrupts & I/O (6)
 
-1. **Which of the following is classified as an internal interrupt?** *[Senior Officer (IT) 2025 NP PreliAna 582], [Combined Bank Senior Officer (IT) 23.10.2025 NP PreliAna 875]*  
+1. **Which of the following is classified as an internal interrupt?** *[Senior Officer (IT) 2025 NPU PreliAna 582], [Combined Bank Senior Officer (IT) 23.10.2025 NPU PreliAna 875]*  
    (a) Power failure  
    (b) Division by zero  
    (c) LO completion  
    (d) Memory parity error
 
-2. **Which of the following is classified as an internal interrupt?** *[Senior Officer (IT) 2025 (2022 based) NP PreliAna 265], [Combined Bank Senior Officer (IT) 23.10.2025 NP PreliAna 872]*  
+2. **Which of the following is classified as an internal interrupt?** *[Senior Officer (IT) 2025 (2022 based) NPU PreliAna 265], [Combined Bank Senior Officer (IT) 23.10.2025 NPU PreliAna 872]*  
    (a) Interrupt caused by abnormal power condition  
    (b) Interrupt caused by performing a divide-by-zero operation  
    (c) Interrupt caused by completion of IO  
    (d) Interrupt caused by memory parity error
 
-3. **A printer prints 400 characters per second. The printer uses interrupt-driven I/O and each character printed requires an interrupt that takes 50 microseconds. What percentage of the printer's CPU is available to do other work during printing? (Other overheads may be ignored.)** *[Senior Officer (IT) 2025 (2022 based) NP PreliAna 265], [Combined Bank Senior Officer (IT) 23.10.2025 NP PreliAna 873]*  
+3. **A printer prints 400 characters per second. The printer uses interrupt-driven I/O and each character printed requires an interrupt that takes 50 microseconds. What percentage of the printer's CPU is available to do other work during printing? (Other overheads may be ignored.)** *[Senior Officer (IT) 2025 (2022 based) NPU PreliAna 265], [Combined Bank Senior Officer (IT) 23.10.2025 NPU PreliAna 873]*  
    (a) 98%  
    (b) 96%  
    (c) 4%  
    (d) 2%
 
-4. **Which mode in 8255 PPI allows handshake I/O?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 NP PreliAna 851]*  
+4. **Which mode in 8255 PPI allows handshake I/O?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 NPU PreliAna 851]*  
    (a) Mode-0  
    (b) Mode-1  
    (c) Mode-2  
    (d) None of the above
 
-5. **Direct Memory Access allows:** *[49th Special BCS NP PreliAna 570], [49th Special BCS (Computer Science) NP PreliAna 832]*  
+5. **Direct Memory Access allows:** *[49th Special BCS NPU PreliAna 570], [49th Special BCS (Computer Science) NPU PreliAna 832]*  
    (a) CPU to execute instructions while I/O transfers data directly to memory  
    (b) Only CPU controlled data transfer  
    (c) memory to execute instructions independently  
    (d) Reducing cache hi Sequential
 
-6. **Interrupt-driven I/O is preferred over polling because it:** *[49th Special BCS NP PreliAna 264], [49th Special BCS (Computer Science) NP PreliAna 840]*  
+6. **Interrupt-driven I/O is preferred over polling because it:** *[49th Special BCS NPU PreliAna 264], [49th Special BCS (Computer Science) NPU PreliAna 840]*  
    (a) reduces CPU idle time  
    (b) is slower  
    (c) uses more memory  
@@ -981,19 +981,19 @@
 
 ## Intel 8085 & 8086 Microprocessors (3)
 
-1. **Which of the following is used to transfer an instruction from 8086 to 8087?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 NP PreliAna 851]*  
+1. **Which of the following is used to transfer an instruction from 8086 to 8087?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 NPU PreliAna 851]*  
    (a) INT 3  
    (b) JMP  
    (c) LOCK  
    (d) ESC
 
-2. **Calculate the physical address in 8086 with segment and offset addresses 2000H and 0020H, respectively:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 NP PreliAna 857]*  
+2. **Calculate the physical address in 8086 with segment and offset addresses 2000H and 0020H, respectively:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 NPU PreliAna 857]*  
    (a) 200200H  
    (b) 20020H x 16  
    (c) 20020H  
    (d) 20020H + 0020H
 
-3. **After RESET, 8086 starts from memory location:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 NP PreliAna 858]*  
+3. **After RESET, 8086 starts from memory location:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 NPU PreliAna 858]*  
    (a) FFFF0H  
    (b) 0FFFFH  
    (c) 00000H  
@@ -1001,12 +1001,12 @@
 
 ## Addressing Modes & Instruction Formats (2)
 
-1. **Explain the following addressing modes in the 8086 microprocessors:** *[Senior Officer (IT) 17.10.2015 BTBX it book 225]*  
+1. **Explain the following addressing modes in the 8086 microprocessors:** *[Senior Officer (IT) 17.10.2015 BTBX 225]*  
    a. Direct Addressing  
    b. Immediate Addressing  
    c. Register Addressing Differentiate among them with examples.
 
-2. **Which one is not an addressing mode?** *[49th Special BCS NP PreliAna 264], [49th Special BCS (Computer Science) NP PreliAna 833]*  
+2. **Which one is not an addressing mode?** *[49th Special BCS NPU PreliAna 264], [49th Special BCS (Computer Science) NPU PreliAna 833]*  
    (a) Immediate  
    (b) Direct  
    (c) Indirect  
@@ -1014,7 +1014,7 @@
 
 ## Parallel Processing & Pipelining (1)
 
-1. **Which of the following is a computer architecture where multiple instruction stages execute in parallel by slightly offsetting the execution of different instructions?** *[Combined Bank Senior Officer (IT) 23.10.2025 NP PreliAna 877], [Combined Bank Senior Officer (IT) 17.10.2025 BTBX it book 215]*  
+1. **Which of the following is a computer architecture where multiple instruction stages execute in parallel by slightly offsetting the execution of different instructions?** *[Combined Bank Senior Officer (IT) 23.10.2025 NPU PreliAna 877], [Combined Bank Senior Officer (IT) 17.10.2025 BTBX 215]*  
    (a) Multicore  
    (b) Pipeline  
    (c) RISC  

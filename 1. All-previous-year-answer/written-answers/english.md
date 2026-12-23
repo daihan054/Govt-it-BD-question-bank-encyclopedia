@@ -86,7 +86,7 @@
 
    ★ Green finance today, a sustainable Bangladesh tomorrow.
 
-## 4. Write an essay on “Digital Citizenship on Social Media” using the following hints: *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CIT book 1463 (ET: N/A)], [Passport Office Assistant Programmer 2024 (ET: N/A)]*
+## 4. Write an essay on “Digital Citizenship on Social Media” using the following hints: *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CMPCT 1463 (ET: N/A)], [Passport Office Assistant Programmer 2024 (ET: N/A)]*
 *[Introduction- Concept of Digital citizenship- Benefits of social media- Challenges and risks- Online ethics and responsible behavior- Combating fake news and misinformation- Role of digital literacy and awareness- Conclusion]*
 
    Answer: Digital Citizenship on Social Media
@@ -263,7 +263,7 @@
 
     ★ Social media rewards the user with a purpose and punishes the one without.
 
-## 8. Write an essay on "Corruption in the ICT Sector in Bangladesh" using the hints given below: [Hints: Introduction- Types of corruption- Causes of corruption- Effects of corruption-Remedies- Conclusion] *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CIT book 1357 (ET: N/A)]*
+## 8. Write an essay on "Corruption in the ICT Sector in Bangladesh" using the hints given below: [Hints: Introduction- Types of corruption- Causes of corruption- Effects of corruption-Remedies- Conclusion] *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CMPCT 1357 (ET: N/A)]*
 
    Answer: **Corruption in the ICT Sector in Bangladesh**
 
@@ -301,7 +301,7 @@
 
    Digitisation reduces corruption at the counter, but it does not abolish it; it moves it upstream into contracts and code. Bangladesh's digital promise will only be realised if the same transparency we demand of government services is applied to the ICT projects that build them.
 
-## 9. Write an essay on 'The Internet' using the hints given below: *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CIT book 1348 (ET: N/A)]*
+## 9. Write an essay on 'The Internet' using the hints given below: *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CMPCT 1348 (ET: N/A)]*
    *[Hints: What internet is- Great Communication tool-Various uses-Storehouse of information-Impact of the internet on our daily life- Social impact- Changing life- Uses and abuses- Conclusion.]*
 
    Answer: **The Internet**
@@ -337,7 +337,7 @@
 
    The internet is a tool, and like every tool its value depends on the hand that holds it. The task before us is to widen access, teach **digital literacy and online safety**, and build the legal and technical protections that let a society enjoy the network's benefits without surrendering to its dangers.
 
-## 10. Paragraph on: Three Zero theory *[BREB Assistant Programmer (AP) 21.02.2025 CIT book 1336 (ET: N/A)]*
+## 10. Paragraph on: Three Zero theory *[BREB Assistant Programmer (AP) 21.02.2025 CMPCT 1336 (ET: N/A)]*
 
    Answer: **The Three Zero Theory**
 
@@ -373,7 +373,7 @@
 
    The Three Zero theory is best understood not as a finished blueprint but as a **direction of travel** — a reminder that poverty, unemployment and carbon emission are not natural laws but the results of a system human beings designed and can redesign.
 
-## 11. Write short note on: "The role of AI and machine language mitigate challenges of cyber attack on banking system" 100 to 150 Words. *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CIT book 1324 (ET: DU)]*
+## 11. Write short note on: "The role of AI and machine language mitigate challenges of cyber attack on banking system" 100 to 150 Words. *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CMPCT 1324 (ET: DU)]*
 
    Answer: **The Role of AI and Machine Learning in Mitigating Cyber Attacks on the Banking Sector**
 
@@ -409,7 +409,7 @@
 
    AI and machine learning have become essential to banking security, but they work as a **force multiplier for trained people**, not a replacement for them. The strongest defence remains a layered one: good technology, sound process, regular audit and an aware customer.
 
-## 12. Focus Writing in English *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 CIT book 431 (ET: BIBM)]*
+## 12. Focus Writing in English *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 CMPCT 431 (ET: BIBM)]*
 
     Answer: *The question paper gives no topic for the focus writing. A full sample answer on a likely topic for this post is given below.*
 
@@ -453,19 +453,19 @@
 
     ★ Smart banking today, a cashless Bangladesh tomorrow.
 
-## 13. Write an essay on 'Modern Technology and Its Effect on Student Academic Achievements' within 150 (+/- 10% ) words. *[Combined Bank Senior Officer (IT) 17.05.2024 CIT book 322 (ET: BIBM)]*
+## 13. Write an essay on 'Modern Technology and Its Effect on Student Academic Achievements' within 150 (+/- 10% ) words. *[Combined Bank Senior Officer (IT) 17.05.2024 CMPCT 322 (ET: BIBM)]*
 
    Answer: Modern technology has changed how students learn. Online platforms, video lectures, digital libraries and learning apps give students quick access to good study material beyond the classroom. Interactive simulations help them understand hard topics, and cloud tools make group work and assignment submission easy. Teachers can also track progress through apps and give quick feedback, and online quizzes show students their weak areas. Technology allows students in remote areas to learn from good teachers through platforms like Muktopaath. But it has a bad side too. Social media, games and videos distract students, reduce their attention and waste study time. Copying from the internet and depending too much on AI tools can also weaken original thinking. Parents should therefore guide children on screen time. So technology improves academic results only when students use it with discipline, digital literacy and guidance from teachers.
 
    (Word count: about 141)
 
-## 14. Focus in English: “Impacts of air pollution on human health” within 150 (+-10%) word. *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 CIT book 312 (ET: BIBM)]*
+## 14. Focus in English: “Impacts of air pollution on human health” within 150 (+-10%) word. *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 CMPCT 312 (ET: BIBM)]*
 
     Answer: Air pollution is a major health risk in Bangladesh, and Dhaka often ranks among the most polluted cities in the world during winter. Harmful particles like PM2.5 and PM10, along with gases such as carbon monoxide and sulfur dioxide, enter the body through breathing. They cause asthma, bronchitis and other lung diseases, and long-term exposure raises the risk of lung cancer. Fine particles can enter the blood and lead to heart attacks and strokes. Children, the elderly and pregnant women suffer the most, and polluted air can slow lung growth in children. It also causes eye irritation, skin problems and a weaker immune system. Brick kilns, construction dust, old vehicles and open waste burning are the main sources. To protect health, we must control factory and vehicle smoke, stop open burning of waste, and plant more trees.
 
     (Word count: about 137)
 
-## 15. Roadside tree plantation in reducing noise pollution. *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 CIT book 312 (ET: N/A)]*
+## 15. Roadside tree plantation in reducing noise pollution. *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 CMPCT 312 (ET: N/A)]*
 
    Answer: **Roadside Tree Plantation in Reducing Noise Pollution**
 
@@ -511,7 +511,7 @@
 
    Roadside plantation is a low-cost, multi-benefit measure that should be built into every road design rather than added afterwards. Combined with a ban on hydraulic horns, designated silent zones and sound-insulating building standards, it can make our cities measurably quieter and considerably more humane.
 
-## 16. Write a short composition "The Role of computer on education system in Bangladesh". *[Combined Bank Assistant Programmer 09.02.2024 CIT book 299 (ET: BIBM)]*
+## 16. Write a short composition "The Role of computer on education system in Bangladesh". *[Combined Bank Assistant Programmer 09.02.2024 CMPCT 299 (ET: BIBM)]*
 
     Answer: **The Role of the Computer in the Education System of Bangladesh**
 
@@ -608,7 +608,7 @@
 
     ★ Build the network, but teach the people — a cashless economy is made of confident users.
 
-## 18. Focus writing in English: Metro Rail Equal Opportunity *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 CIT book 559 (ET: BIBM)]*
+## 18. Focus writing in English: Metro Rail Equal Opportunity *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 CMPCT 559 (ET: BIBM)]*
 
     Answer: **Metro Rail and Equal Opportunity**
 
@@ -641,13 +641,13 @@
 
     ★ Public transport is the most practical form of equality a city can build.
 
-## 19. Write an essay on 'Women's Empowerment and Gender Equality in Bangladesh' within 200 (+/- 10%) words. *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 CIT book 530 (ET: MIST)]*
+## 19. Write an essay on 'Women's Empowerment and Gender Equality in Bangladesh' within 200 (+/- 10%) words. *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 CMPCT 530 (ET: MIST)]*
 
     Answer: Women's empowerment and gender equality are essential for the progress of Bangladesh, which has done well in this area in the last few decades. Girls' enrolment in primary and secondary school has increased because of stipends and free education for girls. Women now work in large numbers in the ready-made garment (RMG) sector, which gives them income and independence. Microfinance and SME loans have helped rural women to start small businesses. Women also hold reserved seats in parliament and local government, and they work in the civil service, police and armed forces. The country has had women at the highest level of government for many years. Laws such as the Child Marriage Restraint Act, 2017 aim to protect girls, but they need stronger enforcement. Digital skills and freelancing now open new doors for women at home. Health indicators like maternal mortality have improved as well. But child marriage, violence against women, unequal pay and conservative attitudes still hold many women back. To solve this, the country must enforce laws strictly, make workplaces safe and give women digital and technical skills. When women move forward equally, the whole nation moves forward.
 
     (Word count: about 190)
 
-## 20. The role of ICT in education sector *[Sonali & Janata Bank Officer (IT) 14.10.2023 CIT book 529 (ET: MIST)]*
+## 20. The role of ICT in education sector *[Sonali & Janata Bank Officer (IT) 14.10.2023 CMPCT 529 (ET: MIST)]*
 
     Answer: **The Role of ICT in the Education Sector**
 
@@ -693,7 +693,7 @@ for the state: data-driven planning, transparent administration
 
     ★ ICT does not replace the teacher; it multiplies a good teacher's reach.
 
-## 21. Essay on "Digital Financial Literacy" *[Combined Bank Assistant Programmer 09.06.2023 CIT book 497 (ET: N/A)]*
+## 21. Essay on "Digital Financial Literacy" *[Combined Bank Assistant Programmer 09.06.2023 CMPCT 497 (ET: N/A)]*
 
     Answer: **Digital Financial Literacy**
 
@@ -788,7 +788,7 @@ for the state: data-driven planning, transparent administration
 
     ★ In e-commerce, trust is the real product; everything else is delivery.
 
-## 23. Growing use to technology in the Financial Service Industry. *[Bangladesh Bank Assistant Programmer 03.02.2023 CIT book 439 (ET: BIBM)]*
+## 23. Growing use to technology in the Financial Service Industry. *[Bangladesh Bank Assistant Programmer 03.02.2023 CMPCT 439 (ET: BIBM)]*
 
     Answer: **The Growing Use of Technology in the Financial Service Industry**
 
@@ -840,7 +840,7 @@ for the state: data-driven planning, transparent administration
 
     ★ In finance, technology wins customers, but only security keeps them.
 
-## 24. Write an essay on safe Environment/ [Hints : Introduction – relation between life and environment – actions taken by the government to protect environment – individual actions to ensure safe environment – conclusion] *[Software Assistant Programmer 13.10.2022 CIT book 711 (ET: N/A)]*
+## 24. Write an essay on safe Environment/ [Hints : Introduction – relation between life and environment – actions taken by the government to protect environment – individual actions to ensure safe environment – conclusion] *[Software Assistant Programmer 13.10.2022 CMPCT 711 (ET: N/A)]*
 
     Answer: **A Safe Environment**
 
@@ -878,7 +878,7 @@ for the state: data-driven planning, transparent administration
 
     ★ We do not inherit the earth from our ancestors; we borrow it from our children.
 
-## 25. Focus English (Harm of durg) *[Sonali & Janata Bank Ltd. Assistant Database Administrator 2022 CIT book 663 (ET: N/A)]*
+## 25. Focus English (Harm of durg) *[Sonali & Janata Bank Ltd. Assistant Database Administrator 2022 CMPCT 663 (ET: N/A)]*
 
     Answer: **The Harmful Effects of Drug Addiction**
 
@@ -920,7 +920,7 @@ for the state: data-driven planning, transparent administration
 
     ★ Say no to drugs — a nation's youth is its only irreplaceable resource.
 
-## 26. Write an essay on any one of the following using the hints given below: a) Technical Education. [Hints: Introduction — What technical education is — importance — Role of the government — Conclusion.] b) Environment Pollution. [Hints: Introduction — What environment polluton is — Sources of pollution — Effects on environment — impacts of human health — How to prevent the pollution — Conclusion.] *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CIT book 668 (ET: N/A)]*
+## 26. Write an essay on any one of the following using the hints given below: a) Technical Education. [Hints: Introduction — What technical education is — importance — Role of the government — Conclusion.] b) Environment Pollution. [Hints: Introduction — What environment polluton is — Sources of pollution — Effects on environment — impacts of human health — How to prevent the pollution — Conclusion.] *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CMPCT 668 (ET: N/A)]*
 
     Answer: **Technical Education**
 
@@ -960,7 +960,7 @@ for the state: data-driven planning, transparent administration
 
     ★ A degree tells what you studied; a skill shows what you can do.
 
-## 27. Write brief paragraph on “Patience is the mother of success.” *[BOF Assistant Programmer 2022 CIT book 735 (ET: MIST)]*
+## 27. Write brief paragraph on “Patience is the mother of success.” *[BOF Assistant Programmer 2022 CMPCT 735 (ET: MIST)]*
 
     Answer: **Patience is the Mother of Success**
 
@@ -995,7 +995,7 @@ for the state: data-driven planning, transparent administration
 
     ★ Work gives you the road; patience gets you to the end of it.
 
-## 28. Write a Composition in English: “Social Media Platform” are now the greatest threat to Democracy. *[BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 CIT book 875 (ET: BUET)]*
+## 28. Write a Composition in English: “Social Media Platform” are now the greatest threat to Democracy. *[BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 CMPCT 875 (ET: BUET)]*
 
     Answer: **"Social Media Platforms Are Now the Greatest Threat to Democracy" — A Discussion**
 
@@ -1041,7 +1041,7 @@ for the state: data-driven planning, transparent administration
 
     ★ A democracy is only as strong as the quality of what its citizens believe.
 
-## 29. Write a composition: Edge Computing *[RAKUB Programmer (PO) 12.10.2021 CIT book 854 (ET: N/A)]*
+## 29. Write a composition: Edge Computing *[RAKUB Programmer (PO) 12.10.2021 CMPCT 854 (ET: N/A)]*
 
     Answer: **Edge Computing**
 
@@ -1092,7 +1092,7 @@ for the state: data-driven planning, transparent administration
 
     ★ The cloud thinks deeply; the edge thinks quickly — modern systems need both.
 
-## 30. Composition: English *[RAKUB Network System Engineer (PO) 10.10.2021 CIT book 844 (ET: N/A)]*
+## 30. Composition: English *[RAKUB Network System Engineer (PO) 10.10.2021 CMPCT 844 (ET: N/A)]*
 
     Answer: *The question paper gives no topic for the composition. A full sample answer on a likely topic for this post is given below.*
 
@@ -1136,7 +1136,7 @@ for the state: data-driven planning, transparent administration
 
     ★ Secure systems build trusted finance.
 
-## 31. Write a composition: “Block chain technology” *[RAKUB Maintenance Engineer (PO) 05.10.2021 CIT book 858 (ET: N/A)]*
+## 31. Write a composition: “Block chain technology” *[RAKUB Maintenance Engineer (PO) 05.10.2021 CMPCT 858 (ET: N/A)]*
 
     Answer: **Blockchain Technology**
 
@@ -1200,7 +1200,7 @@ visible immediately.
 
     ★ Blockchain replaces trust in an institution with trust in a mechanism.
 
-## 32. Write an eassy on the “Role of Telecommunications in supporting economic and business activities during three Covid-19 pandemic situations.” *[BTRC Sub-Assistant Director (Technical) 2021 CIT book 811 (ET: IBA)]*
+## 32. Write an eassy on the “Role of Telecommunications in supporting economic and business activities during three Covid-19 pandemic situations.” *[BTRC Sub-Assistant Director (Technical) 2021 CMPCT 811 (ET: IBA)]*
 
     Answer: **The Role of Telecommunications in Supporting Economic and Business Activity during a Crisis**
 
@@ -1244,7 +1244,7 @@ visible immediately.
 
     ★ When roads close, the network becomes the economy's last open road.
 
-## 33. English Focus: Bhasan Char- A Safe Home for Rohingya Refugees. *[6 Banks & Financial Institutions Assistant Programmer 2021 CIT book 837 (ET: N/A)]*
+## 33. English Focus: Bhasan Char- A Safe Home for Rohingya Refugees. *[6 Banks & Financial Institutions Assistant Programmer 2021 CMPCT 837 (ET: N/A)]*
 
     Answer: **Bhasan Char — A Safe Home for Rohingya Refugees?**
 
@@ -1285,7 +1285,7 @@ visible immediately.
 
     ★ Bangladesh has provided shelter; the world still owes the Rohingya a home.
 
-## 34. English focus: Telecommunication in Developing Economic sector. *[Sonali Bank Ltd. Officer IT 2021 CIT book 910 (ET: N/A)]*
+## 34. English focus: Telecommunication in Developing Economic sector. *[Sonali Bank Ltd. Officer IT 2021 CMPCT 910 (ET: N/A)]*
 
     Answer: **Telecommunications in Developing the Economic Sector**
 
@@ -1325,7 +1325,7 @@ visible immediately.
 
     ★ Roads carry goods; networks carry opportunity.
 
-## 35. Write a short note on “Digital Bangladesh” *[BOF Assistant Engineer (EEE/ME/CSE) 2021 CIT book 923 (ET: N/A)]*
+## 35. Write a short note on “Digital Bangladesh” *[BOF Assistant Engineer (EEE/ME/CSE) 2021 CMPCT 923 (ET: N/A)]*
 
     Answer: **Digital Bangladesh**
 
@@ -1369,7 +1369,7 @@ visible immediately.
 
     ★ Technology becomes development only when it reaches the last citizen.
 
-## 36. English: Confront the Rumors of Social Media. *[Rupali Bank Limited Assistant Network Engineer (ANE) 2021 CIT book 930 (ET: CTI)]*
+## 36. English: Confront the Rumors of Social Media. *[Rupali Bank Limited Assistant Network Engineer (ANE) 2021 CMPCT 930 (ET: CTI)]*
 
     Answer: **Confronting Rumours on Social Media**
 
@@ -1421,7 +1421,7 @@ visible immediately.
 
     ★ Verify before you amplify — one unchecked share can cost a life.
 
-## 37. Some people may think that long-term imprisonment is helpful in reducing crime, and some people think that there are other options to reduce crime. Discuss both vies and your opinion with an example? *[BSEC Assistant Director (MIS) 2021 CIT book 938 (ET: IBA)]*
+## 37. Some people may think that long-term imprisonment is helpful in reducing crime, and some people think that there are other options to reduce crime. Discuss both vies and your opinion with an example? *[BSEC Assistant Director (MIS) 2021 CMPCT 938 (ET: IBA)]*
 
     Answer: **Long-term Imprisonment versus Other Approaches to Reducing Crime — Both Views and My Opinion**
 
@@ -1463,7 +1463,7 @@ visible immediately.
 
     ★ Punish the dangerous, reform the redeemable, and remove the causes of both.
 
-## 38. Write an Essay: Climate change Impact in Bangladesh. *[Janata Bank Assistant System Administrator 2021 CIT book 940 (ET: N/A)]*
+## 38. Write an Essay: Climate change Impact in Bangladesh. *[Janata Bank Assistant System Administrator 2021 CMPCT 940 (ET: N/A)]*
 
     Answer: **The Impact of Climate Change on Bangladesh**
 
@@ -1545,7 +1545,7 @@ visible immediately.
 
     ★ Recovery is not only returning to normal; it is choosing a better normal.
 
-## 40. Write a paragraph on “Importance of Information Technology” in the economic development of Bangladesh. *[Combined Bank Senior Officer (IT/ICT) 2019 CIT book 1116 (ET: DU)]*
+## 40. Write a paragraph on “Importance of Information Technology” in the economic development of Bangladesh. *[Combined Bank Senior Officer (IT/ICT) 2019 CMPCT 1116 (ET: DU)]*
 
     Answer: **The Importance of Information Technology in the Economic Development of Bangladesh**
 
@@ -1588,7 +1588,7 @@ visible immediately.
 
     ★ Bangladesh's greatest natural resource is its young people; IT is how that resource reaches the world.
 
-## 41. Focus Writing: Impact of ICT in Banking. *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 CIT book 1165 (ET: N/A)]*
+## 41. Focus Writing: Impact of ICT in Banking. *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 CMPCT 1165 (ET: N/A)]*
 
     Answer: **The Impact of ICT on Banking**
 
@@ -1662,7 +1662,7 @@ visible immediately.
    - **i)** `extremely careful`
    - **j)** `Despite the heavy rain, they continued the match.` *(Or "Despite raining heavily, they continued the match.")*
 
-## 2. Answer the following questions. *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CIT book 1463 (ET: N/A)], [Passport Office Assistant Programmer 2024 (ET: N/A)]*
+## 2. Answer the following questions. *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CMPCT 1463 (ET: N/A)], [Passport Office Assistant Programmer 2024 (ET: N/A)]*
 (a) Rangu Mia saw Alta Begum and Bedena Begum (discuss) _____ a funny thing. [Use the right form of verb in bracket]
 (b) It was long gap since they (meet) _____ each other. [Use the right form of verb in bracket]
 (c) He uttered something in his speech and it was disappointing. (Make it complex)
@@ -1763,7 +1763,7 @@ curriculum -> curricula bacterium -> bacteria      thesis -> theses
 - **Always check whether a sentence is already correct.** Many "correct the sentence" questions include one that needs no change.
 - Keep **one subject–verb–pronoun agreement** running through the whole sentence; the error here was the switch halfway.
 
-## 4. Fill in the blank: The scientist looked _______ the microscope. *[DPDC Assistant Manager (ICT) 27.06.2025 CIT book 1368 (ET: BUET)]*
+## 4. Fill in the blank: The scientist looked _______ the microscope. *[DPDC Assistant Manager (ICT) 27.06.2025 CMPCT 1368 (ET: BUET)]*
 
    Answer: **through** — *The scientist looked **through** the microscope.*
 
@@ -1796,7 +1796,7 @@ look through a microscope / telescope / window / keyhole
 - *Look into* would mean the scientist was **investigating** the microscope itself, not using it. The context — a scientist at work — makes *through* the only sensible choice.
 - A useful memory line: *You look **at** a thing, look **for** a lost thing, look **after** a person, look **into** a problem, and look **through** a lens.*
 
-## 5. Rewrite the following sentences using the instruction given in the brackets: *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CIT book 1358 (ET: N/A)]*
+## 5. Rewrite the following sentences using the instruction given in the brackets: *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CMPCT 1358 (ET: N/A)]*
  * (a) She explained the matter. [Correct the sentence]
  * (b) Between the mostly popular drinks are coffee and tea. [Correct the sentence]
  * (c) I like (cook). [Use the right form of the verb]
@@ -1862,17 +1862,17 @@ passive : I was made TO DO the work by him.
 - **Between vs among** is a favourite examination point: *between* for two, *among* for more than two.
 - In indirect speech, remember the **three changes**: reporting verb, pronouns/time-place words, and tense back-shift.
 
-## 6. Rewrite the following sentences and use the idiom as directed: *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CIT book 1348 (ET: N/A)]*
+## 6. Rewrite the following sentences and use the idiom as directed: *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CMPCT 1348 (ET: N/A)]*
  * (a) The cost of all these articles have risen. [Correct the sentence]
  * (b) The film is definitely worth to see. [Correct the sentence]
- * (c) Light alternates-darkness. [Fill in the blank with an appropriate preposition] *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CIT book 1349 (ET: N/A)]*
- * (d) What he says is based-truth. [Fill in the gap with an appropriate preposition] *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CIT book 1349 (ET: N/A)]*
- * (e) I (to know) him for a long time. [Use the right form of the verb] *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CIT book 1349 (ET: N/A)]*
- * (f) When he (takes) his food normally? [Use the correct form of the verb] *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CIT book 1349 (ET: N/A)]*
- * (g) The doctor advised me to take complete rest. [Make it passive] *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CIT book 1349 (ET: N/A)]*
- * (h) Our goal has been achieved. [Make it active] *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CIT book 1349 (ET: N/A)]*
- * (i) Amzad said to me, "I shall be grateful if you help me." [Turn into indirect speech] *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CIT book 1349 (ET: N/A)]*
- * (j) Make a sentence with the idiom: 'in respect of' *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CIT book 1349 (ET: N/A)]*
+ * (c) Light alternates-darkness. [Fill in the blank with an appropriate preposition] *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CMPCT 1349 (ET: N/A)]*
+ * (d) What he says is based-truth. [Fill in the gap with an appropriate preposition] *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CMPCT 1349 (ET: N/A)]*
+ * (e) I (to know) him for a long time. [Use the right form of the verb] *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CMPCT 1349 (ET: N/A)]*
+ * (f) When he (takes) his food normally? [Use the correct form of the verb] *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CMPCT 1349 (ET: N/A)]*
+ * (g) The doctor advised me to take complete rest. [Make it passive] *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CMPCT 1349 (ET: N/A)]*
+ * (h) Our goal has been achieved. [Make it active] *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CMPCT 1349 (ET: N/A)]*
+ * (i) Amzad said to me, "I shall be grateful if you help me." [Turn into indirect speech] *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CMPCT 1349 (ET: N/A)]*
+ * (j) Make a sentence with the idiom: 'in respect of' *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CMPCT 1349 (ET: N/A)]*
 
    Answer:
 
@@ -1928,7 +1928,7 @@ I have been knowing him for a long time. wrong (stative verb)
 - **Subject–verb agreement** is the single most tested grammar point here. Always find the **head noun** of the subject and ignore everything in between.
 - **Prepositions after verbs must be memorised as pairs:** *based on, alternate with, endowed with, devoted to, proficient in, deprived of, famous for*.
 
-## 7. what is the verb of habit? *[PGCB Assistant Engineer (CSE) 17.05.2024 CIT book 401 (ET: BUET)]*
+## 7. what is the verb of habit? *[PGCB Assistant Engineer (CSE) 17.05.2024 CMPCT 401 (ET: BUET)]*
 
    Answer: The verb form of **habit** is **habituate**.
 
@@ -1964,7 +1964,7 @@ habitat    -> inhabit    -> inhabitant   (a place where something lives)
 
 - **A related exam point:** *habituate* describes forming a habit, while **"a creature of habit"** describes a person who likes routine.
 
-## 8. Correct the sentence : He joined army *[PGCB Assistant Engineer (CSE) 17.05.2024 CIT book 402 (ET: BUET)]*
+## 8. Correct the sentence : He joined army *[PGCB Assistant Engineer (CSE) 17.05.2024 CMPCT 402 (ET: BUET)]*
 
    Answer: **He joined the army.**
 
@@ -2002,7 +2002,7 @@ incorrect : He joined army.
 
 - **Common mistake:** assuming that because *army* is a general word, it needs no article. The test is not generality — it is whether the thing is **unique in context**, and a country has only one army.
 
-## 9. Write sentence with meaning from the following phrase and idioms: Break the ice, A pain in the neck, Fit as a fiddle, Burn bridges, So far so good *[Sheikh Kamal IT Training & Incubation Center Assistant Programmer/Instructor 04.08.2023 CIT book 599 (ET: N/A)]*
+## 9. Write sentence with meaning from the following phrase and idioms: Break the ice, A pain in the neck, Fit as a fiddle, Burn bridges, So far so good *[Sheikh Kamal IT Training & Incubation Center Assistant Programmer/Instructor 04.08.2023 CMPCT 599 (ET: N/A)]*
 
    Answer: Each idiom with its meaning and a sentence.
 
@@ -2058,7 +2058,7 @@ We have completed the first sprint of development; so far, so good.
 - **Punctuation note:** it is usually written *so far, so good* with a comma, and it works as a complete answer on its own.
 - **Exam tip:** write the **meaning first**, then a sentence in which the context makes that meaning obvious. A sentence that merely contains the words earns no marks.
 
-## 10. Change right sentence compund, intrrogative, exclamatory *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 CIT book 508 (ET: N/A)]*
+## 10. Change right sentence compund, intrrogative, exclamatory *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 CMPCT 508 (ET: N/A)]*
 
    Answer: Examples of each sentence type, with the rule for forming it.
 
@@ -2113,7 +2113,7 @@ What + a/an + adjective + noun + subject + verb ! ->  What a cold day it is!
 
 - **Points to note:** in transformation, the **meaning must not change** — only the form. And the final punctuation mark must change with the form: **? for interrogative, ! for exclamatory.**
 
-## 11. Preposition: 2 *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 CIT book 508 (ET: N/A)]*
+## 11. Preposition: 2 *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 CMPCT 508 (ET: N/A)]*
 
    Answer: Two sentences using prepositions after adjectives.
 
@@ -2148,7 +2148,7 @@ superior TO, inferior TO, senior TO, junior TO   - never "than"
 
 - **Points to note:** when a question simply says "Preposition: 2", write **full sentences** showing the preposition in use, and choose pairs you are certain about. Memorise these pairs as **single units** — *proficient-in*, *devoted-to* — rather than as two separate words.
 
-## 12. Sentence correction: 2 *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 CIT book 508 (ET: N/A)]*
+## 12. Sentence correction: 2 *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 CMPCT 508 (ET: N/A)]*
 
    Answer: Two corrected sentences with the rule for each.
 
@@ -2197,7 +2197,7 @@ correct   : He gave me a piece of advice.
 
 - **Points to note:** the two rules here — **subject–verb agreement** and **countable vs uncountable** — between them account for a large share of the "correct the sentence" marks in these papers.
 
-## 13. Correct the following sentence: (a) He is very popular among the villagers. (b) My father was died in 1995 (c) Give me a hot cup of tea. (d) Rifat will visit us recently. (e) My best friend had left this town last Sunday. *[Software Assistant Programmer 13.10.2022 CIT book 712 (ET: N/A)]*
+## 13. Correct the following sentence: (a) He is very popular among the villagers. (b) My father was died in 1995 (c) Give me a hot cup of tea. (d) Rifat will visit us recently. (e) My best friend had left this town last Sunday. *[Software Assistant Programmer 13.10.2022 CMPCT 712 (ET: N/A)]*
 
    Answer:
 
@@ -2247,7 +2247,7 @@ with an earlier past action ->  past perfect
 - **Points to note:** three of these five errors are **tense-and-time-word mismatches**. Always check that the adverb of time (*yesterday, recently, soon, last Sunday, since, already*) agrees with the tense.
 - The others are a **wrong preposition** and a **misplaced adjective** — the two other error types these papers test most.
 
-## 14. English Transformation of Sentence (Voice change, Simple to complex, Superlative to comparative etc) *[NSDA Assistant Programmer 04.03.2022 CIT book 658 (ET: N/A)]*
+## 14. English Transformation of Sentence (Voice change, Simple to complex, Superlative to comparative etc) *[NSDA Assistant Programmer 04.03.2022 CMPCT 658 (ET: N/A)]*
 
    Answer: One worked example of each transformation.
 
@@ -2304,7 +2304,7 @@ Positive    : No other city in Bangladesh is as big as Dhaka.
 - **Points to note:** the commonest error in degree transformation is forgetting **"other"**. *Iron is more useful than any metal* would wrongly include iron itself in the comparison.
 - In every transformation the **meaning must stay exactly the same**; only the structure changes.
 
-## 15. Right forms of verb. *[NSDA Assistant Maintenance Engineer 04.03.2022 CIT book 659 (ET: N/A)]*
+## 15. Right forms of verb. *[NSDA Assistant Maintenance Engineer 04.03.2022 CMPCT 659 (ET: N/A)]*
 
    Answer:
 
@@ -2347,7 +2347,7 @@ Not only the players but also the coach WAS praised.
 - **Points to note:** compare the proximity rule with **"both … and"**, which always takes a **plural** verb — *Both the teacher and the students **are** present.*
 - Verb-form questions almost always hinge on a **signal word**: *before/after* → perfect tense; *if* → conditional; *since/for* → present perfect; *yesterday/ago* → past simple.
 
-## 16. Use the correct form of verbs within brackets: (a) Medha walks fast lest she (be) late. (b) Why you (not attend) the meeting yesterday? (c) You had better (to speak) the truth. (d) The poor (to be) born to suffer. (e) The rose (call) the queen of all flowers. *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CIT book 669 (ET: N/A)]*
+## 16. Use the correct form of verbs within brackets: (a) Medha walks fast lest she (be) late. (b) Why you (not attend) the meeting yesterday? (c) You had better (to speak) the truth. (d) The poor (to be) born to suffer. (e) The rose (call) the queen of all flowers. *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CMPCT 669 (ET: N/A)]*
 
    Answer:
 
@@ -2401,7 +2401,7 @@ The blind, the deaf, the young, the old, the educated - all plural.
 - **Points to note:** three of these five answers depend on spotting a **trigger word** — *lest*, *had better*, *the + adjective*. Learning the trigger is more useful than learning the sentence.
 - **Translation trap:** in Bangla *lest* is often rendered with a negative ("পাছে ... না হয়"), which is exactly why candidates wrongly insert *not* in English.
 
-## 17. Fill in the gap with appropriate preposition: A Citizen enjoys a lot of rights in times of peace. But sometimes he has to give (a) _____ some of his rights and privileges voluntarily in order (b) _____ keep the independence of his country secure. When his country is (c) _____ war his only duty is to switch (d) _____ all his efforts to the defense of his country. *[BOF Assistant Programmer 2022 CIT book 735 (ET: MIST)]*
+## 17. Fill in the gap with appropriate preposition: A Citizen enjoys a lot of rights in times of peace. But sometimes he has to give (a) _____ some of his rights and privileges voluntarily in order (b) _____ keep the independence of his country secure. When his country is (c) _____ war his only duty is to switch (d) _____ all his efforts to the defense of his country. *[BOF Assistant Programmer 2022 CMPCT 735 (ET: MIST)]*
 
    Answer:
 
@@ -2437,7 +2437,7 @@ at war   at peace   at rest   at work   at play   at home   at sea
 - **A gap-filling passage is about collocation, not meaning alone.** Read the whole sentence first, decide which **fixed phrase** is being tested, then fill the gap.
 - **Phrasal verbs with *give* and *switch*** are among the most tested in these papers. Learn them in sets, with one example each, rather than one at a time.
 
-## 18. I had a talk with him. Write the name of 'parts of speech' of the underlined word. *[BWMRI Assistant Maintenance Engineer 2022 CIT book 736 (ET: N/A)]*
+## 18. I had a talk with him. Write the name of 'parts of speech' of the underlined word. *[BWMRI Assistant Maintenance Engineer 2022 CMPCT 736 (ET: N/A)]*
 
    Answer: In *"I had a **talk** with him"*, the word **talk** is a **noun**.
 
@@ -2477,7 +2477,7 @@ It was a TALK show.             -> adjective (describes "show")
 - **The pattern to remember:** *have/take/give + a + noun* is extremely common in English — *have a talk, take a walk, have a look, give a push, take a rest, have a swim*. In every one of these the second word is a **noun**, not a verb.
 - **The eight parts of speech:** noun, pronoun, verb, adjective, adverb, preposition, conjunction, interjection.
 
-## 19. Fill in the blanks with appropriate phrase; “He refused to attend the meeting _____ his illness. *[BWMRI Assistant Maintenance Engineer 2022 CIT book 736 (ET: N/A)]*
+## 19. Fill in the blanks with appropriate phrase; “He refused to attend the meeting _____ his illness. *[BWMRI Assistant Maintenance Engineer 2022 CMPCT 736 (ET: N/A)]*
 
    Answer: **because of** — *He refused to attend the meeting **because of** his illness.*
    (Equally correct: *on account of*, *owing to*, *due to*.)
@@ -2509,7 +2509,7 @@ because of  + NOUN             ->  He refused because of his illness.
 
 - **Points to note:** check what **follows the gap**. Noun → use *because of / owing to / on account of*. Subject + verb → use *because / since / as*.
 
-## 20. Fill in the blank: I count _____ your help. *[BWMRI Assistant Maintenance Engineer 2022 CIT book 736 (ET: N/A)]*
+## 20. Fill in the blank: I count _____ your help. *[BWMRI Assistant Maintenance Engineer 2022 CMPCT 736 (ET: N/A)]*
 
    Answer: **on** — *I count **on** your help.* (*Count upon* is also correct and slightly more formal.)
 
@@ -2545,7 +2545,7 @@ bank ON                reckon ON              trust IN
 - **Common mistake:** writing *count **in** your help* or *depend **of***. The preposition for all the "rely" verbs is **on**, never *in* or *of*.
 - *Count* in its plain sense means to say numbers in order or to total something up; the meaning "rely" exists **only** with *on/upon*.
 
-## 21. Write the passive voice of “Did you do the sum?” *[BWMRI Assistant Maintenance Engineer 2022 CIT book 736 (ET: N/A)]*
+## 21. Write the passive voice of “Did you do the sum?” *[BWMRI Assistant Maintenance Engineer 2022 CMPCT 736 (ET: N/A)]*
 
    Answer: **Was the sum done by you?**
 
@@ -2586,7 +2586,7 @@ Passive : Was   the sum   done   by you ?
 - **Common mistake:** keeping the auxiliary *did* — *"Did the sum done by you?"* is wrong. In the passive, *did* disappears and its tense is carried by **was/were**.
 - With a *wh*-question, the *wh*-word stays at the front: *Why was the sum done by you?*
 
-## 22. Filling the gaps with appropriate word: a) I started _____ Chattogram. b) She has no ability _____ painting. c) Every member of my _____ family d) They as well as he _____ wrong. e) Time and tide _____ for none. *[BOF Assistant Engineer (EEE/ME/CSE) 2021 CIT book 923 (ET: N/A)]*
+## 22. Filling the gaps with appropriate word: a) I started _____ Chattogram. b) She has no ability _____ painting. c) Every member of my _____ family d) They as well as he _____ wrong. e) Time and tide _____ for none. *[BOF Assistant Engineer (EEE/ME/CSE) 2021 CMPCT 923 (ET: N/A)]*
 
    Answer:
 
@@ -2632,7 +2632,7 @@ They AND he ARE wrong.                 ("and" really joins -> plural)
 
 - **Points to note:** (d) is one of the most frequently tested agreement rules in these papers. Remember — **"and" makes a compound subject; "as well as" does not.**
 
-## 23. ২. Which one is collective noun? (a) Boy (b) Wood (c) Herd (d) Infancy *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CIT book 942 (ET: N/A)]*
+## 23. ২. Which one is collective noun? (a) Boy (b) Wood (c) Herd (d) Infancy *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CMPCT 942 (ET: N/A)]*
 
    Answer: **(c) Herd** is the collective noun.
 
@@ -2678,7 +2678,7 @@ a LIBRARY of books      a CHOIR of singers       a CLASS of students
 
 - **A grammar point worth adding:** a collective noun takes a **singular** verb when the group acts as one body (*The jury **has** reached a verdict*), and a **plural** verb when the members act individually (*The jury **are** divided in their opinion*).
 
-## 24. ৫. Fill in the Gap: (a) I am sorry _____ the mistake. (b) _____ his being innocent of the crime, the judge sentenced him to one year imprison. *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CIT book 943 (ET: N/A)]*
+## 24. ৫. Fill in the Gap: (a) I am sorry _____ the mistake. (b) _____ his being innocent of the crime, the judge sentenced him to one year imprison. *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CMPCT 943 (ET: N/A)]*
 
    Answer:
 
@@ -2722,7 +2722,7 @@ correct : Despite his illness / In spite of his illness / Although he was ill
 - **Note on the sentence itself:** the printed wording *"one year imprison"* should read *"one year's imprisonment"* — *imprison* is a verb, and the noun is *imprisonment*.
 - **Points to note:** the test in every such gap is **what follows it** — a noun or -ing form needs a preposition; a subject + verb needs a conjunction.
 
-## 25. ৬. Fill in the Gap with appropriate articles: (a) Football is (a) _____ popular game in our country. (b) Money cannot buy (a) _____ happiness. *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CIT book 943 (ET: N/A)]*
+## 25. ৬. Fill in the Gap with appropriate articles: (a) Football is (a) _____ popular game in our country. (b) Money cannot buy (a) _____ happiness. *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CMPCT 943 (ET: N/A)]*
 
    Answer:
 
@@ -2768,7 +2768,7 @@ THE water in this well is not safe to drink.
 
 - **Common mistake:** putting *the* before abstract nouns such as *honesty, beauty, happiness, education* when they are meant generally. **A general abstract noun takes no article.**
 
-## 26. ২. How did you do it? (Change the Voice) *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CIT book 945 (ET: N/A)]*
+## 26. ২. How did you do it? (Change the Voice) *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CMPCT 945 (ET: N/A)]*
 
    Answer: **How was it done by you?**
 
@@ -2805,7 +2805,7 @@ Passive : How    was      it     done   by you ?
 - **Common mistake:** writing *"How did it done by you?"* The auxiliary *did* disappears in the passive; its tense is carried by **was/were**.
 - Note that *How* is an adverb here asking about manner, so it simply stays where it is — only the verb structure changes.
 
-## 27. ৪. Which sentence is correct? *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CIT book 945 (ET: N/A)]*
+## 27. ৪. Which sentence is correct? *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CMPCT 945 (ET: N/A)]*
 
    Answer: *The question paper does not list the options, so the particular sentences being compared cannot be reproduced. Below is the model answer with the rule it tests, plus the sentence-correction rules that this kind of question draws on most often.*
 
@@ -2850,7 +2850,7 @@ Step 4 : pick the only option with no error at all
 
 - **Points to note:** more than half of all "which sentence is correct" questions in these papers turn on **subject–verb agreement**. Master that one rule and most of the marks follow.
 
-## 28. ৭. I saw _____ one eyed man. *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CIT book 945 (ET: N/A)]*
+## 28. ৭. I saw _____ one eyed man. *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CMPCT 945 (ET: N/A)]*
 
    Answer: **a** — *I saw **a** one-eyed man.*
 
@@ -2886,7 +2886,7 @@ an honest officer   BUT   a horse
 - **A spelling point in the same sentence:** when two words act together as an adjective before a noun, they are **hyphenated** — *a one-eyed man*, *a ten-year-old boy*, *a well-known writer*.
 - **Common mistake:** choosing *an* by looking at the first letter. Say the word aloud first; the **first sound** decides the article.
 
-## 29. ৮. What's the time _____ your watch? *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CIT book 945 (ET: N/A)]*
+## 29. ৮. What's the time _____ your watch? *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CMPCT 945 (ET: N/A)]*
 
    Answer: **by** — *What's the time **by** your watch?*
 
@@ -2928,7 +2928,7 @@ BY an instrument         : by my watch
 - **Common mistake:** writing *"in your watch"* or *"on your watch"*. The idiomatic answer is **by**.
 - Note the related idiom **"on my watch"**, which means "during the time I was in charge" — a completely different meaning.
 
-## 30. ১০. Since we grow the locally, we need not to _____ it. *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CIT book 945 (ET: N/A)]*
+## 30. ১০. Since we grow the locally, we need not to _____ it. *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CMPCT 945 (ET: N/A)]*
 
    Answer: **import** — *Since we grow it locally, we need not **import** it.*
 
@@ -3059,7 +3059,7 @@ wrong    : He need not to go.     /   He does not need go.
 
 - **মনে রাখার মতো বিষয়:** এ ধরনের অনুচ্ছেদে **নাম, তারিখ ও সংখ্যা** হুবহু ঠিক রাখতে হয়; বাকিটুকু ভাবানুবাদ। শহীদদের নাম ইংরেজিতে লেখার সময় প্রচলিত বানানই ব্যবহার করুন — Salam, Barkat, Rafiq, Jabbar, Shafiur।
 
-## 3. Translate into English: "আমি কাজটি অবশ্যই করায় নিব।" *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 BTBX it book 238]*
+## 3. Translate into English: "আমি কাজটি অবশ্যই করায় নিব।" *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 BTBX 238]*
 
 Answer: **"I will definitely get the work done."** *(বিকল্প: "I will certainly have the work done." / "I must get the work done.")*
 
@@ -3096,7 +3096,7 @@ I got the letter typed.   - কাউকে দিয়ে টাইপ কর�
 - ***definitely* কোথায় বসবে:** সহায়ক ক্রিয়া ও মূল ক্রিয়ার মাঝে — *I **will definitely** get …*। বাক্যের শুরুতে বা শেষেও বসতে পারে, তবে মাঝখানেই সবচেয়ে স্বাভাবিক।
 - **মনে রাখার মতো বিষয়:** বাংলায় ‘করিয়ে নেওয়া’, ‘কাটিয়ে আনা’, ‘বানিয়ে নেওয়া’ ধরনের সব ক্রিয়াই ইংরেজিতে **causative** গঠনে যায়। এটি অনুবাদের প্রশ্নে বারবার আসে।
 
-## 4. Translation English to Bangla: *[BREB Assistant Programmer (AP) 21.02.2025 CIT book 1336 (ET: N/A)]*
+## 4. Translation English to Bangla: *[BREB Assistant Programmer (AP) 21.02.2025 CMPCT 1336 (ET: N/A)]*
 
 Answer:
 
@@ -3125,7 +3125,7 @@ Bangla  : তথ্যপ্রযুক্তি (S)        যোগাযো�
 - **প্রতিষ্ঠিত পরিভাষা ব্যবহার করুন:** technology — প্রযুক্তি; communication — যোগাযোগ; development — উন্নয়ন; sustainable — টেকসই; stakeholder — অংশীজন; infrastructure — অবকাঠামো।
 - **শব্দে-শব্দে অনুবাদ নয়, ভাবানুবাদ।** *revolutionised*-এর আক্ষরিক অনুবাদ ‘বিপ্লব করেছে’ বাংলায় অর্থহীন শোনায়।
 
-## 5. Bengali to English: *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CIT book 1324 (ET: DU)]*
+## 5. Bengali to English: *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CMPCT 1324 (ET: DU)]*
    * **(a)** শনিবার হতে সে অফিসে আসছে না।
    * **(b)** আপনার ব্যাংক একাউন্ট এর স্থিতি জানার জন্য মোবাইল ব্যাংকিং এপ্লিকেশন এ লগইন করুন
 
@@ -3165,7 +3165,7 @@ noun  : Enter your LOGIN credentials.       (one word)
 
 - **Points to note:** ব্যাংকিং ও আইটি বাক্য অনুবাদে **প্রচলিত পরিভাষা** ব্যবহার করুন — account balance (স্থিতি), transaction (লেনদেন), deposit (জমা), withdrawal (উত্তোলন), statement (বিবরণী), interest (সুদ/মুনাফা)।
 
-## 6. Translation [Bangla to English] *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 CIT book 431 (ET: BIBM)]*
+## 6. Translation [Bangla to English] *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 CMPCT 431 (ET: BIBM)]*
 
 Answer:
 
@@ -3210,7 +3210,7 @@ have made   +   financial transactions   +   easy and risk-free
 
 - **মনে রাখার মতো বিষয়:** ‘ঝুঁকিমুক্ত’-এর স্বাভাবিক ইংরেজি **risk-free** (হাইফেনসহ), *free from risk*-ও চলে। ‘সাধারণ মানুষ’ — *common people* বা *ordinary people*; *general people* ইংরেজিতে প্রচলিত নয়।
 
-## 7. Earth Day inspires green innovation through participatory and collective action and encourages the adoption of ho sustainable practices across the financial system. It, therefore, serves as an opportunity for financial institutions to engage with their stakeholders and demonstrates their commitment to sustainable practices. Thus, Earth Day carries a deep significance in proproting sustainable and responsible financing which is an example of environmentally conscious investment practices, Positive environmental outcomes will be easily achieved if all financial sectors, stakeholders and investors alike are part of a long-term plan to improve the environmental health of this planet, along with the financial and human health. We celebrate Earth Day around the world, let us reaffirm our commitment towards building a greener, more tolerant, liveable and sustainable future for our next generations. *[Combined Bank Senior Officer (IT) 17.05.2024 CIT book 322 (ET: BIBM)]*
+## 7. Earth Day inspires green innovation through participatory and collective action and encourages the adoption of ho sustainable practices across the financial system. It, therefore, serves as an opportunity for financial institutions to engage with their stakeholders and demonstrates their commitment to sustainable practices. Thus, Earth Day carries a deep significance in proproting sustainable and responsible financing which is an example of environmentally conscious investment practices, Positive environmental outcomes will be easily achieved if all financial sectors, stakeholders and investors alike are part of a long-term plan to improve the environmental health of this planet, along with the financial and human health. We celebrate Earth Day around the world, let us reaffirm our commitment towards building a greener, more tolerant, liveable and sustainable future for our next generations. *[Combined Bank Senior Officer (IT) 17.05.2024 CMPCT 322 (ET: BIBM)]*
 
 Answer: ধরিত্রী দিবস অংশগ্রহণমূলক ও সম্মিলিত পদক্ষেপের মাধ্যমে সবুজ উদ্ভাবনকে অনুপ্রাণিত করে এবং সমগ্র আর্থিক ব্যবস্থায় টেকসই অনুশীলনের প্রসারকে উৎসাহিত করে। ফলে এটি আর্থিক প্রতিষ্ঠানগুলোর জন্য তাদের অংশীজনদের সঙ্গে সম্পৃক্ত হওয়ার এবং টেকসই চর্চায় নিজস্ব দায়বদ্ধতা প্রমাণের একটি সুযোগ তৈরি করে। এভাবে ধরিত্রী দিবস টেকসই ও দায়িত্বশীল অর্থায়নের প্রসারে গভীর তাৎপর্য বহন করে, যা পরিবেশ-সচেতন বিনিয়োগ চর্চার একটি উজ্জ্বল দৃষ্টান্ত। আর্থিক ও মানবস্বাস্থ্যের পাশাপাশি সকল আর্থিক খাত, অংশীজন ও বিনিয়োগকারী যদি এই গ্রহের পরিবেশগত স্বাস্থ্য পুনরুদ্ধারের দীর্ঘমেয়াদি পরিকল্পনার অংশীদার হন, তবে ইতিবাচক পরিবেশগত ফলাফল সহজেই অর্জিত হবে। বিশ্বজুড়ে ধরিত্রী দিবস উদযাপনের এই ক্ষণে আসুন আমরা ভবিষ্যৎ প্রজন্মের জন্য একটি অধিকতর সবুজ, সহনশীল, বাসযোগ্য ও টেকসই ভবিষ্যৎ বিনির্মাণে আমাদের অঙ্গীকার পুনর্ব্যক্ত করি।
 
@@ -3240,7 +3240,7 @@ Answer: ধরিত্রী দিবস অংশগ্রহণমূলক 
 
 - **মনে রাখার মতো বিষয়:** অনুচ্ছেদ অনুবাদে **পুরোটা আগে পড়ে নিন**, বিষয়বস্তু বুঝুন, তারপর বাক্য ধরে ধরে অনুবাদ করুন। পরিভাষা পুরো অনুচ্ছেদে **একরকম** রাখুন — একবার ‘অংশীজন’ লিখে পরে ‘স্টেকহোল্ডার’ লিখলে অনুবাদ দুর্বল হয়।
 
-## 8. Bengali to English Translation: *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 CIT book 312 (ET: BIBM)]*
+## 8. Bengali to English Translation: *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 CMPCT 312 (ET: BIBM)]*
    > পরীক্ষায় ভালো করতে হলে অবশ্যই আত্মবিশ্বাস রাখতে হবে। মনে এ বিশ্বাস রাখবেন যে, আমি ভালোভাবে সব প্রশ্নের উত্তর দিতে পারব বা আমার পরীক্ষাটা অবশ্যই ভালো হবে। একজন শিক্ষার্থীর মনেই যদি আত্মবিশ্বাস না থাকে বা আত্মবিশ্বাস কম থাকে, তাহলে পরীক্ষা নিয়ে তার মনে আগেই দুর্বলতা তৈরী হয়ে যায়। এর ফলে পড়ায় মন বসে না, মনোযোগও বাড়ে না, প্রস্তুতিও ভালো হয়না। তাই মনোযোগ বাড়াতে দরকার আত্মবিশ্বাস, যেদিকে অবশ্যই খেয়াল রাখতে হবে।
 
    Answer: **To perform well in examinations, one must have self-confidence. You should keep the belief in your mind that "I will be able to answer all the questions properly" or "My examination will certainly go well." If a student lacks self-confidence, or has very little of it, a sense of weakness about the examination develops in their mind beforehand. As a result, they cannot concentrate on their studies, their attention does not improve, and their preparation remains inadequate. Therefore, self-confidence is essential for better concentration, and this is something every student must keep in mind.**
@@ -3272,7 +3272,7 @@ Answer: ধরিত্রী দিবস অংশগ্রহণমূলক 
 - **সংযোজক শব্দ ব্যবহার করুন:** *Consequently, Therefore, As a result, Moreover* — এগুলো অনুচ্ছেদকে এক সুতোয় বাঁধে এবং পরীক্ষায় নম্বর বাড়ায়।
 - **মনে রাখার মতো বিষয়:** অনুবাদে **বাগধারা ও মুখের কথার** আক্ষরিক অনুবাদ সবচেয়ে বড় ফাঁদ। বাংলা বাক্যটির **অর্থ** কী, সেটি ভেবে তারপর ইংরেজিতে স্বাভাবিক বাক্য লিখুন।
 
-## 9. Translation Bangla to English *[Combined Bank Assistant Programmer 09.02.2024 CIT book 299 (ET: BIBM)], [NSDA Assistant Maintenance Engineer 04.03.2022 CIT book 660 (ET: N/A)], [Bangladesh Bank Assistant Programmer 03.02.2023 CIT book 439 (ET: BIBM)], [Sonali Bank Ltd. Officer IT 2021 CIT book 910 (ET: N/A)], [Sonali & Janata Bank Officer (IT) 14.10.2023 CIT book 529 (ET: MIST)], [RAKUB Network System Engineer (PO) 10.10.2021 CIT book 844 (ET: N/A)], [RAKUB Programmer (PO) 12.10.2021 CIT book 854 (ET: N/A)], [RAKUB Maintenance Engineer (PO) 05.10.2021 CIT book 858 (ET: N/A)], [BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 CIT book 875 (ET: BUET)], [BREB Assistant General Manager (IT) 2021 CIT book 935 (ET: N/A)], [Janata Bank Assistant System Administrator 2021 CIT book 940 (ET: N/A)]*
+## 9. Translation Bangla to English *[Combined Bank Assistant Programmer 09.02.2024 CMPCT 299 (ET: BIBM)], [NSDA Assistant Maintenance Engineer 04.03.2022 CMPCT 660 (ET: N/A)], [Bangladesh Bank Assistant Programmer 03.02.2023 CMPCT 439 (ET: BIBM)], [Sonali Bank Ltd. Officer IT 2021 CMPCT 910 (ET: N/A)], [Sonali & Janata Bank Officer (IT) 14.10.2023 CMPCT 529 (ET: MIST)], [RAKUB Network System Engineer (PO) 10.10.2021 CMPCT 844 (ET: N/A)], [RAKUB Programmer (PO) 12.10.2021 CMPCT 854 (ET: N/A)], [RAKUB Maintenance Engineer (PO) 05.10.2021 CMPCT 858 (ET: N/A)], [BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 CMPCT 875 (ET: BUET)], [BREB Assistant General Manager (IT) 2021 CMPCT 935 (ET: N/A)], [Janata Bank Assistant System Administrator 2021 CMPCT 940 (ET: N/A)]*
 
    Answer: *এই কোডে একাধিক পরীক্ষার প্রশ্ন একত্র করা হয়েছে এবং মূল অনুচ্ছেদগুলো সংগ্রহ করা যায়নি। তাই নিচে একটি প্রতিনিধিত্বমূলক অনুবাদ এবং বাংলা-থেকে-ইংরেজি অনুবাদের **পূর্ণ পদ্ধতি** দেওয়া হলো, যা যেকোনো অনুচ্ছেদেই কাজে লাগবে।*
 
@@ -3355,7 +3355,7 @@ English: THE MORE hardworking a nation is, THE MORE developed it becomes.
 - **‘আজ করব কাল করব’** — ইংরেজিতে এর নির্দিষ্ট প্রতিশব্দ **procrastination** (গড়িমসি)। পুরো বাক্যটি এক শব্দে লেখা যেত: *we prefer to procrastinate and blame our fate* — এটিও চমৎকার অনুবাদ।
 - **মনে রাখার মতো বিষয়:** প্রবাদের অনুবাদে **আক্ষরিক অনুবাদ সবচেয়ে বড় ভুল**। ‘সময়ের এক ফোঁড়’-কে *"one stitch of time"* লিখলে কোনো অর্থই দাঁড়ায় না। ইংরেজির **সমতুল্য প্রবাদ** মুখস্থ রাখাই একমাত্র উপায়।
 
-## 11. Translate Bangla to English: *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 CIT book 559 (ET: BIBM)]*
+## 11. Translate Bangla to English: *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 CMPCT 559 (ET: BIBM)]*
 
 Answer:
 
@@ -3396,7 +3396,7 @@ Answer:
 - **মনে রাখার মতো বিষয়:** বিশেষ্য থেকে বিশেষণ গঠন খেয়াল রাখুন — *infrastructure → infrastructural*, *institution → institutional*, *industry → industrial*, *finance → financial*।
 
 ## 12. Translation (Bangla to English)
-    **যুব উন্নয়ন বিষয়ক......** *[Combined Bank Senior Officer (IT) 13.10.2023 CIT book 521 (ET: MIST)]*
+    **যুব উন্নয়ন বিষয়ক......** *[Combined Bank Senior Officer (IT) 13.10.2023 CMPCT 521 (ET: MIST)]*
 
    Answer:
 
@@ -3443,7 +3443,7 @@ youth      = the period of being young (abstract)
 
 - **মনে রাখার মতো বিষয়:** *By + -ing* দিয়ে উপায় বোঝানো যায় (*By creating opportunities …*), আর *It is possible to …* গঠনটি ‘সম্ভব’ বোঝাতে স্বাভাবিক ইংরেজি দেয়।
 
-## 13. Bangla to English Translation (Bank, Economy Related) *[Combined Bank Assistant Programmer 09.06.2023 CIT book 497 (ET: N/A)]*
+## 13. Bangla to English Translation (Bank, Economy Related) *[Combined Bank Assistant Programmer 09.06.2023 CMPCT 497 (ET: N/A)]*
 
 Answer:
 
@@ -3491,7 +3491,7 @@ infinitive
 
 - **মনে রাখার মতো বিষয়:** অর্থনীতির অনুবাদে **প্রচলিত ইংরেজি পরিভাষাই** ব্যবহার করুন; নিজে নতুন শব্দ বানালে অর্থ নষ্ট হয়। *reserves* সব সময় **বহুবচনে**, এবং *inflation* অগণনীয় — এর আগে *an* বসে না।
 
-## 14. ইংরেজিতে অনুবাদ করুন: অভাবে স্বভাব নষ্ট, তেল এর চেয়ে পানি ভারী, তুমি আমাকে কেন এড়িয়ে চলছো?, তিনি এতোক্ষণে ঢাকায় পৌঁছে থাকবেন, আমি তাকে উপহাস করিনি। *[BARC Data Entry Officer 10.09.2022 CIT book 703 (ET: N/A)]*
+## 14. ইংরেজিতে অনুবাদ করুন: অভাবে স্বভাব নষ্ট, তেল এর চেয়ে পানি ভারী, তুমি আমাকে কেন এড়িয়ে চলছো?, তিনি এতোক্ষণে ঢাকায় পৌঁছে থাকবেন, আমি তাকে উপহাস করিনি। *[BARC Data Entry Officer 10.09.2022 CMPCT 703 (ET: N/A)]*
 
     Answer:
 
@@ -3529,7 +3529,7 @@ He WILL HAVE REACHED Dhaka by now.
 
 - **মনে রাখার মতো বিষয়:** এ ধরনের মিশ্র প্রশ্নে প্রথমেই বুঝে নিন কোনটি **প্রবাদ** (সমতুল্য প্রবাদ লিখুন) আর কোনটি **সাধারণ বাক্য** (কাল ঠিক করে অনুবাদ করুন)।
 
-## 15. বাংলা থেকে ইংরেজিতে অনুবাদ। *[NSDA Assistant Programmer 04.03.2022 CIT book 658 (ET: N/A)]*
+## 15. বাংলা থেকে ইংরেজিতে অনুবাদ। *[NSDA Assistant Programmer 04.03.2022 CMPCT 658 (ET: N/A)]*
 
 Answer:
 
@@ -3573,7 +3573,7 @@ play a role IN + NOUN           ->  plays a key role IN national development
 
 - **মনে রাখার মতো বিষয়:** *manpower* ও *workforce* অগণনীয় — *manpowers* লেখা যায় না। আর *skill* গণনীয়, তাই *skills development* বহুবচনে লেখা হয়।
 
-## 16. Translate into English: (a) আমি যদি পরীক্ষায় প্রথম হতাম (b) পাপের ধন প্রায়শ্চিত্তে যায়। (c) আয় বুঝে ব্যয় কর। (d) যেমন বাপ, তেমন ব্যাটা। *[BOF Assistant Programmer 2022 CIT book 735 (ET: MIST)]*
+## 16. Translate into English: (a) আমি যদি পরীক্ষায় প্রথম হতাম (b) পাপের ধন প্রায়শ্চিত্তে যায়। (c) আয় বুঝে ব্যয় কর। (d) যেমন বাপ, তেমন ব্যাটা। *[BOF Assistant Programmer 2022 CMPCT 735 (ET: MIST)]*
 
     Answer:
 
@@ -3617,7 +3617,7 @@ Would that I had stood first in the examination!     (প্রাচীন/স�
 
 - **মনে রাখার মতো বিষয়:** প্রবাদ অনুবাদে **মুখস্থ বিকল্পই একমাত্র পথ**। শব্দে-শব্দে অনুবাদ করলে অর্থ সম্পূর্ণ হারিয়ে যায়।
 
-## 17. ৩. অনুবাদ কর: (a) তুমি কি গাড়ী চালাতে পারো? (b) মিথ্যা বলি ওনা। *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CIT book 943 (ET: N/A)]*
+## 17. ৩. অনুবাদ কর: (a) তুমি কি গাড়ী চালাতে পারো? (b) মিথ্যা বলি ওনা। *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CMPCT 943 (ET: N/A)]*
 
     Answer:
 
@@ -3661,7 +3661,7 @@ Let us not tell a lie.      (first person - "আসুন আমরা না �
 
    **tell-এর সঙ্গে বসা নির্দিষ্ট শব্দগুলো:** *tell a lie, tell the truth, tell a story, tell the time, tell a secret* — এগুলো মুখস্থ রাখলে ভুল হবে না।
 
-## 18. ৯. মহিলা ও শিশু বিষয়ক মন্ত্রণালয়ের নাম ইংরেজিতে লিখ। *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CIT book 945 (ET: N/A)]*
+## 18. ৯. মহিলা ও শিশু বিষয়ক মন্ত্রণালয়ের নাম ইংরেজিতে লিখ। *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CMPCT 945 (ET: N/A)]*
 
    Answer: **Ministry of Women and Children Affairs**
 
@@ -3697,7 +3697,7 @@ Ministry  of  Women  and  Children  Affairs
 
 - **মনে রাখার মতো বিষয়:** প্রতিষ্ঠানের নাম কখনো নিজে অনুবাদ করবেন না — **প্রাতিষ্ঠানিক ইংরেজি নামটিই** ব্যবহার করতে হয়। পরীক্ষায় এ ধরনের প্রশ্নে বানান ও বহুবচনেই নম্বর কাটা যায়।
 
-## 19. বঙ্গবন্ধুকে নিয়ে চারটি বাংলা বাক্য ছিলো, সেগুলোর ইংরেজিতে ট্রান্সলেশন। *[BREB Junior Assistant Manager (ICT) 2021 CIT book 949 (ET: N/A)]*
+## 19. বঙ্গবন্ধুকে নিয়ে চারটি বাংলা বাক্য ছিলো, সেগুলোর ইংরেজিতে ট্রান্সলেশন। *[BREB Junior Assistant Manager (ICT) 2021 CMPCT 949 (ET: N/A)]*
 
     Answer:
 
@@ -3794,7 +3794,7 @@ Ministry  of  Women  and  Children  Affairs
 
 # Idioms & Phrases (9)
 
-## 1. What is the meaning of “see eye to eye”? *[BCC Assistant Programmer 11.11.2023 CIT book 548 (ET: N/A)]*
+## 1. What is the meaning of “see eye to eye”? *[BCC Assistant Programmer 11.11.2023 CMPCT 548 (ET: N/A)]*
 
 Answer: **"See eye to eye" means to agree completely with someone** — to share exactly the same opinion or point of view.
 
@@ -3815,7 +3815,7 @@ The committee members did not see eye to eye, so no decision was taken.
 - **Opposite idioms:** *at loggerheads*, *at odds with*, *poles apart*.
 - **Common mistake:** writing *"see eye on eye"* or *"see eyes to eyes"*. The correct form is always singular — **eye to eye**.
 
-## 2. Make sentences with the following: (a) Play fast and loose. (b) A piece of cake. (c) Beat around the bush. (d) Back against the wall. (e) Eat like a horse. *[Software Assistant Programmer 13.10.2022 CIT book 712 (ET: N/A)]*
+## 2. Make sentences with the following: (a) Play fast and loose. (b) A piece of cake. (c) Beat around the bush. (d) Back against the wall. (e) Eat like a horse. *[Software Assistant Programmer 13.10.2022 CMPCT 712 (ET: N/A)]*
 
 Answer: Sentences with each idiom, meaning first.
 
@@ -3878,7 +3878,7 @@ He is thin, but he eats like a horse.
 - **Do not change the words.** It is *a piece of cake*, never "a slice of cake"; *beat around the bush*, never "hit around the bush".
 - Write a sentence that makes the meaning **visible from the context** — that is what earns full marks.
 
-## 3. অর্থসহ বাক্য রচনা করুন: A Black Sheep, Crocodile tears, Straw Vote, Bed of roses, Hard and fast. *[BARC Data Entry Officer 10.09.2022 CIT book 703 (ET: N/A)]*
+## 3. অর্থসহ বাক্য রচনা করুন: A Black Sheep, Crocodile tears, Straw Vote, Bed of roses, Hard and fast. *[BARC Data Entry Officer 10.09.2022 CMPCT 703 (ET: N/A)]*
 
 Answer: অর্থসহ বাক্য রচনা —
 
@@ -3935,7 +3935,7 @@ The office has hard and fast rules about punctuality.
 
    *উৎপত্তি:* জাহাজ ডাঙায় শক্ত করে আটকে গেলে নাবিকেরা বলতেন *hard and fast* — অর্থাৎ নড়ানো যাবে না। এটি সাধারণত **rule** শব্দের আগে বসে।
 
-## 4. Make sentences with the following (any five): (a) keep pace with (b) make up one's mind (c) put up with (d) take after (e) well off (f) on the sly (g) in case of. *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CIT book 669 (ET: N/A)]*
+## 4. Make sentences with the following (any five): (a) keep pace with (b) make up one's mind (c) put up with (d) take after (e) well off (f) on the sly (g) in case of. *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CMPCT 669 (ET: N/A)]*
 
 Answer: Sentences with each phrase, with the Bangla meaning given first.
 
@@ -4005,7 +4005,7 @@ In case of rain, the match will be postponed.
 - **"In case of" vs "in case":** *in case of fire* (noun follows) but *take an umbrella in case it rains* (clause follows).
 - **"Put up with" cannot be split** — say *put up with him*, never *put him up with*.
 
-## 5. Make sentence: (a) A dark horse (b) Ever and anon. *[BOF Assistant Programmer 2022 CIT book 735 (ET: MIST)]*
+## 5. Make sentence: (a) A dark horse (b) Ever and anon. *[BOF Assistant Programmer 2022 CMPCT 735 (ET: MIST)]*
 
 Answer:
 
@@ -4035,7 +4035,7 @@ Ever and anon the silence was broken by the cry of a night bird.
 - **A dark horse** সব সময় **ইতিবাচক বিস্ময়** বোঝায় — কেউ খারাপ কিছু করে চমকে দিলে এই শব্দবন্ধ ব্যবহার করা যায় না।
 - **Ever and anon**-এ ক্রিয়ার কাল সাধারণত **past** বা বর্ণনামূলক হয়; বাক্যের শুরুতে বসালে সাহিত্যিক ভাব ফুটে ওঠে।
 
-## 6. “Run with the hare and hunt with the hounds: - কথাটির বাংলা প্রবাদ কী? *[BWMRI Assistant Maintenance Engineer 2022 CIT book 736 (ET: N/A)]*
+## 6. “Run with the hare and hunt with the hounds: - কথাটির বাংলা প্রবাদ কী? *[BWMRI Assistant Maintenance Engineer 2022 CMPCT 736 (ET: N/A)]*
 
 Answer: এর বাংলা প্রবাদ — **‘দুই নৌকায় পা দেওয়া’**; অথবা **‘সাপের মুখে চুমা, ব্যাঙের মুখে লাথি’**।
 
@@ -4069,7 +4069,7 @@ The leader tried to run with the hare and hunt with the hounds,
 
 - **সতর্কতা:** প্রবাদ অনুবাদে **শব্দে-শব্দে অনুবাদ নয়, ভাবের অনুবাদ** করতে হয়। এখানে খরগোশ বা কুকুর বাংলা প্রবাদে নেই — আছে কেবল ‘দুই দিক রক্ষা করার’ ভাবটি।
 
-## 7. What is the meaning of the phrase “Carry the day”? *[BWMRI Assistant Maintenance Engineer 2022 CIT book 736 (ET: N/A)]*
+## 7. What is the meaning of the phrase “Carry the day”? *[BWMRI Assistant Maintenance Engineer 2022 CMPCT 736 (ET: N/A)]*
 
 Answer: **"Carry the day" means to win, to be victorious, or to gain the decisive advantage** in a contest, argument, battle or vote (জয়লাভ করা / বিজয়ী হওয়া)।
 
@@ -4099,7 +4099,7 @@ In the end, honesty carried the day.
 
 - **Common mistake:** confusing it with **"save the day."** *Carry the day* = you won; *save the day* = you prevented a disaster.
 
-## 8. ৪. অর্থসহ বাক্য রচনা কর: (a) Blue Blood (b) Baker's dozen *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CIT book 943 (ET: N/A)]*
+## 8. ৪. অর্থসহ বাক্য রচনা কর: (a) Blue Blood (b) Baker's dozen *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CMPCT 943 (ET: N/A)]*
 
 Answer:
 
@@ -4134,7 +4134,7 @@ She bought a baker's dozen of cakes for the children's party.
 
 - **সতর্কতা:** *Blue blood* মানে রক্তের রং নয়, **বংশমর্যাদা**; আর *baker's dozen* মানে রুটি নয়, **সংখ্যা ১৩**। শব্দবন্ধ কখনো আক্ষরিকভাবে বোঝা যাবে না।
 
-## 9. ৬. Phrases and Idioms : Eleventh Hours. *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CIT book 945 (ET: N/A)]*
+## 9. ৬. Phrases and Idioms : Eleventh Hours. *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CMPCT 945 (ET: N/A)]*
 
 Answer:
 
@@ -4157,7 +4157,7 @@ An eleventh-hour decision saved the company from closing.
 
 # English Vocabulary & Antonyms (7)
 
-## 1. What is the Opposite word of Transparent? *[PGCB Assistant Engineer (CSE) 17.05.2024 CIT book 402 (ET: BUET)]*
+## 1. What is the Opposite word of Transparent? *[PGCB Assistant Engineer (CSE) 17.05.2024 CMPCT 402 (ET: BUET)]*
 
 Answer: The opposite of **transparent** is **opaque**.
 
@@ -4189,7 +4189,7 @@ His motives were far from transparent.
 
 - **Common mistake:** answering *invisible*. Invisible means "cannot be seen at all", which is a different idea — a transparent object **can** be seen, you can simply see **through** it.
 
-## 2. Antonym of “fantasy”: *[BCC Assistant Programmer 11.11.2023 CIT book 547 (ET: N/A)]*
+## 2. Antonym of “fantasy”: *[BCC Assistant Programmer 11.11.2023 CMPCT 547 (ET: N/A)]*
 
 Answer: The antonym of **fantasy** is **reality** (also acceptable: **fact**, **truth**, **actuality**).
 
@@ -4211,7 +4211,7 @@ After years of hard work, her fantasy of owning a house became a reality.
 - **Fantasy as a literary genre:** stories with magic and imaginary worlds — *The Lord of the Rings*, *Harry Potter*. Its common partner-genre is **science fiction**.
 - **Common mistake:** choosing *nightmare* as the antonym. A nightmare is also imaginary, just unpleasant — so it is a **kind** of fantasy, not its opposite. The real contrast is imagined versus real.
 
-## 3. When the writer uses the word “prosperous” to describe the voyage, what does he mean? *[BWMRI Assistant Maintenance Engineer 2022 CIT book 736 (ET: N/A)]*
+## 3. When the writer uses the word “prosperous” to describe the voyage, what does he mean? *[BWMRI Assistant Maintenance Engineer 2022 CMPCT 736 (ET: N/A)]*
 
 Answer: When the writer calls the voyage **"prosperous"**, he means it was **successful and favourable** — the ship had good weather and fair winds, nothing went wrong, and the journey ended well.
 
@@ -4234,7 +4234,7 @@ older sense    : a prosperous voyage, a prosperous wind, a prosperous outcome
 - **This is a comprehension skill, not a vocabulary-list skill.** The lesson is to let the **surrounding words** decide which meaning of a word applies. "Prosperous" next to *merchant* means rich; next to *voyage* it means successful.
 - Many English words work like this — compare *fair* (just / light-coloured / a market), *present* (gift / here / to show), or *mean* (unkind / average / to signify).
 
-## 4. What 2 synonyms of the word “Accordingly”? *[BWMRI Assistant Maintenance Engineer 2022 CIT book 736 (ET: N/A)]*
+## 4. What 2 synonyms of the word “Accordingly”? *[BWMRI Assistant Maintenance Engineer 2022 CMPCT 736 (ET: N/A)]*
 
 Answer: Two synonyms of **accordingly** are **consequently** and **therefore**. (Also acceptable: *hence*, *thus*, *so*, *correspondingly*.)
 
@@ -4263,7 +4263,7 @@ incorrect : The data was incomplete, accordingly the report was delayed.
 - **Do not confuse it with "according to"**, which means "as stated by" — *According to the report, exports rose by 8%*. The two look alike but do completely different jobs.
 - **Formal register:** *accordingly*, *consequently* and *hence* belong to formal and academic writing; *so* is the everyday equivalent.
 
-## 5. ১. নিচের কোনটি লেফটেনেন্ট এর সঠিক Spelling? (a) Lieutenant (b) Leptenant (c) Lieutenand (d) Lieftenant *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CIT book 942 (ET: N/A)]*
+## 5. ১. নিচের কোনটি লেফটেনেন্ট এর সঠিক Spelling? (a) Lieutenant (b) Leptenant (c) Lieutenand (d) Lieftenant *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CMPCT 942 (ET: N/A)]*
 
 Answer: **(a) Lieutenant** — this is the correct spelling.
 
@@ -4300,7 +4300,7 @@ Commodore, Brigadier, Marshal (one L in British usage)
 
 - **Lieutenant Governor** and **Lieutenant General** use the same spelling — getting this word right covers several ranks at once.
 
-## 6. ১. What is the synonym of Certainly? *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CIT book 945 (ET: N/A)]*
+## 6. ১. What is the synonym of Certainly? *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CMPCT 945 (ET: N/A)]*
 
 Answer: A synonym of **certainly** is **definitely**. (Also acceptable: *surely*, *undoubtedly*, *assuredly*, *of course*, *without doubt*.)
 
@@ -4335,7 +4335,7 @@ certainly not            ->     0%
 
 - **Common mistake:** confusing *certainly* with *surely*. In British English, **surely** often expresses **surprise or a hope to be confirmed** — *Surely you are not leaving already?* — while **certainly** states plain confidence. They are close, but not always interchangeable.
 
-## 7. ৫. Spelling Correction: Tsunami, Commission, Laughping, hetarogineous. *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CIT book 945 (ET: N/A)]*
+## 7. ৫. Spelling Correction: Tsunami, Commission, Laughping, hetarogineous. *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CMPCT 945 (ET: N/A)]*
 
 Answer:
 
@@ -4374,7 +4374,7 @@ remember      : it is -geneous, NOT -genious (that is "genius")
 
 # Letter & Application Writing (6)
 
-## 1. Write a letter to the editor of a Newspaper drawing public attention against the ‘Wide spread of corruption’ in every sphere of life. *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CIT book 1463 (ET: N/A)], [Passport Office Assistant Programmer 2024 (ET: N/A)]*
+## 1. Write a letter to the editor of a Newspaper drawing public attention against the ‘Wide spread of corruption’ in every sphere of life. *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CMPCT 1463 (ET: N/A)], [Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
 Answer:
 
@@ -4417,7 +4417,7 @@ Answer:
 - **Keep the tone formal and impersonal.** Avoid "I think" and emotional language; use evidence and reasoning instead.
 - **"Yours faithfully"** goes with "Sir"; **"Yours sincerely"** goes with a named person such as "Dear Mr Rahman".
 
-## 2. Imagine that you have purchased a laptop from a local showroom a week back. The warranty period is on and the laptop is not functioning well. Write a letter of complaint to the manager of the showroom about it. Your letter should contain information about the problem and what you want. *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CIT book 1357 (ET: N/A)]*
+## 2. Imagine that you have purchased a laptop from a local showroom a week back. The warranty period is on and the laptop is not functioning well. Write a letter of complaint to the manager of the showroom about it. Your letter should contain information about the problem and what you want. *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CMPCT 1357 (ET: N/A)]*
 
 Answer:
 
@@ -4459,7 +4459,7 @@ Answer:
 - **Mention enclosures** at the end — a complaint supported by documents is far harder to ignore.
 - **Always say what you want to happen.** A complaint that does not ask for a specific remedy is incomplete.
 
-## 3. Write a letter to the officer-in-charge of your police station to provide regular police patrol in your locality to prevent crimes. *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CIT book 1348 (ET: N/A)]*
+## 3. Write a letter to the officer-in-charge of your police station to provide regular police patrol in your locality to prevent crimes. *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CMPCT 1348 (ET: N/A)]*
 
 Answer:
 
@@ -4501,7 +4501,7 @@ Answer:
 - **Structure:** the problem → its effect on daily life → the specific steps requested → an offer to cooperate.
 - The correct form of address for a police station head is **"The Officer-in-Charge"** (OC), with the salutation **"Sir,"** and the closing **"Yours faithfully."**
 
-## 4. Write a Letter to your younger brother about Importance of professional vocational training. *[Combined Bank Assistant Programmer 09.02.2024 CIT book 299 (ET: BIBM)]*
+## 4. Write a Letter to your younger brother about Importance of professional vocational training. *[Combined Bank Assistant Programmer 09.02.2024 CMPCT 299 (ET: BIBM)]*
 
 Answer:
 
@@ -4532,7 +4532,7 @@ Answer:
 - **Informal closings:** *Your loving brother*, *Yours affectionately*, *With love*. Never use *Yours faithfully* in a family letter.
 - Giving **concrete institution names and course types** makes the advice convincing; vague encouragement does not.
 
-## 5. Write an application to the Mayor of Dhaka south City Corporation (DSCC) to take measures against illegal chemical storages in your locality. *[Software Assistant Programmer 13.10.2022 CIT book 711 (ET: N/A)]*
+## 5. Write an application to the Mayor of Dhaka south City Corporation (DSCC) to take measures against illegal chemical storages in your locality. *[Software Assistant Programmer 13.10.2022 CMPCT 711 (ET: N/A)]*
 
 Answer:
 
@@ -4573,7 +4573,7 @@ Answer:
 - **Correct form of address:** *The Honourable Mayor*, salutation *Sir,*, closing *Yours faithfully*. The full official name and address of the office should be written out.
 - **Structure to follow in any official application:** who is writing → what the problem is → what harm it causes → what action is requested → an offer of cooperation → polite close.
 
-## 6. (a) Write a letter to your friend condoling the death of his/her mother. Or, (b) Write an application to the Upazila Nirbahi Officer for taking steps to repair damaged road in your locality. *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CIT book 668 (ET: N/A)]*
+## 6. (a) Write a letter to your friend condoling the death of his/her mother. Or, (b) Write an application to the Upazila Nirbahi Officer for taking steps to repair damaged road in your locality. *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CMPCT 668 (ET: N/A)]*
 
 Answer:
 
@@ -4627,7 +4627,7 @@ Answer:
 
 # Reading Comprehension (5)
 
-## 1. Read the passage and answer the questions that follow: *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CIT book 1463 (ET: N/A)], [Passport Office Assistant Programmer 2024 (ET: N/A)]*
+## 1. Read the passage and answer the questions that follow: *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CMPCT 1463 (ET: N/A)], [Passport Office Assistant Programmer 2024 (ET: N/A)]*
 Various kinds of nuclear weapons have been produced in the past few years by many countries. There is a new and terrible development in the history of man. Very few events can be more frightful than nuclear war. In a nuclear war, most of the world’s population will be exterminated. The few living creatures that survive will be exposed to radiation or to electrical rays harmful to life. It has been said by scientists that many new diseases will be caused by radiation. There will also be an acute shortage of food. Most of the areas on which nuclear bombs have been dropped have been ruined. Therefore, the survivors of a nuclear war will be sick, hungry and homeless. It might be better, perhaps, to be killed in a nuclear war than to survive it. It would be better still for men to learn to live in peace with one another. If this can be achieved, there will be no nuclear wars.
 (a) What is the result of a nuclear war?
 (b) How will the survivors of nuclear war survive?
@@ -4642,14 +4642,14 @@ Various kinds of nuclear weapons have been produced in the past few years by man
    - (d) Title: "The Catastrophic Consequences of Nuclear War". Justification: The passage vividly illustrates how nuclear war threatens human existence through extermination and lingering radiation. It emphasizes that peaceful coexistence is humanity's only defense.
    - (e) Radiation causes many new incurable diseases, inflicts harmful electrical ray damage on living tissue, and ruins the natural environment.
 
-## 2. Read the following passage and answer the questions that follow: *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CIT book 1357 (ET: N/A)]*
+## 2. Read the following passage and answer the questions that follow: *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CMPCT 1357 (ET: N/A)]*
 > I am convinced that inculcating of discipline at home and in the educational institutions is essential for the growth of every individual. It is however unfortunate that the need for discipline in the youth is not sufficiently appreciated in this country. People seem to believe that to insist on discipline is to be unkind to the young. I have a different opinion. For me, what is unkind is to let a young person indulge in whatever s/he wants to do without parental, educational and ethical guidance. Discipline does not mean illogical harshness or oppressive imposition of law. Discipline involves ethics, i.e. responsible concern for the well-being of oneself and the other. Discipline involves guidance from the outside and control from the inside (self-control). Lack of guidance and control may lead a young person to waste her/his strength because s/he is yet to experience things in full. I feel sad when I see our youth-often individuals of talent, spirit and imagination-talking, behaving and acting as if they are their own judge and have the vision of predicting the future. I consider it as a wrong trend because it is detrimental to the physical, mental and social well-being of theirs and others as well.
 > 
  * **(a) At what points do the author's and people's beliefs are different?**
  * **(b) How does the author perceive discipline?**
- * **(c) What according to the author, may befall when a youth lacks discipline?** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CIT book 1358 (ET: N/A)]*
- * **(d) What do you think is the dominant tone of the passage prescriptive dialogic? Engaging or distant? Why do you think so?** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CIT book 1358 (ET: N/A)]*
- * **(e) Write in brief your response to the author's take on discipline.** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CIT book 1358 (ET: N/A)]*
+ * **(c) What according to the author, may befall when a youth lacks discipline?** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CMPCT 1358 (ET: N/A)]*
+ * **(d) What do you think is the dominant tone of the passage prescriptive dialogic? Engaging or distant? Why do you think so?** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CMPCT 1358 (ET: N/A)]*
+ * **(e) Write in brief your response to the author's take on discipline.** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CMPCT 1358 (ET: N/A)]*
 
    Answer:
    - (a) Most people believe that enforcing discipline on the young is unkind, whereas the author believes that leaving youth without ethical and parental guidance is the true unkindness.
@@ -4658,7 +4658,7 @@ Various kinds of nuclear weapons have been produced in the past few years by man
    - (d) The tone is engaging and evaluative (prescriptive). The author uses sincere first-person expressions ("I am convinced", "For me", "I feel sad") to directly challenge conventional misperceptions and urge constructive guidance for youth.
    - (e) The author's view is highly realistic and constructive. Meaningful discipline is not punitive restriction but empathetic mentoring that helps young individuals harness their full creative potential safely.
 
-## 3. Read the following passage and then answer the questions that follow: *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CIT book 1348 (ET: N/A)]*
+## 3. Read the following passage and then answer the questions that follow: *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CMPCT 1348 (ET: N/A)]*
 > The Change of Climate is a major concern nowadays. The worst of all the problems that affects all the flora and fauna is the climate change. There are many plants and animals that are vulnerable to climate change. As a result of increasing temperature, they are likely to be extinct from nature. The reasons of increasing temperature are multifarious. Every day many industries, mills and factories in different countries are excreting Carbon Dioxide. Besides, a significant number of vehicles ply on the roads creating smoke which emits Carbon Dioxide. In addition to these, industrially developed countries are emitting tons of Carbon on the sea, which is indirectly responsible for producing Carbon Dioxide. The more Carbon Dioxide will increase, the more the temperature will increase. Over the last century, the sea level had risen by 10-20 cm possibly in response to global warming.
 > 
 **Question:**
@@ -4675,7 +4675,7 @@ Various kinds of nuclear weapons have been produced in the past few years by man
    - (d) Global warming causes sea levels to rise; it has already risen by 10 to 20 cm over the last century.
    - (e) The passage conveys an urgent warning that excessive carbon dioxide emissions and global warming threaten biodiversity and marine ecosystems, demanding immediate environmental action.
 
-## 4. Read the following passage crefully and answer the questions below in your words : “To be good is noble, but to teach others how to be good is nobler - and no trouble” said a well known writer. This may explain why in this world there is more of preaching than of practice. We do not mean the preaching which are get in church, but that which is given freely and without stint, on buses, in the streets and even in the homes of our land. Where is the parent who does not discover himself telling his child to do just what he himself does regularly? How many people are there who are certain that they have never made anything but financial mistakes? The man who never swam a stroke feels perfectly competent to tell another how to swim. The man who can not find his way to modest livelihood pretends to know just how to save the nation from all economic ills. It is no trouble to preach. But it is a considerable trouble to carry out what we preach. This is so the man who is striving to climb the loftiest heights know just how difficult is the way. Questions: (a) What does the quoted expression mean? (b) Why is practicing more difficult than preaching? (c) What does the writer mean by preaching? (d) What do the parents tell their children to do? (e) How does the honest preacher preach to himself? *[Software Assistant Programmer 13.10.2022 CIT book 711 (ET: N/A)]*
+## 4. Read the following passage crefully and answer the questions below in your words : “To be good is noble, but to teach others how to be good is nobler - and no trouble” said a well known writer. This may explain why in this world there is more of preaching than of practice. We do not mean the preaching which are get in church, but that which is given freely and without stint, on buses, in the streets and even in the homes of our land. Where is the parent who does not discover himself telling his child to do just what he himself does regularly? How many people are there who are certain that they have never made anything but financial mistakes? The man who never swam a stroke feels perfectly competent to tell another how to swim. The man who can not find his way to modest livelihood pretends to know just how to save the nation from all economic ills. It is no trouble to preach. But it is a considerable trouble to carry out what we preach. This is so the man who is striving to climb the loftiest heights know just how difficult is the way. Questions: (a) What does the quoted expression mean? (b) Why is practicing more difficult than preaching? (c) What does the writer mean by preaching? (d) What do the parents tell their children to do? (e) How does the honest preacher preach to himself? *[Software Assistant Programmer 13.10.2022 CMPCT 711 (ET: N/A)]*
 
 Answer:
 
@@ -4704,7 +4704,7 @@ Answer:
 - **Use the passage's own evidence** — the swimmer, the parent, the would-be economist — but express the point in your own words.
 - **A note on the printed text:** the passage as reproduced contains several typing errors (*"which are get in church"* for *"which we get in church"*, *"crefully"* for *"carefully"*). The intended meaning has been followed here.
 
-## 5. Read the following passage and then answer the questions given below: War is the worst of all evils of human civilisation. It is an ancient institution which has existed for at least six thousand years. It was always wicked and usually foolish, but in the past, human race managed to live with it. Modern ingenuity has changed this drastically. Either man will abolish war or war will abolish man. In the present, it is nuclear weapons that cause the gravest danger, but bacteriological or chemical weapons may, before long, offer an even greater threat. If we succeed at any cost in abolishing nuclear weapons, our work will not be done completely. It will never be completed until we have succeeded in abolishing war for ever. To do this, we need to persuade mankind to look upon international disputes in a new intellectual and mutual way, not as contest of force or power, in which the victory goes to the side which is the most skillful in massacre, but by arbitration in accordance with agreed principles of law. It is not easy to change age-old mental habits, but this is what must be attempted. It is the destructive war that must be checked for the existence of life on earth. Questions: a) Why should we avoid war? b) Why is war more dangerous at present? c) What should we do to abolish war forever? d) How should all international problems be solved? e) Why should we check the destructive war at any cost? *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CIT book 668 (ET: N/A)]*
+## 5. Read the following passage and then answer the questions given below: War is the worst of all evils of human civilisation. It is an ancient institution which has existed for at least six thousand years. It was always wicked and usually foolish, but in the past, human race managed to live with it. Modern ingenuity has changed this drastically. Either man will abolish war or war will abolish man. In the present, it is nuclear weapons that cause the gravest danger, but bacteriological or chemical weapons may, before long, offer an even greater threat. If we succeed at any cost in abolishing nuclear weapons, our work will not be done completely. It will never be completed until we have succeeded in abolishing war for ever. To do this, we need to persuade mankind to look upon international disputes in a new intellectual and mutual way, not as contest of force or power, in which the victory goes to the side which is the most skillful in massacre, but by arbitration in accordance with agreed principles of law. It is not easy to change age-old mental habits, but this is what must be attempted. It is the destructive war that must be checked for the existence of life on earth. Questions: a) Why should we avoid war? b) Why is war more dangerous at present? c) What should we do to abolish war forever? d) How should all international problems be solved? e) Why should we check the destructive war at any cost? *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CMPCT 668 (ET: N/A)]*
 
 Answer:
 
@@ -4739,7 +4739,7 @@ Step 5 : never add information that is not in the passage
 
 # English Literature & Authors (1)
 
-## 1. Who is the writer of “Gulliver's Travels”? *[BWMRI Assistant Maintenance Engineer 2022 CIT book 736 (ET: N/A)]*
+## 1. Who is the writer of “Gulliver's Travels”? *[BWMRI Assistant Maintenance Engineer 2022 CMPCT 736 (ET: N/A)]*
 
 Answer: **Jonathan Swift** (1667–1745), the Anglo-Irish writer and satirist, wrote *Gulliver's Travels*.
 

@@ -220,21 +220,21 @@ Whatever .NET language the source is written in, it all converges on the same in
 *Source (GfG): Introduction to .NET Framework, Architecture of Common Language Runtime (CLR) — https://www.geeksforgeeks.org/c-sharp/introduction-to-net-framework/, https://www.geeksforgeeks.org/c-sharp/architecture-of-common-language-runtime-clr/*
 
 **Previous MCQ questions:**
-- **.NET can be used in the following-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 101 (ET: N/A)]*
-- **Microsoft .NET is ________** *[BREB Assistant General Manager (IT) 2016 CIT book 254 (ET: N/A)]*
-- **The reference library of Visual Basic books is called ________** *[Bangladesh Bank Assistant Programmer 2011 CIT book 272 (ET: N/A)]*
-- **A variable declared inside a method is called ________.** *[Bangladesh Bank Assistant Programmer 2011 CIT book 272 (ET: N/A)]*
-- **Which of the method is used to display the form as model in VB.NET platform?** *[Bangladesh Bank Assistant Programmer 2011 CIT book 272 (ET: N/A)]*
-- **The tool provided with .NET framework register assemblies for use by COM is ________** *[Bangladesh Bank Assistant Programmer 2011 CIT book 272 (ET: N/A)]*
-- **Find any errors in the following BankAccount constructor in C#.NET public int BankAccount(){ balance=0; }** *[Bangladesh Bank Assistant Programmer 2011 CIT book 272 (ET: N/A)]*
+- **.NET can be used in the following-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CMPCT 101 (ET: N/A)]*
+- **Microsoft .NET is ________** *[BREB Assistant General Manager (IT) 2016 CMPCT 254 (ET: N/A)]*
+- **The reference library of Visual Basic books is called ________** *[Bangladesh Bank Assistant Programmer 2011 CMPCT 272 (ET: N/A)]*
+- **A variable declared inside a method is called ________.** *[Bangladesh Bank Assistant Programmer 2011 CMPCT 272 (ET: N/A)]*
+- **Which of the method is used to display the form as model in VB.NET platform?** *[Bangladesh Bank Assistant Programmer 2011 CMPCT 272 (ET: N/A)]*
+- **The tool provided with .NET framework register assemblies for use by COM is ________** *[Bangladesh Bank Assistant Programmer 2011 CMPCT 272 (ET: N/A)]*
+- **Find any errors in the following BankAccount constructor in C#.NET public int BankAccount(){ balance=0; }** *[Bangladesh Bank Assistant Programmer 2011 CMPCT 272 (ET: N/A)]*
 
 **Previous Written questions:**
-- **What is .NET framework? Write down the different component of .NET Framework.** *[Combined 5 Banks Assistant Maintenance Engineer 2019 CIT book 1056 (ET: AUST)]*, *[Probashi Kallyan Bank Programmer 2019 CIT book 1158 (ET: AUST)]*
-- **What is CLR in .NET framework? List the components of .NET Framework.** *[Bangladesh Television Assistant Programmer 2019 CIT book 1066 (ET: N/A)]*, *[Investment Corporation Bangladesh Assistant Programmer 2017 CIT book 1216 (ET: N/A)]*
-- **List the components of .NET Framework.** *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 CIT book 1162 (ET: N/A)]*
-- **Write down the component of .NET Framework.** *[Pubali Bank Ltd. Senior Officer (SD) 2018 CIT book 1175 (ET: N/A)]*
-- **What is garbage collection? Write down the difference between garbage collection in .NET 4 and earlier version of .NET** *[Bangladesh Development Bank Senior Officer (IT) 2017 CIT book 1219 (ET: N/A)]*
-- **What is .NET framework? Write the main components of .NET framework?** *[Agrani Bank Ltd. Officer (ICT) 2017 CIT book 1224 (ET: N/A)]*
+- **What is .NET framework? Write down the different component of .NET Framework.** *[Combined 5 Banks Assistant Maintenance Engineer 2019 CMPCT 1056 (ET: AUST)]*, *[Probashi Kallyan Bank Programmer 2019 CMPCT 1158 (ET: AUST)]*
+- **What is CLR in .NET framework? List the components of .NET Framework.** *[Bangladesh Television Assistant Programmer 2019 CMPCT 1066 (ET: N/A)]*, *[Investment Corporation Bangladesh Assistant Programmer 2017 CMPCT 1216 (ET: N/A)]*
+- **List the components of .NET Framework.** *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 CMPCT 1162 (ET: N/A)]*
+- **Write down the component of .NET Framework.** *[Pubali Bank Ltd. Senior Officer (SD) 2018 CMPCT 1175 (ET: N/A)]*
+- **What is garbage collection? Write down the difference between garbage collection in .NET 4 and earlier version of .NET** *[Bangladesh Development Bank Senior Officer (IT) 2017 CMPCT 1219 (ET: N/A)]*
+- **What is .NET framework? Write the main components of .NET framework?** *[Agrani Bank Ltd. Officer (ICT) 2017 CMPCT 1224 (ET: N/A)]*
 
 ## Python Language & Syntax (10, 0)
 
@@ -422,16 +422,16 @@ Python's "interpreted" reputation is a bit of a simplification — under the hoo
 *Source (GfG): Learn Python Basics, Python Data Types — https://www.geeksforgeeks.org/python/python-basics/, https://www.geeksforgeeks.org/python/python-data-types/*
 
 **Previous MCQ questions:**
-- **To start Python from the command prompt, use the command _____** *[Combined Bank Senior Officer (IT) 17.05.2024 CIT book 7 (ET: BIBM)]*
-- **What is the output of the following code?** *[Bangladesh Bank Assistant Programmer 03.02.2023 CIT book 28 (ET: BIBM)]*
-- **Which of the following languages causes ‘Indentation Errors’ for not using tabs properly?** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 CIT book 180 (ET: N/A)]*
-- **Which following code syntax shows a valid use of curly braces ‘{}’ in python?** *[Combined 4 Bank Assistant Programmer (AP) 2020 CIT book 156 (ET: DU)]*
-- **If List= [1,2,3,4,5] and write List[3] = List[1] then what will be List[3]?** *[Combined 2 Banks Senior Officer (IT) 2020 CIT book 172 (ET: N/A)]*
-- **In programming language DRY principle makes the code.** *[Combined 2 Banks Senior Officer (IT) 2020 CIT book 172 (ET: N/A)]*
-- **Which of the following function converts a string into float in Python?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CIT book 208 (ET: AUST)]*
-- **What is the output of following code? print 9//2** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CIT book 208 (ET: AUST)]*
-- **Which of these is not a core data type?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CIT book 208 (ET: AUST)]*
-- **What are the values of the following expressions? 2** (3**2), (2**3) **2, 2**3**2** *[Probashi Kallyan Bank Programmer: 2019 CIT book 210 (ET: AUST)]*
+- **To start Python from the command prompt, use the command _____** *[Combined Bank Senior Officer (IT) 17.05.2024 CMPCT 7 (ET: BIBM)]*
+- **What is the output of the following code?** *[Bangladesh Bank Assistant Programmer 03.02.2023 CMPCT 28 (ET: BIBM)]*
+- **Which of the following languages causes ‘Indentation Errors’ for not using tabs properly?** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 CMPCT 180 (ET: N/A)]*
+- **Which following code syntax shows a valid use of curly braces ‘{}’ in python?** *[Combined 4 Bank Assistant Programmer (AP) 2020 CMPCT 156 (ET: DU)]*
+- **If List= [1,2,3,4,5] and write List[3] = List[1] then what will be List[3]?** *[Combined 2 Banks Senior Officer (IT) 2020 CMPCT 172 (ET: N/A)]*
+- **In programming language DRY principle makes the code.** *[Combined 2 Banks Senior Officer (IT) 2020 CMPCT 172 (ET: N/A)]*
+- **Which of the following function converts a string into float in Python?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CMPCT 208 (ET: AUST)]*
+- **What is the output of following code? print 9//2** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CMPCT 208 (ET: AUST)]*
+- **Which of these is not a core data type?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CMPCT 208 (ET: AUST)]*
+- **What are the values of the following expressions? 2** (3**2), (2**3) **2, 2**3**2** *[Probashi Kallyan Bank Programmer: 2019 CMPCT 210 (ET: AUST)]*
 
 ## Mobile & Android Development (7, 0)
 
@@ -559,13 +559,13 @@ Example:  Android 8.0 "Oreo"  had the internal codename "Oatmeal Cookie"
 *Source (GfG): Android Architecture, Kotlin vs Java - Which One Should I Choose For Android Development — https://www.geeksforgeeks.org/android/android-architecture/, https://www.geeksforgeeks.org/blogs/kotlin-vs-java/*
 
 **Previous MCQ questions:**
-- **What is the API level of Android version 11?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 101 (ET: N/A)]*
-- **What is the Internal Codename of Android version 8.0?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 101 (ET: N/A)]*
-- **আইওএস (IOS) মোবাইল অপারেটিং সিস্টেমটি কোন প্রতিষ্ঠান বাজারজাত করে?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 108 (ET: N/A)]*
-- **Which language was used to build Android Operating System?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 167 (ET: N/A)]*
-- **Which of the following programming language helps you to learn Android programming?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CIT book 205 (ET: AUST)], [Sonali Bank Limited Assistant Engineer (IT) 2016 CIT book 246 (ET: N/A)]*
-- **Which of the following program helps you to learn Android programming?** *[Probashi Kallyan Bank Assistant Programmer: 2019 CIT book 215 (ET: AUST)]*
-- **What smart phones are compatible of .apk file?** *[BREB Assistant General Manager (IT) 2016 CIT book 254 (ET: N/A)]*
+- **What is the API level of Android version 11?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CMPCT 101 (ET: N/A)]*
+- **What is the Internal Codename of Android version 8.0?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CMPCT 101 (ET: N/A)]*
+- **আইওএস (IOS) মোবাইল অপারেটিং সিস্টেমটি কোন প্রতিষ্ঠান বাজারজাত করে?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CMPCT 108 (ET: N/A)]*
+- **Which language was used to build Android Operating System?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CMPCT 167 (ET: N/A)]*
+- **Which of the following programming language helps you to learn Android programming?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CMPCT 205 (ET: AUST)], [Sonali Bank Limited Assistant Engineer (IT) 2016 CMPCT 246 (ET: N/A)]*
+- **Which of the following program helps you to learn Android programming?** *[Probashi Kallyan Bank Assistant Programmer: 2019 CMPCT 215 (ET: AUST)]*
+- **What smart phones are compatible of .apk file?** *[BREB Assistant General Manager (IT) 2016 CMPCT 254 (ET: N/A)]*
 
 ## Programming Language Basics (Control Structures & Syntax) (0, 1)
 
@@ -743,7 +743,7 @@ Every loop, in every language, is really just this same shape: check a condition
 *Source (GfG): Control Structures in Programming Languages, Loops and Control Statements in Python — https://www.geeksforgeeks.org/dsa/control-structures-in-programming-languages/, https://www.geeksforgeeks.org/python/loops-and-control-statements-continue-break-and-pass-in-python/*
 
 **Previous Written questions:**
-- **Write a C/JAVA program to determine if a given year is a leap year or not.** *[Dhaka Power Distribution Company (DPDC) Post: Junior Assistant Manager Exam Taker: BUET Date: 27.06.2025 [BTBX it book 81]]*
+- **Write a C/JAVA program to determine if a given year is a leap year or not.** *[Dhaka Power Distribution Company (DPDC) Post: Junior Assistant Manager Exam Taker: BUET Date: 27.06.2025 [BTBX 81]]*
 
 ## Compiler, Interpreter & Assembler (Language Translators) (0, 0)
 

@@ -166,7 +166,7 @@ Answer:
 
    *Fix three words and the rest follow: the **root** has no parent, a **leaf** has no child, and anything with at least one child is an **internal node**. Height is counted in edges on the longest root-to-leaf path. (Diagram: GeeksforGeeks, "Tree Data Structure".)*
 
-## 4. You have to right the traversal order for the new algorithm which will traverse the following tree right child first, then left child and finally the root. *[DPDC Assistant Manager (ICT) 27.06.2025 CIT book 1363 (ET: BUET)]*
+## 4. You have to right the traversal order for the new algorithm which will traverse the following tree right child first, then left child and finally the root. *[DPDC Assistant Manager (ICT) 27.06.2025 CMPCT 1363 (ET: BUET)]*
 
 Answer: The new traversal visits `right child, then left child, then root`. This is the exact `mirror image of postorder`, sometimes called reverse postorder or right-to-left postorder.
 
@@ -229,7 +229,7 @@ Answer: The new traversal visits `right child, then left child, then root`. This
    ```
    - This is the same trick used to compute ordinary postorder with a single stack, with the two pushes swapped.
 
-## 5. (ক) Binary Tree কী? Binary Tree Traversing এর পদ্ধতিসমূহ আলোচনা করুন। *[18th NTRCA - College Lecturer (ICT) 13.07.2024 CIT book 410 (ET: N/A)]*
+## 5. (ক) Binary Tree কী? Binary Tree Traversing এর পদ্ধতিসমূহ আলোচনা করুন। *[18th NTRCA - College Lecturer (ICT) 13.07.2024 CMPCT 410 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.)
 
@@ -291,7 +291,7 @@ Answer: (Answered in English, as required for IT topics.)
 
    *তিনটি ট্রাভার্সালের পার্থক্য কেবল **মূল নোডটি কখন পড়া হয়** তাতে — Preorder: নোড → বাম → ডান; Inorder: বাম → নোড → ডান; Postorder: বাম → ডান → নোড। (Diagram: GeeksforGeeks, "Tree Traversal Techniques".)*
 
-## 6. You are given a binary tree (a, b, c, d, e, f, g, h, i) nodes. The post order of the binary tree is: a b f c h d e g i nodes. Now draw the binary tree and show the array representation of this binary tree. *[Bangladesh Oil Gas Mineral Corporation (PetroBangla) Assistant Manager (CSE/IT) 31.06.2024 CIT book 1457 (ET: BUET)]*
+## 6. You are given a binary tree (a, b, c, d, e, f, g, h, i) nodes. The post order of the binary tree is: a b f c h d e g i nodes. Now draw the binary tree and show the array representation of this binary tree. *[Bangladesh Oil Gas Mineral Corporation (PetroBangla) Assistant Manager (CSE/IT) 31.06.2024 CMPCT 1457 (ET: BUET)]*
 
 Answer: Postorder alone does `not` determine a binary tree uniquely — many different trees share the same postorder. One consistent tree is therefore constructed and the reasoning shown.
 
@@ -361,7 +361,7 @@ Answer: Postorder alone does `not` determine a binary tree uniquely — many dif
 
    - Empty positions hold a sentinel value. The array must be sized for a complete tree of the same height, `2^(h+1) − 1`, which is why this representation suits complete trees and heaps but wastes space badly for skewed trees.
 
-## 7. Proper binary tree is one more node is Internal node prove it. *[Titas Gas Assistant Engineer (CSE) 24.05.2024 CIT book 416 (ET: BUET)]*
+## 7. Proper binary tree is one more node is Internal node prove it. *[Titas Gas Assistant Engineer (CSE) 24.05.2024 CMPCT 416 (ET: BUET)]*
 
 Answer: The property to prove is:
 
@@ -412,7 +412,7 @@ Answer: The property to prove is:
    - Equivalently `I = (n − 1)/2` and `L = (n + 1)/2`.
    - A tree with an even number of nodes therefore cannot be a proper binary tree.
 
-## 8. Inserting data to BST. Print the tree in post order traversal. Delete one of the node and redraw the valid BST again. *[PGCB Assistant Engineer (CSE) 17.05.2024 CIT book 400 (ET: BUET)]*
+## 8. Inserting data to BST. Print the tree in post order traversal. Delete one of the node and redraw the valid BST again. *[PGCB Assistant Engineer (CSE) 17.05.2024 CMPCT 400 (ET: BUET)]*
 
 Answer: The specific data was not printed, so a complete worked example is given using a standard set of values, showing insertion, postorder traversal and deletion.
 
@@ -486,7 +486,7 @@ Answer: The specific data was not printed, so a complete worked example is given
    - `Inorder traversal of a BST must always be sorted.` Before deletion: 20, 30, 40, 50, 60, 70, 80 ✓. After deletion: 20, 30, 40, 60, 70, 80 ✓.
    - Complexity: insertion, deletion and search are all `O(h)`, which is `O(log n)` for a balanced tree and degrades to `O(n)` if the tree becomes a chain. AVL and Red-Black trees exist to prevent that.
 
-## 9. Consider the two given arrays as pre[]={1,2,4,8,9,5,3,6,7} and post[]={8,9,4,5,2,6,7,3,1}; Draw a binary tree from above array. *[BPDB Assistant Engineer (CSE) 10.05.2024 CIT book 390 (ET: BUET)]*
+## 9. Consider the two given arrays as pre[]={1,2,4,8,9,5,3,6,7} and post[]={8,9,4,5,2,6,7,3,1}; Draw a binary tree from above array. *[BPDB Assistant Engineer (CSE) 10.05.2024 CMPCT 390 (ET: BUET)]*
 
 Answer: A binary tree can be reconstructed from preorder and postorder alone only if the tree is `full` (every node has 0 or 2 children) — which these arrays describe.
 
@@ -539,7 +539,7 @@ Answer: A binary tree can be reconstructed from preorder and postorder alone onl
 
    - Note: `pre + post` needs the full-tree guarantee — `A, B` / `B, A` fits B as either child of A. `Pre + inorder` or `post + inorder` is always unique.
 
-## 10. How to represent binary tree using array? *[BGDCL Assistant Manager (CSE) 15.03.2024 CIT book 378 (ET: BUET)]*
+## 10. How to represent binary tree using array? *[BGDCL Assistant Manager (CSE) 15.03.2024 CMPCT 378 (ET: BUET)]*
 
 Answer: A binary tree can be stored in a simple array by fixing each node's index according to its position in the tree, so no pointers are needed at all.
 
@@ -666,7 +666,7 @@ Answer:
     | Subtree | A node with all its descendants | B, D, E, G, H |
     | Ancestor / descendant | On the path to the root / below a node | A is an ancestor of G |
 
-## 12. What is the minimum number of nodes in a binary tree? *[BCC Assistant Programmer 11.11.2023 CIT book 544 (ET: N/A)]*
+## 12. What is the minimum number of nodes in a binary tree? *[BCC Assistant Programmer 11.11.2023 CMPCT 544 (ET: N/A)]*
 
 Answer: The answer depends on which "minimum" is being asked, so both readings are given.
 
@@ -709,7 +709,7 @@ Answer: The answer depends on which "minimum" is being asked, so both readings a
 
     - The practical significance: because the minimum-node case is a skewed tree of height n − 1, a binary search tree can degrade to `O(n)` search time. That is exactly why self-balancing trees — AVL and Red-Black — exist, since they force the height to stay at O(log n).
 
-## 13. (b) Draw a binary tree of 15 elements in (a) Preorder (b) In-order (c) Post order traversals. *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 CIT book 485 (ET: N/A)]*
+## 13. (b) Draw a binary tree of 15 elements in (a) Preorder (b) In-order (c) Post order traversals. *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 CMPCT 485 (ET: N/A)]*
 
 Answer: A binary tree of 15 elements is drawn, and then listed in all three traversals.
 
@@ -767,7 +767,7 @@ Answer: A binary tree of 15 elements is drawn, and then listed in all three trav
     ```
     - For a perfect tree numbered this way, level order is simply 1 to 15 in sequence — which is also exactly its array representation.
 
-## 14. Explain binary tree with example. *[WZPGCL Assistant Engineer (CSE) 27.05.2023 CIT book 501 (ET: N/A)]*
+## 14. Explain binary tree with example. *[WZPGCL Assistant Engineer (CSE) 27.05.2023 CMPCT 501 (ET: N/A)]*
 
 Answer:
 
@@ -830,7 +830,7 @@ Answer:
 
    *"Binary" means a strict limit of two children per node — a left child and a right child — and either of them may be absent. (Diagram: GeeksforGeeks, "Tree Data Structure".)*
 
-## 15. What is Pre-order and Post order? *[WZPGCL Assistant Engineer (CSE) 27.05.2023 CIT book 502 (ET: N/A)]*
+## 15. What is Pre-order and Post order? *[WZPGCL Assistant Engineer (CSE) 27.05.2023 CMPCT 502 (ET: N/A)]*
 
 Answer: Preorder and postorder are two of the three depth-first ways of visiting every node in a binary tree. They differ only in `when the root is visited`.
 
@@ -891,7 +891,7 @@ Answer: Preorder and postorder are two of the three depth-first ways of visiting
 
    *Pre-, in- and post- all refer to **when the root is processed**: before its subtrees, between them, or after both. (Diagram: GeeksforGeeks, "Tree Traversal Techniques".)*
 
-## 16. Explain with example Post order traversal. *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 CIT book 508 (ET: N/A)]*
+## 16. Explain with example Post order traversal. *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 CMPCT 508 (ET: N/A)]*
 
 Answer: Postorder traversal visits the nodes in the order `Left subtree, Right subtree, Root` — the root is always visited last.
 
@@ -960,7 +960,7 @@ Answer: Postorder traversal visits the nodes in the order `Left subtree, Right s
 
    *In postorder the root comes **last**, which is why it is the traversal used to delete a tree or to evaluate an expression tree. (Diagram: GeeksforGeeks, "Tree Traversal Techniques".)*
 
-## 17. (ক) B-tree data structure কী? এর প্রয়োগ ব্যাখ্যা করুন। *[17th NTRCA Lecturer (ICT) (CSE): 2023 CIT book 604 (ET: N/A)]*
+## 17. (ক) B-tree data structure কী? এর প্রয়োগ ব্যাখ্যা করুন। *[17th NTRCA Lecturer (ICT) (CSE): 2023 CMPCT 604 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.)
 
@@ -1000,7 +1000,7 @@ Answer: (Answered in English, as required for IT topics.)
 
    *B-tree-র প্রতিটি নোডে একাধিক key থাকে এবং সব leaf একই গভীরতায় থাকে। একটি নোড মানে ডিস্কের একটি ব্লক — তাই কম ডিস্ক-রিডে অনেক key যাচাই করা যায়, আর এ কারণেই ডেটাবেস ও ফাইল সিস্টেমের ইনডেক্স B-tree দিয়েই তৈরি হয়। (Diagram: GeeksforGeeks, "Introduction of B-Tree".)*
 
-## 18. (গ) নিচের ছবির Tree এর Inorder, Preorder এবং Postorder Traversal লিখুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 CIT book 622 (ET: N/A)]*
+## 18. (গ) নিচের ছবির Tree এর Inorder, Preorder এবং Postorder Traversal লিখুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 622 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) The figure was not printed with the question, so a standard tree is used and the method shown in full, so that any tree can be read the same way.
 
@@ -1060,7 +1060,7 @@ Answer: (Answered in English, as required for IT topics.) The figure was not pri
     Level order (BFS, using a queue): A, B, C, D, E, F, G, H, I
     ```
 
-## 19. Write a Pseudocode of postorder by recursion and generate postorder, preorder inorder from the tree. *[BIWTA; Assistant Programmer 25.11.2022 CIT book 762 (ET: N/A)]*
+## 19. Write a Pseudocode of postorder by recursion and generate postorder, preorder inorder from the tree. *[BIWTA; Assistant Programmer 25.11.2022 CMPCT 762 (ET: N/A)]*
 
 Answer:
 
@@ -1145,7 +1145,7 @@ Answer:
     Complexity
     - All three are `O(n)` in time, since every node is visited exactly once, and `O(h)` in space for the recursion stack — O(log n) for a balanced tree, O(n) for a skewed one.
 
-## 20. X = (a^2 - 5b).(7a + b^5) এক্সপ্রেশনটিকে tree stracture-এ অঙ্কন করুন? *[DESCO Sub-Assistant Engineer (CSE) 16.09.2022 CIT book 698 (ET: DPI)]*
+## 20. X = (a^2 - 5b).(7a + b^5) এক্সপ্রেশনটিকে tree stracture-এ অঙ্কন করুন? *[DESCO Sub-Assistant Engineer (CSE) 16.09.2022 CMPCT 698 (ET: DPI)]*
 
 Answer: (Answered in English, as required for IT topics.)
 
@@ -1209,7 +1209,7 @@ Answer: (Answered in English, as required for IT topics.)
     - `Inorder` gives infix, but brackets must be reinserted, because the tree encodes precedence that infix has to state explicitly.
     - Evaluating the tree by postorder recursion computes the value: both children first, then apply the operator.
 
-## 21. Write C++ function that will invert mirror a binary tree. *[BICIC Assistant Programmer 2022 CIT book 630 (ET: BUET)]*
+## 21. Write C++ function that will invert mirror a binary tree. *[BICIC Assistant Programmer 2022 CMPCT 630 (ET: BUET)]*
 
 Answer: Inverting (mirroring) a binary tree means swapping the left and right child of every node, so the tree becomes its mirror image.
 
@@ -1300,7 +1300,7 @@ Answer: Inverting (mirroring) a binary tree means swapping the left and right ch
     - `Time: O(n)` — every node is visited once.
     - `Space: O(h)` for the recursion stack, which is O(log n) for a balanced tree and O(n) for a skewed one. The iterative version uses O(w) for the queue, where w is the maximum width.
 
-## 22. Mathematically derive the maximum and minimum height of a binary tree consisting of n nodes. Note that the height of a tree with a single node is considered as 1. *[RAKUB Programmer (PO) 12.10.2021 CIT book 849-850 (ET: N/A)]*
+## 22. Mathematically derive the maximum and minimum height of a binary tree consisting of n nodes. Note that the height of a tree with a single node is considered as 1. *[RAKUB Programmer (PO) 12.10.2021 CMPCT 849-850 (ET: N/A)]*
 
 Answer: The convention stated is that a tree with a single node has height `1`, so the height is being counted in `nodes`, not edges.
 
@@ -1374,7 +1374,7 @@ Answer: The convention stated is that a tree with a single node has height `1`, 
 
    *The two extremes are a **complete** tree, where every level is packed and the height is ⌊log₂n⌋, and a **skewed** tree, which is really a linked list and has height n−1. (Diagram: GeeksforGeeks, "Tree Data Structure".)*
 
-## 23. (b) Draw a binary tree of 5 elements. Now list out the elements in (i) Pre-order (ii) Post order and (iii) Inorder traversal of the tree. *[BPSC Workshop Maintenance Engineer (CSE) 2021 CIT book 792 (ET: N/A)]*
+## 23. (b) Draw a binary tree of 5 elements. Now list out the elements in (i) Pre-order (ii) Post order and (iii) Inorder traversal of the tree. *[BPSC Workshop Maintenance Engineer (CSE) 2021 CMPCT 792 (ET: N/A)]*
 
 Answer: A binary tree of 5 elements is drawn, then listed in all three traversals.
 
@@ -1429,7 +1429,7 @@ Answer: A binary tree of 5 elements is drawn, then listed in all three traversal
     Reconstruction note
     - From the preorder `A, B, D, E, C` together with the inorder `D, B, E, A, C`, this exact tree can be rebuilt uniquely — which is the standard exam follow-up to this question.
 
-## 24. (iii) Maximum and Minimum no of Nodes for a binary tree of height 7 where the root is considered as height 0. *[NESCO Assistant Manager (ICT) 2021 CIT book 908 (ET: BUET)]*
+## 24. (iii) Maximum and Minimum no of Nodes for a binary tree of height 7 where the root is considered as height 0. *[NESCO Assistant Manager (ICT) 2021 CMPCT 908 (ET: BUET)]*
 
 Answer: The convention stated is that the `root is at height 0`, so height is counted in `edges` and a tree of height 7 has `8 levels` (levels 0 through 7).
 
@@ -1487,7 +1487,7 @@ Answer: The convention stated is that the `root is at height 0`, so height is co
     Caution about the convention
     - If the root were counted as height 1 instead, a "height 7" tree would have only 7 levels, giving a maximum of 2^7 − 1 = 127 and a minimum of 7. Always state which convention is in use; the question here fixes the root at height 0, so 255 and 8 are the answers.
 
-## 25. Construct a full binary tree from the given inorder and preorder traversal as follows: *[BAUST Assistant Programmer 2021 CIT book 917 (ET: N/A)]*
+## 25. Construct a full binary tree from the given inorder and preorder traversal as follows: *[BAUST Assistant Programmer 2021 CMPCT 917 (ET: N/A)]*
    Inorder: B A D C F E J H K G I
    Preorder: A B C D E F G H J K I
 
@@ -1541,7 +1541,7 @@ Answer: The convention stated is that the `root is at height 0`, so height is co
 
     Note: the question calls this a "full binary tree", but A has a single child — the two traversals still fix the tree uniquely, and this is it. <!-- verify -->
 
-## 26. Preorder and In-order sequence is given, Draw the binary tree and write a procedure sum Nodes (Node* root) to find out summation of all nodes of that tree. *[Rupali Bank Limited Assistant Network Engineer (ANE) 2021 CIT book 925-926 (ET: CTI)]*
+## 26. Preorder and In-order sequence is given, Draw the binary tree and write a procedure sum Nodes (Node* root) to find out summation of all nodes of that tree. *[Rupali Bank Limited Assistant Network Engineer (ANE) 2021 CMPCT 925-926 (ET: CTI)]*
    In order: 20, 30, 35, 40, 45, 50, 55, 65, 70
    Preorder: 50, 40, 30, 20, 35, 45, 65, 55, 70
 
@@ -1617,7 +1617,7 @@ Answer: The convention stated is that the `root is at height 0`, so height is co
     - `Time O(n)` — every node is visited exactly once.
     - `Space O(h)` — the recursion stack, which is O(log n) here since the tree is balanced.
 
-## 27. Making binary a tree from the given expression: 3 + ((5+9)*2) *[BMA Signal Assistant Engineer (Computer) 2021 CIT book 932 (ET: BUET)]*
+## 27. Making binary a tree from the given expression: 3 + ((5+9)*2) *[BMA Signal Assistant Engineer (Computer) 2021 CMPCT 932 (ET: BUET)]*
 
 Answer:
 
@@ -1679,7 +1679,7 @@ Answer:
     Why the tree encodes the brackets
     - The infix form needs brackets because operator precedence alone would give 3 + 5 + (9*2) = 26, not 31. The tree removes that ambiguity entirely: the shape itself records the order of evaluation, which is why prefix and postfix forms need no brackets at all.
 
-## 28. Evaluate the prefix and postfix notation with binary tree evaluation and find out its final value. *[DESCO Assistant Engineer (CSE) 2019 CIT book 1119 (ET: BUET)]*
+## 28. Evaluate the prefix and postfix notation with binary tree evaluation and find out its final value. *[DESCO Assistant Engineer (CSE) 2019 CMPCT 1119 (ET: BUET)]*
 
 Answer: An expression tree is evaluated by `postorder` recursion: compute both operands, then apply the operator. Prefix and postfix notations are simply the preorder and postorder traversals of that same tree.
 
@@ -1772,7 +1772,7 @@ Answer: An expression tree is evaluated by `postorder` recursion: compute both o
 
 ## Stack Operations & Expression Conversion (15)
 
-### 1. Explain the push and pop operations of the stack. *[Cadet College (Combined) Lecturer ICT 11.05.2025 CIT book 1448 (ET: N/A)]*
+### 1. Explain the push and pop operations of the stack. *[Cadet College (Combined) Lecturer ICT 11.05.2025 CMPCT 1448 (ET: N/A)]*
 
 Answer: A stack is a linear data structure that follows the `LIFO` (Last In, First Out) principle: the element inserted most recently is the first to be removed. All operations happen at one end, called the `top`.
 
@@ -1862,7 +1862,7 @@ Answer: A stack is a linear data structure that follows the `LIFO` (Last In, Fir
 
    ***Pop** takes the top item off and moves the top pointer down. Popping an empty stack is **stack underflow**. Both operations are O(1). (Diagram: GeeksforGeeks, "Stack Data Structure".)*
 
-### 2. Implementation of Stack using two Queues? *[BCIC Assistant Programmer 14.02.2025 CIT book 1326 (ET: BUET)]*
+### 2. Implementation of Stack using two Queues? *[BCIC Assistant Programmer 14.02.2025 CMPCT 1326 (ET: BUET)]*
 
 Answer: A stack (LIFO) can be simulated with two queues (FIFO). There are two standard designs, differing in which operation carries the cost.
 
@@ -1963,7 +1963,7 @@ Answer: A stack (LIFO) can be simulated with two queues (FIFO). There are two st
    | Best when | Pops are frequent | Pushes are frequent |
    | Space | O(n) | O(n) |
 
-### 3. Convert the infix expression P = 12 / (7 - 3) + 2 to postfix expression and evaluate it. *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 CIT book 420 (ET: BIBM)]*
+### 3. Convert the infix expression P = 12 / (7 - 3) + 2 to postfix expression and evaluate it. *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 CMPCT 420 (ET: BIBM)]*
 
 Answer:
 
@@ -2022,7 +2022,7 @@ Answer:
    = 5    ✓
    ```
 
-### 4. Correct of correct parentheses if it is written proper show matched if it does not show unmatched. *[Titas Gas Assistant Engineer (CSE) 24.05.2024 CIT book 418 (ET: BUET)]*
+### 4. Correct of correct parentheses if it is written proper show matched if it does not show unmatched. *[Titas Gas Assistant Engineer (CSE) 24.05.2024 CMPCT 418 (ET: BUET)]*
 
 Answer: Checking whether parentheses are balanced is the classic application of a stack, because the most recently opened bracket must be the first one closed — exactly LIFO behaviour.
 
@@ -2121,7 +2121,7 @@ Answer: Checking whether parentheses are balanced is the classic application of 
    Complexity
    - `Time O(n)`, `Space O(n)` worst case (all opening brackets).
 
-### 5. Prefix Conversion A+ B * C+D expression? *[BCC Assistant Programmer 11.11.2023 CIT book 545 (ET: N/A)]*
+### 5. Prefix Conversion A+ B * C+D expression? *[BCC Assistant Programmer 11.11.2023 CMPCT 545 (ET: N/A)]*
 
 Answer:
 
@@ -2191,7 +2191,7 @@ Answer:
            * 2 3 = 6 ; + 1 6 = 7 ; + 7 4 = 11   ✓
    ```
 
-### 6. Push(200), Push(500), Push(100), S= Pop(). What is the value of S after the Operation? *[BAPEX Assistant General Manager (ICT) 20.01.2023 CIT book 463 (ET: BUET)]*
+### 6. Push(200), Push(500), Push(100), S= Pop(). What is the value of S after the Operation? *[BAPEX Assistant General Manager (ICT) 20.01.2023 CMPCT 463 (ET: BUET)]*
 
 Answer: A stack works on the `LIFO` principle — the element pushed most recently is the first one popped.
 
@@ -2229,7 +2229,7 @@ Answer: A stack works on the `LIFO` principle — the element pushed most recent
 
    - Contrast with a `queue` (FIFO): after Enqueue(200), Enqueue(500), Enqueue(100), a Dequeue would return `200`, the element inserted first.
 
-### 7. Expalin: Infix, Prefix, Postfix notation. *[BTCL Junior Assistant Manager 2022 CIT book 639 (ET: BUET)]*
+### 7. Expalin: Infix, Prefix, Postfix notation. *[BTCL Junior Assistant Manager 2022 CMPCT 639 (ET: BUET)]*
 
 Answer: These are the three ways of writing an arithmetic expression, differing only in `where the operator is placed` relative to its operands.
 
@@ -2279,7 +2279,7 @@ Answer: These are the three ways of writing an arithmetic expression, differing 
     Why the machine forms are used
     - Both need no brackets or precedence table, so evaluation is a single stack pass; postfix is preferred since it scans left to right, the direction input arrives. Conversion from infix uses a stack — the Shunting-Yard algorithm.
 
-### 8. Write a programme in C/C++/Java to check whether an expression balanced parenthesis or not. Sample input/output: *[RAKUB Programmer (PO) 12.10.2021 CIT book 845-846 (ET: N/A)]*
+### 8. Write a programme in C/C++/Java to check whether an expression balanced parenthesis or not. Sample input/output: *[RAKUB Programmer (PO) 12.10.2021 CMPCT 845-846 (ET: N/A)]*
 ```text
 Input: [0]{[00]0}
 Output: Balanced
@@ -2369,7 +2369,7 @@ Output: Not Balanced
     - Three failure cases: a closing bracket with an empty stack, a mismatched type, and a non-empty stack at the end.
     - `Time O(n)`, `Space O(n)`.
 
-### 9. (খ) Stack এর operation গুলি সংক্ষেপে বর্ণনা করুন। *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 CIT book 772 (ET: N/A)]*
+### 9. (খ) Stack এর operation গুলি সংক্ষেপে বর্ণনা করুন। *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 CMPCT 772 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) A stack is a LIFO structure in which all operations take place at one end, the `top`.
 
@@ -2452,7 +2452,7 @@ Answer: (Answered in English, as required for IT topics.) A stack is a LIFO stru
 
    ***POP** — উপরের উপাদানটি বেরিয়ে যায়, top এক ধাপ নিচে নামে। সংযোজন ও বিয়োজন দুটোই একই প্রান্ত অর্থাৎ **top** দিয়ে হয় বলে স্ট্যাককে **LIFO** বলা হয়। (Diagram: GeeksforGeeks, "Stack Data Structure".)*
 
-### 10. (ক) নিম্নলিখিত Expression টি evaluate করুন: 3\;2 * 2 \uparrow 5\;3 - 8\;4 / * - *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 CIT book 774 (ET: N/A)]*
+### 10. (ক) নিম্নলিখিত Expression টি evaluate করুন: 3\;2 * 2 \uparrow 5\;3 - 8\;4 / * - *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 CMPCT 774 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) This is a postfix expression, evaluated with a stack.
 
@@ -2498,7 +2498,7 @@ Answer: (Answered in English, as required for IT topics.) This is a postfix expr
     Points to be careful about
     - Operand order matters for `−`, `/`, `↑`: the value popped `second` is the left operand (`8 4 /` = 8÷4 = 2, not 4÷8). The stack must hold `exactly one` value at the end, or the expression was malformed. Complexity: `O(n)` time and space.
 
-### 11. Write a C/C++ program to check Balanced parentheses in an Expression. *[6 Banks & Financial Institutions Assistant Programmer 2021 CIT book 830-831 (ET: N/A)]*
+### 11. Write a C/C++ program to check Balanced parentheses in an Expression. *[6 Banks & Financial Institutions Assistant Programmer 2021 CMPCT 830-831 (ET: N/A)]*
 
 Answer:
 
@@ -2578,7 +2578,7 @@ Answer:
     Complexity
     - `Time O(n)`, one pass over the string. `Space O(n)` in the worst case, when every character is an opening bracket.
 
-### 12. ১০. কোনটি ক্ষেত্রে আইটেম সংযোজন ও বিয়োজন একই প্রান্তে হয়। *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CIT book 941 (ET: N/A)]*
+### 12. ১০. কোনটি ক্ষেত্রে আইটেম সংযোজন ও বিয়োজন একই প্রান্তে হয়। *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CMPCT 941 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) The structure in which insertion and deletion both take place at the `same end` is the `Stack`.
 
@@ -2609,7 +2609,7 @@ Answer: (Answered in English, as required for IT topics.) The structure in which
 
     - The special case worth noting is the `deque` (double-ended queue), which allows insertion and deletion at both ends, so it can behave as either a stack or a queue.
 
-### 13. Write a Program to check for balanced parenthesis in an expression. *[Janata Bank Ltd Senior Officer ( Assistant Network Engineer) 2020 CIT book 1011 (ET: N/A)]*
+### 13. Write a Program to check for balanced parenthesis in an expression. *[Janata Bank Ltd Senior Officer ( Assistant Network Engineer) 2020 CMPCT 1011 (ET: N/A)]*
 
 Answer:
 
@@ -2700,7 +2700,7 @@ Answer:
 
     Complexity: `Time O(n)`, `Space O(n)`.
 
-### 14. Stack এর ক্ষেত্রে Data PUSH করার Procedure লিখুন। *[NWPGCL Assistant Manager(ICT) 2020 CIT book 1038 (ET: DPI)]*
+### 14. Stack এর ক্ষেত্রে Data PUSH করার Procedure লিখুন। *[NWPGCL Assistant Manager(ICT) 2020 CMPCT 1038 (ET: DPI)]*
 
 Answer: (Answered in English, as required for IT topics.)
 
@@ -2782,7 +2782,7 @@ Answer: (Answered in English, as required for IT topics.)
 
    *প্রথমে overflow পরীক্ষা (`top == size-1`?), তারপর `top++`, তারপর `stack[top] = item` — এই তিন ধাপই PUSH-এর পুরো প্রক্রিয়া। (Diagram: GeeksforGeeks, "Stack Data Structure".)*
 
-### 15. Write prefix and postfix notations from the statement like $((A+B)*C-(D-E)^F)$ *[Bangladesh Bank Assistant Programmer 2016 CIT book 1264 (ET: N/A)]*
+### 15. Write prefix and postfix notations from the statement like $((A+B)*C-(D-E)^F)$ *[Bangladesh Bank Assistant Programmer 2016 CMPCT 1264 (ET: N/A)]*
 
 Answer:
 
@@ -2870,7 +2870,7 @@ Answer:
 
 ## Stack vs Queue / LIFO vs FIFO Comparison (5)
 
-### 1. (খ) Stack ও Queue এর মধ্যে পার্থক্য লিখুন। *[18th NTRCA - College Lecturer (ICT) 13.07.2024 CIT book 410 (ET: N/A)]*
+### 1. (খ) Stack ও Queue এর মধ্যে পার্থক্য লিখুন। *[18th NTRCA - College Lecturer (ICT) 13.07.2024 CMPCT 410 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.)
 
@@ -2912,7 +2912,7 @@ Answer: (Answered in English, as required for IT topics.)
 
    ***Queue:* দুটি মুখ — পেছনে (rear) ঢোকে, সামনে (front) বের হয় — **FIFO**. (Diagram: GeeksforGeeks, "Queue Data Structure".)*
 
-### 2. Difference between Stack and Queue. Write about 2 problems solved by stack and queue. *[Combined Bank Assistant Programmer 09.02.2024 CIT book 297 (ET: BIBM)]*
+### 2. Difference between Stack and Queue. Write about 2 problems solved by stack and queue. *[Combined Bank Assistant Programmer 09.02.2024 CMPCT 297 (ET: BIBM)]*
 
 Answer:
 
@@ -2973,7 +2973,7 @@ Answer:
 
    ***Queue — FIFO.** Two open ends: insert at the **rear**, delete from the **front**, exactly like a queue at a ticket counter. (Diagram: GeeksforGeeks, "Queue Data Structure".)*
 
-### 3. Write down the difference between Stack and Queue. *[DESCO Sub-Assistant Engineer 20.05.2023 CIT book 581 (ET: DESCO)], [Bangladesh Livestock Research Institute Assistant Maintenance Engineer 20.05.2023 CIT book 499 (ET: N/A)]*
+### 3. Write down the difference between Stack and Queue. *[DESCO Sub-Assistant Engineer 20.05.2023 CMPCT 581 (ET: DESCO)], [Bangladesh Livestock Research Institute Assistant Maintenance Engineer 20.05.2023 CMPCT 499 (ET: N/A)]*
 
 Answer:
 
@@ -3008,7 +3008,7 @@ Answer:
 
    - The core distinction in one line: a stack reverses the order of its elements, while a queue preserves it.
 
-### 4. (খ) Stack এবং Queue Data Structure সমূহের তুলনামূলক আলোচনা করুন। *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 CIT book 706 (ET: N/A)]*
+### 4. (খ) Stack এবং Queue Data Structure সমূহের তুলনামূলক আলোচনা করুন। *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 CMPCT 706 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.)
 
@@ -3051,7 +3051,7 @@ Answer: (Answered in English, as required for IT topics.)
 
     - The essential difference: a stack `reverses` the order of the data passing through it, while a queue `preserves` it. That single property decides which one a problem needs — parentheses matching needs reversal, and printer scheduling needs preservation.
 
-### 5. Difference between LIFO and FIFO in data structure. *[SPCB Sub-Assistant Programmer 2022 CIT book 740 (ET: N/A)]*
+### 5. Difference between LIFO and FIFO in data structure. *[SPCB Sub-Assistant Programmer 2022 CMPCT 740 (ET: N/A)]*
 
 Answer:
 
@@ -3101,7 +3101,7 @@ Answer:
 
 ## Linked List Fundamentals & Operations (9)
 
-### 1. Explain with proper example of singly linked list. *[DESCO Sub-Assistant Engineer 20.06.2025 CIT book 1358 (ET: BUET)]*
+### 1. Explain with proper example of singly linked list. *[DESCO Sub-Assistant Engineer 20.06.2025 CMPCT 1358 (ET: BUET)]*
 
 Answer: A singly linked list is a linear data structure in which elements, called `nodes`, are stored in separate memory locations and linked together by pointers. Each node points only to the `next` node, so the list can be traversed in one direction only.
 
@@ -3190,7 +3190,7 @@ Answer: A singly linked list is a linear data structure in which elements, calle
 
    *Each node carries its data plus the address of the next node. The list is reached only through the **head**, and the final node's pointer is **NULL**, which is how the end is recognised. (Diagram: GeeksforGeeks, "Linked List Data Structure".)*
 
-### 2. Explain the difference between a singly linked list and a doubly linked list data structure. *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 CIT book 426 (ET: BIBM)]*
+### 2. Explain the difference between a singly linked list and a doubly linked list data structure. *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 CMPCT 426 (ET: BIBM)]*
 
 Answer:
 
@@ -3260,7 +3260,7 @@ Answer:
 
    ***Doubly linked:* two pointers per node, so you can walk in both directions and delete a node knowing only the node itself — at the cost of one extra pointer's memory per node. (Diagram: GeeksforGeeks, "Doubly Linked List".)*
 
-### 3. (ক) Linked list কী? উহার প্রকারভেদ চিত্রসহ বর্ণনা করুন। *[18th NTRCA - College Lecturer (ICT) 13.07.2024 CIT book 408 (ET: N/A)]*
+### 3. (ক) Linked list কী? উহার প্রকারভেদ চিত্রসহ বর্ণনা করুন। *[18th NTRCA - College Lecturer (ICT) 13.07.2024 CMPCT 408 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.)
 
@@ -3343,7 +3343,7 @@ Answer: (Answered in English, as required for IT topics.)
 
    ***Circular Linked List** — শেষ নোড আবার প্রথম নোডকে নির্দেশ করে, তাই কোথাও NULL নেই; রাউন্ড-রবিন শিডিউলিংয়ে এটি কাজে লাগে। (Diagram: GeeksforGeeks, "Circular Linked List".)*
 
-### 4. অথবা, (ক) Linked List কী? উদাহরণসহ বর্ণনা করুন। *[17th NTRCA Lecturer (ICT) (CSE): 2023 CIT book 604 (ET: N/A)]*
+### 4. অথবা, (ক) Linked List কী? উদাহরণসহ বর্ণনা করুন। *[17th NTRCA Lecturer (ICT) (CSE): 2023 CMPCT 604 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.)
 
@@ -3414,7 +3414,7 @@ Answer: (Answered in English, as required for IT topics.)
    Applications
    - Implementation of stacks and queues, chaining in hash tables, adjacency lists for graphs, undo/redo, browser history, music playlists, and dynamic memory management inside the operating system.
 
-### 5. What is a linked list? Given the algorithm to create a linked list and show an example graphically. *[BPSC (Ministry of Home Affairs) Assistant Engineer 17.05.2022 CIT book 636 (ET: N/A)]*
+### 5. What is a linked list? Given the algorithm to create a linked list and show an example graphically. *[BPSC (Ministry of Home Affairs) Assistant Engineer 17.05.2022 CMPCT 636 (ET: N/A)]*
 
 Answer:
 
@@ -3526,7 +3526,7 @@ Answer:
    - Creating n nodes: `O(n)` time. Each individual insertion at the tail is O(1) because a `tail` pointer is kept; without one it would be O(n) per insertion and O(n²) overall.
    - Space: `O(n)`, plus one pointer per node.
 
-### 6. Write a programme in C/C++/Java/Paython you are given a linked list. Write a recursive function to print the linked list in reverse order for example 1>2>3>4 output should be 4>3>2>1. *[RAKUB Programmer (PO) 12.10.2021 CIT book 851-852 (ET: N/A)]*
+### 6. Write a programme in C/C++/Java/Paython you are given a linked list. Write a recursive function to print the linked list in reverse order for example 1>2>3>4 output should be 4>3>2>1. *[RAKUB Programmer (PO) 12.10.2021 CMPCT 851-852 (ET: N/A)]*
 
 Answer:
 
@@ -3596,7 +3596,7 @@ Answer:
     - `Space O(n)` for the recursion stack. For a very long list this risks stack overflow, so an iterative alternative would push the values onto an explicit stack and then pop them.
     - Note the difference between `printing` in reverse, which does not change the list, and actually `reversing` the list, which requires relinking every pointer and can be done iteratively in O(1) extra space.
 
-### 7. Linked list, doubly linked list and circular linked list explains with diagram. *[Combined 4 Banks Assistant Programmer 2020 CIT book 1004-1005 (ET: DU)]*
+### 7. Linked list, doubly linked list and circular linked list explains with diagram. *[Combined 4 Banks Assistant Programmer 2020 CMPCT 1004-1005 (ET: DU)]*
 
 Answer:
 
@@ -3698,7 +3698,7 @@ Answer:
 
    ***Circular** — no end at all; the tail points back to the head. (Diagram: GeeksforGeeks, "Circular Linked List".)*
 
-### 8. In a doubly linked list write the function of Traversing from the tail. *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CIT book 1032 (ET: BUET)]*
+### 8. In a doubly linked list write the function of Traversing from the tail. *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CMPCT 1032 (ET: BUET)]*
 
 Answer: Traversing a doubly linked list from the tail is possible because every node stores a `prev` pointer holding the address of its predecessor. This is the operation a singly linked list cannot perform at all.
 
@@ -3793,7 +3793,7 @@ Answer: Traversing a doubly linked list from the tail is possible because every 
     - Keeping an explicit `tail` pointer makes backward traversal, and insertion at the end, immediate. Without it the list must be walked from the head first.
     - In a `circular doubly` linked list the loop condition changes: traversal continues `until the starting node is reached again`, rather than until NULL.
 
-### 9. (খ) Linked list কী? *[16th NTRCA Lecturer (ICT) (CSE): 2019 CIT book 1076 (ET: N/A)]*
+### 9. (খ) Linked list কী? *[16th NTRCA Lecturer (ICT) (CSE): 2019 CMPCT 1076 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.)
 
@@ -3845,7 +3845,7 @@ Answer: (Answered in English, as required for IT topics.)
 
 ## Array vs Linked List Comparison (6)
 
-### 1. (a) Compare array and linked list with necessary diagram. *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 CIT book 485 (ET: N/A)]*
+### 1. (a) Compare array and linked list with necessary diagram. *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 CMPCT 485 (ET: N/A)]*
 
 Answer:
 
@@ -3915,7 +3915,7 @@ Answer:
 
    ***Linked list:* nodes anywhere in memory, joined by pointers. Insertion and deletion are **O(1)** once you are at the spot, but reaching the spot takes **O(n)** because there is no arithmetic shortcut. (Diagram: GeeksforGeeks, "Linked List Data Structure".)*
 
-### 2. (খ) উদাহরণসহ Array এবং Linked List এর মধ্যে পার্থক্য লিখুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 CIT book 622 (ET: N/A)]*
+### 2. (খ) উদাহরণসহ Array এবং Linked List এর মধ্যে পার্থক্য লিখুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 622 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.)
 
@@ -3995,7 +3995,7 @@ Answer: (Answered in English, as required for IT topics.)
 
    ***Linked List* — নোডগুলো মেমরিতে ছড়ানো, পয়েন্টার দিয়ে যুক্ত; আকার চাহিদামতো বাড়ে-কমে, কিন্তু নির্দিষ্ট উপাদানে পৌঁছাতে শুরু থেকে হাঁটতে হয়। (Diagram: GeeksforGeeks, "Linked List Data Structure".)*
 
-### 3. (b) Explain the advantages and disadvantages of Linked lists over arrays. *[BPSC (Ministry of Home Affairs) Senior Computer Operator (ICT) 13.09.2022 CIT book 692 (ET: N/A)]*
+### 3. (b) Explain the advantages and disadvantages of Linked lists over arrays. *[BPSC (Ministry of Home Affairs) Senior Computer Operator (ICT) 13.09.2022 CMPCT 692 (ET: N/A)]*
 
 Answer:
 
@@ -4027,7 +4027,7 @@ Answer:
 
    - Practical rule: choose an array when the size is stable and access is by index; choose a linked list when the size varies and insertions or deletions at the front are frequent.
 
-### 4. (a) What are the differences between linked list and array data structure? *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 CIT book 887 (ET: N/A)]*
+### 4. (a) What are the differences between linked list and array data structure? *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 CMPCT 887 (ET: N/A)]*
 
 Answer:
 
@@ -4076,7 +4076,7 @@ Answer:
 
    *Pointer-joined memory buys cheap insertion and a size that grows at run time. (Diagram: GeeksforGeeks, "Linked List Data Structure".)*
 
-### 5. (a) Computer and contrast between array and linked list. *[BPSC Workshop Maintenance Engineer (CSE) 2021 CIT book 792 (ET: N/A)]*
+### 5. (a) Computer and contrast between array and linked list. *[BPSC Workshop Maintenance Engineer (CSE) 2021 CMPCT 792 (ET: N/A)]*
 
 Answer:
 
@@ -4130,7 +4130,7 @@ Answer:
    Choosing between them
    - Use an `array` for a known, stable size with frequent random access; use a `linked list` for an unpredictable size with frequent insertion/deletion at the front.
 
-### 6. (ii) For which data structure operations, Linked List is better than Array? (Insert, Delete, Search). *[NESCO Assistant Manager (ICT) 2021 CIT book 908 (ET: BUET)]*
+### 6. (ii) For which data structure operations, Linked List is better than Array? (Insert, Delete, Search). *[NESCO Assistant Manager (ICT) 2021 CMPCT 908 (ET: BUET)]*
 
 Answer: A linked list is better than an array for `Insert` and `Delete`, but `not` for `Search`.
 
@@ -4193,7 +4193,7 @@ Answer: A linked list is better than an array for `Insert` and `Delete`, but `no
    - **Preorder (Root $\rightarrow$ Left $\rightarrow$ Right):** `50, 30, 20, 40, 35, 70, 60, 80`
    - **Postorder (Left $\rightarrow$ Right $\rightarrow$ Root):** `20, 35, 40, 30, 60, 80, 70, 50`
 
-## 2. Given a post order data strings of a binaray search tree. Find pre-order and in-order of this this tree and draw the binary search tree. *[BKSP Assistant Programmer 13.07.2024 CIT book 1457 (ET: N/A)]*
+## 2. Given a post order data strings of a binaray search tree. Find pre-order and in-order of this this tree and draw the binary search tree. *[BKSP Assistant Programmer 13.07.2024 CMPCT 1457 (ET: N/A)]*
 
 Answer: A binary search tree can be rebuilt from its postorder alone, because a BST's `inorder is always the sorted order` — so sorting the postorder supplies the missing second traversal.
 
@@ -4243,7 +4243,7 @@ Answer: A binary search tree can be rebuilt from its postorder alone, because a 
    - The same trick works in reverse: given the `preorder` of a BST, sorting it gives the inorder, and the tree follows.
    - Note that this shortcut works `only for a BST`. For an ordinary binary tree, postorder alone is not enough — the inorder must be supplied separately.
 
-## 3. Given item- 40, 45, 80, 90, 50, 70. Draw Heap and Binary search tree (BST). *[Sylhet Gas Field Limited (SGFL) Assistant Engineer (IT) 2023 CIT book 590 (ET: BUET)]*
+## 3. Given item- 40, 45, 80, 90, 50, 70. Draw Heap and Binary search tree (BST). *[Sylhet Gas Field Limited (SGFL) Assistant Engineer (IT) 2023 CMPCT 590 (ET: BUET)]*
 
 Answer:
 
@@ -4339,7 +4339,7 @@ Answer:
    - A `BST` is ordered left to right, so inorder gives sorted output and search is O(log n) when balanced.
    - A `heap` is ordered top to bottom only, so it says nothing about left versus right. It gives O(1) access to the maximum (or minimum) and O(log n) insertion and deletion, which is why it implements priority queues and heap sort.
 
-## 4. (খ) Binary Search tree উহার অপারেশনগুলো বর্ণনা করুন। *[17th NTRCA Lecturer (ICT) (CSE): 2023 CIT book 604 (ET: N/A)]*
+## 4. (খ) Binary Search tree উহার অপারেশনগুলো বর্ণনা করুন। *[17th NTRCA Lecturer (ICT) (CSE): 2023 CMPCT 604 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.)
 
@@ -4416,7 +4416,7 @@ Answer: (Answered in English, as required for IT topics.)
 
    *One rule governs everything: **left < node < right**, at every node. That is why search, insert and delete all walk a single root-to-leaf path and cost O(h). (Diagram: GeeksforGeeks, "Binary Search Tree".)*
 
-## 5. (a) Draw the binary search tree for the following elements and write the output of In-order, Preorder and Postorder traversal. 1, 2, 3, 4, 5 *[BPSC (Ministry of Home Affairs) Senior Computer Operator (ICT) 13.09.2022 CIT book 692 (ET: N/A)]*
+## 5. (a) Draw the binary search tree for the following elements and write the output of In-order, Preorder and Postorder traversal. 1, 2, 3, 4, 5 *[BPSC (Ministry of Home Affairs) Senior Computer Operator (ICT) 13.09.2022 CMPCT 692 (ET: N/A)]*
 
 Answer:
 
@@ -4487,7 +4487,7 @@ Answer:
    with height 2 and O(log n) search.
    - This is precisely why `self-balancing` trees exist. An AVL tree would have rotated during insertion and produced the balanced shape automatically. Inserting sorted data into a plain BST is the classic worst case.
 
-## 6. Construct a Binary Search tree, then post order, ....... (Approximate) *[MGMCL Assistant Manager (ICT) 20.05.2022 CIT book 649 (ET: BUET)]*
+## 6. Construct a Binary Search tree, then post order, ....... (Approximate) *[MGMCL Assistant Manager (ICT) 20.05.2022 CMPCT 649 (ET: BUET)]*
 
 Answer: The exact data was not printed, so a complete worked example is given using a standard set of values.
 
@@ -4553,7 +4553,7 @@ Answer: The exact data was not printed, so a complete worked example is given us
 
    - The height is 2, the minimum possible for 7 nodes, so search costs only 3 comparisons in the worst case. Had the same values been inserted in sorted order (20, 30, 40, 50, 60, 70, 80) the tree would have degenerated into a chain of height 6, and search would have cost 7 comparisons — the O(n) worst case.
 
-## 7. Construct a BST from Pre-order and In-order: Pre: 1587493 In: 8571943 *[APSCL Assistant Engineer (ICT/MIS) 12.11.2021 CIT book 867 (ET: BUET)]*
+## 7. Construct a BST from Pre-order and In-order: Pre: 1587493 In: 8571943 *[APSCL Assistant Engineer (ICT/MIS) 12.11.2021 CMPCT 867 (ET: BUET)]*
 
 Answer:
 
@@ -4602,7 +4602,7 @@ Answer:
    - So the two traversals do determine a unique `binary tree`, and it is drawn above, but that tree is a general binary tree rather than a search tree.
    - For contrast, a genuine BST with these seven values would have the inorder 1, 3, 4, 5, 7, 8, 9. <!-- verify -->
 
-## 8. Write an algorithm to find a node in a binary search tree. *[Palli Sanchay Bank Assistant Programmer 2018 CIT book 1168 (ET: N/A)]*
+## 8. Write an algorithm to find a node in a binary search tree. *[Palli Sanchay Bank Assistant Programmer 2018 CMPCT 1168 (ET: N/A)]*
 
 Answer: Searching a BST exploits its ordering: at every node, half the remaining tree can be discarded.
 
@@ -4687,7 +4687,7 @@ Answer: Searching a BST exploits its ordering: at every node, half the remaining
 
    *Compare, then go one way only. Every comparison throws away an entire subtree, which is exactly what makes the search logarithmic in a balanced tree. (Diagram: GeeksforGeeks, "Binary Search Tree".)*
 
-## 9. Complexity of BST (Binary Search Tree) best and worst case. *[Pubali Bank Ltd. Senior Officer (SD) 2018 CIT book 1175 (ET: N/A)]*
+## 9. Complexity of BST (Binary Search Tree) best and worst case. *[Pubali Bank Ltd. Senior Officer (SD) 2018 CMPCT 1175 (ET: N/A)]*
 
 Answer: Every BST operation walks down a single path from the root, so its cost is proportional to the `height h` of the tree. Everything therefore depends on how balanced the tree is.
 
@@ -4751,7 +4751,7 @@ Answer: Every BST operation walks down a single path from the root, so its cost 
 
    - These rebalance with `rotations` after every insertion and deletion, so the worst case is eliminated. Red-Black trees are what `std::map` in C++ and `TreeMap` in Java are built on, precisely to avoid the skewed case.
 
-## 10. What is Binary Search Tree? Explain the complexity of BST? *[Bangladesh Development Bank Senior Officer (IT) 2017 CIT book 1217 (ET: N/A)]*
+## 10. What is Binary Search Tree? Explain the complexity of BST? *[Bangladesh Development Bank Senior Officer (IT) 2017 CMPCT 1217 (ET: N/A)]*
 
 Answer:
 
@@ -4811,7 +4811,7 @@ Answer:
 
 # Priority Queues & Heaps (Min/Max Heap) (8)
 
-## 1. Max Heap Operation [a-j] show heap. *[Combined Bank Assistant Programmer 09.06.2023 CIT book 497 (ET: N/A)]*
+## 1. Max Heap Operation [a-j] show heap. *[Combined Bank Assistant Programmer 09.06.2023 CMPCT 497 (ET: N/A)]*
 
 Answer: The letters `a`–`j` are inserted one at a time into a max heap, using alphabetical order (`j` largest, `a` smallest).
 
@@ -4922,7 +4922,7 @@ Answer: The letters `a`–`j` are inserted one at a time into a max heap, using 
    Complexity
    - Ten successive insertions cost `O(log n)` each, `O(n log n)` total — a bottom-up heapify from an existing array would cost only `O(n)`.
 
-## 2. Max heap: *[Dhaka Mass Transit Company Limited (DMTCL) Assistant Engineer (ICT) 27.01.2023 CIT book 476 (ET: N/A)]*
+## 2. Max heap: *[Dhaka Mass Transit Company Limited (DMTCL) Assistant Engineer (ICT) 27.01.2023 CMPCT 476 (ET: N/A)]*
 
 Answer: A `max heap` is a `complete binary tree` in which every parent node is greater than or equal to both of its children, so the largest element is always at the root.
 
@@ -4997,7 +4997,7 @@ Answer: A `max heap` is a `complete binary tree` in which every parent node is g
    Applications
    - `Priority queues`, `heap sort`, finding the kth largest element, Dijkstra's and Prim's algorithms, Huffman coding, and job scheduling in operating systems.
 
-## 3. অথবা, (ক) Heap data structure কী? কোন ক্ষেত্রে Heap ব্যবহার করা হয়? *[17th NTRCA Lecturer (ICT) (CSE): 2023 CIT book 606 (ET: N/A)]*
+## 3. অথবা, (ক) Heap data structure কী? কোন ক্ষেত্রে Heap ব্যবহার করা হয়? *[17th NTRCA Lecturer (ICT) (CSE): 2023 CMPCT 606 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.)
 
@@ -5050,7 +5050,7 @@ Answer: (Answered in English, as required for IT topics.)
 
    ***Min Heap* — প্রতিটি parent তার child-দের চেয়ে ছোট, তাই সবচেয়ে ছোট উপাদানটি root-এ। **Priority Queue**, **Heap Sort** ও **Dijkstra**-র মতো অ্যালগরিদমে হিপ ব্যবহৃত হয়। (Diagram: GeeksforGeeks, "Heap Data Structure".)*
 
-## 4. Write down the properties of Max heap. Also write down the heapsort algorithm. *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 CIT book 686 (ET: N/A)]*
+## 4. Write down the properties of Max heap. Also write down the heapsort algorithm. *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 CMPCT 686 (ET: N/A)]*
 
 Answer:
 
@@ -5182,7 +5182,7 @@ Answer:
 
    *Heap sort repeatedly swaps the root with the last element, shrinks the heap by one and re-heapifies — giving O(n log n) with no extra memory. (Diagram: GeeksforGeeks, "Heap Sort".)*
 
-## 5. Given an array of 6 elements: \{15, 19, 10, 7, 17, 16\}. Draw heap tree and again draw the tree after deletion of element 7 from this tree. *[PGCB Assistant Engineer (CSE) 30.09.2021 CIT book 863 (ET: BUET)]*
+## 5. Given an array of 6 elements: \{15, 19, 10, 7, 17, 16\}. Draw heap tree and again draw the tree after deletion of element 7 from this tree. *[PGCB Assistant Engineer (CSE) 30.09.2021 CMPCT 863 (ET: BUET)]*
 
 Answer:
 
@@ -5267,7 +5267,7 @@ Answer:
    - The replacement may need to sift `up` (too large) or `down` (too small); deleting the `root` only ever needs sifting down.
    - Deletion costs `O(log n)` for the sift, plus `O(n)` to locate an arbitrary element — a heap cannot be searched efficiently.
 
-## 6. Binary tree টিকে heapify করুন যেন maximum heap -এ রূপান্তরিত হয়: *[NACTAR Assistant Instructor (ICT) 2020 CIT book 991 (ET: N/A)]*
+## 6. Binary tree টিকে heapify করুন যেন maximum heap -এ রূপান্তরিত হয়: *[NACTAR Assistant Instructor (ICT) 2020 CMPCT 991 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) The figure was not printed, so a standard example illustrates the general heapify method.
 
@@ -5348,7 +5348,7 @@ Answer: (Answered in English, as required for IT topics.) The figure was not pri
    Complexity
    - Building bottom-up this way is `O(n)`, not O(n log n), since most nodes sit near the bottom and sift down only a short distance. Building via n successive insertions would instead cost O(n log n).
 
-## 7. Heapify the MAX heap tree. *[PGCB Sub-Assistant Engineer (CSE) 2020 CIT book 1043, 1045 (ET: BUET)]*
+## 7. Heapify the MAX heap tree. *[PGCB Sub-Assistant Engineer (CSE) 2020 CMPCT 1043, 1045 (ET: BUET)]*
 
 Answer: The tree was not printed, so a standard example illustrates the general method.
 
@@ -5432,7 +5432,7 @@ Answer: The tree was not printed, so a standard example illustrates the general 
    - Only the first `⌊n/2⌋` nodes need processing; the rest are leaves.
    - Complexity is `O(n)` for the whole build, and `O(log n)` for a single sift down.
 
-## 8. Draw (max/min) heap binay tree using 11 nodes. *[DESCO Sub-Assistant Engineer (CSE) 2019 CIT book 1121 (ET: BUET)]*
+## 8. Draw (max/min) heap binay tree using 11 nodes. *[DESCO Sub-Assistant Engineer (CSE) 2019 CMPCT 1121 (ET: BUET)]*
 
 Answer: A heap with 11 nodes has 4 levels: levels 0, 1 and 2 are full (1 + 2 + 4 = 7 nodes) and the last level holds the remaining 4 nodes, filled from the left.
 
@@ -5512,7 +5512,7 @@ Answer: A heap with 11 nodes has 4 levels: levels 0, 1 and 2 are full (1 + 2 + 4
 
 # Hashing & Hash Tables (7)
 
-## 1. (b) What is hash table? What are the advantages of using hash table. *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Maintenance Engineer 30.05.2025 BTBX it book 65-66 (ET: BPSC)]*
+## 1. (b) What is hash table? What are the advantages of using hash table. *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Maintenance Engineer 30.05.2025 BTBX 65-66 (ET: BPSC)]*
 
 Answer:
 
@@ -5567,7 +5567,7 @@ Answer:
 
    *A hash table trades memory for speed: give it spare slots and it answers in constant time; let it fill up and it degrades towards a linear search. (Diagram: GeeksforGeeks, "Hashing Data Structure".)*
 
-## 2. (b) What is hash table? What are the advantages of using hash table? *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CIT book 1356 (ET: N/A)]*
+## 2. (b) What is hash table? What are the advantages of using hash table? *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CMPCT 1356 (ET: N/A)]*
 
 Answer:
 
@@ -5606,7 +5606,7 @@ Answer:
 
    *The hash function turns a key straight into an address, so lookup needs no searching at all — average **O(1)**. The price is that two keys can map to the same slot, which is a **collision**. (Diagram: GeeksforGeeks, "Hashing Data Structure".)*
 
-## 3. Consider a hash table of size 13 strong entries with integer keys. Suppose the hash function is h(k) = k \bmod 13. Insert in the given order entries with keys 10, 3, 6, 16, 17, 19 in to the hash table using linear probing to resolve collisions. Show all the work. *[Bangladesh Bank Assistant Programmer 03.02.2023 CIT book 434 (ET: BIBM)]*
+## 3. Consider a hash table of size 13 strong entries with integer keys. Suppose the hash function is h(k) = k \bmod 13. Insert in the given order entries with keys 10, 3, 6, 16, 17, 19 in to the hash table using linear probing to resolve collisions. Show all the work. *[Bangladesh Bank Assistant Programmer 03.02.2023 CMPCT 434 (ET: BIBM)]*
 
 Answer:
 
@@ -5682,7 +5682,7 @@ Answer:
    - `Primary clustering` is forming at indices 3–7 — linear probing packs colliding keys together, and that block attracts further collisions (17 collided with the already-displaced 16). `Quadratic probing` or `double hashing` avoid this.
    - Deletion needs a `tombstone` marker, not an empty slot, or the probe chain breaks.
 
-## 4. অথবা, Hashing বলতে কী বোঝায়? Hash ফাংশন গঠনের জন্যে যে কোনো তিনটি পদ্ধতি বিস্তারিত লিখুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 CIT book 623 (ET: N/A)]*
+## 4. অথবা, Hashing বলতে কী বোঝায়? Hash ফাংশন গঠনের জন্যে যে কোনো তিনটি পদ্ধতি বিস্তারিত লিখুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 623 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.)
 
@@ -5739,7 +5739,7 @@ Answer: (Answered in English, as required for IT topics.)
 
    ***Separate chaining** — একই index-এ একাধিক key এলে সেগুলো একটি linked list-এ জমা হয়। বিকল্প পদ্ধতি **open addressing** (linear probing, quadratic probing, double hashing)। (Diagram: GeeksforGeeks, "Separate Chaining Collision Handling".)*
 
-## 5. Separate chaining hash function math. *[Sonali & Janata Bank Ltd. Assistant Database Administrator 2022 CIT book 663 (ET: N/A)]*
+## 5. Separate chaining hash function math. *[Sonali & Janata Bank Ltd. Assistant Database Administrator 2022 CMPCT 663 (ET: N/A)]*
 
 Answer: The specific data was not printed, so a complete worked example is used.
 
@@ -5813,7 +5813,7 @@ Answer: The specific data was not printed, so a complete worked example is used.
 
    *Each bucket becomes the head of a list. Performance depends on the **load factor** α = n/m: while α stays small the lists stay short and lookup stays close to O(1). (Diagram: GeeksforGeeks, "Separate Chaining Collision Handling".)*
 
-## 6. Given Hash function h(x) = x\%11. Find the location of keys 22, 44, 73, 55, 18, 8, 31, 32. Use linear probing as collision resolution technique. *[JGTDSL Assistant Engineer (CSE) 08.10.2021 CIT book 859 (ET: N/A)]*
+## 6. Given Hash function h(x) = x\%11. Find the location of keys 22, 44, 73, 55, 18, 8, 31, 32. Use linear probing as collision resolution technique. *[JGTDSL Assistant Engineer (CSE) 08.10.2021 CMPCT 859 (ET: N/A)]*
 
 Answer:
 
@@ -5909,7 +5909,7 @@ Answer:
    - Two `clusters` have formed (indices 0–3 and 7–10): classic `primary clustering` — once a block forms, any key hashing into it must probe past the whole block (32 needed 4 probes for this reason).
    - `Quadratic probing` or `double hashing` would avoid these long runs; deletion needs a `tombstone` marker, not an empty slot.
 
-## 7. You are giving to store a set of objects and you want to use a data structure. Where the expected running time to search an item is O(1). Which data structure is suitable to serve your purpose? *[BCC Assistant Programmer 12.02.2021 CIT book 815 (ET: BUET)]*
+## 7. You are giving to store a set of objects and you want to use a data structure. Where the expected running time to search an item is O(1). Which data structure is suitable to serve your purpose? *[BCC Assistant Programmer 12.02.2021 CMPCT 815 (ET: BUET)]*
 
 Answer: The suitable data structure is a `hash table` (also called a hash map or dictionary).
 
@@ -5973,7 +5973,7 @@ Answer: The suitable data structure is a `hash table` (also called a hash map or
 
    *In a linear queue the rear eventually reaches the end of the array and refuses new items even though the slots at the front are free — the space is wasted. A circular queue wraps the pointers with `(rear + 1) % size`, so every freed slot comes back into use. That is why OS ready queues and device buffers are circular. (Diagram: GeeksforGeeks, "Introduction to Circular Queue".)*
 
-## 2. FIFO is used which data structure? *[BARI Assistant Maintenance Engineer 15.11.2025 CIT book 1452 (ET: N/A)]*
+## 2. FIFO is used which data structure? *[BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1452 (ET: N/A)]*
 
    Answer: **FIFO is used by the QUEUE data structure.**
 
@@ -6064,7 +6064,7 @@ Answer: The suitable data structure is a `hash table` (also called a hash map or
    - The general name for this structure is a **ring buffer**, and it is one of the most used structures in systems programming precisely because it is **fixed size, `O(1)` and never needs allocation**.
    - One trap: with only `front` and `rear`, "empty" and "full" both give `front == rear`. Implementations solve it by keeping a separate **`size` counter**, or by deliberately leaving **one slot unused**.
 
-## 4. What is a Circular Queue? Describe its implementation. *[BDCCL Assistant Engineer (Network) 2022 CIT book 743 (ET: N/A)]*
+## 4. What is a Circular Queue? Describe its implementation. *[BDCCL Assistant Engineer (Network) 2022 CMPCT 743 (ET: N/A)]*
 
    Answer: A circular queue is a linear data structure that uses a fixed-size array as if it were connected end-to-end. The rear pointer wraps back to index 0 after reaching the last index, so the queue reuses freed slots.
 
@@ -6101,7 +6101,7 @@ Answer: The suitable data structure is a `hash table` (also called a hash map or
 
    *Implementation is an ordinary array plus modulo arithmetic: `rear = (rear + 1) % size` on enqueue and `front = (front + 1) % size` on dequeue. Keeping one slot empty, or a separate counter, is what distinguishes "full" from "empty". (Diagram: GeeksforGeeks, "Introduction to Circular Queue".)*
 
-## 5. Circular Queue and Priority Queue কীভাবে কাজ করে? *[NESCO Junior Assistant Manager (ICT) 2021 CIT book 912-913 (ET: BUET)]*
+## 5. Circular Queue and Priority Queue কীভাবে কাজ করে? *[NESCO Junior Assistant Manager (ICT) 2021 CMPCT 912-913 (ET: BUET)]*
 
    Answer: (Answered in English, as required for IT topics.) Both are queues, but one changes **where** elements are stored and the other changes **which** element leaves first.
 
@@ -6164,7 +6164,7 @@ Answer: The suitable data structure is a `hash table` (also called a hash map or
    - A priority queue is an **abstract data type**, not a concrete structure: it is *defined* by "highest priority out first" and is usually *implemented* with a heap.
    - Strict priority scheduling can **starve** a low-priority process forever. The fix is **ageing** — slowly raising the priority of a process that has waited a long time.
 
-## 6. Queue is an abstract data structure. A queue is open at both its ends. One end is always used to insert data (enqueue) and the other is used to remove data (dequeue). Write the steps of Enqueue Operation of Queue. *[Sonali & Janata Bank Officer (IT) 2020 CIT book 983 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
+## 6. Queue is an abstract data structure. A queue is open at both its ends. One end is always used to insert data (enqueue) and the other is used to remove data (dequeue). Write the steps of Enqueue Operation of Queue. *[Sonali & Janata Bank Officer (IT) 2020 CMPCT 983 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
 
    Answer: A queue follows **FIFO** — the element inserted first is removed first. Insertion (**enqueue**) happens at the **rear**; removal (**dequeue**) happens at the **front**.
 
@@ -6242,7 +6242,7 @@ Answer: The suitable data structure is a `hash table` (also called a hash map or
 
 # Data Structure Fundamentals (6)
 
-## 1. (ক) ডাটা স্ট্রাকচার কী? Linear এবং non-linear data structures উদাহরণসহ ব্যাখ্যা করুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 CIT book 621 (ET: N/A)]*
+## 1. (ক) ডাটা স্ট্রাকচার কী? Linear এবং non-linear data structures উদাহরণসহ ব্যাখ্যা করুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 621 (ET: N/A)]*
 
    Answer: A data structure is a way of organizing and storing data in a computer so that it can be accessed and modified efficiently. It defines the relationship between data and the operations that can be performed on it.
 
@@ -6270,7 +6270,7 @@ Answer: The suitable data structure is a `hash table` (also called a hash map or
 
    ***Linear* — উপাদানগুলো একটির পর একটি সাজানো, প্রতিটির ঠিক একজন পূর্ববর্তী ও একজন পরবর্তী (Array, Stack, Queue, Linked List)। **Non-linear** — একটি উপাদানের সঙ্গে একাধিক উপাদান যুক্ত থাকতে পারে (Tree, Graph)। (Diagram: GeeksforGeeks, "Introduction to Data Structures".)*
 
-## 2. Linear Data Structure এবং Non Linear Data Structure বলতে কি বুঝায়? *[NWPGCL Assistant Manager(ICT) 2020 CIT book 1040 (ET: DPI)]*
+## 2. Linear Data Structure এবং Non Linear Data Structure বলতে কি বুঝায়? *[NWPGCL Assistant Manager(ICT) 2020 CMPCT 1040 (ET: DPI)]*
 
    Answer: (Answered in English, as required for IT topics.) The distinction is about **how the elements are arranged and connected**.
 
@@ -6324,7 +6324,7 @@ Answer: The suitable data structure is a `hash table` (also called a hash map or
 
    *স্মরণ রাখার সহজ সূত্র: **একটি সরলরেখায় সাজানো যায় কি না** — যায় মানে linear, না গেলে non-linear। (Diagram: GeeksforGeeks, "Introduction to Data Structures".)*
 
-## 3. What are the operations performed on a data structure? What is Prefix, Postfix and Infix operation? *[Sonali & Janata Bank Officer (IT/ICT) 2019 CIT book 1105 (ET: AUST)]*
+## 3. What are the operations performed on a data structure? What is Prefix, Postfix and Infix operation? *[Sonali & Janata Bank Officer (IT/ICT) 2019 CMPCT 1105 (ET: AUST)]*
 
    Answer:
 
@@ -6362,7 +6362,7 @@ Answer: The suitable data structure is a `hash table` (also called a hash map or
    - See `C` → output `C`.
    - End → pop `*`. Final: `AB+C*`.
 
-## 4. (b) Implement Array List using following integer value and show operational method of the following: 52, 50, 27, 66, 82. *[BPSC Assistant Programmer (ICT) 2019 CIT book 1139 (ET: N/A)]*
+## 4. (b) Implement Array List using following integer value and show operational method of the following: 52, 50, 27, 66, 82. *[BPSC Assistant Programmer (ICT) 2019 CMPCT 1139 (ET: N/A)]*
    i) Insert data into array list
    ii) Remove 27 from array list
    iii) Insert 99 into 2nd position
@@ -6403,7 +6403,7 @@ Answer: The suitable data structure is a `hash table` (also called a hash map or
    Value: [52,  99,  50,  66,  82]
    ```
 
-## 5. What is linear and Non-linear data structure? Write an example of data structure which represents logarithmic complexity? *[WZPDCL Assistant Engineer (CSE) 2019 CIT book 1150 (ET: KUET)]*
+## 5. What is linear and Non-linear data structure? Write an example of data structure which represents logarithmic complexity? *[WZPDCL Assistant Engineer (CSE) 2019 CMPCT 1150 (ET: KUET)]*
 
    Answer:
 
@@ -6459,7 +6459,7 @@ Answer: The suitable data structure is a `hash table` (also called a hash map or
 
    *Trees and graphs are the standard non-linear examples; a file system directory tree is the everyday one. (Diagram: GeeksforGeeks, "Introduction to Data Structures".)*
 
-## 6. Difference between linear and nonlinear data structure. *[Palli Sanchay Bank Assistant Database Administrator 2018 CIT book 1169 (ET: N/A)]*
+## 6. Difference between linear and nonlinear data structure. *[Palli Sanchay Bank Assistant Database Administrator 2018 CMPCT 1169 (ET: N/A)]*
 
    Answer:
 
@@ -6506,7 +6506,7 @@ Answer: The suitable data structure is a `hash table` (also called a hash map or
 
 # Tree Data Structures (BST, AVL, B-Tree, Heaps) (2)
 
-## 1. Compare an Interface and an Abstract Class in OOP. (05) *[BREB Assistant Programmer 21.12.2025 BTBX it book 314]*
+## 1. Compare an Interface and an Abstract Class in OOP. (05) *[BREB Assistant Programmer 21.12.2025 BTBX 314]*
 
 Answer: (This is an object-oriented programming question that appears inside the data-structures file.) Both achieve **abstraction** in Java, but they answer different design questions.
 
@@ -6552,7 +6552,7 @@ Answer: (This is an object-oriented programming question that appears inside the
     - Since **Java 8**, `default` methods let interfaces carry implementation, which narrows the gap — but the two hard differences remain: **an interface still has no constructor and no instance state.**
     - A practical rule: **start with an interface.** Move to an abstract class only when you find real code the implementations genuinely share.
 
-## 2. Explain Abstraction with a simple code example. *[Senior Officer (IT) 17.10.2015 BTBX it book 228-229]*
+## 2. Explain Abstraction with a simple code example. *[Senior Officer (IT) 17.10.2015 BTBX 228-229]*
 
 Answer: (This is an object-oriented programming question that appears inside the data-structures file.)
 
@@ -6635,7 +6635,7 @@ Answer: (This is an object-oriented programming question that appears inside the
 
 # Linear Data Structures (Arrays, Stacks, Queues, Linked Lists) (2)
 
-## 1. Different data structures are used based on how data needs to be accessed and processed. Compare Stack and Queue in terms of how they handle data. Then, provide two real-life scenarios — one where a Stack is the most appropriate solution, and one where a Queue would be more effective. *[Combined Bank Assistant Programmer 15.02.2024 BTBX it book 355 (ET: ANZA)]*
+## 1. Different data structures are used based on how data needs to be accessed and processed. Compare Stack and Queue in terms of how they handle data. Then, provide two real-life scenarios — one where a Stack is the most appropriate solution, and one where a Queue would be more effective. *[Combined Bank Assistant Programmer 15.02.2024 BTBX 355 (ET: ANZA)]*
 
 Answer:
     How They Handle Data:
@@ -6653,7 +6653,7 @@ Answer:
 
    *Pick by the operation you do most: random access by index → **array**; frequent insertion and deletion → **linked list**; last-in-first-out → **stack**; first-in-first-out → **queue**; ordered search → **BST**; key lookup → **hash table**. (Diagram: GeeksforGeeks, "Introduction to Data Structures".)*
 
-## 2. (a) Compare Stack and Queue in context with data structure. [5 marks] *[BPSC Assistant Maintenance Engineer 09.02.2024 BTBX it book 333-334 (ET: BPSC)]*
+## 2. (a) Compare Stack and Queue in context with data structure. [5 marks] *[BPSC Assistant Maintenance Engineer 09.02.2024 BTBX 333-334 (ET: BPSC)]*
 
 Answer: Both are **linear** structures and both are **abstract data types**. The whole difference is **which end an element leaves from**.
 

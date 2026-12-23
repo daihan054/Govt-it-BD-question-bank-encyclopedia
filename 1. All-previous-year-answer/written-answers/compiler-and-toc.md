@@ -82,7 +82,7 @@ Answer:
 
    *Both translate high-level source into something the machine can run; they differ only in **when** and **how much** they translate at a time. Hybrids exist: Java compiles to bytecode and then interprets or JIT-compiles it. (Diagram: GeeksforGeeks, "Compiler vs Interpreter".)*
 
-## 3. b) Write down the difference between Interpreter and Compiler? *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CIT book 1036 (ET: BUET)], [BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 CIT book 672 (ET: N/A)], [CAAB Assistant Programmer (AP) 2022 CIT book 725 (ET: N/A)], [PGCB Sub-Assistant Engineer (CSE) 30.09.2021 CIT book 865 (ET: BUET)], [Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)], [BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CIT book 678 (ET: N/A)]*
+## 3. b) Write down the difference between Interpreter and Compiler? *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CMPCT 1036 (ET: BUET)], [BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 CMPCT 672 (ET: N/A)], [CAAB Assistant Programmer (AP) 2022 CMPCT 725 (ET: N/A)], [PGCB Sub-Assistant Engineer (CSE) 30.09.2021 CMPCT 865 (ET: BUET)], [Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)], [BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 678 (ET: N/A)]*
 
 Answer: A compiler translates the WHOLE program into machine code before running it. An interpreter translates and executes ONE LINE at a time.
 
@@ -106,7 +106,7 @@ Answer: A compiler translates the WHOLE program into machine code before running
 
    *A **compiler** reads the whole program, reports every error together, and produces a separate executable — slow to build, fast to run, and the source need not be present afterwards (C, C++). An **interpreter** translates and runs **line by line**, stops at the first error, and needs the source and the interpreter every time — slower to run, but far easier to debug and test (Python, JavaScript, PHP). (Diagram: GeeksforGeeks, "Compiler vs Interpreter".)*
 
-## 4. (a) Difference between interpreter and compiler. Write down the phases of a compiler. *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 CIT book 488 (ET: N/A)]*
+## 4. (a) Difference between interpreter and compiler. Write down the phases of a compiler. *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 CMPCT 488 (ET: N/A)]*
 
 Answer:
 
@@ -161,7 +161,7 @@ Answer:
 
    *Six phases in two halves. The **front end** — lexical analysis (source → tokens), syntax analysis (tokens → parse tree), semantic analysis (type checking) — understands the program. The **back end** — intermediate code, optimisation, final code generation — produces the output. The **symbol table** and the **error handler** run alongside all six. (Diagram: GeeksforGeeks, "Phases of a Compiler".)*
 
-## 5. Define an Interpreted language. *[Titas Gas Assistant Engineer (CSE) 2021 CIT book 823 (ET: BUET)]*
+## 5. Define an Interpreted language. *[Titas Gas Assistant Engineer (CSE) 2021 CMPCT 823 (ET: BUET)]*
 
 Answer: An interpreted language is a programming language whose programs are executed directly by an interpreter, which reads and runs the source code one statement at a time, without producing a separate compiled executable file.
 
@@ -184,7 +184,7 @@ Answer: An interpreted language is a programming language whose programs are exe
 
    *An interpreted language is one whose standard implementation **executes the source directly** rather than compiling it to a native binary first. The property belongs to the implementation, not the language — there are C interpreters and Python compilers. (Diagram: GeeksforGeeks, "Compiler vs Interpreter".)*
 
-## 6. Difference between compiler and interpreter with example? *[Bangladesh Competition Commission Programmer 2019 CIT book 1059 (ET: DU)]*
+## 6. Difference between compiler and interpreter with example? *[Bangladesh Competition Commission Programmer 2019 CMPCT 1059 (ET: DU)]*
 
 Answer:
 
@@ -222,7 +222,7 @@ Answer:
 
    *Examples to quote: compiled — **C, C++, Go, Rust**; interpreted — **Python, JavaScript, Ruby, PHP**; hybrid — **Java, C#**. (Diagram: GeeksforGeeks, "Compiler vs Interpreter".)*
 
-## 7. Compiler and Interpreter-এর মধ্যে পার্থক্য লিখুন। *[16th NTRCA Lecturer (ICT) (CSE): 2019 CIT book 1080 (ET: N/A)]*
+## 7. Compiler and Interpreter-এর মধ্যে পার্থক্য লিখুন। *[16th NTRCA Lecturer (ICT) (CSE): 2019 CMPCT 1080 (ET: N/A)]*
 
 Answer:
 
@@ -246,7 +246,7 @@ Answer:
 
    ***Compiler** — পুরো প্রোগ্রাম একবারে অনুবাদ করে, সব ভুল একসঙ্গে জানায়, আলাদা executable তৈরি করে; চালানো দ্রুত। **Interpreter** — এক লাইন করে অনুবাদ ও চালায়, প্রথম ভুলেই থেমে যায়, আলাদা ফাইল তৈরি করে না; চালানো ধীর কিন্তু ডিবাগ করা সহজ। (Diagram: GeeksforGeeks, "Compiler vs Interpreter".)*
 
-## 8. Difference between Interpreter and Compiler. *[Palli Sanchay Bank Assistant Database Administrator 2018 CIT book 1169 (ET: N/A)]*
+## 8. Difference between Interpreter and Compiler. *[Palli Sanchay Bank Assistant Database Administrator 2018 CMPCT 1169 (ET: N/A)]*
 
 Answer:
 
@@ -272,7 +272,7 @@ Answer:
 
 # Regular Expressions & Finite Automata (7)
 
-## 1. Which one of the following regular expressions represents the language: The set of all binary strings having two consecutive 0's and two consecutive 1's? Explain why? *[BITAC Assistant Programmer 27.10.2023 CIT book 561 (ET: BUTEX)]*
+## 1. Which one of the following regular expressions represents the language: The set of all binary strings having two consecutive 0's and two consecutive 1's? Explain why? *[BITAC Assistant Programmer 27.10.2023 CMPCT 561 (ET: BUTEX)]*
 
 Answer: The correct regular expression is
 
@@ -298,7 +298,7 @@ Answer: The correct regular expression is
 
    - Note that the two terms overlap: a string like `001100` matches both. Overlap is harmless in a union.
 
-## 2. Which one of the following regular expressions represents the language: the set of all binary strings having two consecutive 0s and two consecutive 1s? *[BPDB Assistant Engineer (CSE) 24.02.2023 CIT book 448 (ET: BUET)]*
+## 2. Which one of the following regular expressions represents the language: the set of all binary strings having two consecutive 0s and two consecutive 1s? *[BPDB Assistant Engineer (CSE) 24.02.2023 CMPCT 448 (ET: BUET)]*
    a. (0+1)^*0011(0+1)^* + (0+1)^*1100(0+1)^*
    b. (0+1)^*(00(0+1)^*11 + 11(0+1)^*00)(0+1)^*
    c. (0+1)^*00(0+1)^* + (0+1)^*11(0+1)^*
@@ -328,7 +328,7 @@ Answer: The options were not printed with the question. The standard answer to t
 
    - A common wrong answer is `(0+1)* 00 (0+1)* 11 (0+1)*` alone. It rejects `1100`, which does contain both patterns, so it is incomplete.
 
-## 3. Design a DFA to accept floating-point numbers of the form +/- n or +/- n.m, where n and m are decimal integers (non-empty strings over the digits \{0, 1, 2, 3, 4, 5, 6, 7, 8, 9\}). *[EGCB Assistant Engineer (CSE) 2022 CIT book 717 (ET: BUET)]*
+## 3. Design a DFA to accept floating-point numbers of the form +/- n or +/- n.m, where n and m are decimal integers (non-empty strings over the digits \{0, 1, 2, 3, 4, 5, 6, 7, 8, 9\}). *[EGCB Assistant Engineer (CSE) 2022 CMPCT 717 (ET: BUET)]*
 
 Answer: The language is: an optional sign, then one or more digits, then optionally a dot followed by one or more digits.
 
@@ -378,7 +378,7 @@ Answer: The language is: an optional sign, then one or more digits, then optiona
    - `12` : q0 →(1)→ q2 →(2)→ q2. Ends in q2 → accepted.
    - `12.` : ends in q3, not a final state → rejected, correctly.
 
-## 4. Draw the state diagram of deterministic Finite Automata (DFA), which accepts set of all strings over \{0, 1\} which interpreted as binary number is divisible by 4. *[RAKUB Programmer (PO) 12.10.2021 CIT book 851 (ET: N/A)]*
+## 4. Draw the state diagram of deterministic Finite Automata (DFA), which accepts set of all strings over \{0, 1\} which interpreted as binary number is divisible by 4. *[RAKUB Programmer (PO) 12.10.2021 CMPCT 851 (ET: N/A)]*
 
 Answer: A binary number is divisible by 4 exactly when its last TWO bits are `00`. So the DFA only has to remember the last two bits it has read.
 
@@ -436,7 +436,7 @@ Answer: A binary number is divisible by 4 exactly when its last TWO bits are `00
    Regular expression: `(0 + 1)* 00 + 0*`
    - Any string ending in `00`, plus the strings made only of 0s (including the empty string).
 
-## 5. State diagram of DFA using binary strings having 0 with multiple of 3 on input \{0,1\}. Also showing regular expression. *[6 Banks & Financial Institutions Assistant Programmer 2021 CIT book 836-837 (ET: N/A)], [Janata Bank Assistant System Administrator 2021 CIT book 938 (ET: N/A)]*
+## 5. State diagram of DFA using binary strings having 0 with multiple of 3 on input \{0,1\}. Also showing regular expression. *[6 Banks & Financial Institutions Assistant Programmer 2021 CMPCT 836-837 (ET: N/A)], [Janata Bank Assistant System Administrator 2021 CMPCT 938 (ET: N/A)]*
 
 Answer: The language is all binary strings in which the NUMBER OF 0s is a multiple of 3 (0, 3, 6, 9, ...). Three states are needed, one for each remainder when the count of 0s is divided by 3.
 
@@ -493,7 +493,7 @@ Answer: The language is all binary strings in which the NUMBER OF 0s is a multip
    - `101101` has two 0s → ends in q2 → rejected.
    - `010010` has three 0s → ends in q0 → accepted.
 
-## 6. Design a finite automaton for an elevator. The elevator can be at one of two floors: Ground or First. There is one button that controls the elevator, and it has two values: Up or Down. Also, there are two lights in the elevator that indicate the current floor: Red for Ground and Green for First. *[SGFL Assistant General Engineer 2021 CIT book 937 (ET: BUET)]*
+## 6. Design a finite automaton for an elevator. The elevator can be at one of two floors: Ground or First. There is one button that controls the elevator, and it has two values: Up or Down. Also, there are two lights in the elevator that indicate the current floor: Red for Ground and Green for First. *[SGFL Assistant General Engineer 2021 CMPCT 937 (ET: BUET)]*
 
 Answer: This is a Moore machine — the output (the light) depends only on the current state, not on the input.
 
@@ -537,7 +537,7 @@ Answer: This is a Moore machine — the output (the light) depends only on the c
    - The self-loops matter: pressing Down on the ground floor or Up on the first floor is a legal input that simply leaves the elevator where it is. Without them the automaton would be incomplete.
    - As a Mealy machine the output would be written on the arrows instead of the states, but a Moore machine matches this problem better because the light shows the FLOOR, not the button press.
 
-## 7. What are the components of finite automation model? Difference between DFA and NFA. *[Sonali & Janata Bank Officer (IT/ICT) 2019 CIT book 1103-1104 (ET: AUST)]*
+## 7. What are the components of finite automation model? Difference between DFA and NFA. *[Sonali & Janata Bank Officer (IT/ICT) 2019 CMPCT 1103-1104 (ET: AUST)]*
 
 Answer:
 
@@ -677,7 +677,7 @@ Answer: To prove ambiguity, two different parse trees must be produced for the s
    Why this matters in practice
    - A compiler using this grammar could not decide whether `2 + 3 * 4` means 14 or 20. Ambiguous grammars are therefore unusable for parsing, and the grammar must be rewritten with precedence levels (`E → E + T | T`, `T → T * F | F`, `F → id`) before a parser can be built from it.
 
-## 3. Draw a derivation tree for the string “bab” from the CFG given by- S \to bSb \mid a \mid b *[BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 CIT book 877-878 (ET: BUET)]*
+## 3. Draw a derivation tree for the string “bab” from the CFG given by- S \to bSb \mid a \mid b *[BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 CMPCT 877-878 (ET: BUET)]*
 
 Answer:
 
@@ -713,7 +713,7 @@ Answer:
 
    *The start symbol sits at the root, every internal node is a non-terminal expanded by one production, and reading the **leaves left to right** gives the derived string. (Diagram: GeeksforGeeks, "Derivation Tree".)*
 
-## 4. How CFG to represent a palindrome number? *[JGTDSL Assistant Engineer (CSE) 08.10.2021 CIT book 858 (ET: N/A)]*
+## 4. How CFG to represent a palindrome number? *[JGTDSL Assistant Engineer (CSE) 08.10.2021 CMPCT 858 (ET: N/A)]*
 
 Answer: A palindrome reads the same forwards and backwards. The grammar is built by adding the SAME symbol at both ends at every step, which is exactly what a context-free grammar can do and a regular expression cannot.
 
@@ -757,7 +757,7 @@ Answer: A palindrome reads the same forwards and backwards. The grammar is built
 
    *A palindrome language needs a **context-free grammar** and a **pushdown automaton** — a finite automaton cannot do it, because checking that the second half mirrors the first requires unbounded memory. That is the standard proof that CFGs are strictly more powerful than regular expressions. (Diagram: GeeksforGeeks, "Chomsky Hierarchy in Theory of Computation".)*
 
-## 5. Context free Grammar: (like as....) *[PGCB Assistant Engineer (CSE) 30.09.2021 CIT book 864 (ET: BUET)]*
+## 5. Context free Grammar: (like as....) *[PGCB Assistant Engineer (CSE) 30.09.2021 CMPCT 864 (ET: BUET)]*
 
 Answer: The question is incomplete — the grammar referenced ("like as....") was not captured. Below is a general treatment of context-free grammar and ambiguity.
 
@@ -823,7 +823,7 @@ Answer: The question is incomplete — the grammar referenced ("like as....") wa
 
 # Lexical Analysis & Compiler Phases (5)
 
-## 1. (a) How does a compiler handle comments in source code? *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 CIT book 483 (ET: N/A)]*
+## 1. (a) How does a compiler handle comments in source code? *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 CMPCT 483 (ET: N/A)]*
 
 Answer: Comments are removed during lexical analysis, the very first phase of the compiler. They never reach the parser and never appear in the generated code.
 
@@ -850,7 +850,7 @@ Answer: Comments are removed during lexical analysis, the very first phase of th
 
    *Comments never reach the compiler proper. The **lexical analyser** (or the preprocessor, in C) strips them along with whitespace while producing the token stream, so by the time the parser runs they no longer exist. That is why a comment can never cause a syntax error — unless the comment itself is unterminated. (Diagram: GeeksforGeeks, "Phases of a Compiler".)*
 
-## 2. What is the total number of tokens that will be generated by the logical analyzer for the C statement given below? You can disigned the spaces: *[BPDB Assistant Engineer (CSE) 24.02.2023 CIT book 447 (ET: BUET)]*
+## 2. What is the total number of tokens that will be generated by the logical analyzer for the C statement given below? You can disigned the spaces: *[BPDB Assistant Engineer (CSE) 24.02.2023 CMPCT 447 (ET: BUET)]*
    Power=bpdb*(nuclear+coal+hydro)
 
 Answer: The C statement was not printed with the question, so the counting method is shown on a representative statement.
@@ -888,7 +888,7 @@ Answer: The C statement was not printed with the question, so the counting metho
 
    *The lexical analyser groups characters into **tokens** — keywords, identifiers, constants, operators and punctuation. `int a = b + 10;` yields nine: `int`, `a`, `=`, `b`, `+`, `10`, `;` … counting each operator and separator individually is exactly what these questions test. (Diagram: GeeksforGeeks, "Phases of a Compiler".)*
 
-## 3. Why we optimize algorithm when it runs in compile time? *[JGTDSL Assistant Engineer (CSE) 08.10.2021 CIT book 858 (ET: N/A)]*
+## 3. Why we optimize algorithm when it runs in compile time? *[JGTDSL Assistant Engineer (CSE) 08.10.2021 CMPCT 858 (ET: N/A)]*
 
 Answer: Code optimization is done at COMPILE time because it is a one-time cost that pays off on every single run of the program.
 
@@ -910,7 +910,7 @@ Answer: Code optimization is done at COMPILE time because it is a one-time cost 
    - Balance to note: heavy optimization makes compilation slower and can make debugging harder, since the generated code no longer matches the source line by line. This is why compilers offer levels such as `-O0` for development and `-O2` or `-O3` for release builds.
    - JIT compilers do optimize at run time, but only because they can observe actual execution behaviour — a different trade-off, not a replacement.
 
-## 4. Explain Semantic Error in a context of Compiler. *[SGFL Assistant General Engineer 2021 CIT book 935 (ET: BUET)]*
+## 4. Explain Semantic Error in a context of Compiler. *[SGFL Assistant General Engineer 2021 CMPCT 935 (ET: BUET)]*
 
 Answer: A semantic error is an error of MEANING. The statement follows the grammar of the language correctly, so it passes syntax analysis, but it makes no sense according to the language's rules. It is caught in the third phase of the compiler, semantic analysis.
 
@@ -946,7 +946,7 @@ Answer: A semantic error is an error of MEANING. The statement follows the gramm
 
    *A **semantic error** is one the **semantic analysis** phase catches: the program is grammatically perfect but meaningless — assigning a string to an int, calling an undeclared function, passing the wrong number of arguments, using an undeclared variable. Syntax analysis has already passed by then; the sentence is well formed but does not mean anything legal. (Diagram: GeeksforGeeks, "Phases of a Compiler".)*
 
-## 5. (খ) Parsing কী? Top-down parsing and bottom-up parsing সম্পর্কে লিখুন। *[16th NTRCA Lecturer (ICT) (CSE): 2019 CIT book 1070 (ET: N/A)]*
+## 5. (খ) Parsing কী? Top-down parsing and bottom-up parsing সম্পর্কে লিখুন। *[16th NTRCA Lecturer (ICT) (CSE): 2019 CMPCT 1070 (ET: N/A)]*
 
 Answer: Parsing, or syntax analysis, is the second phase of a compiler. It takes the token stream from the lexical analyzer and checks whether it can be produced by the grammar of the language, building a parse tree in the process. If no tree can be built, a syntax error is reported.
 
@@ -983,7 +983,7 @@ Answer: Parsing, or syntax analysis, is the second phase of a compiler. It takes
 
 # Linker & Loader (1)
 
-## 1. (b) What are the tasks of linker and loader? Describe briefly using examples. *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 CIT book 479 (ET: N/A)]*
+## 1. (b) What are the tasks of linker and loader? Describe briefly using examples. *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 CMPCT 479 (ET: N/A)]*
 
 Answer: The linker and the loader are the last two system programs in the path from source code to a running process.
 
@@ -1057,7 +1057,7 @@ Answer: The linker and the loader are the last two system programs in the path f
 
 # Compiler Design & Theory of Computation (1)
 
-## 1. Write difference between compiler and interpreter. *[ICB Asset Management Company Ltd. Assistant Programmer 01.01.2024 BTBX it book 317 (ET: FBS, DU)]*
+## 1. Write difference between compiler and interpreter. *[ICB Asset Management Company Ltd. Assistant Programmer 01.01.2024 BTBX 317 (ET: FBS, DU)]*
 
    Answer: Both compilers and interpreters translate high-level source code into machine-executable instructions, but they differ in their execution model.
 

@@ -432,84 +432,84 @@ for (int i = 0; i < a.length; i++) {
 *Source (GfG): Differences Between JDK, JRE and JVM, How JVM Works – JVM Architecture — https://www.geeksforgeeks.org/java/differences-jdk-jre-jvm/, https://www.geeksforgeeks.org/jvm-works-jvm-architecture/, https://www.geeksforgeeks.org/java/how-jvm-works-jvm-architecture/, https://www.geeksforgeeks.org/java/difference-equals-method-java/, https://www.geeksforgeeks.org/java/autoboxing-unboxing-java/, https://www.geeksforgeeks.org/java/garbage-collection-java/*
 
 **Previous MCQ questions:**
-- **Which of the following statements about abstract classes and interfaces in Java is correct?** *[Combined Bank Senior Officer (IT) 17.05.2024 CIT book 7 (ET: BIBM)]*
-- **Which of the following correctly describes the meaning of "Class", "&&", and "&" in Java?** *[Combined Bank Senior Officer (IT) 17.05.2024 CIT book 7 (ET: BIBM)]*
-- **What is Java's machine code?** *[Combined Bank Senior Officer (IT) 17.05.2024 CIT book 7 (ET: BIBM)]*
-- **What type of variable should be used to store data that is important throughout an object's lifespan?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 14 (ET: BIBM)]*
-- **A collection of objects that use common structure and a common behavior is knownas-** *[Combined Bank Officer (IT) 04.10.2024 CIT book 16 (ET: BIBM)]*
-- **The following method, which is intended to find the maximum element of the parameter array, is incorrect.** *[Combined Bank Officer (IT) 04.10.2024 CIT book 17 (ET: BIBM)]*
-- **Read the following statement in a Java program that compiles and executes-** *[Combined Bank Officer (IT) 04.10.2024 CIT book 17 (ET: BIBM)]*
-- **What is the output of this Java program?** *[Combined Bank Assistant Programmer 09.02.2024 CIT book 20 (ET: BIBM)], [Combined 4 Bank Assistant Programmer (AP) 2020 CIT book 154 (ET: DU)]*
-- **Interfaces in Java are meant to be-** *[Combined Bank Assistant Programmer 09.02.2024 CIT book 20 (ET: BIBM)], [Combined 4 Bank Assistant Programmer (AP) 2020 CIT book 155 (ET: DU)]*
-- **What is the result of compiling and running the following code?** *[Bangladesh Bank Assistant Programmer 03.02.2023 CIT book 27 (ET: BIBM)]*
-- **What are the inbuit classes?** *[BCC Assistant Programmer 11.11.2023 CIT book 35 (ET: N/A)]*
-- **What is syntax for call static method in class?** *[BCC Assistant Programmer 11.11.2023 CIT book 36 (ET: N/A)]*
-- **What does runFinalize() do?** *[BCC Assistant Programmer 11.11.2023 CIT book 36 (ET: N/A)]*
-- **Find the correct output: System.out.print('D' + 'E'+ 'F');** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 129 (ET: N/A)]*
-- **Find the output of the following code:** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 130 (ET: N/A)]*
-- **Java Virtual Machine is-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 102 (ET: N/A)]*
-- **Which of the following is not a method of the Thread class?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 84 (ET: N/A)]*
-- **Which of the following statements is correct regarding abstract classes?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 84 (ET: N/A)]*
-- **What is the output of this Java program?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 85 (ET: N/A)]*
-- **Converting a primitive type data into its corresponding wrapper class object instance is called-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 86 (ET: N/A)]*
-- **Which information is not correct for any constructor of a java class?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 164 (ET: N/A)]*
-- **What is the output of this Java program?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 167 (ET: N/A)]*
-- **Which of the following statements is/are true about Inheritance in Java?** *[Combined 4 Bank Assistant Programmer (AP) 2020 CIT book 155 (ET: DU)]*
-- **Which of the followings can be used in a Java Server Page (JSP) page?** *[Combined 4 Bank Assistant Programmer (AP) 2020 CIT book 155 (ET: DU)]*
-- **Which of the following statements is not true for Java Language?** *[Combined 4 Bank Assistant Programmer (AP) 2020 CIT book 155 (ET: DU)]*
-- **Find the output of following Java code line: System.out.println (math.floor (-7.4)** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CIT book 208 (ET: AUST)]*
-- **Which of the following is not an operator in Java?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CIT book 208 (ET: AUST)]*
-- **In Java, which operator is used to create an object?** *[Probashi Kallyan Bank Assistant Programmer: 2019 CIT book 216 (ET: AUST)]*
-- **Which of the following produce an answer that is closest in value to a double, d, while not being greater than d?** *[Probashi Kallyan Bank Assistant Programmer 2018 CIT book 236 (ET: N/A)], [Combined Bank Maintenance Engineer 2018 CIT book 229 (ET: N/A)]*
-- **Which keyword must be used to inherit class in java?** *[Probashi Kallyan Bank Assistant Programmer 2018 CIT book 236 (ET: N/A)]*
-- **A class that is inherited in java is called a ________.** *[Probashi Kallyan Bank Assistant Programmer 2018 CIT book 236 (ET: N/A)]*
-- **Which one of these interfaces is implemented by thread class?** *[Probashi Kallyan Bank Assistant Programmer 2018 CIT book 237 (ET: N/A)]*
-- **In java, which operator is used to create an object?** *[Probashi Kallyan Bank Assistant Programmer 2018 CIT book 237 (ET: N/A)]*
-- **In java, which one will be used for comprising whether the two String object str1 and str2 are same?** *[Probashi Kallyan Bank Assistant Programmer 2018 CIT book 238 (ET: N/A)]*
-- **Which of these data types is used by operating system to manage the Recursion in Java?** *[Combined Bank Senior Officer (IT) 2018 CIT book 220 (ET: DU)]*
-- **Which of the following is an incorrect statement about packages?** *[Combined Bank Senior Officer (IT) 2018 CIT book 220 (ET: DU)]*
-- **Multiple inheritances in Java can be implemented using which of the following?** *[Combined Bank Senior Officer (IT) 2018 CIT book 220 (ET: DU)]*
-- **Which component is used to compile, debug and execute in Java program?** *[Combined Bank Senior Officer (IT) 2018 CIT book 220 (ET: DU)]*
-- **int C=10; System.out.println(C--); gives a output of-** *[Combined Bank Senior Officer (IT) 2018 CIT book 224 (ET: DU)]*
-- **In java, which operator is used to create an object?** *[Combined Bank Maintenance Engineer 2018 CIT book 228 (ET: N/A)]*
-- **Which of the keywords can be used in a subclass to call the constructor of superclass?** *[Combined 3 Bank Assistant Programmer 2018 CIT book 230 (ET: N/A)]*
-- **Which of the following is a valid declaration of an object of class Box?** *[Combined 3 Bank Assistant Programmer 2018 CIT book 232 (ET: N/A)]*
-- **In Java, which operator is used to create an object-** *[Sonali Bank Limited Assistant Programmer 2016 CIT book 252 (ET: N/A)]*
-- **A class that is inherited in java is called a ________.** *[Sonali Bank Limited Assistant Programmer 2016 CIT book 252 (ET: N/A)]*
-- **In Java, which operator is used to create an object?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 CIT book 251 (ET: N/A)]*
-- **Java source code is compiled into ________** *[BREB Assistant General Manager (IT) 2016 CIT book 256 (ET: N/A)]*
-- **Which one of these lists contains only Java programming language keywords?** *[Bangladesh Bank Assistant Programmer 2011 CIT book 272 (ET: N/A)]*
-- **Which method must be defined by a class implementing java.lang.Runnable interface?** *[Bangladesh Bank Assistant Programmer 2011 CIT book 272 (ET: N/A)]*
+- **Which of the following statements about abstract classes and interfaces in Java is correct?** *[Combined Bank Senior Officer (IT) 17.05.2024 CMPCT 7 (ET: BIBM)]*
+- **Which of the following correctly describes the meaning of "Class", "&&", and "&" in Java?** *[Combined Bank Senior Officer (IT) 17.05.2024 CMPCT 7 (ET: BIBM)]*
+- **What is Java's machine code?** *[Combined Bank Senior Officer (IT) 17.05.2024 CMPCT 7 (ET: BIBM)]*
+- **What type of variable should be used to store data that is important throughout an object's lifespan?** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 14 (ET: BIBM)]*
+- **A collection of objects that use common structure and a common behavior is knownas-** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 16 (ET: BIBM)]*
+- **The following method, which is intended to find the maximum element of the parameter array, is incorrect.** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 17 (ET: BIBM)]*
+- **Read the following statement in a Java program that compiles and executes-** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 17 (ET: BIBM)]*
+- **What is the output of this Java program?** *[Combined Bank Assistant Programmer 09.02.2024 CMPCT 20 (ET: BIBM)], [Combined 4 Bank Assistant Programmer (AP) 2020 CMPCT 154 (ET: DU)]*
+- **Interfaces in Java are meant to be-** *[Combined Bank Assistant Programmer 09.02.2024 CMPCT 20 (ET: BIBM)], [Combined 4 Bank Assistant Programmer (AP) 2020 CMPCT 155 (ET: DU)]*
+- **What is the result of compiling and running the following code?** *[Bangladesh Bank Assistant Programmer 03.02.2023 CMPCT 27 (ET: BIBM)]*
+- **What are the inbuit classes?** *[BCC Assistant Programmer 11.11.2023 CMPCT 35 (ET: N/A)]*
+- **What is syntax for call static method in class?** *[BCC Assistant Programmer 11.11.2023 CMPCT 36 (ET: N/A)]*
+- **What does runFinalize() do?** *[BCC Assistant Programmer 11.11.2023 CMPCT 36 (ET: N/A)]*
+- **Find the correct output: System.out.print('D' + 'E'+ 'F');** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CMPCT 129 (ET: N/A)]*
+- **Find the output of the following code:** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CMPCT 130 (ET: N/A)]*
+- **Java Virtual Machine is-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CMPCT 102 (ET: N/A)]*
+- **Which of the following is not a method of the Thread class?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CMPCT 84 (ET: N/A)]*
+- **Which of the following statements is correct regarding abstract classes?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CMPCT 84 (ET: N/A)]*
+- **What is the output of this Java program?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CMPCT 85 (ET: N/A)]*
+- **Converting a primitive type data into its corresponding wrapper class object instance is called-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CMPCT 86 (ET: N/A)]*
+- **Which information is not correct for any constructor of a java class?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CMPCT 164 (ET: N/A)]*
+- **What is the output of this Java program?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CMPCT 167 (ET: N/A)]*
+- **Which of the following statements is/are true about Inheritance in Java?** *[Combined 4 Bank Assistant Programmer (AP) 2020 CMPCT 155 (ET: DU)]*
+- **Which of the followings can be used in a Java Server Page (JSP) page?** *[Combined 4 Bank Assistant Programmer (AP) 2020 CMPCT 155 (ET: DU)]*
+- **Which of the following statements is not true for Java Language?** *[Combined 4 Bank Assistant Programmer (AP) 2020 CMPCT 155 (ET: DU)]*
+- **Find the output of following Java code line: System.out.println (math.floor (-7.4)** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CMPCT 208 (ET: AUST)]*
+- **Which of the following is not an operator in Java?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CMPCT 208 (ET: AUST)]*
+- **In Java, which operator is used to create an object?** *[Probashi Kallyan Bank Assistant Programmer: 2019 CMPCT 216 (ET: AUST)]*
+- **Which of the following produce an answer that is closest in value to a double, d, while not being greater than d?** *[Probashi Kallyan Bank Assistant Programmer 2018 CMPCT 236 (ET: N/A)], [Combined Bank Maintenance Engineer 2018 CMPCT 229 (ET: N/A)]*
+- **Which keyword must be used to inherit class in java?** *[Probashi Kallyan Bank Assistant Programmer 2018 CMPCT 236 (ET: N/A)]*
+- **A class that is inherited in java is called a ________.** *[Probashi Kallyan Bank Assistant Programmer 2018 CMPCT 236 (ET: N/A)]*
+- **Which one of these interfaces is implemented by thread class?** *[Probashi Kallyan Bank Assistant Programmer 2018 CMPCT 237 (ET: N/A)]*
+- **In java, which operator is used to create an object?** *[Probashi Kallyan Bank Assistant Programmer 2018 CMPCT 237 (ET: N/A)]*
+- **In java, which one will be used for comprising whether the two String object str1 and str2 are same?** *[Probashi Kallyan Bank Assistant Programmer 2018 CMPCT 238 (ET: N/A)]*
+- **Which of these data types is used by operating system to manage the Recursion in Java?** *[Combined Bank Senior Officer (IT) 2018 CMPCT 220 (ET: DU)]*
+- **Which of the following is an incorrect statement about packages?** *[Combined Bank Senior Officer (IT) 2018 CMPCT 220 (ET: DU)]*
+- **Multiple inheritances in Java can be implemented using which of the following?** *[Combined Bank Senior Officer (IT) 2018 CMPCT 220 (ET: DU)]*
+- **Which component is used to compile, debug and execute in Java program?** *[Combined Bank Senior Officer (IT) 2018 CMPCT 220 (ET: DU)]*
+- **int C=10; System.out.println(C--); gives a output of-** *[Combined Bank Senior Officer (IT) 2018 CMPCT 224 (ET: DU)]*
+- **In java, which operator is used to create an object?** *[Combined Bank Maintenance Engineer 2018 CMPCT 228 (ET: N/A)]*
+- **Which of the keywords can be used in a subclass to call the constructor of superclass?** *[Combined 3 Bank Assistant Programmer 2018 CMPCT 230 (ET: N/A)]*
+- **Which of the following is a valid declaration of an object of class Box?** *[Combined 3 Bank Assistant Programmer 2018 CMPCT 232 (ET: N/A)]*
+- **In Java, which operator is used to create an object-** *[Sonali Bank Limited Assistant Programmer 2016 CMPCT 252 (ET: N/A)]*
+- **A class that is inherited in java is called a ________.** *[Sonali Bank Limited Assistant Programmer 2016 CMPCT 252 (ET: N/A)]*
+- **In Java, which operator is used to create an object?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 CMPCT 251 (ET: N/A)]*
+- **Java source code is compiled into ________** *[BREB Assistant General Manager (IT) 2016 CMPCT 256 (ET: N/A)]*
+- **Which one of these lists contains only Java programming language keywords?** *[Bangladesh Bank Assistant Programmer 2011 CMPCT 272 (ET: N/A)]*
+- **Which method must be defined by a class implementing java.lang.Runnable interface?** *[Bangladesh Bank Assistant Programmer 2011 CMPCT 272 (ET: N/A)]*
 
 **Previous Written questions:**
-- **Write a Java Code which return a value.** *[Islami Bank PLC Quality Assurance (QA) Engineer 14.03.2025 CIT book 1334 (ET: BUET)]*
-- **Write a Java Code....** *[Islami Bank PLC Quality Assurance (QA) Engineer 14.03.2025 CIT book 1334 (ET: BUET)]*
-- **অথবা, (ক) ‘Static’ কীওয়ার্ডটি ব্যাখ্যা করার জন্যে Static Variable এবং Static Method ব্যবহার করে একটি প্রোগ্রাম লিখুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CIT book 620 (ET: N/A)]*
-- **Write a java program to counting the vowel and consonant into a given strings.** *[BOF Assistant Programmer 2022 CIT book 735 (ET: MIST)]*
-- **In Java program. Write the method in given box for the Electric bill calculation if unit is less then 100 then unit rate 4.0 take and after 100-unit rate is 5.50 and reaming unit rate is 6.00. [Bill rate 4.0 if unit<=100, Bill rate 5.50 if (unit>100 && unit<=200), Bill rate 6.00 for remaining units.]** *[BPDB Assistant Engineer (CSE) 2021 CIT book 816-817 (ET: BUET)]*
-- **C# language এর একটি প্রোগ্রাম লিখুন?** *[PGCB Sub-Assistant Engineer (CSE) 2020 CIT book 1046 (ET: BUET)]*
-- **Write a java program using 2D array and array output will be-** *[Bangladesh Water Development Board Assistant Programmer 2018 CIT book 1191 (ET: N/A)]*
-- **Write simple Java program to convert string into camel case and display camel case string.** *[Bangladesh Water Development Board Assistant Programmer 2018 CIT book 1191-1192 (ET: N/A)]*
-- **What does run Finalization do?** *[BCC Assistant Programmer 11.11.2023 CIT book 547 (ET: N/A)]*
-- **What syntax is used for calling static methods in class?** *[BCC Assistant Programmer 11.11.2023 CIT book 548 (ET: N/A)]*
-- **Where will be the most chance of the grabage collector being invoked?** *[BDCCL Assistant Manager (Cyber Security) 14.10.2022 CIT book 756 (ET: N/A)]*
-- **What are the difference among JDK, JRE and JVM?** *[Islami Bank Bangladesh Limited Officer (Software Engineer) 2019 CIT book 1098 (ET: N/A)]*
-- **(c) Why Java is called platform independent language?** *[BPSC Assistant Programmer (ICT) 2019 CIT book 1139 (ET: N/A)]*
-- **Write the full form of following topics:** *[Pubali Bank Ltd. Senior Officer (SD) 2018 CIT book 1175 (ET: N/A)]*
-- **Discus architecture of Java virtual machine.** *[Bangladesh Development Bank Senior Officer (IT) 2017 CIT book 1218-1219 (ET: N/A)]*
-- **Difference between while and do while loop.** *[ICB Asset Management Company Ltd Assistant Programmer; Date: 01 January 2024 Exam taker: FBS, DU; Marks: Non:50 Tech:50 [BTBX it book 318]]*
-- **Write a C/C++/ Java program to find sum of the series 1+2+4+7+11+16+.....+n** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [BTBX it book 351-352]]*
-- **Answer the following Questions** *[National Skills Development Authority – NSDA Post: Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:90 GK:60, T:30 [BTBX it book 375]]*
+- **Write a Java Code which return a value.** *[Islami Bank PLC Quality Assurance (QA) Engineer 14.03.2025 CMPCT 1334 (ET: BUET)]*
+- **Write a Java Code....** *[Islami Bank PLC Quality Assurance (QA) Engineer 14.03.2025 CMPCT 1334 (ET: BUET)]*
+- **অথবা, (ক) ‘Static’ কীওয়ার্ডটি ব্যাখ্যা করার জন্যে Static Variable এবং Static Method ব্যবহার করে একটি প্রোগ্রাম লিখুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 620 (ET: N/A)]*
+- **Write a java program to counting the vowel and consonant into a given strings.** *[BOF Assistant Programmer 2022 CMPCT 735 (ET: MIST)]*
+- **In Java program. Write the method in given box for the Electric bill calculation if unit is less then 100 then unit rate 4.0 take and after 100-unit rate is 5.50 and reaming unit rate is 6.00. [Bill rate 4.0 if unit<=100, Bill rate 5.50 if (unit>100 && unit<=200), Bill rate 6.00 for remaining units.]** *[BPDB Assistant Engineer (CSE) 2021 CMPCT 816-817 (ET: BUET)]*
+- **C# language এর একটি প্রোগ্রাম লিখুন?** *[PGCB Sub-Assistant Engineer (CSE) 2020 CMPCT 1046 (ET: BUET)]*
+- **Write a java program using 2D array and array output will be-** *[Bangladesh Water Development Board Assistant Programmer 2018 CMPCT 1191 (ET: N/A)]*
+- **Write simple Java program to convert string into camel case and display camel case string.** *[Bangladesh Water Development Board Assistant Programmer 2018 CMPCT 1191-1192 (ET: N/A)]*
+- **What does run Finalization do?** *[BCC Assistant Programmer 11.11.2023 CMPCT 547 (ET: N/A)]*
+- **What syntax is used for calling static methods in class?** *[BCC Assistant Programmer 11.11.2023 CMPCT 548 (ET: N/A)]*
+- **Where will be the most chance of the grabage collector being invoked?** *[BDCCL Assistant Manager (Cyber Security) 14.10.2022 CMPCT 756 (ET: N/A)]*
+- **What are the difference among JDK, JRE and JVM?** *[Islami Bank Bangladesh Limited Officer (Software Engineer) 2019 CMPCT 1098 (ET: N/A)]*
+- **(c) Why Java is called platform independent language?** *[BPSC Assistant Programmer (ICT) 2019 CMPCT 1139 (ET: N/A)]*
+- **Write the full form of following topics:** *[Pubali Bank Ltd. Senior Officer (SD) 2018 CMPCT 1175 (ET: N/A)]*
+- **Discus architecture of Java virtual machine.** *[Bangladesh Development Bank Senior Officer (IT) 2017 CMPCT 1218-1219 (ET: N/A)]*
+- **Difference between while and do while loop.** *[ICB Asset Management Company Ltd Assistant Programmer; Date: 01 January 2024 Exam taker: FBS, DU; Marks: Non:50 Tech:50 [BTBX 318]]*
+- **Write a C/C++/ Java program to find sum of the series 1+2+4+7+11+16+.....+n** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [BTBX 351-352]]*
+- **Answer the following Questions** *[National Skills Development Authority – NSDA Post: Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:90 GK:60, T:30 [BTBX 375]]*
 - **Consider the following Java program and determine the integer value printed by the execution of the main() method:**
 - **(খ) কোন object-oriented programming language ব্যবহার করে একটি program লিখুন, যা recursive function ব্যবহার করে Fibonacci series প্রদান করবে।** *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
 - **6.13 Consider the following Java program and determine the integer value printed by the execution of the main() method:** *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)]*
-- **Show the output following program.** *[Combined Bank Senior Officer (IT/ICT) 2019 CIT book 1115-1116 (ET: DU)]*
-- **What is the output of the following java code?** *[DESCO Assistant Engineer (CSE) 2019 CIT book 1117 (ET: BUET)]*
-- **Find the output of Java program:** *[WZPDCL Assistant Engineer (CSE) 2019 CIT book 1150 (ET: KUET)]*
-- **What will be the output of following program?** *[Bangladesh Water Development Board Assistant Programmer 2018 CIT book 1192-1193 (ET: N/A)]*
-- **Find the output below following code.** *[Bangladesh Water Development Board Assistant Programmer 2018 CIT book 1194 (ET: N/A)]*
-- **Consider the following program and perform the task that follow:** *[Combined 3 Banks Assistant Programmer 2018 CIT book 1194-1195 (ET: N/A)]*
-- **You are required to trace the changes in value for each of the numbers, before and after each method are called for each of iterations and finally write down output of the program.** *[Combined 3 Banks Assistant Programmer 2018 CIT book 1195-1196 (ET: N/A)]*
+- **Show the output following program.** *[Combined Bank Senior Officer (IT/ICT) 2019 CMPCT 1115-1116 (ET: DU)]*
+- **What is the output of the following java code?** *[DESCO Assistant Engineer (CSE) 2019 CMPCT 1117 (ET: BUET)]*
+- **Find the output of Java program:** *[WZPDCL Assistant Engineer (CSE) 2019 CMPCT 1150 (ET: KUET)]*
+- **What will be the output of following program?** *[Bangladesh Water Development Board Assistant Programmer 2018 CMPCT 1192-1193 (ET: N/A)]*
+- **Find the output below following code.** *[Bangladesh Water Development Board Assistant Programmer 2018 CMPCT 1194 (ET: N/A)]*
+- **Consider the following program and perform the task that follow:** *[Combined 3 Banks Assistant Programmer 2018 CMPCT 1194-1195 (ET: N/A)]*
+- **You are required to trace the changes in value for each of the numbers, before and after each method are called for each of iterations and finally write down output of the program.** *[Combined 3 Banks Assistant Programmer 2018 CMPCT 1195-1196 (ET: N/A)]*
 
 ## Polymorphism (Method Overloading & Overriding) (16, 25)
 
@@ -845,49 +845,49 @@ The compiler resolves overloading purely from what it sees in the source code; o
 *Source (GfG): Overloading vs Overriding in Java, Polymorphism in Java, Can we Overload or Override static methods in java?, Method Hiding in Java — https://www.geeksforgeeks.org/java/difference-between-method-overloading-and-method-overriding-in-java/, https://www.geeksforgeeks.org/java/polymorphism-in-java/, https://www.geeksforgeeks.org/java/can-we-overload-or-override-static-methods-in-java/, https://www.geeksforgeeks.org/java/method-hiding-in-java/, https://www.geeksforgeeks.org/cpp/operator-overloading-cpp/, https://www.geeksforgeeks.org/cpp/virtual-function-cpp/. The m1–m4 classification table is my own working (not from GfG).*
 
 **Previous MCQ questions:**
-- **Which of the following operators should be preferred to overload as a global function rather than a member method?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CIT book xxii (ET: DU)]*
-- **Which of the following operators cannot be overloaded in C/C++ ?** *[Bangladesh Bank Assistant Programmer 03.02.2023 CIT book 28 (ET: BIBM)]*
-- **A feature of Object oriented programming languages that allows a specific routine to use variables of different types at different times, is called OOP?** *[BCC Assistant Programmer 11.11.2023 CIT book 36 (ET: N/A)]*
-- **A function having more than one distinct meaning is called ______ function** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 54 (ET: N/A)]*
-- **The feature in object-oriented programming that allows the same operation to be carried out differently, depending on the object, is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CIT book 85 (ET: N/A)]*
-- **The most common use of ________ in OOP occurs when a parent class reference is used to refer to a child class object.** *[Combined 2 Banks Senior Officer (IT) 2020 CIT book 174 (ET: N/A)]*
-- **Which of the following is the destructor of class Vehicle?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CIT book 207 (ET: AUST)]*
-- **The operator that cannot be overloaded is ________.** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CIT book 207 (ET: AUST)]*
-- **Which functions overloads the ">>" operator?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CIT book 208 (ET: AUST)]*
-- **Which of the following operator functions cannot be global i.e. must be a member function?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CIT book 208 (ET: AUST)]*
-- **Which of the following is the destructor for class “vehicle”?** *[Probashi Kallyan Bank Assistant Programmer 2018 CIT book 236 (ET: N/A)]*
-- **Which operator that can be overloaded is?** *[Probashi Kallyan Bank Assistant Programmer 2018 CIT book 237 (ET: N/A)]*
-- **How many instances of an abstract can be created?** *[Probashi Kallyan Bank Assistant Programmer 2018 CIT book 237 (ET: N/A)]*
-- **If same message is passed to objects of several different classes and all of those can respond in a different way, what is this feature called?** *[Combined Bank Senior Officer (IT) 2018 CIT book 221 (ET: DU)]*
-- **What is the process of defining two or more methods within the same class that have same name but different parameters declaration?** *[Combined 3 Bank Assistant Programmer 2018 CIT book 232 (ET: N/A)]*
-- **Overloaded functions are ________** *[Bangladesh Bank Assistant Programmer 2011 CIT book 271 (ET: N/A)]*
+- **Which of the following operators should be preferred to overload as a global function rather than a member method?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CMPCT xxii (ET: DU)]*
+- **Which of the following operators cannot be overloaded in C/C++ ?** *[Bangladesh Bank Assistant Programmer 03.02.2023 CMPCT 28 (ET: BIBM)]*
+- **A feature of Object oriented programming languages that allows a specific routine to use variables of different types at different times, is called OOP?** *[BCC Assistant Programmer 11.11.2023 CMPCT 36 (ET: N/A)]*
+- **A function having more than one distinct meaning is called ______ function** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CMPCT 54 (ET: N/A)]*
+- **The feature in object-oriented programming that allows the same operation to be carried out differently, depending on the object, is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 CMPCT 85 (ET: N/A)]*
+- **The most common use of ________ in OOP occurs when a parent class reference is used to refer to a child class object.** *[Combined 2 Banks Senior Officer (IT) 2020 CMPCT 174 (ET: N/A)]*
+- **Which of the following is the destructor of class Vehicle?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CMPCT 207 (ET: AUST)]*
+- **The operator that cannot be overloaded is ________.** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CMPCT 207 (ET: AUST)]*
+- **Which functions overloads the ">>" operator?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CMPCT 208 (ET: AUST)]*
+- **Which of the following operator functions cannot be global i.e. must be a member function?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CMPCT 208 (ET: AUST)]*
+- **Which of the following is the destructor for class “vehicle”?** *[Probashi Kallyan Bank Assistant Programmer 2018 CMPCT 236 (ET: N/A)]*
+- **Which operator that can be overloaded is?** *[Probashi Kallyan Bank Assistant Programmer 2018 CMPCT 237 (ET: N/A)]*
+- **How many instances of an abstract can be created?** *[Probashi Kallyan Bank Assistant Programmer 2018 CMPCT 237 (ET: N/A)]*
+- **If same message is passed to objects of several different classes and all of those can respond in a different way, what is this feature called?** *[Combined Bank Senior Officer (IT) 2018 CMPCT 221 (ET: DU)]*
+- **What is the process of defining two or more methods within the same class that have same name but different parameters declaration?** *[Combined 3 Bank Assistant Programmer 2018 CMPCT 232 (ET: N/A)]*
+- **Overloaded functions are ________** *[Bangladesh Bank Assistant Programmer 2011 CMPCT 271 (ET: N/A)]*
 
 **Previous Written questions:**
 - **Explain the concepts of Inheritance and Polymorphism in Java. Write a Java program to demonstrate method overriding.** *[Officer (IT) 31 Jul 2026 bscs 02 (ET: N/A)]*
-- **What is runtime polymorphism and compile time polymorphism? Explain it's with example.** *[IFIC Bank Officer IT 2025 CIT book 1448 (ET: IFIC)]*
-- **What is polymorphism?** *[BARI Assistant Maintenance Engineer 15.11.2025 CIT book 1451 (ET: N/A)]*
-- **b) What is polymorphism in the context of an object-oriented paradigm? Explain the method of overloading and method of overriding with suitable examples.** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CIT book 1344 (ET: N/A)]*
-- **Explain the concept of polymorphism in Object-oriented Programming with example?** *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 CIT book 1336 (ET: N/A)]*
-- **What is Polymorphism? Discuss about different types of Polymorphism with example?** *[Combined Bank Assistant Programmer 09.02.2024 CIT book 296 (ET: BIBM)]*
-- **(খ) Function Overloading উদাহরণসহ ব্যাখ্যা করুন।** *[18th NTRCA - College Lecturer (ICT) 13.07.2024 CIT book 408 (ET: N/A)]*
-- **(a) Define function overloading and function overriding with examples.** *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 CIT book 492 (ET: N/A)]*
-- **What is virtual function with example?** *[BITAC Assistant Programmer 27.10.2023 CIT book 560 (ET: BUTEX)], [Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 CIT book 506 (ET: N/A)]*
-- **(গ) Overloading এবং overriding এর মধ্যে পার্থক্য কী?** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CIT book 619 (ET: N/A)]*
-- **What is Polymorphism? Java language এর আলোকে ব্যাখ্যা কর।** *[BTCL Junior Assistant Manager 2022 CIT book 640 (ET: BUET)]*
-- **(a) What is Polymorphism? Distinguish between compile time and runtime polymorphisms.** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (ICT) 13.09.2022 CIT book 694 (ET: N/A)]*
-- **Write a Java code with a case where you have to mentioned functionalities with override method.** *[Pubali Bank Limited; Assistant Engineer (SD) 2022 CIT book 757 (ET: N/A)]*
-- **(i) Object Oriented Programming এ Static binding and Dynamic binding কি? ব্যাখ্যা করুন।** *[BPSC Assistant Programmer (Ministry of Commerce) 2021 CIT book 789 (ET: N/A)]*
-- **Explain method overloading and Method overriding with example.** *[RAKUB Programmer (PO) 12.10.2021 CIT book 850-851 (ET: N/A)]*
-- **(b) What is function overloading and operator overloading. Give example.** *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 CIT book 892 (ET: N/A)]*
-- **Object Oriented Programming এ Method Overloading and Method Overriding এর মধ্যে পার্থক্য কী?** *[BPSC Assistant Maintenance Engineer (ICT) 2020 CIT book 1023 (ET: N/A)]*
-- **Function overloading and Operator overloading বলতে কী বুঝেন? উদাহরণ দিন।** *[16th NTRCA Lecturer (ICT) (CSE): 2019 CIT book 1082 (ET: N/A)]*
-- **(a) What is method overloading?** *[BPSC Assistant Programmer (ICT) 2019 CIT book 1139 (ET: N/A)]*
-- **(b) Explain Polymorphism concept of OOP language.** *[BPSC Assistant Programmer (ICT) 2019 CIT book 1140 (ET: N/A)]*
-- **Difference between method overloading and overriding in java.** *[Agrani Bank Ltd. Senior Officer (IT) 2017 CIT book 1220 (ET: N/A)]*
-- **What is polymorphism? What is the difference between method overriding and method overloading?** *[Bangladesh Bank Assistant Programmer 2016 CIT book 1265 (ET: N/A)]*
-- **Consider the following code:** *[Bangladesh Bank Assistant Programmer 03.02.2023 CIT book 436 (ET: BIBM)]*
-- **What is polymorphism? Differences in types of polymorphism. Define.** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [BTBX it book 353-354]]*
-- **What is polymorphism in the context of OOP? Explain with example.** *[Financial Reporting Council Bangladesh Assistant Programmer; Date: 10 May, 2024 Exam taker: FRCB; Marks: Non:60 Tech:40 [CIT book 400]]*
+- **What is runtime polymorphism and compile time polymorphism? Explain it's with example.** *[IFIC Bank Officer IT 2025 CMPCT 1448 (ET: IFIC)]*
+- **What is polymorphism?** *[BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1451 (ET: N/A)]*
+- **b) What is polymorphism in the context of an object-oriented paradigm? Explain the method of overloading and method of overriding with suitable examples.** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CMPCT 1344 (ET: N/A)]*
+- **Explain the concept of polymorphism in Object-oriented Programming with example?** *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 CMPCT 1336 (ET: N/A)]*
+- **What is Polymorphism? Discuss about different types of Polymorphism with example?** *[Combined Bank Assistant Programmer 09.02.2024 CMPCT 296 (ET: BIBM)]*
+- **(খ) Function Overloading উদাহরণসহ ব্যাখ্যা করুন।** *[18th NTRCA - College Lecturer (ICT) 13.07.2024 CMPCT 408 (ET: N/A)]*
+- **(a) Define function overloading and function overriding with examples.** *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 CMPCT 492 (ET: N/A)]*
+- **What is virtual function with example?** *[BITAC Assistant Programmer 27.10.2023 CMPCT 560 (ET: BUTEX)], [Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 CMPCT 506 (ET: N/A)]*
+- **(গ) Overloading এবং overriding এর মধ্যে পার্থক্য কী?** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 619 (ET: N/A)]*
+- **What is Polymorphism? Java language এর আলোকে ব্যাখ্যা কর।** *[BTCL Junior Assistant Manager 2022 CMPCT 640 (ET: BUET)]*
+- **(a) What is Polymorphism? Distinguish between compile time and runtime polymorphisms.** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (ICT) 13.09.2022 CMPCT 694 (ET: N/A)]*
+- **Write a Java code with a case where you have to mentioned functionalities with override method.** *[Pubali Bank Limited; Assistant Engineer (SD) 2022 CMPCT 757 (ET: N/A)]*
+- **(i) Object Oriented Programming এ Static binding and Dynamic binding কি? ব্যাখ্যা করুন।** *[BPSC Assistant Programmer (Ministry of Commerce) 2021 CMPCT 789 (ET: N/A)]*
+- **Explain method overloading and Method overriding with example.** *[RAKUB Programmer (PO) 12.10.2021 CMPCT 850-851 (ET: N/A)]*
+- **(b) What is function overloading and operator overloading. Give example.** *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 CMPCT 892 (ET: N/A)]*
+- **Object Oriented Programming এ Method Overloading and Method Overriding এর মধ্যে পার্থক্য কী?** *[BPSC Assistant Maintenance Engineer (ICT) 2020 CMPCT 1023 (ET: N/A)]*
+- **Function overloading and Operator overloading বলতে কী বুঝেন? উদাহরণ দিন।** *[16th NTRCA Lecturer (ICT) (CSE): 2019 CMPCT 1082 (ET: N/A)]*
+- **(a) What is method overloading?** *[BPSC Assistant Programmer (ICT) 2019 CMPCT 1139 (ET: N/A)]*
+- **(b) Explain Polymorphism concept of OOP language.** *[BPSC Assistant Programmer (ICT) 2019 CMPCT 1140 (ET: N/A)]*
+- **Difference between method overloading and overriding in java.** *[Agrani Bank Ltd. Senior Officer (IT) 2017 CMPCT 1220 (ET: N/A)]*
+- **What is polymorphism? What is the difference between method overriding and method overloading?** *[Bangladesh Bank Assistant Programmer 2016 CMPCT 1265 (ET: N/A)]*
+- **Consider the following code:** *[Bangladesh Bank Assistant Programmer 03.02.2023 CMPCT 436 (ET: BIBM)]*
+- **What is polymorphism? Differences in types of polymorphism. Define.** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [BTBX 353-354]]*
+- **What is polymorphism in the context of OOP? Explain with example.** *[Financial Reporting Council Bangladesh Assistant Programmer; Date: 10 May, 2024 Exam taker: FRCB; Marks: Non:60 Tech:40 [CMPCT 400]]*
 
 ## OOP Fundamentals & Four Pillars (11, 22)
 
@@ -1121,41 +1121,41 @@ Loops                 : basic control flow, present in every paradigm
 *Source (GfG): Four Main Object Oriented Programming Concepts of Java, Introduction of Object Oriented Programming — https://www.geeksforgeeks.org/java/four-main-object-oriented-programming-concepts-of-java/, https://www.geeksforgeeks.org/dsa/introduction-of-object-oriented-programming/, https://www.geeksforgeeks.org/software-engineering/differences-between-procedural-and-object-oriented-programming/*
 
 **Previous MCQ questions:**
-- **Which of the following is not property of the Object Oriented Programming Concept?** *[NPCBL Executive Trainee (Software) 2023 CIT book 38 (ET: N/A)]*
-- **Which of the following modifiers cannot be applied to a method in C++?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 54 (ET: N/A)]*
-- **Which is not the feature of JAVA OOP?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 CIT book 180 (ET: N/A)]*
-- **Object Oriented programming এর বৈশিষ্ট্য কোনটি?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CIT book 186 (ET: N/A)], [BPSC Assistant Network Engineer 2019 CIT book 198 (ET: N/A)]*
-- **Encapsulation এর মাধ্যমে object oriented programming এর কোন বৈশিষ্ট্যটি নিশ্চিত হয়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CIT book 189 (ET: N/A)]*
-- **Which of the following provides a programmer with the facility of using object of a class inside other classes?** *[Probashi Kallyan Bank Programmer: 2019 CIT book 209 (ET: AUST)]*
-- **Which one is pure object-oriented language?** *[BREB Assistant Junior Engineer (IT) 2019 CIT book 219 (ET: N/A)]*
-- **Which is not feature of object-oriented programming?** *[Combined Bank Maintenance Engineer 2018 CIT book 225 (ET: N/A)]*
-- **Which is not a feature of object-oriented programming?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 CIT book 251 (ET: N/A)]*
-- **Which one of the following is the core property of Object-Oriented Programming?** *[Janata Bank Limited Assistant Engineer (IT) 2015 CIT book 259 (ET: N/A)]*
-- **In object Oriented Programming, a property can be accessed from ________** *[Janata Bank Limited Assistant Engineer (IT) 2015 CIT book 260 (ET: N/A)]*
+- **Which of the following is not property of the Object Oriented Programming Concept?** *[NPCBL Executive Trainee (Software) 2023 CMPCT 38 (ET: N/A)]*
+- **Which of the following modifiers cannot be applied to a method in C++?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CMPCT 54 (ET: N/A)]*
+- **Which is not the feature of JAVA OOP?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 CMPCT 180 (ET: N/A)]*
+- **Object Oriented programming এর বৈশিষ্ট্য কোনটি?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CMPCT 186 (ET: N/A)], [BPSC Assistant Network Engineer 2019 CMPCT 198 (ET: N/A)]*
+- **Encapsulation এর মাধ্যমে object oriented programming এর কোন বৈশিষ্ট্যটি নিশ্চিত হয়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CMPCT 189 (ET: N/A)]*
+- **Which of the following provides a programmer with the facility of using object of a class inside other classes?** *[Probashi Kallyan Bank Programmer: 2019 CMPCT 209 (ET: AUST)]*
+- **Which one is pure object-oriented language?** *[BREB Assistant Junior Engineer (IT) 2019 CMPCT 219 (ET: N/A)]*
+- **Which is not feature of object-oriented programming?** *[Combined Bank Maintenance Engineer 2018 CMPCT 225 (ET: N/A)]*
+- **Which is not a feature of object-oriented programming?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 CMPCT 251 (ET: N/A)]*
+- **Which one of the following is the core property of Object-Oriented Programming?** *[Janata Bank Limited Assistant Engineer (IT) 2015 CMPCT 259 (ET: N/A)]*
+- **In object Oriented Programming, a property can be accessed from ________** *[Janata Bank Limited Assistant Engineer (IT) 2015 CMPCT 260 (ET: N/A)]*
 
 **Previous Written questions:**
 - **What is Object-Oriented Programming (OOP)? What are the main principles of OOP? What is the difference between Method Overloading and Method Overriding?** *[Senior Officer IT (Job ID: 10225) Date: 22-05-2026 (ET: N/A)]*
-- **Explain OOP Feature.** *[DPDC Assistant Engineer (CSE) 17.10.2025 CIT book 1453 (ET: N/A)]*
-- **Explain how encapsulation and inheritance are advantageous in object oriented programming.** *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 CIT book 420 (ET: BIBM)]*
-- **Write down the advantages of OOP over traditional structured programming language** *[Sonali & Janata Bank Officer (IT) 14.10.2023 CIT book 527 (ET: MIST)]*
-- **Write down the Principle of OOP. What is Polymorphism? Write the name of 3 OOP language.** *[DESCO Sub-Assistant Engineer 20.05.2023 CIT book 581 (ET: DESCO)]*
-- **What is Abstraction and Polymorphism expalin with example?** *[Bangladesh Livestock Research Institute Assistant Maintenance Engineer 20.05.2023 CIT book 497 (ET: N/A)]*
-- **(খ) কী কী ধারণার উপর ভিত্তি করে OOP প্রতিষ্ঠিত? ধারণাগুলো ব্যাখ্যা করুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 CIT book 601 (ET: N/A)]*
-- **(ক) অবজেক্ট ওরিয়েন্টেড প্রোগ্রামিং কী? এটা কেন দরকার? অবজেক্ট ওরিয়েন্টেড প্রোগ্রামিং এর মৌলিক ধারণাগুলো লিখুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CIT book 619 (ET: N/A)]*
-- **Write down the principle of OOP?** *[BARI Assistant Maintenance Engineer 26.08.2022 CIT book 702 (ET: N/A)], [BARC Data Entry Officer 10.09.2022 CIT book 703 (ET: N/A)]*
-- **Write down the properties/function of OOP?** *[Telephone Shilpa Sangstha Ltd. (TSS) Assistant Programmer 2022 CIT book 718 (ET: N/A)]*
-- **Write down the main feature of Object Oriented Programming (OOP).** *[BKSP Assistant Programmer 03.12.2022 CIT book 730 (ET: N/A)]*
-- **(ক) Procedural Oriented ও Object Oriented Programming Languages মধ্যে পার্থক্য কি? উভয় Language এর ২টি করে উদাহরণ দিন।** *[BPSC Assistant Programmer (ICT Ministry) 2021 CIT book 767 (ET: N/A)]*
-- **(i) Object Oriented Programming এর যেকোন দুটি বৈশিষ্ট্য উদাহরণসহ ব্যাখ্যা করুন।** *[BPSC Assistant Programmer (Ministry of Commerce) 2021 CIT book 781 (ET: N/A)]*
-- **Write the definition of Inheritance, Polymorphism with coding example.** *[6 Banks & Financial Institutions Assistant Programmer 2021 CIT book 835 (ET: N/A)]*
-- **Object Oriented Programming (OOP) language -এর প্রধান বৈশিষ্ট্য গুলো কী কী? দুটি OOP language -এর নাম লিখুন।** *[41th BCS 2021 CIT book 881 (ET: N/A)]*
-- **৮. অবজেক্ট ওরিয়েন্টেড প্রোগ্রামিং এর বৈশিষ্ট্য লিখ?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CIT book 941 (ET: N/A)]*
-- **Object Oriented Programming এর চারটি গুরুত্বপূর্ণ বৈশিষ্ট্য লিখুন?** *[BPSC Assistant Maintenance Engineer (CSE) 2020 CIT book 1020-1021 (ET: N/A)]*
-- **What are the difference between Structure Programming and Objest Oriented Progrmamming?** *[BPSC Assistant Maintenance Engineer (ICT) 2020 CIT book 1023 (ET: N/A)]*
-- **Inheritance, Polymorphism and Encapsulation ব্যাখ্যা করুন।** *[16th NTRCA Lecturer (ICT) (CSE): 2019 CIT book 1078 (ET: N/A)]*
-- **Explain feature of OOP.** *[Palli Sanchay Bank Programmer 2018 CIT book 1170-1171 (ET: N/A)]*
-- **What do you mean by Polymorphism and Inheritance in Object Oriented Programming (OOP)? Give appropriate example.** *[Pubali Bank Ltd. Senior Officer (SD) 2018 CIT book 1173 (ET: N/A)]*
-- **(a) What are the basic features of object-oriented concepts? Give example code for each of them. [5 marks]** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [BTBX it book 337]]*
+- **Explain OOP Feature.** *[DPDC Assistant Engineer (CSE) 17.10.2025 CMPCT 1453 (ET: N/A)]*
+- **Explain how encapsulation and inheritance are advantageous in object oriented programming.** *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 CMPCT 420 (ET: BIBM)]*
+- **Write down the advantages of OOP over traditional structured programming language** *[Sonali & Janata Bank Officer (IT) 14.10.2023 CMPCT 527 (ET: MIST)]*
+- **Write down the Principle of OOP. What is Polymorphism? Write the name of 3 OOP language.** *[DESCO Sub-Assistant Engineer 20.05.2023 CMPCT 581 (ET: DESCO)]*
+- **What is Abstraction and Polymorphism expalin with example?** *[Bangladesh Livestock Research Institute Assistant Maintenance Engineer 20.05.2023 CMPCT 497 (ET: N/A)]*
+- **(খ) কী কী ধারণার উপর ভিত্তি করে OOP প্রতিষ্ঠিত? ধারণাগুলো ব্যাখ্যা করুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 CMPCT 601 (ET: N/A)]*
+- **(ক) অবজেক্ট ওরিয়েন্টেড প্রোগ্রামিং কী? এটা কেন দরকার? অবজেক্ট ওরিয়েন্টেড প্রোগ্রামিং এর মৌলিক ধারণাগুলো লিখুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 619 (ET: N/A)]*
+- **Write down the principle of OOP?** *[BARI Assistant Maintenance Engineer 26.08.2022 CMPCT 702 (ET: N/A)], [BARC Data Entry Officer 10.09.2022 CMPCT 703 (ET: N/A)]*
+- **Write down the properties/function of OOP?** *[Telephone Shilpa Sangstha Ltd. (TSS) Assistant Programmer 2022 CMPCT 718 (ET: N/A)]*
+- **Write down the main feature of Object Oriented Programming (OOP).** *[BKSP Assistant Programmer 03.12.2022 CMPCT 730 (ET: N/A)]*
+- **(ক) Procedural Oriented ও Object Oriented Programming Languages মধ্যে পার্থক্য কি? উভয় Language এর ২টি করে উদাহরণ দিন।** *[BPSC Assistant Programmer (ICT Ministry) 2021 CMPCT 767 (ET: N/A)]*
+- **(i) Object Oriented Programming এর যেকোন দুটি বৈশিষ্ট্য উদাহরণসহ ব্যাখ্যা করুন।** *[BPSC Assistant Programmer (Ministry of Commerce) 2021 CMPCT 781 (ET: N/A)]*
+- **Write the definition of Inheritance, Polymorphism with coding example.** *[6 Banks & Financial Institutions Assistant Programmer 2021 CMPCT 835 (ET: N/A)]*
+- **Object Oriented Programming (OOP) language -এর প্রধান বৈশিষ্ট্য গুলো কী কী? দুটি OOP language -এর নাম লিখুন।** *[41th BCS 2021 CMPCT 881 (ET: N/A)]*
+- **৮. অবজেক্ট ওরিয়েন্টেড প্রোগ্রামিং এর বৈশিষ্ট্য লিখ?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CMPCT 941 (ET: N/A)]*
+- **Object Oriented Programming এর চারটি গুরুত্বপূর্ণ বৈশিষ্ট্য লিখুন?** *[BPSC Assistant Maintenance Engineer (CSE) 2020 CMPCT 1020-1021 (ET: N/A)]*
+- **What are the difference between Structure Programming and Objest Oriented Progrmamming?** *[BPSC Assistant Maintenance Engineer (ICT) 2020 CMPCT 1023 (ET: N/A)]*
+- **Inheritance, Polymorphism and Encapsulation ব্যাখ্যা করুন।** *[16th NTRCA Lecturer (ICT) (CSE): 2019 CMPCT 1078 (ET: N/A)]*
+- **Explain feature of OOP.** *[Palli Sanchay Bank Programmer 2018 CMPCT 1170-1171 (ET: N/A)]*
+- **What do you mean by Polymorphism and Inheritance in Object Oriented Programming (OOP)? Give appropriate example.** *[Pubali Bank Ltd. Senior Officer (SD) 2018 CMPCT 1173 (ET: N/A)]*
+- **(a) What are the basic features of object-oriented concepts? Give example code for each of them. [5 marks]** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [BTBX 337]]*
 
 ## Inheritance (Types & Diamond Problem) (6, 9)
 
@@ -1428,23 +1428,23 @@ int main() {
 *Source (GfG): Diamond Problem in Java, Why Java doesn't support Multiple Inheritance? — https://www.geeksforgeeks.org/java/diamond-problem-in-java/, https://www.geeksforgeeks.org/java/why-java-doesnt-support-multiple-inheritance/, https://www.geeksforgeeks.org/java/inheritance-in-java/, https://www.geeksforgeeks.org/cpp/inheritance-in-c/, https://www.geeksforgeeks.org/cpp/access-modifiers-in-c/*
 
 **Previous MCQ questions:**
-- **When a class serves as base class for many derived classes, the situation is called-** *[NPCBL Executive Trainee (Software) 2023 CIT book 39 (ET: N/A)]*
-- **Which language is not support OOP four Inheritance feature?** *[BREB Assistant Programmer 2023 CIT book 33 (ET: N/A)]*
-- **Which type of members can't accessed in derived classes of a base class?** *[BCC Assistant Programmer 11.11.2023 CIT book 36 (ET: N/A)]*
-- **What is default level of inheritance has to be specified in C++?** *[BPSC Assistant Maintenance Engineer 2019 CIT book 193 (ET: N/A)]*
-- **A derived class inherits attributes from a-** *[Combined Bank Senior Officer (IT) 2018 CIT book 220 (ET: DU)]*
-- **How to access the overridden method of base class from the derived class?** *[Combined Bank Senior Officer (IT) 2018 CIT book 222 (ET: DU)]*
+- **When a class serves as base class for many derived classes, the situation is called-** *[NPCBL Executive Trainee (Software) 2023 CMPCT 39 (ET: N/A)]*
+- **Which language is not support OOP four Inheritance feature?** *[BREB Assistant Programmer 2023 CMPCT 33 (ET: N/A)]*
+- **Which type of members can't accessed in derived classes of a base class?** *[BCC Assistant Programmer 11.11.2023 CMPCT 36 (ET: N/A)]*
+- **What is default level of inheritance has to be specified in C++?** *[BPSC Assistant Maintenance Engineer 2019 CMPCT 193 (ET: N/A)]*
+- **A derived class inherits attributes from a-** *[Combined Bank Senior Officer (IT) 2018 CMPCT 220 (ET: DU)]*
+- **How to access the overridden method of base class from the derived class?** *[Combined Bank Senior Officer (IT) 2018 CMPCT 222 (ET: DU)]*
 
 **Previous Written questions:**
-- **(b) What is the diamond problem of multiple inheritance in C++?** *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 CIT book 487 (ET: N/A)]*
-- **How many classes can be used in Hybrid Inheritance?** *[BCC Assistant Programmer 11.11.2023 CIT book 547 (ET: N/A)]*
-- **(গ) Inheritance কী? উদাহরণসহ ব্যাখ্যা করুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 CIT book 602 (ET: N/A)]*
-- **Write a C/C++ Program that has a Class Account, Subclass Savings Account, Current Account etc with related hierarchy way.** *[6 Banks & Financial Institutions Assistant Programmer 2021 CIT book 834 (ET: N/A)]*
-- **OOP problem (Inheritance related) [হুবহু প্রশ্ন সংগ্রহ করা সম্ভব হয়নি]** *[RAKUB Maintenance Engineer (PO) 05.10.2021 CIT book 857 (ET: N/A)]*
-- **১. সাব-ক্লাস এর অপর নাম কি?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CIT book 941 (ET: N/A)]*
-- **Inheritance is one of important issues for any object oriented programming language. The main advantage of Inheritance is the ability to reuse the code. Explain in brief different types of Inheritance.** *[Sonali & Janata Bank Officer (IT) 2020 CIT book 981 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
-- **Consider a base class Shape and its derived class Rectangle. Design a code inheritance code using C++.** *[Bangladesh Water Development Board Assistant Programmer 2018 CIT book 1193 (ET: N/A)]*
-- **Write down the concept about inheritance with example.** *[Financial Reporting Council Bangladesh Post: Junior IT Manager; Date: 10 May, 2024 Exam taker: FRCB; Marks: Non:60 Tech:40 [CIT book 403]]*
+- **(b) What is the diamond problem of multiple inheritance in C++?** *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 CMPCT 487 (ET: N/A)]*
+- **How many classes can be used in Hybrid Inheritance?** *[BCC Assistant Programmer 11.11.2023 CMPCT 547 (ET: N/A)]*
+- **(গ) Inheritance কী? উদাহরণসহ ব্যাখ্যা করুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 CMPCT 602 (ET: N/A)]*
+- **Write a C/C++ Program that has a Class Account, Subclass Savings Account, Current Account etc with related hierarchy way.** *[6 Banks & Financial Institutions Assistant Programmer 2021 CMPCT 834 (ET: N/A)]*
+- **OOP problem (Inheritance related) [হুবহু প্রশ্ন সংগ্রহ করা সম্ভব হয়নি]** *[RAKUB Maintenance Engineer (PO) 05.10.2021 CMPCT 857 (ET: N/A)]*
+- **১. সাব-ক্লাস এর অপর নাম কি?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CMPCT 941 (ET: N/A)]*
+- **Inheritance is one of important issues for any object oriented programming language. The main advantage of Inheritance is the ability to reuse the code. Explain in brief different types of Inheritance.** *[Sonali & Janata Bank Officer (IT) 2020 CMPCT 981 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
+- **Consider a base class Shape and its derived class Rectangle. Design a code inheritance code using C++.** *[Bangladesh Water Development Board Assistant Programmer 2018 CMPCT 1193 (ET: N/A)]*
+- **Write down the concept about inheritance with example.** *[Financial Reporting Council Bangladesh Post: Junior IT Manager; Date: 10 May, 2024 Exam taker: FRCB; Marks: Non:60 Tech:40 [CMPCT 403]]*
 
 ## Encapsulation & Access Modifiers (7, 8)
 
@@ -1694,23 +1694,23 @@ The private field is walled off; the public method is the only door in, and that
 *Source (GfG): Encapsulation in Java, Access Modifiers in Java — https://www.geeksforgeeks.org/java/encapsulation-in-java/, https://www.geeksforgeeks.org/java/access-modifiers-java/, https://www.geeksforgeeks.org/cpp/access-modifiers-in-c/*
 
 **Previous MCQ questions:**
-- **Which of the following does NOT achieve encapsulation?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CIT book xix (ET: DU)]*
-- **Which variable violates the principle of ecvapsulation?** *[BCC Assistant Programmer 11.11.2023 CIT book 36 (ET: N/A)]*
-- **Which of the following is a technique for hiding the internal implementation details of an object?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 CIT book 115 (ET: N/A)]*
-- **What is the characteristic of OOP programming that allows binding data and methods to work as a unit?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 CIT book 81 (ET: N/A)]*
-- **Encapsulation এর মাধ্যমে object oriented programming এর কোন বৈশিষ্ট্যটি নিশ্চিত হয়?** *[Bangladesh Bank Data Entry Operator (IT) 2020 CIT book 189 (ET: N/A)]*
-- **In C++, the idea to hiding the details of how something is implemented is known as** *[Probashi Kallyan Bank Assistant Programmer: 2019 CIT book 215 (ET: AUST)]*
-- **In C++, the idea to hiding the details of how something is implemented is known as-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 CIT book 251 (ET: N/A)]*
+- **Which of the following does NOT achieve encapsulation?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CMPCT xix (ET: DU)]*
+- **Which variable violates the principle of ecvapsulation?** *[BCC Assistant Programmer 11.11.2023 CMPCT 36 (ET: N/A)]*
+- **Which of the following is a technique for hiding the internal implementation details of an object?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 CMPCT 115 (ET: N/A)]*
+- **What is the characteristic of OOP programming that allows binding data and methods to work as a unit?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 CMPCT 81 (ET: N/A)]*
+- **Encapsulation এর মাধ্যমে object oriented programming এর কোন বৈশিষ্ট্যটি নিশ্চিত হয়?** *[Bangladesh Bank Data Entry Operator (IT) 2020 CMPCT 189 (ET: N/A)]*
+- **In C++, the idea to hiding the details of how something is implemented is known as** *[Probashi Kallyan Bank Assistant Programmer: 2019 CMPCT 215 (ET: AUST)]*
+- **In C++, the idea to hiding the details of how something is implemented is known as-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 CMPCT 251 (ET: N/A)]*
 
 **Previous Written questions:**
 - **Write a program using any object-oriented language (e.g., C++ / Java / Python) to represent a Bank Account. Your program should include:**
-- **You have three access specifiers in java object oriented language. You have to find which access specifiers are worked with Public, Private and Protected Mode. If yes you have to right Y and if No you have to write N.** *[Bangladesh Oil Gas Mineral Corporation (PetroBangla) Assistant Manager (CSE/IT) 31.06.2024 CIT book 1456 (ET: BUET)]*
-- **Explain the various types of access specifiers.** *[DESCO Assistant Engineer 20.05.2023 CIT book 579 (ET: DESCO)]*
-- **Which type of variable violates encapsulation rules?** *[BCC Assistant Programmer 11.11.2023 CIT book 544 (ET: N/A)], [BCC Assistant Programmer 11.11.2023 CIT book 548 (ET: N/A)]*
-- **Which members of base class cannot access to derived class?** *[BCC Assistant Programmer 11.11.2023 CIT book 547 (ET: N/A)]*
-- **What are the various Access Specification in C++? Explain their purpose with are example.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 CIT book 673 (ET: N/A)]*
-- **How many specifiers are used in C++ programing?** *[CAAB Assistant Programmer (AP) 2022 CIT book 726 (ET: N/A)]*
-- **Briefly Describe Abstraction, Encapsulation.** *[Bangladesh Competition Commission Programmer 2019 CIT book 1059-1060 (ET: DU)]*
+- **You have three access specifiers in java object oriented language. You have to find which access specifiers are worked with Public, Private and Protected Mode. If yes you have to right Y and if No you have to write N.** *[Bangladesh Oil Gas Mineral Corporation (PetroBangla) Assistant Manager (CSE/IT) 31.06.2024 CMPCT 1456 (ET: BUET)]*
+- **Explain the various types of access specifiers.** *[DESCO Assistant Engineer 20.05.2023 CMPCT 579 (ET: DESCO)]*
+- **Which type of variable violates encapsulation rules?** *[BCC Assistant Programmer 11.11.2023 CMPCT 544 (ET: N/A)], [BCC Assistant Programmer 11.11.2023 CMPCT 548 (ET: N/A)]*
+- **Which members of base class cannot access to derived class?** *[BCC Assistant Programmer 11.11.2023 CMPCT 547 (ET: N/A)]*
+- **What are the various Access Specification in C++? Explain their purpose with are example.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 CMPCT 673 (ET: N/A)]*
+- **How many specifiers are used in C++ programing?** *[CAAB Assistant Programmer (AP) 2022 CMPCT 726 (ET: N/A)]*
+- **Briefly Describe Abstraction, Encapsulation.** *[Bangladesh Competition Commission Programmer 2019 CMPCT 1059-1060 (ET: DU)]*
 
 ## Class Design & Object-Oriented Modeling (0, 15)
 
@@ -2024,21 +2024,21 @@ The same class blueprint produces many independent objects, each with its own co
 *Source (GfG): Classes and Objects in Java, Object Class in Java — https://www.geeksforgeeks.org/java/classes-objects-java/, https://www.geeksforgeeks.org/java/object-class-in-java/, https://www.geeksforgeeks.org/cpp/structure-vs-class-in-cpp/*
 
 **Previous Written questions:**
-- **Write down the difference between Structure and Class.** *[BCIC Assistant Programmer 14.02.2025 CIT book 1324 (ET: BUET)]*
-- **Complete the following java program.** *[BCC Assistant Programmer 12.02.2021 CIT book 814 (ET: BUET)]*
-- **Write java program for calculate electricity bill using class and object.** *[Sundharban Gas Assistant Programmer 2020 CIT book 1047-1048 (ET: N/A)]*
-- **Suppose you've a method name “totalAmount” and there three properties (transactionName, transactionType, amount). Write down the full code using JAVA where totalAmount method return total balance after debit or credited.** *[Pubali Bank Ltd. Senior Officer (SD) 2018 CIT book 1174 (ET: N/A)]*
-- **Suppose we want to develop software for a graphic package and we are given the task to implement circle class. The circle class has to be translatable from its origin. And it should also be able to give perimeter and area of the circle. Identify the data and method requirements for the class and give the data flow of translation method.** *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 CIT book 425 (ET: BIBM)]*
-- **What are the built in classes?** *[BCC Assistant Programmer 11.11.2023 CIT book 546 (ET: N/A)]*
-- **অথবা, (ক) উদাহরণসহ Class এবং Object এর মধ্যে পার্থক্য ব্যাখ্যা করুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 CIT book 602 (ET: N/A)]*
-- **(খ) উদাহরণসহ ক্লাস এবং অবজেক্ট এর মধ্যে পার্থক্য লিখুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CIT book 619 (ET: N/A)]*
-- **Define Class and Object in C++ with example.** *[BKSP Assistant Programmer 03.12.2022 CIT book 730 (ET: N/A)]*
-- **What are the common activities on OOP design process?** *[Pubali Bank Limited; Assistant Engineer (SD) 2022 CIT book 756 (ET: N/A)]*
-- **Write a programme to create an object of type batsman and calculate the average runs scored by the player.** *[RAKUB Programmer (PO) 12.10.2021 CIT book 846-847 (ET: N/A)]*
-- **(ক) Object কী? কীভাবে Object তৈরি করতে হয় উদাহরণসহ ব্যাখ্যা করুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 CIT book 1085 (ET: N/A)]*
-- **Suppose, you are implementing “Overdraft Account (OD)” class using java for a banking app. An OD type account is opened with an approved loan limit (ex. 100000/-). The account holder can deposit any amount of money in the OD account at any time. S/he can draw an amount of money from the account (acn) until sufficient acn balance. S/he allowed to draw money beyond his/her acn balance if the total over-drawing amount remains within the loan limit. A java sketch for OD acn is given bellow & code is expected to run in multi-threading mode. (same code with run by different counter in the Bank)** *[Bangladesh Bank Assistant Programmer 2019 CIT book 1157 (ET: DU)]*
-- **There was a java program where you have to create a class, constructor, setter function, getter function.** *[BPDB Assistant Engineer (CSE) 2018 CIT book 1214-1215 (ET: N/A)]*
-- **In java language: write a class named Bicycle having 3 integer variables (speed, gear, cost) and a constructor to initialize the variables. Also write a class named MountBike that inherits Bicycle class, having an extra variable speedcost and a constructor to initialize the variable.** *[DESCO Assistant Engineer (CSE) 2016 CIT book 1269 (ET: N/A)]*
+- **Write down the difference between Structure and Class.** *[BCIC Assistant Programmer 14.02.2025 CMPCT 1324 (ET: BUET)]*
+- **Complete the following java program.** *[BCC Assistant Programmer 12.02.2021 CMPCT 814 (ET: BUET)]*
+- **Write java program for calculate electricity bill using class and object.** *[Sundharban Gas Assistant Programmer 2020 CMPCT 1047-1048 (ET: N/A)]*
+- **Suppose you've a method name “totalAmount” and there three properties (transactionName, transactionType, amount). Write down the full code using JAVA where totalAmount method return total balance after debit or credited.** *[Pubali Bank Ltd. Senior Officer (SD) 2018 CMPCT 1174 (ET: N/A)]*
+- **Suppose we want to develop software for a graphic package and we are given the task to implement circle class. The circle class has to be translatable from its origin. And it should also be able to give perimeter and area of the circle. Identify the data and method requirements for the class and give the data flow of translation method.** *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 CMPCT 425 (ET: BIBM)]*
+- **What are the built in classes?** *[BCC Assistant Programmer 11.11.2023 CMPCT 546 (ET: N/A)]*
+- **অথবা, (ক) উদাহরণসহ Class এবং Object এর মধ্যে পার্থক্য ব্যাখ্যা করুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 CMPCT 602 (ET: N/A)]*
+- **(খ) উদাহরণসহ ক্লাস এবং অবজেক্ট এর মধ্যে পার্থক্য লিখুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 619 (ET: N/A)]*
+- **Define Class and Object in C++ with example.** *[BKSP Assistant Programmer 03.12.2022 CMPCT 730 (ET: N/A)]*
+- **What are the common activities on OOP design process?** *[Pubali Bank Limited; Assistant Engineer (SD) 2022 CMPCT 756 (ET: N/A)]*
+- **Write a programme to create an object of type batsman and calculate the average runs scored by the player.** *[RAKUB Programmer (PO) 12.10.2021 CMPCT 846-847 (ET: N/A)]*
+- **(ক) Object কী? কীভাবে Object তৈরি করতে হয় উদাহরণসহ ব্যাখ্যা করুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 CMPCT 1085 (ET: N/A)]*
+- **Suppose, you are implementing “Overdraft Account (OD)” class using java for a banking app. An OD type account is opened with an approved loan limit (ex. 100000/-). The account holder can deposit any amount of money in the OD account at any time. S/he can draw an amount of money from the account (acn) until sufficient acn balance. S/he allowed to draw money beyond his/her acn balance if the total over-drawing amount remains within the loan limit. A java sketch for OD acn is given bellow & code is expected to run in multi-threading mode. (same code with run by different counter in the Bank)** *[Bangladesh Bank Assistant Programmer 2019 CMPCT 1157 (ET: DU)]*
+- **There was a java program where you have to create a class, constructor, setter function, getter function.** *[BPDB Assistant Engineer (CSE) 2018 CMPCT 1214-1215 (ET: N/A)]*
+- **In java language: write a class named Bicycle having 3 integer variables (speed, gear, cost) and a constructor to initialize the variables. Also write a class named MountBike that inherits Bicycle class, having an extra variable speedcost and a constructor to initialize the variable.** *[DESCO Assistant Engineer (CSE) 2016 CMPCT 1269 (ET: N/A)]*
 
 ## Constructors & Destructors (6, 8)
 
@@ -2294,22 +2294,22 @@ The constructor is the object's "setup" step and the destructor is its "cleanup"
 *Source (GfG): Difference Between Constructor and Destructor in C++, Destructors in C++ — https://www.geeksforgeeks.org/cpp/difference-between-constructor-and-destructor-in-c/, https://www.geeksforgeeks.org/cpp/destructors-c/, https://www.geeksforgeeks.org/java/constructors-in-java/, https://www.geeksforgeeks.org/cpp/copy-constructor-in-cpp/*
 
 **Previous MCQ questions:**
-- **Which of the following is true regarding a constructor in Object Oriented Programming?** *[NPCBL Executive Trainee (Software) 2023 CIT book 40 (ET: N/A)]*
-- **A constructor is a special type of-** *[BPSC Assistant Maintenance Engineer 2019 CIT book 192 (ET: N/A)]*
-- **Which part of a class is invoked when an object is initialized in java?** *[Sonali & Janata Bank Assistant Programmer 2018 CIT book 239 (ET: N/A)]*
-- **Which operator is used to declare the destructor in C++?** *[Combined Bank Senior Officer (IT) 2018 CIT book 220 (ET: DU)]*
-- **Object being passed to a copy constructor-** *[Combined Bank Senior Officer (IT) 2018 CIT book 221 (ET: DU)]*
-- **Does constructor overloading include different return types for constructors to be overloaded?** *[Combined Bank Senior Officer (IT) 2018 CIT book 221 (ET: DU)]*
+- **Which of the following is true regarding a constructor in Object Oriented Programming?** *[NPCBL Executive Trainee (Software) 2023 CMPCT 40 (ET: N/A)]*
+- **A constructor is a special type of-** *[BPSC Assistant Maintenance Engineer 2019 CMPCT 192 (ET: N/A)]*
+- **Which part of a class is invoked when an object is initialized in java?** *[Sonali & Janata Bank Assistant Programmer 2018 CMPCT 239 (ET: N/A)]*
+- **Which operator is used to declare the destructor in C++?** *[Combined Bank Senior Officer (IT) 2018 CMPCT 220 (ET: DU)]*
+- **Object being passed to a copy constructor-** *[Combined Bank Senior Officer (IT) 2018 CMPCT 221 (ET: DU)]*
+- **Does constructor overloading include different return types for constructors to be overloaded?** *[Combined Bank Senior Officer (IT) 2018 CMPCT 221 (ET: DU)]*
 
 **Previous Written questions:**
-- **What is constructor function? Write the properties of it.** *[WZPGCL Assistant Engineer (CSE) 27.05.2023 CIT book 505 (ET: N/A)]*
-- **Define copy constructor. What Static binding and Dynamic binding?** *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 CIT book 507 (ET: N/A)]*
-- **What is the constructor invoked in OOP?** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CIT book 677 (ET: N/A)]*
-- **What is constructor?** *[CAAB Assistant Programmer (AP) 2022 CIT book 726 (ET: N/A)]*
-- **(b) Why are constructor and destructor functions used in object oriented programming? Give examples of each function in C++ or java language.** *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 CIT book 804 (ET: N/A)]*
-- **What is Constructor function? Write an example of Constructor function?** *[WZPDCL Assistant Engineer (CSE) 2019 CIT book 1150 (ET: KUET)]*
-- **Differentiate constructor and destructor with example.** *[Palli Sanchay Bank Assistant Programmer 2018 CIT book 1167-1168 (ET: N/A)]*
-- **What is main difference Destructor and constructor with example?** *[Palli Sanchay Bank Programmer 2018 CIT book 1171 (ET: N/A)]*
+- **What is constructor function? Write the properties of it.** *[WZPGCL Assistant Engineer (CSE) 27.05.2023 CMPCT 505 (ET: N/A)]*
+- **Define copy constructor. What Static binding and Dynamic binding?** *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 CMPCT 507 (ET: N/A)]*
+- **What is the constructor invoked in OOP?** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 677 (ET: N/A)]*
+- **What is constructor?** *[CAAB Assistant Programmer (AP) 2022 CMPCT 726 (ET: N/A)]*
+- **(b) Why are constructor and destructor functions used in object oriented programming? Give examples of each function in C++ or java language.** *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 CMPCT 804 (ET: N/A)]*
+- **What is Constructor function? Write an example of Constructor function?** *[WZPDCL Assistant Engineer (CSE) 2019 CMPCT 1150 (ET: KUET)]*
+- **Differentiate constructor and destructor with example.** *[Palli Sanchay Bank Assistant Programmer 2018 CMPCT 1167-1168 (ET: N/A)]*
+- **What is main difference Destructor and constructor with example?** *[Palli Sanchay Bank Programmer 2018 CMPCT 1171 (ET: N/A)]*
 
 ## Exception Handling (6, 4)
 
@@ -2575,18 +2575,18 @@ try (BufferedReader br = new BufferedReader(new FileReader("a.txt"))) {
 *Source (GfG): Java Exception Handling, throw and throws in Java — https://www.geeksforgeeks.org/java/exceptions-in-java/, https://www.geeksforgeeks.org/java/throw-throws-java/, https://www.geeksforgeeks.org/cpp/exception-handling-c/*
 
 **Previous MCQ questions:**
-- **The statements that allows you to define a block of code to be tested for exceptions while it is being executed.** *[BCC Assistant Programmer 11.11.2023 CIT book 36 (ET: N/A)]*
-- **The ________ block used to execute a given set of the statement whether the exception is thrown or not.** *[Combined 2 Banks Senior Officer (IT) 2020 CIT book 171 (ET: N/A)]*
-- **Java uses a keyword ________ to preface a block of code that is likely to cause an error condition and ‘throw’ an exception.** *[Combined 2 Banks Senior Officer (IT) 2020 CIT book 171 (ET: N/A)]*
-- **Which of the following method(s) not included in InputStream class?** *[Combined 2 Banks Senior Officer (IT) 2020 CIT book 171 (ET: N/A)]*
-- **Which alternative can replace the throw statement in C++?** *[Combined Bank Senior Officer (IT) 2018 CIT book 220 (ET: DU)]*
-- **Why do you need to handle exceptions?** *[Combined Bank Senior Officer (IT) 2018 CIT book 221 (ET: DU)]*
+- **The statements that allows you to define a block of code to be tested for exceptions while it is being executed.** *[BCC Assistant Programmer 11.11.2023 CMPCT 36 (ET: N/A)]*
+- **The ________ block used to execute a given set of the statement whether the exception is thrown or not.** *[Combined 2 Banks Senior Officer (IT) 2020 CMPCT 171 (ET: N/A)]*
+- **Java uses a keyword ________ to preface a block of code that is likely to cause an error condition and ‘throw’ an exception.** *[Combined 2 Banks Senior Officer (IT) 2020 CMPCT 171 (ET: N/A)]*
+- **Which of the following method(s) not included in InputStream class?** *[Combined 2 Banks Senior Officer (IT) 2020 CMPCT 171 (ET: N/A)]*
+- **Which alternative can replace the throw statement in C++?** *[Combined Bank Senior Officer (IT) 2018 CMPCT 220 (ET: DU)]*
+- **Why do you need to handle exceptions?** *[Combined Bank Senior Officer (IT) 2018 CMPCT 221 (ET: DU)]*
 
 **Previous Written questions:**
-- **(b) What is exception? Explain how it can be used for debugging a program.** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (ICT) 13.09.2022 CIT book 695 (ET: N/A)]*
-- **What is difference between exception and error in Java?** *[SPCB Sub-Assistant Programmer 2022 CIT book 737 (ET: N/A)]*
-- **What is exception handling? Write with an example.** *[SPCB Sub-Assistant Programmer 2022 CIT book 738 (ET: N/A)]*
-- **Write the difference between throw and throws using Exception handling?** *[Pubali Bank Ltd. Senior Officer (SD) 2018 CIT book 1172-1173 (ET: N/A)]*
+- **(b) What is exception? Explain how it can be used for debugging a program.** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (ICT) 13.09.2022 CMPCT 695 (ET: N/A)]*
+- **What is difference between exception and error in Java?** *[SPCB Sub-Assistant Programmer 2022 CMPCT 737 (ET: N/A)]*
+- **What is exception handling? Write with an example.** *[SPCB Sub-Assistant Programmer 2022 CMPCT 738 (ET: N/A)]*
+- **Write the difference between throw and throws using Exception handling?** *[Pubali Bank Ltd. Senior Officer (SD) 2018 CMPCT 1172-1173 (ET: N/A)]*
 
 ## Friend Functions (C++) (0, 4)
 
@@ -2823,10 +2823,10 @@ Declaring a function a friend is an explicit, one-time exception the class grant
 *Source (GfG): Friend Class and Function in C++ — https://www.geeksforgeeks.org/cpp/friend-class-function-cpp/*
 
 **Previous Written questions:**
-- **(b) What is friend function? Given the following class, show how to add a friend function, named isneg() that takes one parameter of type myclass and return true if num is negative and false otherwise.** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [BTBX it book 68-69]]*
-- **(b) What is friend function? Given the following class, show how to add a friend function, named isneg() that takes one parameter of type myclass and return true if num is negative and false otherwise.** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CIT book 1355 (ET: N/A)]*
-- **(ক) Friend Function কী? উহার সুবিধা অসুবিধাগুলো লিখুন।** *[18th NTRCA - College Lecturer (ICT) 13.07.2024 CIT book 408 (ET: N/A)]*
-- **(খ) Friend Function কী? উহার সুবিধা ও অসুবিধা গুলো লিখুন?** *[16th NTRCA Lecturer (ICT) (ICT): 2019 CIT book 1086 (ET: N/A)]*
+- **(b) What is friend function? Given the following class, show how to add a friend function, named isneg() that takes one parameter of type myclass and return true if num is negative and false otherwise.** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [BTBX 68-69]]*
+- **(b) What is friend function? Given the following class, show how to add a friend function, named isneg() that takes one parameter of type myclass and return true if num is negative and false otherwise.** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CMPCT 1355 (ET: N/A)]*
+- **(ক) Friend Function কী? উহার সুবিধা অসুবিধাগুলো লিখুন।** *[18th NTRCA - College Lecturer (ICT) 13.07.2024 CMPCT 408 (ET: N/A)]*
+- **(খ) Friend Function কী? উহার সুবিধা ও অসুবিধা গুলো লিখুন?** *[16th NTRCA Lecturer (ICT) (ICT): 2019 CMPCT 1086 (ET: N/A)]*
 
 ## Interfaces & Abstract Classes (0, 2)
 
@@ -3065,8 +3065,8 @@ class FullTime extends Employee {
 *Source (GfG): Difference Between Abstract Class and Interface in Java — https://www.geeksforgeeks.org/java/difference-between-abstract-class-and-interface-in-java/, https://www.geeksforgeeks.org/java/interfaces-in-java/*
 
 **Previous Written questions:**
-- **Class/Interface implementation of code?** *[BCIC Assistant Programmer 14.02.2025 CIT book 1329 (ET: BUET)]*
-- **An Abstract class Player with two sub classes Bowler and Batsman, Abstract class has one abstract method average, also have constructor and a string function that display name bowler or batsman. Batsman class implement abstract function average and display result, Batsman class have run and number match data. Now write a Java Program and show Batsman average run.** *[Janata Bank Assistant System Administrator 2021 CIT book 940 (ET: N/A)]*
+- **Class/Interface implementation of code?** *[BCIC Assistant Programmer 14.02.2025 CMPCT 1329 (ET: BUET)]*
+- **An Abstract class Player with two sub classes Bowler and Batsman, Abstract class has one abstract method average, also have constructor and a string function that display name bowler or batsman. Batsman class implement abstract function average and display result, Batsman class have run and number match data. Now write a Java Program and show Batsman average run.** *[Janata Bank Assistant System Administrator 2021 CMPCT 940 (ET: N/A)]*
 
 ## Composition vs Inheritance (Has-A vs Is-A) (0, 0)
 

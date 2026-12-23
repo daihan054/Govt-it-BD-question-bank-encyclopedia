@@ -18,7 +18,7 @@
 
 # Basic Programs & Control Statements (136)
 
-## 1. Given the following examples, write a program in C, C++, or Java that takes an array of integers as input and determines whether the array is sorted in ascending order, descending order, or is unordered. *[BUET Msc 03.10.2026 CIT book 1465 (ET: BUET)]*
+## 1. Given the following examples, write a program in C, C++, or Java that takes an array of integers as input and determines whether the array is sorted in ascending order, descending order, or is unordered. *[BUET Msc 03.10.2026 CMPCT 1465 (ET: BUET)]*
 arr[] = {-3, -2, -1, 0, 1, 2} -> Ascending order
 arr[] = {2, 1, 0, -1, -2, -3} -> Descending order
 arr[] = {2, 1, -3, 0, -2, -1} -> Unordered
@@ -49,7 +49,7 @@ Answer: Idea: scan the array once. Keep two flags, `asc` and `desc`, both 1 at t
 - Trace for {2, 1, -3, 0, -2, -1}: 1 < 2 sets `asc = 0`; 0 > -3 sets `desc = 0`; both are 0, so the output is Unordered.
 - Time O(n), space O(1). If all elements are equal, the code prints Ascending (non-decreasing).
 
-## 2. Write a C program to check the number in EVEN or ODD. *[BCC CA Monitoring System Project 2021 CIT book 830 (ET: N/A)], [BEPRC Assistant Programmer 08.08.2026 (ET: N/A)]*
+## 2. Write a C program to check the number in EVEN or ODD. *[BCC CA Monitoring System Project 2021 CMPCT 830 (ET: N/A)], [BEPRC Assistant Programmer 08.08.2026 (ET: N/A)]*
 
    Answer:
 
@@ -116,7 +116,7 @@ Answer: Idea: scan the array once. Keep two flags, `asc` and `desc`, both 1 at t
    - Write `if (n % 2 == 0)`, **not** `if (n % 2 == 1)`. The first works for negatives; the second does not.
    - Time complexity **O(1)** — one division, no loop.
 
-## 3. When the statement numbered 4,5,6,7 are replaced by *[BREB Assistant Programmer 21.12.2025 BTBX it book 311-312]*
+## 3. When the statement numbered 4,5,6,7 are replaced by *[BREB Assistant Programmer 21.12.2025 BTBX 311-312]*
 {for(S=1,P=-x, I=1; I<a; I++)
 P = P*X*X-1;
 S = S+P/f(I);
@@ -153,7 +153,7 @@ What will be the approximation of f(x)?
     - This is the standard Maclaurin series expansion of the cosine function: $f(x) = \cos(x)$.
     - Hence, the code produces an approximation of $\cos(x)$.
 
-## 4. Find biggest elements in an array of 10 components. *[BCC Assistant Programmer 18.10.2025 CIT book 1442 (ET: BCC)]*
+## 4. Find biggest elements in an array of 10 components. *[BCC Assistant Programmer 18.10.2025 CMPCT 1442 (ET: BCC)]*
 
    Answer:
 
@@ -230,7 +230,7 @@ What will be the approximation of f(x)?
    - For the **second largest**, keep two variables and update carefully: if an element beats `max`, the old `max` becomes `second`; otherwise, if it beats `second` and differs from `max`, it becomes `second`.
    - Sorting the array first would also work, but that costs **O(n log n)** to answer a question that needs only **O(n)**.
 
-## 5. Write a program/code to find the largest number in an array of 10 elements. *[BCC Assistant Programmer/Technical Writer 18.10.2025 BTBX it book 241]*
+## 5. Write a program/code to find the largest number in an array of 10 elements. *[BCC Assistant Programmer/Technical Writer 18.10.2025 BTBX 241]*
 
    Answer:
 
@@ -296,7 +296,7 @@ What will be the approximation of f(x)?
    - Complexity: **O(n)** time with `n − 1 = 9` comparisons, **O(1)** space. This is **optimal** — you cannot name the largest element without looking at every one.
    - For the **second largest**, keep two variables: when an element beats `max`, the old `max` becomes `second`; otherwise, if it beats `second` and is not equal to `max`, it becomes `second`.
 
-## 6. Write a structured program (in C or Python) that takes an integer input n and prints the sum of all even numbers from 1 to n. *[Combined Bank Senior Officer (IT) 17.10.2025 CIT book 1423 (ET: E-Zone)]*
+## 6. Write a structured program (in C or Python) that takes an integer input n and prints the sum of all even numbers from 1 to n. *[Combined Bank Senior Officer (IT) 17.10.2025 CMPCT 1423 (ET: E-Zone)]*
 
    Answer:
 
@@ -365,7 +365,7 @@ What will be the approximation of f(x)?
    - Three solutions with three complexities: `if` test **O(n)**, step-by-2 **O(n)** but half the iterations, closed formula **O(1)**. Mentioning the formula shows you understand the mathematics, not just the loop.
    - The equivalent for **odd** numbers up to n is `k²` where `k = (n + 1) / 2`.
 
-## 7. Write a function to find minimum number from an array, return minimum value as argument. *[Bangladesh Satellite Company Limited Assistant Engineer (CSE) 23.08.2025 CIT book 1430 (ET: BUET)]*
+## 7. Write a function to find minimum number from an array, return minimum value as argument. *[Bangladesh Satellite Company Limited Assistant Engineer (CSE) 23.08.2025 CMPCT 1430 (ET: BUET)]*
 
    Answer: The question says *"return minimum value as argument"* — so the result is written back through a **pointer parameter** instead of being returned by `return`.
 
@@ -441,7 +441,7 @@ What will be the approximation of f(x)?
    - Initialise with `a[0]`, not with 0 or a large constant. Starting at 0 breaks on an all-positive array; starting at `a[0]` is always correct.
    - C passes **everything by value**. The only way a function can change a caller's variable is to be given its **address** — that is exactly what `&result` and `int *min` do here.
 
-## 8. Write a C program that accepts 10 elements in an array and finds the maximum elements from the array. *[BBA Assistant Programmer 12.07.2025 CIT book 1433 (ET: BUET)]*
+## 8. Write a C program that accepts 10 elements in an array and finds the maximum elements from the array. *[BBA Assistant Programmer 12.07.2025 CMPCT 1433 (ET: BUET)]*
 
    Answer:
 
@@ -509,7 +509,7 @@ What will be the approximation of f(x)?
    - Initialise `max` to **`a[0]`, never to 0**. With an all-negative array, starting at 0 returns 0 — a value not even present in the array.
    - The function assumes `n ≥ 1`. A defensive version would check that first, since `a[0]` on an empty array is undefined behaviour.
 
-## 9. Write a C program to get max element of an array. *[Bangladesh Bridge Authority Assistant Programmer 12.07.2025 BTBX it book 91 (ET: IBA)]*
+## 9. Write a C program to get max element of an array. *[Bangladesh Bridge Authority Assistant Programmer 12.07.2025 BTBX 91 (ET: IBA)]*
 
    Answer:
 
@@ -582,7 +582,7 @@ What will be the approximation of f(x)?
    - Complexity: **O(n)** time with `n − 1` comparisons, **O(1)** space — and this is optimal.
    - Initialise `max` with **`arr[0]`, never 0** — an all-negative array would otherwise return 0, a value not in the array.
 
-## 10. Write a C/Java program to determine if a given year is a leap year nor not. *[DPDC Junior Assistant Manager (JAM) 27.06.2025 CIT book 1440 (ET: BUET)]*
+## 10. Write a C/Java program to determine if a given year is a leap year nor not. *[DPDC Junior Assistant Manager (JAM) 27.06.2025 CMPCT 1440 (ET: BUET)]*
 
    Answer:
 
@@ -648,7 +648,7 @@ What will be the approximation of f(x)?
    - **1900 and 2100 are not leap years; 2000 and 2400 are.** Examiners choose these exact years to test whether you remembered the 100/400 part.
    - Time complexity **O(1)**.
 
-## 11. (a) Write down a program is any high level language to read an integer and display a pattern like below. For example, if the given integer number is 1234, then the following pattern will be printed. *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Maintenance Engineer 30.05.2025 BTBX it book 68 (ET: BPSC)]*
+## 11. (a) Write down a program is any high level language to read an integer and display a pattern like below. For example, if the given integer number is 1234, then the following pattern will be printed. *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Maintenance Engineer 30.05.2025 BTBX 68 (ET: BPSC)]*
 1234
  234
   34
@@ -734,7 +734,7 @@ What will be the approximation of f(x)?
    - Complexity: **O(n²)** in the number of digits — the characters printed total `n + (n−1) + … + 1`.
    - `%c` prints a character. Using `%d` on `str[j]` would print the ASCII code (49 for `'1'`) instead of the digit.
 
-## 12. Write down a program is any high level language to read an integer and display a pattern like below. For example, if the given integer number is 1234, then the following pattern will be printed. *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CIT book 1354 (ET: N/A)]*
+## 12. Write down a program is any high level language to read an integer and display a pattern like below. For example, if the given integer number is 1234, then the following pattern will be printed. *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CMPCT 1354 (ET: N/A)]*
 ```
 1 2 3 4
 2 3 4
@@ -823,7 +823,7 @@ What will be the approximation of f(x)?
    - Complexity: the characters printed total `n + (n−1) + … + 1 = n(n+1)/2`, so **O(n²)** in the number of digits.
    - `%c` prints a **character**. Using `%d` on `num[j]` would print the ASCII code (49 for '1'), not the digit.
 
-## 13. a) Suppose you are working with an array of size 10. It contains all the numbers from 1 to 10 exactly once in a random order. But accidentally, one of the numbers in the array got replaced by a zero (0). Write a C/C++ programme using functions, to restore the lost number. *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CIT book 1343 (ET: N/A)]*
+## 13. a) Suppose you are working with an array of size 10. It contains all the numbers from 1 to 10 exactly once in a random order. But accidentally, one of the numbers in the array got replaced by a zero (0). Write a C/C++ programme using functions, to restore the lost number. *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CMPCT 1343 (ET: N/A)]*
 
 Answer: The sum of 1 to 10 is fixed at 55. Whatever is missing equals 55 minus the current sum of the array.
 
@@ -859,7 +859,7 @@ Answer: The sum of 1 to 10 is fixed at 55. Whatever is missing equals 55 minus t
    - Time complexity `O(n)`, space `O(1)` — a single pass with no extra array.
    - The XOR method also works and avoids any risk of integer overflow on large `n`.
 
-## 14. (a) Difference between a while loop and do-while loop. *[Cadet College (Combined) Lecturer ICT 11.05.2025 CIT book 1446 (ET: N/A)]*
+## 14. (a) Difference between a while loop and do-while loop. *[Cadet College (Combined) Lecturer ICT 11.05.2025 CMPCT 1446 (ET: N/A)]*
 
 Answer:
 
@@ -879,7 +879,7 @@ Answer:
    ```
    - The `while` loop tests `15 < 10` first, finds it false and never enters the body. The `do-while` executes the body once before testing.
 
-## 15. Write a C/Java program to check Armstrong number or not. *[BREB Assistant General Manager (IT) 2021 CIT book 934 (ET: N/A)], [BREB Assistant Programmer (AP) 21.02.2025 CIT book 1334 (ET: N/A)]*
+## 15. Write a C/Java program to check Armstrong number or not. *[BREB Assistant General Manager (IT) 2021 CMPCT 934 (ET: N/A)], [BREB Assistant Programmer (AP) 21.02.2025 CMPCT 1334 (ET: N/A)]*
 
    Answer: A number is an **Armstrong number** (also called a narcissistic number) when the sum of its digits, **each raised to the power of the number of digits**, equals the number itself.
    ```
@@ -1011,7 +1011,7 @@ Answer:
     - The `already` check skips duplicates inside `A` itself, so `A = {2,2,3}` and `B = {2}` reports `2` once, not twice.
     - Faster alternative: sort both arrays and walk them with two pointers → O(n log n + m log m); or use a hash table / frequency array for O(n+m) when the value range is small.
 
-## 17. (b) Print the output: *[Bangladesh Submarine Cables PLC (BSCPLC) Assistant Manager (Engineering) 13.12.2024 CIT book 433 (ET: BUET)]*
+## 17. (b) Print the output: *[Bangladesh Submarine Cables PLC (BSCPLC) Assistant Manager (Engineering) 13.12.2024 CMPCT 433 (ET: BUET)]*
 ```c
 #include<stdio.h>
 int main() {
@@ -1081,7 +1081,7 @@ int main() {
    - Because the format string is `"%d"` with no `\n`, the shell prompt will appear on the same line as the output. Examiners sometimes ask about this detail too.
    - Array indices in C start at **0**, so `b[2]` is the **third** element, not the second. Mixing this up is the most common error in output-tracing questions.
 
-## 18. Write a function which receives an array of integers as parameter and print the numbers divisible by 3 in the array. *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 CIT book 428 (ET: BIBM)]*
+## 18. Write a function which receives an array of integers as parameter and print the numbers divisible by 3 in the array. *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 CMPCT 428 (ET: BIBM)]*
 
    Answer:
 
@@ -1149,7 +1149,7 @@ int main() {
    - Complexity: **O(n)** time, **O(1)** space — one pass over the array.
    - `0 % 3 == 0`, so **zero counts as divisible by 3**. If the question means positive multiples only, add `arr[i] != 0` to the test.
 
-## 19. Write a program that take a number as input and output should be sum of digits of that number using python/C also draw its flow chart. *[BKSP Assistant Programmer 13.07.2024 CIT book 1457 (ET: N/A)]*
+## 19. Write a program that take a number as input and output should be sum of digits of that number using python/C also draw its flow chart. *[BKSP Assistant Programmer 13.07.2024 CMPCT 1457 (ET: N/A)]*
 
    Answer:
 
@@ -1255,7 +1255,7 @@ int main() {
    - Complexity: the loop runs once per digit, so it is **O(log₁₀ n)** — about 10 passes even for a number in the billions.
    - A related exam question asks for the **digital root** — keep summing until a single digit remains. There is a shortcut: for `n > 0` the digital root is `1 + (n − 1) % 9`.
 
-## 20. (ক) C ভাষায় ব্যবহৃত বিভিন্ন ধরনের Data Type বর্ণনা করুন। *[18th NTRCA - College Lecturer (ICT) 13.07.2024 CIT book 407 (ET: N/A)]*
+## 20. (ক) C ভাষায় ব্যবহৃত বিভিন্ন ধরনের Data Type বর্ণনা করুন। *[18th NTRCA - College Lecturer (ICT) 13.07.2024 CMPCT 407 (ET: N/A)]*
 
 Answer: A data type tells the compiler what kind of value a variable holds and how much memory to give it. C data types fall into three groups.
 
@@ -1283,7 +1283,7 @@ Answer: A data type tells the compiler what kind of value a variable holds and h
     - Modifiers `signed`, `unsigned`, `short` and `long` change the size or range, for example `unsigned int` (0 to 4,294,967,295).
     - Sizes depend on the machine architecture, so `sizeof()` should be used to check them rather than assuming fixed values.
 
-## 21. (খ) একটি ধনাত্মক পূর্ণ সংখ্যার Factorial নির্ণয়ের C program লিখুন। *[18th NTRCA - College Lecturer (ICT) 13.07.2024 CIT book 408 (ET: N/A)]*
+## 21. (খ) একটি ধনাত্মক পূর্ণ সংখ্যার Factorial নির্ণয়ের C program লিখুন। *[18th NTRCA - College Lecturer (ICT) 13.07.2024 CMPCT 408 (ET: N/A)]*
 
    Answer:
 
@@ -1373,7 +1373,7 @@ if a>=70 point C;
 if a>=60 point D;
 else print F;
 ```
-*[Bangladesh Oil Gas Mineral Corporation (PetroBangla) Assistant Manager (CSE/IT) 31.06.2024 CIT book 1454 (ET: BUET)]*
+*[Bangladesh Oil Gas Mineral Corporation (PetroBangla) Assistant Manager (CSE/IT) 31.06.2024 CMPCT 1454 (ET: BUET)]*
 
    Answer: Output is `B C D`.
 
@@ -1394,7 +1394,7 @@ else print F;
    ```
    - With `a = 85` this prints only `B`, which is what a grading program actually needs.
 
-## 23. Write a program that takes a single alphanumeric string as input. The string may contain both letters (a-z, A-Z) and digits (0-9). Your task is to calculate and print the sum of all numeric digit characters in the string. *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 CIT book 438 (ET: JOCL)]*
+## 23. Write a program that takes a single alphanumeric string as input. The string may contain both letters (a-z, A-Z) and digits (0-9). Your task is to calculate and print the sum of all numeric digit characters in the string. *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 CMPCT 438 (ET: JOCL)]*
 
    Answer: Walk through the string character by character; whenever a character is a digit, convert it to its numeric value and add it to the total.
 
@@ -1468,7 +1468,7 @@ else print F;
    - Complexity: **O(n)** time where n is the string length, **O(1)** space.
    - `scanf("%s", str)` needs **no `&`**, because an array name already is the address of its first element. Writing `&str` is a common error.
 
-## 24. Write a C program to find sum of: $X - \frac{X^3}{3!} + \frac{X^5}{5!} - \frac{X^7}{7!} \dots N$ *[PGCB Assistant Engineer (CSE) 17.05.2024 CIT book 397 (ET: BUET)]*
+## 24. Write a C program to find sum of: $X - \frac{X^3}{3!} + \frac{X^5}{5!} - \frac{X^7}{7!} \dots N$ *[PGCB Assistant Engineer (CSE) 17.05.2024 CMPCT 397 (ET: BUET)]*
 
    Answer: This is the **Taylor series for `sin(x)`** (with x in radians). Only odd powers appear, and the signs alternate.
    ```
@@ -1553,7 +1553,7 @@ else print F;
 2 4 5 3 14
 3 2 2 1 8
 ```
-   *[Combined Bank Senior Officer (IT) 17.05.2024 CIT book 331 (ET: BIBM)]*
+   *[Combined Bank Senior Officer (IT) 17.05.2024 CMPCT 331 (ET: BIBM)]*
 
    Answer:
 
@@ -1610,7 +1610,7 @@ else print F;
    **Sample input:**
    **Enter value of n: 20**
    **Sample Output:**
-   **Prime Numbers: 2, 3, 5, 7, 11, 13, 17, 19** *[Combined Bank Senior Officer (IT) 17.05.2024 CIT book 332 (ET: BIBM)]*
+   **Prime Numbers: 2, 3, 5, 7, 11, 13, 17, 19** *[Combined Bank Senior Officer (IT) 17.05.2024 CMPCT 332 (ET: BIBM)]*
 
    Answer: The Sieve of Eratosthenes is used here, since it is far faster when all primes up to `n` are needed.
 
@@ -1647,7 +1647,7 @@ else print F;
    - Marking starts at `i * i` because every smaller multiple of `i` already has a smaller prime factor.
    - Time complexity `O(n log log n)`, space `O(n)`.
 
-## 27. Write a C program find prime number 1 to n. *[NSDA Assistant Maintenance Engineer 11.05.2024 CIT book 384 (ET: N/A)]*
+## 27. Write a C program find prime number 1 to n. *[NSDA Assistant Maintenance Engineer 11.05.2024 CMPCT 384 (ET: N/A)]*
 
    Answer:
 
@@ -1729,7 +1729,7 @@ else print F;
    - **Write `i * i <= num`, not `i <= sqrt(num)`.** Calling `sqrt()` every iteration is slower and brings floating-point rounding into an integer problem.
    - Complexity: **O(n√n)** for the whole 1-to-n loop. For large n the **Sieve of Eratosthenes** is far better at **O(n log log n)** — it marks multiples instead of testing each number.
 
-## 28. Write a C program: ax^2+bx+c=0 *[BPDB Assistant Engineer (CSE) 10.05.2024 CIT book 390 (ET: BUET)]*
+## 28. Write a C program: ax^2+bx+c=0 *[BPDB Assistant Engineer (CSE) 10.05.2024 CMPCT 390 (ET: BUET)]*
 
 Answer: The roots come from the quadratic formula `x = (−b ± √(b² − 4ac)) / 2a`. The discriminant `D = b² − 4ac` decides which of three cases applies.
 
@@ -1769,7 +1769,7 @@ Answer: The roots come from the quadratic formula `x = (−b ± √(b² − 4ac)
     - Example: `a=1, b=-5, c=6` gives `D = 25 − 24 = 1 > 0`, so the roots are 3 and 2.
     - The `a == 0` guard prevents division by zero, since the equation is then linear, not quadratic.
 
-## 29. Write a program for login using database in PHP. Use various parameters (username, hostname, database name and database user) *[Financial Reporting Council Bangladesh Junior IT Manager 10.05.2024 CIT book 403 (ET: FRCB)]*
+## 29. Write a program for login using database in PHP. Use various parameters (username, hostname, database name and database user) *[Financial Reporting Council Bangladesh Junior IT Manager 10.05.2024 CMPCT 403 (ET: FRCB)]*
 
    Answer:
 
@@ -1872,7 +1872,7 @@ Answer: The roots come from the quadratic formula `x = (−b ± √(b² − 4ac)
    - `htmlspecialchars()` on anything echoed back prevents **XSS**, the other classic web vulnerability.
    - Always serve a login page over **HTTPS**; otherwise the password travels in plain text.
 
-## 30. Write a program that takes two inputs, n and k, where n>k. The program should prompt the user to enter n numbers of data and then return the k^\text{th} smallest data. *[BR-Powergen Assistant Engineer 29.03.2024 BTBX it book 384-385 (ET: BUET)]*
+## 30. Write a program that takes two inputs, n and k, where n>k. The program should prompt the user to enter n numbers of data and then return the k^\text{th} smallest data. *[BR-Powergen Assistant Engineer 29.03.2024 BTBX 384-385 (ET: BUET)]*
 
    Answer: Sort the numbers in ascending order, then the k-th smallest is simply the element at index `k − 1`.
 
@@ -1953,7 +1953,7 @@ Answer: The roots come from the quadratic formula `x = (−b ± √(b² − 4ac)
    - The **k-th largest** is `arr[n - k]` after the same ascending sort — a very common follow-up.
 
 ## 31. Find the output from the following: take input and looks the output:
-   **Suppose Input: 6789; Output: 9876** *[BGDCL Assistant Manager (CSE) 15.03.2024 CIT book 379 (ET: BUET)]*
+   **Suppose Input: 6789; Output: 9876** *[BGDCL Assistant Manager (CSE) 15.03.2024 CMPCT 379 (ET: BUET)]*
 
    Answer: The program reverses the digits of the number. Each digit is peeled off from the right and appended to the result from the left.
 
@@ -1988,7 +1988,7 @@ Answer: The roots come from the quadratic formula `x = (−b ± √(b² − 4ac)
 
    - Output: `9876`. Time complexity `O(d)`.
 
-## 32. Answer the following Questions *[NSDA Programmer 10.03.2024 BTBX it book 375 (ET: NSDA)]*
+## 32. Answer the following Questions *[NSDA Programmer 10.03.2024 BTBX 375 (ET: NSDA)]*
 a) What is call by reference? b) Write a program that indicate the example of reference.
 
    Answer:
@@ -2068,7 +2068,7 @@ a) What is call by reference? b) Write a program that indicate the example of re
    - Forgetting the `&` in `scanf` is the classic beginner crash: scanf then treats whatever junk is in the variable as an address and writes there.
    - **Arrays are a special case** — an array name already *is* an address, so arrays are effectively always passed by reference, with no `&` needed.
 
-## 33. Write a program from the following series: $e^x = 1 + \frac{x}{1} + \frac{x^2}{2!} + \frac{x^3}{3!} + \dots$ *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 CIT book 316 (ET: N/A)]*
+## 33. Write a program from the following series: $e^x = 1 + \frac{x}{1} + \frac{x^2}{2!} + \frac{x^3}{3!} + \dots$ *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 CMPCT 316 (ET: N/A)]*
 
    Answer: This is the **Taylor series for `e^x`**. The key trick is that each term can be built from the previous one, so no power or factorial has to be computed separately.
 
@@ -2138,7 +2138,7 @@ a) What is call by reference? b) Write a program that indicate the example of re
    - Complexity: **O(n)** time, **O(1)** space — one pass, two variables.
    - The same recurrence idea solves every factorial series in these papers: `sin x`, `cos x`, `e^x`. Work out `term(i)/term(i−1)` once and the program writes itself.
 
-## 34. Write a code to print the following pattern. You can use C/Java as programming language. *[Combined Bank Assistant Programmer 15.02.2024 BTBX it book 353 (ET: ANZA)]*
+## 34. Write a code to print the following pattern. You can use C/Java as programming language. *[Combined Bank Assistant Programmer 15.02.2024 BTBX 353 (ET: ANZA)]*
 1
 01
 101
@@ -2221,7 +2221,7 @@ a) What is call by reference? b) Write a program that indicate the example of re
    - Complexity: the characters printed total `1+2+…+n = n(n+1)/2`, so **O(n²)**.
    - **The method for any pattern question**: write the row index beside each line, count the characters per row, then find the arithmetic rule linking (i, j) to the character. Those two facts give you the two loops.
 
-## 35. Write a Program Prime number print from 1 to n. *[Combined Bank Assistant Programmer 09.02.2024 CIT book 294 (ET: BIBM)]*
+## 35. Write a Program Prime number print from 1 to n. *[Combined Bank Assistant Programmer 09.02.2024 CMPCT 294 (ET: BIBM)]*
 
    Answer: The same task as a single program, with the primality test written inline using a flag instead of a separate function.
 
@@ -2297,7 +2297,7 @@ a) What is call by reference? b) Write a program that indicate the example of re
 0101
 10101
 ```
-*[Combined Bank Assistant Programmer 09.02.2024 CIT book 295 (ET: BIBM)]*
+*[Combined Bank Assistant Programmer 09.02.2024 CMPCT 295 (ET: BIBM)]*
 
    Answer: Each row `i` holds `i` characters, and the digits alternate between 1 and 0.
 
@@ -2370,7 +2370,7 @@ a) What is call by reference? b) Write a program that indicate the example of re
    - Complexity: the total characters printed are `1+2+…+n = n(n+1)/2`, so the program is **O(n²)**.
    - **Every pattern question is solved the same way**: write down the row and column indices beside the characters, and look for the arithmetic rule connecting them.
 
-## 37. Write a C Program Find sum of the series: 1+2+4+7+11+..........+N *[Combined Bank Assistant Programmer 09.02.2024 CIT book 295 (ET: BIBM)]*
+## 37. Write a C Program Find sum of the series: 1+2+4+7+11+..........+N *[Combined Bank Assistant Programmer 09.02.2024 CMPCT 295 (ET: BIBM)]*
 
    Answer:
 
@@ -2440,7 +2440,7 @@ a) What is call by reference? b) Write a program that indicate the example of re
    - For any series question, **write the differences underneath first**. If the differences are constant it is arithmetic; if they grow by 1 each time (as here) the term is quadratic; if they multiply it is geometric.
    - Complexity: **O(n)** time, **O(1)** space.
 
-## 38. (b) What are the rules for calculating the n-th Fibonacci number, and what is the recurrence relation that defines this sequence? *[BPSC Assistant Maintenance Engineer 09.02.2024 BTBX it book 339 (ET: BPSC)]*
+## 38. (b) What are the rules for calculating the n-th Fibonacci number, and what is the recurrence relation that defines this sequence? *[BPSC Assistant Maintenance Engineer 09.02.2024 BTBX 339 (ET: BPSC)]*
 
    Answer:
 
@@ -2502,7 +2502,7 @@ a) What is call by reference? b) Write a program that indicate the example of re
    - Fibonacci numbers grow exponentially: **F(47) overflows a 32-bit `int`**, so use `long long`.
    - The ratio `F(n)/F(n−1)` approaches the **golden ratio φ ≈ 1.618**, and Binet's formula gives F(n) directly from φ.
 
-## 39. Write a program that read n number string and print these strings in ascending order. *[Bangladesh Planning Commission Assistant Programmer 03.02.2024 BTBX it book 326 (ET: BPSC)]*
+## 39. Write a program that read n number string and print these strings in ascending order. *[Bangladesh Planning Commission Assistant Programmer 03.02.2024 BTBX 326 (ET: BPSC)]*
 
    Answer: C strings cannot be compared with `<` or copied with `=`. They need **`strcmp()`** to compare and **`strcpy()`** to swap.
 
@@ -2603,8 +2603,8 @@ a) What is call by reference? b) Write a program that indicate the example of re
 | 500001-100000 | 20% |
 | >10,00000 | 30% |
 
-   * **a. Write a program using any language to the calculate the total tax of employee.** *[NWPGCL Assistant Manager (ICT) 12.01.2024 CIT book 290 (ET: BUET)]*
-   * **b. From the three employee salary find the highest tax paying employee.** *[NWPGCL Assistant Manager (ICT) 12.01.2024 CIT book 290 (ET: BUET)]*
+   * **a. Write a program using any language to the calculate the total tax of employee.** *[NWPGCL Assistant Manager (ICT) 12.01.2024 CMPCT 290 (ET: BUET)]*
+   * **b. From the three employee salary find the highest tax paying employee.** *[NWPGCL Assistant Manager (ICT) 12.01.2024 CMPCT 290 (ET: BUET)]*
 
    Answer: The slab boundaries in the printed table have typing errors, so the standard reading is used: 0–2,50,000 → 0%; 2,50,001–5,00,000 → 10%; 5,00,001–10,00,000 → 20%; above 10,00,000 → 30%. Tax is charged slab by slab, not on the whole salary at one rate.
 
@@ -2648,7 +2648,7 @@ a) What is call by reference? b) Write a program that indicate the example of re
    - Example: a salary of 12,00,000 pays `0 + 25,000 + 1,00,000 + 60,000 = 1,85,000`.
    - Part (b) is handled inside the same loop by keeping the index of the largest tax so far.
 
-## 41. Find the output of the following program including time and space complexity. *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 CIT book 542 (ET: MIST)]*
+## 41. Find the output of the following program including time and space complexity. *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 CMPCT 542 (ET: MIST)]*
 ```cpp
 #include<iostream>
 int main(){
@@ -2714,7 +2714,7 @@ return 0;
     - Time complexity `O(n)` — the loop runs `n − 2` times with constant work each pass.
     - Space complexity `O(1)` — only `first`, `second` and `next` are stored, regardless of `n`. Nothing is saved in an array.
 
-## 42. Write a C Program to delete duplicate element from array. *[BEPZA Programmer 03.11.2023 CIT book 561 (ET: N/A)]*
+## 42. Write a C Program to delete duplicate element from array. *[BEPZA Programmer 03.11.2023 CMPCT 561 (ET: N/A)]*
 
 Answer:
 
@@ -2753,7 +2753,7 @@ Answer:
     - Note that `j` is not incremented after a deletion, because the shifted element now sits at index `j` and must also be checked.
     - Time complexity `O(n²)`. If the array is sorted first, a single pass removes duplicates and the total cost drops to `O(n log n)`.
 
-## 43. Write a C code that show factorial of a number. *[BITAC Assistant Programmer 27.10.2023 CIT book 561 (ET: BUTEX)]*
+## 43. Write a C code that show factorial of a number. *[BITAC Assistant Programmer 27.10.2023 CMPCT 561 (ET: BUTEX)]*
 
    Answer:
 
@@ -2834,7 +2834,7 @@ Answer:
    - Always use `unsigned long long` and print it with **`%llu`**. Using `%d` with a `long long` prints garbage.
    - `0! = 1` is not a quirk — it is what makes formulas like `nCr = n! / (r!(n−r)!)` work when r = 0.
 
-## 44. Write a program for following sequence and analyze complexity of the program *[Sonali & Janata Bank Officer (IT) 14.10.2023 CIT book 522 (ET: MIST)]*
+## 44. Write a program for following sequence and analyze complexity of the program *[Sonali & Janata Bank Officer (IT) 14.10.2023 CMPCT 522 (ET: MIST)]*
 
    Answer: *(The sequence was not printed with the question. The **Fibonacci sequence** is used below, since it is the one these papers almost always intend, and the complexity analysis the question asks for is given for all three ways of computing it.)*
 
@@ -2917,7 +2917,7 @@ Answer:
 ## 45. Write a program in any language that takes two matrices A and B as inputs ensure your code handles matrices of different dimensions—
    **A) Find matrices C that is multiplication A and B.**
    **B) Find average in A and B.**
-   **C) Max from matrices C** *[Combined Bank Senior Officer (IT) 13.10.2023 CIT book 515 (ET: MIST)]*
+   **C) Max from matrices C** *[Combined Bank Senior Officer (IT) 13.10.2023 CMPCT 515 (ET: MIST)]*
 
    Answer: Matrix multiplication is possible only when the columns of A equal the rows of B, so that check comes first.
 
@@ -2979,7 +2979,7 @@ Answer:
    - Matrix C has dimensions `m × q`.
    - Time complexity `O(m × n × q)` for the multiplication, which dominates the `O(m×n)` average and `O(m×q)` maximum scans.
 
-## 46. Write a C/C++ program to count the prime number up to N. *[Sheikh Kamal IT Training & Incubation Center Assistant Programmer/Instructor 04.08.2023 CIT book 599 (ET: N/A)]*
+## 46. Write a C/C++ program to count the prime number up to N. *[Sheikh Kamal IT Training & Incubation Center Assistant Programmer/Instructor 04.08.2023 CMPCT 599 (ET: N/A)]*
 
    Answer:
 
@@ -3071,7 +3071,7 @@ Answer:
    - `j = i * i` rather than `j = 2 * i` in the sieve: every smaller multiple of `i` has already been crossed out by a smaller prime, so starting at `i²` saves work.
    - For N up to a few thousand, trial division is perfectly fine and is what examiners expect. Mentioning the sieve shows you know the better algorithm exists.
 
-## 47. Write a C/C++ program for check out a leap year program. *[Sheikh Kamal IT Training & Incubation Center Assistant Programmer/Instructor 04.08.2023 CIT book 599 (ET: N/A)]*
+## 47. Write a C/C++ program for check out a leap year program. *[Sheikh Kamal IT Training & Incubation Center Assistant Programmer/Instructor 04.08.2023 CMPCT 599 (ET: N/A)]*
 
    Answer:
 
@@ -3146,7 +3146,7 @@ Answer:
    - The years examiners pick are **1900 (not leap)** and **2000 (leap)** — the two that separate people who memorised the rule from people who only remember "divisible by 4".
    - Complexity: **O(1)** — three divisions, no loop.
 
-## 48. Write a function to find the smallest element from an array. *[Combined Bank Assistant Programmer 09.06.2023 CIT book 492 (ET: N/A)]*
+## 48. Write a function to find the smallest element from an array. *[Combined Bank Assistant Programmer 09.06.2023 CMPCT 492 (ET: N/A)]*
 
    Answer:
 
@@ -3218,7 +3218,7 @@ Answer:
    - The function needs `n` as a separate parameter because an **array parameter decays into a pointer** in C — inside the function, `sizeof(a)` gives the size of a pointer, not of the array.
    - The same loop with `>` instead of `<` finds the **largest** element.
 
-## 49. Write a program swap two numbers without using 3rd variable. *[WZPGCL Assistant Engineer (CSE) 27.05.2023 CIT book 501 (ET: N/A)]*
+## 49. Write a program swap two numbers without using 3rd variable. *[WZPGCL Assistant Engineer (CSE) 27.05.2023 CMPCT 501 (ET: N/A)]*
 
    Answer: Two numbers can be exchanged **without a temporary variable** using arithmetic.
 
@@ -3289,7 +3289,7 @@ Answer:
    - In real code, **use a temporary variable**. It is clearer, has no overflow risk, and modern compilers produce identical machine code. The no-third-variable trick is an exam exercise, not good practice.
    - The safest no-temp method is **XOR**, because it cannot overflow — but it still fails if both arguments are the same variable.
 
-## 50. Write a program find prime number between 1 to 100? *[NPCBL Executive Trainee (Software) 26.05.2023 CIT book 499 (ET: IBA)]*
+## 50. Write a program find prime number between 1 to 100? *[NPCBL Executive Trainee (Software) 26.05.2023 CMPCT 499 (ET: IBA)]*
 
    Answer:
 
@@ -3352,7 +3352,7 @@ Answer:
    - Complexity: **O(n√n)**, which for n = 100 is trivial. For much larger limits the **Sieve of Eratosthenes** is the right tool.
    - A common trap: writing `for (i = 1; ...)` makes the program print 1 as prime, which is wrong.
 
-## 51. Write a Program: *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 CIT book 506 (ET: N/A)]*
+## 51. Write a Program: *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 CMPCT 506 (ET: N/A)]*
    a) **Sample Output:**
    ```text
    1
@@ -3410,7 +3410,7 @@ Answer:
 
    - `char *fruits[5]` is an array of five pointers, each pointing to a string literal. A 2-D form `char fruits[5][20]` would also work and allows the strings to be modified.
 
-## 52. Write a Program: *[DESCO Assistant Engineer 20.05.2023 CIT book 579 (ET: DESCO)]*
+## 52. Write a Program: *[DESCO Assistant Engineer 20.05.2023 CMPCT 579 (ET: DESCO)]*
    **a) Sample Output:**
    ```text
    1
@@ -3503,7 +3503,7 @@ Answer:
    - `%s` prints a whole string; `%c` prints one character. Mixing them up is a common slip.
    - Writing `fruits[0][0] = 'P';` with the **pointer** version is undefined behaviour and usually crashes, because string literals live in read-only memory.
 
-## 53. Write a function int equilibrium (int[] arr, int n); that given a sequence arr[] of size n, returns an equilibrium index (if any) or -1 if no equilibrium indexes exist. The equilibrium index of an array is an index such that the sum of elements at lower indexes is equal to the sum of elements at higher indexes. Foe example: *[BPDB Assistant Engineer (CSE) 24.02.2023 CIT book 455 (ET: BUET)]*
+## 53. Write a function int equilibrium (int[] arr, int n); that given a sequence arr[] of size n, returns an equilibrium index (if any) or -1 if no equilibrium indexes exist. The equilibrium index of an array is an index such that the sum of elements at lower indexes is equal to the sum of elements at higher indexes. Foe example: *[BPDB Assistant Engineer (CSE) 24.02.2023 CMPCT 455 (ET: BUET)]*
    **Input: A[] = {-7, 1, 5, 2, -4, 3, 0}**
    **Output: 3**
    **3 is an equilibrium index, because: A[0] + A[1] + A[2] = A[4] + A[5] + A[6]**
@@ -3553,7 +3553,7 @@ Answer:
 01010
 
 ```
-*[BIWTA Assistant Engineer (CSE) 24.02.2023 CIT book 457 (ET: BUET)]*
+*[BIWTA Assistant Engineer (CSE) 24.02.2023 CMPCT 457 (ET: BUET)]*
 
    Answer: Each row grows by two characters, and the digits alternate between 0 and 1 starting with 0.
 
@@ -3625,7 +3625,7 @@ Answer:
    - Complexity: the characters printed total `1 + 3 + 5 + … + (2n−1) = n²`, so **O(n²)**.
    - **The method for every pattern**: write the row index beside each line, count the characters per row (that gives the inner loop's limit), then work out what decides each character (that gives what goes inside).
 
-## 55. Given two integers A and B as input write a program to compute the least common multiple of A and B. *[Bangladesh Bank Assistant Programmer 03.02.2023 CIT book 436 (ET: BIBM)]*
+## 55. Given two integers A and B as input write a program to compute the least common multiple of A and B. *[Bangladesh Bank Assistant Programmer 03.02.2023 CMPCT 436 (ET: BIBM)]*
 
    Answer: The fastest route to the **LCM** is through the **GCD**, using the identity
    ```
@@ -3708,7 +3708,7 @@ Answer:
    - The identity `LCM × GCD = a × b` holds for **two** numbers only. For three or more, apply it pairwise: `lcm(a,b,c) = lcm(lcm(a,b), c)`.
    - If either number is 0, LCM is undefined (and the code would divide by zero), so a defensive version checks for that first.
 
-## 56. Find the output from this code- *[Sylhet Gas Field Limited (SGFL) Assistant Engineer (IT) 2023 CIT book 590 (ET: BUET)]*
+## 56. Find the output from this code- *[Sylhet Gas Field Limited (SGFL) Assistant Engineer (IT) 2023 CMPCT 590 (ET: BUET)]*
 ```c
 #include <stdio.h>
 void PrintArray(int num[], int n) {
@@ -3766,7 +3766,7 @@ int main() {
     ```
     - With this fix the output would be the insertion sort passes ending at `12345`.
 
-## 57. Write a C program sum of 1 to 100. *[Mongla Port Authority Assistant Programmer 2023 CIT book 571 (ET: N/A)]*
+## 57. Write a C program sum of 1 to 100. *[Mongla Port Authority Assistant Programmer 2023 CMPCT 571 (ET: N/A)]*
 
    Answer:
 
@@ -3836,7 +3836,7 @@ int main() {
    - The story goes that Carl Friedrich Gauss worked this out as a schoolboy when his teacher set the class to add 1 to 100 as busywork.
    - Related formulas worth knowing: sum of squares `n(n+1)(2n+1)/6`, sum of cubes `[n(n+1)/2]²`, sum of the first n odd numbers `n²`.
 
-## 58. Suppose you have an array. The array contains elements from 0 to 10. This array also contains 0. To replace these 0s, write a program in C/C++ language. *[BTCL Assistant Manager (Technical) 2023 CIT book 593 (ET: BUET)]*
+## 58. Suppose you have an array. The array contains elements from 0 to 10. This array also contains 0. To replace these 0s, write a program in C/C++ language. *[BTCL Assistant Manager (Technical) 2023 CMPCT 593 (ET: BUET)]*
 
 Answer: The array should hold 1 to 10 once each, but some entries were replaced by 0. The missing values are found by marking which numbers are present, then the zeros are filled with the missing ones.
 
@@ -3869,7 +3869,7 @@ Answer: The array should hold 1 to 10 once each, but some entries were replaced 
     - If exactly one zero exists, the simpler `sum` trick works: the missing number is `55 − (current sum)`.
     - Time complexity `O(n)`, space `O(n)` for the marker array.
 
-## 59. (খ) এমন একটি C program লিখুন যা একটি array তৈরি করে কতগুলো ডেটা রাখবে, তারপর ফলাফল হিসেবে ডেটাগুলোকে বিপরীত দিক থেকে print করবে। *[17th NTRCA Lecturer (ICT) (CSE): 2023 CIT book 600 (ET: N/A)]*
+## 59. (খ) এমন একটি C program লিখুন যা একটি array তৈরি করে কতগুলো ডেটা রাখবে, তারপর ফলাফল হিসেবে ডেটাগুলোকে বিপরীত দিক থেকে print করবে। *[17th NTRCA Lecturer (ICT) (CSE): 2023 CMPCT 600 (ET: N/A)]*
 
    Answer:
 
@@ -3943,7 +3943,7 @@ Answer: The array should hold 1 to 10 once each, but some entries were replaced 
    - জটিলতা: **O(n)** সময়, **O(1)** জায়গা।
    - এখানে array-র আকার 100 ধরা হয়েছে। ব্যবহারকারী 100-এর বেশি দিলে **buffer overflow** হবে, তাই বাস্তব প্রোগ্রামে `if (n > 100) ...` যাচাই বা `malloc()` ব্যবহার করা উচিত।
 
-## 60. (খ) প্রথম দশটি Fibonacci number প্রদর্শনের জন্য একটি C program লিখুন। *[17th NTRCA Lecturer (ICT) (CSE): 2023 CIT book 601 (ET: N/A)]*
+## 60. (খ) প্রথম দশটি Fibonacci number প্রদর্শনের জন্য একটি C program লিখুন। *[17th NTRCA Lecturer (ICT) (CSE): 2023 CMPCT 601 (ET: N/A)]*
 
    Answer:
 
@@ -4028,7 +4028,7 @@ Answer: The array should hold 1 to 10 once each, but some entries were replaced 
    - Fibonacci খুব দ্রুত বড় হয় — **F(47) ৩২-বিট `int`-এ আর আঁটে না**। তাই `long long` ব্যবহার করা নিরাপদ।
    - পরপর দুটি Fibonacci সংখ্যার অনুপাত **সোনালি অনুপাত (golden ratio) ≈ 1.618**-এর দিকে এগোয়।
 
-## 61. Write a program to find this is Leap year or not, using function. *[BKSP Assistant Programmer 03.12.2022 CIT book 729 (ET: N/A)]*
+## 61. Write a program to find this is Leap year or not, using function. *[BKSP Assistant Programmer 03.12.2022 CMPCT 729 (ET: N/A)]*
 
    Answer:
 
@@ -4094,7 +4094,7 @@ Answer: The array should hold 1 to 10 once each, but some entries were replaced 
    - Complexity: **O(1)** — at most three divisions.
    - **1900 is not a leap year, 2000 is.** These are the two years examiners use to test whether the 100/400 rules were remembered.
 
-## 62. Write down a function int reverse (int n) that takes a positive integer as input parameter and returns the reverse of the given integer. For example, if input integer N=2579, then reversed output is= 9752 *[BDCCL Assistant Manager (Cloud) 14.10.2022 CIT book 748 (ET: N/A)]*
+## 62. Write down a function int reverse (int n) that takes a positive integer as input parameter and returns the reverse of the given integer. For example, if input integer N=2579, then reversed output is= 9752 *[BDCCL Assistant Manager (Cloud) 14.10.2022 CMPCT 748 (ET: N/A)]*
 
    Answer:
 
@@ -4170,7 +4170,7 @@ Answer: The array should hold 1 to 10 once each, but some entries were replaced 
    - **Overflow:** reversing 2,147,483,647 does not fit in an `int`. A safe version uses `long long` or checks `rev > INT_MAX / 10` before each multiplication.
    - Complexity: **O(d)** time, **O(1)** space, where d is the number of digits.
 
-## 63. Consider int num[20][4] holds the marks of four class test(CT) of a class of 20 students. Write a program to find out the sum of best three CT marks for each student. *[BDCCL Assistant Manager (Cloud) 14.10.2022 CIT book 748 (ET: N/A)]*
+## 63. Consider int num[20][4] holds the marks of four class test(CT) of a class of 20 students. Write a program to find out the sum of best three CT marks for each student. *[BDCCL Assistant Manager (Cloud) 14.10.2022 CMPCT 748 (ET: N/A)]*
 
    Answer: The **best three out of four** is simply the total of all four **minus the lowest one** — no sorting is needed.
 
@@ -4245,7 +4245,7 @@ Answer: The array should hold 1 to 10 once each, but some entries were replaced 
    - Complexity: **O(n × m)** = 20 × 4 = 80 operations — linear in the number of marks, which is optimal.
    - To drop the **two** lowest instead, you would need the two smallest values — keep `min1` and `min2` and subtract both, still in one pass.
 
-## 64. ইউজার হতে 10 টি integer data input করে যে data গুলো 5 দ্বারা বিভাজ্য তাদের গড় মান নির্ণয় এর একটি program লিখুন। *[DESCO Sub-Assistant Engineer (CSE) 16.09.2022 CIT book 698 (ET: DPI)]*
+## 64. ইউজার হতে 10 টি integer data input করে যে data গুলো 5 দ্বারা বিভাজ্য তাদের গড় মান নির্ণয় এর একটি program লিখুন। *[DESCO Sub-Assistant Engineer (CSE) 16.09.2022 CMPCT 698 (ET: DPI)]*
 
    Answer:
 
@@ -4313,7 +4313,7 @@ Answer: The array should hold 1 to 10 once each, but some entries were replaced 
    - আসলে array রাখার দরকারই নেই — input নেওয়ার সময়েই যোগ করে ফেলা যায়, তখন জায়গা **O(1)** হয়ে যায়। array রাখা হয়েছে কেবল প্রশ্নের ভাষা অনুসরণ করতে।
    - জটিলতা: **O(n)** সময়।
 
-## 65. Write a C program: x - \frac{x^3}{3} + \frac{x^5}{5} - \dots *[MGMCL Assistant Manager (ICT) 20.05.2022 CIT book 650 (ET: BUET)]*
+## 65. Write a C program: x - \frac{x^3}{3} + \frac{x^5}{5} - \dots *[MGMCL Assistant Manager (ICT) 20.05.2022 CMPCT 650 (ET: BUET)]*
 
    Answer: This is the **arctan series** (the Gregory–Leibniz series). The denominators are **odd numbers**, not factorials, and the signs alternate.
    ```
@@ -4386,7 +4386,7 @@ Answer: The array should hold 1 to 10 once each, but some entries were replaced 
    - The series only converges for **|x| ≤ 1**. For larger x it diverges and the program returns nonsense.
    - Compile with **`-lm`** when using `math.h`.
 
-## 66. C program to find sum of odd numbers from 1 to n. *[NSDA Assistant Programmer 04.03.2022 CIT book 656 (ET: N/A)]*
+## 66. C program to find sum of odd numbers from 1 to n. *[NSDA Assistant Programmer 04.03.2022 CMPCT 656 (ET: N/A)]*
 
    Answer:
 
@@ -4459,7 +4459,7 @@ Answer: The array should hold 1 to 10 once each, but some entries were replaced 
    - The companion result for **even** numbers up to n is `k(k+1)` where `k = n/2`.
    - Writing the closed formula alongside the loop shows you understand the mathematics, which earns more than the loop alone.
 
-## 67. Determine whwther a given number is prime or not? *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CIT book 682 (ET: N/A)]*
+## 67. Determine whwther a given number is prime or not? *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 682 (ET: N/A)]*
 
    Answer:
 
@@ -4534,7 +4534,7 @@ Answer: The array should hold 1 to 10 once each, but some entries were replaced 
    - Use **`i * i <= n`**, not `i <= sqrt(n)`. Calling `sqrt()` every iteration is slower and mixes floating-point rounding into an integer problem.
    - Complexity: **O(√n)** time, **O(1)** space.
 
-## 68. Find the most significant number in an array of N elements. *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CIT book 683 (ET: N/A)]*
+## 68. Find the most significant number in an array of N elements. *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 683 (ET: N/A)]*
 
    Answer: "Most significant" here means the **largest value** in the array.
 
@@ -4601,7 +4601,7 @@ Answer: The array should hold 1 to 10 once each, but some entries were replaced 
    - If the question had meant the **most significant digit** of a number instead, the method is different — keep dividing by 10 until a single digit remains: `while (n >= 10) n /= 10;`. Read the wording carefully.
    - Sorting the array and taking the last element also works, but costs **O(n log n)** to answer a question that needs only **O(n)**.
 
-## 69. Determine even or odd numbers. *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CIT book 684 (ET: N/A)]*
+## 69. Determine even or odd numbers. *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 684 (ET: N/A)]*
 
    Answer:
 
@@ -4676,7 +4676,7 @@ Answer: The array should hold 1 to 10 once each, but some entries were replaced 
    - Always write the test as **`if (n % 2 == 0)`** (checking for even), not `if (n % 2 == 1)`.
    - Complexity: **O(1)** for a single number, **O(n)** for the range.
 
-## 70. Print the following matrix using for loop. *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CIT book 682 (ET: N/A)]*
+## 70. Print the following matrix using for loop. *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 682 (ET: N/A)]*
 ```text
 1
 22
@@ -4753,7 +4753,7 @@ Answer: The array should hold 1 to 10 once each, but some entries were replaced 
    - Complexity: the total characters printed are `1+2+…+n = n(n+1)/2`, so **O(n²)**.
    - **The method for every pattern question**: write the row index beside each line, count the characters per row, then ask what is printed in each position. Those two answers give you the two loops.
 
-## 71. Write a function in C/C++ that return kth largest number of an array. The function has three parameters array_name, size, k. *[EGCB Assistant Engineer (CSE) 2022 CIT book 714 (ET: BUET)]*
+## 71. Write a function in C/C++ that return kth largest number of an array. The function has three parameters array_name, size, k. *[EGCB Assistant Engineer (CSE) 2022 CMPCT 714 (ET: BUET)]*
 
 Answer: Sort the array in descending order and return the element at index `k − 1`.
 
@@ -4785,7 +4785,7 @@ Answer: Sort the array in descending order and return the element at index `k �
     - Time complexity `O(n²)` with this simple sort. Using a min-heap of size `k` reduces it to `O(n log k)`, and Quickselect gives `O(n)` on average.
     - Note this version modifies the caller's array; copying it first would preserve the original.
 
-## 72. Write a C/C++ program to find out the prime from 1 to N. *[Telephone Shilpa Sangstha Ltd. (TSS) Assistant Programmer 2022 CIT book 718 (ET: N/A)]*
+## 72. Write a C/C++ program to find out the prime from 1 to N. *[Telephone Shilpa Sangstha Ltd. (TSS) Assistant Programmer 2022 CMPCT 718 (ET: N/A)]*
 
    Answer:
 
@@ -4849,7 +4849,7 @@ Answer: Sort the array in descending order and return the element at index `k �
    - For large N the **Sieve of Eratosthenes** is far better at **O(n log log n)** — instead of testing each number, it starts with all numbers marked prime and crosses out the multiples of each prime it finds.
    - There are **25 primes below 100** and **168 below 1000** — figures worth remembering for MCQs.
 
-## 73. Write a C/C++ program to find the reverse number of a number. *[CAAB Programmer 2022 CIT book 721 (ET: N/A)]*
+## 73. Write a C/C++ program to find the reverse number of a number. *[CAAB Programmer 2022 CMPCT 721 (ET: N/A)]*
 
    Answer:
 
@@ -4920,7 +4920,7 @@ Answer: Sort the array in descending order and return the element at index `k �
    - Complexity: **O(d)** where d is the number of digits — about 10 passes even for a value in the billions.
    - The same loop answers the **palindrome** question: reverse the number and compare with the original. `121` reversed is `121`, so it is a palindrome.
 
-## 74. Write a C/C++ program to find the HCF. *[CAAB Programmer 2022 CIT book 721 (ET: N/A)]*
+## 74. Write a C/C++ program to find the HCF. *[CAAB Programmer 2022 CMPCT 721 (ET: N/A)]*
 
    Answer: `HCF` (Highest Common Factor) এবং `GCD` (Greatest Common Divisor) একই জিনিসের দুটি নাম। সবচেয়ে কার্যকর পদ্ধতি **Euclid's algorithm**।
 
@@ -4995,7 +4995,7 @@ Answer: Sort the array in descending order and return the element at index `k �
    - Complexity: **O(log min(a, b))**.
    - The function works whichever order the arguments arrive in. `hcf(18, 48)` simply wastes one pass turning itself into `hcf(48, 18)`.
 
-## 75. Write a C/C++ program to find the sum of digits. *[CAAB Assistant Programmer (AP) 2022 CIT book 725 (ET: N/A)]*
+## 75. Write a C/C++ program to find the sum of digits. *[CAAB Assistant Programmer (AP) 2022 CMPCT 725 (ET: N/A)]*
 
    Answer:
 
@@ -5069,7 +5069,7 @@ Answer: Sort the array in descending order and return the element at index `k �
    - Complexity: **O(d)** time where d is the digit count, **O(1)** space for the loop (the recursive version uses **O(d)** stack).
    - A follow-up often asked is the **digital root** — keep summing until one digit remains (4567 → 22 → 4). There is a shortcut: for `n > 0` the digital root is **`1 + (n − 1) % 9`**.
 
-## 76. Write a C program using array, here N is the number of total students. Take the input and find the average marks. Find out the students who got the above marks or low marks according to average marks. *[BOF Assistant Programmer 2022 CIT book 732 (ET: MIST)]*
+## 76. Write a C program using array, here N is the number of total students. Take the input and find the average marks. Find out the students who got the above marks or low marks according to average marks. *[BOF Assistant Programmer 2022 CMPCT 732 (ET: MIST)]*
 
    Answer:
 
@@ -5157,7 +5157,7 @@ Answer: Sort the array in descending order and return the element at index `k �
    - Complexity: **O(n)** time (three passes, still linear), **O(n)** space for the array.
    - `i + 1` is printed because array indices start at 0 while students are numbered from 1.
 
-## 77. (b) Write down a program to find sum of diagonal elements of a two dimensional matrix. *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 CIT book 895 (ET: N/A)]*
+## 77. (b) Write down a program to find sum of diagonal elements of a two dimensional matrix. *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 CMPCT 895 (ET: N/A)]*
 
    Answer: A square matrix has **two** diagonals.
    ```
@@ -5241,7 +5241,7 @@ Answer: Sort the array in descending order and return the element at index `k �
    - Complexity: **O(n)** for both sums in a single loop. Reading the matrix is **O(n²)**.
    - The main-diagonal sum is called the **trace** of the matrix.
 
-## 78. (a) Write down a function in C Programming language, that will take an n\times n matrix as parameter and the dimension n as another parameter, then compute the sum of main diagonal elements of the matrix. *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 CIT book 884 (ET: N/A)]*
+## 78. (a) Write down a function in C Programming language, that will take an n\times n matrix as parameter and the dimension n as another parameter, then compute the sum of main diagonal elements of the matrix. *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 CMPCT 884 (ET: N/A)]*
 
    Answer: On the **main diagonal** of a square matrix the row index equals the column index, so one single loop is enough — there is no need to visit every element.
 
@@ -5321,7 +5321,7 @@ Answer: Sort the array in descending order and return the element at index `k �
    - Complexity: **O(n)** for the sum — not O(n²). Only n of the n² elements lie on the diagonal. (Reading the matrix in is of course O(n²).)
    - The sum of the main diagonal has a name in mathematics: the **trace** of the matrix.
 
-## 79. Write a programme in C/C++/Java what finds sum of digits of a number until sum becomes single digit, simple input/output is: Input: 12345 Output: 6 *[RAKUB Programmer (PO) 12.10.2021 CIT book 844 (ET: N/A)], [Sonali Bank Ltd. Officer IT 2021 CIT book 908 (ET: N/A)]*
+## 79. Write a programme in C/C++/Java what finds sum of digits of a number until sum becomes single digit, simple input/output is: Input: 12345 Output: 6 *[RAKUB Programmer (PO) 12.10.2021 CMPCT 844 (ET: N/A)], [Sonali Bank Ltd. Officer IT 2021 CMPCT 908 (ET: N/A)]*
 
    Answer: The value asked for is called the **digital root** — keep adding the digits until only one digit is left.
    ```
@@ -5401,7 +5401,7 @@ Answer: Sort the array in descending order and return the element at index `k �
    - The loop version is **O(log n)** per round and converges in two or three rounds; the formula is **O(1)**.
    - The digital root is the basis of **casting out nines**, an old way of checking arithmetic by hand.
 
-## 80. Pattern this print using C++ program- *[PGCB Assistant Engineer (CSE) 30.09.2021 CIT book 862 (ET: BUET)]*
+## 80. Pattern this print using C++ program- *[PGCB Assistant Engineer (CSE) 30.09.2021 CMPCT 862 (ET: BUET)]*
 ```text
 1 2 3 4 5
 1 2 3 4
@@ -5485,7 +5485,7 @@ Answer: Sort the array in descending order and return the element at index `k �
    - Complexity: the total numbers printed are `n + (n−1) + … + 1 = n(n+1)/2`, so **O(n²)**.
    - **Every pattern question is solved the same way**: write the row number beside each line, count the items per row, then work out what is printed at each position. Those two facts give you the two loops.
 
-## 81. (ক) নিচের সিরিজ টি ক্যালকুলেটর এবং প্রিন্ট করার জন্য একটি C Program লিখুন। 1 + 2 + 3 + \dots + 100 *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 CIT book 776 (ET: N/A)]*
+## 81. (ক) নিচের সিরিজ টি ক্যালকুলেটর এবং প্রিন্ট করার জন্য একটি C Program লিখুন। 1 + 2 + 3 + \dots + 100 *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 CMPCT 776 (ET: N/A)]*
 
    Answer:
 
@@ -5560,7 +5560,7 @@ Answer: Sort the array in descending order and return the element at index `k �
    - লুপ **O(n)**, সূত্র **O(1)**। উত্তরে দুটোই লিখলে বোঝা যায় আপনি কেবল লুপ নয়, গণিতটিও বোঝেন।
    - সম্পর্কিত সূত্র: বর্গের যোগফল `n(n+1)(2n+1)/6`, ঘনের যোগফল `[n(n+1)/2]²`, প্রথম n-টি বিজোড় সংখ্যার যোগফল `n²`।
 
-## 82. (খ) তোমার ক্লাসের ছাত্রদের তালিকা Sort করার জন্য একটি C Program লিখ। *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 CIT book 776 (ET: N/A)]*
+## 82. (খ) তোমার ক্লাসের ছাত্রদের তালিকা Sort করার জন্য একটি C Program লিখ। *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 CMPCT 776 (ET: N/A)]*
 
    Answer: Student names are strings, so they must be compared with **`strcmp()`** and swapped with **`strcpy()`** — `<` and `=` do not work on C strings.
 
@@ -5646,7 +5646,7 @@ Answer: Sort the array in descending order and return the element at index `k �
    - Complexity: **O(n² × L)**, where L is the name length — `strcmp` and `strcpy` are themselves O(L).
    - `char names[50][30]` fixes a 29-character limit per name (plus the `'\0'`). Longer input overflows the array; `fgets` with a length limit is the safe way to read names that may contain spaces.
 
-## 83. (b) Write a program in C/C++/Java to identify the largest number of given 3 numbers. *[BPSC Workshop Maintenance Engineer (CSE) 2021 CIT book 791 (ET: N/A)]*
+## 83. (b) Write a program in C/C++/Java to identify the largest number of given 3 numbers. *[BPSC Workshop Maintenance Engineer (CSE) 2021 CMPCT 791 (ET: N/A)]*
 
    Answer:
 
@@ -5714,7 +5714,7 @@ Answer: Sort the array in descending order and return the element at index `k �
    - Complexity: **O(1)** here (two comparisons), **O(n)** for the array version.
    - A careless `if (a > b > c)` is **always wrong** in C. It parses as `(a > b) > c`, which compares 0 or 1 against c.
 
-## 84. (b) Write down a program in C language that will find the maximum of four integer gives as inputs. *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 CIT book 804 (ET: N/A)]*
+## 84. (b) Write down a program in C language that will find the maximum of four integer gives as inputs. *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 CMPCT 804 (ET: N/A)]*
 
    Answer: Putting the four integers in an array lets the same loop handle any number of inputs.
 
@@ -5781,7 +5781,7 @@ Answer: Sort the array in descending order and return the element at index `k �
    - Complexity: **O(n)** with **n − 1 = 3** comparisons, space **O(1)**.
    - Initialise `max` with **`a[0]`, never with 0** — otherwise an all-negative input returns 0, a value not present among the inputs.
 
-## 85. We are given an array of integers and a range, we need to find whether the subarray which falls in this range has values in the form of a mountain or not. All values of the subarray are said to be in the form of a mountain if either all values are increasing or decreasing or first increasing and then decreasing. Write a C/C++ Program that shows input is a Mountain sequence or Not Mountain sequence. *[6 Banks & Financial Institutions Assistant Programmer 2021 CIT book 833 (ET: N/A)]*
+## 85. We are given an array of integers and a range, we need to find whether the subarray which falls in this range has values in the form of a mountain or not. All values of the subarray are said to be in the form of a mountain if either all values are increasing or decreasing or first increasing and then decreasing. Write a C/C++ Program that shows input is a Mountain sequence or Not Mountain sequence. *[6 Banks & Financial Institutions Assistant Programmer 2021 CMPCT 833 (ET: N/A)]*
 
 Answer: Walk up while values increase, then walk down while they decrease. If the whole range is consumed, it is a mountain.
 
@@ -5812,7 +5812,7 @@ Answer: Walk up while values increase, then walk down while they decrease. If th
     - A strictly increasing or strictly decreasing sequence also passes, because one of the two loops simply does not run.
     - Time complexity `O(R − L)`, space `O(1)`.
 
-## 86. (i) Write a C/C++ program up to series n: \frac{1}{2\times 3} + \frac{2}{3\times 4} + \frac{3}{4\times 5} \dots\dots\dots\dots\dots *[NESCO Assistant Manager (ICT) 2021 CIT book 907 (ET: BUET)]*
+## 86. (i) Write a C/C++ program up to series n: \frac{1}{2\times 3} + \frac{2}{3\times 4} + \frac{3}{4\times 5} \dots\dots\dots\dots\dots *[NESCO Assistant Manager (ICT) 2021 CMPCT 907 (ET: BUET)]*
 
    Answer:
 
@@ -5881,7 +5881,7 @@ Answer: Walk up while values increase, then walk down while they decrease. If th
    - Complexity: **O(n)** time, **O(1)** space.
    - Use `double` rather than `float` if many terms are summed — `float` carries only about 7 significant digits, and the rounding error builds up.
 
-## 87. Write a C program to compute the perimeter and area of a circle with a given radius. *[Sonali Bank Ltd. Officer IT 2021 CIT book 909-910 (ET: N/A)]*
+## 87. Write a C program to compute the perimeter and area of a circle with a given radius. *[Sonali Bank Ltd. Officer IT 2021 CMPCT 909-910 (ET: N/A)]*
 
    Answer:
 
@@ -5958,7 +5958,7 @@ Answer: Walk up while values increase, then walk down while they decrease. If th
    - Use `%.2f` to print two decimal places. Printing a `float` with `%d` prints garbage — the format specifier must match the type.
    - Complexity: **O(1)**. Two multiplications and nothing else.
 
-## 88. A হলো মিটার নং, B হলো ব্যবহৃত ইউনিট। 300 ইউনিটের বেশী তাদের মিটার নং এবং ইউনিটের যোগফল বের কর। *[NESCO Junior Assistant Manager (ICT) 2021 CIT book 912 (ET: BUET)]*
+## 88. A হলো মিটার নং, B হলো ব্যবহৃত ইউনিট। 300 ইউনিটের বেশী তাদের মিটার নং এবং ইউনিটের যোগফল বের কর। *[NESCO Junior Assistant Manager (ICT) 2021 CMPCT 912 (ET: BUET)]*
 
    Answer: মিটার নম্বর ও ব্যবহৃত ইউনিট পড়ে, যেগুলোর ব্যবহার ৩০০ ইউনিটের বেশি সেগুলোর তালিকা ও ইউনিটের যোগফল বের করতে হবে।
 
@@ -6030,7 +6030,7 @@ Answer: Walk up while values increase, then walk down while they decrease. If th
    - `count == 0` পরীক্ষাটি রাখা হয়েছে যাতে কেউ ৩০০-র বেশি ব্যবহার না করলে প্রোগ্রাম খালি তালিকা না দেখিয়ে স্পষ্টভাবে "None" বলে।
    - জটিলতা: **O(n)** সময়, **O(n)** জায়গা। শুধু যোগফল দরকার হলে array-ই লাগত না — input নেওয়ার সময়েই হিসাব করা যেত, তখন জায়গা **O(1)**।
 
-## 89. Write the code for second highest maximum from given three number in c/c++. *[BOF Assistant Engineer (EEE/ME/CSE) 2021 CIT book 920-921 (ET: N/A)]*
+## 89. Write the code for second highest maximum from given three number in c/c++. *[BOF Assistant Engineer (EEE/ME/CSE) 2021 CMPCT 920-921 (ET: N/A)]*
 
    Answer: Among three numbers, the second highest is the one that is **neither the maximum nor the minimum**.
 
@@ -6109,7 +6109,7 @@ Answer: Walk up while values increase, then walk down while they decrease. If th
    - Complexity: **O(1)** — four comparisons and some arithmetic.
    - For an **array** of n numbers, do one pass keeping two variables: when an element beats `first`, the old `first` slides down to `second`; otherwise, if it beats `second` and is not equal to `first`, it becomes `second`. That is **O(n)** and beats sorting, which is O(n log n).
 
-## 90. Write a simple output C program to check odd-even number. *[BMA Signal Assistant Engineer (Computer) 2021 CIT book 932 (ET: BUET)]*
+## 90. Write a simple output C program to check odd-even number. *[BMA Signal Assistant Engineer (Computer) 2021 CMPCT 932 (ET: BUET)]*
 
    Answer:
 
@@ -6177,7 +6177,7 @@ Answer: Walk up while values increase, then walk down while they decrease. If th
    - Write the test as **`if (n % 2 == 0)`**, not `if (n % 2 == 1)`. In C a negative odd number gives `−1`, so the second form wrongly calls it even.
    - Complexity: **O(1)** — one operation.
 
-## 91. Write a C program for prime numbers between 1 to N. *[BMA Signal Assistant Engineer (Computer) 2021 CIT book 932 (ET: BUET)]*
+## 91. Write a C program for prime numbers between 1 to N. *[BMA Signal Assistant Engineer (Computer) 2021 CMPCT 932 (ET: BUET)]*
 
    Answer:
 
@@ -6246,7 +6246,7 @@ Answer: Walk up while values increase, then walk down while they decrease. If th
    - Complexity: **O(n√n)**. For large N the **Sieve of Eratosthenes** is better at **O(n log log n)** — it crosses out multiples instead of testing each number.
    - Useful counts: **25 primes below 100**, **168 below 1000**.
 
-## 92. Write a program for the following series: 1^2+2^2+3^2+4^2+\dots\dots\dots\dots+N^2 *[BREB Junior Assistant Manager (ICT) 2021 CIT book 948 (ET: N/A)]*
+## 92. Write a program for the following series: 1^2+2^2+3^2+4^2+\dots\dots\dots\dots+N^2 *[BREB Junior Assistant Manager (ICT) 2021 CMPCT 948 (ET: N/A)]*
 
    Answer:
 
@@ -6314,7 +6314,7 @@ Answer: Walk up while values increase, then walk down while they decrease. If th
    - Use **`long long`** and the `(long long)` cast. With `int`, `n = 2000` already overflows, because the sum is about 2.7 billion.
    - Loop is **O(n)**, formula is **O(1)**. Showing the formula as a cross-check is what separates a full-mark answer from a passing one.
 
-## 93. (i) Formatted Input/Output Statement কাকে বলে? Key-Board থেকে কিভাবে input নেয়া যায়? %d এর অর্থ কী? *[BPSC Assistant Network Engineer 2020 CIT book 954-955 (ET: N/A)]*
+## 93. (i) Formatted Input/Output Statement কাকে বলে? Key-Board থেকে কিভাবে input নেয়া যায়? %d এর অর্থ কী? *[BPSC Assistant Network Engineer 2020 CMPCT 954-955 (ET: N/A)]*
 
 Answer:
 
@@ -6344,7 +6344,7 @@ Answer:
     | %u | unsigned int |
     | %x | hexadecimal |
 
-## 94. (ii) if......else statement এর format লিখ। 1+3+5+7+\dots+n সিরিজটির যোগফল নির্ণয়ের জন্য C-language এ একটি প্রোগ্রাম লিখ। *[BPSC Assistant Network Engineer 2020 CIT book 955 (ET: N/A)]*
+## 94. (ii) if......else statement এর format লিখ। 1+3+5+7+\dots+n সিরিজটির যোগফল নির্ণয়ের জন্য C-language এ একটি প্রোগ্রাম লিখ। *[BPSC Assistant Network Engineer 2020 CMPCT 955 (ET: N/A)]*
 
    Answer:
 
@@ -6425,7 +6425,7 @@ Answer:
    - Stepping `i += 2` is better than testing `if (i % 2 != 0)` inside a step-by-1 loop — it does half the work for the same result.
    - Complexity: loop **O(n)**, closed formula **O(1)**. Giving both shows you understand the mathematics behind the loop.
 
-## 95. An employee’s total weekly pay is calculated by multiplying the hourly wage and number of regular hours plus any overtime pays which in turn is calculated as total overtime hours multiplied by 1.5 times the hourly wage. Write a program that takes as inputs the hourly wage, total regular hours, and total overtime hours and prints an employee’s total weekly pay. *[Sonali & Janata Bank Officer (IT) 2020 CIT book 985 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
+## 95. An employee’s total weekly pay is calculated by multiplying the hourly wage and number of regular hours plus any overtime pays which in turn is calculated as total overtime hours multiplied by 1.5 times the hourly wage. Write a program that takes as inputs the hourly wage, total regular hours, and total overtime hours and prints an employee’s total weekly pay. *[Sonali & Janata Bank Officer (IT) 2020 CMPCT 985 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
 
    Answer:
 
@@ -6511,7 +6511,7 @@ Answer:
    - Use `float` or `double` for money in an exam, with `%.2f` for two decimal places. In real software, store **paisa as an integer** — binary floating point cannot represent 0.10 exactly.
    - Complexity: **O(1)**.
 
-## 96. Write a C program: 1+2^n+3^n+4^n+\dots\dots\dots\dots+n^n (where n>0). *[NACTAR Assistant Instructor (ICT) 2020 CIT book 990-991 (ET: N/A)]*
+## 96. Write a C program: 1+2^n+3^n+4^n+\dots\dots\dots\dots+n^n (where n>0). *[NACTAR Assistant Instructor (ICT) 2020 CMPCT 990-991 (ET: N/A)]*
 
    Answer: Read the series carefully — the **exponent stays `n` for every term**, while only the base changes.
    ```
@@ -6589,7 +6589,7 @@ Answer:
    - Compile with **`-lm`** on Linux when using `math.h`: `gcc prog.c -lm`. Forgetting it gives "undefined reference to pow".
    - Complexity: **O(n log n)** with fast exponentiation, or **O(n²)** with the simple power loop (n terms × up to n multiplications each).
 
-## 97. X is an integer stream of N numbers. You have to select 2 data P and Q such that A <= (P+Q) <= B. Write an algorithm / pseudo code/ C program how many ways you can select P & Q. The time complexity must be n log n. *[Combined 4 Banks Assistant Programmer 2020 CIT book 1005-1006 (ET: DU)]*
+## 97. X is an integer stream of N numbers. You have to select 2 data P and Q such that A <= (P+Q) <= B. Write an algorithm / pseudo code/ C program how many ways you can select P & Q. The time complexity must be n log n. *[Combined 4 Banks Assistant Programmer 2020 CMPCT 1005-1006 (ET: DU)]*
 
 Answer: Sort the array first, then for each element use binary search to find the valid range of partners. Sorting costs `O(n log n)` and the `n` binary searches cost `O(n log n)` as well.
 
@@ -6646,7 +6646,7 @@ Answer: Sort the array first, then for each element use binary search to find th
     - Searching only from `i + 1` onwards prevents counting the same pair twice.
     - Total time complexity `O(n log n)`, space `O(1)` beyond the input.
 
-## 98. Write a code in C/C++ that will output the 2nd largest number. (If N>=1) *[Combined 4 Banks Assistant Programmer 2020 CIT book 1008-1009 (ET: DU)]*
+## 98. Write a code in C/C++ that will output the 2nd largest number. (If N>=1) *[Combined 4 Banks Assistant Programmer 2020 CMPCT 1008-1009 (ET: DU)]*
 
    Answer: One pass through the array, keeping **two** running values — the largest and the second largest.
 
@@ -6738,7 +6738,7 @@ Answer: Sort the array first, then for each element use binary search to find th
    - Complexity: **O(n)** time, **O(1)** space — a single pass. Sorting the array and taking the second-last element also works but costs **O(n log n)**.
    - `INT_MIN` from `<limits.h>` is the correct starting value, because it is smaller than any possible `int` in the array.
 
-## 99. 0 থেকে n সংখ্যক পর্যন্ত Fibonacci Series লেখার জন্য প্রোগ্রাম লিখুন। *[NWPGCL Assistant Manager(ICT) 2020 CIT book 1040-1041 (ET: DPI)]*
+## 99. 0 থেকে n সংখ্যক পর্যন্ত Fibonacci Series লেখার জন্য প্রোগ্রাম লিখুন। *[NWPGCL Assistant Manager(ICT) 2020 CMPCT 1040-1041 (ET: DPI)]*
 
    Answer:
 
@@ -6819,7 +6819,7 @@ Answer: Sort the array first, then for each element use binary search to find th
    - **`long long` ব্যবহার করুন** — F(47) ৩২-বিট `int`-এ আর আঁটে না।
    - পরপর দুটি Fibonacci সংখ্যার অনুপাত **সোনালি অনুপাত ≈ 1.618**-এর দিকে এগোয়।
 
-## 100. Write a program in C to find the sum of following series: $1^2+2^2+3^2+\dots\dots\dots\dots+n^2$ *[Bangladesh Competition Commission Programmer 2019 CIT book 1061 (ET: DU)]*
+## 100. Write a program in C to find the sum of following series: $1^2+2^2+3^2+\dots\dots\dots\dots+n^2$ *[Bangladesh Competition Commission Programmer 2019 CMPCT 1061 (ET: DU)]*
 
    Answer:
 
@@ -6892,7 +6892,7 @@ Answer: Sort the array first, then for each element use binary search to find th
    - Printing a `long long` needs **`%lld`**. Using `%d` prints garbage.
    - Loop **O(n)**, formula **O(1)**. Computing both and showing they agree is a good habit — it catches arithmetic mistakes instantly.
 
-## 101. A prim number is a number that is evenly divided by only 1 and itself. Write a program to your favorite language to print the first 100 prime numbers. *[Bangladesh Competition Commission Programmer 2019 CIT book 1062 (ET: DU)]*
+## 101. A prim number is a number that is evenly divided by only 1 and itself. Write a program to your favorite language to print the first 100 prime numbers. *[Bangladesh Competition Commission Programmer 2019 CMPCT 1062 (ET: DU)]*
 
    Answer: Read the wording carefully — the question asks for **the first 100 prime numbers**, not the primes **up to 100**. Those are very different.
    ```
@@ -6964,7 +6964,7 @@ Answer: Sort the array first, then for each element use binary search to find th
    - Complexity: roughly **O(k · √p)** where p is the k-th prime. For k = 100 this is instant; for k = 1,000,000 a **segmented sieve** would be needed.
    - `if (count % 10 == 0) printf("\n")` formats the output ten per line — a small touch that makes 100 numbers readable instead of one long wrapped line.
 
-## 102. (গ) Array processor কী? $1+\frac{1}{2}+\frac{1}{3}+\dots\dots\dots\dots+\frac{1}{N}$ ধারাটির যোগফল নির্ণয়ের জন্য C ভাষায় একটি প্রোগ্রাম লিখুন। *[16th NTRCA Lecturer (ICT) (CSE): 2019 CIT book 1072-1073 (ET: N/A)]*
+## 102. (গ) Array processor কী? $1+\frac{1}{2}+\frac{1}{3}+\dots\dots\dots\dots+\frac{1}{N}$ ধারাটির যোগফল নির্ণয়ের জন্য C ভাষায় একটি প্রোগ্রাম লিখুন। *[16th NTRCA Lecturer (ICT) (CSE): 2019 CMPCT 1072-1073 (ET: N/A)]*
 
 Answer:
 
@@ -6996,7 +6996,7 @@ Answer:
     - Writing `1 / i` instead of `1.0 / i` would give integer division and a wrong answer of 1.
     - For `N = 5` the sum is about `2.28333`. This harmonic series grows very slowly and diverges as `N → ∞`.
 
-## 103. (ক) একটি Array তে পাঁচটি সংখ্যা Input হিসেবে নিয়ে তাদের গড় বের করার জন্য C প্রোগ্রামিং ল্যাঙ্গুয়েজে কোড লিখুন। *[16th NTRCA Lecturer (ICT) (ICT): 2019 CIT book 1082-1083 (ET: N/A)]*
+## 103. (ক) একটি Array তে পাঁচটি সংখ্যা Input হিসেবে নিয়ে তাদের গড় বের করার জন্য C প্রোগ্রামিং ল্যাঙ্গুয়েজে কোড লিখুন। *[16th NTRCA Lecturer (ICT) (ICT): 2019 CMPCT 1082-1083 (ET: N/A)]*
 
    Answer:
 
@@ -7067,7 +7067,7 @@ Answer:
    - জটিলতা: **O(n)** সময়, **O(n)** জায়গা (array রাখার জন্য)। শুধু গড় দরকার হলে array-ই লাগে না — একটি `sum` চলকই যথেষ্ট, তখন জায়গা **O(1)**।
    - `%.2f` দিয়ে দুই দশমিক ঘর ছাপা হয়। `%d` দিয়ে float ছাপলে অর্থহীন সংখ্যা আসবে।
 
-## 104. (খ) $ax^2+bx+c=0$ সমীকরণটির x চলকের মান নির্ণয়ের জন্য C প্রোগ্রামিং ল্যাঙ্গুয়েজে একটি কোড লিখুন। *[16th NTRCA Lecturer (ICT) (ICT): 2019 CIT book 1084-1085 (ET: N/A)]*
+## 104. (খ) $ax^2+bx+c=0$ সমীকরণটির x চলকের মান নির্ণয়ের জন্য C প্রোগ্রামিং ল্যাঙ্গুয়েজে একটি কোড লিখুন। *[16th NTRCA Lecturer (ICT) (ICT): 2019 CMPCT 1084-1085 (ET: N/A)]*
 
 Answer: The roots come from `x = (−b ± √(b² − 4ac)) / 2a`, and the discriminant `D = b² − 4ac` selects one of three cases.
 
@@ -7106,7 +7106,7 @@ Answer: The roots come from `x = (−b ± √(b² − 4ac)) / 2a`, and the discr
     - Example: `a=1, b=-7, c=12` gives `D = 49 − 48 = 1`, so the roots are 4 and 3.
     - `sqrt(-d)` is used in the imaginary branch because `d` itself is negative there.
 
-## 105. What is the equivalant code of the following statement in while loop format? *[Sonali & Janata Bank Officer (IT/ICT) 2019 CIT book 1107 (ET: AUST)]*
+## 105. What is the equivalant code of the following statement in while loop format? *[Sonali & Janata Bank Officer (IT/ICT) 2019 CMPCT 1107 (ET: AUST)]*
 ```c
 for(a=1; a<=100; a++)
     printf("%d\n", a*a);
@@ -7191,7 +7191,7 @@ for(a=1; a<=100; a++)
    - All three loops are interchangeable in C. Use **`for`** when the number of repetitions is known, **`while`** when it depends on a condition, and **`do-while`** when the body must run at least once (a menu, for example).
    - Complexity is **O(n)** in every version — the choice of loop changes readability, never speed.
 
-## 106. (a) Write a Java/C program to find the sum of the following series? $\frac{1}{1!} + \frac{2}{2!} + \frac{3}{3!} + \dots\dots\dots\dots + \frac{N}{N!}$ *[BPSC Assistant Programmer (ICT) 2019 CIT book 1139 (ET: N/A)]*
+## 106. (a) Write a Java/C program to find the sum of the following series? $\frac{1}{1!} + \frac{2}{2!} + \frac{3}{3!} + \dots\dots\dots\dots + \frac{N}{N!}$ *[BPSC Assistant Programmer (ICT) 2019 CMPCT 1139 (ET: N/A)]*
 
    Answer:
 
@@ -7275,7 +7275,7 @@ for(a=1; a<=100; a++)
    - The `(double)` cast on `i` is essential; without it `i / fact` would still work here because `fact` is a double, but writing the cast makes the intent explicit and protects against a later change of type.
    - Complexity: **O(n)** time, **O(1)** space.
 
-## 107. একটি ৯ ধার বিশিষ্ট বহুভুজের প্রতিটির ধার সমান। উক্ত বহুভুজের অভ্যন্তরীণ কোন ডিগ্রিতে প্রকাশের C Program লিখুন। *[NPCBL Junior Technical Engineer 2019 CIT book 1148 (ET: BUET)]*
+## 107. একটি ৯ ধার বিশিষ্ট বহুভুজের প্রতিটির ধার সমান। উক্ত বহুভুজের অভ্যন্তরীণ কোন ডিগ্রিতে প্রকাশের C Program লিখুন। *[NPCBL Junior Technical Engineer 2019 CMPCT 1148 (ET: BUET)]*
 
    Answer: একটি **সুষম বহুভুজের (regular polygon)** প্রতিটি অভ্যন্তরীণ কোণ:
    ```
@@ -7348,7 +7348,7 @@ for(a=1; a<=100; a++)
    - বহিঃস্থ কোণগুলোর যোগফল যেকোনো বহুভুজে সব সময় **360°**, বাহু যতগুলোই হোক।
    - `(float)` cast না দিলে `(n-2) * 180 / n` integer division করবে এবং দশমিক অংশ হারাবে।
 
-## 108. Write a program to find the GCD using C/C++. *[NWPGCL Assistant Engineer (CSE) 2019 CIT book 1153 (ET: RUET)]*
+## 108. Write a program to find the GCD using C/C++. *[NWPGCL Assistant Engineer (CSE) 2019 CMPCT 1153 (ET: RUET)]*
 
    Answer: `GCD` (Greatest Common Divisor, বাংলায় গ.সা.গু) বের করার সবচেয়ে কার্যকর উপায় **Euclid's algorithm**।
 
@@ -7425,7 +7425,7 @@ for(a=1; a<=100; a++)
    - The modulo version is dramatically faster: for a = 1,000,000 the naive loop may take a million steps; Euclid takes about **30**.
    - The function works whichever order the arguments come in. `gcd(24, 54)` immediately becomes `gcd(54, 24 % 54 = 24)` — one wasted step, then it proceeds normally.
 
-## 109. Write a c program to find max price from 20 items. *[Bangladesh Bank Assistant Programmer 2019 CIT book 1155 (ET: DU)]*
+## 109. Write a c program to find max price from 20 items. *[Bangladesh Bank Assistant Programmer 2019 CMPCT 1155 (ET: DU)]*
 
    Answer:
 
@@ -7484,7 +7484,7 @@ for(a=1; a<=100; a++)
    - Initialise `max` to **`price[0]`, never to 0**. With 0 the program still "works" for positive prices, but it fails the moment any value could be negative (a refund or an adjustment), and it is simply the wrong habit.
    - For money in real software, avoid `float` altogether — store **paisa as an integer** (`long long`), because binary floating point cannot represent 0.10 exactly.
 
-## 110. Write a program to calculate GPA, Avg and total marks. *[Probashi Kallyan Bank Programmer 2019 CIT book 1158 (ET: AUST)]*
+## 110. Write a program to calculate GPA, Avg and total marks. *[Probashi Kallyan Bank Programmer 2019 CMPCT 1158 (ET: AUST)]*
 
 Answer: Marks are converted to grade points using the standard Bangladeshi grading scale, and the GPA is the average of those points.
 
@@ -7528,7 +7528,7 @@ Answer: Marks are converted to grade points using the standard Bangladeshi gradi
     - Example: marks `85, 75, 62, 90, 55` give total 367, average 73.40 and GPA `(5+4+3.5+5+3)/5 = 4.10`.
     - A grade point of 0 in any subject normally means the student fails overall, which a real system would check separately.
 
-## 111. Write a program of find Prime number in 1 to 100 number. (Using any language) *[BCC-4TDC Assistant Programmer 2019 CIT book 1161 (ET: BCC)]*
+## 111. Write a program of find Prime number in 1 to 100 number. (Using any language) *[BCC-4TDC Assistant Programmer 2019 CMPCT 1161 (ET: BCC)]*
 
    Answer:
 
@@ -7604,7 +7604,7 @@ Answer: Marks are converted to grade points using the standard Bangladeshi gradi
    - Complexity: **O(n√n)**. For much larger limits use the **Sieve of Eratosthenes** at **O(n log log n)**.
    - **2 is the only even prime.** Every other even number has 2 as a divisor.
 
-## 112. Write a program of find max from 20 item price. (Using any language) *[BCC-4TDC Assistant Programmer 2019 CIT book 1161 (ET: BCC)]*
+## 112. Write a program of find max from 20 item price. (Using any language) *[BCC-4TDC Assistant Programmer 2019 CMPCT 1161 (ET: BCC)]*
 
    Answer:
 
@@ -7671,7 +7671,7 @@ Answer: Marks are converted to grade points using the standard Bangladeshi gradi
    - Complexity: **O(n)** time, **O(1)** space. This is optimal — the maximum cannot be known without examining every value.
    - To also report **which** item was dearest, keep an `index` variable and update it in the same `if`.
 
-## 113. Write program for following pattern: *[BCC-4TDC Assistant Programmer 2019 CIT book 1161 (ET: BCC)]*
+## 113. Write program for following pattern: *[BCC-4TDC Assistant Programmer 2019 CMPCT 1161 (ET: BCC)]*
 ```text
 12345
 1234
@@ -7904,7 +7904,7 @@ Answer: Marks are converted to grade points using the standard Bangladeshi gradi
    - Use **`long`** and the `(long)i * i` cast — the squares grow quickly and a plain `int` overflows past about n = 2000.
    - Complexity: loop **O(n)**, formula **O(1)**.
 
-## 116. Write a c program to verify a perfect number. Perfect number is a positive integer which is equal to the sum of its proper positive divisors. *[Bangladesh Water Development Board Assistant Programmer 2018 CIT book 1190 (ET: N/A)]*
+## 116. Write a c program to verify a perfect number. Perfect number is a positive integer which is equal to the sum of its proper positive divisors. *[Bangladesh Water Development Board Assistant Programmer 2018 CMPCT 1190 (ET: N/A)]*
 
 Answer: A proper divisor of `n` is a divisor smaller than `n` itself. If those divisors add up to `n`, it is a perfect number.
 
@@ -7937,7 +7937,7 @@ Answer: A proper divisor of `n` is a divisor smaller than `n` itself. If those d
      - The first few perfect numbers are 6, 28, 496 and 8128.
      - Time complexity `O(n)`; checking only up to `√n` and adding divisor pairs reduces it to `O(√n)`.
 
-## 117. Write a program check a number is prime or not prime. *[Jiban Bima Corporation Assistant Programmer 2018 CIT book 1211-1212 (ET: N/A)]*
+## 117. Write a program check a number is prime or not prime. *[Jiban Bima Corporation Assistant Programmer 2018 CMPCT 1211-1212 (ET: N/A)]*
 
    Answer:
 
@@ -8008,7 +8008,7 @@ Answer: A proper divisor of `n` is a divisor smaller than `n` itself. If those d
    - Write **`i * i <= n`**, not `i <= sqrt(n)`. Calling `sqrt()` every iteration is slower and brings floating-point rounding into an integer problem.
    - Complexity: **O(√n)** time, **O(1)** space.
 
-## 118. Suppose an array is {4,5,6,7}. Write a C program that will output like {4,5}, {4,6}, {4,7}, {5,6}, {5,7}, {6,7}. *[NWPGCL Assistant Engineer (CSE) 2018 CIT book 1212-1213 (ET: N/A)]*
+## 118. Suppose an array is {4,5,6,7}. Write a C program that will output like {4,5}, {4,6}, {4,7}, {5,6}, {5,7}, {6,7}. *[NWPGCL Assistant Engineer (CSE) 2018 CMPCT 1212-1213 (ET: N/A)]*
 
    Answer: The task is to print every **unordered pair** — each pair once, with no element paired with itself.
 
@@ -8188,7 +8188,7 @@ Answer:
    - Use **`long`** with the cast — the sum grows roughly as `2n³/3`, so a plain `int` overflows past about n = 1500.
    - Complexity: loop **O(n)**, formula **O(1)**.
 
-## 121. Write a program using any programming language that reads five numbers from keyboard and display the smaller, larger and average of those numbers. *[Bangladesh Development Bank Senior Officer (IT) 2017 CIT book 1217-1218 (ET: N/A)]*
+## 121. Write a program using any programming language that reads five numbers from keyboard and display the smaller, larger and average of those numbers. *[Bangladesh Development Bank Senior Officer (IT) 2017 CMPCT 1217-1218 (ET: N/A)]*
 
    Answer:
 
@@ -8262,7 +8262,7 @@ Answer:
    - Complexity: **O(n)** time, **O(n)** space for the array. If the numbers are not needed afterwards, no array is required at all and the space drops to **O(1)**.
    - `%.2f` prints two decimal places. Using `%d` on a `float` prints garbage.
 
-## 122. Write a program to read the coordinates of the end points of a line and to find its length. *[Multiple Ministry Assistant Programmer 2017 CIT book 1231 (ET: N/A)]*
+## 122. Write a program to read the coordinates of the end points of a line and to find its length. *[Multiple Ministry Assistant Programmer 2017 CMPCT 1231 (ET: N/A)]*
 
    Answer: The length of a line between two points comes from the **distance formula**, which is simply Pythagoras's theorem.
    ```
@@ -8326,7 +8326,7 @@ Answer:
    - Squaring removes the sign, so the order of the two points does not matter: the distance from A to B equals the distance from B to A.
    - Complexity: **O(1)**.
 
-## 123. Write a program in C++ to calculate the sum of the series: $1+(1+2)+(1+2+3)+\dots\dots+(1+2+\dots\dots+n)$. *[Multiple Ministry Assistant Programmer 2017 CIT book 1232 (ET: N/A)]*
+## 123. Write a program in C++ to calculate the sum of the series: $1+(1+2)+(1+2+3)+\dots\dots+(1+2+\dots\dots+n)$. *[Multiple Ministry Assistant Programmer 2017 CMPCT 1232 (ET: N/A)]*
 
 Answer: Each group is a triangular number `i(i+1)/2`, so the whole series is the sum of triangular numbers.
 
@@ -8359,7 +8359,7 @@ Answer: Each group is a triangular number `i(i+1)/2`, so the whole series is the
 
      - Carrying `term` forward keeps the loop `O(n)`; a nested loop would make it `O(n²)`.
 
-## 124. Write a program to find out the minimum number from a series. *[BTCL Assistant Manager (Technical) 2017 CIT book 1254 (ET: N/A)], [BTCL Assistant Engineer (CSE) 10.01.2017]*
+## 124. Write a program to find out the minimum number from a series. *[BTCL Assistant Manager (Technical) 2017 CMPCT 1254 (ET: N/A)], [BTCL Assistant Engineer (CSE) 10.01.2017]*
 
    Answer: The minimum can be found **without storing the numbers at all** — read the first one as the starting minimum, then compare each new number against it.
 
@@ -8531,7 +8531,7 @@ Answer: Each group is a triangular number `i(i+1)/2`, so the whole series is the
    - Running two separate passes — find the minimum, then find the minimum of the rest — also works and is easy to explain, but it reads the array twice. Mention the single pass to show you know the efficient version.
    - Always handle `n < 2` and the all-equal case; examiners look for those checks.
 
-## 126. Write a C program to reverse an integer number. *[BCC Assistant Programmer 2017 CIT book 1256-1257 (ET: N/A)]*
+## 126. Write a C program to reverse an integer number. *[BCC Assistant Programmer 2017 CMPCT 1256-1257 (ET: N/A)]*
 
    Answer:
 
@@ -8613,7 +8613,7 @@ Answer: Each group is a triangular number `i(i+1)/2`, so the whole series is the
    - Complexity: **O(d)** time where d is the digit count, **O(1)** space.
    - The same loop answers the **palindrome** question — reverse the number and compare it with the original.
 
-## 127. Write a C program to acending (A-Z) using selection sort. *[BCC Assistant Programmer 2017 CIT book 1257 (ET: N/A)]*
+## 127. Write a C program to acending (A-Z) using selection sort. *[BCC Assistant Programmer 2017 CMPCT 1257 (ET: N/A)]*
 
    Answer: Selection sort works on characters exactly as it does on numbers, because characters compare by their **ASCII values**.
 
@@ -8696,7 +8696,7 @@ Answer: Each group is a triangular number `i(i+1)/2`, so the whole series is the
    - Selection sort's one real virtue is its **minimal number of swaps**, which matters when writing is expensive (flash memory, for instance).
    - The `if (min != i)` test avoids a pointless self-swap when the smallest element is already in position.
 
-## 128. Write a structured program to display Fibonacci series up to 100 Numbers. *[Bangladesh Bank Assistant Programmer 2016 CIT book 1265 (ET: N/A)]*
+## 128. Write a structured program to display Fibonacci series up to 100 Numbers. *[Bangladesh Bank Assistant Programmer 2016 CMPCT 1265 (ET: N/A)]*
 
    Answer: "Structured" means the logic lives in its own **function** rather than being buried inside `main`.
 
@@ -8770,13 +8770,13 @@ Answer: Each group is a triangular number `i(i+1)/2`, so the whole series is the
    - The guards `if (n >= 1)` and `if (n >= 2)` make the function correct for `n = 0, 1, 2` as well — without them, calling it with `n = 0` would still print `0 1`.
    - Complexity: **O(n)** time, **O(1)** space. The recursive version would be **O(2ⁿ)** and unusable past about n = 40.
 
-## 129. Write a program in any language to find out maximum among three numbers. *[DESCO Assistant Engineer (CSE) 2016 CIT book 1267 (ET: N/A)]*
+## 129. Write a program in any language to find out maximum among three numbers. *[DESCO Assistant Engineer (CSE) 2016 CMPCT 1267 (ET: N/A)]*
 
-**Write a program to find the summation and average of an integer and float number.** *[BPSC Assistant Maintenance Engineer 25.04.2025 BTBX it book 43 (ET: BPSC)]*
+**Write a program to find the summation and average of an integer and float number.** *[BPSC Assistant Maintenance Engineer 25.04.2025 BTBX 43 (ET: BPSC)]*
 
-**Write a code to reverse a string.** *[BPSC Assistant Maintenance Engineer 25.04.2025 BTBX it book 43-44 (ET: BPSC)]*
+**Write a code to reverse a string.** *[BPSC Assistant Maintenance Engineer 25.04.2025 BTBX 43-44 (ET: BPSC)]*
 
-**Write a code to print the following pattern.** *[BPSC Assistant Maintenance Engineer 25.04.2025 BTBX it book 44 (ET: BPSC)]*
+**Write a code to print the following pattern.** *[BPSC Assistant Maintenance Engineer 25.04.2025 BTBX 44 (ET: BPSC)]*
 1
 
 1 2
@@ -8811,7 +8811,7 @@ Answer:
      - The running-maximum form is preferred because it extends unchanged to any number of values.
      - Only 2 comparisons are needed, which is the minimum for three values. Time complexity `O(1)`.
 
-## 130. Write a program (in C or any language) to find the sum of even numbers from 1 to n. *[Senior Officer (IT) 17.10.2015 BTBX it book 221]*
+## 130. Write a program (in C or any language) to find the sum of even numbers from 1 to n. *[Senior Officer (IT) 17.10.2015 BTBX 221]*
 
    Answer:
 
@@ -8874,7 +8874,7 @@ Answer:
    - The matching result for **odd** numbers up to n is **`k²`** where `k = (n+1)/2`.
    - Complexity: loop **O(n)**, formula **O(1)**. Giving both shows you understand the mathematics behind the loop.
 
-## 131. Write a C program that performs this matrices problem. Calculate and display the sum of the elements on the main diagonal and the sum of the elements on the anti-diagonal of the product matrix. *[CIT book 520]*
+## 131. Write a C program that performs this matrices problem. Calculate and display the sum of the elements on the main diagonal and the sum of the elements on the anti-diagonal of the product matrix. *[CMPCT 520]*
 
 Answer:
 
@@ -9175,7 +9175,7 @@ Answer:
 
 # Output Tracing & Control Flow (57)
 
-## 1. C output problem. *[DPDC Assistant Engineer (CSE) 17.10.2025 CIT book 1453 (ET: N/A)]*
+## 1. C output problem. *[DPDC Assistant Engineer (CSE) 17.10.2025 CMPCT 1453 (ET: N/A)]*
 
 Answer: The question is `incomplete` — the paper's code snippet was not captured. The common traps such questions test are set out below with worked examples.
 
@@ -9278,7 +9278,7 @@ int main() {
 }
 
 ```
-*[Dhaka WASA Assistant Maintenance Engineer (Network) 04.07.2025 CIT book 1438 (ET: BUET)]*
+*[Dhaka WASA Assistant Maintenance Engineer (Network) 04.07.2025 CMPCT 1438 (ET: BUET)]*
 
 ```c
 #include <stdio.h>
@@ -9318,7 +9318,7 @@ for (int i= 5; i>=1; i--) {
 }
 
 ```
-*[Cadet College (Combined) Lecturer ICT 11.05.2025 CIT book 1444 (ET: N/A)]*
+*[Cadet College (Combined) Lecturer ICT 11.05.2025 CMPCT 1444 (ET: N/A)]*
 
 ```c
 for (int i= 5; i>=1; i--) {
@@ -9328,7 +9328,7 @@ for (int i= 5; i>=1; i--) {
 }
 
 ```
-*[Cadet College (Combined) Lecturer ICT 11.05.2025 CIT book 1444 (ET: N/A)]*
+*[Cadet College (Combined) Lecturer ICT 11.05.2025 CMPCT 1444 (ET: N/A)]*
 
    Answer: Output is everything on a single line, because there is no `printf("\n")` anywhere:
 
@@ -9347,7 +9347,7 @@ for (int i= 5; i>=1; i--) {
    - Total numbers printed = `5 + 4 + 3 + 2 + 1 = 15`.
    - Adding `printf("\n")` after the inner loop would turn this into the familiar inverted triangle.
 
-## 4. Find the output of the following program: *[BREB Assistant Programmer (AP) 21.02.2025 CIT book 1334 (ET: N/A)]*
+## 4. Find the output of the following program: *[BREB Assistant Programmer (AP) 21.02.2025 CMPCT 1334 (ET: N/A)]*
 A)
 ```c
 char str[20] = "Development";
@@ -9439,7 +9439,7 @@ int main() {
    - **(B)** teaches that `0` is false in C, so a decrement that reaches zero ends the loop.
    - **(C)** teaches the post- versus pre-increment distinction, which is the single most examined point in C output tracing.
 
-## 5. Output problem: *[BREB Assistant Programmer 18.02.2023 CIT book 470 (ET: N/A)]*
+## 5. Output problem: *[BREB Assistant Programmer 18.02.2023 CMPCT 470 (ET: N/A)]*
 ```c
 #include<stdio.h>
 int main() {
@@ -9610,7 +9610,7 @@ return 0;
    - The order matters: **the conversion happens at the assignment, after the whole right-hand side has been worked out**. Here the arithmetic is done in floating point and only the final 57.5 is truncated.
    - Printing a `float` with `%d`, or an `int` with `%f`, is **undefined behaviour** and prints garbage. The format specifier must match the type.
 
-## 7. Explain following program while part in step for the input 1221 and 3456 and also write the output of the program. (সম্পূর্ণ প্রশ্ন সংগ্রহ করা সম্ভব হয় নি!!) *[BAPEX Assistant General Manager (ICT) 20.01.2023 CIT book 463 (ET: BUET)]*
+## 7. Explain following program while part in step for the input 1221 and 3456 and also write the output of the program. (সম্পূর্ণ প্রশ্ন সংগ্রহ করা সম্ভব হয় নি!!) *[BAPEX Assistant General Manager (ICT) 20.01.2023 CMPCT 463 (ET: BUET)]*
 
 Answer: The question is `incomplete` — the paper notes the full program could not be collected. The likely program is the `digit-processing while loop` (reverse-and-check-palindrome), traced below for the two given inputs, `1221` and `3456`.
 
@@ -9680,7 +9680,7 @@ Answer: The question is `incomplete` — the paper notes the full program could 
       n     = n / 10          remove the last digit
    ```
 
-## 8. Write the function for which the output is 1 for that input. *[BAPEX Assistant General Manager (ICT) 20.01.2023 CIT book 463 (ET: BUET)]*
+## 8. Write the function for which the output is 1 for that input. *[BAPEX Assistant General Manager (ICT) 20.01.2023 CMPCT 463 (ET: BUET)]*
 
 Answer: The question is `incomplete` — the required input is not present here. Common candidates are covered below, all returning `1` (true) for a matching input and `0` otherwise.
 
@@ -9777,7 +9777,7 @@ int main() {
         printf("%d is a palindrome.", original);
 
 ```
-*[BAPEX Assistant General Manager (ICT) 20.01.2023 CIT book 464 (ET: BUET)]*
+*[BAPEX Assistant General Manager (ICT) 20.01.2023 CMPCT 464 (ET: BUET)]*
 
    Answer: The program reverses the digits of the input and checks whether the reversed value equals the original — that is, it tests for a palindrome number.
 
@@ -9806,7 +9806,7 @@ int main() {
 
    - The program also has no closing brace or `return 0;` in the excerpt, so it would not compile as shown.
 
-## 10. C programming output problem. *[Teletalk Assistant Manager (IT) 2023 CIT book 468 (ET: N/A)]*
+## 10. C programming output problem. *[Teletalk Assistant Manager (IT) 2023 CMPCT 468 (ET: N/A)]*
 
 Answer: The question is `incomplete` — the paper's code snippet was not captured. The common traps such questions are built on are set out below with worked examples.
 
@@ -9899,7 +9899,7 @@ Answer: The question is `incomplete` — the paper's code snippet was not captur
 
     - Method: trace line by line with a variable table, applying precedence, truncation, and matching the format specifier to the argument type.
 
-## 11. Output programs: *[BOF Assistant Programmer 2022 CIT book 733 (ET: MIST)], [Water Supply and Sewerage Authority (WASA); Assistant Programmer 25.11.2022 CIT book 763 (ET: N/A)]*
+## 11. Output programs: *[BOF Assistant Programmer 2022 CMPCT 733 (ET: MIST)], [Water Supply and Sewerage Authority (WASA); Assistant Programmer 25.11.2022 CMPCT 763 (ET: N/A)]*
 ```c
 #include <stdio.h>
 int fun(int n) {
@@ -9981,7 +9981,7 @@ int main() {
    - The two rules of any recursion: there must be a **base case**, and every call must move **closer** to it. Here the second rule holds only for `n ≤ 4`.
    - Recursion depth here is 3, so the call stack is shallow and the cost is **O(1)** in practice.
 
-## 12. Find the output of the following program: *[DESCO Assistant Engineer (CSE) 10.09.2022 CIT book 699 (ET: BUET)]*
+## 12. Find the output of the following program: *[DESCO Assistant Engineer (CSE) 10.09.2022 CMPCT 699 (ET: BUET)]*
 ```c
 #include<stdio.h>
 int main() {
@@ -10080,7 +10080,7 @@ int main() {
    - **Post-increment `a++`** uses the value, *then* increments. **Pre-increment `++a`** increments, *then* uses the value. This single distinction accounts for most C output-tracing questions.
    - Fragment **(B)** is well defined; fragment **(A)** is not. In real code, never modify the same variable twice in one expression.
 
-## 13. Find the output of the following program: *[DESCO Assistant Engineer (CSE) 10.09.2022 CIT book 699 (ET: BUET)]*
+## 13. Find the output of the following program: *[DESCO Assistant Engineer (CSE) 10.09.2022 CMPCT 699 (ET: BUET)]*
 ```c
 #include<stdio.h>
 int main() {
@@ -10155,7 +10155,7 @@ int main() {
    - The increment is applied **to the variable**, never to the expression's result. `c` always receives the sum computed with whichever value the operator decided to supply.
    - `printf("%d %d %d", a, b, c)` prints them in **that order** — `a` first. A common slip is to report them in the order they were assigned.
 
-## 14. Output Tracing: *[NSDA Assistant Programmer 04.03.2022 CIT book 657 (ET: N/A)]*
+## 14. Output Tracing: *[NSDA Assistant Programmer 04.03.2022 CMPCT 657 (ET: N/A)]*
 A)
 ```c
 char str[20] = "Development";
@@ -10245,7 +10245,7 @@ for (i=0; i<9; i++) {
    - **(A)** teaches that a C string's length is set by its terminator, not by the array size.
    - **(B)** teaches the difference between `continue` and `break`, and the for-versus-while trap that goes with it.
 
-## 15. What is the output of code snippet? *[BICIC Assistant Programmer 2022 CIT book 631 (ET: BUET)]*
+## 15. What is the output of code snippet? *[BICIC Assistant Programmer 2022 CMPCT 631 (ET: BUET)]*
 
 Answer: The question is `incomplete` — the code snippet was not captured. The commonest snippets used in such questions are traced below.
 
@@ -10341,7 +10341,7 @@ Answer: The question is `incomplete` — the code snippet was not captured. The 
     - Method: keep a variable table, watch integer truncation, prefix vs
       postfix increment, missing `break`, and format-specifier mismatches.
 
-## 16. নিচের পাইথন program এর Output বের কর: *[BTCL Junior Assistant Manager 2022 CIT book 641 (ET: BUET)]*
+## 16. নিচের পাইথন program এর Output বের কর: *[BTCL Junior Assistant Manager 2022 CMPCT 641 (ET: BUET)]*
 ```python
 def main():
     x, y = 8, 4
@@ -10415,7 +10415,7 @@ if __name__ == "__main__":
    - Python uses **indentation**, not braces, to mark a block. Mis-indenting a line changes which branch it belongs to.
    - Tuple unpacking also gives Python its famous one-line swap: `a, b = b, a`.
 
-## 17. What will be the output of the program? *[Telephone Shilpa Sangstha Ltd. (TSS) Assistant Programmer 2022 CIT book 717 (ET: N/A)]*
+## 17. What will be the output of the program? *[Telephone Shilpa Sangstha Ltd. (TSS) Assistant Programmer 2022 CMPCT 717 (ET: N/A)]*
 ```c
 #include<stdio.h>
 void main() {
@@ -10479,7 +10479,7 @@ void main() {
    - `void main()` in the original is non-standard C. The correct signature is **`int main(void)`**, returning 0.
    - These questions always reduce to the same two rules. Write the array out after **every** statement and the answer becomes mechanical.
 
-## 18. What is the output of the following code? *[NWPGCL Junior Assistant Manager (IT) 2022 CIT book 731 (ET: N/A)]*
+## 18. What is the output of the following code? *[NWPGCL Junior Assistant Manager (IT) 2022 CMPCT 731 (ET: N/A)]*
 ```c
 #include <stdio.h>
 int isLeapYear(int year);
@@ -10501,7 +10501,7 @@ int main() {
     - State that the output is undefined behaviour, mention that GCC prints `2 2 2`, and note that the expression should be split into separate statements to be well defined.
     - The declared function `isLeapYear` is never defined or called, which is harmless but pointless here.
 
-## 19. Write down the output from following statement: *[Pubali Bank Limited; Assistant Engineer (SD) 2022 CIT book 758 (ET: N/A)]*
+## 19. Write down the output from following statement: *[Pubali Bank Limited; Assistant Engineer (SD) 2022 CMPCT 758 (ET: N/A)]*
 ```c
 #include <stdio.h>
 #define x 9+2/4*3-2*4+(5-4)*3
@@ -10537,7 +10537,7 @@ void main() {
 
     - Moral of the question: always wrap a macro body in parentheses — `#define x (9+2/4*3-2*4+(5-4)*3)` — otherwise textual substitution produces surprises like this one.
 
-## 20. Output of the following program: *[NWPGCL Assistant Engineer (IT) 03.12.2021 CIT book 878-879 (ET: BUET)]*
+## 20. Output of the following program: *[NWPGCL Assistant Engineer (IT) 03.12.2021 CMPCT 878-879 (ET: BUET)]*
 ```c
 #include<stdio.h>
 void func(int arr[], int n) {
@@ -10607,7 +10607,7 @@ int main () {
     - The array is modified in place, because in C an array parameter decays to a pointer and the function works on the caller's memory directly.
     - Time complexity `O(n²)`.
 
-## 21. Find the output of following program: *[BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 CIT book 875 (ET: BUET)]*
+## 21. Find the output of following program: *[BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 CMPCT 875 (ET: BUET)]*
 ```c
 int i, j, p, sum;
 sum=0;
@@ -10634,7 +10634,7 @@ int main() {
     result F(5);
 }
 ```
-*[Sonali & Janata Bank Officer (IT) 14.10.2023 CIT book 522 (ET: MIST)]*
+*[Sonali & Janata Bank Officer (IT) 14.10.2023 CMPCT 522 (ET: MIST)]*
 
    Answer: This is the Fibonacci function, and `F(5) = 5`. As written the code does not compile — the `if` conditions are missing parentheses, the parameter has no type, and the call `result F(5);` is not a valid statement.
 
@@ -10664,7 +10664,7 @@ int main() {
    - Sequence: `F(0)=0, F(1)=1, F(2)=1, F(3)=2, F(4)=3, F(5)=5`.
    - Time complexity `O(2ⁿ)` because `F(3)` and lower are recomputed many times. Memoization brings this down to `O(n)`.
 
-## 22. Output of the following program: *[APSCL Assistant Engineer (ICT/MIS) 12.11.2021 CIT book 868 (ET: BUET)]*
+## 22. Output of the following program: *[APSCL Assistant Engineer (ICT/MIS) 12.11.2021 CMPCT 868 (ET: BUET)]*
 ```c
 #include<stdio.h>
 int recursion(int x) {
@@ -10725,7 +10725,7 @@ int main () {
     - The array is modified in place, because in C an array parameter decays to a pointer and the function works on the caller's memory directly.
     - Time complexity `O(n²)`.
 
-## 23. Find out program output of f(\text{arr}, 2), f(\text{arr}, 3), f(\text{arr}, 5), f(\text{arr}, 8). \text{arr}[] = [0, 1, 1, 0, 1, 1, 0, 1] *[JGTDSL Assistant Engineer (CSE) 08.10.2021 CIT book 861-862 (ET: N/A)]*
+## 23. Find out program output of f(\text{arr}, 2), f(\text{arr}, 3), f(\text{arr}, 5), f(\text{arr}, 8). \text{arr}[] = [0, 1, 1, 0, 1, 1, 0, 1] *[JGTDSL Assistant Engineer (CSE) 08.10.2021 CMPCT 861-862 (ET: N/A)]*
 ```c
 int f(int *arr, int arrSize) {
     int r = 0;
@@ -10749,7 +10749,7 @@ int f(int *arr, int arrSize) {
     - `*(arr + i)` is pointer arithmetic and is exactly equivalent to `arr[i]`.
     - Time complexity `O(n)`, space `O(1)`.
 
-## 24. Find the Output of following C Program: *[BCC Assistant Programmer 12.02.2021 CIT book 812 (ET: BUET)]*
+## 24. Find the Output of following C Program: *[BCC Assistant Programmer 12.02.2021 CMPCT 812 (ET: BUET)]*
 ```c
 #include<stdio.h>
 int function(int x[],int i){
@@ -10781,7 +10781,7 @@ int main(){
     - The prints happen while unwinding, so the order is `1`, then `4`, then `6` — giving `146` with no separators.
     - `y[3] = 8` is never touched, because the call started at index 2.
 
-## 25. (ii) নিচের C প্রোগ্রামটির ভুলগুলো সঠিক করুন এবং প্রোগ্রামটির আউটপুট লিখুন। *[BPSC Assistant Programmer (Ministry of Commerce) 2021 CIT book 783 (ET: N/A)]*
+## 25. (ii) নিচের C প্রোগ্রামটির ভুলগুলো সঠিক করুন এবং প্রোগ্রামটির আউটপুট লিখুন। *[BPSC Assistant Programmer (Ministry of Commerce) 2021 CMPCT 783 (ET: N/A)]*
 ```c
 include<stdio.h>
 int main{
@@ -10828,7 +10828,7 @@ int main{
     ```
     - The loop adds 1 through 10, and `10 × 11 / 2 = 55`.
 
-## 26. Write Output from below code: *[BITAC Assistant Maintenance Engineer (ICT) 2021 CIT book 819 (ET: BUET)]*
+## 26. Write Output from below code: *[BITAC Assistant Maintenance Engineer (ICT) 2021 CMPCT 819 (ET: BUET)]*
 ```c
 #include<stdio.h>
 int main() {
@@ -10879,7 +10879,7 @@ int main() {
 
     - Result: `" nutiladTc"` — every second character, skipping one each time.
 
-## 27. Fill in the gape and find output of the following program: *[Titas Gas Assistant Engineer (CSE) 2021 CIT book 823 (ET: BUET)]*
+## 27. Fill in the gape and find output of the following program: *[Titas Gas Assistant Engineer (CSE) 2021 CMPCT 823 (ET: BUET)]*
 ```c
 #include<stdio.h>
 int power(int n, int r){
@@ -10915,7 +10915,7 @@ int main(){
     - Time complexity `O(r)`. Fast exponentiation by squaring would reduce it to `O(log r)`.
     - Limitation: `int` overflows quickly — `2³¹` already exceeds the range, so `long long` would be safer.
 
-## 28. Find Output: *[NESCO Junior Assistant Manager (ICT) 2021 CIT book 911-912 (ET: BUET)]*
+## 28. Find Output: *[NESCO Junior Assistant Manager (ICT) 2021 CMPCT 911-912 (ET: BUET)]*
 ```c
 #include <stdio.h>
 int main() {
@@ -10960,7 +10960,7 @@ int main() {
 
     - A second subtlety: without parentheses, `cout << ++i || ...` would actually parse as `(cout << ++i) || ...` because `<<` binds tighter than `||`. That is why the parentheses matter.
 
-## 29. Find the output of the following program. You must show each staps. *[NRCC Assistant Programmer 2021 CIT book 931 (ET: N/A)]*
+## 29. Find the output of the following program. You must show each staps. *[NRCC Assistant Programmer 2021 CMPCT 931 (ET: N/A)]*
 ```c
 #include<stdio.h>
 int main(){
@@ -10997,7 +10997,7 @@ int main(){
     - Note a bug in the code: the second `printf` prints `i` where it says `j=%d`. That is why the output shows `j=5` — which coincidentally matches the real `j`, since `i` also ended at 5.
     - Also, neither `printf` has a newline, so the two lines run together as one.
 
-## 30. Find out the output of the following program. *[SGFL Assistant General Engineer 2021 CIT book 935 (ET: BUET)]*
+## 30. Find out the output of the following program. *[SGFL Assistant General Engineer 2021 CMPCT 935 (ET: BUET)]*
 ```c
 #include<stdlib.h>
 #include<string.h>
@@ -11032,7 +11032,7 @@ int main(){
     - Two traps in one question — the embedded `\0` shortening `strlen`, and `*++s` skipping the first character.
     - The program also omits `<stdio.h>` while calling `printf`, which a strict compiler would flag.
 
-## 31. After compilation and execution, what will be output in the following code: *[DPDC ( Technical part) Junior Assistant Manager (ICT) 2020 CIT book 972 (ET: BUET)]*
+## 31. After compilation and execution, what will be output in the following code: *[DPDC ( Technical part) Junior Assistant Manager (ICT) 2020 CMPCT 972 (ET: BUET)]*
 
 Answer: The question is `incomplete` — the code is not present. Common classes of behaviour such questions test are set out below.
 
@@ -11130,7 +11130,7 @@ Answer: The question is `incomplete` — the code is not present. Common classes
 
     - Habit: first ask does it compile, then is any behaviour undefined, and only then trace the logic — many such snippets are designed so the answer is "compilation error", not a value.
 
-## 32. Write down the output of following program: *[NACTAR Assistant Instructor (ICT) 2020 CIT book 991 (ET: N/A)]*
+## 32. Write down the output of following program: *[NACTAR Assistant Instructor (ICT) 2020 CMPCT 991 (ET: N/A)]*
 
 Answer: The question is `incomplete` — the program is not present. The programs that appear most often in this position are traced below.
 
@@ -11242,7 +11242,7 @@ Answer: The question is `incomplete` — the program is not present. The program
 
     - The method for any such question: `keep a running table of every variable`, update it line by line, and write down exactly what each `printf` emits, including whether it ends with a newline. Most marks are lost by forgetting integer truncation or by mis-tracing a prefix versus postfix increment.
 
-## 33. What will be the output in C and java code? (i) C program: *[Combined 4 Banks Assistant Programmer 2020 CIT book 1003 (ET: DU)]*
+## 33. What will be the output in C and java code? (i) C program: *[Combined 4 Banks Assistant Programmer 2020 CMPCT 1003 (ET: DU)]*
 
 Answer: The question is `incomplete` — the actual C/Java code was not captured. The comparison it is testing is set out below.
 
@@ -11344,7 +11344,7 @@ Answer: The question is `incomplete` — the actual C/Java code was not captured
 
     - Rule of thumb: `C trusts the programmer and checks nothing at run time; Java checks everything and throws instead of corrupting memory`.
 
-## 34. a) Using Pseudocode give an example of run time error. *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CIT book 1035-1036 (ET: BUET)]*
+## 34. a) Using Pseudocode give an example of run time error. *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CMPCT 1035-1036 (ET: BUET)]*
 
 Answer: A run-time error is an error that the compiler cannot detect. The program compiles successfully but fails or crashes while it is running.
 
@@ -11389,7 +11389,7 @@ Answer: A run-time error is an error that the compiler cannot detect. The progra
 
     - Run-time errors are handled with input validation, bounds checking, and exception handling (`try...catch` in languages that support it).
 
-## 35. Find the Output: *[Sundharban Gas Assistant Programmer 2020 CIT book 1047 (ET: N/A)]*
+## 35. Find the Output: *[Sundharban Gas Assistant Programmer 2020 CMPCT 1047 (ET: N/A)]*
 
 Answer: The question is `incomplete` — the code is not present. Common snippets in this position are traced below.
 
@@ -11484,7 +11484,7 @@ Answer: The question is `incomplete` — the code is not present. Common snippet
 
     - Method: keep a variable table updated after each statement; check for undefined behaviour, integer truncation, and format-specifier mismatches.
 
-## 36. Find the error of given code *[Combined 5 Banks Assistant Maintenance Engineer 2019 CIT book 1055 (ET: AUST)]*
+## 36. Find the error of given code *[Combined 5 Banks Assistant Maintenance Engineer 2019 CMPCT 1055 (ET: AUST)]*
 ```c
 Unsigned inti
 For(i=100; i<=0; --i)
@@ -11519,7 +11519,7 @@ For(i=100; i<=0; --i)
     ```
     - This prints 100 down to 1.
 
-## 37. What is the output of following code? *[Bangladesh Competition Commission Programmer 2019 CIT book 1062 (ET: DU)]*
+## 37. What is the output of following code? *[Bangladesh Competition Commission Programmer 2019 CMPCT 1062 (ET: DU)]*
 ```c
 #include<stdio.h>
 void main () {
@@ -11599,7 +11599,7 @@ void main () {
    - `void main()` is non-standard; the correct form is `int main(void)`.
    - The string literals are **read-only**. `f[1][0] = 'X';` would compile but crash at run time.
 
-## 38. Find the output of a program: *[DESCO Assistant Engineer (CSE) 2019 CIT book 1117 (ET: BUET)]*
+## 38. Find the output of a program: *[DESCO Assistant Engineer (CSE) 2019 CMPCT 1117 (ET: BUET)]*
 ```c
 #include<stdio.h>
 int main() {
@@ -11650,7 +11650,7 @@ void main() {
     - Key ASCII values: `'a' = 97`, `'b' = 98`, `'p' = 112`, `'q' = 113`, `'x' = 120`.
     - Had pre-operators been used (`++str[i]`), the modified values 98, 99, 111, 114, 119 would have been printed instead.
 
-## 39. Find the output of the code: *[DESCO Sub-Assistant Engineer (CSE) 2019 CIT book 1120 (ET: BUET)]*
+## 39. Find the output of the code: *[DESCO Sub-Assistant Engineer (CSE) 2019 CMPCT 1120 (ET: BUET)]*
 ```c
 #include <stdio.h>
 #define x 9+2/4*3-2*4+(5-4)*3
@@ -11683,7 +11683,7 @@ void main() {
 
     - The lesson: a macro must be written as `#define x (9+2/4*3-2*4+(5-4)*3)`. With the parentheses, `x*x` would correctly be `(-2)*(-2) = 4` and `i` would be `11` instead.
 
-## 40. What is the output of the following program? *[NPCBL Junior Technical Engineer 2019 CIT book 1148 (ET: BUET)]*
+## 40. What is the output of the following program? *[NPCBL Junior Technical Engineer 2019 CMPCT 1148 (ET: BUET)]*
 ```c
 #define x 9+2/4*3-2*4+(5-4)*3
 int main() {
@@ -11772,7 +11772,7 @@ int main() {
    - Two separate rules combine here: **integer division truncates** (`9/5 = 1`, `2/4 = 0`), and **`#define` substitutes text, not a value**.
    - Macros are expanded by the **preprocessor**, before the compiler ever sees the code — which is why no type checking or bracketing happens automatically.
 
-## 41. Find the output of the following code: *[Dutch Bangla Bank Assistant Network/Hardware Engineer 2019 CIT book 1160 (ET: BUET)]*
+## 41. Find the output of the following code: *[Dutch Bangla Bank Assistant Network/Hardware Engineer 2019 CMPCT 1160 (ET: BUET)]*
 ```c
 int a=3; int b=10;
 if(a>b)
@@ -11805,7 +11805,7 @@ while(i!=n) {
     - The `if (i == 3) continue;` line is dead code — the loop condition already stops the loop the moment `i` reaches 3, so `continue` is never reached.
     - Had the condition been `i != 5`, the `continue` at `i == 3` would have skipped the `i++` as well and caused an infinite loop. That is the classic danger of `continue` inside a `while` loop.
 
-## 42. Find the output of the following code: *[Dutch Bangla Bank Assistant Network/Hardware Engineer 2019 CIT book 1160-1161 (ET: BUET)]*
+## 42. Find the output of the following code: *[Dutch Bangla Bank Assistant Network/Hardware Engineer 2019 CMPCT 1160-1161 (ET: BUET)]*
 ```c
 int i=0; int n=3;
 while(i!=n) {
@@ -11881,7 +11881,7 @@ while(i!=n) {
    - `printf("%d", i)` has no `\n`, so the digits appear as `012` on one line.
    - In a `while` loop, put the increment **before** any `continue`, or use a `for` loop, which handles it automatically.
 
-## 43. What is the output of following program? *[Sonali & Janata Bank Senior Officer (IT/ICT) 2018 CIT book 1166 (ET: N/A)]*
+## 43. What is the output of following program? *[Sonali & Janata Bank Senior Officer (IT/ICT) 2018 CMPCT 1166 (ET: N/A)]*
 
 Answer: The question is `incomplete` — the program is not present. The snippets that appear most often in this position are traced below.
 
@@ -11989,7 +11989,7 @@ Answer: The question is `incomplete` — the program is not present. The snippet
 
     - Method: trace line by line with a variable table; watch for undefined behaviour, integer truncation, and format-specifier mismatches.
 
-## 44. Find the output of following program. *[Palli Sanchay Bank Assistant Programmer 2018 CIT book 1169 (ET: N/A)]*
+## 44. Find the output of following program. *[Palli Sanchay Bank Assistant Programmer 2018 CMPCT 1169 (ET: N/A)]*
    i)
 ```c
 int main() {
@@ -12021,7 +12021,7 @@ int main() {
     result F(5);
 }
 ```
-*[Sonali & Janata Bank Officer (IT) 14.10.2023 CIT book 522 (ET: MIST)]*
+*[Sonali & Janata Bank Officer (IT) 14.10.2023 CMPCT 522 (ET: MIST)]*
 
    Answer: This is the Fibonacci function, and `F(5) = 5`. As written the code does not compile — the `if` conditions are missing parentheses, the parameter has no type, and the call `result F(5);` is not a valid statement.
 
@@ -12051,7 +12051,7 @@ int main() {
    - Sequence: `F(0)=0, F(1)=1, F(2)=1, F(3)=2, F(4)=3, F(5)=5`.
    - Time complexity `O(2ⁿ)` because `F(3)` and lower are recomputed many times. Memoization brings this down to `O(n)`.
 
-## 45. Find the output following program: *[Palli Sanchay Bank Assistant Database Administrator 2018 CIT book 1170 (ET: N/A)]*
+## 45. Find the output following program: *[Palli Sanchay Bank Assistant Database Administrator 2018 CMPCT 1170 (ET: N/A)]*
 ```c
 int main() {
     int a=5, b=2, c=1;
@@ -12131,7 +12131,7 @@ int main() {
    - In C **any non-zero value is true**. `a` being 5 makes `a` true, even though it is not 1.
    - When a question's answer is "it does not compile", **name the exact error and say what the code would have done otherwise** — that shows you understood both the bug and the logic.
 
-## 46. Find the output of following program. *[Palli Sanchay Bank Programmer 2018 CIT book 1171 (ET: N/A)]*
+## 46. Find the output of following program. *[Palli Sanchay Bank Programmer 2018 CMPCT 1171 (ET: N/A)]*
    i)
 ```c
 int main() {
@@ -12168,7 +12168,7 @@ int main() {
     result F(5);
 }
 ```
-*[Sonali & Janata Bank Officer (IT) 14.10.2023 CIT book 522 (ET: MIST)]*
+*[Sonali & Janata Bank Officer (IT) 14.10.2023 CMPCT 522 (ET: MIST)]*
 
    Answer: This is the Fibonacci function, and `F(5) = 5`. As written the code does not compile — the `if` conditions are missing parentheses, the parameter has no type, and the call `result F(5);` is not a valid statement.
 
@@ -12198,7 +12198,7 @@ int main() {
    - Sequence: `F(0)=0, F(1)=1, F(2)=1, F(3)=2, F(4)=3, F(5)=5`.
    - Time complexity `O(2ⁿ)` because `F(3)` and lower are recomputed many times. Memoization brings this down to `O(n)`.
 
-## 47. What will be the output of following program? *[Bangladesh Water Development Board Assistant Programmer 2018 CIT book 1190 (ET: N/A)]*
+## 47. What will be the output of following program? *[Bangladesh Water Development Board Assistant Programmer 2018 CMPCT 1190 (ET: N/A)]*
 ```c
 #include <stdio.h>
 int main() {
@@ -12228,7 +12228,7 @@ int main() {
 
     - The two traps here: `−1` is true in C (only `0` is false), and post-increment yields the old value while still performing the increment.
 
-## 48. Write output: *[Jiban Bima Corporation Assistant Programmer 2018 CIT book 1212 (ET: N/A)]*
+## 48. Write output: *[Jiban Bima Corporation Assistant Programmer 2018 CMPCT 1212 (ET: N/A)]*
 ```c
 #include<stdio.h>
 #include<string.h>
@@ -12278,7 +12278,7 @@ int main() {
     - These are the triangular numbers — the running sum `1+2+...+n`, which equals `n(n+1)/2`.
     - Had `total` been a plain `int total = 0;`, it would have been reset on every call and the output would simply have been `1 2 3 4 5 6 7 8 9`.
 
-## 49. Write output: *[Jiban Bima Corporation Assistant Programmer 2018 CIT book 1212 (ET: N/A)]*
+## 49. Write output: *[Jiban Bima Corporation Assistant Programmer 2018 CMPCT 1212 (ET: N/A)]*
 ```c
 #include<stdio.h>
 int main() {
@@ -12328,7 +12328,7 @@ int main() {
     - These are the triangular numbers — the running sum `1+2+...+n`, which equals `n(n+1)/2`.
     - Had `total` been a plain `int total = 0;`, it would have been reset on every call and the output would simply have been `1 2 3 4 5 6 7 8 9`.
 
-## 50. Find output: *[NWPGCL Assistant Engineer (CSE) 2018 CIT book 1213 (ET: N/A)]*
+## 50. Find output: *[NWPGCL Assistant Engineer (CSE) 2018 CMPCT 1213 (ET: N/A)]*
 ```cpp
 #include<stdio.h>
 int main() {
@@ -12355,7 +12355,7 @@ int main() {
 
     - A second subtlety: without parentheses, `cout << ++i || ...` would actually parse as `(cout << ++i) || ...` because `<<` binds tighter than `||`. That is why the parentheses matter.
 
-## 51. Find the mistake in the following program and write it correct form. *[Investment Corporation Bangladesh Assistant Programmer 2017 CIT book 1216 (ET: N/A)]*
+## 51. Find the mistake in the following program and write it correct form. *[Investment Corporation Bangladesh Assistant Programmer 2017 CMPCT 1216 (ET: N/A)]*
 ```c
 unsigned int i;
 for(i=100; i<=0; --i)
@@ -12386,7 +12386,7 @@ return 0;
     - This prints `100 99 98 ... 2 1` and stops cleanly at zero.
     - If counting down to 0 inclusive is required, use a signed `int` with the condition `i >= 0`.
 
-## 52. Find the output of a program. *[BTCL Assistant Manager (Technical) 2017 CIT book 1255 (ET: N/A)], [BTCL Assistant Engineer (CSE) 10.01.2017]*
+## 52. Find the output of a program. *[BTCL Assistant Manager (Technical) 2017 CMPCT 1255 (ET: N/A)], [BTCL Assistant Engineer (CSE) 10.01.2017]*
 ```c
 #include<stdio.h>
 #define N 7
@@ -12416,7 +12416,7 @@ void main() {
     - Key ASCII values: `'a' = 97`, `'b' = 98`, `'p' = 112`, `'q' = 113`, `'x' = 120`.
     - Had pre-operators been used (`++str[i]`), the modified values 98, 99, 111, 114, 119 would have been printed instead.
 
-## 53. Write output: *[BCC Assistant Programmer 2017 CIT book 1257 (ET: N/A)]*
+## 53. Write output: *[BCC Assistant Programmer 2017 CMPCT 1257 (ET: N/A)]*
 ```c
 #include <stdio.h>
 int main() {
@@ -12463,7 +12463,7 @@ int main() {
     - These are the triangular numbers — the running sum `1+2+...+n`, which equals `n(n+1)/2`.
     - Had `total` been a plain `int total = 0;`, it would have been reset on every call and the output would simply have been `1 2 3 4 5 6 7 8 9`.
 
-## 54. Write output: *[BCC Assistant Programmer 2017 CIT book 1257-1258 (ET: N/A)]*
+## 54. Write output: *[BCC Assistant Programmer 2017 CMPCT 1257-1258 (ET: N/A)]*
 ```c
 #include <stdio.h>
 int main() {
@@ -12510,7 +12510,7 @@ int main() {
     - These are the triangular numbers — the running sum `1+2+...+n`, which equals `n(n+1)/2`.
     - Had `total` been a plain `int total = 0;`, it would have been reset on every call and the output would simply have been `1 2 3 4 5 6 7 8 9`.
 
-## 55. Write output: *[BCC Assistant Programmer 2017 CIT book 1258 (ET: N/A)]*
+## 55. Write output: *[BCC Assistant Programmer 2017 CMPCT 1258 (ET: N/A)]*
 ```c
 #include <stdio.h>
 int main() {
@@ -12562,7 +12562,7 @@ int main() {
     - These are the triangular numbers — the running sum `1+2+...+n`, which equals `n(n+1)/2`.
     - Had `total` been a plain `int total = 0;`, it would have been reset on every call and the output would simply have been `1 2 3 4 5 6 7 8 9`.
 
-## 56. Write output: *[DESCO Assistant Engineer (CSE) 2016 CIT book 1268 (ET: N/A)]*
+## 56. Write output: *[DESCO Assistant Engineer (CSE) 2016 CMPCT 1268 (ET: N/A)]*
 ```c
 #include<stdio.h>
 #define max(a,b) (a>b?a:b)
@@ -12610,7 +12610,7 @@ int main() {
     - These are the triangular numbers — the running sum `1+2+...+n`, which equals `n(n+1)/2`.
     - Had `total` been a plain `int total = 0;`, it would have been reset on every call and the output would simply have been `1 2 3 4 5 6 7 8 9`.
 
-## 57. Write output: *[DESCO Assistant Engineer (CSE) 2016 CIT book 1268 (ET: N/A)]*
+## 57. Write output: *[DESCO Assistant Engineer (CSE) 2016 CMPCT 1268 (ET: N/A)]*
 ```c
 #include <stdio.h>
 int sum(int i) {
@@ -12665,7 +12665,7 @@ int main() {
 # Recursion & Functions (39)
 
 ## 1. (a) Microprocessor এবং Microcontroller এর মধ্যে পার্থক্য লিখুন।
-   (b) কোন প্রোগ্রামিং ভাষাকে 'C' programming language বলা হয়? একটি ছোট প্রোগ্রাম লিখুন, যা recursive function ব্যবহার করে ডিসপ্লেতে ৫ এর ফ্যাক্টোরিয়াল গণনা করবে। *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CIT book 1464 (ET: N/A)]*
+   (b) কোন প্রোগ্রামিং ভাষাকে 'C' programming language বলা হয়? একটি ছোট প্রোগ্রাম লিখুন, যা recursive function ব্যবহার করে ডিসপ্লেতে ৫ এর ফ্যাক্টোরিয়াল গণনা করবে। *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CMPCT 1464 (ET: N/A)]*
 
    Answer:
 
@@ -12705,7 +12705,7 @@ int main() {
    - Unwinding gives `1 × 2 × 3 × 4 × 5 = 120`.
    - Output: `Factorial of 5 = 120`.
 
-## 2. What is recursion? *[BBA Assistant Programmer 12.07.2025 CIT book 1432 (ET: BUET)]*
+## 2. What is recursion? *[BBA Assistant Programmer 12.07.2025 CMPCT 1432 (ET: BUET)]*
 
 Answer: Recursion is the process in which a function calls itself, directly or indirectly, to solve a smaller instance of the same problem. Such a function is called a recursive function.
 
@@ -12731,7 +12731,7 @@ Answer: Recursion is the process in which a function calls itself, directly or i
 
    - Every recursive solution can be rewritten iteratively, usually with better speed and memory but longer code.
 
-## 3. Write a C program to find the sum of digits of an integer number using "recursion". *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 CIT book 1338 (ET: N/A)]*
+## 3. Write a C program to find the sum of digits of an integer number using "recursion". *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 CMPCT 1338 (ET: N/A)]*
 
    Answer:
 
@@ -12806,7 +12806,7 @@ Answer: Recursion is the process in which a function calls itself, directly or i
    - Complexity: **O(d)** time where d is the digit count, and **O(d)** space for the call stack — the iterative version uses **O(1)** space.
    - The `if (n < 0) n = -n;` matters: in C, `-1234 % 10` is `-4`, so a negative input would give a negative sum.
 
-## 4. Write recursive way below this program: *[Titas Gas Assistant Engineer (CSE) 24.05.2024 CIT book 417 (ET: BUET)]*
+## 4. Write recursive way below this program: *[Titas Gas Assistant Engineer (CSE) 24.05.2024 CMPCT 417 (ET: BUET)]*
 ```c
 for(int i=1, i<n; i++)
     for(int j=0 ; j<i ; j ++)
@@ -12851,7 +12851,7 @@ for(int i=1, i<n; i++)
    - For `n = 4` the total is `1² + 2² + 3² = 1 + 4 + 9 = 14`.
    - Total work is `Σ i²` for `i = 1` to `n−1`, which is `O(n³)` — the same complexity as the loop version, but now with `O(n)` extra stack space.
 
-## 5. Output find out from recursion: *[Combined Bank Assistant Programmer 09.02.2024 CIT book 298 (ET: BIBM)]*
+## 5. Output find out from recursion: *[Combined Bank Assistant Programmer 09.02.2024 CMPCT 298 (ET: BIBM)]*
 ```c
 #include <stdio.h>
 void fun(int x){
@@ -12891,7 +12891,7 @@ int main() {
 
    - The two key points: `printf("%d", x--)` prints the value BEFORE decrementing, and each recursive call has its own separate copy of `x`.
 
-## 6. a) Using recursion, develop a computer program to find the n-th Fibonacci number using this rule. [5 marks] *[BPSC Assistant Maintenance Engineer 09.02.2024 BTBX it book 340 (ET: BPSC)]*
+## 6. a) Using recursion, develop a computer program to find the n-th Fibonacci number using this rule. [5 marks] *[BPSC Assistant Maintenance Engineer 09.02.2024 BTBX 340 (ET: BPSC)]*
 
    Answer: A recursive function computes the n-th Fibonacci number directly from the mathematical recurrence.
    ```
@@ -12980,7 +12980,7 @@ int main() {
    - The question explicitly asks for **recursion**, so the recursive version is the answer — but noting its exponential cost and the memoised fix is what earns full marks.
    - Use **`long long`**: F(47) already overflows a 32-bit `int`.
 
-## 7. When a function is called more than one time that is called? *[BCC Assistant Programmer 11.11.2023 CIT book 548 (ET: N/A)]*
+## 7. When a function is called more than one time that is called? *[BCC Assistant Programmer 11.11.2023 CMPCT 548 (ET: N/A)]*
 
    Answer: When a function **calls itself**, that is called **recursion**, and such a function is a **recursive function**.
 
@@ -13050,7 +13050,7 @@ int main() {
     result F(5);
 }
 ```
-*[Sonali & Janata Bank Officer (IT) 14.10.2023 CIT book 522 (ET: MIST)]*
+*[Sonali & Janata Bank Officer (IT) 14.10.2023 CMPCT 522 (ET: MIST)]*
 
    Answer: This is the Fibonacci function, and `F(5) = 5`. As written the code does not compile — the `if` conditions are missing parentheses, the parameter has no type, and the call `result F(5);` is not a valid statement.
 
@@ -13080,7 +13080,7 @@ int main() {
    - Sequence: `F(0)=0, F(1)=1, F(2)=1, F(3)=2, F(4)=3, F(5)=5`.
    - Time complexity `O(2ⁿ)` because `F(3)` and lower are recomputed many times. Memoization brings this down to `O(n)`.
 
-## 9. (e) Write about the syntax of function. *[BARC Programmer 04.08.2023 CIT book 598 (ET: N/A)]*
+## 9. (e) Write about the syntax of function. *[BARC Programmer 04.08.2023 CMPCT 598 (ET: N/A)]*
 
    Answer: A function in C has three parts — **declaration, definition and call**.
 
@@ -13160,7 +13160,7 @@ int main() {
    - If a function is **defined above** the point where it is called, the separate declaration can be omitted. Prototypes are written so that functions can be defined in any order.
    - C passes arguments **by value** — the function receives copies. To let a function change the caller's variable, pass a **pointer**.
 
-## 10. (a) Mention two basic differences between ‘Call by Value’ and ‘Call by Reference’. Write a simple program in C to swap two integer values using ‘Call by value’. *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 CIT book 487 (ET: N/A)]*
+## 10. (a) Mention two basic differences between ‘Call by Value’ and ‘Call by Reference’. Write a simple program in C to swap two integer values using ‘Call by value’. *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 CMPCT 487 (ET: N/A)]*
 
 Answer:
 
@@ -13200,7 +13200,7 @@ Answer:
     - To make the swap stick, pointers are needed: `void swap(int *a, int *b)` called as `swap(&x, &y)`.
     - Strictly, C only supports call by value; the call-by-reference effect is achieved by passing pointers, which are themselves passed by value.
 
-## 11. (b) Write a program in C using recursion to find the factorial of an integer. *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 CIT book 492 (ET: N/A)]*
+## 11. (b) Write a program in C using recursion to find the factorial of an integer. *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 CMPCT 492 (ET: N/A)]*
 
    Answer:
 
@@ -13281,7 +13281,7 @@ Answer:
    - **Overflow:** `long long` handles up to **20!**; a plain `int` only up to **12!**.
    - Covering both 0 and 1 in the base case is essential — with only `n == 1`, `factorial(0)` would recurse forever.
 
-## 12. What is function? *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 CIT book 507 (ET: N/A)]*
+## 12. What is function? *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 CMPCT 507 (ET: N/A)]*
 
    Answer: A `function` is a **named block of code that performs one specific task**. It is written once and can be called any number of times from anywhere in the program.
 
@@ -13356,7 +13356,7 @@ Answer:
    - C passes arguments **by value** — the function gets a copy, so changing a parameter does not change the caller's variable. To change it, pass a **pointer** (`&x`).
    - **`main()` is itself a function** — the one the operating system calls to start the program.
 
-## 13. Write a C/C++ program to calculte factorial of N using recursive function. *[Milk Vita Assistant Manager (CSE/MIS) 2023 CIT book 472 (ET: N/A)]*
+## 13. Write a C/C++ program to calculte factorial of N using recursive function. *[Milk Vita Assistant Manager (CSE/MIS) 2023 CMPCT 472 (ET: N/A)]*
 
    Answer:
 
@@ -13437,7 +13437,7 @@ Answer:
    - The base case must cover **both 0 and 1**. Writing only `if (n == 1)` makes `factorial(0)` recurse forever into negative numbers.
    - Print `unsigned long long` with **`%llu`**. Using `%d` prints garbage.
 
-## 14. Write the recursive function of the below problem and find the recurrence relation of the function. F(n) = 1+2+3+..........+(n-1)+n *[Milk Vita Assistant Manager (CSE/MIS) 2023 CIT book 472 (ET: N/A)]*
+## 14. Write the recursive function of the below problem and find the recurrence relation of the function. F(n) = 1+2+3+..........+(n-1)+n *[Milk Vita Assistant Manager (CSE/MIS) 2023 CMPCT 472 (ET: N/A)]*
 
    Answer:
 
@@ -13517,7 +13517,7 @@ Answer:
    - The closed form `n(n+1)/2` computes the same value in **O(1)**, with no recursion at all. Mentioning it shows you see past the mechanics.
    - Keep the two recurrences apart: one describes **what the function returns**, the other **how long it takes**. Exam questions often ask for both and mark them separately.
 
-## 15. (ক) C প্রোগ্রামিং ল্যাঙ্গুয়েজে user defined function এবং library function এর পার্থক্য লিখুন। *[17th NTRCA Lecturer (ICT) (CSE): 2023 CIT book 600 (ET: N/A)]*
+## 15. (ক) C প্রোগ্রামিং ল্যাঙ্গুয়েজে user defined function এবং library function এর পার্থক্য লিখুন। *[17th NTRCA Lecturer (ICT) (CSE): 2023 CMPCT 600 (ET: N/A)]*
 
    Answer:
 
@@ -13575,7 +13575,7 @@ Answer:
    - `math.h`-এর ফাংশন ব্যবহার করলে লিনাক্সে কম্পাইল করতে হয় **`gcc prog.c -lm`** দিয়ে। নাহলে "undefined reference to sqrt" ত্রুটি আসে।
    - দুটোকে একইভাবে ডাকা হয় — পার্থক্য কেবল **কে লিখেছে ও কোথায় আছে**, ব্যবহারে নয়।
 
-## 16. (ক) Call by Value এবং Call by Reference এর মধ্যে পার্থক্য কী? *[17th NTRCA Lecturer (ICT) (ICT): 2023 CIT book 617 (ET: N/A)]*
+## 16. (ক) Call by Value এবং Call by Reference এর মধ্যে পার্থক্য কী? *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 617 (ET: N/A)]*
 
 Answer:
 
@@ -13602,7 +13602,7 @@ Answer:
     - Strictly, C supports only call by value. Passing a pointer gives the effect of call by reference, but the pointer itself is still passed by value.
     - Arrays are an exception — an array name decays to a pointer, so array arguments always behave like call by reference.
 
-## 17. (ঘ) উদাহরণসহ Parameter Passing ব্যাখ্যা করুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 CIT book 617 (ET: N/A)]*
+## 17. (ঘ) উদাহরণসহ Parameter Passing ব্যাখ্যা করুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 617 (ET: N/A)]*
 
 Answer: Parameter passing is the mechanism by which data is sent from a calling function to a called function.
 
@@ -13652,7 +13652,7 @@ Answer: Parameter passing is the mechanism by which data is sent from a calling 
 
     - Arrays are always passed as pointers, so modifying an array inside a function changes the caller's array too.
 
-## 18. (খ) উদাহরণসহ recursion ব্যাখ্যা করুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 CIT book 619 (ET: N/A)]*
+## 18. (খ) উদাহরণসহ recursion ব্যাখ্যা করুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 619 (ET: N/A)]*
 
 Answer: Recursion is the technique in which a function solves a problem by calling itself on a smaller version of the same problem.
 
@@ -13686,7 +13686,7 @@ Answer: Recursion is the technique in which a function solves a problem by calli
     - Each call keeps its own copy of `n` in a separate stack frame, which is why the values are remembered while going down and used while coming back up.
     - Other natural uses: Fibonacci, Tower of Hanoi, tree traversal, binary search, merge sort.
 
-## 19. (ক) Tower of Hanoi সমস্যাটি সমাধানের জন্যে একটি recursive অ্যালগরিদম লিখুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 CIT book 622 (ET: N/A)]*
+## 19. (ক) Tower of Hanoi সমস্যাটি সমাধানের জন্যে একটি recursive অ্যালগরিদম লিখুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 622 (ET: N/A)]*
 
 Answer: Tower of Hanoi has three rods and `n` disks of different sizes, all stacked on the source rod in decreasing size. The whole stack must be moved to the destination rod under three rules — move one disk at a time, only the top disk of a rod may be moved, and a larger disk may never sit on a smaller one.
 
@@ -13729,7 +13729,7 @@ Answer: Tower of Hanoi has three rods and `n` disks of different sizes, all stac
     - Number of moves = `2ⁿ − 1`. For `n = 3` that is 7 moves, and this is proven to be the minimum.
     - Recurrence: `T(n) = 2T(n−1) + 1`, giving `O(2ⁿ)` time and `O(n)` stack space.
 
-## 20. (a) Write down a recursive function to find out number of digits is an integer number (n). Draw the recursion tree when n= 5396. *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 CIT book 690 (ET: N/A)]*
+## 20. (a) Write down a recursive function to find out number of digits is an integer number (n). Draw the recursion tree when n= 5396. *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 CMPCT 690 (ET: N/A)]*
 
 Answer:
 
@@ -13783,7 +13783,7 @@ Answer:
     - Depth of recursion equals the number of digits, so time is `O(d)` and stack space is `O(d)`.
     - Note the base case must be `n == 0` returning 0; if the input itself is 0, this function returns 0 rather than 1, which should be handled separately if 0 must count as one digit.
 
-## 21. What are the differences between call by value and call by Reference? *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CIT book 667 (ET: N/A)], [BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CIT book 677 (ET: N/A)]*
+## 21. What are the differences between call by value and call by Reference? *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CMPCT 667 (ET: N/A)], [BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 677 (ET: N/A)]*
 
 Answer:
 
@@ -13801,7 +13801,7 @@ Answer:
     - Classic demonstration: a swap function written with call by value appears to work inside the function but leaves the caller's variables unchanged; the pointer version actually swaps them.
     - In C, arrays are always effectively passed by reference, because an array name decays into a pointer to its first element.
 
-## 22. What do you mean by recursion? Calculate factorial function using recursion with C programming code. *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CIT book 679 (ET: N/A)]*
+## 22. What do you mean by recursion? Calculate factorial function using recursion with C programming code. *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 679 (ET: N/A)]*
 
 Answer: Recursion means a function calling itself, directly or indirectly, to solve a smaller instance of the same problem. It needs a base case to stop and a recursive case that shrinks the input each time.
 
@@ -13831,7 +13831,7 @@ Answer: Recursion means a function calling itself, directly or indirectly, to so
 
     - Why it works here: `n! = n × (n−1)!`, so the problem naturally reduces to a smaller version of itself — the definition of optimal recursive structure.
 
-## 23. Distinguish between Call by value and Call by referee in C/C++. *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 CIT book 670 (ET: N/A)]*
+## 23. Distinguish between Call by value and Call by referee in C/C++. *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 CMPCT 670 (ET: N/A)]*
 
 Answer:
 
@@ -13866,7 +13866,7 @@ Answer:
 
     - The C++ reference version is safer and easier to read, since it cannot be NULL and needs no dereferencing.
 
-## 24. Write a recursive algorithm to find the factorial of a positive integer from 1 to N. *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 CIT book 674 (ET: N/A)]*
+## 24. Write a recursive algorithm to find the factorial of a positive integer from 1 to N. *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 CMPCT 674 (ET: N/A)]*
 
    Answer:
 
@@ -13954,7 +13954,7 @@ Answer:
    - **Overflow:** `unsigned long long` holds up to **20!**; a plain `int` only to **12!**.
    - Recursive: **O(n)** time, **O(n)** stack. Iterative: **O(n)** time, **O(1)** space.
 
-## 25. Write a program with a recursive function that shows the sum of its digits. For example, input =3426, output will be 3+4+2+6=15. *[GTCL Assistant Engineer (CSE) 2022 CIT book 684 (ET: BUET)]*
+## 25. Write a program with a recursive function that shows the sum of its digits. For example, input =3426, output will be 3+4+2+6=15. *[GTCL Assistant Engineer (CSE) 2022 CMPCT 684 (ET: BUET)]*
 
    Answer:
 
@@ -14041,7 +14041,7 @@ Answer:
    - **Printing before the recursive call reverses the output** (`6+2+4+3`); printing after it keeps the natural order. This "do the work on the way back up" trick is worth remembering — it is how a linked list is printed in reverse, too.
    - Complexity: **O(d)** time and **O(d)** stack space, where d is the number of digits.
 
-## 26. Paython এ Recursive function ব্যবহার করে একটি ধনাত্মক সংখ্যার factorial মান বের করার function লিখ? *[PGCB Sub-Assistant Engineer (CSE) 30.09.2021 CIT book 866 (ET: BUET)]*
+## 26. Paython এ Recursive function ব্যবহার করে একটি ধনাত্মক সংখ্যার factorial মান বের করার function লিখ? *[PGCB Sub-Assistant Engineer (CSE) 30.09.2021 CMPCT 866 (ET: BUET)]*
 
    Answer:
 
@@ -14121,7 +14121,7 @@ Answer:
    - base case-এ **0 ও 1 দুটোই** ধরা থাকতে হবে। শুধু `n == 1` লিখলে `factorial(0)` ঋণাত্মক দিকে অসীম পর্যন্ত চলতে থাকবে।
    - Python-এর নিজস্ব `math.factorial(n)` ফাংশনও আছে, যা C-তে লেখা এবং অনেক দ্রুত।
 
-## 27. (খ) Recursion কি? Recursion পদ্ধতিতে একটি Integer সংখ্যার Factorial নির্ণয়ের জন্য C-Language এ একটি Program লিখুন। *[BPSC Assistant Programmer (ICT Ministry) 2021 CIT book 767 (ET: N/A)]*
+## 27. (খ) Recursion কি? Recursion পদ্ধতিতে একটি Integer সংখ্যার Factorial নির্ণয়ের জন্য C-Language এ একটি Program লিখুন। *[BPSC Assistant Programmer (ICT Ministry) 2021 CMPCT 767 (ET: N/A)]*
 
 Answer: Recursion is the process where a function calls itself to solve a smaller instance of the same problem. It must have a base case that ends the calls, and a recursive case that moves toward that base case.
 
@@ -14152,7 +14152,7 @@ Answer: Recursion is the process where a function calls itself to solve a smalle
     - Advantage: the code mirrors the mathematical definition `n! = n × (n−1)!` exactly.
     - Disadvantage: each call consumes a stack frame, so very large `n` risks a stack overflow. An iterative loop avoids that.
 
-## 28. Given an integer number the following C program finds the sum of the digits of the number using recursion. You need to complete the recursive function in the following program. So that it does the intended task. *[BTCL Assistant Manager (Technical) 2021 CIT book 764 (ET: BUET)]*
+## 28. Given an integer number the following C program finds the sum of the digits of the number using recursion. You need to complete the recursive function in the following program. So that it does the intended task. *[BTCL Assistant Manager (Technical) 2021 CMPCT 764 (ET: BUET)]*
 ```c
 #include<stdio.h>
 int someDigits(int num) {
@@ -14199,7 +14199,7 @@ int main() {
     - `4 + sumDigits(123)` → `3 + sumDigits(12)` → `2 + sumDigits(1)` → `1 + sumDigits(0)` → `0`
     - Unwinding: `1, 3, 6, 10`. Output: `10`.
 
-## 29. (b) Write down a pseudocode/program to generate all possible permutation for a given word. *[BPSC Workshop Maintenance Engineer (CSE) 2021 CIT book 793 (ET: N/A)]*
+## 29. (b) Write down a pseudocode/program to generate all possible permutation for a given word. *[BPSC Workshop Maintenance Engineer (CSE) 2021 CMPCT 793 (ET: N/A)]*
 
 Answer: The standard method is backtracking — fix one character at each position by swapping, recurse on the rest, then swap back to restore the original order.
 
@@ -14256,7 +14256,7 @@ Answer: The standard method is backtracking — fix one character at each positi
     - The backtracking swap is essential — without it the string would be left scrambled and later branches would produce wrong results.
     - Time complexity `O(n × n!)`, space `O(n)` for the recursion stack.
 
-## 30. Write a program in C/Java to find out the factorial of a number using recursion also write its iterative program. *[BPSC Assistant Programmer (Ministry of Health) 2021 CIT book 915 (ET: N/A)]*
+## 30. Write a program in C/Java to find out the factorial of a number using recursion also write its iterative program. *[BPSC Assistant Programmer (Ministry of Health) 2021 CMPCT 915 (ET: N/A)]*
 
 Answer:
 
@@ -14314,7 +14314,7 @@ Answer:
     | Speed | Slower, function-call overhead | Faster |
     | Risk | Stack overflow for large n | None |
 
-## 31. ১. পাইথন প্রোগ্রামিং এর রিকার্সিভ ফাংশন ব্যবহার করে ১০টি সংখ্যার যোগফল বের করার প্রোগ্রাম লিখ। *[PGCL Sub Assistant Engineer (CSE) 2021 CIT book 946 (ET: BUET)]*
+## 31. ১. পাইথন প্রোগ্রামিং এর রিকার্সিভ ফাংশন ব্যবহার করে ১০টি সংখ্যার যোগফল বের করার প্রোগ্রাম লিখ। *[PGCL Sub Assistant Engineer (CSE) 2021 CMPCT 946 (ET: BUET)]*
 
    Answer:
 
@@ -14387,7 +14387,7 @@ Answer:
    - জটিলতা: **O(n)** সময়, **O(n)** জায়গা (call stack)।
    - Python-এ এটি এক লাইনেই হয় — `sum(numbers)` — কিন্তু প্রশ্নে recursion চাওয়া হয়েছে, তাই উপরের সংস্করণটিই উত্তর।
 
-## 32. (ii) Recursion কী? Recursion পদ্ধতির একটি Simple C-programming এর Code লিখুন। *[BPSC Assistant Network Engineer 2020 CIT book 954 (ET: N/A)]*
+## 32. (ii) Recursion কী? Recursion পদ্ধতির একটি Simple C-programming এর Code লিখুন। *[BPSC Assistant Network Engineer 2020 CMPCT 954 (ET: N/A)]*
 
 Answer: Recursion is a technique in which a function calls itself to solve a smaller version of the same problem, until a base case is reached that can be answered directly.
 
@@ -14421,7 +14421,7 @@ Answer: Recursion is a technique in which a function calls itself to solve a sma
     - Every recursive call keeps its own stack frame, which is why the intermediate values are remembered.
     - Recursion gives shorter, clearer code for naturally recursive problems, at the cost of extra memory and slower execution.
 
-## 33. Usually, recursion involves a function calling itself until specified condition is met and it is very useful to find out the factorial. Write a recursive algorithm to find the factorial of a number. *[Sonali & Janata Bank Officer (IT) 2020 CIT book 985 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
+## 33. Usually, recursion involves a function calling itself until specified condition is met and it is very useful to find out the factorial. Write a recursive algorithm to find the factorial of a number. *[Sonali & Janata Bank Officer (IT) 2020 CMPCT 985 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
 
 Answer:
 
@@ -14457,7 +14457,7 @@ Answer:
     - Space complexity `O(n)` — `n` stack frames stay open until the base case is reached.
     - For large `n` the value overflows quickly: `21!` already exceeds a 64-bit integer.
 
-## 34. (a) Write down a function to compute the sum of the row an $n \times m$ matrix of integer. *[BPSC Assistant Programmer (CSE) 2019 CIT book 1130-1131 (ET: N/A)]*
+## 34. (a) Write down a function to compute the sum of the row an $n \times m$ matrix of integer. *[BPSC Assistant Programmer (CSE) 2019 CMPCT 1130-1131 (ET: N/A)]*
 
 Answer:
 
@@ -14502,7 +14502,7 @@ Answer:
     - Passing `rowSum[]` lets the function return `n` values at once, since a C function can return only one value directly.
     - Time complexity `O(n × m)`, space `O(n)` for the result array.
 
-## 35. What is recursive function? Give an example of recursive function. *[WZPDCL Assistant Engineer (CSE) 2019 CIT book 1152 (ET: KUET)]*
+## 35. What is recursive function? Give an example of recursive function. *[WZPDCL Assistant Engineer (CSE) 2019 CMPCT 1152 (ET: KUET)]*
 
 Answer: A recursive function is a function that calls itself, either directly or indirectly, in order to solve a smaller instance of the same problem.
 
@@ -14540,7 +14540,7 @@ Answer: A recursive function is a function that calls itself, either directly or
 
     - Note this Fibonacci version is `O(2ⁿ)` because it recomputes the same values repeatedly. Adding memoization reduces it to `O(n)`.
 
-## 36. Difference between call by value and call by reference with example. *[Palli Sanchay Bank Assistant Programmer 2018 CIT book 1166-1167 (ET: N/A)]*
+## 36. Difference between call by value and call by reference with example. *[Palli Sanchay Bank Assistant Programmer 2018 CMPCT 1166-1167 (ET: N/A)]*
 
 Answer:
 
@@ -14586,7 +14586,7 @@ Answer:
     - The value version swaps only its own local copies, which vanish when the function returns.
     - The reference version works through addresses, so it modifies the caller's actual variables.
 
-## 37. Write Algorithm of Fibonacci series. *[Palli Sanchay Bank Programmer 2018 CIT book 1171-1172 (ET: N/A)]*
+## 37. Write Algorithm of Fibonacci series. *[Palli Sanchay Bank Programmer 2018 CMPCT 1171-1172 (ET: N/A)]*
 
 Answer: The Fibonacci series starts with 0 and 1, and every later term is the sum of the two before it: `F(n) = F(n−1) + F(n−2)`.
 
@@ -14618,7 +14618,7 @@ Answer: The Fibonacci series starts with 0 and 1, and every later term is the su
     - The iterative version runs in `O(n)` time and `O(1)` space.
     - The recursive version is `O(2ⁿ)` in time because branches recompute the same values; memoization or a DP table reduces it to `O(n)`.
 
-## 38. Write the performance of a non-recursive function which is written in recursive way. *[Agrani Bank Ltd. Officer (ICT) 2017 CIT book 1224 (ET: N/A)]*
+## 38. Write the performance of a non-recursive function which is written in recursive way. *[Agrani Bank Ltd. Officer (ICT) 2017 CMPCT 1224 (ET: N/A)]*
 
 Answer: When an iterative (non-recursive) task is rewritten recursively, correctness stays the same but performance normally gets worse.
 
@@ -14644,7 +14644,7 @@ Answer: When an iterative (non-recursive) task is rewritten recursively, correct
     - Problems that are naturally recursive — tree traversal, Tower of Hanoi, backtracking, divide and conquer. There the clarity gained outweighs the overhead.
     - Tail-recursive functions can be optimised by the compiler into a loop, removing the stack cost entirely.
 
-## 39. Write a program in C with recursive function to compute the value $X^n$ where n is a positive integer and x has real value. *[Multiple Ministry Assistant Programmer 2017 CIT book 1235-1236 (ET: N/A)]*
+## 39. Write a program in C with recursive function to compute the value $X^n$ where n is a positive integer and x has real value. *[Multiple Ministry Assistant Programmer 2017 CMPCT 1235-1236 (ET: N/A)]*
 
 Answer:
 
@@ -14713,7 +14713,7 @@ Answer:
 
    *A **compile-time error** is caught by the compiler before any machine code exists — a missing semicolon, an undeclared variable, a type mismatch. A **run-time error** happens only while the finished program is executing — division by zero, dereferencing a null pointer, running off the end of an array. The first stops the build; the second crashes the user. (Diagram: GeeksforGeeks, "Compiling a C Program: Behind the Scenes".)*
 
-## 2. What is the difference between Null and Void? *[BCC Assistant Programmer 11.11.2023 CIT book 546 (ET: N/A)]*
+## 2. What is the difference between Null and Void? *[BCC Assistant Programmer 11.11.2023 CMPCT 546 (ET: N/A)]*
 
 Answer:
 
@@ -14730,7 +14730,7 @@ Answer:
    - `void` has three uses: a function that returns nothing (`void f()`), a function that takes no parameters (`f(void)`), and a generic pointer (`void *p`) that can hold the address of any type but must be cast before dereferencing.
    - `'\0'` is a third, different thing — the null character that terminates a C string.
 
-## 3. What can be used to terminate for(;;)? *[BCC Assistant Programmer 11.11.2023 CIT book 547 (ET: N/A)]*
+## 3. What can be used to terminate for(;;)? *[BCC Assistant Programmer 11.11.2023 CMPCT 547 (ET: N/A)]*
 
    Answer: `for(;;)` has **no condition**, so it is an **infinite loop** — C treats a missing condition as permanently true.
    ```c
@@ -14800,7 +14800,7 @@ Answer:
    - `for(;;)` is preferred by many C programmers over `while(1)` because some older compilers warn about a constant condition in `while(1)` but never about an empty `for`.
    - An infinite loop with a `break` inside is the standard way to write a **menu** or a **server loop** — the exit condition sits naturally in the middle of the body rather than at the top.
 
-## 4. What will occur when an array is declared without size? *[BCC Assistant Programmer 11.11.2023 CIT book 548 (ET: N/A)]*
+## 4. What will occur when an array is declared without size? *[BCC Assistant Programmer 11.11.2023 CMPCT 548 (ET: N/A)]*
 
    Answer: It depends entirely on whether an **initializer** is given.
 
@@ -14863,7 +14863,7 @@ Answer:
 
    *Declaring `int a[] = {1,2,3};` is legal because the initialiser fixes the size. Declaring `int a[];` with no size and no initialiser is **not** — the compiler cannot know how much memory to reserve, so it is an incomplete type. (Diagram: GeeksforGeeks, "Arrays in C".)*
 
-## 5. (b) What is the difference between sizeof c+1 and sizeof (c+1)? *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 CIT book 483 (ET: N/A)]*
+## 5. (b) What is the difference between sizeof c+1 and sizeof (c+1)? *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 CMPCT 483 (ET: N/A)]*
 
 Answer: The difference is operator precedence and integer promotion. Assume `char c;` on a machine where `char` is 1 byte and `int` is 4 bytes.
 
@@ -14884,7 +14884,7 @@ Answer: The difference is operator precedence and integer promotion. Assume `cha
 
    - Extra point: `sizeof` never evaluates its operand at run time, so `sizeof(c++)` does not actually increment `c`. The size is decided entirely at compile time.
 
-## 6. (ক) Local variable এবং Global variable এর মধ্যে পার্থক্য লিখুন। *[17th NTRCA Lecturer (ICT) (CSE): 2023 CIT book 601 (ET: N/A)]*
+## 6. (ক) Local variable এবং Global variable এর মধ্যে পার্থক্য লিখুন। *[17th NTRCA Lecturer (ICT) (CSE): 2023 CMPCT 601 (ET: N/A)]*
 
 Answer:
 
@@ -14924,7 +14924,7 @@ Answer:
 
    ***Local variable** — ফাংশনের ভেতরে ঘোষিত, কেবল সেই ফাংশনেই দেখা যায়, ফাংশন শেষ হলেই নষ্ট হয়ে যায়, প্রাথমিক মান অনির্ধারিত (garbage)। **Global variable** — সব ফাংশনের বাইরে ঘোষিত, পুরো প্রোগ্রামে দেখা যায়, প্রোগ্রাম শেষ না হওয়া পর্যন্ত টিকে থাকে, প্রাথমিক মান **0**। (Diagram: GeeksforGeeks, "Storage Classes in C".)*
 
-## 7. (খ) আমি কী ৩২৬৭৮ মান সংরক্ষণ করতে ‘int’ ডাটা টাইপ ব্যবহার করতে পারি? না পারলে কেন? *[17th NTRCA Lecturer (ICT) (ICT): 2023 CIT book 617 (ET: N/A)]*
+## 7. (খ) আমি কী ৩২৬৭৮ মান সংরক্ষণ করতে ‘int’ ডাটা টাইপ ব্যবহার করতে পারি? না পারলে কেন? *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 617 (ET: N/A)]*
 
 Answer: Yes, 32678 can be stored in an `int`, but the margin depends on the machine.
 
@@ -14949,7 +14949,7 @@ Answer: Yes, 32678 can be stored in an `int`, but the margin depends on the mach
 
    *২ বাইটের `int`-এর সীমা **−32,768 থেকে +32,767**, তাই **32,678 ধরা গেলেও 32,768 বা তার বেশি ধরা যায় না** — overflow হয়ে ঋণাত্মক মান দেখাবে। সমাধান: `unsigned int` (0–65,535) বা `long int` ব্যবহার করা। আধুনিক ৩২-বিট `int`-এ অবশ্য সমস্যা হয় না। (Diagram: GeeksforGeeks, "C Data Types".)*
 
-## 8. (গ) ‘++i’ এবং ‘i++’ অভিব্যক্তি দুটির মধ্যে পার্থক্য কী? উদাহরণসহ ব্যাখ্যা করুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 CIT book 617 (ET: N/A)]*
+## 8. (গ) ‘++i’ এবং ‘i++’ অভিব্যক্তি দুটির মধ্যে পার্থক্য কী? উদাহরণসহ ব্যাখ্যা করুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 617 (ET: N/A)]*
 
 Answer: Both add 1 to `i`. The difference is WHEN the new value becomes visible to the surrounding expression.
 
@@ -14982,7 +14982,7 @@ Answer: Both add 1 to `i`. The difference is WHEN the new value becomes visible 
    - When used alone as a whole statement (`i++;` or `++i;`) the two are identical, because the expression value is discarded.
    - The difference only matters when the value is used — in an assignment, a condition, a function argument or an array subscript.
 
-## 9. Write down the types of errors which can occur the execution of a program. *[BARI Assistant Maintenance Engineer 26.08.2022 CIT book 702 (ET: N/A)]*
+## 9. Write down the types of errors which can occur the execution of a program. *[BARI Assistant Maintenance Engineer 26.08.2022 CMPCT 702 (ET: N/A)]*
 
 Answer: Programming errors fall into four types.
 
@@ -15019,7 +15019,7 @@ Answer: Programming errors fall into four types.
 
    *Four kinds worth naming: **syntax** errors (caught by the compiler), **linker** errors (a function declared but never defined), **run-time** errors (division by zero, bad pointer) and **logical** errors — which the computer never complains about at all, because the program runs perfectly and simply computes the wrong answer. (Diagram: GeeksforGeeks, "Compiling a C Program: Behind the Scenes".)*
 
-## 10. What is the main difference between structure and array in C programming? Explain with examples. *[BPSC (Ministry of Home Affairs) Assistant Engineer 17.05.2022 CIT book 635 (ET: N/A)]*
+## 10. What is the main difference between structure and array in C programming? Explain with examples. *[BPSC (Ministry of Home Affairs) Assistant Engineer 17.05.2022 CMPCT 635 (ET: N/A)]*
 
 Answer: The main difference is the data type of the members — an array holds elements of the SAME type, while a structure holds members of DIFFERENT types.
 
@@ -15063,7 +15063,7 @@ Answer: The main difference is the data type of the members — an array holds e
 
    ***Structure** — items of **different** types grouped under one name and reached by the **member operator** `.`, so it models a real-world record such as a student with a name, a roll number and a CGPA. (Diagram: GeeksforGeeks, "C Data Types".)*
 
-## 11. Difference between array and structure data type. *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CIT book 679 (ET: N/A)]*
+## 11. Difference between array and structure data type. *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 679 (ET: N/A)]*
 
 Answer:
 
@@ -15081,7 +15081,7 @@ Answer:
    - Padding is worth noting: `struct { char c; int i; };` often occupies 8 bytes rather than 5, because the `int` must start on a 4-byte boundary.
    - Arrays give fast index arithmetic; structures give meaningful field names for related but differently typed data.
 
-## 12. Write the syntax of while and do while loop. *[CAAB Assistant Programmer (AP) 2022 CIT book 726 (ET: N/A)]*
+## 12. Write the syntax of while and do while loop. *[CAAB Assistant Programmer (AP) 2022 CMPCT 726 (ET: N/A)]*
 
    Answer:
 
@@ -15162,7 +15162,7 @@ Answer:
 
    *The difference is where the diamond sits. `while` puts the test **first**; `do-while` puts it **last** — and so is the right choice for a menu that must be displayed once before the user can choose to quit. Note the semicolon after `while (condition);` in do-while. (Diagram: GeeksforGeeks, "C Loops".)*
 
-## 13. What is nested structure in C programming? Explain with example. *[SPCB Sub-Assistant Programmer 2022 CIT book 741 (ET: N/A)]*
+## 13. What is nested structure in C programming? Explain with example. *[SPCB Sub-Assistant Programmer 2022 CMPCT 741 (ET: N/A)]*
 
    Answer: A **nested structure** is a structure that contains **another structure as one of its members**. It is used when one entity naturally contains another.
 
@@ -15253,7 +15253,7 @@ Answer:
    - With a **pointer** to a structure, use the arrow operator instead: `ptr->joinDate.day`.
    - The inner `struct Date` must be **declared before** it is used inside `struct Employee`, or the compiler will not know its size.
 
-## 14. (ii) C Programming Language এ Array and Structure এর মধ্যে পার্থক্য লিখুন। *[BPSC Assistant Programmer (Ministry of Commerce) 2021 CIT book 784 (ET: N/A)]*
+## 14. (ii) C Programming Language এ Array and Structure এর মধ্যে পার্থক্য লিখুন। *[BPSC Assistant Programmer (Ministry of Commerce) 2021 CMPCT 784 (ET: N/A)]*
 
 Answer:
 
@@ -15283,7 +15283,7 @@ Answer:
 
     - The two are often combined — `struct Book library[100];` is an array of structures, which is how records are usually stored.
 
-## 15. Write some default data type in C. *[BCC CA Monitoring System Project 2021 CIT book 830 (ET: N/A)]*
+## 15. Write some default data type in C. *[BCC CA Monitoring System Project 2021 CMPCT 830 (ET: N/A)]*
 
 Answer: The built-in (primary) data types of C are:
 
@@ -15308,7 +15308,7 @@ Answer: The built-in (primary) data types of C are:
 
    *The default (primary) types are **int, char, float, double** and **void**. Typical sizes on a 64-bit system: char 1 byte, int 4, float 4, double 8 — but the standard guarantees only minimum ranges, which is why `sizeof` exists. (Diagram: GeeksforGeeks, "C Data Types".)*
 
-## 16. Write the difference between Structure and Array. *[BOF Assistant Engineer (EEE/ME/CSE) 2021 CIT book 922 (ET: N/A)]*
+## 16. Write the difference between Structure and Array. *[BOF Assistant Engineer (EEE/ME/CSE) 2021 CMPCT 922 (ET: N/A)]*
 
 Answer:
 
@@ -15331,7 +15331,7 @@ Answer:
     - A structure describes ONE thing with many properties; an array describes MANY things of one property.
     - Note that `sizeof` on a structure can exceed the sum of its members because of alignment padding, whereas an array's size is always exact.
 
-## 17. Short question: (i) Difference between ++i and i++ (ii) Difference between Overloading and Overriding (iii) Polymorphism in Java (iv) String variable (v) Control structure in C programming (vi) Stack (vii) Debugging (viii) Increment and Decrement process in C programming (ix) Object in C++ (x) Data encapsulation *[National University Assistant Programmer 2020 CIT book 978-980 (ET: DU)]*
+## 17. Short question: (i) Difference between ++i and i++ (ii) Difference between Overloading and Overriding (iii) Polymorphism in Java (iv) String variable (v) Control structure in C programming (vi) Stack (vii) Debugging (viii) Increment and Decrement process in C programming (ix) Object in C++ (x) Data encapsulation *[National University Assistant Programmer 2020 CMPCT 978-980 (ET: DU)]*
 
 Answer:
 
@@ -15381,7 +15381,7 @@ Answer:
     - Binding data and the functions that operate on it into a single unit (the class), and hiding the internal data from outside access.
     - Achieved with `private` members and `public` getter and setter methods. It protects data integrity and is one of the four pillars of OOP.
 
-## 18. নিচের if-else কে switch case এ পরিনত করুন। if(ch== 'A':: ch== 'E' :: ch== 'I' :: ch == 'O':: ch== 'U') *[BPSC Assistant Maintenance Engineer (CSE) 2020 CIT book 1021 (ET: N/A)]*
+## 18. নিচের if-else কে switch case এ পরিনত করুন। if(ch== 'A':: ch== 'E' :: ch== 'I' :: ch == 'O':: ch== 'U') *[BPSC Assistant Maintenance Engineer (CSE) 2020 CMPCT 1021 (ET: N/A)]*
 
    Answer: The condition checks whether `ch` is a **vowel**. The `::` in the printed question is a transcription of `||` (logical OR).
 
@@ -15460,7 +15460,7 @@ Answer:
    - `default` plays the role of `else`. It is optional, but leaving it out means unmatched values do nothing at all.
    - `switch` is the natural choice here because the test is **equality against a small set of fixed constants** — exactly what it was designed for.
 
-## 19. Answer the following question: *[Bangladesh Competition Commission Programmer 2019 CIT book 1063 (ET: DU)]*
+## 19. Answer the following question: *[Bangladesh Competition Commission Programmer 2019 CMPCT 1063 (ET: DU)]*
    a. Polymorphism refers to \_\_\_\_\_\_\_?
    b. What is the simplest method to prove that a graph is bipartite?
    c. In C what is the correct syntax to a send a 3- dimension array as a parameter?
@@ -15488,7 +15488,7 @@ Answer:
    - The class cannot be subclassed, because a subclass constructor cannot call the private parent constructor.
    - It is used to implement the Singleton pattern, utility classes with only static methods, and factory-method-only creation.
 
-## 20. Coding এর সময় সংঘটিত ভুলসমূহ উদাহরণসহ ব্যাখ্যা করুন। *[16th NTRCA Lecturer (ICT) (CSE): 2019 CIT book 1080 (ET: N/A)]*
+## 20. Coding এর সময় সংঘটিত ভুলসমূহ উদাহরণসহ ব্যাখ্যা করুন। *[16th NTRCA Lecturer (ICT) (CSE): 2019 CMPCT 1080 (ET: N/A)]*
 
 Answer: Errors made while coding fall into four categories.
 
@@ -15531,7 +15531,7 @@ Answer: Errors made while coding fall into four categories.
 
    *চার ধরনের ভুল — **Syntax error** (ব্যাকরণগত, কম্পাইলার ধরে ফেলে), **Linker error** (ফাংশন ঘোষিত কিন্তু সংজ্ঞায়িত নয়), **Runtime error** (চলার সময় — শূন্য দিয়ে ভাগ, ভুল পয়েন্টার) এবং **Logical error** (প্রোগ্রাম চলে, কিন্তু ভুল ফল দেয় — সবচেয়ে বিপজ্জনক, কারণ কেউ অভিযোগ করে না)। (Diagram: GeeksforGeeks, "Compiling a C Program: Behind the Scenes".)*
 
-## 21. উদাহরণসহ i++ and ++i এর মধ্যে পার্থক্য লিখুন। Nested if কী? *[16th NTRCA Lecturer (ICT) (CSE): 2019 CIT book 1082 (ET: N/A)]*
+## 21. উদাহরণসহ i++ and ++i এর মধ্যে পার্থক্য লিখুন। Nested if কী? *[16th NTRCA Lecturer (ICT) (CSE): 2019 CMPCT 1082 (ET: N/A)]*
 
 Answer:
 
@@ -15569,7 +15569,7 @@ Answer:
     - Use it when a decision depends on a previous decision — here the grade is only worked out for a student who has already passed.
     - Caution: an `else` always binds to the nearest unmatched `if`, so braces should be used to make the intent explicit.
 
-## 22. (খ) C প্রোগ্রামিং ল্যাঙ্গুয়েজে Structure ও Union এর মধ্যে পার্থক্য কী? উদাহরণসহ লিখুন। *[16th NTRCA Lecturer (ICT) (ICT): 2019 CIT book 1083 (ET: N/A)]*
+## 22. (খ) C প্রোগ্রামিং ল্যাঙ্গুয়েজে Structure ও Union এর মধ্যে পার্থক্য কী? উদাহরণসহ লিখুন। *[16th NTRCA Lecturer (ICT) (ICT): 2019 CMPCT 1083 (ET: N/A)]*
 
 Answer: The key difference is memory. A structure gives every member its own space, while a union makes all members share one space.
 
@@ -15610,7 +15610,7 @@ Answer: The key difference is memory. A structure gives every member its own spa
 
    *সবচেয়ে বড় পার্থক্য **মেমরিতে**: `struct`-এর প্রতিটি সদস্যের জন্য আলাদা জায়গা বরাদ্দ হয় (মোট আকার = সব সদস্যের যোগফল), কিন্তু `union`-এর সব সদস্য **একই জায়গা ভাগ করে নেয়** (আকার = সবচেয়ে বড় সদস্যের আকার)। তাই union-এ একসঙ্গে কেবল **একটি** সদস্যের মানই বৈধ থাকে। (Diagram: GeeksforGeeks, "C Data Types".)*
 
-## 23. Which of the following is the correct order of evaluation? *[BREB Assistant Hardware & Network Engineer 2019 CIT book 1124 (ET: BREB)]*
+## 23. Which of the following is the correct order of evaluation? *[BREB Assistant Hardware & Network Engineer 2019 CMPCT 1124 (ET: BREB)]*
 
 Answer: The options were not printed with the question, so the standard C operator precedence order is given, from highest to lowest.
 
@@ -15636,7 +15636,7 @@ Answer: The options were not printed with the question, so the standard C operat
     - Example: `a && b || c` is `(a && b) || c`, because `&&` outranks `||`.
     - Important caution: precedence decides how an expression is GROUPED, not the ORDER in which operands are evaluated. The evaluation order of function arguments and of most operands is unspecified in C.
 
-## 24. (c) Is it possible to convert all if-else code into switch code block? Give an example. *[BPSC Assistant Programmer (CSE) 2019 CIT book 1130-1131 (ET: N/A)]*
+## 24. (c) Is it possible to convert all if-else code into switch code block? Give an example. *[BPSC Assistant Programmer (CSE) 2019 CMPCT 1130-1131 (ET: N/A)]*
 
 Answer: No. Not every `if-else` can be converted into a `switch`.
 
@@ -15678,7 +15678,7 @@ Answer: No. Not every `if-else` can be converted into a `switch`.
 
     - Rule of thumb: `switch` suits a single variable compared against a fixed set of constants; `if-else` handles everything else.
 
-## 25. Using examples explain data types used in C language. *[Multiple Ministry Assistant Programmer 2017 CIT book 1231 (ET: N/A)]*
+## 25. Using examples explain data types used in C language. *[Multiple Ministry Assistant Programmer 2017 CMPCT 1231 (ET: N/A)]*
 
 Answer: A data type tells the compiler what kind of value a variable holds and how much memory to reserve for it. C data types fall into three groups.
 
@@ -15721,7 +15721,7 @@ Answer: A data type tells the compiler what kind of value a variable holds and h
 
    *Four families: **primary** (int, char, float, double, void), **derived** (array, pointer, function), **user-defined** (struct, union, enum, typedef) and the **void** type. Each primary type has size modifiers — short, long, signed, unsigned — which change its range, not its meaning. (Diagram: GeeksforGeeks, "C Data Types".)*
 
-## 26. Explain in details the different forms of looping statement in C language. *[Multiple Ministry Assistant Programmer 2017 CIT book 1233-1235 (ET: N/A)]*
+## 26. Explain in details the different forms of looping statement in C language. *[Multiple Ministry Assistant Programmer 2017 CMPCT 1233-1235 (ET: N/A)]*
 
 Answer: A loop repeats a block of statements while a condition holds. C provides three loop statements.
 
@@ -15850,7 +15850,7 @@ Answer:
    - In a real system the password would never be compared in plain text; a salted hash of the entered password is compared with the stored hash.
    - The counter should be stored against the account in the database, not in memory, otherwise restarting the client resets it.
 
-## 2. Draw a Flow chart for print odd number for 1 to N. *[BCC Assistant Programmer 18.10.2025 CIT book 1442 (ET: BCC)]*
+## 2. Draw a Flow chart for print odd number for 1 to N. *[BCC Assistant Programmer 18.10.2025 CMPCT 1442 (ET: BCC)]*
 
 Answer:
 
@@ -15897,7 +15897,7 @@ Answer:
    - For `N = 10` the output is `1 3 5 7 9`.
    - An alternative is `i = i + 1` with a check `if (i % 2 != 0)`, but stepping by 2 is half the work.
 
-## 3. দুইটি সংখ্যার গ.সা.গু নির্ণয়ের জন্য ফ্লোচার্ট অঙ্কন করুন ও অ্যালগরিদম লিখুন। *[18th NTRCA Assistant Teacher (ICT) 12.07.2024 CIT book 406 (ET: N/A)]*
+## 3. দুইটি সংখ্যার গ.সা.গু নির্ণয়ের জন্য ফ্লোচার্ট অঙ্কন করুন ও অ্যালগরিদম লিখুন। *[18th NTRCA Assistant Teacher (ICT) 12.07.2024 CMPCT 406 (ET: N/A)]*
 
 Answer: GCD (HCF) is found by Euclid's algorithm, which repeatedly replaces the pair `(a, b)` with `(b, a mod b)`.
 
@@ -15958,7 +15958,7 @@ Answer: GCD (HCF) is found by Euclid's algorithm, which repeatedly replaces the 
 
    - Euclid's rule works because `gcd(a, b) = gcd(b, a mod b)`, and the numbers shrink fast, giving `O(log(min(a,b)))`.
 
-## 4. ১ থেকে ১০০ পর্যন্ত নাম্বার প্রদর্শনের ফ্লোচার্ট আক। *[BTCL - Junior Assistant Manager ( Technical) 05.04.2024 CIT book 381 (ET: BUET)]*
+## 4. ১ থেকে ১০০ পর্যন্ত নাম্বার প্রদর্শনের ফ্লোচার্ট আক। *[BTCL - Junior Assistant Manager ( Technical) 05.04.2024 CMPCT 381 (ET: BUET)]*
 
 Answer:
 
@@ -16004,7 +16004,7 @@ Answer:
        printf("%d ", i);
    ```
 
-## 5. Write Algorithm and flowchart to find odd numbers between 1 to n where n is a positive integer. *[Ministry of Land Assistant Maintenance Engineer 2023 CIT book 596 (ET: N/A)]*
+## 5. Write Algorithm and flowchart to find odd numbers between 1 to n where n is a positive integer. *[Ministry of Land Assistant Maintenance Engineer 2023 CMPCT 596 (ET: N/A)]*
 
 Answer:
 
@@ -16060,7 +16060,7 @@ Answer:
    - For `n = 9` the output is `1 3 5 7 9`.
    - Time complexity `O(n/2)`, which simplifies to `O(n)`.
 
-## 6. Write an Algorithm to check a number is Prime or not Prime. *[NSDA Assistant Programmer 04.03.2022 CIT book 656 (ET: N/A)]*
+## 6. Write an Algorithm to check a number is Prime or not Prime. *[NSDA Assistant Programmer 04.03.2022 CMPCT 656 (ET: N/A)]*
 
 Answer:
 
@@ -16139,7 +16139,7 @@ Answer:
    - Testing divisors only up to `√n` is enough, because any factor larger than `√n` must pair with a smaller one already checked.
    - Time complexity `O(√n)`.
 
-## 7. Write Algorithm and flowchart for printing 1+3+5+ \dots + N. *[NPCBL Junior Assistant Manager (ICT) 2022 CIT book 643 (ET: BUET)]*
+## 7. Write Algorithm and flowchart for printing 1+3+5+ \dots + N. *[NPCBL Junior Assistant Manager (ICT) 2022 CMPCT 643 (ET: BUET)]*
 
 Answer:
 
@@ -16195,7 +16195,7 @@ Answer:
    - For `N = 9`: `1 + 3 + 5 + 7 + 9 = 25`.
    - Useful property: the sum of the first `k` odd numbers is exactly `k²`. Here `k = 5`, so the sum is `5² = 25`.
 
-## 8. Write down the algorithm and draw the flowchart of Quadratic equation. *[CAAB Programmer 2022 CIT book 722 (ET: N/A)]*
+## 8. Write down the algorithm and draw the flowchart of Quadratic equation. *[CAAB Programmer 2022 CMPCT 722 (ET: N/A)]*
 
 Answer: The roots of `ax² + bx + c = 0` come from `x = (−b ± √D) / 2a` where the discriminant `D = b² − 4ac`.
 
@@ -16267,7 +16267,7 @@ Answer: The roots of `ax² + bx + c = 0` come from `x = (−b ± √D) / 2a` whe
 
    - Example: `a=1, b=-5, c=6` gives `D = 25 − 24 = 1 > 0`, so the roots are 3 and 2.
 
-## 9. Draw a flowchart and write algorithm for finding Factorial value of an integer number. *[CAAB Assistant Maintenance Engineer (AME) 2022 CIT book 723 (ET: N/A)]*
+## 9. Draw a flowchart and write algorithm for finding Factorial value of an integer number. *[CAAB Assistant Maintenance Engineer (AME) 2022 CMPCT 723 (ET: N/A)]*
 
 Answer:
 
@@ -16331,7 +16331,7 @@ Answer:
    - For `n = 5` the value becomes `1 × 1 × 2 × 3 × 4 × 5 = 120`.
    - Time complexity `O(n)`.
 
-## 10. Draw a flowchart of the following series: 1+3+5+7+\dots+N *[CAAB Assistant Programmer (AP) 2022 CIT book 725 (ET: N/A)]*
+## 10. Draw a flowchart of the following series: 1+3+5+7+\dots+N *[CAAB Assistant Programmer (AP) 2022 CMPCT 725 (ET: N/A)]*
 
 Answer:
 
@@ -16381,7 +16381,7 @@ Answer:
 
     - Result: `16`, which matches `k² = 4² = 16` for the first 4 odd numbers.
 
-## 11. (খ) Algorithm কি? Algorithm প্রকাশের তিনটি পদ্ধতির নাম লিখুন। *[BPSC Assistant Programmer (ICT Ministry) 2021 CIT book 770 (ET: N/A)]*
+## 11. (খ) Algorithm কি? Algorithm প্রকাশের তিনটি পদ্ধতির নাম লিখুন। *[BPSC Assistant Programmer (ICT Ministry) 2021 CMPCT 770 (ET: N/A)]*
 
 Answer: An algorithm is a finite, ordered sequence of unambiguous steps that takes some input and produces the required output in a finite amount of time.
 
@@ -16397,7 +16397,7 @@ Answer: An algorithm is a finite, ordered sequence of unambiguous steps that tak
     - Flowchart — a diagram using standard symbols: oval for start/stop, parallelogram for input/output, rectangle for process, diamond for decision, arrows for flow. Very easy to follow visually.
     - Pseudocode — a mix of programming structure and plain language. It is precise like code but not tied to any particular language, so it converts directly into a program.
 
-## 12. Three types of control statements and their graphical presentation using flowchart or flow graph. *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CIT book 1037-1038 (ET: BUET)]*
+## 12. Three types of control statements and their graphical presentation using flowchart or flow graph. *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CMPCT 1037-1038 (ET: BUET)]*
 
 Answer: Control statements decide the order in which statements execute. There are three basic types.
 
@@ -16458,7 +16458,7 @@ Answer: Control statements decide the order in which statements execute. There a
     - Jump statements — `break`, `continue`, `goto` and `return` — are a fourth group that transfer control unconditionally.
     - The structured programming theorem states that any program can be written using only these three constructs, which is why `goto` is discouraged.
 
-## 13. (ক) Loop কী? প্রবাহচিত্রসহ এর গঠন ব্যাখ্যা করুন। *[16th NTRCA Lecturer (ICT) (ICT): 2019 CIT book 1084 (ET: N/A)]*
+## 13. (ক) Loop কী? প্রবাহচিত্রসহ এর গঠন ব্যাখ্যা করুন। *[16th NTRCA Lecturer (ICT) (ICT): 2019 CMPCT 1084 (ET: N/A)]*
 
 Answer: A loop is a control structure that repeats a block of statements as long as a given condition remains true. It removes the need to write the same statements many times.
 
@@ -16539,7 +16539,7 @@ Answer: A loop is a control structure that repeats a block of statements as long
     - An entry-controlled loop may run zero times; an exit-controlled loop always runs at least once.
     - If the update step is missing or the condition never becomes false, the result is an infinite loop.
 
-## 14. Write a pesudcode that takes in one positive number only and returns the factor for that number. *[Combined Bank Senior Officer (IT/ICT) 2019 CIT book 1113 (ET: DU)]*
+## 14. Write a pesudcode that takes in one positive number only and returns the factor for that number. *[Combined Bank Senior Officer (IT/ICT) 2019 CMPCT 1113 (ET: DU)]*
 
 Answer:
 
@@ -16578,7 +16578,7 @@ Answer:
     - For `n = 12` the factors are `1 2 3 4 6 12`.
     - Time complexity `O(n)`. It can be reduced to `O(√n)` by looping to `√n` and printing both `i` and `n/i` for each divisor found.
 
-## 15. Write down the psudo-code that accepts i, n is integer and value as input, store all n integers in an array, called pairs and return all pairs where the summation of individual's pair=value. *[Sonali & Janata Bank Senior Officer (IT/ICT) 2018 CIT book 1165 (ET: N/A)]*
+## 15. Write down the psudo-code that accepts i, n is integer and value as input, store all n integers in an array, called pairs and return all pairs where the summation of individual's pair=value. *[Sonali & Janata Bank Senior Officer (IT/ICT) 2018 CMPCT 1165 (ET: N/A)]*
 
 | Length: | Input | Output |
 |---|---|---|
@@ -16627,7 +16627,7 @@ Answer:
     ```
     - Each element is checked against the set once, so the whole scan is linear at the cost of `O(n)` extra memory.
 
-## 16. Draw flowchart to input five positive numbers and sort them is ascending order. *[Combined 3 Banks Assistant Programmer 2018 CIT book 1199 (ET: N/A)]*
+## 16. Draw flowchart to input five positive numbers and sort them is ascending order. *[Combined 3 Banks Assistant Programmer 2018 CMPCT 1199 (ET: N/A)]*
 
 Answer: Bubble sort is used, since it is the easiest to draw as a flowchart.
 
@@ -16785,7 +16785,7 @@ Answer: Bubble sort is used, since it is the easiest to draw as a flowchart.
    - `fgets` is used instead of `scanf("%s")` because the string may contain **spaces**, which `scanf("%s")` would cut at.
    - This is exactly a **Caesar cipher with shift 1**. Shift 13 gives ROT13, which is its own inverse.
 
-## 2. Write a C or Java program to convert string to integer without using any built-in function. *[DPDC Assistant Manager (ICT) 27.06.2025 CIT book 1362 (ET: BUET)]*
+## 2. Write a C or Java program to convert string to integer without using any built-in function. *[DPDC Assistant Manager (ICT) 27.06.2025 CMPCT 1362 (ET: BUET)]*
 
 Answer: Walk through the string one character at a time. Each digit's numeric value is `ch - '0'`, and the running result is shifted left by multiplying by 10.
 
@@ -16822,7 +16822,7 @@ Answer: Walk through the string one character at a time. Each digit's numeric va
    - Why `ch - '0'` works: ASCII digits are consecutive, `'0'` is 48 and `'9'` is 57, so subtracting `'0'` gives the numeric value.
    - Time complexity `O(n)`, space `O(1)`. This is essentially what the library `atoi()` does.
 
-## 3. Write a C program to check whether a string is a Palindrome. *[BUET Assistant Programmer 21.06.2025 CIT book 1433 (ET: BUET)]*
+## 3. Write a C program to check whether a string is a Palindrome. *[BUET Assistant Programmer 21.06.2025 CMPCT 1433 (ET: BUET)]*
 
    Answer: Compare characters from **both ends moving inward**. If every pair matches, the string is a palindrome.
 
@@ -16907,7 +16907,7 @@ Answer: Walk through the string one character at a time. Each digit's numeric va
 
    *A palindrome check is just two indices walking towards each other — one from 0, one from `strlen(s) - 1` — comparing as they go. (Diagram: GeeksforGeeks, "Strings in C".)*
 
-## 4. String reverse program but without without using the library function. *[Sonali & Janata Bank Ltd. Assistant Database Administrator 2022 CIT book 660 (ET: N/A)], [BREB Assistant Programmer 18.02.2023 CIT book 468 (ET: N/A)]*
+## 4. String reverse program but without without using the library function. *[Sonali & Janata Bank Ltd. Assistant Database Administrator 2022 CMPCT 660 (ET: N/A)], [BREB Assistant Programmer 18.02.2023 CMPCT 468 (ET: N/A)]*
 
    Answer: Without library functions, the length must be found by hand and the characters swapped from the two ends inward.
 
@@ -16979,7 +16979,7 @@ Answer: Walk through the string one character at a time. Each digit's numeric va
    - A common mistake is writing `str[len - i]` instead of `str[len - 1 - i]`. The last valid index is `len − 1`; `str[len]` is the `'\0'` terminator.
    - The same two-pointer idea also checks a palindrome, without reversing anything.
 
-## 5. Write a C program upper case to lower case conversion. *[Dhaka Mass Transit Company Limited (DMTCL) Assistant Engineer (ICT) 27.01.2023 CIT book 475 (ET: N/A)]*
+## 5. Write a C program upper case to lower case conversion. *[Dhaka Mass Transit Company Limited (DMTCL) Assistant Engineer (ICT) 27.01.2023 CMPCT 475 (ET: N/A)]*
 
    Answer: In ASCII a lowercase letter is exactly **32 more** than its uppercase counterpart.
    ```
@@ -17055,7 +17055,7 @@ Answer: Walk through the string one character at a time. Each digit's numeric va
    - Complexity: **O(n)** time, **O(1)** space.
    - For the reverse direction, **subtract** 32: `if (str[i] >= 'a' && str[i] <= 'z') str[i] -= 32;` — or simply use `toupper()`.
 
-## 6. Find occurrence of a Character in a string. String: Bangladesh is a big country. Sample Input: b, Output: 2 times Sample Input p, Output: Not foud this letter *[BKSP Assistant Programmer 03.12.2022 CIT book 729 (ET: N/A)]*
+## 6. Find occurrence of a Character in a string. String: Bangladesh is a big country. Sample Input: b, Output: 2 times Sample Input p, Output: Not foud this letter *[BKSP Assistant Programmer 03.12.2022 CMPCT 729 (ET: N/A)]*
 
    Answer: The sample output shows the search is **case-insensitive** — searching for `'b'` matches both the capital `B` of "Bangladesh" and the small `b` of "big", which is why the answer is 2.
 
@@ -17123,7 +17123,7 @@ Answer: Walk through the string one character at a time. Each digit's numeric va
    - Complexity: **O(n)** time, **O(1)** space — one pass through the string.
    - `tolower()` comes from **`<ctype.h>`** and leaves non-letters unchanged, so it is safe to apply to every character.
 
-## 7. Write a C program to remove given character from string: Example input: programming and we want to remove: gram now output: proming without having the gram from string. *[RPGCL Assistant Manager (ICT) 2022 CIT book 652 (ET: BUET)]*
+## 7. Write a C program to remove given character from string: Example input: programming and we want to remove: gram now output: proming without having the gram from string. *[RPGCL Assistant Manager (ICT) 2022 CMPCT 652 (ET: BUET)]*
 
 Answer: The example removes the substring `"gram"` from `"programming"`, leaving `"proming"`. So the task is substring removal.
 
@@ -17173,7 +17173,7 @@ Answer: The example removes the substring `"gram"` from `"programming"`, leaving
    - The `while` loop in the first version removes every occurrence, not just the first.
    - Time complexity `O(n × m)` where `m` is the substring length.
 
-## 8. Write a program IPv4 IP validation from given IP with valid and not valid. *[RPGCL Assistant Manager (ICT) 2022 CIT book 653 (ET: BUET)]*
+## 8. Write a program IPv4 IP validation from given IP with valid and not valid. *[RPGCL Assistant Manager (ICT) 2022 CMPCT 653 (ET: BUET)]*
 
 Answer: A valid IPv4 address has exactly four parts separated by dots, each part is a number from 0 to 255, and no part is empty or has extra leading zeros.
 
@@ -17229,7 +17229,7 @@ Answer: A valid IPv4 address has exactly four parts separated by dots, each part
 
    - Time complexity `O(n)` where `n` is the length of the string.
 
-## 9. (c) Write down a program to find length of a string without using any library function. *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 CIT book 892 (ET: N/A)]*
+## 9. (c) Write down a program to find length of a string without using any library function. *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 CMPCT 892 (ET: N/A)]*
 
    Answer: Count characters until the **null terminator** `'\0'` is reached.
 
@@ -17306,7 +17306,7 @@ Answer: A valid IPv4 address has exactly four parts separated by dots, each part
 
    *Counting the length means walking from index 0 until `str[i] == '\0'` and returning `i`. The terminator itself is **not** counted, which is why a string of n characters needs an array of n+1 bytes. (Diagram: GeeksforGeeks, "Strings in C".)*
 
-## 10. What is the purpose of '\0' character in C? *[BCC CA Monitoring System Project 2021 CIT book 830 (ET: N/A)]*
+## 10. What is the purpose of '\0' character in C? *[BCC CA Monitoring System Project 2021 CMPCT 830 (ET: N/A)]*
 
 Answer: `'\0'` is the null character, and its purpose is to mark the END of a string in C.
 
@@ -17334,7 +17334,7 @@ Answer: `'\0'` is the null character, and its purpose is to mark the END of a st
 
    *C has no string type — a string is just a `char` array, and `'\0'` is the **only** marker of where it ends. Every library function (`strlen`, `strcpy`, `printf("%s")`) walks forward until it meets that byte. This is why `char s[5] = "hello";` is a bug: there is no room for the terminator, and the functions run off the end. (Diagram: GeeksforGeeks, "Strings in C".)*
 
-## 11. Write a program to read a character “lower case ” and convert it into upper case. *[BAUST Assistant Programmer 2021 CIT book 918-919 (ET: N/A)]*
+## 11. Write a program to read a character “lower case ” and convert it into upper case. *[BAUST Assistant Programmer 2021 CMPCT 918-919 (ET: N/A)]*
 
    Answer: In ASCII an uppercase letter is exactly **32 less** than its lowercase counterpart.
    ```
@@ -17404,7 +17404,7 @@ Answer: `'\0'` is the null character, and its purpose is to mark the END of a st
    - To convert a whole **string**, loop over it: `for (i = 0; s[i]; i++) s[i] = toupper(s[i]);`
    - For the opposite direction, **add** 32, or use `tolower()`.
 
-## 12. Given a IPv4 address string, write C/C++/JAVA code to show the class the IP address belongs to. *[Rupali Bank Limited Assistant Network Engineer (ANE) 2021 CIT book 923-924 (ET: CTI)]*
+## 12. Given a IPv4 address string, write C/C++/JAVA code to show the class the IP address belongs to. *[Rupali Bank Limited Assistant Network Engineer (ANE) 2021 CMPCT 923-924 (ET: CTI)]*
    Sample Input: 192.168.0.0
    Sample Output: Class C
 
@@ -17444,7 +17444,7 @@ Answer: `'\0'` is the null character, and its purpose is to mark the END of a st
    - 127.x.x.x is excluded from Class A because it is reserved for loopback (`127.0.0.1` is localhost).
    - `sscanf` parses the four octets out of the string in one call.
 
-## 13. (b) Write down a C function to sort a list of strings in alphabetic order. *[BPSC Assistant Programmer (CSE) 2019 CIT book 1130-1131 (ET: N/A)]*
+## 13. (b) Write down a C function to sort a list of strings in alphabetic order. *[BPSC Assistant Programmer (CSE) 2019 CMPCT 1130-1131 (ET: N/A)]*
 
 Answer: Strings are compared with `strcmp()` and swapped with `strcpy()`, because `=` does not work on C strings.
 
@@ -17490,7 +17490,7 @@ Answer: Strings are compared with `strcmp()` and swapped with `strcpy()`, becaus
     - Comparison is by ASCII value, so all uppercase letters sort before all lowercase ones. Use `strcasecmp()` for case-insensitive ordering.
     - Time complexity `O(n² × L)` where `L` is the average string length.
 
-## 14. (a) Write an algorithm to find Palindrome number. *[BPSC Assistant Programmer (ICT) 2019 CIT book 1140 (ET: N/A)]*
+## 14. (a) Write an algorithm to find Palindrome number. *[BPSC Assistant Programmer (ICT) 2019 CMPCT 1140 (ET: N/A)]*
 
    Answer: A **palindrome number** reads the same forwards and backwards — 121, 1331, 12321, 7.
 
@@ -17578,7 +17578,7 @@ Answer: Strings are compared with `strcmp()` and swapped with `strcpy()`, becaus
    - **Negative numbers are never palindromes** under this definition, because the minus sign is at the front only. A careful program rejects them first.
    - A **string** palindrome is checked differently and more cheaply — two pointers moving inward, with no reversal needed at all.
 
-## 15. Check string str2 is superscript of string str1. *[NESCO Manager (Software) 2018 CIT book 1209-1210 (ET: N/A)]*
+## 15. Check string str2 is superscript of string str1. *[NESCO Manager (Software) 2018 CMPCT 1209-1210 (ET: N/A)]*
 
 | Input | Output |
 |---|---|
@@ -17878,7 +17878,7 @@ Answer: The five most used file management functions in C are:
 
    *The five essential functions are **`fopen`** (open and get a `FILE *`), **`fclose`** (close and flush), **`fprintf`/`fscanf`** (formatted write and read), **`fgets`/`fputs`** (line read and write) and **`fread`/`fwrite`** (binary block transfer). `FILE *` is itself a pointer to a structure, which is why file handling and pointers are always taught together. (Diagram: GeeksforGeeks, "C Data Types".)*
 
-## 2. Write a function in Python programming language which takes a filename as parameter, orders first 10 line in output. *[BCC Assistant Programmer 12.02.2021 CIT book 814 (ET: BUET)]*
+## 2. Write a function in Python programming language which takes a filename as parameter, orders first 10 line in output. *[BCC Assistant Programmer 12.02.2021 CMPCT 814 (ET: BUET)]*
 
 Answer: Read the file, take the first 10 lines, sort them and print the result.
 
@@ -17910,7 +17910,7 @@ Answer: Read the file, take the first 10 lines, sort them and print the result.
 
    - For a very large file, reading line by line with `itertools.islice(f, 10)` avoids loading the whole file into memory.
 
-## 3. You have a file name accounts.txt which contain the following information. Now write a C/C++/Java program to find the following: Total balance of saving account, Find the highest and second highest balance of saving account. *[NRCC Assistant Programmer 2021 CIT book 931-932 (ET: N/A)]*
+## 3. You have a file name accounts.txt which contain the following information. Now write a C/C++/Java program to find the following: Total balance of saving account, Find the highest and second highest balance of saving account. *[NRCC Assistant Programmer 2021 CMPCT 931-932 (ET: N/A)]*
 
 Answer: The file contents were not printed with the question, so the format `accountNo accountType balance` is assumed, one record per line.
 
@@ -17973,7 +17973,7 @@ Answer: The file contents were not printed with the question, so the format `acc
    - `fscanf` returning 3 confirms all three fields were read; the loop stops cleanly at end of file.
    - `<string.h>` must be included for `strcmp`.
 
-## 4. Folder থেকে একটি Image নিয়ে ঐ Image এর নামের .jpeg extention কে .png extention এ convert করার জন্য Python language এর Function লিখুন? *[PGCB Sub-Assistant Engineer (CSE) 2020 CIT book 1046 (ET: BUET)]*
+## 4. Folder থেকে একটি Image নিয়ে ঐ Image এর নামের .jpeg extention কে .png extention এ convert করার জন্য Python language এর Function লিখুন? *[PGCB Sub-Assistant Engineer (CSE) 2020 CMPCT 1046 (ET: BUET)]*
 
 Answer: Two things could be meant — renaming the extension only, or actually converting the image format. Both are shown.
 
@@ -18030,7 +18030,7 @@ Answer: Two things could be meant — renaming the extension only, or actually c
 
 # Pointers (4)
 
-## 1. অথবা, (ক) Pointer কী? Pointer ব্যবহারের সুবিধাগুলো লিখুন। *[17th NTRCA Lecturer (ICT) (CSE): 2023 CIT book 600 (ET: N/A)]*
+## 1. অথবা, (ক) Pointer কী? Pointer ব্যবহারের সুবিধাগুলো লিখুন। *[17th NTRCA Lecturer (ICT) (CSE): 2023 CMPCT 600 (ET: N/A)]*
 
 Answer: A pointer is a variable that stores the memory address of another variable instead of storing a value directly.
 
@@ -18058,7 +18058,7 @@ Answer: A pointer is a variable that stores the memory address of another variab
 
    *পয়েন্টার এমন একটি চলক যা অন্য চলকের **ঠিকানা** ধরে রাখে। `&` দিয়ে ঠিকানা নেওয়া হয় এবং `*` দিয়ে সেই ঠিকানার **মান** পড়া হয়। সুবিধা — ফাংশনে বড় ডেটা অনুলিপি না করে পাঠানো যায়, ডায়নামিক মেমরি ব্যবহার করা যায়, অ্যারে ও স্ট্রিং দক্ষভাবে ব্যবহার করা যায়, এবং ফাংশন থেকে একাধিক মান ফেরত দেওয়া যায়। (Diagram: GeeksforGeeks, "C Pointers".)*
 
-## 2. (গ) পয়েন্টার কী? Malloc( ) এবং Calloc( ) এর মধ্যে পার্থক্য লিখুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 CIT book 619 (ET: N/A)]*
+## 2. (গ) পয়েন্টার কী? Malloc( ) এবং Calloc( ) এর মধ্যে পার্থক্য লিখুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 619 (ET: N/A)]*
 
 Answer: A pointer is a variable that holds the memory address of another variable. It is declared with `*` and is used with `&` to take an address and `*` to read the value at that address.
 
@@ -18094,7 +18094,7 @@ Answer: A pointer is a variable that holds the memory address of another variabl
 
    *`malloc(n)` এক টুকরো **অপ্রাথমিকীকৃত** মেমরি দেয়; `calloc(count, size)` দুটি আর্গুমেন্ট নেয় এবং পুরো ব্লক **শূন্য দিয়ে ভরে** দেয়। দুটোই ব্যর্থ হলে `NULL` ফেরত দেয়, তাই ব্যবহারের আগে পরীক্ষা করা জরুরি। (Diagram: GeeksforGeeks, "C Pointers".)*
 
-## 3. Describe Dynamic memory allocation in programming in C? *[SPCB Sub-Assistant Programmer 2022 CIT book 738 (ET: N/A)]*
+## 3. Describe Dynamic memory allocation in programming in C? *[SPCB Sub-Assistant Programmer 2022 CMPCT 738 (ET: N/A)]*
 
 Answer: Dynamic memory allocation means reserving memory while the program is RUNNING, rather than fixing the amount at compile time. The memory comes from the heap and is accessed through pointers.
 
@@ -18150,7 +18150,7 @@ Answer: Dynamic memory allocation means reserving memory while the program is RU
 
    *Memory taken with `malloc`, `calloc` or `realloc` lives on the **heap** and has no name — the only way to reach it is through a pointer. It also has no automatic end of life, so every allocation must be matched by a `free()`, or the program leaks. `malloc` leaves the block uninitialised; `calloc` takes a count and a size and zeroes it. (Diagram: GeeksforGeeks, "C Pointers".)*
 
-## 4. (a) What is the difference between array and pointer? *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 CIT book 891-892 (ET: N/A)]*
+## 4. (a) What is the difference between array and pointer? *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 CMPCT 891-892 (ET: N/A)]*
 
 Answer:
 
@@ -18190,7 +18190,7 @@ Answer:
 
 # Command Line Arguments & Basic Programs (1)
 
-## 1. Write a C program that takes inputs integer values from command line interface and print the summation of the integers. *[DPDC Assistant Manager (ICT) 27.06.2025 CIT book 1361 (ET: BUET)]*
+## 1. Write a C program that takes inputs integer values from command line interface and print the summation of the integers. *[DPDC Assistant Manager (ICT) 27.06.2025 CMPCT 1361 (ET: BUET)]*
 
 Answer: Command line arguments reach the program through `main(int argc, char *argv[])`. They arrive as strings, so each must be converted to an integer with `atoi()`.
 

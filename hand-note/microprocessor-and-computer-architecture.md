@@ -343,60 +343,60 @@ As the diagram shows, data drifts down this ladder when it is not needed soon, a
 *Source (GfG): Memory Hierarchy Design and Its Characteristics, RAM vs ROM, Virtual Memory in Operating System, SRAM vs DRAM, Different Types of RAM, Different Types of ROM, SIMM vs DIMM, RAM vs Cache — https://www.geeksforgeeks.org/computer-organization-architecture/memory-hierarchy-design-and-its-characteristics/, https://www.geeksforgeeks.org/computer-science-fundamentals/difference-between-ram-and-rom/, https://www.geeksforgeeks.org/operating-systems/virtual-memory-in-operating-system/, https://www.geeksforgeeks.org/computer-organization-architecture/difference-between-sram-and-dram/, https://www.geeksforgeeks.org/computer-organization-architecture/different-types-ram-random-access-memory/, https://www.geeksforgeeks.org/computer-organization-architecture/different-types-of-rom/, https://www.geeksforgeeks.org/computer-organization-architecture/difference-between-simm-and-dimm/, https://www.geeksforgeeks.org/computer-organization-architecture/difference-between-ram-and-cache/*
 
 **Previous MCQ questions:**
-- **Considering computer memory speed, which one is correct order from highest to lowest?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 12 (ET: BIBM)]*
-- **An increase in a computer's RAM leads to a typical improvement in performance because:** *[Combined Bank Officer (IT) 04.10.2024 CIT book 13 (ET: BIBM)]*
-- **Out of all the following, which one isn't a form of memory?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 13 (ET: BIBM)]*
-- **Which among the following is the fastest memory in a computer that holds information?** *[Pubali Bank Limited Hardware Engineer 18.03.2023 CIT book 41 (ET: N/A)]*
-- **Which mode of memory access is the fastest?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CIT book 47 (ET: N/A)]*
-- **Which of the following causes the average memory access time to increase in a memory system with cache memory?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 127 (ET: N/A)]*
-- **Which of the following is not a nonvolatile storage device?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 CIT book 116 (ET: N/A)]*
-- **SSDs are more durable than HDDs in extreme and harsh environments because** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 102 (ET: N/A)]*
-- **The term LPDDR means-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 105 (ET: N/A)]*
-- **Which of the following uses the flip-flop circuit in a memory cell?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 CIT book 82 (ET: N/A)]*
-- **কোন বৈশিষ্ট্যের কারণে অজগ স্থায়ী স্মৃতি-স্টোরেজ হিসেবে ব্যবহার অনুপযোগী?** *[BTRC Sub-Assistant Director (Tech.) 2021 CIT book 148 (ET: IBA)]*
-- **Which of the following memory devices is not reprogrammable?** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 CIT book 174 (ET: N/A)]*
-- **There is a RAM issue on a PC/laptop. Which of the following symptom(s) might be an indication of RAM issue?** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 CIT book 178 (ET: N/A)]*
-- **A solid-state drive (SSD) is a newer, faster type of device that stores data on instantly-accessible ________.** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 CIT book 178 (ET: N/A)]*
-- **Which factor is not affecting the processing speed of a computer system?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CIT book 159 (ET: N/A)]*
-- **Main Memory কোনটি?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CIT book 186 (ET: N/A)]*
-- **নিচের কোনটি সবচেয়ে দ্রুত Data transfer করতে পারে?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CIT book 187 (ET: N/A)], [BPSC Assistant Network Engineer 2019 CIT book 197 (ET: N/A)]*
-- **Arithmetic and Logical operation এর ডাটা কাজের সময় কোথায় রাখা হয়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CIT book 188 (ET: N/A)]*
-- **Which one can be used for read only?** *[BREB Assistant Junior Engineer (IT) 2019 CIT book 218 (ET: N/A)]*
-- **Which is the faster memory?** *[DESCO Assistant Engineer (CSE) 2016 CIT book 257 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 CIT book 253 (ET: N/A)]*
-- **Which of the following terms is the most closely related to main memory?** *[Bangladesh Bank Assistant Director (IT) 2016 CIT book 240 (ET: N/A)]*
-- **Which unit holds data permanently?** *[Bangladesh Bank Assistant Director (IT) 2016 CIT book 241 (ET: N/A)]*
-- **Magnetic tape can serve as—** *[Bangladesh Bank Assistant Director (IT) 2016 CIT book 241 (ET: N/A)]*
-- **Which of the following is internal memory?** *[Bangladesh Bank Assistant Director (IT) 2016 CIT book 243 (ET: N/A)]*
-- **Which of the following memories needs refreshing?** *[Bangladesh Bank Assistant Director (IT) 2016 CIT book 243 (ET: N/A)]*
-- **Which memory is called as primary memory?** *[BREB Assistant General Manager (IT) 2016 CIT book 254 (ET: N/A)]*
+- **Considering computer memory speed, which one is correct order from highest to lowest?** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 12 (ET: BIBM)]*
+- **An increase in a computer's RAM leads to a typical improvement in performance because:** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 13 (ET: BIBM)]*
+- **Out of all the following, which one isn't a form of memory?** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 13 (ET: BIBM)]*
+- **Which among the following is the fastest memory in a computer that holds information?** *[Pubali Bank Limited Hardware Engineer 18.03.2023 CMPCT 41 (ET: N/A)]*
+- **Which mode of memory access is the fastest?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CMPCT 47 (ET: N/A)]*
+- **Which of the following causes the average memory access time to increase in a memory system with cache memory?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CMPCT 127 (ET: N/A)]*
+- **Which of the following is not a nonvolatile storage device?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 CMPCT 116 (ET: N/A)]*
+- **SSDs are more durable than HDDs in extreme and harsh environments because** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CMPCT 102 (ET: N/A)]*
+- **The term LPDDR means-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CMPCT 105 (ET: N/A)]*
+- **Which of the following uses the flip-flop circuit in a memory cell?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 CMPCT 82 (ET: N/A)]*
+- **কোন বৈশিষ্ট্যের কারণে অজগ স্থায়ী স্মৃতি-স্টোরেজ হিসেবে ব্যবহার অনুপযোগী?** *[BTRC Sub-Assistant Director (Tech.) 2021 CMPCT 148 (ET: IBA)]*
+- **Which of the following memory devices is not reprogrammable?** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 CMPCT 174 (ET: N/A)]*
+- **There is a RAM issue on a PC/laptop. Which of the following symptom(s) might be an indication of RAM issue?** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 CMPCT 178 (ET: N/A)]*
+- **A solid-state drive (SSD) is a newer, faster type of device that stores data on instantly-accessible ________.** *[Sonali, Janata and RAKUB AE (IT)/ AHME/ AME 2020 CMPCT 178 (ET: N/A)]*
+- **Which factor is not affecting the processing speed of a computer system?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CMPCT 159 (ET: N/A)]*
+- **Main Memory কোনটি?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CMPCT 186 (ET: N/A)]*
+- **নিচের কোনটি সবচেয়ে দ্রুত Data transfer করতে পারে?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CMPCT 187 (ET: N/A)], [BPSC Assistant Network Engineer 2019 CMPCT 197 (ET: N/A)]*
+- **Arithmetic and Logical operation এর ডাটা কাজের সময় কোথায় রাখা হয়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CMPCT 188 (ET: N/A)]*
+- **Which one can be used for read only?** *[BREB Assistant Junior Engineer (IT) 2019 CMPCT 218 (ET: N/A)]*
+- **Which is the faster memory?** *[DESCO Assistant Engineer (CSE) 2016 CMPCT 257 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 CMPCT 253 (ET: N/A)]*
+- **Which of the following terms is the most closely related to main memory?** *[Bangladesh Bank Assistant Director (IT) 2016 CMPCT 240 (ET: N/A)]*
+- **Which unit holds data permanently?** *[Bangladesh Bank Assistant Director (IT) 2016 CMPCT 241 (ET: N/A)]*
+- **Magnetic tape can serve as—** *[Bangladesh Bank Assistant Director (IT) 2016 CMPCT 241 (ET: N/A)]*
+- **Which of the following is internal memory?** *[Bangladesh Bank Assistant Director (IT) 2016 CMPCT 243 (ET: N/A)]*
+- **Which of the following memories needs refreshing?** *[Bangladesh Bank Assistant Director (IT) 2016 CMPCT 243 (ET: N/A)]*
+- **Which memory is called as primary memory?** *[BREB Assistant General Manager (IT) 2016 CMPCT 254 (ET: N/A)]*
 
 **Previous Written questions:**
 - **Compare RAM, ROM, cache memory, and secondary storage in terms of speed and usage.** *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
-- **Difference between SRAM & DRAM also write Differences Cache Memory vs Flash Memory.** *[BUET Assistant Programmer 21.06.2025 CIT book 1434 (ET: BUET)]*
-- **DRAM stands for __________?** *[BARI Assistant Maintenance Engineer 10.05.2024 CIT book 1461 (ET: N/A)]*
-- **What is stand for EEPROM?** *[BARI Assistant Maintenance Engineer 10.05.2024 CIT book 1462 (ET: N/A)]*
-- **কম্পিউটার স্মৃতি বলতে কী বোঝায়? কম্পিউটারের স্মৃতির শ্রেণিবিভাগ আলোচনা করুন।** *[18th NTRCA Assistant Teacher (ICT) 12.07.2024 CIT book 405 (ET: N/A)]*
-- **Write down the difference between RAM and ROM.** *[DESCO Sub-Assistant Engineer 20.05.2023 CIT book 581 (ET: DESCO)], [DMLC Assistant Teacher (ICT) 2021 CIT book 826 (ET: N/A)]*
-- **Differentiate among CPU register, Cache memory, Main memory and Secondary memory.** *[Combined Bank Senior Officer (IT) 13.10.2023 CIT book 510 (ET: MIST)]*
-- **What do you mean by memory organization? Write the different between SRAM and DRAM.** *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 CIT book 558 (ET: BIBM)]*
-- **What is dual channel RAM? Difference between single In-Line and Dual In-Line Memory Module.** *[BITAC Assistant Programmer 27.10.2023 CIT book 559 (ET: BUTEX)]*
-- **What is the difference between Dynamic RAM and Static RAM?** *[NPCBL Junior Assistant Manager (ICT) 2022 CIT book 642 (ET: BUET)]*
-- **Give classification of memory. Differentiate between RAM and ROM.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CIT book 664 (ET: N/A)]*
-- **(গ) Primary Memory and Secondary Memory এর উদাহরণসহ তুলনামূলক আলোচনা করুন।** *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 CIT book 705 (ET: N/A)]*
-- **Write down the difference between SRAM and DRAM.** *[Microcredit Regulatory Authority (MRA) Assistant Maintenance Engineer 2022 CIT book 718 (ET: N/A)]*
-- **(ক) Data transfer rate এর ভিত্তিতে নিম্নোক্ত memory/storage device গুলোকে বেশী থেকে কম ক্রমানুসারে সাজান। (i) Flash drive (ii) SSD (iii) Cache memory (iv) DVD (v) RAM (vi) Magnetic HD** *[BPSC Assistant Programmer (ICT Ministry) 2021 CIT book 767 (ET: N/A)]*
-- **Which of the following is non volatile memory? (a) SRAM (b) DRAM (c) ROM (d) HDD** *[BCC Assistant Programmer 12.02.2021 CIT book 812 (ET: BUET)]*
-- **(b) Here are given 4 types of different memory. Which memory is the faster? Write in sequence order in the following figure: Register, Hard disk, Cache, RAM.** *[BITAC Assistant Maintenance Engineer (ICT) 2021 CIT book 821 (ET: BUET)]*
-- **RAM and ROM difference লিখ?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CIT book 944 (ET: N/A)]*
-- **(a) Write the difference between: (i) RAM and ROM (ii) Open source software and Proproetary software.** *[BPSC Assistant Maintenance Engineer (ICT) 2020 CIT book 1023-1024 (ET: N/A)]*
-- **(b) Outline the functions performed by memory. List some factors upon which memory can be classified.** *[BPSC Assistant Maintenance Engineer (ICT) 2020 CIT book 1024 (ET: N/A)]*
-- **(c) Given below the list of some memory devices. Identify which are semi-conductor, optical and magnetic memory. CD, RAM, Floppy Disk, Hard Disk, ROM, DVD.** *[BPSC Assistant Maintenance Engineer (ICT) 2020 CIT book 1024 (ET: N/A)]*
-- **How Maximum size of memory (RAM) is needed that can be addressed by 32-bit system.** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CIT book 1031 (ET: BUET)]*
-- **What is access time and transfer time?** *[Bangladesh Television Assistant Programmer 2019 CIT book 1066 (ET: N/A)]*
-- **(ক) Memory address register and Memory buffer register কী? Primary memory and Secondary memory-এর মধ্যে পার্থক্য লিখুন।** *[16th NTRCA Lecturer (ICT) (CSE): 2019 CIT book 1069-1070 (ET: N/A)]*
-- **(b) Difference between SRAM and DRAM.** *[BPSC Assistant Programmer (CSE) 2019 CIT book 1134-1136 (ET: N/A)]*
-- **Write the Memory faster access time memory in top and lowest access time memory is below from the following memory: [Cache Memory, Register Memory, Main Memory, Magnetic Tapes and Magnetic Disks.]** *[NWPGCL Assistant Engineer (CSE) 2019 CIT book 1153 (ET: RUET)]*
-- **Difference between ROM and RAM.** *[ICT Ministry Assistant Programmer 2017 CIT book 1240-1241 (ET: N/A)]*
+- **Difference between SRAM & DRAM also write Differences Cache Memory vs Flash Memory.** *[BUET Assistant Programmer 21.06.2025 CMPCT 1434 (ET: BUET)]*
+- **DRAM stands for __________?** *[BARI Assistant Maintenance Engineer 10.05.2024 CMPCT 1461 (ET: N/A)]*
+- **What is stand for EEPROM?** *[BARI Assistant Maintenance Engineer 10.05.2024 CMPCT 1462 (ET: N/A)]*
+- **কম্পিউটার স্মৃতি বলতে কী বোঝায়? কম্পিউটারের স্মৃতির শ্রেণিবিভাগ আলোচনা করুন।** *[18th NTRCA Assistant Teacher (ICT) 12.07.2024 CMPCT 405 (ET: N/A)]*
+- **Write down the difference between RAM and ROM.** *[DESCO Sub-Assistant Engineer 20.05.2023 CMPCT 581 (ET: DESCO)], [DMLC Assistant Teacher (ICT) 2021 CMPCT 826 (ET: N/A)]*
+- **Differentiate among CPU register, Cache memory, Main memory and Secondary memory.** *[Combined Bank Senior Officer (IT) 13.10.2023 CMPCT 510 (ET: MIST)]*
+- **What do you mean by memory organization? Write the different between SRAM and DRAM.** *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 CMPCT 558 (ET: BIBM)]*
+- **What is dual channel RAM? Difference between single In-Line and Dual In-Line Memory Module.** *[BITAC Assistant Programmer 27.10.2023 CMPCT 559 (ET: BUTEX)]*
+- **What is the difference between Dynamic RAM and Static RAM?** *[NPCBL Junior Assistant Manager (ICT) 2022 CMPCT 642 (ET: BUET)]*
+- **Give classification of memory. Differentiate between RAM and ROM.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CMPCT 664 (ET: N/A)]*
+- **(গ) Primary Memory and Secondary Memory এর উদাহরণসহ তুলনামূলক আলোচনা করুন।** *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 CMPCT 705 (ET: N/A)]*
+- **Write down the difference between SRAM and DRAM.** *[Microcredit Regulatory Authority (MRA) Assistant Maintenance Engineer 2022 CMPCT 718 (ET: N/A)]*
+- **(ক) Data transfer rate এর ভিত্তিতে নিম্নোক্ত memory/storage device গুলোকে বেশী থেকে কম ক্রমানুসারে সাজান। (i) Flash drive (ii) SSD (iii) Cache memory (iv) DVD (v) RAM (vi) Magnetic HD** *[BPSC Assistant Programmer (ICT Ministry) 2021 CMPCT 767 (ET: N/A)]*
+- **Which of the following is non volatile memory? (a) SRAM (b) DRAM (c) ROM (d) HDD** *[BCC Assistant Programmer 12.02.2021 CMPCT 812 (ET: BUET)]*
+- **(b) Here are given 4 types of different memory. Which memory is the faster? Write in sequence order in the following figure: Register, Hard disk, Cache, RAM.** *[BITAC Assistant Maintenance Engineer (ICT) 2021 CMPCT 821 (ET: BUET)]*
+- **RAM and ROM difference লিখ?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CMPCT 944 (ET: N/A)]*
+- **(a) Write the difference between: (i) RAM and ROM (ii) Open source software and Proproetary software.** *[BPSC Assistant Maintenance Engineer (ICT) 2020 CMPCT 1023-1024 (ET: N/A)]*
+- **(b) Outline the functions performed by memory. List some factors upon which memory can be classified.** *[BPSC Assistant Maintenance Engineer (ICT) 2020 CMPCT 1024 (ET: N/A)]*
+- **(c) Given below the list of some memory devices. Identify which are semi-conductor, optical and magnetic memory. CD, RAM, Floppy Disk, Hard Disk, ROM, DVD.** *[BPSC Assistant Maintenance Engineer (ICT) 2020 CMPCT 1024 (ET: N/A)]*
+- **How Maximum size of memory (RAM) is needed that can be addressed by 32-bit system.** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CMPCT 1031 (ET: BUET)]*
+- **What is access time and transfer time?** *[Bangladesh Television Assistant Programmer 2019 CMPCT 1066 (ET: N/A)]*
+- **(ক) Memory address register and Memory buffer register কী? Primary memory and Secondary memory-এর মধ্যে পার্থক্য লিখুন।** *[16th NTRCA Lecturer (ICT) (CSE): 2019 CMPCT 1069-1070 (ET: N/A)]*
+- **(b) Difference between SRAM and DRAM.** *[BPSC Assistant Programmer (CSE) 2019 CMPCT 1134-1136 (ET: N/A)]*
+- **Write the Memory faster access time memory in top and lowest access time memory is below from the following memory: [Cache Memory, Register Memory, Main Memory, Magnetic Tapes and Magnetic Disks.]** *[NWPGCL Assistant Engineer (CSE) 2019 CMPCT 1153 (ET: RUET)]*
+- **Difference between ROM and RAM.** *[ICT Ministry Assistant Programmer 2017 CMPCT 1240-1241 (ET: N/A)]*
 
 ## CPU Architecture, ALU, Control Unit & Registers (11, 11)
 
@@ -657,30 +657,30 @@ Bit: 15 14 13 12 11 10  9  8  7  6  5  4  3  2  1  0
 *Source (GfG): Different Classes of CPU Registers, Introduction of Control Unit and its Design, Introduction of ALU and Data Path, Flag Register of 8086 Microprocessor — https://www.geeksforgeeks.org/computer-organization-architecture/different-classes-of-cpu-registers/, https://www.geeksforgeeks.org/computer-organization-architecture/introduction-of-control-unit-and-its-design/, https://www.geeksforgeeks.org/computer-organization-architecture/introduction-of-alu-and-data-path/, https://www.geeksforgeeks.org/computer-organization-architecture/flag-register-8086-microprocessor/*
 
 **Previous MCQ questions:**
-- **Which of the following is temporary storage used to hold data that is used for arithmetic and logical operations and storing its results?** *[Pubali Bank Limited Hardware Engineer 18.03.2023 CIT book 41 (ET: N/A)]*
-- **______ are used to quickly accept, store and transfer data and instructions that are being used immediately by the CPU.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CIT book 53 (ET: N/A)]*
-- **Which of the following registers is loaded with the contents of the memory location pointed by the PC?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 128 (ET: N/A)]*
-- **Which one is not the flag of the 8086 Microprocessor?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 129 (ET: N/A)]*
-- **Sequence Control Register আর কি নামে পরিচিত?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CIT book 187 (ET: N/A)]*
-- **Microprocessor এর কোন অংশে ALU থাকে?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CIT book 188 (ET: N/A)]*
-- **নিচের কোন Operation টি CPU তে দ্রুত কাজ করে?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CIT book 188 (ET: N/A)], [BPSC Assistant Network Engineer 2019 CIT book 197 (ET: N/A)]*
-- **Register circuit is not use in-** *[Probashi Kallyan Bank Assistant Programmer 2018 CIT book 237 (ET: N/A)]*
-- **ALU stores the computed result immediately in** *[Sonali Bank Limited Assistant Engineer (IT) 2016 CIT book 246 (ET: N/A)]*
-- **Central Processing Unit is combination of-** *[Bangladesh Bank Assistant Director (IT) 2016 CIT book 242 (ET: N/A)]*
-- **The control unit of a microprocessor-** *[Bangladesh Bank Assistant Director (IT) 2016 CIT book 243 (ET: N/A)]*
+- **Which of the following is temporary storage used to hold data that is used for arithmetic and logical operations and storing its results?** *[Pubali Bank Limited Hardware Engineer 18.03.2023 CMPCT 41 (ET: N/A)]*
+- **______ are used to quickly accept, store and transfer data and instructions that are being used immediately by the CPU.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 CMPCT 53 (ET: N/A)]*
+- **Which of the following registers is loaded with the contents of the memory location pointed by the PC?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CMPCT 128 (ET: N/A)]*
+- **Which one is not the flag of the 8086 Microprocessor?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CMPCT 129 (ET: N/A)]*
+- **Sequence Control Register আর কি নামে পরিচিত?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CMPCT 187 (ET: N/A)]*
+- **Microprocessor এর কোন অংশে ALU থাকে?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CMPCT 188 (ET: N/A)]*
+- **নিচের কোন Operation টি CPU তে দ্রুত কাজ করে?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CMPCT 188 (ET: N/A)], [BPSC Assistant Network Engineer 2019 CMPCT 197 (ET: N/A)]*
+- **Register circuit is not use in-** *[Probashi Kallyan Bank Assistant Programmer 2018 CMPCT 237 (ET: N/A)]*
+- **ALU stores the computed result immediately in** *[Sonali Bank Limited Assistant Engineer (IT) 2016 CMPCT 246 (ET: N/A)]*
+- **Central Processing Unit is combination of-** *[Bangladesh Bank Assistant Director (IT) 2016 CMPCT 242 (ET: N/A)]*
+- **The control unit of a microprocessor-** *[Bangladesh Bank Assistant Director (IT) 2016 CMPCT 243 (ET: N/A)]*
 
 **Previous Written questions:**
-- **ALU কী? এর কার্যপদ্ধতি চিত্রসহ বর্ণনা করুন।** *[18th NTRCA Assistant Teacher (ICT) 12.07.2024 CIT book 405 (ET: N/A)]*
-- **CPU এর অর্থ কি? এর কয়টি অংশ ও কি কি?** *[BPSC Computer Operator 2021 CIT book 780 (ET: N/A)]*
-- **Central Processing Unit (CPU) -এর প্রধান কাজ কী? একটি চিত্রের সাহায্যে CPU-এর বিভিন্ন অংশ বর্ণনা করুন?** *[41th BCS 2021 CIT book 884 (ET: N/A)]*
-- **Explain the functions of ALU and Control Unit of a Computer.** *[Multiple Ministry Assistant Programmer 2017 CIT book 1229 (ET: N/A)]*
-- **a) Describe the central processing parts of a computer with a diagram.** *[Ministry of Finance Programmer 2013 CIT book 1270 (ET: N/A)]*
-- **Flag Register কী? Intel 8086 Microprocessor-এর Control Flag গুলোর কাজ লিখুন।** *[DESCO Sub-Assistant Engineer (CSE) 16.09.2022 CIT book 697 (ET: DPI)]*
-- **Explain four type of register.** *[Microcredit Regulatory Authority (MRA) Assistant Maintenance Engineer 2022 CIT book 719 (ET: N/A)]*
-- **When does the parity bit occur in the microprocessors? What does it do?** *[SGFL Assistant General Engineer 2021 CIT book 937 (ET: BUET)]*
-- **১২. 8086 মাইক্রোপ্রসেসর এর Flag Register কত বিটের?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CIT book 942 (ET: N/A)]*
-- **What is Register? Write down the name of 5 CPU Register.** *[BPSC Assistant Maintenance Engineer (CSE) 2020 CIT book 1018 (ET: N/A)]*
-- **In an arithmetic operation the result has even number of 1s and for another operation the result is zero. Now write the the present status of the flag register.** *[DESCO Sub-Assistant Engineer (CSE) 2019 CIT book 1120-1121 (ET: BUET)]*
+- **ALU কী? এর কার্যপদ্ধতি চিত্রসহ বর্ণনা করুন।** *[18th NTRCA Assistant Teacher (ICT) 12.07.2024 CMPCT 405 (ET: N/A)]*
+- **CPU এর অর্থ কি? এর কয়টি অংশ ও কি কি?** *[BPSC Computer Operator 2021 CMPCT 780 (ET: N/A)]*
+- **Central Processing Unit (CPU) -এর প্রধান কাজ কী? একটি চিত্রের সাহায্যে CPU-এর বিভিন্ন অংশ বর্ণনা করুন?** *[41th BCS 2021 CMPCT 884 (ET: N/A)]*
+- **Explain the functions of ALU and Control Unit of a Computer.** *[Multiple Ministry Assistant Programmer 2017 CMPCT 1229 (ET: N/A)]*
+- **a) Describe the central processing parts of a computer with a diagram.** *[Ministry of Finance Programmer 2013 CMPCT 1270 (ET: N/A)]*
+- **Flag Register কী? Intel 8086 Microprocessor-এর Control Flag গুলোর কাজ লিখুন।** *[DESCO Sub-Assistant Engineer (CSE) 16.09.2022 CMPCT 697 (ET: DPI)]*
+- **Explain four type of register.** *[Microcredit Regulatory Authority (MRA) Assistant Maintenance Engineer 2022 CMPCT 719 (ET: N/A)]*
+- **When does the parity bit occur in the microprocessors? What does it do?** *[SGFL Assistant General Engineer 2021 CMPCT 937 (ET: BUET)]*
+- **১২. 8086 মাইক্রোপ্রসেসর এর Flag Register কত বিটের?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CMPCT 942 (ET: N/A)]*
+- **What is Register? Write down the name of 5 CPU Register.** *[BPSC Assistant Maintenance Engineer (CSE) 2020 CMPCT 1018 (ET: N/A)]*
+- **In an arithmetic operation the result has even number of 1s and for another operation the result is zero. Now write the the present status of the flag register.** *[DESCO Sub-Assistant Engineer (CSE) 2019 CMPCT 1120-1121 (ET: BUET)]*
 
 ## Secondary Storage (HDD, SSD & Optical Media) (12, 10)
 
@@ -976,30 +976,30 @@ Each branch trades speed and durability against cost and capacity differently.
 *Source (GfG): Hard Disk Drive (HDD) vs Solid State Drive (SSD), Introduction to Solid-State Drive (SSD), Disk Access Time in OS, Optical Storage Systems — https://www.geeksforgeeks.org/computer-organization-architecture/difference-between-hard-disk-drive-hdd-and-solid-state-drive-ssd/, https://www.geeksforgeeks.org/computer-organization-architecture/introduction-to-solid-state-drive-ssd/, https://www.geeksforgeeks.org/operating-systems/disk-access-time-in-os/, https://www.geeksforgeeks.org/computer-organization-architecture/optical-storage-systems/ (floating-gate threshold-voltage detail and CD-R/RW writing method: not from GfG)*
 
 **Previous MCQ questions:**
-- **A hard disk is divided into tracks which are further subdivided into ______** *[Pubali Bank Limited Hardware Engineer 18.03.2023 CIT book 41 (ET: N/A)]*
-- **Consider a magnetic disk packed with 32 surfaces. Each surface is divided into 128 tracks while 256 sectors per track. If the size of a sector is 1024 bytes, then what is the total capacity of the disk?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 127 (ET: N/A)]*
-- **DVD এর চেয়ে বেশী Data store করা যায় কোনটিতে?** *[BPSC Senior Instructor (MEW) 2021 CIT book 145 (ET: N/A)]*
-- **Which of the following is major part of time taken when accessing data on the disk?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CIT book 205 (ET: AUST)]*
-- **Place where large amount of data is stored outside central processing unit is called** *[Probashi Kallyan Bank Assistant Programmer: 2019 CIT book 215 (ET: AUST)]*
-- **Which are not performance characteristics of hard disk?** *[Sonali & Janata Bank Assistant Programmer 2018 CIT book 239 (ET: N/A)]*
-- **Before a disk can be used to store data, it must be-** *[Bangladesh Bank Assistant Director (IT) 2016 CIT book 241 (ET: N/A)]*
-- **Which technology is used in Compact disks?** *[Bangladesh Bank Assistant Director (IT) 2016 CIT book 241 (ET: N/A)]*
-- **Which of the following is a storage device?** *[Bangladesh Bank Assistant Director (IT) 2016 CIT book 241 (ET: N/A)]*
-- **What does the disk drive of computer do?** *[Bangladesh Bank Assistant Director (IT) 2016 CIT book 242 (ET: N/A)]*
-- **Which of the items below are considered removable storage media?** *[Bangladesh Bank Assistant Director (IT) 2016 CIT book 242 (ET: N/A)]*
-- **A hard disk is divided into tracks which are further subdivided into ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 CIT book 270 (ET: N/A)]*
+- **A hard disk is divided into tracks which are further subdivided into ______** *[Pubali Bank Limited Hardware Engineer 18.03.2023 CMPCT 41 (ET: N/A)]*
+- **Consider a magnetic disk packed with 32 surfaces. Each surface is divided into 128 tracks while 256 sectors per track. If the size of a sector is 1024 bytes, then what is the total capacity of the disk?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CMPCT 127 (ET: N/A)]*
+- **DVD এর চেয়ে বেশী Data store করা যায় কোনটিতে?** *[BPSC Senior Instructor (MEW) 2021 CMPCT 145 (ET: N/A)]*
+- **Which of the following is major part of time taken when accessing data on the disk?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 CMPCT 205 (ET: AUST)]*
+- **Place where large amount of data is stored outside central processing unit is called** *[Probashi Kallyan Bank Assistant Programmer: 2019 CMPCT 215 (ET: AUST)]*
+- **Which are not performance characteristics of hard disk?** *[Sonali & Janata Bank Assistant Programmer 2018 CMPCT 239 (ET: N/A)]*
+- **Before a disk can be used to store data, it must be-** *[Bangladesh Bank Assistant Director (IT) 2016 CMPCT 241 (ET: N/A)]*
+- **Which technology is used in Compact disks?** *[Bangladesh Bank Assistant Director (IT) 2016 CMPCT 241 (ET: N/A)]*
+- **Which of the following is a storage device?** *[Bangladesh Bank Assistant Director (IT) 2016 CMPCT 241 (ET: N/A)]*
+- **What does the disk drive of computer do?** *[Bangladesh Bank Assistant Director (IT) 2016 CMPCT 242 (ET: N/A)]*
+- **Which of the items below are considered removable storage media?** *[Bangladesh Bank Assistant Director (IT) 2016 CMPCT 242 (ET: N/A)]*
+- **A hard disk is divided into tracks which are further subdivided into ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 CMPCT 270 (ET: N/A)]*
 
 **Previous Written questions:**
 - **Storage technology selection directly impacts banking operations. Server A will host the Core Banking Database. Server B will host 10 years of immutable archive data. Compare Hard Disk Drives (HDD) and Solid State Drives (SSD).** *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
-- **a) Define the term "SSD". Briefly describe the working principle of "SSD".** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CIT book 1342 (ET: N/A)]*
-- **Write two SSD characteristics?** *[BARI Assistant Maintenance Engineer 10.05.2024 CIT book 1462 (ET: N/A)]*
-- **How can you define SSD?** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CIT book 676 (ET: N/A)]*
-- **(খ) Solid State Drives (SSD) এর কার্যপ্রণালী ও ব্যবহার লিখুন।** *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 CIT book 704 (ET: N/A)]*
-- **In a solid state drive data is sarved to a pool of NAND flash. NAND itself is made up of what are called floating gate transmission. How does floating gate transmission store 0 and 1?** *[BTRC Assistant Director (Technical) 2021 CIT book 808-809 (ET: IBA)]*
-- **Which of the following is the unit of Hard Disk Drive? (a) Megaharz (b) Kiloharz (c) Gigabyte (d) None** *[BCC Assistant Programmer 12.02.2021 CIT book 812 (ET: BUET)]*
-- **Consider a magnetic disk consisting of 16 heads and 400 cylinders. This disk has four 100-cylinder zones with the cylinders in different zones containing 160, 200, 240. and 280 sectors, respectively. Assume that each sector contains 512 bytes, average seek time between adjacent cylinders is 1 msec, and the disk rotates at 7200 RPM. Calculate the (a) disk capacity (b) maximum data transfer rate.** *[BPSC Assistant Programmer (Ministry of Health) 2021 CIT book 915 (ET: N/A)]*
-- **Consider a disk pack with the following specifications- 16 surfaces, 128 tracks per surface, 256 sectors per track and 512 bytes per sector. Answer the following questions: (a) What is the capacity of disk pack? (b) If the format overhead is 32 bytes per sector, what is the formatted disk space? (c) If the disk is rotating at 3600 rpm, what is the data transfer rate?** *[Rupali Bank Limited Assistant Network Engineer (ANE) 2021 CIT book 924-925 (ET: CTI)]*
-- **(i) Optical disk কীভাবে data Read/Write করে বর্ণনা করুন।** *[BPSC Assistant Network Engineer 2020 CIT book 951 (ET: N/A)], [BPSC Assistant Maintenance Engineer (CSE) 2020 CIT book 1019 (ET: N/A)]*
+- **a) Define the term "SSD". Briefly describe the working principle of "SSD".** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CMPCT 1342 (ET: N/A)]*
+- **Write two SSD characteristics?** *[BARI Assistant Maintenance Engineer 10.05.2024 CMPCT 1462 (ET: N/A)]*
+- **How can you define SSD?** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 676 (ET: N/A)]*
+- **(খ) Solid State Drives (SSD) এর কার্যপ্রণালী ও ব্যবহার লিখুন।** *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 CMPCT 704 (ET: N/A)]*
+- **In a solid state drive data is sarved to a pool of NAND flash. NAND itself is made up of what are called floating gate transmission. How does floating gate transmission store 0 and 1?** *[BTRC Assistant Director (Technical) 2021 CMPCT 808-809 (ET: IBA)]*
+- **Which of the following is the unit of Hard Disk Drive? (a) Megaharz (b) Kiloharz (c) Gigabyte (d) None** *[BCC Assistant Programmer 12.02.2021 CMPCT 812 (ET: BUET)]*
+- **Consider a magnetic disk consisting of 16 heads and 400 cylinders. This disk has four 100-cylinder zones with the cylinders in different zones containing 160, 200, 240. and 280 sectors, respectively. Assume that each sector contains 512 bytes, average seek time between adjacent cylinders is 1 msec, and the disk rotates at 7200 RPM. Calculate the (a) disk capacity (b) maximum data transfer rate.** *[BPSC Assistant Programmer (Ministry of Health) 2021 CMPCT 915 (ET: N/A)]*
+- **Consider a disk pack with the following specifications- 16 surfaces, 128 tracks per surface, 256 sectors per track and 512 bytes per sector. Answer the following questions: (a) What is the capacity of disk pack? (b) If the format overhead is 32 bytes per sector, what is the formatted disk space? (c) If the disk is rotating at 3600 rpm, what is the data transfer rate?** *[Rupali Bank Limited Assistant Network Engineer (ANE) 2021 CMPCT 924-925 (ET: CTI)]*
+- **(i) Optical disk কীভাবে data Read/Write করে বর্ণনা করুন।** *[BPSC Assistant Network Engineer 2020 CMPCT 951 (ET: N/A)], [BPSC Assistant Maintenance Engineer (CSE) 2020 CMPCT 1019 (ET: N/A)]*
 
 ## RAID Architecture & Storage (5, 15)
 
@@ -1215,28 +1215,28 @@ The controller decides, level by level, whether to chase speed, safety, or a bal
 *Source (GfG): RAID (Redundant Arrays of Independent Disks) — https://www.geeksforgeeks.org/dbms/raid-redundant-arrays-of-independent-disks/ (rebuild steps, hot spare and "best level by need" guidance: not from GfG)*
 
 **Previous MCQ questions:**
-- **Which RAID level creates a mirror of all disks for storing data?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 126 (ET: N/A)]*
-- **The fastest read/write time and most efficient data storage of any disk array type is:** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 CIT book 114 (ET: N/A)]*
-- **How does RAID provide data protection?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 CIT book 116 (ET: N/A)]*
-- **Why RAID is used in database storage?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 168 (ET: N/A)]*
-- **What is the name of below RAID?** *[Combined 4 Bank Assistant Programmer (AP) 2020 CIT book 150 (ET: DU)]*
+- **Which RAID level creates a mirror of all disks for storing data?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CMPCT 126 (ET: N/A)]*
+- **The fastest read/write time and most efficient data storage of any disk array type is:** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 CMPCT 114 (ET: N/A)]*
+- **How does RAID provide data protection?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 CMPCT 116 (ET: N/A)]*
+- **Why RAID is used in database storage?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CMPCT 168 (ET: N/A)]*
+- **What is the name of below RAID?** *[Combined 4 Bank Assistant Programmer (AP) 2020 CMPCT 150 (ET: DU)]*
 
 **Previous Written questions:**
-- **Which RAID level is best and why?** *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 CIT book 319 (ET: N/A)], [BEPRC Assistant Programmer 08.08.2026 (ET: N/A)]*
-- **Striping with parity is done in which level of RAID.** *[BARI Assistant Maintenance Engineer 15.11.2025 CIT book 1452 (ET: N/A)]*
-- **Concept of RAID, Relevance in Database, Uses in Database, is it possible?** *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 CIT book 319 (ET: N/A)]*
-- **How to solve drive failure in RAID?** *[Bangladesh Oil Gas Mineral Corporation (PetroBangla) Assistant Manager (CSE/IT) 31.06.2024 CIT book 1454 (ET: BUET)]*
-- **Explain the purpose of RAID.** *[Pubali Bank Limited Hardware Engineer 18.03.2023 CIT book 564 (ET: N/A)]*
-- **What do you mean by RAID? Write the difference types of RAID level.** *[Ministry of Land Assistant Maintenance Engineer 2023 CIT book 595 (ET: N/A)]*
-- **What is RAID technology? Why it's important Server in data center?** *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 CIT book 555 (ET: BIBM)]*
-- **(a) Compare RAID 1 and RAID 5 levels. Which one you prefer? Why?** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 CIT book 691 (ET: N/A)]*
-- **What is RAID?** *[BKSP Assistant Programmer 03.12.2022 CIT book 730 (ET: N/A)]*
-- **What is RAID? What is the classification of RAIDs? Difference between RAID 1 and RAID 5 using illustration.** *[BDCCL Assistant Manager (Cyber Security) 14.10.2022 CIT book 755 (ET: N/A)]*
-- **What is RAID technology? Describe about the advantages of RAID technology.** *[BITAC Assistant Maintenance Engineer (ICT) 2021 CIT book 820 (ET: BUET)]*
-- **Why necessary to use RAID? If you choose a RAID level for an organization with huge data process. Justify your answer?** *[RAKUB Maintenance Engineer (PO) 05.10.2021 CIT book 854 (ET: N/A)]*
-- **Your office need some storage device. Highest capacity 500GB. Two system backup of 30GB. Using RAID 1, Explain how many storage devices will need?** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CIT book 1032 (ET: BUET)]*
-- **What is RAID level? Write down of RAID level 0, level 1 and level 5?** *[Dutch Bangla Bank Assistant Network/Hardware Engineer 2019 CIT book 1159 (ET: BUET)]*
-- **Describe RAID level.** *[Dutch Bangla Bank Ltd. Probationary Officer (Software) 2018 CIT book 1199 (ET: N/A)]*
+- **Which RAID level is best and why?** *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 CMPCT 319 (ET: N/A)], [BEPRC Assistant Programmer 08.08.2026 (ET: N/A)]*
+- **Striping with parity is done in which level of RAID.** *[BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1452 (ET: N/A)]*
+- **Concept of RAID, Relevance in Database, Uses in Database, is it possible?** *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 CMPCT 319 (ET: N/A)]*
+- **How to solve drive failure in RAID?** *[Bangladesh Oil Gas Mineral Corporation (PetroBangla) Assistant Manager (CSE/IT) 31.06.2024 CMPCT 1454 (ET: BUET)]*
+- **Explain the purpose of RAID.** *[Pubali Bank Limited Hardware Engineer 18.03.2023 CMPCT 564 (ET: N/A)]*
+- **What do you mean by RAID? Write the difference types of RAID level.** *[Ministry of Land Assistant Maintenance Engineer 2023 CMPCT 595 (ET: N/A)]*
+- **What is RAID technology? Why it's important Server in data center?** *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 CMPCT 555 (ET: BIBM)]*
+- **(a) Compare RAID 1 and RAID 5 levels. Which one you prefer? Why?** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 CMPCT 691 (ET: N/A)]*
+- **What is RAID?** *[BKSP Assistant Programmer 03.12.2022 CMPCT 730 (ET: N/A)]*
+- **What is RAID? What is the classification of RAIDs? Difference between RAID 1 and RAID 5 using illustration.** *[BDCCL Assistant Manager (Cyber Security) 14.10.2022 CMPCT 755 (ET: N/A)]*
+- **What is RAID technology? Describe about the advantages of RAID technology.** *[BITAC Assistant Maintenance Engineer (ICT) 2021 CMPCT 820 (ET: BUET)]*
+- **Why necessary to use RAID? If you choose a RAID level for an organization with huge data process. Justify your answer?** *[RAKUB Maintenance Engineer (PO) 05.10.2021 CMPCT 854 (ET: N/A)]*
+- **Your office need some storage device. Highest capacity 500GB. Two system backup of 30GB. Using RAID 1, Explain how many storage devices will need?** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CMPCT 1032 (ET: BUET)]*
+- **What is RAID level? Write down of RAID level 0, level 1 and level 5?** *[Dutch Bangla Bank Assistant Network/Hardware Engineer 2019 CMPCT 1159 (ET: BUET)]*
+- **Describe RAID level.** *[Dutch Bangla Bank Ltd. Probationary Officer (Software) 2018 CMPCT 1199 (ET: N/A)]*
 
 ## Cache Memory & Mapping Techniques (1, 15)
 
@@ -1508,24 +1508,24 @@ A request climbs down the levels only as far as it must, and the fetched data is
 *Source (GfG): Cache Memory in Computer Organization, Cache Coherence Protocols in Multiprocessor System, Cache Memory Performance, Difference between Direct, Associative and Set-Associative Mapping, Types of Cache Misses — https://www.geeksforgeeks.org/computer-organization-architecture/cache-memory-in-computer-organization/, https://www.geeksforgeeks.org/computer-organization-architecture/cache-coherence-protocols-in-multiprocessor-system/, https://www.geeksforgeeks.org/computer-organization-architecture/cache-memory-performance/, https://www.geeksforgeeks.org/computer-organization-architecture/difference-between-direct-mapping-associative-mapping-set-associative-mapping/, https://www.geeksforgeeks.org/types-of-cache-misses/ (16 KB worked example follows the standard Patterson–Hennessy method: not from GfG)*
 
 **Previous MCQ questions:**
-- **Microprocessor reference that are available in the cache are called ________:** *[Combined 2 Banks Senior Officer (IT) 2020 CIT book 173 (ET: N/A)]*
+- **Microprocessor reference that are available in the cache are called ________:** *[Combined 2 Banks Senior Officer (IT) 2020 CMPCT 173 (ET: N/A)]*
 
 **Previous Written questions:**
-- **(d) What is cache memory? Explain the concepts of cache memory.** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [BTBX it book 73-74]]*
+- **(d) What is cache memory? Explain the concepts of cache memory.** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [BTBX 73-74]]*
 - **Explain the difference between a "Compulsory Miss" (Cold Miss) and a "Capacity Miss" in cache memory.** [SO IT 25-07-2026]
-- **(d) What is cache memory? Explain the concepts of (i) Cache hit and (ii) Cache miss.** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CIT book 1352 (ET: N/A)]*
-- **Write advantage and disadvantage of direct mapping and associative mapping between cache memory and main memory.** *[BCIC Assistant Programmer 14.02.2025 CIT book 1330 (ET: BUET)]*
-- **How many total bits are required for a direct mapped cache with 16KB of data and 4-word blocks? Assuming a 32 bit address?** *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 CIT book 421 (ET: BIBM)]*
+- **(d) What is cache memory? Explain the concepts of (i) Cache hit and (ii) Cache miss.** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CMPCT 1352 (ET: N/A)]*
+- **Write advantage and disadvantage of direct mapping and associative mapping between cache memory and main memory.** *[BCIC Assistant Programmer 14.02.2025 CMPCT 1330 (ET: BUET)]*
+- **How many total bits are required for a direct mapped cache with 16KB of data and 4-word blocks? Assuming a 32 bit address?** *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 CMPCT 421 (ET: BIBM)]*
 - **6.3 Explain the difference between a "Compulsory Miss" (Cold Miss) and a "Capacity Miss" in cache memory.** *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)]*
-- **Write Concept of cache memory in computer. How its change performance of computer?** *[BITAC Assistant Programmer 27.10.2023 CIT book 559 (ET: BUTEX)]*
-- **Suppose we have a 16 KB of data in a direct mapped cache with 4 word blocks. Determine the size of the tag, index and offset fields if we are using a 32-bit architecture.** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 CIT book 439 (ET: BIBM)]*
-- **What is the use of cache memory?** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CIT book 676 (ET: N/A)]*
-- **Some of the factors determine the performance of a computer system. Cache memory is one of them. Why cache memory is one of the factors to determine the performance of a computer system?** *[BTRC Assistant Director (Technical) 2021 CIT book 807 (ET: IBA)]*
-- **Assume that for a certain processor, a read request takes 50 nanoseconds on a cache miss and 5 nanoseconds on a cache hit. Suppose while running a program, it was observed that 80% of the processor's read requests result in a cache hit. The average read access time in nanoseconds is ______.** *[PGCB Assistant Engineer (CSE) 30.09.2021 CIT book 864 (ET: BUET)]*
-- **Cache memory কী কাজে ব্যবহৃত হয়? Compiler and Interpreater -এর মধ্যে পার্থক্য লিখুন।** *[41th BCS 2021 CIT book 880-881 (ET: N/A)]*
-- **(ii) Cache Memory কী? Computer এর main memory-এর সাথে এর পার্থক্য কী?** *[BPSC Assistant Network Engineer 2020 CIT book 951-952 (ET: N/A)], [BPSC Assistant Maintenance Engineer (CSE) 2020 CIT book 1019 (ET: N/A)]*
-- **If main memory access time is 100ns, cache access time is 50 ns, cache hit rate is 90% then what is the average time to read from memory?** *[Bangladesh Bank Assistant Maintenance Engineer 2017 CIT book 1228 (ET: N/A)]*
-- **Explain how cache memory is used to increase the processing speed of computer.** *[Multiple Ministry Assistant Programmer 2017 CIT book 1230-1231 (ET: N/A)]*
+- **Write Concept of cache memory in computer. How its change performance of computer?** *[BITAC Assistant Programmer 27.10.2023 CMPCT 559 (ET: BUTEX)]*
+- **Suppose we have a 16 KB of data in a direct mapped cache with 4 word blocks. Determine the size of the tag, index and offset fields if we are using a 32-bit architecture.** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 CMPCT 439 (ET: BIBM)]*
+- **What is the use of cache memory?** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 676 (ET: N/A)]*
+- **Some of the factors determine the performance of a computer system. Cache memory is one of them. Why cache memory is one of the factors to determine the performance of a computer system?** *[BTRC Assistant Director (Technical) 2021 CMPCT 807 (ET: IBA)]*
+- **Assume that for a certain processor, a read request takes 50 nanoseconds on a cache miss and 5 nanoseconds on a cache hit. Suppose while running a program, it was observed that 80% of the processor's read requests result in a cache hit. The average read access time in nanoseconds is ______.** *[PGCB Assistant Engineer (CSE) 30.09.2021 CMPCT 864 (ET: BUET)]*
+- **Cache memory কী কাজে ব্যবহৃত হয়? Compiler and Interpreater -এর মধ্যে পার্থক্য লিখুন।** *[41th BCS 2021 CMPCT 880-881 (ET: N/A)]*
+- **(ii) Cache Memory কী? Computer এর main memory-এর সাথে এর পার্থক্য কী?** *[BPSC Assistant Network Engineer 2020 CMPCT 951-952 (ET: N/A)], [BPSC Assistant Maintenance Engineer (CSE) 2020 CMPCT 1019 (ET: N/A)]*
+- **If main memory access time is 100ns, cache access time is 50 ns, cache hit rate is 90% then what is the average time to read from memory?** *[Bangladesh Bank Assistant Maintenance Engineer 2017 CMPCT 1228 (ET: N/A)]*
+- **Explain how cache memory is used to increase the processing speed of computer.** *[Multiple Ministry Assistant Programmer 2017 CMPCT 1230-1231 (ET: N/A)]*
 
 ## Assembly Language & Addressing Modes (8086) (5, 8)
 
@@ -1781,21 +1781,21 @@ Each mode is suited to a different kind of data: constants, registers, single va
 *Source (GfG): Addressing modes in 8086 microprocessor, 8086 Instruction Set, Program execution transfer instructions in 8086, Data transfer instructions in 8086 — https://www.geeksforgeeks.org/computer-organization-architecture/addressing-modes-8086-microprocessor/, https://www.geeksforgeeks.org/electronics-engineering/8086-instruction-set/, https://www.geeksforgeeks.org/program-execution-transfer-instructions-8086-microprocessor/, https://www.geeksforgeeks.org/data-transfer-instructions-8086-microprocessor/*
 
 **Previous MCQ questions:**
-- **START:MOV AX, BX একটি assembly language instruction এখানে MOV হলো-** *[BPSC Assistant Network Engineer 2019 CIT book 195 (ET: N/A)]*
-- **In which addressing mode, the effective address of the operand is generated by adding a constant value to the contents of the register?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 131 (ET: N/A)]*
-- **Consider the following program fragment in assembly language:** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 107 (ET: N/A)]*
-- **Which is the immediate addressing mode in an 8086 microprocessor?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CIT book 164 (ET: N/A)]*
-- **What is the difference between mnemonic codes & machine codes?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 CIT book 270 (ET: N/A)]*
+- **START:MOV AX, BX একটি assembly language instruction এখানে MOV হলো-** *[BPSC Assistant Network Engineer 2019 CMPCT 195 (ET: N/A)]*
+- **In which addressing mode, the effective address of the operand is generated by adding a constant value to the contents of the register?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CMPCT 131 (ET: N/A)]*
+- **Consider the following program fragment in assembly language:** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CMPCT 107 (ET: N/A)]*
+- **Which is the immediate addressing mode in an 8086 microprocessor?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 CMPCT 164 (ET: N/A)]*
+- **What is the difference between mnemonic codes & machine codes?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 CMPCT 270 (ET: N/A)]*
 
 **Previous Written questions:**
 - **(a) চয়ন করুন: (i) Propagation delay; (ii) Transmission delay;**
-- **Explain the difference between direct, immediate, and register addressing modes in the 8086 microprocessor.** *[Combined Bank Senior Officer (IT) 17.10.2025 CIT book 1424 (ET: E-Zone)]*
+- **Explain the difference between direct, immediate, and register addressing modes in the 8086 microprocessor.** *[Combined Bank Senior Officer (IT) 17.10.2025 CMPCT 1424 (ET: E-Zone)]*
 - **(খ) নিচের instruction দুটির মাঝে পার্থক্য লিখুন:** *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
-- **(b) Explain the operations of the following instructions: (i) ADC (ii) CMP (iii) JBE** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 CIT book 691 (ET: N/A)]*
-- **Assembly Language Instructions এর ক্ষেত্রে নিম্মোক্ত Instructions গুলোর কাজ লিখুন। ADC, XCHG, POP ও JNZ.** *[NWPGCL Assistant Manager(ICT) 2020 CIT book 1041 (ET: DPI)]*
-- **Write down four common rules of Assembly language. Write different type of hazard.** *[Sonali & Janata Bank Officer (IT/ICT) 2019 CIT book 1104 (ET: AUST)]*
-- **Describe addressing mode of 8086 microprocessors.** *[Bangladesh Bank Assistant Maintenance Engineer 2017 CIT book 1225-1226 (ET: N/A)]*
-- **Explain the instructions LDS, PUSHF, TEST and CLD.** *[Multiple Ministry Assistant Programmer 2017 CIT book 1235 (ET: N/A)]*
+- **(b) Explain the operations of the following instructions: (i) ADC (ii) CMP (iii) JBE** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 CMPCT 691 (ET: N/A)]*
+- **Assembly Language Instructions এর ক্ষেত্রে নিম্মোক্ত Instructions গুলোর কাজ লিখুন। ADC, XCHG, POP ও JNZ.** *[NWPGCL Assistant Manager(ICT) 2020 CMPCT 1041 (ET: DPI)]*
+- **Write down four common rules of Assembly language. Write different type of hazard.** *[Sonali & Janata Bank Officer (IT/ICT) 2019 CMPCT 1104 (ET: AUST)]*
+- **Describe addressing mode of 8086 microprocessors.** *[Bangladesh Bank Assistant Maintenance Engineer 2017 CMPCT 1225-1226 (ET: N/A)]*
+- **Explain the instructions LDS, PUSHF, TEST and CLD.** *[Multiple Ministry Assistant Programmer 2017 CMPCT 1235 (ET: N/A)]*
 
 ## Bus Architecture & Interfaces (Address, Data, Control, USB) (8, 4)
 
@@ -2020,20 +2020,20 @@ The address bus says *where*, the data bus carries *what*, and the control bus s
 *Source (GfG): What is a Computer Bus?, What is USB (Universal Serial Bus)?, Understanding USB Communication in Android Apps, Difference between North bridge and South bridge — https://www.geeksforgeeks.org/computer-organization-architecture/what-is-a-computer-bus/, https://www.geeksforgeeks.org/computer-networks/universal-serial-bus-usb/, https://www.geeksforgeeks.org/android/understanding-usb-communication-in-android-apps/, https://www.geeksforgeeks.org/computer-organization-architecture/difference-between-north-bridge-and-south-bridge/*
 
 **Previous MCQ questions:**
-- **The address bus flow in——** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 128 (ET: N/A)]*
-- **Communication path between a computer microprocessor and main memory is called:** *[Combined 2 Banks Senior Officer (IT) 2020 CIT book 172 (ET: N/A)]*
-- **Intel 8086 microprocessor এর বহিঃস্থ Address bus এর width কত bit হয়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CIT book 187 (ET: N/A)]*
-- **What is the Address bit for an 8-bit Microprocessor?** *[BREB Assistant Junior Engineer (IT) 2019 CIT book 218 (ET: N/A)]*
-- **Physical connection between Microprocessor Memory and other parts is called-** *[Sonali & Janata Bank Assistant Programmer 2018 CIT book 240 (ET: N/A)]*
-- **A single communication system that transfers and connects the data between major components inside a computer is-** *[Combined Bank Senior Officer (IT) 2018 CIT book 223 (ET: DU)]*
-- **USB stands for-** *[Combined Bank Senior Officer (IT) 2018 CIT book 224 (ET: DU)]*
-- **Which bus used to connect the monitor to the CPU?** *[Janata Bank Limited Assistant Engineer (IT) 2015 CIT book 261 (ET: N/A)]*
+- **The address bus flow in——** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CMPCT 128 (ET: N/A)]*
+- **Communication path between a computer microprocessor and main memory is called:** *[Combined 2 Banks Senior Officer (IT) 2020 CMPCT 172 (ET: N/A)]*
+- **Intel 8086 microprocessor এর বহিঃস্থ Address bus এর width কত bit হয়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CMPCT 187 (ET: N/A)]*
+- **What is the Address bit for an 8-bit Microprocessor?** *[BREB Assistant Junior Engineer (IT) 2019 CMPCT 218 (ET: N/A)]*
+- **Physical connection between Microprocessor Memory and other parts is called-** *[Sonali & Janata Bank Assistant Programmer 2018 CMPCT 240 (ET: N/A)]*
+- **A single communication system that transfers and connects the data between major components inside a computer is-** *[Combined Bank Senior Officer (IT) 2018 CMPCT 223 (ET: DU)]*
+- **USB stands for-** *[Combined Bank Senior Officer (IT) 2018 CMPCT 224 (ET: DU)]*
+- **Which bus used to connect the monitor to the CPU?** *[Janata Bank Limited Assistant Engineer (IT) 2015 CMPCT 261 (ET: N/A)]*
 
 **Previous Written questions:**
-- **Maximum three word complete this below section:** *[Bangladesh Submarine Cables PLC (BSCPLC) Assistant Manager (Engineering) 13.12.2024 CIT book 431 (ET: BUET)]*
-- **(খ) Typical মাইক্রোকম্পিউটারে কী কী বাস থাকে। একটি মাইক্রোপ্রসেসর এর সাথে RAM, ROM এবং I/O এর কানেকশন বাস এর মাধ্যমে দেখাও।** *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 CIT book 777 (ET: N/A)]*
-- **(ক) System bus কী? বিভিন্ন প্রকার System bus সম্পর্কে সচিত্র আলোচনা করুন।** *[16th NTRCA Lecturer (ICT) (CSE): 2019 CIT book 1076 (ET: N/A)]*
-- **Write down the necessary components of a USB bus with block diagram.** *[ICT Ministry Assistant Programmer 2017 CIT book 1237 (ET: N/A)]*
+- **Maximum three word complete this below section:** *[Bangladesh Submarine Cables PLC (BSCPLC) Assistant Manager (Engineering) 13.12.2024 CMPCT 431 (ET: BUET)]*
+- **(খ) Typical মাইক্রোকম্পিউটারে কী কী বাস থাকে। একটি মাইক্রোপ্রসেসর এর সাথে RAM, ROM এবং I/O এর কানেকশন বাস এর মাধ্যমে দেখাও।** *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 CMPCT 777 (ET: N/A)]*
+- **(ক) System bus কী? বিভিন্ন প্রকার System bus সম্পর্কে সচিত্র আলোচনা করুন।** *[16th NTRCA Lecturer (ICT) (CSE): 2019 CMPCT 1076 (ET: N/A)]*
+- **Write down the necessary components of a USB bus with block diagram.** *[ICT Ministry Assistant Programmer 2017 CMPCT 1237 (ET: N/A)]*
 
 ## Microprocessor Fundamentals & Microcontroller (1, 9)
 
@@ -2225,18 +2225,18 @@ The microprocessor needs everything else wired in separately; the microcontrolle
 *Source (GfG): What's difference between Microcontroller (µC) and Microprocessor (µP)?, Introduction of Microprocessor, Evolution of Microprocessors — https://www.geeksforgeeks.org/electronics-engineering/whats-difference-between-microcontoller-%c2%b5c-and-microprocessor-%c2%b5p/, https://www.geeksforgeeks.org/electronics-engineering/introduction-of-microprocessor/, https://www.geeksforgeeks.org/computer-organization-architecture/evolution-of-microprocessors/*
 
 **Previous MCQ questions:**
-- **A hardware device that is capable of executing a sequence of instructions is known as:** *[BREB Assistant Junior Engineer (IT) 2019 CIT book 217 (ET: N/A)]*
+- **A hardware device that is capable of executing a sequence of instructions is known as:** *[BREB Assistant Junior Engineer (IT) 2019 CMPCT 217 (ET: N/A)]*
 
 **Previous Written questions:**
-- **ছোট প্রসেসরের (Microprocessor) কাজ এক নজরে এবং কী কী?** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CIT book 1464 (ET: N/A)]*
-- **What is Microprocessor?** *[BARI Assistant Maintenance Engineer 26.08.2022 CIT book 702 (ET: N/A)]*
-- **Microprocessor কি? এর আবিষ্কারে তথ্য ও যোগাযোগ প্রযুক্তিতে কি ধরনের অগ্রগতি সাধিত হয়েছে ব্যাখ্যা করুন।** *[DMLC Assistant Teacher (ICT) 2021 CIT book 827 (ET: N/A)]*
-- **What is Microprocessor? Explain basic component of Microprocessor.** *[SPCBL Assistant Maintenance Engineer 20.11.2021 CIT book 868-869 (ET: N/A)]*
-- **What exactly is a microcontroller? What distinguishes a microprocessor from a microcontroller? Mention the differences between RISC and CISC microprocessors.** *[Combined Bank Senior Officer (IT) 17.05.2024 CIT book 323 (ET: BIBM)]*
+- **ছোট প্রসেসরের (Microprocessor) কাজ এক নজরে এবং কী কী?** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CMPCT 1464 (ET: N/A)]*
+- **What is Microprocessor?** *[BARI Assistant Maintenance Engineer 26.08.2022 CMPCT 702 (ET: N/A)]*
+- **Microprocessor কি? এর আবিষ্কারে তথ্য ও যোগাযোগ প্রযুক্তিতে কি ধরনের অগ্রগতি সাধিত হয়েছে ব্যাখ্যা করুন।** *[DMLC Assistant Teacher (ICT) 2021 CMPCT 827 (ET: N/A)]*
+- **What is Microprocessor? Explain basic component of Microprocessor.** *[SPCBL Assistant Maintenance Engineer 20.11.2021 CMPCT 868-869 (ET: N/A)]*
+- **What exactly is a microcontroller? What distinguishes a microprocessor from a microcontroller? Mention the differences between RISC and CISC microprocessors.** *[Combined Bank Senior Officer (IT) 17.05.2024 CMPCT 323 (ET: BIBM)]*
 - **(ক) Microprocessor এবং Microcontroller এর মাঝে দুইটি পার্থক্য লিখুন।** *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
-- **Difference between Microprocessor and Microcontroller.** *[SPCBL Assistant Maintenance Engineer 20.11.2021 CIT book 870 (ET: N/A)]*
-- **Microcontroller এবং Microprocessor এর মধ্যে Hardware Related পার্থক্য গুলো লিখুন।** *[NWPGCL Assistant Manager(ICT) 2020 CIT book 1041 (ET: DPI)]*
-- **Difference between microprocessor and micro-controller.** *[Multiple Ministry Assistant Programmer 2017 CIT book 1233 (ET: N/A)]*
+- **Difference between Microprocessor and Microcontroller.** *[SPCBL Assistant Maintenance Engineer 20.11.2021 CMPCT 870 (ET: N/A)]*
+- **Microcontroller এবং Microprocessor এর মধ্যে Hardware Related পার্থক্য গুলো লিখুন।** *[NWPGCL Assistant Manager(ICT) 2020 CMPCT 1041 (ET: DPI)]*
+- **Difference between microprocessor and micro-controller.** *[Multiple Ministry Assistant Programmer 2017 CMPCT 1233 (ET: N/A)]*
 
 ## Instruction Pipelining & Hazards (1, 9)
 
@@ -2456,18 +2456,18 @@ Each stage hands its work to the next while starting on a new instruction itself
 *Source (GfG): Basics of Pipelining, Pipeline Hazards, Execution and Throughput (Pipelining Set 1), Superscalar Architecture, What is Pentium? — https://www.geeksforgeeks.org/computer-organization-architecture/basics-of-pipelining/, https://www.geeksforgeeks.org/computer-organization-architecture/pipeline-hazards/, https://www.geeksforgeeks.org/computer-organization-architecture/computer-organization-and-architecture-pipelining-set-1-execution-stages-and-throughput/, https://www.geeksforgeeks.org/computer-organization-architecture/superscalar-architecture/, https://www.geeksforgeeks.org/computer-organization-architecture/what-is-pentium/*
 
 **Previous MCQ questions:**
-- **Which is not pipeline hazard?** *[Combined 2 Banks Senior Officer (IT) 2020 CIT book 173 (ET: N/A)]*
+- **Which is not pipeline hazard?** *[Combined 2 Banks Senior Officer (IT) 2020 CMPCT 173 (ET: N/A)]*
 
 **Previous Written questions:**
 - **Why do modern processor designs favor a multi-stage pipelined approach over a single-cycle implementation?** [SO IT 25-07-2026]
-- **Write down the names of different stages of instruction pipelining in a multi-cycle datapath architecture. What is a data-hazard in a pipelined datapath?** *[BPSC (Ministry) Network/Website Manager (CSE) 21.05.2025 CIT book 1340 (ET: N/A)]*
-- **(c) Fill in the gaps RISC or CISC:** *[Titas Gas Assistant Engineer (CSE) 24.05.2024 CIT book 416 (ET: BUET)]*
-- **Difference between mutliprocessor system and multi computer system, Explain Shared memory; discuss the two schemes to maintain cache coherence. What is pipelining? Explain the 4 stages of the pipeline.** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 CIT book 299 (ET: BIBM)]*
+- **Write down the names of different stages of instruction pipelining in a multi-cycle datapath architecture. What is a data-hazard in a pipelined datapath?** *[BPSC (Ministry) Network/Website Manager (CSE) 21.05.2025 CMPCT 1340 (ET: N/A)]*
+- **(c) Fill in the gaps RISC or CISC:** *[Titas Gas Assistant Engineer (CSE) 24.05.2024 CMPCT 416 (ET: BUET)]*
+- **Difference between mutliprocessor system and multi computer system, Explain Shared memory; discuss the two schemes to maintain cache coherence. What is pipelining? Explain the 4 stages of the pipeline.** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 CMPCT 299 (ET: BIBM)]*
 - **6.1 Why do modern processor designs favor a multi-stage pipelined approach over a single-cycle implementation?** *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)]*
-- **How computer Architecture is characterized. What are the 5 stages of the DLX pipeline?** *[Bangladesh Bank Assistant Maintenance Engineer 2019 CIT book 1049-1050 (ET: BUET)]*
-- **“Pentium processor has a superscalar architecture.” Explain the meaning of statement.** *[Multiple Ministry Assistant Programmer 2017 CIT book 1233 (ET: N/A)]*
-- **Using pipeline calculate the value of fetch and execution cycle.** *[BTCL Assistant Manager (Technical) 2017 CIT book 1255 (ET: N/A)]*
-- **What is pipelining? What is opcode and operand in machine code? Explain snooping cache.** *[Bangladesh Bank Assistant Maintenance Engineer 2011 CIT book 1277 (ET: N/A)]*
+- **How computer Architecture is characterized. What are the 5 stages of the DLX pipeline?** *[Bangladesh Bank Assistant Maintenance Engineer 2019 CMPCT 1049-1050 (ET: BUET)]*
+- **“Pentium processor has a superscalar architecture.” Explain the meaning of statement.** *[Multiple Ministry Assistant Programmer 2017 CMPCT 1233 (ET: N/A)]*
+- **Using pipeline calculate the value of fetch and execution cycle.** *[BTCL Assistant Manager (Technical) 2017 CMPCT 1255 (ET: N/A)]*
+- **What is pipelining? What is opcode and operand in machine code? Explain snooping cache.** *[Bangladesh Bank Assistant Maintenance Engineer 2011 CMPCT 1277 (ET: N/A)]*
 
 ## CPU Performance & Instruction Cycle (3, 6)
 
@@ -2674,17 +2674,17 @@ This fetch-decode-execute loop is the CPU's basic heartbeat, and CPU performance
 *Source (GfG): Primary Instruction Cycles, Cycles Per Instruction (CPI) — https://www.geeksforgeeks.org/computer-organization-architecture/different-instruction-cycles/, https://www.geeksforgeeks.org/computer-organization-architecture/cycles-per-instruction-cpi/ (interrupt/indirect cycle diagram, T-states and MIPS/Amdahl examples follow standard textbook formulas: not from GfG)*
 
 **Previous MCQ questions:**
-- **Suppose, the operating clock frequency of a typical CPU is 700 MHz and the number of clocks required for execution of three different instruction types are 4, 8, and 10. If the corresponding appearance rate of the instructions are 30%, 60% and 10%, respectively, how many MIPS does this CPU perform?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 CIT book 186 (ET: N/A)]*
-- **The processor reads an instruction from memory is called:** *[Combined 2 Banks Senior Officer (IT) 2020 CIT book 173 (ET: N/A)]*
-- **CPU fetches the instruction from memory according to value of-** *[Combined 3 Bank Assistant Programmer 2018 CIT book 231 (ET: N/A)]*
+- **Suppose, the operating clock frequency of a typical CPU is 700 MHz and the number of clocks required for execution of three different instruction types are 4, 8, and 10. If the corresponding appearance rate of the instructions are 30%, 60% and 10%, respectively, how many MIPS does this CPU perform?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 CMPCT 186 (ET: N/A)]*
+- **The processor reads an instruction from memory is called:** *[Combined 2 Banks Senior Officer (IT) 2020 CMPCT 173 (ET: N/A)]*
+- **CPU fetches the instruction from memory according to value of-** *[Combined 3 Bank Assistant Programmer 2018 CMPCT 231 (ET: N/A)]*
 
 **Previous Written questions:**
-- **There was a CPU cycle math** *[PGCB Assistant Engineer (CSE) 17.05.2024 CIT book 400 (ET: BUET)]*
+- **There was a CPU cycle math** *[PGCB Assistant Engineer (CSE) 17.05.2024 CMPCT 400 (ET: BUET)]*
 - **(খ) Clock cycle কী? একটি মাইক্রো-প্রসেসরের speed 3.5 GHz বলতে কী বোঝায়?** *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
-- **A program (or a program task) takes 1 billion instructions to execute on a processor running at 2 GHz. Suppose also that 50% of the instructions execute in 3 clock cycles, 30% execute in 4 clock cycles, and 20% execute in 5 clock cycles. What is the execution time for the program or task?** *[RAKUB Programmer (PO) 12.10.2021 CIT book 847 (ET: N/A)]*
-- **Operating system math: clock frequency 700MHz.** *[RAKUB Programmer (PO) 12.10.2021 CIT book 852 (ET: N/A)]*
-- **Computer A has 3.2GHz processing speed and it has 2.0 clock speeds in a program and at the same program Computer B has 2.4 GHz processing speed with 1.2 clock speed. Which computer will run faster and how much faster?** *[DESCO Assistant Engineer (CSE) 2019 CIT book 1118-1119 (ET: BUET)]*
-- **Write down factor of microprocessor speed?** *[BREB Assistant Hardware & Network Engineer 2019 CIT book 1124-1125 (ET: BREB)]*
+- **A program (or a program task) takes 1 billion instructions to execute on a processor running at 2 GHz. Suppose also that 50% of the instructions execute in 3 clock cycles, 30% execute in 4 clock cycles, and 20% execute in 5 clock cycles. What is the execution time for the program or task?** *[RAKUB Programmer (PO) 12.10.2021 CMPCT 847 (ET: N/A)]*
+- **Operating system math: clock frequency 700MHz.** *[RAKUB Programmer (PO) 12.10.2021 CMPCT 852 (ET: N/A)]*
+- **Computer A has 3.2GHz processing speed and it has 2.0 clock speeds in a program and at the same program Computer B has 2.4 GHz processing speed with 1.2 clock speed. Which computer will run faster and how much faster?** *[DESCO Assistant Engineer (CSE) 2019 CMPCT 1118-1119 (ET: BUET)]*
+- **Write down factor of microprocessor speed?** *[BREB Assistant Hardware & Network Engineer 2019 CMPCT 1124-1125 (ET: BREB)]*
 
 ## Multi-Core, Hyper-Threading & Processor Generations (3, 5)
 
@@ -2867,16 +2867,16 @@ Two physical cores, each split into two logical threads by Hyper-Threading — f
 *Source (GfG): What is Hyper-Threading?, Difference between MultiCore and MultiProcessor System, What are Threads in Computer Processor or CPU? — https://www.geeksforgeeks.org/operating-systems/what-is-hyper-threading/, https://www.geeksforgeeks.org/operating-systems/difference-between-multicore-and-multiprocessor-system/, https://www.geeksforgeeks.org/operating-systems/what-are-threads-in-computer-processor-or-cpu/ (Intel model-number suffixes, code names and i5 vs i7 table: not from GfG)*
 
 **Previous MCQ questions:**
-- **Which one is the 7$^{th}$ Generation intel processor?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CIT book 158 (ET: N/A)]*
-- **Ice Lake CPU is intel’s code name for the processor of:** *[Combined 2 Banks Senior Officer (IT) 2020 CIT book 172 (ET: N/A)]*
-- **In core i7-8650U processor, here U means:** *[Combined 2 Banks Senior Officer (IT) 2020 CIT book 173 (ET: N/A)]*
+- **Which one is the 7$^{th}$ Generation intel processor?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CMPCT 158 (ET: N/A)]*
+- **Ice Lake CPU is intel’s code name for the processor of:** *[Combined 2 Banks Senior Officer (IT) 2020 CMPCT 172 (ET: N/A)]*
+- **In core i7-8650U processor, here U means:** *[Combined 2 Banks Senior Officer (IT) 2020 CMPCT 173 (ET: N/A)]*
 
 **Previous Written questions:**
-- **Core vs thread in networking?** *[National Legal Aid Services Organization Assistant Maintenance Engineer 18.10.2025 CIT book 1450 (ET: N/A)]*
-- **Core i5 and i7 Microprocessor এর মধ্যে হার্ডওয়্যারগত মূল পার্থক্য কী?** *[DESCO Sub-Assistant Engineer (CSE) 16.09.2022 CIT book 698 (ET: DPI)]*
-- **What is Hyper threading? What is the use of it?** *[BOF Assistant Programmer 2022 CIT book 733 (ET: MIST)]*
-- **Now a day, core i3, i5, i7 and i9 CPUs are aavailable. The higher the number is that means powerful processor. What is hyper threading? What does 2 core and 4 thread means?** *[BTRC Assistant Director (Technical) 2021 CIT book 808 (ET: IBA)]*
-- **১৩. Core i7 জেনারেশন এর প্রসেসর এর উদাহরণ লিখ?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CIT book 942 (ET: N/A)]*
+- **Core vs thread in networking?** *[National Legal Aid Services Organization Assistant Maintenance Engineer 18.10.2025 CMPCT 1450 (ET: N/A)]*
+- **Core i5 and i7 Microprocessor এর মধ্যে হার্ডওয়্যারগত মূল পার্থক্য কী?** *[DESCO Sub-Assistant Engineer (CSE) 16.09.2022 CMPCT 698 (ET: DPI)]*
+- **What is Hyper threading? What is the use of it?** *[BOF Assistant Programmer 2022 CMPCT 733 (ET: MIST)]*
+- **Now a day, core i3, i5, i7 and i9 CPUs are aavailable. The higher the number is that means powerful processor. What is hyper threading? What does 2 core and 4 thread means?** *[BTRC Assistant Director (Technical) 2021 CMPCT 808 (ET: IBA)]*
+- **১৩. Core i7 জেনারেশন এর প্রসেসর এর উদাহরণ লিখ?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CMPCT 942 (ET: N/A)]*
 
 ## RISC vs CISC Architecture (2, 4)
 
@@ -3035,14 +3035,14 @@ The two philosophies made opposite bets about where to put the complexity — RI
 *Source (GfG): RISC vs CISC, Difference between RISC and CISC Processor (Set 2) — https://www.geeksforgeeks.org/computer-organization-architecture/computer-organization-risc-and-cisc/, https://www.geeksforgeeks.org/difference-between-risc-and-cisc-processor-set-2/*
 
 **Previous MCQ questions:**
-- **Compared to CISC and RISC, processors (at the same clock) are -----** *[Combined Bank Maintenance Engineer 2018 CIT book 227 (ET: N/A)], [Sonali Bank Limited Assistant Engineer (IT) 2016 CIT book 249 (ET: N/A)]*
-- **At the same clock speed compared to CISC, RISC processor works ________.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 CIT book 261 (ET: N/A)]*
+- **Compared to CISC and RISC, processors (at the same clock) are -----** *[Combined Bank Maintenance Engineer 2018 CMPCT 227 (ET: N/A)], [Sonali Bank Limited Assistant Engineer (IT) 2016 CMPCT 249 (ET: N/A)]*
+- **At the same clock speed compared to CISC, RISC processor works ________.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 CMPCT 261 (ET: N/A)]*
 
 **Previous Written questions:**
-- **RISC stand for __________? Write two characteristics of it's?** *[BARI Assistant Maintenance Engineer 10.05.2024 CIT book 1462 (ET: N/A)]*
-- **Difference between RISC and CISC.** *[NPCBL Executive Trainee (IT) 2022 CIT book 644 (ET: BUET)]*
-- **(ক) CISC and RISC processor বলতে কি বোঝেন?** *[16th NTRCA Lecturer (ICT) (CSE): 2019 CIT book 1072 (ET: N/A)]*
-- **What is CISC and RISC?** *[BREB Assistant Hardware & Network Engineer 2019 CIT book 1124 (ET: BREB)]*
+- **RISC stand for __________? Write two characteristics of it's?** *[BARI Assistant Maintenance Engineer 10.05.2024 CMPCT 1462 (ET: N/A)]*
+- **Difference between RISC and CISC.** *[NPCBL Executive Trainee (IT) 2022 CMPCT 644 (ET: BUET)]*
+- **(ক) CISC and RISC processor বলতে কি বোঝেন?** *[16th NTRCA Lecturer (ICT) (CSE): 2019 CMPCT 1072 (ET: N/A)]*
+- **What is CISC and RISC?** *[BREB Assistant Hardware & Network Engineer 2019 CMPCT 1124 (ET: BREB)]*
 
 ## I/O & Peripheral Interfacing (DMA, PPI, SPI) (2, 3)
 
@@ -3249,13 +3249,13 @@ Once the CPU hands over the bus, the DMA controller moves the whole block on its
 *Source (GfG): Direct Memory Access (DMA) Controller in Computer Architecture, Programmable peripheral interface 8255, Memory Mapped I/O and Isolated I/O, What is Serial Peripheral Interface (SPI)?, Serial vs Parallel Communication in Microprocessor — https://www.geeksforgeeks.org/computer-organization-architecture/direct-memory-access-dma-controller-in-computer-architecture/, https://www.geeksforgeeks.org/programmable-peripheral-interface-8255/, https://www.geeksforgeeks.org/computer-organization-architecture/memory-mapped-i-o-and-isolated-i-o/, https://www.geeksforgeeks.org/electronics-engineering/what-is-serial-peripheral-interface-spi/, https://www.geeksforgeeks.org/electronics-engineering/serial-vs-parallel-communication-in-microprocessor/*
 
 **Previous MCQ questions:**
-- **Which feature is not applicable for memory mapped I/O?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CIT book 127 (ET: N/A)]*
-- **In a memory-mapped I/O system, which one is not present?** *[BTRC Sub-Assistant Director (Tech.) 2021 CIT book 148 (ET: IBA)]*
+- **Which feature is not applicable for memory mapped I/O?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / AE (IT)/ AME 25.10.2021 CMPCT 127 (ET: N/A)]*
+- **In a memory-mapped I/O system, which one is not present?** *[BTRC Sub-Assistant Director (Tech.) 2021 CMPCT 148 (ET: IBA)]*
 
 **Previous Written questions:**
-- **Explain the necessary steps to communicate through a programmable peripheral interfacing device (8255 Microprocessor).** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 CIT book 672 (ET: N/A)]*
-- **(b) What is DMA? Why it is used for high-speed I/O devices?** *[BPSC Assistant Maintenance Engineer (ICT) 2020 CIT book 1025-1026 (ET: N/A)]*
-- **What is SPI (Serial Peripheral Interface)? What are the advantages over parallel interface?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 CIT book 1276 (ET: N/A)]*
+- **Explain the necessary steps to communicate through a programmable peripheral interfacing device (8255 Microprocessor).** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 CMPCT 672 (ET: N/A)]*
+- **(b) What is DMA? Why it is used for high-speed I/O devices?** *[BPSC Assistant Maintenance Engineer (ICT) 2020 CMPCT 1025-1026 (ET: N/A)]*
+- **What is SPI (Serial Peripheral Interface)? What are the advantages over parallel interface?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 CMPCT 1276 (ET: N/A)]*
 
 ## Bit-Width & Speed Comparisons (32-bit vs 64-bit) (1, 3)
 
@@ -3489,12 +3489,12 @@ IC = 2 × 10^9, CPI = 1.5, clock = 3 GHz. Time = (2 × 10^9 × 1.5) / (3 × 10^9
 *Source (GfG): Difference Between 32-bit and 64-bit Operating Systems — https://www.geeksforgeeks.org/operating-systems/32-bit-vs-64-bit-operating-systems/ ; Clock Speed — https://www.geeksforgeeks.org/computer-organization-architecture/clock-speed/ ; Comparing Intel i3, i5 and i7 — https://www.geeksforgeeks.org/techtips/comparing-intel-i3-i5-i7-processors/ ; Instruction Word Size in Microprocessor — https://www.geeksforgeeks.org/computer-organization-architecture/instruction-word-size-in-microprocessor/ ; Performance of Computer — https://www.geeksforgeeks.org/computer-organization-architecture/computer-organization-performance-of-computer/*
 
 **Previous MCQ questions:**
-- **The word length of a computer is measured in-** *[Bangladesh Bank Assistant Director (IT) 2016 CIT book 241 (ET: N/A)]*
+- **The word length of a computer is measured in-** *[Bangladesh Bank Assistant Director (IT) 2016 CMPCT 241 (ET: N/A)]*
 
 **Previous Written questions:**
-- **Discuss the factors that affect the Speed of a CPU.** *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 CIT book 541 (ET: MIST)]*
-- **Difference between 32 bit Microprocessor and 64 bit Microprocessor with example. What is the meaning of 2.40GHz Microprocessor? Differentiate among Core Intel i3, i5 and i7 processor. Why do you prefer SSD instead of HD?** *[Combined Bank Senior Officer (IT) 13.10.2023 CIT book 508 (ET: MIST)]*
-- **8-bit microprocessor and 16-bit microprocessor write the data and address widths?** *[PGCB Assistant Engineer (CSE) 30.09.2021 CIT book 864 (ET: BUET)]*
+- **Discuss the factors that affect the Speed of a CPU.** *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 CMPCT 541 (ET: MIST)]*
+- **Difference between 32 bit Microprocessor and 64 bit Microprocessor with example. What is the meaning of 2.40GHz Microprocessor? Differentiate among Core Intel i3, i5 and i7 processor. Why do you prefer SSD instead of HD?** *[Combined Bank Senior Officer (IT) 13.10.2023 CMPCT 508 (ET: MIST)]*
+- **8-bit microprocessor and 16-bit microprocessor write the data and address widths?** *[PGCB Assistant Engineer (CSE) 30.09.2021 CMPCT 864 (ET: BUET)]*
 
 ## GPU Architecture (0, 3)
 
@@ -3629,9 +3629,9 @@ Trend (GfG): unified chips like **Apple M-series** combine CPU, GPU and NPU on o
 *Source (GfG): CPU vs GPU — https://www.geeksforgeeks.org/computer-organization-architecture/difference-between-cpu-and-gpu/ ; What is a Graphics Processing Unit (GPU)? — https://www.geeksforgeeks.org/what-is-a-graphics-processing-unit/ ; APU vs CPU vs GPU vs NPU — https://www.geeksforgeeks.org/techtips/apu-cpu-gpu-npu-differences/*
 
 **Previous Written questions:**
-- **b) Compare and contrast between CPU and GPU.** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CIT book 1342 (ET: N/A)]*
-- **GPU stands for __________?** *[BARI Assistant Maintenance Engineer 10.05.2024 CIT book 1461 (ET: N/A)]*
-- **What is the function of GPU?** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CIT book 676 (ET: N/A)]*
+- **b) Compare and contrast between CPU and GPU.** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CMPCT 1342 (ET: N/A)]*
+- **GPU stands for __________?** *[BARI Assistant Maintenance Engineer 10.05.2024 CMPCT 1461 (ET: N/A)]*
+- **What is the function of GPU?** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 676 (ET: N/A)]*
 
 ## 8086/8088 Architecture (1, 2)
 
@@ -3816,11 +3816,11 @@ The BIU works ahead of the EU, so fetching the next instruction overlaps with ex
 *Source (GfG): Architecture of 8086, Differences between 8085 and 8086 microprocessor — https://www.geeksforgeeks.org/computer-organization-architecture/architecture-of-8086/, https://www.geeksforgeeks.org/computer-organization-architecture/differences-8085-8086-microprocessor/ ; Differences between 8086 and 8088 — https://www.geeksforgeeks.org/differences-8086-8088-microprocessors/ ; Flag register of 8086 — https://www.geeksforgeeks.org/computer-organization-architecture/flag-register-8086-microprocessor/*
 
 **Previous MCQ questions:**
-- **Intel 8086 মাইক্রোপ্রসেসর কত বিট রেজিস্টার থাকে?** *[BPSC Assistant Network Engineer 2019 CIT book 194 (ET: N/A)]*
+- **Intel 8086 মাইক্রোপ্রসেসর কত বিট রেজিস্টার থাকে?** *[BPSC Assistant Network Engineer 2019 CMPCT 194 (ET: N/A)]*
 
 **Previous Written questions:**
-- **8086 microprocessor সম্বলিত একটি ডায়াগ্রাম বা ফিগার হতে ২টি পার্ট এর নাম উল্লেখ কর?** *[BTCL Junior Assistant Manager 2022 CIT book 640 (ET: BUET)]*
-- **What are the difference between 8086 and 8088 microprocessors? Mention the flags of 8086 micriprocessor.** *[Bangladesh Bank Assistant Maintenance Engineer 2011 CIT book 1273-1275 (ET: N/A)]*
+- **8086 microprocessor সম্বলিত একটি ডায়াগ্রাম বা ফিগার হতে ২টি পার্ট এর নাম উল্লেখ কর?** *[BTCL Junior Assistant Manager 2022 CMPCT 640 (ET: BUET)]*
+- **What are the difference between 8086 and 8088 microprocessors? Mention the flags of 8086 micriprocessor.** *[Bangladesh Bank Assistant Maintenance Engineer 2011 CMPCT 1273-1275 (ET: N/A)]*
 
 ## 8085 Microprocessor & Edge Computing (0, 3)
 
@@ -4043,8 +4043,8 @@ Most of the raw data never leaves the edge node — only the useful conclusions 
 
 **Previous Written questions:**
 - **(a) Edge Computing এর ধারণা সংক্ষেপে ব্যাখ্যা করুন।**
-- **Intel 8085 ও Intel 8086 Microprocessor-এর সর্বোচ্চ ফিজিক্যাল মেমোরি ক্যাপাসিটি কত এবং কেন?** *[DESCO Sub-Assistant Engineer (CSE) 16.09.2022 CIT book 697 (ET: DPI)]*
-- **What is the difference between 8-bit (8085) and 16-bit (8086) microprocessor?** *[PGCB Sub-Assistant Engineer (CSE) 30.09.2021 CIT book 865-866 (ET: BUET)]*
+- **Intel 8085 ও Intel 8086 Microprocessor-এর সর্বোচ্চ ফিজিক্যাল মেমোরি ক্যাপাসিটি কত এবং কেন?** *[DESCO Sub-Assistant Engineer (CSE) 16.09.2022 CMPCT 697 (ET: DPI)]*
+- **What is the difference between 8-bit (8085) and 16-bit (8086) microprocessor?** *[PGCB Sub-Assistant Engineer (CSE) 30.09.2021 CMPCT 865-866 (ET: BUET)]*
 
 ## Interrupts & Interrupt Handling (8259 PIC) (0, 0)
 

@@ -239,20 +239,20 @@ ML has three main branches. The branch depends on what feedback the learner gets
 *Source (GfG): supervised-vs-reinforcement-vs-unsupervised, what-is-reinforcement-learning, types-of-machine-learning, collaborative-learning-federated-learning, KDD Process in Data Mining — https://www.geeksforgeeks.org/machine-learning/supervised-vs-reinforcement-vs-unsupervised/, https://www.geeksforgeeks.org/machine-learning/what-is-reinforcement-learning/, https://www.geeksforgeeks.org/dbms/kdd-process-in-data-mining/. Fruit analogy, Q-learning numeric example, scikit-learn code, on/off-policy note and the RL/DL/FL table layout are (not from GfG).*
 
 **Previous MCQ questions:**
-- **What is the main goal of reinforcement learning?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 13 (ET: BIBM)]*
-- **If the class levels of training data set are unknown in machine learning, then it is called:** *[Combined 2 Banks Senior Officer (IT) 2020 CIT book 172 (ET: N/A)]*
+- **What is the main goal of reinforcement learning?** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 13 (ET: BIBM)]*
+- **If the class levels of training data set are unknown in machine learning, then it is called:** *[Combined 2 Banks Senior Officer (IT) 2020 CMPCT 172 (ET: N/A)]*
 
 **Previous Written questions:**
-- **(a) Describe the following terms: 3** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [BTBX it book 69]]*
-- **What is the difference between Supervised and Unsupervised learning?** *[Dhaka Power Distribution Company (DPDC) Post: Junior Assistant Manager Exam Taker: BUET Date: 27.06.2025 [BTBX it book 82]]*
-- **(a) Describe the following terms:** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CIT book 1353 (ET: N/A)]*
-- **a) Define the term "Data Mining". Explain supervised and unsupervised classification with suitable example.** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CIT book 1345 (ET: N/A)]*
-- **Briefly explain supervised learning, unsupervised learning & reinforcement learning.** *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 CIT book 1341 (ET: N/A)]*
-- **(b) What is the difference between supervised and unsupervised learning? Explain with examples.** *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 CIT book 887 (ET: N/A)], [SGFL Assistant General Engineer 2021 CIT book 936 (ET: BUET)], [DPDC Junior Assistant Manager (JAM) 27.06.2025 CIT book 1440 (ET: BUET)]*
-- **Given some features of diabetic patient dataset with some labeled data. From this it can be predict whether this patient is diabetic or not. Is this supervised learning or unsupervised learning problem. Explain in one sentence.** *[Bangladesh Submarine Cables PLC (BSCPLC) Assistant Manager (Engineering) 13.12.2024 CIT book 433 (ET: BUET)]*
-- **What is machine learning? Differentiate among supervised learning vs unsupervised learning vs reinforcement learning.** *[Combined Bank Senior Officer (IT) 17.05.2024 CIT book 339 (ET: BIBM)]*
-- **Explain the concepts of Reinforcement Learning (RL), Deep Learning (DL), and Federated Learning (FL) in the context of Machine Learning. Briefly describe how each approach differs in its learning mechanism, data usage, and real-world applications.** *[Combined Bank Senior Officer (IT) 17.10.2025 CIT book 1427 (ET: E-Zone)]*
-- **Explain reinforcement learning in the field of Machine Learning?** *[BTCL Assistant Manager (Technical) 2023 CIT book 593 (ET: BUET)]*
+- **(a) Describe the following terms: 3** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [BTBX 69]]*
+- **What is the difference between Supervised and Unsupervised learning?** *[Dhaka Power Distribution Company (DPDC) Post: Junior Assistant Manager Exam Taker: BUET Date: 27.06.2025 [BTBX 82]]*
+- **(a) Describe the following terms:** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CMPCT 1353 (ET: N/A)]*
+- **a) Define the term "Data Mining". Explain supervised and unsupervised classification with suitable example.** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CMPCT 1345 (ET: N/A)]*
+- **Briefly explain supervised learning, unsupervised learning & reinforcement learning.** *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 CMPCT 1341 (ET: N/A)]*
+- **(b) What is the difference between supervised and unsupervised learning? Explain with examples.** *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 CMPCT 887 (ET: N/A)], [SGFL Assistant General Engineer 2021 CMPCT 936 (ET: BUET)], [DPDC Junior Assistant Manager (JAM) 27.06.2025 CMPCT 1440 (ET: BUET)]*
+- **Given some features of diabetic patient dataset with some labeled data. From this it can be predict whether this patient is diabetic or not. Is this supervised learning or unsupervised learning problem. Explain in one sentence.** *[Bangladesh Submarine Cables PLC (BSCPLC) Assistant Manager (Engineering) 13.12.2024 CMPCT 433 (ET: BUET)]*
+- **What is machine learning? Differentiate among supervised learning vs unsupervised learning vs reinforcement learning.** *[Combined Bank Senior Officer (IT) 17.05.2024 CMPCT 339 (ET: BIBM)]*
+- **Explain the concepts of Reinforcement Learning (RL), Deep Learning (DL), and Federated Learning (FL) in the context of Machine Learning. Briefly describe how each approach differs in its learning mechanism, data usage, and real-world applications.** *[Combined Bank Senior Officer (IT) 17.10.2025 CMPCT 1427 (ET: E-Zone)]*
+- **Explain reinforcement learning in the field of Machine Learning?** *[BTCL Assistant Manager (Technical) 2023 CMPCT 593 (ET: BUET)]*
 
 ## Neural Networks & Deep Learning (ANN, Activation, CNN, RNN, LSTM) (2, 9)
 
@@ -451,19 +451,19 @@ Data goes forward to make a prediction. The error goes backward to fix the weigh
 *Source (GfG): artificial-neural-networks-and-its-applications, types-of-neural-networks, activation-functions-neural-networks, deep-learning-introduction-to-long-short-term-memory, difference-between-machine-learning-and-deep-learning, introduction-deep-learning, introduction-convolution-neural-network — https://www.geeksforgeeks.org/deep-learning/artificial-neural-networks-and-its-applications/, https://www.geeksforgeeks.org/machine-learning/activation-functions-neural-networks/, https://www.geeksforgeeks.org/deep-learning/introduction-convolution-neural-network/. Biological table, worked neuron/softmax/AND examples, conv output-size formula, RNN equation, GRU table and Rosenblatt credit are (not from GfG).*
 
 **Previous MCQ questions:**
-- **What s the axon of neural network do?** *[BCC Assistant Programmer 11.11.2023 CIT book 36 (ET: N/A)]*
-- **Which of the following neural networks uses supervised learning?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 106 (ET: N/A)]*
+- **What s the axon of neural network do?** *[BCC Assistant Programmer 11.11.2023 CMPCT 36 (ET: N/A)]*
+- **Which of the following neural networks uses supervised learning?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CMPCT 106 (ET: N/A)]*
 
 **Previous Written questions:**
-- **(c) What is activation function in Deep Neural Network? What is the usability of this?** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [BTBX it book 70]]*
-- **(c) What is activation function in Deep Neural Network? What is the usability of this?** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CIT book 1353 (ET: N/A)]*
-- **What does the axon of neural network do?** *[BCC Assistant Programmer 11.11.2023 CIT book 546 (ET: N/A)]*
-- **Write difference between machine learning and deep learning.** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CIT book 681 (ET: N/A)]*
-- **What is Deep learning?** *[BARC Data Entry Officer 10.09.2022 CIT book 703 (ET: N/A)]*
-- **What is Artificial Neural Network (ANN)? Difference between deep learning technique and Traditional machine learning technique.** *[RAKUB Maintenance Engineer (PO) 05.10.2021 CIT book 856 (ET: N/A)]*
-- **Write LSTM gates name in AI.** *[JGTDSL Assistant Engineer (CSE) 08.10.2021 CIT book 858 (ET: N/A)]*
-- **Draw the single layer of ANN.** *[NWPGCL Assistant Engineer (IT) 03.12.2021 CIT book 880 (ET: BUET)]*
-- **What is artificial Neural Network (ANN)? Based on ANN, describe input & hidden layer, weight and activation function.** *[ICT Ministry Assistant Programmer 2017 CIT book 1237-1238 (ET: N/A)]*
+- **(c) What is activation function in Deep Neural Network? What is the usability of this?** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [BTBX 70]]*
+- **(c) What is activation function in Deep Neural Network? What is the usability of this?** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CMPCT 1353 (ET: N/A)]*
+- **What does the axon of neural network do?** *[BCC Assistant Programmer 11.11.2023 CMPCT 546 (ET: N/A)]*
+- **Write difference between machine learning and deep learning.** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 681 (ET: N/A)]*
+- **What is Deep learning?** *[BARC Data Entry Officer 10.09.2022 CMPCT 703 (ET: N/A)]*
+- **What is Artificial Neural Network (ANN)? Difference between deep learning technique and Traditional machine learning technique.** *[RAKUB Maintenance Engineer (PO) 05.10.2021 CMPCT 856 (ET: N/A)]*
+- **Write LSTM gates name in AI.** *[JGTDSL Assistant Engineer (CSE) 08.10.2021 CMPCT 858 (ET: N/A)]*
+- **Draw the single layer of ANN.** *[NWPGCL Assistant Engineer (IT) 03.12.2021 CMPCT 880 (ET: BUET)]*
+- **What is artificial Neural Network (ANN)? Based on ANN, describe input & hidden layer, weight and activation function.** *[ICT Ministry Assistant Programmer 2017 CMPCT 1237-1238 (ET: N/A)]*
 
 ## AI Basics, History & Programming Languages (3, 7)
 
@@ -636,18 +636,18 @@ Each inner box is a smaller part of the box that contains it.
 *Source (GfG): artificial-intelligence-an-introduction, evolution-of-ai, top-programming-languages-for-artificial-intelligence, turing-test-artificial-intelligence — https://www.geeksforgeeks.org/artificial-intelligence/artificial-intelligence-an-introduction/, https://www.geeksforgeeks.org/artificial-intelligence/evolution-of-ai/, https://www.geeksforgeeks.org/blogs/top-programming-languages-for-artificial-intelligence/, https://www.geeksforgeeks.org/artificial-intelligence/turing-test-artificial-intelligence/. Turing–Enigma point, Deep Blue 1997 match detail, ELIZA/Watson/AlphaGo dates, branches table, type examples, Prolog example and Colmerauer credit are (not from GfG).*
 
 **Previous MCQ questions:**
-- **Which language uses in AI?** *[BREB Assistant Programmer 2023 CIT book 32 (ET: N/A)]*
-- **What is Artificial Intelligence?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CIT book 45 (ET: N/A)]*
-- **Which programming language is used extensively for Artificial Intelligence (AI)?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CIT book 160 (ET: N/A)]*
+- **Which language uses in AI?** *[BREB Assistant Programmer 2023 CMPCT 32 (ET: N/A)]*
+- **What is Artificial Intelligence?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CMPCT 45 (ET: N/A)]*
+- **Which programming language is used extensively for Artificial Intelligence (AI)?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CMPCT 160 (ET: N/A)]*
 
 **Previous Written questions:**
-- **AI related Question [সম্পূর্ণ প্রশ্ন সংগ্রহ করা সম্ভব হয়নি]** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [BTBX it book 229]]*
-- **ক) Deep Blue কী?** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [BTBX it book 331]]*
-- **What is Artificial Intelligence?** *[Mongla Port Authority Assistant Programmer 2023 CIT book 573 (ET: N/A)]*
-- **Intelligence can not be measured only by intelligence test because it is related to other subjects. (True or False)** *[BCC Assistant Programmer 11.11.2023 CIT book 545 (ET: N/A)]*
-- **What is the father of AI?** *[BARC Data Entry Officer 10.09.2022 CIT book 703 (ET: N/A)]*
-- **(i) ‘Knowledge’ কী? Human Knowledge কে Computer এ প্রকাশ করার একটি flow diagram দেখান।** *[BPSC Assistant Network Engineer 2020 CIT book 952 (ET: N/A)]*
-- **Who is Largely credited for breaking the German Enigma codes that provided a foundation for artificial intelligence?** *[Sadharan Bima Corporation Programmer/ AP/AME 2020 CIT book 1002 (ET: DU)]*
+- **AI related Question [সম্পূর্ণ প্রশ্ন সংগ্রহ করা সম্ভব হয়নি]** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [BTBX 229]]*
+- **ক) Deep Blue কী?** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [BTBX 331]]*
+- **What is Artificial Intelligence?** *[Mongla Port Authority Assistant Programmer 2023 CMPCT 573 (ET: N/A)]*
+- **Intelligence can not be measured only by intelligence test because it is related to other subjects. (True or False)** *[BCC Assistant Programmer 11.11.2023 CMPCT 545 (ET: N/A)]*
+- **What is the father of AI?** *[BARC Data Entry Officer 10.09.2022 CMPCT 703 (ET: N/A)]*
+- **(i) ‘Knowledge’ কী? Human Knowledge কে Computer এ প্রকাশ করার একটি flow diagram দেখান।** *[BPSC Assistant Network Engineer 2020 CMPCT 952 (ET: N/A)]*
+- **Who is Largely credited for breaking the German Enigma codes that provided a foundation for artificial intelligence?** *[Sadharan Bima Corporation Programmer/ AP/AME 2020 CMPCT 1002 (ET: DU)]*
 
 ## Model Evaluation, Validation & Hyperparameters (2, 5)
 
@@ -860,15 +860,15 @@ Train to learn, validate to tune, test once to report the final score.
 *Source (GfG): training-vs-testing-vs-validation-sets, difference-between-model-parameters-vs-hyperparameters, cross-validation-machine-learning, confusion-matrix-machine-learning, understanding-logistic-regression, comparing-randomized-search-and-grid-search — https://www.geeksforgeeks.org/machine-learning/cross-validation-machine-learning/, https://www.geeksforgeeks.org/machine-learning/confusion-matrix-machine-learning/, https://www.geeksforgeeks.org/machine-learning/comparing-randomized-search-and-grid-search-for-hyperparameter-estimation-in-scikit-learn/. Exam analogy, regression metrics, ROC/AUC, log-loss numeric check, Bayesian detail and fold-average example are (not from GfG).*
 
 **Previous MCQ questions:**
-- **What does cross-validation mean in AI?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 14 (ET: BIBM)]*
-- **What does the term 'hyperparameter' refer in AI?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 14 (ET: BIBM)]*
+- **What does cross-validation mean in AI?** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 14 (ET: BIBM)]*
+- **What does the term 'hyperparameter' refer in AI?** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 14 (ET: BIBM)]*
 
 **Previous Written questions:**
-- **Write down the Role of Validation set in ML.** *[National Legal Aid Services Organization Assistant Maintenance Engineer 18.10.2025 CIT book 1448 (ET: N/A)]*
-- **(b) Given following values:** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CIT book 1353 (ET: N/A)]*
-- **b) How can we validate and check reliability of a machine learning model?** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CIT book 1345 (ET: N/A)]*
-- **You are a designing a machine learning model for a binary classification problem. The model has three features: f1, f2, f3. Derive the objective and loss function for this problem.** *[BDCCL Assistant Manager (Cloud) 14.10.2022 CIT book 746 (ET: N/A)]*
-- **Write down the difference between test set and validation set.** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CIT book 1033 (ET: BUET)]*
+- **Write down the Role of Validation set in ML.** *[National Legal Aid Services Organization Assistant Maintenance Engineer 18.10.2025 CMPCT 1448 (ET: N/A)]*
+- **(b) Given following values:** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CMPCT 1353 (ET: N/A)]*
+- **b) How can we validate and check reliability of a machine learning model?** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CMPCT 1345 (ET: N/A)]*
+- **You are a designing a machine learning model for a binary classification problem. The model has three features: f1, f2, f3. Derive the objective and loss function for this problem.** *[BDCCL Assistant Manager (Cloud) 14.10.2022 CMPCT 746 (ET: N/A)]*
+- **Write down the difference between test set and validation set.** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CMPCT 1033 (ET: BUET)]*
 
 ## Generative AI, GPT & Large Language Models (2, 4)
 
@@ -1023,14 +1023,14 @@ An LLM turns text to numbers, understands context with attention, and builds the
 *Source (GfG): what-is-generative-ai, large-language-model-llm, large-language-model-llm-tutorial, the-history-of-gpt — https://www.geeksforgeeks.org/artificial-intelligence/what-is-generative-ai/, https://www.geeksforgeeks.org/artificial-intelligence/large-language-model-llm/, https://www.geeksforgeeks.org/artificial-intelligence/the-history-of-gpt/. GPT/ChatGPT pros and cons, ChatGPT launch date, temperature, the discriminative-vs-generative table, XAI-for-chatbot list and the chatbot diagram are (not from GfG).*
 
 **Previous MCQ questions:**
-- **GPT stands for-** *[Combined Bank Assistant Programmer 09.02.2024 CIT book 18 (ET: BIBM)]*
-- **What is ChatGPT?** *[BPDB Assistant Engineer (CSE) 24.02.2023 CIT book 29 (ET: BUET)]*
+- **GPT stands for-** *[Combined Bank Assistant Programmer 09.02.2024 CMPCT 18 (ET: BIBM)]*
+- **What is ChatGPT?** *[BPDB Assistant Engineer (CSE) 24.02.2023 CMPCT 29 (ET: BUET)]*
 
 **Previous Written questions:**
-- **Imagine a government agency is developing an AI-based citizen service chatbot that can automatically generate responses, summarize documents, and provide policy information to citizens. Explain how Generative AI can be used to power such a system, and how Explainable AI (XAI) techniques can ensure that its responses are transparent, reliable, and accountable.** *[Combined Bank Senior Officer (IT) 17.10.2025 CIT book 1428 (ET: E-Zone)]*
-- **b) Briefly discuss "Generative Artificial Intelligence (GAI)" & "Large Language Models (LLMs)".** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CIT book 1346 (ET: N/A)]*
-- **LLM stands for __________.** *[BARI Assistant Maintenance Engineer 15.11.2025 CIT book 1451 (ET: N/A)]*
-- **What is ChatGPT? Write down the Pros and cons of ChatGPT.** *[Combined Bank Senior Officer (IT) 13.10.2023 CIT book 521 (ET: MIST)]*
+- **Imagine a government agency is developing an AI-based citizen service chatbot that can automatically generate responses, summarize documents, and provide policy information to citizens. Explain how Generative AI can be used to power such a system, and how Explainable AI (XAI) techniques can ensure that its responses are transparent, reliable, and accountable.** *[Combined Bank Senior Officer (IT) 17.10.2025 CMPCT 1428 (ET: E-Zone)]*
+- **b) Briefly discuss "Generative Artificial Intelligence (GAI)" & "Large Language Models (LLMs)".** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CMPCT 1346 (ET: N/A)]*
+- **LLM stands for __________.** *[BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1451 (ET: N/A)]*
+- **What is ChatGPT? Write down the Pros and cons of ChatGPT.** *[Combined Bank Senior Officer (IT) 13.10.2023 CMPCT 521 (ET: MIST)]*
 
 ## Machine Learning Basics & Applications (2, 3)
 
@@ -1181,12 +1181,12 @@ Data goes through training to make a model. The model is then tested on new data
 *Source (GfG): introduction-machine-learning, types-of-machine-learning, applications-of-machine-learning / real-life-applications-of-machine-learning — https://www.geeksforgeeks.org/machine-learning/introduction-machine-learning/, https://www.geeksforgeeks.org/machine-learning/real-life-applications-of-machine-learning/. Samuel and Mitchell definitions, traditional-vs-ML table, hours-marks example and code, cloud ML service names and the extended life-cycle note are (not from GfG).*
 
 **Previous MCQ questions:**
-- **Which AI application involves teaching a computer to perform a task by example,rather than through explicit programming?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 13 (ET: BIBM)]*
-- **Which one is not part of learning phase of machine learning?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CIT book 157 (ET: N/A)]*
+- **Which AI application involves teaching a computer to perform a task by example,rather than through explicit programming?** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 13 (ET: BIBM)]*
+- **Which one is not part of learning phase of machine learning?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CMPCT 157 (ET: N/A)]*
 
 **Previous Written questions:**
-- **Machine learning is a subset of cloud computing that can be built AI-Based. (True or False).** *[BCC Assistant Programmer 11.11.2023 CIT book 545 (ET: N/A)], [BCC Assistant Programmer 11.11.2023 CIT book 548 (ET: N/A)]*
-- **What do you mean by machine learning? Name three machine learning application in our daily life?** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CIT book 680 (ET: N/A)]*
+- **Machine learning is a subset of cloud computing that can be built AI-Based. (True or False).** *[BCC Assistant Programmer 11.11.2023 CMPCT 545 (ET: N/A)], [BCC Assistant Programmer 11.11.2023 CMPCT 548 (ET: N/A)]*
+- **What do you mean by machine learning? Name three machine learning application in our daily life?** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 680 (ET: N/A)]*
 - **What is Machine Learning? Mention some real-life applications.** *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
 
 ## AI Search & Game Playing (Informed, Hill Climbing, Alpha-Beta) (1, 2)
@@ -1345,11 +1345,11 @@ Pick blind search when nothing is known, heuristic search when a distance estima
 *Source (GfG): difference-between-informed-and-uninformed-search-in-ai, introduction-hill-climbing-artificial-intelligence, alpha-beta-pruning-in-adversarial-search-algorithms — https://www.geeksforgeeks.org/artificial-intelligence/difference-between-informed-and-uninformed-search-in-ai/, https://www.geeksforgeeks.org/artificial-intelligence/introduction-hill-climbing-artificial-intelligence/, https://www.geeksforgeeks.org/artificial-intelligence/alpha-beta-pruning-in-adversarial-search-algorithms/. The `b^(d/2)` point, BFS/DFS property table, A* admissibility, O(b^d), the fog analogy and the A* worked numbers are (not from GfG).*
 
 **Previous MCQ questions:**
-- **Hill climbing search এর প্রধান সমস্যা কোনটি?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CIT book 188 (ET: N/A)]*
+- **Hill climbing search এর প্রধান সমস্যা কোনটি?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CMPCT 188 (ET: N/A)]*
 
 **Previous Written questions:**
-- **Write down the difference between informed and uninformed search algorithm.** *[DPDC Junior Assistant Manager (JAM) 27.06.2025 CIT book 1440 (ET: BUET)]*
-- **How $\alpha$-$\beta$ pruning is better than minimax search in game planning?** *[ICT Ministry Assistant Programmer 2017 CIT book 1243 (ET: N/A)]*
+- **Write down the difference between informed and uninformed search algorithm.** *[DPDC Junior Assistant Manager (JAM) 27.06.2025 CMPCT 1440 (ET: BUET)]*
+- **How $\alpha$-$\beta$ pruning is better than minimax search in game planning?** *[ICT Ministry Assistant Programmer 2017 CMPCT 1243 (ET: N/A)]*
 
 ## Intelligent Agents & PEAS (0, 2)
 
@@ -1512,8 +1512,8 @@ The hardest environment: **partially observable, stochastic, sequential, dynamic
 *Source (GfG): types-of-agents-in-ai, understanding-peas-in-artificial-intelligence, agents-artificial-intelligence — https://www.geeksforgeeks.org/artificial-intelligence/types-of-agents-in-ai/ , https://www.geeksforgeeks.org/artificial-intelligence/agents-artificial-intelligence/. Taxi / clinical PEAS rows, learning-agent four parts and the environment properties list are not from GfG.*
 
 **Previous Written questions:**
-- **An artificial intelligence is an agent is an entity that continuously revious its enviornment.....** *[BPDB Assistant Engineer (CSE) 24.02.2023 CIT book 449 (ET: BUET)]*
-- **Write PEAS for (a) Auto taxi (b) Automatic clinical test.** *[BIWTA Assistant Engineer (CSE) 24.02.2023 CIT book 457 (ET: BUET)]*
+- **An artificial intelligence is an agent is an entity that continuously revious its enviornment.....** *[BPDB Assistant Engineer (CSE) 24.02.2023 CMPCT 449 (ET: BUET)]*
+- **Write PEAS for (a) Auto taxi (b) Automatic clinical test.** *[BIWTA Assistant Engineer (CSE) 24.02.2023 CMPCT 457 (ET: BUET)]*
 
 ## Decision Tree (0, 2)
 
@@ -1617,8 +1617,8 @@ A tree grown to full depth memorises noise (**overfitting**). Fixes:
 *Source (GfG): decision-tree-introduction-example (and search summary of decision-tree-algorithms). Pruning point, extra worked examples A-D and the comparison table are not from GfG. — https://www.geeksforgeeks.org/machine-learning/decision-tree-introduction-example/*
 
 **Previous Written questions:**
-- **Decisiontree model in Machine Learning.** *[National Legal Aid Services Organization Assistant Maintenance Engineer 18.10.2025 CIT book 1448 (ET: N/A)]*
-- **(ক) Decision Tree কী? উদাহরণসহ বর্ণনা করুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 CIT book 605 (ET: N/A)]*
+- **Decisiontree model in Machine Learning.** *[National Legal Aid Services Organization Assistant Maintenance Engineer 18.10.2025 CMPCT 1448 (ET: N/A)]*
+- **(ক) Decision Tree কী? উদাহরণসহ বর্ণনা করুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 CMPCT 605 (ET: N/A)]*
 
 ## Association Rule Learning (Market Basket, Apriori) (1, 1)
 
@@ -1715,10 +1715,10 @@ Apriori grows itemsets level by level and prunes the infrequent ones early.
 *Source (GfG): apriori-algorithm, association-rule (search summary) — https://www.geeksforgeeks.org/machine-learning/apriori-algorithm/. Worked examples 2-3, FP-Growth/Eclat notes and the advantages/disadvantages are not from GfG.*
 
 **Previous MCQ questions:**
-- **Market basket analysis is part of:** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CIT book 157 (ET: N/A)]*
+- **Market basket analysis is part of:** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CMPCT 157 (ET: N/A)]*
 
 **Previous Written questions:**
-- **Which Machine Learning Algorithm is suitable for the case of Market - Basket Analysis? Explain the steps involved.** *[DPDC Assistant Manager (ICT) 27.06.2025 CIT book 1364 (ET: BUET)]*
+- **Which Machine Learning Algorithm is suitable for the case of Market - Basket Analysis? Explain the steps involved.** *[DPDC Assistant Manager (ICT) 27.06.2025 CMPCT 1364 (ET: BUET)]*
 
 ## K-Nearest Neighbors (KNN) (1, 0)
 
@@ -1830,7 +1830,7 @@ KNN just asks its closest neighbours and copies the majority.
 *Source (GfG): k-nearest-neighbours (plus search summary of how-to-find-the-optimal-value-of-k-in-knn) — https://www.geeksforgeeks.org/machine-learning/k-nearest-neighbours/. Feature scaling need, the distance table, examples 2-4 and the KNN vs K-Means table are not from GfG.*
 
 **Previous MCQ questions:**
-- **K nearest neighbor algorithm is part of:** *[Combined 2 Banks Senior Officer (IT) 2020 CIT book 172 (ET: N/A)]*
+- **K nearest neighbor algorithm is part of:** *[Combined 2 Banks Senior Officer (IT) 2020 CMPCT 172 (ET: N/A)]*
 
 ## Genetic Algorithm (1, 0)
 
@@ -1928,7 +1928,7 @@ The loop repeats until a stop rule is met. Each generation is usually fitter.
 *Source (GfG): genetic-algorithms (dsa), crossover-in-genetic-algorithm (search summary) — https://www.geeksforgeeks.org/dsa/genetic-algorithms/ , https://www.geeksforgeeks.org/genetic-algorithms/. The GA vs hill-climbing line, the 5-bit worked example and the advantages/disadvantages are not from GfG.*
 
 **Previous MCQ questions:**
-- **নিচের কোনটি Genetic algorithm এর একটি operator?** *[BPSC Assistant Network Engineer 2019 CIT book 196 (ET: N/A)]*
+- **নিচের কোনটি Genetic algorithm এর একটি operator?** *[BPSC Assistant Network Engineer 2019 CMPCT 196 (ET: N/A)]*
 
 ## Dimensionality Reduction (PCA) (1, 0)
 
@@ -2020,7 +2020,7 @@ PCA rotates the axes to the directions with the most variance and drops the weak
 *Source (GfG): dimensionality-reduction, principal-component-analysis-pca — https://www.geeksforgeeks.org/machine-learning/dimensionality-reduction/ , https://www.geeksforgeeks.org/principal-component-analysis-pca/. The worked example, PCA-vs-LDA table, and Karl Pearson date are not from GfG (verify the date).*
 
 **Previous MCQ questions:**
-- **What is the process of reducing the dimensionality of data while maintaining itsessential characteristics-** *[Combined Bank Officer (IT) 04.10.2024 CIT book 14 (ET: BIBM)]*
+- **What is the process of reducing the dimensionality of data while maintaining itsessential characteristics-** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 14 (ET: BIBM)]*
 
 ## Overfitting & Underfitting (0, 1)
 
@@ -2104,7 +2104,7 @@ As model complexity grows, bias falls and variance rises. Aim for the balance po
 *Source (GfG): underfitting-and-overfitting-in-machine-learning — https://www.geeksforgeeks.org/machine-learning/underfitting-and-overfitting-in-machine-learning/ , https://www.geeksforgeeks.org/underfitting-and-overfitting-in-machine-learning/. The diagnosis table, analogy and prevention checklist are not from GfG.*
 
 **Previous Written questions:**
-- **In machine learning. What will happen, when a machine is highly trained up a slight trained up?** *[BPDB Assistant Engineer (CSE) 10.05.2024 CIT book 395 (ET: BUET)]*
+- **In machine learning. What will happen, when a machine is highly trained up a slight trained up?** *[BPDB Assistant Engineer (CSE) 10.05.2024 CMPCT 395 (ET: BUET)]*
 
 ## Clustering (K-Means & Hierarchical) (0, 1)
 
@@ -2202,7 +2202,7 @@ Agglomerative clustering keeps merging the closest pair until everything is one 
 *Source (GfG): hierarchical-clustering, k-means-clustering-introduction, ml-types-of-linkages-in-clustering (search summary) — https://www.geeksforgeeks.org/machine-learning/hierarchical-clustering/ , https://www.geeksforgeeks.org/machine-learning/k-means-clustering-introduction/. K-Means worked example, density-based note, clustering-vs-classification table and the extra linkage step are not from GfG.*
 
 **Previous Written questions:**
-- **Consider the five points: P1 (0.07, 0.83), P2 (0.85, 0.14), P3 (0.66, 0.89), P4 (0.49, 0.64), and P5 (0.80, 0.46). Group first two points considering single-linkage hierarchical clustering technique.** *[Milk Vita Assistant Manager (CSE/MIS) 2023 CIT book 473 (ET: N/A)]*
+- **Consider the five points: P1 (0.07, 0.83), P2 (0.85, 0.14), P3 (0.66, 0.89), P4 (0.49, 0.64), and P5 (0.80, 0.46). Group first two points considering single-linkage hierarchical clustering technique.** *[Milk Vita Assistant Manager (CSE/MIS) 2023 CMPCT 473 (ET: N/A)]*
 
 ## Ensemble Learning (Bagging, Boosting, Weak vs Strong Learner) (0, 1)
 
@@ -2298,7 +2298,7 @@ Many small models vote together. The crowd is better than one member.
 *Source (GfG): types-of-ensemble-learning, bagging-vs-boosting-in-machine-learning — https://www.geeksforgeeks.org/machine-learning/types-of-ensemble-learning/ , https://www.geeksforgeeks.org/machine-learning/bagging-vs-boosting-in-machine-learning/. The weak/strong learner definitions, voting calculation, bootstrap 63% fact and pros/cons are not from GfG.*
 
 **Previous Written questions:**
-- **Weak and strong learner ensemble learning in Machine learning.** *[GTCL Assistant Engineer (CSE) 2022 CIT book 686 (ET: BUET)]*
+- **Weak and strong learner ensemble learning in Machine learning.** *[GTCL Assistant Engineer (CSE) 2022 CMPCT 686 (ET: BUET)]*
 
 ## Linear & Logistic Regression (0, 0)
 

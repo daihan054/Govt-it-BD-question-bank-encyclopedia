@@ -20,7 +20,7 @@ Never skip the review step. Never touch the repo during phase 1.
 - Entry format:
 
   ```
-  12. Question title (Exam name-2019) [NP PreliAna 315]
+  12. Question title (Exam name-2019) [NPU PreliAna 315]
 
   A. (a) option text
 
@@ -35,9 +35,9 @@ Never skip the review step. Never touch the repo during phase 1.
   Explanation: text printed in the book (omit the line if the book has none)
   ```
 
-  - Tag is `[NP PreliAna <PAGE>]`, where PAGE is the page the **question** is printed on.
+  - Tag is `[NPU PreliAna <PAGE>]`, where PAGE is the page the **question** is printed on.
   - If the book prints an exam name, put it in `( … )` right after the title; it becomes
-    `*[Exam NP PreliAna PAGE]*` in the bank. Two exam tags → `(A, B)`.
+    `*[Exam NPU PreliAna PAGE]*` in the bank. Two exam tags → `(A, B)`.
   - Answers are **only** the printed ones. Never correct an answer yourself; if a printed answer looks
     wrong, keep it and tell the user in the reply.
   - Explanations: take them from the `Exp:` under the question or from the book's solutions section
@@ -71,7 +71,7 @@ How:
    link in both topic files, indented under the question:
 
    ```
-   20. **Consider the following ERD:** *[NP PreliAna 336]*  
+   20. **Consider the following ERD:** *[NPU PreliAna 336]*  
       ![descriptive alt text](images/database-p336-q44-erd-person-qualification-exam.jpg)
 
       Which of the following relations will not hold?

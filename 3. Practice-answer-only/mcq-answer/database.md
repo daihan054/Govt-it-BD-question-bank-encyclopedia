@@ -23,7 +23,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
 ## DBMS Concepts & Architecture (55)
 
-1. **What is the primary difference between a file system and a DBMS in terms of data organization?** *[NP PreliAna 324]*  
+1. **What is the primary difference between a file system and a DBMS in terms of data organization?** *[NPU PreliAna 324]*  
    (a) File systems primarily manage data in a hierarchical structure of files and directories, while DBMSs manage structured data with defined relationships.  
    (b) File systems offer advanced querying capabilities, while DBMSs are limited to simple file retrieval.  
    (c) DBMSs focus solely on storing images and multimedia, while file systems handle text files.  
@@ -61,7 +61,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-2. **Redundancy is dangerous as it is a potential threat to data** *[NP PreliAna 324]*  
+2. **Redundancy is dangerous as it is a potential threat to data** *[NPU PreliAna 324]*  
    (a) Integrity  
    (b) Consistency  
    (c) Sufficiency  
@@ -94,7 +94,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-3. **Controlling redundancy in a database management system helps to** *[NP PreliAna 325]*  
+3. **Controlling redundancy in a database management system helps to** *[NPU PreliAna 325]*  
    (a) Avoid duplication of effort.  
    (b) Avoid unnecessary wastage of storage space  
    (c) Avoid inconsistence among data.  
@@ -126,7 +126,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-4. **Which of the following is not usually part of the responsibilities of a database administrator?** *[NP PreliAna 325]*  
+4. **Which of the following is not usually part of the responsibilities of a database administrator?** *[NPU PreliAna 325]*  
    (a) Approving structural changes to the database.  
    (b) Designing data entry screens.  
    (c) Ensuring that an adequate back-up regime is in place.  
@@ -161,7 +161,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-5. **A specific example where physical data independence would not hold is** *[NP PreliAna 325]*  
+5. **A specific example where physical data independence would not hold is** *[NPU PreliAna 325]*  
    (a) When data file is changed from an unordered file to a sorted file.  
    (b) When an additional access structure, (example, an index) is created for a relation.  
    (c) When DBA decides to store the data in a B tree.  
@@ -200,7 +200,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-6. **Data Independency in DBMS is known as** *[NP PreliAna 325]*  
+6. **Data Independency in DBMS is known as** *[NPU PreliAna 325]*  
    (a) Data modeling  
    (b) Data hiding  
    (c) Data capturing  
@@ -232,7 +232,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-7. **The database environment has all of the following components except** *[NP PreliAna 325], [NP PreliAna 738]*  
+7. **The database environment has all of the following components except** *[NPU PreliAna 325], [NPU PreliAna 738]*  
    (a) Users  
    (b) Separate files  
    (c) Database  
@@ -266,7 +266,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-8. **The way a particular application views the data from the database that the application uses is a** *[NP PreliAna 325]*  
+8. **The way a particular application views the data from the database that the application uses is a** *[NPU PreliAna 325]*  
    (a) Module  
    (b) Relational  
    (c) Schema  
@@ -299,7 +299,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-9. **A data dictionary doesn't provide information about** *[NP PreliAna 325]*  
+9. **A data dictionary doesn't provide information about** *[NPU PreliAna 325]*  
    (a) Where data is located  
    (b) The size of the disk storage disk  
    (c) Who owns or is responsible for the data.  
@@ -331,7 +331,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-10. **The database administrator is, in effect, the coordinator between the — and the —** *[NP PreliAna 325]*  
+10. **The database administrator is, in effect, the coordinator between the — and the —** *[NPU PreliAna 325]*  
    (a) DBMS; database  
    (b) Application program; database  
    (c) Database; users  
@@ -360,7 +360,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-11. **Which of the following is not an advantage of the database approach?** *[NP PreliAna 326]*  
+11. **Which of the following is not an advantage of the database approach?** *[NPU PreliAna 326]*  
    (a) Elimination of the data redundancy  
    (b) Ability to associate related data  
    (c) Increased security  
@@ -398,7 +398,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-12. **What does the data dictionary identify?** *[NP PreliAna 326]*  
+12. **What does the data dictionary identify?** *[NPU PreliAna 326]*  
    (a) Field names  
    (b) Field types  
    (c) Field formates  
@@ -433,7 +433,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-13. **Which is one function of a database management system (DBMS)?** *[NP PreliAna 326]*  
+13. **Which is one function of a database management system (DBMS)?** *[NPU PreliAna 326]*  
    (a) Ensuring usability  
    (b) Identifying what a user needs  
    (c) Deciding what to do with legacy systems  
@@ -466,7 +466,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-14. **Which of the following best describes the internal level of the ANSI/SPARC three level architecture?** *[NP PreliAna 326]*  
+14. **Which of the following best describes the internal level of the ANSI/SPARC three level architecture?** *[NPU PreliAna 326]*  
    (a) The internal level is concerned with the layout of records and their locations within disk blocks.  
    (b) The internal level is concerned with the data as seen by individuals internal to the enterprise.  
    (c) The internal level is concerned with the users view of the data.  
@@ -507,7 +507,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-15. **Manager's salary details are hidden from the employee. This is** *[NP PreliAna 330]*  
+15. **Manager's salary details are hidden from the employee. This is** *[NPU PreliAna 330]*  
    (a) Conceptual level data hiding  
    (b) Physical level data hiding  
    (c) External level data hiding  
@@ -537,7 +537,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-16. **____ is a database management system which supports multiple users concurrently.** *[NP PreliAna 368], [NP PreliAna clouditorg exam]*  
+16. **____ is a database management system which supports multiple users concurrently.** *[NPU PreliAna 368], [NPU PreliAna clouditorg exam]*  
    (a) distributed database system  
    (b) multiuser database system  
    (c) single-user database system  
@@ -574,7 +574,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-17. **What is the main limitation of hierarchical Databases?** *[NP PreliAna 371]*  
+17. **What is the main limitation of hierarchical Databases?** *[NPU PreliAna 371]*  
    (a) Limited capacity (unable to hold much data)  
    (b) Limited flexibility in accessing data  
    (c) Overhead associated with maintaining indexes  
@@ -611,7 +611,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-18. **Initial queries from users are translated into a ____ database language such as SQL.** *[NP PreliAna 372]*  
+18. **Initial queries from users are translated into a ____ database language such as SQL.** *[NPU PreliAna 372]*  
    (a) Low-level  
    (b) Medium-level  
    (c) High-level  
@@ -647,7 +647,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-19. **Which of the following is not a function of DBA?** *[NP PreliAna 372]*  
+19. **Which of the following is not a function of DBA?** *[NPU PreliAna 372]*  
    (a) Network maintenance  
    (b) Routine maintenance  
    (c) Defining the schema  
@@ -680,7 +680,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-20. **Copies of same data at multiple places is** *[NP PreliAna clouditorg exam]*  
+20. **Copies of same data at multiple places is** *[NPU PreliAna clouditorg exam]*  
    (a) Data Repository  
    (b) Data Inconsistency  
    (c) Data Mining  
@@ -710,7 +710,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-21. **Data about data is** *[NP PreliAna clouditorg exam]*  
+21. **Data about data is** *[NPU PreliAna clouditorg exam]*  
    (a) Directory  
    (b) Sub Data  
    (c) Warehouse  
@@ -739,7 +739,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-22. **Database Management Query language is generally designed for _____** *[NP PreliAna clouditorg exam]*  
+22. **Database Management Query language is generally designed for _____** *[NPU PreliAna clouditorg exam]*  
    (a) Support end-users using English-like commands  
    (b) Specifying database structure  
    (c) Supporting complex application development  
@@ -776,7 +776,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-23. **Used for creating relation structure and deleting relation** *[NP PreliAna clouditorg exam]*  
+23. **Used for creating relation structure and deleting relation** *[NPU PreliAna clouditorg exam]*  
    (a) DML  
    (b) Query  
    (c) Relational Schema  
@@ -816,7 +816,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-24. **DBMS is a type of _____ software** *[NP PreliAna clouditorg exam]*  
+24. **DBMS is a type of _____ software** *[NPU PreliAna clouditorg exam]*  
    (a) System software  
    (b) Application software  
    (c) General software  
@@ -849,7 +849,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-25. **Ability to query/insert/delete/modify tuples is provided by** *[NP PreliAna clouditorg exam]*  
+25. **Ability to query/insert/delete/modify tuples is provided by** *[NPU PreliAna clouditorg exam]*  
    (a) DML  
    (b) DDL  
    (c) Query  
@@ -887,7 +887,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-26. **DBA refers to** *[NP PreliAna clouditorg exam]*  
+26. **DBA refers to** *[NPU PreliAna clouditorg exam]*  
    (a) Data Bank Administrator  
    (b) Database Administrator  
    (c) Data Administrator  
@@ -921,7 +921,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-27. **Purpose of DML** *[NP PreliAna clouditorg exam]*  
+27. **Purpose of DML** *[NPU PreliAna clouditorg exam]*  
    (a) Addition of new structure  
    (b) Manipulation and processing of database data  
    (c) Definition of physical structure  
@@ -955,7 +955,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-28. **The term Data refers to** *[NP PreliAna clouditorg exam]*  
+28. **The term Data refers to** *[NPU PreliAna clouditorg exam]*  
    (a) Electronic representation of information  
    (b) Basic information  
    (c) Raw facts and figures  
@@ -991,7 +991,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-29. **Used in application programs to request data from DBMS** *[NP PreliAna clouditorg exam]*  
+29. **Used in application programs to request data from DBMS** *[NPU PreliAna clouditorg exam]*  
    (a) Data Manipulation Language  
    (b) Data Definition Language  
    (c) Data Control Language  
@@ -1026,7 +1026,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-30. **DBMS can be considered as a collection of _____ enabling create/maintain database** *[NP PreliAna clouditorg exam]*  
+30. **DBMS can be considered as a collection of _____ enabling create/maintain database** *[NPU PreliAna clouditorg exam]*  
    (a) Translators  
    (b) Programs  
    (c) Keys  
@@ -1057,7 +1057,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-31. **Collection of information stored in DB at a specific time is** *[NP PreliAna clouditorg exam]*  
+31. **Collection of information stored in DB at a specific time is** *[NPU PreliAna clouditorg exam]*  
    (a) Independence  
    (b) Instance of database  
    (c) Schema  
@@ -1093,7 +1093,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-32. **Data independence refers to** *[NP PreliAna clouditorg exam]*  
+32. **Data independence refers to** *[NPU PreliAna clouditorg exam]*  
    (a) Data defined separately from programs  
    (b) Program independence from logical attributes  
    (c) Program independence from physical attributes  
@@ -1127,7 +1127,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-33. **Total view of database content is** *[NP PreliAna clouditorg exam]*  
+33. **Total view of database content is** *[NPU PreliAna clouditorg exam]*  
    (a) Conceptual view  
    (b) Physical view  
    (c) Internal view  
@@ -1161,7 +1161,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-34. **Which file organization requires overflow blocks?** *[NP PreliAna 363]*  
+34. **Which file organization requires overflow blocks?** *[NPU PreliAna 363]*  
    (a) Heap  
    (b) Sequential  
    (c) Hash  
@@ -1197,7 +1197,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-35. **Choose the correct statements:** *[NP PreliAna 363]*  
+35. **Choose the correct statements:** *[NPU PreliAna 363]*  
    (a) For fixed length records unspanned organization is preferred.  
    (b) For variable length records unspanned organization is preferred.  
    (c) For fixed length records spanned organization is preferred.  
@@ -1232,7 +1232,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-36. **Which of the following is not a file operation?** *[NP PreliAna 363]*  
+36. **Which of the following is not a file operation?** *[NPU PreliAna 363]*  
    (a) Find Next  
    (b) Find  
    (c) Reset  
@@ -1270,7 +1270,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-37. **Index sequential file is made of all of these except** *[NP PreliAna 363]*  
+37. **Index sequential file is made of all of these except** *[NPU PreliAna 363]*  
    (a) Primary data storage area  
    (b) Overflow area  
    (c) Hierarchy of indices  
@@ -1306,7 +1306,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-38. **In Sequential File Organization using the Pile File Method, how are new records inserted?** *[NP PreliAna 375]*  
+38. **In Sequential File Organization using the Pile File Method, how are new records inserted?** *[NPU PreliAna 375]*  
    (a) In sorted order based on primary key  
    (b) At the beginning of the file  
    (c) At any available memory block  
@@ -1347,7 +1347,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-39. **In Heap File Organization, where is a new record inserted if the last block is full?** *[NP PreliAna 376]*  
+39. **In Heap File Organization, where is a new record inserted if the last block is full?** *[NPU PreliAna 376]*  
    (a) In a block determined by hashing  
    (b) It’s discarded  
    (c) In any available block chosen by DBMS  
@@ -1382,7 +1382,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-40. **The physical locations of a record is determined by a mathematical formula that transforms file key into a record location in a-** *[NP PreliAna 376]*  
+40. **The physical locations of a record is determined by a mathematical formula that transforms file key into a record location in a-** *[NPU PreliAna 376]*  
    (a) Heap file  
    (b) Hashed file  
    (c) Both A and B  
@@ -1415,7 +1415,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-41. **What is a cluster key in clustered file organization?** *[NP PreliAna 376]*  
+41. **What is a cluster key in clustered file organization?** *[NPU PreliAna 376]*  
    (a) A temporary table name  
    (b) A foreign key from a secondary table only  
    (c) A shared field like foreign key used to group related records  
@@ -1448,7 +1448,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-42. **Each data file has a _____ describing how data is stored** *[NP PreliAna clouditorg exam]*  
+42. **Each data file has a _____ describing how data is stored** *[NPU PreliAna clouditorg exam]*  
    (a) File structure  
    (b) Records  
    (c) Fields  
@@ -1477,7 +1477,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-43. **A file is basically a collection of related _____** *[NP PreliAna clouditorg exam]*  
+43. **A file is basically a collection of related _____** *[NPU PreliAna clouditorg exam]*  
    (a) Rows and Columns  
    (b) Fields  
    (c) Database  
@@ -1512,7 +1512,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-44. **ODBC stands for** *[NP PreliAna 737]*  
+44. **ODBC stands for** *[NPU PreliAna 737]*  
    (a) Object Database Connectivity.  
    (b) Oral Database Connectivity.  
    (c) Oracle Database Connectivity.  
@@ -1540,7 +1540,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-45. **A logical schema** *[NP PreliAna 737]*  
+45. **A logical schema** *[NPU PreliAna 737]*  
    (a) is the entire database.  
    (b) is a standard way of organising information into accessible parts.  
    (c) describes how data is actually stored on disk.  
@@ -1578,7 +1578,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-46. **Architecture of the database can be viewed as** *[NP PreliAna 737]*  
+46. **Architecture of the database can be viewed as** *[NPU PreliAna 737]*  
    (a) two levels.  
    (b) four levels.  
    (c) three levels.  
@@ -1617,7 +1617,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-47. **Which one of the following statements is false?** *[NP PreliAna 739]*  
+47. **Which one of the following statements is false?** *[NPU PreliAna 739]*  
    (a) The data dictionary is normally maintained by the database administrator.  
    (b) Data elements in the database can be modified by changing the data dictionary.  
    (c) The data dictionary contains the name and description of each data element.  
@@ -1648,7 +1648,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-48. **It is better to use files than a DBMS when there are** *[NP PreliAna 739]*  
+48. **It is better to use files than a DBMS when there are** *[NPU PreliAna 739]*  
    (a) Stringent real-time requirements.  
    (b) Multiple users wish to access the data.  
    (c) Complex relationships among data.  
@@ -1689,7 +1689,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-49. **The property/properties of a database is/are:** *[NP PreliAna 738]*  
+49. **The property/properties of a database is/are:** *[NPU PreliAna 738]*  
    (a) It is an integrated collection of logically related records.  
    (b) It consolidates separate files into a common pool of data records.  
    (c) Data stored in a database is independent of the application programs using it.  
@@ -1717,8 +1717,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-50. **The external schema represents the physical storage structure of the database.** *[NP PreliAna 737]*  
-   Which of the following is correct? [NP PreliAna 737]
+50. **The external schema represents the physical storage structure of the database.** *[NPU PreliAna 737]*  
+   Which of the following is correct? [NPU PreliAna 737]
 
    (a) 1 and 2 only  
    (b) 1, 2 and 3 only  
@@ -1759,7 +1759,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-51. **Data dictionary is** *[NP PreliAna 754]*  
+51. **Data dictionary is** *[NPU PreliAna 754]*  
    (a) Large collection of data mostly stored in a computer system  
    (b) The removal of noise errors and incorrect input from a database  
    (c) The systematic description of the syntactic structure of a specific database. It describes the structure of the attributes the tables and foreign key relations hips.  
@@ -1796,8 +1796,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-52. **The conceptual view represents only a particular user's portion of the database.** *[NP PreliAna 736]*  
-   Which of the following statements are correct? [NP PreliAna 736]
+52. **The conceptual view represents only a particular user's portion of the database.** *[NPU PreliAna 736]*  
+   Which of the following statements are correct? [NPU PreliAna 736]
 
    (a) 1 and 2 only  
    (b) 1, 2 and 3 only  
@@ -1834,7 +1834,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-53. **Which of the following is an Open Source DBMS?** *[NP PreliAna 744]*  
+53. **Which of the following is an Open Source DBMS?** *[NPU PreliAna 744]*  
    (a) MySQL  
    (b) Microsoft SQL Server  
    (c) Microsoft Access  
@@ -1869,7 +1869,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-54. **Which of the following is not a database model** *[NP PreliAna 737]*  
+54. **Which of the following is not a database model** *[NPU PreliAna 737]*  
    (a) Network Database Model  
    (b) Relational Database Model  
    (c) Object Oriented Database Model  
@@ -1906,8 +1906,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-55. **Complex relationships among data are generally easier to manage using a DBMS than a conventional file system.** *[NP PreliAna 736]*  
-   Which of the following is correct? [NP PreliAna 736]
+55. **Complex relationships among data are generally easier to manage using a DBMS than a conventional file system.** *[NPU PreliAna 736]*  
+   Which of the following is correct? [NPU PreliAna 736]
 
    (a) 1 and 2 only  
    (b) 2 and 3 only  
@@ -1944,7 +1944,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
 ## SQL Commands & Queries (54)
 
-1. **The database language that allows you to access or maintain data in a database** *[NP PreliAna 346]*  
+1. **The database language that allows you to access or maintain data in a database** *[NPU PreliAna 346]*  
    (a) DCL  
    (b) DML  
    (c) DDL  
@@ -1986,7 +1986,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-2. **A database language concerned with the definition of the whole database structure and schema is** *[NP PreliAna 346]*  
+2. **A database language concerned with the definition of the whole database structure and schema is** *[NPU PreliAna 346]*  
    (a) DCL  
    (b) DML  
    (c) DDL  
@@ -2018,7 +2018,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-3. **Which of the following is the original purpose of SQL?** *[NP PreliAna 346]*  
+3. **Which of the following is the original purpose of SQL?** *[NPU PreliAna 346]*  
    (a) To define the data structures  
    (b) To specify the syntax and semantics of SQL data definition language  
    (c) To specify the syntax and semantics of SQL manipulation language  
@@ -2051,7 +2051,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-4. **SQL can be used to:** *[NP PreliAna 347]*  
+4. **SQL can be used to:** *[NPU PreliAna 347]*  
    (a) create database structures only.  
    (b) query database data only.  
    (c) modify database data only.  
@@ -2088,7 +2088,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-5. **Which of the following do you need to consider when you make a table in SQL?** *[NP PreliAna 347]*  
+5. **Which of the following do you need to consider when you make a table in SQL?** *[NPU PreliAna 347]*  
    (a) Data types  
    (b) Primary keys  
    (c) Default values  
@@ -2129,7 +2129,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-6. **Which operator performs pattern matching?** *[NP PreliAna 348]*  
+6. **Which operator performs pattern matching?** *[NPU PreliAna 348]*  
    (a) BETWEEN operators  
    (b) LIKE operator  
    (c) EXISTS operator  
@@ -2172,7 +2172,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-7. **Which SQL function is used to count the number of rows in a SQL query?** *[NP PreliAna 348]*  
+7. **Which SQL function is used to count the number of rows in a SQL query?** *[NPU PreliAna 348]*  
    (a) COUNT()  
    (b) NUMBER()  
    (c) SUM()  
@@ -2218,7 +2218,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-8. **Which of the following group functions ignore NULL values?** *[NP PreliAna 349]*  
+8. **Which of the following group functions ignore NULL values?** *[NPU PreliAna 349]*  
    (a) MAX  
    (b) COUNT  
    (c) SUM  
@@ -2255,7 +2255,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-9. **________ removes all rows from a table without logging the individual row deletions.** *[NP PreliAna 349]*  
+9. **________ removes all rows from a table without logging the individual row deletions.** *[NPU PreliAna 349]*  
    (a) DELETE  
    (b) REMOVE  
    (c) DROP  
@@ -2297,7 +2297,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-10. **What operator tests column for the absence of data?** *[NP PreliAna 349]*  
+10. **What operator tests column for the absence of data?** *[NPU PreliAna 349]*  
    (a) EXISTS operator  
    (b) NOT operator  
    (c) IS NULL operator  
@@ -2335,7 +2335,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-11. **NULL is** *[NP PreliAna 349]*  
+11. **NULL is** *[NPU PreliAna 349]*  
    (a) the same as 0 for integer  
    (b) the same as blank for character  
    (c) the same as 0 for integer and blank for character  
@@ -2375,7 +2375,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-12. **In SQL, which command(s) is(are) used to change a table's storage characteristics?** *[NP PreliAna 349]*  
+12. **In SQL, which command(s) is(are) used to change a table's storage characteristics?** *[NPU PreliAna 349]*  
    (a) ALTER TABLE  
    (b) MODIFY TABLE  
    (c) CHANGE TABLE  
@@ -2412,7 +2412,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-13. **Which of the SQL statements is correct?** *[NP PreliAna 350]*  
+13. **Which of the SQL statements is correct?** *[NPU PreliAna 350]*  
    (a) SELECT Username AND Password FROM Users  
    (b) SELECT Username, Password FROM Users  
    (c) SELECT Username, Password WHERE Username = 'user1'  
@@ -2454,7 +2454,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-14. **The SQL WHERE clause:** *[NP PreliAna 350]*  
+14. **The SQL WHERE clause:** *[NPU PreliAna 350]*  
    (a) limits the row data are returned.  
    (b) limits the column data that are returned.  
    (c) Both A and B are correct.  
@@ -2499,7 +2499,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-15. **The HAVING clause does which of the following?** *[NP PreliAna 350]*  
+15. **The HAVING clause does which of the following?** *[NPU PreliAna 350]*  
    (a) Acts EXACTLY like a WHERE clause.  
    (b) Acts like a WHERE clause but is used for columns rather than groups.  
    (c) Acts like a WHERE clause but is used for groups rather than rows.  
@@ -2544,7 +2544,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-16. **What does the SQL function "LENGTH()" do?** *[NP PreliAna 352]*  
+16. **What does the SQL function "LENGTH()" do?** *[NPU PreliAna 352]*  
    (a) Adds two numbers together  
    (b) Concatenates two or more strings  
    (c) Converts a string to lowercase  
@@ -2585,7 +2585,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-17. **Which SQL keyword is used to retrieve only unique values?** *[NP PreliAna 353]*  
+17. **Which SQL keyword is used to retrieve only unique values?** *[NPU PreliAna 353]*  
    (a) DISTINCTIVE  
    (b) UNIQUE  
    (c) DISTINCT  
@@ -2621,7 +2621,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-18. **A command that lets you change one or more fields in a record is** *[NP PreliAna 353]*  
+18. **A command that lets you change one or more fields in a record is** *[NPU PreliAna 353]*  
    (a) Insert  
    (b) Modify  
    (c) Look-up  
@@ -2664,7 +2664,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-19. **SELECT SUBSTR('123456789', INSTR('abcabcabc', 'b'), 4) FROM DUAL;** *[NP PreliAna 353]*  
+19. **SELECT SUBSTR('123456789', INSTR('abcabcabc', 'b'), 4) FROM DUAL;** *[NPU PreliAna 353]*  
    (a) 6789  
    (b) 2345  
    (c) 1234  
@@ -2713,7 +2713,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-20. **Table Employee has 10 records. It has a non-NULL SALARY column which is also UNIQUE. The SQL statement SELECT COUNT(\*) FROM Employee WHERE SALARY > ANY (SELECT SALARY FROM EMPLOYEE); So result is..** *[NP PreliAna 353]*  
+20. **Table Employee has 10 records. It has a non-NULL SALARY column which is also UNIQUE. The SQL statement SELECT COUNT(\*) FROM Employee WHERE SALARY > ANY (SELECT SALARY FROM EMPLOYEE); So result is..** *[NPU PreliAna 353]*  
    (a) 10  
    (b) 9  
    (c) 5  
@@ -2765,7 +2765,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-21. **Which of the following is TRUE about subqueries?** *[NP PreliAna 355]*  
+21. **Which of the following is TRUE about subqueries?** *[NPU PreliAna 355]*  
    (a) Subqueries cannot be nested  
    (b) Subqueries must return single row only  
    (c) Non-correlated Subqueries are executed before outer query  
@@ -2809,7 +2809,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-22. **Which of the following is true about the result of a sub-query?** *[NP PreliAna 355]*  
+22. **Which of the following is true about the result of a sub-query?** *[NPU PreliAna 355]*  
    (a) The result of a sub-query is generally ignored when executed.  
    (b) The result of a sub-query doesn't give a result, it is just helpful in speeding up the main query execution  
    (c) The result of a sub-query is used by the main query.  
@@ -2849,7 +2849,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-23. **How would you use a subquery in a SELECT statement to return values based on a column in another table?** *[NP PreliAna 355]*  
+23. **How would you use a subquery in a SELECT statement to return values based on a column in another table?** *[NPU PreliAna 355]*  
    (a) SELECT column1 FROM table1 WHERE column2 = (SELECT column2 FROM table2);  
    (b) SELECT column1 FROM table1 JOIN (SELECT column2 FROM table2) ON column1 = column2;  
    (c) SELECT column1 FROM table1 WHERE column2 IN (SELECT column2 FROM table2);  
@@ -2890,7 +2890,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-24. **Which type of subquery is used when the inner query depends on the outer query and uses values from the outer query?** *[NP PreliAna 355]*  
+24. **Which type of subquery is used when the inner query depends on the outer query and uses values from the outer query?** *[NPU PreliAna 355]*  
    (a) Uncorrelated subquery  
    (b) Nested subquery  
    (c) Correlated subquery  
@@ -2932,7 +2932,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-25. **Which of the following is updatable?** *[NP PreliAna 358]*  
+25. **Which of the following is updatable?** *[NPU PreliAna 358]*  
    (a) View with a single defining table if view attributes contain the primary key or some other candidate key of the base relation.  
    (b) View defined on multiple tables using joins.  
    (c) View defined using grouping and aggregate functions.  
@@ -2972,7 +2972,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-26. **Which of the following is correct statement about SQL?** *[NP PreliAna 358]*  
+26. **Which of the following is correct statement about SQL?** *[NPU PreliAna 358]*  
    (a) Data Control Language provides facilities to retrieve data.  
    (b) Data Manipulation Language can delete all records and tables in a database.  
    (c) Data Definition Language provides facilities to add more data into a database while providing integrity of data.  
@@ -3015,7 +3015,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-27. **Which of the following is correct?** *[NP PreliAna 359]*  
+27. **Which of the following is correct?** *[NPU PreliAna 359]*  
    (a) An SQL query automatically eliminates duplicates.  
    (b) An SQL query will not work if there are no indexes on the relations.  
    (c) SQL permits attribute names to be repeated in the same relation.  
@@ -3048,7 +3048,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-28. **In SQL, relations can contain null values, and comparisons with null values are treated as unknown. Which of the following pairs is not equivalent?** *[NP PreliAna 359]*  
+28. **In SQL, relations can contain null values, and comparisons with null values are treated as unknown. Which of the following pairs is not equivalent?** *[NPU PreliAna 359]*  
    (a) x = 5 not (not (x = 5))  
    (b) x = 5; x > 4 and x < 6, where x is an integer  
    (c) x ≠ 5 not (x=5)  
@@ -3091,7 +3091,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-29. **Which of the following is true of the data manipulation language (DML)?** *[NP PreliAna 359]*  
+29. **Which of the following is true of the data manipulation language (DML)?** *[NPU PreliAna 359]*  
    (a) It refers to data using physical addresses.  
    (b) It cannot interface with high-level programming language.  
    (c) It is used to define the physical characteristics of each record.  
@@ -3123,7 +3123,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-30. **Consider the following statements:** *[NP PreliAna 359]*  
+30. **Consider the following statements:** *[NPU PreliAna 359]*  
    S₁ : We can use IN in place of = ANY.
    S₂ : We can use IN in place of = ALL.
    Which one of the following is true?
@@ -3177,7 +3177,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-31. **In SQL, which command is used to issue multiple CREATE TABLE, CREATE VIEW and GRANT statements in a single transaction?** *[NP PreliAna 371]*  
+31. **In SQL, which command is used to issue multiple CREATE TABLE, CREATE VIEW and GRANT statements in a single transaction?** *[NPU PreliAna 371]*  
    (a) CREATE PACKAGE  
    (b) CREATE SCHEMA  
    (c) CREATE CLUSTER  
@@ -3215,7 +3215,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-32. **Which character function can be used to return a specific portion of a character string?** *[NP PreliAna 371]*  
+32. **Which character function can be used to return a specific portion of a character string?** *[NPU PreliAna 371]*  
    (a) INSTR  
    (b) SUBSTRING  
    (c) SUBSTR  
@@ -3257,7 +3257,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-33. **Query ___ is the activity performed in extracting data from the database.** *[NP PreliAna 371]*  
+33. **Query ___ is the activity performed in extracting data from the database.** *[NPU PreliAna 371]*  
    (a) Result  
    (b) Inhibition  
    (c) System  
@@ -3293,7 +3293,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-34. **In SQL, which command(s) is/are used to change a table’s storage characteristics?** *[NP PreliAna 372]*  
+34. **In SQL, which command(s) is/are used to change a table’s storage characteristics?** *[NPU PreliAna 372]*  
    (a) ALTER TABLE  
    (b) MODIFY TABLE  
    (c) CHANGE TABLE  
@@ -3336,7 +3336,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-35. **If the salary column contains NULL values, which statement is correct?** *[NP PreliAna 374]*  
+35. **If the salary column contains NULL values, which statement is correct?** *[NPU PreliAna 374]*  
    (a) NULL values are counted  
    (b) NULL values are treated as zero  
    (c) NULL values are ignored  
@@ -3380,7 +3380,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-36. **Which SQL command removes a table's structure and data completely?** *[NP PreliAna clouditorg exam]*  
+36. **Which SQL command removes a table's structure and data completely?** *[NPU PreliAna clouditorg exam]*  
    (a) TRUNCATE  
    (b) DELETE  
    (c) DROP  
@@ -3420,7 +3420,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-37. **Which SQL clause is used to filter groups created by GROUP BY?** *[NP PreliAna clouditorg exam]*  
+37. **Which SQL clause is used to filter groups created by GROUP BY?** *[NPU PreliAna clouditorg exam]*  
    (a) ORDER BY  
    (b) WHERE  
    (c) LIMIT  
@@ -3466,7 +3466,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-38. **Query replacement: SELECT name FROM instructor1 WHERE salary\<=100000 AND salary>=90000** *[NP PreliAna clouditorg exam]*  
+38. **Query replacement: SELECT name FROM instructor1 WHERE salary\<=100000 AND salary>=90000** *[NPU PreliAna clouditorg exam]*  
    (a) salary BETWEEN 100000 AND 90000  
    (b) salary BETWEEN 90000 AND 100000 (instructor|)  
    (c) salary BETWEEN 90000 AND 100000 (instructor1)  
@@ -3512,7 +3512,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-39. **Command used to remove/delete a relation from SQL database** *[NP PreliAna clouditorg exam]*  
+39. **Command used to remove/delete a relation from SQL database** *[NPU PreliAna clouditorg exam]*  
    (a) Delete  
    (b) Drop  
    (c) Remove  
@@ -3551,7 +3551,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-40. **SQL stands for** *[NP PreliAna clouditorg exam]*  
+40. **SQL stands for** *[NPU PreliAna clouditorg exam]*  
    (a) Standard query language  
    (b) Sequential query language  
    (c) Structured query language  
@@ -3581,7 +3581,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-41. **Which statement possibly contains an error?** *[NP PreliAna clouditorg exam]*  
+41. **Which statement possibly contains an error?** *[NPU PreliAna clouditorg exam]*  
    (a) select \* from emp where empid = 10003;  
    (b) select empid from emp where empid = 10006;  
    (c) select empid from emp;  
@@ -3621,7 +3621,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-42. **LIKE blank to match dept_name ending with "Computer Science"** *[NP PreliAna clouditorg exam]*  
+42. **LIKE blank to match dept_name ending with "Computer Science"** *[NPU PreliAna clouditorg exam]*  
    (a) &  
    (b) _  
    (c) %  
@@ -3665,7 +3665,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-43. **ORDER BY salary ____, name ____ for high-to-low salary and A-Z name** *[NP PreliAna clouditorg exam]*  
+43. **ORDER BY salary ____, name ____ for high-to-low salary and A-Z name** *[NPU PreliAna clouditorg exam]*  
    (a) Ascending, Descending  
    (b) Asc, Desc  
    (c) Desc, Asc  
@@ -3703,7 +3703,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-44. **Which is a Data Manipulation Command?** *[NP PreliAna clouditorg exam]*  
+44. **Which is a Data Manipulation Command?** *[NPU PreliAna clouditorg exam]*  
    (a) Create  
    (b) Alter  
    (c) Delete  
@@ -3741,7 +3741,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-45. **Which is a Data Definition Language command?** *[NP PreliAna clouditorg exam]*  
+45. **Which is a Data Definition Language command?** *[NPU PreliAna clouditorg exam]*  
    (a) Create  
    (b) Update  
    (c) Delete  
@@ -3778,7 +3778,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-46. **Command used to delete an existing row in a table** *[NP PreliAna clouditorg exam]*  
+46. **Command used to delete an existing row in a table** *[NPU PreliAna clouditorg exam]*  
    (a) Delete  
    (b) Update  
    (c) Insert  
@@ -3948,7 +3948,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-50. **The ______ operator is used to compare a value to a list of literals values that have been specified.** *[NP PreliAna 740]*  
+50. **The ______ operator is used to compare a value to a list of literals values that have been specified.** *[NPU PreliAna 740]*  
    (a) BETWEEN  
    (b) ANY  
    (c) IN  
@@ -3995,8 +3995,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-51. **DDL is mainly used to insert, update, and delete individual records.** *[NP PreliAna 738]*  
-   Which of the following is correct? [NP PreliAna 738]
+51. **DDL is mainly used to insert, update, and delete individual records.** *[NPU PreliAna 738]*  
+   Which of the following is correct? [NPU PreliAna 738]
 
    (a) 1 and 2 only  
    (b) 1, 2 and 3 only  
@@ -4043,7 +4043,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-52. **Count function in SQL returns the number of** *[NP PreliAna 739]*  
+52. **Count function in SQL returns the number of** *[NPU PreliAna 739]*  
    (a) values.  
    (b) distinct values.  
    (c) groups.  
@@ -4086,8 +4086,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-53. **SELECT NULL FROM EMPLOYEE;** *[NP PreliAna 740]*  
-   Which of the following statements are syntactically valid SQL expressions? [NP PreliAna 740]
+53. **SELECT NULL FROM EMPLOYEE;** *[NPU PreliAna 740]*  
+   Which of the following statements are syntactically valid SQL expressions? [NPU PreliAna 740]
 
    (a) 1, 2, 3 and 4 only  
    (b) 1, 3, 4 and 5 only  
@@ -4130,7 +4130,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-54. **Consider the following DBMS operations:** *[NP PreliAna 738]*  
+54. **Consider the following DBMS operations:** *[NPU PreliAna 738]*  
    P: Creating a new relation  
    Q: Inserting a tuple into an existing relation  
    R: Granting permission to a user  
@@ -4181,7 +4181,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
 ## Normalization (41)
 
-1. **Which normal form is considered adequate for relational database design?** *[NP PreliAna 340]*  
+1. **Which normal form is considered adequate for relational database design?** *[NPU PreliAna 340]*  
    (a) 2 NF  
    (b) 3 NF  
    (c) 4NF  
@@ -4218,7 +4218,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-2. **By normalizing relations or sets of relations, one minimizes ____.** *[NP PreliAna 340]*  
+2. **By normalizing relations or sets of relations, one minimizes ____.** *[NPU PreliAna 340]*  
    (a) Data  
    (b) Fields  
    (c) Redundancy  
@@ -4258,7 +4258,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-3. **When a relation is in 2NF and there is ____, it is in 3NF.** *[NP PreliAna 340]*  
+3. **When a relation is in 2NF and there is ____, it is in 3NF.** *[NPU PreliAna 340]*  
    (a) Transitive Dependency  
    (b) No Transition Dependency  
    (c) Relational Dependency  
@@ -4291,7 +4291,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-4. **What is TRUE about the First Normal Form (1NF)?** *[NP PreliAna 340]*  
+4. **What is TRUE about the First Normal Form (1NF)?** *[NPU PreliAna 340]*  
    (a) If a relation contains an atomic value, it will be 1NF.  
    (b) A table attribute cannot contain more than one value, according to this rule.  
    (c) A single-valued attribute can only be stored in it.  
@@ -4325,7 +4325,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-5. **What is TRUE about the Second Normal Form (2NF)?** *[NP PreliAna 340]*  
+5. **What is TRUE about the Second Normal Form (2NF)?** *[NPU PreliAna 340]*  
    (a) Relational must belong to 1NF in the 2NF.  
    (b) All attributes other than the primary key are fully functional in the second normal form  
    (c) Both A and B  
@@ -4356,7 +4356,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-6. **What is TRUE about the Third Normal Form (3NF)?** *[NP PreliAna 340]*  
+6. **What is TRUE about the Third Normal Form (3NF)?** *[NPU PreliAna 340]*  
    (a) When a relation is in 2NF and does not contain transitive partial dependencies, it will be in 3NF.  
    (b) Data duplication is reduced by using 3NF.  
    (c) It helps maintain the integrity of the data.  
@@ -4388,7 +4388,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-7. **If every non key attribute is functionally dependent on the primary key, then the relation will be in** *[NP PreliAna 341]*  
+7. **If every non key attribute is functionally dependent on the primary key, then the relation will be in** *[NPU PreliAna 341]*  
    (a) First normal form  
    (b) Second normal form.  
    (c) Third normal form  
@@ -4428,7 +4428,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-8. **Given the functional dependencies: X → W, X → Y, Y → Z and Z → PQ. Which of the following does not hold good?** *[NP PreliAna 341]*  
+8. **Given the functional dependencies: X → W, X → Y, Y → Z and Z → PQ. Which of the following does not hold good?** *[NPU PreliAna 341]*  
    (a) X→ Z  
    (b) W → Z  
    (c) X → WY  
@@ -4473,7 +4473,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-9. **For a database relation A(a, b, c, d) where the domains of a, b, c and d include only atomic values, only the following functional dependencies and those that can be inferred from them hold. a → c, b → d. The relation is in** *[NP PreliAna 341]*  
+9. **For a database relation A(a, b, c, d) where the domains of a, b, c and d include only atomic values, only the following functional dependencies and those that can be inferred from them hold. a → c, b → d. The relation is in** *[NPU PreliAna 341]*  
    (a) First normal form but not in second normal form  
    (b) Second normal form but not in third normal form  
    (c) Third normal form.  
@@ -4509,7 +4509,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-10. **Third normal form is inadequate in situations where the relation** *[NP PreliAna 341]*  
+10. **Third normal form is inadequate in situations where the relation** *[NPU PreliAna 341]*  
    (a) Has multiple candidate keys  
    (b) Has candidate keys that are composite  
    (c) Has overlapped candidate keys  
@@ -4541,7 +4541,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-11. **If a relation scheme is in BCNF, then it is also in** *[NP PreliAna 342]*  
+11. **If a relation scheme is in BCNF, then it is also in** *[NPU PreliAna 342]*  
    (a) First normal form  
    (b) Second normal form  
    (c) Third normal form  
@@ -4574,7 +4574,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-12. **For relation R(A, B, C, D, E, F) the set of FD's are [A → BC, B → CD, C → DE, D → EF, E → FA] What is the candidate key for R?** *[NP PreliAna 342]*  
+12. **For relation R(A, B, C, D, E, F) the set of FD's are [A → BC, B → CD, C → DE, D → EF, E → FA] What is the candidate key for R?** *[NPU PreliAna 342]*  
    (a) A  
    (b) C  
    (c) D  
@@ -4613,7 +4613,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-13. **A set of FDs is given for a relation R(A, B, C, D, E, F, G): (A → B, BC → DE, AEF → G). What is the closure of {A, C}+ under this set?** *[NP PreliAna 342]*  
+13. **A set of FDs is given for a relation R(A, B, C, D, E, F, G): (A → B, BC → DE, AEF → G). What is the closure of {A, C}+ under this set?** *[NPU PreliAna 342]*  
    (a) A, B, C  
    (b) A, B, C, D  
    (c) A, B, C, D, E, F  
@@ -4653,7 +4653,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-14. **Relation R has attributes A, B, C, D, E, F, G, H, I, J and satisfies FD's: ABD → E, C → J, AB → G, CI → I, B → F, G → HI. Find candidate key** *[NP PreliAna 343]*  
+14. **Relation R has attributes A, B, C, D, E, F, G, H, I, J and satisfies FD's: ABD → E, C → J, AB → G, CI → I, B → F, G → HI. Find candidate key** *[NPU PreliAna 343]*  
    (a) A, B, C. I  
    (b) A, B, C, D, G  
    (c) A, B, C, D, E  
@@ -4695,7 +4695,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-15. **Consider the relation R with four attributes A, B, C and D the functional dependencies {(A, B) → (C, D) and C → D}. Which of the following statements is/are correct?** *[NP PreliAna 343]*  
+15. **Consider the relation R with four attributes A, B, C and D the functional dependencies {(A, B) → (C, D) and C → D}. Which of the following statements is/are correct?** *[NPU PreliAna 343]*  
    (a) C is key for relation R  
    (b) R is in 3 NF  
    (c) Functional dependency C → D violates 3 NF  
@@ -4730,7 +4730,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-16. **Consider a relation schema R= (A, B, C, D, E, F, G, H, I) on which the following functional dependency hold (ABD → E, AB → G, B → F, C → J, CJ → I. G → H) then what are the candidate keys of R?** *[NP PreliAna 343]*  
+16. **Consider a relation schema R= (A, B, C, D, E, F, G, H, I) on which the following functional dependency hold (ABD → E, AB → G, B → F, C → J, CJ → I. G → H) then what are the candidate keys of R?** *[NPU PreliAna 343]*  
    (a) A, B, C, D  
    (b) A, B, G, F  
    (c) A, B, C, I  
@@ -4773,7 +4773,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-17. **Which statement is not true for functional dependency?** *[NP PreliAna 369]*  
+17. **Which statement is not true for functional dependency?** *[NPU PreliAna 369]*  
    (a) A functional dependency is denoted as X→Y  
    (b) foundation of database normalization  
    (c) describes a relationship between two sets  
@@ -4805,7 +4805,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-18. **Tables in second normal form (2NF):** *[NP PreliAna 370]*  
+18. **Tables in second normal form (2NF):** *[NPU PreliAna 370]*  
    (a) Eliminate all hidden dependencies  
    (b) Eliminate the possibility of a insertion anomalies  
    (c) Have a composite key  
@@ -4836,7 +4836,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-19. **Functional Dependencies are the types of constraints that are based on** *[NP PreliAna 370], [NP PreliAna 743]*  
+19. **Functional Dependencies are the types of constraints that are based on** *[NPU PreliAna 370], [NPU PreliAna 743]*  
    (a) Key  
    (b) Key revisited  
    (c) Superset key  
@@ -4868,7 +4868,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-20. **The primary purpose of normalizing a database is to:** *[NP PreliAna 370]*  
+20. **The primary purpose of normalizing a database is to:** *[NPU PreliAna 370]*  
    (a) Reduce the database size  
    (b) Increase query speed  
    (c) Reduce data redundancy and improve data integrity  
@@ -4900,7 +4900,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-21. **A table is in 3NF if it is in 2NF and if it has no ___________** *[NP PreliAna 372]*  
+21. **A table is in 3NF if it is in 2NF and if it has no ___________** *[NPU PreliAna 372]*  
    (a) Functional Dependencies  
    (b) Transitive Dependencies  
    (c) Trivial Functional Dependency  
@@ -4931,7 +4931,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-22. **Which normal form is concerned with removing partial dependency between columns of a database table?** *[NP PreliAna 372]*  
+22. **Which normal form is concerned with removing partial dependency between columns of a database table?** *[NPU PreliAna 372]*  
    (a) 1NF  
    (b) 2NF  
    (c) 3NF  
@@ -4967,7 +4967,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-23. **The ____________ normalization introduced by Chris Date, Hugh Darwen, and Nikos Lorentzos.** *[NP PreliAna 372]*  
+23. **The ____________ normalization introduced by Chris Date, Hugh Darwen, and Nikos Lorentzos.** *[NPU PreliAna 372]*  
    (a) Third  
    (b) Fourth  
    (c) Fifth  
@@ -5006,7 +5006,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-24. **False statement for normalization-** *[NP PreliAna 372]*  
+24. **False statement for normalization-** *[NPU PreliAna 372]*  
    (a) Normalization organizes data into multiple tables based on logical relationships, making the database more manageable and understandable.  
    (b) Normalization aims to eliminate duplicate data  
    (c) Minimize redundancy and improve data integrity  
@@ -5038,7 +5038,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-25. **Which normal form is concerned with removing transitive dependency?** *[NP PreliAna 374]*  
+25. **Which normal form is concerned with removing transitive dependency?** *[NPU PreliAna 374]*  
    (a) 1NF  
    (b) 2NF  
    (c) 3NF  
@@ -5074,7 +5074,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-26. **Consider a relation R(A, B, C, D, E) with the following functional dependencies:** *[NP PreliAna 374]*  
+26. **Consider a relation R(A, B, C, D, E) with the following functional dependencies:** *[NPU PreliAna 374]*  
    A → BC
    B → D
    CD → E
@@ -5122,7 +5122,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-27. **Which of the following is the primary objective of performing Denormalization in a database?** *[NP PreliAna 376]*  
+27. **Which of the following is the primary objective of performing Denormalization in a database?** *[NPU PreliAna 376]*  
    (a) To eliminate all redundant data and functional dependencies  
    (b) To improve the performance of read-intensive queries by reducing the number of joins  
    (c) To ensure the database strictly adheres to the Domain-Key Normal Form (DKNF)  
@@ -5154,7 +5154,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-28. **In which of the following scenarios is Denormalization most likely to be preferred over high levels of Normalization?** *[NP PreliAna 376]*  
+28. **In which of the following scenarios is Denormalization most likely to be preferred over high levels of Normalization?** *[NPU PreliAna 376]*  
    (a) A banking system where data consistency and atomicity of transactions are the highest priority  
    (b) A real-time inventory system where stock levels are updated thousands of times per second  
    (c) A reporting dashboard for an e-commerce site that aggregates millions of historical sales records  
@@ -5188,7 +5188,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-29. **Which of the following operations is commonly reduced through denormalization?** *[NP PreliAna 376]*  
+29. **Which of the following operations is commonly reduced through denormalization?** *[NPU PreliAna 376]*  
    (a) Projection  
    (b) Selection  
    (c) Join  
@@ -5224,7 +5224,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-30. **Which of the following best differentiates normalization and denormalization?** *[NP PreliAna 376]*  
+30. **Which of the following best differentiates normalization and denormalization?** *[NPU PreliAna 376]*  
    (a) Normalization increases query speed; denormalization decreases it  
    (b) Normalization removes redundant data; denormalization adds it for performance  
    (c) Normalization is used only in NoSQL databases  
@@ -5263,7 +5263,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-31. **In which scenario is denormalization most beneficial?** *[NP PreliAna 376]*  
+31. **In which scenario is denormalization most beneficial?** *[NPU PreliAna 376]*  
    (a) When updates are frequent  
    (b) When data changes frequently  
    (c) When reads are frequent and joins are expensive  
@@ -5294,7 +5294,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-32. **R(A, B, C, D) is a relation. Which of the following does not have a lossless-join, dependency preserving BCNF decomposition?** *[NP PreliAna 376]*  
+32. **R(A, B, C, D) is a relation. Which of the following does not have a lossless-join, dependency preserving BCNF decomposition?** *[NPU PreliAna 376]*  
    (a) A→B, B→CD  
    (b) A → B, B → C, C→D  
    (c) AB →C, C → AD  
@@ -5333,7 +5333,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-33. **Relation R with an associated set of functional dependencies, F, is decomposed into BCNF. The redundancy (arising out of functional dependencies) in the resulting set of relations is –** *[NP PreliAna 377]*  
+33. **Relation R with an associated set of functional dependencies, F, is decomposed into BCNF. The redundancy (arising out of functional dependencies) in the resulting set of relations is –** *[NPU PreliAna 377]*  
    (a) Zero  
    (b) More than zero but less than that of an equivalent 3NF decomposition  
    (c) Proportional to the size of F⁺  
@@ -5372,7 +5372,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-34. **The main purpose of normalization is to** *[NP PreliAna clouditorg exam]*  
+34. **The main purpose of normalization is to** *[NPU PreliAna clouditorg exam]*  
    (a) increase redundancy  
    (b) reduce data redundancy  
    (c) encrypt data  
@@ -5408,7 +5408,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-35. **Second Normal Form (2NF) removes** *[NP PreliAna clouditorg exam]*  
+35. **Second Normal Form (2NF) removes** *[NPU PreliAna clouditorg exam]*  
    (a) partial dependency  
    (b) transitive dependency  
    (c) all null values  
@@ -5445,7 +5445,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-36. **Third Normal Form (3NF) removes:** *[NP PreliAna clouditorg exam]*  
+36. **Third Normal Form (3NF) removes:** *[NPU PreliAna clouditorg exam]*  
    (a) Transitive dependency  
    (b) Partial dependency  
    (c) Primary keys  
@@ -5520,7 +5520,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-38. **Which is a bottom-up approach to database design that design by examining the relationship between attributes:** *[NP PreliAna 742]*  
+38. **Which is a bottom-up approach to database design that design by examining the relationship between attributes:** *[NPU PreliAna 742]*  
    (a) Functional dependency  
    (b) Database modeling  
    (c) Normalization  
@@ -5554,7 +5554,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-39. **Which approach starts by analyzing functional dependencies among attributes and then decomposes relations into smaller relations?** *[NP PreliAna 743]*  
+39. **Which approach starts by analyzing functional dependencies among attributes and then decomposes relations into smaller relations?** *[NPU PreliAna 743]*  
    (a) ER Modeling  
    (b) Normalization  
    (c) Query Processing  
@@ -5590,7 +5590,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-40. **Which forms are based on the concept of functional dependency:** *[NP PreliAna 743]*  
+40. **Which forms are based on the concept of functional dependency:** *[NPU PreliAna 743]*  
    (a) 1NF  
    (b) 2NF  
    (c) 3NF  
@@ -5629,7 +5629,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-41. **Consider relation: STUDENT(Roll, Name, Dept, DeptHead) Suppose: Dept → DeptHead What does this functional dependency mean?** *[NP PreliAna 743]*  
+41. **Consider relation: STUDENT(Roll, Name, Dept, DeptHead) Suppose: Dept → DeptHead What does this functional dependency mean?** *[NPU PreliAna 743]*  
    (a) Roll determines DeptHead  
    (b) DeptHead determines Dept  
    (c) Dept determines DeptHead  
@@ -5669,7 +5669,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
 ## Model Test: BB AD (ICT) Exam Two — Database Management (40)
 
-1. **What is the primary function of a Database Management System (DBMS)?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NP PreliAna 368], [NP PreliAna clouditorg exam]*  
+1. **What is the primary function of a Database Management System (DBMS)?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NPU PreliAna 368], [NPU PreliAna clouditorg exam]*  
    (a) Managing software installation  
    (b) Data processing  
    (c) Data storage and retrieval  
@@ -5700,7 +5700,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-2. **Which of the following is NOT a characteristic of a DBMS?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NP PreliAna 368], [NP PreliAna clouditorg exam]*  
+2. **Which of the following is NOT a characteristic of a DBMS?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NPU PreliAna 368], [NPU PreliAna clouditorg exam]*  
    (a) Data redundancy  
    (b) Data integrity  
    (c) Data security  
@@ -5738,7 +5738,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-3. **Which of the following is NOT a component of DBMS?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NP PreliAna 368], [NP PreliAna clouditorg exam]*  
+3. **Which of the following is NOT a component of DBMS?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NPU PreliAna 368], [NPU PreliAna clouditorg exam]*  
    (a) Query Processor  
    (b) Database Engine  
    (c) Database Table  
@@ -5772,7 +5772,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-4. **Which one is not true for DBMS?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NP PreliAna 368], [NP PreliAna clouditorg exam]*  
+4. **Which one is not true for DBMS?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NPU PreliAna 368], [NPU PreliAna clouditorg exam]*  
    (a) DBMS ensures data accuracy  
    (b) DBMS is designed to handle large volumes of data  
    (c) DBMS provides frails security  
@@ -5838,7 +5838,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-6. **In which of the following formats data is stored in the database management system?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NP PreliAna 368], [NP PreliAna clouditorg exam]*  
+6. **In which of the following formats data is stored in the database management system?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NPU PreliAna 368], [NPU PreliAna clouditorg exam]*  
    (a) Image  
    (b) Text  
    (c) Table  
@@ -5874,7 +5874,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-7. **Which of the following is a component of the DBMS?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NP PreliAna 368], [NP PreliAna clouditorg exam]*  
+7. **Which of the following is a component of the DBMS?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NPU PreliAna 368], [NPU PreliAna clouditorg exam]*  
    (a) Data  
    (b) Data Languages  
    (c) Data Manager  
@@ -5909,7 +5909,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-8. **The core components of an ER model are:** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NP PreliAna 368], [NP PreliAna clouditorg exam]*  
+8. **The core components of an ER model are:** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NPU PreliAna 368], [NPU PreliAna clouditorg exam]*  
    (a) Entities  
    (b) Attributes  
    (c) Relationships  
@@ -5945,7 +5945,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-9. **Which one is not a true statement?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NP PreliAna clouditorg exam]*  
+9. **Which one is not a true statement?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NPU PreliAna clouditorg exam]*  
    (a) Attribute is a connection between entities  
    (b) ER diagrams represent the E-R model in a database, making them easy to convert into relations  
    (c) These diagrams serve the purpose of real-world modeling of objects  
@@ -5979,7 +5979,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-10. **Which statement is true?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NP PreliAna clouditorg exam]*  
+10. **Which statement is true?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NPU PreliAna clouditorg exam]*  
    (a) A candidate Key is a set of attributes that can uniquely identify a tuple  
    (b) A primary Key is a set of attributes that can uniquely identify a tuple in a relation  
    (c) A super Key uniquely identifies each tuple and cannot have NULL values  
@@ -6022,7 +6022,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-11. **Which of the following is not an example of DBMS?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NP PreliAna 369], [NP PreliAna clouditorg exam]*  
+11. **Which of the following is not an example of DBMS?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NPU PreliAna 369], [NPU PreliAna clouditorg exam]*  
    (a) MySQL  
    (b) Microsoft Access  
    (c) IBM DB2  
@@ -6107,7 +6107,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-13. **Student(ID, name, dept name, tot_credit). In this query which attributes form the primary key?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NP PreliAna clouditorg exam]*  
+13. **Student(ID, name, dept name, tot_credit). In this query which attributes form the primary key?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NPU PreliAna clouditorg exam]*  
    (a) Name  
    (b) Dept  
    (c) tot_credit  
@@ -6147,7 +6147,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-14. **The ______ operation performs a set union of two 'similarly structured' tables.** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NP PreliAna clouditorg exam]*  
+14. **The ______ operation performs a set union of two 'similarly structured' tables.** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NPU PreliAna clouditorg exam]*  
    (a) Union  
    (b) Join  
    (c) Product  
@@ -6185,7 +6185,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-15. **The ______ provides a set of operations that take one or more relations as input and return a relation as an output.** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NP PreliAna clouditorg exam]*  
+15. **The ______ provides a set of operations that take one or more relations as input and return a relation as an output.** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NPU PreliAna clouditorg exam]*  
    (a) Schematic representation  
    (b) Relational algebra  
    (c) Scheme diagram  
@@ -6223,7 +6223,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-16. **Which statement is not true for functional dependency?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NP PreliAna clouditorg exam]*  
+16. **Which statement is not true for functional dependency?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NPU PreliAna clouditorg exam]*  
    (a) A functional dependency is denoted as X -> Y  
    (b) It is the foundation of database normalization  
    (c) It describes a relationship between two sets  
@@ -6262,7 +6262,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-17. **In SQL, which command is used to remove all rows from a table but keep its structure?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NP PreliAna clouditorg exam]*  
+17. **In SQL, which command is used to remove all rows from a table but keep its structure?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NPU PreliAna clouditorg exam]*  
    (a) DELETE  
    (b) DROP  
    (c) TRUNCATE  
@@ -6305,7 +6305,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-18. **Which normal form removes transitive dependency?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NP PreliAna clouditorg exam]*  
+18. **Which normal form removes transitive dependency?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NPU PreliAna clouditorg exam]*  
    (a) 1NF  
    (b) 2NF  
    (c) 3NF  
@@ -6348,7 +6348,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-19. **Which of the following ensures that transactions are processed reliably?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NP PreliAna clouditorg exam]*  
+19. **Which of the following ensures that transactions are processed reliably?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NPU PreliAna clouditorg exam]*  
    (a) Normalization  
    (b) Indexing  
    (c) ACID properties  
@@ -6391,7 +6391,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-20. **Which SQL clause is used to group rows that have the same values in specified columns?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NP PreliAna clouditorg exam]*  
+20. **Which SQL clause is used to group rows that have the same values in specified columns?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NPU PreliAna clouditorg exam]*  
    (a) ORDER BY  
    (b) GROUP BY  
    (c) HAVING  
@@ -6433,7 +6433,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-21. **In relational databases, what does a foreign key represent?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NP PreliAna clouditorg exam]*  
+21. **In relational databases, what does a foreign key represent?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NPU PreliAna clouditorg exam]*  
    (a) A unique identifier within the same table  
    (b) A reference to a primary key in another table  
    (c) A composite key within the same table  
@@ -6470,7 +6470,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-22. **Which of the following is NOT a valid SQL aggregate function?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NP PreliAna clouditorg exam]*  
+22. **Which of the following is NOT a valid SQL aggregate function?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NPU PreliAna clouditorg exam]*  
    (a) SUM()  
    (b) COUNT()  
    (c) AVG()  
@@ -6509,7 +6509,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-23. **Deadlock in a database occurs when:** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NP PreliAna clouditorg exam]*  
+23. **Deadlock in a database occurs when:** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NPU PreliAna clouditorg exam]*  
    (a) Two transactions wait for each other's locked resources  
    (b) A transaction runs indefinitely  
    (c) Indexing fails in a database  
@@ -6552,7 +6552,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-24. **Which of the following statements about indexes is TRUE?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NP PreliAna clouditorg exam]*  
+24. **Which of the following statements about indexes is TRUE?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NPU PreliAna clouditorg exam]*  
    (a) Index improves query performance but slows down updates/inserts  
    (b) Indexes always decrease database size  
    (c) Indexes remove duplicate rows  
@@ -6591,7 +6591,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-25. **What is the Cartesian product of two relations R(A,B) with 3 rows and S(C,D) with 4 rows?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NP PreliAna clouditorg exam]*  
+25. **What is the Cartesian product of two relations R(A,B) with 3 rows and S(C,D) with 4 rows?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NPU PreliAna clouditorg exam]*  
    (a) 7  
    (b) 12  
    (c) 16  
@@ -6635,7 +6635,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-26. **SET concept is used in:** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NP PreliAna clouditorg exam], [NP PreliAna 739]*  
+26. **SET concept is used in:** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NPU PreliAna clouditorg exam], [NPU PreliAna 739]*  
    (a) Network Model  
    (b) Hierarchical Model  
    (c) Relational Model  
@@ -6672,7 +6672,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-27. **Relational Algebra is:** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NP PreliAna clouditorg exam], [NP PreliAna 739]*  
+27. **Relational Algebra is:** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NPU PreliAna clouditorg exam], [NPU PreliAna 739]*  
    (a) Data Definition Language  
    (b) Meta Language  
    (c) Procedural Query Language  
@@ -6711,7 +6711,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-28. **Key to represent the relationship between tables is called:** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NP PreliAna clouditorg exam], [NP PreliAna 739]*  
+28. **Key to represent the relationship between tables is called:** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NPU PreliAna clouditorg exam], [NPU PreliAna 739]*  
    (a) Primary key  
    (b) Secondary Key  
    (c) Foreign Key  
@@ -6746,7 +6746,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-29. **______ produces the relation that has attributes of R1 and R2.** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NP PreliAna clouditorg exam], [NP PreliAna 739]*  
+29. **______ produces the relation that has attributes of R1 and R2.** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NPU PreliAna clouditorg exam], [NPU PreliAna 739]*  
    (a) Cartesian product  
    (b) Difference  
    (c) Intersection  
@@ -6780,7 +6780,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-30. **Which of the following is a valid SQL type?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NP PreliAna 349], [NP PreliAna clouditorg exam], [NP PreliAna 740]*  
+30. **Which of the following is a valid SQL type?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NPU PreliAna 349], [NPU PreliAna clouditorg exam], [NPU PreliAna 740]*  
    (a) CHARACTER  
    (b) NUMERIC  
    (c) FLOAT  
@@ -6829,7 +6829,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-31. **Which of the following statements are syntactically valid SQL expressions? (1) SELECT NAME FROM EMPLOYEE; (2) SELECT * FROM EMPLOYEE WHERE SALARY = NULL; (3) SELECT * FROM EMPLOYEE WHERE NAME LIKE 'A%'; (4) SELECT * FROM EMPLOYEE WHERE SALARY BETWEEN 30000 AND 50000; (5) SELECT NULL FROM EMPLOYEE;** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NP PreliAna clouditorg exam]*  
+31. **Which of the following statements are syntactically valid SQL expressions? (1) SELECT NAME FROM EMPLOYEE; (2) SELECT * FROM EMPLOYEE WHERE SALARY = NULL; (3) SELECT * FROM EMPLOYEE WHERE NAME LIKE 'A%'; (4) SELECT * FROM EMPLOYEE WHERE SALARY BETWEEN 30000 AND 50000; (5) SELECT NULL FROM EMPLOYEE;** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NPU PreliAna clouditorg exam]*  
    (a) 1, 2, 3 and 4 only  
    (b) 1, 3, 4 and 5 only  
    (c) 1, 2 and 5 only  
@@ -6874,7 +6874,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-32. **Which of the following is a comparison operator in SQL?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NP PreliAna clouditorg exam], [NP PreliAna 740]*  
+32. **Which of the following is a comparison operator in SQL?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NPU PreliAna clouditorg exam], [NPU PreliAna 740]*  
    (a) =  
    (b) LIKE  
    (c) BETWEEN  
@@ -6919,7 +6919,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-33. **A set of possible data values is called:** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NP PreliAna clouditorg exam], [NP PreliAna 740]*  
+33. **A set of possible data values is called:** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NPU PreliAna clouditorg exam], [NPU PreliAna 740]*  
    (a) attribute  
    (b) degree  
    (c) tuple  
@@ -6961,7 +6961,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-34. **A data dictionary is a special file that contains:** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NP PreliAna clouditorg exam], [NP PreliAna 740]*  
+34. **A data dictionary is a special file that contains:** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NPU PreliAna clouditorg exam], [NPU PreliAna 740]*  
    (a) The name of all fields in all files  
    (b) The width of all fields in all files  
    (c) The data type of all fields in all files  
@@ -6994,7 +6994,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-35. **An instance of relational schema R(A,B,C) has distinct values of A, including NULL values. Which one of the following is true?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NP PreliAna clouditorg exam], [NP PreliAna 740]*  
+35. **An instance of relational schema R(A,B,C) has distinct values of A, including NULL values. Which one of the following is true?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NPU PreliAna clouditorg exam], [NPU PreliAna 740]*  
    (a) A is a candidate key  
    (b) A is not a candidate key  
    (c) A is a Primary Key  
@@ -7035,7 +7035,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-36. **The natural join is equal to:** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NP PreliAna clouditorg exam], [NP PreliAna 740]*  
+36. **The natural join is equal to:** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NPU PreliAna clouditorg exam], [NPU PreliAna 740]*  
    (a) Cartesian Product  
    (b) Combination of Union and Cartesian product  
    (c) Combination of selection and Cartesian product  
@@ -7079,7 +7079,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-37. **A data manipulation command that combines the records from one or more tables is called:** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NP PreliAna clouditorg exam], [NP PreliAna 740]*  
+37. **A data manipulation command that combines the records from one or more tables is called:** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NPU PreliAna clouditorg exam], [NPU PreliAna 740]*  
    (a) SELECT  
    (b) PROJECT  
    (c) JOIN  
@@ -7126,7 +7126,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-38. **In E-R diagram generalisation is represented by:** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NP PreliAna clouditorg exam], [NP PreliAna 740]*  
+38. **In E-R diagram generalisation is represented by:** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NPU PreliAna clouditorg exam], [NPU PreliAna 740]*  
    (a) Ellipse  
    (b) Dashed ellipse  
    (c) Rectangle  
@@ -7172,7 +7172,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-39. **A table joined with itself is called:** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NP PreliAna clouditorg exam], [NP PreliAna 741]*  
+39. **A table joined with itself is called:** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NPU PreliAna clouditorg exam], [NPU PreliAna 741]*  
    (a) Join  
    (b) Self Join  
    (c) Outer Join  
@@ -7214,7 +7214,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-40. **______ data type can store unstructured data.** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NP PreliAna clouditorg exam], [NP PreliAna 741]*  
+40. **______ data type can store unstructured data.** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [NPU PreliAna clouditorg exam], [NPU PreliAna 741]*  
    (a) RAW  
    (b) CHAR  
    (c) NUMERIC  
@@ -7256,7 +7256,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
 ## Keys in DBMS (34)
 
-1. **In airline reservation system, the entities are date, flight number, place of departure, destination, type of plane and seats available. The primary key is** *[NP PreliAna 330]*  
+1. **In airline reservation system, the entities are date, flight number, place of departure, destination, type of plane and seats available. The primary key is** *[NPU PreliAna 330]*  
    (a) Flight number  
    (b) Flight number + place of departure  
    (c) Flight number + date  
@@ -7286,7 +7286,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-2. **What is TRUE about Keys?** *[NP PreliAna 330]*  
+2. **What is TRUE about Keys?** *[NPU PreliAna 330]*  
    (a) Relational databases rely heavily on keys  
    (b) Any row or record in the table can be uniquely identified with this field  
    (c) Relationships between tables can also be established using it  
@@ -7322,7 +7322,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-3. **What is TRUE about the Candidate key?** *[NP PreliAna 332]*  
+3. **What is TRUE about the Candidate key?** *[NPU PreliAna 332]*  
    (a) Candidate keys are considered for all attributes except the primary key  
    (b) Both the candidate keys and the primary key are equally strong  
    (c) Both A and B  
@@ -7355,7 +7355,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-4. **Choose the correct statements:** *[NP PreliAna 332]*  
+4. **Choose the correct statements:** *[NPU PreliAna 332]*  
    (a) An alternate key is a candidate key that is not a primary key.  
    (b) An alternate key is a primary key that is not a candidate key.  
    (c) An alternate key is a candidate key that is also a primary key.  
@@ -7385,7 +7385,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-5. **An attribute of the table matching the primary key of another table, is called as** *[NP PreliAna 333]*  
+5. **An attribute of the table matching the primary key of another table, is called as** *[NPU PreliAna 333]*  
    (a) Foreign key  
    (b) Secondary key  
    (c) Candidate key  
@@ -7418,7 +7418,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-6. **The employee salary should not be greater than 2000. This is** *[NP PreliAna 333]*  
+6. **The employee salary should not be greater than 2000. This is** *[NPU PreliAna 333]*  
    (a) Integrity constraint  
    (b) Referential constraint  
    (c) Over-defined constraint  
@@ -7456,7 +7456,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-7. **A super key is defined as a set of attributes that** *[NP PreliAna 333]*  
+7. **A super key is defined as a set of attributes that** *[NPU PreliAna 333]*  
    (a) uniquely identifies a tuple and has no redundant attribute  
    (b) uniquely identifies a tuple but may contain extra attributes  
    (c) is chosen by the DBA only  
@@ -7489,7 +7489,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-8. **Which of the following is a minimal super key?** *[NP PreliAna 333]*  
+8. **Which of the following is a minimal super key?** *[NPU PreliAna 333]*  
    (a) Super key  
    (b) Foreign key  
    (c) Candidate key  
@@ -7519,7 +7519,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-9. **If a relation has more than one candidate key, then** *[NP PreliAna 333]*  
+9. **If a relation has more than one candidate key, then** *[NPU PreliAna 333]*  
    (a) all are primary keys  
    (b) one is chosen as primary key and others are alternate keys  
    (c) none can be primary key  
@@ -7549,7 +7549,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-10. **Select the correct statement from the following on referential integrity.** *[NP PreliAna 337]*  
+10. **Select the correct statement from the following on referential integrity.** *[NPU PreliAna 337]*  
    (a) Referential integrity constraints check whether the primary key values are unique.  
    (b) Referential integrity constraints are specified between two relations in a schema.  
    (c) Referential integrity constraints check whether an attribute value lies in the given range.  
@@ -7584,7 +7584,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-11. **Consider the following statements 1. An entity integrity constraint states that no primary key value can be null 2. A referential integrity constraint is specified between two relations 3. A foreign key cannot be used to refer to its own relation. Identify which of the above statements is/are correct?** *[NP PreliAna 338]*  
+11. **Consider the following statements 1. An entity integrity constraint states that no primary key value can be null 2. A referential integrity constraint is specified between two relations 3. A foreign key cannot be used to refer to its own relation. Identify which of the above statements is/are correct?** *[NPU PreliAna 338]*  
    (a) Only 1  
    (b) Only 2  
    (c) Only 2 and 3  
@@ -7626,7 +7626,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-12. **Which of the following statements concerning relational database is true?** *[NP PreliAna 338]*  
+12. **Which of the following statements concerning relational database is true?** *[NPU PreliAna 338]*  
    (a) A foreign key field may be null.  
    (b) A primary key field may be null.  
    (c) All relations must be in at least third normal form  
@@ -7657,7 +7657,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-13. **Consider the entity relationship which consists of two entity sets, customer and loan, related through a binary relationship set borrower. A directed line(->) from the relationship set borrower to the entity set loan specified that borrower is either a______ or ______ relationship.** *[NP PreliAna 338]*  
+13. **Consider the entity relationship which consists of two entity sets, customer and loan, related through a binary relationship set borrower. A directed line(->) from the relationship set borrower to the entity set loan specified that borrower is either a______ or ______ relationship.** *[NPU PreliAna 338]*  
    (a) One to one, many to one  
    (b) many to many, one to many  
    (c) Many to many, one to one  
@@ -7696,7 +7696,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-14. **If a system can enforce referential integrity, then this ensures that** *[NP PreliAna 338]*  
+14. **If a system can enforce referential integrity, then this ensures that** *[NPU PreliAna 338]*  
    (a) A record can never contain a null value for a foreign key attribute.  
    (b) A non-null foreign key attribute always refers to another record.  
    (c) A foreign key attributes in a record always refers to another record which contains nulls.  
@@ -7730,7 +7730,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-15. **Which of the following statements is correct with respect to entity integrity?** *[NP PreliAna 354]*  
+15. **Which of the following statements is correct with respect to entity integrity?** *[NPU PreliAna 354]*  
    (a) Entity integrity constraints specify that primary key values can be composite.  
    (b) Entity integrity constraints are specified on individual relations.  
    (c) Entity integrity constraints are specified between weak entities.  
@@ -7761,7 +7761,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-16. **Let R(a, b, c) and S(d, e, f) be two relations which d is the foreign key of S that refers to the primary key of R. Consider the following four operations R and S** *[NP PreliAna 357]*  
+16. **Let R(a, b, c) and S(d, e, f) be two relations which d is the foreign key of S that refers to the primary key of R. Consider the following four operations R and S** *[NPU PreliAna 357]*  
    1. Insert into R
    2. Insert into S
    3. Delete from R
@@ -7807,7 +7807,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-17. **The following table has two attributes A and C where A is the primary key and C is the foreign key referencing A with on-delete cascade.** *[NP PreliAna 359]*  
+17. **The following table has two attributes A and C where A is the primary key and C is the foreign key referencing A with on-delete cascade.** *[NPU PreliAna 359]*  
    ![Table with first row A: 2 3 4 6 7 9 6 and second row B: 4 4 3 2 2 5 4](images/database-p359-q146-fk-table.jpg)
 
    The set of all tuples that must be additionally deleted to preserve referential integrity when the tuple (2, 4) is deleted is
@@ -7859,7 +7859,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-18. **Constraints are specified as a part of** *[NP PreliAna 360]*  
+18. **Constraints are specified as a part of** *[NPU PreliAna 360]*  
    (a) Data definition  
    (b) Data manipulation  
    (c) Data control  
@@ -7904,7 +7904,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-19. **Which statement is true?** *[NP PreliAna 368]*  
+19. **Which statement is true?** *[NPU PreliAna 368]*  
    (a) A candidate Key is a set of attributes that can uniquely identify a tuple.  
    (b) A primary Key is a set of attributes that can uniquely identify a tuple in a relation.  
    (c) A super Key uniquely identifies each tuple in a relation. It must contain unique values and cannot have NULL values.  
@@ -7936,7 +7936,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-20. **Which of the following is not an integrity constraint?** *[NP PreliAna 369], [NP PreliAna clouditorg exam]*  
+20. **Which of the following is not an integrity constraint?** *[NPU PreliAna 369], [NPU PreliAna clouditorg exam]*  
    (a) Not null  
    (b) Positive  
    (c) Unique  
@@ -7974,7 +7974,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-21. **Student(ID, name, dept name, tot_credit)** *[NP PreliAna 369]*  
+21. **Student(ID, name, dept name, tot_credit)** *[NPU PreliAna 369]*  
    In this query which attributes form the primary key?
 
    (a) Name  
@@ -8012,7 +8012,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-22. **Which of the following is always a super key?** *[NP PreliAna 373]*  
+22. **Which of the following is always a super key?** *[NPU PreliAna 373]*  
    (a) Candidate key  
    (b) Primary key  
    (c) Any set of attributes that uniquely identifies tuples  
@@ -8044,7 +8044,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-23. **Which property is NOT required for a candidate key?** *[NP PreliAna 373]*  
+23. **Which property is NOT required for a candidate key?** *[NPU PreliAna 373]*  
    (a) Uniqueness  
    (b) Minimality  
    (c) Atomicity  
@@ -8086,7 +8086,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-24. **Atomicity is a property of attributes (1NF), not a key requirement.** *[NP PreliAna 373]*  
+24. **Atomicity is a property of attributes (1NF), not a key requirement.** *[NPU PreliAna 373]*  
    A foreign key in a relation:
 
    (a) Must be unique  
@@ -8125,7 +8125,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-25. **Which integrity constraint ensures that foreign key values match referenced keys?** *[NP PreliAna 373]*  
+25. **Which integrity constraint ensures that foreign key values match referenced keys?** *[NPU PreliAna 373]*  
    (a) Domain integrity  
    (b) Entity integrity  
    (c) Referential integrity  
@@ -8163,7 +8163,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-26. **Entity integrity states that:** *[NP PreliAna 373]*  
+26. **Entity integrity states that:** *[NPU PreliAna 373]*  
    (a) Foreign keys cannot be NULL  
    (b) Primary key attributes cannot be NULL  
    (c) Attributes must be atomic  
@@ -8196,7 +8196,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-27. **A key that uniquely identifies each row and cannot be NULL is the** *[NP PreliAna clouditorg exam]*  
+27. **A key that uniquely identifies each row and cannot be NULL is the** *[NPU PreliAna clouditorg exam]*  
    (a) primary key  
    (b) foreign key  
    (c) composite attribute  
@@ -8231,7 +8231,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-28. **A foreign key** *[NP PreliAna clouditorg exam]*  
+28. **A foreign key** *[NPU PreliAna clouditorg exam]*  
    (a) must be unique in its own table always  
    (b) is the same as a candidate key  
    (c) cannot be NULL ever  
@@ -8267,7 +8267,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-29. **A minimal set of attributes that can uniquely identify a row is a** *[NP PreliAna clouditorg exam]*  
+29. **A minimal set of attributes that can uniquely identify a row is a** *[NPU PreliAna clouditorg exam]*  
    (a) foreign key  
    (b) non-key attribute  
    (c) candidate key  
@@ -8414,7 +8414,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-33. **A table on the many side of a one to many or many to many relationship must:** *[NP PreliAna 744]*  
+33. **A table on the many side of a one to many or many to many relationship must:** *[NPU PreliAna 744]*  
    (a) Be in Second Normal Form (2NF)  
    (b) Be in Third Normal Form (3NF)  
    (c) Have a single attribute key  
@@ -8450,7 +8450,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-34. **In case of entity integrity, the primary key maybe** *[NP PreliAna 738]*  
+34. **In case of entity integrity, the primary key maybe** *[NPU PreliAna 738]*  
    (a) not Null  
    (b) Null  
    (c) both Null  
@@ -8482,7 +8482,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
 ## Relational Model & Terminology (33)
 
-1. **The set of permitted values for each attribute is called its** *[NP PreliAna 329]*  
+1. **The set of permitted values for each attribute is called its** *[NPU PreliAna 329]*  
    (a) Attribute set  
    (b) Attribute range  
    (c) Domain  
@@ -8522,7 +8522,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-2. **A______ in a table represents a relationship among a set of values.** *[NP PreliAna 330]*  
+2. **A______ in a table represents a relationship among a set of values.** *[NPU PreliAna 330]*  
    (a) Column  
    (b) Key  
    (c) Row  
@@ -8552,7 +8552,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-3. **The term ______ is used to refer to a row.** *[NP PreliAna 330]*  
+3. **The term ______ is used to refer to a row.** *[NPU PreliAna 330]*  
    (a) Attribute  
    (b) Tuple  
    (c) Field  
@@ -8591,7 +8591,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-4. **The column of a table is referred to as the** *[NP PreliAna 332]*  
+4. **The column of a table is referred to as the** *[NPU PreliAna 332]*  
    (a) Tuple  
    (b) Attribute  
    (c) Entity  
@@ -8622,7 +8622,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-5. **Relation C is the join of relation A and relation B on condition p. Which of the following statements must be true in all cases?** *[NP PreliAna 338]*  
+5. **Relation C is the join of relation A and relation B on condition p. Which of the following statements must be true in all cases?** *[NPU PreliAna 338]*  
    (a) The cardinality of C is greater than the cardinality of A.  
    (b) The arity of C is greater than the arity of A.  
    (c) The cardinality of C is less than the cardinality of A.  
@@ -8662,7 +8662,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-6. **A relation (from the relational database model) consists of a set of tuples, which implies that** *[NP PreliAna 353]*  
+6. **A relation (from the relational database model) consists of a set of tuples, which implies that** *[NPU PreliAna 353]*  
    (a) Relational model supports multi-valued attributes whose values can be represented in sets.  
    (b) For any two tuples, the values associated with all of their attributes may be the same.  
    (c) For any two tuples, the value associated with one or more of their attributes must differ.  
@@ -8690,7 +8690,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-7. **Which of the following operations is not pen the five basic set operations in relational** *[NP PreliAna 356]*  
+7. **Which of the following operations is not pen the five basic set operations in relational** *[NPU PreliAna 356]*  
    (a) Union  
    (b) Division  
    (c) Cartesian Product  
@@ -8729,7 +8729,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-8. **Which of the following relational algebraic operation is not a commutative operation?** *[NP PreliAna 356]*  
+8. **Which of the following relational algebraic operation is not a commutative operation?** *[NPU PreliAna 356]*  
    (a) Union  
    (b) Intersection  
    (c) Selection  
@@ -8770,7 +8770,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-9. **Consider a banking database with the following relation with three attributes loans (br_name loan_no, amount). Find the appropriate query for the given statements below: "Find the loan number for each loan of an amount greater than 20000"** *[NP PreliAna 357]*  
+9. **Consider a banking database with the following relation with three attributes loans (br_name loan_no, amount). Find the appropriate query for the given statements below: "Find the loan number for each loan of an amount greater than 20000"** *[NPU PreliAna 357]*  
    (a) {t|t∈ loans ^ t [amount] > 20000) where 't' is a tuple  
    (b) {t| ∃ s∈ loans (t[loan_no] = S[loan_no] ^ [amount] > 20000}  
    (c) {t| ∀ s∈ loans (t[loan_no] = S[loan_no] ^ [amount] > 20000}  
@@ -8805,7 +8805,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-10. **Let r and s be two relations over the relation schemas R and S respectively, and let A be an attribute in R. Then the relational algebra expression σA=a (r ⋈ s) is always equal to** *[NP PreliAna 357]*  
+10. **Let r and s be two relations over the relation schemas R and S respectively, and let A be an attribute in R. Then the relational algebra expression σA=a (r ⋈ s) is always equal to** *[NPU PreliAna 357]*  
    (a) σA=a (r)  
    (b) r  
    (c) σA=a (r) ⋈ s  
@@ -8840,7 +8840,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-11. **Which of the following is wrong?** *[NP PreliAna 357]*  
+11. **Which of the following is wrong?** *[NPU PreliAna 357]*  
    (a) πl₁ l₂ (E₁ ⋈θ E₂) = (πl₁ (E₁)) ⋈θ (πl₁ (E₂))  
    (b) σp(E₁ − E₂) = σp(E₁) − E₂  
    (c) σθ1 ^ θ2(E) = σθ1 (σθ2 (E))  
@@ -8872,7 +8872,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-12. **Join Selectivity of a relation R in a natural join with a relation S is the ------** *[NP PreliAna 358]*  
+12. **Join Selectivity of a relation R in a natural join with a relation S is the ------** *[NPU PreliAna 358]*  
    (a) Ratio of the distinct attribute values for attribute A participating in the join to the total number of distinct attributes for the same attribute in R  
    (b) Ratio of the non-distinct attribute values for attribute A participating in the join to the total number of distinct values for the same. attribute in R  
    (c) Ratio of the distinct attribute values for attribute A participating in the join to the total number of non-distinct values for the same attribute in R.  
@@ -8906,7 +8906,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-13. **Information about a collection of students is given by the relation studinfo (studId, name, sex). The relation enroll (studid, CourseId) gives which student has enrolled for (or taken) what course(s). Assume that every course is taken by at least one male and at least one female student. What does the following relational algebra expression represent?** *[NP PreliAna 358]*  
+13. **Information about a collection of students is given by the relation studinfo (studId, name, sex). The relation enroll (studid, CourseId) gives which student has enrolled for (or taken) what course(s). Assume that every course is taken by at least one male and at least one female student. What does the following relational algebra expression represent?** *[NPU PreliAna 358]*  
    πcourseid ((πstudid(σsex="female" (studinfo)) × πcourseid (enroll))− enroll)
 
    (a) Courses in which all the female students are enrolled  
@@ -8947,7 +8947,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-14. **Select the relational expression which could possibly return the following result:** *[NP PreliAna 358]*  
+14. **Select the relational expression which could possibly return the following result:** *[NPU PreliAna 358]*  
    ![Result table with attributes a and c: rows (1, 2) and (2, 3)](images/database-p358-q140-relational-result-table.jpg)
 
    (a) Πa, c (σa=cR)  
@@ -8984,7 +8984,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-15. **The ______ operation performs a set union of two “similarly structured” tables** *[NP PreliAna 369]*  
+15. **The ______ operation performs a set union of two “similarly structured” tables** *[NPU PreliAna 369]*  
    (a) Union  
    (b) Join  
    (c) Product  
@@ -9024,7 +9024,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-16. **The ________ provides a set of operations that take one or more relations as input and return a relation as an output.** *[NP PreliAna 369]*  
+16. **The ________ provides a set of operations that take one or more relations as input and return a relation as an output.** *[NPU PreliAna 369]*  
    (a) Schematic representation  
    (b) Relational algebra  
    (c) Scheme diagram  
@@ -9055,7 +9055,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-17. **Which of the following operations does not modify the database?** *[NP PreliAna 372]*  
+17. **Which of the following operations does not modify the database?** *[NPU PreliAna 372]*  
    (a) Sorting  
    (b) Append  
    (c) Insertion at the beginning  
@@ -9091,7 +9091,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-18. **Which of the following operations is based on relational algebra?** *[NP PreliAna 373]*  
+18. **Which of the following operations is based on relational algebra?** *[NPU PreliAna 373]*  
    (a) rename and union  
    (b) select and union  
    (c) only union  
@@ -9132,7 +9132,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-19. **Which of the following is NOT allowed in a relation but is allowed in a table?** *[NP PreliAna 373]*  
+19. **Which of the following is NOT allowed in a relation but is allowed in a table?** *[NPU PreliAna 373]*  
    (a) Duplicate rows  
    (b) NULL values  
    (c) Atomic attributes  
@@ -9167,7 +9167,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-20. **A relation has 10 attributes and 50 tuples. What are its degree and cardinality?** *[NP PreliAna 373]*  
+20. **A relation has 10 attributes and 50 tuples. What are its degree and cardinality?** *[NPU PreliAna 373]*  
    (a) Degree = 50, Cardinality = 10  
    (b) Degree = 10, Cardinality = 50  
    (c) Degree = 50, Cardinality = 50  
@@ -9203,7 +9203,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-21. **In relational databases, a NULL value represents:** *[NP PreliAna 373]*  
+21. **In relational databases, a NULL value represents:** *[NPU PreliAna 373]*  
    (a) Zero  
    (b) Empty string  
    (c) Unknown or not applicable  
@@ -9234,7 +9234,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-22. **Which of the following correctly represents a relational schema?** *[NP PreliAna 373]*  
+22. **Which of the following correctly represents a relational schema?** *[NPU PreliAna 373]*  
    (a) STUDENT(name, roll, age)  
    (b) STUDENT = {name, roll, age}  
    (c) STUDENT(name: string, roll: int)  
@@ -9264,7 +9264,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-23. **Which statement about tuples in a relation is TRUE?** *[NP PreliAna 373]*  
+23. **Which statement about tuples in a relation is TRUE?** *[NPU PreliAna 373]*  
    (a) Tuples are ordered  
    (b) Order of tuples affects the relation  
    (c) Tuples have no order  
@@ -9294,7 +9294,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-24. **What is relation calculus?** *[NP PreliAna clouditorg exam], [NP PreliAna 737]*  
+24. **What is relation calculus?** *[NPU PreliAna clouditorg exam], [NPU PreliAna 737]*  
    (a) Procedural language  
    (b) Non-procedural language  
    (c) High-level language  
@@ -9329,7 +9329,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-25. **Rows of a relation are known as _____** *[NP PreliAna clouditorg exam]*  
+25. **Rows of a relation are known as _____** *[NPU PreliAna clouditorg exam]*  
    (a) Degree  
    (b) Tuples  
    (c) Entity  
@@ -9364,7 +9364,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-26. **Number of tuples in a relation is called** *[NP PreliAna clouditorg exam]*  
+26. **Number of tuples in a relation is called** *[NPU PreliAna clouditorg exam]*  
    (a) Entity  
    (b) Column  
    (c) Cardinality  
@@ -9394,7 +9394,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-27. **In relation database, tuples divided into fields are known as** *[NP PreliAna clouditorg exam]*  
+27. **In relation database, tuples divided into fields are known as** *[NPU PreliAna clouditorg exam]*  
    (a) Queries  
    (b) Domains  
    (c) Relations  
@@ -9424,7 +9424,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-28. **In relational table, attribute corresponds to** *[NP PreliAna clouditorg exam]*  
+28. **In relational table, attribute corresponds to** *[NPU PreliAna clouditorg exam]*  
    (a) Entity  
    (b) Row  
    (c) Column  
@@ -9453,7 +9453,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-29. **Number of attributes in a relation is** *[NP PreliAna clouditorg exam]*  
+29. **Number of attributes in a relation is** *[NPU PreliAna clouditorg exam]*  
    (a) Degree  
    (b) Row  
    (c) Column  
@@ -9520,7 +9520,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-31. **Consider a relation STUDENT with the following structure:** *[NP PreliAna 737]*  
+31. **Consider a relation STUDENT with the following structure:** *[NPU PreliAna 737]*  
    | Roll_No | Name | Department | CGPA |
    |---|---|---|---|
    | 101 | A | CSE | 8.5 |
@@ -9561,7 +9561,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-32. **In a relational model, relations are termed as** *[NP PreliAna 737]*  
+32. **In a relational model, relations are termed as** *[NPU PreliAna 737]*  
    (a) Tuples.  
    (b) Attributes  
    (c) Tables.  
@@ -9596,8 +9596,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-33. **The cardinality of a relation refers to the number of attributes in the relation.** *[NP PreliAna 739]*  
-   Which of the following is correct? [NP PreliAna 739]
+33. **The cardinality of a relation refers to the number of attributes in the relation.** *[NPU PreliAna 739]*  
+   Which of the following is correct? [NPU PreliAna 739]
 
    (a) 1, 2 and 4 only  
    (b) 1, 3 and 4 only  
@@ -9636,7 +9636,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
 ## ER Diagram & Data Modeling (28)
 
-1. **A data model is a collection of conceptual tools for describing** *[NP PreliAna 329]*  
+1. **A data model is a collection of conceptual tools for describing** *[NPU PreliAna 329]*  
    (a) Data and data relationships.  
    (b) Data semantics and consistency constraints.  
    (c) Data, data relationship, data semantics and consistency constraints.  
@@ -9675,7 +9675,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-2. **Choose the incorrect statements: 1. In network model, data is represented by a collection of records, and relationship among data are represented by links. 2. In hierarchical model, data and relationships among data are represented by records and links respectively. 3. In hierarchical model, the records are organized as a collection of arbitrary graphs. 4. In network model, the records are organized as a collection of trees.** *[NP PreliAna 329]*  
+2. **Choose the incorrect statements: 1. In network model, data is represented by a collection of records, and relationship among data are represented by links. 2. In hierarchical model, data and relationships among data are represented by records and links respectively. 3. In hierarchical model, the records are organized as a collection of arbitrary graphs. 4. In network model, the records are organized as a collection of trees.** *[NPU PreliAna 329]*  
    (a) 1 and 3 only  
    (b) 2 and 3 only  
    (c) 3 and 4 only  
@@ -9713,7 +9713,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-3. **Choose the correct statement:** *[NP PreliAna 329]*  
+3. **Choose the correct statement:** *[NPU PreliAna 329]*  
    (a) Network models are complicated by physical keys, but the relational model is faster because it uses logical keys.  
    (b) Network models are complicated by logical keys, but the relational model is faster because it uses physical keys.  
    (c) Network model are complicated by logical keys, but the relational model is slower because it uses physical keys.  
@@ -9741,7 +9741,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-4. **The data in the database at particular moment of time is called** *[NP PreliAna 335]*  
+4. **The data in the database at particular moment of time is called** *[NPU PreliAna 335]*  
    (a) Specialization  
    (b) snapshot  
    (c) intension  
@@ -9778,7 +9778,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-5. **E-R modeling technique is a** *[NP PreliAna 335]*  
+5. **E-R modeling technique is a** *[NPU PreliAna 335]*  
    (a) Top-down approach  
    (b) Bottom-up approach  
    (c) Left-right approach  
@@ -9813,7 +9813,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-6. **In an E-R diagram ellipses represent** *[NP PreliAna 335]*  
+6. **In an E-R diagram ellipses represent** *[NPU PreliAna 335]*  
    (a) Entity sets  
    (b) Relationship among entity sets  
    (c) Attributes  
@@ -9856,7 +9856,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-7. **Generally speaking, for a weak entity set to be meaningful it must be part of a** *[NP PreliAna 335]*  
+7. **Generally speaking, for a weak entity set to be meaningful it must be part of a** *[NPU PreliAna 335]*  
    (a) One-to-one relationship  
    (b) One-to-many relationship  
    (c) Many-to-many relationship  
@@ -9890,7 +9890,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-8. **Consider an entity set employee that records information about all the employees of a bank. We may have a relationship set works-for, that is modeled by ordered pair of employee entities. The employee set is then a ——.** *[NP PreliAna 336]*  
+8. **Consider an entity set employee that records information about all the employees of a bank. We may have a relationship set works-for, that is modeled by ordered pair of employee entities. The employee set is then a ——.** *[NPU PreliAna 336]*  
    (a) Normal entity set  
    (b) Recursive entity set  
    (c) Multivalued entity set  
@@ -9923,7 +9923,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-9. **Which of the following statements is FALSE about weak entity set?** *[NP PreliAna 336]*  
+9. **Which of the following statements is FALSE about weak entity set?** *[NPU PreliAna 336]*  
    (a) Weak entities can be deleted automatically when their strong entity is deleted.  
    (b) Weak entity set avoids the data duplication and consequent possible inconsistencies caused by duplicating the key of the strong entity.  
    (c) A weak entity set has no primary keys unless attributes of the strong entity set on which it depends are included  
@@ -9954,7 +9954,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-10. **Consider the following Entity Relationship Diagram (ERD):** *[NP PreliAna 336]*  
+10. **Consider the following Entity Relationship Diagram (ERD):** *[NPU PreliAna 336]*  
    ![ERD with entities PERSON (Name, NID) and EXAM (ExamID, ExamName) joined by the relationship QUALIFICATION (QualifiedDate), M to N](images/database-p336-q44-erd-person-qualification-exam.jpg)
 
    Which of the following possible relations will not hold if the above ERD is mapped into a relation model?
@@ -9997,7 +9997,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-11. **The following diagram represents the dependent entity from an Entity Relationship diagram:** *[NP PreliAna 337]*  
+11. **The following diagram represents the dependent entity from an Entity Relationship diagram:** *[NPU PreliAna 337]*  
    ![ERD of the weak entity DEPENDENT with attributes Name, Gender, Birth Date, Address, Relationship and Age](images/database-p337-q45-erd-dependent-weak-entity.jpg)
 
    Select the characteristics which are represented by the above diagram.
@@ -10036,7 +10036,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-12. **The attribute AGE is calculated from DATE_OF_BIRTH. The attribute AGE is** *[NP PreliAna 337]*  
+12. **The attribute AGE is calculated from DATE_OF_BIRTH. The attribute AGE is** *[NPU PreliAna 337]*  
    (a) Single valued  
    (b) Multi valued  
    (c) Composite  
@@ -10068,7 +10068,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-13. **Consider the entities 'hotel room', and 'person' with a many to many relationship 'loading' as shown below:** *[NP PreliAna 337]*  
+13. **Consider the entities 'hotel room', and 'person' with a many to many relationship 'loading' as shown below:** *[NPU PreliAna 337]*  
    ![Hotel Room and Person connected through the Lodging relationship](images/database-p337-q47-erd-hotel-room-lodging-person.jpg)
 
    If we wish to store information about the rent payment to be made by person(s) occupying different hotel rooms, then this information should appear as an attribute of
@@ -10102,7 +10102,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-14. **Entity set TRANSACTION has the attributes transaction number, date, amount. Entity set ACCOUNT has the attributes account number, customer name, balance. Which is the discriminator of the weak entity?** *[NP PreliAna 342]*  
+14. **Entity set TRANSACTION has the attributes transaction number, date, amount. Entity set ACCOUNT has the attributes account number, customer name, balance. Which is the discriminator of the weak entity?** *[NPU PreliAna 342]*  
    (a) Account number  
    (b) Transaction number  
    (c) (Account number, date)  
@@ -10132,7 +10132,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-15. **Which is the primary key of the weak entity?** *[NP PreliAna 342]*  
+15. **Which is the primary key of the weak entity?** *[NPU PreliAna 342]*  
    (a) Account number  
    (b) (Account number, transaction number)  
    (c) (Account number, date)  
@@ -10166,7 +10166,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-16. **Which one is not true statement?** *[NP PreliAna 368]*  
+16. **Which one is not true statement?** *[NPU PreliAna 368]*  
    (a) Attribute is a connection between entities  
    (b) ER diagrams represent the E-R model in a database, making them easy to convert into relations  
    (c) These diagrams serve the purpose of real-world modeling of objects which makes them intently useful.  
@@ -10201,7 +10201,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-17. **Which statement is true-** *[NP PreliAna 372]*  
+17. **Which statement is true-** *[NPU PreliAna 372]*  
    (a) In an E-R diagram an entity set is represent by a Rectangle  
    (b) In an E-R diagram an entity set is represent by a Ellipse  
    (c) In an E-R diagram an entity set is represent by a Diamond box  
@@ -10235,7 +10235,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-18. **Which of the following correctly describes a weak entity?** *[NP PreliAna 374]*  
+18. **Which of the following correctly describes a weak entity?** *[NPU PreliAna 374]*  
    (a) An entity that has more than one key  
    (b) An entity that does not have a primary key of its own  
    (c) An entity that participates totally in all relationships  
@@ -10266,7 +10266,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-19. **Total participation of an entity set in a relationship implies that:** *[NP PreliAna 374]*  
+19. **Total participation of an entity set in a relationship implies that:** *[NPU PreliAna 374]*  
    (a) Every entity must participate in at least one relationship instance  
    (b) Some entities may not participate in any relationship  
    (c) Participation is optional  
@@ -10300,7 +10300,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-20. **Which of the following is an example of a multivalued attribute?** *[NP PreliAna 374]*  
+20. **Which of the following is an example of a multivalued attribute?** *[NPU PreliAna 374]*  
    (a) Age  
    (b) Date of birth  
    (c) Phone numbers  
@@ -10334,7 +10334,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-21. **Which of the following is correct after mapping to relational model?** *[NP PreliAna 374]*  
+21. **Which of the following is correct after mapping to relational model?** *[NPU PreliAna 374]*  
    (a) W will have its own primary key  
    (b) W will include primary key of S as foreign key  
    (c) W cannot have any key  
@@ -10371,7 +10371,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-22. **In an ER diagram, an entity is shown by a** *[NP PreliAna clouditorg exam]*  
+22. **In an ER diagram, an entity is shown by a** *[NPU PreliAna clouditorg exam]*  
    (a) diamond  
    (b) ellipse  
    (c) triangle  
@@ -10401,7 +10401,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-23. **In an ER diagram, a relationship is shown by a** *[NP PreliAna clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+23. **In an ER diagram, a relationship is shown by a** *[NPU PreliAna clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) rectangle  
    (b) ellipse  
    (c) diamond  
@@ -10431,7 +10431,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-24. **One-to-many relationship means** *[NP PreliAna clouditorg exam]*  
+24. **One-to-many relationship means** *[NPU PreliAna clouditorg exam]*  
    (a) One class may have many teachers  
    (b) One teacher can have many classes  
    (c) Many classes may have many teachers  
@@ -10468,7 +10468,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-25. **Grouping lower entities into one higher-level entity is** *[NP PreliAna clouditorg exam]*  
+25. **Grouping lower entities into one higher-level entity is** *[NPU PreliAna clouditorg exam]*  
    (a) Specialization  
    (b) Generalization  
    (c) Aggregation  
@@ -10507,7 +10507,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-26. **We indicate roles in E-R diagrams by labeling the lines that connect ______ to ______** *[NP PreliAna 744]*  
+26. **We indicate roles in E-R diagrams by labeling the lines that connect ______ to ______** *[NPU PreliAna 744]*  
    (a) Diamond ,diamond  
    (b) Rectangle, diamond  
    (c) Rectangle, rectangle  
@@ -10537,7 +10537,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-27. **E-R model uses this symbol to represent a weak entity set?** *[NP PreliAna 739]*  
+27. **E-R model uses this symbol to represent a weak entity set?** *[NPU PreliAna 739]*  
    (a) Dotted rectangle.  
    (b) Diamond  
    (c) Doubly outlined rectangle  
@@ -10570,7 +10570,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-28. **An entity set that does not have sufficient attributes to form a primary key is a** *[NP PreliAna 738]*  
+28. **An entity set that does not have sufficient attributes to form a primary key is a** *[NPU PreliAna 738]*  
    (a) strong entity set.  
    (b) weak entity set.  
    (c) simple entity set.  
@@ -10605,7 +10605,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
 ## Concurrency Control & Locking (26)
 
-1. **The concept of locking can be used to solve the problem of** *[NP PreliAna 361]*  
+1. **The concept of locking can be used to solve the problem of** *[NPU PreliAna 361]*  
    1. Lost update
    2. Uncommitted dependency
    3. Inconsistent data
@@ -10644,7 +10644,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-2. **What are the potential problems when a DBMS executes multiple transactions concurrently?** *[NP PreliAna 361]*  
+2. **What are the potential problems when a DBMS executes multiple transactions concurrently?** *[NPU PreliAna 361]*  
    1. The lost update problem
    2. The dirty read problem
    3. The unrepeatable read problem
@@ -10687,7 +10687,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-3. **Assume transaction A holds a shared lock R transaction B also requests for a shared lock R, it will** *[NP PreliAna 362]*  
+3. **Assume transaction A holds a shared lock R transaction B also requests for a shared lock R, it will** *[NPU PreliAna 362]*  
    (a) Result in a deadlock situation  
    (b) Immediately be granted  
    (c) Immediately be rejected  
@@ -10723,7 +10723,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-4. **Which of the following steps must be taken while choosing a victim?** *[NP PreliAna 370]*  
+4. **Which of the following steps must be taken while choosing a victim?** *[NPU PreliAna 370]*  
    (a) Avoiding starvation  
    (b) Number of transactions involved in rollback  
    (c) Data items used by the transaction  
@@ -10754,7 +10754,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-5. **The deadlock state can be changed back to stable state by using ________ statement.** *[NP PreliAna 370]*  
+5. **The deadlock state can be changed back to stable state by using ________ statement.** *[NPU PreliAna 370]*  
    (a) Commit  
    (b) Rollback  
    (c) Savepoint  
@@ -10783,7 +10783,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-6. **The deadlock in a set of a transaction can be determined by** *[NP PreliAna 370]*  
+6. **The deadlock in a set of a transaction can be determined by** *[NPU PreliAna 370]*  
    (a) Read-only graph  
    (b) Wait graph  
    (c) Wait-for graph  
@@ -10816,7 +10816,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-7. **During the execution of a transaction, a deadlock occurs. What is a typical solution to resolve this issue?** *[NP PreliAna 370]*  
+7. **During the execution of a transaction, a deadlock occurs. What is a typical solution to resolve this issue?** *[NPU PreliAna 370]*  
    (a) Increasing the transaction timeout period  
    (b) Rolling back one of the transactions involved in the deadlock  
    (c) Eliminating all indexes on the tables involved  
@@ -10845,7 +10845,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-8. **Selecting the victim to be rollbacked to the previous state is determined by the minimum cost. The factors determining cost of rollback is** *[NP PreliAna 371]*  
+8. **Selecting the victim to be rollbacked to the previous state is determined by the minimum cost. The factors determining cost of rollback is** *[NPU PreliAna 371]*  
    (a) How long the transaction has computed, and how much longer the transaction will compute before it completes its designated task  
    (b) How many data items the transaction has used  
    (c) How many more data items the transaction needs for it to complete  
@@ -10876,7 +10876,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-9. **Challenges of Lock-Based Protocols** *[NP PreliAna 371]*  
+9. **Challenges of Lock-Based Protocols** *[NPU PreliAna 371]*  
    (a) Deadlock  
    (b) Starvation  
    (c) a & b  
@@ -10908,7 +10908,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-10. **In lock-based protocols for databases, there are generally ___ primary types of locks.** *[NP PreliAna 371]*  
+10. **In lock-based protocols for databases, there are generally ___ primary types of locks.** *[NPU PreliAna 371]*  
    (a) 8  
    (b) 6  
    (c) 3  
@@ -10939,7 +10939,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-11. **If Locking as well as Unlocking can be performed in 2 phases, a transaction is considered to follow the Two-Phase Locking protocol. The two phases are known as** *[NP PreliAna 371]*  
+11. **If Locking as well as Unlocking can be performed in 2 phases, a transaction is considered to follow the Two-Phase Locking protocol. The two phases are known as** *[NPU PreliAna 371]*  
    (a) growing phases  
    (b) shrinking phases  
    (c) a & b  
@@ -10976,7 +10976,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-12. **The causes of starvation :** *[NP PreliAna 372]*  
+12. **The causes of starvation :** *[NPU PreliAna 372]*  
    (a) When the locked item waiting scheme is not correctly controlled.  
    (b) When a resource leak occurs.  
    (c) The same transaction is repeatedly chosen as a victim.  
@@ -11006,7 +11006,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-13. **Which of the following schedules is conflict serializable?** *[NP PreliAna 374]*  
+13. **Which of the following schedules is conflict serializable?** *[NPU PreliAna 374]*  
    (a) T1 → T2 → T3  
    (b) T2 → T1 → T3  
    (c) T1 → T3 → T2  
@@ -11038,7 +11038,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-14. **Consider the following two statements about database transaction schedules:** *[NP PreliAna 375]*  
+14. **Consider the following two statements about database transaction schedules:** *[NPU PreliAna 375]*  
    I. Strict two-phase locking protocol generates conflict serializable schedules that are also recoverable.
    II. Timestamp-ordering concurrency control protocol with Thomas write rule can generate view serializable schedules that are not conflict serializable.
    Which of the above statements is/are TRUE?
@@ -11078,7 +11078,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-15. **In a database management system that utilizes the Graph-Based Tree Protocol for concurrency control, a transaction T1 has successfully locked data items at nodes A and B, where A is the parent of B. If T1 now released its lock on A, which of the following actions can T1 legally perform next?** *[NP PreliAna 375]*  
+15. **In a database management system that utilizes the Graph-Based Tree Protocol for concurrency control, a transaction T1 has successfully locked data items at nodes A and B, where A is the parent of B. If T1 now released its lock on A, which of the following actions can T1 legally perform next?** *[NPU PreliAna 375]*  
    (a) T1 can re-lock node $A$ at any time if it needs to update it again  
    (b) T1 can lock a child node C of B, provided it still holds the lock on B  
    (c) T1 cannot acquire any new locks because it has entered its shrinking phase  
@@ -11117,7 +11117,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-16. **Which of the following concurrency control protocols ensure both conflict serializability and freedom from deadlock?** *[NP PreliAna 375], [NP PreliAna 584]*  
+16. **Which of the following concurrency control protocols ensure both conflict serializability and freedom from deadlock?** *[NPU PreliAna 375], [NPU PreliAna 584]*  
    I. 2-phase locking
    II. Time-stamp ordering
 
@@ -11151,7 +11151,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-17. **Which of the following properties is ALWAYS guaranteed by any schedule that strictly follows the Two-Phase Locking (2PL) protocol?** *[NP PreliAna 375]*  
+17. **Which of the following properties is ALWAYS guaranteed by any schedule that strictly follows the Two-Phase Locking (2PL) protocol?** *[NPU PreliAna 375]*  
    (a) Freedom from Deadlocks  
    (b) Freedom from Cascading Rollbacks  
    (c) View Serializability but not Conflict Serializablity  
@@ -11184,7 +11184,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-18. **Consider the Strict Two-Phase Locking (Strict 2PL) protocol. Which of the following statements is TRUE?** *[NP PreliAna 375]*  
+18. **Consider the Strict Two-Phase Locking (Strict 2PL) protocol. Which of the following statements is TRUE?** *[NPU PreliAna 375]*  
    (a) It ensures serializability but may cause deadlocks  
    (b) It ensures serializability and prevents deadlocks  
    (c) It prevents deadlocks but does not ensure serializability  
@@ -11219,7 +11219,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-19. **In a database management system using Multiple Granularity Locking (MGL), the data    items are organized in a tree hierarchy. If a transaction intends to explicitly lock a node at a lower level of the hierarchy in an Exclusive (X) mode, what lock must it first implicitly or explicitly obtain on all the ancestor nodes of that target node?** *[NP PreliAna 375]*  
+19. **In a database management system using Multiple Granularity Locking (MGL), the data    items are organized in a tree hierarchy. If a transaction intends to explicitly lock a node at a lower level of the hierarchy in an Exclusive (X) mode, what lock must it first implicitly or explicitly obtain on all the ancestor nodes of that target node?** *[NPU PreliAna 375]*  
    (a) Shared (S) lock  
    (b) Intent Shared (IS) lock  
    (c) Intent Exclusive (IX) lock  
@@ -11261,7 +11261,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-20. **What is a serial schedule in DBMS?** *[NP PreliAna 377]*  
+20. **What is a serial schedule in DBMS?** *[NPU PreliAna 377]*  
    (a) Transactions are interleaved  
    (b) Transactions are executed in parallel  
    (c) Transactions are executed one after another  
@@ -11291,7 +11291,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-21. **Which of the following types of schedule always preserves consistency?** *[NP PreliAna 377]*  
+21. **Which of the following types of schedule always preserves consistency?** *[NPU PreliAna 377]*  
    (a) Non-serial schedule  
    (b) Serial schedule  
    (c) Preemptive schedule  
@@ -11321,7 +11321,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-22. **Which schedule allows concurrent execution but still ensures correctness like a serial schedule?** *[NP PreliAna 377]*  
+22. **Which schedule allows concurrent execution but still ensures correctness like a serial schedule?** *[NPU PreliAna 377]*  
    (a) Non-serializable schedule  
    (b) Serial schedule  
    (c) Serializable schedule  
@@ -11355,7 +11355,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-23. **Which technique detects deadlocks using a cycle in a graph?** *[NP PreliAna 377]*  
+23. **Which technique detects deadlocks using a cycle in a graph?** *[NPU PreliAna 377]*  
    (a) Timeout method  
    (b) Wait-Die Scheme  
    (c) Wait-for Graph  
@@ -11392,7 +11392,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-24. **What is the primary difference between Wait-Die and Wound-wait schemes?** *[NP PreliAna 377]*  
+24. **What is the primary difference between Wait-Die and Wound-wait schemes?** *[NPU PreliAna 377]*  
    (a) One uses exclusive locks, the other doesn’t  
    (b) Wait-Die uses preemption, Wound-Wait doesn’t  
    (c) Wait-Die lets older transactions wait; Wound-Wait forces younger to abort  
@@ -11430,7 +11430,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-25. **Which strategy can be used to avoid deadlocks in smaller databases?** *[NP PreliAna 377]*  
+25. **Which strategy can be used to avoid deadlocks in smaller databases?** *[NPU PreliAna 377]*  
    (a) Restart the database frequently  
    (b) Random lock allocation  
    (c) Enforce lock ordering and use READ COMMITTED level  
@@ -11502,7 +11502,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
 ## Transaction Management & ACID (20)
 
-1. **TCL stands for:** *[NP PreliAna 346]*  
+1. **TCL stands for:** *[NPU PreliAna 346]*  
    (a) Transaction control language  
    (b) Transaction command languages  
    (c) Transaction connect languages  
@@ -11537,7 +11537,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-2. **A transaction completes its execution is said to be** *[NP PreliAna 346]*  
+2. **A transaction completes its execution is said to be** *[NPU PreliAna 346]*  
    (a) Committed  
    (b) Aborted  
    (c) Rolled back  
@@ -11567,7 +11567,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-3. **A ______ consists of a sequence of query for insert and update statements.** *[NP PreliAna 361], [NP PreliAna 741]*  
+3. **A ______ consists of a sequence of query for insert and update statements.** *[NPU PreliAna 361], [NPU PreliAna 741]*  
    (a) Transaction  
    (b) Commit  
    (c) Rollback  
@@ -11596,7 +11596,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-4. **Which of the following makes the transaction permanent in the database?** *[NP PreliAna 361], [NP PreliAna 742]*  
+4. **Which of the following makes the transaction permanent in the database?** *[NPU PreliAna 361], [NPU PreliAna 742]*  
    (a) View  
    (b) Commit  
    (c) Rollback  
@@ -11625,7 +11625,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-5. **The “all-or-none” property is commonly referred to as ________** *[NP PreliAna 361]*  
+5. **The “all-or-none” property is commonly referred to as ________** *[NPU PreliAna 361]*  
    (a) Isolation  
    (b) Durability  
    (c) Atomicity  
@@ -11658,7 +11658,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-6. **Which of the following schemes are used for ensuring atomicity?** *[NP PreliAna 362]*  
+6. **Which of the following schemes are used for ensuring atomicity?** *[NPU PreliAna 362]*  
    (a) Log with deferred modification  
    (b) Log with immediate modification  
    (c) Shadow paging  
@@ -11690,7 +11690,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-7. **Which of the following cannot be restarted?** *[NP PreliAna 362]*  
+7. **Which of the following cannot be restarted?** *[NPU PreliAna 362]*  
    (a) Transaction aborted due to software error.  
    (b) Transaction aborted due to hardware error  
    (c) Transaction not aborted due to hardware or software error but aborted due to internal logic.  
@@ -11718,7 +11718,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-8. **Identify the characteristics of transactions** *[NP PreliAna 371]*  
+8. **Identify the characteristics of transactions** *[NPU PreliAna 371]*  
    (a) Atomicity  
    (b) Durability  
    (c) Isolation  
@@ -11751,7 +11751,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-9. **Transaction processing is associated with everything below except** *[NP PreliAna 371]*  
+9. **Transaction processing is associated with everything below except** *[NPU PreliAna 371]*  
    (a) Producing detail summary or exception reports  
    (b) Recording a business activity  
    (c) Confirming an action or triggering a response  
@@ -11791,7 +11791,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-10. **ACID properties of a transaction are** *[NP PreliAna 373]*  
+10. **ACID properties of a transaction are** *[NPU PreliAna 373]*  
    (a) atomicity, constant, integrity, durability.  
    (b) atomicity, consistency, isolation, durability.  
    (c) atomicity, compact, in-built, durability.  
@@ -11829,7 +11829,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-11. **Command used to restore database to last committed state** *[NP PreliAna clouditorg exam]*  
+11. **Command used to restore database to last committed state** *[NPU PreliAna clouditorg exam]*  
    (a) Save point  
    (b) Rollback  
    (c) Commit  
@@ -11866,7 +11866,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-12. **Command used to save transaction permanently** *[NP PreliAna clouditorg exam]*  
+12. **Command used to save transaction permanently** *[NPU PreliAna clouditorg exam]*  
    (a) Commit  
    (b) Rollback  
    (c) Save point  
@@ -11895,7 +11895,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-13. **Abbreviate ACID?** *[NP PreliAna 741]*  
+13. **Abbreviate ACID?** *[NPU PreliAna 741]*  
    (a) Atomicity, Consistency, Isolation, Durability  
    (b) Atomicity, Concurrency, Isolation, Duplicity  
    (c) Aggregation, Consistency, Isolation, Durability  
@@ -11930,8 +11930,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-14. **A transaction T1 updates a database and successfully executes COMMIT. Immediately afterward, the database server crashes. When the system is restarted, the updates performed by T1 are still present.** *[NP PreliAna 741]*  
-   Which ACID property is primarily responsible for this behavior? [NP PreliAna 741]
+14. **A transaction T1 updates a database and successfully executes COMMIT. Immediately afterward, the database server crashes. When the system is restarted, the updates performed by T1 are still present.** *[NPU PreliAna 741]*  
+   Which ACID property is primarily responsible for this behavior? [NPU PreliAna 741]
 
    (a) Atomicity  
    (b) Consistency  
@@ -11962,10 +11962,10 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-15. **A bank transaction transfers 5,000 from Account A to Account B. The system performs:** *[NP PreliAna 741]*  
+15. **A bank transaction transfers 5,000 from Account A to Account B. The system performs:** *[NPU PreliAna 741]*  
    Debit 5,000 from A
    Credit 5,000 to B
-   Suppose the system crashes after debiting A but before crediting B. Which ACID property primarily ensures that the database does not remain in this incomplete state? [NP PreliAna 741]
+   Suppose the system crashes after debiting A but before crediting B. Which ACID property primarily ensures that the database does not remain in this incomplete state? [NPU PreliAna 741]
 
    (a) Consistency  
    (b) Atomicity  
@@ -11998,7 +11998,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-16. **In case of any shut down during a transaction before commit which of the following statements is done automatically?** *[NP PreliAna 742]*  
+16. **In case of any shut down during a transaction before commit which of the following statements is done automatically?** *[NPU PreliAna 742]*  
    (a) View  
    (b) Commit  
    (c) Rollback  
@@ -12028,7 +12028,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-17. **Which of the following best defines a transaction?** *[NP PreliAna 742]*  
+17. **Which of the following best defines a transaction?** *[NPU PreliAna 742]*  
    (a) A single SQL SELECT statement only  
    (b) A sequence of database operations treated as one logical unit  
    (c) A database table  
@@ -12066,7 +12066,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-18. **Which SQL command makes the changes of the current transaction permanent?** *[NP PreliAna 742]*  
+18. **Which SQL command makes the changes of the current transaction permanent?** *[NPU PreliAna 742]*  
    (a) SAVEPOINT  
    (b) ROLLBACK  
    (c) COMMIT  
@@ -12101,7 +12101,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-19. **Suppose a transaction performs several UPDATE operations but the system crashes before COMMIT. What should happen to the uncommitted changes when the database recovers?** *[NP PreliAna 742]*  
+19. **Suppose a transaction performs several UPDATE operations but the system crashes before COMMIT. What should happen to the uncommitted changes when the database recovers?** *[NPU PreliAna 742]*  
    (a) They must be retained  
    (b) They must be rolled back  
    (c) They must be committed  
@@ -12131,7 +12131,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-20. **A transaction has completed all its operations successfully and is ready to commit. Which state is it in?** *[NP PreliAna 743]*  
+20. **A transaction has completed all its operations successfully and is ready to commit. Which state is it in?** *[NPU PreliAna 743]*  
    (a) Active  
    (b) Failed  
    (c) Partially committed  
@@ -12171,7 +12171,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
 ## SQL Joins (13)
 
-1. **How many join types in join condition:** *[NP PreliAna 352]*  
+1. **How many join types in join condition:** *[NPU PreliAna 352]*  
    (a) 2  
    (b) 3  
    (c) 4  
@@ -12214,7 +12214,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-2. **Which join refers to join records from the write table that have no matching key in the left table are include in the result set?** *[NP PreliAna 352]*  
+2. **Which join refers to join records from the write table that have no matching key in the left table are include in the result set?** *[NPU PreliAna 352]*  
    (a) Left outer join  
    (b) Right outer join  
    (c) Full outer join  
@@ -12260,7 +12260,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-3. **Which SQL JOIN type returns all rows from both tables, joining records where available?** *[NP PreliAna 352]*  
+3. **Which SQL JOIN type returns all rows from both tables, joining records where available?** *[NPU PreliAna 352]*  
    (a) INNER JOIN  
    (b) LEFT JOIN  
    (c) RIGHT JOIN  
@@ -12301,7 +12301,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-4. **Which JOIN includes all records from both tables, filling NULLs where there are no matches?** *[NP PreliAna 352]*  
+4. **Which JOIN includes all records from both tables, filling NULLs where there are no matches?** *[NPU PreliAna 352]*  
    (a) INNER JOIN  
    (b) CROSS JOIN  
    (c) FULL OUTER JOIN  
@@ -12339,7 +12339,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-5. **What does a CROSS JOIN do?** *[NP PreliAna 352]*  
+5. **What does a CROSS JOIN do?** *[NPU PreliAna 352]*  
    (a) Matches only the common records  
    (b) Returns Cartesian product of two tables  
    (c) Returns only distinct records  
@@ -12378,7 +12378,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-6. **Natural join is based on** *[NP PreliAna 356]*  
+6. **Natural join is based on** *[NPU PreliAna 356]*  
    (a) Primary key only  
    (b) Foreign key only  
    (c) All common attributes  
@@ -12416,7 +12416,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-7. **In SQL, the JOIN clause is used to:** *[NP PreliAna 372]*  
+7. **In SQL, the JOIN clause is used to:** *[NPU PreliAna 372]*  
    (a) Combine rows from only two tables based on related columns  
    (b) Delete matching rows in two tables  
    (c) Update matching columns in two tables  
@@ -12458,7 +12458,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-8. **Equivalent replacement of: SELECT name, course_id FROM instructor, teaches WHERE instructor_ID=teaches_ID;** *[NP PreliAna clouditorg exam]*  
+8. **Equivalent replacement of: SELECT name, course_id FROM instructor, teaches WHERE instructor_ID=teaches_ID;** *[NPU PreliAna clouditorg exam]*  
    (a) Select name,course_id from teaches,instructor where instructor_id = course_id;  
    (b) Select name, course_id from instructor natural join teaches;  
    (c) Select name, course_id from instructor;  
@@ -12490,7 +12490,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-9. **Which of the join operations do not preserve non matched tuples?** *[NP PreliAna 741]*  
+9. **Which of the join operations do not preserve non matched tuples?** *[NPU PreliAna 741]*  
    (a) Left outer join  
    (b) Right outer join  
    (c) Inner join  
@@ -12530,7 +12530,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-10. **In SQL the statement select \\* from R, S is equivalent to** *[NP PreliAna 741]*  
+10. **In SQL the statement select \\* from R, S is equivalent to** *[NPU PreliAna 741]*  
    (a) Select \\* from R natural join S  
    (b) Select \\* from R cross join S  
    (c) Select \\* from R union join S  
@@ -12562,10 +12562,10 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-11. **Consider the following SQL query:** *[NP PreliAna 742]*  
+11. **Consider the following SQL query:** *[NPU PreliAna 742]*  
    SELECT \*
    FROM R, S;
-   Assume R has 5 tuples and S has 4 tuples. How many tuples will the result contain? [NP PreliAna 742]
+   Assume R has 5 tuples and S has 4 tuples. How many tuples will the result contain? [NPU PreliAna 742]
 
    (a) 5  
    (b) 4  
@@ -12612,10 +12612,10 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-12. **\*\*Suppose:\*\*** *[NP PreliAna 743]*  
+12. **\*\*Suppose:\*\*** *[NPU PreliAna 743]*  
    R(A, B, C)
    S(B, C, D)
-   Which operation automatically matches tuples based on their common attributes B and C? [NP PreliAna 743]
+   Which operation automatically matches tuples based on their common attributes B and C? [NPU PreliAna 743]
 
    (a) CROSS JOIN  
    (b) NATURAL JOIN  
@@ -12654,7 +12654,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-13. **Cartesian product in relational algebra is** *[NP PreliAna 737]*  
+13. **Cartesian product in relational algebra is** *[NPU PreliAna 737]*  
    (a) a Unary operator.  
    (b) a Binary operator.  
    (c) a Ternary operator.  
@@ -12698,7 +12698,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
 ## PL/SQL & Triggers (7)
 
-1. **A trigger is** *[NP PreliAna 361]*  
+1. **A trigger is** *[NPU PreliAna 361]*  
    (a) A statement that enables to start any DBMS  
    (b) A statement that is executed by the user when debugging an application program.  
    (c) A condition the system tests for the validity of the database user.  
@@ -12737,7 +12737,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-2. **The CREATE TRIGGER statement is used to create the trigger. THE ______ clause specifies the table name on which the trigger is to be attached. The ______ specifies that this is an AFTER INSERT trigger.** *[NP PreliAna 369]*  
+2. **The CREATE TRIGGER statement is used to create the trigger. THE ______ clause specifies the table name on which the trigger is to be attached. The ______ specifies that this is an AFTER INSERT trigger.** *[NPU PreliAna 369]*  
    (a) for insert, on  
    (b) On, for insert  
    (c) For, insert  
@@ -12782,7 +12782,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-3. **The variables in the triggers are declared using** *[NP PreliAna 369]*  
+3. **The variables in the triggers are declared using** *[NPU PreliAna 369]*  
    (a) –  
    (b) @  
    (c) :  
@@ -12827,7 +12827,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-4. **Which of the following is NOT an Oracle-supported trigger?** *[NP PreliAna 369]*  
+4. **Which of the following is NOT an Oracle-supported trigger?** *[NPU PreliAna 369]*  
    (a) BEFORE  
    (b) DURING  
    (c) AFTER  
@@ -12869,7 +12869,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-5. **Trigger is special type of ______ procedure.** *[NP PreliAna 369]*  
+5. **Trigger is special type of ______ procedure.** *[NPU PreliAna 369]*  
    (a) Stored  
    (b) Function  
    (c) View  
@@ -12909,7 +12909,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-6. **How many types of triggers are present in SQL Server?** *[NP PreliAna 369]*  
+6. **How many types of triggers are present in SQL Server?** *[NPU PreliAna 369]*  
    (a) 4  
    (b) 5  
    (c) 8  
@@ -12946,7 +12946,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-7. **Point out the wrong statement.** *[NP PreliAna 369]*  
+7. **Point out the wrong statement.** *[NPU PreliAna 369]*  
    (a) We can have an INSTEAD OF insert/update/delete trigger on a table that successfully executed.  
    (b) DML Triggers are used to evaluate data after data manipulation using DML statements  
    (c) INSTEAD OF triggers cause their source DML operation to skip  
@@ -12989,7 +12989,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
 ## Indexing & Query Optimization (6)
 
-1. **An index in a database is used to:** *[NP PreliAna 370]*  
+1. **An index in a database is used to:** *[NPU PreliAna 370]*  
    (a) Decrease storage space  
    (b) Increase data redundancy  
    (c) Speed up data retrieval  
@@ -13022,7 +13022,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-2. **How many columns are there in Structure of Index?** *[NP PreliAna 370]*  
+2. **How many columns are there in Structure of Index?** *[NPU PreliAna 370]*  
    (a) 2  
    (b) 3  
    (c) 4  
@@ -13061,7 +13061,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-3. **How many indexing methods are there?** *[NP PreliAna 370]*  
+3. **How many indexing methods are there?** *[NPU PreliAna 370]*  
    (a) 3  
    (b) 4  
    (c) 5  
@@ -13101,7 +13101,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-4. **Which of the following is the type of primary index?** *[NP PreliAna 370]*  
+4. **Which of the following is the type of primary index?** *[NPU PreliAna 370]*  
    (a) Dense Index  
    (b) Spare Index  
    (c) Both A and B  
@@ -13141,7 +13141,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-5. **Searches are usually made ___ by sorting the indices.** *[NP PreliAna 371]*  
+5. **Searches are usually made ___ by sorting the indices.** *[NPU PreliAna 371]*  
    (a) Slower  
    (b) Dimmer  
    (c) Faster  
@@ -13222,7 +13222,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
 ## Data Warehousing & Data Mining (4)
 
-1. **Data warehouse provides** *[NP PreliAna 374]*  
+1. **Data warehouse provides** *[NPU PreliAna 374]*  
    (a) transaction responsiveness.  
    (b) storage, functionality responsiveness to queries.  
    (c) demand and supply responsiveness.  
@@ -13260,7 +13260,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-2. **Huge collection of data from many sources is called** *[NP PreliAna clouditorg exam]*  
+2. **Huge collection of data from many sources is called** *[NPU PreliAna clouditorg exam]*  
    (a) Data Management  
    (b) Data Mining  
    (c) Data Warehouse  
@@ -13296,7 +13296,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-3. **Used to extract/filter information from data warehouse** *[NP PreliAna clouditorg exam]*  
+3. **Used to extract/filter information from data warehouse** *[NPU PreliAna clouditorg exam]*  
    (a) Data redundancy  
    (b) Data recovery tool  
    (c) Data mining  
@@ -13334,7 +13334,7 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    </blockquote>
    </details>
 
-4. **Data warehouse is** *[NP PreliAna 754]*  
+4. **Data warehouse is** *[NPU PreliAna 754]*  
    (a) The actual discovery phase of a knowledge discovery process  
    (b) The stage of selecting the right data for a KDD process  
    (c) A subject-oriented integrated time variant non-volatile collection of data in support of management  

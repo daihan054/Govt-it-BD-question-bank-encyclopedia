@@ -3,7 +3,7 @@
 Category and subcategory wise count of **previous-year questions only** from the [`written/`](../) folder. Practice questions are excluded.
 Sorted by count, highest first. Total **3552** previous-year questions.
 
-> Counted per CLAUDE.md RULE 1c: a question is previous-year unless every part of its `*[source]*` tag starts with `NP PreliAna` or `Coaching Exam`. All **3552** question lines in the folder are previous-year questions — this folder holds no practice questions.
+> Counted per CLAUDE.md RULE 1c: a question is previous-year unless every part of its `*[source]*` tag starts with `NPU PreliAna` or `Coaching Exam`. All **3552** question lines in the folder are previous-year questions — this folder holds no practice questions.
 >
 > **101** questions carry no source tag yet and are counted as previous-year, because nothing marks them as practice. Tag them when you touch them.
 

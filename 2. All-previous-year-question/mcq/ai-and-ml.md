@@ -33,25 +33,25 @@
    C) Prompt injection  
    D) Tokenization
 
-5. **Supervised learning means training a model on:** *[Combined Bank Assistant Programmer 31.10.2026 NP PreliAna 775]*  
+5. **Supervised learning means training a model on:** *[Combined Bank Assistant Programmer 31.10.2026 NPU PreliAna 775]*  
    (a) Unlabelled data to find clusters  
    (b) Rewards only, with no examples  
    (c) Labelled input-output examples  
    (d) Data with no target at all
 
-6. **In the Model Context Protocol, resources, and prompts to an AI the component that exposes tools, application is the:** *[Combined Bank Assistant Programmer 31.10.2026 NP PreliAna 775]*  
+6. **In the Model Context Protocol, resources, and prompts to an AI the component that exposes tools, application is the:** *[Combined Bank Assistant Programmer 31.10.2026 NPU PreliAna 775]*  
    (a) MCP server  
    (b) Vector database  
    (c) Tokenizer  
    (d) Reranker
 
-7. **The cosine similarity between vectors (1, 2, 2) and (2, 1, 2) is:** *[Combined Bank Assistant Programmer 31.10.2026 NP PreliAna 775]*  
+7. **The cosine similarity between vectors (1, 2, 2) and (2, 1, 2) is:** *[Combined Bank Assistant Programmer 31.10.2026 NPU PreliAna 775]*  
    (a) 8/9  
    (b) 2/3  
    (c) 1/3  
    (d) 1
 
-8. **In an LLM, a token is:** *[Combined Bank Assistant Programmer 31.10.2026 NP PreliAna 775]*  
+8. **In an LLM, a token is:** *[Combined Bank Assistant Programmer 31.10.2026 NPU PreliAna 775]*  
    (a) A password for API access  
    (b) A unit of text the model processes  
    (c) A neural network layer  
@@ -99,247 +99,247 @@
    গ) SVM  
    ঘ) Zero-R
 
-16. **Which of the following is a type of artificial intelligence agent?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 NP PreliAna 795], [NP PreliAna 692], [NP PreliAna 698]*  
+16. **Which of the following is a type of artificial intelligence agent?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 NPU PreliAna 795], [NPU PreliAna 692], [NPU PreliAna 698]*  
    (a) Learning AI Agent  
    (b) Simple Reflex AI Agent  
    (c) Goal-Based AI Agent  
    (d) All of the above
 
-17. **What is the form of Fuzzy logic?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 NP PreliAna 796], [NP PreliAna 703]*  
+17. **What is the form of Fuzzy logic?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 NPU PreliAna 796], [NPU PreliAna 703]*  
    (a) Two-valued logic  
    (b) Crisp set logic  
    (c) Many-valued logic  
    (d) Binary set logic
 
-18. **Which algorithm is commonly used for classification?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 NP PreliAna 786]*  
+18. **Which algorithm is commonly used for classification?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 NPU PreliAna 786]*  
    (a) K-means  
    (b) Decision tree  
    (c) PCA  
    (d) Apriori
 
-19. **Which authorization framework is most commonly used in the hidden layers of decentralized networks?** *[Combined Bank Officer (IT) 27.07.2026 NP PreliAna 803]*  
+19. **Which authorization framework is most commonly used in the hidden layers of decentralized networks?** *[Combined Bank Officer (IT) 27.07.2026 NPU PreliAna 803]*  
    (a) Sigmoid  
    (b) Tech  
    (c) ReLU  
    (d) Softmax
 
-20. **Which Algorithm used in Artificial neural network?** *[Combined Bank Senior Officer (IT) 25.07.2026 NP PreliAna 816]*  
+20. **Which Algorithm used in Artificial neural network?** *[Combined Bank Senior Officer (IT) 25.07.2026 NPU PreliAna 816]*  
    (a) Dijkstra Algorithm  
    (b) Backpropagation Algorithm  
    (c) Kruskal Algorithm  
    (d) Prim's Algorithm
 
-21. **What is the Purpose of a Neural Network in AI?** *[Senior Officer (IT) 2026 NP PreliAna 688], [Combined Bank Senior Officer (IT) 22.05.2026 NP PreliAna 823]*  
+21. **What is the Purpose of a Neural Network in AI?** *[Senior Officer (IT) 2026 NPU PreliAna 688], [Combined Bank Senior Officer (IT) 22.05.2026 NPU PreliAna 823]*  
    (a) To store files permanently in a computer  
    (b) To enable machines to learn patterns and make decisions from data  
    (c) To increase the speed of computer hardware  
    (d) To create computer networks only
 
-22. **What is AI Development?** *[Senior Officer (IT) 2026 NP PreliAna 688], [Combined Bank Senior Officer (IT) 22.05.2026 NP PreliAna 823]*  
+22. **What is AI Development?** *[Senior Officer (IT) 2026 NPU PreliAna 688], [Combined Bank Senior Officer (IT) 22.05.2026 NPU PreliAna 823]*  
    (a) The process of creating systems that can perform tasks requiring human intelligence  
    (b) The process of repairing computer hardware  
    (c) The process of designing only computer networks  
    (d) The process of increasing internet speed
 
-23. **Which neural network architecture is the foundation of most modern LLMs?** *[Officer (IT) 2026 Preliminary Exam NP PreliAna 866]*  
+23. **Which neural network architecture is the foundation of most modern LLMs?** *[Officer (IT) 2026 Preliminary Exam NPU PreliAna 866]*  
    (a) Bayesian Network  
    (b) Convolutional Neural Network (CNN):  
    (c) Transformer  
    (d) Auto encoder
 
-24. **In machine learning, which of the following best describes supervised learning?** *[Combined Bank Senior Officer (IT) 23.10.2025 NP PreliAna 875]*  
+24. **In machine learning, which of the following best describes supervised learning?** *[Combined Bank Senior Officer (IT) 23.10.2025 NPU PreliAna 875]*  
    (a) Finds patterns in unlabeled data  
    (b) Evaluates possible actions to find the best one  
    (c) Learns from labeled data to predict answers for new inputs  
    (d) Analyzes user behavior to predict future actions
 
-25. **The main drawback of hill climbing is— [Hill climbing-এর প্রধান দুর্বলতা কী?]** *[Combined Bank Senior Officer (IT) 17.10.2025 BTBX it book 218]*  
+25. **The main drawback of hill climbing is— [Hill climbing-এর প্রধান দুর্বলতা কী?]** *[Combined Bank Senior Officer (IT) 17.10.2025 BTBX 218]*  
    (a) Expands all nodes  
    (b) Requires heuristic functions  
    (c) Can get stuck in local optima  
    (d) Uses too much memory
 
-26. **The main challenges of NLP is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 NP PreliAna 849]*  
+26. **The main challenges of NLP is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 NPU PreliAna 849]*  
    (a) ambiguity of sentences  
    (b) parts of speech tagging  
    (c) syntactic analysis od bluoria.  
    (d) tokenization
 
-27. **In NLP, which one is used to convert words into numerical vectors that capture semantic meaning?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 NP PreliAna 854]*  
+27. **In NLP, which one is used to convert words into numerical vectors that capture semantic meaning?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 NPU PreliAna 854]*  
    (a) Tokenization  
    (b) Word embeddings  
    (c) Stemming  
    (d) POS tagging
 
-28. **The main drawback of hill climbing search is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 NP PreliAna 849]*  
+28. **The main drawback of hill climbing search is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 NPU PreliAna 849]*  
    (a) high memory requirement  
    (b) Can get stuck in local optima  
    (c) expands all nodes  
    (d) Requires heuristic functions
 
-29. **____ algorithm requires policy.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 NP PreliAna 852]*  
+29. **____ algorithm requires policy.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 NPU PreliAna 852]*  
    (a) Supervised learning  
    (b) Fuzzy logic  
    (c) Deep learning  
    (d) Reinforcement learning
 
-30. **____ algorithm is best for time-series date.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 NP PreliAna 853]*  
+30. **____ algorithm is best for time-series date.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 NPU PreliAna 853]*  
    (a) CNN  
    (b) RNN  
    (c) DNN  
    (d) ANN
 
-31. **Which one below is not an Al technique?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 NP PreliAna 859]*  
+31. **Which one below is not an Al technique?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 NPU PreliAna 859]*  
    (a) Gradient descent  
    (b) Genetic algorithm  
    (c) Deep learning  
    (d) Reinforcement learning
 
-32. **____ is not used as a performance metric for a regression model.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 NP PreliAna 855]*  
+32. **____ is not used as a performance metric for a regression model.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 NPU PreliAna 855]*  
    (a) R2  
    (b) RMSE  
    (c) Recall  
    (d) MAE
 
-33. **Which AI application involves teaching a computer to perform a task by example,rather than through explicit programming?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 13 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 NP PreliAna 896], [Combined Bank Senior Officer (IT) 04.10.2024 BTBX it book 502 (ET: ANZA)]*  
+33. **Which AI application involves teaching a computer to perform a task by example,rather than through explicit programming?** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 13 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 NPU PreliAna 896], [Combined Bank Senior Officer (IT) 04.10.2024 BTBX 502 (ET: ANZA)]*  
    (a) Unsupervised learning  
    (b) Reinforced learning  
    (c) Supervised learning  
    (d)Machine vision
 
-34. **What is the process of reducing the dimensionality of data while maintaining itsessential characteristics-** *[Combined Bank Officer (IT) 04.10.2024 CIT book 14 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 NP PreliAna 897], [Combined Bank Senior Officer (IT) 04.10.2024 BTBX it book 503 (ET: ANZA)]*  
+34. **What is the process of reducing the dimensionality of data while maintaining itsessential characteristics-** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 14 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 NPU PreliAna 897], [Combined Bank Senior Officer (IT) 04.10.2024 BTBX 503 (ET: ANZA)]*  
    (a) Gradient Boosting oldeara  
    (b) k-means clustering  
    (c) Principal component Analysis  
    (d) Regression
 
-35. **What does the term 'hyperparameter' refer in AI?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 14 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 NP PreliAna 898], [Combined Bank Senior Officer (IT) 04.10.2024 BTBX it book 503 (ET: ANZA)]*  
+35. **What does the term 'hyperparameter' refer in AI?** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 14 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 NPU PreliAna 898], [Combined Bank Senior Officer (IT) 04.10.2024 BTBX 503 (ET: ANZA)]*  
    (a) Parameter learned by the model during training  
    (b) Parameter that define the structure of the model  
    (c) Parameter used to make prediction  
    (d) Parameter related to the loss function
 
-36. **What is the main goal of reinforcement learning?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 13 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 NP PreliAna 897], [Combined Bank Senior Officer (IT) 04.10.2024 BTBX it book 502 (ET: ANZA)]*  
+36. **What is the main goal of reinforcement learning?** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 13 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 NPU PreliAna 897], [Combined Bank Senior Officer (IT) 04.10.2024 BTBX 502 (ET: ANZA)]*  
    (a) To classify data into categories  
    (b) To optimize a system for maximum efficiency  
    (c) To make prediction based on historical data  
    (d) To learn optimal actions through trial and error
 
-37. **What does cross-validation mean in AI?** *[Combined Bank Officer (IT) 04.10.2024 CIT book 14 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 NP PreliAna 897], [Combined Bank Senior Officer (IT) 04.10.2024 BTBX it book 503 (ET: ANZA)]*  
+37. **What does cross-validation mean in AI?** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 14 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 NPU PreliAna 897], [Combined Bank Senior Officer (IT) 04.10.2024 BTBX 503 (ET: ANZA)]*  
    (a) The process of validating the results of a neural network  
    (b) The process of training a model on multiple datasets  
    (c) The process of splitting data into training and testing sets  
    (d) The technique for evaluating model performance using multiple subsets of data
 
-38. **GPT stands for-** *[Combined Bank Assistant Programmer 09.02.2024 CIT book 18 (ET: BIBM)], [Combined Bank Assistant Programmer 15.02.2024 BTBX it book 343 (ET: ANZA)]*  
+38. **GPT stands for-** *[Combined Bank Assistant Programmer 09.02.2024 CMPCT 18 (ET: BIBM)], [Combined Bank Assistant Programmer 15.02.2024 BTBX 343 (ET: ANZA)]*  
    (a) General Pre-trained Transformer.  
    (b) Generative Program Technology.  
    (c) Generative Process Technology.  
    (d) Generative Pre-trained Transformer.
 
-39. **What s the axon of neural network do?** *[BCC Assistant Programmer 11.11.2023 CIT book 36 (ET: N/A)]*  
+39. **What s the axon of neural network do?** *[BCC Assistant Programmer 11.11.2023 CMPCT 36 (ET: N/A)]*  
    **Ans:** The function of the axon to transmit information to different neurons.
 
-40. **What does the axon of a neural network (neuron) do?** *[BCC Assistant Programmer 11.11.2023 NP PreliAna 910]*  
+40. **What does the axon of a neural network (neuron) do?** *[BCC Assistant Programmer 11.11.2023 NPU PreliAna 910]*  
 
-41. **What is ChatGPT?** *[BPDB Assistant Engineer (CSE) 24.02.2023 CIT book 29 (ET: BUET)]*  
+41. **What is ChatGPT?** *[BPDB Assistant Engineer (CSE) 24.02.2023 CMPCT 29 (ET: BUET)]*  
    Chatboot
 
-42. **Which language uses in AI?** *[BREB Assistant Programmer 2023 CIT book 32 (ET: N/A)]*  
+42. **Which language uses in AI?** *[BREB Assistant Programmer 2023 CMPCT 32 (ET: N/A)]*  
    (a) Prolog  
    (b) Python  
    (c) Java  
    (d) C
 
-43. **What is Artificial Intelligence?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CIT book 45 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 NP PreliAna 915]*  
+43. **What is Artificial Intelligence?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 CMPCT 45 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 NPU PreliAna 915]*  
    (ক) Making a machine intelligent  
    (খ) Putting your intelligence into computer  
    (গ) Programming with you own intelligence  
    (ঘ) Putting more memory into computer
 
-44. **Which of the following neural networks uses supervised learning?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CIT book 106 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 NP PreliAna 935]*  
+44. **Which of the following neural networks uses supervised learning?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 CMPCT 106 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 NPU PreliAna 935]*  
    (a) Multilayer perceptron  
    (b) Self organizing feature map  
    (c) Hopfield network  
    (d) a and c
 
-45. **K nearest neighbor algorithm is part of:** *[Combined 2 Banks Senior Officer (IT) 2020 CIT book 172 (ET: N/A)]*  
+45. **K nearest neighbor algorithm is part of:** *[Combined 2 Banks Senior Officer (IT) 2020 CMPCT 172 (ET: N/A)]*  
    a) Clustering algorithm  
    b) classification algorithm  
    c) association algorithm  
    d) None of these
 
-46. **If the class levels of training data set are unknown in machine learning, then it is called:** *[Combined 2 Banks Senior Officer (IT) 2020 CIT book 172 (ET: N/A)]*  
+46. **If the class levels of training data set are unknown in machine learning, then it is called:** *[Combined 2 Banks Senior Officer (IT) 2020 CMPCT 172 (ET: N/A)]*  
    a) classification  
    b) clustering  
    c) association  
    d) reinforcement learning
 
-47. **Hill climbing search এর প্রধান সমস্যা কোনটি?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CIT book 188 (ET: N/A)]*  
+47. **Hill climbing search এর প্রধান সমস্যা কোনটি?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 CMPCT 188 (ET: N/A)]*  
    A) Local Maxima  
    B) Infinite loop  
    C) No Solution  
    D) Slowness
 
-48. **Which one is not part of learning phase of machine learning?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CIT book 157 (ET: N/A)], [Combined Bank Officer (IT) 2020 NP PreliAna 962], [Sonali & Janata Bank Ltd. Officer (IT) 2020 NP PreliAna 998]*  
+48. **Which one is not part of learning phase of machine learning?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CMPCT 157 (ET: N/A)], [Combined Bank Officer (IT) 2020 NPU PreliAna 962], [Sonali & Janata Bank Ltd. Officer (IT) 2020 NPU PreliAna 998]*  
    A) Collect data  
    B) Training data  
    C) Algorithm  
    D) Model
 
-49. **Market basket analysis is part of:** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CIT book 157 (ET: N/A)], [Combined Bank Officer (IT) 2020 NP PreliAna 962], [Sonali & Janata Bank Ltd. Officer (IT) 2020 NP PreliAna 998]*  
+49. **Market basket analysis is part of:** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CMPCT 157 (ET: N/A)], [Combined Bank Officer (IT) 2020 NPU PreliAna 962], [Sonali & Janata Bank Ltd. Officer (IT) 2020 NPU PreliAna 998]*  
    A) Classification  
    B) Regression  
    C) Clustering  
    D) Association
 
-50. **Which programming language is used extensively for Artificial Intelligence (AI)?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CIT book 160 (ET: N/A)], [Combined Bank Officer (IT) 2020 NP PreliAna 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 NP PreliAna 1000]*  
+50. **Which programming language is used extensively for Artificial Intelligence (AI)?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 CMPCT 160 (ET: N/A)], [Combined Bank Officer (IT) 2020 NPU PreliAna 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 NPU PreliAna 1000]*  
    A) C  
    B) Java  
    C) J2EE  
    D) Prolog
 
-51. **Hill climbing search is a?** *[BPSC Assistant Programmer 2020 NP PreliAna 483]*  
+51. **Hill climbing search is a?** *[BPSC Assistant Programmer 2020 NPU PreliAna 483]*  
    (a) Local Maxima  
    (b) Infinite loop  
    (c) Demand Priority  
    (d) No Solution
 
-52. **নিচের কোনটি Genetic algorithm এর একটি operator?** *[BPSC Assistant Network Engineer 2019 CIT book 196 (ET: N/A)]*  
+52. **নিচের কোনটি Genetic algorithm এর একটি operator?** *[BPSC Assistant Network Engineer 2019 CMPCT 196 (ET: N/A)]*  
    A) Mutation  
    B) Population  
    C) Gene  
    D) Individual
 
-53. **Explain the concepts of:** *[Senior Officer (IT) 17.10.2015 BTBX it book 222-223]*  
+53. **Explain the concepts of:** *[Senior Officer (IT) 17.10.2015 BTBX 222-223]*  
    a. Reinforcement Learning (RL)  
    b. Deep Learning (DL)  
    c. Federated Learning (FL) Differentiate them in terms of learning method, data usage, and provide one real-world example for each.
 
-54. **In machine learning, supervised learning means:** *[49th Special BCS NP PreliAna 688], [49th Special BCS (Computer Science) NP PreliAna 841]*  
+54. **In machine learning, supervised learning means:** *[49th Special BCS NPU PreliAna 688], [49th Special BCS (Computer Science) NPU PreliAna 841]*  
    (a) Training with unlabeled data  
    (b) No training is required  
    (c) Training with labeled data  
    (d) Only reinforcement signals are used
 
-55. **Which one is a supervised learning algorithm?** *[49th Special BCS (Computer Science) NP PreliAna 839], [49th Special BCS NP PreliAna 688]*  
+55. **Which one is a supervised learning algorithm?** *[49th Special BCS (Computer Science) NPU PreliAna 839], [49th Special BCS NPU PreliAna 688]*  
    (a) K-means  
    (b) Decision tree  
    (c) Apriori  
    (d) DBSCAN
 
-56. **______ method is a first order optimization method** *[49th Special BCS (Computer Science) NP PreliAna 828]*  
+56. **______ method is a first order optimization method** *[49th Special BCS (Computer Science) NPU PreliAna 828]*  
    (a) Newton  
    (b) Quasi-Newton  
    (c) Gradient descent  
    (d) Conjugate gradient
 
-57. **Alpha-Beta pruning can:** *[49th Special BCS (Computer Science) NP PreliAna 845]*  
+57. **Alpha-Beta pruning can:** *[49th Special BCS (Computer Science) NPU PreliAna 845]*  
    (a) change the final minimax result  
    (b) Only reduces the number of nodes evaluated  
    (c) increase the depth of the tree
 
-58. **A\\* search algorithm is:** *[49th Special BCS (Computer Science) NP PreliAna 841]*  
+58. **A\\* search algorithm is:** *[49th Special BCS (Computer Science) NPU PreliAna 841]*  
    (a) only complete but not optimal  
    (b) only optimal but not complete  
    (c) complete and optimal if the heuristic is admissible  

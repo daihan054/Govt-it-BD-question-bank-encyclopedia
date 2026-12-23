@@ -212,7 +212,7 @@
    - **`chown` changes WHO owns the file; `chmod` changes WHAT they are allowed to do.** The two are always used together, and confusing them is a common exam error.
    - A related command is **`chgrp admin filename.sh`**, which changes only the group. `chown :admin` does exactly the same thing.
 
-## 4. Write shell commands to perform the following tasks: *[BUET Msc 03.10.2026 CIT book 1465 (ET: BUET)]*
+## 4. Write shell commands to perform the following tasks: *[BUET Msc 03.10.2026 CMPCT 1465 (ET: BUET)]*
     (a) Search for a specific word or pattern in a text file.
     (b) Change the ownership of a file or directory.
     (c) Terminate a running process.
@@ -358,7 +358,7 @@ Answer: In Linux, network sockets and database connections are treated as file d
    - **755 is the standard permission for executable scripts and for web directories**; **644** (`rw-r--r--`) is the standard for ordinary data files, which should never be executable.
    - A quick alternative when you only want to add the execute bit without disturbing the rest is `chmod +x script.sh`. The numeric form is used when you want to set all nine bits explicitly.
 
-## 7. ফাইল Rename করার Linux কমান্ড কি? *[BARI Assistant Maintenance Engineer 15.11.2025 CIT book 1451 (ET: N/A)]*
+## 7. ফাইল Rename করার Linux কমান্ড কি? *[BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1451 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Linux has no separate rename command in the classic Unix set. Renaming is done with `mv`.
    ```bash
@@ -411,7 +411,7 @@ Answer: (Answered in English, as required for IT topics.) Linux has no separate 
    ```
    - Short answer: `mv oldname newname`.
 
-## 8. Which file is need by init to get the default run level? *[BARI Assistant Maintenance Engineer 15.11.2025 CIT book 1452 (ET: N/A)]*
+## 8. Which file is need by init to get the default run level? *[BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1452 (ET: N/A)]*
 
 Answer: The file is `/etc/inittab`.
 
@@ -464,7 +464,7 @@ Answer: The file is `/etc/inittab`.
 
    - Short answer: `/etc/inittab` on a SysV init system, and `/etc/systemd/system/default.target` on a systemd system. Since almost every current distribution uses systemd, both should be mentioned.
 
-## 9. Write a Linux command to count the total number of characters and words from the first 10 lines of a file named "wasacustomers.txt". *[Dhaka WASA Assistant Maintenance Engineer (Network) 04.07.2025 CIT book 1437 (ET: BUET)]*
+## 9. Write a Linux command to count the total number of characters and words from the first 10 lines of a file named "wasacustomers.txt". *[Dhaka WASA Assistant Maintenance Engineer (Network) 04.07.2025 CMPCT 1437 (ET: BUET)]*
 
 Answer: The task is to take the `first 10 lines` of the file and count the characters and words in them.
    ```bash
@@ -517,7 +517,7 @@ Answer: The task is to take the `first 10 lines` of the file and count the chara
 
    - Point worth noting: for text containing Bengali or any other multibyte script, use `wc -m` rather than `wc -c`. `-c` counts bytes, and a Bengali character occupies three bytes in UTF-8, so `-c` would give roughly three times the true character count.
 
-## 10. Linux command: *[DESCO Sub-Assistant Engineer 20.06.2025 CIT book 1361 (ET: BUET)], [GTCL Assistant Engineer (CSE) 2022 CIT book 685 (ET: BUET)], [PGCB Sub-Assistant Engineer (CSE) 2020 CIT book 1046 (ET: BUET)]*
+## 10. Linux command: *[DESCO Sub-Assistant Engineer 20.06.2025 CMPCT 1361 (ET: BUET)], [GTCL Assistant Engineer (CSE) 2022 CMPCT 685 (ET: BUET)], [PGCB Sub-Assistant Engineer (CSE) 2020 CMPCT 1046 (ET: BUET)]*
 
 i) passwd
    ii) cat>file.txt
@@ -630,7 +630,7 @@ i) passwd
     | `ping` | Test network connectivity |
     | `su` | Switch to another user |
 
-## 11. Write Linux command: *[Islami Bank PLC Senior Officer (Network/System) 14.03.2025 CIT book 1331 (ET: BUET)]*
+## 11. Write Linux command: *[Islami Bank PLC Senior Officer (Network/System) 14.03.2025 CMPCT 1331 (ET: BUET)]*
    (a) Give a file Read Write and Execute permission.
    (b) IP address show.
    (c) Delete all files in a folder.
@@ -639,7 +639,7 @@ i) passwd
 * **(a) Displays real-time system statistics, including CPU usage, memory usage, running processes, and system load.**
    * **(b) Searches for a specified pattern in a file or output.**
    * **(c) Shows disk usage for all mounted file systems.**
-   * **(d) Displays information about system memory (RAM and swap).** *[BCIC Assistant Programmer 14.02.2025 CIT book 1325 (ET: BUET)]*
+   * **(d) Displays information about system memory (RAM and swap).** *[BCIC Assistant Programmer 14.02.2025 CMPCT 1325 (ET: BUET)]*
 
    Answer: (a) Real-time system statistics — CPU, memory, processes, load
    ```bash
@@ -705,11 +705,11 @@ i) passwd
 
    - Related monitoring commands worth naming: `uptime` for the load average alone, `iostat` for disk I/O, `netstat` or `ss` for network sockets, and `ps aux` for a one-off snapshot of every process.
 
-## 12. Write Linux command: *[BCIC Assistant Programmer 14.02.2025 CIT book 1324 (ET: BUET)]*
+## 12. Write Linux command: *[BCIC Assistant Programmer 14.02.2025 CMPCT 1324 (ET: BUET)]*
    * **(a) Displays real-time system statistics, including CPU usage, memory usage, running processes, and system load.**
    * **(b) Searches for a specified pattern in a file or output.**
    * **(c) Shows disk usage for all mounted file systems.**
-   * **(d) Displays information about system memory (RAM and swap).** *[BCIC Assistant Programmer 14.02.2025 CIT book 1325 (ET: BUET)]*
+   * **(d) Displays information about system memory (RAM and swap).** *[BCIC Assistant Programmer 14.02.2025 CMPCT 1325 (ET: BUET)]*
 
    Answer: (a) Real-time system statistics — CPU, memory, processes, load
    ```bash
@@ -775,7 +775,7 @@ i) passwd
 
    - Related monitoring commands worth naming: `uptime` for the load average alone, `iostat` for disk I/O, `netstat` or `ss` for network sockets, and `ps aux` for a one-off snapshot of every process.
 
-## 13. Show last 10 lines of log file which is continuously updating in Linux command? *[Titas Gas Assistant Engineer (CSE) 24.05.2024 CIT book 417 (ET: BUET)]*
+## 13. Show last 10 lines of log file which is continuously updating in Linux command? *[Titas Gas Assistant Engineer (CSE) 24.05.2024 CMPCT 417 (ET: BUET)]*
 
 Answer: The command is `tail -f`.
    ```bash
@@ -832,7 +832,7 @@ Answer: The command is `tail -f`.
 
    - Short answer: `tail -f filename` — and `tail -F` in production, so that log rotation does not silently stop the output.
 
-## 14. UNIX command with example: File move, Change Directory and search from a specific line. *[NPCBL Executive Trainee (Software) 26.05.2023 CIT book 500 (ET: IBA)]*
+## 14. UNIX command with example: File move, Change Directory and search from a specific line. *[NPCBL Executive Trainee (Software) 26.05.2023 CMPCT 500 (ET: IBA)]*
 
 Answer: File move — `mv`
    ```bash
@@ -925,7 +925,7 @@ Answer: File move — `mv`
    | Print a line range | `sed -n` | `sed -n '10,20p' file` |
    | Search from a line onward | `tail -n +N \| grep` | `tail -n +10 f \| grep x` |
 
-## 15. Linux Command in ownership and group permission. *[Pubali Bank Limited Hardware Engineer 18.03.2023 CIT book 567 (ET: N/A)]*
+## 15. Linux Command in ownership and group permission. *[Pubali Bank Limited Hardware Engineer 18.03.2023 CMPCT 567 (ET: N/A)]*
 
 Answer: Ownership is changed with `chown` and `chgrp`; permissions are changed with `chmod`.
 
@@ -1017,7 +1017,7 @@ Answer: Ownership is changed with `chown` and `chgrp`; permissions are changed w
 
    - Only `root` may give a file away to another user; an ordinary owner may change the group only to one they belong to.
 
-## 16. Write down the names of the three users who can access a file on directory on Linux. *[BPDB Assistant Engineer (CSE) 24.02.2023 CIT book 447 (ET: BUET)]*
+## 16. Write down the names of the three users who can access a file on directory on Linux. *[BPDB Assistant Engineer (CSE) 24.02.2023 CMPCT 447 (ET: BUET)]*
 
 Answer: Linux defines `three` classes of user for every file and directory.
     ```
@@ -1095,7 +1095,7 @@ Answer: Linux defines `three` classes of user for every file and directory.
 
    *Linux grants file permissions to exactly three classes: the **user (owner)**, the **group**, and **others**. `ls -l` shows them as the nine characters after the file type — `rwxr-x---` — in that order. (Diagram: GeeksforGeeks, "Architecture of Linux Operating System".)*
 
-## 17. You need to find the total number of linux of the .c and .h file in the current directory formulas the linux commands to display this......... (Approximate) *[BPDB Assistant Engineer (CSE) 24.02.2023 CIT book 448 (ET: BUET)]*
+## 17. You need to find the total number of linux of the .c and .h file in the current directory formulas the linux commands to display this......... (Approximate) *[BPDB Assistant Engineer (CSE) 24.02.2023 CMPCT 448 (ET: BUET)]*
 
 Answer: The task is to count the total number of `lines` in all `.c` and `.h` files in the current directory.
     ```bash
@@ -1171,7 +1171,7 @@ Answer: The task is to count the total number of `lines` in all `.c` and `.h` fi
 | Delete a directory and its file |
 | Prints last five lines of a text file |
 | Download a file from an URL |
-*[Milk Vita Assistant Manager (CSE/MIS) 2023 CIT book 474 (ET: N/A)]*
+*[Milk Vita Assistant Manager (CSE/MIS) 2023 CMPCT 474 (ET: N/A)]*
 
     Answer: The four commands.
 
@@ -1235,7 +1235,7 @@ Answer: The task is to count the total number of `lines` in all `.c` and `.h` fi
        wc -l file          # count the lines
     ```
 
-## 19. Write Linux command to find out the following question: *[BTCL Assistant Manager (Technical) 2023 CIT book 592 (ET: BUET)]*
+## 19. Write Linux command to find out the following question: *[BTCL Assistant Manager (Technical) 2023 CMPCT 592 (ET: BUET)]*
    (a) To show current file directory.
    (b) To show 11^{\text{th}} to 15^{\text{th}} line from file name myfile.
    (c) To show permission for read, write and execution file name myfile.
@@ -1317,7 +1317,7 @@ Answer: The task is to count the total number of `lines` in all `.c` and `.h` fi
     | (b) Lines 11 to 15 of `myfile` | `sed -n '11,15p' myfile` |
     | (c) Permissions of `myfile` | `ls -l myfile` |
 
-## 20. Linux Command: Write down the linux command: All hidden flies, remove a file, permission of a file, search for a string. *[Water Supply and Sewerage Authority (WASA); Assistant Programmer 25.11.2022 CIT book 763 (ET: N/A)], [MGMCL Assistant Manager (ICT) 20.05.2022 CIT book 651 (ET: BUET)]*
+## 20. Linux Command: Write down the linux command: All hidden flies, remove a file, permission of a file, search for a string. *[Water Supply and Sewerage Authority (WASA); Assistant Programmer 25.11.2022 CMPCT 763 (ET: N/A)], [MGMCL Assistant Manager (ICT) 20.05.2022 CMPCT 651 (ET: BUET)]*
 
 Answer: The four commands.
 
@@ -1392,7 +1392,7 @@ Answer: The four commands.
     | Set permissions | `chmod 755 filename` |
     | Search for a string | `grep "string" filename` |
 
-## 21. Find the possible path to know how data on the internet treavels from your mechine to the site www.bicic.gov.bd. Write down the necessary command to accomplish this. *[BICIC Assistant Programmer 2022 CIT book 633 (ET: BUET)]*
+## 21. Find the possible path to know how data on the internet treavels from your mechine to the site www.bicic.gov.bd. Write down the necessary command to accomplish this. *[BICIC Assistant Programmer 2022 CMPCT 633 (ET: BUET)]*
 
 Answer: The command is `traceroute`.
     ```bash
@@ -1455,7 +1455,7 @@ Answer: The command is `traceroute`.
 
     - Short answer: `traceroute www.bicic.gov.bd` on Linux, or `tracert` on Windows.
 
-## 22. You want to run some specific commands at some price schedules time. Which command will have to be used for this. *[BICIC Assistant Programmer 2022 CIT book 633 (ET: BUET)]*
+## 22. You want to run some specific commands at some price schedules time. Which command will have to be used for this. *[BICIC Assistant Programmer 2022 CMPCT 633 (ET: BUET)]*
 
 Answer: The command is `cron`, configured through `crontab`. For a task that should run `once` at a particular time, the command is `at`.
 
@@ -1550,7 +1550,7 @@ Answer: The command is `cron`, configured through `crontab`. For a task that sho
 
     - Short answer: `cron` (edited with `crontab -e`) for repeating jobs, and `at` for a one-off job at a scheduled time.
 
-## 23. Linux Command লিখ: *[BTCL Junior Assistant Manager 2022 CIT book 640 (ET: BUET)]*
+## 23. Linux Command লিখ: *[BTCL Junior Assistant Manager 2022 CMPCT 640 (ET: BUET)]*
    a) একটি ফোল্ডারের সকল ফাইল দেখানোর কমান্ড।
    b) নতুন ডিরেক্টরি তৈরির কমান্ড।
    c) ফাইল এ্যাকসেস পারমিশন দেখানোর কমান্ড।
@@ -1624,7 +1624,7 @@ Answer: The command is `cron`, configured through `crontab`. For a task that sho
     | (b) Create a new directory | `mkdir foldername` |
     | (c) Show a file's permissions | `ls -l filename` |
 
-## 24. UNIX command (directory listing with hidden files). *[Sonali & Janata Bank Ltd. Assistant Database Administrator 2022 CIT book 662 (ET: N/A)]*
+## 24. UNIX command (directory listing with hidden files). *[Sonali & Janata Bank Ltd. Assistant Database Administrator 2022 CMPCT 662 (ET: N/A)]*
 
 Answer: The command is `ls -a`.
     ```bash
@@ -1698,7 +1698,7 @@ Answer: The command is `ls -a`.
 
     - Short answer: `ls -a` (or `ls -la` for details).
 
-## 25. Difference between below 3 linux command: cd, cd usr/desk/home, cd/user/desk/home *[EGCB Assistant Engineer (CSE) 2022 CIT book 717 (ET: BUET)]*
+## 25. Difference between below 3 linux command: cd, cd usr/desk/home, cd/user/desk/home *[EGCB Assistant Engineer (CSE) 2022 CMPCT 717 (ET: BUET)]*
 
 Answer: The three differ in `where they start from` — and one of them contains a mistake.
 
@@ -1775,7 +1775,7 @@ Answer: The three differ in `where they start from` — and one of them contains
 
     - One further point worth noting: `cd` is a `shell built-in`, not an external program. It has to be, because a child process cannot change its parent's working directory — only the shell itself can.
 
-## 26. How do you define bash? *[BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 CIT book 875 (ET: BUET)]*
+## 26. How do you define bash? *[BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 CMPCT 875 (ET: BUET)]*
 
 Answer: `Bash` stands for `Bourne Again SHell`. It is a `command-line interpreter` — a program that reads the commands a user types, interprets them, and asks the kernel to carry them out.
 
@@ -1864,7 +1864,7 @@ Answer: `Bash` stands for `Bourne Again SHell`. It is a `command-line interprete
 
    ***Bash** (Bourne Again SHell) is the default **shell** on most Linux systems — the command interpreter that reads what you type, asks the kernel to do it, and prints the result. It is both an interactive prompt and a scripting language, and the diagram shows exactly where it sits: between the user and the kernel. (Diagram: GeeksforGeeks, "Architecture of Linux Operating System".)*
 
-## 27. Linux Command: Write a code for listing home directory files with all details and human readable size got to Home directory, list directory files with 10-15 are display only 10^{\text{th}} to 15^{\text{th}} lines of words of them. Write the instructions in a way that they execute together and shows the result. *[BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 CIT book 878 (ET: BUET)]*
+## 27. Linux Command: Write a code for listing home directory files with all details and human readable size got to Home directory, list directory files with 10-15 are display only 10^{\text{th}} to 15^{\text{th}} lines of words of them. Write the instructions in a way that they execute together and shows the result. *[BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 CMPCT 878 (ET: BUET)]*
 
 Answer: The requirement is a `single command line` that goes to the home directory, lists its files with full details and human-readable sizes, and then shows only the 10th to 15th lines of that listing.
     ```bash
@@ -1925,7 +1925,7 @@ Answer: The requirement is a `single command line` that goes to the home directo
 
     - Point worth stating: `ls -lh` prints a `total` line first, so the numbering used by `sed` includes it. If the intention is the 10th to 15th `files`, the total line must be skipped — for example `ls -lh | tail -n +2 | sed -n '10,15p'`.
 
-## 28. Write Linux command for following question: a) Create a file apscl.txt in current location. b) Given permission to all read write and execute to the file apscl.txt c) Read first 7 lines from apscl.txt file d) Delete the file apscl.txt *[APSCL Assistant Engineer (ICT/MIS) 12.11.2021 CIT book 867-868 (ET: BUET)]*
+## 28. Write Linux command for following question: a) Create a file apscl.txt in current location. b) Given permission to all read write and execute to the file apscl.txt c) Read first 7 lines from apscl.txt file d) Delete the file apscl.txt *[APSCL Assistant Engineer (ICT/MIS) 12.11.2021 CMPCT 867-868 (ET: BUET)]*
 
 Answer: (a) Create a file `apscl.txt` in the current location
     ```bash
@@ -1998,7 +1998,7 @@ Answer: (a) Create a file `apscl.txt` in the current location
     | (c) First 7 lines | `head -7 apscl.txt` |
     | (d) Delete the file | `rm apscl.txt` |
 
-## 29. Write a Linux command to revoke permission from no user but owner from a file “jdcl.txt”. *[JGTDSL Assistant Engineer (CSE) 08.10.2021 CIT book 859 (ET: N/A)]*
+## 29. Write a Linux command to revoke permission from no user but owner from a file “jdcl.txt”. *[JGTDSL Assistant Engineer (CSE) 08.10.2021 CMPCT 859 (ET: N/A)]*
 
 Answer: The requirement is that `nobody except the owner` has any permission on `jdcl.txt`.
     ```bash
@@ -2064,7 +2064,7 @@ Answer: The requirement is that `nobody except the owner` has any permission on 
 
     - One caution: `root` bypasses every permission check, so `chmod 700` protects a file from other ordinary users but not from the system administrator. For genuine secrecy the file must be `encrypted`, for example with `gpg`.
 
-## 30. Linux এর ক্ষেত্রে User Creation এর কমান্ড লিখ? *[PGCB Sub-Assistant Engineer (CSE) 30.09.2021 CIT book 866 (ET: BUET)]*
+## 30. Linux এর ক্ষেত্রে User Creation এর কমান্ড লিখ? *[PGCB Sub-Assistant Engineer (CSE) 30.09.2021 CMPCT 866 (ET: BUET)]*
 
 Answer: (Answered in English, as required for IT topics.) The command is `useradd` (or `adduser` on Debian and Ubuntu).
     ```bash
@@ -2154,7 +2154,7 @@ Answer: (Answered in English, as required for IT topics.) The command is `userad
 
     - Short answer: `sudo useradd -m -s /bin/bash username` followed by `sudo passwd username`, or simply `sudo adduser username` on Debian and Ubuntu.
 
-## 31. In Linux, History is a very useful command to show you all of the last commands that have been recently used. Grep is a Linux command-line tool used to search for a string of characters in a specified file. Write grep and history command to find previous commands in Linux. *[BCC Assistant Programmer 12.02.2021 CIT book 813 (ET: BUET)]*
+## 31. In Linux, History is a very useful command to show you all of the last commands that have been recently used. Grep is a Linux command-line tool used to search for a string of characters in a specified file. Write grep and history command to find previous commands in Linux. *[BCC Assistant Programmer 12.02.2021 CMPCT 813 (ET: BUET)]*
 
 Answer: The two commands are used together with a `pipe`, so that `history` produces the list and `grep` filters it.
     ```bash
@@ -2232,7 +2232,7 @@ Answer: The two commands are used together with a `pipe`, so that `history` prod
 
     - Security point worth stating: a password typed on the command line ends up in `~/.bash_history` in plain text. Prefixing a command with a `space` keeps it out of the history when `HISTCONTROL=ignorespace` is set, and a password should never be passed as a command-line argument in the first place.
 
-## 32. (b) Write Linux commands to: (i) Make a directory named PSC (ii) Copy a directory with all its Contents into a directory name/home/admin. *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 CIT book 799 (ET: N/A)]*
+## 32. (b) Write Linux commands to: (i) Make a directory named PSC (ii) Copy a directory with all its Contents into a directory name/home/admin. *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 CMPCT 799 (ET: N/A)]*
 
 Answer: (i) Make a directory named `PSC`
     ```bash
@@ -2300,7 +2300,7 @@ Answer: (i) Make a directory named `PSC`
     | (ii) Copy it with all contents to `/home/admin` | `cp -r PSC /home/admin/` |
     | Preferred form, preserving attributes | `cp -a PSC /home/admin/` |
 
-## 33. Write down a shell script program that would add the line “This is my file” at the top of each file having the extention ‘txt’ in the current directory. Note that all the other contents of the .txt file(s) would remain unchanged and start from the second line. *[BPDB Assistant Engineer (CSE) 2021 CIT book 818 (ET: BUET)]*
+## 33. Write down a shell script program that would add the line “This is my file” at the top of each file having the extention ‘txt’ in the current directory. Note that all the other contents of the .txt file(s) would remain unchanged and start from the second line. *[BPDB Assistant Engineer (CSE) 2021 CMPCT 818 (ET: BUET)]*
 
 Answer: The script must insert a line at the `top` of every `.txt` file while keeping the rest of the contents unchanged, starting from the second line.
 
@@ -2410,7 +2410,7 @@ Answer: The script must insert a line at the `top` of every `.txt` file while ke
        Test on a copy first. sed -i overwrites the original with no undo.
     ```
 
-## 34. Write the following UNIX command with example: (a) ls (b) grep (c) ssh *[BITAC Assistant Maintenance Engineer (ICT) 2021 CIT book 820 (ET: BUET)]*
+## 34. Write the following UNIX command with example: (a) ls (b) grep (c) ssh *[BITAC Assistant Maintenance Engineer (ICT) 2021 CMPCT 820 (ET: BUET)]*
 
 Answer: (a) `ls` — list directory contents
     ```bash
@@ -2497,7 +2497,7 @@ Answer: (a) `ls` — list directory contents
     | `grep` | Search for a pattern | `grep -rn "text" .` |
     | `ssh` | Secure remote login | `ssh user@host` |
 
-## 35. (a) Check if the website of ‘TGTDCL’. (b) How to create folder in sub-directory? *[Titas Gas Assistant Engineer (CSE) 2021 CIT book 823 (ET: BUET)]*
+## 35. (a) Check if the website of ‘TGTDCL’. (b) How to create folder in sub-directory? *[Titas Gas Assistant Engineer (CSE) 2021 CMPCT 823 (ET: BUET)]*
 
 Answer: (a) Check whether the TGTDCL website is reachable
 
@@ -2580,7 +2580,7 @@ Answer: (a) Check whether the TGTDCL website is reachable
     | (a) Is the website responding | `curl -I https://www.tgtdcl.gov.bd` |
     | (b) Folder inside a subdirectory | `mkdir -p parent/child` |
 
-## 36. (i) Linux command for showing all files including the hidden files inside the home directory. *[NESCO Assistant Manager (ICT) 2021 CIT book 907 (ET: BUET)]*
+## 36. (i) Linux command for showing all files including the hidden files inside the home directory. *[NESCO Assistant Manager (ICT) 2021 CMPCT 907 (ET: BUET)]*
 
 Answer: The command is `ls -a` run in the home directory.
     ```bash
@@ -2648,7 +2648,7 @@ Answer: The command is `ls -a` run in the home directory.
 
     - Short answer: `ls -a ~` — or `ls -la ~` when the details are wanted as well.
 
-## 37. (ii) Linux command for showing page size, disk space in a human-readable format. *[NESCO Assistant Manager (ICT) 2021 CIT book 907 (ET: BUET)]*
+## 37. (ii) Linux command for showing page size, disk space in a human-readable format. *[NESCO Assistant Manager (ICT) 2021 CMPCT 907 (ET: BUET)]*
 
 Answer: Two separate things are asked for: the memory `page size`, and the `disk space` in human-readable form.
 
@@ -2721,7 +2721,7 @@ Answer: Two separate things are asked for: the memory `page size`, and the `disk
 
     - Why the page size matters: it is the unit in which the operating system allocates memory and moves data between RAM and the swap area. A larger page reduces the number of page-table entries and TLB misses, but wastes more memory to internal fragmentation. Linux also supports `huge pages` of 2 MB or 1 GB for databases and virtual machines.
 
-## 38. A home directory called SGFL exists on your computer. Write a Linux command to create a link called “SGFL-Link” in the home directory. *[SGFL Assistant General Engineer 2021 CIT book 937 (ET: BUET)]*
+## 38. A home directory called SGFL exists on your computer. Write a Linux command to create a link called “SGFL-Link” in the home directory. *[SGFL Assistant General Engineer 2021 CMPCT 937 (ET: BUET)]*
 
 Answer: The command is `ln -s`.
     ```bash
@@ -2792,7 +2792,7 @@ Answer: The command is `ln -s`.
     ```
     - This is how Linux keeps `/usr/bin/python` pointing at whichever version is current: only the link is changed, and every script that calls `python` follows it.
 
-## 39. Write Shell command which make a folder name ‘A’ with read permission access only. *[Janata Bank Assistant System Administrator 2021 CIT book 938 (ET: N/A)]*
+## 39. Write Shell command which make a folder name ‘A’ with read permission access only. *[Janata Bank Assistant System Administrator 2021 CMPCT 938 (ET: N/A)]*
 
 Answer: The folder must be created and then given `read permission only`.
     ```bash
@@ -2868,7 +2868,7 @@ Answer: The folder must be created and then given `read permission only`.
 
     - Answer to state: `mkdir A && chmod 444 A` for literal read-only, adding that `chmod 555 A` is the practically useful form, because without the execute bit the folder cannot be entered at all.
 
-## 40. Write Shell command which copy folder ‘A’ all information into folder ‘P’. Folder ‘A’ and folder ‘P’s parent folder is same. *[Janata Bank Assistant System Administrator 2021 CIT book 938-939 (ET: N/A)]*
+## 40. Write Shell command which copy folder ‘A’ all information into folder ‘P’. Folder ‘A’ and folder ‘P’s parent folder is same. *[Janata Bank Assistant System Administrator 2021 CMPCT 938-939 (ET: N/A)]*
 
 Answer: Both folders share the same parent, so the copy is a simple recursive `cp`.
     ```bash
@@ -2934,7 +2934,7 @@ Answer: Both folders share the same parent, so the copy is a simple recursive `c
     | Copy the folder A itself into P | `cp -r A P/` |
     | Large trees, resumable | `rsync -av A/ P/` |
 
-## 41. ৩. লিনাক্স এর প্রিন্ট কমান্ডটি লিখ? *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CIT book 941 (ET: N/A)]*
+## 41. ৩. লিনাক্স এর প্রিন্ট কমান্ডটি লিখ? *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CMPCT 941 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) The Linux print command is `lpr` (or `lp`).
     ```bash
@@ -3003,7 +3003,7 @@ Answer: (Answered in English, as required for IT topics.) The Linux print comman
 
     - Short answer: `lpr filename` or `lp filename` for a printer, and `echo` / `cat` for printing to the terminal. Which is meant is usually clear from the paper's other questions.
 
-## 42. ৬. ফোল্ডার রিমুভ করার জন্য নিচেরর কোনটি লিনাক্স কমান্ড হিসেবে ব্যবহৃত হয়? *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CIT book 941 (ET: N/A)]*
+## 42. ৬. ফোল্ডার রিমুভ করার জন্য নিচেরর কোনটি লিনাক্স কমান্ড হিসেবে ব্যবহৃত হয়? *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CMPCT 941 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) The command to remove a folder is `rmdir` for an empty one, and `rm -r` for one that has contents.
     ```bash
@@ -3075,7 +3075,7 @@ Answer: (Answered in English, as required for IT topics.) The command to remove 
 
     - Short answer: `rmdir` for an empty folder, `rm -r` (or `rm -rf`) for one with files in it.
 
-## 43. ৭. ফাইল কপি করার জন্য লিনাক্স কমান্ড কোনটি? *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CIT book 941 (ET: N/A)]*
+## 43. ৭. ফাইল কপি করার জন্য লিনাক্স কমান্ড কোনটি? *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CMPCT 941 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) The Linux command to copy a file is `cp`.
     ```bash
@@ -3150,7 +3150,7 @@ Answer: (Answered in English, as required for IT topics.) The Linux command to c
 
     - Short answer: `cp source destination`, adding `-r` for a directory and `-a` when all attributes must be preserved.
 
-## 44. ফাইল কপি করার লিনাক্স/ইউনিক্স কমান্ড কি? *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CIT book 944 (ET: N/A)]*
+## 44. ফাইল কপি করার লিনাক্স/ইউনিক্স কমান্ড কি? *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CMPCT 944 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) The Linux and Unix command to copy a file is `cp`.
     ```bash
@@ -3211,7 +3211,7 @@ Answer: (Answered in English, as required for IT topics.) The Linux and Unix com
 
     - Short answer: `cp source destination`, with `-r` added for a directory.
 
-## 45. ২. নেটওয়ার্ক কানেক্টিভিটি টেস্ট করার জন্য লিনাক্স কমান্ড লিখ। *[PGCL Sub Assistant Engineer (CSE) 2021 CIT book 946 (ET: BUET)]*
+## 45. ২. নেটওয়ার্ক কানেক্টিভিটি টেস্ট করার জন্য লিনাক্স কমান্ড লিখ। *[PGCL Sub Assistant Engineer (CSE) 2021 CMPCT 946 (ET: BUET)]*
 
 Answer: (Answered in English, as required for IT topics.) The command to test network connectivity is `ping`.
     ```bash
@@ -3279,7 +3279,7 @@ Answer: (Answered in English, as required for IT topics.) The command to test ne
 
     - Caution worth stating: many servers and firewalls `block ICMP`, so a failed ping does not always mean the host is down. `curl -I` or `nc -zv` on the actual service port is a more reliable test in that case.
 
-## 46. ৩. IP Address বের করার জন্য লিনাক্স কমান্ড লিখ। *[PGCL Sub Assistant Engineer (CSE) 2021 CIT book 946 (ET: BUET)]*
+## 46. ৩. IP Address বের করার জন্য লিনাক্স কমান্ড লিখ। *[PGCL Sub Assistant Engineer (CSE) 2021 CMPCT 946 (ET: BUET)]*
 
 Answer: (Answered in English, as required for IT topics.) The modern command is `ip addr show`.
     ```bash
@@ -3357,7 +3357,7 @@ Answer: (Answered in English, as required for IT topics.) The modern command is 
 
     - Short answer: `ip addr show` (or `ip a`). On older systems `ifconfig` does the same, and `hostname -I` is the quickest way to get just the address.
 
-## 47. Write down Linux command: i. Display current directory folder and file. ii. Create a folder name “DPDC”. iii. Remove a file like as “DPDC2”. iv. A file name is “myFile”; Rename the file name to “DPDC2.txt”. v. Give permission to a file so that anyone can read, write and executive that file. *[DPDC ( Technical part) Junior Assistant Manager (ICT) 2020 CIT book 975 (ET: BUET)]*
+## 47. Write down Linux command: i. Display current directory folder and file. ii. Create a folder name “DPDC”. iii. Remove a file like as “DPDC2”. iv. A file name is “myFile”; Rename the file name to “DPDC2.txt”. v. Give permission to a file so that anyone can read, write and executive that file. *[DPDC ( Technical part) Junior Assistant Manager (ICT) 2020 CMPCT 975 (ET: BUET)]*
 
 Answer: i. Display the files and folders in the current directory
     ```bash
@@ -3432,7 +3432,7 @@ Answer: i. Display the files and folders in the current directory
     | iv. Rename myFile to DPDC2.txt | `mv myFile DPDC2.txt` |
     | v. Full permission to everyone | `chmod 777 DPDC2.txt` |
 
-## 48. A bash shell script using for loop to give output of given pattern: *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CIT book 1035 (ET: BUET)]*
+## 48. A bash shell script using for loop to give output of given pattern: *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CMPCT 1035 (ET: BUET)]*
 
 Answer: The question is `incomplete` — the pattern the script should produce was printed as a figure and is not present in the text. The three patterns that appear in such papers are given below, each with a `for` loop, so the method covers whichever was intended.
 
@@ -3556,7 +3556,7 @@ Answer: The question is `incomplete` — the pattern the script should produce w
        chmod +x             the script must be executable before ./ works
     ```
 
-## 49. Answer the following linux command: *[DESCO Assistant Engineer (CSE) 2019 CIT book 1119 (ET: BUET)]*
+## 49. Answer the following linux command: *[DESCO Assistant Engineer (CSE) 2019 CMPCT 1119 (ET: BUET)]*
    i. Rename a file test.docs to test.txt
    ii. Delete a file from a folder
    iii. Put a read/write permission to a file
@@ -3641,7 +3641,7 @@ Answer: The question is `incomplete` — the pattern the script should produce w
 
     - A MAC address is a 48-bit hardware address written as six hexadecimal pairs. The first three pairs are the `OUI`, identifying the manufacturer — `08:00:27` above belongs to VirtualBox.
 
-## 50. Write Linux command: (i) File permission (ii) Remove file or folder (iii) Show IP address *[DESCO Sub-Assistant Engineer (CSE) 2019 CIT book 1119 (ET: BUET)]*
+## 50. Write Linux command: (i) File permission (ii) Remove file or folder (iii) Show IP address *[DESCO Sub-Assistant Engineer (CSE) 2019 CMPCT 1119 (ET: BUET)]*
 
 Answer: (i) File permission
     ```bash
@@ -3720,7 +3720,7 @@ Answer: (i) File permission
     | (ii) Remove a folder | `rm -r foldername` |
     | (iii) Show IP address | `ip addr show` |
 
-## 51. Linux এ file তৈরির জন্য কি কি Command ব্যবহৃত হয়? পূর্ণ Command লিখ। *[NPCBL Junior Technical Engineer 2019 CIT book 1149 (ET: BUET)]*
+## 51. Linux এ file তৈরির জন্য কি কি Command ব্যবহৃত হয়? পূর্ণ Command লিখ। *[NPCBL Junior Technical Engineer 2019 CMPCT 1149 (ET: BUET)]*
 
 Answer: (Answered in English, as required for IT topics.) Several commands create a file in Linux; which to use depends on whether content is to be typed at the same time.
 
@@ -3803,7 +3803,7 @@ Answer: (Answered in English, as required for IT topics.) Several commands creat
 
     - Short answer: `touch filename` for an empty file, `cat > filename` to type the contents at once, and `echo "text" > filename` for a single line.
 
-## 52. A question on Linux file permission commands: *[BPDB Assistant Engineer (CSE) 2018 CIT book 1214 (ET: N/A)]*
+## 52. A question on Linux file permission commands: *[BPDB Assistant Engineer (CSE) 2018 CMPCT 1214 (ET: N/A)]*
    (i) Anyone can execute the file named “sample”.
    (ii) Only the owner or the user group can edit the file.
    (iii) None other then the other users can read the file.
@@ -3876,7 +3876,7 @@ Answer: (Answered in English, as required for IT topics.) Several commands creat
 
     - The habit worth showing an examiner: translate each condition into the `r w x` bits for `owner / group / others` first, then convert to octal. Writing the octal number straight from memory is where mistakes happen.
 
-## 53. Linux Command: *[BTCL Assistant Manager (Technical) 2017 CIT book 1255-1256 (ET: N/A)], [BTCL Assistant Engineer (CSE) 10.01.2017]*
+## 53. Linux Command: *[BTCL Assistant Manager (Technical) 2017 CMPCT 1255-1256 (ET: N/A)], [BTCL Assistant Engineer (CSE) 10.01.2017]*
    i) passwd
    ii) cat>file.txt
    iii) telnet
@@ -4078,7 +4078,7 @@ Answer: `CPU scheduling` is the activity of deciding which process in the `ready
 
    - The `dispatcher` is the component that actually carries out the switch: it saves the old context, loads the new one and jumps to the right instruction. The time it takes is the `dispatch latency`, and it is pure overhead.
 
-## 3. Shortest job scheduling (SJF) is a __________. *[BARI Assistant Maintenance Engineer 15.11.2025 CIT book 1451 (ET: N/A)]*
+## 3. Shortest job scheduling (SJF) is a __________. *[BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1451 (ET: N/A)]*
 
 Answer: Shortest Job First is a `non-preemptive` scheduling algorithm.
 
@@ -4143,7 +4143,7 @@ Answer: Shortest Job First is a `non-preemptive` scheduling algorithm.
    | Priority | Either form exists | Highest priority |
    | Round Robin | Yes | Fixed time quantum |
 
-## 4. Round-robin scheduling (RR) is a __________. *[BARI Assistant Maintenance Engineer 15.11.2025 CIT book 1451 (ET: N/A)]*
+## 4. Round-robin scheduling (RR) is a __________. *[BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1451 (ET: N/A)]*
 
 Answer: Round Robin is a `preemptive` scheduling algorithm.
 
@@ -4219,7 +4219,7 @@ Answer: Round Robin is a `preemptive` scheduling algorithm.
    | Priority | Either | Yes | Real time |
    | `Round Robin` | `Yes` | `No` | Interactive, time sharing |
 
-## 5. Calculate Average Waiting time using (i) FCFS (ii) SJF and (iii) RR (Quantum = 2) for the following: *[BCC Assistant Programmer 18.10.2025 CIT book 1443 (ET: BCC)]*
+## 5. Calculate Average Waiting time using (i) FCFS (ii) SJF and (iii) RR (Quantum = 2) for the following: *[BCC Assistant Programmer 18.10.2025 CMPCT 1443 (ET: BCC)]*
 
 Answer: The process table is not printed with the question, so the standard set below is used, and the method applies to any data.
    ```
@@ -4313,7 +4313,7 @@ Answer: The process table is not printed with the question, so the standard set 
       Waiting    = Turnaround - Burst
    ```
 
-## 6. Five jobs A, B, C, D, and E arrive at a compute center at approximately the same time. Their estimated running times are 10, 6, 2, 4, and 8 minutes, respectively. Their (externally defined) priorities are 3, 5, 2, 1, and 4, respectively, with 5 being the highest priority. For each of the following scheduling algorithms, determine the mean process turnaround time. (Ignore process switching overhead.) (a) Round-robin (quantum = 2 minutes), (b) Priority scheduling, (c) First-come, first-served (run in order 10, 6, 2, 4, 8), (d) Shortest job first. *[Combined Bank Senior Officer (IT) 17.10.2025 CIT book 1421 (ET: E-Zone)]*
+## 6. Five jobs A, B, C, D, and E arrive at a compute center at approximately the same time. Their estimated running times are 10, 6, 2, 4, and 8 minutes, respectively. Their (externally defined) priorities are 3, 5, 2, 1, and 4, respectively, with 5 being the highest priority. For each of the following scheduling algorithms, determine the mean process turnaround time. (Ignore process switching overhead.) (a) Round-robin (quantum = 2 minutes), (b) Priority scheduling, (c) First-come, first-served (run in order 10, 6, 2, 4, 8), (d) Shortest job first. *[Combined Bank Senior Officer (IT) 17.10.2025 CMPCT 1421 (ET: E-Zone)]*
 
 Answer: Given
    ```
@@ -4421,7 +4421,7 @@ Answer: Given
    - `Round Robin is the worst here`, because with a 2-minute quantum every job is chopped into many pieces and each one finishes late. Its advantage is `response time`, not turnaround time — every job starts within 10 minutes, whereas under FCFS job E waits 22 minutes before it begins at all.
    - The trade-off to state: SJF minimises average turnaround but can `starve` long jobs; RR guarantees `no starvation` and good responsiveness at the cost of turnaround.
 
-## 7. Process CPU burst and Priority given. Calculate Average Waiting time using (i) Preemptive Priority (ii) Non Preemptive priority. *[DPDC Assistant Engineer (CSE) 17.10.2025 CIT book 1453 (ET: N/A)]*
+## 7. Process CPU burst and Priority given. Calculate Average Waiting time using (i) Preemptive Priority (ii) Non Preemptive priority. *[DPDC Assistant Engineer (CSE) 17.10.2025 CMPCT 1453 (ET: N/A)]*
 
 Answer: The process table is not printed with the question, so the standard set below is used. The method is what matters, and it applies to any data.
    ```
@@ -4508,7 +4508,7 @@ Answer: The process table is not printed with the question, so the standard set 
       Waiting    = Turnaround - Burst
    ```
 
-## 8. (a) Consider the following set of process with the length of CPU burst given in milliseconds- *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CIT book 1351 (ET: N/A)]*
+## 8. (a) Consider the following set of process with the length of CPU burst given in milliseconds- *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CMPCT 1351 (ET: N/A)]*
 
 | Process | Burst time | Priority |
 |---|---|---|
@@ -4613,7 +4613,7 @@ All process arrived at time 0. Lower number has higher priority.
    - `SJF gives the minimum average waiting time`, and this is guaranteed rather than accidental. SJF is `provably optimal` when all processes arrive together: running the shortest job first adds its short burst to the wait of every remaining process, and any other order adds a longer one.
    - The cost is `starvation` — a long process such as P1 can be postponed indefinitely if short jobs keep arriving — and the fact that the burst time must be `predicted`, since it is not known in advance in a real system. That is why practical systems use `multilevel feedback queues` rather than pure SJF.
 
-## 9. a) Define CPU Scheduling. Draw Gantt charts and find average waiting time for: i) FCFS, ii) SJF (Non-preemptive), iii) Preemptive Priority. *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CIT book 1344 (ET: N/A)]*
+## 9. a) Define CPU Scheduling. Draw Gantt charts and find average waiting time for: i) FCFS, ii) SJF (Non-preemptive), iii) Preemptive Priority. *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CMPCT 1344 (ET: N/A)]*
 
 Answer: Definition of CPU scheduling
    - `CPU scheduling` is the activity of deciding which process in the `ready queue` receives the CPU next. It is what makes multiprogramming work: while one process waits for I/O, the CPU is handed to another rather than left idle.
@@ -4715,7 +4715,7 @@ Answer: Definition of CPU scheduling
 
    *CPU scheduling is the OS deciding **which ready process gets the processor next**. It exists because processes alternate between CPU bursts and I/O waits, and leaving the CPU idle during a wait would waste most of its capacity. (Diagram: GeeksforGeeks, "CPU Scheduling in Operating Systems".)*
 
-## 10. Process burst time and priority given. Draw Gantt chart and find average waiting time for preemptive priority scheduling. *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 CIT book 1339 (ET: N/A)]*
+## 10. Process burst time and priority given. Draw Gantt chart and find average waiting time for preemptive priority scheduling. *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 CMPCT 1339 (ET: N/A)]*
 
 Answer: The process table is not printed with the question, so the standard set below is used. The method applies to any data.
    ```
@@ -4799,7 +4799,7 @@ Answer: The process table is not printed with the question, so the standard set 
       10 ms burst.
    ```
 
-## 11. Advantages of CPU Scheduling Algorithm. *[BARI Assistant Maintenance Engineer 10.05.2024 CIT book 1460 (ET: N/A)]*
+## 11. Advantages of CPU Scheduling Algorithm. *[BARI Assistant Maintenance Engineer 10.05.2024 CMPCT 1460 (ET: N/A)]*
 
 Answer: `CPU scheduling` decides which process in the ready queue gets the CPU next. Its advantages are the following.
 
@@ -4852,7 +4852,7 @@ Answer: `CPU scheduling` decides which process in the ready queue gets the CPU n
 
     - Scheduling does not make any single process faster; it makes the `system as a whole` more productive and responsive by never letting the CPU idle while work is waiting.
 
-## 12. What type of RR Scheduling Algorithm: Preemtive/ Non-Preemtive? *[BARI Assistant Maintenance Engineer 10.05.2024 CIT book 1461 (ET: N/A)]*
+## 12. What type of RR Scheduling Algorithm: Preemtive/ Non-Preemtive? *[BARI Assistant Maintenance Engineer 10.05.2024 CMPCT 1461 (ET: N/A)]*
 
 Answer: Round Robin is a `preemptive` scheduling algorithm.
 
@@ -4914,7 +4914,7 @@ Answer: Round Robin is a `preemptive` scheduling algorithm.
 
     - Consequence worth stating: because RR preempts, a process can be interrupted `in the middle of updating shared data`. That is precisely why preemptive systems need `mutexes and semaphores`, and why race conditions are a concern in them but not in a purely non-preemptive scheduler.
 
-## 13. (a) FCFS and SJF Scheduling. (b) Find AWT and ATAT. *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 CIT book 316 (ET: N/A)]*
+## 13. (a) FCFS and SJF Scheduling. (b) Find AWT and ATAT. *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 CMPCT 316 (ET: N/A)]*
 
 Answer: (a) FCFS and SJF scheduling
 
@@ -4997,7 +4997,7 @@ Answer: (a) FCFS and SJF scheduling
     - SJF wins because it runs the 6-unit P4 before the 8-unit P3, so P4's shorter burst is added to fewer waits. The improvement here is modest because only one swap was possible; with a wider spread of burst times the gap is far larger.
     - Note that the `total elapsed time is 22 units under both`. Scheduling never reduces the total work — it only decides who waits for whom.
 
-## 14. Write various types of CPU scheduling. Describes a CPU scheduling method which has best performance. *[ICB Asset Management Company Ltd. Assistant Programmer 01.01.2024 BTBX it book 320 (ET: FBS, DU)]*
+## 14. Write various types of CPU scheduling. Describes a CPU scheduling method which has best performance. *[ICB Asset Management Company Ltd. Assistant Programmer 01.01.2024 BTBX 320 (ET: FBS, DU)]*
 
 Answer:
     Types of CPU Scheduling Algorithms:
@@ -5120,7 +5120,7 @@ ii) উপরের উভয় algorithm এর জন্য প্রত্�
 | P5 | 1 | 7 |
 | P6 | 0 | 1 |
 **Find average turnaround time using shortest job first scheduling algorithm.**
-*[BIWTA Assistant Engineer (CSE) 24.02.2023 CIT book 461 (ET: BUET)]*
+*[BIWTA Assistant Engineer (CSE) 24.02.2023 CMPCT 461 (ET: BUET)]*
 
     Answer: Given
     ```
@@ -5216,7 +5216,7 @@ ii) উপরের উভয় algorithm এর জন্য প্রত্�
 | P1 | 1 | 3 |
 | P2 | 2 | 8 |
 | P3 | 3 | 6 |
-*[Teletalk Assistant Manager (IT) 2023 CIT book 467 (ET: N/A)]*
+*[Teletalk Assistant Manager (IT) 2023 CMPCT 467 (ET: N/A)]*
 
     Answer: Given
     ```
@@ -5304,7 +5304,7 @@ ii) উপরের উভয় algorithm এর জন্য প্রত্�
     - `Round Robin wins on response time`, which is what it is for. Under FCFS, P3 does not start until t = 16; under RR it starts at t = 6. On an interactive system that difference is what the user actually feels.
     - The general rule: `RR trades average turnaround time for responsiveness and fairness`. The smaller the quantum, the better the response time and the worse the turnaround, until context-switch overhead dominates.
 
-## 18. Starvation in SJF, Starvation free scheduling algorithm name. (Question not clear) *[RPGCL Assistant Manager (ICT) 2022 CIT book 654 (ET: BUET)]*
+## 18. Starvation in SJF, Starvation free scheduling algorithm name. (Question not clear) *[RPGCL Assistant Manager (ICT) 2022 CMPCT 654 (ET: BUET)]*
 
 Answer: Starvation in SJF
     - `Starvation` (indefinite blocking) is the condition in which a process is `ready to run but never gets the CPU`, because the scheduler always finds someone else it prefers.
@@ -5386,7 +5386,7 @@ Answer: Starvation in SJF
 
     - Short answer: SJF starves long processes because it always prefers short ones; the standard starvation-free algorithms are `Round Robin`, `FCFS` and `HRRN`, and the standard cure applied to SJF and priority scheduling is `ageing`.
 
-## 19. Consider the processes P1, P2, P3, P4 given in the below table, arrives for execution in the same order, with Arrival Time 0, and given Burst Time, let's find the average waiting time using the FCFS scheduling algorithm. *[RAKUB Maintenance Engineer (PO) 05.10.2021 CIT book 856 (ET: N/A)]*
+## 19. Consider the processes P1, P2, P3, P4 given in the below table, arrives for execution in the same order, with Arrival Time 0, and given Burst Time, let's find the average waiting time using the FCFS scheduling algorithm. *[RAKUB Maintenance Engineer (PO) 05.10.2021 CMPCT 856 (ET: N/A)]*
 
 Answer: The burst times are not printed with the question, so the standard set below is used. All four arrive at time 0, in the order P1, P2, P3, P4.
     ```
@@ -5458,7 +5458,7 @@ Answer: The burst times are not printed with the question, so the standard set b
                        or time-sharing systems
     ```
 
-## 20. Job arrival time and execution time of Operating system tasks table is given, find out- (i) Average waiting time for FCFS (ii) Preemptive SJF (iii) Round Robin (Quantum time: 3) scheduling algorithm *[Rupali Bank Limited Assistant Network Engineer (ANE) 2021 CIT book 925 (ET: CTI)]*
+## 20. Job arrival time and execution time of Operating system tasks table is given, find out- (i) Average waiting time for FCFS (ii) Preemptive SJF (iii) Round Robin (Quantum time: 3) scheduling algorithm *[Rupali Bank Limited Assistant Network Engineer (ANE) 2021 CMPCT 925 (ET: CTI)]*
 
 Answer: The job table is not printed with the question, so the standard set below is used. The method applies to any data.
     ```
@@ -5559,7 +5559,7 @@ Answer: The job table is not printed with the question, so the standard set belo
        Waiting    = Turnaround - Burst
     ```
 
-## 21. Calculate The Average Waiting Time of SJF scheduling algorithm. *[Janata Bank Assistant System Administrator 2021 CIT book 940 (ET: N/A)]*
+## 21. Calculate The Average Waiting Time of SJF scheduling algorithm. *[Janata Bank Assistant System Administrator 2021 CMPCT 940 (ET: N/A)]*
 
 Answer: The process table is not printed with the question, so the standard set below is used. The method applies to any data.
     ```
@@ -5640,7 +5640,7 @@ Answer: The process table is not printed with the question, so the standard set 
        and on this data it does slightly better - 5.00 units.
     ```
 
-## 22. (a) Define FCFS, SJF and RR algorithm (Quantum=20). *[National University Assistant Programmer 2020 CIT book 977-978 (ET: DU)]*
+## 22. (a) Define FCFS, SJF and RR algorithm (Quantum=20). *[National University Assistant Programmer 2020 CMPCT 977-978 (ET: DU)]*
 
 Answer: The three algorithms. The burst times are not printed with the question, so the classic textbook set is used to illustrate them, and the assumption is stated.
     ```
@@ -5717,7 +5717,7 @@ Answer: The three algorithms. The burst times are not printed with the question,
 
    *Note the quantum trade-off in round robin: too **large** and RR degenerates into FCFS; too **small** and the CPU spends its time switching rather than working. (Diagram: GeeksforGeeks, "CPU Scheduling in Operating Systems".)*
 
-## 23. (b) Turnaround time of FCFS and SJF *[National University Assistant Programmer 2020 CIT book 978 (ET: DU)]*
+## 23. (b) Turnaround time of FCFS and SJF *[National University Assistant Programmer 2020 CMPCT 978 (ET: DU)]*
 
 Answer: `Turnaround time` is the total time a process spends in the system.
     ```
@@ -5782,7 +5782,7 @@ Answer: `Turnaround time` is the total time a process spends in the system.
     - Note that `P3 is worse off` under SJF — 162 against 138 — and P1 is worse off too. SJF improves the `average` by making the short jobs much better and the long ones somewhat worse. Taken to its limit, this is what causes `starvation` of long processes.
     - Note also that the `total elapsed time is 162 ms under both algorithms`. Scheduling never changes the amount of work; it only changes who waits for whom.
 
-## 24. Operating system (OS) scheduling is the key concept of multiprogramming. List and briefly define the major types of OS scheduling. *[Sonali & Janata Bank Officer (IT) 2020 CIT book 985-986 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
+## 24. Operating system (OS) scheduling is the key concept of multiprogramming. List and briefly define the major types of OS scheduling. *[Sonali & Janata Bank Officer (IT) 2020 CMPCT 985-986 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
 
 Answer: `Scheduling` is what makes multiprogramming work: it decides which of the many processes in the system gets a resource next. It operates at `three levels`, distinguished by how often they run and what they decide.
 
@@ -5864,7 +5864,7 @@ Answer: `Scheduling` is what makes multiprogramming work: it decides which of th
 
    *The scheduling **criteria** to list: CPU utilisation and throughput (maximise), turnaround time, waiting time and response time (minimise), plus fairness and the absence of starvation. (Diagram: GeeksforGeeks, "Process Schedulers in Operating System".)*
 
-## 25. (c) Explain the following Scheduling algorithm: (i) Round Robin (ii) FCFS (iii) Priority scheduling *[BPSC Assistant Maintenance Engineer (ICT) 2020 CIT book 1026 (ET: N/A)]*
+## 25. (c) Explain the following Scheduling algorithm: (i) Round Robin (ii) FCFS (iii) Priority scheduling *[BPSC Assistant Maintenance Engineer (ICT) 2020 CMPCT 1026 (ET: N/A)]*
 
 Answer: (i) Round Robin
     - Each process receives a fixed `time quantum` (time slice). When the quantum expires, the process is `preempted` and moved to the back of the ready queue, and the next process runs.
@@ -5960,7 +5960,7 @@ Answer: (i) Round Robin
 
    ***FCFS** — strictly in arrival order; simple but suffers the **convoy effect**, one long job delaying everybody. **SJF** — shortest burst first; gives the minimum possible average waiting time but can starve long jobs and needs burst times known in advance. **Round Robin** — each process gets one **time quantum** and then goes to the back of the queue; fair and responsive, which is why interactive systems use it, at the cost of context-switch overhead. (Diagram: GeeksforGeeks, "CPU Scheduling in Operating Systems".)*
 
-## 26. Calculate the average waiting time and total turn around time in: (i) Non Preemptive SJF (ii) Preemptive SJF *[Sundharban Gas Assistant Programmer 2020 CIT book 1047 (ET: N/A)]*
+## 26. Calculate the average waiting time and total turn around time in: (i) Non Preemptive SJF (ii) Preemptive SJF *[Sundharban Gas Assistant Programmer 2020 CMPCT 1047 (ET: N/A)]*
 
 Answer: The process table is not printed with the question, so the standard set below is used. The method applies to any data.
     ```
@@ -6044,7 +6044,7 @@ Answer: The process table is not printed with the question, so the standard set 
     - The price is more `context switches` — P1 alone is switched out and back — and each switch is pure overhead.
     - Both forms share the same two weaknesses: the burst time must be `predicted` in a real system, and long processes can `starve`. The cure for starvation is `ageing`, which gradually raises a waiting process's priority.
 
-## 27. What is turnaround time of a process? Difference between FAT32 and NTFS? *[Bangladesh Bank Assistant Maintenance Engineer 2011 CIT book 1279 (ET: N/A)]*
+## 27. What is turnaround time of a process? Difference between FAT32 and NTFS? *[Bangladesh Bank Assistant Maintenance Engineer 2011 CMPCT 1279 (ET: N/A)]*
 
 Answer: Turnaround time
     - `Turnaround time` is the `total time a process spends in the system` — from the moment it is submitted until the moment it finishes.
@@ -6193,7 +6193,7 @@ Answer: Turnaround time
    - A washing machine, a TV remote and a calculator have **firmware but no operating system**. A smartphone has **both** — firmware in its chips, plus Android or iOS on top.
    - Firmware is often called the bridge between hardware and software, because it is the only software that is physically part of the hardware.
 
-## 3. DOS কী? অপারেটিং সিস্টেমের কাজ ও প্রকারভেদ ব্যাখ্যা করুন। *[18th NTRCA Assistant Teacher (ICT) 12.07.2024 CIT book 407 (ET: N/A)]*
+## 3. DOS কী? অপারেটিং সিস্টেমের কাজ ও প্রকারভেদ ব্যাখ্যা করুন। *[18th NTRCA Assistant Teacher (ICT) 12.07.2024 CMPCT 407 (ET: N/A)]*
 
    Answer: `DOS` মানে **Disk Operating System** — একটি পুরোনো, একক-ব্যবহারকারী, একক-কাজের অপারেটিং সিস্টেম যেখানে সব কাজ **কমান্ড টাইপ করে** করতে হতো।
 
@@ -6245,7 +6245,7 @@ Answer: Turnaround time
 
    ***DOS (Disk Operating System)** ছিল একক-ব্যবহারকারী, একক-কাজের কমান্ড-লাইন ভিত্তিক OS। প্রকারভেদ — Batch, Time-sharing, Real-time, Distributed, Network ও Mobile OS। (Diagram: GeeksforGeeks, "Functions of Operating System".)*
 
-## 4. Write the difference between shell and kernel? *[Bangladesh Oil Gas Mineral Corporation (PetroBangla) Assistant Manager (CSE/IT) 31.06.2024 CIT book 1454 (ET: BUET)]*
+## 4. Write the difference between shell and kernel? *[Bangladesh Oil Gas Mineral Corporation (PetroBangla) Assistant Manager (CSE/IT) 31.06.2024 CMPCT 1454 (ET: BUET)]*
 
    Answer: The `kernel` is the **core** of the operating system that talks directly to the hardware; the `shell` is the **outer layer** that lets a user type commands and have them carried out.
 
@@ -6294,7 +6294,7 @@ Answer: Turnaround time
    - The simplest one-line answer: **the shell is the interface, the kernel is the engine**. The shell cannot do anything by itself — every real action is a `system call` into the kernel.
    - A shell is an ordinary program in user mode. If it crashes you just open another one; if the **kernel** crashes the whole machine stops (a kernel panic or blue screen).
 
-## 5. Explain how can multiprogramming be achieved on a uniprocessor system? *[BGDCL Assistant Manager (CSE) 15.03.2024 CIT book 379 (ET: BUET)]*
+## 5. Explain how can multiprogramming be achieved on a uniprocessor system? *[BGDCL Assistant Manager (CSE) 15.03.2024 CMPCT 379 (ET: BUET)]*
 
    Answer: On a uniprocessor system only **one** process can actually use the CPU at any instant. Multiprogramming works by making sure that whenever the running process **stops to wait for I/O**, the CPU immediately picks up another process instead of sitting idle.
 
@@ -6355,7 +6355,7 @@ Answer: Turnaround time
 
    *A uniprocessor runs **one** instruction stream, so multiprogramming is an illusion created by switching: whenever the running process blocks for I/O, the OS gives the CPU to another ready process. Because I/O is thousands of times slower than the CPU, this keeps the processor busy almost all the time. (Diagram: GeeksforGeeks, "Process Schedulers in Operating System".)*
 
-## 6. Define: Socket, Kernel, Process, Program, Multiprogramming, Context Switching; Explain Preemptive Priority Scheduling algorithm with illustration; Explain LRU and NRU Page Replacement algorithm. *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 CIT book 302 (ET: BIBM)]*
+## 6. Define: Socket, Kernel, Process, Program, Multiprogramming, Context Switching; Explain Preemptive Priority Scheduling algorithm with illustration; Explain LRU and NRU Page Replacement algorithm. *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 CMPCT 302 (ET: BIBM)]*
 
    Answer:
 
@@ -6376,7 +6376,7 @@ Answer: Turnaround time
    - LRU (Least Recently Used) — evicts the page that has not been used for the longest time, based on actual past access history.
    - NRU (Not Recently Used) — a cheaper approximation: pages are classified using reference and modify bits into four classes (not referenced/not modified, not referenced/modified, referenced/not modified, referenced/modified), and a page is evicted from the lowest non-empty class, avoiding the cost of tracking exact access order like true LRU.
 
-## 7. (b) What is the difference between micro kernel and macro kernel in the context of OS? *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 CIT book 490 (ET: N/A)]*
+## 7. (b) What is the difference between micro kernel and macro kernel in the context of OS? *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 CMPCT 490 (ET: N/A)]*
 
    Answer: The difference is **how much of the operating system runs inside the kernel**.
 
@@ -6422,7 +6422,7 @@ Answer: Turnaround time
 
    *A **monolithic (macro) kernel** keeps file system, drivers, memory and networking all inside kernel space — fast, because everything is a function call, but large, and one faulty driver can crash the system (Linux). A **microkernel** keeps only the bare minimum in kernel space and runs the rest as user-space servers — more robust and easier to extend, but slower because of constant message passing (QNX, Minix). (Diagram: GeeksforGeeks, "What is an Operating System?".)*
 
-## 8. Write down the difference between Multitasking and Multiprocessing. *[DESCO Sub-Assistant Engineer 20.05.2023 CIT book 581 (ET: DESCO)]*
+## 8. Write down the difference between Multitasking and Multiprocessing. *[DESCO Sub-Assistant Engineer 20.05.2023 CMPCT 581 (ET: DESCO)]*
 
    Answer: Both let a computer do several things, but **multitasking uses one CPU and switches between tasks very fast**, while **multiprocessing uses two or more CPUs that genuinely run at the same time**.
 
@@ -6456,7 +6456,7 @@ Answer: Turnaround time
    - Modern computers do **both**. A 4-core PC runs 4 processes truly in parallel (multiprocessing) and time-slices the other 200 processes across those 4 cores (multitasking).
    - Two kinds of multiprocessing are worth naming: **SMP** (Symmetric — all CPUs are equal and share one OS copy) and **AMP** (Asymmetric — one master CPU controls the others).
 
-## 9. অথবা, (ক) Blocking এবং Buffering OS এর পার্থক্য লিখুন। *[17th NTRCA Lecturer (ICT) (CSE): 2023 CIT book 610 (ET: N/A)]*
+## 9. অথবা, (ক) Blocking এবং Buffering OS এর পার্থক্য লিখুন। *[17th NTRCA Lecturer (ICT) (CSE): 2023 CMPCT 610 (ET: N/A)]*
 
    Answer: দুটি সম্পূর্ণ আলাদা ধারণা — **Blocking** হলো একটি প্রসেসের **অপেক্ষায় আটকে যাওয়া**, আর **Buffering** হলো তথ্য সাময়িকভাবে **জমিয়ে রাখার** কৌশল।
 
@@ -6498,7 +6498,7 @@ Answer: Turnaround time
    - সহজে মনে রাখার সূত্র — **Blocking থামায় (প্রসেসকে), Buffering জমায় (তথ্যকে)**।
    - এ দুটির সাথে আরও দুটি সম্পর্কিত শব্দ আছে: **Spooling** (বাফারিংয়েরই একটি রূপ, কিন্তু ডিস্কে জমা হয় — যেমন প্রিন্ট কিউ) এবং **Caching** (সবচেয়ে বেশি ব্যবহৃত তথ্যের দ্রুত কপি রাখা)।
 
-## 10. (গ) Real Time System বলতে কী বোঝায় ব্যাখ্যা করুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 CIT book 625 (ET: N/A)]*
+## 10. (গ) Real Time System বলতে কী বোঝায় ব্যাখ্যা করুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 625 (ET: N/A)]*
 
    Answer: **Real Time System** হলো এমন সিস্টেম, যেখানে কাজটি শুধু **সঠিক** হলেই চলবে না — **নির্দিষ্ট সময়সীমার (deadline) মধ্যেই** হতে হবে।
 
@@ -6533,7 +6533,7 @@ Answer: Turnaround time
    - সবচেয়ে বড় ভুল ধারণা: রিয়েল-টাইম মানে **দ্রুত** নয়, মানে **সময়ের নিশ্চয়তা (predictable)**। একটি ধীর কিন্তু সব সময় ঠিক ১০০ মিলিসেকেন্ডে সাড়া দেওয়া সিস্টেম রিয়েল-টাইম; একটি খুব দ্রুত কিন্তু মাঝে মাঝে ১ সেকেন্ড নেওয়া সিস্টেম রিয়েল-টাইম নয়।
    - সাধারণ Windows বা Linux রিয়েল-টাইম নয়, কারণ এরা সময়ের কোনো **নিশ্চয়তা** দেয় না।
 
-## 11. Which Operating system is considered as an Open source? *[BARI Assistant Maintenance Engineer 26.08.2022 CIT book 702 (ET: N/A)]*
+## 11. Which Operating system is considered as an Open source? *[BARI Assistant Maintenance Engineer 26.08.2022 CMPCT 702 (ET: N/A)]*
 
    Answer: **Linux** — the best-known open-source operating system.
 
@@ -6566,7 +6566,7 @@ Answer: Turnaround time
    - **Android** is a tricky case. Its base, the **Android Open Source Project (AOSP)**, is open source and built on the Linux kernel — but Google's own apps and Play Services on top of it are proprietary. In an exam, "Linux" is always the safe answer.
    - Linux runs the overwhelming majority of the world's **web servers, supercomputers and cloud infrastructure**, even though its share of desktop PCs is small.
 
-## 12. Explain context switching in Operating System. *[MGMCL Assistant Manager (ICT) 20.05.2022 CIT book 649 (ET: BUET)]*
+## 12. Explain context switching in Operating System. *[MGMCL Assistant Manager (ICT) 20.05.2022 CMPCT 649 (ET: BUET)]*
 
    Answer: `Context switching` হলো সেই প্রক্রিয়া, যেখানে অপারেটিং সিস্টেম চলমান একটি প্রসেসের **সম্পূর্ণ অবস্থা সংরক্ষণ করে** এবং অন্য একটি প্রসেসের **সংরক্ষিত অবস্থা ফিরিয়ে এনে** CPU তাকে দিয়ে দেয়।
 
@@ -6618,7 +6618,7 @@ Answer: Turnaround time
 
    *A context switch is the OS saving the complete state of the running process — program counter, registers, memory maps — into its **PCB**, then loading another process's state and resuming it. It is pure overhead: no useful work happens during the switch, which is why an excessively small time quantum hurts throughput. (Diagram: GeeksforGeeks, "What is an Operating System?".)*
 
-## 13. What is kernel? Write down the objectives of kernel. *[SPCB Sub-Assistant Programmer 2022 CIT book 740 (ET: N/A)]*
+## 13. What is kernel? Write down the objectives of kernel. *[SPCB Sub-Assistant Programmer 2022 CMPCT 740 (ET: N/A)]*
 
    Answer: The `kernel` is the **core program of the operating system** — the part that is always in memory and that has **direct control of the hardware**.
 
@@ -6676,7 +6676,7 @@ Answer: Turnaround time
 
    *A program cannot touch hardware directly. It issues a **system call**, the CPU switches from user mode to kernel mode, the kernel does the work and returns — which is the boundary that keeps one buggy program from destroying the machine. (Diagram: GeeksforGeeks, "Introduction of System Call".)*
 
-## 14. Explain: Kernel, Cache, Virtual Memory and RAID. *[SPCBL Assistant Maintenance Engineer 20.11.2021 CIT book 872-873 (ET: N/A)]*
+## 14. Explain: Kernel, Cache, Virtual Memory and RAID. *[SPCBL Assistant Maintenance Engineer 20.11.2021 CMPCT 872-873 (ET: N/A)]*
 
    Answer:
 
@@ -6718,7 +6718,7 @@ Answer: Turnaround time
    - **Cache ও Virtual Memory-র ধারণা একই, দিক উল্টো** — cache ধীর RAM-এর সামনে দ্রুত মেমরি বসায়; virtual memory দামি RAM-এর পেছনে সস্তা ডিস্ক বসায়।
    - **RAID কোনো ব্যাকআপ নয়** — ভুলে ফাইল মুছলে RAID সব ডিস্ক থেকেই মুছে দেবে। এটি কেবল **হার্ডওয়্যার নষ্ট হওয়া** থেকে বাঁচায়।
 
-## 15. IBM প্রতিষ্ঠান কর্তৃক কোন Operating System প্রস্তুত করা হয়? *[BPSC Computer Operator 2021 CIT book 781 (ET: N/A)]*
+## 15. IBM প্রতিষ্ঠান কর্তৃক কোন Operating System প্রস্তুত করা হয়? *[BPSC Computer Operator 2021 CMPCT 781 (ET: N/A)]*
 
    Answer: IBM-এর তৈরি সবচেয়ে পরিচিত অপারেটিং সিস্টেম **PC-DOS**, এবং এর পরবর্তী উত্তরসূরি **OS/2**।
 
@@ -6740,7 +6740,7 @@ Answer: Turnaround time
    - প্রশ্নে যদি একটি নাম চাওয়া হয় — **OS/2** লিখুন, কারণ এটিই সম্পূর্ণভাবে IBM-এর নিজস্ব। **PC-DOS** লিখলে পাশে এক লাইনে উল্লেখ করুন যে মূল কোড Microsoft-এর।
    - মেইনফ্রেম প্রসঙ্গে প্রশ্ন হলে উত্তর **z/OS**; UNIX প্রসঙ্গে হলে **AIX**।
 
-## 16. (a) Briefly describe the function that measure the efficiency of an operating system. *[BPSC Assistant Maintenance Engineer (ICT) 2020 CIT book 1025 (ET: N/A)]*
+## 16. (a) Briefly describe the function that measure the efficiency of an operating system. *[BPSC Assistant Maintenance Engineer (ICT) 2020 CMPCT 1025 (ET: N/A)]*
 
    Answer: The efficiency of an operating system is judged by a set of **scheduling and performance measures**. The main ones are below.
 
@@ -6786,7 +6786,7 @@ Answer: Turnaround time
    - Do not confuse **response time** with **turnaround time**. Response time is how long before you see *something*; turnaround time is how long before the job is *finished*. For an interactive user, response time matters far more.
    - Memory measures also count towards OS efficiency — the **page-fault rate**, the amount of **fragmentation**, and how much RAM the OS itself consumes (its `overhead`).
 
-## 17. What is the difference between micro kernel and macro kernel? What are the sub components of I/O manager in Windows NT? *[Bangladesh Bank Assistant Maintenance Engineer 2019 CIT book 1052-1053 (ET: BUET)]*
+## 17. What is the difference between micro kernel and macro kernel? What are the sub components of I/O manager in Windows NT? *[Bangladesh Bank Assistant Maintenance Engineer 2019 CMPCT 1052-1053 (ET: BUET)]*
 
    Answer:
 
@@ -6838,7 +6838,7 @@ Answer: Turnaround time
    - The one-line summary for part 1: **monolithic = fast but fragile; microkernel = safe but slower.**
    - Windows is usually called a **hybrid kernel** — microkernel in design but with drivers and graphics kept in kernel space for speed, so it is neither purely one nor the other.
 
-## 18. What is operating System? What are the main components of operating System? *[Bangladesh Competition Commission Programmer 2019 CIT book 1059 (ET: DU)]*
+## 18. What is operating System? What are the main components of operating System? *[Bangladesh Competition Commission Programmer 2019 CMPCT 1059 (ET: DU)]*
 
    Answer: An **operating system** is the system software that acts as an **intermediary between the computer hardware and the user**, managing all the machine's resources and providing a controlled environment in which programs can run.
 
@@ -6872,7 +6872,7 @@ Answer: Turnaround time
 
    *The OS is the layer between hardware and applications. Its components: the **kernel**, **process management**, **memory management**, **file system**, **device drivers and I/O**, **security and protection**, plus the **user interface** (shell or GUI). (Diagram: GeeksforGeeks, "What is an Operating System?".)*
 
-## 19. (গ) Operating System-এর সংগঠন সহ কাজ উল্লেখ করুন। *[16th NTRCA Lecturer (ICT) (CSE): 2019 CIT book 1067-1068 (ET: N/A)]*
+## 19. (গ) Operating System-এর সংগঠন সহ কাজ উল্লেখ করুন। *[16th NTRCA Lecturer (ICT) (CSE): 2019 CMPCT 1067-1068 (ET: N/A)]*
 
    Answer:
 
@@ -6927,7 +6927,7 @@ Answer: Turnaround time
    - **Kernel = ইঞ্জিন, Shell = ইন্টারফেস** — এই দুটি নাম উত্তরে অবশ্যই থাকা চাই।
    - অপারেটিং সিস্টেমের দুটি মূল উদ্দেশ্য — ব্যবহারকারীর জন্য **সুবিধা (convenience)** এবং যন্ত্রের জন্য **দক্ষতা (efficiency)**।
 
-## 20. (খ) Time shearing operating system and Real time operating system-এর মধ্যে পার্থক্য লিখুন। *[16th NTRCA Lecturer (ICT) (CSE): 2019 CIT book 1072 (ET: N/A)]*
+## 20. (খ) Time shearing operating system and Real time operating system-এর মধ্যে পার্থক্য লিখুন। *[16th NTRCA Lecturer (ICT) (CSE): 2019 CMPCT 1072 (ET: N/A)]*
 
    Answer: দুটোই একাধিক কাজ সামলায়, কিন্তু লক্ষ্য সম্পূর্ণ আলাদা — **টাইম-শেয়ারিং চায় সবার জন্য ন্যায্য ভাগ, রিয়েল-টাইম চায় নির্দিষ্ট সময়সীমা রক্ষা**।
 
@@ -6960,7 +6960,7 @@ Answer: Turnaround time
    - সবচেয়ে বড় ভুল ধারণা — **রিয়েল-টাইম মানে দ্রুত নয়, মানে সময়ের নিশ্চয়তা**। একটি RTOS গড়ে Windows-এর চেয়ে ধীরও হতে পারে, কিন্তু তার সর্বোচ্চ সময় নির্ধারিত।
    - রিয়েল-টাইম দুই রকম — **হার্ড** (সময়সীমা ভাঙলে সম্পূর্ণ ব্যর্থতা) ও **সফট** (মান কমে, কিন্তু চলতে থাকে, যেমন ভিডিও স্ট্রিমিং)।
 
-## 21. (ক) মাল্টি প্রোগ্রামিং অপারেটিং সিস্টেম কী? সচিত্র বর্ণনা করুন। *[16th NTRCA Lecturer (ICT) (ICT): 2019 CIT book 1092 (ET: N/A)]*
+## 21. (ক) মাল্টি প্রোগ্রামিং অপারেটিং সিস্টেম কী? সচিত্র বর্ণনা করুন। *[16th NTRCA Lecturer (ICT) (ICT): 2019 CMPCT 1092 (ET: N/A)]*
 
    Answer: **মাল্টিপ্রোগ্রামিং অপারেটিং সিস্টেম** হলো এমন সিস্টেম, যেখানে **একাধিক প্রোগ্রাম একসাথে মূল মেমরিতে রাখা হয়**, এবং একটি প্রোগ্রাম I/O-র জন্য অপেক্ষা করতে শুরু করলে CPU সঙ্গে সঙ্গে অন্য একটি প্রোগ্রাম চালাতে শুরু করে।
 
@@ -7025,7 +7025,7 @@ Answer: Turnaround time
    - মাল্টিপ্রোগ্রামিংয়ে **সত্যিকারের সমান্তরাল কাজ হয় না** — একটি CPU-তে একবারে একটিই প্রোগ্রাম চলে। যা দূর হয় তা হলো **CPU-র অলস সময়**।
    - **মাল্টিপ্রোগ্রামিং বনাম মাল্টিটাস্কিং**: মাল্টিপ্রোগ্রামিং প্রসেস বদলায় যখন সে **I/O-র জন্য আটকে যায়**; মাল্টিটাস্কিং বদলায় **নির্দিষ্ট সময়খণ্ড (quantum) শেষ হলে**, যাতে ব্যবহারকারী দ্রুত সাড়া পান। উদাহরণ — ব্যাংকিং সিস্টেম, রেলওয়ে সার্ভার।
 
-## 22. Discuss the Operating System architecture and how it works? *[BINA Assistant Programmer 2019 CIT book 1155 (ET: IBA)]*
+## 22. Discuss the Operating System architecture and how it works? *[BINA Assistant Programmer 2019 CMPCT 1155 (ET: IBA)]*
 
    Answer: An operating system is built in **layers**, each one hiding the messy detail of the layer below it. Applications sit at the top, hardware at the bottom, and the kernel is the privileged layer in between.
 
@@ -7086,7 +7086,7 @@ Answer: Turnaround time
    - The **system call** is the heart of the design. It is the only controlled doorway from user mode into kernel mode, and every file read, every network packet and every pixel drawn passes through one.
    - Describing the architecture well in an exam means naming three things: the **layers**, the **two modes**, and the **system call** that joins them.
 
-## 23. Difference between Multiprocessing and Multitasking. *[Palli Sanchay Bank Assistant Database Administrator 2018 CIT book 1169 (ET: N/A)]*
+## 23. Difference between Multiprocessing and Multitasking. *[Palli Sanchay Bank Assistant Database Administrator 2018 CMPCT 1169 (ET: N/A)]*
 
    Answer: **Multitasking uses one CPU and switches between tasks so fast that they seem simultaneous; multiprocessing uses two or more CPUs that really do run at the same time.**
 
@@ -7120,7 +7120,7 @@ Answer: Turnaround time
    - Every modern computer does **both at once**: a 4-core machine runs 4 things in genuine parallel (multiprocessing) and time-slices its other 200 processes across those 4 cores (multitasking).
    - Two flavours of multiprocessing are worth naming — **SMP** (symmetric: all CPUs equal, one shared OS) and **AMP** (asymmetric: a master CPU directs the others).
 
-## 24. Difference between Multitasking and Multiprogramming. *[NWPGCL Assistant Engineer (CSE) 2018 CIT book 1213 (ET: N/A)]*
+## 24. Difference between Multitasking and Multiprogramming. *[NWPGCL Assistant Engineer (CSE) 2018 CMPCT 1213 (ET: N/A)]*
 
    Answer: Multiprogramming and multitasking both keep several programs in memory on **one CPU**. The difference is **when the CPU switches**.
 
@@ -7157,7 +7157,7 @@ Answer: Turnaround time
    - **Multitasking is multiprogramming plus a timer.** Every multitasking system is a multiprogramming system; the extra ingredient is the hardware timer interrupt that forces the switch.
    - Keep three terms apart: **multiprogramming** (one CPU, switch on block), **multitasking** (one CPU, switch on quantum), **multiprocessing** (many CPUs, true parallelism).
 
-## 25. Explain the functionalities of operating system. *[ICT Ministry Assistant Programmer 2017 CIT book 1239-1240 (ET: N/A)]*
+## 25. Explain the functionalities of operating system. *[ICT Ministry Assistant Programmer 2017 CMPCT 1239-1240 (ET: N/A)]*
 
    Answer: The operating system's job is to **manage every resource of the computer** and to give programs a simple, safe environment in which to run.
 
@@ -7222,7 +7222,7 @@ Answer: Turnaround time
    - **3. Deadlock Detection and Recovery:** Let deadlocks happen, run a periodic check (using a `Resource Allocation Graph` or wait-for graph) to find cycles, and recover by terminating one or more deadlocked processes or preempting resources from them.
    - **4. Deadlock Ignorance (Ostrich Algorithm):** Ignore the problem completely and assume deadlocks are rare. If one happens, the user or admin restarts the program or machine (used by Windows and Linux for general tasks).
 
-## 2. The four conditions that are necessary for a resource deadlock to occur are mutual exclusion, hold and wait, no preemption and circular wait. Give an example to show that these conditions are not sufficient for a resource deadlock to occur. *[DPDC Assistant Manager (ICT) 27.06.2025 CIT book 1364 (ET: BUET)]*
+## 2. The four conditions that are necessary for a resource deadlock to occur are mutual exclusion, hold and wait, no preemption and circular wait. Give an example to show that these conditions are not sufficient for a resource deadlock to occur. *[DPDC Assistant Manager (ICT) 27.06.2025 CMPCT 1364 (ET: BUET)]*
 
    Answer: The four conditions — **mutual exclusion, hold and wait, no preemption and circular wait** — must **all hold at the same time** for a deadlock to occur. Remove any one of them and deadlock becomes impossible. That is exactly the idea behind **deadlock prevention**.
 
@@ -7258,7 +7258,7 @@ Answer: Turnaround time
    - The four conditions are **necessary and sufficient together**: all four → deadlock is possible; any one missing → deadlock is impossible.
    - Prevention is only one of four strategies. The others are **avoidance** (Banker's Algorithm — grant a request only if the system stays in a safe state), **detection and recovery** (let it happen, find the cycle, then kill a process or preempt a resource), and **ignorance** (the "ostrich algorithm" — assume it is rare and just reboot; this is what Windows and Linux actually do).
 
-## 3. What is Deadlock? Write Conditions for Deadlock and also write Deadlock. *[BUET Assistant Programmer 21.06.2025 CIT book 1434 (ET: BUET)]*
+## 3. What is Deadlock? Write Conditions for Deadlock and also write Deadlock. *[BUET Assistant Programmer 21.06.2025 CMPCT 1434 (ET: BUET)]*
 
    Answer:
 
@@ -7309,7 +7309,7 @@ Answer: Turnaround time
 
    *All **four** conditions must hold at once: **mutual exclusion** (a resource cannot be shared), **hold and wait** (a process holds one resource while requesting another), **no preemption** (a resource cannot be forcibly taken), and **circular wait** (a closed chain of processes each waiting on the next). Break any one and deadlock becomes impossible — which is exactly how prevention works. (Diagram: GeeksforGeeks, "Deadlock Detection and Recovery".)*
 
-## 4. (a) Define operating system. Why resource allocation graph used for deadlock detection? *[Cadet College (Combined) Lecturer ICT 11.05.2025 CIT book 1446 (ET: N/A)]*
+## 4. (a) Define operating system. Why resource allocation graph used for deadlock detection? *[Cadet College (Combined) Lecturer ICT 11.05.2025 CMPCT 1446 (ET: N/A)]*
 
    Answer:
 
@@ -7366,7 +7366,7 @@ Answer: Turnaround time
    - The RAG is used for **detection**, not prevention. The system lets allocation happen, then periodically checks the graph for a cycle.
    - It is also a very effective teaching and exam tool, because it converts an abstract waiting relationship into something you can literally trace with a finger.
 
-## 5. Banker's Algorithm: 5 processes P_0 through P_4; 3 resource types A (10 instances), B (5 instances), and C (7 instances). (a) Need matrix (b) Safe state or Unsafe. Snapshot at time T_0. *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CIT book 1321 (ET: DU)]*
+## 5. Banker's Algorithm: 5 processes P_0 through P_4; 3 resource types A (10 instances), B (5 instances), and C (7 instances). (a) Need matrix (b) Safe state or Unsafe. Snapshot at time T_0. *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CMPCT 1321 (ET: DU)]*
 
    Answer: The exact snapshot numbers were not printed with the question, so the standard textbook Banker's Algorithm example (Silberschatz) is used to show the method.
 
@@ -7391,7 +7391,7 @@ Answer: Turnaround time
 
    - Safe sequence found: `<P1, P3, P0, P2, P4>`, so the system is in a `safe state` — no deadlock.
 
-## 6. What is Deadlock? Given a scenery and find out the process is face deadlock sitiation? *[IFIC Bank Officer IT 2025 CIT book 1448 (ET: IFIC)]*
+## 6. What is Deadlock? Given a scenery and find out the process is face deadlock sitiation? *[IFIC Bank Officer IT 2025 CMPCT 1448 (ET: IFIC)]*
 
    Answer: A `deadlock` is a state in which a set of processes are **each waiting for a resource held by another process in the same set**, so none of them can ever move forward. They wait forever.
 
@@ -7446,7 +7446,7 @@ Answer: Turnaround time
    - A **cycle** in a resource allocation graph proves deadlock **only when every resource has a single instance**. With multiple instances a cycle is necessary but not sufficient — you must check further with the Banker's Algorithm or the detection matrices.
    - Deadlock is not the same as `starvation`. In deadlock nobody can ever proceed; in starvation the system runs fine but one unlucky low-priority process keeps being passed over.
 
-## 7. Give the necessary conditions for deadlock to occur. Is it possible to have deadlock involving only a single process? Explain your answer. *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 CIT book 422 (ET: BIBM)]*
+## 7. Give the necessary conditions for deadlock to occur. Is it possible to have deadlock involving only a single process? Explain your answer. *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 CMPCT 422 (ET: BIBM)]*
 
    Answer:
 
@@ -7504,7 +7504,7 @@ Answer: Turnaround time
    - The practical fix for self-deadlock is a **reentrant (recursive) mutex**, which lets the same thread lock it more than once and keeps a count.
    - Deadlock always needs **at least two processes and at least two resources**. With one resource, a process either gets it or waits — no cycle can form.
 
-## 8. What is deadlock? Draw its diagram. *[BKSP Assistant Programmer 13.07.2024 CIT book 1457 (ET: N/A)]*
+## 8. What is deadlock? Draw its diagram. *[BKSP Assistant Programmer 13.07.2024 CMPCT 1457 (ET: N/A)]*
 
    Answer: A `deadlock` is a permanent blocking state in which **each process in a set is waiting for a resource held by another process in the same set**, so none of them can ever proceed.
 
@@ -7564,7 +7564,7 @@ Answer: Turnaround time
    - This two-process, two-resource picture is the **minimum possible deadlock**. You need at least two processes and two resources; one of either cannot form a cycle.
    - Deadlock requires all four conditions at once — mutual exclusion, hold and wait, no preemption, and the circular wait that the cycle above makes visible.
 
-## 9. (ক) Deadlock কী? Deadlock Handling করার বিভিন্ন উপায়সমূহ আলোচনা করুন। *[18th NTRCA - College Lecturer (ICT) 13.07.2024 CIT book 413 (ET: N/A)]*
+## 9. (ক) Deadlock কী? Deadlock Handling করার বিভিন্ন উপায়সমূহ আলোচনা করুন। *[18th NTRCA - College Lecturer (ICT) 13.07.2024 CMPCT 413 (ET: N/A)]*
 
    Answer:
 
@@ -7621,7 +7621,7 @@ Answer: Turnaround time
 
    *চারটি পদ্ধতি — **Prevention** (চারটি শর্তের একটি ভেঙে দেওয়া), **Avoidance** (Banker's algorithm দিয়ে নিরাপদ অবস্থা যাচাই করে তবেই সম্পদ দেওয়া), **Detection & Recovery** (হতে দিয়ে পরে চক্র খুঁজে একটি প্রসেস বাতিল করা), এবং **Ostrich algorithm** (উপেক্ষা করা — বাস্তবে বেশিরভাগ সাধারণ OS এটিই করে)। (Diagram: GeeksforGeeks, "Deadlock Detection and Recovery".)*
 
-## 10. (a) Explain Circular wait deadlock. *[Titas Gas Assistant Engineer (CSE) 24.05.2024 CIT book 415 (ET: BUET)]*
+## 10. (a) Explain Circular wait deadlock. *[Titas Gas Assistant Engineer (CSE) 24.05.2024 CMPCT 415 (ET: BUET)]*
 
    Answer: `Circular wait` is the fourth necessary condition for deadlock. It means a **closed chain of processes exists, where each process is waiting for a resource held by the next one in the chain** — and the last one is waiting on the first.
 
@@ -7704,7 +7704,7 @@ Answer: Turnaround time
    - In a resource allocation graph, circular wait is literally a **cycle**. With single-instance resources a cycle proves deadlock; with multiple instances it only makes deadlock possible.
    - This ordering rule is standard advice in real programming: **always acquire your mutexes in the same global order**. It is the single most effective way to avoid deadlock in multithreaded code.
 
-## 11. Deadlock এর চারটি শর্ত লিখ। *[BTCL - Junior Assistant Manager ( Technical) 05.04.2024 CIT book 381 (ET: BUET)]*
+## 11. Deadlock এর চারটি শর্ত লিখ। *[BTCL - Junior Assistant Manager ( Technical) 05.04.2024 CMPCT 381 (ET: BUET)]*
 
    Answer: Deadlock-এর চারটি শর্ত — এই চারটিই **একসাথে** সত্য হলে তবেই deadlock ঘটতে পারে।
 
@@ -7741,7 +7741,7 @@ Answer: Turnaround time
    - মনে রাখার সহজ সূত্র: **M-H-N-C** — Mutual exclusion, Hold and wait, No preemption, Circular wait।
    - চারটির **যেকোনো একটি** না থাকলেই deadlock অসম্ভব। এই নীতির উপরই দাঁড়িয়ে আছে deadlock prevention।
 
-## 12. (a) What is deadlock in operating system (OS)? What are the four necessary and sufficient conditions behind deadlock? *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 CIT book 490 (ET: N/A)]*
+## 12. (a) What is deadlock in operating system (OS)? What are the four necessary and sufficient conditions behind deadlock? *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 CMPCT 490 (ET: N/A)]*
 
    Answer:
 
@@ -7791,7 +7791,7 @@ Answer: Turnaround time
 
    *With one instance per resource type, a **cycle in the graph means deadlock**. With several instances per type a cycle is only a *possibility* of deadlock, and the Banker's algorithm is needed to decide. (Diagram: GeeksforGeeks, "Deadlock Detection and Recovery".)*
 
-## 13. (b) A system has P processes each needing a maximum of m resources and a total of r resources available. Which conditions must hold to make the system deadlock free? *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 CIT book 492 (ET: N/A)]*
+## 13. (b) A system has P processes each needing a maximum of m resources and a total of r resources available. Which conditions must hold to make the system deadlock free? *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 CMPCT 492 (ET: N/A)]*
 
    Answer: The system is **guaranteed deadlock-free** when
 
@@ -7859,7 +7859,7 @@ Answer: Turnaround time
    - This is a **sufficient** condition, not a necessary one. A system with fewer resources may still avoid deadlock if the processes happen to request politely — but with `r ≥ P(m−1)+1` it is **guaranteed** safe no matter what order requests arrive in.
    - The logic is the same one behind the **Banker's Algorithm**: make sure at least one process can always be fully satisfied, so the system can always unwind itself.
 
-## 14. What are the four necessary condition of deadlock in an operating system? *[Milk Vita Assistant Manager (CSE/MIS) 2023 CIT book 472 (ET: N/A)]*
+## 14. What are the four necessary condition of deadlock in an operating system? *[Milk Vita Assistant Manager (CSE/MIS) 2023 CMPCT 472 (ET: N/A)]*
 
    Answer: The four necessary conditions are **mutual exclusion, hold and wait, no preemption and circular wait**. All four must hold **at the same time** for deadlock to occur.
 
@@ -7907,7 +7907,7 @@ Answer: Turnaround time
    - Strictly, the four conditions are **necessary**, and together with the right request pattern they are **sufficient** — which is why some papers say "necessary and sufficient conditions". Both wordings appear in exams; the list of four is the same either way.
    - The only one that real systems remove cheaply is **circular wait**, by numbering resources and requiring them to be requested in increasing order.
 
-## 15. (b) What are the conditions for deadlock situations? Explain briefly. *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 CIT book 688 (ET: N/A)]*
+## 15. (b) What are the conditions for deadlock situations? Explain briefly. *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 CMPCT 688 (ET: N/A)]*
 
    Answer: Four conditions must hold **simultaneously** for a deadlock to occur.
 
@@ -7951,7 +7951,7 @@ Answer: Turnaround time
 
    *Mutual exclusion, hold and wait, no preemption, circular wait — four conditions, all required simultaneously. (Diagram: GeeksforGeeks, "Deadlock Detection and Recovery".)*
 
-## 16. Name and define characteristics properties of the Deadlock situation in a computer system. *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CIT book 677 (ET: N/A)]*
+## 16. Name and define characteristics properties of the Deadlock situation in a computer system. *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 677 (ET: N/A)]*
 
    Answer: The characteristic properties of a deadlock situation are the **four necessary conditions**. A system is in deadlock only when all four are present **at the same time**.
 
@@ -7992,7 +7992,7 @@ Answer: Turnaround time
    - Remember the four as **M-H-N-C**: Mutual exclusion, Hold and wait, No preemption, Circular wait.
    - The practical consequence of "all four, simultaneously" is **deadlock prevention** — remove any one condition by design and deadlock becomes impossible. The one real systems remove is circular wait, by numbering resources and requiring requests in increasing order.
 
-## 17. (a) What is Artificial Intelligence (AI)? What are the necessary conditions for a deadlock in an operating system? *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 CIT book 890 (ET: N/A)]*
+## 17. (a) What is Artificial Intelligence (AI)? What are the necessary conditions for a deadlock in an operating system? *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 CMPCT 890 (ET: N/A)]*
 
    Answer:
 
@@ -8030,7 +8030,7 @@ Answer: Turnaround time
    - *(The two parts of this question are unrelated — the paper combined an AI definition with an OS question. Answer each briefly and separately; do not try to connect them.)*
    - For deadlock, remember **M-H-N-C**. For AI, the safest one-line definition is "machines performing tasks that normally require human intelligence".
 
-## 18. Banker's Algorithm: 5 processes P_0 through P_4; 3 resource types A (10 instances), B (5 instances), and C (7 instances). Snapshot at time T_0. Check that Request ≤ Available. Executing safety algorithm shows that sequence ⟨P_1, P_3, P_4, P_0, P_2⟩ satisfies safety requirement. *[RAKUB Maintenance Engineer (PO) 05.10.2021 CIT book 855 (ET: N/A)]*
+## 18. Banker's Algorithm: 5 processes P_0 through P_4; 3 resource types A (10 instances), B (5 instances), and C (7 instances). Snapshot at time T_0. Check that Request ≤ Available. Executing safety algorithm shows that sequence ⟨P_1, P_3, P_4, P_0, P_2⟩ satisfies safety requirement. *[RAKUB Maintenance Engineer (PO) 05.10.2021 CMPCT 855 (ET: N/A)]*
 
    Answer: *(The snapshot numbers were not printed with the question, so the standard textbook snapshot — the same one used in Q5 above — is used to verify the sequence the question gives.)*
 
@@ -8100,7 +8100,7 @@ Answer: Turnaround time
    - **Safe state ≠ no deadlock is possible ever.** It means *there exists an order in which every process can finish*. An **unsafe** state is not a deadlock either — it merely means the system can no longer guarantee a way out, so the Banker's Algorithm refuses to enter it.
    - The algorithm's limitation is that **every process must declare its maximum need in advance**, which is unrealistic for most real programs. That is why real operating systems do not use it, while database and resource-allocation systems sometimes do.
 
-## 19. What is Deadlock? Explain two situations where deadlock condition occurs. *[Janata Bank Assistant System Administrator 2021 CIT book 938 (ET: N/A)]*
+## 19. What is Deadlock? Explain two situations where deadlock condition occurs. *[Janata Bank Assistant System Administrator 2021 CMPCT 938 (ET: N/A)]*
 
    Answer:
 
@@ -8159,7 +8159,7 @@ Answer: Turnaround time
    - Every one of these examples is really the same bug: **two parties acquiring the same two resources in opposite order**. Spotting that pattern is enough to spot deadlock in real code.
    - Ordinary operating systems usually ignore deadlock and let the user reboot. **Databases cannot** — they detect it and roll back, because losing a transaction is far better than freezing the bank.
 
-## 20. A, B two resources. Two processes (P1 and P2) share these resources. When a process request for a resources, if that resource is free then it will be allocated with that resources. If the resources are not free then the process will halt. Now the scenario is: *[DPDC ( Technical part) Junior Assistant Manager (ICT) 2020 CIT book 973 (ET: BUET)]*
+## 20. A, B two resources. Two processes (P1 and P2) share these resources. When a process request for a resources, if that resource is free then it will be allocated with that resources. If the resources are not free then the process will halt. Now the scenario is: *[DPDC ( Technical part) Junior Assistant Manager (ICT) 2020 CMPCT 973 (ET: BUET)]*
 
    Answer: *(The exact request sequence was not printed with the question, so the standard two-process, two-resource scenario that this question describes is worked through below.)*
 
@@ -8221,7 +8221,7 @@ Answer: Turnaround time
    - Checking for deadlock is mechanical: write down who **holds** what and who **wants** what, draw the arrows, and look for a closed loop.
    - With single-instance resources like A and B here, **a cycle is proof of deadlock** — no further checking is needed.
 
-## 21. What is Operating Systems Deadlock? কীভাবে Deadlock দূর করা যায়? *[BPSC Assistant Maintenance Engineer (CSE) 2020 CIT book 1019 (ET: N/A)]*
+## 21. What is Operating Systems Deadlock? কীভাবে Deadlock দূর করা যায়? *[BPSC Assistant Maintenance Engineer (CSE) 2020 CMPCT 1019 (ET: N/A)]*
 
    Answer:
 
@@ -8268,7 +8268,7 @@ Answer: Turnaround time
    - সবচেয়ে ব্যবহারিক সমাধান **circular wait ভাঙা** — অর্থাৎ সব প্রোগ্রামকে একই নির্দিষ্ট ক্রমে lock নিতে বাধ্য করা। মাল্টিথ্রেডেড প্রোগ্রামিংয়ে এটিই সবচেয়ে কার্যকর পরামর্শ।
    - **ডেটাবেস কখনো deadlock উপেক্ষা করে না** — তারা চক্র সনাক্ত করে একটি লেনদেন স্বয়ংক্রিয়ভাবে rollback করে দেয়, কারণ ব্যাংকের সিস্টেম জমে যাওয়ার চেয়ে একটি লেনদেন বাতিল করা অনেক ভালো।
 
-## 22. (d) Define Deadlock. Write down the necessary conditions for deadlock. *[BPSC Assistant Maintenance Engineer (ICT) 2020 CIT book 1026 (ET: N/A)]*
+## 22. (d) Define Deadlock. Write down the necessary conditions for deadlock. *[BPSC Assistant Maintenance Engineer (ICT) 2020 CMPCT 1026 (ET: N/A)]*
 
    Answer:
 
@@ -8316,7 +8316,7 @@ Answer: Turnaround time
 
    *Define deadlock as a set of processes each **holding** a resource and **waiting** for one held by another, so none can ever proceed. (Diagram: GeeksforGeeks, "Deadlock Detection and Recovery".)*
 
-## 23. Four condition of deadlock in Operating System. Suppose, n processes, P_1, P_2...P_n share m identical resource units which can be reserved and released one at a time. The maximum resources request of process P_i is S_i, where S_i>0. Which one is sufficient condition for ensuring that deadlock doesn't occur? *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CIT book 1036 (ET: BUET)]*
+## 23. Four condition of deadlock in Operating System. Suppose, n processes, P_1, P_2...P_n share m identical resource units which can be reserved and released one at a time. The maximum resources request of process P_i is S_i, where S_i>0. Which one is sufficient condition for ensuring that deadlock doesn't occur? *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 CMPCT 1036 (ET: BUET)]*
 
    Answer:
 
@@ -8396,7 +8396,7 @@ Answer: Turnaround time
    - This is a **sufficient** condition, not a necessary one. A system with fewer units may still avoid deadlock if requests happen to arrive in a lucky order — but above the threshold it is **guaranteed** safe for every possible order.
    - The reasoning is the same one behind the **Banker's Algorithm**: as long as at least one process can always be fully satisfied, the system can always unwind itself.
 
-## 24. (b) What are the conditions for a deadlock situation? *[BPSC Assistant Programmer (CSE) 2019 CIT book 1130 (ET: N/A)]*
+## 24. (b) What are the conditions for a deadlock situation? *[BPSC Assistant Programmer (CSE) 2019 CMPCT 1130 (ET: N/A)]*
 
    Answer: Four conditions must hold **simultaneously** for a deadlock to occur.
 
@@ -8428,7 +8428,7 @@ Answer: Turnaround time
 
 # Memory Management & Paging (18)
 
-## 1. The __________ swaps process in and out of the memory. *[BARI Assistant Maintenance Engineer 15.11.2025 CIT book 1451 (ET: N/A)]*
+## 1. The __________ swaps process in and out of the memory. *[BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1451 (ET: N/A)]*
 
 Answer: The blank is filled by the `medium-term scheduler` (also called the `swapper`).
    ```
@@ -8471,7 +8471,7 @@ Answer: The blank is filled by the `medium-term scheduler` (also called the `swa
 
 ## 2. Consider a logical address space of 512 pages, each of 2-KB page size, mapped onto a physical memory containing 128 frames.
    **a. How many bits are required in the logical address?**
-   **b. How many bits are required in the physical address?** *[Combined Bank Senior Officer (IT) 17.10.2025 CIT book 1420 (ET: E-Zone)]*
+   **b. How many bits are required in the physical address?** *[Combined Bank Senior Officer (IT) 17.10.2025 CMPCT 1420 (ET: E-Zone)]*
 
    Answer: Given
    ```
@@ -8542,7 +8542,7 @@ Answer: The blank is filled by the `medium-term scheduler` (also called the `swa
 
 ## 3. A system uses 16 bit logical address and a page size of 1 KB.
    **(i) How many pages are in logical address space?**
-   **(ii) How many bits are used for the page number and offset?** *[Dhaka WASA Assistant Maintenance Engineer (Network) 04.07.2025 CIT book 1437 (ET: BUET)]*
+   **(ii) How many bits are used for the page number and offset?** *[Dhaka WASA Assistant Maintenance Engineer (Network) 04.07.2025 CMPCT 1437 (ET: BUET)]*
 
    Answer: Given
    ```
@@ -8594,7 +8594,7 @@ Answer: The blank is filled by the `medium-term scheduler` (also called the `swa
    ```
    - Note that the page table for this process needs `64 entries`, one per page, and that the `physical` address size does not affect either answer — the offset is shared by both, while the frame number replaces the page number.
 
-## 4. (a) Consider a computer system with the following specifications: 2+2=4 *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Maintenance Engineer 30.05.2025 BTBX it book 72 (ET: BPSC)]*
+## 4. (a) Consider a computer system with the following specifications: 2+2=4 *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Maintenance Engineer 30.05.2025 BTBX 72 (ET: BPSC)]*
 Physical memory (RAM): 4 GB, Page size: 4 KB, Virtual address space: 32 bits, Page table entry size: 8 bytes, Answer the following: (i) How many pages are there in the virtual address space? Explain your answer. (ii) What is the size of the page table? Explain your answer.
 
 Answer:
@@ -8612,7 +8612,7 @@ Answer:
     $$\text{Page Table Size} = \text{Number of Pages} \times \text{PTE Size} = 2^{20} \times 8\text{ bytes} = 8,388,608\text{ bytes} = 8\text{ MB}$$
     - Explanation: A single-level page table must store one entry for every virtual page. With $2^{20}$ entries of 8 bytes each, the total memory consumed by the page table is $2^{20} \times 8 = 8\text{ MB}$.
 
-## 5. (a) Consider a computer system with the following specifications: *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CIT book 1351 (ET: N/A)]*
+## 5. (a) Consider a computer system with the following specifications: *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CMPCT 1351 (ET: N/A)]*
  * Physical memory (RAM): 4\text{ GB}
  * Page size: 4\text{ KB}
  * Virtual address space: 32\text{ bits}
@@ -8683,7 +8683,7 @@ Answer:
       rather than extra capacity.
    ```
 
-## 6. Compare “Paging” and “Segmentation” memory management technique? *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 CIT book 1340 (ET: N/A)]*
+## 6. Compare “Paging” and “Segmentation” memory management technique? *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 CMPCT 1340 (ET: N/A)]*
 
 Answer: Comparison of paging and segmentation
 
@@ -8740,7 +8740,7 @@ Answer: Comparison of paging and segmentation
 
    - What is used in practice: `paged segmentation`. Memory is seen as segments by the program, and each segment is then paged, so the design keeps segmentation's logical protection and sharing while paging removes the external fragmentation. The x86 architecture works this way.
 
-## 7. (ক) Swapping কী? Internal এবং External Fragmentation এর মধ্যে পার্থক্য লিখুন। *[18th NTRCA - College Lecturer (ICT) 13.07.2024 CIT book 414 (ET: N/A)]*
+## 7. (ক) Swapping কী? Internal এবং External Fragmentation এর মধ্যে পার্থক্য লিখুন। *[18th NTRCA - College Lecturer (ICT) 13.07.2024 CMPCT 414 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) What swapping is
    - `Swapping` is moving a whole process out of RAM to the disk (the `swap space` or `backing store`) and bringing it back later. It frees memory for other processes when RAM is short.
@@ -8795,7 +8795,7 @@ Answer: (Answered in English, as required for IT topics.) What swapping is
 
    ***Swapping** moves a whole process out of main memory to the backing store and brings it back later, so more processes can share limited RAM. **Internal fragmentation** is the unused space **inside** an allocated block (the tail of the last page); **external fragmentation** is the unusable free space **between** blocks. Paging suffers the first, variable-size allocation the second. (Diagram: GeeksforGeeks, "Paging in Operating System".)*
 
-## 8. Difference between Paging and Segmentation. *[BTCL - Junior Assistant Manager ( Technical) 05.04.2024 CIT book 383 (ET: BUET)]*
+## 8. Difference between Paging and Segmentation. *[BTCL - Junior Assistant Manager ( Technical) 05.04.2024 CMPCT 383 (ET: BUET)]*
 
 Answer: Difference between paging and segmentation
 
@@ -8853,7 +8853,7 @@ Answer: Difference between paging and segmentation
 
    ***Paging** cuts memory into **fixed-size** blocks — pages in logical memory, frames in physical memory, mapped by a page table. It eliminates external fragmentation but leaves a little **internal** fragmentation in the last page. **Segmentation** cuts memory into **variable-size** logical units — code, data, stack — which matches how a programmer thinks, but produces **external** fragmentation. Paging is a physical view; segmentation is a logical one. (Diagram: GeeksforGeeks, "Paging in Operating System".)*
 
-## 9. Find out total number of pages, when page size 4KB and address space 32 bit. *[Sylhet Gas Field Limited (SGFL) Assistant Engineer (IT) 2023 CIT book 588 (ET: BUET)]*
+## 9. Find out total number of pages, when page size 4KB and address space 32 bit. *[Sylhet Gas Field Limited (SGFL) Assistant Engineer (IT) 2023 CMPCT 588 (ET: BUET)]*
 
 Answer: Given
    ```
@@ -8893,7 +8893,7 @@ Answer: Given
    ```
    - One consequence worth noting: the page table needs `one entry per page`, so with an 8-byte entry it would occupy `2^20 * 8 = 8 MB` for every process. That is why real systems use `multi-level` or `inverted` page tables instead of one flat table.
 
-## 10. (ক) Paging এবং Segmentation এর পার্থক্য লিখুন। *[17th NTRCA Lecturer (ICT) (CSE): 2023 CIT book 609 (ET: N/A)]*
+## 10. (ক) Paging এবং Segmentation এর পার্থক্য লিখুন। *[17th NTRCA Lecturer (ICT) (CSE): 2023 CMPCT 609 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Difference between paging and segmentation
 
@@ -8947,7 +8947,7 @@ Answer: (Answered in English, as required for IT topics.) Difference between pag
 
    - What is actually used is `paged segmentation`: the program sees segments, and each segment is then paged. That keeps segmentation's logical protection and sharing while paging removes the external fragmentation. The x86 architecture works this way.
 
-## 11. (খ) Operating System-এর Memory hierarchy সচিত্র বর্ণনা করুন। *[17th NTRCA Lecturer (ICT) (CSE): 2023 CIT book 611 (ET: N/A)]*
+## 11. (খ) Operating System-এর Memory hierarchy সচিত্র বর্ণনা করুন। *[17th NTRCA Lecturer (ICT) (CSE): 2023 CMPCT 611 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) What the memory hierarchy is
 
@@ -9028,7 +9028,7 @@ Answer: (Answered in English, as required for IT topics.) What the memory hierar
             -> close to cache speed at RAM cost
     ```
 
-## 12. (খ) Internal এবং External fragmentation এর মধ্যে পার্থক্য লিখুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 CIT book 623 (ET: N/A)]*
+## 12. (খ) Internal এবং External fragmentation এর মধ্যে পার্থক্য লিখুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 623 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Difference between internal and external fragmentation
 
@@ -9087,7 +9087,7 @@ Answer: (Answered in English, as required for IT topics.) Difference between int
 
     - The trade-off in one line: `paging removes external fragmentation completely but introduces a little internal fragmentation`, and since the loss is at most one page per process, that trade is almost always worth making. The 50 per cent rule for dynamic partitions makes the point — for every 2N blocks allocated, about N blocks' worth is lost to external fragmentation.
 
-## 13. (a) What is demand paging? *[BITAC Assistant Maintenance Engineer (ICT) 2021 CIT book 821 (ET: BUET)]*
+## 13. (a) What is demand paging? *[BITAC Assistant Maintenance Engineer (ICT) 2021 CMPCT 821 (ET: BUET)]*
 
 Answer: What demand paging is
 
@@ -9191,7 +9191,7 @@ Answer: What demand paging is
 
    *Demand paging loads a page **only when it is actually referenced**. A reference to a non-resident page raises a **page fault**, the OS fetches the page, updates the page table and restarts the instruction. The whole program never needs to be in memory at once — which is what makes virtual memory possible. (Diagram: GeeksforGeeks, "Paging in Operating System".)*
 
-## 14. In the given example, let us assume the jobs and the memory requirements as the following: Job1=90k, Job2=20k, Job3=50k, Job4=200k. Let the free pace memory allocation blocks are: Block1=50k, Block2=100k, Block3=90k, Block4=200k, Block5=50k. *[Janata Bank Assistant System Administrator 2021 CIT book 939-940 (ET: N/A)]*
+## 14. In the given example, let us assume the jobs and the memory requirements as the following: Job1=90k, Job2=20k, Job3=50k, Job4=200k. Let the free pace memory allocation blocks are: Block1=50k, Block2=100k, Block3=90k, Block4=200k, Block5=50k. *[Janata Bank Assistant System Administrator 2021 CMPCT 939-940 (ET: N/A)]*
 
 Answer: The question gives the data but does not say which allocation strategy to apply, so all three standard strategies are worked out.
     ```
@@ -9275,7 +9275,7 @@ Answer: The question gives the data but does not say which allocation strategy t
     ```
     - The lesson this example teaches: `Worst Fit destroyed the one block large enough for the big job`. Best Fit did well here, though it is slower because the whole list must be scanned, and over time it tends to leave many tiny unusable holes. First Fit is the usual choice in practice — nearly as good and much faster.
 
-## 15. (ক) অপারেটিং সিস্টেম এর ক্ষেত্রে Swapping কী? কোন ক্ষেত্রে এটি ব্যবহৃত হয় লিখুন। *[16th NTRCA Lecturer (ICT) (ICT): 2019 CIT book 1094 (ET: N/A)]*
+## 15. (ক) অপারেটিং সিস্টেম এর ক্ষেত্রে Swapping কী? কোন ক্ষেত্রে এটি ব্যবহৃত হয় লিখুন। *[16th NTRCA Lecturer (ICT) (ICT): 2019 CMPCT 1094 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) What swapping is
     - `Swapping` is moving a whole process out of RAM to the disk and bringing it back later. The disk area used is called the `swap space` or `backing store`.
@@ -9340,7 +9340,7 @@ Answer: (Answered in English, as required for IT topics.) What swapping is
 
     - Cost: swap time is dominated by transfer time (e.g. a 100MB process at 50MB/s = 4 seconds total) — enormous, so whole-process swapping is rare today. Modern systems swap `pages` instead (`demand paging`), writing out only unused pages; Linux still calls the disk area the `swap partition` but actually pages.
 
-## 16. (a) What do you mean by page table for memory management? Explain with example. *[BPSC Assistant Programmer (CSE) 2019 CIT book 1129 (ET: N/A)]*
+## 16. (a) What do you mean by page table for memory management? Explain with example. *[BPSC Assistant Programmer (CSE) 2019 CMPCT 1129 (ET: N/A)]*
 
 Answer: What a page table is
 
@@ -9411,7 +9411,7 @@ Answer: What a page table is
 
    *A logical address splits into **page number + offset**. The page number indexes the page table to find a **frame number**; the offset is carried across unchanged. Because that lookup would double every memory access, a small associative cache — the **TLB** — holds the most recent translations. (Diagram: GeeksforGeeks, "Page Table Entries in Page Table".)*
 
-## 17. Why page are sizes always powers of 2? *[BCC-4TDC Assistant Programmer 2019 CIT book 1161 (ET: BCC)]*
+## 17. Why page are sizes always powers of 2? *[BCC-4TDC Assistant Programmer 2019 CMPCT 1161 (ET: BCC)]*
 
 Answer: Page sizes are always a power of 2 so that the hardware can split a virtual address into a `page number` and an `offset` by `simply cutting the bit string`, with no division or multiplication at all.
 
@@ -9473,7 +9473,7 @@ Answer: Page sizes are always a power of 2 so that the hardware can split a virt
 
     - The same argument explains why `cache block sizes`, `frame sizes`, `disk sector sizes` and `TLB entry counts` are also powers of 2. Common page sizes are `4 KB (2^12)`, `2 MB (2^21)` and `1 GB (2^30)` for huge pages — every one a power of two.
 
-## 18. What is Thrashing? How does it impact CPU performance and system efficiency? *[Senior Officer (IT) 17.10.2015 BTBX it book 228]*
+## 18. What is Thrashing? How does it impact CPU performance and system efficiency? *[Senior Officer (IT) 17.10.2015 BTBX 228]*
 
 Answer:
     Thrashing is a severe operating system degradation state where the system spends substantially more time swapping virtual memory pages between RAM and secondary storage (paging activity) than executing actual user processes.
@@ -9517,7 +9517,7 @@ Answer:
    - Optimal always evicts the page that will not be used for the longest time in the future (or never again). It requires future knowledge, so it is not implementable in practice, but it gives the theoretical minimum number of faults — the benchmark other algorithms are measured against.
    - Result: `FIFO (15) > LRU (12) > Optimal (9)`, confirming the expected ordering.
 
-## 2. Explain the concept of thrashing in an operating system, describing how it occurs in a demand-paged virtual memory system and how it impacts CPU utilization and overall system performance. *[Combined Bank Senior Officer (IT) 17.10.2025 CIT book 1422 (ET: E-Zone)]*
+## 2. Explain the concept of thrashing in an operating system, describing how it occurs in a demand-paged virtual memory system and how it impacts CPU utilization and overall system performance. *[Combined Bank Senior Officer (IT) 17.10.2025 CMPCT 1422 (ET: E-Zone)]*
 
    Answer: `Thrashing` is a state in which the system spends **most of its time swapping pages between memory and disk instead of executing instructions**. The CPU looks busy, the disk looks busy, and almost no useful work gets done.
 
@@ -9595,7 +9595,7 @@ Answer:
 
    *Thrashing is the state in which the system spends more time **swapping pages** than executing instructions. It begins when the total working set of the running processes exceeds physical memory: every process faults, steals a frame from another, and causes that one to fault in turn. CPU utilisation collapses — and if the OS responds by admitting *more* processes, it gets worse. Cures: the **working-set model**, page-fault-frequency control, suspending processes, or simply adding RAM. (Diagram: GeeksforGeeks, "Virtual Memory in Operating System".)*
 
-## 3. a) Write about notes on i) Virtual memory, and ii) Cache memory. *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CIT book 1343 (ET: N/A)]*
+## 3. a) Write about notes on i) Virtual memory, and ii) Cache memory. *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CMPCT 1343 (ET: N/A)]*
 
    Answer:
 
@@ -9609,7 +9609,7 @@ Answer:
    - Exploits the principle of locality (temporal and spatial), so most memory references are served from the cache, much faster than a main-memory access.
    - Organised in levels (L1 closest and fastest/smallest, L2, L3 progressively larger and slower).
 
-## 4. Consider a reference string 4,7,6,1,2,7,2 the number of frames in the memory is 3. Using page Replacement Algorithm (LRU), find the number of page fault. *[BPDB Assistant Engineer (CSE) 10.05.2024 CIT book 391 (ET: BUET)]*
+## 4. Consider a reference string 4,7,6,1,2,7,2 the number of frames in the memory is 3. Using page Replacement Algorithm (LRU), find the number of page fault. *[BPDB Assistant Engineer (CSE) 10.05.2024 CMPCT 391 (ET: BUET)]*
 
    Answer: **6 page faults.**
 
@@ -9662,7 +9662,7 @@ Answer:
    - Always write out the **frame table row by row**. Most marks in these questions are lost to arithmetic slips, not to misunderstanding the algorithm.
    - **The first references into empty frames always count as faults.** Forgetting this is the commonest error — the answer here is 6, not 3.
 
-## 5. Difference between physical memory and virtual memory, also describe the advantages and disadvantages of virtual memory. *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 CIT book 553 (ET: BIBM)]*
+## 5. Difference between physical memory and virtual memory, also describe the advantages and disadvantages of virtual memory. *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 CMPCT 553 (ET: BIBM)]*
 
    Answer:
 
@@ -9688,7 +9688,7 @@ Answer:
 
    ***Physical memory** is the real RAM chips, limited and expensive. **Virtual memory** is the illusion the OS creates: each process sees a large private address space, while only the pages actually in use occupy frames and the rest sit on disk. Advantages: run programs larger than RAM, run more processes at once, and isolate processes from each other. Cost: page faults, and disk is far slower than RAM. (Diagram: GeeksforGeeks, "Virtual Memory in Operating System".)*
 
-## 6. (c) Define paging and trashing in the context of OS. *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 CIT book 490 (ET: N/A)]*
+## 6. (c) Define paging and trashing in the context of OS. *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 CMPCT 490 (ET: N/A)]*
 
    Answer:
 
@@ -9738,7 +9738,7 @@ Answer:
    - The spelling in the question, "trashing", is a very common slip — the correct term is **thrashing**, from the sound of a hard disk thrashing back and forth.
    - A simple way to recognise thrashing on a real machine: the disk light is on constantly while the screen is frozen. The CPU is not overloaded; **memory** is.
 
-## 7. Consider page reference string 1, 3, 0, 3, 5, 6, 3 with 3 page frames. Find the number of page faults. *[Combined Bank Assistant Programmer 09.06.2023 CIT book 493 (ET: N/A)]*
+## 7. Consider page reference string 1, 3, 0, 3, 5, 6, 3 with 3 page frames. Find the number of page faults. *[Combined Bank Assistant Programmer 09.06.2023 CMPCT 493 (ET: N/A)]*
 
    Answer: **6 page faults using FIFO** (and **5** using LRU — the question does not say which algorithm, so both are worked below).
 
@@ -9796,7 +9796,7 @@ Answer:
    - If the algorithm is not stated, **FIFO is the usual default**, but write both and say which you assumed — that protects the mark either way.
    - FIFO also suffers from **Bélády's anomaly**: adding more frames can sometimes *increase* the number of faults. LRU and Optimal never do this, because they are `stack algorithms`.
 
-## 8. Why virtual memory needed? *[Dhaka Mass Transit Company Limited (DMTCL) Assistant Engineer (ICT) 27.01.2023 CIT book 477 (ET: N/A)]*
+## 8. Why virtual memory needed? *[Dhaka Mass Transit Company Limited (DMTCL) Assistant Engineer (ICT) 27.01.2023 CMPCT 477 (ET: N/A)]*
 
    Answer: Virtual memory is needed because **programs are bigger than RAM, and there are more of them than RAM can hold at once**. It lets the computer pretend it has far more memory than it physically does, by keeping on disk whatever is not needed right now.
 
@@ -9845,7 +9845,7 @@ Answer:
    - On Windows the disk area used is the **pagefile**; on Linux it is the **swap partition** or swap file. Both are the same idea.
    - **Hard real-time systems deliberately switch virtual memory off.** A page fault takes an unpredictable amount of time, and unpredictable timing is exactly what a real-time system cannot tolerate.
 
-## 9. What is page fault in computing systems? What does it occur? *[BICIC Assistant Programmer 2022 CIT book 632 (ET: BUET)]*
+## 9. What is page fault in computing systems? What does it occur? *[BICIC Assistant Programmer 2022 CMPCT 632 (ET: BUET)]*
 
    Answer: A `page fault` is a **trap raised by the hardware (the MMU) when a process accesses a page that is not currently in a physical RAM frame**. It is not an error — it is the normal mechanism by which demand paging brings pages in.
 
@@ -9916,7 +9916,7 @@ Answer:
 
    *A **page fault** is not an error — it is a normal interrupt raised when a referenced page is not in a frame. The OS finds a free frame (or evicts one by a replacement policy), reads the page from disk, updates the page table and restarts the faulting instruction. (Diagram: GeeksforGeeks, "Page Table Entries in Page Table".)*
 
-## 10. Write short note on Virtual Memory and Cache memory. *[SPCB Sub-Assistant Programmer 2022 CIT book 738 (ET: N/A)]*
+## 10. Write short note on Virtual Memory and Cache memory. *[SPCB Sub-Assistant Programmer 2022 CMPCT 738 (ET: N/A)]*
 
    Answer:
 
@@ -9975,7 +9975,7 @@ Answer:
    - Cache is managed entirely by **hardware** and is invisible to the programmer. Virtual memory is managed by the **operating system**, with hardware help from the MMU.
    - Both rely on the same underlying idea — **locality of reference**. Without it, neither would work.
 
-## 11. (a) What do you mean by virtual memory? *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 CIT book 895 (ET: N/A)]*
+## 11. (a) What do you mean by virtual memory? *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 CMPCT 895 (ET: N/A)]*
 
    Answer: `Virtual memory` is a memory-management technique in which **part of the hard disk is used as if it were extra RAM**, so that a program can run even when it is larger than the physical memory installed in the machine.
 
@@ -10020,7 +10020,7 @@ Answer:
    - On Windows the disk area is the **pagefile**; on Linux it is the **swap partition** or swap file.
    - **Virtual memory is not the same as "more RAM".** It is an *illusion* of more memory. Everything in it still has to pass through real RAM to be used — the disk just holds what is not needed at this moment.
 
-## 12. (ii) Virtual Memory এর প্রয়োজনীয়তা কি ব্যাখ্যা করুন। *[BPSC Assistant Programmer (Ministry of Commerce) 2021 CIT book 786 (ET: N/A)]*
+## 12. (ii) Virtual Memory এর প্রয়োজনীয়তা কি ব্যাখ্যা করুন। *[BPSC Assistant Programmer (Ministry of Commerce) 2021 CMPCT 786 (ET: N/A)]*
 
    Answer: ভার্চুয়াল মেমরির প্রয়োজন মূলত দুটি কারণে — **প্রোগ্রামগুলো RAM-এর চেয়ে বড়**, এবং **একসাথে এত প্রোগ্রাম চালাতে হয় যে সবগুলো RAM-এ আঁটে না**।
 
@@ -10064,7 +10064,7 @@ Answer:
 
    *তিনটি কারণ — RAM-এর সীমা ছাড়িয়ে বড় প্রোগ্রাম চালানো, একসঙ্গে বেশি প্রসেস চালিয়ে CPU-র ব্যবহার বাড়ানো, এবং প্রতিটি প্রসেসকে আলাদা ঠিকানা-পরিসর দিয়ে **সুরক্ষা ও বিচ্ছিন্নতা** নিশ্চিত করা। (Diagram: GeeksforGeeks, "Virtual Memory in Operating System".)*
 
-## 13. A system uses 3 page frames for storing process pages in main memory. It uses the Least Recently Used (LRU) page replacement policy. Assume that all the page frames are initially empty. What is the total number of page faults that will occur while processing the page reference string given below? 4, 7, 6, 1, 7, 6, 1, 2, 7, 2. *[BPDB Assistant Engineer (CSE) 2021 CIT book 817 (ET: BUET)]*
+## 13. A system uses 3 page frames for storing process pages in main memory. It uses the Least Recently Used (LRU) page replacement policy. Assume that all the page frames are initially empty. What is the total number of page faults that will occur while processing the page reference string given below? 4, 7, 6, 1, 7, 6, 1, 2, 7, 2. *[BPDB Assistant Engineer (CSE) 2021 CMPCT 817 (ET: BUET)]*
 
    Answer: **6 page faults.**
 
@@ -10113,7 +10113,7 @@ Answer:
    - Always keep a running **recency list** beside the frame table. Writing "order: 7, 6, 1 (oldest → newest)" at each step makes step 8 obvious and prevents the usual mistake of evicting by arrival time (which would be FIFO).
    - The first three references into empty frames **always count as faults**, so the answer is 6, not 3.
 
-## 14. Briefly explain the concept of ‘Thrashing’ in terms of OS. *[Titas Gas Assistant Engineer (CSE) 2021 CIT book 822 (ET: BUET)]*
+## 14. Briefly explain the concept of ‘Thrashing’ in terms of OS. *[Titas Gas Assistant Engineer (CSE) 2021 CMPCT 822 (ET: BUET)]*
 
    Answer: `Thrashing` is a state in which the operating system spends **more time swapping pages between memory and disk than actually executing processes**. The machine is extremely busy but gets almost nothing done.
 
@@ -10165,7 +10165,7 @@ Answer:
    - The name comes from the sound of an old hard disk **thrashing** back and forth between distant tracks.
    - On a real computer the sign is unmistakable: the disk light stays on while the screen is frozen. Closing a few applications fixes it at once — which is simply "reducing the degree of multiprogramming" done by hand.
 
-## 15. A system uses 8 page frames to store process pages in main memory. It uses the minimum page replacement policy. Assume that all page frames are initially blank. 64 separate pages were inserted and then the pages were inserted in reverse order. How many pages will be miss? *[SGFL Assistant General Engineer 2021 CIT book 936 (ET: BUET)]*
+## 15. A system uses 8 page frames to store process pages in main memory. It uses the minimum page replacement policy. Assume that all page frames are initially blank. 64 separate pages were inserted and then the pages were inserted in reverse order. How many pages will be miss? *[SGFL Assistant General Engineer 2021 CMPCT 936 (ET: BUET)]*
 
    Answer: **120 page misses** — 64 in the forward pass and 56 in the reverse pass.
 
@@ -10241,7 +10241,7 @@ Answer:
    - Reading "minimum" as **Optimal** instead would give far fewer faults, because Optimal looks ahead and would keep pages 1–8 resident during the forward pass. In an exam, state the assumption you made — the LRU reading with the clean `n + (n − f)` formula is the expected answer.
    - The lesson: when the set of pages being cycled through is much larger than the number of frames, **almost every reference faults**, and the system is on the edge of thrashing.
 
-## 16. (খ) Virtual Memory বলতে কী বোঝায়? এর কার্যপদ্ধতি সংক্ষেপে বর্ণনা করুন। *[16th NTRCA Lecturer (ICT) (ICT): 2019 CIT book 1093 (ET: N/A)]*
+## 16. (খ) Virtual Memory বলতে কী বোঝায়? এর কার্যপদ্ধতি সংক্ষেপে বর্ণনা করুন। *[16th NTRCA Lecturer (ICT) (ICT): 2019 CMPCT 1093 (ET: N/A)]*
 
    Answer: **Virtual Memory** হলো এমন একটি কৌশল, যেখানে **হার্ড ডিস্কের একটি অংশকে বাড়তি RAM হিসেবে ব্যবহার করা হয়** — ফলে RAM-এর চেয়ে বড় প্রোগ্রামও চালানো যায়, এবং একসাথে অনেক বেশি প্রোগ্রাম চলতে পারে।
 
@@ -10302,7 +10302,7 @@ Answer:
 
 # Process Management & Process States (12)
 
-## 1. (b) What is process? Describe different states of a process. *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CIT book 1352 (ET: N/A)]*
+## 1. (b) What is process? Describe different states of a process. *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CMPCT 1352 (ET: N/A)]*
 
    Answer: A `process` is a **program in execution** — a program is a passive file sitting on disk, and a process is that program actually running, with its own memory, registers and program counter.
 
@@ -10339,7 +10339,7 @@ Answer:
    - **Ready and Waiting are not the same.** A ready process needs only the CPU; a waiting process needs something else entirely, and giving it the CPU would be useless.
    - Swapping between main memory and disk is handled by the **medium-term scheduler**, and that is what creates the two suspended states.
 
-## 2. (c) Define context switch with proper example. *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CIT book 1352 (ET: N/A)]*
+## 2. (c) Define context switch with proper example. *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CMPCT 1352 (ET: N/A)]*
 
    Answer: A `context switch` is the act of **saving the complete state of one process and restoring the saved state of another**, so that the CPU can move from running one to running the other.
 
@@ -10409,7 +10409,7 @@ Answer:
    - A context switch is **pure overhead** — during it the CPU does no useful user work, only bookkeeping. A very small time quantum gives smooth response but wastes time switching; a large one is efficient but feels sluggish.
    - **Switching between threads of the same process is much cheaper** than switching between processes, because the threads share one address space, so the page table and memory mappings do not have to change.
 
-## 3. (খ) Process কী? বিভিন্ন ধরনের Process state এর কাজ বর্ণনা করুন। *[18th NTRCA - College Lecturer (ICT) 13.07.2024 CIT book 414 (ET: N/A)]*
+## 3. (খ) Process কী? বিভিন্ন ধরনের Process state এর কাজ বর্ণনা করুন। *[18th NTRCA - College Lecturer (ICT) 13.07.2024 CMPCT 414 (ET: N/A)]*
 
    Answer: `Process` হলো **চলমান অবস্থায় থাকা একটি প্রোগ্রাম** — প্রোগ্রাম ডিস্কে পড়ে থাকা নিষ্ক্রিয় একটি ফাইল, আর প্রসেস হলো সেই প্রোগ্রামটিই যখন নিজের মেমরি, রেজিস্টার ও প্রোগ্রাম কাউন্টার নিয়ে সত্যিই চলছে।
 
@@ -10445,7 +10445,7 @@ Answer:
    - **Ready আর Waiting এক নয়** — ready প্রসেসের শুধু CPU দরকার; waiting প্রসেসের অন্য কিছু দরকার, তাকে CPU দিলেও কোনো লাভ নেই। পরীক্ষায় এটিই সবচেয়ে বেশি জিজ্ঞাসিত পার্থক্য।
    - মেমরি ও ডিস্কের মধ্যে অদলবদল করে **medium-term scheduler**, আর সেখান থেকেই suspended অবস্থা দুটি আসে।
 
-## 4. Explain the process state. *[EGCB Sub-Divisional Engineer (ICT) 28.01.2023 CIT book 563 (ET: BUET)]*
+## 4. Explain the process state. *[EGCB Sub-Divisional Engineer (ICT) 28.01.2023 CMPCT 563 (ET: BUET)]*
 
    Answer: A process moves through a fixed set of **states** during its life. The operating system records the current state in the process's `PCB` and moves it from one queue to another as the state changes.
 
@@ -10502,7 +10502,7 @@ Answer:
    - The single most important distinction: **Ready means "give me the CPU and I will run"; Waiting means "the CPU is useless to me right now".** Giving the CPU to a waiting process would waste it entirely.
    - Only one process per CPU core can be in **Running** at any instant. Everything else is ready, waiting or suspended.
 
-## 5. (ক) Process কী? একটি Process এর বিভিন্ন ধাপগুলো লিখুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 CIT book 623 (ET: N/A)]*
+## 5. (ক) Process কী? একটি Process এর বিভিন্ন ধাপগুলো লিখুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 623 (ET: N/A)]*
 
    Answer: `Process` হলো **চলমান অবস্থায় থাকা একটি প্রোগ্রাম**। ডিস্কে পড়ে থাকা প্রোগ্রাম নিষ্ক্রিয়; সেটি মেমরিতে এসে চলতে শুরু করলেই তাকে প্রসেস বলা হয়।
 
@@ -10552,7 +10552,7 @@ Answer:
    - **New ও Terminated একবার করেই** ঘটে; বাকি তিনটি অবস্থা যতবার খুশি ঘুরতে পারে।
    - **Ready মানে "CPU দিন, আমি চলব"; Waiting মানে "এখন CPU দিলেও আমার কোনো কাজে লাগবে না"** — এই পার্থক্যটিই পরীক্ষায় সবচেয়ে বেশি আসে।
 
-## 6. অথবা, (ক) Process Control Block (PCB) কী? এটি একটি Process সংক্রান্ত যে যে তথ্য রাখে সেগুলো লিখুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 CIT book 624 (ET: N/A)]*
+## 6. অথবা, (ক) Process Control Block (PCB) কী? এটি একটি Process সংক্রান্ত যে যে তথ্য রাখে সেগুলো লিখুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 624 (ET: N/A)]*
 
    Answer: `Process Control Block` (PCB) হলো প্রতিটি প্রসেসের জন্য অপারেটিং সিস্টেমের রাখা একটি **তথ্যভাণ্ডার (data structure)**, যেখানে সেই প্রসেস সম্পর্কে সব জরুরি তথ্য থাকে। একে প্রসেসের **"পরিচয়পত্র ও ব্যক্তিগত ফাইল"** বলা যায়।
 
@@ -10606,7 +10606,7 @@ Answer:
    - **PCB তৈরি হয় New অবস্থায়, আর মুছে যায় Terminated অবস্থায়** — অর্থাৎ PCB-র আয়ু আর প্রসেসের আয়ু এক।
    - প্রতিটি **থ্রেডের** আলাদা PCB থাকে না; থ্রেডের থাকে ছোট একটি `TCB` (Thread Control Block), কারণ একই প্রসেসের থ্রেডগুলো PCB ও মেমরি স্পেস ভাগাভাগি করে। এ কারণেই থ্রেডের context switch অনেক দ্রুত।
 
-## 7. Operating System এর Process state diagram অঙ্কন করুন? *[DESCO Sub-Assistant Engineer (CSE) 16.09.2022 CIT book 698 (ET: DPI)]*
+## 7. Operating System এর Process state diagram অঙ্কন করুন? *[DESCO Sub-Assistant Engineer (CSE) 16.09.2022 CMPCT 698 (ET: DPI)]*
 
    Answer:
 
@@ -10663,7 +10663,7 @@ Answer:
    - **Waiting → Running** বলে কোনো তীর **নেই**। blocked প্রসেস আগে Ready-তে ফিরবে, তারপর শিডিউলার তাকে বেছে নিলে Running হবে। এটিই সবচেয়ে সাধারণ ভুল।
    - মেমরি কম পড়লে আরও দুটি অবস্থা যোগ হয় — **Suspended Ready** ও **Suspended Wait**, যেখানে প্রসেসকে ডিস্কে সরিয়ে রাখা হয়।
 
-## 8. Write down the name of four information stored in PCB (Process Control Block). *[RPGCL Assistant Manager (ICT) 2022 CIT book 653 (ET: BUET)]*
+## 8. Write down the name of four information stored in PCB (Process Control Block). *[RPGCL Assistant Manager (ICT) 2022 CMPCT 653 (ET: BUET)]*
 
    Answer: Four pieces of information stored in a `PCB` (Process Control Block):
 
@@ -10702,7 +10702,7 @@ Answer:
    - The PCB is created in the **New** state and deleted in the **Terminated** state — its life is exactly the process's life.
    - Threads do **not** each get a full PCB. A thread gets a small `TCB` (Thread Control Block), because all threads in a process share one PCB and one address space. That is why switching threads is much faster than switching processes.
 
-## 9. (i) Operating System এর Process State Transition Diagram আঁকুন ও ব্যাখ্যা করুন। *[BPSC Assistant Programmer (Ministry of Commerce) 2021 CIT book 786 (ET: N/A)]*
+## 9. (i) Operating System এর Process State Transition Diagram আঁকুন ও ব্যাখ্যা করুন। *[BPSC Assistant Programmer (Ministry of Commerce) 2021 CMPCT 786 (ET: N/A)]*
 
    Answer:
 
@@ -10769,7 +10769,7 @@ Answer:
    - **New ও Terminated ঠিক একবার করে** ঘটে; বাকি তিনটি যতবার খুশি ঘুরতে পারে।
    - মেমরি কম পড়লে **Suspended Ready** ও **Suspended Wait** নামে আরও দুটি অবস্থা যোগ হয়, যা সামলায় **medium-term scheduler**।
 
-## 10. Operating System এর ক্ষেত্রে নিম্নোক্ত Process State গুলো ব্যবহার করে State Diagram অংকন করুন। [New, ready, Wait, Run, Terminated] *[NWPGCL Assistant Manager(ICT) 2020 CIT book 1040 (ET: DPI)]*
+## 10. Operating System এর ক্ষেত্রে নিম্নোক্ত Process State গুলো ব্যবহার করে State Diagram অংকন করুন। [New, ready, Wait, Run, Terminated] *[NWPGCL Assistant Manager(ICT) 2020 CMPCT 1040 (ET: DPI)]*
 
    Answer: প্রশ্নে দেওয়া চারটি অবস্থা — **New, Ready, Waiting, Terminated** — এবং এদের সংযোগকারী **Running** অবস্থা নিয়ে সম্পূর্ণ State Diagram নিচে দেওয়া হলো।
 
@@ -10825,7 +10825,7 @@ Answer:
    - ছবিতে **পাঁচটি বাক্স ও ছয়টি লেবেলযুক্ত তীর** থাকলে পূর্ণ নম্বর পাওয়া যায়। শুধু বাক্স আঁকলে নয় — প্রতিটি তীরের পাশে কারণ লিখতে হবে।
    - **New ও Terminated একবার করেই** ঘটে; মাঝের তিনটি অবস্থা বহুবার ঘোরে।
 
-## 11. (c) What are the difference between process and threads? *[BPSC Assistant Programmer (CSE) 2019 CIT book 1130 (ET: N/A)]*
+## 11. (c) What are the difference between process and threads? *[BPSC Assistant Programmer (CSE) 2019 CMPCT 1130 (ET: N/A)]*
 
    Answer: A `process` is a running program with its **own isolated memory**. A `thread` is a smaller unit of execution **inside** a process that **shares** that process's memory and resources.
 
@@ -10883,7 +10883,7 @@ Answer:
    - The one-line summary: **a process is isolation, a thread is sharing.** Everything else follows from that.
    - Both have their own program counter, registers and stack. What a thread does **not** get is its own address space — and that is the whole difference.
 
-## 12. (b) What are the difference between process and thread? *[BPSC Assistant Programmer (ICT) 2019 CIT book 1139 (ET: N/A)]*
+## 12. (b) What are the difference between process and thread? *[BPSC Assistant Programmer (ICT) 2019 CMPCT 1139 (ET: N/A)]*
 
    Answer: A `process` is a running program with its **own isolated memory**. A `thread` is a unit of execution **inside** a process that **shares** that process's memory.
 
@@ -10996,7 +10996,7 @@ Answer: A process is allocated an independent, isolated virtual memory address s
    - The price of both is **coordination**. Threads need locks and mutexes to avoid `race conditions`; distributed systems need consensus protocols and must cope with network failure and partial failure.
    - **Amdahl's Law** sets the limit: if 10% of a program must run sequentially, then even with infinite processors it can never be more than **10 times** faster. Parallelism helps only the part that can actually be parallelised.
 
-## 3. What is Multithreading System? *[BARI Assistant Maintenance Engineer 10.05.2024 CIT book 1460 (ET: N/A)]*
+## 3. What is Multithreading System? *[BARI Assistant Maintenance Engineer 10.05.2024 CMPCT 1460 (ET: N/A)]*
 
    Answer: A `multithreading system` is one in which a **single process contains several threads of execution**, all running inside the same memory space and sharing the process's resources, while each thread has its own program counter, registers and stack.
 
@@ -11051,7 +11051,7 @@ Answer: A process is allocated an independent, isolated virtual memory address s
    - Examples of multithreaded systems everyone has used: a **web server** giving each client its own thread, a **browser** rendering while downloading, and a **word processor** spell-checking while you type.
    - The danger of sharing is the **race condition** — two threads writing the same variable at once. It must be prevented with a mutex, lock or semaphore, and careless locking then creates the risk of **deadlock**.
 
-## 4. What is Multithreading programming? Why Multithreading used in programming? *[Combined Bank Assistant Programmer 09.02.2024 CIT book 296 (ET: BIBM)]*
+## 4. What is Multithreading programming? Why Multithreading used in programming? *[Combined Bank Assistant Programmer 09.02.2024 CMPCT 296 (ET: BIBM)]*
 
    Answer: `Multithreading programming` is writing a program so that it has **several threads of execution running inside one process**, each doing part of the work, while they all share the same memory and resources.
 
@@ -11111,7 +11111,7 @@ Answer: A process is allocated an independent, isolated virtual memory address s
 
    *A **semaphore** is the standard tool: `wait()` before the critical section, `signal()` after, so only the permitted number of threads are inside at once. (Diagram: GeeksforGeeks, "Semaphores in Process Synchronization".)*
 
-## 5. What is the output of the following code? *[BAERA Assistant Engineer (CSE) 2023 CIT book 574 (ET: BUET)]*
+## 5. What is the output of the following code? *[BAERA Assistant Engineer (CSE) 2023 CMPCT 574 (ET: BUET)]*
    ```c
    #include <stdlib.h>
    #include <sys/types.h>
@@ -11140,7 +11140,7 @@ Answer: A process is allocated an independent, isolated virtual memory address s
    - The parent process does not print anything; it only calls `fork()` 4 times and then `wait()`s for all 4 children to finish.
    - The order `0, 1, 2, 3` is the most likely output since children tend to be scheduled soon after creation, but the OS scheduler does not strictly guarantee this order — it is possible (though less common) to see them printed out of order.
 
-## 6. অথবা, (ক) Thread এর সংজ্ঞা দিন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 CIT book 619 (ET: N/A)]*
+## 6. অথবা, (ক) Thread এর সংজ্ঞা দিন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 619 (ET: N/A)]*
 
    Answer: `Thread` হলো একটি প্রসেসের ভেতরের **একটিমাত্র সম্পাদন-ধারা (single sequence stream within a process)** — একে **lightweight process**-ও বলা হয়।
 
@@ -11185,7 +11185,7 @@ Answer: A process is allocated an independent, isolated virtual memory address s
    - এক লাইনে সারকথা — **প্রসেস মানে পৃথকীকরণ (isolation), থ্রেড মানে ভাগাভাগি (sharing)**।
    - ভাগাভাগির বিপদ হলো **race condition** — দুটি থ্রেড একই চলকে একসাথে লিখলে ফল অনির্দিষ্ট হয়ে যায়। এটি ঠেকাতে `mutex`, `lock` বা `semaphore` ব্যবহার করতে হয়।
 
-## 7. Write down the thread life cycle. *[BDCCL Assistant Manager (Cyber Security) 14.10.2022 CIT book 755 (ET: N/A)]*
+## 7. Write down the thread life cycle. *[BDCCL Assistant Manager (Cyber Security) 14.10.2022 CMPCT 755 (ET: N/A)]*
 
    Answer: A thread passes through a fixed set of states during its life, in the same way a process does.
 
@@ -11243,7 +11243,7 @@ Answer: A process is allocated an independent, isolated virtual memory address s
    - A terminated thread **cannot be restarted**. To run the same work again you must create a new thread object.
    - The states mirror the process states almost exactly, because a thread is simply a lighter unit of the same kind of scheduling.
 
-## 8. (d) Differentiate between thread and process. *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 CIT book 891 (ET: N/A)]*
+## 8. (d) Differentiate between thread and process. *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 CMPCT 891 (ET: N/A)]*
 
    Answer: A `process` is a running program with its **own isolated memory**; a `thread` is a unit of execution **inside** a process that **shares** that memory.
 
@@ -11287,7 +11287,7 @@ Answer: A process is allocated an independent, isolated virtual memory address s
    - The one-line answer: **a process means isolation; a thread means sharing.** Every other difference follows from that.
    - Both have their own program counter, registers and stack. What a thread does **not** get is its own address space — and that is the entire difference.
 
-## 9. (c) What is thread? Give some benefits of multi-threaded programming. *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 CIT book 889-890 (ET: N/A)]*
+## 9. (c) What is thread? Give some benefits of multi-threaded programming. *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 CMPCT 889-890 (ET: N/A)]*
 
    Answer:
 
@@ -11337,7 +11337,7 @@ Answer: A process is allocated an independent, isolated virtual memory address s
 
    *A thread is the smallest unit the scheduler handles — a single path of execution inside a process. Threads of one process **share** its code, data and open files, but each has its own **stack, registers and program counter**. Benefits: cheap creation, fast switching, easy sharing of data, responsiveness, and real parallelism on multiple cores. (Diagram: GeeksforGeeks, "Thread in Operating System".)*
 
-## 10. What is Multi-threading and multi-tasking? Difference between Multi-threading and Multi-tasking? *[RAKUB Maintenance Engineer (PO) 05.10.2021 CIT book 854 (ET: N/A)]*
+## 10. What is Multi-threading and multi-tasking? Difference between Multi-threading and Multi-tasking? *[RAKUB Maintenance Engineer (PO) 05.10.2021 CMPCT 854 (ET: N/A)]*
 
    Answer:
 
@@ -11392,7 +11392,7 @@ Answer: A process is allocated an independent, isolated virtual memory address s
 
    ***Multitasking** runs several **processes** apparently at once, each with its own memory. **Multithreading** runs several **threads** inside **one** process, sharing its memory. Multitasking isolates; multithreading shares — which makes it faster and more dangerous at the same time. (Diagram: GeeksforGeeks, "Thread in Operating System".)*
 
-## 11. What is multitasking and multithreading? What are the advantage threads over process? *[Bangladesh Competition Commission Programmer 2019 CIT book 1060 (ET: DU)]*
+## 11. What is multitasking and multithreading? What are the advantage threads over process? *[Bangladesh Competition Commission Programmer 2019 CMPCT 1060 (ET: DU)]*
 
    Answer:
 
@@ -11441,7 +11441,7 @@ Answer: A process is allocated an independent, isolated virtual memory address s
    - This is exactly why Chrome uses **both**: separate **processes** per tab for safety, and many **threads** inside each tab for speed.
    - The one-line summary: **threads are cheap and fast because they share; processes are safe but expensive because they do not.**
 
-## 12. Define thread cancellation, target thread. Enumerate the different RAID level. *[Sonali & Janata Bank Officer (IT/ICT) 2019 CIT book 1106-1107 (ET: AUST)]*
+## 12. Define thread cancellation, target thread. Enumerate the different RAID level. *[Sonali & Janata Bank Officer (IT/ICT) 2019 CMPCT 1106-1107 (ET: AUST)]*
 
 Answer:
 
@@ -11461,7 +11461,7 @@ RAID levels
 
 # File Systems & Disk Management (7)
 
-## 1. NTFS stands for __________? *[BARI Assistant Maintenance Engineer 10.05.2024 CIT book 1462 (ET: N/A)]*
+## 1. NTFS stands for __________? *[BARI Assistant Maintenance Engineer 10.05.2024 CMPCT 1462 (ET: N/A)]*
 
    Answer: `NTFS` stands for **New Technology File System**.
 
@@ -11495,7 +11495,7 @@ RAID levels
    - The 4 GB limit is why a large film or disk image cannot be copied to a FAT32 USB stick — the file is simply too big for the format. Formatting the stick as exFAT or NTFS fixes it.
    - Modern alternatives: **ReFS** on Windows Server, and **ext4**, **XFS** or **Btrfs** on Linux.
 
-## 2. (খ) Unix file system এর প্রকারভেদ বর্ণনা করুন। *[17th NTRCA Lecturer (ICT) (CSE): 2023 CIT book 610 (ET: N/A)]*
+## 2. (খ) Unix file system এর প্রকারভেদ বর্ণনা করুন। *[17th NTRCA Lecturer (ICT) (CSE): 2023 CMPCT 610 (ET: N/A)]*
 
    Answer: Unix সব ফাইল ও ডিরেক্টরিকে একটি **একক মূল (`/`) থেকে শুরু হওয়া গাছের মতো কাঠামোয়** সাজায়। সেই গাছের বিভিন্ন জায়গায় বিভিন্ন ধরনের ফাইল সিস্টেম `mount` করা যায়।
 
@@ -11553,7 +11553,7 @@ RAID levels
    - Unix-এ একটি বিখ্যাত নীতি — **"everything is a file"**। কীবোর্ড, প্রিন্টার, এমনকি চলমান প্রসেসও ফাইলের মতো করে পড়া-লেখা করা যায়।
    - উইন্ডোজে প্রতিটি ড্রাইভের আলাদা অক্ষর থাকে (`C:`, `D:`), কিন্তু Unix-এ সব কিছু **একটিমাত্র গাছে** যুক্ত হয় `mount` করে — এটিই দুই ব্যবস্থার মৌলিক পার্থক্য।
 
-## 3. কোন ড্রাইভে ‘My Document’ রাখা হয় এবং NTFS কী? *[BPSC Computer Operator 2021 CIT book 780 (ET: N/A)]*
+## 3. কোন ড্রাইভে ‘My Document’ রাখা হয় এবং NTFS কী? *[BPSC Computer Operator 2021 CMPCT 780 (ET: N/A)]*
 
    Answer:
 
@@ -11601,7 +11601,7 @@ RAID levels
    - এই ৪ গিগাবাইটের সীমার কারণেই একটি বড় সিনেমা বা ISO ফাইল FAT32 পেনড্রাইভে কপি হয় না। ড্রাইভটিকে **exFAT** বা **NTFS**-এ ফরম্যাট করলেই সমস্যা মিটে যায়।
    - লিনাক্সের সমতুল্য ফাইল সিস্টেম **ext4**, আর আধুনিক উইন্ডোজ সার্ভারে **ReFS** ব্যবহৃত হয়।
 
-## 4. A file system with 300 GB uses a file descriptor with 8 direct block address, 1 indirect block address and 1 doubly indirect block address. The size of each disk block is 128 Bytes and the size of each disk block address is 8 Bytes. The maximum possible file size in this file system. *[BAUST Assistant Programmer 2021 CIT book 917 (ET: N/A)]*
+## 4. A file system with 300 GB uses a file descriptor with 8 direct block address, 1 indirect block address and 1 doubly indirect block address. The size of each disk block is 128 Bytes and the size of each disk block address is 8 Bytes. The maximum possible file size in this file system. *[BAUST Assistant Programmer 2021 CMPCT 917 (ET: N/A)]*
 
    Answer: **Maximum file size = 35,840 bytes ≈ 35 KB.**
 
@@ -11672,7 +11672,7 @@ RAID levels
    - The **300 GB disk size is a red herring**. The question asks for the largest file the *addressing scheme* can describe, not how much the disk holds. The answer would be the same on a 1 TB disk.
    - Always compute **addresses per block** first. Nearly every mistake in this type of question comes from skipping that step or from mixing up blocks with bytes.
 
-## 5. (খ) Direct or Random Access File-প্রক্রিয়াকরণ চিত্রসহ বর্ণনা করুন। *[16th NTRCA Lecturer (ICT) (ICT): 2019 CIT book 1095 (ET: N/A)]*
+## 5. (খ) Direct or Random Access File-প্রক্রিয়াকরণ চিত্রসহ বর্ণনা করুন। *[16th NTRCA Lecturer (ICT) (ICT): 2019 CMPCT 1095 (ET: N/A)]*
 
    Answer: **Direct (Random) Access File** এমন একটি ফাইল, যেখানে প্রোগ্রাম **যেকোনো রেকর্ড সরাসরি পড়তে বা লিখতে পারে** — তার আগের রেকর্ডগুলো পড়ার দরকার হয় না। রেকর্ডের ঠিকানা হিসাব করে সরাসরি সেখানে পৌঁছানো যায়।
 
@@ -11722,7 +11722,7 @@ RAID levels
    - Direct access কাজ করে সবচেয়ে ভালো যখন সব রেকর্ড **সমান মাপের (fixed-length)** হয়, কারণ তখনই `offset = (key − 1) × record size` সূত্রটি খাটে। রেকর্ড অসমান হলে একটি **index** লাগে — আর সেখান থেকেই Indexed Sequential পদ্ধতির জন্ম।
    - পরীক্ষায় তিনটি পদ্ধতির নাম একসাথে মনে রাখুন — **Sequential, Direct/Random, Indexed Sequential**।
 
-## 6. (a) An I/O system with a simple disk gets an average 50 I/O requests per second and average time for a disk to serve an I/O request is 10ms. Calculate the utilization of I/O system. *[BPSC Assistant Programmer (CSE) 2019 CIT book 1134-1136 (ET: N/A)]*
+## 6. (a) An I/O system with a simple disk gets an average 50 I/O requests per second and average time for a disk to serve an I/O request is 10ms. Calculate the utilization of I/O system. *[BPSC Assistant Programmer (CSE) 2019 CMPCT 1134-1136 (ET: N/A)]*
 
    Answer: **The I/O system is 50% utilised.**
 
@@ -11799,7 +11799,7 @@ RAID levels
    - Always **convert service time into a service rate first**. Dividing 50 by 10 directly gives 5, which is meaningless — the units must match before dividing.
    - Utilisation is a **ratio with no unit**, usually written as a decimal or a percentage. If a calculation gives a value greater than 1, the system is overloaded, not 150% efficient.
 
-## 7. Explain inode data structures in Linux OS. *[Agrani Bank Ltd. Senior Officer (IT) 2017 CIT book 1220-1221 (ET: N/A)]*
+## 7. Explain inode data structures in Linux OS. *[Agrani Bank Ltd. Senior Officer (IT) 2017 CMPCT 1220-1221 (ET: N/A)]*
 
    Answer: An `inode` (index node) is the data structure Unix and Linux use to store **everything about a file except its name and its contents**. Every file and directory has exactly one inode.
 
@@ -11877,7 +11877,7 @@ RAID levels
 
 ## Process States & Multithreading (3)
 
-### 1. (b) What is process? Describe different states of a process. *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Maintenance Engineer 30.05.2025 BTBX it book 72-73 (ET: BPSC)]*
+### 1. (b) What is process? Describe different states of a process. *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Maintenance Engineer 30.05.2025 BTBX 72-73 (ET: BPSC)]*
 
 Answer: What a process is
    - A `process` is a program in `execution`. A program is a passive file on disk; a process is the active thing the OS is running, with its own memory, registers and program counter.
@@ -11948,7 +11948,7 @@ Answer: What a process is
    ```
    - Key distinction: `Running -> Ready` is involuntary (process could still run); `Running -> Waiting` is voluntary (cannot run until the event completes). There is `no Waiting -> Running` edge. Systems that swap also have `Suspended-Ready`/`Suspended-Blocked` states, entered when the `medium-term scheduler` swaps a process to disk.
 
-### 2. What are the five states of a process in an operating system? *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 CIT book 439 (ET: JOCL)]*
+### 2. What are the five states of a process in an operating system? *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 CMPCT 439 (ET: JOCL)]*
 
    Answer: The five states of a process are **New, Ready, Running, Waiting (Blocked) and Terminated**.
 
@@ -11994,7 +11994,7 @@ Answer: What a process is
    - **Ready means "give me the CPU and I will run"; Waiting means "the CPU is useless to me right now".** Giving the CPU to a waiting process would waste it entirely.
    - Two extra states appear when memory is short — **Suspended Ready** and **Suspended Wait** — where the process is swapped out to disk by the **medium-term scheduler**.
 
-### 3. Why is multithreading used in programming? Explain the advantages of using multithreads in software development. *[Combined Bank Assistant Programmer 15.02.2024 BTBX it book 354 (ET: ANZA)]*
+### 3. Why is multithreading used in programming? Explain the advantages of using multithreads in software development. *[Combined Bank Assistant Programmer 15.02.2024 BTBX 354 (ET: ANZA)]*
 
    Answer: `Multithreading` is running several **threads inside one process**, all sharing the same memory and resources, so that one application can do several things at the same time.
 
@@ -12048,7 +12048,7 @@ Answer: What a process is
 
 ## Hardware & Microprocessor Comparisons (3)
 
-### 1. Write advantages of Microcontroller over Microprocessor. (05) *[BREB Assistant Programmer 21.12.2025 BTBX it book 313]*
+### 1. Write advantages of Microcontroller over Microprocessor. (05) *[BREB Assistant Programmer 21.12.2025 BTBX 313]*
 
    Answer: A **microcontroller** puts the CPU, RAM, ROM, timers and I/O ports **all on one chip**. A **microprocessor** contains only the CPU core and needs external chips for everything else.
 
@@ -12094,7 +12094,7 @@ Answer: What a process is
    - A microcontroller is sometimes called a **"computer on a chip"** or a **single-chip computer** — that phrase alone captures the whole advantage.
    - The trade-off runs the other way too: a microcontroller cannot run a browser or a database. **Choose a microcontroller for a dedicated control task; choose a microprocessor for general computing.**
 
-### 2. Differentiate between 32-bit and 64-bit microprocessors. Difference between core i3, i5, i7. Please write down the configuration of the latest laptop. *[Combined Bank Senior Officer (IT) 04.10.2024 BTBX it book 513-514 (ET: ANZA)]*
+### 2. Differentiate between 32-bit and 64-bit microprocessors. Difference between core i3, i5, i7. Please write down the configuration of the latest laptop. *[Combined Bank Senior Officer (IT) 04.10.2024 BTBX 513-514 (ET: ANZA)]*
 
 Answer:
 
@@ -12122,7 +12122,7 @@ Answer:
     - Connectivity: Wi-Fi 6E / Wi-Fi 7, Bluetooth 5.3, Thunderbolt 4 / USB-C 4.0
     - Battery & OS: 4-Cell 80Wh Li-ion battery, Windows 11 Pro (64-bit).
 
-### 3. Computer A has a 2 GHz processor and takes 250 picoseconds to execute a single instruction, while Computer B has a 2.5 GHz processor and takes 500 picoseconds per instruction. Which computer is faster? *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 CIT book 437 (ET: JOCL)]*
+### 3. Computer A has a 2 GHz processor and takes 250 picoseconds to execute a single instruction, while Computer B has a 2.5 GHz processor and takes 500 picoseconds per instruction. Which computer is faster? *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 CMPCT 437 (ET: JOCL)]*
 
    Answer: **Computer A is faster**, by a factor of 2.
 
@@ -12191,7 +12191,7 @@ Answer:
 
 ## Software Engineering Challenges (1)
 
-### 1. What are the major challenges faced by software engineers during software development? Explain with examples how these challenges affect the development process and how they can be mitigated. *[Combined Bank Assistant Programmer 15.02.2024 BTBX it book 356 (ET: ANZA)]*
+### 1. What are the major challenges faced by software engineers during software development? Explain with examples how these challenges affect the development process and how they can be mitigated. *[Combined Bank Assistant Programmer 15.02.2024 BTBX 356 (ET: ANZA)]*
 
    Answer: Software engineering is difficult less because of code than because of **people, changing requirements and time pressure**. The major challenges are below, each with its effect and how it is reduced.
 
@@ -12283,7 +12283,7 @@ Answer:
    - Average turnaround time = (5 + 7 + 8) / 3 = 20 / 3 = 6.67 ms
    - Average waiting time = (0 + 4 + 6) / 3 = 10 / 3 = 3.33 ms
 
-## 2. (a) নিচের গুলোর Distributed-GPT control and computing এর কার্যকারিতা লিখুন: (b) Clock cycle কী? একটি প্রসেসরের clock speed 3.5 GHz বলতে কী বোঝায়? (c) নিচের সারণীটি দেখুুন: *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CIT book 1464 (ET: N/A)]*
+## 2. (a) নিচের গুলোর Distributed-GPT control and computing এর কার্যকারিতা লিখুন: (b) Clock cycle কী? একটি প্রসেসরের clock speed 3.5 GHz বলতে কী বোঝায়? (c) নিচের সারণীটি দেখুুন: *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CMPCT 1464 (ET: N/A)]*
 
    | Process | Burst Time (ms) | Priority |
    |---|---|---|
@@ -12330,7 +12330,7 @@ Answer:
    - Average waiting time (SJF) = (0+2+4+8+16)/5 = 30/5 = 6 ms
    - SJF gives a much lower average waiting time here because short jobs (P2, P4) no longer wait behind the long job P1.
 
-## 3. There are 3 tasks P1, P2, and P3. Apply the round-robin scheduling algorithm with quantum size-20 to schedule the tasks in a single core machine. Calculate the turnaround time for each task. *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 CIT book 1338 (ET: N/A)]*
+## 3. There are 3 tasks P1, P2, and P3. Apply the round-robin scheduling algorithm with quantum size-20 to schedule the tasks in a single core machine. Calculate the turnaround time for each task. *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 CMPCT 1338 (ET: N/A)]*
 
    | Task | Arrival time (ms) | Duration (ms) |
    |---|---|---|
@@ -12396,7 +12396,7 @@ Answer:
    - Queue order is the whole of Round Robin. A process preempted at time *t* goes to the **back** of the queue, **behind** anything that arrived while it was running.
    - The **quantum size** decides everything: a very large quantum turns Round Robin into **FCFS**; a very small one gives smooth response but wastes time in **context switches**.
 
-## 4. Consider the set of 3 processes whose arrival time and burst time are given below- If the CPU scheduling policy is round robin with time quantum=2, finds out the completion time, turnaround time, waiting time, and response time *[Cadet College (Combined) Lecturer ICT 11.05.2025 CIT book 1447 (ET: N/A)]*
+## 4. Consider the set of 3 processes whose arrival time and burst time are given below- If the CPU scheduling policy is round robin with time quantum=2, finds out the completion time, turnaround time, waiting time, and response time *[Cadet College (Combined) Lecturer ICT 11.05.2025 CMPCT 1447 (ET: N/A)]*
 
    | Process | AT | BT |
    |---|---|---|
@@ -12464,7 +12464,7 @@ Answer:
    - **P3 finishes at t = 6, not later** — its burst time is only 2, so one quantum completes it. Never give a process a second slice after its remaining time has reached zero.
    - **Response time differs from waiting time.** Round Robin's strength is a low *response* time (every process is touched early), even though its *waiting* time is worse than SJF.
 
-## 5. Calculate the average waiting time. *[BCIC Assistant Programmer 14.02.2025 CIT book 1328 (ET: BUET)]*
+## 5. Calculate the average waiting time. *[BCIC Assistant Programmer 14.02.2025 CMPCT 1328 (ET: BUET)]*
 
    | Process | Burst Time |
    |---|---|
@@ -12537,7 +12537,7 @@ Answer:
    - Always **state the algorithm you assumed** when the question does not say. Writing "FCFS assumed" and then showing SJF as well earns full marks whichever was intended.
    - With all arrival times zero, `WT = CT − BT` directly, which saves a step.
 
-## 6. (খ) CPU Scheduling কী? যে যে কারণে CPU Scheduling করতে হয় সেগুলো লিখুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 CIT book 624 (ET: N/A)]*
+## 6. (খ) CPU Scheduling কী? যে যে কারণে CPU Scheduling করতে হয় সেগুলো লিখুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 624 (ET: N/A)]*
 
    Answer: `CPU Scheduling` হলো সেই পদ্ধতি, যার মাধ্যমে অপারেটিং সিস্টেম ঠিক করে — **ready অবস্থায় থাকা প্রসেসগুলোর মধ্যে কোনটি এখন CPU পাবে**।
 
@@ -12617,7 +12617,7 @@ Answer:
    - **2. Role-Based Access (Authorization):** Once logged in, AD checks the employee's security group—so a teller can open teller software, while only IT admins can access server rooms or core database tools.
    - **3. Policy Enforcement & Branch Replication:** GPOs automatically lock idle screens and block unauthorized USB drives across all branches. Changes made on the head-office DC (like disabling an employee's account when they resign) replicate automatically to branch DCs (often `Read-Only Domain Controllers` for branch security).
 
-## 2. How to check the IP address in the Windows Command Prompt? *[BARI Assistant Maintenance Engineer 15.11.2025 CIT book 1451 (ET: N/A)]*
+## 2. How to check the IP address in the Windows Command Prompt? *[BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1451 (ET: N/A)]*
 
    Answer: Open Command Prompt (`Win + R`, type `cmd`, press Enter) and run:
    ```
@@ -12669,7 +12669,7 @@ Answer:
    - A very common exam trap: **`ipconfig` is Windows, `ifconfig` is Unix.** The two names differ by a single letter and are easy to swap by mistake.
    - `ipconfig /all` is the one to remember, because it is the only form that shows the **MAC (physical) address**.
 
-## 3. Assume that an office has three departments and each department has 50 to 70 employees who are using computers with Windows operating systems... (a) What is Active Directory? Do you need an Active Directory for such an office? If yes, briefly explain its use under this circumstance. *[Combined Bank Senior Officer (IT) 17.05.2024 CIT book 323 (ET: BIBM)]*
+## 3. Assume that an office has three departments and each department has 50 to 70 employees who are using computers with Windows operating systems... (a) What is Active Directory? Do you need an Active Directory for such an office? If yes, briefly explain its use under this circumstance. *[Combined Bank Senior Officer (IT) 17.05.2024 CMPCT 323 (ET: BIBM)]*
 
    Answer: **Active Directory (AD)** is Microsoft's **directory service** — a central database that stores information about every user, computer, printer and group on a Windows network, and controls who is allowed to access what.
 
@@ -12722,7 +12722,7 @@ Answer:
    - The alternative, a **Workgroup**, is peer-to-peer and has no central control. It is fine for about ten computers; at 200 it becomes unmanageable, which is precisely why this office needs a domain.
    - AD also provides **DNS integration**, **certificate services**, and a central place to publish shared printers and folders — so it is usually the backbone of the whole office network, not just a login system.
 
-## 4. Describe the booting process in windows system. *[Pubali Bank Limited Hardware Engineer 18.03.2023 CIT book 565 (ET: N/A)]*
+## 4. Describe the booting process in windows system. *[Pubali Bank Limited Hardware Engineer 18.03.2023 CMPCT 565 (ET: N/A)]*
 
    Answer: The Windows boot process runs through a fixed sequence, from the moment the power button is pressed to the appearance of the desktop. Nothing of Windows itself is in memory until well into the sequence — everything before that is firmware doing its work.
 
@@ -12767,7 +12767,7 @@ Answer:
    - The order **POST → bootloader → kernel → login** is the part examiners actually test. Learn that chain first, and fill in the file names afterwards.
    - A boot that stops **before** the Windows logo is a firmware or hardware problem; one that stops **after** it is a driver or operating-system problem. Knowing where the handover happens is how the fault is located.
 
-## 5. ১৯. বর্তমানে উইন্ডোজ অপারেটিং সিস্টেম এর কত তম ভার্সন বাজারজাত করা হয়েছে? *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CIT book 942 (ET: N/A)]*
+## 5. ১৯. বর্তমানে উইন্ডোজ অপারেটিং সিস্টেম এর কত তম ভার্সন বাজারজাত করা হয়েছে? *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CMPCT 942 (ET: N/A)]*
 
    Answer: বর্তমানে বাজারজাত করা উইন্ডোজের সর্বশেষ প্রধান সংস্করণ **Windows 11** (২০২১ সালে প্রকাশিত)।
 
@@ -12797,7 +12797,7 @@ Answer:
    - *(এটি একটি সময়-নির্ভর প্রশ্ন। উত্তর দেওয়ার সময় সালসহ লিখুন — যেমন "Windows 11 (২০২১)" — তাহলে পরে নতুন সংস্করণ এলেও উত্তরটি স্পষ্ট থাকে।)*
    - সার্ভারের জন্য আলাদা ধারা আছে — **Windows Server 2016, 2019, 2022** — এগুলো ডেস্কটপ সংস্করণের সাথে গুলিয়ে ফেলবেন না।
 
-## 6. What is main difference between Domain and Workgroup? *[Bangladesh Bank Assistant Programmer 2016 CIT book 1265 (ET: N/A)]*
+## 6. What is main difference between Domain and Workgroup? *[Bangladesh Bank Assistant Programmer 2016 CMPCT 1265 (ET: N/A)]*
 
    Answer: A `Workgroup` is a **peer-to-peer** arrangement where every computer manages itself. A `Domain` is a **client-server** arrangement where a central server — the **domain controller** running **Active Directory** — manages all of them.
 
@@ -12873,7 +12873,7 @@ Answer:
    - File-locking APIs (`flock` on Linux, file locks on Windows) implement exactly this at the operating-system level, so no application-level workaround is needed.
    - A semaphore initialised to 1 (a binary semaphore/mutex) is the standard primitive: `wait(S)` before accessing the file, `signal(S)` after finishing.
 
-## 2. What is Semaphore? How would you improve performance when using semaphores? *[WZPGCL Assistant Engineer (CSE) 27.05.2023 CIT book 504 (ET: N/A)]*
+## 2. What is Semaphore? How would you improve performance when using semaphores? *[WZPGCL Assistant Engineer (CSE) 27.05.2023 CMPCT 504 (ET: N/A)]*
 
    Answer: A semaphore is an integer variable, accessed only through the atomic operations `wait()` (P, decrement) and `signal()` (V, increment), used to control access to a shared resource among multiple processes/threads.
 
@@ -12886,7 +12886,7 @@ Answer:
    - Use fine-grained locking (a separate semaphore per resource) instead of one large semaphore for everything, so unrelated operations do not block each other unnecessarily.
    - Order lock acquisition consistently across the program to avoid deadlock, which otherwise wastes far more time than the locking itself.
 
-## 3. (গ) Process Synchronization এর ক্ষেত্রে Race condition ব্যাখ্যা করুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 CIT book 624 (ET: N/A)]*
+## 3. (গ) Process Synchronization এর ক্ষেত্রে Race condition ব্যাখ্যা করুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 CMPCT 624 (ET: N/A)]*
 
    Answer: `Race condition` হলো এমন একটি পরিস্থিতি, যেখানে দুই বা ততোধিক প্রসেস বা থ্রেড **একই শেয়ার্ড তথ্যে একসাথে হাত দেয়**, এবং শেষ ফলাফল নির্ভর করে তাদের নির্দেশগুলো ঠিক **কোন ক্রমে চলল** তার উপর — যা আগে থেকে বলা যায় না।
 
@@ -12963,7 +12963,7 @@ Answer:
    - Race condition-এর সবচেয়ে বিপজ্জনক দিক হলো এটি **মাঝে মাঝে ঘটে**। পরীক্ষায় হাজারবার চালিয়ে ধরা না-ও পড়তে পারে, কিন্তু উৎপাদনে ভারী লোডে ঘটে যায়।
    - অতিরিক্ত lock ব্যবহার করলে আবার **deadlock**-এর ঝুঁকি তৈরি হয়। তাই নিয়ম — **যতটুকু দরকার ততটুকুই lock করুন, এবং সব জায়গায় একই ক্রমে lock নিন**।
 
-## 4. (ক) Critical Section Problem কী? ইহা কীভাবে সমাধান করা যায়? *[Software Assistant Programmer 13.10.2022 CIT book 710 (ET: N/A)]*
+## 4. (ক) Critical Section Problem কী? ইহা কীভাবে সমাধান করা যায়? *[Software Assistant Programmer 13.10.2022 CMPCT 710 (ET: N/A)]*
 
    Answer: The critical section problem is the challenge of designing a protocol that lets multiple concurrent processes safely access a shared resource, so that at most one process executes its "critical section" (the code that touches the shared resource) at any time.
 
@@ -12979,7 +12979,7 @@ Answer:
 
 # Deadlock & Concurrency Control (2)
 
-## 1. Describe three basic techniques that exist to control deadlocks in databases. (05) *[BREB Assistant Programmer 21.12.2025 BTBX it book 312-313]*
+## 1. Describe three basic techniques that exist to control deadlocks in databases. (05) *[BREB Assistant Programmer 21.12.2025 BTBX 312-313]*
 
 Answer:
     A Deadlock is a situation where two or more concurrent transactions are in a simultaneous circular wait, each holding a lock on a data item that the other requires.
@@ -12995,7 +12995,7 @@ Answer:
     - 3. Deadlock Recovery:
       - Once a cycle is detected, the DBMS initiates recovery by selecting a victim transaction (based on lowest rollback cost/work done), rolling it back to a previous checkpoint, and releasing its held locks to let others proceed.
 
-## 2. What are the four necessary conditions for a deadlock to occur? *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 CIT book 439 (ET: JOCL)]*
+## 2. What are the four necessary conditions for a deadlock to occur? *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 CMPCT 439 (ET: JOCL)]*
 
    Answer: According to **Coffman (1971)**, a deadlock can occur **if and only if all four** of the following conditions hold **simultaneously**.
 
@@ -13041,7 +13041,7 @@ Answer:
 
 # Linux, Shell & System Commands (1)
 
-## 1. Answer the following Linux Command. *[BR-Powergen Assistant Engineer 29.03.2024 BTBX it book 386 (ET: BUET)]*
+## 1. Answer the following Linux Command. *[BR-Powergen Assistant Engineer 29.03.2024 BTBX 386 (ET: BUET)]*
 
    Answer: The exact command list was not printed with the question, so the most commonly asked basic Linux commands are covered.
 

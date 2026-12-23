@@ -11,7 +11,7 @@ MCQ **practice questions** for **Programming Languages** — with answers and ex
 
 ## Language Classification & Translators (6)
 
-1. **Which of the following is called low level languages?** *[NP PreliAna 718]*  
+1. **Which of the following is called low level languages?** *[NPU PreliAna 718]*  
    (a) machine language  
    (b) assembly language  
    (c) both a and b  
@@ -54,7 +54,7 @@ MCQ **practice questions** for **Programming Languages** — with answers and ex
    </blockquote>
    </details>
 
-2. **Which of the following is machine independence program?** *[NP PreliAna 718]*  
+2. **Which of the following is machine independence program?** *[NPU PreliAna 718]*  
    (a) high level language  
    (b) low level language  
    (c) assembly language  
@@ -86,7 +86,7 @@ MCQ **practice questions** for **Programming Languages** — with answers and ex
    </blockquote>
    </details>
 
-3. **FORTRAN is** *[NP PreliAna 713]*  
+3. **FORTRAN is** *[NPU PreliAna 713]*  
    (a) File Translation  
    (b) Format Translation  
    (c) Formula Translation  
@@ -122,7 +122,7 @@ MCQ **practice questions** for **Programming Languages** — with answers and ex
    </blockquote>
    </details>
 
-4. **Which of the following is not a programming language?** *[NP PreliAna 717]*  
+4. **Which of the following is not a programming language?** *[NPU PreliAna 717]*  
    (a) basic  
    (b) FORTRAN  
    (c) LASER  
@@ -153,7 +153,7 @@ MCQ **practice questions** for **Programming Languages** — with answers and ex
    </blockquote>
    </details>
 
-5. **A complier is a translating program which** *[NP PreliAna 718]*  
+5. **A complier is a translating program which** *[NPU PreliAna 718]*  
    (a) translates instruction of a high language into machine language  
    (b) translates entire source program into machine language program  
    (c) it is not involved in program's execution  
@@ -194,7 +194,7 @@ MCQ **practice questions** for **Programming Languages** — with answers and ex
    </blockquote>
    </details>
 
-6. **Which is the limitation of high level language?** *[NP PreliAna 719]*  
+6. **Which is the limitation of high level language?** *[NPU PreliAna 719]*  
    (a) lower efficiency  
    (b) machine dependence  
    (c) machine level coding  
