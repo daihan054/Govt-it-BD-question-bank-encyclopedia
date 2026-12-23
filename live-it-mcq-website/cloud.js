@@ -19,9 +19,24 @@ async function start() {
   const L = window.LIVEMCQ;
   await L.ready;
 
-  const btn = document.createElement('button');
-  btn.id = 'login'; btn.textContent = 'Google দিয়ে Sign in';
-  document.getElementById('theme').before(btn);
+  const box = document.createElement('div'), btn = document.createElement('button'), menu = document.createElement('div');
+  box.className = 'acct'; btn.id = 'login'; btn.textContent = 'Google দিয়ে Sign in';
+  menu.className = 'acct-menu'; menu.setAttribute('role', 'menu');
+  menu.innerHTML = '<a href="#/profile" role="menuitem">View profile</a><button type="button" role="menuitem" data-out>Logout</button>';
+  box.append(btn, menu);
+  document.getElementById('theme').before(box);
+  const navProfile = document.getElementById('navProfile');
+  const openMenu = on => { box.classList.toggle('open', on); btn.setAttribute('aria-expanded', on ? 'true' : 'false'); };
+  const showName = (mark, user) => {
+    btn.innerHTML = '';
+    const name = document.createElement('span');
+    name.className = 'acct-name'; name.textContent = (mark ? mark + ' ' : '') + (user.displayName || user.email || 'Account');
+    btn.append(name, Object.assign(document.createElement('span'), { className: 'acct-caret', textContent: '▾' }));
+  };
+  menu.querySelector('a').onclick = () => openMenu(false);
+  menu.querySelector('[data-out]').onclick = () => { openMenu(false); signOut(); };
+  document.addEventListener('click', e => { if (!box.contains(e.target)) openMenu(false); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') openMenu(false); });
 
   let uid = null, sent = new Map(), timer = null;
   const docs = data => {
@@ -59,44 +74,47 @@ async function start() {
   }
   window.CLOUD = { push(data) { clearTimeout(timer); timer = setTimeout(() => upload(data).catch(e => console.error('cloud save', e)), 1500); } };
 
-  btn.onclick = async () => {
-    if (uid) {
-      if (!confirm('Sign out করবেন? এই ব্রাউজার থেকে progress মুছে যাবে, তবে আপনার account-এ সেভ থাকবে।')) return;
-      await A.signOut(auth);
-      localStorage.removeItem('livemcq-state-v1');
-      return location.reload();
-    }
+  async function signOut() {
+    if (!confirm('Sign out করবেন? এই ব্রাউজার থেকে progress মুছে যাবে, তবে আপনার account-এ সেভ থাকবে।')) return;
+    await A.signOut(auth);
+    localStorage.removeItem('livemcq-state-v1');
+    location.reload();
+  }
+  btn.onclick = () => uid ? openMenu(!box.classList.contains('open')) : signIn();
+  async function signIn() {
     const provider = new A.GoogleAuthProvider();
     try { await A.signInWithPopup(auth, provider); }
     catch (e) {
       if (/popup/.test(e.code || '')) return A.signInWithRedirect(auth, provider);
       alert('Sign in হয়নি: ' + (e.message || e));
     }
-  };
-  L.toggleSignIn = () => btn.onclick();
+  }
+  L.toggleSignIn = () => uid ? signOut() : signIn();
 
   A.onAuthStateChanged(auth, async user => {
     uid = user ? user.uid : null; sent = new Map();
+    box.classList.toggle('in', !!user); openMenu(false);
+    if (navProfile) navProfile.hidden = !!user;
     if (!user) {
-      btn.textContent = 'Google দিয়ে Sign in'; btn.title = '';
+      btn.textContent = 'Google দিয়ে Sign in'; btn.title = ''; btn.removeAttribute('aria-haspopup');
       L.account = { signedIn: false }; L.refresh();
       return;
     }
-    btn.textContent = '⏳ ' + (user.displayName || user.email || 'Account');
+    showName('⏳', user); btn.setAttribute('aria-haspopup', 'menu');
     L.account = { signedIn: true, name: user.displayName || '', email: user.email || '', photo: user.photoURL || '', syncing: true };
     L.refresh();
     try {
       L.merge(await download());
       await upload(L.progress());
       L.refresh();
-      btn.textContent = '👤 ' + (user.displayName || user.email || 'Account');
-      btn.title = (user.email || '') + ' — progress cloud-এ সেভ হচ্ছে। Sign out করতে চাপ দিন।';
+      showName('', user);
+      btn.title = (user.email || '') + ' — progress cloud-এ সেভ হচ্ছে।';
       L.account = Object.assign({}, L.account, { syncing: false, ok: true });
       L.refresh();
     } catch (e) {
       console.error('cloud load', e);
-      btn.textContent = '⚠️ ' + (user.displayName || 'Account');
-      btn.title = 'Cloud থেকে progress আনা যায়নি (Firestore rules ঠিক আছে কিনা দেখুন)। Sign out করতে চাপ দিন।';
+      showName('⚠️', user);
+      btn.title = 'Cloud থেকে progress আনা যায়নি (Firestore rules ঠিক আছে কিনা দেখুন)।';
       L.account = Object.assign({}, L.account, { syncing: false, ok: false });
       L.refresh();
     }

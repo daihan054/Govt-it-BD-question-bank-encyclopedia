@@ -448,7 +448,7 @@ function home() {
     ${running() ? '<div class="card row between"><b>একটি পরীক্ষা চলছে</b><a class="btn primary" href="#/exam">ফিরে যান</a></div>' : ''}
     <div class="card"><div class="row between"><div><h1>আজকের কাজ</h1>
       <p class="mut">পরীক্ষা দিয়েছেন ${examsToday} টি · practice ${practised} টি · MCQ revision ${due} টি · written revision ${wdue} টি${left !== null && left >= 0 ? ` · পরীক্ষার বাকি <b>${left}</b> দিন` : ''}</p></div>
-      ${now ? `<a class="btn primary" href="#/topic/${now.topic}">আজকের topic: ${esc(tn(now.topic))}</a>` : '<a class="btn" href="#/routine">রুটিন বানান</a>'}</div></div>
+      ${now ? `<a class="btn primary" href="#/routine">আজ (দিন ${now.day}): ${esc(now.units.length ? now.units.map(u => (u.v ? 'Class ' + u.v + ' · ' : '') + u.it).join(' + ') : 'Revision + Full Model Test')}</a>` : '<a class="btn" href="#/routine">রুটিন বানান</a>'}</div></div>
     <div class="band">Exam Section</div><div class="grid">
       ${tile('#/preset/daily', 'আজকের IT Model Test' + (done.has('daily-' + today) ? ' ✓' : ''), '৫০ প্রশ্ন · ৪০ মিনিট')}
       ${tile('#/preset/general', 'আজকের General Test' + (done.has('general-' + today) ? ' ✓' : ''), 'GK, বাংলা, English, গণিত · ৩০ প্রশ্ন')}
@@ -474,7 +474,7 @@ function home() {
     </div>
     <div class="band">Written Section</div><div class="grid">
       ${tile('#/wexam/daily', 'দৈনিক Written পরীক্ষা', '৫টি IT প্রশ্ন · ৪৫ মিনিট · খাতায় লিখে নিজে নম্বর')}
-      ${now ? tile('#/w/' + now.topic + '/', 'আজকের written practice', esc(tn(now.topic))) : tile('#/wsubjects', 'Written practice', 'topic ধরে')}
+      ${now && now.topic ? tile('#/w/' + now.topic + '/', 'আজকের written practice', esc(tn(now.topic))) : tile('#/wsubjects', 'Written practice', 'topic ধরে')}
       ${tile('#/wdue', 'Written revision', wdue + ' টি আজ')}
       ${tile('#/written', 'সব Written', WRITTEN.length + ' টি প্রশ্ন ও মডেল উত্তর')}
     </div>
@@ -650,41 +650,211 @@ function favorites() {
     ${tile('#/favorites/mcq', 'MCQ', mcq.length + ' টি')}${tile('#/favorites/written', 'Written', written.length + ' টি')}</div>`;
 }
 
-/* ---------- routine ---------- */
+/* ---------- routine: the course's class videos in order, each day with its MCQ / written subtopics and a general subtopic ---------- */
+const VIDEO_FOLDER = 'https://drive.google.com/drive/folders/1vY3bYJqlcboHqoMqZs0WqJYQcy9_HPI6';
+const LESSONS = [   /* one row per class video of the course folder, in its order; then topics no video covers */
+  { v: 1, video: "Introduction", id: "1ytUaW5U98VThMCOEYJgY--A0f8ucbbnw", it: "Introduction + Computer Fundamentals", mcq: {"computer-fundamental": ["Computer Fundamentals & Generations", "Hardware Components & Peripherals"]}, w: {"computer-fundamental": ["Hardware Components & BIOS (CMOS Battery)", "User Interfaces (CLI vs GUI)"]} },
+  { v: 2, video: "BB AD(ICT) - long suggestion", id: "1X_LgegtyB8DZippVOBrCa-18TlCUyPnB", it: "BB AD (ICT) suggestion + Computer Fundamentals", mcq: {"computer-fundamental": ["Software Types & Classification", "Acronyms & Abbreviations", "Keyboard Shortcuts"]}, w: {"computer-fundamental": ["Computer Fundamentals & Acronyms", "Software Types & Classification"]} },
+  { v: 3, video: "C Programming-1", id: "1VmlGHQnjEYxqnvae0W9RFdxovvKye4tG", it: "C Programming", mcq: {"c-programming": ["Programming Concepts", "Data Types & Variables", "Operators & Expressions", "Flowcharts & Algorithms"]}, w: {"c-programming": ["Operators, Data Types & Language Concepts", "Flowcharts & Algorithms", "Formula-Based Series (Practice)"]} },
+  { v: 4, video: "C Programming-2", id: "1shKLm0vRwU865sVttboLaHnPcWfywr70", it: "C Programming", mcq: {"c-programming": ["Control Statements & Loops", "Arrays & Functions", "Recursion"]}, w: {"c-programming": ["Basic Programs & Control Statements", "Recursion & Functions", "String Manipulation & Algorithms"]} },
+  { v: 5, video: "C-programming 3", id: "1GNZa9csF1ggWFCGuMt3z1Ysup8bJMYS2", it: "C Programming", mcq: {"c-programming": ["Pointers & Memory Allocation", "Storage Classes & Scope", "Output Tracing"]}, w: {"c-programming": ["Pointers", "File Handling", "Command Line Arguments & Basic Programs", "Output Tracing & Control Flow"]} },
+  { v: 6, video: "Data Structure-1", id: "1FqS-Pmy-qJtG7PX7fNXdeOuCB9PHhK4N", it: "Data Structure", mcq: {"data-structure": ["Data Structure Basics", "Data Structures & Algorithms"]}, w: {"data-structure": ["Data Structure Fundamentals", "Linear Data Structures (Arrays, Stacks, Queues, Linked Lists)"]} },
+  { v: 7, video: "Data Structure-2", id: "1ZuVLC9Mei5CjL54RMfRCRgoE54Aa_UIW", it: "Data Structure", mcq: {"data-structure": ["Stack & Queue"]}, w: {"data-structure": ["Stack", "Queue"]} },
+  { v: 8, video: "Data Structure 3", id: "1tVssnuPH9Lk0Z6r-Fg_ROoCxThCJR5MU", it: "Data Structure", mcq: {"data-structure": ["Linked List"]}, w: {"data-structure": ["Linked List"]} },
+  { v: 9, video: "Data Structure-4", id: "1mkVDhk3p3S120_5und5CNsaOup6KyfF6", it: "Data Structure", mcq: {"data-structure": ["Tree & Binary Search Tree"]}, w: {"data-structure": ["Tree", "Binary Search Tree (BST)", "Tree Data Structures (BST, AVL, B-Tree, Heaps)"]} },
+  { v: 10, video: "Data structure 5", id: "1PjR0V8QEHl9ymtYQZlgp1vm3S6lQmGLi", it: "Data Structure", mcq: {"data-structure": ["Priority Queue & Heap", "Hashing & Hash Tables"]}, w: {"data-structure": ["Priority Queues & Heaps (Min/Max Heap)", "Hashing & Hash Tables"], "algorithm": ["Heap & Priority Queue"]} },
+  { v: 11, video: "Data Structure-6", id: "1pF08Pge__tabwLqUlZx3iT_cQ_ggcNnb", it: "Data Structure", mcq: {"data-structure": ["Graphs & Graph Theory"]}, w: {"algorithm": ["Graph Representation (Adjacency Matrix vs List)", "Graph Theory & Isomorphism"]} },
+  { v: 12, video: "Linux-1", id: "1QoPOE0oC7CYOwjrJ6YXoYf1h33Z78T_1", it: "Linux", mcq: {"operating-system": ["Linux Commands & Administration"]}, w: {"operating-system": ["Linux / Unix Commands & Administration"]} },
+  { v: 13, video: "Linux-2", id: "1My2HogE1-JFC4IhAfARozeEgrqU0VJZt", it: "Linux", mcq: {"operating-system": ["Linux Commands & Administration"]}, w: {"operating-system": ["Linux / Unix Commands & Administration", "Linux, Shell & System Commands", "Windows & System Administration"]} },
+  { v: 14, video: "Algorithm 1", id: "187mMBwMtpis5oXJbwJwqo6_M85kBD3Wn", it: "Algorithm", mcq: {"algorithm": ["Complexity & Analysis", "Algorithm Design Paradigms", "Searching Algorithms"]}, w: {"algorithm": ["Algorithm Analysis & Asymptotic Complexity", "Searching Algorithms", "NP-Completeness & Complexity Reduction"]} },
+  { v: 15, video: "algorithm 2", id: "1baOes9-2mT49-Fus2WmL7Q3-ojCiqcKW", it: "Algorithm", mcq: {"algorithm": ["Sorting Algorithms"]}, w: {"algorithm": ["Sorting Algorithms & Complexity", "Divide and Conquer & Matrix Multiplication"]} },
+  { v: 16, video: "Algorithm-3", id: "1fKAwrTnpBYkaGGJLcTQFfPd4oT5wY1fK", it: "Algorithm", mcq: {"algorithm": ["Graph Algorithms", "Dynamic Programming & Greedy"]}, w: {"algorithm": ["Graph Traversal Algorithms (BFS & DFS)", "Graph Algorithms (Shortest Path & Minimum Spanning Tree)", "Searching & Graph Algorithms", "Dynamic Programming & Greedy Algorithms", "Dynamic Programming", "Greedy Algorithms (Fractional Knapsack)", "Huffman Coding & Data Compression"]} },
+  { v: 17, video: "SQL-1", id: "1nzultWCMnNKvHoqRHOZnnS4RzSQdMw8o", it: "Database (SQL)", mcq: {"database": ["Database Fundamentals & SQL", "SQL Commands & Queries"]}, w: {"database": ["SQL Commands (DDL, DML, DCL, TCL)", "SQL Queries"]} },
+  { v: 18, video: "SQL-2", id: "1shQ5YeNaTd-9_mIyN4L8DSVlZ9I_PPeM", it: "Database (SQL)", mcq: {"database": ["SQL Joins", "SQL Commands & Queries"]}, w: {"database": ["SQL Joins & Operations", "SQL Queries"]} },
+  { v: 19, video: "Database-3", id: "1n4aJJG57OxgNvw8QIkfHF_M_j4p9fuAJ", it: "Database", mcq: {"database": ["DBMS Concepts & Architecture", "Relational Model & Terminology"]}, w: {"database": ["DBMS Architecture & Features", "Relational Data Model & ER Relationships", "Database Design & Data Types"]} },
+  { v: 20, video: "Database-4", id: "1tAL3wYDpJ3xaCavMz51D7EFOfj73GE5A", it: "Database", mcq: {"database": ["Keys in DBMS", "ER Diagram & Data Modeling"]}, w: {"database": ["Keys in DBMS", "Relational Keys (Candidate, Super, Primary, Foreign Key)", "Keys, Constraints & Database Objects", "ER Diagram & Database Design"]} },
+  { v: 21, video: "Database-5", id: "1Ba6Aow4ublwz93j7OUL8V_2KELbKTGuO", it: "Database", mcq: {"database": ["Normalization"]}, w: {"database": ["Normalization & Database Design"]} },
+  { v: 22, video: "Database-6", id: "1aLotZs1JWco26yU64BXz8tlIlK33dL5v", it: "Database", mcq: {"database": ["Transaction Management & ACID", "Concurrency Control & Locking"]}, w: {"database": ["Transaction Management & ACID Properties", "Database Backup & Disaster Recovery"]} },
+  { v: 23, video: "UML design 1", id: "1_3cQ5O0yECvqFDgwCwBVAhgEHNYEAWkG", it: "Software Engineering (UML)", mcq: {"software-engineering": ["Software Design & Metrics"]}, w: {"software-engineering": ["UML Diagrams (Class, Use Case, Sequence)"], "oop": ["Class Design & Object-Oriented Modeling"]} },
+  { v: 24, video: "UML Design-2", id: "1mI7v_Fpky0b8u-HIKXTMvm53CQzMHhsn", it: "Software Engineering (UML)", w: {"software-engineering": ["UML Diagrams (Class, Use Case, Sequence)", "Data Flow Diagrams (DFD)"]} },
+  { v: 25, video: "Database-7", id: "1Kqjw8IP6iR9PHImI7833jIfxuh93sFmg", it: "Database", mcq: {"database": ["Indexing & Query Optimization", "PL/SQL & Triggers", "Data Warehousing & Data Mining", "Database Connectivity (JDBC/ODBC)"]}, w: {"database": ["Indexing & Query Optimization (B-Tree, B+ Tree)", "Indexing in DBMS", "PL/SQL & Database Triggers", "Data Warehousing, Data Mining & Business Intelligence", "Distributed & Parallel Databases", "NoSQL, NewSQL & Modern Databases", "Database Connectivity (JDBC)"]} },
+  { v: 26, video: "Discrete Math", id: "16XWHRSbSJxqk7_kwxEiXDLE92vmQ7OPv", it: "Discrete Math", mcq: {"math": ["Set Theory", "Mathematical Logic", "Permutation & Combination", "Probability & Statistics"]}, w: {"math": ["Set Theory & Discrete Math", "Propositional Logic & Logical Equivalence", "Discrete Mathematics & Recurrence Relations"]} },
+  { v: 27, video: "Network-1", id: "1dJK-iFckFkiadCPVzlfLoRoHWjDr89kc", it: "Computer Networks", mcq: {"computer-networks": ["Networking Fundamentals & Terminology"]}, w: {"computer-networks": ["Networking Fundamentals & Terminology", "Network Topologies"]} },
+  { v: 28, video: "Network 2", id: "1SIlftZFKB0HT6-Q0VanOaU17H3ppyVyp", it: "Computer Networks", mcq: {"computer-networks": ["OSI & TCP-IP Model"]}, w: {"computer-networks": ["OSI & TCP/IP Reference Model"]} },
+  { v: 29, video: "Networking-3", id: "1uMYzKeT7NxfB-bfdlTcEQwE66sFNMe4x", it: "Computer Networks", mcq: {"computer-networks": ["Network Devices & Configuration"]}, w: {"computer-networks": ["Networking Devices", "VLANs & Subnetting Comparison", "High Availability & Redundancy Protocols (VRRP, HSRP)"]} },
+  { v: 30, video: "Networking 4", id: "1kFCVXS-mcQNf-JZ2QH6mpnAN3dlKjZ_1", it: "Computer Networks", mcq: {"computer-networks": ["Application Layer Protocols"]}, w: {"computer-networks": ["Application Layer Protocols & Troubleshooting (DNS, DHCP, HTTPS)", "Application Layer & Well-Known Port Numbers", "Email Architecture & Protocols (SMTP, POP3, IMAP)", "Network Services (DHCP, NAT)"]} },
+  { v: 31, video: "Networking -5", id: "1B4E8SmKDIkAK72h3-Ukkb-UJCT-6rB9P", it: "Computer Networks", mcq: {"computer-networks": ["Routing Protocols"]}, w: {"computer-networks": ["Transport Layer (TCP & UDP)", "Routing Protocols & Route Configuration", "Address Resolution (ARP & RARP)"]} },
+  { v: 32, video: "Networking-6", id: "12TpS2z3vBzXErvAVkbSTSmumCeXaO-f7", it: "Computer Networks", mcq: {"computer-networks": ["Switching Techniques"]}, w: {"computer-networks": ["Network Address Translation (NAT)", "Network Layer (Packet Fragmentation & Tunneling)", "Switching Techniques (Circuit vs Packet Switching)"]} },
+  { v: 33, video: "Data communication 1", id: "11wPHbDaHZ1_wBl4lhZaSQ44dK8INEl08", it: "Data Communication", mcq: {"computer-networks": ["Data Transmission & Modes"]}, w: {"computer-networks": ["Communication System & Transmission Modes", "Line Coding & Digital Encoding"]} },
+  { v: 34, video: "Data Communication - 2", id: "18xhDDWrUHlIyKHC9WgCqUjeWrmtgxFu7", it: "Data Communication", mcq: {"computer-networks": ["Physical Layer & Transmission Media"]}, w: {"computer-networks": ["Physical Layer & Transmission Media (Cables & Wiring)"]} },
+  { v: 35, video: "Data Communication - 3", id: "1dTFWYzV1L3qpoZo3pxkXAxJ8kEyQ21oK", it: "Data Communication", mcq: {"computer-networks": ["Physical Layer & Transmission Media"]}, w: {"computer-networks": ["Physical Layer & Optical Fiber (Attenuation & Power Budget)"]} },
+  { v: 36, video: "Data Communication - 4", id: "1n9VeFbPBB28SXj7yoGxoPm6xqa85bHEd", it: "Data Communication", mcq: {"computer-networks": ["Multiplexing & Data Rate"]}, w: {"computer-networks": ["Data Rate & Channel Capacity (Nyquist, Shannon)"]} },
+  { v: 37, video: "Data Communication - 5", id: "1qZEJ3H_ZiJLFas7X3fYsZnnVZurWZZAy", it: "Data Communication", mcq: {"computer-networks": ["Multiplexing & Data Rate"]}, w: {"computer-networks": ["Multiplexing & Bandwidth", "WAN Technologies (SONET/SDH, ATM, WDM)"]} },
+  { v: 38, video: "Data Communication - 6", id: "10qA_9GK58-2jGVUKpyLtpELuFZ3vmaPE", it: "Data Communication", mcq: {"electrical-and-electronics": ["Signals & Systems"]}, w: {"computer-networks": ["Analog Modulation & Radio Receivers", "Digital Modulation & Signal Processing (BPSK, QPSK)", "Pulse Code Modulation (PCM) & Signal Processing"]} },
+  { v: 39, video: "Data Communication - 7", id: "1J-huNWesGHMSbaw6gPnJAunDG2eVzprd", it: "Data Communication", mcq: {"computer-networks": ["Error Detection & Correction"]}, w: {"computer-networks": ["Error Detection & Data Communication (CRC, Throughput)", "Flow Control & Data Link Layer (Stop-and-Wait)"]} },
+  { v: 40, video: "Data Communication - 8", id: "1wDumHHbQXezltleD-XoHu0V1b6Icob0k", it: "Data Communication", mcq: {"computer-networks": ["Wireless & Mobile Communication"]}, w: {"computer-networks": ["Wireless Networks & IoT (mmWave)", "Spread Spectrum & Multiple Access (CDMA, FHSS, DSSS)", "Satellite Communication"]} },
+  { v: 41, video: "Questions Solve", id: "11Mqj1PVeiQnUsEG0t9Tsjjw8sWzBjESg", it: "Question solve", kind: "practice" },
+  { v: 42, video: "Security-1", id: "1DCJrmIKV1p45l4bIu-3_FXc0B0xus7Jz", it: "Network Security", mcq: {"computer-network-security": ["Security Principles (CIA Triad)", "Malware & Security Threats", "Cyber Ethics & Cyber Law"]}, w: {"computer-network-security": ["Security Principles (CIA Triad)", "Computer Network Security", "Malware & Security Threats", "Cyber Crime & Security", "Critical Information Infrastructure (CII) & Cyber Governance"]} },
+  { v: 43, video: "Security-2- Cryptography", id: "1hvizkTJe4TBfuhpDdX7UGYNKE7jeQTZR", it: "Network Security (Cryptography)", mcq: {"computer-network-security": ["Cryptography"]}, w: {"computer-network-security": ["Cryptography", "Cryptography & Network Security", "Cryptography & Network Security Scenarios"]} },
+  { v: 44, video: "Security-3", id: "1heRLZunAKZPHKElCD0-qIVHLbphSSPqz", it: "Network Security", mcq: {"computer-network-security": ["Cyber Attacks & Threats", "Security Protocols", "Web Security Vulnerabilities", "Email Security & Spam"]}, w: {"computer-network-security": ["Social Engineering & Cyber Attacks", "Firewalls & Network Defense", "Authentication & Access Control", "Security Protocols (SSL/TLS, HTTPS)", "VPN & Tunneling Protocols (IPsec, SSL VPN)", "Web Security Vulnerabilities", "Email & Messaging Security (Spam, Phishing)", "Buffer Overflow & Software Vulnerabilities"]} },
+  { v: 45, video: "Server, Storage, Data Center-1", id: "1HJiIKB2yUulXF6a0qYA0wGxQ9erxRaqP", it: "Server, Storage, Data Center", mcq: {"microprocessor-and-computer-architecture": ["RAID & Storage Architecture", "Secondary Storage (HDD & Disk Organization)"]}, w: {"microprocessor-and-computer-architecture": ["RAID Architecture & Storage", "Secondary Storage (HDD vs SSD)"], "computer-fundamental": ["Server Hardware & Enterprise Systems"]} },
+  { v: 46, video: "Server- Data center-2", id: "1LbIyVCUHTKzCL3wJh1QnGUohr5zQeeWg", it: "Server, Data Center + Cloud", mcq: {"cloud-computing": ["Cloud Computing Fundamentals"]}, w: {"computer-fundamental": ["Data Center Infrastructure & Power Management"], "cloud-computing": ["Cloud Storage & Fundamentals", "High Availability & System Redundancy"]} },
+  { v: 47, video: "OS-1", id: "14n_PV0UoSP0-zHTqxG62V4zIg5EPO47B", it: "Operating System", mcq: {"operating-system": ["OS Concepts & Multiprogramming"]}, w: {"operating-system": ["OS Concepts & System Software", "OS Concepts & Process Management", "Process Management & Process States"]} },
+  { v: 48, video: "OS-2", id: "1ogMcPIfnz-iD872yIlM3EEJn-e_Npf14", it: "Operating System", mcq: {"operating-system": ["Process Management & Scheduling"]}, w: {"operating-system": ["CPU Scheduling Algorithms", "CPU Scheduling"]} },
+  { v: 49, video: "OS-3", id: "1yREmhuYiInt8biGUXvjsKaP0BljcNnTA", it: "Operating System", mcq: {"operating-system": ["Process Synchronization", "Deadlock"]}, w: {"operating-system": ["Concurrency, Threads & Synchronization", "Process Synchronization & Concurrency", "Deadlock & Resource Allocation", "Deadlock & Concurrency Control"]} },
+  { v: 50, video: "subnetting-1", id: "1Y7CH3NWHK6Aeay76oep8fzmouCMRZcWf", it: "Subnetting", mcq: {"computer-networks": ["Subnetting & IP Addressing"]}, w: {"computer-networks": ["Subnetting & IP Addressing"]} },
+  { v: 51, video: "Subnetting-2", id: "1tgZzX2UzPXNFP6ILBhnAYEc-0tc-6-Wd", it: "Subnetting + IPv6", mcq: {"computer-networks": ["Subnetting & IP Addressing", "IPv6 Addressing"]}, w: {"computer-networks": ["Subnetting & IP Addressing", "IPv6 Addressing"]} },
+  { v: 52, video: "OS-4", id: "1p8iQ86iK-2VrE4Z6H_Bh_vOB5UUJrTzn", it: "Operating System", mcq: {"operating-system": ["Virtual Memory & Paging", "File Systems & Disk Management"]}, w: {"operating-system": ["Memory Management & Paging", "Virtual Memory & Page Replacement (Thrashing)", "File Systems & Disk Management"]} },
+  { v: 53, video: "Computer Architecture-1", id: "1wh0UesoUyP5jhoaHFs6iy15w57oO7Dr1", it: "Computer Architecture", mcq: {"microprocessor-and-computer-architecture": ["CPU & Registers", "Intel 8085 & 8086 Microprocessors"]}, w: {"microprocessor-and-computer-architecture": ["Microprocessor Architecture & Functions", "CPU Performance & Instruction Cycle", "8085 Microprocessor & Edge Computing"]} },
+  { v: 54, video: "Computer Architecture-2", id: "1JJcFy2amVGTDwoiKhfQxwGHL6r-VUUtd", it: "Computer Architecture", mcq: {"microprocessor-and-computer-architecture": ["Memory Hierarchy"]}, w: {"microprocessor-and-computer-architecture": ["Memory Hierarchy & Storage", "Cache Memory"]} },
+  { v: 55, video: "Computer Architecture-3,4", id: "1VLvh2vpUP-dSC5XRh3mS6Zc6Qkcyoa0R", it: "Computer Architecture", mcq: {"microprocessor-and-computer-architecture": ["Addressing Modes & Instruction Formats", "Assembly Language & Machine Code", "Interrupts & I/O", "Parallel Processing & Pipelining"]}, w: {"microprocessor-and-computer-architecture": ["Assembly Language & Addressing Modes", "Instruction Pipelining & Hazards", "RISC vs CISC Architecture", "Multi-Core & Multi-Threading"]} },
+  { v: 56, video: "Software Engineering-1", id: "18mrMm1nc5hO6hlVMa3c1BzqhC1nvXFlm", it: "Software Engineering", mcq: {"software-engineering": ["Software Engineering Fundamentals", "SDLC Models"]}, w: {"software-engineering": ["SDLC Phases & Models", "Software Project Management & Organization", "CI/CD & DevOps Methodologies", "Open Source Software & Licensing"]} },
+  { v: 57, video: "Software Engineering-2", id: "11NpUDe5oi50PImlzcjURS6qElZ98k8gn", it: "Software Engineering", mcq: {"software-engineering": ["Software Requirements Engineering", "Design Patterns", "Cost Estimation & COCOMO"]}, w: {"software-engineering": ["Software Requirements Engineering", "Software Architecture & Design Patterns (MVC)", "Software Design Principles (Coupling & Cohesion)", "Software Design, Architecture & Patterns", "Software Cost Estimation & Build vs Buy Decisions", "UI/UX Design"]} },
+  { v: 58, video: "Software Engineering-3", id: "1RydEL-poByPgSulxRutR43wxXoLGmAl6", it: "Software Engineering", mcq: {"software-engineering": ["Software Testing", "Software Quality & Reliability"]}, w: {"software-engineering": ["Software Testing & Evaluation", "Code Smells & Refactoring", "IT Governance, Audit & Risk Management"]} },
+  { v: 59, video: "Marathon-1", id: "1CurdyiJgynOE4iwIZwxJgIgeF44gz1Xr", it: "Marathon", kind: "practice" },
+  { v: 60, video: "Exam-6 Solve", id: "1ee09VTZaL8ra4FvcDeJSBrpmbg918GH0", it: "Exam solve", kind: "practice" },
+  { v: 61, video: "Marathon-2", id: "1bVI55YXY0ZOUGCsUTYxXW1HyRpHOAmoF", it: "Marathon", kind: "practice" },
+  { v: 62, video: "MCQ AD-1", id: "1uuyFPFsYudS1-3izoEaJXWYVggMpH974", it: "MCQ (AD)", kind: "practice" },
+  { v: 63, video: "AD Preli -Algorithm", id: "1iQkzNZUxtAkUZccpO1l7KIL0IC1Y0Yj4", it: "Algorithm (Preli revision)", mcq: {"algorithm": "*"}, kind: "revise" },
+  { v: 64, video: "AD Preliminary-DBMS", id: "16IDbnxKlfHljVpdFm8nDbcYz5WQ2LChw", it: "Database (Preli revision)", mcq: {"database": "*"}, kind: "revise" },
+  { v: 65, video: "AD Preli -Database -2", id: "16qzG7EK0Q2hBPPGeyEwbB5obWocjmuNv", it: "Database (Preli revision)", mcq: {"database": "*"}, kind: "revise" },
+  { v: 66, video: "AD Preli- Network Security, Security", id: "1gRI0glGvC1cdzwDYdnYV-Uc8Iyfhg5fr", it: "Network Security (Preli revision)", mcq: {"computer-network-security": "*"}, kind: "revise" },
+  { v: 67, video: "AD Preli-Network-1", id: "108DIvrhmWScw8kSF5cDIubFpV1Sfmqtj", it: "Computer Networks (Preli revision)", mcq: {"computer-networks": "*"}, kind: "revise" },
+  { v: 68, video: "AD Preli-AI", id: "1NbW7uAA3jIkC-Zr9a2ZgOtUrUgxBccmC", it: "AI & ML", mcq: {"ai-and-ml": "*"}, w: {"ai-and-ml": "*"} },
+  { v: 69, video: "Preli-Server, Virtualization", id: "1mxDEWWHHncnR-Hs2JFAKrAG1jdMps-vB", it: "Cloud: Server & Virtualization", mcq: {"cloud-computing": ["Cloud Service Models", "Containers & Virtualization"]}, w: {"cloud-computing": ["Cloud Service Models", "Virtualization & Containers (VM vs Container)", "Virtualization & Resource Allocation", "Cluster, Grid & Distributed Computing", "Scalability (Horizontal & Vertical Scaling)", "Edge Computing & Fog Computing", "Cloud Security & Compliance"]} },
+  { v: 70, video: "general - Translation Live Demonstration - Class 1", id: "1g-_zF8aOjVzNmqlygjuRcbGK6Dm-YBUm", it: "Translation (English & Bangla)", w: {"english": ["Translation"], "bangla": ["Translation"]} },
+  { it: "Digital Logic Design", mcq: {"dld": ["Number Systems & Binary Arithmetic", "Digital Logic & Number Systems", "Binary Codes (BCD, Gray, Excess-3)"], "computer-fundamental": ["Number Systems & Data Representation"]}, w: {"dld": ["Number Systems & Base Conversions", "2's Complement & Binary Arithmetic", "Number Systems & Codes"]}, kind: "self" },
+  { it: "Digital Logic Design", mcq: {"dld": ["Logic Gates & Universal Gates", "Boolean Algebra & Simplification"]}, w: {"dld": ["Logic Gates & Universal Gates", "Boolean Algebra & De Morgan’s Theorem", "Karnaugh Map (K-Map)", "Logic Families (TTL vs CMOS)"]}, kind: "self" },
+  { it: "Digital Logic Design", mcq: {"dld": ["Combinational Circuits (MUX, Decoder)", "Adders & Arithmetic Circuits", "Sequential Circuits (Flip-Flops)"]}, w: {"dld": ["Combinational Circuits (Adders, Encoders, MUX)", "Sequential Circuits (Latches & Flip-Flops)", "Finite State Machines (FSM)"]}, kind: "self" },
+  { it: "OOP", mcq: {"oop": ["OOP Concepts & Principles", "Encapsulation & Access Modifiers", "Constructors & Destructors"]}, w: {"oop": ["OOP Concepts (Inheritance, Polymorphism, Encapsulation)", "Encapsulation & Access Modifiers", "Constructors & Destructors", "C++ OOP Concepts & Friend Functions"]}, kind: "self" },
+  { it: "OOP", mcq: {"oop": ["Inheritance", "Polymorphism & Overloading"]}, w: {"oop": ["OOP Concepts (Inheritance & Polymorphism)", "Interfaces & Abstract Classes"]}, kind: "self" },
+  { it: "OOP (Java)", mcq: {"oop": ["Java Programming", "Exception Handling"]}, w: {"oop": ["Java Programming & Methods", "Exception Handling", "Output Tracing & Recursion"]}, kind: "self" },
+  { it: "Web Technology", mcq: {"web-technology": ["HTML, XML & Web Fundamentals", "CSS & Styling", "Scripting & JavaScript"]}, w: {"web-technology": ["HTML & Web Fundamentals", "CSS & Styling (Inline, Internal, External)", "JavaScript & jQuery (DOM & Validation)"]}, kind: "self" },
+  { it: "Web Technology", mcq: {"web-technology": ["HTTP & Status Codes", "PHP & Server-Side", "Web Services & APIs", "Full Stack & Web Servers"]}, w: {"web-technology": ["HTTP Protocol", "Full Stack & Backend Web Development", "Web Services & APIs (SOAP vs REST)", "Web Security & Browser Same-Origin Policy (Iframe)"]}, kind: "self" },
+  { it: "Computer Fundamentals: ICT & Emerging Tech", mcq: {"computer-fundamental": ["ICT & Emerging Technology"]}, w: {"computer-fundamental": ["ICT in Society & Governance", "Blockchain & Emerging Technologies", "Quantum Computing & Emerging Technologies", "Digital Banking & Financial Inclusion"]}, kind: "self" },
+  { it: "Electrical & Electronics", mcq: {"electrical-and-electronics": ["Circuits & Components", "Power Systems & Generation", "Diodes & Rectifiers"]}, w: {"electrical-and-electronics": "*"}, kind: "self" },
+  { it: "Compiler & TOC", mcq: {"compiler-and-toc": "*"}, w: {"compiler-and-toc": "*"}, kind: "self" },
+  { it: "Programming Languages + MS Office + Image Processing", mcq: {"programming-languages": "*", "ms-office": "*"}, w: {"programming-languages": "*", "ms-office": "*", "image-processing": "*"}, kind: "self" }
+];
+const SEP = '\u0000';
+function subCounts(list) {
+  const m = new Map();
+  list.forEach(q => m.set(q.topic + SEP + q.sub, (m.get(q.topic + SEP + q.sub) || 0) + 1));
+  return m;
+}
+const subsOf = (counts, t) => [...counts].filter(([k]) => k.startsWith(t + SEP)).sort((a, b) => b[1] - a[1]).map(([k]) => k.slice(t.length + 1));
+const IT_TOPIC = t => !GENERAL.includes(t) && t !== 'mechanical-engineering';
+/* LESSONS with the subtopic names checked against the bank; any IT subtopic no lesson names is added to its topic's last lesson */
+function lessonUnits() {
+  const mc = subCounts(visibleBank()), wc = subCounts(WRITTEN), covered = { m: new Set(), w: new Set() };
+  const pick = (spec, counts, kind, whole) => Object.entries(spec || {}).flatMap(([t, ss]) => {
+    if (whole) return counts.size && subsOf(counts, t).length ? [{ t, s: '', n: subsOf(counts, t).reduce((a, s) => a + counts.get(t + SEP + s), 0) }] : [];
+    return (ss === '*' ? subsOf(counts, t) : ss.filter(s => counts.has(t + SEP + s))).map(s => {
+      covered[kind].add(t + SEP + s);
+      return { t, s, n: counts.get(t + SEP + s) };
+    });
+  });
+  const units = LESSONS.map(l => Object.assign({}, l, { m: pick(l.mcq, mc, 'm', l.kind === 'revise'), wr: pick(l.w, wc, 'w', false) }));
+  [['m', mc, 'mcq'], ['w', wc, 'w']].forEach(([kind, counts, key]) => {
+    for (const [k, n] of counts) {
+      const t = k.slice(0, k.indexOf(SEP)), s = k.slice(t.length + 1);
+      if (!IT_TOPIC(t) || covered[kind].has(k)) continue;
+      const has = u => u.kind !== 'revise' && ((u.mcq && u.mcq[t]) || (u.w && u.w[t]));
+      let u = [...units].reverse().find(x => has(x) && x[key] && x[key][t]) || [...units].reverse().find(has);
+      if (!u) { u = { it: tn(t), kind: 'self', mcq: { [t]: [] }, w: { [t]: [] }, m: [], wr: [] }; units.push(u); }
+      (kind === 'm' ? u.m : u.wr).push({ t, s, n });
+    }
+  });
+  units.forEach(u => u.topic = (u.m.concat(u.wr).find(x => IT_TOPIC(x.t)) || u.m[0] || u.wr[0] || {}).t || null);
+  return units;
+}
+/* gk, bangla, english, math subtopics (MCQ and written) in turns; big ones split into parts, small ones put together */
+function generalItems() {
+  const mc = subCounts(visibleBank()), wc = subCounts(WRITTEN), inLesson = new Set();
+  LESSONS.forEach(l => [['m', l.mcq], ['w', l.w]].forEach(([k, spec]) => Object.entries(spec || {})
+    .forEach(([t, ss]) => GENERAL.includes(t) && ss !== '*' && ss.forEach(s => inLesson.add(k + t + SEP + s)))));
+  const queues = GENERAL.map(t => {
+    const items = [];
+    [['m', mc, 60], ['w', wc, 40]].forEach(([k, counts, cap]) => {
+      let group = null;
+      subsOf(counts, t).filter(s => !inLesson.has(k + t + SEP + s)).forEach(s => {
+        const n = counts.get(t + SEP + s), parts = Math.ceil(n / cap);
+        if (parts > 1) { for (let p = 1; p <= parts; p++) items.push([{ k, t, s, n, part: `${p}/${parts}` }]); return; }
+        if (!group || group.reduce((a, x) => a + x.n, 0) >= 20) items.push(group = []);
+        group.push({ k, t, s, n });
+      });
+    });
+    return items;
+  });
+  const out = [];
+  for (let i = 0; queues.some(q => i < q.length); i++) queues.forEach(q => { if (i < q.length) out.push(q[i]); });
+  return out;
+}
 function routine() {
   const s = settings();
   if (!s.examDate) return null;
   const start = s.planStart || ymd(), total = days(start, s.examDate);
   if (total < 1) return null;
-  const count = new Map();
-  BANK.filter(q => q.source === 'previous' && !GENERAL.includes(q.topic) && q.topic !== 'mechanical-engineering')
-      .forEach(q => count.set(q.topic, (count.get(q.topic) || 0) + 1));
-  const list = [...count].sort((a, b) => b[1] - a[1]);
-  const study = Math.max(1, total - Math.floor(total * 0.15));          // last days: revision and full tests
-  const sum = list.reduce((a, [, n]) => a + n, 0), plan = [];
-  let done = 0, i = 0;
-  for (let d = 0; d < study; d++) {                                       // frequent topics get more days
-    while (i < list.length - 1 && (d + 0.5) / study * sum > done + list[i][1]) done += list[i++][1];
-    plan.push({ date: addDays(start, d), topic: list[i][0], general: GENERAL[d % GENERAL.length] });
+  const units = lessonUnits(), gen = generalItems(), U = units.length, G = gen.length;
+  let rev = Math.floor(total * 0.15);                                          // last days: revision and full tests
+  if (total - rev < U) rev = Math.max(Math.floor(total * 0.07), total - U);  // short on days: give the classes some of them
+  if (total - rev > U && total - rev - U < U / 4) rev = total - U;            // a few spare days: more revision, not stretched classes
+  const study = Math.max(1, total - rev), at = d => Math.floor(d * U / study);
+  const slice = (list, n, d) => list.slice(Math.floor(d * list.length / n), Math.floor((d + 1) * list.length / n));
+  const plan = [];
+  for (let d = 0; d < total; d++) {
+    const day = { date: addDays(start, d), day: d + 1, units: d >= study ? [] : study <= U ? slice(units, study, d) : [units[at(d)]] };
+    day.again = d > 0 && d < study && study > U && at(d - 1) === at(d);       // many days: a class takes more than one day
+    day.general = !G ? [] : d < study && G > study ? slice(gen, study, d).flat() : gen[d % G];
+    day.topic = (day.units.find(u => u.topic) || {}).topic || null;
+    plan.push(day);
   }
-  for (let d = study; d < total; d++) plan.push({ date: addDays(start, d), topic: null });
+  plan.packed = study < U;
+  plan.study = study;
   return plan;
 }
 function routineScreen() {
-  const s = settings(), plan = routine();
-  app.innerHTML = `<h1>রুটিন</h1><div class="card row"><label>পরীক্ষার তারিখ <input type="date" id="date" value="${esc(s.examDate)}"></label><button class="primary" id="make">আজ থেকে রুটিন বানান</button></div>
-    ${plan ? `<div class="card"><p class="mut">প্রতিদিন: আগে revision, তারপর IT topic (video → MCQ → written), তারপর একটু general, শেষে আজকের test। বেশি আসা topic বেশি দিন পায়${plan.length < 20 ? '। দিন কম, তাই কিছু topic বাদ পড়তে পারে' : ''}।</p>
-      <table class="t"><tr><th>তারিখ</th><th>IT topic</th><th>MCQ</th><th>Written</th><th>General</th></tr>${plan.map(p => `<tr class="${p.date === ymd() ? 'today' : ''}"><td>${p.date}</td>
-        <td>${p.topic ? esc(tn(p.topic)) : 'Revision + Full Model Test'}</td>
-        <td>${p.topic ? `<a href="#/topic/${p.topic}">MCQ</a>` : `<a href="#/preset/bbad">Model Test</a>`}</td>
-        <td>${p.topic ? `<a href="#/w/${p.topic}">Written</a>` : `<a href="#/wexam/full">Full Written</a>`}</td>
-        <td>${p.general ? `<a href="#/topic/${p.general}">${esc(tn(p.general))}</a>` : ''}</td></tr>`).join('')}</table></div>`
+  const s = settings(), plan = routine(), today = ymd();
+  const chip = (href, text, n, cls = '') => `<a class="chip ${cls}" href="${href}">${esc(text)}${n ? ` <small>${n}</small>` : ''}</a>`;
+  const subChip = (x, w) => chip(`#/${w ? 'w' : 'topic'}/${x.t}/${x.s ? encodeURIComponent(x.s) : ''}`,
+    x.s ? x.s : tn(x.t) + ' — সব প্রশ্ন', x.n, w ? 'w' : '');
+  const cells = p => {
+    if (!p.units.length) return ['<b>Revision + Full Model Test</b>', chip('#/wrong', 'ভুলগুলো revision') + chip('#/preset/bbad', 'Full Model Test'),
+      chip('#/wdue', 'Written revision', 0, 'w') + chip('#/wexam/full', 'Full Written', 0, 'w')];
+    const video = p.again ? '<span class="pill">আগের দিনের class চলবে</span>' : p.units.map(u => u.v
+      ? `<a class="vid" href="https://drive.google.com/file/d/${u.id}/view" target="_blank" rel="noopener">▶ Class ${u.v} <small>${esc(u.video)}</small></a>`
+      : '<span class="pill warn">ভিডিও নেই — নিজে পড়ুন</span>').join('');
+    const it = p.units.map(u => `<b>${esc(u.it)}</b>`).join('');
+    const mcq = p.units.map(u => u.kind === 'practice' ? chip('#/wrong', 'ভুলগুলো revision') + chip('#/preset/bbad', 'Full Model Test')
+      : u.m.map(x => subChip(x, false)).join('')).join('') || '<span class="mut">—</span>';
+    const wr = p.units.map(u => u.kind === 'practice' || u.kind === 'revise' ? chip('#/wdue', 'Written revision', 0, 'w')
+      : u.wr.map(x => subChip(x, true)).join('')).join('') || '<span class="mut">—</span>';
+    return [`${it}${video}`, mcq, wr];
+  };
+  const general = p => (p.general || []).map(x => chip(`#/${x.k === 'w' ? 'w' : 'topic'}/${x.t}/${encodeURIComponent(x.s)}`,
+    `${tn(x.t)}: ${x.s}${x.part ? ` (${x.part})` : ''}`, 0, x.k === 'w' ? 'w' : '')).join('');
+  const row = p => {
+    const [it, mcq, wr] = cells(p);
+    return `<div id="day-${p.date}" class="rrow ${p.date === today ? 'today' : p.date < today ? 'past' : ''}">
+      <div class="rdate"><b>দিন ${p.day}</b><small>${p.date}</small>${p.date === today ? '<span class="pill ok">আজ</span>' : ''}</div>
+      <div class="rit"><i>IT topic</i>${it}</div><div><i>MCQ subtopic</i>${mcq}</div><div><i>Written subtopic</i>${wr}</div><div><i>General</i>${general(p)}</div></div>`;
+  };
+  const classes = plan ? new Set(plan.flatMap(p => p.units.filter(u => u.v).map(u => u.v))).size : 0;
+  app.innerHTML = `<h1>রুটিন</h1><div class="card row"><label>পরীক্ষার তারিখ <input type="date" id="date" value="${esc(s.examDate)}"></label><button class="primary" id="make">আজ থেকে রুটিন বানান</button>
+      <a class="btn" href="${VIDEO_FOLDER}" target="_blank" rel="noopener">▶ সব class video (Google Drive)</a></div>
+    ${plan ? `<div class="card"><p class="mut">প্রতিদিন: আগে সেদিনের class video দেখুন → তারপর MCQ subtopic practice → written subtopic → একটু general → শেষে আজকের test। Video-র ক্রম (Class 1, 2, 3 …) ধরে চললে ${classes} টি class-এর সাথে IT-র সব subtopic শেষ হবে; যে topic-এর video নেই সেগুলো শেষে "নিজে পড়ুন" দিনে আছে। শেষের ${plan.length - plan.study} দিন revision ও full model test।${plan.packed ? ' <b>দিন কম, তাই কিছু দিনে একাধিক class রাখা হয়েছে।</b>' : ''}</p>
+      <p class="row legend"><span class="chip">MCQ subtopic <small>প্রশ্ন সংখ্যা</small></span><span class="chip w">Written subtopic <small>প্রশ্ন সংখ্যা</small></span>
+        ${plan.some(p => p.date === today) ? '<button id="jump">আজকের দিনে যান ↓</button>' : ''}</p>
+      <div class="rtable"><div class="rrow rh"><div>তারিখ</div><div>IT topic ও video</div><div>MCQ subtopic</div><div>Written subtopic</div><div>General</div></div>
+      ${plan.map(row).join('')}</div></div>`
       : '<p class="mut">পরীক্ষার তারিখ দিন (আজকের পরের কোনো দিন)।</p>'}`;
   $('#make').onclick = () => {
     const d = $('#date').value;
     if (!d || d <= ymd()) return alert('আজকের পরের একটা তারিখ দিন।');
     saveSettings({ examDate: d, planStart: ymd() }).then(routineScreen);
   };
+  const jump = $('#jump');
+  if (jump) jump.onclick = () => document.getElementById('day-' + today).scrollIntoView({ behavior: 'smooth', block: 'center' });
 }
 async function saveSettings(change) {
   STATE.settings = Object.assign({}, STATE.settings, change);
