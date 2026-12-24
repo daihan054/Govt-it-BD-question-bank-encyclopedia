@@ -41,7 +41,7 @@ async function start() {
   let uid = null, sent = new Map(), timer = null;
   const docs = data => {
     const out = new Map(), day = at => String(at || '').slice(0, 10) || 'unknown';
-    out.set('', { bookmarks: data.bookmarks || [], settings: data.settings || {}, drafts: data.drafts || {} });
+    out.set('', { bookmarks: data.bookmarks || [], settings: data.settings || {}, drafts: data.drafts || {}, course: data.course || {} });
     (data.results || []).forEach(r => r.file && out.set('results/' + r.file, r));
     (data.writtenResults || []).forEach(r => r.file && out.set('writtenResults/' + r.file, r));
     for (const k of ['practice', 'written']) {

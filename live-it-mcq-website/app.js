@@ -93,7 +93,7 @@ const failed = () => alert(STATIC ? 'সেভ করা যায়নি। �
 
 /* ---------- online (static) storage: localStorage + optional cloud copy ---------- */
 const LS_KEY = 'livemcq-state-v1';
-const KEEP = ['results', 'practice', 'written', 'writtenResults', 'drafts', 'bookmarks', 'settings'];
+const KEEP = ['results', 'practice', 'written', 'writtenResults', 'drafts', 'bookmarks', 'settings', 'course'];
 const progressOnly = () => Object.fromEntries(KEEP.map(k => [k, STATE[k]]));
 const Store = {
   load() { try { return JSON.parse(localStorage.getItem(LS_KEY)) || {}; } catch (e) { return {}; } },
@@ -125,6 +125,17 @@ function mergeProgress(o) {
   STATE.bookmarks = [...new Set([...(STATE.bookmarks || []), ...(o.bookmarks || [])])];
   STATE.drafts = Object.assign({}, o.drafts, STATE.drafts);
   STATE.settings = Object.assign({}, STATE.settings, o.settings);
+  STATE.course = mergeCourse(STATE.course, o.course);
+}
+/* per class: done if either copy says so, and the furthest watched point */
+function mergeCourse(a, b) {
+  const out = Object.assign({}, a);
+  Object.entries(b || {}).forEach(([v, x]) => {
+    const y = out[v];
+    out[v] = !y ? x : Object.assign({}, y, x, { done: !!(x.done || y.done), t: Math.max(x.t || 0, y.t || 0),
+      d: Math.max(x.d || 0, y.d || 0), at: (x.at || '') > (y.at || '') ? x.at : y.at });
+  });
+  return out;
 }
 let appReady; const READY = new Promise(r => appReady = r);
 window.LIVEMCQ = { ready: READY, progress: progressOnly, merge: o => { mergeProgress(o); if (STATIC) localStorage.setItem(LS_KEY, JSON.stringify(progressOnly())); }, refresh: () => route(), account: { signedIn: false }, toggleSignIn: () => alert('এই সাইটে Google sign-in চালু নেই।') };
@@ -146,6 +157,7 @@ async function importProgress(file) {
       if ((data.practice || []).length) await post('/api/practice', data.practice);
       if ((data.written || []).length) await post('/api/written-grade', data.written);
       await post('/api/bookmarks', STATE.bookmarks); await post('/api/drafts', STATE.drafts); await post('/api/settings', STATE.settings);
+      await post('/api/course', STATE.course);
     } catch (e) { return failed(); }
   }
   alert('Progress যোগ হয়েছে।'); route();
@@ -468,6 +480,7 @@ function home() {
       ${tile('#/wrong', 'ভুল ও বাদ দেওয়া', `আজ revision: ${due} টি`)}
       ${tile('#/favorites', 'পছন্দের প্রশ্ন', `${STATE.bookmarks.length} টি`)}
       ${tile('#/routine', 'রুটিন', 'পরীক্ষার তারিখ ধরে পড়ার পরিকল্পনা')}
+      ${tile('#/course', 'Video course', `${courseDone()}/${COURSE().length} class সম্পন্ন · যেখানে থেমেছিলেন সেখান থেকে`)}
       ${tile('#/search', 'স্মার্ট সার্চ', `${visibleBank().length} টি প্রশ্নে খুঁজুন`)}
       ${tile('#/results', 'Exam History (রেজাল্ট ও অগ্রগতি)', `${STATE.results.length} টি পরীক্ষা`)}
     </div>
@@ -661,7 +674,6 @@ function favorites() {
 }
 
 /* ---------- routine: the course's class videos in order, each day with its MCQ / written subtopics and a general subtopic ---------- */
-const VIDEO_FOLDER = 'https://drive.google.com/drive/folders/1vY3bYJqlcboHqoMqZs0WqJYQcy9_HPI6';
 const LESSONS = [   /* one row per class video of the course folder, in its order; then topics no video covers */
   { v: 1, video: "Introduction", id: "1ytUaW5U98VThMCOEYJgY--A0f8ucbbnw", it: "Introduction + Computer Fundamentals", mcq: {"computer-fundamental": ["Computer Fundamentals & Generations", "Hardware Components & Peripherals"]}, w: {"computer-fundamental": ["Hardware Components & BIOS (CMOS Battery)", "User Interfaces (CLI vs GUI)"]} },
   { v: 2, video: "BB AD(ICT) - long suggestion", id: "1X_LgegtyB8DZippVOBrCa-18TlCUyPnB", it: "BB AD (ICT) suggestion + Computer Fundamentals", mcq: {"computer-fundamental": ["Software Types & Classification", "Acronyms & Abbreviations", "Keyboard Shortcuts"]}, w: {"computer-fundamental": ["Computer Fundamentals & Acronyms", "Software Types & Classification"]} },
@@ -832,7 +844,7 @@ function routineScreen() {
     if (!p.units.length) return ['<b>Revision + Full Model Test</b>', chip('#/wrong', 'ভুলগুলো revision') + chip('#/preset/bbad', 'Full Model Test'),
       chip('#/wdue', 'Written revision', 0, 'w') + chip('#/wexam/full', 'Full Written', 0, 'w')];
     const video = p.again ? '<span class="pill">আগের দিনের class চলবে</span>' : p.units.map(u => u.v
-      ? `<a class="vid" href="https://drive.google.com/file/d/${u.id}/view" target="_blank" rel="noopener">▶ Class ${u.v} <small>${esc(u.video)}</small></a>`
+      ? `<a class="vid" href="#/course/${u.v}">${cstat(u.v).done ? '✓' : '▶'} Class ${u.v} <small>${esc(u.video)}</small></a>`
       : '<span class="pill warn">ভিডিও নেই — নিজে পড়ুন</span>').join('');
     const it = p.units.map(u => `<b>${esc(u.it)}</b>`).join('');
     const mcq = p.units.map(u => u.kind === 'practice' ? chip('#/wrong', 'ভুলগুলো revision') + chip('#/preset/bbad', 'Full Model Test')
@@ -852,7 +864,7 @@ function routineScreen() {
   const classes = plan ? new Set(plan.flatMap(p => p.units.filter(u => u.v).map(u => u.v))).size : 0;
   app.innerHTML = `<h1>রুটিন</h1><div class="card row"><label>পরীক্ষার তারিখ <input type="date" id="date" value="${esc(s.examDate)}"></label><button class="primary" id="make">${plan ? 'আজ থেকে নতুন রুটিন বানান' : 'আজ থেকে রুটিন বানান'}</button>
       ${s.examDate ? '<button class="danger" id="drop">রুটিন মুছে ফেলুন</button>' : ''}
-      <a class="btn" href="${VIDEO_FOLDER}" target="_blank" rel="noopener">▶ সব class video (Google Drive)</a></div>
+      <a class="btn" href="#/course">▶ Video course (${courseDone()}/${COURSE().length} সম্পন্ন)</a></div>
     ${plan ? `<div class="card"><p class="mut">প্রতিদিন: আগে সেদিনের class video দেখুন → তারপর MCQ subtopic practice → written subtopic → একটু general → শেষে আজকের test। Video-র ক্রম (Class 1, 2, 3 …) ধরে চললে ${classes} টি class-এর সাথে IT-র সব subtopic শেষ হবে; যে topic-এর video নেই সেগুলো শেষে "নিজে পড়ুন" দিনে আছে। শেষের ${plan.length - plan.study} দিন revision ও full model test।${plan.packed ? ' <b>দিন কম, তাই কিছু দিনে একাধিক class রাখা হয়েছে।</b>' : ''}</p>
       <p class="row legend"><span class="chip">MCQ subtopic <small>প্রশ্ন সংখ্যা</small></span><span class="chip w">Written subtopic <small>প্রশ্ন সংখ্যা</small></span>
         ${plan.some(p => p.date === today) ? '<button id="jump">আজকের দিনে যান ↓</button>' : ''}</p>
@@ -870,6 +882,83 @@ function routineScreen() {
   };
   const jump = $('#jump');
   if (jump) jump.onclick = () => document.getElementById('day-' + today).scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+/* ---------- video course: the class videos in order, with per-class progress ---------- */
+const VIDEO_BASE = '';   // public folder of the hosted videos (class-01.mp4 …); empty: play them from Google Drive
+const COURSE = () => LESSONS.filter(l => l.v);
+const videoFile = l => `${VIDEO_BASE}class-${String(l.v).padStart(2, '0')}.mp4`;
+const cstat = v => (STATE.course || {})[v] || {};
+const courseDone = () => COURSE().filter(l => cstat(l.v).done).length;
+function courseSections() {
+  const out = [];
+  COURSE().forEach(l => {
+    const last = out[out.length - 1];
+    if (last && last.name === l.it) last.list.push(l); else out.push({ name: l.it, list: [l] });
+  });
+  return out;
+}
+function markClass(v, change) {
+  STATE.course = Object.assign({}, STATE.course, { [v]: Object.assign({}, cstat(v), change, { at: new Date().toISOString() }) });
+}
+let courseTimer = null;
+function saveCourse(now) {
+  clearTimeout(courseTimer);
+  const go = () => post('/api/course', STATE.course).catch(failed);
+  if (now) return go();
+  courseTimer = setTimeout(go, 4000);
+}
+function courseScreen(n) {
+  const list = COURSE(), total = list.length;
+  let cur = list.find(l => l.v === +n);
+  if (!cur) {                       // resume: the unfinished class opened last, else the first unfinished one
+    const open = list.filter(l => cstat(l.v).at && !cstat(l.v).done).sort((a, b) => cstat(b.v).at.localeCompare(cstat(a.v).at));
+    cur = open[0] || list.find(l => !cstat(l.v).done) || list[0];
+    replaceHash('#/course/' + cur.v);
+  }
+  const i = list.indexOf(cur), prev = list[i - 1], next = list[i + 1], st = cstat(cur.v);
+  const done = courseDone(), pct = Math.round(done / total * 100);
+  const unit = lessonUnits().find(u => u.v === cur.v) || { m: [], wr: [] };
+  const chips = (xs, w) => xs.map(x => `<a class="chip ${w ? 'w' : ''}" href="#/${w ? 'w' : 'topic'}/${x.t}/${x.s ? encodeURIComponent(x.s) : ''}">${esc(x.s || tn(x.t) + ' — সব প্রশ্ন')} <small>${x.n}</small></a>`).join('');
+  const player = VIDEO_BASE
+    ? `<video id="cvid" controls preload="metadata" playsinline src="${esc(videoFile(cur))}"></video>`
+    : `<iframe src="https://drive.google.com/file/d/${cur.id}/preview" allow="autoplay; fullscreen" allowfullscreen title="${esc(cur.video)}"></iframe>`;
+  const side = courseSections().map(sec => {
+    const d = sec.list.filter(l => cstat(l.v).done).length;
+    return `<details ${sec.list.includes(cur) ? 'open' : ''}><summary><b>${esc(sec.name)}</b><small>${d}/${sec.list.length}</small></summary>${sec.list.map(l => {
+      const s = cstat(l.v), p = s.d ? Math.min(100, Math.round((s.t || 0) / s.d * 100)) : 0;
+      return `<a class="citem ${l === cur ? 'on' : ''} ${s.done ? 'done' : ''}" href="#/course/${l.v}"><span class="ctick">${s.done ? '✓' : ''}</span>
+        <span><b>Class ${l.v}</b> · ${esc(l.video)}${!s.done && p ? `<small>${p}% দেখা হয়েছে</small>` : ''}</span></a>`;
+    }).join('')}</details>`;
+  }).join('');
+  app.innerHTML = `<div class="course"><div class="cmain">
+      <div class="player">${player}</div>
+      <div class="chead"><div><small class="mut">Class ${cur.v} / ${total} · ${esc(cur.it)}</small><h1>${esc(cur.video)}</h1></div>
+        <div class="row">${prev ? `<a class="btn" href="#/course/${prev.v}">← আগের</a>` : ''}
+          <button id="cdone" class="${st.done ? 'on-ok' : ''}">${st.done ? '✓ সম্পন্ন' : 'সম্পন্ন হিসেবে চিহ্নিত করুন'}</button>
+          ${next ? `<a class="btn primary" href="#/course/${next.v}">পরের class →</a>` : ''}</div></div>
+      ${VIDEO_BASE ? '' : '<p class="mut">ভিডিও এখন Google Drive থেকে চলছে, তাই দেখা শেষ হলে নিজে "সম্পন্ন" চাপুন।</p>'}
+      ${unit.m.length || unit.wr.length ? `<div class="card"><h2>এই class-এর পর practice</h2>
+        ${unit.m.length ? `<p><b>MCQ</b></p><p>${chips(unit.m, false)}</p>` : ''}${unit.wr.length ? `<p><b>Written</b></p><p>${chips(unit.wr, true)}</p>` : ''}</div>` : ''}
+    </div><aside class="cside"><div class="cprog"><b>Course progress</b><div class="meter"><i style="width:${pct}%"></i></div>
+      <small class="mut">${done}/${total} class সম্পন্ন · ${pct}%</small></div>${side}</aside></div>`;
+  markClass(cur.v, {}); saveCourse();
+  $('#cdone').onclick = () => {
+    const now = !cstat(cur.v).done;
+    markClass(cur.v, { done: now }); saveCourse(true);
+    if (now && next) location.hash = '#/course/' + next.v; else courseScreen(cur.v);
+  };
+  const vid = $('#cvid');
+  if (!vid) return;
+  vid.addEventListener('loadedmetadata', () => { const s = cstat(cur.v); if (s.t && !s.done && s.t < vid.duration - 15) vid.currentTime = s.t; });
+  let saved = 0;
+  vid.addEventListener('timeupdate', () => {
+    if (Math.abs(vid.currentTime - saved) < 10) return;
+    saved = vid.currentTime;
+    const d = vid.duration || 0;
+    markClass(cur.v, { t: Math.round(saved), d: Math.round(d), done: !!(cstat(cur.v).done || (d && saved >= d * 0.9)) });
+    saveCourse();
+  });
+  vid.addEventListener('ended', () => { markClass(cur.v, { done: true, t: 0 }); saveCourse(true); courseScreen(cur.v); });
 }
 async function saveSettings(change) {
   STATE.settings = Object.assign({}, STATE.settings, change);
@@ -1502,9 +1591,10 @@ function route() {
     if (e) return startExam({ id: e.id, title: e.title, minutes: e.minutes, questions: e.ids.map(id => BY_ID.get(id)).filter(Boolean) });
   }
   closeSettingsDrawer();
+  document.body.classList.toggle('wide', page === 'course');
   prevHash = location.hash || '#/';
   const screens = {
-    '': home, subjects, custom, quiz: quizMaster, search, results, compass, awards, profile, info: infoPanel, exam: examScreen, routine: routineScreen,
+    '': home, subjects, custom, quiz: quizMaster, search, results, compass, awards, profile, info: infoPanel, exam: examScreen, routine: routineScreen, course: () => courseScreen(a),
     topic: () => topicScreen(a, b), jobs: () => jobs(), job: () => jobs(a), wrong: () => wrongScreen(a),
     favorites: favorites,
     result: () => resultScreen(a),
@@ -1551,7 +1641,7 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape') closeSetting
   }
   BY_ID = new Map(BANK.map(q => [q.id, q]));
   W_BY_ID = new Map(WRITTEN.map(q => [q.id, q]));
-  STATE.written = STATE.written || []; STATE.writtenResults = STATE.writtenResults || []; STATE.drafts = STATE.drafts || {};
+  STATE.written = STATE.written || []; STATE.writtenResults = STATE.writtenResults || []; STATE.drafts = STATE.drafts || {}; STATE.course = STATE.course || {};
   try {
     [HANDNOTES, SUGGESTIONS, VIVA] = await Promise.all(
       (STATIC ? ['data/handnotes.json', 'data/suggestions.json', 'data/viva.json']

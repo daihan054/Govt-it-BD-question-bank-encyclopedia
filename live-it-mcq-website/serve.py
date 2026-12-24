@@ -15,6 +15,7 @@
   POST /api/drafts           save written drafts    -> tracker/written-drafts.json
   POST /api/bookmarks        save favourite ids     -> tracker/bookmarks.json
   POST /api/settings         save settings          -> tracker/settings.json
+  POST /api/course           video course progress  -> tracker/course.json
   GET  /repo/<path>          question images
 """
 import json, re, sys, threading, webbrowser
@@ -98,7 +99,8 @@ def state():
             "written": written, "writtenResults": written_results,
             "drafts": read_json(TRACK / "written-drafts.json", {}), "practice": practice,
             "bookmarks": read_json(TRACK / "bookmarks.json", []),
-            "settings": read_json(TRACK / "settings.json", {})}
+            "settings": read_json(TRACK / "settings.json", {}),
+            "course": read_json(TRACK / "course.json", {})}
 
 
 class Handler(SimpleHTTPRequestHandler):
@@ -184,6 +186,8 @@ class Handler(SimpleHTTPRequestHandler):
                     write_json(TRACK / "bookmarks.json", list(data))
                 elif self.path == "/api/settings":
                     write_json(TRACK / "settings.json", dict(data))
+                elif self.path == "/api/course":
+                    write_json(TRACK / "course.json", dict(data))
                 else:
                     return self.send_error(404)
             self.send_obj({"ok": True})
