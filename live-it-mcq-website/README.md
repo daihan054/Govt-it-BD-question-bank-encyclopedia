@@ -50,7 +50,7 @@ the app makes you attempt it first and then grade yourself honestly — that gra
 There is no merit list: this is a single-user app.
 
 ## Online (GitHub Pages)
-Live site: **https://daihan054.github.io/Govt-it-question-bank-last-16-years-compact-it/**
+Live site: **https://daihan054.github.io/Govt-it-BD-question-bank-encyclopedia/**
 
 The same site also runs online, without Python: `.github/workflows/exam-site.yml` runs
 `scripts/build_site.py` on every push to `main`. That script writes the questions out as `data/*.json`

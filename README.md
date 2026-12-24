@@ -4,7 +4,7 @@ A compact, well-organized bank of previous-year and practice MCQ and written que
 
 ## Live site
 
-**[Live IT Written & MCQ Test](https://daihan054.github.io/Govt-it-question-bank-last-16-years-compact-it/)**
+**[Live IT Written & MCQ Test](https://daihan054.github.io/Govt-it-BD-question-bank-encyclopedia/)**
 
 Practice MCQs and written questions straight from this repo — daily/full/custom exams, topic practice, spaced revision, a readiness compass, and more. See [`live-it-mcq-website/README.md`](live-it-mcq-website/README.md) for details and how to run it locally.
 
