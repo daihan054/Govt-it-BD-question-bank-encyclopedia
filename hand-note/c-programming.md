@@ -1026,7 +1026,7 @@ Every C variable belongs to one of these three families.
 ### Operator precedence and associativity
 - **Precedence** decides which operator runs first when many appear together. **Associativity** decides the order when two operators have the **same** precedence (left-to-right or right-to-left).
 
-![Operator precedence and associativity table for C and C++ ordered from highest precedence at the top to lowest at the bottom, with C++ only operators highlighted in red.](images/c-operator-precedence-table.png)
+![Operator precedence and associativity table for C and C++ ordered from highest precedence at the top to lowest at the bottom, with C++ only operators highlighted in red.](images/operator_precedence_chart.png)
 
 *Operators higher in the table run first; same-row operators follow Associativity (red rows/tokens are C++ only).*
 - Example: `x = 7 + 3 * 2;` assigns **13**, not 20 — `*` binds tighter, so `3 * 2 = 6` happens first and then `7 + 6`.
