@@ -93,7 +93,7 @@ const failed = () => alert(STATIC ? 'সেভ করা যায়নি। �
 
 /* ---------- online (static) storage: localStorage + optional cloud copy ---------- */
 const LS_KEY = 'livemcq-state-v1';
-const KEEP = ['results', 'practice', 'written', 'writtenResults', 'drafts', 'bookmarks', 'settings', 'course'];
+const KEEP = ['results', 'practice', 'written', 'writtenResults', 'drafts', 'bookmarks', 'settings', 'course', 'deleted'];
 const progressOnly = () => Object.fromEntries(KEEP.map(k => [k, STATE[k]]));
 const Store = {
   load() { try { return JSON.parse(localStorage.getItem(LS_KEY)) || {}; } catch (e) { return {}; } },
@@ -118,8 +118,10 @@ function mergeProgress(o) {
   o = o || {};
   const byFile = (a, b) => { const m = new Map((a || []).map(x => [x.file, x])); (b || []).forEach(x => x && x.file && !m.has(x.file) && m.set(x.file, x)); return [...m.values()]; };
   const byEvent = (a, b) => { const m = new Map(); [...(a || []), ...(b || [])].forEach(e => e && m.set(e.id + '|' + e.at, e)); return [...m.values()]; };
-  STATE.results = byFile(STATE.results, o.results);
-  STATE.writtenResults = byFile(STATE.writtenResults, o.writtenResults);
+  STATE.deleted = [...new Set([...(STATE.deleted || []), ...(o.deleted || [])])];
+  const gone = new Set(STATE.deleted), alive = list => list.filter(r => !gone.has(r.file));
+  STATE.results = alive(byFile(STATE.results, o.results));
+  STATE.writtenResults = alive(byFile(STATE.writtenResults, o.writtenResults));
   STATE.practice = byEvent(STATE.practice, o.practice);
   STATE.written = byEvent(STATE.written, o.written);
   STATE.bookmarks = [...new Set([...(STATE.bookmarks || []), ...(o.bookmarks || [])])];
@@ -152,8 +154,10 @@ async function importProgress(file) {
   if (STATIC) Store.persist();
   else {   // local server: write the merged copy back through the normal API
     try {
-      for (const r of data.results || []) if (r.file && !STATE.results.some(x => x !== r && x.file === r.file)) await post('/api/results', r);
-      for (const r of data.writtenResults || []) await post('/api/written-results', r);
+      const gone = new Set(STATE.deleted);
+      for (const r of data.results || []) if (r.file && !gone.has(r.file) && !STATE.results.some(x => x !== r && x.file === r.file)) await post('/api/results', r);
+      for (const r of data.writtenResults || []) if (!gone.has(r.file)) await post('/api/written-results', r);
+      if ((STATE.deleted || []).length) await post('/api/delete-results', { files: STATE.deleted });
       if ((data.practice || []).length) await post('/api/practice', data.practice);
       if ((data.written || []).length) await post('/api/written-grade', data.written);
       await post('/api/bookmarks', STATE.bookmarks); await post('/api/drafts', STATE.drafts); await post('/api/settings', STATE.settings);
@@ -291,21 +295,27 @@ app.addEventListener('click', e => {
 app.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.classList.contains('opt')) { e.preventDefault(); e.target.click(); } });
 
 /* ---------- practice: answer and see the result at once ---------- */
-function practice(title, list, page = 0) {
+function practice(title, list, page = 0, scope = null) {
   const size = 20, pages = Math.max(1, Math.ceil(list.length / size));
   const part = list.slice(page * size, (page + 1) * size);
   app.innerHTML = `<h1>${esc(title)}</h1><p class="mut">${list.length} টি প্রশ্ন · option-এ click করলেই উত্তর দেখাবে</p>
     <div class="row" style="margin:10px 0">${list.some(gradable) ? '<button class="primary" id="asExam">এগুলো দিয়ে পরীক্ষা দিন</button>' : ''}${TTS ? '<button id="playAll">🔊 সব শুনুন</button>' : ''}</div>
+    ${scope ? scopeHistory(scope) : ''}
     <div id="qs">${part.map((q, i) => card(q, page * size + i + 1, { audio: true })).join('') || '<p class="mut">এখানে কোনো প্রশ্ন নেই।</p>'}</div>
     ${part.filter(q => !gradable(q)).length ? '<p class="mut">যেসব প্রশ্নে বাছাই করার option নেই, সেগুলোতে click করে উত্তর দেখুন।</p>' : ''}
     <div class="row between"><button id="prev" ${page ? '' : 'disabled'}>← আগের</button><span>${page + 1} / ${pages}</span><button id="next" ${page + 1 < pages ? '' : 'disabled'}>পরের →</button></div>`;
   window.scrollTo(0, 0);
-  $('#prev').onclick = () => practice(title, list, page - 1);
-  $('#next').onclick = () => practice(title, list, page + 1);
+  $('#prev').onclick = () => practice(title, list, page - 1, scope);
+  $('#next').onclick = () => practice(title, list, page + 1, scope);
+  if ($('#delScope')) $('#delScope').onclick = () => {
+    const files = scopeResults(scope).map(r => r.file);
+    if (confirm(`"${title}"-এর ${files.length} টি পরীক্ষা Exam History থেকে মুছে ফেলবেন? এটা ফেরানো যাবে না।`))
+      deleteResults(files).then(() => practice(title, list, page, scope));
+  };
   if ($('#playAll')) $('#playAll').onclick = e => { const on = !playingAll; playAll($('#qs')); e.target.textContent = on ? '⏹ থামান' : '🔊 সব শুনুন'; };
   if ($('#asExam')) $('#asExam').onclick = () => {
     const chosen = shuffle(list.filter(gradable));   // সব প্রশ্ন, কোনো ক্যাপ নেই — সময় auto = প্রশ্ন × per-question-time
-    startExam({ id: 'custom', title, questions: chosen });
+    startExam({ id: 'custom', title, questions: chosen, scope });
   };
   part.forEach((q, k) => {
     const el = $('#qs').children[k];
@@ -356,7 +366,7 @@ function startExam(exam) {
   const s = settings();
   const marks = exam.marks || { correct: +s.correct, wrong: -Math.abs(+s.wrong) };
   keep({ id: exam.id, title: exam.title, minutes: examMinutes(exam.questions.length), ids: exam.questions.map(q => q.id),
-         marks, startedAt: Date.now(), answers: {} });
+         marks, startedAt: Date.now(), answers: {}, scope: exam.scope || null });
   if (location.hash === '#/exam') route(); else location.hash = '#/exam';
 }
 function examScreen() {
@@ -414,6 +424,7 @@ async function finish(S, qs, auto) {
     auto_submitted: auto, marks: S.marks, score: r2(correct * S.marks.correct + wrong * S.marks.wrong),
     max_score: r2(qs.length * S.marks.correct), correct, wrong, skipped: count('skipped'), answers
   };
+  if (S.scope) res.scope = S.scope;
   STATE.results.push(res);
   try { res.file = (await post('/api/results', res)).saved; } catch (e) { keep(S); failed(); STATE.results.pop(); return route(); }
   location.hash = '#/result/' + encodeURIComponent(res.file);
@@ -508,17 +519,56 @@ const topics = () => {
   visibleBank().forEach(q => m.set(q.topic, (m.get(q.topic) || 0) + 1));
   return [...m].sort((a, b) => b[1] - a[1]);
 };
+/* ---------- which subject pages have been examined: a subtopic is ticked while it has at least one exam in the
+   history; a subject (and its "সব প্রশ্ন") is ticked when every subtopic that can be examined is ticked ---------- */
+const TITLE_SEP = ' — ';
+function scopeOf(r) {
+  if (r.scope) return r.scope;
+  if (r.exam_id !== 'custom') return null;            // exams saved before scopes were recorded: read the title
+  const t = Object.keys(NAMES).find(k => (r.exam_title || '').startsWith(tn(k) + TITLE_SEP));
+  if (!t) return null;
+  const s = r.exam_title.slice(tn(t).length + TITLE_SEP.length);
+  return { topic: t, sub: s === 'সব প্রশ্ন' ? '' : s };
+}
+const scopeResults = sc => STATE.results.filter(r => { const x = scopeOf(r); return x && x.topic === sc.topic && x.sub === sc.sub; });
+function examinedSubs() {
+  const m = new Map();
+  STATE.results.forEach(r => { const x = scopeOf(r); if (x && x.sub) m.set(x.topic + SEP + x.sub, (m.get(x.topic + SEP + x.sub) || 0) + 1); });
+  return m;
+}
+const examSubs = topic => [...new Set(visibleBank().filter(q => q.topic === topic && gradable(q) && !q.conflict).map(q => q.sub))];
+const topicDone = (topic, seen = examinedSubs()) => { const subs = examSubs(topic); return subs.length > 0 && subs.every(s => seen.has(topic + SEP + s)); };
+const withTick = (html, on) => on ? html.replace('<a class="tile"', '<a class="tile done" title="পরীক্ষা দেওয়া হয়েছে"') : html;
+function scopeHistory(sc) {
+  const n = scopeResults(sc).length;
+  return n ? `<div class="card scopehist"><span>✓ এখানে ${n} বার পরীক্ষা দিয়েছেন</span>
+      <button class="danger" id="delScope">এখানকার exam history মুছুন</button></div>` : '';
+}
+async function deleteResults(files, written = []) {
+  const gone = new Set([...files, ...written]);
+  if (!gone.size) return;
+  const before = [STATE.results, STATE.writtenResults, STATE.deleted];
+  STATE.results = STATE.results.filter(r => !gone.has(r.file));
+  STATE.writtenResults = (STATE.writtenResults || []).filter(r => !gone.has(r.file));
+  STATE.deleted = [...new Set([...(STATE.deleted || []), ...gone])];
+  try { await post('/api/delete-results', { files: [...gone] }); }
+  catch (e) { [STATE.results, STATE.writtenResults, STATE.deleted] = before; failed(); }
+}
 function subjects() {
-  const group = (title, list) => `<div class="band">${title}</div><div class="grid">${list.map(([t, n]) => tile('#/topic/' + t, esc(tn(t)), n + ' টি প্রশ্ন')).join('')}</div>`;
+  const seen = examinedSubs();
+  const group = (title, list) => `<div class="band">${title}</div><div class="grid">${list.map(([t, n]) => withTick(tile('#/topic/' + t, esc(tn(t)), n + ' টি প্রশ্ন'), topicDone(t, seen))).join('')}</div>`;
   app.innerHTML = group('IT বিষয়', topics().filter(([t]) => !GENERAL.includes(t))) + group('General', topics().filter(([t]) => GENERAL.includes(t)));
 }
 function topicScreen(topic, sub) {
   const list = visibleBank().filter(q => q.topic === topic);
-  if (sub !== undefined) return practice(`${tn(topic)} — ${sub || 'সব প্রশ্ন'}`, sub ? list.filter(q => q.sub === sub) : list);
-  const subs = new Map();
+  if (sub !== undefined) return practice(`${tn(topic)}${TITLE_SEP}${sub || 'সব প্রশ্ন'}`, sub ? list.filter(q => q.sub === sub) : list, 0, { topic, sub: sub || '' });
+  const subs = new Map(), seen = examinedSubs(), need = examSubs(topic);
   list.forEach(q => subs.set(q.sub, (subs.get(q.sub) || 0) + 1));
-  app.innerHTML = `<h1>${esc(tn(topic))}</h1><div class="grid" style="margin-top:12px">${tile(`#/topic/${topic}/`, 'সব প্রশ্ন', list.length + ' টি')}
-    ${[...subs].sort((a, b) => b[1] - a[1]).map(([s, n]) => tile(`#/topic/${topic}/${encodeURIComponent(s)}`, esc(s), n + ' টি')).join('')}</div>`;
+  const done = need.filter(s => seen.has(topic + SEP + s)).length;
+  app.innerHTML = `<h1>${esc(tn(topic))}</h1>
+    ${need.length ? `<p class="mut">${done}/${need.length} subtopic-এ পরীক্ষা দেওয়া হয়েছে${done === need.length ? ' — পুরো chapter শেষ ✓' : ''}</p>` : ''}
+    <div class="grid" style="margin-top:12px">${withTick(tile(`#/topic/${topic}/`, 'সব প্রশ্ন', list.length + ' টি'), topicDone(topic, seen))}
+    ${[...subs].sort((a, b) => b[1] - a[1]).map(([s, n]) => withTick(tile(`#/topic/${topic}/${encodeURIComponent(s)}`, esc(s), n + ' টি'), seen.has(topic + SEP + s))).join('')}</div>`;
 }
 function examList() {
   const m = new Map();
@@ -884,7 +934,15 @@ function routineScreen() {
   if (jump) jump.onclick = () => document.getElementById('day-' + today).scrollIntoView({ behavior: 'smooth', block: 'center' });
 }
 /* ---------- video course: the class videos in order, with per-class progress ---------- */
-const VIDEO_BASE = '';   // public folder of the hosted videos (class-01.mp4 …); empty: play them from Google Drive
+const VIDEO_BASE = '';   // public folder of the hosted videos (class-01.mp4 …); empty: YouTube, else Google Drive
+const YT_IDS = {};       // class number -> id of its unlisted YouTube video; a class without one plays from Google Drive
+let ytApi = null;
+const loadYtApi = () => ytApi || (ytApi = new Promise(ok => {
+  window.onYouTubeIframeAPIReady = () => ok(window.YT);
+  const s = document.createElement('script');
+  s.src = 'https://www.youtube.com/iframe_api';
+  document.head.appendChild(s);
+}));
 const COURSE = () => LESSONS.filter(l => l.v);
 const videoFile = l => `${VIDEO_BASE}class-${String(l.v).padStart(2, '0')}.mp4`;
 const cstat = v => (STATE.course || {})[v] || {};
@@ -919,8 +977,10 @@ function courseScreen(n) {
   const done = courseDone(), pct = Math.round(done / total * 100);
   const unit = lessonUnits().find(u => u.v === cur.v) || { m: [], wr: [] };
   const chips = (xs, w) => xs.map(x => `<a class="chip ${w ? 'w' : ''}" href="#/${w ? 'w' : 'topic'}/${x.t}/${x.s ? encodeURIComponent(x.s) : ''}">${esc(x.s || tn(x.t) + ' — সব প্রশ্ন')} <small>${x.n}</small></a>`).join('');
+  const yt = !VIDEO_BASE && YT_IDS[cur.v];
   const player = VIDEO_BASE
     ? `<video id="cvid" controls preload="metadata" playsinline src="${esc(videoFile(cur))}"></video>`
+    : yt ? `<div id="ytp-${cur.v}"></div>`
     : `<iframe src="https://drive.google.com/file/d/${cur.id}/preview" allow="autoplay; fullscreen" allowfullscreen title="${esc(cur.video)}"></iframe>`;
   const side = courseSections().map(sec => {
     const d = sec.list.filter(l => cstat(l.v).done).length;
@@ -936,7 +996,7 @@ function courseScreen(n) {
         <div class="row">${prev ? `<a class="btn" href="#/course/${prev.v}">← আগের</a>` : ''}
           <button id="cdone" class="${st.done ? 'on-ok' : ''}">${st.done ? '✓ সম্পন্ন' : 'সম্পন্ন হিসেবে চিহ্নিত করুন'}</button>
           ${next ? `<a class="btn primary" href="#/course/${next.v}">পরের class →</a>` : ''}</div></div>
-      ${VIDEO_BASE ? '' : '<p class="mut">ভিডিও এখন Google Drive থেকে চলছে, তাই দেখা শেষ হলে নিজে "সম্পন্ন" চাপুন।</p>'}
+      ${VIDEO_BASE || yt ? '' : '<p class="mut">ভিডিও এখন Google Drive থেকে চলছে, তাই দেখা শেষ হলে নিজে "সম্পন্ন" চাপুন।</p>'}
       ${unit.m.length || unit.wr.length ? `<div class="card"><h2>এই class-এর পর practice</h2>
         ${unit.m.length ? `<p><b>MCQ</b></p><p>${chips(unit.m, false)}</p>` : ''}${unit.wr.length ? `<p><b>Written</b></p><p>${chips(unit.wr, true)}</p>` : ''}</div>` : ''}
     </div><aside class="cside"><div class="cprog"><b>Course progress</b><div class="meter"><i style="width:${pct}%"></i></div>
@@ -947,6 +1007,7 @@ function courseScreen(n) {
     markClass(cur.v, { done: now }); saveCourse(true);
     if (now && next) location.hash = '#/course/' + next.v; else courseScreen(cur.v);
   };
+  if (yt) return youtubeProgress(cur);
   const vid = $('#cvid');
   if (!vid) return;
   vid.addEventListener('loadedmetadata', () => { const s = cstat(cur.v); if (s.t && !s.done && s.t < vid.duration - 15) vid.currentTime = s.t; });
@@ -959,6 +1020,35 @@ function courseScreen(n) {
     saveCourse();
   });
   vid.addEventListener('ended', () => { markClass(cur.v, { done: true, t: 0 }); saveCourse(true); courseScreen(cur.v); });
+}
+function youtubeProgress(cur) {
+  const box = `ytp-${cur.v}`;
+  loadYtApi().then(YT => {
+    if (!document.getElementById(box)) return;
+    const s = cstat(cur.v);
+    let timer = null;
+    const record = () => {
+      if (!document.getElementById(box)) return clearInterval(timer);
+      const t = p.getCurrentTime() || 0, d = p.getDuration() || 0;
+      if (!d) return;
+      markClass(cur.v, { t: Math.round(t), d: Math.round(d), done: !!(cstat(cur.v).done || t >= d * 0.9) });
+      saveCourse();
+    };
+    const p = new YT.Player(box, {
+      videoId: YT_IDS[cur.v],
+      playerVars: { rel: 0, modestbranding: 1, playsinline: 1, start: s.t && !s.done ? Math.max(0, s.t - 5) : 0 },
+      events: {
+        onStateChange: e => {
+          if (e.data === YT.PlayerState.PLAYING && !timer) timer = setInterval(record, 10000);
+          if (e.data === YT.PlayerState.PAUSED) record();
+          if (e.data === YT.PlayerState.ENDED) {
+            clearInterval(timer);
+            markClass(cur.v, { done: true, t: 0 }); saveCourse(true); courseScreen(cur.v);
+          }
+        },
+      },
+    });
+  });
 }
 async function saveSettings(change) {
   STATE.settings = Object.assign({}, STATE.settings, change);
@@ -1009,13 +1099,20 @@ function results() {
   }
   const weak = [...by].map(([t, v]) => [t, Math.round((1 - v.wrong / v.seen) * 100), v.seen]).sort((a, b) => a[1] - b[1]);
   app.innerHTML = `<h1>Exam History — রেজাল্ট ও অগ্রগতি</h1>
-    <div class="card"><h2>MCQ পরীক্ষা</h2><table class="t">${list.map(r => `<tr><td><a href="#/result/${encodeURIComponent(r.file)}">${esc(r.exam_title)}</a></td>
-      <td>${ymd(new Date(r.submitted_at))}</td><td><b>${r.score}</b>/${r.max_score}</td></tr>`).join('') || '<tr><td class="mut">এখনো কোনো পরীক্ষা দেননি।</td></tr>'}</table></div>
+    <div class="card"><h2>MCQ পরীক্ষা</h2><table class="t" id="mcqHist">${list.map(r => `<tr><td><a href="#/result/${encodeURIComponent(r.file)}">${esc(r.exam_title)}</a></td>
+      <td>${ymd(new Date(r.submitted_at))}</td><td><b>${r.score}</b>/${r.max_score}</td>
+      <td class="del"><button class="danger" data-del="${esc(r.file)}" title="এই পরীক্ষাটা মুছুন">মুছুন</button></td></tr>`).join('') || '<tr><td class="mut">এখনো কোনো পরীক্ষা দেননি।</td></tr>'}</table></div>
     <div class="card"><h2>Written পরীক্ষা</h2><table class="t">${(STATE.writtenResults || []).slice().sort((x, y) => x.submitted_at < y.submitted_at ? 1 : -1)
       .map(r => `<tr><td><a href="#/wresult/${encodeURIComponent(r.file)}">${esc(r.exam_title)}</a></td><td>${ymd(new Date(r.submitted_at))}</td>
-        <td><b>${r.score}</b>/${r.max_score}</td></tr>`).join('') || '<tr><td class="mut">এখনো কোনো written পরীক্ষা দেননি।</td></tr>'}</table></div>
+        <td><b>${r.score}</b>/${r.max_score}</td>
+        <td class="del"><button class="danger" data-wdel="${esc(r.file)}" title="এই পরীক্ষাটা মুছুন">মুছুন</button></td></tr>`).join('') || '<tr><td class="mut">এখনো কোনো written পরীক্ষা দেননি।</td></tr>'}</table></div>
     <div class="card"><h2>MCQ topic অনুযায়ী সঠিকের হার (দুর্বলটা আগে)</h2><table class="t">${weak.map(([t, p, n]) =>
       `<tr><td><a href="#/topic/${t}">${esc(tn(t))}</a></td><td>${p}%</td><td class="mut">${n} বার</td><td><div class="meter"><i style="width:${p}%"></i></div></td></tr>`).join('') || '<tr><td class="mut">তথ্য নেই।</td></tr>'}</table></div>`;
+  app.querySelectorAll('[data-del],[data-wdel]').forEach(b => b.onclick = () => {
+    const file = b.dataset.del || b.dataset.wdel, row = b.closest('tr'), name = row.querySelector('a').textContent;
+    if (!confirm(`"${name}" (${row.cells[1].textContent}) পরীক্ষাটা মুছে ফেলবেন? এটা ফেরানো যাবে না।`)) return;
+    deleteResults(b.dataset.del ? [file] : [], b.dataset.wdel ? [file] : []).then(results);
+  });
 }
 
 /* ================= Profile: name + all stats in one place ================= */

@@ -16,6 +16,8 @@
   POST /api/bookmarks        save favourite ids     -> tracker/bookmarks.json
   POST /api/settings         save settings          -> tracker/settings.json
   POST /api/course           video course progress  -> tracker/course.json
+  POST /api/delete-results   delete saved exams     -> removes them from tracker/results/ and written-results/,
+                                                       and lists them in tracker/deleted.json
   GET  /repo/<path>          question images
 """
 import json, re, sys, threading, webbrowser
@@ -100,7 +102,8 @@ def state():
             "drafts": read_json(TRACK / "written-drafts.json", {}), "practice": practice,
             "bookmarks": read_json(TRACK / "bookmarks.json", []),
             "settings": read_json(TRACK / "settings.json", {}),
-            "course": read_json(TRACK / "course.json", {})}
+            "course": read_json(TRACK / "course.json", {}),
+            "deleted": read_json(TRACK / "deleted.json", [])}
 
 
 class Handler(SimpleHTTPRequestHandler):
@@ -188,6 +191,13 @@ class Handler(SimpleHTTPRequestHandler):
                     write_json(TRACK / "settings.json", dict(data))
                 elif self.path == "/api/course":
                     write_json(TRACK / "course.json", dict(data))
+                elif self.path == "/api/delete-results":
+                    files = [f for f in data["files"] if re.fullmatch(r"[A-Za-z0-9_.-]+\.json", str(f))]
+                    for f in files:
+                        for folder in (RESULTS, WRITTEN_RESULTS):
+                            (folder / f).unlink(missing_ok=True)
+                    gone = read_json(TRACK / "deleted.json", [])
+                    write_json(TRACK / "deleted.json", gone + [f for f in files if f not in gone])
                 else:
                     return self.send_error(404)
             self.send_obj({"ok": True})

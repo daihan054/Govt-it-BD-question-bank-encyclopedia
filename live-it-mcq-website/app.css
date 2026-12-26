@@ -133,3 +133,10 @@ body.drawer-open{overflow:hidden}
 button.on-ok{background:var(--okbg);border-color:var(--ok);color:var(--ok)}
 body.wide main{max-width:1280px}
 @media(max-width:900px){.course{grid-template-columns:minmax(0,1fr)}.cside{position:static;max-height:none}}
+.tile{position:relative}
+.tile.done{border-color:var(--ok)}
+.tile.done::after{content:'✓';position:absolute;top:8px;right:10px;width:22px;height:22px;border-radius:50%;background:var(--ok);color:#fff;font-size:.8rem;font-weight:700;display:flex;align-items:center;justify-content:center}
+.tile.done b{padding-right:26px}
+.scopehist{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:10px 14px;margin-bottom:10px;border-color:var(--ok);background:var(--okbg);color:var(--ok)}
+.scopehist .danger{background:var(--card)}
+.t td.del{text-align:right;width:1%;white-space:nowrap}.t td.del button{padding:3px 10px;font-size:.85rem}

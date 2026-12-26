@@ -1,6 +1,6 @@
 /* Google sign-in + cloud copy of the progress, for the online site only (loaded by the built index.html).
    Firebase Auth does the login; Firestore keeps each user's progress under users/<uid>/ (see firestore.rules).
-   Layout:  users/<uid>                    {json: bookmarks, settings, drafts}
+   Layout:  users/<uid>                    {json: bookmarks, settings, drafts, course, deleted (files of deleted exams)}
             users/<uid>/results/<file>     {json: one MCQ exam result}
             users/<uid>/writtenResults/<file>
             users/<uid>/practice/<date>    {json: that day's practice answers}
@@ -41,7 +41,8 @@ async function start() {
   let uid = null, sent = new Map(), timer = null;
   const docs = data => {
     const out = new Map(), day = at => String(at || '').slice(0, 10) || 'unknown';
-    out.set('', { bookmarks: data.bookmarks || [], settings: data.settings || {}, drafts: data.drafts || {}, course: data.course || {} });
+    out.set('', { bookmarks: data.bookmarks || [], settings: data.settings || {}, drafts: data.drafts || {}, course: data.course || {},
+                  deleted: data.deleted || [] });
     (data.results || []).forEach(r => r.file && out.set('results/' + r.file, r));
     (data.writtenResults || []).forEach(r => r.file && out.set('writtenResults/' + r.file, r));
     for (const k of ['practice', 'written']) {
@@ -58,6 +59,11 @@ async function start() {
     for (const [path, value] of docs(data)) {
       const json = JSON.stringify(value);
       if (sent.get(path) !== json) writes.push(F.setDoc(ref(path), { json, at: F.serverTimestamp() }).then(() => sent.set(path, json)));
+    }
+    for (const file of data.deleted || []) {          // an exam deleted on any device is removed from the cloud copy too
+      if (sent.has('deleted/' + file)) continue;
+      writes.push(Promise.all(['results/', 'writtenResults/'].map(k => F.deleteDoc(ref(k + file))))
+        .then(() => sent.set('deleted/' + file, true)));
     }
     await Promise.all(writes);
   }
