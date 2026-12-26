@@ -1,5 +1,5 @@
 <!-- TOC START -->
-**Table of Contents** — 12 subtopics · 75 questions
+**Table of Contents** — 12 subtopics · 78 questions
 
 - [Artificial Intelligence & Machine Learning (23)](#artificial-intelligence--machine-learning-23)
   - [Cybersecurity & Information Security (6)](#cybersecurity--information-security-6)
@@ -11,15 +11,15 @@
   - [Database Concepts (1)](#database-concepts-1)
   - [General Knowledge & Trivia (1)](#general-knowledge--trivia-1)
   - [Digital Communication & Modulation (1)](#digital-communication--modulation-1)
-- [Artificial Intelligence & Expert Systems (9)](#artificial-intelligence--expert-systems-9)
+- [Artificial Intelligence & Expert Systems (10)](#artificial-intelligence--expert-systems-10)
 - [Generative AI & Explainable AI (XAI) (9)](#generative-ai--explainable-ai-xai-9)
 - [Deep Learning & Neural Networks (ANN, CNN, RNN) (8)](#deep-learning--neural-networks-ann-cnn-rnn-8)
-- [Machine Learning Paradigms (Supervised vs Unsupervised) (6)](#machine-learning-paradigms-supervised-vs-unsupervised-6)
+- [Machine Learning Paradigms (Supervised vs Unsupervised) (7)](#machine-learning-paradigms-supervised-vs-unsupervised-7)
 - [Model Evaluation & Datasets (6)](#model-evaluation--datasets-6)
 - [Supervised Learning (Decision Trees) (4)](#supervised-learning-decision-trees-4)
 - [Advanced Machine Learning & Deep Learning (RL, DL, Federated Learning) (3)](#advanced-machine-learning--deep-learning-rl-dl-federated-learning-3)
 - [Overfitting, Underfitting & Model Generalization (3)](#overfitting-underfitting--model-generalization-3)
-- [Search Algorithms (Informed vs Uninformed Search) (2)](#search-algorithms-informed-vs-uninformed-search-2)
+- [Search Algorithms (Informed vs Uninformed Search) (3)](#search-algorithms-informed-vs-uninformed-search-3)
 - [Association Rule Learning (Market Basket Analysis) (1)](#association-rule-learning-market-basket-analysis-1)
 - [Clustering & Unsupervised Learning (K-Means, Hierarchical) (1)](#clustering--unsupervised-learning-k-means-hierarchical-1)
 
@@ -97,7 +97,7 @@
 
 1. **Draw bit error rate curve and comparison between BER and SNR and QPSK with explained.** *[North-West Power Generation Company Limited Assistant Manager (ICT) 24.02.2024 BTBX 373-374 (ET: BUET)]*
 
-## Artificial Intelligence & Expert Systems (9)
+## Artificial Intelligence & Expert Systems (10)
 
 1. **What is Natural Language Processing (NLP)? Discuss its major techniques and applications.** *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
 
@@ -116,6 +116,8 @@
 8. **(i) ‘Knowledge’ কী? Human Knowledge কে Computer এ প্রকাশ করার একটি flow diagram দেখান।** *[BPSC Assistant Network Engineer 2020 CMPCT 952 (ET: N/A)]*
 
 9. **Who is Largely credited for breaking the German Enigma codes that provided a foundation for artificial intelligence?** *[Sadharan Bima Corporation Programmer/ Assistant Programmer/Assistant Maintenance Engineer 2020 CMPCT 1002 (ET: DU)]*
+
+10. **What is First Order logic?** *[Bangladesh Hi-Tech Park Authority (BHTPA) Assistant Programmer 01.10.2019 (ET: BUET)]*
 
 ## Generative AI & Explainable AI (XAI) (9)
 
@@ -155,7 +157,7 @@
 
 8. **What is artificial Neural Network (ANN)? Based on ANN, describe input & hidden layer, weight and activation function.** *[ICT Ministry Assistant Programmer 2017 CMPCT 1237-1238 (ET: N/A)]*
 
-## Machine Learning Paradigms (Supervised vs Unsupervised) (6)
+## Machine Learning Paradigms (Supervised vs Unsupervised) (7)
 
 1. **(b) What is the difference between supervised and unsupervised learning? Explain with examples.** *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 CMPCT 887 (ET: N/A)], [SGFL Assistant General Engineer 2021 CMPCT 936 (ET: BUET)], [DPDC Junior Assistant Manager (JAM) 27.06.2025 CMPCT 1440 (ET: BUET)]*
 
@@ -171,6 +173,8 @@
 5. **Given some features of diabetic patient dataset with some labeled data. From this it can be predict whether this patient is diabetic or not. Is this supervised learning or unsupervised learning problem. Explain in one sentence.** *[Bangladesh Submarine Cables PLC (BSCPLC) Assistant Manager (Engineering) 13.12.2024 CMPCT 433 (ET: BUET)]*
 
 6. **What do you mean by machine learning? Name three machine learning application in our daily life?** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 CMPCT 680 (ET: N/A)]*
+
+7. **Write five name of supervised machine learning algorithm.** *[Bangladesh Hi-Tech Park Authority (BHTPA) Assistant Programmer 01.10.2019 (ET: BUET)]*
 
 ## Model Evaluation & Datasets (6)
 
@@ -217,11 +221,13 @@
 
 3. **In machine learning. What will happen, when a machine is highly trained up a slight trained up?** *[BPDB Assistant Engineer (CSE) 10.05.2024 CMPCT 395 (ET: BUET)]*
 
-## Search Algorithms (Informed vs Uninformed Search) (2)
+## Search Algorithms (Informed vs Uninformed Search) (3)
 
 1. **Write down the difference between informed and uninformed search algorithm.** *[DPDC Junior Assistant Manager (JAM) 27.06.2025 CMPCT 1440 (ET: BUET)]*
 
 2. **How $\alpha$-$\beta$ pruning is better than minimax search in game planning?** *[ICT Ministry Assistant Programmer 2017 CMPCT 1243 (ET: N/A)]*
+
+3. **What is A * algorithm?** *[Bangladesh Hi-Tech Park Authority (BHTPA) Assistant Programmer 01.10.2019 (ET: BUET)]*
 
 ## Association Rule Learning (Market Basket Analysis) (1)
 

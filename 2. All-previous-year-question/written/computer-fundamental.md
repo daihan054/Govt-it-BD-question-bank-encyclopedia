@@ -1,5 +1,5 @@
 <!-- TOC START -->
-**Table of Contents** — 10 subtopics · 209 questions
+**Table of Contents** — 10 subtopics · 210 questions
 
 - [Computer Fundamentals & Acronyms (114)](#computer-fundamentals--acronyms-114)
   - [Computer Fundamentals & Acronyms (80)](#computer-fundamentals--acronyms-80)
@@ -11,7 +11,7 @@
 - [ICT in Society & Governance (24)](#ict-in-society--governance-24)
 - [Software Types & Classification (17)](#software-types--classification-17)
 - [Data Center Infrastructure & Power Management (10)](#data-center-infrastructure--power-management-10)
-- [Blockchain & Emerging Technologies (8)](#blockchain--emerging-technologies-8)
+- [Blockchain & Emerging Technologies (9)](#blockchain--emerging-technologies-9)
 - [Server Hardware & Enterprise Systems (5)](#server-hardware--enterprise-systems-5)
 - [Quantum Computing & Emerging Technologies (3)](#quantum-computing--emerging-technologies-3)
 - [Digital Banking & Financial Inclusion (2)](#digital-banking--financial-inclusion-2)
@@ -486,7 +486,7 @@ a) Write a funtcion using any language that calculates a person tax. b) If three
 
 10. **Explain the component of Data Center.** *[Agrani Bank Ltd. Senior Officer (IT) 2017 CMPCT 1222-1223 (ET: N/A)]*
 
-## Blockchain & Emerging Technologies (8)
+## Blockchain & Emerging Technologies (9)
 
 1. **What is Blockchain technology? How it works?** *[Combined Bank Senior Officer (IT) 17.05.2024 CMPCT 324 (ET: BIBM)]*
 
@@ -507,6 +507,8 @@ a) Write a funtcion using any language that calculates a person tax. b) If three
    ii) IoT
    iii) Big data
    iv) Robotics
+
+9. **What is Blockchain process?** *[Bangladesh Hi-Tech Park Authority (BHTPA) Assistant Programmer 01.10.2019 (ET: BUET)]*
 
 ## Server Hardware & Enterprise Systems (5)
 

@@ -1,16 +1,16 @@
 <!-- TOC START -->
-**Table of Contents** — 15 subtopics · 209 questions
+**Table of Contents** — 15 subtopics · 212 questions
 
-- [Social Engineering & Cyber Attacks (35)](#social-engineering--cyber-attacks-35)
+- [Social Engineering & Cyber Attacks (36)](#social-engineering--cyber-attacks-36)
   - [Network & Infrastructure Attacks (MITM, Spoofing, DoS/DDoS, MAC/DNS/DHCP attacks) (21)](#network--infrastructure-attacks-mitm-spoofing-dosddos-macdnsdhcp-attacks-21)
-  - [Cyber Attack Overview & Classification (10)](#cyber-attack-overview--classification-10)
+  - [Cyber Attack Overview & Classification (11)](#cyber-attack-overview--classification-11)
   - [Social Engineering Attacks (Phishing & Pharming) (4)](#social-engineering-attacks-phishing--pharming-4)
-- [Cryptography (31)](#cryptography-31)
+- [Cryptography (32)](#cryptography-32)
 - [Firewalls & Network Defense (22)](#firewalls--network-defense-22)
 - [Malware & Security Threats (21)](#malware--security-threats-21)
 - [Web Security Vulnerabilities (21)](#web-security-vulnerabilities-21)
-- [Authentication & Access Control (17)](#authentication--access-control-17)
-  - [Two-Factor / Multi-Factor Authentication (8)](#two-factor--multi-factor-authentication-8)
+- [Authentication & Access Control (18)](#authentication--access-control-18)
+  - [Two-Factor / Multi-Factor Authentication (9)](#two-factor--multi-factor-authentication-9)
   - [Digital Signatures & Certificates (7)](#digital-signatures--certificates-7)
   - [Other (LDAP, Password Protection) (2)](#other-ldap-password-protection-2)
 - [Cryptography & Network Security (14)](#cryptography--network-security-14)
@@ -31,7 +31,7 @@
 
 ---
 
-# Social Engineering & Cyber Attacks (35)
+# Social Engineering & Cyber Attacks (36)
 
 ## Network & Infrastructure Attacks (MITM, Spoofing, DoS/DDoS, MAC/DNS/DHCP attacks) (21)
 
@@ -754,7 +754,7 @@ Answer: MAC flooding is an attack that overflows a switch's CAM (MAC address) ta
     - Port security — limit MAC addresses per port with a violation action of shutdown or restrict. This is the direct fix.
     - Sticky MAC binding, 802.1X authentication, VLAN segmentation, disabling unused ports, monitoring CAM table size, and encryption so that captured traffic is unreadable.
 
-## Cyber Attack Overview & Classification (10)
+## Cyber Attack Overview & Classification (11)
 
    What DAI inspects
    ![ARP spoofing: forged ARP replies redirect a victim's traffic through the attacker](images/arp-spoofing-gfg.png)
@@ -1113,6 +1113,44 @@ Answer: Internet attacks are easiest to learn when grouped by **what the attacke
 
    *A **DoS** attack makes a service unavailable by exhausting its bandwidth, connections or CPU — SYN flood, UDP flood, HTTP flood. A **man-in-the-middle** attack keeps the service running but steals or changes what passes through it. DoS attacks confidentiality not at all and availability completely; MitM is the reverse. (Diagram: GeeksforGeeks, "Man in the Middle Attack".)*
 
+### 11. Write some name of cyber attack. *[Bangladesh Hi-Tech Park Authority (BHTPA) Assistant Programmer 01.10.2019 (ET: BUET)]*
+
+Answer: A `cyber attack` is a deliberate attempt to break into, damage or disrupt a computer, a network or the data on it. Every attack targets at least one part of the **CIA triad**: it tries to steal data (`confidentiality`), change data (`integrity`) or stop a service from working (`availability`).
+
+![Major cyber attacks with a one-line description of each: malware damages the system, phishing steals information with fake messages, ransomware locks data for money, DDoS floods with traffic, SQL injection misuses database commands, zero-day exploits an unknown weakness](images/cyber-attacks-types-gfg.webp)
+
+*Six of the most common cyber attacks and what each one does.*
+
+Some names of cyber attacks
+
+| Attack | What the attacker does |
+|---|---|
+| `Malware` attack | Installs harmful software on the victim's machine — virus, worm, trojan, spyware |
+| `Ransomware` | A kind of malware that encrypts the victim's files and demands money for the key |
+| `Phishing` | Sends a fake email, SMS or website that looks real, so the victim gives away a password or card number |
+| `DoS` (Denial of Service) | Floods one server with traffic until real users cannot reach it |
+| `DDoS` (Distributed DoS) | The same flood, but sent from thousands of hacked computers (a botnet) at once |
+| `Man-in-the-Middle` (MITM) | Secretly sits between two parties, reading or changing their messages |
+| `SQL Injection` | Types SQL code into a website's input box so the database leaks or changes data |
+| `Cross-Site Scripting` (XSS) | Plants a malicious script in a web page, which then runs in other visitors' browsers |
+| `Brute-force` attack | Tries every possible password until one works |
+| `Dictionary` attack | Tries a list of common words and leaked passwords instead of every combination |
+| `Zero-day` attack | Uses a software flaw the vendor does not know about yet, so no patch exists |
+| `Insider` threat | An employee or contractor misuses the access they legitimately have |
+
+A simple way to remember them
+```
+   Attack the PERSON    ->  phishing, social engineering
+   Attack the MACHINE   ->  malware, ransomware, zero-day
+   Attack the NETWORK   ->  DoS / DDoS, man-in-the-middle
+   Attack the WEB APP   ->  SQL injection, XSS
+   Attack the PASSWORD  ->  brute force, dictionary attack
+```
+
+Points to note
+- DoS and DDoS attack **availability**; phishing and MITM mostly attack **confidentiality**; SQL injection can attack all three.
+- In the exam, do not just list names — give one line for each, as in the table above. A bare list of ten names scores less than five names with a short explanation.
+
 ## Social Engineering Attacks (Phishing & Pharming) (4)
 
    DNS poisoning, drawn
@@ -1257,7 +1295,7 @@ Answer:
 
    *আক্রমণকারী বিশ্বাসযোগ্য প্রতিষ্ঠানের (ব্যাংক, অফিস, কুরিয়ার) ছদ্মবেশে ইমেইল বা SMS পাঠায়, তাতে থাকে নকল ওয়েবসাইটের লিংক। ব্যবহারকারী সেখানে ইউজারনেম-পাসওয়ার্ড বা কার্ডের তথ্য দিলে তা সরাসরি আক্রমণকারীর কাছে চলে যায়। ক্ষতি — অ্যাকাউন্ট দখল, আর্থিক ক্ষতি, প্রতিষ্ঠানের নেটওয়ার্কে প্রবেশ (ransomware-এর প্রথম ধাপ প্রায়ই phishing), এবং সুনামহানি। (Diagram: GeeksforGeeks, "Phishing in Cyber Security".)*
 
-# Cryptography (31)
+# Cryptography (32)
 
 ## 1. Write the differences among encryption, hashing, and digital signatures. Mention their uses in cybersecurity. *[NPCBL Sub-Assistant Engineer (Cyber Security Analyst) 11.07.2026 (ET: N/A)]*
 
@@ -2335,6 +2373,36 @@ Answer: A digital signature is a cryptographic value attached to a digital docum
    ![The digital signature process: the sender hashes the message and encrypts the hash with their private key; the receiver decrypts it with the sender's public key and compares it against a freshly computed hash](images/digital-signature-gfg.webp)
 
    *It proves three things at once. **Authentication** — only the holder of the private key could have produced it. **Integrity** — if one byte of the message changed, the fresh hash will not match. **Non-repudiation** — the sender cannot later deny signing, because nobody else has the key. That is why it has legal standing for contracts, tenders, e-filing and software distribution. (Diagram: GeeksforGeeks, "Digital Signatures".)*
+
+## 32. Write difference between symmetric and asymmetric cryptography. *[Bangladesh Hi-Tech Park Authority (BHTPA) Assistant Programmer 01.10.2019 (ET: BUET)]*
+
+Answer: In `symmetric cryptography` the **same secret key** both locks (encrypts) and unlocks (decrypts) the data. In `asymmetric cryptography` each user has a **key pair**: a `public key` that anyone may know and a `private key` that only the owner keeps. What one key locks, only the other key can unlock.
+
+![Symmetric encryption uses one shared secret key for both encryption and decryption; asymmetric encryption uses the receiver's public key to encrypt and the matching private key to decrypt](images/symmetric-vs-asymmetric-gfg.webp)
+
+*One shared key (symmetric) against a public/private key pair (asymmetric).*
+
+| Point | Symmetric | Asymmetric |
+|---|---|---|
+| Number of keys | One shared secret key | Two keys: public + private |
+| Key sharing | The secret key must be sent safely to the other side — the big problem | The public key can be shared openly; the private key never leaves its owner |
+| Speed | Very fast | Slow (heavy mathematics) |
+| Best for | Encrypting large amounts of data | Small data: exchanging keys, digital signatures |
+| Typical key length | 128 or 256 bits | 2048 bits or more (RSA) |
+| Ciphertext size | Same as or a little larger than the plaintext | Usually larger than the plaintext |
+| Security services | Confidentiality | Confidentiality, authentication and non-repudiation (digital signatures) |
+| Examples | AES, DES, 3DES, RC4, Blowfish | RSA, ECC, Diffie-Hellman, ElGamal, DSA |
+
+A simple picture
+```
+   Symmetric :  Alice --[ key K ]--> ciphertext --[ same key K ]--> Bob
+
+   Asymmetric:  Alice --[ Bob's PUBLIC key ]--> ciphertext --[ Bob's PRIVATE key ]--> Bob
+```
+
+Points to note
+- Real systems use **both**. In HTTPS, asymmetric cryptography is used once to exchange a fresh symmetric key safely, then fast symmetric encryption (AES) protects all the actual data.
+- With n people, symmetric cryptography needs n(n-1)/2 secret keys (one per pair), while asymmetric needs only n key pairs. This is why asymmetric scales better for key distribution.
 
 # Firewalls & Network Defense (22)
 
@@ -4573,9 +4641,9 @@ Answer:
 
     - Underlying principle: defence in depth plus default deny — remove everything not needed, permit only what is required, and monitor everything that remains.
 
-# Authentication & Access Control (17)
+# Authentication & Access Control (18)
 
-## Two-Factor / Multi-Factor Authentication (8)
+## Two-Factor / Multi-Factor Authentication (9)
 
 ### 1. টু-ফ্যাক্টর অথেনটিকেশন এবং ডিজিটাল সিগনেচার দিয়ে ডেটার সুরক্ষা কীভাবে করা হয়? *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CMPCT 1464 (ET: N/A)]*
 
@@ -4834,6 +4902,48 @@ Answer: Two-Factor Authentication means verifying a user's identity using two in
 
     Practical caution
     - SMS OTP is the weakest second factor, being vulnerable to SIM swap and SS7 interception. An authenticator app, push approval, or a FIDO2 hardware key provides substantially stronger protection.
+
+### 9. Real Example of two factor authentication. *[Bangladesh Hi-Tech Park Authority (BHTPA) Assistant Programmer 01.10.2019 (ET: BUET)]*
+
+Answer: `Two-factor authentication` (2FA) means you must prove who you are with **two different kinds of evidence** before you get in. The three kinds (factors) are:
+- **Something you know** — password, PIN
+- **Something you have** — bank card, mobile phone, hardware security key
+- **Something you are** — fingerprint, face
+
+The two proofs must come from **different** factors. A password plus a second password is not 2FA, because both are "something you know".
+
+Real examples of two-factor authentication
+
+| Real-life situation | Factor 1 | Factor 2 |
+|---|---|---|
+| Withdrawing money from an ATM | ATM card *(have)* | PIN *(know)* |
+| Online banking / bKash transfer | Password or PIN *(know)* | OTP sent by SMS to the registered phone *(have)* |
+| Gmail or Facebook login with 2-step verification | Password *(know)* | Code from Google Authenticator or a "Yes, it's me" prompt on the phone *(have)* |
+| Card payment on a shopping site | Card details *(have)* | OTP from the bank (3-D Secure) *(have the phone)* |
+| Office laptop or phone login | Password *(know)* | Fingerprint or face scan *(are)* |
+
+How an OTP-based login flows
+```
+   User types username + password      (factor 1: know)
+              |
+              v
+   Server checks password  --wrong-->  access denied
+              | correct
+              v
+   Server sends a 6-digit OTP to the registered phone
+              |
+              v
+   User types the OTP                  (factor 2: have)
+              |
+              v
+   OTP correct and not expired  -->  access granted
+```
+
+Why it helps: if a hacker steals your password by phishing, they still cannot log in, because they do not have your phone or your card.
+
+Points to note
+- SMS OTP is the weakest common second factor, because of SIM-swap fraud. An authenticator app or a hardware security key (FIDO2) is safer.
+- When the question asks for "real examples", the ATM card + PIN example is the classic one — always include it.
 
 ## Digital Signatures & Certificates (7)
 

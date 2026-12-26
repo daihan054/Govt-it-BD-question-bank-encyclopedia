@@ -1,16 +1,16 @@
 <!-- TOC START -->
-**Table of Contents** — 15 subtopics · 209 questions
+**Table of Contents** — 15 subtopics · 212 questions
 
-- [Social Engineering & Cyber Attacks (35)](#social-engineering--cyber-attacks-35)
+- [Social Engineering & Cyber Attacks (36)](#social-engineering--cyber-attacks-36)
   - [Network & Infrastructure Attacks (MITM, Spoofing, DoS/DDoS, MAC/DNS/DHCP attacks) (21)](#network--infrastructure-attacks-mitm-spoofing-dosddos-macdnsdhcp-attacks-21)
-  - [Cyber Attack Overview & Classification (10)](#cyber-attack-overview--classification-10)
+  - [Cyber Attack Overview & Classification (11)](#cyber-attack-overview--classification-11)
   - [Social Engineering Attacks (Phishing & Pharming) (4)](#social-engineering-attacks-phishing--pharming-4)
-- [Cryptography (31)](#cryptography-31)
+- [Cryptography (32)](#cryptography-32)
 - [Firewalls & Network Defense (22)](#firewalls--network-defense-22)
 - [Malware & Security Threats (21)](#malware--security-threats-21)
 - [Web Security Vulnerabilities (21)](#web-security-vulnerabilities-21)
-- [Authentication & Access Control (17)](#authentication--access-control-17)
-  - [Two-Factor / Multi-Factor Authentication (8)](#two-factor--multi-factor-authentication-8)
+- [Authentication & Access Control (18)](#authentication--access-control-18)
+  - [Two-Factor / Multi-Factor Authentication (9)](#two-factor--multi-factor-authentication-9)
   - [Digital Signatures & Certificates (7)](#digital-signatures--certificates-7)
   - [Other (LDAP, Password Protection) (2)](#other-ldap-password-protection-2)
 - [Cryptography & Network Security (14)](#cryptography--network-security-14)
@@ -31,7 +31,7 @@
 
 ---
 
-# Social Engineering & Cyber Attacks (35)
+# Social Engineering & Cyber Attacks (36)
 
 ## Network & Infrastructure Attacks (MITM, Spoofing, DoS/DDoS, MAC/DNS/DHCP attacks) (21)
 
@@ -77,7 +77,7 @@
 
 ### 21. What is MAC Flood in Switch? How attacker gets benefitted from it? *[BTCL Assistant Manager (Technical) 2017 CMPCT 1255 (ET: N/A)]*
 
-## Cyber Attack Overview & Classification (10)
+## Cyber Attack Overview & Classification (11)
 
 ### 1. Why is a Zero-Day Attack dangerous for ICB? Mention two reasons. *[ICB Securities Trading Company Limited Assistant Programmer 27.06.2026 debug it (ET: N/A)]*
 
@@ -99,6 +99,8 @@
 
 ### 10. Write down the name of different attack through internet. *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 CMPCT 1162 (ET: N/A)]*, *[Bangladesh Development Bank Senior Officer (IT) 2017 CMPCT 1219 (ET: N/A)]*
 
+### 11. Write some name of cyber attack. *[Bangladesh Hi-Tech Park Authority (BHTPA) Assistant Programmer 01.10.2019 (ET: BUET)]*
+
 ## Social Engineering Attacks (Phishing & Pharming) (4)
 
 ### 1. What is a phishing attack? Explain its types and discuss methods to prevent it. *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
@@ -109,7 +111,7 @@
 
 ### 4. Phishing attack এর মাধ্যমে কীভাবে attack করা হয়। উহার কারণে কি ক্ষতি হতে পারে? *[NESCO Junior Assistant Manager (ICT) 2021 CMPCT 913 (ET: BUET)]*
 
-# Cryptography (31)
+# Cryptography (32)
 
 ## 1. Write the differences among encryption, hashing, and digital signatures. Mention their uses in cybersecurity. *[NPCBL Sub-Assistant Engineer (Cyber Security Analyst) 11.07.2026 (ET: N/A)]*
 
@@ -172,6 +174,8 @@
 ## 30. What is public key encryption? Explain digital signature with example. *[ICT Ministry Assistant Programmer 2017 CMPCT 1238-1239 (ET: N/A)]*
 
 ## 31. b) What is a digital signature? And why is that important? *[Ministry of Finance Programmer 2013 CMPCT 1272 (ET: N/A)]*
+
+## 32. Write difference between symmetric and asymmetric cryptography. *[Bangladesh Hi-Tech Park Authority (BHTPA) Assistant Programmer 01.10.2019 (ET: BUET)]*
 
 # Firewalls & Network Defense (22)
 
@@ -314,9 +318,9 @@
 
 ## 21. What are the important steps to secure a web server? *[Bangladesh Bank Assistant Maintenance Engineer 2017 CMPCT 1228 (ET: N/A)]*
 
-# Authentication & Access Control (17)
+# Authentication & Access Control (18)
 
-## Two-Factor / Multi-Factor Authentication (8)
+## Two-Factor / Multi-Factor Authentication (9)
 
 ### 1. টু-ফ্যাক্টর অথেনটিকেশন এবং ডিজিটাল সিগনেচার দিয়ে ডেটার সুরক্ষা কীভাবে করা হয়? *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CMPCT 1464 (ET: N/A)]*
 
@@ -333,6 +337,8 @@
 ### 7. (খ) Authentication বলতে কি বুঝায়? Two Factor Authenticating কি? উদাহরণসহ ব্যাখ্যা করুন। *[BPSC Assistant Programmer (ICT Ministry) 2021 CMPCT 769 (ET: N/A)]*
 
 ### 8. What do you mean by two factor authentication? Explain with example. *[BTRC Assistant Director (Technical) 2019 CMPCT 1147-1148 (ET: N/A)]*
+
+### 9. Real Example of two factor authentication. *[Bangladesh Hi-Tech Park Authority (BHTPA) Assistant Programmer 01.10.2019 (ET: BUET)]*
 
 ## Digital Signatures & Certificates (7)
 

@@ -21,3 +21,6 @@ clouditbd-extract/
 
 # live-it-mcq-website app: study progress is tracked
 !live-it-mcq-website/tracker/**/*.json
+
+# to-add-in-the-repo: the bank checker used by PORTING.md is tracked
+!to-add-in-the-repo/check_bank.py

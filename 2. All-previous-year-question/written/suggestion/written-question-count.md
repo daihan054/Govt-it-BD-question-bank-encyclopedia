@@ -1,15 +1,15 @@
 # Written Question Count (Last 16 Years)
 
 Category and subcategory wise count of **previous-year questions only** from the [`written/`](../) folder. Practice questions are excluded.
-Sorted by count, highest first. Total **3552** previous-year questions.
+Sorted by count, highest first. Total **3559** previous-year questions.
 
-> Counted per CLAUDE.md RULE 1c: a question is previous-year unless every part of its `*[source]*` tag starts with `NPU PreliAna` or `Coaching Exam`. All **3552** question lines in the folder are previous-year questions — this folder holds no practice questions.
+> Counted per CLAUDE.md RULE 1c: a question is previous-year unless every part of its `*[source]*` tag starts with `NPU PreliAna` or `Coaching Exam`. All **3559** question lines in the folder are previous-year questions — this folder holds no practice questions.
 >
 > **101** questions carry no source tag yet and are counted as previous-year, because nothing marks them as practice. Tag them when you touch them.
 
 ## IT questions
 
-Total: **2965** questions.
+Total: **2972** questions.
 
 | Category | Subcategory | Questions |
 |---|---|---|
@@ -95,24 +95,13 @@ Total: **2965** questions.
 | | Process Synchronization & Concurrency | 4 |
 | | Deadlock & Concurrency Control | 2 |
 | | Linux, Shell & System Commands | 1 |
-| **Computer Fundamentals** | **— all subcategories —** | **209** |
-| | Computer Fundamentals & Acronyms | 114 |
-| | Hardware Components & BIOS (CMOS Battery) | 25 |
-| | ICT in Society & Governance | 24 |
-| | Software Types & Classification | 17 |
-| | Data Center Infrastructure & Power Management | 10 |
-| | Blockchain & Emerging Technologies | 8 |
-| | Server Hardware & Enterprise Systems | 5 |
-| | Quantum Computing & Emerging Technologies | 3 |
-| | Digital Banking & Financial Inclusion | 2 |
-| | User Interfaces (CLI vs GUI) | 1 |
-| **Computer Network Security** | **— all subcategories —** | **209** |
-| | Social Engineering & Cyber Attacks | 35 |
-| | Cryptography | 31 |
+| **Computer Network Security** | **— all subcategories —** | **212** |
+| | Social Engineering & Cyber Attacks | 36 |
+| | Cryptography | 32 |
 | | Firewalls & Network Defense | 22 |
 | | Malware & Security Threats | 21 |
 | | Web Security Vulnerabilities | 21 |
-| | Authentication & Access Control | 17 |
+| | Authentication & Access Control | 18 |
 | | Cryptography & Network Security | 14 |
 | | Security Protocols (SSL/TLS, HTTPS) | 12 |
 | | Cyber Crime & Security | 10 |
@@ -122,6 +111,17 @@ Total: **2965** questions.
 | | Cryptography & Network Security Scenarios | 3 |
 | | Email & Messaging Security (Spam, Phishing) | 3 |
 | | Buffer Overflow & Software Vulnerabilities | 1 |
+| **Computer Fundamentals** | **— all subcategories —** | **210** |
+| | Computer Fundamentals & Acronyms | 114 |
+| | Hardware Components & BIOS (CMOS Battery) | 25 |
+| | ICT in Society & Governance | 24 |
+| | Software Types & Classification | 17 |
+| | Data Center Infrastructure & Power Management | 10 |
+| | Blockchain & Emerging Technologies | 9 |
+| | Server Hardware & Enterprise Systems | 5 |
+| | Quantum Computing & Emerging Technologies | 3 |
+| | Digital Banking & Financial Inclusion | 2 |
+| | User Interfaces (CLI vs GUI) | 1 |
 | **Software Engineering** | **— all subcategories —** | **159** |
 | | SDLC Phases & Models | 48 |
 | | Software Testing & Evaluation | 42 |
@@ -207,17 +207,17 @@ Total: **2965** questions.
 | | Full Stack & Backend Web Development | 8 |
 | | CSS & Styling (Inline, Internal, External) | 4 |
 | | Web Security & Browser Same-Origin Policy (Iframe) | 2 |
-| **AI & Machine Learning** | **— all subcategories —** | **75** |
+| **AI & Machine Learning** | **— all subcategories —** | **78** |
 | | Artificial Intelligence & Machine Learning | 23 |
-| | Artificial Intelligence & Expert Systems | 9 |
+| | Artificial Intelligence & Expert Systems | 10 |
 | | Generative AI & Explainable AI (XAI) | 9 |
 | | Deep Learning & Neural Networks (ANN, CNN, RNN) | 8 |
-| | Machine Learning Paradigms (Supervised vs Unsupervised) | 6 |
+| | Machine Learning Paradigms (Supervised vs Unsupervised) | 7 |
 | | Model Evaluation & Datasets | 6 |
 | | Supervised Learning (Decision Trees) | 4 |
 | | Advanced Machine Learning & Deep Learning (RL, DL, Federated Learning) | 3 |
 | | Overfitting, Underfitting & Model Generalization | 3 |
-| | Search Algorithms (Informed vs Uninformed Search) | 2 |
+| | Search Algorithms (Informed vs Uninformed Search) | 3 |
 | | Association Rule Learning (Market Basket Analysis) | 1 |
 | | Clustering & Unsupervised Learning (K-Means, Hierarchical) | 1 |
 | **Electrical & Electronics** | **— all subcategories —** | **45** |

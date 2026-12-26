@@ -37,3 +37,12 @@ New question add hole ba delete hole of course update count files ("\1. All-prev
 
 # Rule 4 (formatting)
 "\1. All-previous-year-answer" and "\2. All-previous-year-question" folder 2tar corresponding md file er vitore new question increase hole topic/subtopic er pasher count update hobe. Then entire md file e topic gulo descending count onujayi sort hobe (mane shobcheye beshi count er topic er section upore thakbe). Similarly ekta topic er niche jodi 3 ta subtopic thake and tader modhdheo descending order e sorting hobe. I meant shobcheye beshi count er subtopic er section ta uporer dike thakbe.
+
+# Rule 5 (porting new questions from `to-add-in-the-repo/`)
+The repo root has a drop folder `to-add-in-the-repo/`. The user puts images, screenshots or md/txt files of new exam questions there.
+When the user says "to-add-in-the-repo er data port kor", "to-add-in-the-repo port kor", "port the to-add-in-the-repo data" or anything similar:
+1. Read `to-add-in-the-repo/PORTING.md` and follow it step by step. It is the full procedure.
+2. In short: read every image/md file in the folder, extract each question verbatim, detect whether it is MCQ or written, and put it into the matching subject md file and subtopic of BOTH `1. All-previous-year-answer` (`mcq-answers/` or `written-answers/`, with researched answer and explanation per Rules 2 and 2.1) and `2. All-previous-year-question` (`mcq/` or `written/`, question only). Every question keeps its exam tag `*[...]*`.
+3. Check for duplicates first (an existing identical question gets the new exam tag appended, not a second copy), then update counts, TOC and sorting (Rules 3 and 4), and verify with `python3 to-add-in-the-repo/check_bank.py` and `live-it-mcq-website/bank.py` before and after.
+4. A question whose exam name/date cannot be identified is not added; list it for the user.
+5. Report every question added, then ask before committing. After approval, ported input files are removed from the folder; `README.md`, `PORTING.md` and `check_bank.py` always stay.

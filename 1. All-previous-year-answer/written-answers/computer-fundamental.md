@@ -1,5 +1,5 @@
 <!-- TOC START -->
-**Table of Contents** — 10 subtopics · 209 questions
+**Table of Contents** — 10 subtopics · 210 questions
 
 - [Computer Fundamentals & Acronyms (114)](#computer-fundamentals--acronyms-114)
   - [Computer Fundamentals & Acronyms (80)](#computer-fundamentals--acronyms-80)
@@ -11,7 +11,7 @@
 - [ICT in Society & Governance (24)](#ict-in-society--governance-24)
 - [Software Types & Classification (17)](#software-types--classification-17)
 - [Data Center Infrastructure & Power Management (10)](#data-center-infrastructure--power-management-10)
-- [Blockchain & Emerging Technologies (8)](#blockchain--emerging-technologies-8)
+- [Blockchain & Emerging Technologies (9)](#blockchain--emerging-technologies-9)
 - [Server Hardware & Enterprise Systems (5)](#server-hardware--enterprise-systems-5)
 - [Quantum Computing & Emerging Technologies (3)](#quantum-computing--emerging-technologies-3)
 - [Digital Banking & Financial Inclusion (2)](#digital-banking--financial-inclusion-2)
@@ -6452,7 +6452,7 @@ Answer: A data centre has five component groups, each essential.
 
     - All five must be designed together. A data centre with excellent servers but single-path power is still a Tier I facility, and its availability is set by its weakest component.
 
-# Blockchain & Emerging Technologies (8)
+# Blockchain & Emerging Technologies (9)
 
 ## 1. What is Blockchain technology? How it works? *[Combined Bank Senior Officer (IT) 17.05.2024 CMPCT 324 (ET: BIBM)]*
 
@@ -6738,6 +6738,50 @@ Answer:
    - Types: industrial robots (welding, assembly), service robots, medical robots (surgical), autonomous mobile robots, humanoid robots, drones.
    - Applications: manufacturing, warehouse automation, surgery, agriculture, defence, space exploration, and hazardous environment work.
    - It increasingly overlaps with AI: an AI-driven robot learns from experience instead of only following a fixed program.
+
+## 9. What is Blockchain process? *[Bangladesh Hi-Tech Park Authority (BHTPA) Assistant Programmer 01.10.2019 (ET: BUET)]*
+
+Answer: A `blockchain` is a shared digital record book (a `distributed ledger`) made of `blocks` that are linked one after another like a chain. A copy of the whole chain is kept by many computers (`nodes`), so no single person controls it. The **blockchain process** is the set of steps by which a new transaction gets into that chain.
+
+![A blockchain drawn as a sequence of blocks, each holding its data, its own hash and the hash of the previous block, so the blocks are linked in order](images/blockchain-chain-gfg.png)
+
+*Every block stores the hash of the block before it — that is what turns separate blocks into a chain.*
+
+What each block contains
+- **Data** — the transactions, e.g. who sent how much to whom.
+- **Hash** — a unique fingerprint of the block, calculated from its contents.
+- **Hash of the previous block** — the link to the block before it.
+- A **timestamp** (and, in Bitcoin, a nonce used for mining).
+The very first block has no previous block and is called the `genesis block`.
+
+The blockchain process, step by step
+```
+   1) A user requests a transaction      (Rahim sends 1 coin to Karim)
+              |
+              v
+   2) It is broadcast to all nodes of the peer-to-peer network
+              |
+              v
+   3) Nodes VALIDATE it (signature, enough balance) and agree on it
+      using a consensus method  (Proof of Work / Proof of Stake)
+              |
+              v
+   4) Valid transactions are grouped into a NEW BLOCK
+              |
+              v
+   5) The block gets its hash and stores the previous block's hash,
+      then it is added to the chain on every node
+              |
+              v
+   6) The transaction is complete and can no longer be changed
+```
+
+Why it cannot be tampered with
+If someone changes the data in Block 2, the hash of Block 2 changes. Block 3 still holds the **old** hash of Block 2, so the link breaks and Block 3 and every block after it become invalid. The attacker would have to redo all later blocks on most of the network's computers at the same time, which is practically impossible.
+
+Points to note
+- Key properties: decentralised, transparent, immutable (cannot be edited), secured by cryptography.
+- Uses: cryptocurrency (Bitcoin), supply-chain tracking, land records, cross-border payments, smart contracts.
 
 # Server Hardware & Enterprise Systems (5)
 

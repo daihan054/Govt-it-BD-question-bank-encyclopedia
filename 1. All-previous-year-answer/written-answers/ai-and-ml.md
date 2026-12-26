@@ -1,5 +1,5 @@
 <!-- TOC START -->
-**Table of Contents** — 12 subtopics · 75 questions
+**Table of Contents** — 12 subtopics · 78 questions
 
 - [Artificial Intelligence & Machine Learning (23)](#artificial-intelligence--machine-learning-23)
   - [Cybersecurity & Information Security (6)](#cybersecurity--information-security-6)
@@ -11,15 +11,15 @@
   - [Database Concepts (1)](#database-concepts-1)
   - [General Knowledge & Trivia (1)](#general-knowledge--trivia-1)
   - [Digital Communication & Modulation (1)](#digital-communication--modulation-1)
-- [Artificial Intelligence & Expert Systems (9)](#artificial-intelligence--expert-systems-9)
+- [Artificial Intelligence & Expert Systems (10)](#artificial-intelligence--expert-systems-10)
 - [Generative AI & Explainable AI (XAI) (9)](#generative-ai--explainable-ai-xai-9)
 - [Deep Learning & Neural Networks (ANN, CNN, RNN) (8)](#deep-learning--neural-networks-ann-cnn-rnn-8)
-- [Machine Learning Paradigms (Supervised vs Unsupervised) (6)](#machine-learning-paradigms-supervised-vs-unsupervised-6)
+- [Machine Learning Paradigms (Supervised vs Unsupervised) (7)](#machine-learning-paradigms-supervised-vs-unsupervised-7)
 - [Model Evaluation & Datasets (6)](#model-evaluation--datasets-6)
 - [Supervised Learning (Decision Trees) (4)](#supervised-learning-decision-trees-4)
 - [Advanced Machine Learning & Deep Learning (RL, DL, Federated Learning) (3)](#advanced-machine-learning--deep-learning-rl-dl-federated-learning-3)
 - [Overfitting, Underfitting & Model Generalization (3)](#overfitting-underfitting--model-generalization-3)
-- [Search Algorithms (Informed vs Uninformed Search) (2)](#search-algorithms-informed-vs-uninformed-search-2)
+- [Search Algorithms (Informed vs Uninformed Search) (3)](#search-algorithms-informed-vs-uninformed-search-3)
 - [Association Rule Learning (Market Basket Analysis) (1)](#association-rule-learning-market-basket-analysis-1)
 - [Clustering & Unsupervised Learning (K-Means, Hierarchical) (1)](#clustering--unsupervised-learning-k-means-hierarchical-1)
 
@@ -1220,7 +1220,7 @@
     - The catch is in the *symbol* error rate, not the bit error rate. QPSK's four points sit closer together, so symbol errors are twice as likely. The **bit** error rate stays equal only because of `Gray coding` — neighbouring constellation points differ by just one bit, so a typical symbol mistake costs only one wrong bit.
     - Going further to 8-PSK or 16-QAM packs more bits into each symbol but needs a higher Eb/N0 for the same BER. This is the permanent trade-off in digital modulation: **bandwidth efficiency versus power efficiency.**
 
-# Artificial Intelligence & Expert Systems (9)
+# Artificial Intelligence & Expert Systems (10)
 
 ## 1. What is Natural Language Processing (NLP)? Discuss its major techniques and applications. *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
 
@@ -1547,6 +1547,40 @@ Answer: **Alan Turing.**
 
    Points to note
    - Keep the two titles separate: **Alan Turing is the Father of Computer Science**, while **John McCarthy is the Father of Artificial Intelligence**. Exam questions often pair the two names to see if the candidate confuses them.
+
+## 10. What is First Order logic? *[Bangladesh Hi-Tech Park Authority (BHTPA) Assistant Programmer 01.10.2019 (ET: BUET)]*
+
+Answer: `First-order logic` (FOL) is a formal language used in AI to represent knowledge about **objects**, their **properties** and the **relations** between them, and to reason with that knowledge. It is also called `predicate logic` or `first-order predicate calculus`.
+
+Why it is needed
+`Propositional logic` treats a whole sentence as one true/false symbol (P = "Rahim is a student"). It cannot look inside the sentence or say "all" or "some". FOL breaks a sentence into a **predicate** and its **subject**, and adds quantifiers, so it can express general rules.
+
+Building blocks of FOL
+
+| Element | Meaning | Example |
+|---|---|---|
+| Constant | A fixed object | `Rahim`, `Dhaka` |
+| Variable | Any object | `x`, `y` |
+| Predicate | A property or relation; true or false | `Student(Rahim)`, `Likes(Rahim, Cricket)` |
+| Function | Maps objects to an object | `FatherOf(Rahim)` |
+| Connectives | Combine sentences | ¬ (not), ∧ (and), ∨ (or), → (implies), ↔ (if and only if) |
+| Universal quantifier ∀ | "for all" | ∀x |
+| Existential quantifier ∃ | "there exists at least one" | ∃x |
+
+Translating English into FOL
+```
+   "Rahim is a student"           Student(Rahim)
+   "All students are human"       ∀x ( Student(x) → Human(x) )
+   "Some student likes cricket"   ∃x ( Student(x) ∧ Likes(x, Cricket) )
+
+   From the first two sentences we can infer:   Human(Rahim)
+```
+
+Why it is called "first-order": its variables stand only for **objects** (people, cities, numbers). It cannot quantify over predicates themselves — that needs higher-order logic.
+
+Points to note
+- With ∀ use → ("all students are human"); with ∃ use ∧ ("some student likes cricket"). Swapping them is the most common mistake.
+- FOL is used in expert systems, theorem proving, knowledge bases and natural language understanding.
 
 # Generative AI & Explainable AI (XAI) (9)
 
@@ -2211,7 +2245,7 @@ Answer: An `Artificial Neural Network` is a model made of interconnected artific
 
    *The **input layer** does no computation — it only passes the features in. Each **hidden** neuron computes a weighted sum of its inputs, adds a bias and applies an activation function. The **output layer** shapes the result: one neuron with sigmoid for binary classification, n neurons with softmax for n classes, one linear neuron for regression. (Diagram: GeeksforGeeks, "Artificial Neural Networks".)*
 
-# Machine Learning Paradigms (Supervised vs Unsupervised) (6)
+# Machine Learning Paradigms (Supervised vs Unsupervised) (7)
 
 ## 1. (b) What is the difference between supervised and unsupervised learning? Explain with examples. *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 CMPCT 887 (ET: N/A)], [SGFL Assistant General Engineer 2021 CMPCT 936 (ET: BUET)], [DPDC Junior Assistant Manager (JAM) 27.06.2025 CMPCT 1440 (ET: BUET)]*
 
@@ -2442,6 +2476,41 @@ Answer: `Machine learning` is a branch of Artificial Intelligence in which syste
    ![Machine learning branching into supervised, unsupervised and reinforcement learning with their typical tasks](images/ml-types-gfg.webp)
 
    *Three applications worth naming: **spam filtering** (supervised classification), **customer segmentation** (unsupervised clustering) and **game playing or robot control** (reinforcement learning). (Diagram: GeeksforGeeks, "Types of Machine Learning".)*
+
+## 7. Write five name of supervised machine learning algorithm. *[Bangladesh Hi-Tech Park Authority (BHTPA) Assistant Programmer 01.10.2019 (ET: BUET)]*
+
+Answer: `Supervised learning` trains a model on **labeled data** — every training example already comes with the correct answer (the label). The model learns the link between input and label, then predicts the label for new data. Five supervised machine learning algorithms are:
+
+| Algorithm | Task | Idea in one line |
+|---|---|---|
+| `Linear Regression` | Regression (predicts a number) | Fits a straight line through the data, e.g. predict house price from its size |
+| `Logistic Regression` | Classification (predicts a class) | Gives the probability of yes/no, e.g. spam or not spam |
+| `Decision Tree` | Both | Asks a chain of yes/no questions about the features until it reaches an answer |
+| `Support Vector Machine` (SVM) | Mostly classification | Draws the widest possible boundary that separates the classes |
+| `K-Nearest Neighbours` (KNN) | Both | Looks at the k closest labeled examples and takes their majority answer |
+
+Other supervised algorithms you can also name: `Naive Bayes`, `Random Forest`, and neural networks when they are trained on labeled data.
+
+![Types of machine learning: supervised learning splits into classification and regression, unsupervised learning into clustering, dimension reduction and association rule learning, plus reinforcement learning](images/ml-types-gfg.webp)
+
+*Supervised learning is the branch that learns from labeled examples; its two tasks are classification and regression.*
+
+How supervised learning works
+```
+   Training data (input + correct label)
+        size=1200 sqft  ->  price = 60 lakh
+        size=1500 sqft  ->  price = 75 lakh
+                 |
+                 v
+        algorithm learns the pattern
+                 |
+                 v
+   New input: size=1350 sqft  ->  model predicts price ~ 67 lakh
+```
+
+Points to note
+- `Classification` predicts a category (spam / not spam); `regression` predicts a number (price, temperature).
+- Do not mix up **KNN** and **K-Means**. KNN (K-Nearest Neighbours) is **supervised**. K-Means is a **clustering** algorithm and is **unsupervised**, because it groups data that has no labels. Some guide books list K-Means as supervised and KNN as unsupervised — that is wrong.
 
 # Model Evaluation & Datasets (6)
 
@@ -3172,7 +3241,7 @@ Answer: Training a model too much causes overfitting, and training it too little
 
    *Train too long on one dataset and the model stops learning the **pattern** and starts memorising the **noise**. Training accuracy keeps climbing while validation accuracy turns and falls — the classic signature of overfitting. (Diagram: GeeksforGeeks, "Underfitting and Overfitting in Machine Learning".)*
 
-# Search Algorithms (Informed vs Uninformed Search) (2)
+# Search Algorithms (Informed vs Uninformed Search) (3)
 
 ## 1. Write down the difference between informed and uninformed search algorithm. *[DPDC Junior Assistant Manager (JAM) 27.06.2025 CMPCT 1440 (ET: BUET)]*
 
@@ -3269,6 +3338,51 @@ Answer: `Minimax` is the standard game-tree search. Two players take turns: the 
    - Pruning **never changes the answer**. It only avoids work that could not have affected it. This is why it is a pure win — there is no accuracy traded away for the speed.
    - How much it saves depends on `move ordering`. If the best moves are examined first, far more branches can be cut. This is why real chess engines spend effort ordering moves before searching.
    - The deeper search it allows is the real benefit: a chess program that can look two or three moves further ahead in the same time plays noticeably better.
+
+## 3. What is A * algorithm? *[Bangladesh Hi-Tech Park Authority (BHTPA) Assistant Programmer 01.10.2019 (ET: BUET)]*
+
+Answer: `A*` (pronounced "A-star") is an **informed (heuristic) search algorithm** that finds the **cheapest path** from a start node to a goal node in a graph. It was published in 1968 by Hart, Nilsson and Raphael. It is used in GPS route finding, game characters' path finding and robot navigation.
+
+A* gives every node a score and always expands the node with the **lowest score first**:
+
+```
+   f(n) = g(n) + h(n)
+
+   g(n) = real cost already spent to reach n from the start
+   h(n) = heuristic: an ESTIMATE of the cost still left from n to the goal
+   f(n) = estimated total cost of the cheapest path that goes through n
+```
+
+How it works
+- Put the start node in the `open list` (a priority queue ordered by f).
+- Take out the node with the smallest f. If it is the goal, stop — the path is found.
+- Otherwise move it to the `closed list` and work out g, h and f for each neighbour. If a neighbour is reached by a cheaper path than before, update its g and f and remember its parent.
+- Repeat until the goal comes out of the open list. Follow the parent links back to get the path.
+
+Worked example (start P, goal T)
+```
+   Edges : P->Q 1, P->R 4, Q->R 2, Q->S 5, Q->T 12, R->S 2, S->T 3
+   h     : P=7, Q=6, R=2, S=1, T=0
+
+   Expand P : Q f=1+6=7,  R f=4+2=6
+   Expand R : S f=(4+2)+1=7
+   Expand Q : R f=(1+2)+2=5   (cheaper path to R found, update)
+              T f=13+0=13
+   Expand R : S f=(1+2+2)+1=6 (cheaper path to S found, update)
+   Expand S : T f=(5+3)+0=8   (cheaper than 13, update)
+   Expand T : goal reached
+
+   Path = P -> Q -> R -> S -> T,  cost = 1+2+2+3 = 8
+```
+
+Properties
+- **Complete:** it always finds a path if one exists (finite graph, non-negative costs).
+- **Optimal:** it finds the cheapest path if the heuristic is `admissible` — it never overestimates the real remaining cost.
+- **Drawback:** it keeps every generated node in memory, so memory use can become very large.
+
+Points to note
+- If h(n) = 0 for every node, A* becomes **Dijkstra's algorithm**. If only h(n) is used (no g), it becomes **Greedy Best-First Search**, which is faster but not always optimal.
+- A good heuristic makes A* fast; a heuristic that overestimates can make it return a path that is not the cheapest.
 
 # Association Rule Learning (Market Basket Analysis) (1)
 
