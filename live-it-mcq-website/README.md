@@ -54,8 +54,9 @@ Linux, or from any terminal: `python3 serve.py`. It works offline.
 3,527 previous-year written questions, each with a model answer. A written answer cannot be auto-marked, so
 the app makes you attempt it first and then grade yourself honestly — that grade is what schedules the revision.
 
-- **Practice** — one question at a time: read it, jot your points (or write on paper), reveal the model answer,
-  then pick পারিনি / আংশিক / ভালো পেরেছি. পারিনি returns in 1 day, আংশিক in 3, ভালো in 7 then 21, then it is done.
+- **Practice** — a topic or subtopic page lists all its questions, 20 a page, like the MCQ list. Under each
+  question a collapsible "উত্তর লিখুন ও দেখুন" block holds the draft box and the model answer: read it, jot your
+  points (or write on paper), reveal the model answer, then pick পারিনি / আংশিক / ভালো পেরেছি. পারিনি returns in 1 day, আংশিক in 3, ভালো in 7 then 21, then it is done.
 - **Written exam** — daily (5 questions, 45 min), half (8 / 90 min), full (10 / 3 h, 2 of them general).
   The paper has a timer and a print button; you write on paper, then mark each answer against the model one.
   The result gives the score, the topic breakdown and every grade.

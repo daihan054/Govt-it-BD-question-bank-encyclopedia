@@ -15,6 +15,7 @@ import { progressStore, useProgress } from '@/state/store';
 import { ALL_SUBS, NO_ANSWER, useAllWritten, useFrozen, useWrittenByIds, useWrittenIds, useWrittenProg } from './data';
 import { AskedPill, Expl, QBox, QHead } from './ui';
 import { WMarkdown } from './WMarkdown';
+import { WrittenList } from './WrittenList';
 import { WrittenPractice } from './WrittenPractice';
 
 const subLabel = (sub: string | undefined) => (sub && sub !== ALL_SUBS ? sub : 'সব প্রশ্ন');
@@ -27,12 +28,12 @@ function useTopicList(topic: string, sub: string | undefined): WrittenQuestion[]
   return useMemo(() => (known ? data?.filter(subFilter(sub)) : index ? [] : undefined), [known, data, index, sub]);
 }
 
-/* app.js writtenTopic(topic, sub): '' (here '*') means every question of the topic */
+/* app.js writtenTopic(topic, sub): '' (here '*') means every question of the topic; shown as one list (WrittenList) */
 export function WrittenTopicPractice({ topic, sub }: { topic: string; sub: string }) {
   const list = useTopicList(topic, sub);
   const frozen = useFrozen(topic + '\u0000' + sub, !!list, () => list as WrittenQuestion[]);
   const title = `${tn(topic)} — ${subLabel(sub)}`;
-  return <WrittenPractice key={topic + '\u0000' + sub} title={title} list={frozen} />;
+  return <WrittenList key={topic + '\u0000' + sub} title={title} list={frozen} />;
 }
 
 /* /wdue and /wweak: questions picked from the grades, loading only their topics */
