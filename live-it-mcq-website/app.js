@@ -935,8 +935,10 @@ function routineScreen() {
 }
 /* ---------- video course: the class videos in order, with per-class progress ---------- */
 const VIDEO_BASE = '';   // public folder of the hosted videos (class-01.mp4 …); empty: YouTube, else Google Drive
-const YT_IDS = {};       // class number -> id of its unlisted YouTube video; a class without one plays from Google Drive
-let ytApi = null;
+const YT_IDS = { 1: 'N2sw4fj-ALE', 2: 'a6P5WuT8e80', 3: '74S3Z4pgPvY', 4: 'PFFstCTAWuI', 5: 'gSKbc5Gc0to', 6: 'ym4KNIkLVQE', 7: '28lYraq7xYU', 8: 'e_nbOayV2KY', 9: 'NcKNdSk6o9M', 10: 'bjVhsZ-4ji4', 11: '5A5ldpZAUwE', 12: 'hebrSBcjHdM', 13: 'UbQLqK2IGe8', 14: 'buzuaM9UYyc', 15: 'VboVWu3DrVw', 16: 'Jp84qB2PAWc', 17: '_ScegtYEkoQ', 18: 'bsb6ZpKcRcw', 19: 'uTUQEsJ4o9M', 20: 'BxU9EXI5-wU' };       // class number -> id of its unlisted YouTube video; a class without one plays from Google Drive
+let ytApi = null, ytRecord = null;   // ytRecord: saves the playing YouTube class's position right away
+window.addEventListener('pagehide', () => ytRecord && ytRecord(true));
+document.addEventListener('visibilitychange', () => document.visibilityState === 'hidden' && ytRecord && ytRecord(true));
 const loadYtApi = () => ytApi || (ytApi = new Promise(ok => {
   window.onYouTubeIframeAPIReady = () => ok(window.YT);
   const s = document.createElement('script');
@@ -985,7 +987,7 @@ function courseScreen(n) {
   const side = courseSections().map(sec => {
     const d = sec.list.filter(l => cstat(l.v).done).length;
     return `<details ${sec.list.includes(cur) ? 'open' : ''}><summary><b>${esc(sec.name)}</b><small>${d}/${sec.list.length}</small></summary>${sec.list.map(l => {
-      const s = cstat(l.v), p = s.d ? Math.min(100, Math.round((s.t || 0) / s.d * 100)) : 0;
+      const s = cstat(l.v), p = s.d ? Math.min(99, Math.round((s.t || 0) / s.d * 100)) : 0;   // an unfinished class never reads 100%
       return `<a class="citem ${l === cur ? 'on' : ''} ${s.done ? 'done' : ''}" href="#/course/${l.v}"><span class="ctick">${s.done ? '✓' : ''}</span>
         <span><b>Class ${l.v}</b> · ${esc(l.video)}${!s.done && p ? `<small>${p}% দেখা হয়েছে</small>` : ''}</span></a>`;
     }).join('')}</details>`;
@@ -1022,27 +1024,30 @@ function courseScreen(n) {
   vid.addEventListener('ended', () => { markClass(cur.v, { done: true, t: 0 }); saveCourse(true); courseScreen(cur.v); });
 }
 function youtubeProgress(cur) {
-  const box = `ytp-${cur.v}`;
+  const el = document.getElementById(`ytp-${cur.v}`);   // this render's box: a later render of the page replaces it
   loadYtApi().then(YT => {
-    if (!document.getElementById(box)) return;
+    if (!el || !el.isConnected) return;
     const s = cstat(cur.v);
-    let timer = null;
-    const record = () => {
-      if (!document.getElementById(box)) return clearInterval(timer);
-      const t = p.getCurrentTime() || 0, d = p.getDuration() || 0;
+    let timer = null, yp = null;   // the player's methods exist only once it is ready
+    const record = now => {
+      if (!yp || !yp.getIframe().isConnected) { if (ytRecord === record) ytRecord = null; return clearInterval(timer); }
+      const t = yp.getCurrentTime() || 0, d = yp.getDuration() || 0;
       if (!d) return;
       markClass(cur.v, { t: Math.round(t), d: Math.round(d), done: !!(cstat(cur.v).done || t >= d * 0.9) });
-      saveCourse();
+      saveCourse(now);
     };
-    const p = new YT.Player(box, {
+    ytRecord = record;
+    new YT.Player(el, {
       videoId: YT_IDS[cur.v],
       playerVars: { rel: 0, modestbranding: 1, playsinline: 1, start: s.t && !s.done ? Math.max(0, s.t - 5) : 0 },
       events: {
+        onReady: e => { yp = e.target; },
         onStateChange: e => {
-          if (e.data === YT.PlayerState.PLAYING && !timer) timer = setInterval(record, 10000);
-          if (e.data === YT.PlayerState.PAUSED) record();
+          if (!yp) return;
+          if (e.data === YT.PlayerState.PLAYING && !timer) timer = setInterval(record, 30000);
+          if (e.data === YT.PlayerState.PAUSED) record(true);
           if (e.data === YT.PlayerState.ENDED) {
-            clearInterval(timer);
+            clearInterval(timer); ytRecord = null;
             markClass(cur.v, { done: true, t: 0 }); saveCourse(true); courseScreen(cur.v);
           }
         },
