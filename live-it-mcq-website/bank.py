@@ -136,6 +136,15 @@ def parse_file(path, source):
         first = first.strip()
         if first.startswith("**"):
             first = first[2:].replace("**", "", 1) if first.count("**") % 2 == 0 else first[2:]
+        # the <details><summary><b>Explanation</b></summary><blockquote> … </blockquote></details> block is set apart
+        # first, so an "Answer: …" line inside it is never taken for the question's answer line
+        inside, details = False, None
+        for i, line in enumerate(body):
+            if line.lstrip().startswith("```"):
+                inside = not inside
+            elif not inside and line.strip() == "<details>":
+                details, body = body[i:], body[:i]
+                break
         inside, answer_at = False, None
         for i, line in enumerate(body):
             if line.lstrip().startswith("```"):
@@ -144,10 +153,12 @@ def parse_file(path, source):
                 answer_at = i
                 break
         if answer_at is None:
-            return
+            if details is None:
+                return
+            answer_at = len(body)             # no answer: line; the answer is written in the question ("**Ans:** …")
         question_lines, options = split_options(body[:answer_at])
         text = clean([first] + [strip_indent(l) for l in question_lines])
-        answer_text = ANSWER.match(body[answer_at]).group(1).strip().rstrip("*").strip()
+        answer_text = ANSWER.match(body[answer_at]).group(1).strip().rstrip("*").strip() if answer_at < len(body) else ""
         rest = body[answer_at + 1:]
         explanation = []
         for i, line in enumerate(rest):
@@ -155,6 +166,11 @@ def parse_file(path, source):
             if m:
                 explanation = [m.group(1)] + [strip_indent(l) for l in rest[i + 1:]]
                 break
+        if not explanation and details:
+            start = next((j for j, l in enumerate(details) if l.strip() == "<blockquote>"), None)
+            if start is not None:
+                end = next((j for j in range(start + 1, len(details)) if details[j].strip() == "</blockquote>"), len(details))
+                explanation = [strip_indent(l) for l in details[start + 1:end]]
         while explanation and explanation[-1].strip() in ("", "---"):
             explanation.pop()
         answer = None
@@ -164,10 +180,12 @@ def parse_file(path, source):
             if pos is not None and pos < len(options) and not re.search(r"none of the (printed|given)", answer_text, re.I):
                 answer = pos
         if not options:                      # answer written inside the question: hide it
-            m = re.search(r"\n?\s*\**\bAns(?:wer)?\b\**\s*:\**", text)
+            m = re.search(r"\n?\s*\**(?:\bAns(?:wer)?\b|উত্তর)\**\s*[:ঃ]\**", text)
             if m:
+                ans = text[m.end():].strip(" *\n")
                 if not explanation:
-                    explanation = [text[m.end():].strip(" *\n")]
+                    explanation = [ans]
+                answer_text = answer_text or ans
                 text = text[:m.start()].rstrip(" *\n")
         names = exam_names(tag)
         questions.append({
