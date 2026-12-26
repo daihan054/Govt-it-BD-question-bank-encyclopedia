@@ -9,6 +9,12 @@ test('old hash links become real paths', () => {
   assert.equal(pathFromLegacyHash('#/topic/database'), '/topic/database');
   assert.equal(pathFromLegacyHash('#/topic/database/SQL%20Commands'), '/topic/database/SQL%20Commands');
   assert.equal(pathFromLegacyHash('#/topic/database/'), '/topic/database/all');
+  assert.equal(pathFromLegacyHash('#/w/database/'), '/w/database/*');
+  assert.equal(pathFromLegacyHash('#/w/database'), '/w/database');
+  assert.equal(pathFromLegacyHash('#/w/database/SQL%20Queries'), '/w/database/SQL%20Queries');
+  assert.equal(pathFromLegacyHash('#/wread/database/'), '/wread/database/*');
+  assert.equal(pathFromLegacyHash('#/wread/database//2'), '/wread/database/*/2');
+  assert.equal(pathFromLegacyHash('#/wread/database/Joins/2'), '/wread/database/Joins/2');
   assert.equal(pathFromLegacyHash(''), null);
   assert.equal(pathFromLegacyHash('#section'), null);
 });

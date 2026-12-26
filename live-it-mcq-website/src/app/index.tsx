@@ -127,7 +127,7 @@ export default function Home() {
       <Grid>
         <Tile href="/wexam/daily" title="দৈনিক Written পরীক্ষা" note="৫টি IT প্রশ্ন · ৪৫ মিনিট · খাতায় লিখে নিজে নম্বর" />
         {now && now.topic
-          ? <Tile href={`/w/${now.topic}` as never} title="আজকের written practice" note={tn(now.topic)} />
+          ? <Tile href={`/w/${now.topic}/*` as never} title="আজকের written practice" note={tn(now.topic)} />
           : <Tile href="/wsubjects" title="Written practice" note="topic ধরে" />}
         <Tile href="/wdue" title="Written revision" note={wdue + ' টি আজ'} />
         <Tile href="/written" title="সব Written" note={index.written.count + ' টি প্রশ্ন ও মডেল উত্তর'} />
