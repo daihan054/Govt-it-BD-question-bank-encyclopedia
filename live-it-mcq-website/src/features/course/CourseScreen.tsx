@@ -23,6 +23,13 @@ if (typeof window !== 'undefined') loadLessons();
 
 const href = (v: number) => `/course/${v}` as Href;
 
+function toggleClass(v: number) {
+  const s = progressStore.getState();
+  const now = !cstat(s.course, v).done;
+  s.markClass(v, now ? { done: true } : { done: false, t: 0 });
+  s.saveCourse(true);
+}
+
 function Section({ name, list, cur, initiallyOpen }: { name: string; list: Lesson[]; cur: Lesson; initiallyOpen: boolean }) {
   const [open, setOpen] = useState(initiallyOpen);
   const course = useProgress(s => s.course);
@@ -39,7 +46,9 @@ function Section({ name, list, cur, initiallyOpen }: { name: string; list: Lesso
         return (
           <CourseItem key={l.v} href={href(l.v as number)} on={l === cur} done={!!s.done} testID={l === cur ? 'citem-on' : 'citem'}
             title={<><B>Class {l.v}</B> · {l.video}</>}
-            note={!s.done && p ? `${p}% দেখা হয়েছে` : undefined} />
+            onToggle={() => toggleClass(l.v as number)}
+            toggleLabel={`Class ${l.v} ${s.done ? 'সম্পন্ন' : 'সম্পন্ন হয়নি'}`}
+            note={!s.done && p ? `${p}% দেখা হয়েছে` : undefined} pct={!s.done && p ? p : undefined} />
         );
       })}
     </View>
