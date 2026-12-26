@@ -2,7 +2,7 @@ import '../global.css';
 import '@/components/motion.css';
 import { NotoSansBengali_400Regular, NotoSansBengali_700Bold, useFonts } from '@expo-google-fonts/noto-sans-bengali';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
-import { Slot, useRouter } from 'expo-router';
+import { Slot, usePathname, useRouter } from 'expo-router';
 import * as SplashScreen from 'expo-splash-screen';
 import { useColorScheme } from 'nativewind';
 import { useEffect, useState } from 'react';
@@ -33,6 +33,9 @@ function Shell() {
   const { colorScheme, setColorScheme } = useColorScheme();
   const drawer = useSettingsDrawer();
   const router = useRouter();
+  const pathname = usePathname();
+  const closeDrawer = drawer.close;
+  useEffect(() => { closeDrawer(); }, [pathname, closeDrawer]);
   const sync = useSync();
 
   useEffect(() => {
