@@ -1,0 +1,12 @@
+import { Text, View } from 'react-native';
+
+export default function Home() {
+  return (
+    <View className="rounded-xl border border-line bg-card p-4">
+      <Text className="font-bn text-xl font-bold text-ink">নতুন সংস্করণ তৈরি হচ্ছে</Text>
+      <Text className="mt-1.5 font-bn text-sm text-mut">
+        এটা সাইটের নতুন সংস্করণের প্রথম ধাপ। পুরনো সাইট আগের ঠিকানাতেই চালু আছে।
+      </Text>
+    </View>
+  );
+}

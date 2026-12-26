@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "EXAM Live MCQ",
+    "slug": "live-it-mcq-website",
+    "scheme": "livemcq",
+    "version": "1.0.0",
+    "userInterfaceStyle": "automatic",
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./public/favicon.png"
+    },
+    "experiments": {
+      "baseUrl": "/Govt-it-BD-question-bank-encyclopedia/next",
+      "typedRoutes": false
+    },
+    "plugins": [
+      "expo-router",
+      "expo-status-bar",
+      "expo-font",
+      "expo-splash-screen",
+      "expo-image"
+    ]
+  }
+}

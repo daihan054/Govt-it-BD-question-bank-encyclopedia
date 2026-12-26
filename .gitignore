@@ -24,3 +24,10 @@ clouditbd-extract/
 
 # to-add-in-the-repo: the bank checker used by PORTING.md is tracked
 !to-add-in-the-repo/check_bank.py
+
+# live-it-mcq-website new (Expo) app: installed packages and build output stay out of git
+live-it-mcq-website/node_modules/
+live-it-mcq-website/.expo/
+live-it-mcq-website/dist/
+live-it-mcq-website/expo-env.d.ts
+live-it-mcq-website/public/data/
