@@ -1,0 +1,144 @@
+import { useEffect, useRef, useState } from 'react';
+import type { ScrollViewInstance } from 'react-native';
+import { View } from 'react-native';
+import { Button } from '@/components/Button';
+import { Card } from '@/components/Card';
+import { TextArea } from '@/components/Input';
+import { Page } from '@/components/Page';
+import { Pill } from '@/components/Pill';
+import { ProgressBar } from '@/components/ProgressBar';
+import { Row } from '@/components/Row';
+import { SkeletonCard } from '@/components/Skeleton';
+import { Star } from '@/components/Star';
+import { Heading, Muted, Txt } from '@/components/Txt';
+import type { WrittenQuestion } from '@/data/types';
+import { tn } from '@/lib/bn';
+import { GRADES } from '@/lib/written';
+import type { Grade } from '@/state/types';
+import { progressStore, useProgress } from '@/state/store';
+import { modelAnswer, useWrittenProg } from './data';
+import { AskedPill, Expl, QBox, QHead } from './ui';
+import { WMarkdown } from './WMarkdown';
+
+/* app.js writtenPractice(): one question at a time, attempt first, then the model answer and a self-grade. */
+export function WrittenPractice({ title, list }: { title: string; list: WrittenQuestion[] | undefined }) {
+  const [index, setIndex] = useState(0);
+  const [finished, setFinished] = useState(false);
+  const [busy, setBusy] = useState(false);
+  const [model, setModel] = useState<{ id: string; text: string } | null>(null);
+  const scroll = useRef<ScrollViewInstance>(null);
+  const prog = useWrittenProg();
+  const marked = useProgress(s => s.bookmarks);
+  const drafts = useProgress(s => s.drafts);
+  const current = useRef<string | null>(null);
+
+  const n = list?.length ?? 0;
+  const i = Math.max(0, Math.min(index, n - 1));
+  const q = list && n ? list[i] : undefined;
+  current.current = q?.id ?? null;
+
+  useEffect(() => {
+    scroll.current?.scrollTo({ y: 0, animated: false });
+  }, [i, finished]);
+
+  if (!list) {
+    return (
+      <Page>
+        <Heading className="block">{title}</Heading>
+        <SkeletonCard options={0} />
+      </Page>
+    );
+  }
+  if (!q) {
+    return (
+      <Page>
+        <Heading className="block">{title}</Heading>
+        <Muted className="block">এখানে কোনো প্রশ্ন নেই।</Muted>
+      </Page>
+    );
+  }
+  if (finished) {
+    return (
+      <Page scrollRef={scroll}>
+        <Card testID="wdone">
+          <Heading>এই তালিকা শেষ 🎉</Heading>
+          <Txt>যেগুলো পারেননি সেগুলো নির্দিষ্ট দিনে revision-এ ফিরে আসবে।</Txt>
+          <Button variant="primary" href="/written">Written হোম</Button>
+        </Card>
+      </Page>
+    );
+  }
+
+  const h = prog.get(q.id);
+  const goTo = (k: number) => {
+    setModel(null);
+    setBusy(false);
+    setIndex(Math.max(0, Math.min(k, n - 1)));
+  };
+  const show = async () => {
+    setBusy(true);
+    const id = q.id;
+    const text = await modelAnswer(q);
+    if (current.current === id) setModel({ id, text });
+  };
+  const grade = (g: Grade) => {
+    progressStore.getState().gradeWritten(q.id, g);
+    if (i + 1 < n) goTo(i + 1);
+    else setFinished(true);
+  };
+  const shown = model && model.id === q.id ? model.text : null;
+
+  return (
+    <Page scrollRef={scroll}>
+      <Row between>
+        <Heading>{title}</Heading>
+        <Muted testID="wpos">{i + 1} / {n}</Muted>
+      </Row>
+      <ProgressBar value={(i + 1) / n} className="my-2" />
+      <QBox key={q.id}>
+        <QHead>
+          <Row className="shrink content-center">
+            <Pill>{tn(q.topic)}</Pill>
+            {q.sub ? <Pill>{q.sub}</Pill> : null}
+            <AskedPill asked={q.asked} />
+            {h && h.grade ? <Pill tone={h.grade === 'ok' ? 'ok' : 'warn'}>গতবার: {GRADES[h.grade]}</Pill> : null}
+          </Row>
+          <Star on={marked.includes(q.id)} onPress={() => progressStore.getState().toggleBookmark(q.id)} />
+        </QHead>
+        <WMarkdown text={q.q} />
+        <Muted className="mt-1">আগে নিজে উত্তরটা লেখার চেষ্টা করুন — খাতায়, অথবা মূল পয়েন্টগুলো এখানে টুকে রাখুন।</Muted>
+        <TextArea rows={5} testID="draft" defaultValue={(drafts || {})[q.id] || ''}
+          placeholder="আপনার উত্তর বা মূল পয়েন্ট (না লিখলেও চলবে)"
+          onChangeText={t => progressStore.getState().saveDraft(q.id, t)} />
+        <Row className="mt-[19px]">
+          {shown === null && (
+            <Button variant="primary" onPress={show} disabled={busy} testID="show">{busy ? 'আসছে…' : 'উত্তর দেখুন'}</Button>
+          )}
+          <Button onPress={() => goTo(i + 1)} testID="skip">এটা বাদ, পরেরটা →</Button>
+        </Row>
+        {shown !== null && (
+          <View className="lm-reveal" testID="model">
+            <Expl>
+              <Txt b>মডেল উত্তর</Txt>
+              <WMarkdown text={shown} variant="expl" />
+              <Row>{(q.exams || []).map((e, k) => <Pill key={k}>{e}</Pill>)}</Row>
+            </Expl>
+            <Card className="mt-2.5">
+              <Txt b>নিজেকে সৎভাবে নম্বর দিন</Txt>
+              <Muted>এটাই ঠিক করে প্রশ্নটা কবে আবার ফিরে আসবে।</Muted>
+              <Row testID="gbtns">
+                {(Object.entries(GRADES) as [Grade, string][]).map(([k, label]) => (
+                  <Button key={k} onPress={() => grade(k)} testID={`g-${k}`}>{label}</Button>
+                ))}
+              </Row>
+            </Card>
+          </View>
+        )}
+      </QBox>
+      <Row between>
+        <Button onPress={() => goTo(i - 1)} disabled={!i} testID="prev">← আগের</Button>
+        <Button onPress={() => goTo(i + 1)} disabled={i + 1 >= n} testID="next">পরের →</Button>
+      </Row>
+    </Page>
+  );
+}
