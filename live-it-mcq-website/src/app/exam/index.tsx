@@ -1,7 +1,7 @@
 import { useRouter } from 'expo-router';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { View } from 'react-native';
-import { BottomBar, Timer } from '@/components/BottomBar';
+import { Timer } from '@/components/BottomBar';
 import { Button } from '@/components/Button';
 import { Page } from '@/components/Page';
 import { ExamBar, QuestionNav } from '@/components/QuestionNav';
@@ -18,7 +18,9 @@ import type { RunningExam } from '@/state/types';
 import { useProgress, useSettings } from '@/state/store';
 import { useIdMaps, useQuestionsByIds } from '@/features/mcq/data';
 import { ExplainProvider } from '@/features/mcq/explain';
+import { ExamBottomBar } from '@/features/mcq/ExamBottomBar';
 import { McqCard } from '@/features/mcq/McqCard';
+import { useProgressive } from '@/features/mcq/useProgressive';
 import { H1, P } from '@/features/mcq/Blocks';
 
 type Filter = 'all' | 'answered' | 'blank';
@@ -43,6 +45,7 @@ function Runner({ S, setS }: { S: RunningExam; setS: (s: RunningExam | null) => 
   const [filter, setFilter] = useState<Filter>('all');
   const [forced, setForced] = useState<string | null>(null);
   const [left, setLeft] = useState(() => secondsLeft(S));
+  const { limit, ensure } = useProgressive(qs ? qs.length : 0, qs);
   const cards = useRef<Record<string, unknown>>({});
   const finished = useRef(false);
   const latest = useRef(S);
@@ -77,10 +80,19 @@ function Runner({ S, setS }: { S: RunningExam; setS: (s: RunningExam | null) => 
 
   const answered = Object.keys(S.answers).length;
   const select = (id: string, i: number) => {
-    const next = toggleAnswer(S, id, i);
+    const next = toggleAnswer(latest.current, id, i);
+    latest.current = next;
     keepRunning(next);
     setS(next);
     setForced(null);
+  };
+  const selectRef = useRef(select);
+  selectRef.current = select;
+  const handlers = useRef(new Map<string, (i: number) => void>());
+  const handlerFor = (id: string) => {
+    let h = handlers.current.get(id);
+    if (!h) handlers.current.set(id, (h = (i: number) => selectRef.current(id, i)));
+    return h;
   };
   const shown = useMemo(() => new Set((qs ?? []).filter(q => {
     const ans = S.answers[q.id] !== undefined;
@@ -91,10 +103,11 @@ function Runner({ S, setS }: { S: RunningExam; setS: (s: RunningExam | null) => 
     if (!qs) return;
     const id = qs[i].id;
     setForced(id);
-    requestAnimationFrame(() => {
+    ensure(i + 1);
+    setTimeout(() => {
       const el = cards.current[id] as unknown as HTMLElement | null;
       if (el && typeof el.scrollIntoView === 'function') el.scrollIntoView({ behavior: 'smooth', block: 'center' });
-    });
+    }, 30);
   };
 
   const submit = () => {
@@ -125,22 +138,22 @@ function Runner({ S, setS }: { S: RunningExam; setS: (s: RunningExam | null) => 
           {qs && <QuestionNav count={qs.length} done={i => S.answers[qs[i].id] !== undefined} onJump={jump} />}
         </ExamBar>
         <View className="mt-3">
-          {!qs ? <><SkeletonCard /><SkeletonCard /></> : qs.map((q, i) => {
+          {!qs ? <><SkeletonCard /><SkeletonCard /></> : qs.slice(0, limit).map((q, i) => {
             const visible = shown.has(q) || forced === q.id;
             return (
               <View key={q.id} ref={r => { cards.current[q.id] = r; }} style={visible ? undefined : { display: 'none' }}>
-                <McqCard q={q} n={i + 1} sizes={sizes} selected={S.answers[q.id]} onSelect={k => select(q.id, k)} testID={`q${i}`} />
+                <McqCard q={q} n={i + 1} sizes={sizes} selected={S.answers[q.id]} onSelect={handlerFor(q.id)} testID={`q${i}`} />
               </View>
             );
           })}
         </View>
       </Page>
-      <BottomBar>
+      <ExamBottomBar>
         <Timer low={left < 120}>{fmtTime(left)}</Timer>
         <Txt testID="count">{answered} / {n}</Txt>
-        <Button variant="primary" testID="submit" onPress={submit}>Submit</Button>
-        <Button testID="cancel" onPress={cancel}>বাতিল</Button>
-      </BottomBar>
+        <Button variant="primary" testID="submit" style={{ flexShrink: 0 }} onPress={submit}>Submit</Button>
+        <Button testID="cancel" style={{ flexShrink: 0 }} onPress={cancel}>বাতিল</Button>
+      </ExamBottomBar>
     </>
   );
 }

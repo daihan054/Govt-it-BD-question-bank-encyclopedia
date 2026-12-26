@@ -18,6 +18,7 @@ import { useIdMaps, useQuestionsByIds } from '@/features/mcq/data';
 import { ExplainProvider } from '@/features/mcq/explain';
 import { McqAnswer, McqCard, statNow, type CardQuestion } from '@/features/mcq/McqCard';
 import { cardText, hasTts, playAll, stopSpeak } from '@/features/mcq/tts';
+import { useProgressive } from '@/features/mcq/useProgressive';
 import { H1, P } from '@/features/mcq/Blocks';
 
 type F = AnswerStatus | 'all';
@@ -53,6 +54,7 @@ function ResultView({ res }: { res: Result }) {
     };
     return { a, q };
   });
+  const { limit } = useProgressive(list.length, filter);
 
   return (
     <Page>
@@ -90,7 +92,7 @@ function ResultView({ res }: { res: Result }) {
           </Button>
         )}
       </Row>
-      {list.length ? list.map(({ a, q }, i) => (
+      {list.length ? list.slice(0, limit).map(({ a, q }, i) => (
         <McqCard key={a.id + '-' + a.n} q={q} n={a.n} sizes={sizes} reveal chosen={a.chosen} locked audio testID={`q${i}`}
           after={<McqAnswer q={q} stat={statNow(q.id)} />} />
       )) : <P>কিছু নেই।</P>}

@@ -12,6 +12,8 @@ import { useProgress } from '@/state/store';
 import { useHist, useIdMaps } from '@/features/mcq/data';
 import { H1, P } from '@/features/mcq/Blocks';
 
+const Mut = ({ children }: { children: string }) => <Txt size="text-[0.9rem]" tone="text-mut">{children}</Txt>;
+
 type Row = { file: string; exam_title: string; submitted_at: string; score: number; max_score: number };
 const newestFirst = <R extends Row>(list: R[]) => list.slice().sort((a, b) => (a.submitted_at < b.submitted_at ? 1 : -1));
 
@@ -38,7 +40,7 @@ export default function Results() {
           <Td><Txt><B>{String(r.score)}</B>/{r.max_score}</Txt></Td>
           <Td del><Button variant="danger" size="sm" testID="del" accessibilityHint="এই পরীক্ষাটা মুছুন" onPress={() => del(r, written)}>মুছুন</Button></Td>
         </Tr>
-      )) : <Tr><Td muted>{empty}</Td></Tr>}
+      )) : <Tr><Td><Mut>{empty}</Mut></Td></Tr>}
     </Table>
   );
 
@@ -60,10 +62,10 @@ export default function Results() {
             <Tr key={t}>
               <Td><TextLink href={`/topic/${t}`}>{tn(t)}</TextLink></Td>
               <Td>{`${p}%`}</Td>
-              <Td muted>{`${n} বার`}</Td>
+              <Td><Mut>{`${n} বার`}</Mut></Td>
               <Td><ProgressBar value={p / 100} /></Td>
             </Tr>
-          )) : <Tr><Td muted>তথ্য নেই।</Td></Tr>}
+          )) : <Tr><Td><Mut>তথ্য নেই।</Mut></Td></Tr>}
         </Table>
       </Card>
     </Page>
