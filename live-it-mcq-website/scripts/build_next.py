@@ -7,22 +7,16 @@
 2. `expo export` writes the app into <site>.
 3. Every question image the data references is copied from the repo to <site>/repo/<path>.
 4. GitHub Pages has no rewrites and serves one 404.html for the whole site, and the app uses real paths
-   (/topic/...), so 404.html is the app's index.html. Its guard sends a link of the time the new site lived
-   under /next/ to the same path without next/. Old #/... links are turned into paths by the app itself.
+   (/topic/...), so 404.html is a copy of the app's index.html. Old #/... links are turned into paths by the app
+   itself; a path the app does not have (such as the old /next/...) shows its "এই পাতাটা নেই" page.
 """
-import json, shutil, subprocess, sys
+import shutil, subprocess, sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(HERE / "scripts"))
 SITE = Path(sys.argv[1] if len(sys.argv) > 1 else "_site").resolve()
-BASE = json.loads((HERE / "app.json").read_text())["expo"]["experiments"]["baseUrl"].rstrip("/")
-OLD_PREFIX = BASE + "/next"
-
-GUARD = ("<script>(function(){var p=location.pathname,o=%s;"
-         "if(p===o||p.indexOf(o+'/')===0)location.replace(%s+(p.slice(o.length)||'/')+location.search+location.hash);"
-         "})();</script>" % (json.dumps(OLD_PREFIX), json.dumps(BASE)))
 
 
 def copy_images(data, site):
@@ -51,10 +45,9 @@ def main():
         shutil.rmtree(SITE)
     subprocess.run(["npx", "expo", "export", "-p", "web", "--output-dir", str(SITE)], cwd=HERE, check=True)
     images = copy_images(data, SITE)
-    html = (SITE / "index.html").read_text(encoding="utf-8")
-    (SITE / "404.html").write_text(html.replace("<head>", "<head>" + GUARD, 1), encoding="utf-8")
+    shutil.copy2(SITE / "index.html", SITE / "404.html")
     (SITE / ".nojekyll").write_text("")
-    print("site -> %s (%d images), 404.html sends %s/... to %s/..." % (SITE, len(images), OLD_PREFIX, BASE))
+    print("site -> %s (%d images)" % (SITE, len(images)))
 
 
 if __name__ == "__main__":

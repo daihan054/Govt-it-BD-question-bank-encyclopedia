@@ -27,14 +27,11 @@ async function legacyChecks(browser) {
   R.check(`old app: all ${ROUTES.length} routes render without errors`, !bad.length, bad.join(' ; '));
 }
 
-/* a link from the time the site lived under /next/ ends on the same path without next/ */
-async function oldNextLink(p, from, to) {
-  await p.goto(BASE + from, { waitUntil: 'domcontentloaded', timeout: 30000 });
-  await p.waitForFunction(() => !location.pathname.includes('/next'), { timeout: 15000 }).catch(() => {});
-  await p.waitForSelector('[data-testid="top"]', { timeout: 20000 }).catch(() => {});
-  await settle(p);
-  await waitForScreen(p);
-  R.check(`an old ${from} link ends on ${to}`, decodedPath(p.url()) === decodedPath(APP_URL + to) && !!(await p.$('[data-testid="top"]')), p.url());
+/* the site no longer lives under /next/: such a link shows the app's "no such page" screen */
+async function oldNextLink(p, from) {
+  const text = await openNew(p, from.replace(/^\//, ''));
+  R.check(`an old ${from} link shows the "no such page" screen`, decodedPath(p.url()) === decodedPath(BASE + from)
+    && text.includes(NOT_FOUND_TEXT) && !!(await p.$('[data-testid="top"]')), `${p.url()} | ${short(text, 60)}`);
 }
 
 async function coreChecks(browser) {
@@ -64,14 +61,12 @@ async function coreChecks(browser) {
   await wait(300);
   R.check('site: an old #/ link becomes a real path', decodedPath(p.url()) === decodedPath(APP_URL + '/topic/database'), p.url());
 
-  await openNew(p, 'no-such-route-xyz');
-  R.check('site: a missing path stays in the app', decodedPath(p.url()) === decodedPath(APP_URL + '/no-such-route-xyz')
-    && !!(await p.$('[data-testid="top"]')), p.url());
+  const missing = await openNew(p, 'no-such-route-xyz');
+  R.check('site: a missing path stays in the app and says so', decodedPath(p.url()) === decodedPath(APP_URL + '/no-such-route-xyz')
+    && missing.includes(NOT_FOUND_TEXT) && !!(await p.$('[data-testid="top"]')), p.url());
 
-  await oldNextLink(p, '/next/topic/c-programming', '/topic/c-programming');
-  await oldNextLink(p, '/next/', '/');
-  await oldNextLink(p, '/next', '/');
-  await oldNextLink(p, '/next/#/topic/oop', '/topic/oop');
+  await oldNextLink(p, '/next/topic/c-programming');
+  await oldNextLink(p, '/next');
   await p.close();
 }
 

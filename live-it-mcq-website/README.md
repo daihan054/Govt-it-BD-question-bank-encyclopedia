@@ -74,8 +74,8 @@ Live site: **https://daihan054.github.io/Govt-it-BD-question-bank-encyclopedia/*
 data check, the headless Chrome tests in `tests/`, and the GitHub Pages deploy. New or corrected questions appear
 online about ten minutes after the push.
 
-Old links keep working: `#/topic/...` links of the first version and `/next/...` links of the time the new
-version was being built both open the same page.
+Old `#/topic/...` links of the first version keep working: they open the same page. The `/next/...` address
+used while the new version was being built is gone; such a link shows "এই পাতাটা নেই".
 
 - One-time setup: make the repo public, then Settings → Pages → Source: **GitHub Actions**.
 - Online, progress is kept in the browser (localStorage). Settings → **Progress export / import** moves it

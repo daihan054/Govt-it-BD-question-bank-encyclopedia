@@ -1,6 +1,6 @@
 # Website plan: same UI, bcs-console's technology
 
-**Status: done.** All five phases are finished. The new site is live at the root, `/next/...` links redirect there, and the first version is kept in `legacy/` for one release. The rest of this document is the plan as it was written; where it says "new site" or `/next/`, read "the site" and the root.
+**Status: done.** All five phases are finished. The new site is live at the root, `/next/` is gone (a `/next/...` link shows the app's "এই পাতাটা নেই" page), and the first version is kept in `legacy/` for one release. The rest of this document is the plan as it was written; where it says "new site" or `/next/`, read "the site" and the root.
 
 ## 1. Goal
 
