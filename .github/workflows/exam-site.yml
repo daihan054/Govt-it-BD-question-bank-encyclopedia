@@ -59,10 +59,7 @@ jobs:
           npm run test:smoke -- --core
           npm run test:compat
           npm run test:perf
-      # Non-blocking while groups A-D are being ported. Before the switch, drop continue-on-error
-      # and replace both test steps with `npm run test:e2e`.
-      - name: Per-route smoke test (report only until the switch)
-        continue-on-error: true
+      - name: Per-route smoke test
         working-directory: live-it-mcq-website
         env:
           SITE_DIR: ${{ github.workspace }}/_site

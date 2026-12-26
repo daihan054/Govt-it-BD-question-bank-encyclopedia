@@ -26,7 +26,7 @@ export function createFirebaseProvider(config: Record<string, string> = FIREBASE
 
   const init = (): Promise<Sdk> =>
     sdk ||
-    (sdk = Promise.all([import('firebase/app'), import('firebase/auth'), import('firebase/firestore')]).then(([app, A, F]) => {
+    (sdk = import('./firebaseSdk').then(({ app, A, F }) => {
       const fb = app.getApps().length ? app.getApp() : app.initializeApp(config);
       return { A, F, auth: A.getAuth(fb), db: F.getFirestore(fb) };
     }));
