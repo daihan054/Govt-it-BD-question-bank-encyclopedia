@@ -9,3 +9,5 @@
 .lm-slide-up{animation:lm-slide-up .22s ease-out}
 .lm-pulse{animation:lm-pulse 1.5s ease-in-out infinite}
 @media (prefers-reduced-motion:reduce){.lm-fade,.lm-pop,.lm-reveal,.lm-slide-up,.lm-pulse{animation:none}}
+
+.lm-page > [dir="auto"] { display: block; }

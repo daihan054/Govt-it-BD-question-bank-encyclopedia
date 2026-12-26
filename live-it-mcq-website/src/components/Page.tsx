@@ -24,7 +24,7 @@ export function Page({ children, wide, scrollRef, ...rest }: PageProps) {
   return (
     <ScrollView ref={scrollRef} className="flex-1" keyboardShouldPersistTaps="handled" {...rest}>
       <PageFade>
-        <Block className={cn('mx-auto w-full pb-[108px] pt-[18px]', PAGE_X, pageWidth(wide))}>{children}</Block>
+        <Block className={cn('lm-page mx-auto w-full pb-[108px] pt-[18px]', PAGE_X, pageWidth(wide))}>{children}</Block>
       </PageFade>
     </ScrollView>
   );
