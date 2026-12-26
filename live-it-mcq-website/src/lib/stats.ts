@@ -37,7 +37,7 @@ export const heatCls = (acc: number | null): 'h0' | 'h1' | 'h2' | 'h3' => (acc =
 
 export function compassStats(m: TopicMastery[], due: number) {
   const seen = m.reduce((a, t) => a + t.seen, 0);
-  const correct = m.reduce((a, t) => a + (t as unknown as { correct: number }).correct, 0);
+  const correct = m.reduce((a, t) => a + Math.round((t.acc ?? 0) * t.seen), 0);
   const totalQ = m.reduce((a, t) => a + t.total, 0), attempted = m.reduce((a, t) => a + t.attempted, 0);
   return {
     acc: seen ? Math.round((correct / seen) * 100) : 0,

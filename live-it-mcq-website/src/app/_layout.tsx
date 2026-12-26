@@ -12,6 +12,8 @@ import { preloadMarkdown } from '@/components/Markdown';
 import { preloadOverlays } from '@/components/Modal';
 import { SettingsDrawer, SettingsDrawerProvider, useSettingsDrawer } from '@/components/SettingsDrawer';
 import { TopBar } from '@/components/TopBar';
+import { AccountMenu } from '@/features/account/AccountMenu';
+import { SettingsForm } from '@/features/account/SettingsForm';
 import { pathFromLegacyHash } from '@/lib/legacyHash';
 import { useSync } from '@/state/useSync';
 
@@ -31,7 +33,7 @@ function Shell() {
   const { colorScheme, setColorScheme } = useColorScheme();
   const drawer = useSettingsDrawer();
   const router = useRouter();
-  useSync();
+  const sync = useSync();
 
   useEffect(() => {
     if (Platform.OS !== 'web') return;
@@ -54,11 +56,14 @@ function Shell() {
 
   return (
     <View className={`flex-1 bg-bg ${colorScheme === 'dark' ? 'dark' : ''}`}>
-      <TopBar onToggleTheme={toggleTheme} onOpenSettings={drawer.open} />
+      <TopBar onToggleTheme={toggleTheme} onOpenSettings={drawer.open} hideProfile={sync.account.signedIn}
+        account={sync.mode === 'static' ? <AccountMenu account={sync.account} /> : null} />
       <View className="flex-1">
         <Slot />
       </View>
-      <SettingsDrawer />
+      <SettingsDrawer>
+        <SettingsForm />
+      </SettingsDrawer>
     </View>
   );
 }

@@ -1,4 +1,5 @@
 import { Link, type Href } from 'expo-router';
+import type { ReactNode } from 'react';
 import { Text, View } from 'react-native';
 import { Button } from './Button';
 import { RowProvider } from './Txt';
@@ -14,7 +15,9 @@ const LINKS: [Href, string][] = [
   ['/profile', 'প্রোফাইল'],
 ];
 
-export function TopBar({ onToggleTheme, onOpenSettings }: { onToggleTheme: () => void; onOpenSettings?: () => void }) {
+export function TopBar({ onToggleTheme, onOpenSettings, account, hideProfile }: {
+  onToggleTheme: () => void; onOpenSettings?: () => void; account?: ReactNode; hideProfile?: boolean;
+}) {
   return (
     <View testID="top" className="z-[5] flex-row flex-wrap items-center justify-between gap-2 border-b border-line bg-card px-5 py-2.5">
       <Link href="/" testID="logo" className="font-bn text-[1.15rem] font-bold leading-[1.55] text-ink">
@@ -22,9 +25,10 @@ export function TopBar({ onToggleTheme, onOpenSettings }: { onToggleTheme: () =>
       </Link>
       <View className="shrink flex-row flex-wrap items-center gap-4" role="navigation">
         <RowProvider value>
-          {LINKS.map(([href, label]) => (
+          {LINKS.filter(([href]) => !(hideProfile && href === '/profile')).map(([href, label]) => (
             <Link key={String(href)} href={href} testID="navlink" className="font-bn text-[1rem] leading-[1.55] text-blue">{label}</Link>
           ))}
+          {account}
           <Button onPress={onToggleTheme} accessibilityLabel="Dark mode" testID="theme">◐</Button>
           {onOpenSettings && <Button onPress={onOpenSettings} accessibilityLabel="সেটিংস" testID="gear">⚙</Button>}
         </RowProvider>
