@@ -97,7 +97,7 @@ export function WrittenPractice({ title, list }: { title: string; list: WrittenQ
       <ProgressBar value={(i + 1) / n} className="my-2" />
       <QBox key={q.id}>
         <QHead>
-          <Row className="shrink">
+          <Row className="shrink content-center">
             <Pill>{tn(q.topic)}</Pill>
             {q.sub ? <Pill>{q.sub}</Pill> : null}
             <AskedPill asked={q.asked} />

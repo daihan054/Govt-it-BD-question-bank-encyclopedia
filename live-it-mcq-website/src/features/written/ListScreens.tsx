@@ -39,7 +39,8 @@ export function WrittenTopicPractice({ topic, sub }: { topic: string; sub: strin
 function GradedList({ kind, title }: { kind: 'due' | 'weak'; title: string }) {
   const prog = useWrittenProg();
   const topicOf = useWrittenIds();
-  const ids = useFrozen(kind, !!topicOf, () => {
+  const hydrated = useProgress(s => s.hydrated);
+  const ids = useFrozen(kind, !!topicOf && hydrated, () => {
     const byId = new Map([...prog.keys()].filter(id => topicOf!.has(id)).map(id => [id, id]));
     return kind === 'due' ? writtenDue(prog, byId) : writtenWeak(prog, byId);
   });
@@ -59,7 +60,8 @@ export function WrittenRepeat() {
 export function WrittenNew() {
   const all = useAllWritten().data;
   const prog = useWrittenProg();
-  const list = useFrozen('new', !!all, () => writtenNew(all!, prog));
+  const hydrated = useProgress(s => s.hydrated);
+  const list = useFrozen('new', !!all && hydrated, () => writtenNew(all!, prog));
   return <WrittenPractice key="new" title="এখনো দেখিনি" list={list} />;
 }
 
@@ -84,7 +86,7 @@ export function WrittenRead({ topic, sub, page: start }: { topic: string; sub?: 
       {ready ? part.map((q, k) => (
         <QBox key={q.id} testID="wread-q">
           <QHead>
-            <Row className="shrink">
+            <Row className="shrink content-center">
               <Txt b>{page * size + k + 1}</Txt>
               <Pill>{q.sub || tn(q.topic)}</Pill>
               <AskedPill asked={q.asked} />
@@ -92,7 +94,7 @@ export function WrittenRead({ topic, sub, page: start }: { topic: string; sub?: 
             <Star on={marked.includes(q.id)} onPress={() => progressStore.getState().toggleBookmark(q.id)} />
           </QHead>
           <WMarkdown text={q.q} />
-          <Expl><WMarkdown text={answers.data?.[q.id] ?? NO_ANSWER} variant="expl" /></Expl>
+          <Expl top="-mt-0.5"><WMarkdown text={answers.data?.[q.id] ?? NO_ANSWER} variant="expl" /></Expl>
         </QBox>
       )) : <><SkeletonCard options={0} /><SkeletonCard options={0} /></>}
       <Row between>

@@ -16,8 +16,10 @@ export function QHead({ children }: { children?: ReactNode }) {
   );
 }
 
-export function Expl({ children, className, testID = 'wexpl' }: { children?: ReactNode; className?: string; testID?: string }) {
-  return <View className={cn('mt-2.5 rounded-r-lg border-l-[3px] border-blue bg-soft px-3 py-2.5', className)} testID={testID}>{children}</View>;
+export function Expl({ children, top = 'mt-2.5', className, testID = 'wexpl' }: {
+  children?: ReactNode; top?: string; className?: string; testID?: string;
+}) {
+  return <View className={cn(top, 'rounded-r-lg border-l-[3px] border-blue bg-soft px-3 py-2.5', className)} testID={testID}>{children}</View>;
 }
 
 export const AskedPill = ({ asked }: { asked: number }) => (asked > 1 ? <Pill tone="ok">{asked} টি পরীক্ষায় এসেছে</Pill> : null);

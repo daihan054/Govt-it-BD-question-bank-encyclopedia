@@ -87,17 +87,18 @@ export function WrittenCustom({ topic }: { topic?: string }) {
 export function WrittenPreset({ which }: { which: string }) {
   const router = useRouter();
   const all = useAllWritten().data;
+  const hydrated = useProgress(s => s.hydrated);
   const started = useRef(false);
   useEffect(() => {
     if (!WPRESETS[which]) {
       router.replace('/');
       return;
     }
-    if (!all || started.current) return;
+    if (!all || !hydrated || started.current) return;
     started.current = true;
     const exam = presetWrittenExam(which, all, writtenProgress(progressStore.getState().written));
     if (!startWritten(exam, router, true)) router.replace('/written');
-  }, [which, all, router]);
+  }, [which, all, hydrated, router]);
   return <Page><SkeletonCard options={0} /></Page>;
 }
 
@@ -253,7 +254,7 @@ export function WrittenGrade() {
       {qs && answers ? qs.map((q, i) => (
         <QBox key={q.id} testID="wgrade-q">
           <QHead>
-            <Row className="shrink"><Txt b>{i + 1}.</Txt><Pill>{tn(q.topic)}</Pill><Pill>{S.marks} নম্বর</Pill></Row>
+            <Row className="shrink content-center"><Txt b>{i + 1}.</Txt><Pill>{tn(q.topic)}</Pill><Pill>{S.marks} নম্বর</Pill></Row>
           </QHead>
           <WMarkdown text={q.q} />
           {(drafts || {})[q.id] ? (
@@ -262,7 +263,7 @@ export function WrittenGrade() {
             </Details>
           ) : null}
           <Details summary="মডেল উত্তর" defaultOpen testID="wmodel">
-            <Expl className="mt-0"><WMarkdown text={answers[i]} variant="expl" /></Expl>
+            <Expl top="mt-0"><WMarkdown text={answers[i]} variant="expl" /></Expl>
           </Details>
           <Row className="mt-2.5">
             <Txt>নম্বর:</Txt>
