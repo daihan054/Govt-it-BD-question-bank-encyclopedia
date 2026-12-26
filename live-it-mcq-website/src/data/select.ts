@@ -1,4 +1,4 @@
-import { subKey } from '@/lib/exam';
+import { subKey } from '../lib/exam';
 import type { DataIndex, IdIndex, McqTopic, Pool, Source, SourceIndex, WrittenTopic } from './types';
 
 /* settings().questionSource of app.js */
