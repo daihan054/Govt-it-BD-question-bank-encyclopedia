@@ -1,9 +1,9 @@
 <!-- TOC START -->
-**Table of Contents** — 10 subtopics · 158 questions
+**Table of Contents** — 10 subtopics · 161 questions
 
-- [Logic Gates & Universal Gates (34)](#logic-gates--universal-gates-34)
-  - [Universal Gates (NAND & NOR) Proofs & Implementation (22)](#universal-gates-nand--nor-proofs--implementation-22)
-  - [Basic Logic Gates, Boolean Circuits & Digital Fundamentals (12)](#basic-logic-gates-boolean-circuits--digital-fundamentals-12)
+- [Logic Gates & Universal Gates (36)](#logic-gates--universal-gates-36)
+  - [Universal Gates (NAND & NOR) Proofs & Implementation (23)](#universal-gates-nand--nor-proofs--implementation-23)
+  - [Basic Logic Gates, Boolean Circuits & Digital Fundamentals (13)](#basic-logic-gates-boolean-circuits--digital-fundamentals-13)
 - [Number Systems & Base Conversions (26)](#number-systems--base-conversions-26)
 - [Karnaugh Map (K-Map) (24)](#karnaugh-map-k-map-24)
   - [Karnaugh Map Simplification (21)](#karnaugh-map-simplification-21)
@@ -12,9 +12,9 @@
   - [Adders & Custom Combinational Logic Design (12)](#adders--custom-combinational-logic-design-12)
   - [Multiplexers, Decoders & Displays (12)](#multiplexers-decoders--displays-12)
 - [Boolean Algebra & De Morgan’s Theorem (19)](#boolean-algebra--de-morgans-theorem-19)
-- [Sequential Circuits (Latches & Flip-Flops) (17)](#sequential-circuits-latches--flip-flops-17)
+- [Sequential Circuits (Latches & Flip-Flops) (18)](#sequential-circuits-latches--flip-flops-18)
+  - [Counters & Clock Circuits (8)](#counters--clock-circuits-8)
   - [Latch vs Flip-Flop Fundamentals (7)](#latch-vs-flip-flop-fundamentals-7)
-  - [Counters & Clock Circuits (7)](#counters--clock-circuits-7)
   - [Combinational vs Sequential Circuits Comparison (3)](#combinational-vs-sequential-circuits-comparison-3)
 - [Logic Families (TTL vs CMOS) (6)](#logic-families-ttl-vs-cmos-6)
 - [2's Complement & Binary Arithmetic (4)](#2s-complement--binary-arithmetic-4)
@@ -25,9 +25,9 @@
 
 ---
 
-# Logic Gates & Universal Gates (34)
+# Logic Gates & Universal Gates (36)
 
-## Universal Gates (NAND & NOR) Proofs & Implementation (22)
+## Universal Gates (NAND & NOR) Proofs & Implementation (23)
 
 ### 1. Draw the circuit schematic diagrams to build an Exclusive-OR (XOR) logic function using only universal NAND gates. *[Officer (IT) 31 Jul 2026 bscs 02 (ET: N/A)]*
 
@@ -1459,7 +1459,72 @@ Answer: Universality of a logic gate
 
     - Practical value: a whole chip can be fabricated from one repeated cell. NOR was the gate of choice in early RTL logic; CMOS designs prefer NAND, because its series transistors are the faster n-channel type.
 
-## Basic Logic Gates, Boolean Circuits & Digital Fundamentals (12)
+### 23. (b) Design a NAND gate using analog devices. *[BPSC Assistant Programmer 08-12-2026]*
+
+Answer:
+
+- A NAND gate gives output **0 only when all inputs are 1**: $Y = \overline{A \cdot B}$.
+- "Analog devices" here means building it from **discrete components** — **diodes, resistors and transistors** — instead of using a ready-made IC (such as the 7400). The two classic designs are the **DTL (Diode-Transistor Logic) NAND** and the **CMOS NAND**.
+
+**Design 1 — DTL NAND gate (diodes + resistor + NPN transistor)**
+
+```
+                     +5 V                       +5 V
+                      |                          |
+                    [R1] 5 k                   [Rc] 2.2 k
+                      |                          |
+   A ---|<|---+       |                          +------------- Y = (A.B)'
+         DA   |       |                          |
+              +-------+----|>|----|>|----+       C
+   B ---|<|---+      (P)    D1     D2    |      /
+         DB                              +----B      Q (NPN)
+                                         |      \
+                                       [Rb]      E
+                                         |       |
+                                        GND     GND
+
+   DA, DB : input diodes (anodes at point P, cathodes at inputs A and B)
+   D1, D2 : level-shift diodes between point P and the transistor base
+```
+
+**How it works:**
+- **If any input is LOW (0 V):** that input diode conducts and pulls point P down to about 0.7 V. This is not enough to forward-bias D1, D2 and the base-emitter junction (needs about 2.1 V), so the **transistor is OFF** and the output is pulled **HIGH** through $R_C$ → **Y = 1**.
+- **If both inputs are HIGH (+5 V):** both input diodes are reverse-biased, so current from $R_1$ flows through D1, D2 into the base. The **transistor saturates** and the output falls to $V_{CE(sat)} \approx 0.2$ V → **Y = 0**.
+- The diode part works as an **AND** gate and the transistor works as an **inverter (NOT)** → AND + NOT = **NAND**.
+
+**Design 2 — CMOS NAND gate (2 PMOS + 2 NMOS transistors)**
+
+```
+                 +VDD
+            +------+------+
+            |             |
+   A --o| PMOS1   B --o| PMOS2        (PMOS in PARALLEL — pull-up network)
+            |             |
+            +------+------+------------ Y = (A.B)'
+                   |
+          A ----| NMOS1                (NMOS in SERIES — pull-down network)
+                   |
+          B ----| NMOS2
+                   |
+                  GND
+```
+
+- **Pull-down (2 NMOS in series):** the output connects to ground **only when A = 1 AND B = 1** (both NMOS ON) → Y = 0.
+- **Pull-up (2 PMOS in parallel):** if **A = 0 OR B = 0**, at least one PMOS is ON and connects Y to $V_{DD}$ → Y = 1.
+- CMOS draws almost no static current, which is why all modern chips use it.
+
+**Truth table (both designs)**
+
+| A | B | Y = (A·B)' |
+|---|---|---|
+| 0 | 0 | 1 |
+| 0 | 1 | 1 |
+| 1 | 0 | 1 |
+| 1 | 1 | 0 |
+
+- **Why NAND matters:** NAND is a **universal gate** — any logic function (NOT, AND, OR, XOR, flip-flops) can be built using only NAND gates, so being able to build NAND from basic components means any digital circuit can be built.
+
+## Basic Logic Gates, Boolean Circuits & Digital Fundamentals (13)
 
 ### 1. NOR গেইট এর দুটি ইনপুট a, b হলে আউটপুট x কত? *[BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1451 (ET: N/A)]*
 
@@ -2190,6 +2255,35 @@ Answer: `Binary logic` uses only two values, 0 and 1, represented by two voltage
     6. `Universal representation` — numbers, text, images, audio and instructions all reduce to bits, so one circuit style handles every kind of data, and billions of identical two-state transistors can be mass-produced cheaply.
 
     - Summary: binary gives `maximum reliability for minimum hardware` — the cost (more digits needed, e.g. 255 needs 8 bits vs 3 decimal digits) is trivial next to the gain in accuracy and simplicity.
+
+### 13. (a) What are the merits of digital system compared to Analog system? *[BPSC Assistant Programmer 08-12-2026]*
+
+Answer:
+
+- **Analog system:** works with **continuous signals** that can take any value in a range (e.g. a microphone voltage, an old radio, a dial thermometer).
+- **Digital system:** works with **discrete signals**, usually two levels — **0 and 1 (binary)** — (e.g. computers, mobile phones, digital watches).
+
+**Merits of digital systems over analog systems**
+
+| Merit | Explanation |
+|---|---|
+| **Noise immunity** | A digital circuit only has to tell a 0 from a 1, so small noise or voltage drift does not change the information. In analog systems every bit of noise is added to the signal permanently. |
+| **Accuracy and precision** | Accuracy depends on the **number of bits**, not on component tolerances; adding bits gives more precision (e.g. 16-bit or 24-bit audio). |
+| **Easy storage** | Digital data can be stored for a long time without loss (RAM, flash, hard disks, CDs), and copied any number of times **without degradation**. |
+| **Programmability and flexibility** | The same hardware (microprocessor, FPGA) can do different jobs just by changing software. Analog circuits must be redesigned to change their function. |
+| **Easy design** | Design uses Boolean algebra and logic gates; only switching behaviour matters, not exact voltages, currents and transistor parameters. |
+| **Integration (IC fabrication)** | Millions or billions of logic gates fit on a single chip (VLSI), making systems small, cheap and low-power. |
+| **Error detection and correction** | Techniques such as **parity, checksums, CRC and Hamming codes** can find and fix errors; this is impossible for analog signals. |
+| **Reliability and reproducibility** | Two identical digital circuits give **exactly the same output**; analog outputs vary with temperature, ageing and component tolerance. |
+| **Signal processing, security and compression** | Data can be easily encrypted, compressed (MP3, JPEG, MP4) and processed by DSP algorithms. |
+| **Long-distance transmission** | Regenerative repeaters restore the clean 0/1 signal at each stage, so noise does not accumulate. |
+
+**Limitations of digital systems (for completeness)**
+- The real world is analog, so **ADC and DAC** conversions are needed, which add cost and delay.
+- **Quantisation error** — some information is lost when a continuous signal is sampled and rounded.
+- Digital processing at high speed needs more **bandwidth** and can consume more power for simple tasks.
+
+**One-line summary:** digital systems are **more accurate, noise-resistant, programmable, easy to store and integrate**, which is why almost all modern electronics is digital, while analog circuits remain at the input and output ends.
 
 # Number Systems & Base Conversions (26)
 
@@ -7930,400 +8024,9 @@ Answer: The function is
 
     - Point worth noting: writing the function as `X (+) Y` first, then filling in X and Y column by column, is far faster and safer than expanding all sixteen minterms by hand. The output is 1 in ten of the sixteen rows, so the SOP form is long while the gate-level form stays tiny.
 
-# Sequential Circuits (Latches & Flip-Flops) (17)
+# Sequential Circuits (Latches & Flip-Flops) (18)
 
-## Latch vs Flip-Flop Fundamentals (7)
-
-### 1. What is Multiplexer? Difference between D latch and D flip-flop? *[BCIC Assistant Programmer 14.02.2025 CMPCT 1328 (ET: BUET)]*
-
-Answer: Multiplexer
-   - A `multiplexer (MUX)` is a combinational circuit with many data inputs and one output. Selection lines decide which input reaches the output, so it is also called a `data selector`.
-   - With `n` select lines it handles `2^n` inputs.
-   ```
-      I0 ---|\
-      I1 ---| \
-      I2 ---|  |--- Y        Y = S1'S0'I0 + S1'S0 I1 + S1S0'I2 + S1S0 I3
-      I3 ---| /
-            |/
-             |  |
-            S1  S0
-   ```
-   - Uses: choosing one register to feed the ALU, sharing one transmission line among many sources, parallel-to-serial conversion, and implementing any Boolean function from its truth table.
-
-   D latch versus D flip-flop
-   - Both store one bit and both copy D to Q. The difference is `when` they look at D.
-   - A `D latch` is `level-triggered`. While the enable line is HIGH it is `transparent` — Q follows every change of D. When enable goes LOW, the last value is held.
-   - A `D flip-flop` is `edge-triggered`. It samples D only at the instant the clock goes from 0 to 1 (or 1 to 0), and ignores D at all other times.
-
-   ```
-      CLK / EN   __|‾‾‾‾‾‾‾‾|______|‾‾‾‾‾‾‾‾|____
-
-      D          ___|‾‾‾|___|‾‾‾‾‾‾‾‾‾|__________
-
-      D latch Q  ___|‾‾‾|___|‾‾‾‾‾|____________     follows D while EN is HIGH
-
-      D flip-flop Q ______|‾‾‾‾‾‾‾‾‾‾‾‾‾‾|______     changes only at the rising edge
-                    ^                 ^
-                    edge              edge
-   ```
-
-   | Point | D latch | D flip-flop |
-   |---|---|---|
-   | Triggering | Level (enable HIGH) | Clock edge |
-   | Transparency | Transparent while enabled | Never transparent |
-   | Output changes | Any time during the enable period | Only at the active edge |
-   | Built from | Cross-coupled gates + enable | Two latches, master-slave |
-   | Gate count and area | Fewer, smaller, faster | More gates, more area |
-   | Power | Lower | Higher (the clock switches every cycle) |
-   | Timing analysis | Difficult, output can glitch through | Simple and predictable |
-   | Used in | Asynchronous logic, small buffers | Registers, counters, shift registers |
-
-   - In a synchronous design the flip-flop is used almost everywhere, because every stage changes at one predictable instant. A latch's transparency lets a change race through several stages in one clock period, which is the classic cause of unreliable circuits.
-
-### 2. What is the difference between latch and flip-flop? *[SPCBL Assistant Maintenance Engineer 20.11.2021 CMPCT 874 (ET: N/A)]*
-
-Answer: Both store one bit of data. The difference is `when` each responds to its input.
-
-    Latch
-    - `Level-triggered` — it responds throughout the time its enable line is active.
-    - It is `transparent` during that period: the output follows every change of the input.
-    - Built directly from cross-coupled NAND or NOR gates, so it is small, fast and cheap.
-    - Types: SR latch, D latch, gated SR latch.
-
-    Flip-flop
-    - `Edge-triggered` — it samples the input only at the instant the clock changes from 0 to 1 (or 1 to 0), and ignores it at every other moment.
-    - It is never transparent; the output can change at only one predictable instant per clock cycle.
-    - Built from `two latches` in a master-slave arrangement, so it costs roughly twice the area.
-    - Types: D, JK, T, master-slave.
-
-    ```
-       CLK / EN   __|‾‾‾‾‾‾‾‾|______|‾‾‾‾‾‾‾‾|____
-
-       D          ___|‾‾‾|___|‾‾‾‾‾‾‾‾‾|__________
-
-       Latch  Q   ___|‾‾‾|___|‾‾‾‾‾|______________
-
-       FF     Q   ______|‾‾‾‾‾‾‾‾‾‾‾‾‾‾|__________
-                     ^                ^
-                     rising edge      rising edge
-    ```
-
-    Difference
-
-    | Point | Latch | Flip-flop |
-    |---|---|---|
-    | Triggering | Level | Clock edge |
-    | Transparency | Transparent while enabled | Never transparent |
-    | Clock required | No | Yes |
-    | Built from | Cross-coupled gates | Two latches (master-slave) |
-    | Area and gate count | Fewer | About double |
-    | Speed | Faster | Slower |
-    | Power | Lower | Higher |
-    | Timing analysis | Difficult, data can race through | Simple and predictable |
-    | Glitch behaviour | A glitch on the input can pass | Blocked between edges |
-    | Used in | Asynchronous circuits, buffering | Registers, counters, shift registers, FSMs |
-
-    - Why flip-flops dominate practical design: a latch stays open for a whole half-cycle, so a new value can race forward through several stages in one clock period, giving unpredictable results. The flip-flop's edge trigger allows exactly one stage of movement per cycle, which is what makes a synchronous system analysable.
-    - Latches are still used where area and power matter more than timing safety, for example in low-power pipelines — and every flip-flop is itself made of two of them.
-
-   The master-slave construction
-   ![Two latches connected in series with complementary clock inputs, forming an edge-triggered flip-flop](images/master-slave-jk-gfg.jpg)
-
-   *Latch = transparent while enabled, flip-flop = opaque except at the clock edge. That single difference is what makes synchronous design possible. (Diagram: GeeksforGeeks, "Master-Slave JK Flip Flop".)*
-
-### 3. (ii) R-S Flip-flop এর সত্যস্য সারণি ও বৈশিষ্ট আলোচনা করুন। *[BPSC Assistant Network Engineer 2020 CMPCT 959-960 (ET: N/A)]*
-
-Answer: (Answered in English, as required for IT topics.) An `SR flip-flop` (Set-Reset) is the most basic memory element. `S` sets the output to 1 and `R` resets it to 0.
-
-   Circuit — cross-coupled NOR gates
-   ```
-      S ---|\
-           | )o----+---- Q
-      +----|/      |
-      |            |
-      |    +-------+
-      |    |
-      +----|-------+
-           |       |
-      R ---|\      |
-           | )o----+---- Q'
-      +----|/
-      |
-      +--- (from Q)
-   ```
-   - The clocked version adds two AND gates so that S and R take effect only while the clock is HIGH.
-
-   Truth table
-   ```
-   S  R | Q(next)   | remark
-   -----+-----------+---------------------------
-   0  0 | Q (no change) | memory state, holds the last value
-   0  1 |    0      | RESET
-   1  0 |    1      | SET
-   1  1 |    ?      | INVALID / forbidden
-   ```
-
-   Characteristic table and equation
-   ```
-   S  R  Q | Q(next)
-   --------+--------
-   0  0  0 |   0
-   0  0  1 |   1
-   0  1  0 |   0
-   0  1  1 |   0
-   1  0  0 |   1
-   1  0  1 |   1
-   1  1  0 |   x        forbidden
-   1  1  1 |   x        forbidden
-
-      Q(next) = S + R'Q          with the condition  S . R = 0
-   ```
-
-   Excitation table (used when designing counters)
-   ```
-   Q -> Q(next) |  S  R
-   -------------+-------
-     0  ->  0   |  0  x
-     0  ->  1   |  1  0
-     1  ->  0   |  0  1
-     1  ->  1   |  x  0
-   ```
-
-   Characteristics
-   - `Bistable` — two stable states (1, 0), stays in one until told to change — the basis of 1-bit memory. `Q and Q'` are always complementary except in the forbidden state.
-   - `Hold state` (S=R=0): previous output retained. `Forbidden state` (S=R=1): both outputs go to the same value; when inputs return to 0 0 the final state depends on which gate is fractionally faster — an unpredictable `race condition`.
-   - `Level-triggered` in its basic form; adding a clock and edge detection gives an edge-triggered flip-flop. Common use: debouncing a mechanical switch.
-   - The forbidden state is why the `JK flip-flop` exists — feeding Q, Q' back so J=K=1 `toggles` instead of being invalid. Tying J,K together gives `T`; tying `R=S'` gives `D`.
-
-   ফ্লিপ-ফ্লপের গঠন
-   ![A master-slave flip-flop made of two gated latches driven by opposite clock phases](images/master-slave-jk-gfg.jpg)
-
-   *R-S ফ্লিপ-ফ্লপে R=1, S=1 অবস্থাটি **নিষিদ্ধ (invalid)**, কারণ তখন Q ও Q̄ দুটোই একই মান নিয়ে ফেলে। JK ফ্লিপ-ফ্লপ সেই অবস্থাকে **toggle**-এ রূপান্তরিত করে সমস্যাটি দূর করে। (Diagram: GeeksforGeeks, "Master-Slave JK Flip Flop".)*
-
-### 4. (গ) Flip-Flop কী? একটি Multiplexer এর কার্যপদ্ধতি ব্যাখ্যা করুন। *[16th NTRCA Lecturer (ICT) (CSE): 2019 CMPCT 1075 (ET: N/A)]*
-
-Answer: (Answered in English, as required for IT topics.) Flip-flop
-    - A `flip-flop` is a `bistable` sequential circuit that stores `one bit`, with two stable states (1, 0), staying in one until a clock edge tells it to change.
-    - It is `edge-triggered` — sampling inputs only when the clock transitions (0→1 or 1→0) — which is what makes a synchronous system predictable. Outputs `Q` and `Q'` are always complementary.
-
-    Types
-    ```
-    SR flip-flop : S sets, R resets ; S = R = 1 is forbidden
-    D flip-flop  : Q(next) = D           , used in registers
-    JK flip-flop : like SR, but J = K = 1 toggles instead of being forbidden
-    T flip-flop  : T = 1 toggles, T = 0 holds ; used in counters
-    ```
-    ```
-       D flip-flop truth table          T flip-flop truth table
-       D | Q(next)                      T | Q(next)
-       --+--------                      --+--------
-       0 |   0                          0 |   Q     (hold)
-       1 |   1                          1 |   Q'    (toggle)
-    ```
-    ```
-            +----------+
-       D ---| D      Q |--- Q
-            |          |
-       CLK->|>      Q' |--- Q'
-            +----------+
-    ```
-    - Uses: registers, shift registers, counters, memory cells and finite state machines.
-
-    Multiplexer — working procedure
-    - A `multiplexer (MUX)` is a combinational circuit with `2^n data inputs`, `n selection lines` and `one output`. The select value decides which input reaches the output.
-    ```
-    Y = S1'S0'.I0 + S1'S0.I1 + S1S0'.I2 + S1S0.I3
-    ```
-    ```
-       I0 -------------------|‾‾\
-       S1' ------------------|    )----- S1'S0'I0 ---+
-       S0' ------------------|___/                   |
-       I1 -------------------|‾‾\                    |
-       S1' ------------------|    )----- S1'S0 I1 ---+
-       S0  ------------------|___/                   |---|\
-       I2 -------------------|‾‾\                    |   | )--- Y
-       S1  ------------------|    )----- S1 S0'I2 ---+---|/
-       S0' ------------------|___/                   |
-       I3 -------------------|‾‾\                    |
-       S1  ------------------|    )----- S1 S0 I3 ---+
-       S0  ------------------|___/
-    ```
-    ```
-    S1  S0 | Y
-    -------+----
-     0   0 | I0
-     0   1 | I1
-     1   0 | I2
-     1   1 | I3
-    ```
-    - Two inverters produce the complemented selects; each AND gate matches one unique combination, so `exactly one AND gate is enabled` at a time and the OR gate carries only that selected input.
-    - Uses: selecting one register to feed the ALU, sharing one line among several sources, parallel-to-serial conversion.
-
-### 5. Difference between Register and Latch. *[WZPDCL Assistant Engineer (CSE) 2019 CMPCT 1151 (ET: KUET)]*
-
-Answer: A `latch` stores `one bit`. A `register` stores a `group of bits` — usually 8, 16, 32 or 64 — and is built from several flip-flops sharing one clock.
-
-    Latch
-    - A level-triggered 1-bit memory element made from cross-coupled gates.
-    - It is `transparent` while its enable line is active: the output follows the input.
-    - Types: SR latch, D latch, gated latch.
-    ```
-            +-----------+
-       D ---|           |--- Q
-            |  D latch  |
-       EN --|           |--- Q'
-            +-----------+
-    ```
-
-    Register
-    - A set of `n` flip-flops wired to the same clock, so all n bits are stored or read at the same instant.
-    - It is a complete storage unit inside a CPU: the accumulator, program counter, instruction register and general-purpose registers are all registers.
-    - Types: parallel-in parallel-out (PIPO), shift register (SISO, SIPO, PISO), and universal shift register.
-    ```
-            +-------+ +-------+ +-------+ +-------+
-       D0 ->| D   Q |->Q0     |         |         |
-       D1 ->| D   Q |-> Q1    |         |         |
-       D2 ->| D   Q |-> Q2    |         |         |
-       D3 ->| D   Q |-> Q3    |         |         |
-            +---^---+ +---^---+ +---^---+ +---^---+
-                |         |         |         |
-                +---------+----+----+---------+
-                               |
-                              CLK        4-bit register
-    ```
-
-    Difference
-
-    | Point | Latch | Register |
-    |---|---|---|
-    | Stores | 1 bit | n bits (8, 16, 32, 64) |
-    | Built from | Cross-coupled gates | n flip-flops |
-    | Triggering | Level (enable) | Clock edge |
-    | Transparency | Transparent while enabled | Never transparent |
-    | Size and cost | Very small | n times larger |
-    | Timing | Hard to analyse | Predictable |
-    | Purpose | Hold one signal, buffering | Hold data or an address inside a CPU |
-    | Extra ability | None | Can shift, load in parallel, count |
-    | Examples | SR latch, D latch | Accumulator, PC, IR, shift register |
-
-    - A flip-flop is built from two latches, and a register from n flip-flops — the latch is the smallest brick, the register is the finished wall.
-
-### 6. What is the difference between flip-flop and latch with figure? *[Bangladesh Water Development Board Assistant Programmer 2018 CMPCT 1190-1191 (ET: N/A)]*
-
-Answer: Both a `latch` and a `flip-flop` are 1-bit memory elements. The difference is `when` they accept new data — a latch responds to the `level` of its control signal, a flip-flop to its `edge`.
-
-    D latch — level-triggered
-    ```
-                    +---------+
-       D -----------| D     Q |----- Q
-                    |         |
-       EN ----------| EN   Q' |----- Q'
-                    +---------+
-
-       While EN = 1  ->  Q follows D  (transparent)
-       While EN = 0  ->  Q holds the last value
-    ```
-
-    D flip-flop — edge-triggered (master-slave)
-    ```
-            master latch          slave latch
-          +-----------+         +-----------+
-       D--| D       Q |----+----| D       Q |---- Q
-          |           |    |    |           |
-       +--| EN        |    | +--| EN     Q' |---- Q'
-       |  +-----------+    | |  +-----------+
-       |                   | |
-       |     +------+      | |
-       CLK --| NOT  |------+ |
-             +------+        |
-       CLK ------------------+
-
-       The master is transparent while CLK = 0, the slave while CLK = 1.
-       Since they are never open together, data moves forward by exactly
-       one stage per clock cycle  ->  the edge trigger.
-    ```
-
-    Timing comparison
-    ```
-       CLK / EN   __|‾‾‾‾‾‾‾‾|______|‾‾‾‾‾‾‾‾|____
-
-       D          ___|‾‾‾|___|‾‾‾‾‾‾‾‾‾|__________
-
-       Latch  Q   ___|‾‾‾|___|‾‾‾‾‾|______________   follows D whenever EN is HIGH
-
-       FF     Q   ______|‾‾‾‾‾‾‾‾‾‾‾‾‾‾|__________   changes only at the rising edge
-                     ^                ^
-    ```
-
-    Difference
-
-    | Point | Latch | Flip-flop |
-    |---|---|---|
-    | Triggering | Level (enable HIGH or LOW) | Clock edge |
-    | Transparency | Transparent while enabled | Never transparent |
-    | Clock | Not strictly needed | Required |
-    | Structure | Cross-coupled gates | Two latches, master-slave |
-    | Area and gate count | Small | About double |
-    | Speed | Faster | Slower |
-    | Power | Lower | Higher, the clock toggles every cycle |
-    | Timing analysis | Hard; data can race through | Simple and predictable |
-    | Used in | Asynchronous logic, buffering | Registers, counters, shift registers |
-    | Examples | SR latch, D latch | D, JK, T flip-flop |
-
-    - Why the flip-flop is used in real designs: in a synchronous system, all stages must update together. A latch stays open for a whole half-cycle, so a new value can `race` through two or three stages in one clock period and corrupt the state. The edge trigger closes that window.
-
-   Why the clock is the difference
-   ![A master-slave JK flip-flop built from two gated latches in series, the first enabled on one clock level and the second on the opposite level, so the output changes only on the clock edge](images/master-slave-jk-gfg.jpg)
-
-   *A **latch** is level-triggered — it follows its inputs for as long as the enable line is active. A **flip-flop** is edge-triggered — it samples its inputs only at the instant the clock changes. The master-slave arrangement above is the classic way of turning two latches into one edge-triggered flip-flop. (Diagram: GeeksforGeeks, "Master-Slave JK Flip Flop".)*
-
-### 7. What is the difference between latch and flip-flop? *[Bangladesh Bank Assistant Maintenance Engineer 2017 CMPCT 1227 (ET: N/A)]*
-
-Answer: Both store one bit of data. The difference is `when` each responds to its input.
-
-    Latch
-    - `Level-triggered` — it responds throughout the time its enable line is active.
-    - It is `transparent` during that period: the output follows every change of the input.
-    - Built directly from cross-coupled NAND or NOR gates, so it is small, fast and cheap.
-    - Types: SR latch, D latch, gated SR latch.
-
-    Flip-flop
-    - `Edge-triggered` — it samples the input only at the instant the clock changes from 0 to 1 (or 1 to 0), and ignores it at every other moment.
-    - It is never transparent; the output can change at only one predictable instant per clock cycle.
-    - Built from `two latches` in a master-slave arrangement, so it costs roughly twice the area.
-    - Types: D, JK, T, master-slave.
-
-    ```
-       CLK / EN   __|‾‾‾‾‾‾‾‾|______|‾‾‾‾‾‾‾‾|____
-
-       D          ___|‾‾‾|___|‾‾‾‾‾‾‾‾‾|__________
-
-       Latch  Q   ___|‾‾‾|___|‾‾‾‾‾|______________
-
-       FF     Q   ______|‾‾‾‾‾‾‾‾‾‾‾‾‾‾|__________
-                     ^                ^
-                     rising edge      rising edge
-    ```
-
-    Difference
-
-    | Point | Latch | Flip-flop |
-    |---|---|---|
-    | Triggering | Level | Clock edge |
-    | Transparency | Transparent while enabled | Never transparent |
-    | Clock required | No | Yes |
-    | Built from | Cross-coupled gates | Two latches (master-slave) |
-    | Area and gate count | Fewer | About double |
-    | Speed | Faster | Slower |
-    | Power | Lower | Higher |
-    | Timing analysis | Difficult, data can race through | Simple and predictable |
-    | Glitch behaviour | A glitch on the input can pass | Blocked between edges |
-    | Used in | Asynchronous circuits, buffering | Registers, counters, shift registers, FSMs |
-
-    - Why flip-flops dominate practical design: a latch stays open for a whole half-cycle, so a new value can race forward through several stages in one clock period, giving unpredictable results. The flip-flop's edge trigger allows exactly one stage of movement per cycle, which is what makes a synchronous system analysable.
-    - Latches are still used where area and power matter more than timing safety, for example in low-power pipelines — and every flip-flop is itself made of two of them.
-
-## Counters & Clock Circuits (7)
+## Counters & Clock Circuits (8)
 
 ### 1. (b) Design a 4-bit ring counter using flip-flops. Write down its working principle using. *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 CMPCT 687 (ET: N/A)]*
 
@@ -8715,6 +8418,481 @@ Answer: Synchronous
     - `Simple, tool-friendly design` — setup/hold checks, static timing analysis and EDA tools are all built around a clock, and blocks can exchange data reliably with no handshake needed.
 
     - Cost: the clock must reach every flip-flop at nearly the same time (difference = `clock skew`), needing a balanced clock tree, and the clock itself is often the largest consumer of dynamic power (mitigated by `clock gating`). This trade of power/wiring for `predictability` is worthwhile — in a system of thousands of flip-flops it is the only way the design works at all.
+
+### 8. (c) Design a 3-bit synchronous counter using J-K Flip-flops that counts in the following sequences → *[BPSC Assistant Programmer 08-12-2026]*
+000 → 001 → 011 → 111 → 110 → 100 → 000
+
+Draw the state diagram, excitation table and logic circuit.
+
+Answer:
+
+- The sequence 000 → 001 → 011 → 111 → 110 → 100 → 000 has **6 states**, so this is a **mod-6 counter**. It is exactly the pattern of a **3-bit Johnson (twisted-ring) counter**. Three flip-flops are needed: $Q_2$ (MSB), $Q_1$, $Q_0$ (LSB). The unused states are **010** and **101**.
+
+**Step 1 — State diagram**
+
+```
+        +-------+       +-------+       +-------+
+   +--> |  000  | ----> |  001  | ----> |  011  | ---+
+   |    +-------+       +-------+       +-------+    |
+   |                                                 v
+   |    +-------+       +-------+       +-------+    |
+   +--- |  100  | <---- |  110  | <---- |  111  | <--+
+        +-------+       +-------+       +-------+
+
+   Unused states:   010 ----> 101 ----> 010   (see Step 5)
+```
+
+**Step 2 — J-K flip-flop excitation table** (what J and K must be to get each transition; X = don't care)
+
+| $Q \to Q^{+}$ | J | K |
+|---|---|---|
+| 0 → 0 | 0 | X |
+| 0 → 1 | 1 | X |
+| 1 → 0 | X | 1 |
+| 1 → 1 | X | 0 |
+
+**Step 3 — Counter excitation (state) table**
+
+| Present $Q_2Q_1Q_0$ | Next $Q_2^{+}Q_1^{+}Q_0^{+}$ | $J_2$ | $K_2$ | $J_1$ | $K_1$ | $J_0$ | $K_0$ |
+|---|---|---|---|---|---|---|---|
+| 000 | 001 | 0 | X | 0 | X | 1 | X |
+| 001 | 011 | 0 | X | 1 | X | X | 0 |
+| 011 | 111 | 1 | X | X | 0 | X | 0 |
+| 111 | 110 | X | 0 | X | 0 | X | 1 |
+| 110 | 100 | X | 0 | X | 1 | 0 | X |
+| 100 | 000 | X | 1 | 0 | X | 0 | X |
+| 010 (unused) | X | X | X | X | X | X | X |
+| 101 (unused) | X | X | X | X | X | X | X |
+
+**Step 4 — K-map simplification** (using the unused states as don't cares)
+
+| Input | Rows where it is 1 | Simplified |
+|---|---|---|
+| $J_2$ | 011 (with 010 as X) | $J_2 = Q_1$ |
+| $K_2$ | 100 (with 101 as X) | $K_2 = \overline{Q_1}$ |
+| $J_1$ | 001 (with 101 as X) | $J_1 = Q_0$ |
+| $K_1$ | 110 (with 010 as X) | $K_1 = \overline{Q_0}$ |
+| $J_0$ | 000 (with 010 as X) | $J_0 = \overline{Q_2}$ |
+| $K_0$ | 111 (with 101 as X) | $K_0 = Q_2$ |
+
+- Check with one transition: from 011, $J_2 = Q_1 = 1$ sets $Q_2$; $J_1 = Q_0 = 1$, $K_1 = 0$ keeps $Q_1 = 1$; $K_0 = Q_2 = 0$ keeps $Q_0 = 1$ → next state 111. Correct.
+
+**Step 5 — Logic circuit**
+
+```
+              +--------+          +--------+          +--------+
+   Q2' ------>| J0  Q0 |---+----->| J1  Q1 |---+----->| J2  Q2 |---+-----> Q2
+              |        |   |      |        |   |      |        |   |
+   Q2  ------>| K0 Q0' |---|----->| K1 Q1' |---|----->| K2 Q2' |---|--+--> Q2'
+              |  FF0   |   |      |  FF1   |   |      |  FF2   |   |  |
+              +---^----+   |      +---^----+   |      +---^----+   |  |
+                  |        v          |        v          |        |  |
+   CLK -----------+-------Q0 ---------+-------Q1 ---------+        |  |
+                                                                   |  |
+   Feedback ("twist"):  Q2 ---> K0      and      Q2' ---> J0  <----+--+
+
+   Connections:  J0 = Q2'   K0 = Q2   |   J1 = Q0   K1 = Q0'   |   J2 = Q1   K2 = Q1'
+   All three flip-flops share the same CLK, so the counter is synchronous.
+```
+
+- In words: **each flip-flop copies the one before it** ($Q_1^{+} = Q_0$, $Q_2^{+} = Q_1$), and the first flip-flop takes the **complement of the last** ($Q_0^{+} = \overline{Q_2}$) — that "twist" is what makes it a Johnson counter.
+
+**Step 6 — Lock-out check (unused states)**
+- From **010**: $Q_2^{+} = Q_1 = 1$, $Q_1^{+} = Q_0 = 0$, $Q_0^{+} = \overline{Q_2} = 1$ → **101**.
+- From **101**: $Q_2^{+} = 0$, $Q_1^{+} = 1$, $Q_0^{+} = 0$ → **010**.
+- So if noise or power-up puts the counter in 010 or 101, it **gets stuck in the 010 ↔ 101 loop** (lock-out); this design is **not self-correcting**.
+- **Fix:** use $J_1 = Q_0\,\overline{Q_2}$ instead of $J_1 = Q_0$. The main sequence is unchanged (in every valid state with $Q_1 = 0$ and $Q_0 = 1$, $Q_2$ is 0), but now 101 → **000** and 010 → 101 → **000**, so the counter always returns to the main sequence.
+
+## Latch vs Flip-Flop Fundamentals (7)
+
+### 1. What is Multiplexer? Difference between D latch and D flip-flop? *[BCIC Assistant Programmer 14.02.2025 CMPCT 1328 (ET: BUET)]*
+
+Answer: Multiplexer
+   - A `multiplexer (MUX)` is a combinational circuit with many data inputs and one output. Selection lines decide which input reaches the output, so it is also called a `data selector`.
+   - With `n` select lines it handles `2^n` inputs.
+   ```
+      I0 ---|\
+      I1 ---| \
+      I2 ---|  |--- Y        Y = S1'S0'I0 + S1'S0 I1 + S1S0'I2 + S1S0 I3
+      I3 ---| /
+            |/
+             |  |
+            S1  S0
+   ```
+   - Uses: choosing one register to feed the ALU, sharing one transmission line among many sources, parallel-to-serial conversion, and implementing any Boolean function from its truth table.
+
+   D latch versus D flip-flop
+   - Both store one bit and both copy D to Q. The difference is `when` they look at D.
+   - A `D latch` is `level-triggered`. While the enable line is HIGH it is `transparent` — Q follows every change of D. When enable goes LOW, the last value is held.
+   - A `D flip-flop` is `edge-triggered`. It samples D only at the instant the clock goes from 0 to 1 (or 1 to 0), and ignores D at all other times.
+
+   ```
+      CLK / EN   __|‾‾‾‾‾‾‾‾|______|‾‾‾‾‾‾‾‾|____
+
+      D          ___|‾‾‾|___|‾‾‾‾‾‾‾‾‾|__________
+
+      D latch Q  ___|‾‾‾|___|‾‾‾‾‾|____________     follows D while EN is HIGH
+
+      D flip-flop Q ______|‾‾‾‾‾‾‾‾‾‾‾‾‾‾|______     changes only at the rising edge
+                    ^                 ^
+                    edge              edge
+   ```
+
+   | Point | D latch | D flip-flop |
+   |---|---|---|
+   | Triggering | Level (enable HIGH) | Clock edge |
+   | Transparency | Transparent while enabled | Never transparent |
+   | Output changes | Any time during the enable period | Only at the active edge |
+   | Built from | Cross-coupled gates + enable | Two latches, master-slave |
+   | Gate count and area | Fewer, smaller, faster | More gates, more area |
+   | Power | Lower | Higher (the clock switches every cycle) |
+   | Timing analysis | Difficult, output can glitch through | Simple and predictable |
+   | Used in | Asynchronous logic, small buffers | Registers, counters, shift registers |
+
+   - In a synchronous design the flip-flop is used almost everywhere, because every stage changes at one predictable instant. A latch's transparency lets a change race through several stages in one clock period, which is the classic cause of unreliable circuits.
+
+### 2. What is the difference between latch and flip-flop? *[SPCBL Assistant Maintenance Engineer 20.11.2021 CMPCT 874 (ET: N/A)]*
+
+Answer: Both store one bit of data. The difference is `when` each responds to its input.
+
+    Latch
+    - `Level-triggered` — it responds throughout the time its enable line is active.
+    - It is `transparent` during that period: the output follows every change of the input.
+    - Built directly from cross-coupled NAND or NOR gates, so it is small, fast and cheap.
+    - Types: SR latch, D latch, gated SR latch.
+
+    Flip-flop
+    - `Edge-triggered` — it samples the input only at the instant the clock changes from 0 to 1 (or 1 to 0), and ignores it at every other moment.
+    - It is never transparent; the output can change at only one predictable instant per clock cycle.
+    - Built from `two latches` in a master-slave arrangement, so it costs roughly twice the area.
+    - Types: D, JK, T, master-slave.
+
+    ```
+       CLK / EN   __|‾‾‾‾‾‾‾‾|______|‾‾‾‾‾‾‾‾|____
+
+       D          ___|‾‾‾|___|‾‾‾‾‾‾‾‾‾|__________
+
+       Latch  Q   ___|‾‾‾|___|‾‾‾‾‾|______________
+
+       FF     Q   ______|‾‾‾‾‾‾‾‾‾‾‾‾‾‾|__________
+                     ^                ^
+                     rising edge      rising edge
+    ```
+
+    Difference
+
+    | Point | Latch | Flip-flop |
+    |---|---|---|
+    | Triggering | Level | Clock edge |
+    | Transparency | Transparent while enabled | Never transparent |
+    | Clock required | No | Yes |
+    | Built from | Cross-coupled gates | Two latches (master-slave) |
+    | Area and gate count | Fewer | About double |
+    | Speed | Faster | Slower |
+    | Power | Lower | Higher |
+    | Timing analysis | Difficult, data can race through | Simple and predictable |
+    | Glitch behaviour | A glitch on the input can pass | Blocked between edges |
+    | Used in | Asynchronous circuits, buffering | Registers, counters, shift registers, FSMs |
+
+    - Why flip-flops dominate practical design: a latch stays open for a whole half-cycle, so a new value can race forward through several stages in one clock period, giving unpredictable results. The flip-flop's edge trigger allows exactly one stage of movement per cycle, which is what makes a synchronous system analysable.
+    - Latches are still used where area and power matter more than timing safety, for example in low-power pipelines — and every flip-flop is itself made of two of them.
+
+   The master-slave construction
+   ![Two latches connected in series with complementary clock inputs, forming an edge-triggered flip-flop](images/master-slave-jk-gfg.jpg)
+
+   *Latch = transparent while enabled, flip-flop = opaque except at the clock edge. That single difference is what makes synchronous design possible. (Diagram: GeeksforGeeks, "Master-Slave JK Flip Flop".)*
+
+### 3. (ii) R-S Flip-flop এর সত্যস্য সারণি ও বৈশিষ্ট আলোচনা করুন। *[BPSC Assistant Network Engineer 2020 CMPCT 959-960 (ET: N/A)]*
+
+Answer: (Answered in English, as required for IT topics.) An `SR flip-flop` (Set-Reset) is the most basic memory element. `S` sets the output to 1 and `R` resets it to 0.
+
+   Circuit — cross-coupled NOR gates
+   ```
+      S ---|\
+           | )o----+---- Q
+      +----|/      |
+      |            |
+      |    +-------+
+      |    |
+      +----|-------+
+           |       |
+      R ---|\      |
+           | )o----+---- Q'
+      +----|/
+      |
+      +--- (from Q)
+   ```
+   - The clocked version adds two AND gates so that S and R take effect only while the clock is HIGH.
+
+   Truth table
+   ```
+   S  R | Q(next)   | remark
+   -----+-----------+---------------------------
+   0  0 | Q (no change) | memory state, holds the last value
+   0  1 |    0      | RESET
+   1  0 |    1      | SET
+   1  1 |    ?      | INVALID / forbidden
+   ```
+
+   Characteristic table and equation
+   ```
+   S  R  Q | Q(next)
+   --------+--------
+   0  0  0 |   0
+   0  0  1 |   1
+   0  1  0 |   0
+   0  1  1 |   0
+   1  0  0 |   1
+   1  0  1 |   1
+   1  1  0 |   x        forbidden
+   1  1  1 |   x        forbidden
+
+      Q(next) = S + R'Q          with the condition  S . R = 0
+   ```
+
+   Excitation table (used when designing counters)
+   ```
+   Q -> Q(next) |  S  R
+   -------------+-------
+     0  ->  0   |  0  x
+     0  ->  1   |  1  0
+     1  ->  0   |  0  1
+     1  ->  1   |  x  0
+   ```
+
+   Characteristics
+   - `Bistable` — two stable states (1, 0), stays in one until told to change — the basis of 1-bit memory. `Q and Q'` are always complementary except in the forbidden state.
+   - `Hold state` (S=R=0): previous output retained. `Forbidden state` (S=R=1): both outputs go to the same value; when inputs return to 0 0 the final state depends on which gate is fractionally faster — an unpredictable `race condition`.
+   - `Level-triggered` in its basic form; adding a clock and edge detection gives an edge-triggered flip-flop. Common use: debouncing a mechanical switch.
+   - The forbidden state is why the `JK flip-flop` exists — feeding Q, Q' back so J=K=1 `toggles` instead of being invalid. Tying J,K together gives `T`; tying `R=S'` gives `D`.
+
+   ফ্লিপ-ফ্লপের গঠন
+   ![A master-slave flip-flop made of two gated latches driven by opposite clock phases](images/master-slave-jk-gfg.jpg)
+
+   *R-S ফ্লিপ-ফ্লপে R=1, S=1 অবস্থাটি **নিষিদ্ধ (invalid)**, কারণ তখন Q ও Q̄ দুটোই একই মান নিয়ে ফেলে। JK ফ্লিপ-ফ্লপ সেই অবস্থাকে **toggle**-এ রূপান্তরিত করে সমস্যাটি দূর করে। (Diagram: GeeksforGeeks, "Master-Slave JK Flip Flop".)*
+
+### 4. (গ) Flip-Flop কী? একটি Multiplexer এর কার্যপদ্ধতি ব্যাখ্যা করুন। *[16th NTRCA Lecturer (ICT) (CSE): 2019 CMPCT 1075 (ET: N/A)]*
+
+Answer: (Answered in English, as required for IT topics.) Flip-flop
+    - A `flip-flop` is a `bistable` sequential circuit that stores `one bit`, with two stable states (1, 0), staying in one until a clock edge tells it to change.
+    - It is `edge-triggered` — sampling inputs only when the clock transitions (0→1 or 1→0) — which is what makes a synchronous system predictable. Outputs `Q` and `Q'` are always complementary.
+
+    Types
+    ```
+    SR flip-flop : S sets, R resets ; S = R = 1 is forbidden
+    D flip-flop  : Q(next) = D           , used in registers
+    JK flip-flop : like SR, but J = K = 1 toggles instead of being forbidden
+    T flip-flop  : T = 1 toggles, T = 0 holds ; used in counters
+    ```
+    ```
+       D flip-flop truth table          T flip-flop truth table
+       D | Q(next)                      T | Q(next)
+       --+--------                      --+--------
+       0 |   0                          0 |   Q     (hold)
+       1 |   1                          1 |   Q'    (toggle)
+    ```
+    ```
+            +----------+
+       D ---| D      Q |--- Q
+            |          |
+       CLK->|>      Q' |--- Q'
+            +----------+
+    ```
+    - Uses: registers, shift registers, counters, memory cells and finite state machines.
+
+    Multiplexer — working procedure
+    - A `multiplexer (MUX)` is a combinational circuit with `2^n data inputs`, `n selection lines` and `one output`. The select value decides which input reaches the output.
+    ```
+    Y = S1'S0'.I0 + S1'S0.I1 + S1S0'.I2 + S1S0.I3
+    ```
+    ```
+       I0 -------------------|‾‾\
+       S1' ------------------|    )----- S1'S0'I0 ---+
+       S0' ------------------|___/                   |
+       I1 -------------------|‾‾\                    |
+       S1' ------------------|    )----- S1'S0 I1 ---+
+       S0  ------------------|___/                   |---|\
+       I2 -------------------|‾‾\                    |   | )--- Y
+       S1  ------------------|    )----- S1 S0'I2 ---+---|/
+       S0' ------------------|___/                   |
+       I3 -------------------|‾‾\                    |
+       S1  ------------------|    )----- S1 S0 I3 ---+
+       S0  ------------------|___/
+    ```
+    ```
+    S1  S0 | Y
+    -------+----
+     0   0 | I0
+     0   1 | I1
+     1   0 | I2
+     1   1 | I3
+    ```
+    - Two inverters produce the complemented selects; each AND gate matches one unique combination, so `exactly one AND gate is enabled` at a time and the OR gate carries only that selected input.
+    - Uses: selecting one register to feed the ALU, sharing one line among several sources, parallel-to-serial conversion.
+
+### 5. Difference between Register and Latch. *[WZPDCL Assistant Engineer (CSE) 2019 CMPCT 1151 (ET: KUET)]*
+
+Answer: A `latch` stores `one bit`. A `register` stores a `group of bits` — usually 8, 16, 32 or 64 — and is built from several flip-flops sharing one clock.
+
+    Latch
+    - A level-triggered 1-bit memory element made from cross-coupled gates.
+    - It is `transparent` while its enable line is active: the output follows the input.
+    - Types: SR latch, D latch, gated latch.
+    ```
+            +-----------+
+       D ---|           |--- Q
+            |  D latch  |
+       EN --|           |--- Q'
+            +-----------+
+    ```
+
+    Register
+    - A set of `n` flip-flops wired to the same clock, so all n bits are stored or read at the same instant.
+    - It is a complete storage unit inside a CPU: the accumulator, program counter, instruction register and general-purpose registers are all registers.
+    - Types: parallel-in parallel-out (PIPO), shift register (SISO, SIPO, PISO), and universal shift register.
+    ```
+            +-------+ +-------+ +-------+ +-------+
+       D0 ->| D   Q |->Q0     |         |         |
+       D1 ->| D   Q |-> Q1    |         |         |
+       D2 ->| D   Q |-> Q2    |         |         |
+       D3 ->| D   Q |-> Q3    |         |         |
+            +---^---+ +---^---+ +---^---+ +---^---+
+                |         |         |         |
+                +---------+----+----+---------+
+                               |
+                              CLK        4-bit register
+    ```
+
+    Difference
+
+    | Point | Latch | Register |
+    |---|---|---|
+    | Stores | 1 bit | n bits (8, 16, 32, 64) |
+    | Built from | Cross-coupled gates | n flip-flops |
+    | Triggering | Level (enable) | Clock edge |
+    | Transparency | Transparent while enabled | Never transparent |
+    | Size and cost | Very small | n times larger |
+    | Timing | Hard to analyse | Predictable |
+    | Purpose | Hold one signal, buffering | Hold data or an address inside a CPU |
+    | Extra ability | None | Can shift, load in parallel, count |
+    | Examples | SR latch, D latch | Accumulator, PC, IR, shift register |
+
+    - A flip-flop is built from two latches, and a register from n flip-flops — the latch is the smallest brick, the register is the finished wall.
+
+### 6. What is the difference between flip-flop and latch with figure? *[Bangladesh Water Development Board Assistant Programmer 2018 CMPCT 1190-1191 (ET: N/A)]*
+
+Answer: Both a `latch` and a `flip-flop` are 1-bit memory elements. The difference is `when` they accept new data — a latch responds to the `level` of its control signal, a flip-flop to its `edge`.
+
+    D latch — level-triggered
+    ```
+                    +---------+
+       D -----------| D     Q |----- Q
+                    |         |
+       EN ----------| EN   Q' |----- Q'
+                    +---------+
+
+       While EN = 1  ->  Q follows D  (transparent)
+       While EN = 0  ->  Q holds the last value
+    ```
+
+    D flip-flop — edge-triggered (master-slave)
+    ```
+            master latch          slave latch
+          +-----------+         +-----------+
+       D--| D       Q |----+----| D       Q |---- Q
+          |           |    |    |           |
+       +--| EN        |    | +--| EN     Q' |---- Q'
+       |  +-----------+    | |  +-----------+
+       |                   | |
+       |     +------+      | |
+       CLK --| NOT  |------+ |
+             +------+        |
+       CLK ------------------+
+
+       The master is transparent while CLK = 0, the slave while CLK = 1.
+       Since they are never open together, data moves forward by exactly
+       one stage per clock cycle  ->  the edge trigger.
+    ```
+
+    Timing comparison
+    ```
+       CLK / EN   __|‾‾‾‾‾‾‾‾|______|‾‾‾‾‾‾‾‾|____
+
+       D          ___|‾‾‾|___|‾‾‾‾‾‾‾‾‾|__________
+
+       Latch  Q   ___|‾‾‾|___|‾‾‾‾‾|______________   follows D whenever EN is HIGH
+
+       FF     Q   ______|‾‾‾‾‾‾‾‾‾‾‾‾‾‾|__________   changes only at the rising edge
+                     ^                ^
+    ```
+
+    Difference
+
+    | Point | Latch | Flip-flop |
+    |---|---|---|
+    | Triggering | Level (enable HIGH or LOW) | Clock edge |
+    | Transparency | Transparent while enabled | Never transparent |
+    | Clock | Not strictly needed | Required |
+    | Structure | Cross-coupled gates | Two latches, master-slave |
+    | Area and gate count | Small | About double |
+    | Speed | Faster | Slower |
+    | Power | Lower | Higher, the clock toggles every cycle |
+    | Timing analysis | Hard; data can race through | Simple and predictable |
+    | Used in | Asynchronous logic, buffering | Registers, counters, shift registers |
+    | Examples | SR latch, D latch | D, JK, T flip-flop |
+
+    - Why the flip-flop is used in real designs: in a synchronous system, all stages must update together. A latch stays open for a whole half-cycle, so a new value can `race` through two or three stages in one clock period and corrupt the state. The edge trigger closes that window.
+
+   Why the clock is the difference
+   ![A master-slave JK flip-flop built from two gated latches in series, the first enabled on one clock level and the second on the opposite level, so the output changes only on the clock edge](images/master-slave-jk-gfg.jpg)
+
+   *A **latch** is level-triggered — it follows its inputs for as long as the enable line is active. A **flip-flop** is edge-triggered — it samples its inputs only at the instant the clock changes. The master-slave arrangement above is the classic way of turning two latches into one edge-triggered flip-flop. (Diagram: GeeksforGeeks, "Master-Slave JK Flip Flop".)*
+
+### 7. What is the difference between latch and flip-flop? *[Bangladesh Bank Assistant Maintenance Engineer 2017 CMPCT 1227 (ET: N/A)]*
+
+Answer: Both store one bit of data. The difference is `when` each responds to its input.
+
+    Latch
+    - `Level-triggered` — it responds throughout the time its enable line is active.
+    - It is `transparent` during that period: the output follows every change of the input.
+    - Built directly from cross-coupled NAND or NOR gates, so it is small, fast and cheap.
+    - Types: SR latch, D latch, gated SR latch.
+
+    Flip-flop
+    - `Edge-triggered` — it samples the input only at the instant the clock changes from 0 to 1 (or 1 to 0), and ignores it at every other moment.
+    - It is never transparent; the output can change at only one predictable instant per clock cycle.
+    - Built from `two latches` in a master-slave arrangement, so it costs roughly twice the area.
+    - Types: D, JK, T, master-slave.
+
+    ```
+       CLK / EN   __|‾‾‾‾‾‾‾‾|______|‾‾‾‾‾‾‾‾|____
+
+       D          ___|‾‾‾|___|‾‾‾‾‾‾‾‾‾|__________
+
+       Latch  Q   ___|‾‾‾|___|‾‾‾‾‾|______________
+
+       FF     Q   ______|‾‾‾‾‾‾‾‾‾‾‾‾‾‾|__________
+                     ^                ^
+                     rising edge      rising edge
+    ```
+
+    Difference
+
+    | Point | Latch | Flip-flop |
+    |---|---|---|
+    | Triggering | Level | Clock edge |
+    | Transparency | Transparent while enabled | Never transparent |
+    | Clock required | No | Yes |
+    | Built from | Cross-coupled gates | Two latches (master-slave) |
+    | Area and gate count | Fewer | About double |
+    | Speed | Faster | Slower |
+    | Power | Lower | Higher |
+    | Timing analysis | Difficult, data can race through | Simple and predictable |
+    | Glitch behaviour | A glitch on the input can pass | Blocked between edges |
+    | Used in | Asynchronous circuits, buffering | Registers, counters, shift registers, FSMs |
+
+    - Why flip-flops dominate practical design: a latch stays open for a whole half-cycle, so a new value can race forward through several stages in one clock period, giving unpredictable results. The flip-flop's edge trigger allows exactly one stage of movement per cycle, which is what makes a synchronous system analysable.
+    - Latches are still used where area and power matter more than timing safety, for example in low-power pipelines — and every flip-flop is itself made of two of them.
 
 ## Combinational vs Sequential Circuits Comparison (3)
 

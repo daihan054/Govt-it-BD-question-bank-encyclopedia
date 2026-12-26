@@ -1,20 +1,20 @@
 <!-- TOC START -->
-**Table of Contents** — 8 subtopics · 119 questions
+**Table of Contents** — 8 subtopics · 124 questions
 
-- [Focus Writing (41)](#focus-writing-41)
-- [English Grammar (30)](#english-grammar-30)
+- [Focus Writing (42)](#focus-writing-42)
+- [English Grammar (31)](#english-grammar-31)
 - [Translation (20)](#translation-20)
-- [Idioms & Phrases (9)](#idioms--phrases-9)
+- [Idioms & Phrases (10)](#idioms--phrases-10)
 - [English Vocabulary & Antonyms (7)](#english-vocabulary--antonyms-7)
-- [Letter & Application Writing (6)](#letter--application-writing-6)
-- [Reading Comprehension (5)](#reading-comprehension-5)
+- [Letter & Application Writing (7)](#letter--application-writing-7)
+- [Reading Comprehension (6)](#reading-comprehension-6)
 - [English Literature & Authors (1)](#english-literature--authors-1)
 
 <!-- TOC END -->
 
 ---
 
-# Focus Writing (41)
+# Focus Writing (42)
 
 ## 1. Write an essay on: Impacts of Cashless Society *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
@@ -1636,7 +1636,47 @@ visible immediately.
 
     ★ Technology brought banking to the village; only security will keep it there.
 
-# English Grammar (30)
+## 42. Write an essay on “Visiting Natural Beauties in Bangladesh”. *[BPSC Assistant Programmer 08-12-2026]*
+[Hints: Introduction – The main natural attractions in Bangladesh – Challenges for tourist facilities – how to improve the tourist facilities in Bangladesh – Conclusion]
+
+Answer:
+
+**Visiting Natural Beauties in Bangladesh**
+
+**Introduction:** Bangladesh is a small country, but nature has decorated it with rivers, hills, forests, beaches and green fields. The poet called it the "queen of beauty" (রূপসী বাংলা). Visiting these places refreshes the mind, teaches us about our land and its people, and supports the local economy. Tourism already creates jobs for hotel staff, guides, boatmen and small traders, and it could become one of the country's major service industries.
+
+**The main natural attractions in Bangladesh:**
+- **Cox's Bazar:** the longest unbroken natural sea beach in the world, about 120 km of sand along the Bay of Bengal. Sunset at Laboni Point and the Marine Drive to Teknaf are major attractions.
+- **The Sundarbans:** the largest mangrove forest in the world and a UNESCO World Heritage Site, home of the Royal Bengal Tiger, spotted deer and crocodiles. Boat trips through its creeks are unforgettable.
+- **Saint Martin's Island:** the only coral island of Bangladesh, with blue water and coconut trees.
+- **Sylhet region:** tea gardens of Sreemangal, the swamp forest of Ratargul, the stone-filled river at Bichanakandi, Jaflong and the Lalakhal blue water.
+- **Chittagong Hill Tracts:** Sajek Valley above the clouds, Nilgiri, Boga Lake and the Nafakhum waterfall in Bandarban, and Kaptai Lake in Rangamati.
+- **Kuakata:** a rare beach where both sunrise and sunset can be seen from the same place.
+- **Haors and rivers:** Tanguar Haor in the rainy season, and the endless rivers that give Bangladesh its name, "land of rivers".
+
+**Challenges for tourist facilities:**
+- **Poor communication:** many hill and haor spots have bad roads and irregular transport.
+- **Lack of accommodation:** outside Cox's Bazar and Sylhet city, good hotels are few, and prices rise sharply in peak seasons.
+- **Safety and security:** tourists, especially women and foreigners, sometimes feel unsafe; some hill areas need special permission.
+- **Environmental damage:** plastic waste, unplanned resorts and overcrowding are harming Saint Martin's Island, Sajek and the Sundarbans.
+- **Weak promotion and information:** there is little online information, few trained guides and limited signboards in English.
+- **High cost for foreigners:** visa processes and airfare make Bangladesh less competitive than neighbouring countries.
+
+**How to improve the tourist facilities in Bangladesh:**
+- Build and repair roads, and run safe, regular bus, train and water transport to tourist spots.
+- Encourage private investment in eco-friendly hotels and resorts, with standard prices.
+- Deploy a well-trained tourist police and set up help desks at every major spot.
+- Train local guides and give them licences; involve local communities so they earn from tourism.
+- Protect the environment: limit visitor numbers in sensitive places like Saint Martin's Island, ban single-use plastic and enforce building rules.
+- Promote Bangladesh abroad through websites, social media, international fairs and an easier e-visa system.
+
+**Conclusion:** Bangladesh has everything a traveller looks for — sea, hills, forests, rivers and a warm people. If we improve transport, accommodation and safety, and protect the environment at the same time, visiting the natural beauties of Bangladesh can become a source of joy for visitors and a strong source of income for the nation.
+
+**Writing tips**
+- A 15-mark essay should follow the hint points exactly as paragraph headings; examiners check that every hint is covered.
+- Name real places with one specific fact each (longest beach, largest mangrove forest) — specific facts earn more marks than general praise.
+
+# English Grammar (31)
 
 ## 1. Write only the correct answers: *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
    a) Choose the correct option: By the time we arrived, the film _________ (started / had started / has started)
@@ -2971,6 +3011,28 @@ wrong    : He need not to go.     /   He does not need go.
 - **Related trade vocabulary worth knowing:** *trade deficit* (imports exceed exports), *trade surplus* (the reverse), *balance of trade*, *tariff*, *quota*, *duty-free*, *self-sufficient*.
 - The sentence also makes an economics point: a country that is **self-sufficient** in a product does not need to import it and can save foreign currency.
 
+## 31. Fill in the blanks using appropriate prepositions: *[BPSC Assistant Programmer 08-12-2026]*
+a) The documents dropped – the space between the wall and the table.
+b) She was – the last to depart.
+c) I was taken back – my bed.
+d) Hang your coat up – the hook.
+e) How many students were – the lecture?
+
+Answer:
+
+| No. | Completed sentence | Why this preposition |
+|---|---|---|
+| a) | The documents dropped **into** the space between the wall and the table. | `into` shows movement from outside to the inside of a space. |
+| b) | She was **among** the last to depart. | `among` means "one of a group" (more than two). |
+| c) | I was taken back **to** my bed. | `to` shows the destination of the movement ("back to"). |
+| d) | Hang your coat up **on** the hook. | `on` shows something resting on or attached to a surface or object. |
+| e) | How many students were **at** the lecture? | `at` is used for being present at an event (at the meeting, at the party). |
+
+**Points to note**
+- `into` = movement to the inside; `in` = position inside. "He jumped **into** the river" but "He is swimming **in** the river".
+- `among` is used with three or more; `between` with two. That is why the space is "**between** the wall and the table".
+- In (a) some books accept "behind" or "in", but "into" is the best answer because "dropped" shows movement.
+
 # Translation (20)
 
 ## 1. Translate the following passage into English:
@@ -3792,7 +3854,7 @@ Ministry  of  Women  and  Children  Affairs
 
 - **মনে রাখার মতো বিষয়:** সংবাদ-অনুচ্ছেদের অনুবাদে **সংখ্যাগুলো হুবহু ঠিক রাখা** সবচেয়ে জরুরি — একটি শূন্য এদিক-ওদিক হলে পুরো অর্থ বদলে যায়। অনুবাদ শেষে সংখ্যাগুলো মিলিয়ে নিন।
 
-# Idioms & Phrases (9)
+# Idioms & Phrases (10)
 
 ## 1. What is the meaning of “see eye to eye”? *[BCC Assistant Programmer 11.11.2023 CMPCT 548 (ET: N/A)]*
 
@@ -4155,6 +4217,24 @@ An eleventh-hour decision saved the company from closing.
 - **A fine difference worth knowing:** *at the eleventh hour* stresses that it was **very late**, while *in the nick of time* stresses that it was **just early enough to succeed**.
 - **Common mistake:** believing it means "11 o'clock". It has nothing to do with clock time — it means the final moment before a deadline.
 
+## 10. Write a sentence with each of the idioms and phrases: *[BPSC Assistant Programmer 08-12-2026]*
+(a) Irony of fate (b) Black and white (c) Cats and dogs (d) At the eleventh hour (e) Hard up
+
+Answer:
+
+| Idiom / phrase | Meaning | Sentence |
+|---|---|---|
+| (a) Irony of fate | an unexpected turn of events that is the opposite of what was expected | By the irony of fate, the doctor who saved hundreds of lives could not save his own son. |
+| (b) Black and white | in writing; also, clear and simple (right or wrong) | I want the agreement in black and white before I pay the advance. |
+| (c) Cats and dogs | (rain) very heavily — used as "rain cats and dogs" | It was raining cats and dogs, so the match was postponed. |
+| (d) At the eleventh hour | at the last possible moment | He submitted his application at the eleventh hour, just minutes before the deadline. |
+| (e) Hard up | short of money | Being hard up, he could not buy the books he needed for the exam. |
+
+**Points to note**
+- The sentence must show the meaning of the idiom from its context; "He is hard up" alone is too weak to earn full marks.
+- "Cats and dogs" is normally used only with **rain** ("rain cats and dogs"). It can also describe people who always quarrel ("They fight like cats and dogs"), but the rain meaning is the standard exam answer.
+- Do not change the fixed words of an idiom: "at the eleventh hour", not "in the eleventh hour".
+
 # English Vocabulary & Antonyms (7)
 
 ## 1. What is the Opposite word of Transparent? *[PGCB Assistant Engineer (CSE) 17.05.2024 CMPCT 402 (ET: BUET)]*
@@ -4372,7 +4452,7 @@ remember      : it is -geneous, NOT -genious (that is "genius")
 - **In a spelling-correction question, always check whether a word is already correct.** Changing a correct word loses marks.
 - **Use word roots.** Most "difficult" English spellings become easy once the Greek or Latin parts are visible — *hetero/homo*, *geo*, *bio*, *tele*, *graph*, *photo*.
 
-# Letter & Application Writing (6)
+# Letter & Application Writing (7)
 
 ## 1. Write a letter to the editor of a Newspaper drawing public attention against the ‘Wide spread of corruption’ in every sphere of life. *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CMPCT 1463 (ET: N/A)], [Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
@@ -4625,7 +4705,44 @@ Answer:
 - **An application to an official must be factual.** State the problem, its consequences, and the exact action requested. *Upazila Nirbahi Officer* (UNO) is the correct designation and should not be translated.
 - Note the different closings: **"Your loving friend"** for the personal letter, **"Yours faithfully"** for the official one.
 
-# Reading Comprehension (5)
+## 7. Write a letter to the Deputy Commissioner of a district requesting for increasing female literacy in the district. *[BPSC Assistant Programmer 08-12-2026]*
+
+Answer:
+
+8 December 2026
+
+The Deputy Commissioner
+Kurigram
+Bangladesh
+
+Subject: Prayer for taking steps to increase female literacy in the district.
+
+Sir,
+
+With due respect, I, on behalf of the residents of Rajarhat Upazila, would like to draw your kind attention to the low rate of female literacy in our district.
+
+Many girls in the remote char and village areas leave school after primary level. Poverty, early marriage, long distances to secondary schools, unsafe roads and a lack of female teachers are the main reasons. As a result, a large number of women remain unable to read and write, which keeps their families in poverty and lowers their health and awareness.
+
+Female literacy can change this picture. An educated mother ensures that her children go to school, gets better health care for her family, and can earn an income. We therefore request you to take the following steps:
+- open more secondary schools and adult literacy centres in remote unions, especially in the char areas;
+- ensure stipends, free books and school meals for poor girl students;
+- provide safe transport or bicycles for girls who live far from school;
+- appoint more female teachers and build separate toilets in schools;
+- run awareness campaigns against early marriage with the help of imams, local leaders and NGOs;
+- start evening literacy classes for adult women.
+
+We hope that you will kindly take necessary measures to increase female literacy in the district.
+
+Yours faithfully,
+Rahim Uddin
+On behalf of the residents of Rajarhat, Kurigram
+
+**Points to note**
+- A formal letter to an officer must have the date, the receiver's address, a clear subject line, "Sir," as salutation, the problem, specific requests, and "Yours faithfully" with the writer's name.
+- In the exam, use an imaginary name and address, never your real roll number or name.
+- Requests written as a short bulleted list make the letter clear and easy to mark.
+
+# Reading Comprehension (6)
 
 ## 1. Read the passage and answer the questions that follow: *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CMPCT 1463 (ET: N/A)], [Passport Office Assistant Programmer 2024 (ET: N/A)]*
 Various kinds of nuclear weapons have been produced in the past few years by many countries. There is a new and terrible development in the history of man. Very few events can be more frightful than nuclear war. In a nuclear war, most of the world’s population will be exterminated. The few living creatures that survive will be exposed to radiation or to electrical rays harmful to life. It has been said by scientists that many new diseases will be caused by radiation. There will also be an acute shortage of food. Most of the areas on which nuclear bombs have been dropped have been ruined. Therefore, the survivors of a nuclear war will be sick, hungry and homeless. It might be better, perhaps, to be killed in a nuclear war than to survive it. It would be better still for men to learn to live in peace with one another. If this can be achieved, there will be no nuclear wars.
@@ -4736,6 +4853,33 @@ Step 5 : never add information that is not in the passage
 - **Answer the question actually asked.** Question (a) asks *why*, so the answer must begin with a reason, not with a description of war.
 - **Keep every answer inside the passage.** A comprehension test measures reading, not general knowledge. Adding facts about Hiroshima or the United Nations earns no marks here.
 - **A note on the passage:** this argument is characteristic of the philosopher **Bertrand Russell**, who campaigned against nuclear weapons after the Second World War and co-signed the Russell–Einstein Manifesto of 1955.
+
+## 6. Read the following passage and answer the questions: *[BPSC Assistant Programmer 08-12-2026]*
+> Most people desire for wealth. Wealth, they think brings happiness. But often, wealth brings a great deal of worries without much happiness. A millionaire is a very wealthy man, of course, but his great wealth is also a great responsibility. He may have large estates and factories. Estates and factories usually need a lot of attention. There may be disputes between the millionaire and his workers over one trouble or another. These disputes may lead to strikes. In this case, the millionaire may lose a lot of money. Or some gangsters may kidnap the millionaire's child and demand thousands of pounds to return the child safe and sound. A very rich man, therefore, in spite of his great wealth, may not have an easy life. He has many worries. These worries may be greater than the worries of poor man
+
+Questions:
+a) What do you long for more than anything else?
+b) Why does wealth not bring complete happiness?
+c) What kinds of worries may the owner of a factory have?
+d) For what reason may a gangster kidnap a millionaire child?
+e) What may happen when there are disputes between the owner of a factory and his workers?
+
+Answer:
+
+a) According to the passage, most people long for wealth more than anything else, because they think wealth brings happiness. (If the question is taken personally: "Like most people, I long for peace of mind more than wealth, because the passage shows that wealth alone cannot give happiness.")
+
+b) Wealth does not bring complete happiness because it brings a great deal of worries and a great responsibility. A rich man has to look after his estates and factories, face disputes and strikes, and even fear for the safety of his children.
+
+c) The owner of a factory may worry about the constant attention his factory needs, disputes with his workers, strikes that can make him lose a lot of money, and the danger that gangsters may kidnap his child for ransom.
+
+d) A gangster may kidnap a millionaire's child to demand a large ransom — thousands of pounds — for returning the child safe and sound.
+
+e) When there are disputes between the owner of a factory and his workers, they may lead to strikes. As a result, production stops and the owner may lose a lot of money.
+
+**Points to note**
+- Answer in complete sentences and in your own words; do not copy whole lines from the passage.
+- Question (a) is a general question. Start from the passage ("most people long for wealth") and, if you add a personal view, keep it short and linked to the passage.
+- Keep the tense of the question in the answer: "may lose", "may kidnap".
 
 # English Literature & Authors (1)
 

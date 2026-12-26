@@ -1,26 +1,29 @@
 <!-- TOC START -->
-**Table of Contents** — 9 subtopics · 45 questions
+**Table of Contents** — 12 subtopics · 56 questions
 
-- [Electrical Circuits & Protection Devices (16)](#electrical-circuits--protection-devices-16)
+- [Electrical Circuits & Protection Devices (19)](#electrical-circuits--protection-devices-19)
   - [Circuit Analysis & Theorems (R, I, Norton calculations) (6)](#circuit-analysis--theorems-r-i-norton-calculations-6)
+  - [Power Systems & Frequency (5)](#power-systems--frequency-5)
   - [AC-DC Conversion & Transformers (4)](#ac-dc-conversion--transformers-4)
-  - [Power Systems & Frequency (3)](#power-systems--frequency-3)
-  - [Protection Devices (Fuse, MCB, Relay, Breaker) (2)](#protection-devices-fuse-mcb-relay-breaker-2)
+  - [Protection Devices (Fuse, MCB, Relay, Breaker) (3)](#protection-devices-fuse-mcb-relay-breaker-3)
   - [Component Comparison (Battery vs Capacitor) (1)](#component-comparison-battery-vs-capacitor-1)
-- [Transistors (BJT & FET) (9)](#transistors-bjt--fet-9)
+- [Transistors (BJT & FET) (11)](#transistors-bjt--fet-11)
 - [Semiconductor Devices & Diodes (6)](#semiconductor-devices--diodes-6)
 - [Digital-to-Analog & Analog-to-Digital Converters (DAC/ADC) (4)](#digital-to-analog--analog-to-digital-converters-dacadc-4)
-- [AC Circuits & Power Analysis (3)](#ac-circuits--power-analysis-3)
-- [Operational Amplifiers (Op-Amp) (2)](#operational-amplifiers-op-amp-2)
+- [AC Circuits & Power Analysis (4)](#ac-circuits--power-analysis-4)
+- [Operational Amplifiers (Op-Amp) (3)](#operational-amplifiers-op-amp-3)
 - [Sensor Circuits & Automated Control Systems (2)](#sensor-circuits--automated-control-systems-2)
 - [Circuit Theorems (Thevenin, Norton, Superposition) (2)](#circuit-theorems-thevenin-norton-superposition-2)
-- [Electrical Machines (Motors & Alternators) (1)](#electrical-machines-motors--alternators-1)
+- [Electrical Machines (Motors & Alternators) (2)](#electrical-machines-motors--alternators-2)
+- [Electrostatics (Coulomb's & Gauss's Law) (1)](#electrostatics-coulombs--gausss-law-1)
+- [Control Systems (Transfer Function & Gain in dB) (1)](#control-systems-transfer-function--gain-in-db-1)
+- [Electrical & Electronics Acronyms & Terms (1)](#electrical--electronics-acronyms--terms-1)
 
 <!-- TOC END -->
 
 ---
 
-# Electrical Circuits & Protection Devices (16)
+# Electrical Circuits & Protection Devices (19)
 
 ## Circuit Analysis & Theorems (R, I, Norton calculations) (6)
 
@@ -358,6 +361,214 @@ Answer: `R_ab = 36.25 ohm`.
     - If the ratios had **not** matched, the 20 ohm would carry current and you would need `delta-to-star conversion` or node analysis instead.
     - The 25 ohm is in series with everything else, so it is simply added at the end; a common mistake is to include it inside the parallel combination.
 
+## Power Systems & Frequency (5)
+
+### 1. Audio Frequency ও Radio Frequency এর মধ্যেকার পার্থক্য লিখুন। ১০ ওহমের ১০টি ট্রানজিস্টর কোন সিরিজে সংযুক্ত হলে তাতে রেজিস্ট্যান্স কত হবে? *[BTRC Sub-Assistant Director (Technical) 2021 CMPCT 810 (ET: IBA)]*
+
+Answer: (Answered in English, as required for IT topics.) Part 1 — Audio frequency versus Radio frequency
+
+   `Audio frequency (AF)` — the band the human ear hears: `20 Hz to 20 kHz`. A `mechanical` (pressure) wave in air; too low to radiate as a radio wave (a 1 kHz antenna would need to be tens of km long).
+
+   `Radio frequency (RF)` — used for wireless transmission: about `3 kHz to 300 GHz`. An `electromagnetic` wave, travelling through air, vacuum and space at the speed of light. Sub-bands: LF, MF (AM radio), HF (short wave), VHF (FM/TV), UHF (mobile, Wi-Fi), SHF (satellite, radar).
+
+   | Point | Audio frequency | Radio frequency |
+   |---|---|---|
+   | Range | 20 Hz - 20 kHz | ~3 kHz - 300 GHz |
+   | Nature of wave | Mechanical (sound) | Electromagnetic |
+   | Medium needed | Air or another material | Travels in vacuum too |
+   | Antenna | Not usable | Practical (short wavelength) |
+   | Range of travel | A few metres | Km to interplanetary |
+   | Devices | Microphone, speaker, amplifier | Antenna, transmitter, receiver |
+   | Uses | Music, speech, telephony | Broadcasting, mobile, Wi-Fi, radar |
+
+   - They work together: an audio signal is `modulated` onto a radio carrier (AM/FM) for transmission and `demodulated` back to audio at the receiver.
+
+   Part 2 — Ten 10-ohm resistors in series
+   ```
+      R(total) = R1 + R2 + ... + R10 = 10 x 10 ohm = 100 ohms
+
+      For comparison, in parallel : 1/R = 10 x (1/10) = 1   ->   R = 1 ohm
+   ```
+   - General rule for `n` equal resistors: series gives `nR`, parallel gives `R/n`.
+
+### 2. BREB power transmission interrupt related. *[BREB Assistant General Manager (IT) 2021 CMPCT 935 (ET: N/A)]*
+
+Answer: The question is `incomplete` — only the topic "BREB power transmission interrupt related" was recorded, not the question itself. `BREB` is the Bangladesh Rural Electrification Board, so the subject is `interruptions in power transmission and distribution`, which is covered below.
+
+    ```
+       Types   : MOMENTARY (<5 min, cleared by a RECLOSER) , SUSTAINED (>5 min, needs a crew) ,
+                 PLANNED (announced) , UNPLANNED (fault/storm/failure) ,
+                 LOAD SHEDDING (deliberate, generation less than demand)
+
+       Causes  : NATURAL (storm, lightning, flood, fallen tree, pollution) ,
+                 EQUIPMENT (transformer/insulator/conductor/breaker failure, ageing) ,
+                 ELECTRICAL (short circuit, overload, over/under-voltage) ,
+                 OPERATIONAL (switching error, maintenance) ,
+                 EXTERNAL (vehicle hit, cable damage, theft) ,
+                 SYSTEM (generation shortfall, cascading trip / grid collapse)
+
+       Faults  : SYMMETRICAL (3-phase, ~5%, most severe but simplest) ;
+                 UNSYMMETRICAL (~95%) - L-G commonest (~70%), L-L (~15%), L-L-G (~10%)
+    ```
+
+    Protection that clears a fault
+    ```
+       RELAY (over-current, differential, distance, earth-fault) detects the fault and commands the breaker
+       CIRCUIT BREAKER (oil, air-blast, SF6, vacuum) interrupts the fault current
+       RECLOSER re-closes automatically after a transient fault (tries about 3 times)
+       ISOLATOR gives visible off-load disconnection ; LIGHTNING ARRESTER diverts surges ; EARTH WIRE shields phase conductors
+    ```
+
+    Reliability indices
+    ```
+       SAIFI = interruptions / customers served      -> how OFTEN supply is lost
+       SAIDI = customer-minutes lost / customers     -> how LONG it is lost
+       CAIDI = SAIDI / SAIFI                          -> average length of one interruption
+       ASAI  = available hours / demanded hours x 100 %
+    ```
+
+    - Reducing interruptions: `prevention` (tree trimming, insulator cleaning, replacing ageing conductor), `design` (ring-main/mesh instead of radial feeders, underground cable in storm-prone areas), `protection` (graded relay settings, auto-reclosers), `automation` (SCADA, smart meters), and `management` (outage management system, stocked spares, trained crews).
+
+    - For BREB specifically, the network is `largely rural and radial`, with long 11 kV/33 kV feeders, so one fault far from the substation can black out a wide area — which is why rural electrification concentrates on `auto-reclosers, feeder sectionalising and right-of-way clearance` rather than costly undergrounding.
+
+### 3. EEE related 3 math question. *[BREB Assistant General Manager (IT) 2021 CMPCT 935 (ET: N/A)]*
+
+Answer: The question is `incomplete` — only "EEE related 3 math question" was recorded, not the three problems. The three topics such a paper usually draws from are worked below.
+
+    Problem 1 — DC network: find the total resistance and branch currents
+    ```
+            +---[ 4 ohm ]---+---[ 6 ohm ]---+
+            |               |               |
+          (+) 24 V      [ 12 ohm ]          |
+            |               |               |
+            +---------------+---------------+
+
+       R(p) = (12 x 6)/(12 + 6) = 4 ohms          R(total) = 4 + 4 = 8 ohms
+       I = V/R = 24/8 = 3 A                       V(p) = 3 x 4 = 12 V
+       I(12) = 12/12 = 1 A ,  I(6) = 12/6 = 2 A   Check (KCL) : 1 + 2 = 3 A
+       P = V I = 24 x 3 = 72 W                    Check : 3^2x4 + 1^2x12 + 2^2x6 = 72 W
+    ```
+
+    Problem 2 — AC series RLC: R = 30 ohm, L = 0.1 H, C = 100 uF, V = 230 V at 50 Hz. Find Z, I, pf.
+    ```
+       X(L) = 2 pi f L = 31.42 ohms            X(C) = 1/(2 pi f C) = 31.83 ohms
+       X = X(L) - X(C) = -0.41 ohms (slightly capacitive)
+       Z = sqrt(R^2 + X^2) = 30.003 ohms       I = V/Z = 230/30.003 = 7.666 A
+       pf = R/Z = 0.9999 leading ,  theta = arctan(X/R) = -0.78 deg
+       P = VI cos(theta) = 1763 W ,  S = VI = 1763 VA ,  Q = VI sin(theta) = -24 VAR
+       f(r) = 1/(2 pi sqrt(LC)) = 50.33 Hz  -> supply is almost at resonance, hence pf near 1
+    ```
+
+    Problem 3 — transformer: 2200/220 V, 50 Hz, 10 kVA. Find turns ratio and rated currents.
+    ```
+       a = V1/V2 = 2200/220 = 10 : 1
+       I1 = S/V1 = 10000/2200 = 4.545 A       I2 = S/V2 = 10000/220 = 45.45 A
+       Check : I1/I2 = 1/10 = 1/a       correct
+    ```
+
+    Formulas these rest on
+    ```
+       DC       : V=IR , P=VI=I^2R=V^2/R , series R=R1+R2 , parallel 1/R=1/R1+1/R2 , KCL/KVL
+       AC       : X(L)=2 pi f L , X(C)=1/(2 pi f C) , Z=sqrt(R^2+X^2) , pf=R/Z , P=VIcos(theta) , f(r)=1/(2 pi sqrt(LC))
+       Machines : f=PN/120 , Ns=120f/P , s=(Ns-N)/Ns , a=V1/V2=N1/N2=I2/I1
+    ```
+    - The habit that earns marks: write the formula, substitute with units, compute, then verify — KCL/power balance for DC, P=I^2R for AC, ratio check for machines.
+
+### 4. (a) A hydroelectric turbine has the followings characteristics: *[BPSC Assistant Programmer 08-12-2026]*
+water height = 60m; flow rate = 15m³/s; density of water = 1000kg/m³
+
+Find the power available. Why is true power less than theoretical power?
+
+Answer:
+
+**Part 1 — power available (theoretical hydraulic power)**
+
+- Water falling through a height $H$ loses potential energy $mgH$. If $Q$ m³ of water flows every second, the mass per second is $\rho Q$, so the power is:
+
+$$P = \rho\, g\, Q\, H$$
+
+- Given: $\rho = 1000$ kg/m³, $g = 9.81$ m/s², $Q = 15$ m³/s, $H = 60$ m.
+
+$$P = 1000 \times 9.81 \times 15 \times 60 = 8{,}829{,}000\ \text{W} \approx 8.83\ \text{MW}$$
+
+- **Power available ≈ 8.83 MW.** (Using $g = 9.8$ m/s² gives 8.82 MW; using $g = 10$ m/s² gives 9 MW — state the value of $g$ you use.)
+
+**Part 2 — why the true (electrical) power is less than the theoretical power**
+
+The 8.83 MW is the energy the water *could* give if every conversion were perfect. In a real plant some energy is lost at every stage, so the actual output is $P_{\text{actual}} = \eta_{\text{overall}} \times \rho g Q H$, where the overall efficiency is typically **0.75 – 0.90**:
+
+| Stage | Loss | Why it happens |
+|---|---|---|
+| **Penstock / intake** | **Head loss** (friction) | Water rubs against the pipe walls and loses energy at bends, valves and trash racks, so the effective head at the turbine is less than 60 m. |
+| **Turbine** | **Hydraulic losses** | Turbulence, eddies and shock at the blades; leakage of water past the runner without doing work. |
+| | **Residual kinetic energy** | Water leaves the turbine (into the draft tube / tailrace) still moving, carrying away some energy. |
+| | **Mechanical losses** | Friction in bearings, seals and the shaft. |
+| **Generator** | **Electrical losses** | Copper (I²R) losses in windings, iron (hysteresis and eddy-current) losses in the core, windage and excitation losses. |
+| **Transformer / lines** | **Transmission losses** | I²R heating in step-up transformers and cables. |
+
+- **Example:** with an overall efficiency of 85%, the real output is $0.85 \times 8.83 \approx 7.5$ MW.
+- **Key idea:** theoretical power assumes **100% efficiency**, which is impossible by the law of conservation of energy combined with real friction and heat losses — some energy is always converted into heat and sound instead of useful electricity.
+
+### 5. (b) A Solar panel cell has the following ratings. *[BPSC Assistant Programmer 08-12-2026]*
+rated Voltage = 0.6V; rated Current = 60mA;
+
+Draw a circuit to build a system for output of 24V, 200mA
+
+What are inverters?
+
+Answer:
+
+**Part 1 — designing the 24 V, 200 mA solar array**
+
+- **Rule:** cells in **series add voltage** (current stays the same); strings in **parallel add current** (voltage stays the same).
+- **Cells in series per string (for voltage):**
+
+$$N_s = \frac{V_{\text{required}}}{V_{\text{cell}}} = \frac{24\ \text{V}}{0.6\ \text{V}} = 40\ \text{cells}$$
+
+- **Number of parallel strings (for current):**
+
+$$N_p = \frac{I_{\text{required}}}{I_{\text{cell}}} = \frac{200\ \text{mA}}{60\ \text{mA}} = 3.33 \Rightarrow 4\ \text{strings}$$
+
+  (We must round **up**: 3 strings give only 180 mA, which is less than 200 mA.)
+- **Total cells:** $40 \times 4 = 160$ cells. Output: **24 V, up to 240 mA** (≥ 200 mA required).
+
+**Circuit (4 parallel strings, each of 40 series cells, with blocking diodes):**
+
+```
+          String 1          String 2          String 3          String 4
+   +  ----+-----------------+-----------------+-----------------+------- +24 V
+          |                 |                 |                 |
+         _|_ D1            _|_ D2            _|_ D3            _|_ D4      (blocking diodes)
+         \ /               \ /               \ /               \ /
+          |                 |                 |                 |
+        [cell 1]          [cell 1]          [cell 1]          [cell 1]
+        [cell 2]          [cell 2]          [cell 2]          [cell 2]
+          :                 :                 :                 :        40 cells
+          :  (0.6 V each)   :                 :                 :        in series
+        [cell 40]         [cell 40]         [cell 40]         [cell 40]  = 24 V
+          |                 |                 |                 |
+   -  ----+-----------------+-----------------+-----------------+------- 0 V (GND)
+
+   Each string: 24 V, 60 mA     Total: 24 V, 4 x 60 = 240 mA  (load draws 200 mA)
+```
+
+- The **blocking diodes** stop current flowing backwards into a shaded or weaker string (and from a battery into the panel at night). In practice a little extra voltage is allowed for the diode drop, or Schottky diodes are used.
+- **Bypass diodes** across groups of cells let current go around a shaded cell so one shadow does not kill the whole string.
+- In a real system a **charge controller** and a **battery** are usually connected between the array and the load to keep the 24 V steady when sunlight changes.
+
+**Part 2 — what are inverters?**
+
+- An **inverter** is a power-electronic device that **converts DC (direct current) into AC (alternating current)** at the required voltage and frequency (e.g. 230 V, 50 Hz in Bangladesh).
+- **Why needed:** solar panels and batteries produce DC, but most home appliances and the grid use AC.
+- **How it works (simple idea):** electronic switches (MOSFETs or IGBTs) turn the DC on and off and reverse its direction many times a second (using **PWM — pulse-width modulation**), then a filter and transformer smooth it into a sine wave.
+- **Types by output waveform:** square wave, modified (quasi) sine wave, and **pure sine wave** (cleanest, best for sensitive equipment).
+- **Types by use:**
+  - **Off-grid (stand-alone)** — works with batteries, e.g. home IPS.
+  - **Grid-tie (on-grid)** — feeds solar power into the utility grid; synchronises with grid frequency.
+  - **Hybrid** — works with both batteries and the grid.
+- **Common features:** **MPPT (Maximum Power Point Tracking)** to get the most power from the panels, overload and short-circuit protection, and anti-islanding protection in grid-tie inverters.
+- **Opposite device:** a **rectifier** converts AC to DC.
+
 ## AC-DC Conversion & Transformers (4)
 
 ### 1. Which Transformer is used in computer? *[BRiCM Assistant Maintenance Engineer 24.02.2024 CMPCT 404 (ET: N/A)]*
@@ -562,120 +773,7 @@ Answer: Each HT phase winding is `9 ohm at 20 degree C`, and `10.95 ohm at 75 de
    - 75 degree C is the standard reference temperature for oil-filled transformers, which is why the question asks for it.
    - The same answer comes out of the equivalent copper formula `R75 = R20 x (234.5 + 75)/(234.5 + 20) = 9 x 1.2161 = 10.95 ohm`, because `alpha = 1/254.5 = 0.00393` is exactly that constant written another way.
 
-## Power Systems & Frequency (3)
-
-### 1. Audio Frequency ও Radio Frequency এর মধ্যেকার পার্থক্য লিখুন। ১০ ওহমের ১০টি ট্রানজিস্টর কোন সিরিজে সংযুক্ত হলে তাতে রেজিস্ট্যান্স কত হবে? *[BTRC Sub-Assistant Director (Technical) 2021 CMPCT 810 (ET: IBA)]*
-
-Answer: (Answered in English, as required for IT topics.) Part 1 — Audio frequency versus Radio frequency
-
-   `Audio frequency (AF)` — the band the human ear hears: `20 Hz to 20 kHz`. A `mechanical` (pressure) wave in air; too low to radiate as a radio wave (a 1 kHz antenna would need to be tens of km long).
-
-   `Radio frequency (RF)` — used for wireless transmission: about `3 kHz to 300 GHz`. An `electromagnetic` wave, travelling through air, vacuum and space at the speed of light. Sub-bands: LF, MF (AM radio), HF (short wave), VHF (FM/TV), UHF (mobile, Wi-Fi), SHF (satellite, radar).
-
-   | Point | Audio frequency | Radio frequency |
-   |---|---|---|
-   | Range | 20 Hz - 20 kHz | ~3 kHz - 300 GHz |
-   | Nature of wave | Mechanical (sound) | Electromagnetic |
-   | Medium needed | Air or another material | Travels in vacuum too |
-   | Antenna | Not usable | Practical (short wavelength) |
-   | Range of travel | A few metres | Km to interplanetary |
-   | Devices | Microphone, speaker, amplifier | Antenna, transmitter, receiver |
-   | Uses | Music, speech, telephony | Broadcasting, mobile, Wi-Fi, radar |
-
-   - They work together: an audio signal is `modulated` onto a radio carrier (AM/FM) for transmission and `demodulated` back to audio at the receiver.
-
-   Part 2 — Ten 10-ohm resistors in series
-   ```
-      R(total) = R1 + R2 + ... + R10 = 10 x 10 ohm = 100 ohms
-
-      For comparison, in parallel : 1/R = 10 x (1/10) = 1   ->   R = 1 ohm
-   ```
-   - General rule for `n` equal resistors: series gives `nR`, parallel gives `R/n`.
-
-### 2. BREB power transmission interrupt related. *[BREB Assistant General Manager (IT) 2021 CMPCT 935 (ET: N/A)]*
-
-Answer: The question is `incomplete` — only the topic "BREB power transmission interrupt related" was recorded, not the question itself. `BREB` is the Bangladesh Rural Electrification Board, so the subject is `interruptions in power transmission and distribution`, which is covered below.
-
-    ```
-       Types   : MOMENTARY (<5 min, cleared by a RECLOSER) , SUSTAINED (>5 min, needs a crew) ,
-                 PLANNED (announced) , UNPLANNED (fault/storm/failure) ,
-                 LOAD SHEDDING (deliberate, generation less than demand)
-
-       Causes  : NATURAL (storm, lightning, flood, fallen tree, pollution) ,
-                 EQUIPMENT (transformer/insulator/conductor/breaker failure, ageing) ,
-                 ELECTRICAL (short circuit, overload, over/under-voltage) ,
-                 OPERATIONAL (switching error, maintenance) ,
-                 EXTERNAL (vehicle hit, cable damage, theft) ,
-                 SYSTEM (generation shortfall, cascading trip / grid collapse)
-
-       Faults  : SYMMETRICAL (3-phase, ~5%, most severe but simplest) ;
-                 UNSYMMETRICAL (~95%) - L-G commonest (~70%), L-L (~15%), L-L-G (~10%)
-    ```
-
-    Protection that clears a fault
-    ```
-       RELAY (over-current, differential, distance, earth-fault) detects the fault and commands the breaker
-       CIRCUIT BREAKER (oil, air-blast, SF6, vacuum) interrupts the fault current
-       RECLOSER re-closes automatically after a transient fault (tries about 3 times)
-       ISOLATOR gives visible off-load disconnection ; LIGHTNING ARRESTER diverts surges ; EARTH WIRE shields phase conductors
-    ```
-
-    Reliability indices
-    ```
-       SAIFI = interruptions / customers served      -> how OFTEN supply is lost
-       SAIDI = customer-minutes lost / customers     -> how LONG it is lost
-       CAIDI = SAIDI / SAIFI                          -> average length of one interruption
-       ASAI  = available hours / demanded hours x 100 %
-    ```
-
-    - Reducing interruptions: `prevention` (tree trimming, insulator cleaning, replacing ageing conductor), `design` (ring-main/mesh instead of radial feeders, underground cable in storm-prone areas), `protection` (graded relay settings, auto-reclosers), `automation` (SCADA, smart meters), and `management` (outage management system, stocked spares, trained crews).
-
-    - For BREB specifically, the network is `largely rural and radial`, with long 11 kV/33 kV feeders, so one fault far from the substation can black out a wide area — which is why rural electrification concentrates on `auto-reclosers, feeder sectionalising and right-of-way clearance` rather than costly undergrounding.
-
-### 3. EEE related 3 math question. *[BREB Assistant General Manager (IT) 2021 CMPCT 935 (ET: N/A)]*
-
-Answer: The question is `incomplete` — only "EEE related 3 math question" was recorded, not the three problems. The three topics such a paper usually draws from are worked below.
-
-    Problem 1 — DC network: find the total resistance and branch currents
-    ```
-            +---[ 4 ohm ]---+---[ 6 ohm ]---+
-            |               |               |
-          (+) 24 V      [ 12 ohm ]          |
-            |               |               |
-            +---------------+---------------+
-
-       R(p) = (12 x 6)/(12 + 6) = 4 ohms          R(total) = 4 + 4 = 8 ohms
-       I = V/R = 24/8 = 3 A                       V(p) = 3 x 4 = 12 V
-       I(12) = 12/12 = 1 A ,  I(6) = 12/6 = 2 A   Check (KCL) : 1 + 2 = 3 A
-       P = V I = 24 x 3 = 72 W                    Check : 3^2x4 + 1^2x12 + 2^2x6 = 72 W
-    ```
-
-    Problem 2 — AC series RLC: R = 30 ohm, L = 0.1 H, C = 100 uF, V = 230 V at 50 Hz. Find Z, I, pf.
-    ```
-       X(L) = 2 pi f L = 31.42 ohms            X(C) = 1/(2 pi f C) = 31.83 ohms
-       X = X(L) - X(C) = -0.41 ohms (slightly capacitive)
-       Z = sqrt(R^2 + X^2) = 30.003 ohms       I = V/Z = 230/30.003 = 7.666 A
-       pf = R/Z = 0.9999 leading ,  theta = arctan(X/R) = -0.78 deg
-       P = VI cos(theta) = 1763 W ,  S = VI = 1763 VA ,  Q = VI sin(theta) = -24 VAR
-       f(r) = 1/(2 pi sqrt(LC)) = 50.33 Hz  -> supply is almost at resonance, hence pf near 1
-    ```
-
-    Problem 3 — transformer: 2200/220 V, 50 Hz, 10 kVA. Find turns ratio and rated currents.
-    ```
-       a = V1/V2 = 2200/220 = 10 : 1
-       I1 = S/V1 = 10000/2200 = 4.545 A       I2 = S/V2 = 10000/220 = 45.45 A
-       Check : I1/I2 = 1/10 = 1/a       correct
-    ```
-
-    Formulas these rest on
-    ```
-       DC       : V=IR , P=VI=I^2R=V^2/R , series R=R1+R2 , parallel 1/R=1/R1+1/R2 , KCL/KVL
-       AC       : X(L)=2 pi f L , X(C)=1/(2 pi f C) , Z=sqrt(R^2+X^2) , pf=R/Z , P=VIcos(theta) , f(r)=1/(2 pi sqrt(LC))
-       Machines : f=PN/120 , Ns=120f/P , s=(Ns-N)/Ns , a=V1/V2=N1/N2=I2/I1
-    ```
-    - The habit that earns marks: write the formula, substitute with units, compute, then verify — KCL/power balance for DC, P=I^2R for AC, ratio check for machines.
-
-## Protection Devices (Fuse, MCB, Relay, Breaker) (2)
+## Protection Devices (Fuse, MCB, Relay, Breaker) (3)
 
 ### 1. Differentiate between a Fuse and a Miniature Circuit Breaker (MCB). Which one is more suitable for modern office electrical installations and why? *[Officer (IT) 31 Jul 2026 bscs 02 (ET: N/A)]*
 
@@ -733,6 +831,29 @@ Answer: All three are protection or control devices, but each does a different j
 
    - In practice: a `protective relay` detects the fault, a `circuit breaker` interrupts it, and a `fuse` gives simple backup protection on smaller branches.
 
+### 3. (b) Compare, ACB, OCB, VCB and SF6 circuit breakers in terms of arc excitation, operating speed, maintenance, reliability and applications. *[BPSC Assistant Programmer 08-12-2026]*
+
+Answer:
+
+- **Note on the wording:** "arc excitation" in the question is almost certainly a misprint for **arc extinction** (how the breaker quenches the arc), which is the standard basis for comparing circuit breakers.
+- **Why breakers are compared this way:** when a breaker's contacts open under load, an **electric arc** forms between them. Each breaker type is named after the **medium used to extinguish that arc** — air, oil, vacuum or SF₆ gas.
+
+| Feature | **ACB** (Air Circuit Breaker) | **OCB** (Oil Circuit Breaker) | **VCB** (Vacuum Circuit Breaker) | **SF₆ CB** (Sulphur Hexafluoride) |
+|---|---|---|---|---|
+| **Arc extinction medium / method** | Air at atmospheric pressure; the arc is lengthened, cooled and split by **arc chutes / arc runners** (or an air blast in air-blast CBs). | Mineral (transformer) oil; the arc decomposes oil into **hydrogen gas**, which cools and de-ionises the arc. | **Vacuum** (about $10^{-6}$ torr); there is almost no medium to ionise, so the metal-vapour arc dies at the **first current zero**. | **SF₆ gas**, which is highly **electronegative** — it captures free electrons and quickly de-ionises the arc (dielectric strength about 2.5–3 × air). |
+| **Operating speed** | Moderate to slow | Slow (arc takes several cycles to quench) | **Very fast** (contact gap only a few mm; arc out in about one half-cycle) | **Fast** |
+| **Maintenance** | **High** — contacts and arc chutes need regular inspection | **High** — oil gets carbonised and must be tested, filtered or replaced | **Very low** — sealed interrupter, long contact life (often 10,000–30,000 operations) | **Low**, but needs **gas pressure/leak monitoring** and gas handling equipment |
+| **Reliability** | Good at low voltage | Lower — **fire and explosion risk** from oil | **Very high** — sealed, no fire risk | **Very high** — excellent insulation and interrupting capacity |
+| **Voltage range / applications** | **Low voltage (up to about 1 kV)**: main incomers in buildings, factories, LV distribution panels | **Old installations, 3.3–220 kV** — now largely replaced | **Medium voltage, about 3.3–33 kV**: 11 kV and 33 kV distribution substations, industrial switchgear, mining | **High and extra-high voltage, about 33–800 kV**: transmission substations, **GIS (gas-insulated switchgear)** |
+| **Size** | Large for its rating | Very large and heavy (oil tank) | **Compact** | Compact (especially GIS) |
+| **Environmental / safety issue** | Noisy arc, hot gases | **Fire hazard**, oil disposal | X-rays at very high voltage only (negligible) | SF₆ is a **very strong greenhouse gas** (GWP about 23,500 × CO₂); leaks must be prevented |
+
+**Summary in simple words**
+- **ACB** — simple, for **low-voltage** panels, but needs frequent maintenance.
+- **OCB** — the old technology; oil causes fire risk and high maintenance, so it is being phased out.
+- **VCB** — the **standard choice for 11 kV/33 kV** distribution: fast, compact, nearly maintenance-free.
+- **SF₆** — the standard for **high-voltage transmission** (132 kV, 230 kV, 400 kV), very reliable, but the gas must be handled carefully because of its global-warming effect.
+
 ## Component Comparison (Battery vs Capacitor) (1)
 
 ### 1. What is the difference between battery and capacitor? *[Bangladesh Bank Assistant Maintenance Engineer 2017 CMPCT 1226 (ET: N/A)]*
@@ -767,7 +888,7 @@ Answer: Both store electrical energy, but in different ways — a `battery` stor
     - `Battery` powers phones, laptops, UPS and vehicle starting; `capacitor` smooths ripple, couples/decouples amplifier stages, times a 555 circuit, tunes a radio and fires a camera flash.
     - A `supercapacitor` sits between the two: energy density well above an ordinary capacitor but still below a battery, with the capacitor's fast charging and near-unlimited cycle life — used for regenerative braking and short-term backup, where a battery would wear out too quickly.
 
-# Transistors (BJT & FET) (9)
+# Transistors (BJT & FET) (11)
 
 ## 1. What does BJT stand for? *[National Legal Aid Services Organization Assistant Maintenance Engineer 18.10.2025 CMPCT 1450 (ET: N/A)]*
 
@@ -1182,6 +1303,95 @@ Answer: (Answered in English, as required for IT topics.) For a transistor, Kirc
 
    - Points worth noting: the base current is always the `smallest` of the three, typically 1 to 5 per cent of the emitter current, because the base is very thin and lightly doped so most carriers pass straight through to the collector.
    - `alpha` is always just under 1 (0.95 to 0.995), while `beta` is large (here 19, and 50 to 300 in a modern transistor). A low beta of 19 means this device is a power transistor rather than a small-signal one.
+
+## 10. (a) What are (i) BJT (ii) FET (iii) MOSFET? *[BPSC Assistant Programmer 08-12-2026]*
+What are their relative merits and demerits?
+
+Answer:
+
+**(i) BJT — Bipolar Junction Transistor**
+
+- A three-terminal semiconductor device (**Emitter, Base, Collector**) made of two PN junctions, in **NPN** or **PNP** form.
+- It is **current-controlled**: a small **base current** $I_B$ controls a much larger collector current, $I_C = \beta I_B$ (β is typically 50–300).
+- Called **bipolar** because **both electrons and holes** carry the current.
+
+**(ii) FET — Field Effect Transistor**
+
+- A three-terminal device (**Gate, Drain, Source**) in which the current through a semiconductor **channel** (N-channel or P-channel) is controlled by an **electric field** set up by the **gate voltage**.
+- It is **voltage-controlled** and **unipolar** — only **majority carriers** (electrons in N-channel, holes in P-channel) carry the current.
+- The basic type is the **JFET (Junction FET)**, where the gate is a reverse-biased PN junction.
+
+**(iii) MOSFET — Metal-Oxide-Semiconductor FET**
+
+- A FET whose gate is **insulated from the channel by a thin layer of silicon dioxide (SiO₂)**, so practically **no gate current** flows (input resistance $10^{10}$–$10^{15}\ \Omega$).
+- Two modes: **enhancement type** (no channel at $V_{GS}=0$; a channel is created when $V_{GS} > V_{th}$) and **depletion type** (channel exists at $V_{GS}=0$).
+- NMOS and PMOS are combined to make **CMOS**, the building block of almost all modern digital ICs (processors, memory).
+
+**Relative merits and demerits**
+
+| Feature | **BJT** | **JFET** | **MOSFET** |
+|---|---|---|---|
+| Control | Current-controlled ($I_B$) | Voltage-controlled ($V_{GS}$) | Voltage-controlled ($V_{GS}$) |
+| Carriers | Bipolar (electrons + holes) | Unipolar | Unipolar |
+| Input impedance | **Low** (≈ 1 kΩ) — demerit | High (≈ $10^8\ \Omega$) | **Very high** (≈ $10^{12}\ \Omega$ or more) — merit |
+| Voltage gain / transconductance | **High gain** — merit | Lower | Lower than BJT (for the same current) |
+| Switching speed | Slower (stored charge in base) | Fast | **Very fast** — merit |
+| Noise | Higher | **Low noise** — merit | Low (but 1/f noise) |
+| Thermal stability | **Thermal runaway** possible — demerit | Good (negative temperature coefficient) | Good; easy to parallel for high current |
+| Power consumption (as switch) | Needs continuous base current | Very low | **Almost zero static power** (CMOS) |
+| Size / integration | Larger | Medium | **Smallest; ideal for ICs (VLSI)** |
+| Static sensitivity | Robust | Robust | **Easily damaged by static (ESD)** — demerit (thin oxide) |
+| Linearity / analog use | Good for analog amplifiers, high-frequency RF | Good for low-noise pre-amplifiers | Mostly digital and power switching; also analog |
+| Cost | Cheap | Cheap | Cheap in ICs; power MOSFETs moderate |
+
+**Summary in simple words**
+- **BJT:** best when you need **high gain and good linearity** in analog amplifiers, but it draws input current and can overheat.
+- **JFET:** best for **high-input-impedance, low-noise** amplifier input stages; simple but less used today.
+- **MOSFET:** best for **digital circuits and power switching** — tiny, fast, almost no input current — but must be protected from static electricity.
+
+## 11. (b) Find the values of the following terms for the given BJT amplifier circuit as shown below. *[BPSC Assistant Programmer 08-12-2026]*
+(i) Q-point (I_CQ, V_CEQ) (ii) Voltage gain, A_v = V_out/V_in
+
+![Common-emitter BJT amplifier with beta 100: input source Vi feeds the base through coupling capacitor Ci and series resistor Ri, the collector connects to Vcc through Rc, the emitter goes to ground through RE, and the output Vo is taken across load RL = 1 kilo-ohm through coupling capacitor Co. Given values: Vcc = 12 V, Ci = 100 microfarad, Vi = 100 V 50 Hz, Rc = 5 kilo-ohm, RE = 10 kilo-ohm, Co = 100 microfarad, Ri = 100 ohm](images/bpsc-ap-2026-bjt-common-emitter-amplifier-circuit.jpg)
+
+Answer:
+
+**Given (from the figure):** $V_{CC} = 12$ V, $C_i = C_o = 100\ \mu$F, $v_i = 100$ V, 50 Hz (almost certainly a misprint for **100 mV**), $R_C = 5$ kΩ, $R_E = 10$ kΩ, $R_i = 100\ \Omega$ (source resistance in series with the base), $R_L = 1$ kΩ, $\beta = 100$.
+
+**Important observation about the circuit as printed**
+- The base is connected only through $C_i$ and $R_i$. A capacitor **blocks DC**, and there is **no bias resistor** from $V_{CC}$ (or a voltage divider) to the base.
+- So **no DC base current can flow**: $I_{BQ} = 0$. With no base current the transistor is in **cut-off**.
+
+**(i) Q-point (as drawn)**
+
+$$I_{BQ} = 0 \;\Rightarrow\; I_{CQ} = \beta I_{BQ} = 0$$
+
+$$V_{CEQ} = V_{CC} - I_{CQ}(R_C + R_E) = 12 - 0 = 12\ \text{V}$$
+
+- **Q-point = ($I_{CQ}$ = 0 mA, $V_{CEQ}$ = 12 V)** — the transistor sits at cut-off, so it cannot amplify a small signal linearly. (Only large positive input peaks above about 0.7 V would switch it on, giving a heavily clipped output.)
+
+**If a base bias resistor $R_B$ (from $V_{CC}$ to the base) is intended** — the usual design — the Q-point is found like this:
+
+$$I_{BQ} = \frac{V_{CC} - V_{BE}}{R_B + (\beta + 1)R_E}, \quad I_{CQ} = \beta I_{BQ}, \quad V_{CEQ} = V_{CC} - I_{CQ}R_C - I_{EQ}R_E$$
+
+- The value of $R_B$ is not printed, so a numerical Q-point cannot be given. For the transistor to stay out of saturation, $I_{CQ}(R_C + R_E) < 12$ V, i.e. $I_{CQ}$ must be below about $12/15\text{k} = 0.8$ mA; a well-centred design would use $I_{CQ} \approx 0.4$ mA, $V_{CEQ} \approx 6$ V.
+
+**(ii) Voltage gain $A_v = V_{out}/V_{in}$ (assuming the transistor is biased in the active region)**
+
+- $R_E$ is **not bypassed** by a capacitor, so it appears in the AC emitter circuit and greatly reduces the gain (emitter degeneration).
+- AC collector load: $R_C \parallel R_L = \dfrac{5 \times 1}{5 + 1} = 0.833$ kΩ.
+- Small-signal gain of a common-emitter stage with un-bypassed $R_E$ and source resistance $R_i$:
+
+$$A_v = \frac{V_{out}}{V_{in}} = -\frac{\beta\,(R_C \parallel R_L)}{R_i + r_\pi + (\beta + 1)R_E}$$
+
+- Since $(\beta+1)R_E = 101 \times 10\text{k} = 1010$ kΩ is far larger than $R_i$ (0.1 kΩ) and $r_\pi$ (a few kΩ), this simplifies to:
+
+$$A_v \approx -\frac{R_C \parallel R_L}{R_E} = -\frac{833}{10{,}000} \approx -0.083$$
+
+- **$A_v \approx -0.08$** (the minus sign means a 180° phase inversion). The stage actually **attenuates** the signal: an un-bypassed 10 kΩ emitter resistor with a 0.833 kΩ load gives a gain below 1.
+- **How to get real gain:** bypass $R_E$ with a capacitor $C_E$. Then $A_v \approx -\dfrac{R_C \parallel R_L}{r_e}$, where $r_e = 25\ \text{mV}/I_{EQ}$. For example, at $I_{EQ} = 0.4$ mA, $r_e = 62.5\ \Omega$ and $A_v \approx -833/62.5 \approx -13$.
+
+**Note:** As printed, the circuit has no DC bias path and $v_i = 100$ V is unrealistic for a small-signal amplifier. The answer above gives the result for the circuit as drawn (cut-off) plus the standard method and gain for a properly biased stage. Explaining the missing bias in the exam shows understanding and earns marks.
 
 # Semiconductor Devices & Diodes (6)
 
@@ -1777,7 +1987,7 @@ Answer: (Answered in English, as required for IT topics.) An `A/D converter` tur
 
    - Points worth noting: `sampling rate` decides which frequencies survive, and `number of bits` decides how accurately each sample is represented. The reverse device is the `DAC`, which reconstructs the analogue waveform, and the two together form the basis of every digital audio, video and instrumentation system.
 
-# AC Circuits & Power Analysis (3)
+# AC Circuits & Power Analysis (4)
 
 ## 1. A two-element series circuit has an average power of 940\text{W} and a power factor of 0.707 (leading). Determine the circuit elements if the applied voltage is V = 99\cos(600t + 30^\circ)\text{V}. *[Dhaka WASA Assistant Maintenance Engineer (Network) 04.07.2025 CMPCT 1439 (ET: BUET)]*
 
@@ -1933,7 +2143,59 @@ Answer: `Z_L = 2.933 - j4.467 ohm` and the maximum average power is `P_max = 2.3
    - Maximum power transfer is **not** maximum efficiency. At the conjugate match exactly half the power is lost inside the source, so efficiency is only 50 %. It is used in communication and instrumentation circuits, never in power distribution.
    - If the load were restricted to a **pure resistance**, the correct choice would instead be `R_L = |Z_Th| = sqrt(2.933^2 + 4.467^2) = 5.34 ohm`.
 
-# Operational Amplifiers (Op-Amp) (2)
+## 4. Find the following values of the following terms: I_s =? V_L =? V_c =? *[BPSC Assistant Programmer 08-12-2026]*
+![Transformer circuit: a 100 angle 0 degree volt, 50 Hz AC source drives the primary of a 2:1 transformer carrying current Ip; the secondary carries current Is through a 5 ohm resistor, a j10 ohm inductor with voltage VL across it, and a -j5 ohm capacitor with voltage Vc across it, all in series](images/bpsc-ap-2026-transformer-2to1-secondary-rlc-circuit.jpg)
+
+P_s = power dissipated in the secondary. P_s =?
+
+Answer:
+
+**Reading the circuit (from the figure)**
+- AC source on the primary: $V_p = 100\angle 0^\circ$ V.
+- Ideal transformer with turns ratio $N_p : N_s = 2 : 1$.
+- Secondary load: a series circuit of $R = 5\ \Omega$, $X_L = j10\ \Omega$ and $X_C = -j5\ \Omega$.
+
+**Step 1 — secondary voltage.** For an ideal transformer, $\dfrac{V_s}{V_p} = \dfrac{N_s}{N_p}$:
+
+$$V_s = V_p \times \frac{N_s}{N_p} = 100\angle 0^\circ \times \frac{1}{2} = 50\angle 0^\circ\ \text{V}$$
+
+**Step 2 — total secondary impedance.**
+
+$$Z = R + jX_L - jX_C = 5 + j10 - j5 = 5 + j5\ \Omega = 7.071\angle 45^\circ\ \Omega$$
+
+**Step 3 — secondary current $I_s$.**
+
+$$I_s = \frac{V_s}{Z} = \frac{50\angle 0^\circ}{7.071\angle 45^\circ} = 7.071\angle -45^\circ\ \text{A}$$
+
+(The current lags the voltage by 45°, because the net reactance $+j5$ is inductive.)
+
+**Step 4 — voltage across the inductor $V_L$.**
+
+$$V_L = I_s \times jX_L = 7.071\angle -45^\circ \times 10\angle 90^\circ = 70.71\angle 45^\circ\ \text{V}$$
+
+**Step 5 — voltage across the capacitor $V_C$.**
+
+$$V_C = I_s \times (-jX_C) = 7.071\angle -45^\circ \times 5\angle -90^\circ = 35.36\angle -135^\circ\ \text{V}$$
+
+**Step 6 — power dissipated in the secondary $P_s$.** Only the resistor dissipates real power (ideal L and C store and return energy):
+
+$$P_s = |I_s|^2 R = (7.071)^2 \times 5 = 50 \times 5 = 250\ \text{W}$$
+
+Check: $P_s = V_s I_s \cos\theta = 50 \times 7.071 \times \cos 45^\circ = 250$ W.
+
+**Summary**
+
+| Quantity | Value |
+|---|---|
+| $I_s$ | $7.071\angle -45^\circ$ A (rms) |
+| $V_L$ | $70.71\angle 45^\circ$ V |
+| $V_C$ | $35.36\angle -135^\circ$ V |
+| $P_s$ | **250 W** |
+
+- Extra: the primary current is $I_p = I_s \times \dfrac{N_s}{N_p} = 3.536\angle -45^\circ$ A, and the primary also supplies 250 W ($100 \times 3.536 \times \cos 45^\circ = 250$ W), as expected for an ideal (lossless) transformer.
+- Note that $|V_L| = 70.71$ V is **larger than the source voltage** of 50 V. This is normal in series RLC circuits: $V_L$ and $V_C$ are in opposite directions and partly cancel, so their phasor sum with $V_R$ still equals $V_s$. Check: $V_R + V_L + V_C = 35.36\angle -45^\circ + 70.71\angle 45^\circ + 35.36\angle -135^\circ = 50\angle 0^\circ$ V.
+
+# Operational Amplifiers (Op-Amp) (3)
 
 ## 1. Assuming Ideal Op Amps, Find The Voltage Gain V_o/V_i of the following circuit. *[BTCL Assistant Manager (Technical) 2021 CMPCT 764 (ET: BUET)]*
 
@@ -2066,6 +2328,126 @@ Answer: (Answered in English, as required for IT topics.) Main characteristics o
    ![A full-wave bridge rectifier turning both halves of an alternating input into a unidirectional output](images/full-wave-rectifier-gfg.png)
 
    *আদর্শ Op-Amp-এর প্রধান বৈশিষ্ট্য — অসীম **ওপেন-লুপ গেইন**, অসীম **ইনপুট ইম্পিডেন্স**, শূন্য **আউটপুট ইম্পিডেন্স**, অসীম **ব্যান্ডউইথ** এবং শূন্য **অফসেট ভোল্টেজ**। আর **AC থেকে DC** পেতে চারটি ধাপ লাগে — ট্রান্সফরমার (ভোল্টেজ কমানো) → রেক্টিফায়ার (একমুখী করা) → ফিল্টার (ঢেউ মসৃণ করা) → রেগুলেটর (স্থির রাখা)। (Diagram: GeeksforGeeks, "Full Wave Rectifier".)*
+
+## 3. (b) What is operational amplifier? How does real op-amp differ from ideal op-amp? *[BPSC Assistant Programmer 08-12-2026]*
+Draw the circuit diagram for
+
+(i) Non-inverting (ii) inverting (iii) voltage adder (iv) Low-pass filter (v) High-pass filter using op-amp.
+
+Answer:
+
+**What is an operational amplifier?**
+
+- An **operational amplifier (op-amp)** is a **high-gain, DC-coupled differential voltage amplifier** in IC form (e.g. the classic **µA741**). It has two inputs — **inverting (−)** and **non-inverting (+)** — and one output:
+
+$$V_{out} = A_{OL}\,(V_+ - V_-)$$
+
+- It is called "operational" because it was first used to perform mathematical **operations** (add, subtract, integrate, differentiate) in analog computers. With **negative feedback** its gain is set by external resistors, making it the most versatile analog building block.
+
+**Ideal vs real op-amp**
+
+| Parameter | **Ideal op-amp** | **Real op-amp (e.g. 741)** |
+|---|---|---|
+| Open-loop gain $A_{OL}$ | Infinite | ≈ $2 \times 10^5$ (106 dB) |
+| Input impedance | Infinite (no input current) | ≈ 2 MΩ (BJT input); up to $10^{12}\ \Omega$ for FET input |
+| Output impedance | Zero | ≈ 75 Ω |
+| Bandwidth | Infinite | Limited; gain-bandwidth product ≈ 1 MHz |
+| Slew rate | Infinite | ≈ 0.5 V/µs |
+| Input offset voltage | Zero | ≈ 1–5 mV |
+| Input bias current | Zero | ≈ 80 nA |
+| CMRR | Infinite | ≈ 90 dB |
+| Output swing | Up to the supply rails | 1–2 V below the rails (unless rail-to-rail) |
+| Noise and drift | None | Present; varies with temperature |
+
+- Because the real values are very large or very small, the ideal assumptions (**virtual short: $V_+ = V_-$**, and **no current into the inputs**) give very accurate results for circuit analysis.
+
+**Circuit diagrams**
+
+**(i) Non-inverting amplifier**
+
+```
+                    Rf
+              +---/\/\/\---+
+              |            |
+   R1         |   |\       |
+ GND--/\/\/\--+---|- \     |
+                  |   >----+------ Vout
+ Vin -------------|+ /
+                  |/
+
+        Vout = (1 + Rf / R1) . Vin      (in phase, gain >= 1)
+```
+
+**(ii) Inverting amplifier**
+
+```
+                     Rf
+               +---/\/\/\---+
+         R1    |            |
+ Vin --/\/\/\--+---|\       |
+                   |- \     |
+                   |   >----+------ Vout
+ GND --------------|+ /
+                   |/
+
+        Vout = -(Rf / R1) . Vin         (180 degree phase shift)
+```
+
+**(iii) Voltage adder (inverting summing amplifier)**
+
+```
+          R1
+ V1 ----/\/\/\----+          Rf
+          R2      +-------/\/\/\-----+
+ V2 ----/\/\/\----+                  |
+          R3      |    |\            |
+ V3 ----/\/\/\----+----|- \          |
+                       |   >---------+------ Vout
+ GND ------------------|+ /
+                       |/
+
+        Vout = -Rf (V1/R1 + V2/R2 + V3/R3)
+        With R1 = R2 = R3 = Rf :  Vout = -(V1 + V2 + V3)
+```
+
+**(iv) Active low-pass filter (first order)**
+
+```
+                      C
+               +-----| |-----+
+               |     Rf      |
+               +---/\/\/\----+
+         R1    |             |
+ Vin --/\/\/\--+---|\        |
+                   |- \      |
+                   |   >-----+------ Vout
+ GND --------------|+ /
+                   |/
+
+        Pass-band gain = -Rf / R1 ,  cut-off  fc = 1 / (2 . pi . Rf . C)
+        (C in parallel with Rf: at high frequency C shorts the feedback, so gain falls)
+```
+
+**(v) Active high-pass filter (first order)**
+
+```
+                          Rf
+                   +----/\/\/\----+
+         C    R1   |              |
+ Vin ---| |--/\/\/\+---|\         |
+                       |- \       |
+                       |   >------+------ Vout
+ GND ------------------|+ /
+                       |/
+
+        Pass-band gain = -Rf / R1 ,  cut-off  fc = 1 / (2 . pi . R1 . C)
+        (C in series with the input: it blocks low frequencies and DC)
+```
+
+**Key points**
+- Non-inverting: high input impedance, gain ≥ 1 (a **voltage follower** is the special case $R_f = 0$, $R_1 = \infty$, gain = 1).
+- Inverting: gain can be less than or more than 1; input impedance ≈ $R_1$.
+- Filters above are first-order (−20 dB/decade roll-off); a **Sallen–Key** circuit gives a second-order (−40 dB/decade) response.
 
 # Sensor Circuits & Automated Control Systems (2)
 
@@ -2464,7 +2846,7 @@ Answer: The question is `incomplete` — the circuit diagram is not present. Nor
 
    - Both theorems apply only to `linear` networks, and both replace the network only `as seen from the two chosen terminals` — the internal currents and voltages of the original circuit are not reproduced by the equivalent.
 
-# Electrical Machines (Motors & Alternators) (1)
+# Electrical Machines (Motors & Alternators) (2)
 
 ## 1. A 3phase 12 pole alternator running at 500 rpm supplying power to an 8 pole induction motor. If ship is 3% what is the full load speed of the motor? *[Bangladesh Bank Assistant Maintenance Engineer 2019 CMPCT 1054 (ET: BUET)]*
 
@@ -2529,3 +2911,143 @@ Answer: The alternator sets the supply frequency; that frequency then sets the i
    ```
 
    - Points to note: an induction motor `can never run at synchronous speed`. If the rotor reached Ns there would be no relative motion, so no EMF would be induced in the rotor and no torque would be produced. Some slip is therefore essential, typically 2 to 5 per cent at full load and nearly zero at no load.
+
+## 2. (a) A-3-phase Motor has V_Line-neutral = 200Volts; I_Line = 4 amps; power factor = 0.6; Torque = 75 Nm; *[BPSC Assistant Programmer 08-12-2026]*
+Find the rotational speed.
+
+Answer:
+
+**Given:** line-to-neutral (phase) voltage $V_{ph} = 200$ V, line current $I_L = 4$ A, power factor $\cos\phi = 0.6$, torque $T = 75$ N·m.
+
+**Step 1 — input power of the 3-phase motor.** In a star (Y) connection the phase current equals the line current, so:
+
+$$P = 3\, V_{ph}\, I_{ph} \cos\phi = 3 \times 200 \times 4 \times 0.6 = 1440\ \text{W}$$
+
+(Same as $P = \sqrt{3}\, V_{LL} I_L \cos\phi$ with $V_{LL} = \sqrt{3} \times 200 = 346.4$ V.)
+
+**Step 2 — relation between power, torque and speed.** Mechanical power $P = T\omega$, where $\omega$ is the angular speed in rad/s. Assuming no losses (all input power becomes shaft power):
+
+$$\omega = \frac{P}{T} = \frac{1440}{75} = 19.2\ \text{rad/s}$$
+
+**Step 3 — convert to revolutions per minute.**
+
+$$N = \frac{60\,\omega}{2\pi} = \frac{60 \times 19.2}{2\pi} = \frac{1152}{6.2832} \approx 183.3\ \text{rpm}$$
+
+**Rotational speed ≈ 19.2 rad/s ≈ 183 rpm.**
+
+**Notes**
+- The question gives no efficiency, so the motor is assumed to be **ideal (100% efficient)**. With an efficiency $\eta$, the speed would be $\eta \times 183.3$ rpm.
+- If the 200 V were the **line-to-line** voltage instead, $P = \sqrt{3} \times 200 \times 4 \times 0.6 = 831.4$ W, $\omega = 11.09$ rad/s and $N \approx 105.9$ rpm. Always check which voltage (line or phase) is given.
+- Useful formula to remember: $P = \dfrac{2\pi N T}{60}$ (with $N$ in rpm).
+
+# Electrostatics (Coulomb's & Gauss's Law) (1)
+
+## 1. State the Coulomb's law and Gauss's law for electric charges. Prove that Coulomb's law can be found from Gauss's law. *[BPSC Assistant Programmer 08-12-2026]*
+
+Answer:
+
+**Coulomb's law**
+
+- **Statement:** The electrostatic force between two point charges is **directly proportional to the product of the charges** and **inversely proportional to the square of the distance between them**. The force acts **along the line joining the two charges**; it is repulsive for like charges and attractive for unlike charges.
+- **Equation:**
+
+$$F = k\frac{q_1 q_2}{r^2} = \frac{1}{4\pi\varepsilon_0}\frac{q_1 q_2}{r^2}$$
+
+- Here $k = \dfrac{1}{4\pi\varepsilon_0} \approx 9 \times 10^9\ \text{N·m}^2/\text{C}^2$ and $\varepsilon_0 = 8.854 \times 10^{-12}\ \text{F/m}$ is the permittivity of free space.
+- In vector form: $\vec{F}_{12} = \dfrac{1}{4\pi\varepsilon_0}\dfrac{q_1 q_2}{r^2}\hat{r}_{12}$.
+
+**Gauss's law**
+
+- **Statement:** The **total electric flux through any closed surface** (called a Gaussian surface) is equal to **$1/\varepsilon_0$ times the net charge enclosed** by that surface.
+- **Equation (integral form):**
+
+$$\Phi_E = \oint_S \vec{E}\cdot d\vec{A} = \frac{Q_{\text{enc}}}{\varepsilon_0}$$
+
+- **Differential form:** $\nabla \cdot \vec{E} = \dfrac{\rho}{\varepsilon_0}$ (the first of Maxwell's equations).
+- **Meaning in simple words:** electric field lines start on positive charges and end on negative charges. If you put a closed "bag" around some charge, the number of field lines coming out of the bag depends **only on the charge inside**, not on the bag's shape or size.
+
+**Proof: deriving Coulomb's law from Gauss's law**
+
+- **Step 1 — choose the Gaussian surface:** Take an isolated point charge $q_1$. Draw a **sphere of radius $r$ centred on $q_1$** as the Gaussian surface.
+- **Step 2 — use symmetry:** A point charge has spherical symmetry, so the field $\vec{E}$ at every point on the sphere
+  - has the **same magnitude** $E$ (all points are at the same distance $r$), and
+  - points **radially outward**, i.e. parallel to the area vector $d\vec{A}$, so $\vec{E}\cdot d\vec{A} = E\,dA$ (angle $0^\circ$, $\cos 0^\circ = 1$).
+- **Step 3 — apply Gauss's law:**
+
+$$\oint_S \vec{E}\cdot d\vec{A} = E\oint_S dA = E\,(4\pi r^2) = \frac{q_1}{\varepsilon_0}$$
+
+- **Step 4 — solve for the field:**
+
+$$E = \frac{1}{4\pi\varepsilon_0}\frac{q_1}{r^2}$$
+
+- **Step 5 — force on a second charge:** By definition, a field $E$ exerts a force $F = q_2E$ on a charge $q_2$ placed in it. Placing $q_2$ at distance $r$:
+
+$$F = q_2E = \frac{1}{4\pi\varepsilon_0}\frac{q_1 q_2}{r^2}$$
+
+- This is exactly **Coulomb's law**, directed along the radius (the line joining the charges). Hence Coulomb's law follows from Gauss's law. (The converse is also true: Gauss's law can be derived from Coulomb's law, so the two are equivalent for static charges; Gauss's law is more general and is one of Maxwell's equations.)
+
+**Key points for the exam**
+- Always state **why** the symmetry lets $E$ come out of the integral — examiners give marks for that sentence.
+- The surface area of a sphere is $4\pi r^2$; this is where the $4\pi$ in Coulomb's constant comes from.
+
+# Control Systems (Transfer Function & Gain in dB) (1)
+
+## 1. (a) For a feedback system as shown below, find C(S)/R(S)? *[BPSC Assistant Programmer 08-12-2026]*
+![Negative feedback block diagram: R(S) enters a summing junction with a plus sign, the forward block 1/(S+1) produces the output C(S), and C(S) is fed back through the block 1/S to the minus input of the summing junction](images/bpsc-ap-2026-feedback-control-system-block-diagram.jpg)
+
+(b) A system has voltage gain, A_v = 40dB and power gain = 60dB.
+Find (i) V_out/V_in = ? (ii) P_out/P_in = ?
+
+Answer:
+
+**(a) Closed-loop transfer function $C(s)/R(s)$**
+
+- From the figure: forward-path block $G(s) = \dfrac{1}{s+1}$, feedback block $H(s) = \dfrac{1}{s}$, and the summing junction has **+** for $R(s)$ and **−** for the feedback, so this is **negative feedback**.
+- **Derivation:** let $E(s)$ be the error signal at the output of the summing junction.
+  - $E(s) = R(s) - H(s)C(s)$
+  - $C(s) = G(s)E(s) = G(s)R(s) - G(s)H(s)C(s)$
+  - $C(s)\,[1 + G(s)H(s)] = G(s)R(s)$
+
+$$\frac{C(s)}{R(s)} = \frac{G(s)}{1 + G(s)H(s)}$$
+
+- **Substituting:**
+
+$$\frac{C(s)}{R(s)} = \frac{\dfrac{1}{s+1}}{1 + \dfrac{1}{s+1}\cdot\dfrac{1}{s}} = \frac{\dfrac{1}{s+1}}{\dfrac{s(s+1) + 1}{s(s+1)}} = \frac{s}{s^2 + s + 1}$$
+
+- **Answer:** $\dfrac{C(s)}{R(s)} = \dfrac{s}{s^2 + s + 1}$
+- **Extra insight:** the characteristic equation is $s^2 + s + 1 = 0$. Comparing with $s^2 + 2\zeta\omega_n s + \omega_n^2$ gives $\omega_n = 1$ rad/s and $\zeta = 0.5$ — an **under-damped, stable** system (both poles $-0.5 \pm j0.866$ lie in the left half of the s-plane).
+
+**(b) Converting decibel gains to ratios**
+
+- **Voltage gain in dB:** $A_v(\text{dB}) = 20\log_{10}\dfrac{V_{out}}{V_{in}}$
+
+$$40 = 20\log_{10}\frac{V_{out}}{V_{in}} \Rightarrow \log_{10}\frac{V_{out}}{V_{in}} = 2 \Rightarrow \frac{V_{out}}{V_{in}} = 10^2 = 100$$
+
+- **Power gain in dB:** $A_p(\text{dB}) = 10\log_{10}\dfrac{P_{out}}{P_{in}}$
+
+$$60 = 10\log_{10}\frac{P_{out}}{P_{in}} \Rightarrow \log_{10}\frac{P_{out}}{P_{in}} = 6 \Rightarrow \frac{P_{out}}{P_{in}} = 10^6$$
+
+- **Answers:** (i) $V_{out}/V_{in} = 100$; (ii) $P_{out}/P_{in} = 1{,}000{,}000$.
+- **Why 20 for voltage but 10 for power?** Power is proportional to voltage squared ($P = V^2/R$), and $10\log(V^2) = 20\log V$. So the same physical change is written with 10 for power ratios and 20 for voltage or current ratios.
+
+# Electrical & Electronics Acronyms & Terms (1)
+
+## 1. (a) Explain the following acronyms and state their uses. *[BPSC Assistant Programmer 08-12-2026]*
+(i) SCADA (ii) SCR (iii) FPGA (iv) OFDM (v) AWGN.
+
+Answer:
+
+| Acronym | Full form | What it is | Main uses |
+|---|---|---|---|
+| **(i) SCADA** | **Supervisory Control And Data Acquisition** | A computer-based system that **collects real-time data from remote sites** (through RTUs/PLCs and sensors), shows it to operators on HMI screens, and lets them **monitor and control** equipment from a central control room. | Power grid and substations (e.g. the national load dispatch centre), water supply and sewerage, gas and oil pipelines (e.g. Titas, Petrobangla), railways, factories. |
+| **(ii) SCR** | **Silicon Controlled Rectifier** (a thyristor) | A four-layer **PNPN** semiconductor switch with three terminals (anode, cathode, gate). A small gate pulse turns it ON; it stays ON (latches) until the current falls below the holding current. | Controlled rectifiers, AC/DC motor speed control, light dimmers, battery chargers, inverters, over-voltage crowbar protection, HVDC transmission. |
+| **(iii) FPGA** | **Field-Programmable Gate Array** | An integrated circuit containing thousands of **configurable logic blocks** and programmable interconnects, which the user can **re-program after manufacture** using a hardware description language (VHDL/Verilog). | Prototyping ASICs, digital signal processing, telecom base stations, image and video processing, aerospace and defence, AI accelerators, high-frequency trading. |
+| **(iv) OFDM** | **Orthogonal Frequency-Division Multiplexing** | A digital modulation/multiplexing method that splits a high-rate data stream into **many low-rate streams sent on closely spaced orthogonal sub-carriers**, which resists multipath fading and interference. | 4G LTE and 5G NR, Wi-Fi (IEEE 802.11a/g/n/ac/ax), WiMAX, DSL/ADSL, digital TV (DVB-T) and digital audio broadcasting. |
+| **(v) AWGN** | **Additive White Gaussian Noise** | A basic **noise model** for communication channels: the noise is *added* to the signal, has a *flat (white)* power spectral density over all frequencies, and its amplitude follows a *Gaussian (normal)* distribution. | Analysing and simulating communication systems, computing bit error rate (BER) and channel capacity (Shannon's formula $C = B\log_2(1 + S/N)$), modelling thermal noise in receivers. |
+
+**Memory tips**
+- **SCADA** = "watch and control from far away".
+- **SCR** = "a diode with an ON switch".
+- **FPGA** = "hardware you can rewrite like software".
+- **OFDM** = "many slow lanes instead of one fast lane".
+- **AWGN** = "the standard textbook noise".

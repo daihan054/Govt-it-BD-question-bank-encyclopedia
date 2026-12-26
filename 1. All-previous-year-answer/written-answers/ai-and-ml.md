@@ -1,9 +1,9 @@
 <!-- TOC START -->
-**Table of Contents** — 12 subtopics · 78 questions
+**Table of Contents** — 12 subtopics · 79 questions
 
-- [Artificial Intelligence & Machine Learning (23)](#artificial-intelligence--machine-learning-23)
+- [Artificial Intelligence & Machine Learning (24)](#artificial-intelligence--machine-learning-24)
   - [Cybersecurity & Information Security (6)](#cybersecurity--information-security-6)
-  - [Machine Learning Concepts (4)](#machine-learning-concepts-4)
+  - [Machine Learning Concepts (5)](#machine-learning-concepts-5)
   - [Mathematics & Aptitude (3)](#mathematics--aptitude-3)
   - [Writing & Composition (3)](#writing--composition-3)
   - [Software Engineering & Programming Concepts (2)](#software-engineering--programming-concepts-2)
@@ -27,7 +27,7 @@
 
 ---
 
-# Artificial Intelligence & Machine Learning (23)
+# Artificial Intelligence & Machine Learning (24)
 
 ## Cybersecurity & Information Security (6)
 
@@ -296,7 +296,7 @@
    Points to note
    - The three pull against each other. More encryption and more access checks raise confidentiality, but each extra check is one more way a genuine user can be locked out, which lowers availability. Good security balances all three instead of maximising one.
 
-## Machine Learning Concepts (4)
+## Machine Learning Concepts (5)
 
 ### 1. What is the difference between Supervised and Unsupervised learning? *[DPDC Junior Assistant Manager 27.06.2025 BTBX 82 (ET: BUET)]*
 
@@ -478,6 +478,43 @@
 
 - **Every deep-learning system is machine learning, and every machine-learning system is AI — but not the reverse.** A rule-based expert system is AI without being ML.
 - The trade-off runs in one direction: as you move inward from AI to DL, you need **more data and more computing power** but **less human feature engineering**, and the model becomes **harder to explain**.
+
+### 5. Machine Learning এবং Cyber Security সম্পর্কে সংক্ষিপ্ত বর্ণনা দিন। *[BPSC Assistant Programmer 08-12-2026]*
+
+Answer: (Answered in English, as required for IT topics.)
+
+**Machine Learning (ML)**
+
+- **Definition:** Machine Learning is a branch of **Artificial Intelligence (AI)** in which computers **learn patterns from data and improve their performance on a task without being explicitly programmed** with fixed rules. Arthur Samuel (1959) described it as giving computers "the ability to learn without being explicitly programmed".
+- **Simple idea:** instead of writing rules such as "if the email contains 'lottery', mark it spam", we show the computer thousands of examples of spam and non-spam emails, and it **learns the rules by itself**.
+- **Main types:**
+  - **Supervised learning** — learns from labelled data (input + correct answer). Example: predicting house prices, spam detection. Algorithms: linear regression, decision trees, SVM, neural networks.
+  - **Unsupervised learning** — finds hidden structure in unlabelled data. Example: customer segmentation with **k-means clustering**.
+  - **Reinforcement learning** — an agent learns by trial and error using rewards and penalties. Example: game-playing AI (AlphaGo), robot control.
+  - **Deep learning** — ML using many-layered neural networks; powers image recognition, speech recognition and large language models such as ChatGPT.
+- **Applications:** recommendation systems (YouTube, Netflix), face recognition, medical diagnosis, fraud detection in banks, self-driving cars, language translation.
+
+**Cyber Security**
+
+- **Definition:** Cyber Security is the **practice of protecting computers, networks, programs and data from digital attacks, unauthorised access, damage or theft**.
+- **Goal — the CIA triad:**
+  - **Confidentiality** — only authorised people can read the data (encryption, passwords).
+  - **Integrity** — data is not changed by unauthorised people (hashing, digital signatures).
+  - **Availability** — systems and data are available when needed (backups, DDoS protection).
+- **Common threats:** **malware** (virus, worm, trojan), **ransomware**, **phishing**, **DDoS attacks**, **SQL injection**, **man-in-the-middle attacks**, insider threats and social engineering.
+- **Main areas / protections:** network security (firewalls, IDS/IPS), application security, endpoint security (antivirus), cloud security, identity and access management (**multi-factor authentication**), data encryption, regular patching and user awareness training.
+- **Bangladesh context:** the **Bangladesh Bank reserve heist (2016)**, in which about **US$81 million** was stolen through the SWIFT system, shows why cyber security matters. Bangladesh has a national CIRT (**BGD e-GOV CIRT**) and cyber security laws to protect critical information infrastructure.
+
+**Relationship between the two:**
+- ML is now widely used **in** cyber security — for example, to detect unusual network traffic, identify phishing emails and spot fraud in real time.
+- At the same time, attackers use AI for smarter phishing and deepfakes, so ML models themselves must be secured (**adversarial attacks, data poisoning**).
+
+| | **Machine Learning** | **Cyber Security** |
+|---|---|---|
+| **Main aim** | Make computers learn from data and make predictions | Protect systems and data from attacks |
+| **Field** | Branch of AI / data science | Branch of IT / information security |
+| **Key concepts** | Training data, model, supervised/unsupervised learning | CIA triad, threats, vulnerabilities, controls |
+| **Example** | Spam filter learning from emails | Firewall blocking a hacker's connection |
 
 ## Mathematics & Aptitude (3)
 

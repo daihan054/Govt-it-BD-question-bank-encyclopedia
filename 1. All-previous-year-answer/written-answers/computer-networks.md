@@ -1,5 +1,5 @@
 <!-- TOC START -->
-**Table of Contents** — 33 subtopics · 570 questions
+**Table of Contents** — 33 subtopics · 571 questions
 
 - [Subnetting & IP Addressing (126)](#subnetting--ip-addressing-126)
   - [Subnetting & CIDR Calculations (86)](#subnetting--cidr-calculations-86)
@@ -11,7 +11,7 @@
   - [OSI vs TCP/IP Comparison (7)](#osi-vs-tcpip-comparison-7)
   - [Off-topic / Misplaced Content (5)](#off-topic--misplaced-content-5)
   - [Networking Protocols & PDU Concepts (4)](#networking-protocols--pdu-concepts-4)
-- [Networking Fundamentals & Terminology (32)](#networking-fundamentals--terminology-32)
+- [Networking Fundamentals & Terminology (33)](#networking-fundamentals--terminology-33)
 - [Application Layer Protocols & Troubleshooting (DNS, DHCP, HTTPS) (26)](#application-layer-protocols--troubleshooting-dns-dhcp-https-26)
 - [Networking Devices (24)](#networking-devices-24)
   - [Networking Devices (Hub, Switch, Router, Bridge, Gateway) (19)](#networking-devices-hub-switch-router-bridge-gateway-19)
@@ -8103,7 +8103,7 @@ Answer: PDU stands for `Protocol Data Unit` — the name given to a unit of data
    - The Data Link layer works with MAC addresses only; ARP supplies the mapping so the frame can be addressed.
    - HTTP is an application-layer protocol that runs over TCP, because a web page must arrive complete and in order.
 
-# Networking Fundamentals & Terminology (32)
+# Networking Fundamentals & Terminology (33)
 
 ## 1. Define Computer Network. Describe different types of Computer Networks. *[Senior Officer (IT) (Job ID: 10225) 22.05.2026 (ET: N/A)]*
 
@@ -8977,6 +8977,37 @@ Answer: A computer network means an interconnected collection of two or more **a
    Points to note
    - In one line: a computer network turns a room full of separate computers into one cooperating system.
    - The internet is not "a network" in the simple sense — it is a network **of networks**, millions of them joined by routers and all speaking TCP/IP.
+
+## 33. সার্চ ইঞ্জিন কী? উদাহরণসহ লিখুন। *[BPSC Assistant Programmer 08-12-2026]*
+
+Answer: (Answered in English, as required for IT topics.)
+
+- **Search engine:** A search engine is a **web-based software system that finds information on the World Wide Web** in response to a user's query (keywords) and shows the results as a ranked list of links, called the **SERP (Search Engine Results Page)**.
+- In simple words, it is like a **giant library catalogue for the internet**: instead of visiting millions of websites one by one, you type what you need and the search engine tells you which pages contain it.
+
+- **How a search engine works (3 main steps):**
+
+| Step | What happens | Analogy |
+|---|---|---|
+| **Crawling** | Automated programs called **crawlers / spiders / bots** (e.g. Googlebot) visit web pages and follow the links on them to discover new and updated pages. | A librarian walking through every shelf |
+| **Indexing** | The text, keywords, images and links of each page are analysed and stored in a huge database called the **index** (an inverted index: word → list of pages). | Writing every book into the catalogue |
+| **Ranking / Retrieval** | When a user searches, the engine finds matching pages in the index and orders them by relevance and quality using **ranking algorithms** (e.g. Google's **PageRank**, freshness, location, page speed, AI models). | The librarian handing you the best books first |
+
+- **Examples of search engines:**
+  - **Google** — the most popular (about 90% of the global market); uses PageRank and AI ranking.
+  - **Microsoft Bing** — powers Yahoo! search and Microsoft Copilot web results.
+  - **Yahoo! Search**
+  - **DuckDuckGo** — privacy-focused; does not track users.
+  - **Baidu** — the leading search engine in China.
+  - **Yandex** — popular in Russia.
+  - **Ecosia** — uses its ad revenue to plant trees.
+  - Specialised engines: **Google Scholar** (research papers), **YouTube** search (videos).
+
+- **Example of use:** if you type **"BPSC Assistant Programmer syllabus"** into Google, the crawler has already indexed the BPSC website and coaching pages, so Google instantly shows the most relevant pages at the top.
+
+- **Uses:** finding information, research, online shopping, navigation (maps), news, and digital marketing (**SEO** — Search Engine Optimization — helps a website appear higher in results).
+
+- **Note:** A **web browser** (Chrome, Firefox) is different from a **search engine** (Google, Bing). The browser is the software that opens web pages; the search engine is a website/service you open inside the browser to find pages.
 
 # Application Layer Protocols & Troubleshooting (DNS, DHCP, HTTPS) (26)
 

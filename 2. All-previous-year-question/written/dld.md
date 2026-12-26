@@ -1,9 +1,9 @@
 <!-- TOC START -->
-**Table of Contents** — 10 subtopics · 158 questions
+**Table of Contents** — 10 subtopics · 161 questions
 
-- [Logic Gates & Universal Gates (34)](#logic-gates--universal-gates-34)
-  - [Universal Gates (NAND & NOR) Proofs & Implementation (22)](#universal-gates-nand--nor-proofs--implementation-22)
-  - [Basic Logic Gates, Boolean Circuits & Digital Fundamentals (12)](#basic-logic-gates-boolean-circuits--digital-fundamentals-12)
+- [Logic Gates & Universal Gates (36)](#logic-gates--universal-gates-36)
+  - [Universal Gates (NAND & NOR) Proofs & Implementation (23)](#universal-gates-nand--nor-proofs--implementation-23)
+  - [Basic Logic Gates, Boolean Circuits & Digital Fundamentals (13)](#basic-logic-gates-boolean-circuits--digital-fundamentals-13)
 - [Number Systems & Base Conversions (26)](#number-systems--base-conversions-26)
 - [Karnaugh Map (K-Map) (24)](#karnaugh-map-k-map-24)
   - [Karnaugh Map Simplification (21)](#karnaugh-map-simplification-21)
@@ -12,9 +12,9 @@
   - [Adders & Custom Combinational Logic Design (12)](#adders--custom-combinational-logic-design-12)
   - [Multiplexers, Decoders & Displays (12)](#multiplexers-decoders--displays-12)
 - [Boolean Algebra & De Morgan’s Theorem (19)](#boolean-algebra--de-morgans-theorem-19)
-- [Sequential Circuits (Latches & Flip-Flops) (17)](#sequential-circuits-latches--flip-flops-17)
+- [Sequential Circuits (Latches & Flip-Flops) (18)](#sequential-circuits-latches--flip-flops-18)
+  - [Counters & Clock Circuits (8)](#counters--clock-circuits-8)
   - [Latch vs Flip-Flop Fundamentals (7)](#latch-vs-flip-flop-fundamentals-7)
-  - [Counters & Clock Circuits (7)](#counters--clock-circuits-7)
   - [Combinational vs Sequential Circuits Comparison (3)](#combinational-vs-sequential-circuits-comparison-3)
 - [Logic Families (TTL vs CMOS) (6)](#logic-families-ttl-vs-cmos-6)
 - [2's Complement & Binary Arithmetic (4)](#2s-complement--binary-arithmetic-4)
@@ -25,9 +25,9 @@
 
 ---
 
-# Logic Gates & Universal Gates (34)
+# Logic Gates & Universal Gates (36)
 
-## Universal Gates (NAND & NOR) Proofs & Implementation (22)
+## Universal Gates (NAND & NOR) Proofs & Implementation (23)
 
 ### 1. Draw the circuit schematic diagrams to build an Exclusive-OR (XOR) logic function using only universal NAND gates. *[Officer (IT) 31 Jul 2026 bscs 02 (ET: N/A)]*
 
@@ -75,7 +75,9 @@
 
 **Design Basic gate using NOR gate or Show that NOR is gate Universal gate.** *[BRiCM Assistant Maintenance Engineer 24.02.2025 BTBX 40 (ET: BRiCM)]*
 
-## Basic Logic Gates, Boolean Circuits & Digital Fundamentals (12)
+### 23. (b) Design a NAND gate using analog devices. *[BPSC Assistant Programmer 08-12-2026]*
+
+## Basic Logic Gates, Boolean Circuits & Digital Fundamentals (13)
 
 ### 1. NOR গেইট এর দুটি ইনপুট a, b হলে আউটপুট x কত? *[BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1451 (ET: N/A)]*
 
@@ -101,6 +103,8 @@
 ### 11. Describe the seven basic logic gates and show their truth table. *[Combined Bank Senior Officer (IT/ICT) 2019 CMPCT 1113 (ET: DU)]*
 
 ### 12. Why binary logic is used for digital system? *[Bangladesh Water Development Board Assistant Programmer 2018 CMPCT 1188 (ET: N/A)]*
+
+### 13. (a) What are the merits of digital system compared to Analog system? *[BPSC Assistant Programmer 08-12-2026]*
 
 # Number Systems & Base Conversions (26)
 
@@ -329,7 +333,28 @@
 
 ## 19. Trouth table construction for $f(A,B,C,D) = (A+B) \oplus (CD)$ *[DESCO Assistant Engineer (CSE) 2016 CMPCT 1268 (ET: N/A)]*
 
-# Sequential Circuits (Latches & Flip-Flops) (17)
+# Sequential Circuits (Latches & Flip-Flops) (18)
+
+## Counters & Clock Circuits (8)
+
+### 1. (b) Design a 4-bit ring counter using flip-flops. Write down its working principle using. *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 CMPCT 687 (ET: N/A)]*
+
+### 2. Given a 100MHz clock signal derive a circuit using T-flip flops of generate 50MHz and 25MHz clock signals. Draw a timing diagram for all the three clock signal. *[Titas Gas Assistant Engineer (CSE) 2021 CMPCT 823-824 (ET: BUET)]*
+
+### 3. There are different types of clocks available in the market. What type of clock will you use to reduce the cost of SGFL Company? *[SGFL Assistant General Engineer 2021 CMPCT 937 (ET: BUET)]*
+
+### 4. MOD-6 বাইনারি কাউন্টার এর Block Diagram অংকন করুন। *[NWPGCL Assistant Manager(ICT) 2020 CMPCT 1039 (ET: DPI)]*
+
+### 5. Ripple counter কী? একটি তিন বিটের Asynchronous up ripple counter এর গঠন লিখুন। *[16th NTRCA Lecturer (ICT) (CSE): 2019 CMPCT 1077-1078 (ET: N/A)]*
+
+### 6. (c) Draw the circuit diagram of a mod-10 asynchronous ripple up counter and explain its operation. *[BPSC Assistant Programmer (CSE) 2019 CMPCT 1132-1134 (ET: N/A)]*
+
+### 7. What is synchronous? Why sequential circuit use synchronization. *[Bangladesh Water Development Board Assistant Programmer 2018 CMPCT 1189 (ET: N/A)]*
+
+### 8. (c) Design a 3-bit synchronous counter using J-K Flip-flops that counts in the following sequences → *[BPSC Assistant Programmer 08-12-2026]*
+000 → 001 → 011 → 111 → 110 → 100 → 000
+
+Draw the state diagram, excitation table and logic circuit.
 
 ## Latch vs Flip-Flop Fundamentals (7)
 
@@ -346,22 +371,6 @@
 ### 6. What is the difference between flip-flop and latch with figure? *[Bangladesh Water Development Board Assistant Programmer 2018 CMPCT 1190-1191 (ET: N/A)]*
 
 ### 7. What is the difference between latch and flip-flop? *[Bangladesh Bank Assistant Maintenance Engineer 2017 CMPCT 1227 (ET: N/A)]*
-
-## Counters & Clock Circuits (7)
-
-### 1. (b) Design a 4-bit ring counter using flip-flops. Write down its working principle using. *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 CMPCT 687 (ET: N/A)]*
-
-### 2. Given a 100MHz clock signal derive a circuit using T-flip flops of generate 50MHz and 25MHz clock signals. Draw a timing diagram for all the three clock signal. *[Titas Gas Assistant Engineer (CSE) 2021 CMPCT 823-824 (ET: BUET)]*
-
-### 3. There are different types of clocks available in the market. What type of clock will you use to reduce the cost of SGFL Company? *[SGFL Assistant General Engineer 2021 CMPCT 937 (ET: BUET)]*
-
-### 4. MOD-6 বাইনারি কাউন্টার এর Block Diagram অংকন করুন। *[NWPGCL Assistant Manager(ICT) 2020 CMPCT 1039 (ET: DPI)]*
-
-### 5. Ripple counter কী? একটি তিন বিটের Asynchronous up ripple counter এর গঠন লিখুন। *[16th NTRCA Lecturer (ICT) (CSE): 2019 CMPCT 1077-1078 (ET: N/A)]*
-
-### 6. (c) Draw the circuit diagram of a mod-10 asynchronous ripple up counter and explain its operation. *[BPSC Assistant Programmer (CSE) 2019 CMPCT 1132-1134 (ET: N/A)]*
-
-### 7. What is synchronous? Why sequential circuit use synchronization. *[Bangladesh Water Development Board Assistant Programmer 2018 CMPCT 1189 (ET: N/A)]*
 
 ## Combinational vs Sequential Circuits Comparison (3)
 

@@ -1,5 +1,5 @@
 <!-- TOC START -->
-**Table of Contents** — 33 subtopics · 570 questions
+**Table of Contents** — 33 subtopics · 571 questions
 
 - [Subnetting & IP Addressing (126)](#subnetting--ip-addressing-126)
   - [Subnetting & CIDR Calculations (86)](#subnetting--cidr-calculations-86)
@@ -11,7 +11,7 @@
   - [OSI vs TCP/IP Comparison (7)](#osi-vs-tcpip-comparison-7)
   - [Off-topic / Misplaced Content (5)](#off-topic--misplaced-content-5)
   - [Networking Protocols & PDU Concepts (4)](#networking-protocols--pdu-concepts-4)
-- [Networking Fundamentals & Terminology (32)](#networking-fundamentals--terminology-32)
+- [Networking Fundamentals & Terminology (33)](#networking-fundamentals--terminology-33)
 - [Application Layer Protocols & Troubleshooting (DNS, DHCP, HTTPS) (26)](#application-layer-protocols--troubleshooting-dns-dhcp-https-26)
 - [Networking Devices (24)](#networking-devices-24)
   - [Networking Devices (Hub, Switch, Router, Bridge, Gateway) (19)](#networking-devices-hub-switch-router-bridge-gateway-19)
@@ -540,7 +540,7 @@ True Positive (TP) = 560 True Negative (TN) = 330 False Positive (FP) = 60 False
    d) Data link layer responsible for convert IP address into \_\_\_\_\_\_\_\_?
    e) HTTP service provides using which protocol \_\_\_\_\_\_\_\_?
 
-# Networking Fundamentals & Terminology (32)
+# Networking Fundamentals & Terminology (33)
 
 ## 1. Define Computer Network. Describe different types of Computer Networks. *[Senior Officer (IT) (Job ID: 10225) 22.05.2026 (ET: N/A)]*
 
@@ -608,6 +608,8 @@ True Positive (TP) = 560 True Negative (TN) = 330 False Positive (FP) = 60 False
 ## 31. Differentiate between Intranet and Extranet. *[Bangladesh Bank Assistant Maintenance Engineer 2016 CMPCT 1264 (ET: N/A)]*
 
 ## 32. a) Briefly discuss what a computer network means. *[Ministry of Finance Programmer 2013 CMPCT 1272 (ET: N/A)]*
+
+## 33. সার্চ ইঞ্জিন কী? উদাহরণসহ লিখুন। *[BPSC Assistant Programmer 08-12-2026]*
 
 # Application Layer Protocols & Troubleshooting (DNS, DHCP, HTTPS) (26)
 

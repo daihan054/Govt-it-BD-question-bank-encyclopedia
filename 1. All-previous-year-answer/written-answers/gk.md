@@ -1,31 +1,31 @@
 <!-- TOC START -->
-**Table of Contents** — 4 subtopics · 221 questions
+**Table of Contents** — 4 subtopics · 231 questions
 
-- [Bangladesh Affairs (117)](#bangladesh-affairs-117)
+- [Bangladesh Affairs (119)](#bangladesh-affairs-119)
   - [Liberation War & Bangabandhu History (39)](#liberation-war--bangabandhu-history-39)
   - [Geography & Natural Resources (16)](#geography--natural-resources-16)
-  - [Constitution, Politics & Governance (13)](#constitution-politics--governance-13)
+  - [Constitution, Politics & Governance (14)](#constitution-politics--governance-14)
   - [Economy, Banking & Institutions (13)](#economy-banking--institutions-13)
   - [Culture, Literature & Awards (10)](#culture-literature--awards-10)
+  - [Current Affairs & Miscellaneous (10)](#current-affairs--miscellaneous-10)
   - [ICT & Digital Bangladesh (9)](#ict--digital-bangladesh-9)
-  - [Current Affairs & Miscellaneous (9)](#current-affairs--miscellaneous-9)
   - [Energy & Power Sector (6)](#energy--power-sector-6)
   - [Sports (2)](#sports-2)
-- [International Affairs (73)](#international-affairs-73)
-  - [International Organizations & Abbreviations (20)](#international-organizations--abbreviations-20)
+- [International Affairs (78)](#international-affairs-78)
+  - [International Organizations & Abbreviations (23)](#international-organizations--abbreviations-23)
   - [Global Economy & Development (13)](#global-economy--development-13)
+  - [History, Civilization & Personalities (13)](#history-civilization--personalities-13)
   - [World Geography (12)](#world-geography-12)
-  - [History, Civilization & Personalities (12)](#history-civilization--personalities-12)
-  - [Current Conflicts & Geopolitics (9)](#current-conflicts--geopolitics-9)
+  - [Current Conflicts & Geopolitics (10)](#current-conflicts--geopolitics-10)
   - [Sports (7)](#sports-7)
-- [Everyday Science & Environment (23)](#everyday-science--environment-23)
+- [Everyday Science & Environment (26)](#everyday-science--environment-26)
 - [Banking & ICT Abbreviations (8)](#banking--ict-abbreviations-8)
 
 <!-- TOC END -->
 
 ---
 
-# Bangladesh Affairs (117)
+# Bangladesh Affairs (119)
 
 ## Liberation War & Bangabandhu History (39)
 
@@ -555,7 +555,7 @@ Answer: **৯৪তম** — মোট আয়তন **১,৪৭,৫৭০ �
 - সমুদ্রসীমা: ITLOS (২০১২) ও PCA (২০১৪) রায়ের পর বাংলাদেশ **১,১৮,৮১৩ বর্গ কিলোমিটার** সামুদ্রিক এলাকার অধিকার পেয়েছে — যা দেশের স্থল আয়তনের প্রায় ৮০ শতাংশ।
 - **সতর্কতা:** সূত্রভেদে আয়তনের ক্রম সামান্য ভিন্ন হতে পারে (৯২তম–৯৫তম), কারণ কোন কোন অঞ্চলকে ‘দেশ’ ধরা হচ্ছে তার ওপর তা নির্ভর করে। পরীক্ষায় **৯৪তম** ও **১,৪৭,৫৭০ বর্গ কিমি** লেখাই প্রচলিত উত্তর।
 
-## Constitution, Politics & Governance (13)
+## Constitution, Politics & Governance (14)
 
 ### 1. What are the fundamental principles of the Bangladesh Constitution (BD Constitution principles)? *[Combined Bank Assistant Network Engineer 16-10-2026]*
 
@@ -739,6 +739,35 @@ Answer: বাংলাদেশের **রাষ্ট্রপ্রধান
 - তাঁর পূর্বসূরি **মোহাম্মদ সাহাবুদ্দিন** (২০২৩–২০২৬) স্বাস্থ্যগত কারণ দেখিয়ে **২৪ জুলাই ২০২৬** তারিখে পদত্যাগ করেন; অন্তর্বর্তী সময়ে স্পিকার রাষ্ট্রপতির দায়িত্ব পালন করেন।
 - **রাষ্ট্রপতি ও সরকারপ্রধান আলাদা:** সংসদীয় পদ্ধতিতে **রাষ্ট্রপতি রাষ্ট্রপ্রধান** (অনেকাংশে আনুষ্ঠানিক পদ, তবে সশস্ত্র বাহিনীর সর্বাধিনায়ক), আর **প্রধানমন্ত্রী সরকারপ্রধান** এবং প্রকৃত নির্বাহী ক্ষমতার অধিকারী। **বর্তমান প্রধানমন্ত্রী: তারেক রহমান** (দায়িত্ব গ্রহণ ১৭ ফেব্রুয়ারি ২০২৬)।
 - **সতর্কতা:** এটি একটি **সময়-নির্ভর তথ্য**। পরীক্ষার সময়কার সর্বশেষ পদাধিকারীর নাম যাচাই করে নিতে হবে। *(তথ্য হালনাগাদ: ২০২৬।)*
+
+### 14. “গণতন্ত্র এবং উন্নয়ন পাশাপাশি অবস্থান করে” - আপনার মতামত ব্যক্ত করুন। *[BPSC Assistant Programmer 08-12-2026]*
+
+Answer:
+
+- **মূল বক্তব্য:** “গণতন্ত্র এবং উন্নয়ন পাশাপাশি অবস্থান করে” — এই কথার অর্থ হলো, **টেকসই উন্নয়নের জন্য গণতন্ত্র দরকার, আবার গণতন্ত্রকে টিকিয়ে রাখতে উন্নয়ন দরকার**। দুটি একে অপরের পরিপূরক। আমার মতে কথাটি মূলত সঠিক, তবে শর্তসাপেক্ষে — গণতন্ত্র কেবল নির্বাচন নয়, **জবাবদিহিমূলক ও কার্যকর প্রতিষ্ঠান** থাকলেই এটি উন্নয়নের সহায়ক হয়।
+
+- **গণতন্ত্র কীভাবে উন্নয়নে সাহায্য করে:**
+  - **জবাবদিহি ও স্বচ্ছতা:** নির্বাচন, সংসদ, স্বাধীন গণমাধ্যম ও বিচার বিভাগ সরকারকে জবাবদিহির মধ্যে রাখে, ফলে **দুর্নীতি ও সম্পদের অপচয় কমে**।
+  - **আইনের শাসন ও বিনিয়োগ:** সম্পত্তির অধিকার ও চুক্তির নিরাপত্তা থাকলে দেশি-বিদেশি বিনিয়োগ বাড়ে।
+  - **অংশগ্রহণমূলক নীতি:** জনগণের মতামত নিয়ে নীতি তৈরি হলে শিক্ষা, স্বাস্থ্য ও দারিদ্র্য বিমোচনে বাজেট বাড়ে, উন্নয়নের সুফল **সবার কাছে পৌঁছায়**।
+  - **দুর্ভিক্ষ ও সংকট প্রতিরোধ:** নোবেলজয়ী অর্থনীতিবিদ **অমর্ত্য সেন** দেখিয়েছেন, **কার্যকর গণতন্ত্র ও মুক্ত গণমাধ্যম আছে এমন দেশে বড় দুর্ভিক্ষ হয়নি**, কারণ সরকার জনমতের চাপে দ্রুত ব্যবস্থা নিতে বাধ্য হয়। তাঁর “**Development as Freedom**” গ্রন্থে উন্নয়নকে মানুষের **স্বাধীনতা ও সক্ষমতা বৃদ্ধি** হিসেবে সংজ্ঞায়িত করা হয়েছে।
+  - **শান্তিপূর্ণ ক্ষমতা হস্তান্তর:** গণতন্ত্রে সংঘাত ছাড়াই সরকার বদলায়, ফলে রাজনৈতিক স্থিতিশীলতা থাকে।
+
+- **উন্নয়ন কীভাবে গণতন্ত্রকে শক্তিশালী করে:**
+  - শিক্ষিত ও অর্থনৈতিকভাবে স্বাবলম্বী নাগরিক **সচেতনভাবে ভোট দেন** এবং অধিকার আদায়ে সোচ্চার হন।
+  - **মধ্যবিত্ত শ্রেণির বিকাশ** গণতান্ত্রিক প্রতিষ্ঠানের চাহিদা বাড়ায়।
+  - দারিদ্র্য কমলে **ভোট কেনাবেচা ও পেশিশক্তির প্রভাব** কমে।
+
+- **বিপরীত যুক্তি ও তার জবাব:**
+  - অনেকে **চীন, সিঙ্গাপুর বা দক্ষিণ কোরিয়ার** (সামরিক শাসনামলে) দ্রুত প্রবৃদ্ধির উদাহরণ দিয়ে বলেন, কর্তৃত্ববাদী শাসনেও উন্নয়ন সম্ভব — একে “**উন্নয়নমূলক রাষ্ট্র (developmental state)**” মডেল বলা হয়।
+  - কিন্তু এমন উন্নয়ন প্রায়ই **বৈষম্য, মানবাধিকার লঙ্ঘন ও দুর্নীতি** সঙ্গে আনে, এবং টেকসই হয় না। দক্ষিণ কোরিয়া ও তাইওয়ান শেষ পর্যন্ত **গণতন্ত্রে উত্তরণ** করেই উচ্চ আয়ের দেশ হিসেবে স্থিতিশীল হয়েছে।
+  - অন্যদিকে, **ভারত** ও **বতসোয়ানা** দেখায় যে গণতন্ত্র বজায় রেখেও দীর্ঘমেয়াদি প্রবৃদ্ধি সম্ভব।
+
+- **বাংলাদেশের প্রেক্ষাপট:** স্বাধীনতার পর বাংলাদেশ দারিদ্র্য হ্রাস, নারীর ক্ষমতায়ন ও মানব উন্নয়নে উল্লেখযোগ্য অগ্রগতি করেছে। কিন্তু **দুর্বল জবাবদিহি, প্রশ্নবিদ্ধ নির্বাচন ও দুর্নীতি** উন্নয়নের সুফল সমভাবে বণ্টনে বাধা হয়েছে, যা ২০২৪ সালের **ছাত্র-জনতার গণঅভ্যুত্থানের** অন্যতম কারণ। এর পর **রাষ্ট্র সংস্কার**, নির্বাচন কমিশন ও বিচার বিভাগের স্বাধীনতা নিয়ে যে আলোচনা চলছে, তা প্রমাণ করে — **অবকাঠামোগত উন্নয়ন গণতন্ত্রের বিকল্প হতে পারে না**।
+
+- **উপসংহার (আমার মতামত):** গণতন্ত্র উন্নয়নকে **ন্যায্য, অংশগ্রহণমূলক ও টেকসই** করে, আর উন্নয়ন গণতন্ত্রকে **ভিত্তি ও স্থায়িত্ব** দেয়। তাই “গণতন্ত্র এবং উন্নয়ন পাশাপাশি অবস্থান করে” — কথাটি যথার্থ। বাংলাদেশের জন্য করণীয় হলো **অবাধ ও সুষ্ঠু নির্বাচন, স্বাধীন প্রতিষ্ঠান, আইনের শাসন ও দুর্নীতি দমন** নিশ্চিত করে উন্নয়ন ও গণতন্ত্রকে একসঙ্গে এগিয়ে নেওয়া।
+
+- **লেখার কৌশল:** মতামতভিত্তিক প্রশ্নে **ভূমিকা → পক্ষের যুক্তি → বিপক্ষের যুক্তি ও খণ্ডন → বাংলাদেশের প্রেক্ষাপট → নিজস্ব মতামতসহ উপসংহার** — এই কাঠামো অনুসরণ করলে পূর্ণ নম্বর পাওয়া সহজ হয়। অমর্ত্য সেনের মতো একটি স্বীকৃত উদ্ধৃতি উত্তরের মান বাড়ায়।
 
 ## Economy, Banking & Institutions (13)
 
@@ -1004,114 +1033,7 @@ Answer: **‘এসডিজি প্রগ্রেস অ্যাওয়�
 - **SDSN** হলো জাতিসংঘের উদ্যোগে ২০১২ সালে গঠিত একটি বৈশ্বিক গবেষণা ও নীতি-নেটওয়ার্ক, যার সভাপতি অর্থনীতিবিদ **জেফরি স্যাক্স**। এটি প্রতিবছর **Sustainable Development Report** প্রকাশ করে।
 - তাঁর প্রাপ্ত অন্যান্য আন্তর্জাতিক স্বীকৃতির মধ্যে রয়েছে **‘চ্যাম্পিয়নস অব দ্য আর্থ’** (জাতিসংঘ পরিবেশ কর্মসূচি, ২০১৫) এবং **‘ভ্যাকসিন হিরো’** (গ্যাভি, ২০১৯)।
 
-## ICT & Digital Bangladesh (9)
-
-### 1. What is the name of the first submarine communications cable system that Bangladesh is connected to? [SO IT 25-07-2026]
-
-Answer: **SEA-ME-WE 4** (South East Asia – Middle East – Western Europe 4).
-
-- Bangladesh joined it in **2005** (commercial operation from May 2006), through the landing station at **Cox's Bazar**. Before that, the country depended entirely on **satellite links**, which were slow and very expensive.
-- **Capacity history:** Bangladesh was offered a chance to join **SEA-ME-WE 3** in the 1990s **free of cost but declined**, a decision later widely criticised — it left the country offline from the global fibre backbone for about a decade.
-- **Second cable:** **SEA-ME-WE 5**, connected in **2017**, with its landing station at **Kuakata (Patuakhali)**. A third, **SEA-ME-WE 6**, is under way.
-- The operator is the state-owned **Bangladesh Submarine Cable Company Limited (BSCCL)**, formerly BSCPLC.
-- **Why submarine cables matter:** more than **95% of the world's international internet and voice traffic** travels through undersea fibre-optic cables, not satellites.
-
-### 2. স্মার্ট বাংলাদেশের মূল স্তম্ভ কোনগুলো এবং সেগুলো কী? *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CMPCT 1464 (ET: N/A)]*
-
-Answer: **স্মার্ট বাংলাদেশের মূল স্তম্ভ ৪টি** — লক্ষ্য **২০৪১ সালের মধ্যে** বাংলাদেশকে একটি জ্ঞানভিত্তিক, উদ্ভাবনী ও প্রযুক্তিনির্ভর উন্নত রাষ্ট্রে রূপান্তর।
-
-| # | স্তম্ভ | অর্থ |
-|---|---|---|
-| ১ | **স্মার্ট সিটিজেন** | প্রতিটি নাগরিক **ডিজিটাল সাক্ষর ও প্রযুক্তি ব্যবহারে দক্ষ**; সবার জন্য **স্মার্ট জাতীয় পরিচয়পত্র (Digital ID)**; উদ্ভাবনী মানসিকতা |
-| ২ | **স্মার্ট গভর্নমেন্ট** | সরকারি সব সেবা **শতভাগ পেপারলেস, ক্যাশলেস ও স্বয়ংক্রিয়**; আন্তঃসংযুক্ত (interoperable) প্ল্যাটফর্ম; নাগরিককে অফিসে যেতে না হওয়া |
-| ৩ | **স্মার্ট ইকোনমি** | **ক্যাশলেস লেনদেন**, এআই–আইওটি–ব্লকচেইনভিত্তিক শিল্প (ইন্ডাস্ট্রি ৪.০), স্টার্টআপ ও ফ্রিল্যান্সিং, স্মার্ট সিটি ও স্মার্ট গ্রিড |
-| ৪ | **স্মার্ট সোসাইটি** | **অন্তর্ভুক্তিমূলক ও বৈষম্যহীন** সমাজ — “কেউ পিছিয়ে থাকবে না”; সাইবার নিরাপত্তা, ডিজিটাল স্বাস্থ্যসেবা ও ডিজিটাল অধিকার |
-
-- এটি **‘ডিজিটাল বাংলাদেশ (২০০৯–২০২১)’**-এর পরবর্তী ধাপ হিসেবে **২০২২ সালের ডিসেম্বরে** ঘোষিত হয়। পার্থক্য: ডিজিটাল বাংলাদেশের লক্ষ্য ছিল সেবা **অনলাইনে আনা**; স্মার্ট বাংলাদেশের লক্ষ্য সেই সেবাকে **স্বয়ংক্রিয়, কাগজবিহীন ও নাগরিককেন্দ্রিক** করা।
-- *(উল্লেখযোগ্য যে এটি তৎকালীন সরকারের ঘোষিত ভিশন; ২০২৪ সালের রাজনৈতিক পরিবর্তনের পর এর বাস্তবায়ন ও নামকরণে পরিবর্তন এসেছে। পরীক্ষায় উপরের চার স্তম্ভই প্রত্যাশিত উত্তর। তথ্য হালনাগাদ: ২০২৬।)*
-
-### 3. জুম এর অল্টারনেটিভ বাংলাদেশি সফটওয়্যার developed by ICT Division? *[BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1451 (ET: N/A)]*
-
-Answer: **‘বৈঠক’ (Boithok)।**
-
-- এটি **আইসিটি বিভাগের** উদ্যোগে এবং **বাংলাদেশ কম্পিউটার কাউন্সিল (BCC)**-এর তত্ত্বাবধানে তৈরি দেশীয় **ভিডিও কনফারেন্সিং প্ল্যাটফর্ম** — জুম (Zoom) ও গুগল মিটের বিকল্প।
-- উন্মুক্ত করা হয় **২০২০ সালে**, কোভিড-১৯ মহামারির সময়, যখন সরকারি সভা ও অনলাইন ক্লাসের জন্য নিরাপদ দেশীয় প্ল্যাটফর্মের প্রয়োজন দেখা দেয়।
-- **কেন দেশীয় প্ল্যাটফর্ম দরকার:** সরকারি সভার তথ্য **দেশের ভেতরের সার্ভারে** থাকে, বিদেশি সার্ভারে যায় না — এটি **ডেটা সার্বভৌমত্ব ও নিরাপত্তার** প্রশ্ন। পাশাপাশি বৈদেশিক মুদ্রায় লাইসেন্স ফি সাশ্রয় হয়।
-- আইসিটি বিভাগের অন্যান্য দেশীয় উদ্যোগ একসঙ্গে মনে রাখুন: **‘সুরক্ষা’** (টিকা নিবন্ধন), **‘মুক্তপাঠ’** (অনলাইন শিক্ষা), **‘একশপ’** (ই-কমার্স), **‘৩৩৩’** (জাতীয় তথ্য ও সেবা হেল্পলাইন), **‘আমার সরকার’** ও **‘ডিজিটাল পোস্টাল সার্ভিস’**।
-
-### 4. As per the declaration of the government, Bangladesh will turn into 'Smart Bangladesh' by which year? *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 CMPCT 430 (ET: BIBM)]*
-
-Answer: By the year **2041**.
-
-- **Smart Bangladesh** is the national vision of transforming the country into a **knowledge-based, innovation-driven and technologically advanced developed nation by 2041**.
-- It was declared in **December 2022** as the successor to **Digital Bangladesh (2009–2021)**. The difference: Digital Bangladesh aimed to bring services **online**; Smart Bangladesh aims to make them **automated, paperless, cashless and citizen-centric**.
-- It rests on **four pillars**: **Smart Citizen**, **Smart Government**, **Smart Economy** and **Smart Society**.
-- Related target years worth remembering together: **Vision 2021** — Digital Bangladesh and middle-income status (achieved); **SDG 2030** — the UN Sustainable Development Goals; **Vision 2041** — developed, high-income country; **Delta Plan 2100** — long-term water and climate resilience.
-- *(Note: this was the declared vision of the government of the time; after the political change of 2024 its implementation and branding have altered. For the exam, 2041 and the four pillars are the expected answer. Position as of 2026.)*
-
-### 5. 5.5 What is the name of the first submarine communications cable system that Bangladesh is connected to? *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)]*
-
-Answer: **SEA-ME-WE 4** — South East Asia – Middle East – Western Europe 4.
-
-- Bangladesh was connected in **2005** (commercial service from 2006) through the landing station at **Cox's Bazar**. Before that the country relied entirely on **satellite links**, which were slow and costly.
-- A widely cited fact: Bangladesh had been offered membership of **SEA-ME-WE 3** in the 1990s **free of charge and declined it**, which left the country off the global fibre backbone for roughly a decade.
-- The **second** cable is **SEA-ME-WE 5**, connected in **2017**, landing at **Kuakata, Patuakhali**. **SEA-ME-WE 6** is in progress.
-- The cables are operated by the state-owned **Bangladesh Submarine Cable Company Limited (BSCCL)**.
-- Submarine cables carry over **95% of the world's international internet traffic** — satellites handle only a small remainder.
-
-### 6. Write Short Note: (i) About Digital Bangladesh (ii) About March Month Importance *[NPCBL Executive Trainee (Software) 26.05.2023 CMPCT 501 (ET: IBA)]*
-
-Answer:
-
-   **(i) Digital Bangladesh**
-   - A national vision declared in **2008** and formally launched in **2009**, aimed at transforming Bangladesh into a **technology-driven, knowledge-based economy by 2021** — the fiftieth year of independence.
-   - It rested on **four pillars**: **human resource development**, **connecting citizens**, **digital government** and **ICT in business / industry promotion**.
-   - Main achievements: more than **8,000 Union Digital Centres**, **a2i** e-service platforms, **national ID and e-passport**, **mobile financial services** (bKash, Nagad), **e-GP** for government procurement, the **Bangabandhu Satellite-1**, and the growth of the **software and freelancing** industry.
-   - Its successor vision is **Smart Bangladesh 2041**.
-
-   **(ii) The importance of the month of March**
-   - **March is the most significant month in Bangladesh's history**:
-     - **1 March 1971** — the National Assembly session is postponed, triggering nationwide protest.
-     - **2 March** — the first flag of independent Bangladesh is raised at Dhaka University.
-     - **7 March** — **Bangabandhu's historic speech** at the Race Course, now a **UNESCO Memory of the World** document.
-     - **17 March** — Bangabandhu's birthday, observed as **National Children's Day**.
-     - **25 March** — **Operation Searchlight**, now observed as **Genocide Day**.
-     - **26 March** — the **Declaration of Independence**; **Independence Day**.
-   - March is therefore the month in which the demand for autonomy turned into the war for independence.
-
-### 7. বঙ্গবন্ধু স্যাটেলাইট-১ কোন ধরণের উপগ্রহ? *[BWMRI Assistant Maintenance Engineer 2022 CMPCT 737 (ET: N/A)]*
-
-Answer: এটি একটি **ভূ-স্থির (Geostationary) যোগাযোগ উপগ্রহ** — Geostationary Communications Satellite।
-
-- **ভূ-স্থির কক্ষপথ (GEO)** মানে উপগ্রহটি পৃথিবীর বিষুবরেখার উপরে প্রায় **৩৫,৭৮৬ কিলোমিটার** উচ্চতায় থাকে এবং পৃথিবীর ঘূর্ণনের সঙ্গে **একই গতিতে (২৪ ঘণ্টায় একবার)** ঘোরে। ফলে ভূপৃষ্ঠ থেকে দেখলে এটিকে **আকাশের একই জায়গায় স্থির** মনে হয় — তাই গ্রাউন্ড অ্যান্টেনা একবার তাক করলেই যথেষ্ট, ঘোরাতে হয় না।
-- **বঙ্গবন্ধু স্যাটেলাইট-১** উৎক্ষেপণ করা হয় **১১ মে ২০১৮** তারিখে, যুক্তরাষ্ট্রের **কেনেডি স্পেস সেন্টার** থেকে **স্পেসএক্সের ফ্যালকন ৯** রকেটে।
-- **কক্ষপথে অবস্থান:** **১১৯.১° পূর্ব দ্রাঘিমাংশ**। নির্মাতা: ফরাসি প্রতিষ্ঠান **থ্যালেস অ্যালেনিয়া স্পেস**।
-- **ব্যবহার:** টেলিভিশন ও রেডিও সম্প্রচার, ডিটিএইচ (DTH), টেলিযোগাযোগ, দুর্গম এলাকায় ইন্টারনেট ও দুর্যোগকালীন যোগাযোগ। পরিচালনা করে **বাংলাদেশ স্যাটেলাইট কোম্পানি লিমিটেড (BSCL)**।
-- এর ফলে বাংলাদেশ **বিশ্বের ৫৭তম** স্যাটেলাইট-মালিক দেশ হয়।
-
-### 8. বঙ্গবন্ধু-১' স্যাটেলাইট সম্বন্ধে সংক্ষিপ্ত বর্ণনা দিন? *[41th BCS 2021 CMPCT 882-883 (ET: N/A)]*
-
-Answer:
-
-- **পরিচয়:** **বঙ্গবন্ধু স্যাটেলাইট-১** বাংলাদেশের **প্রথম ভূ-স্থির (geostationary) বাণিজ্যিক যোগাযোগ উপগ্রহ**। এর ফলে বাংলাদেশ **বিশ্বের ৫৭তম** স্যাটেলাইট-মালিক দেশে পরিণত হয়।
-- **উৎক্ষেপণ:** **১১ মে ২০১৮**, যুক্তরাষ্ট্রের ফ্লোরিডার **কেনেডি স্পেস সেন্টার** থেকে **স্পেসএক্সের ফ্যালকন ৯ ব্লক-৫** রকেটের **প্রথম উড্ডয়নে**।
-- **নির্মাতা ও অবস্থান:** নির্মাণ করে ফরাসি প্রতিষ্ঠান **থ্যালেস অ্যালেনিয়া স্পেস**; কক্ষপথে অবস্থান **১১৯.১° পূর্ব দ্রাঘিমাংশ** (অরবিটাল স্লটটি রাশিয়ার ইন্টারস্পুটনিক থেকে কেনা)।
-- **সক্ষমতা:** মোট **৪০টি ট্রান্সপন্ডার** — **২৬টি Ku-ব্যান্ড** ও **১৪টি C-ব্যান্ড**। আয়ুষ্কাল প্রায় **১৫ বছর**।
-- **ভূমি স্টেশন:** গাজীপুরের **জয়দেবপুর** (প্রধান) এবং রাঙামাটির **বেতবুনিয়া** (বিকল্প)।
-- **ব্যবহার ও সুফল:** টেলিভিশন ও রেডিও সম্প্রচার, ডিটিএইচ, টেলিযোগাযোগ, দুর্গম ও হাওর-পার্বত্য এলাকায় ইন্টারনেট, দুর্যোগকালীন যোগাযোগ, এবং **প্রতিবেশী দেশে ব্যান্ডউইথ ভাড়া** দিয়ে আয়। আগে টিভি চ্যানেলগুলোকে বিদেশি স্যাটেলাইট ভাড়া নিতে হতো — এখন তা দেশেই সম্ভব, ফলে **বৈদেশিক মুদ্রা সাশ্রয়** হয়।
-- পরিচালনাকারী সংস্থা: **বাংলাদেশ স্যাটেলাইট কোম্পানি লিমিটেড (BSCL)**।
-
-### 9. ২০. সাবমেরিন কেবল নেটওয়ার্কের সাথে বাংলাদেশ যুক্ত হয়েছে কত সালে? *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CMPCT 942 (ET: N/A)]*
-
-Answer: **২০০৫ সালে** — **SEA-ME-WE 4** সাবমেরিন কেবলের মাধ্যমে (বাণিজ্যিক সেবা শুরু ২০০৬ সালে)।
-
-- **ল্যান্ডিং স্টেশন:** **কক্সবাজার**। এর আগে বাংলাদেশ সম্পূর্ণভাবে **স্যাটেলাইট লিংকের** ওপর নির্ভরশীল ছিল, যা ছিল ধীর ও অত্যন্ত ব্যয়বহুল।
-- **একটি গুরুত্বপূর্ণ ঐতিহাসিক তথ্য:** ১৯৯০-এর দশকে বাংলাদেশকে **SEA-ME-WE 3**-এ **বিনামূল্যে** যুক্ত হওয়ার সুযোগ দেওয়া হলেও তা **প্রত্যাখ্যান** করা হয় — এ সিদ্ধান্তের কারণে দেশ প্রায় এক দশক বৈশ্বিক ফাইবার নেটওয়ার্কের বাইরে থেকে যায়।
-- **দ্বিতীয় কেবল:** **SEA-ME-WE 5**, যুক্ত হয় **২০১৭ সালে**, ল্যান্ডিং স্টেশন **কুয়াকাটা (পটুয়াখালী)**। তৃতীয়টি **SEA-ME-WE 6** নির্মাণাধীন।
-- পরিচালনাকারী সংস্থা: **বাংলাদেশ সাবমেরিন কেবল কোম্পানি লিমিটেড (BSCCL)**।
-- বিশ্বের **৯৫ শতাংশের বেশি** আন্তর্জাতিক ইন্টারনেট ট্র্যাফিক সমুদ্রতলের ফাইবার-অপটিক কেবল দিয়েই যায়।
-
-## Current Affairs & Miscellaneous (9)
+## Current Affairs & Miscellaneous (10)
 
 ### 1. FTR এবং TIP এর পার্থক্য উল্লেখ করে এদের মধ্যে পার্থক্য কি? *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CMPCT 1464 (ET: N/A)]*
 
@@ -1257,6 +1179,137 @@ Answer: এটি একটি **পরীক্ষার দিনের উপ
 - **ছয় ঋতু:** গ্রীষ্ম (বৈশাখ-জ্যৈষ্ঠ), বর্ষা (আষাঢ়-শ্রাবণ), শরৎ (ভাদ্র-আশ্বিন), হেমন্ত (কার্তিক-অগ্রহায়ণ), শীত (পৌষ-মাঘ), বসন্ত (ফাল্গুন-চৈত্র)।
 - **ইতিহাস:** বঙ্গাব্দ প্রবর্তন করেন সম্রাট **আকবর** (১৫৮৪ খ্রিষ্টাব্দে, ১৫৫৬ থেকে গণনা শুরু), কৃষিকর ও খাজনা আদায়ের সুবিধার্থে — তাই এর পুরোনো নাম **‘ফসলি সন’**। ১৯৬৬ সালে **ড. মুহম্মদ শহীদুল্লাহ**-র সংস্কার অনুযায়ী বাংলাদেশে পহেলা বৈশাখ **১৪ এপ্রিল** নির্ধারিত।
 
+### 10. বাংলাদেশে আশ্রিত রোহিঙ্গা জনগোষ্ঠীর স্বদেশে প্রত্যাবর্তনে আপনার সুচিন্তিত মতামত/প্রস্তাবনা পেশ করুন। *[BPSC Assistant Programmer 08-12-2026]*
+
+Answer:
+
+- **প্রেক্ষাপট:** ২০১৭ সালের আগস্টে রাখাইনে মিয়ানমার সেনাবাহিনীর অভিযানের পর প্রায় **৭ লক্ষ ৫০ হাজার** রোহিঙ্গা বাংলাদেশে পালিয়ে আসে। আগের আগতদের নিয়ে বর্তমানে **কক্সবাজার ও ভাসানচরে প্রায় ১১.৯–১২ লক্ষ নিবন্ধিত রোহিঙ্গা** আছে (UNHCR)। ২০২৩–২৪ সালে রাখাইনে **আরাকান আর্মি ও জান্তার যুদ্ধের** কারণে আরও দেড় লক্ষাধিক নতুন রোহিঙ্গা এসেছে। দীর্ঘ **৯ বছরেও একজন রোহিঙ্গাও স্থায়ীভাবে ফিরে যাননি**; ২০১৮ ও ২০১৯ সালের প্রত্যাবাসন উদ্যোগ ব্যর্থ হয়েছে, কারণ রোহিঙ্গারা নাগরিকত্ব ও নিরাপত্তার নিশ্চয়তা ছাড়া ফিরতে রাজি নয়।
+
+- **বাংলাদেশের ওপর চাপ:** বছরে শত শত কোটি টাকার ব্যয়, কক্সবাজারে **বন উজাড় ও পরিবেশ বিপর্যয়**, স্থানীয় শ্রমবাজারে চাপ, **মাদক (ইয়াবা) ও অস্ত্র চোরাচালান**, ক্যাম্পে সশস্ত্র গোষ্ঠীর সংঘাত, এবং আন্তর্জাতিক তহবিল কমে যাওয়া (দাতা-ক্লান্তি)।
+
+- **প্রত্যাবাসনের জন্য আমার সুচিন্তিত প্রস্তাবনা:**
+  - **১) নাগরিকত্ব ও অধিকারের নিশ্চয়তা:** মিয়ানমারের **১৯৮২ সালের নাগরিকত্ব আইন** সংশোধন বা রোহিঙ্গাদের জন্য নাগরিকত্বের স্পষ্ট পথ তৈরি করা প্রত্যাবাসনের পূর্বশর্ত হতে হবে। নাগরিকত্ব ছাড়া ফেরত পাঠালে আবার নিপীড়ন ও নতুন দেশত্যাগ ঘটবে।
+  - **২) নিরাপদ, স্বেচ্ছা ও মর্যাদাপূর্ণ প্রত্যাবাসন:** **UNHCR-এর তত্ত্বাবধানে** ধাপে ধাপে প্রত্যাবাসন, নিজ গ্রামে ফেরা, জমি ও সম্পত্তি ফেরত, এবং চলাচলের স্বাধীনতা নিশ্চিত করা।
+  - **৩) আরাকান আর্মিসহ সব পক্ষের সঙ্গে যোগাযোগ:** রাখাইনের বড় অংশ এখন **আরাকান আর্মির নিয়ন্ত্রণে**। তাই শুধু জান্তা নয়, বাস্তবে যারা এলাকা নিয়ন্ত্রণ করে তাদের সঙ্গেও কূটনৈতিক ও মানবিক যোগাযোগ রাখা প্রয়োজন।
+  - **৪) আঞ্চলিক কূটনীতি জোরদার:** **চীন, ভারত, জাপান ও আসিয়ান** — যাদের মিয়ানমারে বড় অর্থনৈতিক স্বার্থ আছে — তাদের সক্রিয় মধ্যস্থতায় আনা। চীনের মধ্যস্থতায় ত্রিপক্ষীয় আলোচনা পুনরুজ্জীবিত করা।
+  - **৫) আন্তর্জাতিক বিচার ও জবাবদিহি:** **ICJ**-তে গাম্বিয়ার করা গণহত্যা মামলা ও **ICC**-র তদন্তে বাংলাদেশের সমর্থন অব্যাহত রাখা। জবাবদিহি না থাকলে মিয়ানমার আচরণ বদলাবে না।
+  - **৬) জাতিসংঘের ভূমিকা:** রাখাইনে **জাতিসংঘ-তত্ত্বাবধানে নিরাপদ অঞ্চল (safe zone)** গঠন ও আন্তর্জাতিক পর্যবেক্ষক মোতায়েনের দাবি তোলা। ২০২৫ সালে জাতিসংঘে অনুষ্ঠিত **রোহিঙ্গা বিষয়ক উচ্চপর্যায়ের সম্মেলনের** ধারাবাহিকতা বজায় রাখা।
+  - **৭) পাইলট প্রকল্প:** ছোট পরিসরে পরিবারভিত্তিক “**go and see**” সফর ও পাইলট প্রত্যাবাসন — যাতে রোহিঙ্গারা নিজের চোখে পরিবেশ দেখে আস্থা পায়।
+  - **৮) ক্যাম্পে প্রস্তুতি ও নিরাপত্তা:** প্রত্যাবাসনের আগ পর্যন্ত ক্যাম্পে **মিয়ানমারের পাঠ্যক্রমে শিক্ষা** ও দক্ষতা প্রশিক্ষণ দেওয়া, যাতে ফিরে গিয়ে তারা স্বাবলম্বী হতে পারে; ক্যাম্পে সশস্ত্র গোষ্ঠী দমন করা।
+  - **৯) আন্তর্জাতিক তহবিল ও দায়ভাগ:** **Joint Response Plan**-এর তহবিল নিশ্চিত করা এবং তৃতীয় দেশে পুনর্বাসনের (resettlement) সুযোগ বাড়াতে উন্নত দেশগুলোকে উৎসাহিত করা।
+  - **১০) মিয়ানমারের ওপর চাপ:** লক্ষ্যভিত্তিক নিষেধাজ্ঞা, অস্ত্র নিষেধাজ্ঞা ও বাণিজ্যিক চাপ বজায় রাখতে পশ্চিমা দেশ ও ইইউ-কে সক্রিয় রাখা।
+
+- **উপসংহার:** রোহিঙ্গা সংকটের **একমাত্র টেকসই সমাধান হলো নিজ দেশে নিরাপদ, স্বেচ্ছা, মর্যাদাপূর্ণ ও টেকসই প্রত্যাবাসন**। এর জন্য বাংলাদেশকে দ্বিপাক্ষিক, আঞ্চলিক ও বহুপাক্ষিক — তিন স্তরেই একযোগে কূটনৈতিক তৎপরতা চালাতে হবে, এবং বিষয়টি যেন বিশ্ব-এজেন্ডা থেকে হারিয়ে না যায় তা নিশ্চিত করতে হবে।
+
+- **মনে রাখার বিষয়:** সংখ্যাগুলো (প্রায় ১২ লক্ষ, ২০১৭ সালের আগস্ট, ১৯৮২ সালের নাগরিকত্ব আইন, ICJ-তে গাম্বিয়ার মামলা ২০১৯) উত্তরে ব্যবহার করলে উত্তর তথ্যনির্ভর ও বিশ্বাসযোগ্য হয়।
+
+## ICT & Digital Bangladesh (9)
+
+### 1. What is the name of the first submarine communications cable system that Bangladesh is connected to? [SO IT 25-07-2026]
+
+Answer: **SEA-ME-WE 4** (South East Asia – Middle East – Western Europe 4).
+
+- Bangladesh joined it in **2005** (commercial operation from May 2006), through the landing station at **Cox's Bazar**. Before that, the country depended entirely on **satellite links**, which were slow and very expensive.
+- **Capacity history:** Bangladesh was offered a chance to join **SEA-ME-WE 3** in the 1990s **free of cost but declined**, a decision later widely criticised — it left the country offline from the global fibre backbone for about a decade.
+- **Second cable:** **SEA-ME-WE 5**, connected in **2017**, with its landing station at **Kuakata (Patuakhali)**. A third, **SEA-ME-WE 6**, is under way.
+- The operator is the state-owned **Bangladesh Submarine Cable Company Limited (BSCCL)**, formerly BSCPLC.
+- **Why submarine cables matter:** more than **95% of the world's international internet and voice traffic** travels through undersea fibre-optic cables, not satellites.
+
+### 2. স্মার্ট বাংলাদেশের মূল স্তম্ভ কোনগুলো এবং সেগুলো কী? *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CMPCT 1464 (ET: N/A)]*
+
+Answer: **স্মার্ট বাংলাদেশের মূল স্তম্ভ ৪টি** — লক্ষ্য **২০৪১ সালের মধ্যে** বাংলাদেশকে একটি জ্ঞানভিত্তিক, উদ্ভাবনী ও প্রযুক্তিনির্ভর উন্নত রাষ্ট্রে রূপান্তর।
+
+| # | স্তম্ভ | অর্থ |
+|---|---|---|
+| ১ | **স্মার্ট সিটিজেন** | প্রতিটি নাগরিক **ডিজিটাল সাক্ষর ও প্রযুক্তি ব্যবহারে দক্ষ**; সবার জন্য **স্মার্ট জাতীয় পরিচয়পত্র (Digital ID)**; উদ্ভাবনী মানসিকতা |
+| ২ | **স্মার্ট গভর্নমেন্ট** | সরকারি সব সেবা **শতভাগ পেপারলেস, ক্যাশলেস ও স্বয়ংক্রিয়**; আন্তঃসংযুক্ত (interoperable) প্ল্যাটফর্ম; নাগরিককে অফিসে যেতে না হওয়া |
+| ৩ | **স্মার্ট ইকোনমি** | **ক্যাশলেস লেনদেন**, এআই–আইওটি–ব্লকচেইনভিত্তিক শিল্প (ইন্ডাস্ট্রি ৪.০), স্টার্টআপ ও ফ্রিল্যান্সিং, স্মার্ট সিটি ও স্মার্ট গ্রিড |
+| ৪ | **স্মার্ট সোসাইটি** | **অন্তর্ভুক্তিমূলক ও বৈষম্যহীন** সমাজ — “কেউ পিছিয়ে থাকবে না”; সাইবার নিরাপত্তা, ডিজিটাল স্বাস্থ্যসেবা ও ডিজিটাল অধিকার |
+
+- এটি **‘ডিজিটাল বাংলাদেশ (২০০৯–২০২১)’**-এর পরবর্তী ধাপ হিসেবে **২০২২ সালের ডিসেম্বরে** ঘোষিত হয়। পার্থক্য: ডিজিটাল বাংলাদেশের লক্ষ্য ছিল সেবা **অনলাইনে আনা**; স্মার্ট বাংলাদেশের লক্ষ্য সেই সেবাকে **স্বয়ংক্রিয়, কাগজবিহীন ও নাগরিককেন্দ্রিক** করা।
+- *(উল্লেখযোগ্য যে এটি তৎকালীন সরকারের ঘোষিত ভিশন; ২০২৪ সালের রাজনৈতিক পরিবর্তনের পর এর বাস্তবায়ন ও নামকরণে পরিবর্তন এসেছে। পরীক্ষায় উপরের চার স্তম্ভই প্রত্যাশিত উত্তর। তথ্য হালনাগাদ: ২০২৬।)*
+
+### 3. জুম এর অল্টারনেটিভ বাংলাদেশি সফটওয়্যার developed by ICT Division? *[BARI Assistant Maintenance Engineer 15.11.2025 CMPCT 1451 (ET: N/A)]*
+
+Answer: **‘বৈঠক’ (Boithok)।**
+
+- এটি **আইসিটি বিভাগের** উদ্যোগে এবং **বাংলাদেশ কম্পিউটার কাউন্সিল (BCC)**-এর তত্ত্বাবধানে তৈরি দেশীয় **ভিডিও কনফারেন্সিং প্ল্যাটফর্ম** — জুম (Zoom) ও গুগল মিটের বিকল্প।
+- উন্মুক্ত করা হয় **২০২০ সালে**, কোভিড-১৯ মহামারির সময়, যখন সরকারি সভা ও অনলাইন ক্লাসের জন্য নিরাপদ দেশীয় প্ল্যাটফর্মের প্রয়োজন দেখা দেয়।
+- **কেন দেশীয় প্ল্যাটফর্ম দরকার:** সরকারি সভার তথ্য **দেশের ভেতরের সার্ভারে** থাকে, বিদেশি সার্ভারে যায় না — এটি **ডেটা সার্বভৌমত্ব ও নিরাপত্তার** প্রশ্ন। পাশাপাশি বৈদেশিক মুদ্রায় লাইসেন্স ফি সাশ্রয় হয়।
+- আইসিটি বিভাগের অন্যান্য দেশীয় উদ্যোগ একসঙ্গে মনে রাখুন: **‘সুরক্ষা’** (টিকা নিবন্ধন), **‘মুক্তপাঠ’** (অনলাইন শিক্ষা), **‘একশপ’** (ই-কমার্স), **‘৩৩৩’** (জাতীয় তথ্য ও সেবা হেল্পলাইন), **‘আমার সরকার’** ও **‘ডিজিটাল পোস্টাল সার্ভিস’**।
+
+### 4. As per the declaration of the government, Bangladesh will turn into 'Smart Bangladesh' by which year? *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 CMPCT 430 (ET: BIBM)]*
+
+Answer: By the year **2041**.
+
+- **Smart Bangladesh** is the national vision of transforming the country into a **knowledge-based, innovation-driven and technologically advanced developed nation by 2041**.
+- It was declared in **December 2022** as the successor to **Digital Bangladesh (2009–2021)**. The difference: Digital Bangladesh aimed to bring services **online**; Smart Bangladesh aims to make them **automated, paperless, cashless and citizen-centric**.
+- It rests on **four pillars**: **Smart Citizen**, **Smart Government**, **Smart Economy** and **Smart Society**.
+- Related target years worth remembering together: **Vision 2021** — Digital Bangladesh and middle-income status (achieved); **SDG 2030** — the UN Sustainable Development Goals; **Vision 2041** — developed, high-income country; **Delta Plan 2100** — long-term water and climate resilience.
+- *(Note: this was the declared vision of the government of the time; after the political change of 2024 its implementation and branding have altered. For the exam, 2041 and the four pillars are the expected answer. Position as of 2026.)*
+
+### 5. 5.5 What is the name of the first submarine communications cable system that Bangladesh is connected to? *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)]*
+
+Answer: **SEA-ME-WE 4** — South East Asia – Middle East – Western Europe 4.
+
+- Bangladesh was connected in **2005** (commercial service from 2006) through the landing station at **Cox's Bazar**. Before that the country relied entirely on **satellite links**, which were slow and costly.
+- A widely cited fact: Bangladesh had been offered membership of **SEA-ME-WE 3** in the 1990s **free of charge and declined it**, which left the country off the global fibre backbone for roughly a decade.
+- The **second** cable is **SEA-ME-WE 5**, connected in **2017**, landing at **Kuakata, Patuakhali**. **SEA-ME-WE 6** is in progress.
+- The cables are operated by the state-owned **Bangladesh Submarine Cable Company Limited (BSCCL)**.
+- Submarine cables carry over **95% of the world's international internet traffic** — satellites handle only a small remainder.
+
+### 6. Write Short Note: (i) About Digital Bangladesh (ii) About March Month Importance *[NPCBL Executive Trainee (Software) 26.05.2023 CMPCT 501 (ET: IBA)]*
+
+Answer:
+
+   **(i) Digital Bangladesh**
+   - A national vision declared in **2008** and formally launched in **2009**, aimed at transforming Bangladesh into a **technology-driven, knowledge-based economy by 2021** — the fiftieth year of independence.
+   - It rested on **four pillars**: **human resource development**, **connecting citizens**, **digital government** and **ICT in business / industry promotion**.
+   - Main achievements: more than **8,000 Union Digital Centres**, **a2i** e-service platforms, **national ID and e-passport**, **mobile financial services** (bKash, Nagad), **e-GP** for government procurement, the **Bangabandhu Satellite-1**, and the growth of the **software and freelancing** industry.
+   - Its successor vision is **Smart Bangladesh 2041**.
+
+   **(ii) The importance of the month of March**
+   - **March is the most significant month in Bangladesh's history**:
+     - **1 March 1971** — the National Assembly session is postponed, triggering nationwide protest.
+     - **2 March** — the first flag of independent Bangladesh is raised at Dhaka University.
+     - **7 March** — **Bangabandhu's historic speech** at the Race Course, now a **UNESCO Memory of the World** document.
+     - **17 March** — Bangabandhu's birthday, observed as **National Children's Day**.
+     - **25 March** — **Operation Searchlight**, now observed as **Genocide Day**.
+     - **26 March** — the **Declaration of Independence**; **Independence Day**.
+   - March is therefore the month in which the demand for autonomy turned into the war for independence.
+
+### 7. বঙ্গবন্ধু স্যাটেলাইট-১ কোন ধরণের উপগ্রহ? *[BWMRI Assistant Maintenance Engineer 2022 CMPCT 737 (ET: N/A)]*
+
+Answer: এটি একটি **ভূ-স্থির (Geostationary) যোগাযোগ উপগ্রহ** — Geostationary Communications Satellite।
+
+- **ভূ-স্থির কক্ষপথ (GEO)** মানে উপগ্রহটি পৃথিবীর বিষুবরেখার উপরে প্রায় **৩৫,৭৮৬ কিলোমিটার** উচ্চতায় থাকে এবং পৃথিবীর ঘূর্ণনের সঙ্গে **একই গতিতে (২৪ ঘণ্টায় একবার)** ঘোরে। ফলে ভূপৃষ্ঠ থেকে দেখলে এটিকে **আকাশের একই জায়গায় স্থির** মনে হয় — তাই গ্রাউন্ড অ্যান্টেনা একবার তাক করলেই যথেষ্ট, ঘোরাতে হয় না।
+- **বঙ্গবন্ধু স্যাটেলাইট-১** উৎক্ষেপণ করা হয় **১১ মে ২০১৮** তারিখে, যুক্তরাষ্ট্রের **কেনেডি স্পেস সেন্টার** থেকে **স্পেসএক্সের ফ্যালকন ৯** রকেটে।
+- **কক্ষপথে অবস্থান:** **১১৯.১° পূর্ব দ্রাঘিমাংশ**। নির্মাতা: ফরাসি প্রতিষ্ঠান **থ্যালেস অ্যালেনিয়া স্পেস**।
+- **ব্যবহার:** টেলিভিশন ও রেডিও সম্প্রচার, ডিটিএইচ (DTH), টেলিযোগাযোগ, দুর্গম এলাকায় ইন্টারনেট ও দুর্যোগকালীন যোগাযোগ। পরিচালনা করে **বাংলাদেশ স্যাটেলাইট কোম্পানি লিমিটেড (BSCL)**।
+- এর ফলে বাংলাদেশ **বিশ্বের ৫৭তম** স্যাটেলাইট-মালিক দেশ হয়।
+
+### 8. বঙ্গবন্ধু-১' স্যাটেলাইট সম্বন্ধে সংক্ষিপ্ত বর্ণনা দিন? *[41th BCS 2021 CMPCT 882-883 (ET: N/A)]*
+
+Answer:
+
+- **পরিচয়:** **বঙ্গবন্ধু স্যাটেলাইট-১** বাংলাদেশের **প্রথম ভূ-স্থির (geostationary) বাণিজ্যিক যোগাযোগ উপগ্রহ**। এর ফলে বাংলাদেশ **বিশ্বের ৫৭তম** স্যাটেলাইট-মালিক দেশে পরিণত হয়।
+- **উৎক্ষেপণ:** **১১ মে ২০১৮**, যুক্তরাষ্ট্রের ফ্লোরিডার **কেনেডি স্পেস সেন্টার** থেকে **স্পেসএক্সের ফ্যালকন ৯ ব্লক-৫** রকেটের **প্রথম উড্ডয়নে**।
+- **নির্মাতা ও অবস্থান:** নির্মাণ করে ফরাসি প্রতিষ্ঠান **থ্যালেস অ্যালেনিয়া স্পেস**; কক্ষপথে অবস্থান **১১৯.১° পূর্ব দ্রাঘিমাংশ** (অরবিটাল স্লটটি রাশিয়ার ইন্টারস্পুটনিক থেকে কেনা)।
+- **সক্ষমতা:** মোট **৪০টি ট্রান্সপন্ডার** — **২৬টি Ku-ব্যান্ড** ও **১৪টি C-ব্যান্ড**। আয়ুষ্কাল প্রায় **১৫ বছর**।
+- **ভূমি স্টেশন:** গাজীপুরের **জয়দেবপুর** (প্রধান) এবং রাঙামাটির **বেতবুনিয়া** (বিকল্প)।
+- **ব্যবহার ও সুফল:** টেলিভিশন ও রেডিও সম্প্রচার, ডিটিএইচ, টেলিযোগাযোগ, দুর্গম ও হাওর-পার্বত্য এলাকায় ইন্টারনেট, দুর্যোগকালীন যোগাযোগ, এবং **প্রতিবেশী দেশে ব্যান্ডউইথ ভাড়া** দিয়ে আয়। আগে টিভি চ্যানেলগুলোকে বিদেশি স্যাটেলাইট ভাড়া নিতে হতো — এখন তা দেশেই সম্ভব, ফলে **বৈদেশিক মুদ্রা সাশ্রয়** হয়।
+- পরিচালনাকারী সংস্থা: **বাংলাদেশ স্যাটেলাইট কোম্পানি লিমিটেড (BSCL)**।
+
+### 9. ২০. সাবমেরিন কেবল নেটওয়ার্কের সাথে বাংলাদেশ যুক্ত হয়েছে কত সালে? *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CMPCT 942 (ET: N/A)]*
+
+Answer: **২০০৫ সালে** — **SEA-ME-WE 4** সাবমেরিন কেবলের মাধ্যমে (বাণিজ্যিক সেবা শুরু ২০০৬ সালে)।
+
+- **ল্যান্ডিং স্টেশন:** **কক্সবাজার**। এর আগে বাংলাদেশ সম্পূর্ণভাবে **স্যাটেলাইট লিংকের** ওপর নির্ভরশীল ছিল, যা ছিল ধীর ও অত্যন্ত ব্যয়বহুল।
+- **একটি গুরুত্বপূর্ণ ঐতিহাসিক তথ্য:** ১৯৯০-এর দশকে বাংলাদেশকে **SEA-ME-WE 3**-এ **বিনামূল্যে** যুক্ত হওয়ার সুযোগ দেওয়া হলেও তা **প্রত্যাখ্যান** করা হয় — এ সিদ্ধান্তের কারণে দেশ প্রায় এক দশক বৈশ্বিক ফাইবার নেটওয়ার্কের বাইরে থেকে যায়।
+- **দ্বিতীয় কেবল:** **SEA-ME-WE 5**, যুক্ত হয় **২০১৭ সালে**, ল্যান্ডিং স্টেশন **কুয়াকাটা (পটুয়াখালী)**। তৃতীয়টি **SEA-ME-WE 6** নির্মাণাধীন।
+- পরিচালনাকারী সংস্থা: **বাংলাদেশ সাবমেরিন কেবল কোম্পানি লিমিটেড (BSCCL)**।
+- বিশ্বের **৯৫ শতাংশের বেশি** আন্তর্জাতিক ইন্টারনেট ট্র্যাফিক সমুদ্রতলের ফাইবার-অপটিক কেবল দিয়েই যায়।
+
 ## Energy & Power Sector (6)
 
 ### 1. In which year did the first coal-fired Ultra Super Critical Thermal Power Plant start the commercial power supply to the national grid of Bangladesh? *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 CMPCT 429 (ET: BIBM)]*
@@ -1353,9 +1406,9 @@ Answer: **৩টি ম্যাচ** — **২০২৪ টি-টোয়ে�
 - **প্রেক্ষাপট:** টি-টোয়েন্টি বিশ্বকাপে বাংলাদেশের মূল পর্বে জয় বরাবরই কম; ২০০৭ সালের প্রথম আসরে **ওয়েস্ট ইন্ডিজকে** হারানো ছিল প্রথম বড় জয়।
 - **সতর্কতা:** এটি একটি **সময়-নির্ভর পরিসংখ্যান** — প্রতিটি নতুন বিশ্বকাপে সংখ্যা বদলায়। প্রশ্নে **কোন আসর** বোঝানো হচ্ছে তা দেখে নিতে হবে। *(তথ্য হালনাগাদ: ২০২৬।)*
 
-# International Affairs (73)
+# International Affairs (78)
 
-## International Organizations & Abbreviations (20)
+## International Organizations & Abbreviations (23)
 
 ### 1. What is the name of the international organization that monitors global health standards and coordinates the response to pandemics? *[Officer (IT) 31 Jul 2026 bscs 01 (ET: N/A)]*
 
@@ -1579,6 +1632,82 @@ Answer: **ঢাকা, বাংলাদেশ** — সদর দপ্তর
 - **কাজ:** এশিয়া-প্রশান্ত মহাসাগরীয় অঞ্চলে **সমন্বিত পল্লী উন্নয়ন** নিয়ে গবেষণা, প্রশিক্ষণ, তথ্য বিনিময় ও নীতি-পরামর্শ দেওয়া; দারিদ্র্য বিমোচন ও গ্রামীণ জীবনমান উন্নয়নে সহায়তা করা।
 - **গুরুত্ব:** এটি বাংলাদেশে সদর দপ্তরবিশিষ্ট **গুটিকয়েক আন্তর্জাতিক সংস্থার** একটি — এ কারণেই প্রশ্নটি বারবার আসে। ঢাকায় সদর দপ্তর রয়েছে এমন আরেকটি উল্লেখযোগ্য সংস্থা হলো **BIMSTEC**-এর স্থায়ী সচিবালয় (২০১৪ থেকে)।
 
+### 21. BIMSTEC কী? বাংলাদেশের অর্থনৈতিক উন্নয়নে এর গুরুত্ব সংক্ষিপ্তভাবে আলোচনা করুন। *[BPSC Assistant Programmer 08-12-2026]*
+
+Answer:
+
+- **BIMSTEC কী:** **BIMSTEC**-এর পূর্ণরূপ **Bay of Bengal Initiative for Multi-Sectoral Technical and Economic Cooperation** (বহুখাতভিত্তিক কারিগরি ও অর্থনৈতিক সহযোগিতার জন্য বঙ্গোপসাগরীয় উদ্যোগ)। এটি বঙ্গোপসাগরের তীরবর্তী ও সংলগ্ন দেশগুলোর একটি **আঞ্চলিক সহযোগিতা সংস্থা**, যা **দক্ষিণ এশিয়া ও দক্ষিণ-পূর্ব এশিয়ার মধ্যে সেতুবন্ধন** হিসেবে কাজ করে।
+
+| বিষয় | তথ্য |
+|---|---|
+| **প্রতিষ্ঠা** | **৬ জুন ১৯৯৭**, ব্যাংকক ঘোষণার মাধ্যমে (তখন নাম BIST-EC; চার সদস্য: বাংলাদেশ, ভারত, শ্রীলঙ্কা, থাইল্যান্ড) |
+| **সদস্য (৭টি)** | **বাংলাদেশ, ভারত, মিয়ানমার, শ্রীলঙ্কা, থাইল্যান্ড, নেপাল ও ভুটান** |
+| **সচিবালয়** | **ঢাকা, বাংলাদেশ** (২০১৪ সালে প্রতিষ্ঠিত) |
+| **সনদ (Charter)** | **২০২২ সালে কলম্বো** শীর্ষ সম্মেলনে স্বাক্ষরিত; **২০ মে ২০২৪** থেকে কার্যকর — এর ফলে BIMSTEC একটি আইনি সত্তা (legal personality) পায় |
+| **সাম্প্রতিক শীর্ষ সম্মেলন** | **৬ষ্ঠ শীর্ষ সম্মেলন, ব্যাংকক, ৪ এপ্রিল ২০২৫** — “**Bangkok Vision 2030**” গৃহীত; **বাংলাদেশ পরবর্তী চেয়ার (২০২৫–২৭)** |
+| **সহযোগিতার খাত** | ২০২২ সালে ১৪টি খাতকে **৭টি স্তম্ভে** পুনর্বিন্যাস: বাণিজ্য-বিনিয়োগ-উন্নয়ন; পরিবেশ ও জলবায়ু; নিরাপত্তা (জ্বালানিসহ); কৃষি ও খাদ্য নিরাপত্তা; মানুষে-মানুষে যোগাযোগ; বিজ্ঞান-প্রযুক্তি-উদ্ভাবন; সংযোগ (connectivity) |
+
+- **বাংলাদেশের অর্থনৈতিক উন্নয়নে BIMSTEC-এর গুরুত্ব:**
+  - **বাণিজ্য সম্প্রসারণ:** প্রস্তাবিত **BIMSTEC মুক্ত বাণিজ্য চুক্তি (FTA)** কার্যকর হলে প্রায় **১৮০ কোটির বেশি মানুষের বাজারে** বাংলাদেশের পণ্য (তৈরি পোশাক, ওষুধ, পাট, প্লাস্টিক) শুল্কমুক্ত বা কম শুল্কে প্রবেশ করতে পারবে।
+  - **আসিয়ানের সাথে সংযোগ:** মিয়ানমার ও থাইল্যান্ডের মাধ্যমে বাংলাদেশ **দক্ষিণ-পূর্ব এশিয়ার বাজারে** যুক্ত হতে পারে — এটি **“Look East” নীতির** বাস্তবায়নে সহায়ক।
+  - **পরিবহন ও সংযোগ:** **BIMSTEC Master Plan for Transport Connectivity** (২০২২)-এর আওতায় সড়ক, রেল, নৌ ও উপকূলীয় জাহাজ চলাচল উন্নত হলে বাংলাদেশ **আঞ্চলিক ট্রানজিট ও লজিস্টিক হাব** হতে পারে; **চট্টগ্রাম, মোংলা ও মাতারবাড়ী বন্দর** নেপাল-ভুটান-উত্তর-পূর্ব ভারতের পণ্য পরিবহনে ব্যবহৃত হতে পারে।
+  - **জ্বালানি সহযোগিতা:** **BIMSTEC Grid Interconnection** সমঝোতার মাধ্যমে **নেপাল ও ভুটানের জলবিদ্যুৎ** আমদানির সুযোগ তৈরি হয়, যা বাংলাদেশের জ্বালানি ঘাটতি ও খরচ কমাতে সাহায্য করবে।
+  - **সমুদ্র অর্থনীতি (Blue Economy):** বঙ্গোপসাগরের মৎস্য, খনিজ ও সামুদ্রিক সম্পদ যৌথভাবে আহরণ ও সুরক্ষায় সহযোগিতা।
+  - **বিনিয়োগ ও পর্যটন:** সদস্য দেশগুলো থেকে বিনিয়োগ আকর্ষণ এবং বৌদ্ধ সার্কিটসহ আঞ্চলিক পর্যটন বৃদ্ধি।
+  - **দুর্যোগ ব্যবস্থাপনা ও জলবায়ু:** ঘূর্ণিঝড়-বন্যাপ্রবণ বাংলাদেশের জন্য আবহাওয়া তথ্য বিনিময় ও যৌথ দুর্যোগ মোকাবিলা।
+  - **নিরাপত্তা ও সন্ত্রাসবাদ দমন:** মাদক, মানব পাচার ও আন্তঃসীমান্ত অপরাধ দমনে সহযোগিতা, যা বিনিয়োগ-পরিবেশ উন্নত করে।
+  - **সচিবালয়ের আয়োজক হিসেবে কূটনৈতিক সুবিধা:** সচিবালয় ঢাকায় এবং বাংলাদেশ বর্তমান চেয়ার হওয়ায় **এজেন্ডা নির্ধারণে বাংলাদেশের ভূমিকা** বেশি।
+
+- **চ্যালেঞ্জ:** FTA আলোচনা ২০০৪ সাল থেকে ঝুলে আছে; মিয়ানমারের রাজনৈতিক অস্থিরতা ও রোহিঙ্গা সংকট; সদস্যদের মধ্যে অবকাঠামো ও উন্নয়নের বৈষম্য; সচিবালয়ের সীমিত জনবল ও বাজেট।
+
+- **উপসংহার:** SAARC কার্যত অচল থাকায় **BIMSTEC এখন বাংলাদেশের জন্য সবচেয়ে কার্যকর আঞ্চলিক প্ল্যাটফর্ম**। বাণিজ্য, সংযোগ ও জ্বালানি সহযোগিতা বাস্তবায়িত হলে এটি বাংলাদেশের **রপ্তানি বহুমুখীকরণ ও উন্নত দেশ হওয়ার লক্ষ্যে** গুরুত্বপূর্ণ ভূমিকা রাখবে।
+
+- **মনে রাখার কৌশল:** সদস্য দেশ মনে রাখতে “**বাভামিশ্রীথানেভু**” — **বা**ংলাদেশ, **ভা**রত, **মি**য়ানমার, **শ্রী**লঙ্কা, **থা**ইল্যান্ড, **নে**পাল, **ভু**টান।
+
+### 22. পূর্ণ রূপ লিখুন: IAEA, KNF, ESCAP *[BPSC Assistant Programmer 08-12-2026]*
+
+Answer:
+
+| সংক্ষিপ্ত রূপ | পূর্ণরূপ | সংক্ষিপ্ত পরিচিতি |
+|---|---|---|
+| **IAEA** | **International Atomic Energy Agency** (আন্তর্জাতিক আণবিক শক্তি সংস্থা) | প্রতিষ্ঠা **১৯৫৭**; সদর দপ্তর **ভিয়েনা, অস্ট্রিয়া**। পারমাণবিক শক্তির **শান্তিপূর্ণ ব্যবহার** উৎসাহিত করে এবং পারমাণবিক অস্ত্রের বিস্তার রোধে পরিদর্শন চালায়। ২০০৫ সালে **শান্তিতে নোবেল** পায়। বাংলাদেশের **রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্রের** নিরাপত্তা তদারকিতে IAEA যুক্ত। |
+| **KNF** | **Kuki-Chin National Front** (কুকি-চিন ন্যাশনাল ফ্রন্ট) | **পার্বত্য চট্টগ্রামের বান্দরবান ও রাঙামাটি** এলাকার একটি **সশস্ত্র বিচ্ছিন্নতাবাদী সংগঠন**, যা “বম পার্টি” নামেও পরিচিত। ২০২৪ সালের এপ্রিলে **রুমা ও থানচিতে ব্যাংক ডাকাতি ও অস্ত্র লুটের** ঘটনায় আলোচিত হয়; সরকার একে নিষিদ্ধ করেছে ও যৌথ বাহিনী অভিযান চালিয়েছে। |
+| **ESCAP** | **Economic and Social Commission for Asia and the Pacific** (এশিয়া ও প্রশান্ত মহাসাগরীয় অঞ্চলের জন্য অর্থনৈতিক ও সামাজিক কমিশন) | জাতিসংঘের **৫টি আঞ্চলিক কমিশনের** একটি। **১৯৪৭** সালে **ECAFE** নামে প্রতিষ্ঠিত, **১৯৭৪** সালে নাম পরিবর্তন করে ESCAP। সদর দপ্তর **ব্যাংকক, থাইল্যান্ড**। এশিয়া-প্রশান্ত অঞ্চলের অর্থনৈতিক ও সামাজিক উন্নয়নে সহযোগিতা করে; বাংলাদেশ এর সদস্য। |
+
+- **মনে রাখার বিষয়:**
+  - IAEA জাতিসংঘের **বিশেষায়িত সংস্থা নয়**, এটি একটি **“related organization”** — এটি নিয়ে প্রায়ই MCQ আসে।
+  - জাতিসংঘের ৫টি আঞ্চলিক কমিশন: **ECA (আফ্রিকা), ECE (ইউরোপ), ECLAC (লাতিন আমেরিকা ও ক্যারিবীয়), ESCAP (এশিয়া-প্রশান্ত), ESCWA (পশ্চিম এশিয়া)**।
+
+### 23. জাতিসংঘের বিশেষায়িত সংস্থা কয়টি ও কী কী? *[BPSC Assistant Programmer 08-12-2026]*
+
+Answer:
+
+- **জাতিসংঘের বিশেষায়িত সংস্থা কী:** যেসব আন্তর্জাতিক সংস্থা **স্বতন্ত্র চুক্তির মাধ্যমে প্রতিষ্ঠিত**, নিজস্ব সদস্যপদ, বাজেট ও পরিচালনা পর্ষদ আছে, কিন্তু **জাতিসংঘের অর্থনৈতিক ও সামাজিক পরিষদের (ECOSOC)** সঙ্গে চুক্তির মাধ্যমে জাতিসংঘ ব্যবস্থার অংশ — তাদের **বিশেষায়িত সংস্থা (Specialized Agencies)** বলে।
+- **সংখ্যা:** জাতিসংঘের বিশেষায়িত সংস্থা **১৫টি**।
+
+| ক্রম | সংস্থা | পূর্ণরূপ | সদর দপ্তর |
+|---|---|---|---|
+| ১ | **FAO** | Food and Agriculture Organization (খাদ্য ও কৃষি সংস্থা) | রোম, ইতালি |
+| ২ | **ICAO** | International Civil Aviation Organization (আন্তর্জাতিক বেসামরিক বিমান চলাচল সংস্থা) | মন্ট্রিয়ল, কানাডা |
+| ৩ | **IFAD** | International Fund for Agricultural Development (আন্তর্জাতিক কৃষি উন্নয়ন তহবিল) | রোম, ইতালি |
+| ৪ | **ILO** | International Labour Organization (আন্তর্জাতিক শ্রম সংস্থা) | জেনেভা, সুইজারল্যান্ড |
+| ৫ | **IMF** | International Monetary Fund (আন্তর্জাতিক মুদ্রা তহবিল) | ওয়াশিংটন ডি.সি., যুক্তরাষ্ট্র |
+| ৬ | **IMO** | International Maritime Organization (আন্তর্জাতিক সমুদ্র সংস্থা) | লন্ডন, যুক্তরাজ্য |
+| ৭ | **ITU** | International Telecommunication Union (আন্তর্জাতিক টেলিযোগাযোগ ইউনিয়ন) | জেনেভা, সুইজারল্যান্ড |
+| ৮ | **UNESCO** | United Nations Educational, Scientific and Cultural Organization (জাতিসংঘ শিক্ষা, বিজ্ঞান ও সংস্কৃতি সংস্থা) | প্যারিস, ফ্রান্স |
+| ৯ | **UNIDO** | United Nations Industrial Development Organization (জাতিসংঘ শিল্প উন্নয়ন সংস্থা) | ভিয়েনা, অস্ট্রিয়া |
+| ১০ | **UN Tourism** (পূর্বনাম **UNWTO**) | World Tourism Organization (বিশ্ব পর্যটন সংস্থা) | মাদ্রিদ, স্পেন |
+| ১১ | **UPU** | Universal Postal Union (বিশ্ব ডাক সংস্থা) | বার্ন, সুইজারল্যান্ড |
+| ১২ | **WHO** | World Health Organization (বিশ্ব স্বাস্থ্য সংস্থা) | জেনেভা, সুইজারল্যান্ড |
+| ১৩ | **WIPO** | World Intellectual Property Organization (বিশ্ব মেধাস্বত্ব সংস্থা) | জেনেভা, সুইজারল্যান্ড |
+| ১৪ | **WMO** | World Meteorological Organization (বিশ্ব আবহাওয়া সংস্থা) | জেনেভা, সুইজারল্যান্ড |
+| ১৫ | **World Bank Group** (বিশ্বব্যাংক গ্রুপ) | IBRD, IDA, IFC, MIGA, ICSID নিয়ে গঠিত | ওয়াশিংটন ডি.সি., যুক্তরাষ্ট্র |
+
+- **সংখ্যা নিয়ে বিভ্রান্তি:** কিছু বইয়ে **১৭টি** বলা হয়, কারণ সেখানে বিশ্বব্যাংক গ্রুপের **IBRD, IDA ও IFC**-কে আলাদা গণনা করা হয়। জাতিসংঘের অফিসিয়াল তালিকায় বিশ্বব্যাংক গ্রুপকে একটি সংস্থা ধরে **১৫টি** বলা হয় — উত্তরে এই ব্যাখ্যাটি লিখে দেওয়া নিরাপদ।
+- **যেগুলো বিশেষায়িত সংস্থা নয় (ভুল এড়াতে):** **IAEA, WTO, UNICEF, UNDP, UNHCR, WFP, UNFPA** — এগুলো জাতিসংঘের **তহবিল, কর্মসূচি বা সম্পর্কিত সংস্থা (related organizations)**, বিশেষায়িত সংস্থা নয়।
+- **মনে রাখার কৌশল:** **জেনেভায় সবচেয়ে বেশি (৫টি: ILO, ITU, WHO, WIPO, WMO)**; রোমে ২টি (FAO, IFAD); ওয়াশিংটনে ২টি (IMF, World Bank)।
+- **সর্বশেষ সংযোজন:** **UNWTO** ২০০৩ সালে বিশেষায়িত সংস্থার মর্যাদা পায় এবং ২০২৪ সালে নাম বদলে **UN Tourism** হয়।
+
 ## Global Economy & Development (13)
 
 ### 1. সবুজ গ্রিন হাউস গ্যাসের প্রভাবের LDC এর ভূমিকা কী? *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CMPCT 1464 (ET: N/A)]*
@@ -1785,163 +1914,7 @@ Answer: ২০২২ সালে শ্রীলঙ্কা স্বাধী
 - **পরিণতি:** টানা বিদ্যুৎ বিভ্রাট, জ্বালানির দীর্ঘ লাইন, ব্যাপক গণআন্দোলন (*আরাগালয়া*), প্রেসিডেন্ট গোতাবায়া রাজাপাকসের পদত্যাগ ও দেশত্যাগ, এবং পরে **আইএমএফের বেলআউট** কর্মসূচি।
 - **বাংলাদেশের জন্য শিক্ষা:** ঋণ নিতে হবে **উৎপাদনশীল প্রকল্পে**, রাজস্ব আয়ের ভিত্তি শক্ত রাখতে হবে, রপ্তানি ও রেমিট্যান্সের উৎস বহুমুখী করতে হবে, এবং রিজার্ভ দিয়ে কৃত্রিমভাবে মুদ্রার মান ধরে রাখা চলবে না।
 
-## World Geography (12)
-
-### 1. The Durand Line separates which two countries? *[Combined Bank Assistant Network Engineer 16-10-2026]*
-
-    Answer: The **Durand Line** separates **Afghanistan** and **Pakistan**.
-
-    - It was drawn in **1893** by an agreement between **Sir Mortimer Durand**, foreign secretary of **British India**, and the Afghan Amir **Abdur Rahman Khan**. Its length is about **2,670 kilometres (1,660 miles)**.
-    - **Why it is disputed:** the line **cut through Pashtun tribal areas**, dividing the same ethnic group between two states. **Afghanistan has never formally recognised it** as an international border, while Pakistan treats it as settled — a source of friction ever since Pakistan's creation in 1947.
-    - Other famous boundary lines worth remembering together:
-
-| Line | Separates |
-|---|---|
-| **Durand Line** | Afghanistan – Pakistan |
-| **Radcliffe Line** | India – Pakistan (and India – Bangladesh), drawn 1947 |
-| **McMahon Line** | India – China (Arunachal Pradesh) |
-| **Line of Control (LoC)** | India – Pakistan, in Kashmir |
-| **38th Parallel** | North Korea – South Korea |
-| **17th Parallel** | former North and South Vietnam |
-| **49th Parallel** | United States – Canada |
-| **Maginot Line** | French fortification facing Germany |
-| **Hindenburg Line** | German defensive line, First World War |
-
-### 2. Which country has the world's longest coastline? *[Officer (IT) 31 Jul 2026 bscs 01 (ET: N/A)]*
-
-Answer: **Canada**, with a coastline of about **202,080 kilometres** — far longer than any other country.
-
-- Canada's coastline is so long because it touches **three oceans — the Atlantic, Pacific and Arctic** — and because the Canadian Arctic Archipelago contains **tens of thousands of islands**, each adding its own shoreline.
-- The next longest belong to **Norway** (its fjords), **Indonesia** and the **Philippines** (both archipelagos), and **Russia**.
-- **Note on measurement:** coastline length depends on the scale of the map used — the finer the measuring unit, the longer the result. This is the famous **"coastline paradox"**, which is why published figures differ between sources.
-- **Related facts:** the country with the **largest area** is **Russia**; with the **most neighbours**, **China and Russia** (14 each); and the largest **landlocked** country is **Kazakhstan**.
-
-### 3. পৃথিবীর সর্ববৃহৎ দ্বীপটির নাম কী? এটি কোথায় অবস্থিত এবং কোন দেশের নিয়ন্ত্রণাধীন? *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CMPCT 1349 (ET: N/A)]*
-
-Answer:
-
-- **নাম:** **গ্রিনল্যান্ড (Greenland)** — আয়তন প্রায় **২১,৬৬,০৮৬ বর্গ কিলোমিটার**।
-- **অবস্থান:** **উত্তর আটলান্টিক ও আর্কটিক মহাসাগরের** মধ্যবর্তী অঞ্চলে, উত্তর আমেরিকা মহাদেশের উত্তর-পূর্ব প্রান্তে।
-- **নিয়ন্ত্রণ:** **ডেনমার্কের** একটি **স্বায়ত্তশাসিত অঞ্চল (autonomous territory)** — ১৯৭৯ সাল থেকে স্বায়ত্তশাসন, ২০০৯ সাল থেকে আরও বর্ধিত স্বশাসন। প্রতিরক্ষা ও পররাষ্ট্রনীতি এখনো ডেনমার্কের হাতে।
-
-- **উল্লেখযোগ্য তথ্য:**
-  - গ্রিনল্যান্ড **ভৌগোলিকভাবে উত্তর আমেরিকায়**, কিন্তু **রাজনৈতিকভাবে ইউরোপের** সঙ্গে যুক্ত।
-  - এর প্রায় **৮০ শতাংশ বরফে ঢাকা**; জনসংখ্যা মাত্র **৫৬ হাজারের** মতো — ফলে এটি বিশ্বের **সবচেয়ে কম জনঘনত্বের** অঞ্চল।
-  - **অস্ট্রেলিয়াকে ‘দ্বীপ’ ধরা হয় না**, বরং একটি **মহাদেশ** — তাই গ্রিনল্যান্ডই বৃহত্তম দ্বীপ।
-  - এর পরের বড় দ্বীপগুলো: **নিউ গিনি**, **বোর্নিও**, **মাদাগাস্কার**, **বাফিন দ্বীপ**।
-  - আর্কটিকের বরফ গলায় নতুন নৌপথ ও খনিজ সম্পদের সম্ভাবনা তৈরি হওয়ায় গ্রিনল্যান্ড সাম্প্রতিক বছরগুলোতে **ভূরাজনৈতিকভাবে** গুরুত্বপূর্ণ হয়ে উঠেছে।
-
-### 4. বিশ্ব অর্থনীতিতে হরমুজ প্রণালির গুরুত্ব কী? *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
-
-Answer: **হরমুজ প্রণালি (Strait of Hormuz)** বিশ্বের **সবচেয়ে গুরুত্বপূর্ণ জ্বালানি চোকপয়েন্ট** — একে বলা হয় **‘বিশ্বের তেলের ধমনি’**।
-
-- **অবস্থান:** **পারস্য উপসাগর** ও **ওমান উপসাগরের** মধ্যে; উত্তরে **ইরান**, দক্ষিণে **ওমান ও সংযুক্ত আরব আমিরাত**। সবচেয়ে সরু জায়গায় প্রস্থ মাত্র **৩৩ কিলোমিটার**, আর জাহাজ চলাচলের লেন মাত্র **৩ কিলোমিটার করে**।
-
-- **অর্থনৈতিক গুরুত্ব:**
-  - **বৈশ্বিক জ্বালানি করিডোর:** বিশ্বের **সমুদ্রবাহিত তেলের প্রায় ২০–২৫ শতাংশ** এবং বিপুল পরিমাণ **এলএনজি** এই প্রণালি দিয়ে যায়। দৈনিক প্রায় **২ কোটি ব্যারেল** তেল পরিবাহিত হয়।
-  - **প্রধান রপ্তানিকারকদের একমাত্র পথ:** **সৌদি আরব, ইরান, ইরাক, কুয়েত, সংযুক্ত আরব আমিরাত ও কাতার** — ওপেকের বেশিরভাগ রপ্তানি এখান দিয়েই যায়। কাতারের প্রায় পুরো এলএনজি রপ্তানি এই পথেই।
-  - **বিকল্পের অভাব:** সৌদি আরব ও আমিরাতের কিছু পাইপলাইন থাকলেও সেগুলো মোট রপ্তানির ছোট অংশই বহন করতে পারে — অর্থাৎ **বাস্তব বিকল্প নেই**।
-  - **মূল্য নিয়ন্ত্রণ:** এখানে যেকোনো সামরিক উত্তেজনা বা অবরোধের হুমকি মুহূর্তে **আন্তর্জাতিক বাজারে তেলের দাম** বাড়িয়ে দেয় এবং বৈশ্বিক সরবরাহ-শৃঙ্খলে ধাক্কা দেয়।
-- **বাংলাদেশের জন্য প্রাসঙ্গিকতা:** আমাদের আমদানি করা জ্বালানির বড় অংশ মধ্যপ্রাচ্য থেকে আসে, তাই হরমুজে সংকট মানে দেশে **জ্বালানি ব্যয় ও মূল্যস্ফীতি বৃদ্ধি**।
-- অন্যান্য গুরুত্বপূর্ণ চোকপয়েন্ট: **সুয়েজ খাল**, **বাব-এল-মান্দেব**, **মালাক্কা প্রণালি**, **পানামা খাল**, **বসফরাস প্রণালি**।
-
-### 5. কোন প্রণালী এশিয়া আফ্রিকাকে পৃথক করেছে? *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 CMPCT 508 (ET: N/A)]*
-
-Answer: **বাব-এল-মান্দেব প্রণালি (Bab-el-Mandeb Strait)।**
-
-- এটি **এশিয়া (ইয়েমেন)** ও **আফ্রিকা (জিবুতি ও ইরিত্রিয়া)**-কে পৃথক করেছে এবং **লোহিত সাগর**কে **এডেন উপসাগর** তথা **ভারত মহাসাগরের** সঙ্গে যুক্ত করেছে।
-- নামের অর্থ আরবিতে **‘অশ্রুর তোরণ’ (Gate of Tears)** — এখানকার বিপজ্জনক নৌচলাচলের কারণে এ নাম।
-- প্রস্থ সবচেয়ে সরু জায়গায় প্রায় **২৯ কিলোমিটার**।
-- **কৌশলগত গুরুত্ব:** এটি **সুয়েজ খাল হয়ে ইউরোপ-এশিয়া বাণিজ্যপথের** অপরিহার্য অংশ। এখানে অস্থিরতা দেখা দিলে জাহাজগুলোকে **আফ্রিকা ঘুরে উত্তমাশা অন্তরীপ** দিয়ে যেতে হয়, যাতে সময় ও খরচ অনেক বেড়ে যায়।
-- **সতর্কতা:** **সুয়েজ খাল**ও এশিয়া ও আফ্রিকাকে পৃথক করেছে বলে ধরা হয়, এবং অনেক বইয়ে সেটিই উত্তর হিসেবে আসে। তবে **প্রণালি (strait)** বলতে চাইলে উত্তর **বাব-এল-মান্দেব**, কারণ সুয়েজ একটি **খাল (canal)**, প্রণালি নয়।
-
-### 6. ১২. ইউক্রেনের ৩টি সমুদ্রবন্দরের নাম লিখুন। *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CMPCT 670 (ET: N/A)]*
-
-Answer: ইউক্রেনের তিনটি প্রধান সমুদ্রবন্দর —
-
-| # | বন্দর | অবস্থান ও বৈশিষ্ট্য |
-|---|---|---|
-| ১ | **ওডেসা (Odesa)** | কৃষ্ণসাগরের তীরে ইউক্রেনের **বৃহত্তম ও প্রধান বন্দর**; শস্য রপ্তানির প্রধান কেন্দ্র |
-| ২ | **মারিউপোল (Mariupol)** | **আজভ সাগরের** তীরে; ইস্পাত ও কয়লা রপ্তানির বন্দর। ২০২২ সালে দীর্ঘ অবরোধ ও ধ্বংসযজ্ঞের পর রুশ নিয়ন্ত্রণে যায় |
-| ৩ | **চোরনোমোরস্ক (Chornomorsk)** | ওডেসার কাছেই কৃষ্ণসাগরের তীরে; কন্টেইনার ও ফেরি টার্মিনাল |
-
-- অন্যান্য উল্লেখযোগ্য বন্দর: **পিভদেনি (Pivdennyi)**, **মাইকোলাইভ**, **খেরসন**, **বেরদিয়ানস্ক**।
-- **কেন গুরুত্বপূর্ণ:** ইউক্রেন বিশ্বের অন্যতম বড় **গম, ভুট্টা ও সূর্যমুখী তেল** রপ্তানিকারক, এবং এর প্রায় পুরোটাই এই বন্দরগুলো দিয়ে যায়। ২০২২ সালে রুশ অবরোধে রপ্তানি বন্ধ হলে বিশ্বজুড়ে খাদ্যসংকটের আশঙ্কা দেখা দেয়।
-- পরে জাতিসংঘ ও তুরস্কের মধ্যস্থতায় **‘ব্ল্যাক সি গ্রেইন ইনিশিয়েটিভ’** চুক্তির আওতায় **ওডেসা, চোরনোমোরস্ক ও পিভদেনি** দিয়ে শস্য রপ্তানির নিরাপদ করিডোর খোলা হয়।
-
-### 7. ১৩. নিম্নলিখিত দেশগুলির রাজধানীর নাম লিখুন: লিবিয়া, হন্ডুরাস, লাটভিয়া। *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CMPCT 670 (ET: N/A)]*
-
-Answer:
-
-| দেশ | রাজধানী | মহাদেশ |
-|---|---|---|
-| **লিবিয়া** | **ত্রিপোলি (Tripoli)** | আফ্রিকা |
-| **হন্ডুরাস** | **তেগুসিগালপা (Tegucigalpa)** | উত্তর আমেরিকা (মধ্য আমেরিকা) |
-| **লাটভিয়া** | **রিগা (Riga)** | ইউরোপ |
-
-- **লিবিয়া** — ভূমধ্যসাগরের তীরে উত্তর আফ্রিকার দেশ; মুদ্রা **লিবীয় দিনার**। ২০১১ সালে গাদ্দাফির পতনের পর থেকে রাজনৈতিকভাবে অস্থির।
-- **হন্ডুরাস** — মধ্য আমেরিকার দেশ; মুদ্রা **লেম্পিরা**; প্রধান রপ্তানি কফি ও কলা।
-- **লাটভিয়া** — **বাল্টিক** অঞ্চলের তিন দেশের একটি (অন্য দুটি **এস্তোনিয়া ও লিথুয়ানিয়া**); সাবেক সোভিয়েত প্রজাতন্ত্র, বর্তমানে **ইউরোপীয় ইউনিয়ন ও ন্যাটোর** সদস্য; মুদ্রা **ইউরো**।
-- মনে রাখার মতো আরও কিছু কম-পরিচিত রাজধানী: অস্ট্রেলিয়া — **ক্যানবেরা**; কানাডা — **অটোয়া**; ব্রাজিল — **ব্রাসিলিয়া**; তুরস্ক — **আঙ্কারা**; সুইজারল্যান্ড — **বার্ন**; মিয়ানমার — **নেপিদো**; নিউজিল্যান্ড — **ওয়েলিংটন**।
-
-### 8. সুয়েজ খাল কোন ২টি সাগরকে যুক্ত করেছে। *[BWMRI Assistant Maintenance Engineer 2022 CMPCT 737 (ET: N/A)]*
-
-Answer: **ভূমধ্যসাগর (Mediterranean Sea)** এবং **লোহিত সাগর (Red Sea)**-কে।
-
-- **সুয়েজ খাল** **মিশরে** অবস্থিত, দৈর্ঘ্য প্রায় **১৯৩ কিলোমিটার**। এটি **ভূমধ্যসাগরের পোর্ট সাইদ** থেকে **লোহিত সাগরের সুয়েজ** পর্যন্ত বিস্তৃত।
-- **নির্মাণ:** ফরাসি প্রকৌশলী **ফার্দিনান্দ দ্য লেসেপ্স**-এর তত্ত্বাবধানে; উদ্বোধন **১৭ নভেম্বর ১৮৬৯**। **১৯৫৬ সালে** মিশরের প্রেসিডেন্ট **গামাল আবদেল নাসের** খালটি **জাতীয়করণ** করেন, যা সুয়েজ সংকটের জন্ম দেয়।
-- **গুরুত্ব:** এটি ইউরোপ ও এশিয়ার মধ্যে সবচেয়ে সংক্ষিপ্ত নৌপথ। এর আগে জাহাজগুলোকে **আফ্রিকা ঘুরে উত্তমাশা অন্তরীপ** দিয়ে যেতে হতো — সুয়েজ সেই যাত্রাপথ প্রায় **৭,০০০ কিলোমিটার** কমিয়ে দেয়। বিশ্ব বাণিজ্যের প্রায় **১২ শতাংশ** এই খাল দিয়ে যায়।
-- **বিশেষত্ব:** এটি **লকবিহীন (lock-free)** খাল, কারণ দুই সাগরের পানির উচ্চতা প্রায় সমান। (তুলনায় **পানামা খালে লক আছে**, কারণ সেখানে উচ্চতার পার্থক্য রয়েছে।)
-- **পানামা খাল** যুক্ত করেছে **আটলান্টিক ও প্রশান্ত মহাসাগর**-কে — দুটি গুলিয়ে ফেলা যাবে না।
-
-### 9. আয়তন ও জনসংখ্যায় এশিয়া মহাদেশের ক্ষুদ্রতম দেশ কোনটি? *[BWMRI Assistant Maintenance Engineer 2022 CMPCT 737 (ET: N/A)]*
-
-Answer: **মালদ্বীপ (Maldives)** — আয়তন ও জনসংখ্যা **উভয় দিক থেকেই** এশিয়ার ক্ষুদ্রতম দেশ।
-
-- **আয়তন:** মাত্র **২৯৮ বর্গ কিলোমিটার**। **জনসংখ্যা:** প্রায় **৫ লক্ষ**।
-- এটি **ভারত মহাসাগরে** অবস্থিত একটি **দ্বীপরাষ্ট্র** — প্রায় **১,২০০টি প্রবাল দ্বীপ** নিয়ে গঠিত, যার মধ্যে প্রায় ২০০টিতে মানুষ বাস করে। রাজধানী **মালে**।
-- এটি বিশ্বের **সবচেয়ে নিচু দেশ** — গড় উচ্চতা সমুদ্রপৃষ্ঠ থেকে মাত্র **১.৫ মিটার**, সর্বোচ্চ বিন্দু প্রায় ২.৪ মিটার। ফলে **সমুদ্রপৃষ্ঠের উচ্চতা বৃদ্ধিতে এটি বিশ্বের সবচেয়ে ঝুঁকিপূর্ণ দেশ**।
-- অর্থনীতি প্রায় পুরোটাই **পর্যটন ও মৎস্য** নির্ভর। এটি **সার্ক (SAARC)**-এর সদস্য।
-- তুলনার জন্য: **বিশ্বের ক্ষুদ্রতম দেশ ভ্যাটিকান সিটি** (০.৪৯ বর্গ কিমি, ইউরোপে); **আফ্রিকার ক্ষুদ্রতম সিশেলস**; এশিয়ার **বৃহত্তম দেশ চীন** (আয়তনে) ও **ভারত** (জনসংখ্যায়)।
-
-### 10. ৩. আফগানিস্তান এর মুদ্রার নাম কি? *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CMPCT 946 (ET: N/A)]*
-
-Answer: **আফগানি (Afghani — AFN)।**
-
-- এটি **আফগানিস্তানের** মুদ্রা; এক আফগানি **১০০ পুলে (pul)** বিভক্ত। রাজধানী **কাবুল**।
-- আফগানিস্তান **স্থলবেষ্টিত (landlocked)** দেশ; সীমান্ত রয়েছে **পাকিস্তান, ইরান, তুর্কমেনিস্তান, উজবেকিস্তান, তাজিকিস্তান ও চীনের** সঙ্গে।
-- পাকিস্তানের সঙ্গে এর সীমান্তরেখার নাম **ডুরান্ড লাইন** (১৮৯৩), যা আফগানিস্তান কখনো আনুষ্ঠানিকভাবে স্বীকার করেনি।
-- দক্ষিণ এশিয়ার মুদ্রাগুলো একসঙ্গে মনে রাখুন:
-
-| দেশ | মুদ্রা |
-|---|---|
-| **আফগানিস্তান** | **আফগানি** |
-| বাংলাদেশ | টাকা |
-| ভারত, পাকিস্তান, শ্রীলঙ্কা, নেপাল | রুপি / রুপিয়া |
-| ভুটান | গুলট্রাম (Ngultrum) |
-| মালদ্বীপ | রুফিয়া (Rufiyaa) |
-| মিয়ানমার | কিয়াত (Kyat) |
-
-### 11. ৪. হোয়াইট হল কোথায় অবস্থিত? *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CMPCT 946 (ET: N/A)]*
-
-Answer: **লন্ডন, যুক্তরাজ্য** — ওয়েস্টমিনস্টার এলাকায়।
-
-- **হোয়াইটহল (Whitehall)** হলো লন্ডনের একটি রাস্তা, যা **ট্রাফালগার স্কয়ার** থেকে **পার্লামেন্ট স্কয়ার** পর্যন্ত বিস্তৃত। এর দুই পাশে ব্রিটিশ সরকারের প্রধান মন্ত্রণালয় ও দপ্তরগুলো অবস্থিত।
-- এ কারণেই **‘হোয়াইটহল’ শব্দটি যুক্তরাজ্যের কেন্দ্রীয় সরকার ও আমলাতন্ত্রের প্রতিশব্দ** হিসেবে ব্যবহৃত হয় — যেমন আমেরিকায় ‘হোয়াইট হাউস’ বা ‘পেন্টাগন’।
-- এখানেই রয়েছে **১০ ডাউনিং স্ট্রিট** (প্রধানমন্ত্রীর বাসভবন), **প্রতিরক্ষা মন্ত্রণালয়**, **পররাষ্ট্র দপ্তর**, **ট্রেজারি** এবং **সেনোটাফ** স্মৃতিস্তম্ভ।
-- নামটি এসেছে পুরোনো **হোয়াইটহল প্রাসাদ** থেকে, যা ১৫৩০ থেকে ১৬৯৮ সাল পর্যন্ত ইংল্যান্ডের রাজাদের প্রধান বাসভবন ছিল; ১৬৯৮ সালে এটি আগুনে পুড়ে যায়।
-- অনুরূপ প্রতিশব্দ: **ক্যাপিটল হিল** (মার্কিন কংগ্রেস), **ক্রেমলিন** (রুশ সরকার), **এলিসি প্রাসাদ** (ফরাসি প্রেসিডেন্ট), **সাউথ ব্লক** (ভারতের পররাষ্ট্র ও প্রতিরক্ষা মন্ত্রণালয়)।
-
-### 12. ৭. সোয়াজিল্যান্ড কোন মহাদেশে অবস্থিত? *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CMPCT 946 (ET: N/A)]*
-
-Answer: **আফ্রিকা মহাদেশে।** দেশটির বর্তমান নাম **এসওয়াতিনি রাজ্য (Kingdom of Eswatini)**।
-
-- **নাম পরিবর্তন:** ২০১৮ সালের **১৯ এপ্রিল**, স্বাধীনতার **৫০তম বার্ষিকীতে**, রাজা **তৃতীয় এমসোয়াতি** দেশের নাম **সোয়াজিল্যান্ড** থেকে **এসওয়াতিনি** করার ঘোষণা দেন। কারণ হিসেবে বলা হয় — ‘সোয়াজিল্যান্ড’ নামটি ঔপনিবেশিক আমলের, এবং বিদেশে প্রায়ই **‘সুইজারল্যান্ড’**-এর সঙ্গে গুলিয়ে ফেলা হতো।
-- **অবস্থান:** দক্ষিণ আফ্রিকা মহাদেশে, **দক্ষিণ আফ্রিকা ও মোজাম্বিকের** মধ্যে ঘেরা একটি **স্থলবেষ্টিত (landlocked)** ছোট দেশ। রাজধানী **এমবাবানে** (প্রশাসনিক) ও **লোবাম্বা** (আইনসভা)।
-- এটি আফ্রিকার **অল্প কয়েকটি পূর্ণ রাজতন্ত্রের** একটি।
-- নাম পরিবর্তন করা অন্যান্য দেশ একসঙ্গে মনে রাখুন: **বার্মা → মিয়ানমার**, **সিলোন → শ্রীলঙ্কা**, **পারস্য → ইরান**, **জায়ার → কঙ্গো গণতান্ত্রিক প্রজাতন্ত্র**, **হল্যান্ড → নেদারল্যান্ডস**, **মেসিডোনিয়া → উত্তর মেসিডোনিয়া**, **তুরস্ক (Turkey) → Türkiye**।
-
-## History, Civilization & Personalities (12)
+## History, Civilization & Personalities (13)
 
 ### 1. Which city was the first paperless city in the world? *[Combined Bank Assistant Network Engineer 16-10-2026]*
 
@@ -2117,7 +2090,187 @@ Answer:
 - **মেরকেল সম্পর্কে:** পূর্ব জার্মানিতে বেড়ে ওঠা, পেশায় **কোয়ান্টাম রসায়নবিদ** (পিএইচডি)। তিনি ছিলেন **প্রথম নারী চ্যান্সেলর** এবং **প্রথম পূর্ব জার্মান বংশোদ্ভূত চ্যান্সেলর**। ২০০৮-এর বৈশ্বিক আর্থিক সংকট, ইউরো সংকট ও ২০১৫ সালের শরণার্থী সংকটে নেতৃত্ব দেওয়ায় তাঁকে বহু বছর **ইউরোপের সবচেয়ে ক্ষমতাধর নেতা** বলা হতো; ফোর্বস তাঁকে বারবার বিশ্বের সবচেয়ে ক্ষমতাধর নারী হিসেবে তালিকাভুক্ত করে।
 - **সতর্কতা:** অস্ট্রিয়াতেও সরকারপ্রধানের পদের নাম **চ্যান্সেলর**; কিন্তু **সুইজারল্যান্ডে ‘চ্যান্সেলর’ একটি প্রশাসনিক পদ**, সরকারপ্রধান নয় — গুলিয়ে ফেলা যাবে না।
 
-## Current Conflicts & Geopolitics (9)
+### 13. দ্বিতীয় বিশ্বযুদ্ধে মিত্র এবং অক্ষ শক্তিসমূহের নাম লিখুন। *[BPSC Assistant Programmer 08-12-2026]*
+
+Answer:
+
+দ্বিতীয় বিশ্বযুদ্ধ (**১৯৩৯–১৯৪৫**) দুটি প্রধান জোটের মধ্যে সংঘটিত হয়েছিল — **মিত্রশক্তি (Allied Powers)** এবং **অক্ষশক্তি (Axis Powers)**।
+
+| | **মিত্রশক্তি (Allies)** | **অক্ষশক্তি (Axis)** |
+|---|---|---|
+| **প্রধান দেশ** | **যুক্তরাজ্য (ব্রিটেন), সোভিয়েত ইউনিয়ন, যুক্তরাষ্ট্র, চীন** — এই চারটিকে “**Big Four**” বলা হয়; এর সঙ্গে **ফ্রান্স** | **জার্মানি, ইতালি ও জাপান** — একে “**রোম-বার্লিন-টোকিও অক্ষ**” বলা হয় |
+| **অন্যান্য সদস্য** | পোল্যান্ড, কানাডা, অস্ট্রেলিয়া, নিউজিল্যান্ড, দক্ষিণ আফ্রিকা, ভারত (ব্রিটিশ উপনিবেশ হিসেবে), নেদারল্যান্ডস, বেলজিয়াম, নরওয়ে, গ্রিস, যুগোস্লাভিয়া, ব্রাজিল প্রমুখ | **হাঙ্গেরি, রোমানিয়া, বুলগেরিয়া** (১৯৪০–৪১ সালে যোগ দেয়); সহযোগী হিসেবে ফিনল্যান্ড ও থাইল্যান্ড |
+| **প্রধান নেতা** | **উইনস্টন চার্চিল** (যুক্তরাজ্য), **জোসেফ স্ট্যালিন** (সোভিয়েত ইউনিয়ন), **ফ্রাঙ্কলিন ডি. রুজভেল্ট** (যুক্তরাষ্ট্র), **চিয়াং কাই-শেক** (চীন), **শার্ল দ্য গল** (মুক্ত ফ্রান্স) | **অ্যাডলফ হিটলার** (জার্মানি), **বেনিতো মুসোলিনি** (ইতালি), **সম্রাট হিরোহিতো ও হিদেকি তোজো** (জাপান) |
+| **জোট গঠনের ভিত্তি** | **আটলান্টিক সনদ (১৯৪১)** ও **জাতিসংঘ ঘোষণা (১ জানুয়ারি ১৯৪২)** | **ত্রিপক্ষীয় চুক্তি (Tripartite Pact), ২৭ সেপ্টেম্বর ১৯৪০** |
+| **ফলাফল** | **বিজয়ী** | **পরাজিত** — ইতালি ১৯৪৩, জার্মানি ৮ মে ১৯৪৫, জাপান ২ সেপ্টেম্বর ১৯৪৫ সালে আত্মসমর্পণ করে |
+
+- **গুরুত্বপূর্ণ তথ্য:**
+  - যুদ্ধ শুরু হয় **১ সেপ্টেম্বর ১৯৩৯**, জার্মানির **পোল্যান্ড আক্রমণের** মাধ্যমে।
+  - **সোভিয়েত ইউনিয়ন** শুরুতে জার্মানির সঙ্গে অনাক্রমণ চুক্তিতে ছিল; **১৯৪১ সালের জুনে জার্মানি সোভিয়েত ইউনিয়ন আক্রমণ** করলে সে মিত্রশক্তিতে যোগ দেয়।
+  - **যুক্তরাষ্ট্র** যুদ্ধে যোগ দেয় **৭ ডিসেম্বর ১৯৪১** জাপানের **পার্ল হারবার** আক্রমণের পর।
+  - **ইতালি** ১৯৪৩ সালে আত্মসমর্পণ করে পরে মিত্রশক্তির পক্ষে চলে আসে।
+  - যুদ্ধ শেষ হয় **হিরোশিমা (৬ আগস্ট) ও নাগাসাকিতে (৯ আগস্ট ১৯৪৫) পারমাণবিক বোমা** নিক্ষেপের পর জাপানের আত্মসমর্পণের মাধ্যমে।
+  - যুদ্ধের পর **১৯৪৫ সালের ২৪ অক্টোবর জাতিসংঘ** প্রতিষ্ঠিত হয়; মিত্রশক্তির পাঁচ প্রধান দেশ (যুক্তরাষ্ট্র, যুক্তরাজ্য, সোভিয়েত ইউনিয়ন/রাশিয়া, চীন, ফ্রান্স) **নিরাপত্তা পরিষদের স্থায়ী সদস্য** হয়।
+
+- **মনে রাখার কৌশল:** অক্ষশক্তি = “**জাই-জা**” — **জা**র্মানি, **ই**তালি, **জা**পান। মিত্রশক্তির “Big Four” = **ব্রিটেন, রাশিয়া (সোভিয়েত), আমেরিকা, চীন**, আর এদের সঙ্গে **ফ্রান্স** মিলে নিরাপত্তা পরিষদের ৫ স্থায়ী সদস্য।
+
+## World Geography (12)
+
+### 1. The Durand Line separates which two countries? *[Combined Bank Assistant Network Engineer 16-10-2026]*
+
+    Answer: The **Durand Line** separates **Afghanistan** and **Pakistan**.
+
+    - It was drawn in **1893** by an agreement between **Sir Mortimer Durand**, foreign secretary of **British India**, and the Afghan Amir **Abdur Rahman Khan**. Its length is about **2,670 kilometres (1,660 miles)**.
+    - **Why it is disputed:** the line **cut through Pashtun tribal areas**, dividing the same ethnic group between two states. **Afghanistan has never formally recognised it** as an international border, while Pakistan treats it as settled — a source of friction ever since Pakistan's creation in 1947.
+    - Other famous boundary lines worth remembering together:
+
+| Line | Separates |
+|---|---|
+| **Durand Line** | Afghanistan – Pakistan |
+| **Radcliffe Line** | India – Pakistan (and India – Bangladesh), drawn 1947 |
+| **McMahon Line** | India – China (Arunachal Pradesh) |
+| **Line of Control (LoC)** | India – Pakistan, in Kashmir |
+| **38th Parallel** | North Korea – South Korea |
+| **17th Parallel** | former North and South Vietnam |
+| **49th Parallel** | United States – Canada |
+| **Maginot Line** | French fortification facing Germany |
+| **Hindenburg Line** | German defensive line, First World War |
+
+### 2. Which country has the world's longest coastline? *[Officer (IT) 31 Jul 2026 bscs 01 (ET: N/A)]*
+
+Answer: **Canada**, with a coastline of about **202,080 kilometres** — far longer than any other country.
+
+- Canada's coastline is so long because it touches **three oceans — the Atlantic, Pacific and Arctic** — and because the Canadian Arctic Archipelago contains **tens of thousands of islands**, each adding its own shoreline.
+- The next longest belong to **Norway** (its fjords), **Indonesia** and the **Philippines** (both archipelagos), and **Russia**.
+- **Note on measurement:** coastline length depends on the scale of the map used — the finer the measuring unit, the longer the result. This is the famous **"coastline paradox"**, which is why published figures differ between sources.
+- **Related facts:** the country with the **largest area** is **Russia**; with the **most neighbours**, **China and Russia** (14 each); and the largest **landlocked** country is **Kazakhstan**.
+
+### 3. পৃথিবীর সর্ববৃহৎ দ্বীপটির নাম কী? এটি কোথায় অবস্থিত এবং কোন দেশের নিয়ন্ত্রণাধীন? *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CMPCT 1349 (ET: N/A)]*
+
+Answer:
+
+- **নাম:** **গ্রিনল্যান্ড (Greenland)** — আয়তন প্রায় **২১,৬৬,০৮৬ বর্গ কিলোমিটার**।
+- **অবস্থান:** **উত্তর আটলান্টিক ও আর্কটিক মহাসাগরের** মধ্যবর্তী অঞ্চলে, উত্তর আমেরিকা মহাদেশের উত্তর-পূর্ব প্রান্তে।
+- **নিয়ন্ত্রণ:** **ডেনমার্কের** একটি **স্বায়ত্তশাসিত অঞ্চল (autonomous territory)** — ১৯৭৯ সাল থেকে স্বায়ত্তশাসন, ২০০৯ সাল থেকে আরও বর্ধিত স্বশাসন। প্রতিরক্ষা ও পররাষ্ট্রনীতি এখনো ডেনমার্কের হাতে।
+
+- **উল্লেখযোগ্য তথ্য:**
+  - গ্রিনল্যান্ড **ভৌগোলিকভাবে উত্তর আমেরিকায়**, কিন্তু **রাজনৈতিকভাবে ইউরোপের** সঙ্গে যুক্ত।
+  - এর প্রায় **৮০ শতাংশ বরফে ঢাকা**; জনসংখ্যা মাত্র **৫৬ হাজারের** মতো — ফলে এটি বিশ্বের **সবচেয়ে কম জনঘনত্বের** অঞ্চল।
+  - **অস্ট্রেলিয়াকে ‘দ্বীপ’ ধরা হয় না**, বরং একটি **মহাদেশ** — তাই গ্রিনল্যান্ডই বৃহত্তম দ্বীপ।
+  - এর পরের বড় দ্বীপগুলো: **নিউ গিনি**, **বোর্নিও**, **মাদাগাস্কার**, **বাফিন দ্বীপ**।
+  - আর্কটিকের বরফ গলায় নতুন নৌপথ ও খনিজ সম্পদের সম্ভাবনা তৈরি হওয়ায় গ্রিনল্যান্ড সাম্প্রতিক বছরগুলোতে **ভূরাজনৈতিকভাবে** গুরুত্বপূর্ণ হয়ে উঠেছে।
+
+### 4. বিশ্ব অর্থনীতিতে হরমুজ প্রণালির গুরুত্ব কী? *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
+
+Answer: **হরমুজ প্রণালি (Strait of Hormuz)** বিশ্বের **সবচেয়ে গুরুত্বপূর্ণ জ্বালানি চোকপয়েন্ট** — একে বলা হয় **‘বিশ্বের তেলের ধমনি’**।
+
+- **অবস্থান:** **পারস্য উপসাগর** ও **ওমান উপসাগরের** মধ্যে; উত্তরে **ইরান**, দক্ষিণে **ওমান ও সংযুক্ত আরব আমিরাত**। সবচেয়ে সরু জায়গায় প্রস্থ মাত্র **৩৩ কিলোমিটার**, আর জাহাজ চলাচলের লেন মাত্র **৩ কিলোমিটার করে**।
+
+- **অর্থনৈতিক গুরুত্ব:**
+  - **বৈশ্বিক জ্বালানি করিডোর:** বিশ্বের **সমুদ্রবাহিত তেলের প্রায় ২০–২৫ শতাংশ** এবং বিপুল পরিমাণ **এলএনজি** এই প্রণালি দিয়ে যায়। দৈনিক প্রায় **২ কোটি ব্যারেল** তেল পরিবাহিত হয়।
+  - **প্রধান রপ্তানিকারকদের একমাত্র পথ:** **সৌদি আরব, ইরান, ইরাক, কুয়েত, সংযুক্ত আরব আমিরাত ও কাতার** — ওপেকের বেশিরভাগ রপ্তানি এখান দিয়েই যায়। কাতারের প্রায় পুরো এলএনজি রপ্তানি এই পথেই।
+  - **বিকল্পের অভাব:** সৌদি আরব ও আমিরাতের কিছু পাইপলাইন থাকলেও সেগুলো মোট রপ্তানির ছোট অংশই বহন করতে পারে — অর্থাৎ **বাস্তব বিকল্প নেই**।
+  - **মূল্য নিয়ন্ত্রণ:** এখানে যেকোনো সামরিক উত্তেজনা বা অবরোধের হুমকি মুহূর্তে **আন্তর্জাতিক বাজারে তেলের দাম** বাড়িয়ে দেয় এবং বৈশ্বিক সরবরাহ-শৃঙ্খলে ধাক্কা দেয়।
+- **বাংলাদেশের জন্য প্রাসঙ্গিকতা:** আমাদের আমদানি করা জ্বালানির বড় অংশ মধ্যপ্রাচ্য থেকে আসে, তাই হরমুজে সংকট মানে দেশে **জ্বালানি ব্যয় ও মূল্যস্ফীতি বৃদ্ধি**।
+- অন্যান্য গুরুত্বপূর্ণ চোকপয়েন্ট: **সুয়েজ খাল**, **বাব-এল-মান্দেব**, **মালাক্কা প্রণালি**, **পানামা খাল**, **বসফরাস প্রণালি**।
+
+### 5. কোন প্রণালী এশিয়া আফ্রিকাকে পৃথক করেছে? *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 CMPCT 508 (ET: N/A)]*
+
+Answer: **বাব-এল-মান্দেব প্রণালি (Bab-el-Mandeb Strait)।**
+
+- এটি **এশিয়া (ইয়েমেন)** ও **আফ্রিকা (জিবুতি ও ইরিত্রিয়া)**-কে পৃথক করেছে এবং **লোহিত সাগর**কে **এডেন উপসাগর** তথা **ভারত মহাসাগরের** সঙ্গে যুক্ত করেছে।
+- নামের অর্থ আরবিতে **‘অশ্রুর তোরণ’ (Gate of Tears)** — এখানকার বিপজ্জনক নৌচলাচলের কারণে এ নাম।
+- প্রস্থ সবচেয়ে সরু জায়গায় প্রায় **২৯ কিলোমিটার**।
+- **কৌশলগত গুরুত্ব:** এটি **সুয়েজ খাল হয়ে ইউরোপ-এশিয়া বাণিজ্যপথের** অপরিহার্য অংশ। এখানে অস্থিরতা দেখা দিলে জাহাজগুলোকে **আফ্রিকা ঘুরে উত্তমাশা অন্তরীপ** দিয়ে যেতে হয়, যাতে সময় ও খরচ অনেক বেড়ে যায়।
+- **সতর্কতা:** **সুয়েজ খাল**ও এশিয়া ও আফ্রিকাকে পৃথক করেছে বলে ধরা হয়, এবং অনেক বইয়ে সেটিই উত্তর হিসেবে আসে। তবে **প্রণালি (strait)** বলতে চাইলে উত্তর **বাব-এল-মান্দেব**, কারণ সুয়েজ একটি **খাল (canal)**, প্রণালি নয়।
+
+### 6. ১২. ইউক্রেনের ৩টি সমুদ্রবন্দরের নাম লিখুন। *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CMPCT 670 (ET: N/A)]*
+
+Answer: ইউক্রেনের তিনটি প্রধান সমুদ্রবন্দর —
+
+| # | বন্দর | অবস্থান ও বৈশিষ্ট্য |
+|---|---|---|
+| ১ | **ওডেসা (Odesa)** | কৃষ্ণসাগরের তীরে ইউক্রেনের **বৃহত্তম ও প্রধান বন্দর**; শস্য রপ্তানির প্রধান কেন্দ্র |
+| ২ | **মারিউপোল (Mariupol)** | **আজভ সাগরের** তীরে; ইস্পাত ও কয়লা রপ্তানির বন্দর। ২০২২ সালে দীর্ঘ অবরোধ ও ধ্বংসযজ্ঞের পর রুশ নিয়ন্ত্রণে যায় |
+| ৩ | **চোরনোমোরস্ক (Chornomorsk)** | ওডেসার কাছেই কৃষ্ণসাগরের তীরে; কন্টেইনার ও ফেরি টার্মিনাল |
+
+- অন্যান্য উল্লেখযোগ্য বন্দর: **পিভদেনি (Pivdennyi)**, **মাইকোলাইভ**, **খেরসন**, **বেরদিয়ানস্ক**।
+- **কেন গুরুত্বপূর্ণ:** ইউক্রেন বিশ্বের অন্যতম বড় **গম, ভুট্টা ও সূর্যমুখী তেল** রপ্তানিকারক, এবং এর প্রায় পুরোটাই এই বন্দরগুলো দিয়ে যায়। ২০২২ সালে রুশ অবরোধে রপ্তানি বন্ধ হলে বিশ্বজুড়ে খাদ্যসংকটের আশঙ্কা দেখা দেয়।
+- পরে জাতিসংঘ ও তুরস্কের মধ্যস্থতায় **‘ব্ল্যাক সি গ্রেইন ইনিশিয়েটিভ’** চুক্তির আওতায় **ওডেসা, চোরনোমোরস্ক ও পিভদেনি** দিয়ে শস্য রপ্তানির নিরাপদ করিডোর খোলা হয়।
+
+### 7. ১৩. নিম্নলিখিত দেশগুলির রাজধানীর নাম লিখুন: লিবিয়া, হন্ডুরাস, লাটভিয়া। *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CMPCT 670 (ET: N/A)]*
+
+Answer:
+
+| দেশ | রাজধানী | মহাদেশ |
+|---|---|---|
+| **লিবিয়া** | **ত্রিপোলি (Tripoli)** | আফ্রিকা |
+| **হন্ডুরাস** | **তেগুসিগালপা (Tegucigalpa)** | উত্তর আমেরিকা (মধ্য আমেরিকা) |
+| **লাটভিয়া** | **রিগা (Riga)** | ইউরোপ |
+
+- **লিবিয়া** — ভূমধ্যসাগরের তীরে উত্তর আফ্রিকার দেশ; মুদ্রা **লিবীয় দিনার**। ২০১১ সালে গাদ্দাফির পতনের পর থেকে রাজনৈতিকভাবে অস্থির।
+- **হন্ডুরাস** — মধ্য আমেরিকার দেশ; মুদ্রা **লেম্পিরা**; প্রধান রপ্তানি কফি ও কলা।
+- **লাটভিয়া** — **বাল্টিক** অঞ্চলের তিন দেশের একটি (অন্য দুটি **এস্তোনিয়া ও লিথুয়ানিয়া**); সাবেক সোভিয়েত প্রজাতন্ত্র, বর্তমানে **ইউরোপীয় ইউনিয়ন ও ন্যাটোর** সদস্য; মুদ্রা **ইউরো**।
+- মনে রাখার মতো আরও কিছু কম-পরিচিত রাজধানী: অস্ট্রেলিয়া — **ক্যানবেরা**; কানাডা — **অটোয়া**; ব্রাজিল — **ব্রাসিলিয়া**; তুরস্ক — **আঙ্কারা**; সুইজারল্যান্ড — **বার্ন**; মিয়ানমার — **নেপিদো**; নিউজিল্যান্ড — **ওয়েলিংটন**।
+
+### 8. সুয়েজ খাল কোন ২টি সাগরকে যুক্ত করেছে। *[BWMRI Assistant Maintenance Engineer 2022 CMPCT 737 (ET: N/A)]*
+
+Answer: **ভূমধ্যসাগর (Mediterranean Sea)** এবং **লোহিত সাগর (Red Sea)**-কে।
+
+- **সুয়েজ খাল** **মিশরে** অবস্থিত, দৈর্ঘ্য প্রায় **১৯৩ কিলোমিটার**। এটি **ভূমধ্যসাগরের পোর্ট সাইদ** থেকে **লোহিত সাগরের সুয়েজ** পর্যন্ত বিস্তৃত।
+- **নির্মাণ:** ফরাসি প্রকৌশলী **ফার্দিনান্দ দ্য লেসেপ্স**-এর তত্ত্বাবধানে; উদ্বোধন **১৭ নভেম্বর ১৮৬৯**। **১৯৫৬ সালে** মিশরের প্রেসিডেন্ট **গামাল আবদেল নাসের** খালটি **জাতীয়করণ** করেন, যা সুয়েজ সংকটের জন্ম দেয়।
+- **গুরুত্ব:** এটি ইউরোপ ও এশিয়ার মধ্যে সবচেয়ে সংক্ষিপ্ত নৌপথ। এর আগে জাহাজগুলোকে **আফ্রিকা ঘুরে উত্তমাশা অন্তরীপ** দিয়ে যেতে হতো — সুয়েজ সেই যাত্রাপথ প্রায় **৭,০০০ কিলোমিটার** কমিয়ে দেয়। বিশ্ব বাণিজ্যের প্রায় **১২ শতাংশ** এই খাল দিয়ে যায়।
+- **বিশেষত্ব:** এটি **লকবিহীন (lock-free)** খাল, কারণ দুই সাগরের পানির উচ্চতা প্রায় সমান। (তুলনায় **পানামা খালে লক আছে**, কারণ সেখানে উচ্চতার পার্থক্য রয়েছে।)
+- **পানামা খাল** যুক্ত করেছে **আটলান্টিক ও প্রশান্ত মহাসাগর**-কে — দুটি গুলিয়ে ফেলা যাবে না।
+
+### 9. আয়তন ও জনসংখ্যায় এশিয়া মহাদেশের ক্ষুদ্রতম দেশ কোনটি? *[BWMRI Assistant Maintenance Engineer 2022 CMPCT 737 (ET: N/A)]*
+
+Answer: **মালদ্বীপ (Maldives)** — আয়তন ও জনসংখ্যা **উভয় দিক থেকেই** এশিয়ার ক্ষুদ্রতম দেশ।
+
+- **আয়তন:** মাত্র **২৯৮ বর্গ কিলোমিটার**। **জনসংখ্যা:** প্রায় **৫ লক্ষ**।
+- এটি **ভারত মহাসাগরে** অবস্থিত একটি **দ্বীপরাষ্ট্র** — প্রায় **১,২০০টি প্রবাল দ্বীপ** নিয়ে গঠিত, যার মধ্যে প্রায় ২০০টিতে মানুষ বাস করে। রাজধানী **মালে**।
+- এটি বিশ্বের **সবচেয়ে নিচু দেশ** — গড় উচ্চতা সমুদ্রপৃষ্ঠ থেকে মাত্র **১.৫ মিটার**, সর্বোচ্চ বিন্দু প্রায় ২.৪ মিটার। ফলে **সমুদ্রপৃষ্ঠের উচ্চতা বৃদ্ধিতে এটি বিশ্বের সবচেয়ে ঝুঁকিপূর্ণ দেশ**।
+- অর্থনীতি প্রায় পুরোটাই **পর্যটন ও মৎস্য** নির্ভর। এটি **সার্ক (SAARC)**-এর সদস্য।
+- তুলনার জন্য: **বিশ্বের ক্ষুদ্রতম দেশ ভ্যাটিকান সিটি** (০.৪৯ বর্গ কিমি, ইউরোপে); **আফ্রিকার ক্ষুদ্রতম সিশেলস**; এশিয়ার **বৃহত্তম দেশ চীন** (আয়তনে) ও **ভারত** (জনসংখ্যায়)।
+
+### 10. ৩. আফগানিস্তান এর মুদ্রার নাম কি? *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CMPCT 946 (ET: N/A)]*
+
+Answer: **আফগানি (Afghani — AFN)।**
+
+- এটি **আফগানিস্তানের** মুদ্রা; এক আফগানি **১০০ পুলে (pul)** বিভক্ত। রাজধানী **কাবুল**।
+- আফগানিস্তান **স্থলবেষ্টিত (landlocked)** দেশ; সীমান্ত রয়েছে **পাকিস্তান, ইরান, তুর্কমেনিস্তান, উজবেকিস্তান, তাজিকিস্তান ও চীনের** সঙ্গে।
+- পাকিস্তানের সঙ্গে এর সীমান্তরেখার নাম **ডুরান্ড লাইন** (১৮৯৩), যা আফগানিস্তান কখনো আনুষ্ঠানিকভাবে স্বীকার করেনি।
+- দক্ষিণ এশিয়ার মুদ্রাগুলো একসঙ্গে মনে রাখুন:
+
+| দেশ | মুদ্রা |
+|---|---|
+| **আফগানিস্তান** | **আফগানি** |
+| বাংলাদেশ | টাকা |
+| ভারত, পাকিস্তান, শ্রীলঙ্কা, নেপাল | রুপি / রুপিয়া |
+| ভুটান | গুলট্রাম (Ngultrum) |
+| মালদ্বীপ | রুফিয়া (Rufiyaa) |
+| মিয়ানমার | কিয়াত (Kyat) |
+
+### 11. ৪. হোয়াইট হল কোথায় অবস্থিত? *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CMPCT 946 (ET: N/A)]*
+
+Answer: **লন্ডন, যুক্তরাজ্য** — ওয়েস্টমিনস্টার এলাকায়।
+
+- **হোয়াইটহল (Whitehall)** হলো লন্ডনের একটি রাস্তা, যা **ট্রাফালগার স্কয়ার** থেকে **পার্লামেন্ট স্কয়ার** পর্যন্ত বিস্তৃত। এর দুই পাশে ব্রিটিশ সরকারের প্রধান মন্ত্রণালয় ও দপ্তরগুলো অবস্থিত।
+- এ কারণেই **‘হোয়াইটহল’ শব্দটি যুক্তরাজ্যের কেন্দ্রীয় সরকার ও আমলাতন্ত্রের প্রতিশব্দ** হিসেবে ব্যবহৃত হয় — যেমন আমেরিকায় ‘হোয়াইট হাউস’ বা ‘পেন্টাগন’।
+- এখানেই রয়েছে **১০ ডাউনিং স্ট্রিট** (প্রধানমন্ত্রীর বাসভবন), **প্রতিরক্ষা মন্ত্রণালয়**, **পররাষ্ট্র দপ্তর**, **ট্রেজারি** এবং **সেনোটাফ** স্মৃতিস্তম্ভ।
+- নামটি এসেছে পুরোনো **হোয়াইটহল প্রাসাদ** থেকে, যা ১৫৩০ থেকে ১৬৯৮ সাল পর্যন্ত ইংল্যান্ডের রাজাদের প্রধান বাসভবন ছিল; ১৬৯৮ সালে এটি আগুনে পুড়ে যায়।
+- অনুরূপ প্রতিশব্দ: **ক্যাপিটল হিল** (মার্কিন কংগ্রেস), **ক্রেমলিন** (রুশ সরকার), **এলিসি প্রাসাদ** (ফরাসি প্রেসিডেন্ট), **সাউথ ব্লক** (ভারতের পররাষ্ট্র ও প্রতিরক্ষা মন্ত্রণালয়)।
+
+### 12. ৭. সোয়াজিল্যান্ড কোন মহাদেশে অবস্থিত? *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CMPCT 946 (ET: N/A)]*
+
+Answer: **আফ্রিকা মহাদেশে।** দেশটির বর্তমান নাম **এসওয়াতিনি রাজ্য (Kingdom of Eswatini)**।
+
+- **নাম পরিবর্তন:** ২০১৮ সালের **১৯ এপ্রিল**, স্বাধীনতার **৫০তম বার্ষিকীতে**, রাজা **তৃতীয় এমসোয়াতি** দেশের নাম **সোয়াজিল্যান্ড** থেকে **এসওয়াতিনি** করার ঘোষণা দেন। কারণ হিসেবে বলা হয় — ‘সোয়াজিল্যান্ড’ নামটি ঔপনিবেশিক আমলের, এবং বিদেশে প্রায়ই **‘সুইজারল্যান্ড’**-এর সঙ্গে গুলিয়ে ফেলা হতো।
+- **অবস্থান:** দক্ষিণ আফ্রিকা মহাদেশে, **দক্ষিণ আফ্রিকা ও মোজাম্বিকের** মধ্যে ঘেরা একটি **স্থলবেষ্টিত (landlocked)** ছোট দেশ। রাজধানী **এমবাবানে** (প্রশাসনিক) ও **লোবাম্বা** (আইনসভা)।
+- এটি আফ্রিকার **অল্প কয়েকটি পূর্ণ রাজতন্ত্রের** একটি।
+- নাম পরিবর্তন করা অন্যান্য দেশ একসঙ্গে মনে রাখুন: **বার্মা → মিয়ানমার**, **সিলোন → শ্রীলঙ্কা**, **পারস্য → ইরান**, **জায়ার → কঙ্গো গণতান্ত্রিক প্রজাতন্ত্র**, **হল্যান্ড → নেদারল্যান্ডস**, **মেসিডোনিয়া → উত্তর মেসিডোনিয়া**, **তুরস্ক (Turkey) → Türkiye**।
+
+## Current Conflicts & Geopolitics (10)
 
 ### 1. Which is China's first domestically developed aircraft carrier? *[Combined Bank Assistant Network Engineer 16-10-2026]*
 
@@ -2210,6 +2363,32 @@ Answer: রাশিয়া-ইউক্রেন যুদ্ধের (শ�
 
 - **সংক্ষিপ্ত ফলাফল:** বিশ্বজুড়ে জ্বালানি ও খাদ্যের দাম বৃদ্ধি ও মূল্যস্ফীতি, রাশিয়ার ওপর ব্যাপক পশ্চিমা নিষেধাজ্ঞা, লক্ষ লক্ষ ইউক্রেনীয়র বাস্তুচ্যুতি, এবং **ফিনল্যান্ড ও সুইডেনের ন্যাটোতে যোগদান** — অর্থাৎ যে ন্যাটো সম্প্রসারণ ঠেকাতে যুদ্ধ, তা-ই ত্বরান্বিত হয়েছে।
 
+### 10. বিশ্ব অর্থনীতিতে ইরান-আমেরিকা যুদ্ধের প্রভাব সম্পর্কে আলোকপাত করুন। *[BPSC Assistant Programmer 08-12-2026]*
+
+Answer:
+
+- **প্রেক্ষাপট:** **২৮ ফেব্রুয়ারি ২০২৬** যুক্তরাষ্ট্র ও ইসরায়েল ইরানের ওপর যৌথ বিমান হামলা চালালে **ইরান-আমেরিকা যুদ্ধ** শুরু হয়। জবাবে ইরান উপসাগরীয় অঞ্চলের মার্কিন ঘাঁটি ও জ্বালানি স্থাপনায় হামলা চালায় এবং **মার্চের শুরুতে হরমুজ প্রণালী** কার্যত বন্ধ করে দেয়। হরমুজ প্রণালী দিয়ে বিশ্বের **প্রায় ২০% অপরিশোধিত তেল** এবং বিপুল পরিমাণ **তরলীকৃত প্রাকৃতিক গ্যাস (LNG)** পরিবাহিত হয় — তাই এই যুদ্ধ শুধু আঞ্চলিক নয়, **বৈশ্বিক অর্থনৈতিক সংকটে** পরিণত হয়।
+
+- **বিশ্ব অর্থনীতিতে প্রভাব:**
+  - **জ্বালানি তেলের দাম বৃদ্ধি:** সরবরাহ বিঘ্নের আশঙ্কায় **ব্রেন্ট ক্রুডের দাম ব্যারেলপ্রতি ১০০ ডলার ছাড়িয়ে** যায় (সর্বোচ্চ পর্যায়ে প্রায় ১২০ ডলার বা তার বেশি)। এটি পরিবহন, উৎপাদন ও বিদ্যুৎ — সব খাতে খরচ বাড়িয়ে দেয়।
+  - **গ্যাস (LNG) সংকট:** **কাতারের রাস লাফান** LNG স্থাপনা ক্ষতিগ্রস্ত হওয়া ও রপ্তানিতে **ফোর্স মেজার (force majeure)** ঘোষণার ফলে এশিয়ার বাজারে LNG-এর দাম কয়েক গুণ বেড়ে যায়। **জাপান, দক্ষিণ কোরিয়া, ভারত, পাকিস্তান ও বাংলাদেশের** মতো আমদানিনির্ভর দেশ সবচেয়ে বেশি ক্ষতিগ্রস্ত হয়।
+  - **মূল্যস্ফীতি:** জ্বালানির দাম বাড়ায় বিশ্বজুড়ে **পণ্য ও সেবার দাম বেড়ে যায়**। ফলে **ইউরোপীয় কেন্দ্রীয় ব্যাংক (ECB)** ও অন্যান্য কেন্দ্রীয় ব্যাংক সুদহার কমানোর পরিকল্পনা পিছিয়ে দেয়, যা বিনিয়োগ ও ঋণপ্রবাহ কমায়।
+  - **প্রবৃদ্ধি হ্রাস:** **IMF** ২০২৬ সালের বৈশ্বিক প্রবৃদ্ধির পূর্বাভাস কমিয়ে প্রায় **৩%**-এ নামিয়ে আনে; জ্বালানি-আমদানিকারক উন্নয়নশীল দেশগুলোর প্রবৃদ্ধি সবচেয়ে বেশি কমে।
+  - **খাদ্য নিরাপত্তা ও সার:** উপসাগরীয় অঞ্চল **ইউরিয়া ও অ্যামোনিয়া সারের** বড় উৎস (প্রাকৃতিক গ্যাস থেকে তৈরি)। সরবরাহ বিঘ্নে **সারের দাম প্রায় ৪০% পর্যন্ত** বেড়ে যায়, যা কৃষি উৎপাদন খরচ ও খাদ্যমূল্য বাড়ায়।
+  - **নৌপরিবহন ও বীমা খরচ:** হরমুজ ও লোহিত সাগর এলাকায় জাহাজের **যুদ্ধ-ঝুঁকি বীমা প্রিমিয়াম** বহুগুণ বাড়ে; অনেক জাহাজ দীর্ঘ পথ ঘুরে চলায় **ফ্রেইট খরচ ও সময়** বাড়ে, বৈশ্বিক সরবরাহ শৃঙ্খল (supply chain) ব্যাহত হয়।
+  - **আর্থিক বাজার অস্থিরতা:** শেয়ারবাজারে দরপতন, বিনিয়োগকারীরা **সোনা ও মার্কিন ডলারের** মতো নিরাপদ সম্পদে ঝোঁকেন — ফলে সোনার দাম বাড়ে এবং উন্নয়নশীল দেশের মুদ্রার মান কমে।
+  - **রেমিট্যান্স ও শ্রমবাজার:** উপসাগরীয় দেশে কর্মরত দক্ষিণ এশীয় শ্রমিকদের নিরাপত্তা ঝুঁকি ও কর্মসংস্থান অনিশ্চয়তা তৈরি হয়, যা রেমিট্যান্সনির্ভর অর্থনীতিকে চাপে ফেলে।
+
+- **বাংলাদেশের ওপর প্রভাব:**
+  - **জ্বালানি ও LNG আমদানি খরচ** বেড়ে যাওয়ায় **বৈদেশিক মুদ্রার রিজার্ভে চাপ**; জ্বালানি তেল ও গ্যাসের সংকট, লোডশেডিং এবং শিল্প (বিশেষত তৈরি পোশাক) উৎপাদন ব্যাহত হয়।
+  - **মূল্যস্ফীতি বৃদ্ধি** — পরিবহন ভাড়া, বিদ্যুৎ ও খাদ্যপণ্যের দাম বাড়ে।
+  - **মধ্যপ্রাচ্যে কর্মরত প্রায় অর্ধেক প্রবাসী বাংলাদেশির** নিরাপত্তা ও **রেমিট্যান্স প্রবাহ** নিয়ে উদ্বেগ।
+  - **সারের দাম বৃদ্ধিতে** কৃষি খাতে ভর্তুকির চাপ বাড়ে।
+
+- **উপসংহার:** ইরান-আমেরিকা যুদ্ধ দেখিয়ে দিয়েছে, **একটি সংকীর্ণ জলপথ (হরমুজ প্রণালী) বন্ধ হলে পুরো বিশ্ব অর্থনীতি নড়ে ওঠে**। এর প্রধান প্রভাব — **জ্বালানি ও খাদ্যের দাম বৃদ্ধি, মূল্যস্ফীতি, প্রবৃদ্ধি হ্রাস ও সরবরাহ শৃঙ্খলে বিঘ্ন**। বাংলাদেশের মতো আমদানিনির্ভর দেশের জন্য শিক্ষা হলো — **জ্বালানি উৎসের বহুমুখীকরণ, নবায়নযোগ্য জ্বালানিতে বিনিয়োগ, কৌশলগত তেল মজুত গড়ে তোলা এবং শ্রমবাজার বহুমুখী করা**।
+
+- **নোট:** এটি একটি চলমান ঘটনা; পরীক্ষায় লেখার সময় সর্বশেষ সংবাদ অনুযায়ী তেলের দাম ও যুদ্ধবিরতির অবস্থা হালনাগাদ করে নিন। মূল কাঠামো — **জ্বালানি → মূল্যস্ফীতি → প্রবৃদ্ধি → খাদ্য → বাণিজ্য → আর্থিক বাজার → বাংলাদেশ** — মনে রাখলে যে কোনো যুদ্ধের অর্থনৈতিক প্রভাব নিয়ে প্রশ্নে লেখা যাবে।
+
 ## Sports (7)
 
 ### 1. 2026 সালে ফিফা ফুটবল বিশ্বকাপ কোথায় হবে? *[PGCB Assistant Engineer (CSE) 17.05.2024 CMPCT 402 (ET: BUET)]*
@@ -2295,7 +2474,7 @@ Answer: **Hangzhou**, capital of China's **Zhejiang** province, hosted the **19t
 - **Bangladesh** did not win any medal at these Games.
 - **For the exam:** the Asian Games are held every **four years** and organised by the **Olympic Council of Asia (OCA)**. The first Asian Games were held in **New Delhi, India, in 1951**. The **20th Asian Games (2026)** were hosted by **Aichi–Nagoya, Japan**.
 
-# Everyday Science & Environment (23)
+# Everyday Science & Environment (26)
 
 ## 1. In which continent was COP30 held? *[Combined Bank Assistant Network Engineer 16-10-2026]*
 
@@ -2763,6 +2942,59 @@ Answer: **আলবার্ট আইনস্টাইনকে (১৮৭৯�
 - **কোয়ান্টাম তত্ত্বের সূচনায় ভূমিকা:** **আলোক-তড়িৎ ক্রিয়ার** ব্যাখ্যায় দেখালেন আলো কণার (ফোটন) মতোও আচরণ করে — এর জন্যই তিনি **১৯২১ সালে পদার্থবিজ্ঞানে নোবেল পুরস্কার** পান (আপেক্ষিকতার জন্য নয়, এটি একটি পরীক্ষার প্রিয় প্রশ্ন)।
 - **প্রভাবের ব্যাপ্তি:** তাঁর কাজ আধুনিক পদার্থবিজ্ঞান, মহাকাশবিজ্ঞান, সৌরকোষ, লেজার, পারমাণবিক শক্তি ও জিপিএস প্রযুক্তির ভিত্তি।
 - **বিজ্ঞানের বাইরেও:** তিনি ছিলেন মানবতাবাদী, যুদ্ধবিরোধী ও বর্ণবাদবিরোধী কণ্ঠস্বর। **টাইম ম্যাগাজিন** তাঁকে **‘শতাব্দীর সেরা ব্যক্তি’ (Person of the Century)** ঘোষণা করে।
+
+## 24. বায়ুমণ্ডলে কার্বনডাই অক্সাইড বৃদ্ধি পেলে সমুদ্রের পানির উচ্চতা বাড়ে কেন? *[BPSC Assistant Programmer 08-12-2026]*
+
+Answer:
+
+বায়ুমণ্ডলে **কার্বন ডাই-অক্সাইড (CO₂)** বাড়লে সমুদ্রের পানির উচ্চতা বাড়ে, কারণ CO₂ একটি **গ্রিনহাউস গ্যাস** — এটি পৃথিবীর তাপমাত্রা বাড়িয়ে দেয়, আর সেই বাড়তি তাপ দুইভাবে সমুদ্রের পানি বাড়ায়।
+
+- **ধাপ ১ — গ্রিনহাউস প্রভাব:** সূর্যের আলো পৃথিবীর পৃষ্ঠকে গরম করে; পৃষ্ঠ সেই তাপ **অবলোহিত রশ্মি (infrared)** হিসেবে মহাশূন্যে ফেরত পাঠাতে চায়। CO₂ এই অবলোহিত রশ্মি **শোষণ করে আবার পৃথিবীর দিকে ফিরিয়ে দেয়** — অনেকটা কম্বলের মতো। CO₂ যত বাড়ে, কম্বল তত মোটা হয়, ফলে **পৃথিবীর গড় তাপমাত্রা বাড়ে (বৈশ্বিক উষ্ণায়ন)**।
+- **ধাপ ২ — দুই কারণে পানি বাড়ে:**
+  - **(ক) তাপীয় প্রসারণ (Thermal Expansion):** পানি গরম হলে **আয়তনে প্রসারিত হয়**। বৈশ্বিক উষ্ণায়নের ফলে আটকে পড়া বাড়তি তাপের **৯০%-এর বেশি সমুদ্র শোষণ করে**। সমুদ্রের বিশাল পানিরাশি সামান্য গরম হয়ে প্রসারিত হলেই সমুদ্রপৃষ্ঠ উল্লেখযোগ্যভাবে উঁচু হয়।
+  - **(খ) স্থলভাগের বরফ গলা:** উষ্ণতা বাড়ায় **গ্রিনল্যান্ড ও অ্যান্টার্কটিকার বরফস্তর (ice sheet)** এবং **হিমালয়-আল্পসের হিমবাহ (glacier)** গলে যায়। এই গলিত পানি **স্থলভাগ থেকে সমুদ্রে প্রবাহিত হয়**, ফলে সমুদ্রে পানির মোট পরিমাণ বাড়ে।
+- **গুরুত্বপূর্ণ সূক্ষ্ম পার্থক্য:** **সমুদ্রে ভাসমান বরফ (sea ice)** গললে সমুদ্রের উচ্চতা প্রায় বাড়ে না, কারণ ভাসমান বরফ আগেই নিজের ওজনের সমান পানি সরিয়ে রেখেছে (আর্কিমিডিসের সূত্র) — যেমন গ্লাসের পানিতে বরফ গললে পানি উপচে পড়ে না। **সমুদ্রপৃষ্ঠ বাড়ায় মূলত স্থলভাগের বরফ।**
+- **পরিসংখ্যান:** NASA ও IPCC-এর তথ্যমতে ১৮৮০ সাল থেকে বৈশ্বিক গড় সমুদ্রপৃষ্ঠ প্রায় **২০–২৩ সেন্টিমিটার** বেড়েছে, এবং বর্তমানে বৃদ্ধির হার **বছরে ৪ মিলিমিটারের বেশি** — যা দ্রুততর হচ্ছে।
+- **সরল শৃঙ্খল:** CO₂ বৃদ্ধি → গ্রিনহাউস প্রভাব বৃদ্ধি → পৃথিবী ও সমুদ্র উষ্ণ → (পানির তাপীয় প্রসারণ + স্থলভাগের বরফ গলা) → **সমুদ্রপৃষ্ঠের উচ্চতা বৃদ্ধি**।
+- **বাংলাদেশের জন্য তাৎপর্য:** বাংলাদেশের উপকূল নিচু হওয়ায় সমুদ্রপৃষ্ঠ **১ মিটার** বাড়লে দেশের প্রায় **১৭–২০% ভূমি** তলিয়ে যাওয়ার ঝুঁকি আছে; লবণাক্ততা বৃদ্ধি, কৃষিজমি নষ্ট ও **জলবায়ু উদ্বাস্তু** সৃষ্টি হচ্ছে।
+
+## 25. Sustainable Energy কী? *[BPSC Assistant Programmer 08-12-2026]*
+
+Answer:
+
+- **সংজ্ঞা:** **Sustainable Energy (টেকসই জ্বালানি)** হলো এমন জ্বালানি যা **বর্তমান প্রজন্মের চাহিদা মেটায়, কিন্তু ভবিষ্যৎ প্রজন্মের চাহিদা মেটানোর সক্ষমতা নষ্ট করে না**। অর্থাৎ, এই জ্বালানি **ফুরিয়ে যায় না বা দ্রুত পুনরায় তৈরি হয়**, **পরিবেশের ক্ষতি (বিশেষত গ্রিনহাউস গ্যাস নিঃসরণ) কম করে**, এবং **সবার জন্য সাশ্রয়ী ও সহজলভ্য**।
+
+- **টেকসই জ্বালানির তিনটি মূল বৈশিষ্ট্য:**
+  - **নবায়নযোগ্য বা অফুরন্ত:** প্রকৃতিতে নিয়মিত পুনরায় তৈরি হয় (সূর্যের আলো, বাতাস, পানিপ্রবাহ)।
+  - **পরিবেশবান্ধব:** কার্বন নিঃসরণ ও বায়ুদূষণ খুব কম।
+  - **সাশ্রয়ী ও নির্ভরযোগ্য:** দীর্ঘমেয়াদে কম খরচে সবার কাছে পৌঁছানো যায়।
+
+- **টেকসই জ্বালানির উৎস:**
+  - **সৌরশক্তি (Solar):** সোলার প্যানেল দিয়ে বিদ্যুৎ — বাংলাদেশে **সোলার হোম সিস্টেম** ও **সোলার ইরিগেশন পাম্প** এর উদাহরণ।
+  - **বায়ুশক্তি (Wind):** উইন্ড টারবাইন — যেমন **কক্সবাজারের ৬০ মেগাওয়াট বায়ুবিদ্যুৎ কেন্দ্র**।
+  - **জলবিদ্যুৎ (Hydro):** নদীর পানিপ্রবাহ — যেমন **কাপ্তাই জলবিদ্যুৎ কেন্দ্র**।
+  - **জৈব জ্বালানি ও বায়োগ্যাস (Biomass/Biogas):** গোবর, কৃষি বর্জ্য থেকে গ্যাস।
+  - **ভূতাপীয় শক্তি (Geothermal)** ও **জোয়ার-ভাটার শক্তি (Tidal)**।
+  - **জ্বালানি দক্ষতা (Energy Efficiency):** LED বাতি, দক্ষ মোটর ব্যবহার করে কম জ্বালানিতে বেশি কাজ — এটিও টেকসই জ্বালানির অংশ।
+
+- **টেকসই নয় এমন জ্বালানি:** **কয়লা, তেল ও প্রাকৃতিক গ্যাস** (জীবাশ্ম জ্বালানি) — এগুলো সীমিত, একবার ব্যবহারে শেষ হয়ে যায় এবং প্রচুর CO₂ নিঃসরণ করে বৈশ্বিক উষ্ণায়ন ঘটায়।
+
+- **গুরুত্ব ও SDG:** জাতিসংঘের **টেকসই উন্নয়ন লক্ষ্যমাত্রা ৭ (SDG 7: Affordable and Clean Energy)** — “**২০৩০ সালের মধ্যে সবার জন্য সাশ্রয়ী, নির্ভরযোগ্য, টেকসই ও আধুনিক জ্বালানি নিশ্চিত করা**”। টেকসই জ্বালানি জলবায়ু পরিবর্তন মোকাবিলা, জ্বালানি নিরাপত্তা (আমদানিনির্ভরতা কমানো) এবং গ্রামীণ উন্নয়নে গুরুত্বপূর্ণ।
+- **বাংলাদেশের লক্ষ্য:** সরকার নবায়নযোগ্য উৎস থেকে বিদ্যুৎ উৎপাদন উল্লেখযোগ্য হারে বাড়ানোর লক্ষ্য নিয়েছে (জাতীয় নবায়নযোগ্য জ্বালানি নীতি অনুযায়ী ২০৩০ সালের মধ্যে ২০% এবং ২০৪০ সালের মধ্যে ৩০%)।
+
+## 26. বিশ্ব উষ্ণায়নের (Global Warming) প্রধান দুটি কারণ উল্লেখ করুন। *[BPSC Assistant Programmer 08-12-2026]*
+
+Answer:
+
+- **বিশ্ব উষ্ণায়ন (Global Warming) কী:** মানুষের কর্মকাণ্ডের ফলে বায়ুমণ্ডলে **গ্রিনহাউস গ্যাস** বেড়ে যাওয়ায় পৃথিবীর **গড় তাপমাত্রা ধীরে ধীরে বৃদ্ধি পাওয়াকে** বিশ্ব উষ্ণায়ন বলে। শিল্প বিপ্লবের আগের তুলনায় পৃথিবীর গড় তাপমাত্রা ইতিমধ্যে প্রায় **১.১–১.২° সেলসিয়াস** বেড়েছে।
+
+- **প্রধান দুটি কারণ:**
+  - **১) জীবাশ্ম জ্বালানি পোড়ানো (Burning of Fossil Fuels):** বিদ্যুৎকেন্দ্র, কলকারখানা ও যানবাহনে **কয়লা, তেল ও প্রাকৃতিক গ্যাস** পোড়ালে প্রচুর **কার্বন ডাই-অক্সাইড (CO₂)** নির্গত হয়। এটিই বিশ্ব উষ্ণায়নের **সবচেয়ে বড় কারণ** — বৈশ্বিক গ্রিনহাউস গ্যাস নিঃসরণের প্রায় **তিন-চতুর্থাংশ** জ্বালানি খাত থেকে আসে। CO₂ পৃথিবী থেকে ফেরত যাওয়া তাপ আটকে রাখে (**গ্রিনহাউস প্রভাব**), ফলে তাপমাত্রা বাড়ে।
+  - **২) বন উজাড় (Deforestation):** গাছ সালোকসংশ্লেষণে বাতাস থেকে CO₂ শোষণ করে। নির্বিচারে বন কাটলে **CO₂ শোষণ কমে যায়**, আর গাছ পোড়ালে বা পচলে তাতে জমা থাকা কার্বন **আবার CO₂ হিসেবে বাতাসে ফিরে যায়**। ফলে বায়ুমণ্ডলে CO₂ দ্বিগুণভাবে বাড়ে।
+
+- **অন্যান্য কারণ (অতিরিক্ত তথ্য):** কৃষি ও পশুপালন থেকে **মিথেন (CH₄)** ও রাসায়নিক সার থেকে **নাইট্রাস অক্সাইড (N₂O)** নিঃসরণ, **CFC** ব্যবহার, শিল্পায়ন ও নগরায়ন।
+
+- **উত্তর লেখার কৌশল:** “প্রধান দুটি কারণ” চাইলে **জীবাশ্ম জ্বালানি পোড়ানো** এবং **বন উজাড়** — এই দুটিই সবচেয়ে প্রতিষ্ঠিত উত্তর। প্রতিটি কারণের সঙ্গে **CO₂ কীভাবে বাড়ে** তা এক লাইনে ব্যাখ্যা করলে পূর্ণ নম্বর পাওয়া যায়।
 
 # Banking & ICT Abbreviations (8)
 

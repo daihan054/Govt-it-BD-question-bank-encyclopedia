@@ -1,22 +1,22 @@
 # Written Question Count (Last 16 Years)
 
 Category and subcategory wise count of **previous-year questions only** from the [`written-answers/`](../) folder. Practice questions are excluded.
-Sorted by count, highest first. Total **3559** previous-year questions.
+Sorted by count, highest first. Total **3598** previous-year questions.
 
-> Counted per CLAUDE.md RULE 1c: a question is previous-year unless every part of its `*[source]*` tag starts with `NPU PreliAna` or `Coaching Exam`. All **3559** question lines in the folder are previous-year questions — this folder holds no practice questions.
+> Counted per CLAUDE.md RULE 1c: a question is previous-year unless every part of its `*[source]*` tag starts with `NPU PreliAna` or `Coaching Exam`. All **3598** question lines in the folder are previous-year questions — this folder holds no practice questions.
 >
 > **88** questions carry no source tag yet and are counted as previous-year, because nothing marks them as practice. Tag them when you touch them.
 
 ## IT questions
 
-Total: **2972** questions.
+Total: **2988** questions.
 
 | Category | Subcategory | Questions |
 |---|---|---|
-| **Computer Networks** | **— all subcategories —** | **570** |
+| **Computer Networks** | **— all subcategories —** | **571** |
 | | Subnetting & IP Addressing | 126 |
 | | OSI & TCP/IP Reference Model | 59 |
-| | Networking Fundamentals & Terminology | 32 |
+| | Networking Fundamentals & Terminology | 33 |
 | | Application Layer Protocols & Troubleshooting (DNS, DHCP, HTTPS) | 26 |
 | | Networking Devices | 24 |
 | | Transport Layer (TCP & UDP) | 22 |
@@ -122,6 +122,17 @@ Total: **2972** questions.
 | | Quantum Computing & Emerging Technologies | 3 |
 | | Digital Banking & Financial Inclusion | 2 |
 | | User Interfaces (CLI vs GUI) | 1 |
+| **Digital Logic Design (DLD)** | **— all subcategories —** | **161** |
+| | Logic Gates & Universal Gates | 36 |
+| | Number Systems & Base Conversions | 26 |
+| | Karnaugh Map (K-Map) | 24 |
+| | Combinational Circuits (Adders, Encoders, MUX) | 24 |
+| | Boolean Algebra & De Morgan’s Theorem | 19 |
+| | Sequential Circuits (Latches & Flip-Flops) | 18 |
+| | Logic Families (TTL vs CMOS) | 6 |
+| | 2's Complement & Binary Arithmetic | 4 |
+| | Number Systems & Codes | 3 |
+| | Finite State Machines (FSM) | 1 |
 | **Software Engineering** | **— all subcategories —** | **159** |
 | | SDLC Phases & Models | 48 |
 | | Software Testing & Evaluation | 42 |
@@ -138,17 +149,6 @@ Total: **2972** questions.
 | | CI/CD & DevOps Methodologies | 1 |
 | | UI/UX Design | 1 |
 | | Software Design, Architecture & Patterns | 1 |
-| **Digital Logic Design (DLD)** | **— all subcategories —** | **158** |
-| | Logic Gates & Universal Gates | 34 |
-| | Number Systems & Base Conversions | 26 |
-| | Karnaugh Map (K-Map) | 24 |
-| | Combinational Circuits (Adders, Encoders, MUX) | 24 |
-| | Boolean Algebra & De Morgan’s Theorem | 19 |
-| | Sequential Circuits (Latches & Flip-Flops) | 17 |
-| | Logic Families (TTL vs CMOS) | 6 |
-| | 2's Complement & Binary Arithmetic | 4 |
-| | Number Systems & Codes | 3 |
-| | Finite State Machines (FSM) | 1 |
 | **Algorithm** | **— all subcategories —** | **146** |
 | | Sorting Algorithms & Complexity | 40 |
 | | Graph Traversal Algorithms (BFS & DFS) | 17 |
@@ -207,8 +207,8 @@ Total: **2972** questions.
 | | Full Stack & Backend Web Development | 8 |
 | | CSS & Styling (Inline, Internal, External) | 4 |
 | | Web Security & Browser Same-Origin Policy (Iframe) | 2 |
-| **AI & Machine Learning** | **— all subcategories —** | **78** |
-| | Artificial Intelligence & Machine Learning | 23 |
+| **AI & Machine Learning** | **— all subcategories —** | **79** |
+| | Artificial Intelligence & Machine Learning | 24 |
 | | Artificial Intelligence & Expert Systems | 10 |
 | | Generative AI & Explainable AI (XAI) | 9 |
 | | Deep Learning & Neural Networks (ANN, CNN, RNN) | 8 |
@@ -220,16 +220,19 @@ Total: **2972** questions.
 | | Search Algorithms (Informed vs Uninformed Search) | 3 |
 | | Association Rule Learning (Market Basket Analysis) | 1 |
 | | Clustering & Unsupervised Learning (K-Means, Hierarchical) | 1 |
-| **Electrical & Electronics** | **— all subcategories —** | **45** |
-| | Electrical Circuits & Protection Devices | 16 |
-| | Transistors (BJT & FET) | 9 |
+| **Electrical & Electronics** | **— all subcategories —** | **56** |
+| | Electrical Circuits & Protection Devices | 19 |
+| | Transistors (BJT & FET) | 11 |
 | | Semiconductor Devices & Diodes | 6 |
 | | Digital-to-Analog & Analog-to-Digital Converters (DAC/ADC) | 4 |
-| | AC Circuits & Power Analysis | 3 |
-| | Operational Amplifiers (Op-Amp) | 2 |
+| | AC Circuits & Power Analysis | 4 |
+| | Operational Amplifiers (Op-Amp) | 3 |
 | | Sensor Circuits & Automated Control Systems | 2 |
 | | Circuit Theorems (Thevenin, Norton, Superposition) | 2 |
-| | Electrical Machines (Motors & Alternators) | 1 |
+| | Electrical Machines (Motors & Alternators) | 2 |
+| | Electrostatics (Coulomb's & Gauss's Law) | 1 |
+| | Control Systems (Transfer Function & Gain in dB) | 1 |
+| | Electrical & Electronics Acronyms & Terms | 1 |
 | **Cloud Computing** | **— all subcategories —** | **42** |
 | | Cloud Service Models | 14 |
 | | Virtualization & Containers (VM vs Container) | 9 |
@@ -261,30 +264,30 @@ Total: **2972** questions.
 
 ## General Questions
 
-Total: **587** questions.
+Total: **610** questions.
 
 | Category | Subcategory | Questions |
 |---|---|---|
-| **General Knowledge** | **— all subcategories —** | **221** |
-| | Bangladesh Affairs | 117 |
-| | International Affairs | 73 |
-| | Everyday Science & Environment | 23 |
+| **General Knowledge** | **— all subcategories —** | **231** |
+| | Bangladesh Affairs | 119 |
+| | International Affairs | 78 |
+| | Everyday Science & Environment | 26 |
 | | Banking & ICT Abbreviations | 8 |
-| **Bangla** | **— all subcategories —** | **140** |
-| | বাংলা ব্যাকরণ ও সাহিত্য | 61 |
-| | Focus Writing | 42 |
-| | Translation | 19 |
-| | পত্র লিখন | 7 |
-| | সারমর্ম / সারাংশ | 6 |
-| | এক কথায় প্রকাশ (One Word Substitution) | 5 |
-| **English** | **— all subcategories —** | **119** |
-| | Focus Writing | 41 |
-| | English Grammar | 30 |
+| **Bangla** | **— all subcategories —** | **148** |
+| | বাংলা ব্যাকরণ ও সাহিত্য | 65 |
+| | Focus Writing | 43 |
 | | Translation | 20 |
-| | Idioms & Phrases | 9 |
+| | পত্র লিখন | 8 |
+| | সারমর্ম / সারাংশ | 7 |
+| | এক কথায় প্রকাশ (One Word Substitution) | 5 |
+| **English** | **— all subcategories —** | **124** |
+| | Focus Writing | 42 |
+| | English Grammar | 31 |
+| | Translation | 20 |
+| | Idioms & Phrases | 10 |
 | | English Vocabulary & Antonyms | 7 |
-| | Letter & Application Writing | 6 |
-| | Reading Comprehension | 5 |
+| | Letter & Application Writing | 7 |
+| | Reading Comprehension | 6 |
 | | English Literature & Authors | 1 |
 | **Math** | **— all subcategories —** | **107** |
 | | Arithmetic & Algebra Problems | 20 |

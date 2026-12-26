@@ -1,20 +1,20 @@
 <!-- TOC START -->
-**Table of Contents** — 8 subtopics · 119 questions
+**Table of Contents** — 8 subtopics · 124 questions
 
-- [Focus Writing (41)](#focus-writing-41)
-- [English Grammar (30)](#english-grammar-30)
+- [Focus Writing (42)](#focus-writing-42)
+- [English Grammar (31)](#english-grammar-31)
 - [Translation (20)](#translation-20)
-- [Idioms & Phrases (9)](#idioms--phrases-9)
+- [Idioms & Phrases (10)](#idioms--phrases-10)
 - [English Vocabulary & Antonyms (7)](#english-vocabulary--antonyms-7)
-- [Letter & Application Writing (6)](#letter--application-writing-6)
-- [Reading Comprehension (5)](#reading-comprehension-5)
+- [Letter & Application Writing (7)](#letter--application-writing-7)
+- [Reading Comprehension (6)](#reading-comprehension-6)
 - [English Literature & Authors (1)](#english-literature--authors-1)
 
 <!-- TOC END -->
 
 ---
 
-## Focus Writing (41)
+## Focus Writing (42)
 
 1. **Write an essay on: Impacts of Cashless Society** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
@@ -100,7 +100,10 @@
 
 41. **Focus Writing: Impact of ICT in Banking.** *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 CMPCT 1165 (ET: N/A)]*
 
-## English Grammar (30)
+42. **Write an essay on “Visiting Natural Beauties in Bangladesh”.** *[BPSC Assistant Programmer 08-12-2026]*
+[Hints: Introduction – The main natural attractions in Bangladesh – Challenges for tourist facilities – how to improve the tourist facilities in Bangladesh – Conclusion]
+
+## English Grammar (31)
 
 1. **Write only the correct answers:** *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
    a) Choose the correct option: By the time we arrived, the film _________ (started / had started / has started)
@@ -204,6 +207,13 @@ ii. The data were collected and it were analyzed carefully.
 
 30. **১০. Since we grow the locally, we need not to _____ it.** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CMPCT 945 (ET: N/A)]*
 
+31. **Fill in the blanks using appropriate prepositions:** *[BPSC Assistant Programmer 08-12-2026]*
+a) The documents dropped – the space between the wall and the table.
+b) She was – the last to depart.
+c) I was taken back – my bed.
+d) Hang your coat up – the hook.
+e) How many students were – the lecture?
+
 ## Translation (20)
 
 1. Translate the following passage into English:
@@ -253,7 +263,7 @@ ii. The data were collected and it were analyzed carefully.
 20. **Translate the following passage into English.** *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
 করোনার টিকা বাজারে এলে দেশের সবার জন্য তা সংগ্রহ করতে চায় সরকার। ধারণা করা হচ্ছে, সবার জন্য টিকা সংগ্রহে ১৭ হাজার কোটি টাকার প্রয়োজন হবে। এই অর্থ সংগ্রহে উন্নয়ন সহযোগীদের সহায়তা চাওয়ার সিদ্ধান্ত নিয়েছে সরকার। ধারণা করা হচ্ছে, জনপ্রতি দুই ডোজ টিকার প্রয়োজন হতে পারে। এর দাম পড়তে পারে ১০ থেকে ১২ ডলার বা কমবেশি এক হাজার টাকা। পরিসংখ্যান ব্যুরো (বিবিএস) তথ্য অনুযায়ী দেশের জনসংখ্যা এখন ১৬ কোটি ৫০ লাখ। সে হিসাবে মোট ১৭ হাজার ২০০ কোটি টাকার প্রয়োজন হবে। স্বাস্থ্য মন্ত্রণালয় থেকে প্রাথমিক এই হিসাব করা হয়েছে বলে ইতোমধ্যে সূত্র জানিয়েছে। এই অর্থের চাহিদা মাথায় রেখেই উন্নয়ন সহযোগীদের সহায়তা চাওয়া হচ্ছে।
 
-## Idioms & Phrases (9)
+## Idioms & Phrases (10)
 
 1. **What is the meaning of “see eye to eye”?** *[BCC Assistant Programmer 11.11.2023 CMPCT 548 (ET: N/A)]*
 
@@ -273,6 +283,9 @@ ii. The data were collected and it were analyzed carefully.
 
 9. **৬. Phrases and Idioms : Eleventh Hours.** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CMPCT 945 (ET: N/A)]*
 
+10. **Write a sentence with each of the idioms and phrases:** *[BPSC Assistant Programmer 08-12-2026]*
+(a) Irony of fate (b) Black and white (c) Cats and dogs (d) At the eleventh hour (e) Hard up
+
 ## English Vocabulary & Antonyms (7)
 
 1. **What is the Opposite word of Transparent?** *[PGCB Assistant Engineer (CSE) 17.05.2024 CMPCT 402 (ET: BUET)]*
@@ -289,7 +302,7 @@ ii. The data were collected and it were analyzed carefully.
 
 7. **৫. Spelling Correction: Tsunami, Commission, Laughping, hetarogineous.** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CMPCT 945 (ET: N/A)]*
 
-## Letter & Application Writing (6)
+## Letter & Application Writing (7)
 
 1. **Write a letter to the editor of a Newspaper drawing public attention against the ‘Wide spread of corruption’ in every sphere of life.** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CMPCT 1463 (ET: N/A)], [Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
@@ -303,7 +316,9 @@ ii. The data were collected and it were analyzed carefully.
 
 6. **(a) Write a letter to your friend condoling the death of his/her mother. Or, (b) Write an application to the Upazila Nirbahi Officer for taking steps to repair damaged road in your locality.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CMPCT 668 (ET: N/A)]*
 
-## Reading Comprehension (5)
+7. **Write a letter to the Deputy Commissioner of a district requesting for increasing female literacy in the district.** *[BPSC Assistant Programmer 08-12-2026]*
+
+## Reading Comprehension (6)
 
 1. **Read the passage and answer the questions that follow:** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CMPCT 1463 (ET: N/A)], [Passport Office Assistant Programmer 2024 (ET: N/A)]*
 Various kinds of nuclear weapons have been produced in the past few years by many countries. There is a new and terrible development in the history of man. Very few events can be more frightful than nuclear war. In a nuclear war, most of the world’s population will be exterminated. The few living creatures that survive will be exposed to radiation or to electrical rays harmful to life. It has been said by scientists that many new diseases will be caused by radiation. There will also be an acute shortage of food. Most of the areas on which nuclear bombs have been dropped have been ruined. Therefore, the survivors of a nuclear war will be sick, hungry and homeless. It might be better, perhaps, to be killed in a nuclear war than to survive it. It would be better still for men to learn to live in peace with one another. If this can be achieved, there will be no nuclear wars.
@@ -335,6 +350,16 @@ Various kinds of nuclear weapons have been produced in the past few years by man
 4. **Read the following passage crefully and answer the questions below in your words : “To be good is noble, but to teach others how to be good is nobler - and no trouble” said a well known writer. This may explain why in this world there is more of preaching than of practice. We do not mean the preaching which are get in church, but that which is given freely and without stint, on buses, in the streets and even in the homes of our land. Where is the parent who does not discover himself telling his child to do just what he himself does regularly? How many people are there who are certain that they have never made anything but financial mistakes? The man who never swam a stroke feels perfectly competent to tell another how to swim. The man who can not find his way to modest livelihood pretends to know just how to save the nation from all economic ills. It is no trouble to preach. But it is a considerable trouble to carry out what we preach. This is so the man who is striving to climb the loftiest heights know just how difficult is the way. Questions: (a) What does the quoted expression mean? (b) Why is practicing more difficult than preaching? (c) What does the writer mean by preaching? (d) What do the parents tell their children to do? (e) How does the honest preacher preach to himself?** *[Software Assistant Programmer 13.10.2022 CMPCT 711 (ET: N/A)]*
 
 5. **Read the following passage and then answer the questions given below: War is the worst of all evils of human civilisation. It is an ancient institution which has existed for at least six thousand years. It was always wicked and usually foolish, but in the past, human race managed to live with it. Modern ingenuity has changed this drastically. Either man will abolish war or war will abolish man. In the present, it is nuclear weapons that cause the gravest danger, but bacteriological or chemical weapons may, before long, offer an even greater threat. If we succeed at any cost in abolishing nuclear weapons, our work will not be done completely. It will never be completed until we have succeeded in abolishing war for ever. To do this, we need to persuade mankind to look upon international disputes in a new intellectual and mutual way, not as contest of force or power, in which the victory goes to the side which is the most skillful in massacre, but by arbitration in accordance with agreed principles of law. It is not easy to change age-old mental habits, but this is what must be attempted. It is the destructive war that must be checked for the existence of life on earth. Questions: a) Why should we avoid war? b) Why is war more dangerous at present? c) What should we do to abolish war forever? d) How should all international problems be solved? e) Why should we check the destructive war at any cost?** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CMPCT 668 (ET: N/A)]*
+
+6. **Read the following passage and answer the questions:** *[BPSC Assistant Programmer 08-12-2026]*
+> Most people desire for wealth. Wealth, they think brings happiness. But often, wealth brings a great deal of worries without much happiness. A millionaire is a very wealthy man, of course, but his great wealth is also a great responsibility. He may have large estates and factories. Estates and factories usually need a lot of attention. There may be disputes between the millionaire and his workers over one trouble or another. These disputes may lead to strikes. In this case, the millionaire may lose a lot of money. Or some gangsters may kidnap the millionaire's child and demand thousands of pounds to return the child safe and sound. A very rich man, therefore, in spite of his great wealth, may not have an easy life. He has many worries. These worries may be greater than the worries of poor man
+
+Questions:
+a) What do you long for more than anything else?
+b) Why does wealth not bring complete happiness?
+c) What kinds of worries may the owner of a factory have?
+d) For what reason may a gangster kidnap a millionaire child?
+e) What may happen when there are disputes between the owner of a factory and his workers?
 
 ## English Literature & Authors (1)
 

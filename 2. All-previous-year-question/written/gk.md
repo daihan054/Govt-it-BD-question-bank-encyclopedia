@@ -1,31 +1,31 @@
 <!-- TOC START -->
-**Table of Contents** — 4 subtopics · 221 questions
+**Table of Contents** — 4 subtopics · 231 questions
 
-- [Bangladesh Affairs (117)](#bangladesh-affairs-117)
+- [Bangladesh Affairs (119)](#bangladesh-affairs-119)
   - [Liberation War & Bangabandhu History (39)](#liberation-war--bangabandhu-history-39)
   - [Geography & Natural Resources (16)](#geography--natural-resources-16)
-  - [Constitution, Politics & Governance (13)](#constitution-politics--governance-13)
+  - [Constitution, Politics & Governance (14)](#constitution-politics--governance-14)
   - [Economy, Banking & Institutions (13)](#economy-banking--institutions-13)
   - [Culture, Literature & Awards (10)](#culture-literature--awards-10)
+  - [Current Affairs & Miscellaneous (10)](#current-affairs--miscellaneous-10)
   - [ICT & Digital Bangladesh (9)](#ict--digital-bangladesh-9)
-  - [Current Affairs & Miscellaneous (9)](#current-affairs--miscellaneous-9)
   - [Energy & Power Sector (6)](#energy--power-sector-6)
   - [Sports (2)](#sports-2)
-- [International Affairs (73)](#international-affairs-73)
-  - [International Organizations & Abbreviations (20)](#international-organizations--abbreviations-20)
+- [International Affairs (78)](#international-affairs-78)
+  - [International Organizations & Abbreviations (23)](#international-organizations--abbreviations-23)
   - [Global Economy & Development (13)](#global-economy--development-13)
+  - [History, Civilization & Personalities (13)](#history-civilization--personalities-13)
   - [World Geography (12)](#world-geography-12)
-  - [History, Civilization & Personalities (12)](#history-civilization--personalities-12)
-  - [Current Conflicts & Geopolitics (9)](#current-conflicts--geopolitics-9)
+  - [Current Conflicts & Geopolitics (10)](#current-conflicts--geopolitics-10)
   - [Sports (7)](#sports-7)
-- [Everyday Science & Environment (23)](#everyday-science--environment-23)
+- [Everyday Science & Environment (26)](#everyday-science--environment-26)
 - [Banking & ICT Abbreviations (8)](#banking--ict-abbreviations-8)
 
 <!-- TOC END -->
 
 ---
 
-## Bangladesh Affairs (117)
+## Bangladesh Affairs (119)
 
 ### Liberation War & Bangabandhu History (39)
 
@@ -141,7 +141,7 @@
 
 16. **১০. আয়তনের দিক থেকে বিশ্বে বাংলাদেশের অবস্থান কততম?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CMPCT 946 (ET: N/A)]*
 
-### Constitution, Politics & Governance (13)
+### Constitution, Politics & Governance (14)
 
 1. **What are the fundamental principles of the Bangladesh Constitution (BD Constitution principles)?** *[Combined Bank Assistant Network Engineer 16-10-2026]*
 
@@ -168,6 +168,8 @@
 12. **বাংলাদেশের জাতীয় নির্বাচনের আসন সংখ্যা ও সংরক্ষিত আসন কতটি?** *[BOF Assistant Engineer (EEE/ME/CSE) 2021 CMPCT 923 (ET: N/A)]*
 
 13. **৯. বাংলাদেশের রাষ্ট্রপ্রধান এর নাম কি?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CMPCT 946 (ET: N/A)]*
+
+14. **“গণতন্ত্র এবং উন্নয়ন পাশাপাশি অবস্থান করে” - আপনার মতামত ব্যক্ত করুন।** *[BPSC Assistant Programmer 08-12-2026]*
 
 ### Economy, Banking & Institutions (13)
 
@@ -219,6 +221,28 @@
 
 10. **৪. সম্প্রতি প্রধানমন্ত্রী শেখ হাসিনা কি পুরস্কারে ভূষিত হয়েছেন? কারা প্রদান করেছে সেই পুরস্কার?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CMPCT 943 (ET: N/A)]*
 
+### Current Affairs & Miscellaneous (10)
+
+1. **FTR এবং TIP এর পার্থক্য উল্লেখ করে এদের মধ্যে পার্থক্য কি?** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CMPCT 1464 (ET: N/A)]*
+
+2. **বাংলাদেশে রোহিঙ্গা বাস্তুচ্যুতদের প্রত্যাবাসনে বাধাঘাসমূহ কী কী? এসব বাধা কীভাবে দূর করা যায়?** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CMPCT 1358 (ET: N/A)]*
+
+3. **"মব জাস্টিস" কী? এটি কেন ঘটে?** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CMPCT 1349 (ET: N/A)]*
+
+4. **১২ এপ্রিল ২০২৫ তারিখে অনুষ্ঠিত "মার্চ ফর গাজা" -এর আয়োজক সংগঠনের নাম কী?** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CMPCT 1349 (ET: N/A)]*
+
+5. **General Knowledge** *[RAKUB Programmer (PO) 12.10.2021 CMPCT 854 (ET: N/A)]*
+
+6. **Short question: General Knowledge** *[RAKUB Network System Engineer (PO) 10.10.2021 CMPCT 844 (ET: N/A)]*
+
+7. **General knowledge (i) Length of Metro rail (ii) Satellite-1 (iii) NFO (iv) GI register item** *[RAKUB Maintenance Engineer (PO) 05.10.2021 CMPCT 858 (ET: N/A)]*
+
+8. **Five General Knowledge Questions.** *[Sonali Bank Ltd. Officer IT 2021 CMPCT 910 (ET: N/A)]*
+
+9. **২. আজকে বাংলা তারিখ, মাস, বঙ্গাব্দ লিখুন।** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CMPCT 946 (ET: N/A)]*
+
+10. **বাংলাদেশে আশ্রিত রোহিঙ্গা জনগোষ্ঠীর স্বদেশে প্রত্যাবর্তনে আপনার সুচিন্তিত মতামত/প্রস্তাবনা পেশ করুন।** *[BPSC Assistant Programmer 08-12-2026]*
+
 ### ICT & Digital Bangladesh (9)
 
 1. What is the name of the first submarine communications cable system that Bangladesh is connected to? [SO IT 25-07-2026]
@@ -238,26 +262,6 @@
 8. **বঙ্গবন্ধু-১' স্যাটেলাইট সম্বন্ধে সংক্ষিপ্ত বর্ণনা দিন?** *[41th BCS 2021 CMPCT 882-883 (ET: N/A)]*
 
 9. **২০. সাবমেরিন কেবল নেটওয়ার্কের সাথে বাংলাদেশ যুক্ত হয়েছে কত সালে?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 CMPCT 942 (ET: N/A)]*
-
-### Current Affairs & Miscellaneous (9)
-
-1. **FTR এবং TIP এর পার্থক্য উল্লেখ করে এদের মধ্যে পার্থক্য কি?** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CMPCT 1464 (ET: N/A)]*
-
-2. **বাংলাদেশে রোহিঙ্গা বাস্তুচ্যুতদের প্রত্যাবাসনে বাধাঘাসমূহ কী কী? এসব বাধা কীভাবে দূর করা যায়?** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 CMPCT 1358 (ET: N/A)]*
-
-3. **"মব জাস্টিস" কী? এটি কেন ঘটে?** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CMPCT 1349 (ET: N/A)]*
-
-4. **১২ এপ্রিল ২০২৫ তারিখে অনুষ্ঠিত "মার্চ ফর গাজা" -এর আয়োজক সংগঠনের নাম কী?** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 CMPCT 1349 (ET: N/A)]*
-
-5. **General Knowledge** *[RAKUB Programmer (PO) 12.10.2021 CMPCT 854 (ET: N/A)]*
-
-6. **Short question: General Knowledge** *[RAKUB Network System Engineer (PO) 10.10.2021 CMPCT 844 (ET: N/A)]*
-
-7. **General knowledge (i) Length of Metro rail (ii) Satellite-1 (iii) NFO (iv) GI register item** *[RAKUB Maintenance Engineer (PO) 05.10.2021 CMPCT 858 (ET: N/A)]*
-
-8. **Five General Knowledge Questions.** *[Sonali Bank Ltd. Officer IT 2021 CMPCT 910 (ET: N/A)]*
-
-9. **২. আজকে বাংলা তারিখ, মাস, বঙ্গাব্দ লিখুন।** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CMPCT 946 (ET: N/A)]*
 
 ### Energy & Power Sector (6)
 
@@ -279,9 +283,9 @@
 
 2. **৬. T-20 World Cup এ বাংলাদেশ মূল পর্বে কয়টি ম্যাচ জয়লাভ করেছে।** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CMPCT 946 (ET: N/A)]*
 
-## International Affairs (73)
+## International Affairs (78)
 
-### International Organizations & Abbreviations (20)
+### International Organizations & Abbreviations (23)
 
 1. What is the name of the international organization that monitors global health standards and coordinates the response to pandemics? *[Officer (IT) 31 Jul 2026 bscs 01 (ET: N/A)]*
 
@@ -323,6 +327,12 @@
 
 20. **৫. CIRDAP এর সদর দপ্তর কোথায়?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CMPCT 946 (ET: N/A)]*
 
+21. **BIMSTEC কী? বাংলাদেশের অর্থনৈতিক উন্নয়নে এর গুরুত্ব সংক্ষিপ্তভাবে আলোচনা করুন।** *[BPSC Assistant Programmer 08-12-2026]*
+
+22. **পূর্ণ রূপ লিখুন: IAEA, KNF, ESCAP** *[BPSC Assistant Programmer 08-12-2026]*
+
+23. **জাতিসংঘের বিশেষায়িত সংস্থা কয়টি ও কী কী?** *[BPSC Assistant Programmer 08-12-2026]*
+
 ### Global Economy & Development (13)
 
 1. **সবুজ গ্রিন হাউস গ্যাসের প্রভাবের LDC এর ভূমিকা কী?** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CMPCT 1464 (ET: N/A)]*
@@ -351,6 +361,34 @@
 
 13. **১৪. শ্রীলংকার অর্থনৈতিক বিপর্যয়ের মূল কারণ কি?** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CMPCT 670 (ET: N/A)]*
 
+### History, Civilization & Personalities (13)
+
+1. **Which city was the first paperless city in the world?** *[Combined Bank Assistant Network Engineer 16-10-2026]*
+
+2. **Who was Sir David Attenborough?** *[PGCB Assistant Engineer (CSE) 17.05.2024 CMPCT 402 (ET: BUET)]*
+
+3. **পেট্রা শহরটি কোথায় অবস্থিত এবং এটি কারা নির্মাণ করে?** *[PGCB Assistant Engineer (CSE) 17.05.2024 CMPCT 402 (ET: BUET)]*
+
+4. **বাংলাদেশের কোন নাগরিক লন্ডনের মেয়র নির্বাচিত হয়েছে এবং তিনি কতবার হয়েছে?** *[PGCB Assistant Engineer (CSE) 17.05.2024 CMPCT 402 (ET: BUET)]*
+
+5. **Mention the day and month of celebration of International Mother's Day.** *[Combined Bank Senior Officer (IT) 17.05.2024 CMPCT 322 (ET: BIBM)]*
+
+6. **Concept of Westminster Government?** *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 CMPCT 313 (ET: N/A)]*
+
+7. **বিজ্ঞানে নোবেল বিজয়ী ২০২৩ পেয়েছে কোন বিষয়ের উপরে?** *[BCC Assistant Programmer 11.11.2023 CMPCT 547 (ET: N/A)]*
+
+8. **Who is the inventor of IR 4.00?** *[BCC Assistant Programmer 11.11.2023 CMPCT 548 (ET: N/A)]*
+
+9. **Who won the Nobel Prize in Physics in 2023?** *[Combined Bank Senior Officer (IT) 13.10.2023 CMPCT 521 (ET: MIST)]*
+
+10. **মেসোপটেমিয়া কোন দেশের সভ্যতা।** *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 CMPCT 508 (ET: N/A)]*
+
+11. **একজন বিখ্যাত ব্যক্তির নাম লিখুন যিনি কৃষিতে গবেষণা করে শান্তিতে নোবেল পুরষ্কার জয় লাভ করেন?** *[BWMRI Assistant Maintenance Engineer 2022 CMPCT 737 (ET: N/A)]*
+
+12. **জার্মানির প্রধানমন্ত্রী সমমর্যাদার পদ কোনটি ও সর্বপ্রথম মহিলার নাম কি?** *[BOF Assistant Engineer (EEE/ME/CSE) 2021 CMPCT 923 (ET: N/A)]*
+
+13. **দ্বিতীয় বিশ্বযুদ্ধে মিত্র এবং অক্ষ শক্তিসমূহের নাম লিখুন।** *[BPSC Assistant Programmer 08-12-2026]*
+
 ### World Geography (12)
 
 1. **The Durand Line separates which two countries?** *[Combined Bank Assistant Network Engineer 16-10-2026]*
@@ -377,33 +415,7 @@
 
 12. **৭. সোয়াজিল্যান্ড কোন মহাদেশে অবস্থিত?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CMPCT 946 (ET: N/A)]*
 
-### History, Civilization & Personalities (12)
-
-1. **Which city was the first paperless city in the world?** *[Combined Bank Assistant Network Engineer 16-10-2026]*
-
-2. **Who was Sir David Attenborough?** *[PGCB Assistant Engineer (CSE) 17.05.2024 CMPCT 402 (ET: BUET)]*
-
-3. **পেট্রা শহরটি কোথায় অবস্থিত এবং এটি কারা নির্মাণ করে?** *[PGCB Assistant Engineer (CSE) 17.05.2024 CMPCT 402 (ET: BUET)]*
-
-4. **বাংলাদেশের কোন নাগরিক লন্ডনের মেয়র নির্বাচিত হয়েছে এবং তিনি কতবার হয়েছে?** *[PGCB Assistant Engineer (CSE) 17.05.2024 CMPCT 402 (ET: BUET)]*
-
-5. **Mention the day and month of celebration of International Mother's Day.** *[Combined Bank Senior Officer (IT) 17.05.2024 CMPCT 322 (ET: BIBM)]*
-
-6. **Concept of Westminster Government?** *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 CMPCT 313 (ET: N/A)]*
-
-7. **বিজ্ঞানে নোবেল বিজয়ী ২০২৩ পেয়েছে কোন বিষয়ের উপরে?** *[BCC Assistant Programmer 11.11.2023 CMPCT 547 (ET: N/A)]*
-
-8. **Who is the inventor of IR 4.00?** *[BCC Assistant Programmer 11.11.2023 CMPCT 548 (ET: N/A)]*
-
-9. **Who won the Nobel Prize in Physics in 2023?** *[Combined Bank Senior Officer (IT) 13.10.2023 CMPCT 521 (ET: MIST)]*
-
-10. **মেসোপটেমিয়া কোন দেশের সভ্যতা।** *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 CMPCT 508 (ET: N/A)]*
-
-11. **একজন বিখ্যাত ব্যক্তির নাম লিখুন যিনি কৃষিতে গবেষণা করে শান্তিতে নোবেল পুরষ্কার জয় লাভ করেন?** *[BWMRI Assistant Maintenance Engineer 2022 CMPCT 737 (ET: N/A)]*
-
-12. **জার্মানির প্রধানমন্ত্রী সমমর্যাদার পদ কোনটি ও সর্বপ্রথম মহিলার নাম কি?** *[BOF Assistant Engineer (EEE/ME/CSE) 2021 CMPCT 923 (ET: N/A)]*
-
-### Current Conflicts & Geopolitics (9)
+### Current Conflicts & Geopolitics (10)
 
 1. **Which is China's first domestically developed aircraft carrier?** *[Combined Bank Assistant Network Engineer 16-10-2026]*
 
@@ -423,6 +435,8 @@
 
 9. **১৫. রাশিয়া-ইউক্রেন যুদ্ধের মূল কারণ সম্পর্কে তিনটি বাক্য লিখুন।** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CMPCT 670 (ET: N/A)]*
 
+10. **বিশ্ব অর্থনীতিতে ইরান-আমেরিকা যুদ্ধের প্রভাব সম্পর্কে আলোকপাত করুন।** *[BPSC Assistant Programmer 08-12-2026]*
+
 ### Sports (7)
 
 1. **2026 সালে ফিফা ফুটবল বিশ্বকাপ কোথায় হবে?** *[PGCB Assistant Engineer (CSE) 17.05.2024 CMPCT 402 (ET: BUET)]*
@@ -439,7 +453,7 @@
 
 7. **Which city of China, the Asian Olympic be held in 2023?** *[Combined Bank Senior Officer (IT) 13.10.2023 CMPCT 521 (ET: MIST)]*
 
-## Everyday Science & Environment (23)
+## Everyday Science & Environment (26)
 
 1. **In which continent was COP30 held?** *[Combined Bank Assistant Network Engineer 16-10-2026]*
 
@@ -486,6 +500,12 @@
 22. **১৯. তিনটি যৌগমূলকের নাম লিখুন।** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CMPCT 670 (ET: N/A)]*
 
 23. **২০. আইনস্টাইনকে বিংশশতাব্দীর সর্বশ্রেষ্ঠ বিজ্ঞানী বলা হয় কেন?** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CMPCT 670 (ET: N/A)]*
+
+24. **বায়ুমণ্ডলে কার্বনডাই অক্সাইড বৃদ্ধি পেলে সমুদ্রের পানির উচ্চতা বাড়ে কেন?** *[BPSC Assistant Programmer 08-12-2026]*
+
+25. **Sustainable Energy কী?** *[BPSC Assistant Programmer 08-12-2026]*
+
+26. **বিশ্ব উষ্ণায়নের (Global Warming) প্রধান দুটি কারণ উল্লেখ করুন।** *[BPSC Assistant Programmer 08-12-2026]*
 
 ## Banking & ICT Abbreviations (8)
 

@@ -1,26 +1,26 @@
 <!-- TOC START -->
-**Table of Contents** — 6 subtopics · 140 questions
+**Table of Contents** — 6 subtopics · 148 questions
 
-- [বাংলা ব্যাকরণ ও সাহিত্য (61)](#বাংলা-ব্যাকরণ-ও-সাহিত্য-61)
-  - [বাংলা ব্যাকরণ (Bangla Grammar) (49)](#বাংলা-ব্যাকরণ-bangla-grammar-49)
+- [বাংলা ব্যাকরণ ও সাহিত্য (65)](#বাংলা-ব্যাকরণ-ও-সাহিত্য-65)
+  - [বাংলা ব্যাকরণ (Bangla Grammar) (53)](#বাংলা-ব্যাকরণ-bangla-grammar-53)
   - [বাংলা সাহিত্য (Bangla Literature) (12)](#বাংলা-সাহিত্য-bangla-literature-12)
-- [Focus Writing (42)](#focus-writing-42)
-  - [Essay & Composition Writing (30)](#essay--composition-writing-30)
+- [Focus Writing (43)](#focus-writing-43)
+  - [Essay & Composition Writing (31)](#essay--composition-writing-31)
   - [General Knowledge (Bangladesh Facts) (8)](#general-knowledge-bangladesh-facts-8)
   - [Reading Comprehension (Bangla Passage) (2)](#reading-comprehension-bangla-passage-2)
   - [Translation (2)](#translation-2)
-- [Translation (19)](#translation-19)
-- [পত্র লিখন (7)](#পত্র-লিখন-7)
-- [সারমর্ম / সারাংশ (6)](#সারমর্ম--সারাংশ-6)
+- [Translation (20)](#translation-20)
+- [পত্র লিখন (8)](#পত্র-লিখন-8)
+- [সারমর্ম / সারাংশ (7)](#সারমর্ম--সারাংশ-7)
 - [এক কথায় প্রকাশ (One Word Substitution) (5)](#এক-কথায়-প্রকাশ-one-word-substitution-5)
 
 <!-- TOC END -->
 
 ---
 
-## বাংলা ব্যাকরণ ও সাহিত্য (61)
+## বাংলা ব্যাকরণ ও সাহিত্য (65)
 
-### বাংলা ব্যাকরণ (Bangla Grammar) (49)
+### বাংলা ব্যাকরণ (Bangla Grammar) (53)
 
 1. **নিচের প্রশ্নগুলোর উত্তর লিখুন:** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CMPCT 1463 (ET: N/A)]*
 (ক) উপস্বর্গাত্নক ধাতুর সংজ্ঞা লিখুন।
@@ -137,6 +137,14 @@
 
 49. **৬. বাক্য শুদ্ধ কর: আপনি স্ববান্ধবে আমন্ত্রিত।** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 CMPCT 945 (ET: N/A)]*
 
+50. **ক. সন্ধির প্রয়োজনীয়তা সম্পর্কে ২টি বাক্য লিখুন।** *[BPSC Assistant Programmer 08-12-2026]*
+
+51. **খ. শুদ্ধ বানান লিখুন: রাবিন্দ্রীক, নুনাতম** *[BPSC Assistant Programmer 08-12-2026]*
+
+52. **গ. বাগধারা দুটির অর্থ লিখে বাক্যে প্রয়োগ করুন: অরণ্যে রোদন, গভীর জলের মাছ** *[BPSC Assistant Programmer 08-12-2026]*
+
+53. **ঘ. সমার্থক শব্দ লিখুন (২টি করে): পৃথিবী, সমুদ্র, সূর্য, চাঁদ** *[BPSC Assistant Programmer 08-12-2026]*
+
 ### বাংলা সাহিত্য (Bangla Literature) (12)
 
 1. **রক্তাক্ত প্রান্তরের রচয়িতা কে এবং এর প্রেক্ষাপট কি?** *[PGCB Assistant Engineer (CSE) 17.05.2024 CMPCT 402 (ET: BUET)]*
@@ -165,9 +173,9 @@
 
 **৫ টা ম্যাথ, বাংলা ব্যাকরণ, অনুবাদ ইত্যাদি।** *[BRiCM Assistant Maintenance Engineer 24.02.2025 BTBX 42 (ET: BRiCM)]*
 
-## Focus Writing (42)
+## Focus Writing (43)
 
-### Essay & Composition Writing (30)
+### Essay & Composition Writing (31)
 
 1. **তথ্য ও প্রযুক্তির ব্যবহারে সচেতনতা বৃদ্ধি ও করণীয়। (১৫ নম্বর)** *[Combined Bank Assistant Network Engineer 16-10-2026]*
 
@@ -229,6 +237,8 @@
 
 30. **কোভিড-১৯ এর ক্ষতিকারক প্রভাব মোকাবেলায় তথ্য প্রযুক্তির প্রয়োগ ও ভূমিকার উপর একটি সংক্ষিপ্ত রচনা বাংলায় লিখুন।** *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
 
+31. **প্রবন্ধ লিখুন: বাংলাদেশে কারিগরি শিক্ষার সমস্যা ও সম্ভাবনা** *[BPSC Assistant Programmer 08-12-2026]*
+
 ### General Knowledge (Bangladesh Facts) (8)
 
 1. **বাংলাদেশের দীর্ঘতম নদী কোনটি?** *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 CMPCT 441 (ET: JOCL)]*
@@ -262,7 +272,7 @@
 2. **Translation [Bangla to English]** *[CMPCT 523]*
 মুক্তিযুদ্ধের ফল সরূপ নীতিগত ভিত্তিতে ব্যাংক খাতের প্রতিষ্ঠানসমূহ জাতীয়করণ করা হয় ১৯৭২ সালে। এ সময়ে ব্যাংক খাতের প্রতিষ্ঠান ও বেসরকারি শেয়ার কেটে নিয়ে সাঙ্গভাবে অর্থনীতির রপ্তানির প্রয়োজনে শিক্ষিতদের নিয়ে একটি প্রস্তাবনার উপর ভিত্তি করে বাংলাদেশ অর্থনৈতিক পুনর্গঠনের মধ্য দিয়ে মৌলিক চাহিদাগুলো মেটাতে একটি সরকার গঠন করে। বাস্তবতায়, জাতীয়করণ কার্যক্রমের আগে ও পরে ব্যাংক ও শিল্পখাতের মধ্যে যথার্থভাবে তত্ব না দেয়ার অবস্থান ছিল। এ অবস্থায় সময়ের বড় একটি ফ্যাক্টর সরকারপ্রধান অর্থে মুক্তিযুদ্ধ ছিল।
 
-## Translation (19)
+## Translation (20)
 
 1. Translate the following passage into Bangla:
 "The boy found a lost wallet on his way to school. Instead of keeping it, he looked for the owner and returned it. The owner, impressed by his honesty, offered him a reward. The boy politely refused, saying that honesty is its own reward." *[Officer (IT) 31 Jul 2026 bscs 01 (ET: N/A)]*
@@ -314,7 +324,10 @@ Words have a lot of power. They can help or hint, bless or curse. Unkind words d
 19. **Translate the following passage into Bengali.** *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
 Honoring three medical scientists with the Nobel Medicine Prize 2020 for their homing in on the Hepatitis C has been widely acclaimed as a landmark achievement on the part of the Nobel Assembly at Karolinska Institutet. Awards like this will, undoubtedly, help the Nobel Committee regain a remarkable amount of its earlier prestige tainted by a couple of its decisions and internal scandals. The three Medicine award winners for this year are Americans Harvey Alter and Charles Rice along with Briton Michael Houghton. The world's medicinal research community has enough reasons to feel elated over the recognition extended to the trio. Their joint discovery had turned the page on protracted efforts to find a remedy to Hepatitis C. It is probably the deadliest of the blood-borne hepatitis after Hepatitis A and B.
 
-## পত্র লিখন (7)
+20. **বাংলায় অনুবাদ করুন:** *[BPSC Assistant Programmer 08-12-2026]*
+> For your mental health, you have to control your emotions. Without controlling your emotions, you cannot enjoy good mental health. You have to have patience and respect for other people's feeling, without having patience you cannot work properly.
+
+## পত্র লিখন (8)
 
 1. **অনুকৃতিশীল নারী সমাজের জীবনে সত্যের গুরুত্ব বর্ণনা করে ছোট বোনকে একটি পত্র লিখুন।** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CMPCT 1463 (ET: N/A)]*
 
@@ -330,7 +343,9 @@ Honoring three medical scientists with the Nobel Medicine Prize 2020 for their h
 
 7. **একটি দৈনিক পত্রিকায় আপনার বিরুদ্ধে একটু মিথ্যা প্রতিবেদন করা হলে, ওই পত্রিকার সম্পাদকের কাছে এর বিপক্ষে একটি আবেদন করুন।** *[BSEC Assistant Director (MIS) 2021 CMPCT 938 (ET: IBA)]*
 
-## সারমর্ম / সারাংশ (6)
+8. **ডেঙ্গু রোগের প্রাদুর্ভাব প্রতিরোধ ও নিয়ন্ত্রণে প্রয়োজনীয় ব্যবস্থা গ্রহণের অনুরোধ জানিয়ে স্বাস্থ্য সেবা বিভাগের সচিব বরাবর একটি আবেদনপত্র লিখুন।** *[BPSC Assistant Programmer 08-12-2026]*
+
+## সারমর্ম / সারাংশ (7)
 
 1. **সারমর্ম লিখুন:** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 CMPCT 1463 (ET: N/A)]*
 > এই বিধা ধাত্রীর সংসারে
@@ -376,6 +391,14 @@ Honoring three medical scientists with the Nobel Medicine Prize 2020 for their h
 5. **৫. সারমর্ম লিখুন : শৈশবে সদুপদেশ যাহার না রোচে, জীবনে তাহারে কভু মূর্খতা না ঘোচে। চৈত্র মাসে চাষ দিয়া না বোনে বৈশাখে, কবে সেই হৈমন্তিক ধান্য পেয়ে তাকে? সময় ছাড়িয়া দিয়া করে পণ্ডশ্রম, ফল কহে সেও অতি নির্বোধ অধম। খেয়াতরী চলে গেলে বসে থাকে তীরে, কিসে পার হবে তারা না আসিলে ফিরে॥** *[Software Assistant Programmer 13.10.2022 CMPCT 711 (ET: N/A)]*
 
 6. **২. সারমর্ম লিখুন: এসেছে নতুন শিশু, তাকে ছেড়ে দিতে হবে স্থান, জীর্ণ পৃথিবীতে ব্যর্থ, মৃত আর ধ্বংস স্তূপ পিঠে চলে যেতে হবে আমাদের, চলে যাবো তবু আজ যতক্ষণ দেহে আছে জ্ঞান। প্রাণপণে পৃথিবীর সরাবো জঞ্জাল, এ বিশ্বকে এ শিশুর বাসযোগ্য করে যাবো আমি নবজাতকের কাছে এ আমার দৃঢ় অঙ্গীকার।** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 CMPCT 668 (ET: N/A)]*
+
+7. **সারমর্ম লিখুন:** *[BPSC Assistant Programmer 08-12-2026]*
+> কোথায় স্বর্গ, কোথায় নরক, কে বলে তা বহুদূর?
+> মানুষেরি মাঝে স্বর্গ-নরক, মানুষেতে সুরাসুর।
+> রিপুর তাড়নে যখনই মোদের বিবেক পায় গো লয়,
+> আত্মগ্লানির নরক-অনলে তখনই পুড়িতে হয়।
+> প্রীতি ও প্রেমের পুণ্য বাঁধনে যবে মিলি পরস্পরে,
+> স্বর্গ আসিয়া দাঁড়ায় তখন আমাদেরি কুঁড়ে ঘরে।
 
 ## এক কথায় প্রকাশ (One Word Substitution) (5)
 

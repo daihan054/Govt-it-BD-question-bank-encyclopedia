@@ -1,9 +1,9 @@
 <!-- TOC START -->
-**Table of Contents** — 12 subtopics · 78 questions
+**Table of Contents** — 12 subtopics · 79 questions
 
-- [Artificial Intelligence & Machine Learning (23)](#artificial-intelligence--machine-learning-23)
+- [Artificial Intelligence & Machine Learning (24)](#artificial-intelligence--machine-learning-24)
   - [Cybersecurity & Information Security (6)](#cybersecurity--information-security-6)
-  - [Machine Learning Concepts (4)](#machine-learning-concepts-4)
+  - [Machine Learning Concepts (5)](#machine-learning-concepts-5)
   - [Mathematics & Aptitude (3)](#mathematics--aptitude-3)
   - [Writing & Composition (3)](#writing--composition-3)
   - [Software Engineering & Programming Concepts (2)](#software-engineering--programming-concepts-2)
@@ -27,7 +27,7 @@
 
 ---
 
-## Artificial Intelligence & Machine Learning (23)
+## Artificial Intelligence & Machine Learning (24)
 
 ### Cybersecurity & Information Security (6)
 
@@ -43,7 +43,7 @@
 
 6. **What is the CIA Triad? Explain its three components with examples.** *[Senior Officer (IT) 17.10.2015 BTBX 222]*
 
-### Machine Learning Concepts (4)
+### Machine Learning Concepts (5)
 
 1. **What is the difference between Supervised and Unsupervised learning?** *[DPDC Junior Assistant Manager 27.06.2025 BTBX 82 (ET: BUET)]*
 
@@ -53,6 +53,8 @@
 3. **(c) What is activation function in Deep Neural Network? What is the usability of this?** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Maintenance Engineer 30.05.2025 BTBX 70 (ET: BPSC)]*
 
 4. **AI related Question [সম্পূর্ণ প্রশ্ন সংগ্রহ করা সম্ভব হয়নি]** *[Senior Officer (IT) 17.10.2015 BTBX 229]*
+
+5. **Machine Learning এবং Cyber Security সম্পর্কে সংক্ষিপ্ত বর্ণনা দিন।** *[BPSC Assistant Programmer 08-12-2026]*
 
 ### Mathematics & Aptitude (3)
 
