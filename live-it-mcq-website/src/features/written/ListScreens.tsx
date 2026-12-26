@@ -1,0 +1,105 @@
+import { useEffect, useMemo, useRef, useState } from 'react';
+import type { ScrollViewInstance } from 'react-native';
+import { Button } from '@/components/Button';
+import { Page } from '@/components/Page';
+import { Pill } from '@/components/Pill';
+import { Row } from '@/components/Row';
+import { SkeletonCard } from '@/components/Skeleton';
+import { Star } from '@/components/Star';
+import { Heading, Muted, Txt } from '@/components/Txt';
+import { useAnswers, useIndex, useWrittenTopic } from '@/data/queries';
+import type { WrittenQuestion } from '@/data/types';
+import { tn } from '@/lib/bn';
+import { writtenDue, writtenNew, writtenRepeat, writtenWeak } from '@/lib/written';
+import { progressStore, useProgress } from '@/state/store';
+import { ALL_SUBS, NO_ANSWER, useAllWritten, useFrozen, useWrittenByIds, useWrittenIds, useWrittenProg } from './data';
+import { AskedPill, Expl, QBox, QHead } from './ui';
+import { WMarkdown } from './WMarkdown';
+import { WrittenPractice } from './WrittenPractice';
+
+const subLabel = (sub: string | undefined) => (sub && sub !== ALL_SUBS ? sub : 'সব প্রশ্ন');
+const subFilter = (sub: string | undefined) => (q: WrittenQuestion) => !sub || sub === ALL_SUBS || q.sub === sub;
+
+function useTopicList(topic: string, sub: string | undefined): WrittenQuestion[] | undefined {
+  const index = useIndex().data;
+  const known = !!index?.written.topics.some(t => t.topic === topic);
+  const data = useWrittenTopic(known ? topic : undefined).data;
+  return useMemo(() => (known ? data?.filter(subFilter(sub)) : index ? [] : undefined), [known, data, index, sub]);
+}
+
+/* app.js writtenTopic(topic, sub): '' (here '*') means every question of the topic */
+export function WrittenTopicPractice({ topic, sub }: { topic: string; sub: string }) {
+  const list = useTopicList(topic, sub);
+  const frozen = useFrozen(topic + '\u0000' + sub, !!list, () => list as WrittenQuestion[]);
+  const title = `${tn(topic)} — ${subLabel(sub)}`;
+  return <WrittenPractice key={topic + '\u0000' + sub} title={title} list={frozen} />;
+}
+
+/* /wdue and /wweak: questions picked from the grades, loading only their topics */
+function GradedList({ kind, title }: { kind: 'due' | 'weak'; title: string }) {
+  const prog = useWrittenProg();
+  const topicOf = useWrittenIds();
+  const ids = useFrozen(kind, !!topicOf, () => {
+    const byId = new Map([...prog.keys()].filter(id => topicOf!.has(id)).map(id => [id, id]));
+    return kind === 'due' ? writtenDue(prog, byId) : writtenWeak(prog, byId);
+  });
+  const list = useWrittenByIds(ids);
+  return <WrittenPractice key={kind} title={title} list={list} />;
+}
+
+export const WrittenDue = () => <GradedList kind="due" title="আজকের written revision" />;
+export const WrittenWeak = () => <GradedList kind="weak" title="দুর্বল written প্রশ্ন" />;
+
+export function WrittenRepeat() {
+  const all = useAllWritten().data;
+  const list = useFrozen('repeat', !!all, () => writtenRepeat(all!));
+  return <WrittenPractice key="repeat" title="বারবার আসা written প্রশ্ন" list={list} />;
+}
+
+export function WrittenNew() {
+  const all = useAllWritten().data;
+  const prog = useWrittenProg();
+  const list = useFrozen('new', !!all, () => writtenNew(all!, prog));
+  return <WrittenPractice key="new" title="এখনো দেখিনি" list={list} />;
+}
+
+/* app.js writtenRead(): question and answer together, five per page */
+export function WrittenRead({ topic, sub, page: start }: { topic: string; sub?: string; page?: number }) {
+  const list = useTopicList(topic, sub);
+  const answers = useAnswers(list && list.length ? topic : undefined);
+  const marked = useProgress(s => s.bookmarks);
+  const [page, setPage] = useState(Math.max(0, start || 0));
+  const scroll = useRef<ScrollViewInstance>(null);
+  useEffect(() => { scroll.current?.scrollTo({ y: 0, animated: false }); }, [page]);
+  const title = `${tn(topic)} — ${subLabel(sub)} (পড়ার মোড)`;
+  const size = 5;
+  const n = list?.length ?? 0;
+  const pages = Math.max(1, Math.ceil(n / size));
+  const part = list ? list.slice(page * size, page * size + size) : [];
+  const ready = !!list && (!list.length || answers.isSuccess || answers.isError);
+  return (
+    <Page scrollRef={scroll}>
+      <Heading className="block">{title}</Heading>
+      <Muted className="block">পড়ার মোড — প্রশ্ন ও উত্তর একসাথে। অনুশীলনের জন্য "প্র্যাকটিস" ব্যবহার করুন।</Muted>
+      {ready ? part.map((q, k) => (
+        <QBox key={q.id} testID="wread-q">
+          <QHead>
+            <Row className="shrink">
+              <Txt b>{page * size + k + 1}</Txt>
+              <Pill>{q.sub || tn(q.topic)}</Pill>
+              <AskedPill asked={q.asked} />
+            </Row>
+            <Star on={marked.includes(q.id)} onPress={() => progressStore.getState().toggleBookmark(q.id)} />
+          </QHead>
+          <WMarkdown text={q.q} />
+          <Expl><WMarkdown text={answers.data?.[q.id] ?? NO_ANSWER} variant="expl" /></Expl>
+        </QBox>
+      )) : <><SkeletonCard options={0} /><SkeletonCard options={0} /></>}
+      <Row between>
+        <Button onPress={() => setPage(page - 1)} disabled={!page} testID="prev">← আগের</Button>
+        <Txt testID="wpage">{page + 1} / {pages}</Txt>
+        <Button onPress={() => setPage(page + 1)} disabled={page + 1 >= pages} testID="next">পরের →</Button>
+      </Row>
+    </Page>
+  );
+}

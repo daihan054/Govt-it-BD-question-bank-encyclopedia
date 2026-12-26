@@ -1,0 +1,341 @@
+import { useRouter } from 'expo-router';
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { Platform, View } from 'react-native';
+import { BottomBar, Timer } from '@/components/BottomBar';
+import { Button, TextLink } from '@/components/Button';
+import { Card } from '@/components/Card';
+import { Details } from '@/components/Details';
+import { Grid } from '@/components/Grid';
+import { Check, Input } from '@/components/Input';
+import { Page } from '@/components/Page';
+import { Pill } from '@/components/Pill';
+import { ProgressBar } from '@/components/ProgressBar';
+import { Row } from '@/components/Row';
+import { SkeletonCard, SkeletonText } from '@/components/Skeleton';
+import { StatTiles } from '@/components/StatTiles';
+import { Table, Td, Tr } from '@/components/Table';
+import { Heading, Muted, Txt } from '@/components/Txt';
+import { fetchWrittenTopics, useIndex } from '@/data/queries';
+import { writtenTopicCounts } from '@/data/select';
+import { tn } from '@/lib/bn';
+import { fmtTime, r2 } from '@/lib/dates';
+import {
+  finishWritten, GRADES, gradeFromInput, gradeMarks, pickWritten, presetWrittenExam, writtenProgress, writtenResultTopics,
+  writtenTimeUsed, WPRESETS,
+} from '@/lib/written';
+import { dropWRunning, wRunning } from '@/state/session';
+import { progressStore, useProgress, useSettings } from '@/state/store';
+import type { Grade, RunningWritten } from '@/state/types';
+import { modelAnswer, useAllWritten, useWrittenByIds } from './data';
+import { startWritten } from './start';
+import { alertBox, confirmBox, Expl, QBox, QHead } from './ui';
+import { WMarkdown } from './WMarkdown';
+
+/* app.js writtenCustom(topic) */
+export function WrittenCustom({ topic }: { topic?: string }) {
+  const router = useRouter();
+  const index = useIndex().data;
+  const list = useMemo(() => (index ? writtenTopicCounts(index) : []), [index]);
+  const [n, setN] = useState('5');
+  const [min, setMin] = useState('45');
+  const [mk, setMk] = useState('10');
+  const [picked, setPicked] = useState<Set<string>>(() => new Set(topic ? [topic] : []));
+  const [busy, setBusy] = useState(false);
+  const go = async () => {
+    const chosen = list.map(c => c.key).filter(t => picked.has(t));
+    if (!chosen.length) return alertBox('অন্তত একটি topic বাছুন।');
+    setBusy(true);
+    try {
+      const written = await fetchWrittenTopics(chosen);
+      const prog = writtenProgress(progressStore.getState().written);
+      startWritten({
+        id: 'w-custom', title: 'Written: ' + chosen.map(tn).join(', '),
+        minutes: Math.max(5, +min || 45), marks: Math.max(1, +mk || 10),
+        questions: pickWritten(Math.max(1, +n || 5), chosen, written, prog),
+      }, router);
+    } finally {
+      setBusy(false);
+    }
+  };
+  return (
+    <Page>
+      <Heading className="block">Custom Written Exam</Heading>
+      <Card>
+        <Row className="mb-2.5">
+          <Row gap="gap-1.5"><Txt>প্রশ্ন</Txt><Input number value={n} onChangeText={setN} testID="wc-n" /></Row>
+          <Row gap="gap-1.5"><Txt>মিনিট</Txt><Input number value={min} onChangeText={setMin} testID="wc-min" /></Row>
+          <Row gap="gap-1.5"><Txt>প্রতি প্রশ্নে নম্বর</Txt><Input number value={mk} onChangeText={setMk} testID="wc-mk" /></Row>
+        </Row>
+        {index ? (
+          <Grid>
+            {list.map(({ key, n: c }) => (
+              <Check key={key} testID={`wc-${key}`} checked={picked.has(key)}
+                onChange={v => setPicked(p => { const s = new Set(p); if (v) s.add(key); else s.delete(key); return s; })}
+                label={<Txt>{tn(key)} <Muted>({c})</Muted></Txt>} />
+            ))}
+          </Grid>
+        ) : <SkeletonText lines={6} />}
+        <View className="mt-3">
+          <Button variant="primary" onPress={go} disabled={busy} testID="wc-go">শুরু করুন</Button>
+        </View>
+      </Card>
+    </Page>
+  );
+}
+
+/* #/wexam/<key>: a preset written exam (app.js route()) */
+export function WrittenPreset({ which }: { which: string }) {
+  const router = useRouter();
+  const all = useAllWritten().data;
+  const started = useRef(false);
+  useEffect(() => {
+    if (!WPRESETS[which]) {
+      router.replace('/');
+      return;
+    }
+    if (!all || started.current) return;
+    started.current = true;
+    const exam = presetWrittenExam(which, all, writtenProgress(progressStore.getState().written));
+    if (!startWritten(exam, router, true)) router.replace('/written');
+  }, [which, all, router]);
+  return <Page><SkeletonCard options={0} /></Page>;
+}
+
+function useRunning(): RunningWritten | null {
+  const [S] = useState(() => wRunning());
+  return S;
+}
+
+function useGoWrittenIfIdle(S: RunningWritten | null) {
+  const router = useRouter();
+  useEffect(() => { if (!S) router.replace('/written'); }, [S, router]);
+}
+
+const PRINT_CSS = `@media print{[data-testid="top"],[data-testid="bar"],.lm-noprint,[data-testid="star"]{display:none!important}
+html,body,#root,#root *{overflow:visible!important;height:auto!important;max-height:none!important}}`;
+
+function usePrintStyle() {
+  useEffect(() => {
+    if (Platform.OS !== 'web') return;
+    const el = document.createElement('style');
+    el.textContent = PRINT_CSS;
+    document.head.appendChild(el);
+    return () => el.remove();
+  }, []);
+}
+
+/* app.js writtenPaper(): the question paper with the timer */
+export function WrittenPaper() {
+  const router = useRouter();
+  const S = useRunning();
+  useGoWrittenIfIdle(S);
+  usePrintStyle();
+  const qs = useWrittenByIds(S?.ids);
+  const left = () => (S ? S.minutes * 60 - (Date.now() - S.startedAt) / 1000 : 0);
+  const [secs, setSecs] = useState(left);
+  useEffect(() => {
+    if (!S) return;
+    const tick = () => {
+      const l = left();
+      setSecs(l);
+      if (l <= 0) {
+        clearInterval(id);
+        router.replace('/wgrade');
+      }
+    };
+    const id = setInterval(tick, 500);
+    tick();
+    return () => clearInterval(id);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [S, router]);
+  if (!S) return <Page />;
+  const cancel = () => {
+    if (confirmBox('পরীক্ষাটা বাতিল করবেন? কিছুই সেভ হবে না।')) {
+      dropWRunning();
+      router.replace('/written');
+    }
+  };
+  const count = qs?.length ?? S.ids.length;
+  return (
+    <>
+      <Page>
+        <View className="items-center">
+          <Heading className="text-center">{S.title}</Heading>
+          <Muted className="text-center">পূর্ণমান {count * S.marks} · সময় {S.minutes} মিনিট · প্রতিটি প্রশ্ন {S.marks} নম্বর</Muted>
+          <View className="lm-noprint"><Muted className="text-center">খাতায় উত্তর লিখুন। সময় শেষে নিজের খাতা দেখে নম্বর দেবেন।</Muted></View>
+        </View>
+        {qs ? qs.map((q, i) => (
+          <QBox key={q.id} testID="wpaper-q" className="[break-inside:avoid]">
+            <QHead><Txt b>{i + 1}.</Txt><Pill>{S.marks}</Pill></QHead>
+            <WMarkdown text={q.q} />
+          </QBox>
+        )) : <><SkeletonCard options={0} /><SkeletonCard options={0} /></>}
+      </Page>
+      <BottomBar>
+        <Timer low={secs < 300}>{fmtTime(secs)}</Timer>
+        <Muted>{count} প্রশ্ন</Muted>
+        <Button variant="primary" onPress={() => router.push('/wgrade')} testID="wsubmit">খাতা জমা ও নিজে নম্বর দিন</Button>
+        <Button onPress={() => Platform.OS === 'web' && window.print()} testID="wprint">প্রিন্ট</Button>
+        <Button onPress={cancel} testID="wcancel">বাতিল</Button>
+      </BottomBar>
+    </>
+  );
+}
+
+/* app.js writtenGrade(): model answers next to the questions, the student marks each one */
+export function WrittenGrade() {
+  const router = useRouter();
+  const S = useRunning();
+  useGoWrittenIfIdle(S);
+  const qs = useWrittenByIds(S?.ids);
+  const drafts = useProgress(s => s.drafts);
+  const [used] = useState(() => (S ? writtenTimeUsed(S) : 0));
+  const [answers, setAnswers] = useState<string[] | null>(null);
+  const [got, setGot] = useState<(number | null)[]>([]);
+  const [grades, setGrades] = useState<(Grade | null)[]>([]);
+  const [typed, setTyped] = useState<string[]>([]);
+  const [btn, setBtn] = useState<(Grade | null)[]>([]);
+  const [saving, setSaving] = useState(false);
+
+  useEffect(() => {
+    if (!qs) return;
+    let live = true;
+    setGot(qs.map(() => null));
+    setGrades(qs.map(() => null));
+    setTyped(qs.map(() => ''));
+    setBtn(qs.map(() => null));
+    Promise.all(qs.map(modelAnswer)).then(a => live && setAnswers(a));
+    return () => { live = false; };
+  }, [qs]);
+
+  if (!S) return <Page />;
+  const marks = gradeMarks(S.marks);
+  const n = qs?.length ?? 0;
+  const done = got.filter(x => x !== null).length;
+  const total = r2(got.reduce<number>((a, b) => a + (b || 0), 0));
+
+  const setAt = <T,>(xs: T[], i: number, v: T) => xs.map((x, k) => (k === i ? v : x));
+  const press = (i: number, g: Grade, m: number) => {
+    setGot(x => setAt(x, i, m));
+    setGrades(x => setAt(x, i, g));
+    setTyped(x => setAt(x, i, ''));
+    setBtn(x => setAt(x, i, g));
+  };
+  const type = (i: number, value: string) => {
+    const { got: v, grade } = gradeFromInput(value, S.marks);
+    setTyped(x => setAt(x, i, value));
+    setBtn(x => setAt(x, i, null));
+    setGot(x => setAt(x, i, v));
+    setGrades(x => setAt(x, i, grade));
+  };
+  const finish = async () => {
+    if (!qs || saving) return;
+    if (got.some(x => x === null) && !confirmBox('কিছু প্রশ্নে নম্বর দেওয়া হয়নি। সেগুলো ০ ধরা হবে। শেষ করবেন?')) return;
+    const res = finishWritten(S, qs, got, grades, used);
+    const store = progressStore.getState();
+    qs.forEach((q, i) => store.gradeWritten(q.id, grades[i] || 'no', S.id));
+    setSaving(true);
+    let file: string;
+    try {
+      file = await store.saveWrittenResult(res);
+    } catch {
+      setSaving(false);
+      return;
+    }
+    dropWRunning();
+    router.replace(`/wresult/${encodeURIComponent(file)}`);
+  };
+
+  return (
+    <Page>
+      <Heading className="block">নিজের খাতা দেখুন</Heading>
+      <Muted className="block">প্রতিটি প্রশ্নে মডেল উত্তরের সাথে নিজের লেখা মিলিয়ে সৎভাবে নম্বর দিন। সময় লেগেছে {fmtTime(used)}।</Muted>
+      {qs && answers ? qs.map((q, i) => (
+        <QBox key={q.id} testID="wgrade-q">
+          <QHead>
+            <Row className="shrink"><Txt b>{i + 1}.</Txt><Pill>{tn(q.topic)}</Pill><Pill>{S.marks} নম্বর</Pill></Row>
+          </QHead>
+          <WMarkdown text={q.q} />
+          {(drafts || {})[q.id] ? (
+            <Details summary="আপনার লেখা পয়েন্ট" testID="wdraft">
+              <View className="rounded-lg bg-soft p-2.5"><Txt className="whitespace-pre-wrap">{drafts[q.id]}</Txt></View>
+            </Details>
+          ) : null}
+          <Details summary="মডেল উত্তর" defaultOpen testID="wmodel">
+            <Expl className="mt-0"><WMarkdown text={answers[i]} variant="expl" /></Expl>
+          </Details>
+          <Row className="mt-2.5">
+            <Txt>নম্বর:</Txt>
+            {(Object.entries(GRADES) as [Grade, string][]).map(([k, label], j) => (
+              <Button key={k} testID={`wg-${i}-${k}`} onPress={() => press(i, k, marks[j])}
+                variant={btn[i] === k ? 'primary' : 'default'}>
+                {`${label} (${marks[j]})`}
+              </Button>
+            ))}
+            <Input number placeholder="নিজে" value={typed[i] ?? ''} onChangeText={v => type(i, v)} testID={`wn-${i}`} />
+          </Row>
+        </QBox>
+      )) : <Txt tone="text-mut" className="block p-[60px] text-center">মডেল উত্তর আসছে…</Txt>}
+      <Card>
+        <Row between>
+          <Txt b testID="wtot">মোট {total} / {n * S.marks} · নম্বর দেওয়া হয়েছে {done} / {n}</Txt>
+          <Button variant="primary" onPress={finish} disabled={saving} testID="wdone">শেষ করে রেজাল্ট দেখুন</Button>
+        </Row>
+      </Card>
+    </Page>
+  );
+}
+
+/* app.js writtenResult(file) */
+export function WrittenResult({ file }: { file: string }) {
+  const router = useRouter();
+  const res = useProgress(s => s.writtenResults.find(r => r.file === file));
+  const hydrated = useProgress(s => s.hydrated);
+  const cut = +useSettings().cut;
+  useEffect(() => { if (hydrated && !res) router.replace('/written'); }, [hydrated, res, router]);
+  if (!res) return <Page><SkeletonCard options={0} /></Page>;
+  const pct = res.max_score ? Math.round(res.score / res.max_score * 100) : 0;
+  const count = (g: Grade) => res.answers.filter(a => a.grade === g).length;
+  return (
+    <Page>
+      <Card>
+        <Heading>{res.exam_title}</Heading>
+        <Muted>{new Date(res.submitted_at).toLocaleString()}</Muted>
+        <StatTiles items={[
+          { value: `${res.score}/${res.max_score}`, label: 'নম্বর' },
+          { value: `${pct}%`, label: 'হার' },
+          { value: count('ok'), label: 'ভালো' },
+          { value: count('part'), label: 'আংশিক' },
+          { value: count('no'), label: 'পারিনি' },
+          { value: fmtTime(res.time_used_sec), label: 'সময়' },
+        ]} />
+        <Txt><Txt b>{pct >= cut ? '✅ Target পূরণ হয়েছে' : '❌ Target থেকে পিছিয়ে'}</Txt> — target {cut}%</Txt>
+      </Card>
+      <Card>
+        <Heading level={2}>Topic অনুযায়ী</Heading>
+        <Table testID="wres-topics">
+          {writtenResultTopics(res).map(([t, v]) => (
+            <Tr key={t}>
+              <Td><TextLink href={`/w/${encodeURIComponent(t)}`}>{tn(t)}</TextLink></Td>
+              <Td>{`${v.got}/${v.max}`}</Td>
+              <Td><ProgressBar value={v.got / v.max} /></Td>
+            </Tr>
+          ))}
+        </Table>
+      </Card>
+      <Card>
+        <Heading level={2}>প্রশ্নভিত্তিক</Heading>
+        <Table testID="wres-qs">
+          {res.answers.map(a => (
+            <Tr key={a.n}>
+              <Td>{`${a.n}. ${(a.q || '').split('\n')[0].slice(0, 70)}`}</Td>
+              <Td>{GRADES[a.grade]}</Td>
+              <Td>{`${a.got}/${a.marks}`}</Td>
+            </Tr>
+          ))}
+        </Table>
+      </Card>
+      <View className="mb-3"><Button href="/written">Written হোম</Button></View>
+    </Page>
+  );
+}
