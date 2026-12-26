@@ -1,0 +1,49 @@
+/// <reference types="node" />
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { test } from 'node:test';
+import { assembleDownload, cloudDocs, parseDoc, planUpload } from './cloudDocs';
+
+const snap = JSON.parse(readFileSync(new URL('../fixtures/legacy-snapshot.json', import.meta.url), 'utf8'));
+
+function legacyDocs(): (data: unknown) => Map<string, unknown> {
+  const lines: string[] = readFileSync(new URL('../../../cloud.js', import.meta.url), 'utf8').split('\n');
+  const i = lines.findIndex(l => l.startsWith('  const docs = data => {'));
+  const j = lines.findIndex((l, k) => k > i && l === '  };');
+  return new Function(lines.slice(i, j + 1).join('\n') + '\nreturn docs;')();
+}
+
+test('documents are split exactly like cloud.js does', () => {
+  const docs = legacyDocs();
+  for (const data of [snap, {}, { ...snap, practice: [{ id: 'x', status: 'wrong' }], results: [{ exam_id: 'nofile' }] }]) {
+    assert.deepEqual([...cloudDocs(data)].map(([k, v]) => [k, JSON.stringify(v)]), [...docs(data)].map(([k, v]) => [k, JSON.stringify(v)]));
+  }
+  const keys = [...cloudDocs(snap).keys()];
+  assert.equal(keys[0], '');
+  assert.ok(keys.includes('results/' + snap.results[0].file));
+  assert.ok(keys.includes('practice/' + snap.practice[0].at.slice(0, 10)));
+  assert.deepEqual(Object.keys(cloudDocs({}).get('') as object), ['bookmarks', 'settings', 'drafts', 'course', 'deleted']);
+});
+
+test('upload plan: only changed documents, each tombstone deleted once per session', () => {
+  const sent = new Map<string, unknown>();
+  const first = planUpload(snap, sent);
+  assert.equal(first.writes.length, cloudDocs(snap).size);
+  assert.deepEqual(first.deletes, snap.deleted);
+  first.writes.forEach(([p, json]) => sent.set(p, json));
+  first.deletes.forEach(f => sent.set('deleted/' + f, true));
+  assert.deepEqual(planUpload(snap, sent), { writes: [], deletes: [] });
+  const changed = { ...snap, bookmarks: [...snap.bookmarks, 'new'] };
+  assert.deepEqual(planUpload(changed, sent).writes.map(([p]) => p), ['']);
+});
+
+test('download is assembled like cloud.js: lists concatenated, broken documents skipped', () => {
+  const out = assembleDownload(parseDoc(JSON.stringify({ bookmarks: ['a'], deleted: ['x'] })), {
+    results: [{ file: 'r1' }, null, { file: 'r2' }],
+    writtenResults: [],
+    practice: [[{ id: 'p', at: '1' }], [{ id: 'q', at: '2' }, { id: 'r', at: '3' }]],
+    written: [parseDoc('{broken')],
+  });
+  assert.deepEqual(out, { bookmarks: ['a'], deleted: ['x'], results: [{ file: 'r1' }, { file: 'r2' }], writtenResults: [], practice: [{ id: 'p', at: '1' }, { id: 'q', at: '2' }, { id: 'r', at: '3' }], written: [] });
+  assert.deepEqual(assembleDownload(null, { results: [], writtenResults: [], practice: [], written: [] }), { results: [], writtenResults: [], practice: [], written: [] });
+});

@@ -1,7 +1,9 @@
-import { Link } from 'expo-router';
-import { Pressable, Text, View } from 'react-native';
+import { Link, type Href } from 'expo-router';
+import { Text, View } from 'react-native';
+import { Button } from './Button';
+import { RowProvider } from './Txt';
 
-const LINKS: [string, string][] = [
+const LINKS: [Href, string][] = [
   ['/', 'হোম'],
   ['/subjects', 'MCQ'],
   ['/written', 'Written'],
@@ -12,20 +14,20 @@ const LINKS: [string, string][] = [
   ['/profile', 'প্রোফাইল'],
 ];
 
-export function TopBar({ onToggleTheme }: { onToggleTheme: () => void }) {
+export function TopBar({ onToggleTheme, onOpenSettings }: { onToggleTheme: () => void; onOpenSettings?: () => void }) {
   return (
-    <View className="sticky top-0 z-10 flex-row flex-wrap items-center justify-between gap-2 border-b border-line bg-card px-5 py-2.5">
-      <Link href="/" className="font-bn text-lg font-bold text-ink">
-        <Text className="rounded-md bg-blue px-1.5 text-white">IT</Text> Live Written &amp; MCQ Test
+    <View testID="top" className="z-[5] flex-row flex-wrap items-center justify-between gap-2 border-b border-line bg-card px-5 py-2.5">
+      <Link href="/" testID="logo" className="font-bn text-[1.15rem] font-bold leading-[1.55] text-ink">
+        <Text className="rounded-md bg-blue px-[7px] py-px text-white">IT</Text> Live Written &amp; MCQ Test
       </Link>
-      <View className="flex-row flex-wrap items-center gap-4">
-        {LINKS.map(([href, label]) => (
-          <Link key={href} href={href as never} className="font-bn text-blue">{label}</Link>
-        ))}
-        <Pressable onPress={onToggleTheme} accessibilityLabel="Dark mode"
-          className="rounded-lg border border-line bg-card px-3.5 py-1.5 active:opacity-70">
-          <Text className="text-ink">◐</Text>
-        </Pressable>
+      <View className="shrink flex-row flex-wrap items-center gap-4" role="navigation">
+        <RowProvider value>
+          {LINKS.map(([href, label]) => (
+            <Link key={String(href)} href={href} testID="navlink" className="font-bn text-[1rem] leading-[1.55] text-blue">{label}</Link>
+          ))}
+          <Button onPress={onToggleTheme} accessibilityLabel="Dark mode" testID="theme">◐</Button>
+          {onOpenSettings && <Button onPress={onOpenSettings} accessibilityLabel="সেটিংস" testID="gear">⚙</Button>}
+        </RowProvider>
       </View>
     </View>
   );

@@ -1,0 +1,116 @@
+import type { Progress } from '../types';
+import { assembleDownload, CLOUD_LISTS, CLOUD_PUSH_DELAY_MS, parseDoc, planUpload } from './cloudDocs';
+import { FIREBASE_CONFIG } from './firebaseConfig';
+import type { Account, LoadedProgress, SyncProvider } from './types';
+
+type AuthMod = typeof import('firebase/auth');
+type StoreMod = typeof import('firebase/firestore');
+type Auth = ReturnType<AuthMod['getAuth']>;
+type Db = ReturnType<StoreMod['getFirestore']>;
+
+interface Sdk {
+  A: AuthMod;
+  F: StoreMod;
+  auth: Auth;
+  db: Db;
+}
+
+export function createFirebaseProvider(config: Record<string, string> = FIREBASE_CONFIG): SyncProvider {
+  let sdk: Promise<Sdk> | null = null;
+  let uid: string | null = null;
+  let sent = new Map<string, unknown>();
+  let timer: ReturnType<typeof setTimeout> | null = null;
+  let account: Account = { signedIn: false };
+  let watching = false;
+  const listeners = new Set<(a: Account) => void>();
+
+  const init = (): Promise<Sdk> =>
+    sdk ||
+    (sdk = Promise.all([import('firebase/app'), import('firebase/auth'), import('firebase/firestore')]).then(([app, A, F]) => {
+      const fb = app.getApps().length ? app.getApp() : app.initializeApp(config);
+      return { A, F, auth: A.getAuth(fb), db: F.getFirestore(fb) };
+    }));
+
+  const ref = (s: Sdk, path: string) => (path ? s.F.doc(s.db, 'users', uid as string, ...path.split('/')) : s.F.doc(s.db, 'users', uid as string));
+
+  async function upload(data: Progress): Promise<void> {
+    if (!uid) return;
+    const s = await init();
+    const { writes, deletes } = planUpload(data, sent);
+    const jobs: Promise<unknown>[] = writes.map(([path, json]) =>
+      s.F.setDoc(ref(s, path), { json, at: s.F.serverTimestamp() }).then(() => sent.set(path, json)),
+    );
+    for (const file of deletes) {
+      jobs.push(Promise.all(['results/', 'writtenResults/'].map(k => s.F.deleteDoc(ref(s, k + file)))).then(() => sent.set('deleted/' + file, true)));
+    }
+    await Promise.all(jobs);
+  }
+
+  async function download(): Promise<LoadedProgress> {
+    const s = await init();
+    const parse = (d: { data(): unknown }) => parseDoc((d.data() as { json?: string } | undefined)?.json);
+    const main = await s.F.getDoc(ref(s, ''));
+    const lists = { results: [], writtenResults: [], practice: [], written: [] } as Record<(typeof CLOUD_LISTS)[number], unknown[]>;
+    for (const k of CLOUD_LISTS) {
+      const snap = await s.F.getDocs(s.F.collection(s.db, 'users', uid as string, k));
+      snap.forEach(d => {
+        lists[k].push(parse(d));
+      });
+    }
+    return assembleDownload(main.exists() ? parse(main) : {}, lists);
+  }
+
+  const notify = () => listeners.forEach(cb => cb(account));
+
+  async function watch(): Promise<void> {
+    if (watching) return;
+    watching = true;
+    const s = await init();
+    s.A.onAuthStateChanged(s.auth, user => {
+      uid = user ? user.uid : null;
+      sent = new Map();
+      account = user
+        ? { signedIn: true, name: user.displayName || '', email: user.email || '', photo: user.photoURL || '' }
+        : { signedIn: false };
+      notify();
+    });
+  }
+
+  return {
+    kind: 'firebase',
+    get account() {
+      return account;
+    },
+    load: download,
+    save(_change, full) {
+      if (timer) clearTimeout(timer);
+      timer = setTimeout(() => upload(full).catch(e => console.error('cloud save', e)), CLOUD_PUSH_DELAY_MS);
+      return Promise.resolve();
+    },
+    flush: upload,
+    deleteResults(_files, _written, full) {
+      return this.save(null, full) as Promise<void>;
+    },
+    onAuthChange(cb) {
+      listeners.add(cb);
+      watch().catch(e => console.error('cloud', e));
+      return () => {
+        listeners.delete(cb);
+      };
+    },
+    async signIn() {
+      const s = await init();
+      const provider = new s.A.GoogleAuthProvider();
+      try {
+        await s.A.signInWithPopup(s.auth, provider);
+      } catch (e) {
+        if (/popup/.test((e as { code?: string }).code || '')) return s.A.signInWithRedirect(s.auth, provider);
+        throw e;
+      }
+    },
+    async signOut() {
+      const s = await init();
+      await s.A.signOut(s.auth);
+    },
+  };
+}

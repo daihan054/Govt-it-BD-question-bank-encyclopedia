@@ -34,8 +34,13 @@ jobs:
       - name: Install the new site's packages
         run: npm ci
         working-directory: live-it-mcq-website
+      - name: Test the new site's logic
+        run: npm test
+        working-directory: live-it-mcq-website
       - name: Build the new site into /next/
         run: python live-it-mcq-website/scripts/build_next.py _site
+      - name: Check the new site's data against the bank
+        run: python live-it-mcq-website/scripts/check_next_data.py live-it-mcq-website/public/data --no-site
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
