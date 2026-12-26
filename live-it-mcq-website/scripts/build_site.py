@@ -4,7 +4,8 @@
     python live-it-mcq-website/scripts/build_site.py [out_dir]      (default: _site)
 
 There is no server online, so everything serve.py answers at run time is written out as files here:
-  data/bank.json            MCQ questions                  (was GET /api/bank)
+  data/bank.json            MCQ questions, no explanations  (was GET /api/bank)
+  data/explanations/<topic>.json  MCQ explanations by topic, loaded when one is opened
   data/written.json         written questions, no answers  (was GET /api/written)
   data/answers/<topic>.json written model answers by topic (was GET /api/written/<id>)
   data/exams.json           hand-reviewed saved exams      (was part of GET /api/state)
@@ -40,7 +41,17 @@ def main():
     OUT.mkdir(parents=True)
     questions = bank.load()
     written = bank.load_written()
-    used = dump(OUT / "data" / "bank.json", questions)
+    explanations, slim = {}, []
+    for q in questions:                  # explanations are 3/4 of the bank: load them per topic, when opened
+        q = dict(q)
+        text = q.pop("explanation", "")
+        if text:
+            explanations.setdefault(q["topic"], {})[q["id"]] = text
+            q["hasExpl"] = 1
+        slim.append(q)
+    used = dump(OUT / "data" / "bank.json", slim)
+    for topic, texts in explanations.items():
+        used += dump(OUT / "data" / "explanations" / (topic + ".json"), texts)
     used += dump(OUT / "data" / "written.json", [{k: v for k, v in w.items() if k != "answer"} for w in written])
     topics = {}
     for w in written:

@@ -222,8 +222,12 @@ function modal(html, cls) {
   return bg;
 }
 document.addEventListener('keydown', e => { if (e.key === 'Escape') { const m = document.querySelector('.modal-bg:last-of-type'); if (m) m.remove(); } });
-/* explanation text, kept out of the DOM so it opens in a focused modal on demand */
-const EXPL = new Map();
+/* explanation text, kept out of the DOM so it opens in a focused modal on demand. The online copy keeps the
+   explanations out of bank.json (q.hasExpl only) and loads one topic's data/explanations/<topic>.json when asked. */
+const EXPL = new Map(), EXPL_TOPICS = new Map();
+const loadExplanations = topic => EXPL_TOPICS.get(topic) || EXPL_TOPICS.set(topic,
+  fetch(`data/explanations/${encodeURIComponent(topic)}.json`).then(r => r.ok ? r.json() : {}).catch(() => ({}))
+    .then(all => { Object.entries(all).forEach(([id, text]) => EXPL.set(id, text)); })).get(topic);
 
 /* ---------- history: wrong / skipped questions and spaced revision ---------- */
 const GAPS = [1, 3, 7, 21];
@@ -269,7 +273,8 @@ function answerBlock(q) {
   const st = qStat(q.id);
   const chip = st.seen ? `<span class="pill ${st.last === 'correct' ? 'ok' : 'warn'}">আপনি: ${st.seen}× দেখেছেন · সঠিক ${st.correct}× · শেষ: ${st.last === 'correct' ? '✓' : '✗'}</span>` : '';
   let explBtn = '';
-  if (q.explanation) { EXPL.set(q.id, q.explanation); explBtn = `<button class="expl-btn" data-eid="${esc(q.id)}">📖 ব্যাখ্যা দেখুন</button>`; }
+  if (q.explanation) EXPL.set(q.id, q.explanation);
+  if (q.explanation || q.hasExpl) explBtn = `<button class="expl-btn" data-eid="${esc(q.id)}" data-topic="${esc(q.topic || '')}">📖 ব্যাখ্যা দেখুন</button>`;
   return `<div class="expl"><b>সঠিক উত্তর:</b> ${right}<div class="row" style="margin-top:8px">${explBtn}${chip}${tags}</div></div>`;
 }
 app.addEventListener('click', e => {
@@ -285,8 +290,10 @@ app.addEventListener('click', e => {
 });
 app.addEventListener('click', e => {
   const btn = e.target.closest('.expl-btn'); if (!btn) return;
-  const ex = EXPL.get(btn.dataset.eid);
-  modal(`<h2>ব্যাখ্যা</h2>${ex ? md(ex) : '<p class="mut">ব্যাখ্যা নেই।</p>'}`);
+  const show = () => { const ex = EXPL.get(btn.dataset.eid); modal(`<h2>ব্যাখ্যা</h2>${ex ? md(ex) : '<p class="mut">ব্যাখ্যা নেই।</p>'}`); };
+  if (EXPL.has(btn.dataset.eid) || !btn.dataset.topic) return show();
+  btn.disabled = true;
+  loadExplanations(btn.dataset.topic).then(() => { btn.disabled = false; show(); });
 });
 app.addEventListener('click', e => {
   const img = e.target.closest('.md img'); if (!img || img.closest('.opt')) return;
@@ -452,7 +459,7 @@ function resultScreen(file) {
     $('#qs').innerHTML = res.answers.filter(a => f === 'all' || a.status === f).map(a => {
       const now = BY_ID.get(a.id) || {};
       const q = { id: a.id, topic: a.topic, q: a.q || now.q || '(প্রশ্নটি আর bank-এ নেই)', options: a.options || now.options || [],
-                  answer: a.correct_idx, explanation: now.explanation, exams: now.exams };
+                  answer: a.correct_idx, explanation: now.explanation, hasExpl: now.hasExpl, exams: now.exams };
       return card(q, a.n, { view: true, chosen: a.chosen });
     }).join('') || '<p class="mut">কিছু নেই।</p>';
   };
