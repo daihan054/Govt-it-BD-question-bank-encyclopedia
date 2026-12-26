@@ -12,7 +12,7 @@ site (build_site.py); only the split is different, so each screen loads just wha
   written/<topic>.json       that topic's written questions, no answers
   answers/<topic>.json       {id: model answer}
   search.json                plain text of every MCQ and written question for the search screen
-  jobs.json                  exam names and the ids of their MCQs (job solutions)
+  jobs.json                  exam names with the ids of their MCQs and of their written questions (job solutions)
   pool.json                  {topic: {sub: [[previous ids], [practice ids]]}}: the gradable MCQs of each subtopic,
                              which must all be answered in exams before the subtopic gets its tick
   handnotes/<id>.json, suggestions/<id>.json, viva/<id>.json   one document / suggestion pack / write-up each
@@ -43,6 +43,7 @@ NAMES = {
     "software-engineering": "Software Engineering", "web-technology": "Web Technology",
 }
 REPO_REF = re.compile(r"/repo/([^\"'()\s]+)")
+JOB_NOISE = re.compile(r"\s+(?:habib collection\b.*|debug it)\s*$", re.I)
 
 
 def dump(rel, obj):
@@ -150,6 +151,39 @@ def repo_image(ref):
     return None
 
 
+# ---------------------------------------------------------------- jobs ----
+
+def job_name(name):
+    """A written exam name without the source note some tags carry ('... habib collection 13', '... debug it', '[See ...]* *[')."""
+    return JOB_NOISE.sub("", name.rsplit("[", 1)[-1]).strip(" ,;-")
+
+
+def job_key(name):
+    """Names that differ only in case, spaces, punctuation or date separators are one exam."""
+    return re.sub(r"[\W_]+", "", name.casefold())
+
+
+def build_jobs(questions, written):
+    """jobs.json: one row per exam, MCQ rows first in bank order (exactly the MCQ names), then exams that only have
+    written questions. A written question joins the row of its exam name, or of an MCQ name with the same job_key."""
+    rows, by_key = {}, {}
+    for q in questions:
+        for name in q["exams"]:
+            rows.setdefault(name, {"name": name, "ids": [], "w": []})["ids"].append(q["id"])
+            by_key.setdefault(job_key(name), name)
+    for w in written:
+        for raw in w["exams"]:
+            name = job_name(raw)
+            if not name:
+                continue
+            if name not in rows:
+                name = by_key.setdefault(job_key(name), name)
+            row = rows.setdefault(name, {"name": name, "ids": [], "w": []})
+            if w["id"] not in row["w"]:
+                row["w"].append(w["id"])
+    return list(rows.values())
+
+
 # ---------------------------------------------------------------- counts ----
 
 def mcq_topics(questions):
@@ -224,11 +258,7 @@ def main():
                       "written": [[w["id"], at[w["topic"]]] for w in written]})
     dump("search.json", {"mcq": [[q["id"], q["topic"], q["source"], q["q"] + " " + " ".join(q["options"])] for q in questions],
                          "written": [[w["id"], w["topic"], w["q"]] for w in written]})
-    jobs = {}
-    for q in questions:
-        for name in q["exams"]:
-            jobs.setdefault(name, []).append(q["id"])
-    dump("jobs.json", [{"name": n, "ids": ids} for n, ids in jobs.items()])
+    dump("jobs.json", build_jobs(questions, written))
     pool = {}
     for q in questions:
         if q["answer"] is not None and len(q["options"]) > 1:

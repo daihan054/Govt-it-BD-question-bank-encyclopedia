@@ -148,10 +148,11 @@ export interface SearchIndex {
   written: [id: string, topic: string, q: string][];
 }
 
-/* jobs.json */
+/* jobs.json: MCQ rows first (bank order of first appearance), then exams that only have written questions */
 export interface Job {
   name: string;
-  ids: string[]; /* bank order */
+  ids: string[]; /* MCQ ids, bank order */
+  w: string[];   /* written ids, written order */
 }
 
 /* images.json: decoded repo-relative path -> [width, height] */

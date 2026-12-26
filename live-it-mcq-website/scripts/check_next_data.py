@@ -5,7 +5,7 @@
 
 data_dir defaults to live-it-mcq-website/public/data; it is built into a temporary folder first when missing.
 Checks: every MCQ and written question (ids, fields, order), every explanation and answer, the index counts,
-notes / suggestions / viva / saved exams / jobs, and every /repo/ image: it has a size in images.json and the
+notes / suggestions / viva / saved exams / jobs (MCQ and written), and every /repo/ image: it has a size in images.json and the
 site build (build_next.py copy_images, which puts the images under <site>/repo/) copies it.
 An image that is referenced but missing from the repo is a content problem; it is listed as a warning,
 and fails the check only with --strict. --no-site skips the image copy check. Exits 1 on any failure.
@@ -44,7 +44,7 @@ def load(data, rel):
 
 
 def check(data):
-    from build_next_data import NAMES, GENERAL, SOURCES, REPO_REF, repo_image
+    from build_next_data import NAMES, GENERAL, SOURCES, REPO_REF, repo_image, job_key, job_name
     questions, written = bank.load(), bank.load_written()
     index, ids = load(data, "index.json"), load(data, "ids.json")
     if index is None or ids is None:
@@ -136,7 +136,24 @@ def check(data):
     for q in questions:
         for name in q["exams"]:
             jobs.setdefault(name, []).append(q["id"])
-    same("jobs.json", load(data, "jobs.json"), [{"name": n, "ids": v} for n, v in jobs.items()])
+    got_jobs = load(data, "jobs.json") or []
+    same("jobs.json MCQ rows", [{"name": r["name"], "ids": r["ids"]} for r in got_jobs if r["ids"]],
+         [{"name": n, "ids": v} for n, v in jobs.items()])
+    same("jobs.json names are unique", len({r["name"] for r in got_jobs}), len(got_jobs))
+    if any(not r["ids"] and not r["w"] for r in got_jobs):
+        fail("jobs.json has a row with no questions")
+    row_of = {job_key(n): n for n in reversed([r["name"] for r in got_jobs if r["ids"]])}
+    want_w = {}
+    for w in written:
+        for raw in w["exams"]:
+            name = job_name(raw)
+            if name:
+                name = name if name in jobs else row_of.setdefault(job_key(name), name)
+                want_w.setdefault(name, [])
+                if w["id"] not in want_w[name]:
+                    want_w[name].append(w["id"])
+    same("jobs.json written rows", {r["name"]: r["w"] for r in got_jobs if r["w"]}, want_w)
+    same("jobs.json written-only rows", [r["name"] for r in got_jobs if not r["ids"]], [n for n in want_w if n not in jobs])
     pool = {}
     for q in questions:
         if q["answer"] is not None and len(q["options"]) > 1:

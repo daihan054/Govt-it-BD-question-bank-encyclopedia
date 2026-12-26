@@ -22,7 +22,7 @@ python3 live-it-mcq-website/scripts/check_next_data.py     # compares it with ba
 | `written/<topic>.json` (`WrittenQuestion[]`) | the topic's written questions, no answer | per topic |
 | `answers/<topic>.json` (`TextById`) | `{id: model answer}` | when an answer is shown |
 | `search.json` (`SearchIndex`, ~660 KB gzip) | `[id, topic, source, q + ' ' + options]` per MCQ, `[id, topic, q]` per written question | search screen only |
-| `jobs.json` (`Job[]`) | every exam name with the ids of its MCQs (all sources, bank order) | job solutions screen |
+| `jobs.json` (`Job[]`) | every exam name with the ids of its MCQs (`ids`, all sources, bank order) and of its written questions (`w`, written order); MCQ exams first, then exams with only written questions. A written exam name loses a trailing source note (`habib collection N`, `debug it`) and joins an MCQ exam whose name differs only in case, spaces, punctuation or date separators | job solutions screen |
 | `exams.json` (`SavedExam[]`) | hand-reviewed saved exams (also inside `index.json`) | rarely needed |
 | `handnotes/<id>.json` (`Handnote`) | one hand note (`group` = its group id) | `hn/:group/:id` |
 | `suggestions/<id>.json` (`Suggestion`) | one job's suggestion pack: all its documents and images | `sg/:id` |

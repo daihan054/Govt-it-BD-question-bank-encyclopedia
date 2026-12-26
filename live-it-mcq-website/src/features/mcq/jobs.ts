@@ -3,8 +3,10 @@ import { useJobs } from '@/data/queries';
 import { examDateKey } from '@/lib/exam';
 import { useIdMaps, useSource, visibleIn } from './data';
 
-/* app.js examList(): every exam name with its visible MCQs, newest first */
-export function useJobList() {
+export type JobRow = { name: string; ids: string[]; w: string[] };
+
+/* app.js examList(): every exam name with its visible MCQs and its written questions, newest first */
+export function useJobList(): JobRow[] | null {
   const jobs = useJobs().data;
   const maps = useIdMaps();
   const src = useSource();
@@ -12,8 +14,8 @@ export function useJobList() {
     if (!jobs || !maps) return null;
     const vis = visibleIn(maps.mcq, src);
     return jobs
-      .map(j => ({ name: j.name, ids: j.ids.filter(id => vis(maps.mcq.get(id))) }))
-      .filter(j => j.ids.length)
+      .map(j => ({ name: j.name, ids: j.ids.filter(id => vis(maps.mcq.get(id))), w: (j.w ?? []).filter(id => maps.written.has(id)) }))
+      .filter(j => j.ids.length || j.w.length)
       .sort((a, b) => examDateKey(b.name).localeCompare(examDateKey(a.name)) || a.name.localeCompare(b.name));
   }, [jobs, maps, src]);
 }

@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
 import type { ScrollViewInstance } from 'react-native';
 import { View } from 'react-native';
 import { Button } from '@/components/Button';
@@ -21,7 +21,7 @@ import { AskedPill, Expl, QBox, QHead } from './ui';
 import { WMarkdown } from './WMarkdown';
 
 /* app.js writtenPractice(): one question at a time, attempt first, then the model answer and a self-grade. */
-export function WrittenPractice({ title, list }: { title: string; list: WrittenQuestion[] | undefined }) {
+export function WrittenPractice({ title, list, top }: { title: string; list: WrittenQuestion[] | undefined; top?: ReactNode }) {
   const [index, setIndex] = useState(0);
   const [finished, setFinished] = useState(false);
   const [busy, setBusy] = useState(false);
@@ -95,6 +95,7 @@ export function WrittenPractice({ title, list }: { title: string; list: WrittenQ
         <Muted testID="wpos">{i + 1} / {n}</Muted>
       </Row>
       <ProgressBar value={(i + 1) / n} className="my-2" />
+      {top}
       <QBox key={q.id}>
         <QHead>
           <Row className="shrink content-center">

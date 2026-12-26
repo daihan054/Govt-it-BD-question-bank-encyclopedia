@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import type { ScrollViewInstance } from 'react-native';
 import { Button } from '@/components/Button';
 import { Page } from '@/components/Page';
@@ -8,7 +8,7 @@ import { SkeletonCard } from '@/components/Skeleton';
 import { Star } from '@/components/Star';
 import { Heading, Muted, Txt } from '@/components/Txt';
 import { useAnswers, useIndex, useWrittenTopic } from '@/data/queries';
-import type { WrittenQuestion } from '@/data/types';
+import type { TextById, WrittenQuestion } from '@/data/types';
 import { tn } from '@/lib/bn';
 import { writtenDue, writtenNew, writtenRepeat, writtenWeak } from '@/lib/written';
 import { progressStore, useProgress } from '@/state/store';
@@ -66,37 +66,47 @@ export function WrittenNew() {
 }
 
 /* app.js writtenRead(): question and answer together, five per page */
-export function WrittenRead({ topic, sub, page: start }: { topic: string; sub?: string; page?: number }) {
+export function WrittenRead({ topic, sub, page }: { topic: string; sub?: string; page?: number }) {
   const list = useTopicList(topic, sub);
   const answers = useAnswers(list && list.length ? topic : undefined);
+  const ready = !!list && (!list.length || answers.isSuccess || answers.isError);
+  return <WrittenReadView title={`${tn(topic)} — ${subLabel(sub)} (পড়ার মোড)`} list={list} answers={ready ? answers.data ?? {} : undefined} page={page} />;
+}
+
+/* The read mode of any list of written questions; answers stays undefined until they have loaded. */
+export function WrittenReadView({ title, list, answers, page: start, top, topicPill }: {
+  title: string; list: WrittenQuestion[] | undefined; answers: TextById | undefined; page?: number; top?: ReactNode; topicPill?: boolean;
+}) {
   const marked = useProgress(s => s.bookmarks);
   const [page, setPage] = useState(Math.max(0, start || 0));
   const scroll = useRef<ScrollViewInstance>(null);
   useEffect(() => { scroll.current?.scrollTo({ y: 0, animated: false }); }, [page]);
-  const title = `${tn(topic)} — ${subLabel(sub)} (পড়ার মোড)`;
   const size = 5;
   const n = list?.length ?? 0;
   const pages = Math.max(1, Math.ceil(n / size));
   const part = list ? list.slice(page * size, page * size + size) : [];
-  const ready = !!list && (!list.length || answers.isSuccess || answers.isError);
+  const ready = !!list && !!answers;
   return (
     <Page scrollRef={scroll}>
       <Heading className="block">{title}</Heading>
       <Muted className="block">পড়ার মোড — প্রশ্ন ও উত্তর একসাথে। অনুশীলনের জন্য "প্র্যাকটিস" ব্যবহার করুন।</Muted>
+      {top}
       {ready ? part.map((q, k) => (
         <QBox key={q.id} testID="wread-q">
           <QHead>
             <Row className="shrink content-center">
               <Txt b>{page * size + k + 1}</Txt>
+              {topicPill && q.sub ? <Pill>{tn(q.topic)}</Pill> : null}
               <Pill>{q.sub || tn(q.topic)}</Pill>
               <AskedPill asked={q.asked} />
             </Row>
             <Star on={marked.includes(q.id)} onPress={() => progressStore.getState().toggleBookmark(q.id)} />
           </QHead>
           <WMarkdown text={q.q} />
-          <Expl top="-mt-0.5"><WMarkdown text={answers.data?.[q.id] ?? NO_ANSWER} variant="expl" /></Expl>
+          <Expl top="-mt-0.5"><WMarkdown text={answers[q.id] ?? NO_ANSWER} variant="expl" /></Expl>
         </QBox>
       )) : <><SkeletonCard options={0} /><SkeletonCard options={0} /></>}
+      {ready && !part.length && <Muted className="block">এখানে কোনো প্রশ্ন নেই।</Muted>}
       <Row between>
         <Button onPress={() => setPage(page - 1)} disabled={!page} testID="prev">← আগের</Button>
         <Txt testID="wpage">{page + 1} / {pages}</Txt>

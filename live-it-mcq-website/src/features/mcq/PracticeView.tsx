@@ -1,5 +1,5 @@
 import { useRouter } from 'expo-router';
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import type { ScrollViewInstance } from 'react-native';
 import { Button } from '@/components/Button';
 import { ScopeHistory } from '@/components/Card';
@@ -25,15 +25,17 @@ const SIZE = 20;
 type Shown = { chosen?: number; stat: Stat };
 
 /* app.js practice(title, list, page, scope): 20 questions a page, an option click shows the answer at once */
-export function PracticeView({ title, list, scope = null }: { title: string; list: Question[] | undefined; scope?: Scope | null }) {
+export function PracticeView({ title, list, scope = null, top }: {
+  title: string; list: Question[] | undefined; scope?: Scope | null; top?: ReactNode;
+}) {
   return (
     <ExplainProvider>
-      <PracticeBody title={title} list={list} scope={scope} />
+      <PracticeBody title={title} list={list} scope={scope} top={top} />
     </ExplainProvider>
   );
 }
 
-function PracticeBody({ title, list, scope }: { title: string; list: Question[] | undefined; scope: Scope | null }) {
+function PracticeBody({ title, list, scope, top }: { title: string; list: Question[] | undefined; scope: Scope | null; top?: ReactNode }) {
   const router = useRouter();
   const sizes = useImageSizes().data;
   const results = useProgress(s => s.results);
@@ -55,6 +57,7 @@ function PracticeBody({ title, list, scope }: { title: string; list: Question[] 
     return (
       <Page>
         <H1>{title}</H1>
+        {top}
         <SkeletonCard />
         <SkeletonCard />
       </Page>
@@ -98,6 +101,7 @@ function PracticeBody({ title, list, scope }: { title: string; list: Question[] 
     <Page scrollRef={scrollRef}>
       <H1>{title}</H1>
       <P>{list.length} টি প্রশ্ন · option-এ click করলেই উত্তর দেখাবে</P>
+      {top}
       <Row className="my-2.5">
         {list.some(gradable) && (
           <Button variant="primary" testID="asExam" onPress={() => startExam(practiceAsExam(title, list, scope), router)}>এগুলো দিয়ে পরীক্ষা দিন</Button>

@@ -3,7 +3,7 @@ import { useMemo, useRef } from 'react';
 import { loadAnswers } from '@/data/loaders';
 import { fetchAllWritten, fetchWrittenTopics, useIds } from '@/data/queries';
 import { writtenIdMap } from '@/data/select';
-import type { WrittenQuestion } from '@/data/types';
+import type { TextById, WrittenQuestion } from '@/data/types';
 import { writtenProgress, type WHistory } from '@/lib/written';
 import { useProgress } from '@/state/store';
 
@@ -50,6 +50,17 @@ export function useWrittenByIds(ids: string[] | undefined): WrittenQuestion[] | 
     const byId = new Map(data.map(q => [q.id, q]));
     return ids.map(id => byId.get(id)).filter((q): q is WrittenQuestion => !!q);
   }, [ids, data]);
+}
+
+/* The model answers of several topics in one map (the read mode of a list that spans topics). */
+export function useAnswersOf(topics: string[] | undefined) {
+  const key = topics ? [...new Set(topics)].sort() : [];
+  return useQuery({
+    queryKey: ['data', 'answers-of', ...key],
+    queryFn: async (): Promise<TextById> => Object.assign({}, ...(await Promise.all(key.map(loadAnswers)))),
+    enabled: !!topics,
+    ...STATIC,
+  });
 }
 
 export async function modelAnswer(q: { id: string; topic: string }): Promise<string> {

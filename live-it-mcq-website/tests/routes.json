@@ -353,6 +353,15 @@
    ]
   },
   {
+   "name": "job-written",
+   "group": "C",
+   "path": "job/BPSC%20Assistant%20Programmer%2008-12-2026",
+   "seed": [
+    "snapshot"
+   ],
+   "parity": false
+  },
+  {
    "name": "info",
    "group": "C",
    "path": "info",
