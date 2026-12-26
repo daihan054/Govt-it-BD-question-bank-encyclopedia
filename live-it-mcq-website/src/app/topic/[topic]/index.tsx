@@ -10,7 +10,7 @@ import { tn } from '@/lib/bn';
 import { coverNote } from '@/lib/exam';
 import { useSource } from '@/features/mcq/data';
 import { ALL_SEGMENT, subHref } from '@/features/mcq/routes';
-import { coverOf, subTick, topicDone, useCovered } from '@/features/mcq/ticks';
+import { coverOf, progressOf, subTick, topicDone, useCovered } from '@/features/mcq/ticks';
 import { H1, P } from '@/features/mcq/Blocks';
 
 export default function TopicScreen() {
@@ -29,9 +29,9 @@ export default function TopicScreen() {
         <P testID="topic-progress">{done}/{need.length} subtopic-এর সব প্রশ্ন পরীক্ষায় দেওয়া হয়েছে{done === need.length ? ' — পুরো chapter শেষ ✓' : ''}</P>
       )}
       <Grid className="mt-3">
-        <Tile href={`/topic/${topic}/${ALL_SEGMENT}`} title="সব প্রশ্ন" note={`${t ? mcqCount(t, src) : 0} টি${coverNote(coverOf(cov, topic, ''))}`} done={topicDone(t, src, cov)} testID="tile-all" />
+        <Tile href={`/topic/${topic}/${ALL_SEGMENT}`} title="সব প্রশ্ন" note={`${t ? mcqCount(t, src) : 0} টি${coverNote(coverOf(cov, topic, ''))}`} done={topicDone(t, src, cov)} progress={progressOf(cov, topic, '')} testID="tile-all" />
         {(t ? mcqSubCounts(t, src) : []).map(({ key, n }) => (
-          <Tile key={key} href={subHref(topic, key)} title={key} note={`${n} টি${coverNote(coverOf(cov, topic, key))}`} done={subTick(cov, topic, key)} />
+          <Tile key={key} href={subHref(topic, key)} title={key} note={`${n} টি${coverNote(coverOf(cov, topic, key))}`} done={subTick(cov, topic, key)} progress={progressOf(cov, topic, key)} />
         ))}
       </Grid>
     </Page>

@@ -27,7 +27,7 @@ Every repeated piece of markup in the old `app.js` / `app.css` has one component
 | `ListPage` (`ListPage.tsx`) | FlashList props + `renderItem`, `header?`, `footer?`, `empty?`, `wide?`, `listRef?` | `<main>` for long lists; each item is centred at the page width |
 | `Band` (`Band.tsx`) | `children` | `.band` |
 | `Grid` (`Grid.tsx`) | `min?` (px, default 220), `gap?` (px, default 12), `fit?` (auto-fit instead of auto-fill), `className?`, `testID?` | `.grid` (220/12), `.tiles` (110/10 fit), `.heat` (150/8); real CSS grid on web |
-| `Tile` (`Tile.tsx`) | `title`, `note?`, `href?` or `onPress?`, `done?` (green border + ✓ badge that pops in when it turns on), `doneLabel?`, `children?`, `testID?` | `.tile`, `.tile.done`, `withTick()` |
+| `Tile` (`Tile.tsx`) | `title`, `note?`, `href?` or `onPress?`, `done?` (green border + ✓ badge that pops in when it turns on), `doneLabel?`, `progress?` (0..1: an orange "● N%" badge while not done), `progressLabel?`, `children?`, `testID?` | `.tile`, `.tile.done`, `withTick()` |
 | `DoneBadge` | `animate?` | `.tile.done::after` |
 | `Card` (`Card.tsx`) | `className?`, `View` props | `.card` |
 | `ScopeHistory` | `cover` (`{total, done, left}` or null while loading), `count`, `onLeft?`, `onDelete`, `label?` | `.card.scopehist` from `scopeHistory()`: answered/total meter, "বাকি N টি দিয়ে পরীক্ষা দিন" (`leftExam`), exam count and delete (`delScope`); nothing when no exam and nothing answered |

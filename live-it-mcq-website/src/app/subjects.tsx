@@ -7,7 +7,7 @@ import { useIndex } from '@/data/queries';
 import { findMcqTopic, mcqTopicCounts, type Count } from '@/data/select';
 import { GENERAL, tn } from '@/lib/bn';
 import { useSource } from '@/features/mcq/data';
-import { topicDone, useCovered } from '@/features/mcq/ticks';
+import { progressOf, topicDone, useCovered } from '@/features/mcq/ticks';
 
 export default function Subjects() {
   const index = useIndex().data;
@@ -21,7 +21,7 @@ export default function Subjects() {
       <Grid>
         {rows.map(({ key, n }) => (
           <Tile key={key} href={`/topic/${key}`} title={tn(key)} note={`${n} টি প্রশ্ন`}
-            done={topicDone(findMcqTopic(index, key), src, cov)} />
+            done={topicDone(findMcqTopic(index, key), src, cov)} progress={progressOf(cov, key, '')} />
         ))}
       </Grid>
     </>
