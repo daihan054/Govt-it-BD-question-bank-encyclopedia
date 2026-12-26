@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fill YT_IDS in app.js from the course's YouTube playlist.
+"""Fill YT_IDS in app.js and src/features/course/lessons.ts from the course's YouTube playlist.
 
     python3 live-it-mcq-website/scripts/youtube_ids.py <playlist link or id>
 
@@ -10,7 +10,11 @@ playing from Google Drive. Classes already in YT_IDS stay unless the playlist ha
 import json, re, sys, urllib.parse, urllib.request
 from pathlib import Path
 
-APP = Path(__file__).resolve().parent.parent / "app.js"
+HERE = Path(__file__).resolve().parent.parent
+APP = HERE / "app.js"
+NEXT = HERE / "src" / "features" / "course" / "lessons.ts"
+APP_IDS = r"const YT_IDS = (\{[^}]*\});"
+NEXT_IDS = r"export const YT_IDS: Record<number, string> = (\{[^}]*\});"
 UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 Chrome/131 Safari/537.36",
       "Accept-Language": "en"}
 
@@ -69,14 +73,26 @@ def embeddable(video_id):
         return False
 
 
+def write_ids(path, pattern, ids):
+    text = path.read_text(encoding="utf-8")
+    m = re.search(pattern, text)
+    if not m:
+        sys.exit(f"YT_IDS not found in {path}")
+    new = "{ " + ", ".join(f"{k}: '{ids[k]}'" for k in sorted(ids)) + " }" if ids else "{}"
+    path.write_text(text[:m.start(1)] + new + text[m.end(1):], encoding="utf-8")
+
+
 def main():
+    if len(sys.argv) == 2 and sys.argv[1] in ("-h", "--help"):
+        print(__doc__)
+        return
     if len(sys.argv) != 2:
         sys.exit(__doc__)
     arg = sys.argv[1]
     list_id = urllib.parse.parse_qs(urllib.parse.urlparse(arg).query).get("list", [arg])[0]
     videos, hidden = playlist(list_id)
     text = APP.read_text(encoding="utf-8")
-    m = re.search(r"const YT_IDS = (\{[^}]*\});", text)
+    m = re.search(APP_IDS, text)
     ids = {int(k): v for k, v in re.findall(r"(\d+):\s*'([^']+)'", m.group(1))}
     lessons = {int(v): t for v, t in re.findall(r'\{ v: (\d+), video: "([^"]*)"', text)}
     for vid, title in videos:
@@ -90,8 +106,8 @@ def main():
             continue
         ids[n] = vid
         print(f"class {n:>2}: {lessons[n]:<35} <- {title} [{vid}]")
-    new = "{ " + ", ".join(f"{k}: '{ids[k]}'" for k in sorted(ids)) + " }" if ids else "{}"
-    APP.write_text(text[:m.start(1)] + new + text[m.end(1):], encoding="utf-8")
+    write_ids(APP, APP_IDS, ids)
+    write_ids(NEXT, NEXT_IDS, ids)
     print(f"{len(ids)} of {len(lessons)} classes now play from YouTube." + (f" The playlist says: {hidden}." if hidden else ""))
 
 
