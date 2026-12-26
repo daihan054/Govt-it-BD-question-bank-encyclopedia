@@ -68,10 +68,21 @@ test('awards and profile numbers', () => {
   assert.ok(h.done.has('daily-x'));
 });
 
-test('compass keeps the app.js quirk: accuracy is NaN once anything was answered', () => {
-  const m = topicMastery(BANK, BY_ID, progress(state.results, state.practice));
+test('compass accuracy is the share of correct answers over the topics (app.js showed NaN%)', () => {
+  const hist = progress(state.results, state.practice);
+  const m = topicMastery(BANK, BY_ID, hist);
   const c = compassStats(m, 0);
-  assert.ok(Number.isNaN(c.acc));
+  const counted = new Set(m.map(t => t.topic));
+  let seen = 0, correct = 0;
+  for (const [id, v] of hist) {
+    const q = BY_ID.get(id);
+    if (!q || !counted.has(q.topic)) continue;
+    seen += v.seen;
+    correct += Math.max(0, v.seen - v.wrong);
+  }
+  assert.ok(seen > 0);
+  assert.equal(c.acc, Math.round((correct / seen) * 100));
+  assert.ok(!Number.isNaN(c.acc));
   assert.equal(compassStats(topicMastery(BANK, BY_ID, new Map()), 0).acc, 0);
   assert.ok(c.weak.length <= 5);
   assert.equal(c.it.length + c.general.length, m.length);
