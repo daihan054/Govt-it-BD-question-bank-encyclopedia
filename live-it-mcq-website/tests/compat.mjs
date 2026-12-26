@@ -1,5 +1,5 @@
 import {
-  LS_KEY, RUNNING_KEY, SNAPSHOT, WRUNNING_KEY, launch, newPage, openNew, openOld, readKey, readState, reporter, seedValues,
+  HAS_LEGACY, LS_KEY, RUNNING_KEY, SNAPSHOT, WRUNNING_KEY, launch, newPage, openNew, openOld, readKey, readState, reporter, seedValues,
   short, shutdown, wait,
 } from './harness.mjs';
 
@@ -24,6 +24,7 @@ async function loadsUnchanged(browser, seedName) {
   R.check(`new site: no page errors with the ${seedName} fixture`, !p.errors.length, short(p.errors.join(' | '), 300));
   await p.close();
 
+  if (!HAS_LEGACY) return;
   p = await newPage(browser, { seed: [seedName] });
   for (const path of ['', 'results', 'profile']) await openOld(p, path);
   await wait(1000);
@@ -47,28 +48,31 @@ try {
   await loadsUnchanged(browser, 'snapshot');
   await loadsUnchanged(browser, 'snapshot-nodelete');
 
-  let p = await newPage(browser, { seed: ['snapshot'] });
-  const before = await oldHistory(p);
-  R.check('old site shows the snapshot history', before.mcq === snap.results.length && before.written === snap.writtenResults.length,
-    JSON.stringify(before));
-  for (const path of SCREENS) await openNew(p, path);
-  await wait(2000);
-  const after = await oldHistory(p);
-  R.check('old site history count is unchanged after the new site ran', JSON.stringify(after) === JSON.stringify(before),
-    `${JSON.stringify(before)} -> ${JSON.stringify(after)}`);
-  R.check('old site: no page errors after the new site ran', !p.errors.length, short(p.errors.join(' | '), 300));
-  await p.close();
+  let p;
+  if (HAS_LEGACY) {
+    p = await newPage(browser, { seed: ['snapshot'] });
+    const before = await oldHistory(p);
+    R.check('old site shows the snapshot history', before.mcq === snap.results.length && before.written === snap.writtenResults.length,
+      JSON.stringify(before));
+    for (const path of SCREENS) await openNew(p, path);
+    await wait(2000);
+    const after = await oldHistory(p);
+    R.check('old site history count is unchanged after the new site ran', JSON.stringify(after) === JSON.stringify(before),
+      `${JSON.stringify(before)} -> ${JSON.stringify(after)}`);
+    R.check('old site: no page errors after the new site ran', !p.errors.length, short(p.errors.join(' | '), 300));
+    await p.close();
 
-  p = await newPage(browser, { seed: ['snapshot'] });
-  await openOld(p, '');
-  await p.evaluate(() => window.LIVEMCQ.merge({ bookmarks: ['eb83b9b6691f'], course: { 7: { done: true, at: '2026-12-01T00:00:00.000Z' } } }));
-  const written = await readState(p);
-  for (const path of SCREENS) await openNew(p, path);
-  await wait(2000);
-  const kept = await readState(p);
-  R.check('a save by the old site survives the new site loading', kept === written && JSON.parse(kept).bookmarks.includes('eb83b9b6691f'),
-    kept === written ? '' : short(JSON.stringify(fingerprint(kept)), 300));
-  await p.close();
+    p = await newPage(browser, { seed: ['snapshot'] });
+    await openOld(p, '');
+    await p.evaluate(() => window.LIVEMCQ.merge({ bookmarks: ['eb83b9b6691f'], course: { 7: { done: true, at: '2026-12-01T00:00:00.000Z' } } }));
+    const written = await readState(p);
+    for (const path of SCREENS) await openNew(p, path);
+    await wait(2000);
+    const kept = await readState(p);
+    R.check('a save by the old site survives the new site loading', kept === written && JSON.parse(kept).bookmarks.includes('eb83b9b6691f'),
+      kept === written ? '' : short(JSON.stringify(fingerprint(kept)), 300));
+    await p.close();
+  } else R.info('old app checks skipped (set LEGACY_DIR to a scripts/build_site.py build to run them)');
 
   p = await newPage(browser, { seed: ['snapshot', 'running', 'wrunning'] });
   await openNew(p, '');

@@ -6,9 +6,9 @@
 data_dir defaults to live-it-mcq-website/public/data; it is built into a temporary folder first when missing.
 Checks: every MCQ and written question (ids, fields, order), every explanation and answer, the index counts,
 notes / suggestions / viva / saved exams / jobs, and every /repo/ image: it has a size in images.json and the
-old site build (build_site.py, which serves the images to the new app) copies it.
+site build (build_next.py copy_images, which puts the images under <site>/repo/) copies it.
 An image that is referenced but missing from the repo is a content problem; it is listed as a warning,
-and fails the check only with --strict. --no-site skips the old site build. Exits 1 on any failure.
+and fails the check only with --strict. --no-site skips the image copy check. Exits 1 on any failure.
 """
 import json, re, subprocess, sys, tempfile
 from pathlib import Path
@@ -187,13 +187,13 @@ def check(data):
     if set(sizes) - wanted:
         fail("images.json has %d paths nothing references" % len(set(sizes) - wanted))
     if not NO_SITE:
+        from build_next import copy_images
         with tempfile.TemporaryDirectory() as tmp:
             site = Path(tmp) / "site"
-            subprocess.run([sys.executable, str(HERE / "scripts" / "build_site.py"), str(site)], check=True,
-                           stdout=subprocess.DEVNULL)
+            copy_images(data, site)
             lost = sorted(rel for rel in wanted if not (site / "repo" / rel).is_file())
             for rel in lost:
-                fail("old site build does not copy %s" % rel)
+                fail("the site build does not copy %s" % rel)
     return len(questions), len(written), len(wanted)
 
 

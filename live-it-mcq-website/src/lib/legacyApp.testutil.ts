@@ -2,7 +2,7 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
-const CANDIDATES = ['../../app.js', '../../legacy/app.js'].map(p => fileURLToPath(new URL(p, import.meta.url)));
+const CANDIDATES = ['../../legacy/app.js'].map(p => fileURLToPath(new URL(p, import.meta.url)));
 
 let lines: string[] | null = null;
 const source = (): string[] => {

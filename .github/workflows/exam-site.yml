@@ -24,22 +24,20 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Build the site
-        run: python live-it-mcq-website/scripts/build_site.py _site
       - uses: actions/setup-node@v4
         with:
           node-version: "24"
           cache: npm
           cache-dependency-path: live-it-mcq-website/package-lock.json
-      - name: Install the new site's packages
+      - name: Install the site's packages
         run: npm ci
         working-directory: live-it-mcq-website
-      - name: Test the new site's logic
+      - name: Test the site's logic
         run: npm test
         working-directory: live-it-mcq-website
-      - name: Build the new site into /next/
+      - name: Build the site
         run: python live-it-mcq-website/scripts/build_next.py _site
-      - name: Check the new site's data against the bank
+      - name: Check the site's data against the bank
         run: python live-it-mcq-website/scripts/check_next_data.py live-it-mcq-website/public/data --no-site
       - name: Serve the built site like GitHub Pages
         run: |
@@ -50,7 +48,7 @@ jobs:
           done
           cat "$RUNNER_TEMP/test-server.log"
           exit 1
-      - name: Acceptance tests (old site, /next/ shell, shared progress, speed budget)
+      - name: Acceptance tests (shell, old links, saved progress, speed budget)
         working-directory: live-it-mcq-website
         env:
           SITE_DIR: ${{ github.workspace }}/_site

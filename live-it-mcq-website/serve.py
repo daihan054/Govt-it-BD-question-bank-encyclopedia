@@ -1,5 +1,10 @@
 #!/usr/bin/env python3
-"""Local Live MCQ style app.  Run:  python serve.py [port]   (Python 3, nothing to install)
+"""Local Live MCQ style app.  Run:  python serve.py [port] [--legacy]   (Python 3, nothing to install)
+
+The app is the one GitHub Pages serves, built into dist/ with `python3 scripts/build_next.py dist` (needs Node;
+run it again after new questions are added). It opens at http://localhost:<port>/Govt-it-BD-question-bank-encyclopedia/
+and keeps progress in tracker/ through the /api/ endpoints below. Without dist/ (or with --legacy) the old app in
+legacy/ is served at http://localhost:<port>/ instead; it reads the questions from the Markdown at start-up.
 
   GET  /api/bank             MCQ questions, read from the repo's Markdown at start-up
   GET  /api/written          written questions without their answers
@@ -18,7 +23,7 @@
   POST /api/course           video course progress  -> tracker/course.json
   POST /api/delete-results   delete saved exams     -> removes them from tracker/results/ and written-results/,
                                                        and lists them in tracker/deleted.json
-  GET  /repo/<path>          question images
+  GET  /repo/<path>          question images (the app: <base>/repo/<path>)
 """
 import json, re, sys, threading, webbrowser
 from datetime import datetime
@@ -30,6 +35,9 @@ import bank
 import notes
 
 ROOT = Path(__file__).resolve().parent
+LEGACY, DIST = ROOT / "legacy", ROOT / "dist"
+APP_BASE = json.loads((ROOT / "app.json").read_text(encoding="utf-8"))["expo"]["experiments"]["baseUrl"].rstrip("/")
+USE_DIST = (DIST / "index.html").is_file() and "--legacy" not in sys.argv
 TRACK = ROOT / "tracker"
 RESULTS, PRACTICE = TRACK / "results", TRACK / "practice"
 WRITTEN, WRITTEN_RESULTS = TRACK / "written", TRACK / "written-results"
@@ -108,7 +116,7 @@ def state():
 
 class Handler(SimpleHTTPRequestHandler):
     def __init__(self, *a, **k):
-        super().__init__(*a, directory=str(ROOT), **k)
+        super().__init__(*a, directory=str(LEGACY), **k)
 
     def end_headers(self):
         self.send_header("Cache-Control", "no-store")
@@ -148,16 +156,42 @@ class Handler(SimpleHTTPRequestHandler):
             return self.send_bytes(SUGGESTIONS, "application/json; charset=utf-8")
         if path == "/api/viva":
             return self.send_bytes(VIVA, "application/json; charset=utf-8")
+        if USE_DIST and path.startswith(APP_BASE + "/repo/"):
+            path = path[len(APP_BASE):]
         if path.startswith("/repo/"):
-            target = (bank.REPO / path[6:]).resolve()
-            if bank.REPO not in target.parents or target.suffix.lower() not in IMAGES or not target.is_file():
-                return self.send_error(404)
-            return self.send_bytes(target.read_bytes(), self.guess_type(str(target)))
+            return self.send_file(bank.REPO, path[6:], IMAGES)
+        if USE_DIST:
+            return self.app(path)
         name = path.lstrip("/") or "index.html"
+        if name == "info-panel.md":
+            return self.send_file(ROOT, name)
         if name in PUBLIC or (name.startswith("vendor/") and ".." not in name):
             self.path = "/" + name
             return super().do_GET()
         self.send_error(404)
+
+    def send_file(self, root, rel, kinds=None):
+        target = (root / rel).resolve()
+        if root not in target.parents or (kinds and target.suffix.lower() not in kinds) or not target.is_file():
+            return self.send_error(404)
+        return self.send_bytes(target.read_bytes(), self.guess_type(str(target)))
+
+    def app(self, path):
+        """The built app: its files, and its index.html for every other path under the base (its routes)."""
+        if path in ("/", APP_BASE):
+            self.send_response(302)
+            self.send_header("Location", APP_BASE + "/")
+            self.end_headers()
+            return None
+        if not path.startswith(APP_BASE + "/"):
+            return self.send_error(404)
+        rel = path[len(APP_BASE) + 1:]
+        target = (DIST / rel).resolve()
+        if rel and DIST in target.parents and target.is_file():
+            return self.send_file(DIST, rel)
+        if rel.split("/", 1)[0] in ("data", "_expo", "assets", "repo"):
+            return self.send_error(404)
+        return self.send_file(DIST, "index.html")
 
     def do_HEAD(self):
         self.send_error(405)
@@ -231,7 +265,7 @@ def main():
             continue
     else:
         sys.exit("No free port between %d and %d." % (port, port + 9))
-    url = "http://localhost:%d" % server.server_address[1]
+    url = "http://localhost:%d%s" % (server.server_address[1], APP_BASE + "/" if USE_DIST else "")
     print("%d MCQ and %d written questions loaded. Open %s   (Ctrl+C to stop)" % (len(questions), len(written), url))
     if "--no-browser" not in sys.argv:
         threading.Timer(0.8, lambda: webbrowser.open(url)).start()

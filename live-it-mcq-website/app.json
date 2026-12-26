@@ -11,7 +11,7 @@
       "favicon": "./public/favicon.png"
     },
     "experiments": {
-      "baseUrl": "/Govt-it-BD-question-bank-encyclopedia/next",
+      "baseUrl": "/Govt-it-BD-question-bank-encyclopedia",
       "typedRoutes": false
     },
     "plugins": [

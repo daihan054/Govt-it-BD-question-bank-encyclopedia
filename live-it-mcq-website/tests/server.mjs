@@ -5,6 +5,7 @@ import { gzipSync } from 'node:zlib';
 import { fileURLToPath } from 'node:url';
 
 export const BASE_PATH = '/Govt-it-BD-question-bank-encyclopedia';
+export const LEGACY_PREFIX = '/__legacy';
 export const REPO = resolve(fileURLToPath(new URL('../..', import.meta.url)));
 
 const TYPES = {
@@ -26,12 +27,19 @@ export function siteDir() {
   return resolve(arg('site') || process.env.SITE_DIR || join(REPO, '_site'));
 }
 
+/* a build of the old app (scripts/build_site.py), served at BASE_PATH + LEGACY_PREFIX for the old-vs-new checks */
+export function legacyDir() {
+  const dir = arg('legacy') || process.env.LEGACY_DIR;
+  return dir ? resolve(dir) : null;
+}
+
 export function port() {
   return Number(arg('port') || process.env.PORT || 8775);
 }
 
-export function startServer({ site = siteDir(), port: p = port(), host = '127.0.0.1' } = {}) {
+export function startServer({ site = siteDir(), legacy = legacyDir(), port: p = port(), host = '127.0.0.1' } = {}) {
   if (!existsSync(join(site, 'index.html'))) throw new Error(`no built site at ${site} (set SITE_DIR)`);
+  if (legacy && !existsSync(join(legacy, 'index.html'))) throw new Error(`no legacy build at ${legacy} (LEGACY_DIR)`);
   const cache = new Map();
 
   const file = path => {
@@ -72,9 +80,14 @@ export function startServer({ site = siteDir(), port: p = port(), host = '127.0.
       res.writeHead(404, { 'Content-Type': 'text/plain' });
       return res.end('404: outside the site');
     }
-    const rel = normalize(pathname.slice(BASE_PATH.length));
-    const abs = join(site, rel);
-    if (abs !== site && !abs.startsWith(site + sep)) return notFound(req, res);
+    let root = site, sub = pathname.slice(BASE_PATH.length);
+    if (legacy && (sub === LEGACY_PREFIX || sub.startsWith(LEGACY_PREFIX + '/'))) {
+      root = legacy;
+      sub = sub.slice(LEGACY_PREFIX.length) || '/';
+    }
+    const rel = normalize(sub);
+    const abs = join(root, rel);
+    if (abs !== root && !abs.startsWith(root + sep)) return notFound(req, res);
     let isDir = false;
     try { isDir = statSync(abs).isDirectory(); } catch { /* missing */ }
     if (isDir && !pathname.endsWith('/')) {
@@ -94,7 +107,9 @@ export function startServer({ site = siteDir(), port: p = port(), host = '127.0.
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const site = siteDir();
-  startServer({ site }).then(() => {
+  const legacy = legacyDir();
+  startServer({ site, legacy }).then(() => {
     console.log(`serving ${site} at http://127.0.0.1:${port()}${BASE_PATH}/`);
+    if (legacy) console.log(`serving the legacy app ${legacy} at http://127.0.0.1:${port()}${BASE_PATH}${LEGACY_PREFIX}/`);
   }, e => { console.error(e.message); process.exit(1); });
 }

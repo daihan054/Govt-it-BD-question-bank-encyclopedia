@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
-"""Build the online (GitHub Pages) copy of the EXAM site.
+"""Build the old (legacy/) app as a static site. It is no longer published: the site is the Expo app that
+scripts/build_next.py builds. This build is kept for one release, to compare the two apps in tests
+(tests/README.md, LEGACY_DIR).
 
-    python live-it-mcq-website/scripts/build_site.py [out_dir]      (default: _site)
+    python live-it-mcq-website/scripts/build_site.py <out_dir>
 
 There is no server online, so everything serve.py answers at run time is written out as files here:
   data/bank.json            MCQ questions, no explanations  (was GET /api/bank)
@@ -20,10 +22,13 @@ from pathlib import Path
 from urllib.parse import unquote
 
 HERE = Path(__file__).resolve().parent.parent          # live-it-mcq-website/
+LEGACY = HERE / "legacy"
 sys.path.insert(0, str(HERE))
 import bank, notes, serve  # noqa: E402
 
-OUT = Path(sys.argv[1] if len(sys.argv) > 1 else "_site").resolve()
+if len(sys.argv) < 2:
+    sys.exit("usage: build_site.py <out_dir>  (the legacy app; the site itself is built by build_next.py)")
+OUT = Path(sys.argv[1]).resolve()
 FILES = ["app.js", "app.css", "cloud.js", "firebase-config.js", "info-panel.md"]
 
 
@@ -77,10 +82,11 @@ def main():
             images += 1
 
     for name in FILES:
-        if (HERE / name).is_file():
-            shutil.copy2(HERE / name, OUT / name)
-    shutil.copytree(HERE / "vendor", OUT / "vendor")
-    html = (HERE / "index.html").read_text(encoding="utf-8")
+        src = LEGACY / name if (LEGACY / name).is_file() else HERE / name
+        if src.is_file():
+            shutil.copy2(src, OUT / name)
+    shutil.copytree(LEGACY / "vendor", OUT / "vendor")
+    html = (LEGACY / "index.html").read_text(encoding="utf-8")
     html = html.replace('<script src="app.js"></script>',
                         '<script>window.STATIC_SITE = true;</script>\n'
                         '<script src="firebase-config.js"></script>\n'

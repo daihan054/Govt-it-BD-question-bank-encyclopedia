@@ -1,6 +1,6 @@
 # Shared UI components
 
-Every repeated piece of markup in the old `app.js` / `app.css` has one component here. Build screens only from these, so the new site keeps the old look. A live gallery of every component and state is at `/next/dev/components` (source: `src/app/dev/components.tsx`); a FlashList demo with 600 question cards is at `/next/dev/list`.
+Every repeated piece of markup in the old `app.js` / `app.css` has one component here. Build screens only from these, so the new site keeps the old look. A live gallery of every component and state is at `/dev/components` (source: `src/app/dev/components.tsx`); a FlashList demo with 600 question cards is at `/dev/list`.
 
 ## Rules for screen authors
 

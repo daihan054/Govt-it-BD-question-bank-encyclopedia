@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fill YT_IDS in app.js and src/features/course/lessons.ts from the course's YouTube playlist.
+"""Fill YT_IDS in src/features/course/lessons.ts and legacy/app.js (kept equal for the parity tests) from the course's YouTube playlist.
 
     python3 live-it-mcq-website/scripts/youtube_ids.py <playlist link or id>
 
@@ -11,7 +11,7 @@ import json, re, sys, urllib.parse, urllib.request
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent.parent
-APP = HERE / "app.js"
+APP = HERE / "legacy" / "app.js"
 NEXT = HERE / "src" / "features" / "course" / "lessons.ts"
 APP_IDS = r"const YT_IDS = (\{[^}]*\});"
 NEXT_IDS = r"export const YT_IDS: Record<number, string> = (\{[^}]*\});"

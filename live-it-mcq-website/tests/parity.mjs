@@ -1,7 +1,7 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import {
-  APP, NEXT, NOT_FOUND_TEXT, NO_MOTION_CSS, launch, newPage, openNew, openOld, option, selectRoutes, shutdown, wait,
+  APP, APP_URL, HAS_LEGACY, NOT_FOUND_TEXT, NO_MOTION_CSS, launch, newPage, openNew, openOld, option, selectRoutes, shutdown, wait,
 } from './harness.mjs';
 
 const OUT = resolve(option('out') || process.env.PARITY_OUT || join(APP, 'tests', 'out', 'parity'));
@@ -59,9 +59,14 @@ ${['old', 'new', 'diff'].map(k => `<td><a href="${esc(r[k])}"><img src="${esc(r[
   return `<!doctype html><html><head><meta charset="utf-8"><title>Visual parity: old vs new</title><style>
 body{font:14px system-ui,sans-serif;margin:16px}table{border-collapse:collapse}td,th{border:1px solid #ccc;padding:4px;vertical-align:top}
 img{width:220px}.hi{background:#fde2e2}.np{background:#eee;color:#777}</style></head><body>
-<h1>Visual parity: old (#/route) vs new (/next/route)</h1><p>${new Date().toISOString()} · pixel threshold ${THRESHOLD} · red = different</p>
+<h1>Visual parity: old app (#/route) vs site (/route)</h1><p>${new Date().toISOString()} · pixel threshold ${THRESHOLD} · red = different</p>
 <table><tr><th>Group</th><th>Route</th><th>Width</th><th>Theme</th><th>Diff</th><th>Old</th><th>New</th><th>Diff</th></tr>
 ${body}</table></body></html>`;
+}
+
+if (!HAS_LEGACY) {
+  console.error('parity needs the old app: build it with python3 scripts/build_site.py <dir> and set LEGACY_DIR=<dir>');
+  process.exit(1);
 }
 
 const browser = await launch();
@@ -104,7 +109,7 @@ try {
   console.error('PARITY CRASHED', e);
   crashed = true;
 } finally {
-  writeFileSync(join(OUT, 'report.json'), JSON.stringify({ at: new Date().toISOString(), threshold: THRESHOLD, next: NEXT, rows }, null, 1));
+  writeFileSync(join(OUT, 'report.json'), JSON.stringify({ at: new Date().toISOString(), threshold: THRESHOLD, app: APP_URL, rows }, null, 1));
   writeFileSync(join(OUT, 'report.html'), html(rows));
   const ported = rows.filter(r => !r.notPorted);
   console.log(`\nparity: ${rows.length} pairs, ${ported.length} on ported routes` +

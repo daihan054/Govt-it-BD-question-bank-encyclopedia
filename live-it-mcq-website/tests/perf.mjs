@@ -3,7 +3,7 @@ import { join } from 'node:path';
 import { gzipSync } from 'node:zlib';
 import { BASE_PATH, siteDir } from './server.mjs';
 import {
-  BASE, NEXT, NOT_FOUND_TEXT, launch, newPage, option, reporter, settle, short, shutdown, wait,
+  APP_URL, HAS_LEGACY, NOT_FOUND_TEXT, OLD, launch, newPage, option, reporter, settle, short, shutdown, wait,
 } from './harness.mjs';
 
 const JS_BUDGET = 400 * 1024;
@@ -19,8 +19,8 @@ const kb = n => (n / 1024).toFixed(1) + ' KB';
 
 function firstBundle() {
   const site = siteDir();
-  const html = readFileSync(join(site, 'next', 'index.html'), 'utf8');
-  const local = src => join(site, decodeURIComponent(new URL(src, 'http://x' + BASE_PATH + '/next/').pathname).slice(BASE_PATH.length));
+  const html = readFileSync(join(site, 'index.html'), 'utf8');
+  const local = src => join(site, decodeURIComponent(new URL(src, 'http://x' + BASE_PATH + '/').pathname).slice(BASE_PATH.length));
   const size = src => {
     const f = local(src);
     if (!existsSync(f)) return { src, raw: 0, gz: 0, missing: true };
@@ -82,7 +82,7 @@ async function layoutShift(browser, path) {
       }).observe({ type: 'layout-shift', buffered: true });
     } catch { /* unsupported */ }
   });
-  await p.goto(NEXT + '/' + path, { waitUntil: 'domcontentloaded', timeout: 60000 });
+  await p.goto(APP_URL + '/' + path, { waitUntil: 'domcontentloaded', timeout: 60000 });
   await settle(p, { idle: 800, timeout: 60000 });
   await wait(500);
   const text = await p.evaluate(() => document.body.innerText);
@@ -122,29 +122,30 @@ try {
   const jsGz = scripts.reduce((s, f) => s + f.gz, 0);
   for (const f of scripts) R.info(`script ${f.src.split('/').pop()}: ${kb(f.raw)} raw, ${kb(f.gz)} gzip${f.missing ? ' (MISSING)' : ''}`);
   R.info(`css: ${kb(styles.reduce((s, f) => s + f.gz, 0))} gzip in ${styles.length} files`);
-  R.check(`first-bundle JS of /next/ is under ${kb(JS_BUDGET)} gzip`, scripts.length > 0 && !scripts.some(f => f.missing) && jsGz <= JS_BUDGET,
+  R.check(`first-bundle JS of the site is under ${kb(JS_BUDGET)} gzip`, scripts.length > 0 && !scripts.some(f => f.missing) && jsGz <= JS_BUDGET,
     `${kb(jsGz)} in ${scripts.length} scripts`);
 
   for (const net of Object.keys(NETWORKS)) {
-    const n = await firstRender(browser, NEXT + '/', net, true);
+    const n = await firstRender(browser, APP_URL + '/', net, true);
     const line = `home first render ${n.shown ?? 'never'} ms, FCP ${n.fcp} ms; JS before it ${kb(n.jsFirst)} in ${n.jsFirstFiles} files, `
       + `${kb(n.jsAll)} in ${n.jsAllFiles} files after the idle preloads`;
-    if (n.shown != null && n.shown <= FIRST_RENDER_BUDGET) R.info(`OK    new site, ${net}, CPU 4x: ${line} (budget ${FIRST_RENDER_BUDGET} ms)`);
-    else R.warn(`new site, ${net}, CPU 4x: over the ${FIRST_RENDER_BUDGET} ms budget`, line);
+    if (n.shown != null && n.shown <= FIRST_RENDER_BUDGET) R.info(`OK    site, ${net}, CPU 4x: ${line} (budget ${FIRST_RENDER_BUDGET} ms)`);
+    else R.warn(`site, ${net}, CPU 4x: over the ${FIRST_RENDER_BUDGET} ms budget`, line);
     if (n.errors.length) R.warn('page errors during the timed load', short(n.errors.join(' | '), 300));
-    const o = await firstRender(browser, BASE + '/', net, false);
-    R.info(`old site, ${net}, CPU 4x: home first render ${o.shown ?? 'never'} ms, FCP ${o.fcp} ms (for comparison)`);
+    if (!HAS_LEGACY) continue;
+    const o = await firstRender(browser, OLD + '/', net, false);
+    R.info(`old app, ${net}, CPU 4x: home first render ${o.shown ?? 'never'} ms, FCP ${o.fcp} ms (for comparison)`);
   }
 
   let measured = 0;
   for (const path of IMAGE_PAGES) {
     const c = await layoutShift(browser, path);
-    if (!c) { R.info(`CLS /next/${path}: not ported yet, skipped`); continue; }
-    if (!c.images) { R.info(`CLS /next/${path}: no images on the page, skipped`); continue; }
+    if (!c) { R.info(`CLS /${path}: not ported yet, skipped`); continue; }
+    if (!c.images) { R.info(`CLS /${path}: no images on the page, skipped`); continue; }
     measured++;
     const line = `${c.images} images, CLS from images ${c.imgCls.toFixed(4)}, total CLS ${c.cls.toFixed(4)} (${c.shifts} shifts)`;
-    if (c.imgCls <= CLS_LIMIT) R.info(`OK    CLS /next/${path}: ${line}`);
-    else R.warn(`CLS /next/${path}: images shift the layout`, line);
+    if (c.imgCls <= CLS_LIMIT) R.info(`OK    CLS /${path}: ${line}`);
+    else R.warn(`CLS /${path}: images shift the layout`, line);
   }
   if (!measured) R.warn('no page with images could be measured for layout shift');
 } catch (e) {

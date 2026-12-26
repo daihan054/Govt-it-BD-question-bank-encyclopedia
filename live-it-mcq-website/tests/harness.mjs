@@ -2,7 +2,7 @@ import { createRequire } from 'node:module';
 import { execFileSync } from 'node:child_process';
 import { existsSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { BASE_PATH, port, siteDir, startServer } from './server.mjs';
+import { BASE_PATH, LEGACY_PREFIX, legacyDir, port, siteDir, startServer } from './server.mjs';
 
 const require = createRequire(import.meta.url);
 const puppeteer = require('puppeteer-core');
@@ -12,7 +12,9 @@ export const APP = fileURLToPath(new URL('..', import.meta.url));
 const HOST = 'livemcq.test';
 export const ORIGIN = process.env.TEST_ORIGIN || `http://${HOST}:${port()}`;
 export const BASE = ORIGIN + BASE_PATH;
-export const NEXT = BASE + '/next';
+export const APP_URL = BASE;
+export const OLD = BASE + LEGACY_PREFIX;
+export const HAS_LEGACY = !!legacyDir();
 export const LS_KEY = 'livemcq-state-v1';
 export const RUNNING_KEY = 'livemcq-running';
 export const WRUNNING_KEY = 'livemcq-written-running';
@@ -50,7 +52,7 @@ export async function ensureServer() {
     const r = await fetch(`http://127.0.0.1:${port()}${BASE_PATH}/`, { redirect: 'manual' });
     if (r.status < 500) return;
   } catch { /* not running */ }
-  server = await startServer({ site: siteDir() });
+  server = await startServer({ site: siteDir(), legacy: legacyDir() });
 }
 
 export async function launch() {
@@ -166,14 +168,15 @@ export async function waitForScreen(page, { timeout = 15000, stable = 600 } = {}
 }
 
 export async function openNew(page, path) {
-  await page.goto(NEXT + '/' + path, { waitUntil: 'domcontentloaded', timeout: 30000 });
+  await page.goto(APP_URL + '/' + path, { waitUntil: 'domcontentloaded', timeout: 30000 });
   await page.waitForSelector('[data-testid="top"]', { timeout: 20000 }).catch(() => {});
   await settle(page);
   return waitForScreen(page);
 }
 
 export async function openOld(page, hashPath) {
-  await page.goto(BASE + '/#/' + hashPath, { waitUntil: 'domcontentloaded', timeout: 30000 });
+  if (!HAS_LEGACY) throw new Error('the old app is not served: set LEGACY_DIR to a scripts/build_site.py build');
+  await page.goto(OLD + '/#/' + hashPath, { waitUntil: 'domcontentloaded', timeout: 30000 });
   await page.waitForFunction(() => {
     const app = document.querySelector('#app');
     const ready = typeof BY_ID !== 'undefined' && BY_ID instanceof Map;

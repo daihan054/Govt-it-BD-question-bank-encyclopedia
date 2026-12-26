@@ -1,15 +1,34 @@
-# Live IT Written & MCQ Test (local)
+# Live IT Written & MCQ Test
 
-A Live MCQ style study site that runs on your own PC. Questions are read straight from this repo's Markdown.
+A Live MCQ style study site built from this repo's Markdown. It runs online on GitHub Pages
+(**https://daihan054.github.io/Govt-it-BD-question-bank-encyclopedia/**) and on your own PC.
+
+The site is an Expo (React Native for web) app: `src/`, `app.json`, `package.json`. The first version, a single
+`app.js`, is kept in `legacy/` for one release; `website-plan.md` describes the move.
+
+## Run on your PC
+The local app keeps your progress in `tracker/` instead of the browser. It needs Python 3, and Node 22 or newer
+to build the app once:
+
+```
+cd live-it-mcq-website
+npm ci
+python3 scripts/build_next.py dist
+```
+
+Then start it as below; it opens `http://localhost:8000/Govt-it-BD-question-bank-encyclopedia/`. Run
+`python3 scripts/build_next.py dist` again after `git pull` to get new or corrected questions. Without `dist/`
+(or with `python3 serve.py --legacy`) the start scripts open the old app from `legacy/` at `http://localhost:8000`,
+which reads the questions from the Markdown each time it starts.
 
 ## Run (Windows)
 1. Install Python 3 once (tick "Add python.exe to PATH").
-2. Double-click `start-exam.bat`. The browser opens `http://localhost:8000`.
+2. Double-click `start-exam.bat`. The browser opens the app.
 3. Keep the black window open while studying; close it to stop.
 
 ## Run (Mac)
 1. Python 3 is usually there already. If not, install it from python.org or run `xcode-select --install`.
-2. Double-click `start-exam.command` in Finder. Terminal opens and the browser opens `http://localhost:8000`.
+2. Double-click `start-exam.command` in Finder. Terminal opens and the browser opens the app.
 3. Keep the Terminal window open while studying; close it or press Ctrl+C to stop.
 
 If macOS says the file "cannot be opened because it is from an unidentified developer" (this happens when the
@@ -17,9 +36,7 @@ repo was downloaded as a ZIP), right-click `start-exam.command` → Open → Ope
 `xattr -d com.apple.quarantine start-exam.command`. If it says you do not have permission, run
 `chmod +x start-exam.command` in the `EXAM` folder.
 
-Linux, or from any terminal: `python3 serve.py`. Nothing else to install, and it works offline.
-
-After `git pull`, restart the app to load new or corrected questions.
+Linux, or from any terminal: `python3 serve.py`. It works offline.
 
 ## MCQ
 - Daily IT test and General test (the same paper all day), full model tests, custom exam, saved exams
@@ -52,19 +69,23 @@ There is no merit list: this is a single-user app.
 ## Online (GitHub Pages)
 Live site: **https://daihan054.github.io/Govt-it-BD-question-bank-encyclopedia/**
 
-The same site also runs online, without Python: `.github/workflows/exam-site.yml` runs
-`scripts/build_site.py` on every push to `main`. That script writes the questions out as `data/*.json`
-(what `serve.py` answers at run time) and publishes the site on GitHub Pages. New or corrected questions
-appear online a minute or two after the push.
+`.github/workflows/exam-site.yml` runs on every push to `main`: the unit tests (`npm test`), then
+`scripts/build_next.py _site` (the question data as JSON, the app, and the question images under `repo/`), the
+data check, the headless Chrome tests in `tests/`, and the GitHub Pages deploy. New or corrected questions appear
+online about ten minutes after the push.
+
+Old links keep working: `#/topic/...` links of the first version and `/next/...` links of the time the new
+version was being built both open the same page.
 
 - One-time setup: make the repo public, then Settings → Pages → Source: **GitHub Actions**.
 - Online, progress is kept in the browser (localStorage). Settings → **Progress export / import** moves it
   between the local app, browsers and devices.
 - **Google sign-in** (optional): create a Firebase project, enable Authentication → Google, create a
   Firestore database, paste `firestore.rules` into its Rules, add `<your-name>.github.io` under
-  Authentication → Settings → Authorized domains, and put the web app's config into `firebase-config.js`.
-  Signed-in users get their progress saved to their own account (`cloud.js`).
-- Try the online build on your PC: `python scripts/build_site.py _site`, then serve `_site` with any static server.
+  Authentication → Settings → Authorized domains, and put the web app's config into
+  `src/state/sync/firebaseConfig.ts`. Signed-in users get their progress saved to their own account.
+- Try the online build on your PC: `python3 scripts/build_next.py _site`, then `npm run test:server -- --site _site`
+  serves it like GitHub Pages at `http://127.0.0.1:8775/Govt-it-BD-question-bank-encyclopedia/`.
 
 ## Your data
 Everything is saved under `tracker/` (`results/`, `practice/`, `written/`, `written-results/`,
@@ -74,12 +95,14 @@ Commit and push it to keep progress across PCs. An unfinished exam is kept only 
 ## Files
 | Path | What |
 |---|---|
-| `serve.py` | local server |
-| `scripts/build_site.py` | builds the online (GitHub Pages) copy |
-| `cloud.js`, `firebase-config.js`, `firestore.rules` | Google sign-in and cloud progress for the online copy |
-| `bank.py` | reads the MCQ and written questions (`python bank.py` prints the counts) |
-| `index.html`, `app.js`, `app.css` | the site |
-| `vendor/` | marked and KaTeX (MIT), for Markdown and math |
+| `src/` | the app: routes in `src/app/`, components, state, data loaders (each folder has a README) |
+| `scripts/build_next.py` | builds the site (data, app, images) into a folder: `_site` online, `dist` locally |
+| `scripts/build_next_data.py`, `scripts/check_next_data.py` | the question data as JSON, and its check against the Markdown |
+| `serve.py` | local server: the app from `dist/` plus the `/api/` endpoints that save to `tracker/` |
+| `firestore.rules`, `src/state/sync/` | Google sign-in and cloud progress |
+| `bank.py`, `notes.py` | read the questions and notes from the Markdown (`python bank.py` prints the counts) |
+| `tests/` | headless Chrome tests of the built site (`tests/README.md`) |
+| `legacy/` | the first version (`index.html`, `app.js`, `app.css`, `cloud.js`, `vendor/`), for one release; `scripts/build_site.py` builds it |
 | `exams/`, `configs/`, `scripts/build_exam.py` | hand-reviewed saved exams |
 
 MCQ questions are read from `1. All-previous-year-answer/mcq-answers/` (previous year) and

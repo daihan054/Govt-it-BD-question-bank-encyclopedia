@@ -2,7 +2,7 @@
 
 The Markdown in the repo is the only source. `scripts/build_next_data.py` parses it with `bank.py`,
 `notes.py` and `serve.py` (the same parsers as the old site) and writes JSON into `public/data/`
-(git-ignored). `expo export` copies that folder to `<site>/next/data/`; `dataUrl(path)` in
+(git-ignored). `expo export` copies that folder to `<site>/data/`; `dataUrl(path)` in
 `src/lib/assets.ts` builds the URL. `scripts/build_next.py` runs the data build before the export.
 
 ```

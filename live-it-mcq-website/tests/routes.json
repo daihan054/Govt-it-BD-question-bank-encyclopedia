@@ -1,5 +1,5 @@
 {
- "about": "Every route of the old app.js route(). path is the new path under /next/ and the old hash after #/. group: A MCQ, B written, C content, D account. final: the path the app ends on when it redirects. direct false: only reachable through an old #/ link. parity false: not screenshot-compared. seed: localStorage fixtures (tests/harness.mjs seedValues).",
+ "about": "Every route of the old app.js route(). path is the path on the site and the old hash after #/. group: A MCQ, B written, C content, D account. final: the path the app ends on when it redirects. direct false: only reachable through an old #/ link. parity false: not screenshot-compared. seed: localStorage fixtures (tests/harness.mjs seedValues).",
  "routes": [
   {
    "name": "home",

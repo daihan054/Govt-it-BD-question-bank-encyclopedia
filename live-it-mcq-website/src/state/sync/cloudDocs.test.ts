@@ -7,7 +7,7 @@ import { assembleDownload, cloudDocs, parseDoc, planUpload } from './cloudDocs';
 const snap = JSON.parse(readFileSync(new URL('../fixtures/legacy-snapshot.json', import.meta.url), 'utf8'));
 
 function legacyDocs(): (data: unknown) => Map<string, unknown> {
-  const lines: string[] = readFileSync(new URL('../../../cloud.js', import.meta.url), 'utf8').split('\n');
+  const lines: string[] = readFileSync(new URL('../../../legacy/cloud.js', import.meta.url), 'utf8').split('\n');
   const i = lines.findIndex(l => l.startsWith('  const docs = data => {'));
   const j = lines.findIndex((l, k) => k > i && l === '  };');
   return new Function(lines.slice(i, j + 1).join('\n') + '\nreturn docs;')();
