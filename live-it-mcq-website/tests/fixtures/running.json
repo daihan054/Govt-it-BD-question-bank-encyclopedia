@@ -1,0 +1,4 @@
+{
+  "mcq": "{\"id\":\"custom\",\"title\":\"C Programming — test exam\",\"minutes\":120,\"ids\":[\"eb83b9b6691f\",\"e2191f03634e\",\"b041789e963d\"],\"marks\":{\"correct\":1,\"wrong\":-0.25},\"startedAt\":0,\"answers\":{},\"scope\":{\"topic\":\"c-programming\",\"sub\":null}}",
+  "written": "{\"id\":\"w-custom\",\"title\":\"Written — test exam\",\"minutes\":30,\"marks\":10,\"ids\":[\"8ad470e0474d\",\"9fa3a29f8014\"],\"startedAt\":0}"
+}
