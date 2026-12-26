@@ -151,6 +151,8 @@ export function RoutineScreen() {
   const narrow = useWindowDimensions().width <= 820;
   const [date, setDate] = useState<string | null>(null);
   const list = useRef<FlashListRef<Item>>(null);
+  const headTop = useRef(0);
+  const [stuck, setStuck] = useState(false);
   const today = ymd();
 
   const plan = useMemo(() => {
@@ -178,7 +180,7 @@ export function RoutineScreen() {
   const classes = plan ? new Set(plan.days.flatMap(p => p.units.filter(u => u.v).map(u => u.v))).size : 0;
 
   const header = (
-    <>
+    <View onLayout={e => { headTop.current = e.nativeEvent.layout.height; }}>
       <H1>রুটিন</H1>
       <Row className="mb-3 rounded-xl border border-line bg-card p-4" testID="routine-controls">
         <Row gap="gap-1.5" className="max-w-full">
@@ -204,16 +206,24 @@ export function RoutineScreen() {
           {!narrow && <View className="mt-1.5 border-t border-line" />}
         </View>
       )}
-    </>
+    </View>
   );
 
+  /* app.css .rrow.rh is sticky; FlashList rows are positioned, so the stuck copy is an overlay shown once the table head scrolls past */
+  const onScroll = (e: { nativeEvent: { contentOffset: { y: number } } }) => {
+    const past = e.nativeEvent.contentOffset.y > headTop.current + 18;
+    if (past !== stuck) setStuck(past);
+  };
+
   return (
+    <View className="flex-1">
     <ListPage<Item>
       listRef={list}
       data={items}
       keyExtractor={x => (x === HEAD ? HEAD : x.date)}
       getItemType={x => (x === HEAD ? 'head' : 'day')}
-      stickyHeaderIndices={!narrow && plan ? [0] : undefined}
+      onScroll={onScroll}
+      scrollEventThrottle={16}
       extraData={[course, today, narrow]}
       header={header}
       footer={plan ? <View className="mb-3 h-4 rounded-b-xl border-x border-b border-line bg-card" /> : null}
@@ -223,5 +233,13 @@ export function RoutineScreen() {
         </View>
       )}
     />
+    {stuck && !narrow && plan && (
+      <View pointerEvents="box-none" className="absolute left-0 right-0 top-0" testID="rh-stuck">
+        <View className="mx-auto w-full max-w-page px-3.5">
+          <View className="border-x border-line bg-card px-4"><HeadRow /></View>
+        </View>
+      </View>
+    )}
+    </View>
   );
 }
