@@ -8,7 +8,8 @@ Rebuild the EXAM Live MCQ site in `live-it-mcq-website/` with the technology beh
 - the UI stays as it is today: same screens, same layout, same colours, same Bengali text, same features;
 - the site stays on GitHub Pages at `https://daihan054.github.io/Govt-it-BD-question-bank-encyclopedia/`, built and deployed by GitHub Actions on every push to `main` (no Vercel);
 - the question bank stays in the repo's Markdown files, which remain the only source of truth;
-- no user loses progress: results, practice, written grades, drafts, favourites, settings, class progress and deleted-exam records all carry over.
+- no user loses progress: results, practice, written grades, drafts, favourites, settings, class progress and deleted-exam records all carry over;
+- all work happens on `main`, with no long-lived branch. While it is being built, the new site is published next to the old one at `https://daihan054.github.io/Govt-it-BD-question-bank-encyclopedia/next/`, and the old site stays live at the root. When everything is approved, the new site moves to the root and `/next/` is removed (section 8).
 
 bcs-console is GPLv3. We copy its **choices** (libraries, patterns), never its code, styles or assets.
 
@@ -62,7 +63,9 @@ bcs-console is GPLv3. We copy its **choices** (libraries, patterns), never its c
 
 **D2. Keep the local mode (`serve.py`)?** Recommendation: **yes.** A `LocalServerProvider` talks to the same `/api/...` endpoints, and `serve.py` serves the built `dist/` instead of `index.html` + `app.js`. `start-exam.command` / `.bat` build `dist/` once if Node is installed, and otherwise download the latest build from GitHub Pages.
 
-**D3. URLs.** Use real paths (`/topic/c-programming/Pointers`) with expo-router's `web.output: "single"` and a copy of `index.html` as `404.html`, the usual way to serve a single-page app on GitHub Pages. The root layout reads an old `#/...` hash and replaces it with the new path, so bookmarks and shared links keep working. `experiments.baseUrl` is `/Govt-it-BD-question-bank-encyclopedia`.
+**D3. URLs.** Use real paths (`/topic/c-programming/Pointers`) with expo-router's `web.output: "single"`. GitHub Pages has no rewrites, so a `404.html` that loads the app serves every deep link, the usual way to host a single-page app there. The root layout reads an old `#/...` hash and replaces it with the new path, so bookmarks and shared links keep working.
+- While building: `experiments.baseUrl` is `/Govt-it-BD-question-bank-encyclopedia/next`. GitHub Pages uses one `404.html` for the whole site, so the root `404.html` is the new app's `index.html` plus a two-line guard: a path under `/next/` starts the new app, and any other missing path goes to the old site's home page.
+- After the switch: `experiments.baseUrl` is `/Govt-it-BD-question-bank-encyclopedia`, and a `/next/...` link redirects to the same path without `next/`.
 
 **D4. Folder layout.** The new app lives in `live-it-mcq-website/` next to the old one until the switch:
 
@@ -74,7 +77,7 @@ live-it-mcq-website/
   src/state/          Zustand store, merge rules, SyncProvider + Firebase / LocalServer providers
   src/data/           typed loaders (TanStack Query) for the JSON chunks
   src/lib/            pure helpers ported from app.js (scoring, ticks, scopes, Bengali digits, dates)
-  public/             fonts, vendor CSS; the Python build writes data/ and images here
+  public/             fonts, vendor CSS; the Python build writes data/ here (images come from the old site until the switch)
   scripts/            Python data build (kept), youtube_ids.py (writes src/lib/youtube.ts)
   tests/              headless Chrome acceptance tests (moved into the repo)
   legacy/             app.js, app.css, index.html after the switch, kept for one release
@@ -119,16 +122,21 @@ Behaviour that must stay identical, because saved data depends on it: result fil
 
 ## 8. Build and deploy (GitHub Pages)
 
-`.github/workflows/exam-site.yml` keeps its trigger (push to `main`), permissions and deploy job. The build job becomes:
+`.github/workflows/exam-site.yml` keeps its trigger (push to `main`), permissions and deploy job. Every push to `main` publishes both sites, with no manual step and no extra branch.
+
+**While the new site is being built (phases 0 to 3):**
 
 1. `actions/checkout@v4`
-2. `actions/setup-python@v5` (3.12), then `python live-it-mcq-website/scripts/build_site.py live-it-mcq-website/public` (data and images)
-3. `actions/setup-node@v4` (Node 22, npm cache on `live-it-mcq-website/package-lock.json`), then `npm ci`
-4. `npx expo export -p web --output-dir ../_site`, then `cp _site/index.html _site/404.html`
-5. a test step: serve `_site`, run the acceptance tests in headless Chrome; the deploy stops if one fails
-6. `actions/upload-pages-artifact@v3` with `_site`; the deploy job is unchanged
+2. `actions/setup-python@v5` (3.12), then `python live-it-mcq-website/scripts/build_site.py _site`: the old site, unchanged, at the root
+3. the new data build writes the per-topic JSON (section 6) into `live-it-mcq-website/public/data/`. Images are not copied twice: the new app loads them from the old site's `repo/...` paths at the root.
+4. `actions/setup-node@v4` (Node 22, npm cache on `live-it-mcq-website/package-lock.json`), then `npm ci`
+5. `npx expo export -p web --output-dir ../_site/next`, then write the root `404.html` (D3)
+6. a test step: serve `_site`, run the old suite against `/` and the new acceptance tests against `/next/`; the deploy stops if one fails
+7. `actions/upload-pages-artifact@v3` with `_site`; the deploy job is unchanged
 
-Pushing to `main` still publishes the site with no manual step.
+A new question pushed to `main` shows up on both sites, because both are built from the same Markdown.
+
+**At the switch (phase 4):** step 2 stops building the old app, step 5 exports to `_site` itself, the images move under the new app, and the redirect from `/next/...` is added. That change is one commit on `main`; reverting it brings the old site back.
 
 ## 9. Tests (acceptance)
 
@@ -155,18 +163,18 @@ Only if you want an Android app later: an Expo account (`eas login`).
 
 | Phase | Work | Who | Done when |
 |---|---|---|---|
-| 0. Scaffold | Expo app, expo-router with base URL, NativeWind with our tokens, fonts, splash, root layout with the top bar and hash redirect, CI building it into `_site/next/` next to the current site, so it can be tried at `.../next/` while the old site stays live | 1 agent | an empty shell deploys from CI |
+| 0. Scaffold | Expo app, expo-router with the `/next` base URL, NativeWind with our tokens, fonts, splash, root layout with the top bar and hash redirect, the workflow from section 8 building it into `_site/next/` | 1 agent | an empty shell is live at `.../next/` and the old site still works at the root |
 | 1. Foundations | TypeScript types for every JSON file, new data build (section 6), Zustand store with the same key and shape, merge rules ported with unit tests, `SyncProvider` interface, shared components (section 5) | 1 agent | old `localStorage` snapshot loads; components match screenshots |
 | 2. Screens | groups A, B, C, D from section 7, plus E: tests and CI from section 9 | 5 agents in parallel | each group's screens pass their tests and visual check |
-| 3. Join | merge the branches, full test run, speed budget, fix gaps | 1 agent + review | every test in section 9 passes |
-| 4. Switch | make the new build the live site, move the old files to `legacy/`, update `serve.py` and `README.md` | 1 agent, after your OK | live site passes the tests; old links work |
+| 3. Join | join the agents' work into `main`, full test run, speed budget, fix gaps | 1 agent + review | every test in section 9 passes |
+| 4. Switch | the switch steps from section 8: the new build goes to the root, `/next/` redirects there, the old files move to `legacy/`, `serve.py` and `README.md` are updated | 1 agent, after your OK | the root passes every test; old `#/...` and `/next/...` links work |
 
 ## 12. Can this be split across several agents?
 
 Yes, but not from the start.
 
 - **Phases 0 and 1 must be done by one agent, in order.** They fix the folder layout, the data types, the store shape and the shared components. If several agents start before these exist, each invents its own version and the merge fails.
-- **Phase 2 splits well into 5 agents**, each in its own git worktree and branch: A (MCQ), B (written), C (content and course), D (account and sync), E (tests and CI). They touch different route files and only read the shared foundations.
-- **Phase 3 is one agent again**, which merges and fixes what the others could not see.
+- **Phase 2 splits well into 5 agents**: A (MCQ), B (written), C (content and course), D (account and sync), E (tests and CI). They touch different route files and only read the shared foundations. Each works in its own local git worktree, so they do not overwrite each other's files. The worktrees are joined into `main` on this Mac and only `main` is pushed, so no extra branch ever appears on GitHub.
+- **Phase 3 is one agent again**, which joins the work and fixes what the others could not see.
 
 Rough effect: phase 2 is about 70 % of the work, so running it in parallel cuts the total time to roughly half, at the cost of more tokens (each agent has to read the foundations and the part of `app.js` it ports). A multi-agent workflow runs only when you ask for one, for example with the words "use a workflow".
