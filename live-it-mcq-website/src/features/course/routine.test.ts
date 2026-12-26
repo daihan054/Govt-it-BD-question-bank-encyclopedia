@@ -1,0 +1,66 @@
+/// <reference types="node" />
+import assert from 'node:assert/strict';
+import { existsSync, readFileSync } from 'node:fs';
+import { test } from 'node:test';
+import { fileURLToPath } from 'node:url';
+import type { DataIndex, IdIndex, Question, WrittenQuestion } from '../../data/types';
+import { GENERAL, IT_TOPIC, tn } from '../../lib/bn';
+import { addDays, days, ymd } from '../../lib/dates';
+import { legacy } from '../../lib/legacyApp.testutil';
+import { LESSONS, YT_IDS } from './lessons';
+import { generalItems, lessonUnits, mcqCounts, routine, writtenCounts, type QuestionSource } from './routine';
+
+const DATA = fileURLToPath(new URL('../../../public/data/', import.meta.url));
+const read = <T,>(p: string): T => JSON.parse(readFileSync(DATA + p, 'utf8')) as T;
+const built = existsSync(DATA + 'index.json');
+
+test('LESSONS and YT_IDS are the same as app.js', () => {
+  const L = legacy<{ LESSONS: unknown; YT_IDS: unknown }>(['LESSONS', 'YT_IDS']);
+  assert.deepEqual(LESSONS, L.LESSONS);
+  assert.deepEqual(YT_IDS, L.YT_IDS);
+});
+
+test('routine, lesson units and general items match app.js on the real bank', { skip: !built && 'run scripts/build_next_data.py first' }, () => {
+  const index = read<DataIndex>('index.json'), ids = read<IdIndex>('ids.json');
+  const byTopic = new Map<string, Question[]>();
+  index.mcq.topics.forEach(t => byTopic.set(t.topic, read<Question[]>(`mcq/${t.topic}.json`)));
+  const bank: Question[] = [];
+  const pos = new Map<string, number>();
+  index.mcq.order.forEach(([t, src]) => {
+    const list = byTopic.get(t) as Question[];
+    let i = pos.get(t) ?? 0;
+    while (i < list.length && list[i].source === src) bank.push(list[i++]);
+    pos.set(t, i);
+  });
+  assert.equal(bank.length, index.mcq.count);
+  const wAll = new Map<string, WrittenQuestion>();
+  index.written.topics.forEach(t => read<WrittenQuestion[]>(`written/${t.topic}.json`).forEach(q => wAll.set(q.id, q)));
+  const WRITTEN = ids.written.map(([id]) => wAll.get(id) as WrittenQuestion);
+
+  for (const src of ['both', 'previous', 'practice'] as QuestionSource[]) {
+    const visible = bank.filter(q => src === 'both' || q.source === src);
+    for (const [examDate, planStart] of [['2027-03-01', '2026-12-26'], ['2027-01-10', '2026-12-26'], ['2027-08-01', '2026-12-20'], ['2026-12-30', '2026-12-26']]) {
+      const S = { examDate, planStart };
+      const L = legacy<{ lessonUnits(): unknown[]; generalItems(): unknown[]; routine(): unknown }>(
+        ['subCounts', 'subsOf', 'lessonUnits', 'generalItems', 'routine'],
+        { SEP: '\u0000', LESSONS, GENERAL, IT_TOPIC, tn, WRITTEN, visibleBank: () => visible, settings: () => S, ymd, days, addDays },
+      );
+      const mc = mcqCounts(index, src), wc = writtenCounts(index);
+      const units = lessonUnits(LESSONS, mc, wc), gen = generalItems(LESSONS, mc, wc);
+      assert.deepEqual(JSON.parse(JSON.stringify(units)), JSON.parse(JSON.stringify(L.lessonUnits())), `units ${src}`);
+      assert.deepEqual(gen, L.generalItems(), `general ${src}`);
+      const old = L.routine() as (unknown[] & { packed: boolean; study: number }) | null;
+      const plan = routine(examDate, planStart, units, gen);
+      if (!old) { assert.equal(plan, null); continue; }
+      assert.ok(plan);
+      assert.equal(plan.packed, old.packed);
+      assert.equal(plan.study, old.study);
+      assert.deepEqual(JSON.parse(JSON.stringify(plan.days)), JSON.parse(JSON.stringify([...old])), `plan ${src} ${examDate}`);
+    }
+  }
+});
+
+test('no routine without a date after the start', () => {
+  assert.equal(routine('', '', [], []), null);
+  assert.equal(routine('2026-12-26', '2026-12-26', [], []), null);
+});
