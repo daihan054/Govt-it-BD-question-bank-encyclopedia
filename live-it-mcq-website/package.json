@@ -7,7 +7,13 @@
     "start": "expo start --web",
     "build:web": "expo export -p web",
     "typecheck": "tsc --noEmit",
-    "test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --import ./src/lib/node-test-hooks.mjs --test 'src/state/**/*.test.ts' 'src/lib/**/*.test.ts'"
+    "test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --import ./src/lib/node-test-hooks.mjs --test 'src/state/**/*.test.ts' 'src/lib/**/*.test.ts'",
+    "test:server": "node tests/server.mjs",
+    "test:smoke": "node tests/smoke.mjs",
+    "test:compat": "node tests/compat.mjs",
+    "test:parity": "node tests/parity.mjs",
+    "test:perf": "node tests/perf.mjs",
+    "test:e2e": "npm run test:smoke && npm run test:compat && npm run test:perf"
   },
   "dependencies": {
     "@expo-google-fonts/noto-sans-bengali": "^0.4.4",
@@ -42,6 +48,7 @@
     "zustand": "^5.1.1"
   },
   "devDependencies": {
-    "@types/katex": "^0.16.8"
+    "@types/katex": "^0.16.8",
+    "puppeteer-core": "^23.11.1"
   }
 }

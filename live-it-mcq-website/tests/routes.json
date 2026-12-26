@@ -1,0 +1,383 @@
+{
+ "about": "Every route of the old app.js route(). path is the new path under /next/ and the old hash after #/. group: A MCQ, B written, C content, D account. final: the path the app ends on when it redirects. direct false: only reachable through an old #/ link. parity false: not screenshot-compared. seed: localStorage fixtures (tests/harness.mjs seedValues).",
+ "routes": [
+  {
+   "name": "home",
+   "group": "A",
+   "path": "",
+   "seed": [
+    "snapshot"
+   ]
+  },
+  {
+   "name": "subjects",
+   "group": "A",
+   "path": "subjects",
+   "seed": [
+    "snapshot"
+   ]
+  },
+  {
+   "name": "topic",
+   "group": "A",
+   "path": "topic/c-programming",
+   "seed": [
+    "snapshot"
+   ]
+  },
+  {
+   "name": "topic-sub",
+   "group": "A",
+   "path": "topic/c-programming/Pointers%20%26%20Memory%20Allocation",
+   "seed": [
+    "snapshot"
+   ]
+  },
+  {
+   "name": "custom",
+   "group": "A",
+   "path": "custom",
+   "seed": [
+    "snapshot"
+   ]
+  },
+  {
+   "name": "quiz",
+   "group": "A",
+   "path": "quiz",
+   "seed": [
+    "snapshot"
+   ]
+  },
+  {
+   "name": "search",
+   "group": "A",
+   "path": "search",
+   "seed": [
+    "snapshot"
+   ]
+  },
+  {
+   "name": "results",
+   "group": "A",
+   "path": "results",
+   "seed": [
+    "snapshot"
+   ]
+  },
+  {
+   "name": "result",
+   "group": "A",
+   "path": "result/custom_20261226092135786.json",
+   "seed": [
+    "snapshot"
+   ]
+  },
+  {
+   "name": "wrong",
+   "group": "A",
+   "path": "wrong",
+   "seed": [
+    "snapshot"
+   ]
+  },
+  {
+   "name": "wrong-due",
+   "group": "A",
+   "path": "wrong/due",
+   "seed": [
+    "snapshot"
+   ]
+  },
+  {
+   "name": "wrong-all",
+   "group": "A",
+   "path": "wrong/all",
+   "seed": [
+    "snapshot"
+   ]
+  },
+  {
+   "name": "favorites",
+   "group": "A",
+   "path": "favorites",
+   "seed": [
+    "snapshot"
+   ]
+  },
+  {
+   "name": "exam",
+   "group": "A",
+   "path": "exam",
+   "seed": [
+    "snapshot",
+    "running"
+   ]
+  },
+  {
+   "name": "compass",
+   "group": "A",
+   "path": "compass",
+   "seed": [
+    "snapshot"
+   ]
+  },
+  {
+   "name": "awards",
+   "group": "A",
+   "path": "awards",
+   "seed": [
+    "snapshot"
+   ]
+  },
+  {
+   "name": "preset",
+   "group": "A",
+   "path": "preset/daily",
+   "seed": [
+    "snapshot"
+   ],
+   "final": "exam",
+   "parity": false
+  },
+  {
+   "name": "written",
+   "group": "B",
+   "path": "written",
+   "seed": [
+    "snapshot"
+   ]
+  },
+  {
+   "name": "wsubjects",
+   "group": "B",
+   "path": "wsubjects",
+   "seed": [
+    "snapshot"
+   ]
+  },
+  {
+   "name": "w-topic",
+   "group": "B",
+   "path": "w/compiler-and-toc",
+   "seed": [
+    "snapshot"
+   ]
+  },
+  {
+   "name": "w-sub",
+   "group": "B",
+   "path": "w/compiler-and-toc/Compiler%20vs%20Interpreter",
+   "seed": [
+    "snapshot"
+   ]
+  },
+  {
+   "name": "wread",
+   "group": "B",
+   "path": "wread/compiler-and-toc",
+   "seed": [
+    "snapshot"
+   ]
+  },
+  {
+   "name": "wread-sub",
+   "group": "B",
+   "path": "wread/compiler-and-toc/Compiler%20vs%20Interpreter",
+   "seed": [
+    "snapshot"
+   ]
+  },
+  {
+   "name": "wrunning",
+   "group": "B",
+   "path": "wrunning",
+   "seed": [
+    "snapshot",
+    "wrunning"
+   ]
+  },
+  {
+   "name": "wgrade",
+   "group": "B",
+   "path": "wgrade",
+   "seed": [
+    "snapshot",
+    "wrunning"
+   ]
+  },
+  {
+   "name": "wresult",
+   "group": "B",
+   "path": "wresult/written_20261226092146013.json",
+   "seed": [
+    "snapshot"
+   ]
+  },
+  {
+   "name": "wcustom",
+   "group": "B",
+   "path": "wcustom",
+   "seed": [
+    "snapshot"
+   ]
+  },
+  {
+   "name": "wcustom-topic",
+   "group": "B",
+   "path": "wcustom/compiler-and-toc",
+   "seed": [
+    "snapshot"
+   ]
+  },
+  {
+   "name": "wdue",
+   "group": "B",
+   "path": "wdue",
+   "seed": [
+    "snapshot"
+   ]
+  },
+  {
+   "name": "wweak",
+   "group": "B",
+   "path": "wweak",
+   "seed": [
+    "snapshot"
+   ]
+  },
+  {
+   "name": "wrepeat",
+   "group": "B",
+   "path": "wrepeat",
+   "seed": [
+    "snapshot"
+   ]
+  },
+  {
+   "name": "wnew",
+   "group": "B",
+   "path": "wnew",
+   "seed": [
+    "snapshot"
+   ]
+  },
+  {
+   "name": "wexam",
+   "group": "B",
+   "path": "wexam/daily",
+   "seed": [
+    "snapshot"
+   ],
+   "final": "wrunning",
+   "parity": false
+  },
+  {
+   "name": "course",
+   "group": "C",
+   "path": "course/3",
+   "seed": [
+    "snapshot"
+   ]
+  },
+  {
+   "name": "routine",
+   "group": "C",
+   "path": "routine",
+   "seed": [
+    "snapshot"
+   ]
+  },
+  {
+   "name": "handnotes",
+   "group": "C",
+   "path": "handnotes",
+   "seed": [
+    "snapshot"
+   ]
+  },
+  {
+   "name": "hn",
+   "group": "C",
+   "path": "hn/topic/4615d0605248",
+   "seed": [
+    "snapshot"
+   ]
+  },
+  {
+   "name": "suggestions",
+   "group": "C",
+   "path": "suggestions",
+   "seed": [
+    "snapshot"
+   ]
+  },
+  {
+   "name": "sg",
+   "group": "C",
+   "path": "sg/f396b7791feb",
+   "seed": [
+    "snapshot"
+   ]
+  },
+  {
+   "name": "viva",
+   "group": "C",
+   "path": "viva",
+   "seed": [
+    "snapshot"
+   ]
+  },
+  {
+   "name": "vv",
+   "group": "C",
+   "path": "vv/00ab4140210a",
+   "seed": [
+    "snapshot"
+   ]
+  },
+  {
+   "name": "jobs",
+   "group": "C",
+   "path": "jobs",
+   "seed": [
+    "snapshot"
+   ]
+  },
+  {
+   "name": "job",
+   "group": "C",
+   "path": "job/Assistant%20Maintenance%20Engineer%2028-11-2026",
+   "seed": [
+    "snapshot"
+   ]
+  },
+  {
+   "name": "info",
+   "group": "C",
+   "path": "info",
+   "seed": [
+    "snapshot"
+   ]
+  },
+  {
+   "name": "profile",
+   "group": "D",
+   "path": "profile",
+   "seed": [
+    "snapshot"
+   ]
+  },
+  {
+   "name": "settings",
+   "group": "D",
+   "path": "settings",
+   "seed": [
+    "snapshot"
+   ],
+   "final": "",
+   "direct": false,
+   "parity": false
+  }
+ ]
+}

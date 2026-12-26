@@ -31,3 +31,4 @@ live-it-mcq-website/.expo/
 live-it-mcq-website/dist/
 live-it-mcq-website/expo-env.d.ts
 live-it-mcq-website/public/data/
+live-it-mcq-website/tests/out/

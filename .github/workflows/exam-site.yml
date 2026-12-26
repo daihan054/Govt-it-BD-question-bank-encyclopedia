@@ -41,6 +41,33 @@ jobs:
         run: python live-it-mcq-website/scripts/build_next.py _site
       - name: Check the new site's data against the bank
         run: python live-it-mcq-website/scripts/check_next_data.py live-it-mcq-website/public/data --no-site
+      - name: Serve the built site like GitHub Pages
+        run: |
+          nohup node live-it-mcq-website/tests/server.mjs --site _site --port 8775 > "$RUNNER_TEMP/test-server.log" 2>&1 &
+          for i in $(seq 1 30); do
+            curl -sf -o /dev/null http://127.0.0.1:8775/Govt-it-BD-question-bank-encyclopedia/ && exit 0
+            sleep 1
+          done
+          cat "$RUNNER_TEMP/test-server.log"
+          exit 1
+      - name: Acceptance tests (old site, /next/ shell, shared progress, speed budget)
+        working-directory: live-it-mcq-website
+        env:
+          SITE_DIR: ${{ github.workspace }}/_site
+          PORT: "8775"
+        run: |
+          npm run test:smoke -- --core
+          npm run test:compat
+          npm run test:perf
+      # Non-blocking while groups A-D are being ported. Before the switch, drop continue-on-error
+      # and replace both test steps with `npm run test:e2e`.
+      - name: Per-route smoke test (report only until the switch)
+        continue-on-error: true
+        working-directory: live-it-mcq-website
+        env:
+          SITE_DIR: ${{ github.workspace }}/_site
+          PORT: "8775"
+        run: npm run test:smoke -- --routes
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

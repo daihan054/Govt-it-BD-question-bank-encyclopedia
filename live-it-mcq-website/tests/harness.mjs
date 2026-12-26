@@ -1,0 +1,222 @@
+import { createRequire } from 'node:module';
+import { execFileSync } from 'node:child_process';
+import { existsSync, readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+import { BASE_PATH, port, siteDir, startServer } from './server.mjs';
+
+const require = createRequire(import.meta.url);
+const puppeteer = require('puppeteer-core');
+
+export const HERE = fileURLToPath(new URL('.', import.meta.url));
+export const APP = fileURLToPath(new URL('..', import.meta.url));
+const HOST = 'livemcq.test';
+export const ORIGIN = process.env.TEST_ORIGIN || `http://${HOST}:${port()}`;
+export const BASE = ORIGIN + BASE_PATH;
+export const NEXT = BASE + '/next';
+export const LS_KEY = 'livemcq-state-v1';
+export const RUNNING_KEY = 'livemcq-running';
+export const WRUNNING_KEY = 'livemcq-written-running';
+export const DARK_KEY = 'livemcq-dark';
+export const NOT_FOUND_TEXT = 'এই পাতাটা এখনো নতুন সংস্করণে আসেনি';
+export const SNAPSHOT = readFileSync(new URL('../src/state/fixtures/legacy-snapshot.json', import.meta.url), 'utf8').trim();
+export const SNAPSHOT_NODELETE = readFileSync(new URL('../src/state/fixtures/legacy-snapshot-nodelete.json', import.meta.url), 'utf8').trim();
+export const ROUTES = JSON.parse(readFileSync(new URL('./routes.json', import.meta.url), 'utf8')).routes;
+const RUNNING = JSON.parse(readFileSync(new URL('./fixtures/running.json', import.meta.url), 'utf8'));
+
+export const wait = ms => new Promise(r => setTimeout(r, ms));
+export const args = process.argv.slice(2);
+export const flag = name => args.includes('--' + name);
+export const option = name => {
+  const hit = args.find(a => a.startsWith('--' + name + '='));
+  return hit ? hit.slice(name.length + 3) : undefined;
+};
+
+export function chromePath() {
+  if (process.env.CHROME_PATH) return process.env.CHROME_PATH;
+  const mac = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
+  if (process.platform === 'darwin' && existsSync(mac)) return mac;
+  for (const name of ['google-chrome', 'google-chrome-stable', 'chromium', 'chromium-browser', 'chrome']) {
+    try {
+      const p = execFileSync('which', [name], { encoding: 'utf8' }).trim();
+      if (p) return p;
+    } catch { /* try the next one */ }
+  }
+  throw new Error('Chrome not found: set CHROME_PATH');
+}
+
+let server = null;
+export async function ensureServer() {
+  try {
+    const r = await fetch(`http://127.0.0.1:${port()}${BASE_PATH}/`, { redirect: 'manual' });
+    if (r.status < 500) return;
+  } catch { /* not running */ }
+  server = await startServer({ site: siteDir() });
+}
+
+export async function launch() {
+  await ensureServer();
+  const browser = await puppeteer.launch({
+    executablePath: chromePath(),
+    headless: true,
+    args: [
+      '--autoplay-policy=no-user-gesture-required',
+      '--font-render-hinting=none',
+      '--hide-scrollbars',
+      `--host-resolver-rules=MAP ${HOST} 127.0.0.1`,
+      '--no-proxy-server',
+      `--unsafely-treat-insecure-origin-as-secure=${ORIGIN}`,
+      ...(process.platform === 'linux' ? ['--no-sandbox', '--disable-dev-shm-usage'] : []),
+    ],
+  });
+  return browser;
+}
+
+export async function shutdown(browser) {
+  if (browser) await browser.close().catch(() => {});
+  if (server) await new Promise(r => server.close(r));
+}
+
+export function seedValues(seed = []) {
+  const out = {};
+  for (const s of seed) {
+    if (s === 'snapshot') out[LS_KEY] = SNAPSHOT;
+    else if (s === 'snapshot-nodelete') out[LS_KEY] = SNAPSHOT_NODELETE;
+    else if (s === 'running') out[RUNNING_KEY] = RUNNING.mcq;
+    else if (s === 'wrunning') out[WRUNNING_KEY] = RUNNING.written;
+    else if (s === 'dark') out[DARK_KEY] = '1';
+    else throw new Error('unknown seed ' + s);
+  }
+  return out;
+}
+
+const ours = url => url.startsWith(BASE + '/');
+
+export async function newPage(browser, { seed = [], width = 1200, height = 900, mobile = false } = {}) {
+  const context = await browser.createBrowserContext();
+  const page = await context.newPage();
+  await page.setViewport({ width, height, isMobile: mobile, hasTouch: mobile, deviceScaleFactor: 1 });
+  page.errors = [];
+  page.failed = [];
+  page.consoleErrors = [];
+  page.on('pageerror', e => page.errors.push(String(e && e.message || e)));
+  page.on('console', m => { if (m.type() === 'error') page.consoleErrors.push(m.text()); });
+  page.on('dialog', d => d.accept().catch(() => {}));
+  page.on('requestfailed', r => {
+    const why = r.failure() && r.failure().errorText;
+    if (ours(r.url()) && why !== 'net::ERR_ABORTED') page.failed.push(`${why} ${r.url()}`);
+  });
+  page.on('response', r => {
+    const req = r.request();
+    if (!ours(r.url()) || r.status() < 400) return;
+    if (req.isNavigationRequest() && req.resourceType() === 'document') return;
+    page.failed.push(`${r.status()} ${r.url()}`);
+  });
+  const values = seedValues(seed);
+  if (Object.keys(values).length) {
+    await page.evaluateOnNewDocument((values, origin) => {
+      try {
+        if (location.origin !== origin || window.top !== window || sessionStorage.getItem('__seeded')) return;
+        sessionStorage.setItem('__seeded', '1');
+        for (const [k, v] of Object.entries(values)) {
+          if (k === 'livemcq-running' || k === 'livemcq-written-running') {
+            const o = JSON.parse(v);
+            o.startedAt = Date.now();
+            localStorage.setItem(k, JSON.stringify(o));
+          } else localStorage.setItem(k, v);
+        }
+      } catch { /* storage blocked */ }
+    }, values, ORIGIN);
+  }
+  page.close = (orig => async () => { await orig.call(page).catch(() => {}); await context.close().catch(() => {}); })(page.close);
+  return page;
+}
+
+export function clearIssues(page) {
+  page.errors.length = 0;
+  page.failed.length = 0;
+  page.consoleErrors.length = 0;
+}
+
+export const readState = page => page.evaluate(k => localStorage.getItem(k), LS_KEY);
+export const readKey = (page, key) => page.evaluate(k => localStorage.getItem(k), key);
+
+export async function settle(page, { idle = 500, timeout = 15000 } = {}) {
+  await page.waitForNetworkIdle({ idleTime: idle, timeout }).catch(() => {});
+}
+
+export function screenText(page) {
+  return page.evaluate(() => {
+    const all = document.body ? document.body.innerText : '';
+    const top = document.querySelector('[data-testid="top"]');
+    const t = top ? top.innerText : '';
+    return (t && all.includes(t) ? all.replace(t, '') : all).trim();
+  });
+}
+
+export async function waitForScreen(page, { timeout = 15000, stable = 600 } = {}) {
+  const end = Date.now() + timeout;
+  let last = null, since = Date.now();
+  while (Date.now() < end) {
+    const now = await screenText(page).catch(() => '');
+    if (now !== last) { last = now; since = Date.now(); }
+    else if (now.replace(/\s/g, '').length > 0 && Date.now() - since >= stable) return now;
+    await wait(150);
+  }
+  return last || '';
+}
+
+export async function openNew(page, path) {
+  await page.goto(NEXT + '/' + path, { waitUntil: 'domcontentloaded', timeout: 30000 });
+  await page.waitForSelector('[data-testid="top"]', { timeout: 20000 }).catch(() => {});
+  await settle(page);
+  return waitForScreen(page);
+}
+
+export async function openOld(page, hashPath) {
+  await page.goto(BASE + '/#/' + hashPath, { waitUntil: 'domcontentloaded', timeout: 30000 });
+  await page.waitForFunction(() => {
+    const app = document.querySelector('#app');
+    const ready = typeof BY_ID !== 'undefined' && BY_ID instanceof Map;
+    return ready && app && (!app.querySelector('p.loading') || location.hash === '#/settings');
+  }, { timeout: 20000 }).catch(() => {});
+  await settle(page);
+  await wait(300);
+  return page.evaluate(() => (document.querySelector('#app') || document.body).innerText.trim());
+}
+
+export const NO_MOTION_CSS = '*,*::before,*::after{animation-duration:0s!important;animation-delay:0s!important;transition:none!important;caret-color:transparent!important}';
+
+export function decodedPath(url) {
+  try { return decodeURIComponent(new URL(url).pathname).replace(/\/+$/, ''); } catch { return url; }
+}
+
+export function selectRoutes() {
+  const only = option('route'), group = option('group');
+  return ROUTES.filter(r => (!only || only.split(',').includes(r.name)) && (!group || group.split(',').includes(r.group)));
+}
+
+export function reporter() {
+  let pass = 0, fail = 0, warn = 0;
+  const rows = [];
+  return {
+    check(name, ok, info = '') {
+      ok ? pass++ : fail++;
+      rows.push({ name, ok, info });
+      console.log(`${ok ? 'PASS' : 'FAIL'}  ${name}${info ? '  -- ' + info : ''}`);
+      return ok;
+    },
+    warn(name, info = '') {
+      warn++;
+      console.log(`WARN  ${name}${info ? '  -- ' + info : ''}`);
+    },
+    info(line) { console.log('      ' + line); },
+    rows,
+    get failed() { return fail; },
+    done(label) {
+      console.log(`\n${label}: ${pass} passed, ${fail} failed${warn ? ', ' + warn + ' warnings' : ''}`);
+      return fail;
+    },
+  };
+}
+
+export const short = (s, n = 160) => String(s).replace(/\s+/g, ' ').slice(0, n);
