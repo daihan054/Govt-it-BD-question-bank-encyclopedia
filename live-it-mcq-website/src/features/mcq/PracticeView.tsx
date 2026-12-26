@@ -9,13 +9,14 @@ import { SkeletonCard } from '@/components/Skeleton';
 import { Txt } from '@/components/Txt';
 import { useImageSizes } from '@/data/queries';
 import type { Question } from '@/data/types';
-import { practiceAsExam, scopeResults } from '@/lib/exam';
+import { leftTitle, practiceAsExam, scopeResults, shuffle } from '@/lib/exam';
 import { gradable } from '@/lib/settings';
 import type { Scope } from '@/state/types';
 import { useProgress } from '@/state/store';
 import { ExplainProvider } from './explain';
 import { McqAnswer, McqCard, statNow, type Stat } from './McqCard';
 import { startExam } from './startExam';
+import { coverOf, useCovered } from './ticks';
 import { cardText, hasTts, playAll, stopSpeak } from './tts';
 import { H1, P } from './Blocks';
 
@@ -47,6 +48,8 @@ function PracticeBody({ title, list, scope }: { title: string; list: Question[] 
   useEffect(() => { setPage(0); setShown({}); }, [list]);
 
   const scoped = useMemo(() => (scope ? scopeResults(results, scope) : []), [results, scope]);
+  const cov = useCovered();
+  const cover = useMemo(() => (scope ? coverOf(cov, scope.topic, scope.sub) : null), [scope, cov]);
 
   if (!list) {
     return (
@@ -67,6 +70,12 @@ function PracticeBody({ title, list, scope }: { title: string; list: Question[] 
     setPage(p);
     setShown({});
     scrollRef.current?.scrollTo({ y: 0, animated: false });
+  };
+
+  const onLeft = () => {
+    if (!cover || !scope) return;
+    const left = new Set(cover.left);
+    startExam({ id: 'custom', title: leftTitle(title), questions: shuffle(list.filter(q => left.has(q.id))), scope }, router);
   };
 
   const onDelete = () => {
@@ -95,7 +104,10 @@ function PracticeBody({ title, list, scope }: { title: string; list: Question[] 
         )}
         {hasTts() && <Button testID="playAll" onPress={onPlayAll}>{playing ? '⏹ থামান' : '🔊 সব শুনুন'}</Button>}
       </Row>
-      {scope && <ScopeHistory count={scoped.length} onDelete={onDelete} />}
+      {scope && (
+        <ScopeHistory count={scoped.length} onLeft={onLeft} onDelete={onDelete}
+          cover={cover && { total: cover.total, done: cover.done, left: cover.left.length }} />
+      )}
       {part.length ? part.map((q, k) => {
         const s = shown[q.id];
         const can = gradable(q);

@@ -7,31 +7,31 @@ import { Tile } from '@/components/Tile';
 import { useIndex } from '@/data/queries';
 import { examSubs, findMcqTopic, mcqCount, mcqSubCounts } from '@/data/select';
 import { tn } from '@/lib/bn';
-import { subKey } from '@/lib/exam';
+import { coverNote } from '@/lib/exam';
 import { useSource } from '@/features/mcq/data';
 import { ALL_SEGMENT, subHref } from '@/features/mcq/routes';
-import { topicDone, useExamined } from '@/features/mcq/ticks';
+import { coverOf, subTick, topicDone, useCovered } from '@/features/mcq/ticks';
 import { H1, P } from '@/features/mcq/Blocks';
 
 export default function TopicScreen() {
   const { topic } = useLocalSearchParams<{ topic: string }>();
   const index = useIndex().data;
   const src = useSource();
-  const seen = useExamined();
+  const cov = useCovered();
   if (!index) return <Page><H1>{tn(topic)}</H1><SkeletonTiles count={8} /></Page>;
   const t = findMcqTopic(index, topic);
   const need = t ? examSubs(t, src) : [];
-  const done = need.filter(s => seen.has(subKey(topic, s))).length;
+  const done = need.filter(s => subTick(cov, topic, s)).length;
   return (
     <Page>
       <H1>{tn(topic)}</H1>
       {need.length > 0 && (
-        <P testID="topic-progress">{done}/{need.length} subtopic-এ পরীক্ষা দেওয়া হয়েছে{done === need.length ? ' — পুরো chapter শেষ ✓' : ''}</P>
+        <P testID="topic-progress">{done}/{need.length} subtopic-এর সব প্রশ্ন পরীক্ষায় দেওয়া হয়েছে{done === need.length ? ' — পুরো chapter শেষ ✓' : ''}</P>
       )}
       <Grid className="mt-3">
-        <Tile href={`/topic/${topic}/${ALL_SEGMENT}`} title="সব প্রশ্ন" note={`${t ? mcqCount(t, src) : 0} টি`} done={topicDone(t, src, seen)} testID="tile-all" />
+        <Tile href={`/topic/${topic}/${ALL_SEGMENT}`} title="সব প্রশ্ন" note={`${t ? mcqCount(t, src) : 0} টি${coverNote(coverOf(cov, topic, ''))}`} done={topicDone(t, src, cov)} testID="tile-all" />
         {(t ? mcqSubCounts(t, src) : []).map(({ key, n }) => (
-          <Tile key={key} href={subHref(topic, key)} title={key} note={`${n} টি`} done={seen.has(subKey(topic, key))} />
+          <Tile key={key} href={subHref(topic, key)} title={key} note={`${n} টি${coverNote(coverOf(cov, topic, key))}`} done={subTick(cov, topic, key)} />
         ))}
       </Grid>
     </Page>

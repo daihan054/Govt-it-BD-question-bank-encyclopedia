@@ -13,6 +13,8 @@ site (build_site.py); only the split is different, so each screen loads just wha
   answers/<topic>.json       {id: model answer}
   search.json                plain text of every MCQ and written question for the search screen
   jobs.json                  exam names and the ids of their MCQs (job solutions)
+  pool.json                  {topic: {sub: [[previous ids], [practice ids]]}}: the gradable MCQs of each subtopic,
+                             which must all be answered in exams before the subtopic gets its tick
   handnotes/<id>.json, suggestions/<id>.json, viva/<id>.json   one document / suggestion pack / write-up each
   exams.json                 hand-reviewed saved exams
   images.json                {repo-relative path: [width, height]} of every image the data shows
@@ -227,6 +229,12 @@ def main():
         for name in q["exams"]:
             jobs.setdefault(name, []).append(q["id"])
     dump("jobs.json", [{"name": n, "ids": ids} for n, ids in jobs.items()])
+    pool = {}
+    for q in questions:
+        if q["answer"] is not None and len(q["options"]) > 1:
+            pair = pool.setdefault(q["topic"], {}).setdefault(q["sub"], [[], []])
+            pair[SOURCES.index(q["source"])].append(q["id"])
+    dump("pool.json", pool)
     dump("exams.json", exams)
 
     for g in handnotes:

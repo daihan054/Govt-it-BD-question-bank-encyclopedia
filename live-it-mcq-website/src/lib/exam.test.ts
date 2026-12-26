@@ -5,7 +5,7 @@ import { test } from 'node:test';
 import type { Result, RunningExam } from '../state/types';
 import { ymd } from './dates';
 import {
-  customExam, examinedSubs, examList, examSubs, finishExam, IT_QUOTA, pick, practiceAsExam, PRESETS, presetExam, quizBase, quizExam, quizTree,
+  answeredByTopic, coverage, coverNote, customExam, examinedSubs, examList, leftTitle, poolBySub, subDone, examSubs, finishExam, IT_QUOTA, pick, practiceAsExam, PRESETS, presetExam, quizBase, quizExam, quizTree,
   resultFileName, resultPct, resultTopics, rng, scale, scopeOf, scopeResults, scopeTitle, secondsLeft, shuffle, startExamState, subKey, toggleAnswer, topicCounts, topicDone,
 } from './exam';
 import { progress } from './history';
@@ -18,7 +18,8 @@ process.env.TZ = 'Asia/Dhaka';
 const BANK = testBank();
 const BY_ID = new Map(BANK.map(q => [q.id, q]));
 const LEGACY = ['ymd', 'addDays', 'GAPS', 'progress', 'settings', 'gradable', 'isVisible', 'visibleBank', 'examPool', 'rng', 'shuffle', 'scale', 'IT_QUOTA', 'PRESETS',
-  'pick', 'presetExam', 'GENERAL', 'NAMES', 'tn', 'TITLE_SEP', 'SEP', 'scopeOf', 'scopeResults', 'examinedSubs', 'examSubs', 'topicDone', 'examList', 'topics'];
+  'pick', 'presetExam', 'GENERAL', 'NAMES', 'tn', 'TITLE_SEP', 'SEP', 'scopeOf', 'scopeResults', 'examinedSubs', 'examSubs',
+  'answeredByTopic', 'poolBySub', 'coverage', 'subDone', 'topicDone', 'coverNote', 'LEFT_TAG', 'leftTitle', 'examList', 'topics'];
 const old = (STATE: object, env: object = {}) => legacy(LEGACY, { STATE, BANK, BY_ID, ...env });
 
 test('rng and shuffle give the same sequence as app.js', () => {
@@ -120,16 +121,48 @@ test('scopes, legacy title match, ticks and topicDone match app.js', () => {
   assert.deepEqual(scopeOf(results[2]), { topic: 'database', sub: '' });
   assert.deepEqual([...examinedSubs(results)], [...L.examinedSubs()]);
   const vis = visibleBank(BANK, withDefaults({}));
-  const seen = examinedSubs(results);
-  for (const t of ['database', 'oop', 'computer-networks', 'nothing']) {
-    assert.deepEqual(examSubs(t, vis), L.examSubs(t));
-    assert.equal(topicDone(t, vis, seen), L.topicDone(t, L.examinedSubs()));
-  }
-  assert.equal(topicDone('oop', vis, seen), true);
+  for (const t of ['database', 'oop', 'computer-networks', 'nothing']) assert.deepEqual(examSubs(t, vis), L.examSubs(t));
   for (const sc of [{ topic: 'database', sub: '' }, { topic: 'database', sub: subsOf('database')[1] }]) {
     assert.deepEqual(scopeResults(results, sc), L.scopeResults(sc));
   }
-  assert.ok(seen.has(subKey('database', subsOf('database')[0])));
+  assert.ok(examinedSubs(results).has(subKey('database', subsOf('database')[0])));
+});
+
+test('coverage, ticks and the remaining-questions exam match app.js', () => {
+  const gradableIn = (t: string, s?: string) =>
+    BANK.filter(q => q.topic === t && (s === undefined || q.sub === s) && q.answer !== null && q.options.length > 1);
+  const subsOf = (t: string) => [...new Set(gradableIn(t).filter(q => !q.conflict).map(q => q.sub))];
+  const answered = (qs: { id: string }[], chosen: number | null = 0) => qs.map(q => ({ id: q.id, chosen }));
+  const db = subsOf('database');
+  const half = gradableIn('database', db[0]);
+  const results = [
+    { exam_id: 'custom', exam_title: 'x', scope: { topic: 'database', sub: db[0] }, answers: answered(half.slice(0, Math.ceil(half.length / 2))) },
+    { exam_id: 'custom', exam_title: 'x', scope: { topic: 'database', sub: db[1] }, answers: answered(gradableIn('database', db[1])) },
+    { exam_id: 'custom', exam_title: 'x', scope: { topic: 'database', sub: db[2] }, answers: answered(gradableIn('database', db[2]), null) },
+    { exam_id: 'daily', exam_title: 'x', answers: answered(gradableIn('oop')) },
+    ...subsOf('oop').map(s => ({ exam_id: 'custom', exam_title: scopeTitle('oop', s), answers: answered(gradableIn('oop', s)) })),
+  ];
+  const STATE = { settings: {}, results, practice: [] };
+  const L = old(STATE);
+  const vis = visibleBank(BANK, withDefaults({}));
+  const seen = answeredByTopic(results), pool = poolBySub(vis);
+  assert.deepEqual([...seen].map(([k, v]) => [k, [...v]]), [...L.answeredByTopic()].map(([k, v]: [string, Set<string>]) => [k, [...v]]));
+  assert.deepEqual([...pool], [...L.poolBySub()].map(([k, v]: [string, { id: string }[]]) => [k, v.map(q => q.id)]));
+  const ids = (c: { total: number; done: number; left: { id: string }[] }) => ({ ...c, left: c.left.map(q => q.id) });
+  for (const t of ['database', 'oop', 'computer-networks', 'nothing']) {
+    for (const s of ['', ...subsOf(t)]) {
+      assert.deepEqual(coverage(t, s, seen, pool), ids(L.coverage(t, s)));
+      assert.equal(coverNote(coverage(t, s, seen, pool)), L.coverNote(L.coverage(t, s)));
+      if (s) assert.equal(subDone(t, s, seen, pool), L.subDone(t, s, L.answeredByTopic(), L.poolBySub()));
+    }
+    assert.equal(topicDone(t, vis, seen, pool), L.topicDone(t));
+  }
+  assert.equal(subDone('database', db[0], seen, pool), half.length === 1);
+  assert.equal(subDone('database', db[1], seen, pool), true);
+  assert.equal(subDone('database', db[2], seen, pool), false);
+  assert.equal(topicDone('oop', vis, seen, pool), true);
+  assert.equal(coverage('computer-networks', '', seen, pool).done, 0);
+  for (const title of ['Database — x', 'Database — x (বাকি প্রশ্ন)']) assert.equal(leftTitle(title), L.leftTitle(title));
 });
 
 test('examList and topic counts match app.js', () => {

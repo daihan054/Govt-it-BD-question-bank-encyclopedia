@@ -143,7 +143,7 @@ A new question pushed to `main` shows up on both sites, because both are built f
 The existing headless Chrome checks move into `tests/` and must pass on the new build before the switch:
 
 - course: YouTube vs Drive player, progress saved every 30 s and on pause / tab hide, resume after reload, merge from another device, end of video marks the class done, sidebar percentage;
-- ticks: subtopic tick after an exam, chapter and "সব প্রশ্ন" ticks, tick stays while one exam is left, deletes per row and per subtopic;
+- ticks: a subtopic's tick only once every one of its questions was answered in its subject exams, "বাকি N টি দিয়ে পরীক্ষা দিন" on the list and on the result, chapter and "সব প্রশ্ন" ticks, tick stays while one exam is left, deletes per row and per subtopic;
 - explanations: open, code and tables render, no HTML left, only the opened topic's file is fetched;
 - data: question and answer counts equal the Python build's counts; every image path resolves;
 - old links: every `#/...` route redirects to its new path;

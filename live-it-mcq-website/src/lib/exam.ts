@@ -227,10 +227,62 @@ export const examSubs = (topic: string, visible: QuestionLike[]): string[] => [
   ...new Set(visible.filter(q => q.topic === topic && gradable(q) && !q.conflict).map(q => q.sub)),
 ];
 
-export const topicDone = (topic: string, visible: QuestionLike[], seen: Map<string, number>): boolean => {
-  const subs = examSubs(topic, visible);
-  return subs.length > 0 && subs.every(s => seen.has(subKey(topic, s)));
+type AnsweredResult = ScopedResult & { answers?: { id: string; chosen?: number | null }[] };
+
+/* app.js answeredByTopic(): topic -> ids answered (not skipped) in that subject's exams */
+export function answeredByTopic(results: AnsweredResult[]): Map<string, Set<string>> {
+  const m = new Map<string, Set<string>>();
+  results.forEach(r => {
+    const x = scopeOf(r);
+    if (!x) return;
+    if (!m.has(x.topic)) m.set(x.topic, new Set());
+    (r.answers || []).forEach(a => {
+      if (a.chosen !== null && a.chosen !== undefined) m.get(x.topic)!.add(a.id);
+    });
+  });
+  return m;
+}
+
+/* app.js poolBySub(), as ids: topic + SEP + sub -> ids of its gradable questions, in bank order */
+export function poolBySub(visible: QuestionLike[]): Map<string, string[]> {
+  const m = new Map<string, string[]>();
+  visible.forEach(q => {
+    if (!gradable(q)) return;
+    const k = subKey(q.topic, q.sub);
+    if (!m.has(k)) m.set(k, []);
+    m.get(k)!.push(q.id);
+  });
+  return m;
+}
+
+export interface Coverage {
+  total: number;
+  done: number;
+  left: string[];
+}
+
+/* app.js coverage(): how many of a subtopic's (sub '' = the whole subject's) gradable questions were answered */
+export function coverage(topic: string, sub: string, seen: Map<string, Set<string>>, pool: Map<string, string[]>): Coverage {
+  const got = seen.get(topic) || new Set<string>();
+  const all = sub ? pool.get(subKey(topic, sub)) || [] : [...pool].filter(([k]) => k.startsWith(topic + SEP)).flatMap(([, v]) => v);
+  const left = all.filter(id => !got.has(id));
+  return { total: all.length, done: all.length - left.length, left };
+}
+
+export const subDone = (topic: string, sub: string, seen: Map<string, Set<string>>, pool: Map<string, string[]>): boolean => {
+  const c = coverage(topic, sub, seen, pool);
+  return c.total > 0 && !c.left.length;
 };
+
+export const topicDone = (topic: string, visible: QuestionLike[], seen: Map<string, Set<string>>, pool: Map<string, string[]>): boolean => {
+  const subs = examSubs(topic, visible);
+  return subs.length > 0 && subs.every(s => subDone(topic, s, seen, pool));
+};
+
+export const coverNote = (c: Coverage | null): string => (c && c.done && c.left.length ? ` · পরীক্ষায় ${c.done}/${c.total}` : '');
+
+export const LEFT_TAG = ' (বাকি প্রশ্ন)';
+export const leftTitle = (title: string): string => title.replace(LEFT_TAG, '') + LEFT_TAG;
 
 export function topicCounts(visible: { topic: string }[]): [string, number][] {
   const m = new Map<string, number>();

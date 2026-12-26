@@ -320,6 +320,8 @@ function practice(title, list, page = 0, scope = null) {
       deleteResults(files).then(() => practice(title, list, page, scope));
   };
   if ($('#playAll')) $('#playAll').onclick = e => { const on = !playingAll; playAll($('#qs')); e.target.textContent = on ? '⏹ থামান' : '🔊 সব শুনুন'; };
+  if ($('#leftExam')) $('#leftExam').onclick = () =>
+    startExam({ id: 'custom', title: leftTitle(title), questions: shuffle(coverage(scope.topic, scope.sub).left), scope });
   if ($('#asExam')) $('#asExam').onclick = () => {
     const chosen = shuffle(list.filter(gradable));   // সব প্রশ্ন, কোনো ক্যাপ নেই — সময় auto = প্রশ্ন × per-question-time
     startExam({ id: 'custom', title, questions: chosen, scope });
@@ -437,6 +439,29 @@ async function finish(S, qs, auto) {
   location.hash = '#/result/' + encodeURIComponent(res.file);
 }
 
+/* what "আবার পরীক্ষা দিন" on a result takes: for a subject exam, every question of its scope not yet answered in
+   that subject's exams; for any other exam, the questions this exam left unanswered */
+function retryOf(res) {
+  const scope = scopeOf(res);
+  if (scope) return { scope, cover: coverage(scope.topic, scope.sub), list: coverage(scope.topic, scope.sub).left };
+  return { scope: null, list: res.answers.filter(a => a.status === 'skipped').map(a => BY_ID.get(a.id)).filter(q => q && gradable(q)) };
+}
+function retryCard(res) {
+  const r = retryOf(res), name = r.scope ? esc(r.scope.sub || 'সব প্রশ্ন') : '';
+  if (r.cover && !r.cover.left.length && r.cover.total)
+    return `<div class="card scopehist"><b>✓ ${name}-এর সব ${r.cover.total} টি প্রশ্ন পরীক্ষায় দেওয়া হয়েছে — subtopic-এ সবুজ ✓ উঠেছে</b></div>`;
+  if (!r.list.length) return '';
+  if (r.cover) {
+    const pct = Math.round(r.cover.done / r.cover.total * 100);
+    return `<div class="card scopehist part"><div class="cover">
+        <div class="row between"><b>${name}: পরীক্ষায় উত্তর দিয়েছেন ${r.cover.done}/${r.cover.total} টি প্রশ্নে</b><span>${pct}%</span></div>
+        <div class="meter"><i style="width:${pct}%"></i></div>
+        <div class="row between"><span>বাকি ${r.list.length} টি প্রশ্নে উত্তর দিলে সবুজ ✓ উঠবে</span>
+          <button class="primary" id="retry">বাকি ${r.list.length} টি দিয়ে পরীক্ষা দিন</button></div></div></div>`;
+  }
+  return `<div class="card scopehist part"><div class="row between"><b>${r.list.length} টি প্রশ্নের উত্তর দেননি</b>
+      <button class="primary" id="retry">উত্তর না দেওয়া ${r.list.length} টি দিয়ে আবার পরীক্ষা দিন</button></div></div>`;
+}
 function resultScreen(file) {
   const res = STATE.results.find(r => r.file === file);
   if (!res) { location.hash = '#/results'; return; }
@@ -450,10 +475,12 @@ function resultScreen(file) {
       <div class="tiles"><div><b>${res.score}/${res.max_score}</b>নম্বর</div><div><b>${res.correct}</b>সঠিক</div><div><b>${res.wrong}</b>ভুল</div>
         <div><b>${res.skipped}</b>বাদ</div><div><b>${fmtTime(res.time_used_sec)}</b>সময়</div></div>
       <p><b>${pct >= cut ? '✅ Target পূরণ হয়েছে' : '❌ Target থেকে পিছিয়ে'}</b> — আপনি ${pct}%, target ${cut}%</p></div>
+    ${retryCard(res)}
     <div class="card"><h2>Topic অনুযায়ী (দুর্বলটা আগে)</h2><table class="t">${rows}</table></div>
     <div class="row" style="margin-bottom:10px">${['wrong', 'skipped', 'correct', 'all'].map(f => `<button data-f="${f}">${{ wrong: 'ভুল', skipped: 'বাদ', correct: 'সঠিক', all: 'সব' }[f]}</button>`).join('')}${TTS ? '<button id="playAll">🔊 সব শুনুন</button>' : ''}</div>
     <div id="qs"></div>`;
   if ($('#playAll')) $('#playAll').onclick = e => { const on = !playingAll; playAll($('#qs')); e.target.textContent = on ? '⏹ থামান' : '🔊 সব শুনুন'; };
+  if ($('#retry')) $('#retry').onclick = () => { const r = retryOf(res); startExam({ id: 'custom', title: leftTitle(res.exam_title), questions: shuffle(r.list), scope: r.scope }); };
   const draw = f => {
     app.querySelectorAll('[data-f]').forEach(b => b.classList.toggle('primary', b.dataset.f === f));
     $('#qs').innerHTML = res.answers.filter(a => f === 'all' || a.status === f).map(a => {
@@ -526,8 +553,9 @@ const topics = () => {
   visibleBank().forEach(q => m.set(q.topic, (m.get(q.topic) || 0) + 1));
   return [...m].sort((a, b) => b[1] - a[1]);
 };
-/* ---------- which subject pages have been examined: a subtopic is ticked while it has at least one exam in the
-   history; a subject (and its "সব প্রশ্ন") is ticked when every subtopic that can be examined is ticked ---------- */
+/* ---------- which subject pages are finished: a subtopic is ticked once every question of it that can be examined
+   has been answered (not skipped) in one of this subject's exams; a subject (and its "সব প্রশ্ন") is ticked when
+   every subtopic that can be examined is ticked ---------- */
 const TITLE_SEP = ' — ';
 function scopeOf(r) {
   if (r.scope) return r.scope;
@@ -544,12 +572,43 @@ function examinedSubs() {
   return m;
 }
 const examSubs = topic => [...new Set(visibleBank().filter(q => q.topic === topic && gradable(q) && !q.conflict).map(q => q.sub))];
-const topicDone = (topic, seen = examinedSubs()) => { const subs = examSubs(topic); return subs.length > 0 && subs.every(s => seen.has(topic + SEP + s)); };
-const withTick = (html, on) => on ? html.replace('<a class="tile"', '<a class="tile done" title="পরীক্ষা দেওয়া হয়েছে"') : html;
+function answeredByTopic() {             // topic -> ids answered (not skipped) in that subject's exams
+  const m = new Map();
+  STATE.results.forEach(r => {
+    const x = scopeOf(r); if (!x) return;
+    if (!m.has(x.topic)) m.set(x.topic, new Set());
+    (r.answers || []).forEach(a => { if (a.chosen !== null && a.chosen !== undefined) m.get(x.topic).add(a.id); });
+  });
+  return m;
+}
+function poolBySub() {                   // topic + SEP + sub -> its gradable questions, in bank order
+  const m = new Map();
+  visibleBank().forEach(q => { if (!gradable(q)) return; const k = q.topic + SEP + q.sub; if (!m.has(k)) m.set(k, []); m.get(k).push(q); });
+  return m;
+}
+function coverage(topic, sub, seen = answeredByTopic(), pool = poolBySub()) {
+  const got = seen.get(topic) || new Set();
+  const all = sub ? pool.get(topic + SEP + sub) || [] : [...pool].filter(([k]) => k.startsWith(topic + SEP)).flatMap(([, v]) => v);
+  const left = all.filter(q => !got.has(q.id));
+  return { total: all.length, done: all.length - left.length, left };
+}
+const subDone = (topic, sub, seen, pool) => { const c = coverage(topic, sub, seen, pool); return c.total > 0 && !c.left.length; };
+const topicDone = (topic, seen = answeredByTopic(), pool = poolBySub()) => { const subs = examSubs(topic); return subs.length > 0 && subs.every(s => subDone(topic, s, seen, pool)); };
+const withTick = (html, on) => on ? html.replace('<a class="tile"', '<a class="tile done" title="সব প্রশ্ন পরীক্ষায় দেওয়া হয়েছে"') : html;
+const coverNote = c => c.done && c.left.length ? ` · পরীক্ষায় ${c.done}/${c.total}` : '';
+const LEFT_TAG = ' (বাকি প্রশ্ন)';
+const leftTitle = title => title.replace(LEFT_TAG, '') + LEFT_TAG;
 function scopeHistory(sc) {
-  const n = scopeResults(sc).length;
-  return n ? `<div class="card scopehist"><span>✓ এখানে ${n} বার পরীক্ষা দিয়েছেন</span>
-      <button class="danger" id="delScope">এখানকার exam history মুছুন</button></div>` : '';
+  const n = scopeResults(sc).length, c = coverage(sc.topic, sc.sub);
+  if (!n && !c.done) return '';
+  const pct = c.total ? Math.round(c.done / c.total * 100) : 0;
+  return `<div class="card scopehist${c.left.length ? ' part' : ''}"><div class="cover">
+      <div class="row between"><b>${c.left.length ? `পরীক্ষায় উত্তর দিয়েছেন ${c.done}/${c.total} টি প্রশ্নে` : `✓ সব ${c.total} টি প্রশ্ন পরীক্ষায় দেওয়া হয়েছে`}</b><span>${pct}%</span></div>
+      <div class="meter"><i style="width:${pct}%"></i></div>
+      ${c.left.length ? `<div class="row between"><span>বাকি ${c.left.length} টি প্রশ্নে উত্তর দিলে এখানে সবুজ ✓ উঠবে</span>
+        <button class="primary" id="leftExam">বাকি ${c.left.length} টি দিয়ে পরীক্ষা দিন</button></div>` : ''}</div>
+    ${n ? `<div class="row between"><span>এখানে ${n} বার পরীক্ষা দিয়েছেন</span>
+      <button class="danger" id="delScope">এখানকার exam history মুছুন</button></div>` : ''}</div>`;
 }
 async function deleteResults(files, written = []) {
   const gone = new Set([...files, ...written]);
@@ -562,20 +621,20 @@ async function deleteResults(files, written = []) {
   catch (e) { [STATE.results, STATE.writtenResults, STATE.deleted] = before; failed(); }
 }
 function subjects() {
-  const seen = examinedSubs();
-  const group = (title, list) => `<div class="band">${title}</div><div class="grid">${list.map(([t, n]) => withTick(tile('#/topic/' + t, esc(tn(t)), n + ' টি প্রশ্ন'), topicDone(t, seen))).join('')}</div>`;
+  const seen = answeredByTopic(), pool = poolBySub();
+  const group = (title, list) => `<div class="band">${title}</div><div class="grid">${list.map(([t, n]) => withTick(tile('#/topic/' + t, esc(tn(t)), n + ' টি প্রশ্ন'), topicDone(t, seen, pool))).join('')}</div>`;
   app.innerHTML = group('IT বিষয়', topics().filter(([t]) => !GENERAL.includes(t))) + group('General', topics().filter(([t]) => GENERAL.includes(t)));
 }
 function topicScreen(topic, sub) {
   const list = visibleBank().filter(q => q.topic === topic);
   if (sub !== undefined) return practice(`${tn(topic)}${TITLE_SEP}${sub || 'সব প্রশ্ন'}`, sub ? list.filter(q => q.sub === sub) : list, 0, { topic, sub: sub || '' });
-  const subs = new Map(), seen = examinedSubs(), need = examSubs(topic);
+  const subs = new Map(), seen = answeredByTopic(), pool = poolBySub(), need = examSubs(topic);
   list.forEach(q => subs.set(q.sub, (subs.get(q.sub) || 0) + 1));
-  const done = need.filter(s => seen.has(topic + SEP + s)).length;
+  const done = need.filter(s => subDone(topic, s, seen, pool)).length;
   app.innerHTML = `<h1>${esc(tn(topic))}</h1>
-    ${need.length ? `<p class="mut">${done}/${need.length} subtopic-এ পরীক্ষা দেওয়া হয়েছে${done === need.length ? ' — পুরো chapter শেষ ✓' : ''}</p>` : ''}
-    <div class="grid" style="margin-top:12px">${withTick(tile(`#/topic/${topic}/`, 'সব প্রশ্ন', list.length + ' টি'), topicDone(topic, seen))}
-    ${[...subs].sort((a, b) => b[1] - a[1]).map(([s, n]) => withTick(tile(`#/topic/${topic}/${encodeURIComponent(s)}`, esc(s), n + ' টি'), seen.has(topic + SEP + s))).join('')}</div>`;
+    ${need.length ? `<p class="mut">${done}/${need.length} subtopic-এর সব প্রশ্ন পরীক্ষায় দেওয়া হয়েছে${done === need.length ? ' — পুরো chapter শেষ ✓' : ''}</p>` : ''}
+    <div class="grid" style="margin-top:12px">${withTick(tile(`#/topic/${topic}/`, 'সব প্রশ্ন', list.length + ' টি' + coverNote(coverage(topic, '', seen, pool))), topicDone(topic, seen, pool))}
+    ${[...subs].sort((a, b) => b[1] - a[1]).map(([s, n]) => withTick(tile(`#/topic/${topic}/${encodeURIComponent(s)}`, esc(s), n + ' টি' + coverNote(coverage(topic, s, seen, pool))), subDone(topic, s, seen, pool))).join('')}</div>`;
 }
 function examList() {
   const m = new Map();

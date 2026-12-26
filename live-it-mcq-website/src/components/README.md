@@ -30,7 +30,8 @@ Every repeated piece of markup in the old `app.js` / `app.css` has one component
 | `Tile` (`Tile.tsx`) | `title`, `note?`, `href?` or `onPress?`, `done?` (green border + ✓ badge that pops in when it turns on), `doneLabel?`, `children?`, `testID?` | `.tile`, `.tile.done`, `withTick()` |
 | `DoneBadge` | `animate?` | `.tile.done::after` |
 | `Card` (`Card.tsx`) | `className?`, `View` props | `.card` |
-| `ScopeHistory` | `count`, `onDelete`, `label?` | `.card.scopehist` from `scopeHistory()` (renders nothing when `count` is 0) |
+| `ScopeHistory` | `cover` (`{total, done, left}` or null while loading), `count`, `onLeft?`, `onDelete`, `label?` | `.card.scopehist` from `scopeHistory()`: answered/total meter, "বাকি N টি দিয়ে পরীক্ষা দিন" (`leftExam`), exam count and delete (`delScope`); nothing when no exam and nothing answered |
+| `CoverBox`, `CoverMeter` | `full`, `children` / `label`, `cover` | `.card.scopehist` (green) and `.scopehist.part` (plain), with its label, % and meter; used by `ScopeHistory` and the result screen's `RetryCard` |
 | `Button` (`Button.tsx`) | `variant?: 'default' \| 'primary' \| 'danger' \| 'expl' \| 'ok'`, `size?: 'md' \| 'sm' \| 'xs'`, `href?` (renders a link, like `a.btn`), `onPress?`, `disabled?`, `className?`, `textClassName?`, `Pressable` props | `button`, `.btn`, `.primary`, `.danger`, `.expl-btn`, `button.on-ok`; `sm` = `.t td.del button`, `xs` = `.subj .selall` |
 | `TextLink` | `href`, `children`, `size?`, `className?` | plain `<a>` |
 | `Pill` (`Pill.tsx`) | `tone?: 'default' \| 'warn' \| 'ok'`, `className?`, `testID?` | `.pill`, `.pill.warn`, `.pill.ok` |
@@ -38,7 +39,7 @@ Every repeated piece of markup in the old `app.js` / `app.css` has one component
 | `Star` (`Star.tsx`) | `on?`, `onPress?`, `title?` | `.star`, `.star.on` |
 | `SayButton` | `onPress?`, `title?` | `.say` |
 | `Table`, `Tr`, `Td` (`Table.tsx`) | `Table`: `className?`; `Tr`: `today?`; `Td`: `head?` (th), `del?` (right, 1 %), `muted?`, `bold?`, `flex?` (native only), `className?` | `table.t`, `tr.today`, `td.del`; a real `<table>` on web |
-| `ProgressBar` (`ProgressBar.tsx`) | `value` (0..1), `className?` | `.meter` + `<i style="width">`; animates to the value |
+| `ProgressBar` (`ProgressBar.tsx`) | `value` (0..1), `className?`, `fill?` (bar colour class, `bg-blue`) | `.meter` + `<i style="width">`; animates to the value |
 | `StatTiles` (`StatTiles.tsx`) | `items: { value, label }[]`, `className?` | `.tiles` |
 | `QuestionCard` (`QuestionCard.tsx`) | `n`, `question`, `options`, `topicLabel?`, `conflict?`, `starred?` + `onToggleStar?`, `onSay?`, `selected?` (exam mode), `reveal?` + `answer?` + `chosen?` (practice / result view), `onSelect?(i)`, `locked?`, `imageSizes?`, `after?` (fades in when it appears), `children?` | `card()`: `.q`, `.qhead`, options, `.after` |
 | `OptionButton` | `letter`, `text`, `state?: 'sel' \| 'right' \| 'wrong'`, `onPress?`, `disabled?`, `imageSizes?` | `.opt`, `.opt.sel`, `.opt.right`, `.opt.wrong`, `.dot` |

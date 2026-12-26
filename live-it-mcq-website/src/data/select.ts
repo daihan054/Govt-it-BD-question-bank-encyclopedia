@@ -1,4 +1,5 @@
-import type { DataIndex, IdIndex, McqTopic, Source, SourceIndex, WrittenTopic } from './types';
+import { subKey } from '@/lib/exam';
+import type { DataIndex, IdIndex, McqTopic, Pool, Source, SourceIndex, WrittenTopic } from './types';
 
 /* settings().questionSource of app.js */
 export type QuestionSource = 'both' | 'previous' | 'practice';
@@ -37,6 +38,17 @@ export const mcqSubCounts = (topic: McqTopic, src: QuestionSource): Count[] => {
 export const examSubs = (topic: McqTopic, src: QuestionSource): string[] => {
   const vis = shown(src);
   return topic.subs.filter(s => total(s.e, vis) > 0).map(s => s.sub);
+};
+
+/* app.js poolBySub() as ids, from pool.json: topic + SEP + sub -> the visible gradable ids */
+export const visiblePool = (pool: Pool, src: QuestionSource): Map<string, string[]> => {
+  const vis = shown(src), m = new Map<string, string[]>();
+  for (const [topic, subs] of Object.entries(pool))
+    for (const [sub, pair] of Object.entries(subs)) {
+      const ids = vis.flatMap(k => pair[k]);
+      if (ids.length) m.set(subKey(topic, sub), ids);
+    }
+  return m;
 };
 
 export const mcqCount = (topic: McqTopic, src: QuestionSource): number =>

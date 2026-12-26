@@ -24,7 +24,7 @@ export type TileProps = {
   testID?: string;
 };
 
-export function Tile({ title, note, href, onPress, done, doneLabel = 'পরীক্ষা দেওয়া হয়েছে', children, testID = 'tile' }: TileProps) {
+export function Tile({ title, note, href, onPress, done, doneLabel = 'সব প্রশ্ন পরীক্ষায় দেওয়া হয়েছে', children, testID = 'tile' }: TileProps) {
   const mountedDone = useRef(done).current;
   const body = (
     <Pressable onPress={onPress} testID={testID} accessibilityHint={done ? doneLabel : undefined}

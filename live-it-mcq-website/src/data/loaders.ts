@@ -1,6 +1,6 @@
 import { dataUrl } from '@/lib/assets';
 import type {
-  DataIndex, Handnote, IdIndex, ImageSizes, Job, Question, SavedExam, SearchIndex, Suggestion, TextById, Viva,
+  DataIndex, Handnote, IdIndex, ImageSizes, Job, Pool, Question, SavedExam, SearchIndex, Suggestion, TextById, Viva,
   WrittenQuestion,
 } from './types';
 
@@ -37,6 +37,7 @@ export const loadSuggestion = (id: string) => json<Suggestion>(file('suggestions
 export const loadViva = (id: string) => json<Viva>(file('viva', id));
 export const loadExams = () => json<SavedExam[]>('exams.json');
 export const loadJobs = () => json<Job[]>('jobs.json');
+export const loadPool = () => json<Pool>('pool.json');
 export const loadImageSizes = () => json<ImageSizes>('images.json', {});
 export const loadInfoPanel = () => load<string>('info-panel.md', r => r.text(), '');
 

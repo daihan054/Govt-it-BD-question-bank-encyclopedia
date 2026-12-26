@@ -137,6 +137,14 @@ def check(data):
         for name in q["exams"]:
             jobs.setdefault(name, []).append(q["id"])
     same("jobs.json", load(data, "jobs.json"), [{"name": n, "ids": v} for n, v in jobs.items()])
+    pool = {}
+    for q in questions:
+        if q["answer"] is not None and len(q["options"]) > 1:
+            pool.setdefault(q["topic"], {}).setdefault(q["sub"], [[], []])[["previous", "practice"].index(q["source"])].append(q["id"])
+    same("pool.json", load(data, "pool.json"), pool)
+    same("pool.json counts = index g counts",
+         {(t["topic"], s["sub"]): s["g"] for t in index["mcq"]["topics"] for s in t["subs"] if sum(s["g"])},
+         {(t, s): [len(v[0]), len(v[1])] for t, subs in pool.items() for s, v in subs.items()})
     exams = serve.saved_exams()
     same("exams.json", load(data, "exams.json"), exams)
     same("index.exams", index["exams"], exams)

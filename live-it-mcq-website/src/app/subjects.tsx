@@ -7,12 +7,12 @@ import { useIndex } from '@/data/queries';
 import { findMcqTopic, mcqTopicCounts, type Count } from '@/data/select';
 import { GENERAL, tn } from '@/lib/bn';
 import { useSource } from '@/features/mcq/data';
-import { topicDone, useExamined } from '@/features/mcq/ticks';
+import { topicDone, useCovered } from '@/features/mcq/ticks';
 
 export default function Subjects() {
   const index = useIndex().data;
   const src = useSource();
-  const seen = useExamined();
+  const cov = useCovered();
   if (!index) return <Page><SkeletonTiles count={12} /></Page>;
   const list = mcqTopicCounts(index, src);
   const group = (title: string, rows: Count[]) => (
@@ -21,7 +21,7 @@ export default function Subjects() {
       <Grid>
         {rows.map(({ key, n }) => (
           <Tile key={key} href={`/topic/${key}`} title={tn(key)} note={`${n} টি প্রশ্ন`}
-            done={topicDone(findMcqTopic(index, key), src, seen)} />
+            done={topicDone(findMcqTopic(index, key), src, cov)} />
         ))}
       </Grid>
     </>

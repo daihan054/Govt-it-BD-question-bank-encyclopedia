@@ -15,6 +15,7 @@ import { resultPct, resultTopics } from '@/lib/exam';
 import type { AnswerStatus, Result } from '@/state/types';
 import { useProgress, useSettings } from '@/state/store';
 import { useIdMaps, useQuestionsByIds } from '@/features/mcq/data';
+import { RetryCard } from '@/features/mcq/RetryCard';
 import { ExplainProvider } from '@/features/mcq/explain';
 import { McqAnswer, McqCard, statNow, type CardQuestion } from '@/features/mcq/McqCard';
 import { cardText, hasTts, playAll, stopSpeak } from '@/features/mcq/tts';
@@ -70,6 +71,7 @@ function ResultView({ res }: { res: Result }) {
         ]} />
         <Txt testID="target"><B>{pct >= cut ? '✅ Target পূরণ হয়েছে' : '❌ Target থেকে পিছিয়ে'}</B> — আপনি {pct}%, target {cut}%</Txt>
       </Card>
+      <RetryCard res={res} byId={byId} />
       <Card>
         <H1 level={2}>Topic অনুযায়ী (দুর্বলটা আগে)</H1>
         <Table>

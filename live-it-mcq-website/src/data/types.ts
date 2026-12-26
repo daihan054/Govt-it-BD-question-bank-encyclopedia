@@ -114,6 +114,9 @@ export interface Viva extends VivaRef {
 }
 
 /* index.json */
+/* pool.json: topic -> sub -> [previous ids, practice ids] of its gradable MCQs, in bank order */
+export type Pool = Record<string, Record<string, [string[], string[]]>>;
+
 export interface DataIndex {
   sources: [Source, Source];
   mcq: {

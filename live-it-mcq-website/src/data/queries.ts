@@ -1,6 +1,6 @@
 import { useQuery } from '@tanstack/react-query';
 import {
-  loadAnswers, loadExams, loadExplanations, loadHandnote, loadIds, loadImageSizes, loadIndex, loadInfoPanel, loadJobs,
+  loadAnswers, loadExams, loadExplanations, loadHandnote, loadIds, loadImageSizes, loadIndex, loadInfoPanel, loadJobs, loadPool,
   loadSearchIndex, loadSuggestion, loadTopicMcq, loadViva, loadWrittenTopic,
 } from './loaders';
 
@@ -19,6 +19,7 @@ export const dataKeys = {
   viva: (id: string) => ['data', 'viva', id] as const,
   exams: ['data', 'exams'] as const,
   jobs: ['data', 'jobs'] as const,
+  pool: ['data', 'pool'] as const,
   images: ['data', 'images'] as const,
   info: ['data', 'info'] as const,
 };
@@ -30,6 +31,7 @@ export const useIds = () => useQuery({ queryKey: dataKeys.ids, queryFn: loadIds,
 export const useSearchIndex = () => useQuery({ queryKey: dataKeys.search, queryFn: loadSearchIndex, ...STATIC });
 export const useExams = () => useQuery({ queryKey: dataKeys.exams, queryFn: loadExams, ...STATIC });
 export const useJobs = () => useQuery({ queryKey: dataKeys.jobs, queryFn: loadJobs, ...STATIC });
+export const usePool = () => useQuery({ queryKey: dataKeys.pool, queryFn: loadPool, ...STATIC });
 export const useImageSizes = () => useQuery({ queryKey: dataKeys.images, queryFn: loadImageSizes, ...STATIC });
 export const useInfoPanel = () => useQuery({ queryKey: dataKeys.info, queryFn: loadInfoPanel, ...STATIC });
 
