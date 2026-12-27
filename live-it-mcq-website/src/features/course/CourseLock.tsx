@@ -67,7 +67,9 @@ export function CourseLock({ access }: { access: CourseAccess }) {
       </View>
     );
   } else {
-    body = <Txt testID="course-lock-novideos">ভিডিওর তালিকা আনা যায়নি — ইন্টারনেট দেখে পাতাটা আবার খুলুন।</Txt>;
+    body = access.isAdmin
+      ? <Txt testID="course-lock-novideos">ভিডিওর তালিকা এখনো save করা হয়নি — Admin পাতায় তালিকাটা paste করে Save করুন।</Txt>
+      : <Txt testID="course-lock-novideos">ভিডিওর তালিকা আনা যায়নি — ইন্টারনেট দেখে পাতাটা আবার খুলুন।</Txt>;
   }
 
   return (
