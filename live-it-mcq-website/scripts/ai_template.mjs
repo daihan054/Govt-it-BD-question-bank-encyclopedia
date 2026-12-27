@@ -6,7 +6,7 @@ import '../src/lib/node-test-hooks.mjs';
 
 const g = await import('../src/lib/aiGrade.ts');
 
-const UNSAFE = /: | #|[()]/;
+const UNSAFE = /: | #|[()[\]{}]/;
 
 function desc(d) {
   if (!d) return '';
@@ -26,7 +26,8 @@ function pico(schema, indent) {
   const lines = [];
   for (const [key, s] of Object.entries(schema.properties)) {
     if (s.type === 'array' && s.items.type === 'object') {
-      lines.push(`${pad}${key}(array${desc(s.description)}):`, ...pico(s.items, indent + 2));
+      // The console drops an array of objects that has a description, so its description lives in the prompt only.
+      lines.push(`${pad}${key}(array):`, ...pico(s.items, indent + 2));
     } else if (s.type === 'array') {
       lines.push(`${pad}${key}(array${desc(s.description)}): ${scalar(s.items)}`);
     } else if (s.type === 'object') {

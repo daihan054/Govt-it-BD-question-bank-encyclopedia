@@ -364,6 +364,8 @@ test('scripts/ai_template.mjs prints both templates from these constants', () =>
   assert.ok(img.includes('    pages(array, answer sheet pages in order):\n      type: object\n'));
   assert.ok(img.includes('{{role "system"}}\n' + SYSTEM_PROMPT + '\n\n{{role "user"}}\n' + USER_PROMPT + '\n'));
   assert.ok(!img.includes('enum'));
+  for (const k of ['rubric', 'red_ink', 'page_marks']) assert.ok(img.includes(`\n    ${k}(array):\n      `), k);
+  assert.ok(!/\(array, [^)]*\):\n/.test(img.split('\noutput:')[1]));
   const txt = run(TEXT_TEMPLATE_ID);
   assert.ok(txt.includes('    transcript: string') && !txt.includes('pages(array'));
   assert.ok(txt.includes(TEXT_USER_PROMPT));
