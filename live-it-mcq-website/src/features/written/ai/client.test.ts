@@ -12,7 +12,7 @@ function backend(over: Partial<AiBackend> = {}) {
   const b: AiBackend & { calls: string[] } = {
     calls,
     uid: async () => 'u1',
-    readConfig: async () => null,
+    readConfig: async () => ({ enabled: true }),
     readUsage: async () => 0,
     generate: async (template, inputs) => {
       calls.push('generate:' + template + ':' + Object.keys(inputs).sort().join(','));
@@ -103,6 +103,16 @@ test('checks run in order: local, signed out, off, limit, offline', async () => 
   assert.deepEqual(b.calls, []);
 });
 
+test('a missing or unreadable aiConfig document means off', async () => {
+  const missing = backend({ readConfig: async () => null });
+  const c = createAiClient(deps({}, missing));
+  assert.equal((await c.getAiConfig()).enabled, false);
+  assert.equal(await code(c.runAiGrade(REQ)), 'off');
+  assert.deepEqual(missing.calls, []);
+  const broken = createAiClient(deps({}, backend({ readConfig: async () => Promise.reject(new Error('denied')) })));
+  assert.equal((await broken.getAiConfig()).enabled, false);
+});
+
 test('no site key means off, whatever Firestore says', async () => {
   const b = backend({ readConfig: async () => ({ enabled: true }) });
   const c = createAiClient(deps({ siteKey: '' }, b));
@@ -149,7 +159,7 @@ test('abort before the call gives cancelled and no request', async () => {
 
 test('config: defaults, merge, type checks, cache, fallback on failure', async () => {
   assert.deepEqual(defaultConfig(''), { enabled: false, limit: 10, maxPages: 4, template: 'khata-grade-v1', textTemplate: 'khata-grade-text-v1', msg: '' });
-  assert.equal(defaultConfig('k').enabled, true);
+  assert.equal(defaultConfig('k').enabled, false);
   const merged = mergeConfig(defaultConfig('k'), { enabled: false, limit: 3, maxPages: 'x', template: 'khata-grade-v2', textTemplate: '../x', msg: 'বন্ধ', extra: 1 });
   assert.deepEqual(merged, { enabled: false, limit: 3, maxPages: 4, template: 'khata-grade-v2', textTemplate: 'khata-grade-text-v1', msg: 'বন্ধ' });
   assert.deepEqual(mergeConfig(defaultConfig('k'), null), defaultConfig('k'));

@@ -28,8 +28,9 @@ export interface AiDeps {
   log(what: string, e: unknown): void;
 }
 
-export const defaultConfig = (siteKey: string): AiConfig => ({
-  enabled: !!siteKey,
+/** Off until public/aiConfig says enabled: true, so the feature fails closed when the document is missing or unreadable */
+export const defaultConfig = (_siteKey: string): AiConfig => ({
+  enabled: false,
   limit: 10,
   maxPages: 4,
   template: AI_TEMPLATE,
