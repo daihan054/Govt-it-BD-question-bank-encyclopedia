@@ -31,7 +31,7 @@ const DUMMY_DRIVE = '1' + 'x'.repeat(32);
 export const COURSE_FAKE = {
   granted: {
     status: 'granted', isAdmin: false,
-    videos: { VIDEO_BASE: '', YT_IDS: {}, DRIVE: Object.fromEntries(Array.from({ length: 80 }, (_, i) => [i + 1, DUMMY_DRIVE])) },
+    videos: { VIDEO_BASE: '', DRIVE: Object.fromEntries(Array.from({ length: 80 }, (_, i) => [i + 1, DUMMY_DRIVE])) },
   },
   none: { status: 'none', isAdmin: false, videos: null },
   requested: { status: 'requested', isAdmin: false, videos: null },

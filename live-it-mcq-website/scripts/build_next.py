@@ -6,7 +6,7 @@
 1. scripts/build_next_data.py writes the data into public/data, which the export copies to <site>/data/.
 2. `expo export` writes the app into <site>.
 3. Every question image the data references is copied from the repo to <site>/repo/<path>.
-   Then the build fails if a class video id (Google Drive or YouTube) is anywhere in the site: the ids are
+   Then the build fails if a class video id (Google Drive, or YouTube from before) is anywhere in the site: the ids are
    given at run time only to users with course access (src/features/course/access.ts).
 4. GitHub Pages has no rewrites and serves one 404.html for the whole site, and the app uses real paths
    (/topic/...), so 404.html is a copy of the app's index.html. Old #/... links are turned into paths by the app
@@ -24,7 +24,7 @@ SITE = Path(sys.argv[1] if len(sys.argv) > 1 else "_site").resolve()
 
 CSP = {
     "default-src": ["'self'"],
-    "script-src": ["'self'", "https://apis.google.com", "https://www.youtube.com",
+    "script-src": ["'self'", "https://apis.google.com",
                    "https://www.google.com/recaptcha/", "https://www.gstatic.com/recaptcha/"],
     "style-src": ["'self'", "'unsafe-inline'"],
     "img-src": ["'self'", "data:", "https://*.googleusercontent.com"],
@@ -34,7 +34,7 @@ CSP = {
                     "https://firestore.googleapis.com", "https://www.googleapis.com",
                     "https://firebasevertexai.googleapis.com", "https://content-firebaseappcheck.googleapis.com",
                     "https://www.google.com/recaptcha/"],
-    "frame-src": ["https://{auth_domain}", "https://www.youtube.com", "https://drive.google.com",
+    "frame-src": ["https://{auth_domain}", "https://drive.google.com",
                   "https://www.google.com/recaptcha/", "https://recaptcha.google.com/recaptcha/"],
     "object-src": ["'none'"],
     "base-uri": ["'self'"],
@@ -60,7 +60,7 @@ def copy_images(data, site):
 
 def csp_policy():
     """The CSP as one header value: {auth_domain} is the Firebase authDomain.
-    The class videos play from YouTube or Google Drive (frame-src); a VIDEO_BASE folder on another host, set in the
+    The class videos play from Google Drive (frame-src); a VIDEO_BASE folder on another host, set in the
     course video list (Firestore), needs its origin added to media-src here by hand."""
     config = (HERE / "src" / "state" / "sync" / "firebaseConfig.ts").read_text(encoding="utf-8")
     auth_domain = re.search(r"authDomain:\s*'([^']+)'", config).group(1)
