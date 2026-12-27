@@ -52,11 +52,25 @@ export interface PracticeEvent {
   at: string;
 }
 
+/** Short AI marking result kept with a written grade or answer (synced). The full review stays on the device. */
+export interface AiSummary {
+  v: 1;
+  m: string;
+  got: number;
+  of: number;
+  conf: number;
+  flags?: string[];
+  miss?: string[];
+  note?: string;
+  at: string;
+}
+
 export interface WrittenGrade {
   id: string;
   grade: Grade;
   at: string;
   exam?: string;
+  ai?: AiSummary;
 }
 
 export interface WrittenAnswer {
@@ -67,6 +81,7 @@ export interface WrittenAnswer {
   marks: number;
   got: number;
   grade: Grade;
+  ai?: AiSummary;
 }
 
 export interface WrittenResult {
@@ -94,6 +109,8 @@ export interface Settings {
   profileName?: string;
   removePractice?: boolean;
   practiceSet?: boolean;
+  aiConsent?: boolean;
+  aiFullMarks?: number;
   [key: string]: unknown;
 }
 
