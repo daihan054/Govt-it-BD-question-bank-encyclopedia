@@ -53,6 +53,7 @@ export function errorText(e: unknown, config: AiConfig | null, usage: AiUsage | 
     case 'signed_out': return SIGN_IN;
     case 'limit': return `আজকের AI সীমা শেষ (${limit}/${limit})। কাল আবার চেষ্টা করুন।`;
     case 'quota': return 'AI এখন ব্যস্ত বা আজকের ফ্রি কোটা শেষ — কিছুক্ষণ পরে আবার চেষ্টা করুন।';
+    case 'daily_quota': return 'আজ সবার জন্য AI-এর ফ্রি সীমা শেষ — কাল দুপুর ২টার পর আবার চেষ্টা করুন। আপনার উত্তর সংরক্ষিত আছে।';
     case 'appcheck': return 'নিরাপত্তা যাচাই হয়নি, পাতাটা রিলোড করুন।';
     case 'network': return 'ইন্টারনেট সংযোগে সমস্যা — আবার চেষ্টা করুন।';
     case 'bad_reply': return 'AI-র উত্তর বোঝা যায়নি, আবার চেষ্টা করুন।';

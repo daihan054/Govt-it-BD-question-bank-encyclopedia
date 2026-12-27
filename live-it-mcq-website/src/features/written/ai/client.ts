@@ -74,6 +74,7 @@ export function aiErrorCode(e: unknown, signal?: AbortSignal): AiErrorCode {
   const status = o.customErrorData?.status;
   const s = text(e);
   if (o.name === 'AbortError') return 'network';
+  if (/per ?day|PerDay/i.test(s) && (status === 429 || /RESOURCE_EXHAUSTED|\b429\b|quota/i.test(s))) return 'daily_quota';
   if (status === 429 || status === 503 || /RESOURCE_EXHAUSTED|\b429\b|\b503\b|quota|overloaded|UNAVAILABLE/i.test(s)) return 'quota';
   if (/app.?check/i.test(s)) return 'appcheck';
   if (o.code === 'api-not-enabled') return 'off';

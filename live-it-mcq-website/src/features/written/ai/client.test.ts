@@ -77,6 +77,10 @@ test('error mapping', () => {
   assert.equal(aiErrorCode(new Error('[429 ] RESOURCE_EXHAUSTED')), 'quota');
   assert.equal(aiErrorCode(fetchErr(503, 'Gemini Developer API is overloaded. Please try again later.')), 'quota');
   assert.equal(aiErrorCode(new Error('[503 ] UNAVAILABLE: The model is overloaded.')), 'quota');
+  assert.equal(aiErrorCode(fetchErr(429, 'You exceeded your current quota. Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, description: Generate content requests per day limit exceeded on Free Tier.')), 'daily_quota');
+  assert.equal(aiErrorCode(new Error('[429 ] RESOURCE_EXHAUSTED: GenerateRequestsPerDayPerProjectPerModel-FreeTier')), 'daily_quota');
+  assert.equal(aiErrorCode(fetchErr(429, 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier')), 'quota');
+  assert.equal(aiErrorCode(fetchErr(429, 'Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 5, description: Generate content requests per minute limit exceeded')), 'quota');
   assert.equal(aiErrorCode(fetchErr(401, 'Firebase App Check token is invalid.')), 'appcheck');
   assert.equal(aiErrorCode(Object.assign(new Error('AppCheck: ReCAPTCHA error. (appCheck/recaptcha-error).'), { code: 'error' })), 'appcheck');
   assert.equal(aiErrorCode(fetchErr(401, 'Request had invalid authentication credentials.')), 'signed_out');

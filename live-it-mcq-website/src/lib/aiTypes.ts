@@ -97,6 +97,7 @@ export type AiErrorCode =
   | 'signed_out'
   | 'limit'
   | 'quota'
+  | 'daily_quota'
   | 'appcheck'
   | 'network'
   | 'bad_reply'

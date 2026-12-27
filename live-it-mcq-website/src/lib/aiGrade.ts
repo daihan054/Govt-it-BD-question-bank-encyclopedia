@@ -19,7 +19,7 @@ export const DAILY_LIMIT = 10;
 export const IMAGE_LONG_EDGE = 2000;
 
 /** Gemini Developer API model, free tier ("billing not required" in the Firebase AI Logic model list, Dec 2026) */
-export const AI_MODEL = 'gemini-3.8-flash';
+export const AI_MODEL = 'gemini-3.5-flash-lite';
 export const AI_THINKING = 'medium';
 export const TEMPLATE_ID = 'khata-grade-v1';
 export const TEXT_TEMPLATE_ID = 'khata-grade-text-v1';
