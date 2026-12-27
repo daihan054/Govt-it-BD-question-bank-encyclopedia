@@ -14,12 +14,13 @@ import { tn } from '@/lib/bn';
 import { classPct, courseDone, courseLessons, coursePct, courseSections, cstat, resumeLesson } from '@/lib/course';
 import { progressStore, useProgress, useSettings } from '@/state/store';
 import { ChipLink, topicHref } from './ChipLink';
-import { CoursePlayer, youtubeId } from './CoursePlayer';
+import { useCourseAccess, type CourseVideos } from './access';
+import { CourseLock } from './CourseLock';
+import { CoursePlayer, driveId, youtubeId } from './CoursePlayer';
+import { courseVideos } from './gate';
 import type { Lesson } from './lessons';
 import { lessonUnits, mcqCounts, writtenCounts, type UnitItem } from './routine';
-import { loadLessons, useLessons } from './useLessons';
-
-if (typeof window !== 'undefined') loadLessons();
+import { useLessons } from './useLessons';
 
 const href = (v: number) => `/course/${v}` as Href;
 
@@ -71,12 +72,19 @@ type LessonsData = NonNullable<ReturnType<typeof useLessons>>;
 
 const Loading = () => <Page wide><Skeleton width="100%" height={300} radius={12} /></Page>;
 
+/* without the video list of an approved user only the lock card is shown: no lesson title, no player */
 export function CourseScreen({ n }: { n?: string }) {
-  const data = useLessons();
-  return data ? <CourseView n={n} data={data} /> : <Loading />;
+  const access = useCourseAccess();
+  const videos = courseVideos(access);
+  return videos ? <CourseLessons n={n} videos={videos} /> : <CourseLock access={access} />;
 }
 
-function CourseView({ n, data }: { n?: string; data: LessonsData }) {
+function CourseLessons({ n, videos }: { n?: string; videos: CourseVideos }) {
+  const data = useLessons();
+  return data ? <CourseView n={n} data={data} videos={videos} /> : <Loading />;
+}
+
+function CourseView({ n, data, videos }: { n?: string; data: LessonsData; videos: CourseVideos }) {
   const { LESSONS } = data;
   const LIST = useMemo(() => courseLessons(LESSONS), [LESSONS]);
   const SECTIONS = useMemo(() => courseSections(LESSONS), [LESSONS]);
@@ -111,7 +119,7 @@ function CourseView({ n, data }: { n?: string; data: LessonsData }) {
 
   const total = LIST.length, i = LIST.indexOf(cur), prev = LIST[i - 1], next = LIST[i + 1], st = cstat(course, cur.v as number);
   const done = courseDone(course, LESSONS), pct = coursePct(done, total);
-  const yt = youtubeId(cur, data);
+  const yt = youtubeId(cur, videos), drive = driveId(cur, videos);
   const narrow = width <= 900;
 
   const toggleDone = () => {
@@ -125,7 +133,7 @@ function CourseView({ n, data }: { n?: string; data: LessonsData }) {
 
   const main = (
     <View className="min-w-0 flex-1" testID="cmain">
-      <CoursePlayer key={`${cur.v}-${ends}`} lesson={cur} src={data} onEnded={() => setEnds(e => e + 1)} />
+      <CoursePlayer key={`${cur.v}-${ends}`} lesson={cur} src={videos} onEnded={() => setEnds(e => e + 1)} />
       <View className="mb-2 mt-3.5 flex-row flex-wrap items-end justify-between gap-3">
         <View className="shrink">
           <Muted>Class {cur.v} / {total} · {cur.it}</Muted>
@@ -139,7 +147,7 @@ function CourseView({ n, data }: { n?: string; data: LessonsData }) {
           {next && <Button variant="primary" href={href(next.v as number)} testID="cnext">পরের class →</Button>}
         </Row>
       </View>
-      {!data.VIDEO_BASE && !yt && <Muted className="mb-[6px]">ভিডিও এখন Google Drive থেকে চলছে, তাই দেখা শেষ হলে নিজে "সম্পন্ন" চাপুন।</Muted>}
+      {drive && !yt && <Muted className="mb-[6px]">ভিডিও এখন Google Drive থেকে চলছে, তাই দেখা শেষ হলে নিজে "সম্পন্ন" চাপুন।</Muted>}
       {unit && (unit.m.length > 0 || unit.wr.length > 0) && (
         <Card>
           <Heading level={2}>এই class-এর পর practice</Heading>

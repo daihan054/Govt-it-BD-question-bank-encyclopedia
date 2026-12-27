@@ -1,7 +1,9 @@
 import { useEffect, useRef } from 'react';
 import { Platform, View } from 'react-native';
+import { Txt } from '@/components/Txt';
 import { cstat, VIDEO_SAVE_STEP_SEC, videoResumeAt, watchChange, youtubeStart, YT_SAVE_EVERY_MS, ENDED_CHANGE } from '@/lib/course';
 import { progressStore } from '@/state/store';
+import type { CourseVideos } from './access';
 import type { Lesson } from './lessons';
 import { isYtRecord, loadYtApi, setYtRecord, type YtPlayer } from './youtube';
 
@@ -9,10 +11,17 @@ const FILL = { position: 'absolute', inset: 0, width: '100%', height: '100%', bo
 
 const store = () => progressStore.getState();
 
-export interface VideoSource { VIDEO_BASE: string; YT_IDS: Record<number, string> }
+/* the ids come only from useCourseAccess().videos (approved users); anything that is not a plain id or an https/same-site folder is ignored */
+export type VideoSource = CourseVideos;
 
-export const videoFile = (l: Lesson, src: VideoSource) => `${src.VIDEO_BASE}class-${String(l.v).padStart(2, '0')}.mp4`;
-export const youtubeId = (l: Lesson, src: VideoSource): string | undefined => (!src.VIDEO_BASE && l.v ? src.YT_IDS[l.v] : undefined) || undefined;
+const ID = /^[A-Za-z0-9_-]{6,80}$/;
+const cleanId = (id: unknown): string | undefined => (typeof id === 'string' && ID.test(id) ? id : undefined);
+const videoBase = (src: VideoSource): string => (/^(https:\/\/[^\s"'<>]+\/|\/(?!\/)[^\s"'<>]*\/)$/.test(src.VIDEO_BASE || '') ? src.VIDEO_BASE : '');
+
+export const videoFile = (l: Lesson, src: VideoSource) => `${videoBase(src)}class-${String(l.v).padStart(2, '0')}.mp4`;
+export const youtubeId = (l: Lesson, src: VideoSource): string | undefined => (!videoBase(src) && l.v ? cleanId(src.YT_IDS?.[l.v]) : undefined);
+export const driveId = (l: Lesson, src: VideoSource): string | undefined => (!videoBase(src) && l.v ? cleanId(src.DRIVE?.[l.v]) : undefined);
+export const hasVideo = (l: Lesson, src: VideoSource): boolean => !!(videoBase(src) || youtubeId(l, src) || driveId(l, src));
 
 function YouTubeBox({ v, videoId, onEnded }: { v: number; videoId: string; onEnded: () => void }) {
   const host = useRef<HTMLDivElement>(null);
@@ -106,14 +115,21 @@ function FileVideo({ lesson, src, onEnded }: { lesson: Lesson; src: VideoSource;
   );
 }
 
-/* app.css .player: 16:9, black, rounded; YouTube (with saved progress), a hosted file, or Google Drive */
+/* app.css .player: 16:9, black, rounded; YouTube (with saved progress), a hosted file, or Google Drive; nothing without an id */
 export function CoursePlayer({ lesson, src, onEnded }: { lesson: Lesson; src: VideoSource; onEnded: () => void }) {
-  const yt = youtubeId(lesson, src);
+  const yt = youtubeId(lesson, src), drive = driveId(lesson, src);
+  if (!hasVideo(lesson, src)) {
+    return (
+      <View testID="noplayer" className="w-full items-center justify-center rounded-xl border border-line bg-soft p-6" style={{ aspectRatio: 16 / 9 }}>
+        <Txt tone="text-mut">এই class-এর ভিডিও এখনো যোগ করা হয়নি।</Txt>
+      </View>
+    );
+  }
   let inner = null;
   if (Platform.OS === 'web') {
-    inner = src.VIDEO_BASE ? <FileVideo lesson={lesson} src={src} onEnded={onEnded} />
+    inner = videoBase(src) ? <FileVideo lesson={lesson} src={src} onEnded={onEnded} />
       : yt ? <YouTubeBox v={lesson.v as number} videoId={yt} onEnded={onEnded} />
-      : <iframe src={`https://drive.google.com/file/d/${lesson.id}/preview`} allow="autoplay; fullscreen" allowFullScreen
+      : <iframe src={`https://drive.google.com/file/d/${drive}/preview`} allow="autoplay; fullscreen" allowFullScreen
           title={lesson.video} style={FILL} />;
   }
   return (

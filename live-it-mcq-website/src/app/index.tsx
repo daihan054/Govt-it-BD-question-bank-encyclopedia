@@ -19,6 +19,7 @@ import { activityDays, homeCounts, streakDays } from '@/lib/stats';
 import { writtenDue, writtenProgress } from '@/lib/written';
 import { running, wRunning } from '@/state/session';
 import { useProgress, useSettings } from '@/state/store';
+import { useCourseVideos } from '@/features/course/gate';
 import { useHist, useIdMaps, useSavedExams, useSource, visibleIn } from '@/features/mcq/data';
 import { LESSONS } from '@/features/mcq/lessons';
 import { courseClasses, routineDays } from '@/features/mcq/routinePlan';
@@ -45,6 +46,7 @@ export default function Home() {
   const bookmarks = useProgress(st => st.bookmarks);
   const course = useProgress(st => st.course);
   const saved = useSavedExams();
+  const withVideo = !!useCourseVideos();
   const [exam] = useState(() => !!running());
   const [wexam] = useState(() => !!wRunning());
   const today = ymd();
@@ -85,7 +87,7 @@ export default function Home() {
             </Muted>
           </View>
           {now
-            ? <Button variant="primary" href="/routine">{`আজ (দিন ${now.day}): ${now.units.length ? now.units.map(u => (u.v ? 'Class ' + u.v + ' · ' : '') + u.it).join(' + ') : 'Revision + Full Model Test'}`}</Button>
+            ? <Button variant="primary" href="/routine">{`আজ (দিন ${now.day}): ${now.units.length ? now.units.map(u => (withVideo && u.v ? 'Class ' + u.v + ' · ' : '') + u.it).join(' + ') : 'Revision + Full Model Test'}`}</Button>
             : <Button href="/routine">রুটিন বানান</Button>}
         </View>
       </Card>
@@ -111,7 +113,7 @@ export default function Home() {
         <Tile href="/wrong" title="ভুল ও বাদ দেওয়া" note={`আজ revision: ${due} টি`} />
         <Tile href="/favorites" title="পছন্দের প্রশ্ন" note={`${bookmarks.length} টি`} />
         <Tile href="/routine" title="রুটিন" note="পরীক্ষার তারিখ ধরে পড়ার পরিকল্পনা" />
-        <Tile href="/course" title="Video course" note={`${courseDone(course, LESSONS)}/${classes.length} class সম্পন্ন · যেখানে থেমেছিলেন সেখান থেকে`} />
+        {withVideo && <Tile href="/course" title="Video course" note={`${courseDone(course, LESSONS)}/${classes.length} class সম্পন্ন · যেখানে থেমেছিলেন সেখান থেকে`} />}
         <Tile href="/search" title="স্মার্ট সার্চ" note={`${visibleMcqCount(index, src)} টি প্রশ্নে খুঁজুন`} />
         <Tile href="/results" title="Exam History (রেজাল্ট ও অগ্রগতি)" note={`${results.length} টি পরীক্ষা`} />
       </Grid>

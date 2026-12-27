@@ -6,6 +6,8 @@
 1. scripts/build_next_data.py writes the data into public/data, which the export copies to <site>/data/.
 2. `expo export` writes the app into <site>.
 3. Every question image the data references is copied from the repo to <site>/repo/<path>.
+   Then the build fails if a class video id (Google Drive or YouTube) is anywhere in the site: the ids are
+   given at run time only to users with course access (src/features/course/access.ts).
 4. GitHub Pages has no rewrites and serves one 404.html for the whole site, and the app uses real paths
    (/topic/...), so 404.html is a copy of the app's index.html. Old #/... links are turned into paths by the app
    itself; a path the app does not have (such as the old /next/...) shows its "এই পাতাটা নেই" page.
@@ -27,7 +29,7 @@ CSP = {
     "style-src": ["'self'", "'unsafe-inline'"],
     "img-src": ["'self'", "data:", "https://*.googleusercontent.com"],
     "font-src": ["'self'"],
-    "media-src": ["'self'", "{video}"],
+    "media-src": ["'self'"],
     "connect-src": ["'self'", "https://identitytoolkit.googleapis.com", "https://securetoken.googleapis.com",
                     "https://firestore.googleapis.com", "https://www.googleapis.com",
                     "https://firebasevertexai.googleapis.com", "https://content-firebaseappcheck.googleapis.com",
@@ -57,17 +59,48 @@ def copy_images(data, site):
 
 
 def csp_policy():
-    """The CSP as one header value: {auth_domain} is the Firebase authDomain, {video} the origin of VIDEO_BASE."""
+    """The CSP as one header value: {auth_domain} is the Firebase authDomain.
+    The class videos play from YouTube or Google Drive (frame-src); a VIDEO_BASE folder on another host, set in the
+    course video list (Firestore), needs its origin added to media-src here by hand."""
     config = (HERE / "src" / "state" / "sync" / "firebaseConfig.ts").read_text(encoding="utf-8")
     auth_domain = re.search(r"authDomain:\s*'([^']+)'", config).group(1)
-    lessons = (HERE / "src" / "features" / "course" / "lessons.ts").read_text(encoding="utf-8")
-    base = re.search(r"VIDEO_BASE: string = '([^']*)'", lessons).group(1)
-    video = re.match(r"https?://[^/]+", base)
     parts = []
     for name, sources in CSP.items():
-        values = [v.format(auth_domain=auth_domain, video=video.group(0) if video else "") for v in sources]
+        values = [v.format(auth_domain=auth_domain) for v in sources]
         parts.append(" ".join([name] + [v for v in values if v]))
     return "; ".join(parts)
+
+
+VIDEO_ID_PATTERNS = [
+    re.compile(r"drive\.google\.com/file/d/[A-Za-z0-9_-]{20,}"),
+    re.compile(r"(?:youtube\.com/(?:embed/|watch\?v=)|youtu\.be/)[A-Za-z0-9_-]{11}"),
+    re.compile(r"[\"'`]1[A-Za-z0-9_-]{32}[\"'`]"),
+]
+
+
+def known_video_ids():
+    """The class video ids the old app (legacy/app.js, not deployed) still holds: Drive ids of LESSONS and YT_IDS values."""
+    app = HERE / "legacy" / "app.js"
+    if not app.is_file():
+        return []
+    text = app.read_text(encoding="utf-8")
+    yt = re.search(r"const YT_IDS = \{([^}]*)\}", text)
+    return re.findall(r'\bid: "([A-Za-z0-9_-]{20,})"', text) + (re.findall(r"'([A-Za-z0-9_-]{11})'", yt.group(1)) if yt else [])
+
+
+def check_no_video_ids(site):
+    """Fail the build when a class video id got into the site: they are given only to approved users, at run time."""
+    ids = known_video_ids()
+    hits = []
+    for p in sorted(site.rglob("*")):
+        if not p.is_file() or p.suffix not in (".js", ".html", ".json", ".css", ".map", ".txt"):
+            continue
+        text = p.read_text(encoding="utf-8", errors="replace")
+        rel = p.relative_to(site)
+        hits += ["%s: %s" % (rel, m.group(0)[:12] + "...") for r in VIDEO_ID_PATTERNS for m in [r.search(text)] if m]
+        hits += ["%s: a class video id (%s...)" % (rel, i[:4]) for i in ids if i in text]
+    if hits:
+        sys.exit("class video ids found in the built site (they must come only from the course access check):\n  " + "\n  ".join(hits))
 
 
 def add_csp(index):
@@ -90,6 +123,7 @@ def main():
         shutil.rmtree(SITE)
     subprocess.run(["npx", "expo", "export", "-p", "web", "--output-dir", str(SITE)], cwd=HERE, check=True)
     images = copy_images(data, SITE)
+    check_no_video_ids(SITE)
     add_csp(SITE / "index.html")
     shutil.copy2(SITE / "index.html", SITE / "404.html")
     (SITE / ".nojekyll").write_text("")
