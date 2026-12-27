@@ -80,18 +80,18 @@ try {
   for (const theme of THEMES) {
     for (const width of WIDTHS) {
       const pages = new Map();
-      const pageFor = async (site, seed) => {
-        const key = site + '|' + seed.join(',');
+      const pageFor = async (site, seed, course) => {
+        const key = site + '|' + seed.join(',') + '|' + (course || '');
         if (!pages.has(key)) {
           pages.set(key, await newPage(browser, {
-            seed: theme === 'dark' ? [...seed, 'dark'] : seed, width, height: HEIGHT[width] || 900, mobile: width < 600,
+            seed: theme === 'dark' ? [...seed, 'dark'] : seed, width, height: HEIGHT[width] || 900, mobile: width < 600, course,
           }));
         }
         return pages.get(key);
       };
       for (const r of routes) {
         const old = await shoot(await pageFor('old', r.seed), 'old', r.path);
-        const neu = await shoot(await pageFor('new', r.seed), 'new', r.path);
+        const neu = await shoot(await pageFor('new', r.seed, r.course), 'new', r.path);
         const d = await diff(canvas, old.png, neu.png);
         const base = `${r.name}-${width}-${theme}`;
         writeFileSync(join(OUT, base + '-old.png'), Buffer.from(old.png, 'base64'));

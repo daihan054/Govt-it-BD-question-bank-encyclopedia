@@ -1,5 +1,5 @@
 import {
-  APP_URL, BASE, HAS_LEGACY, NOT_FOUND_TEXT, ROUTES, clearIssues, decodedPath, flag, launch, newPage, openNew, openOld, reporter,
+  APP_URL, BASE, COURSE_FAKE, HAS_LEGACY, LS_KEY, SNAPSHOT, NOT_FOUND_TEXT, ROUTES, clearIssues, decodedPath, flag, launch, newPage, openNew, openOld, reporter,
   selectRoutes, settle, short, shutdown, wait, waitForScreen,
 } from './harness.mjs';
 
@@ -32,6 +32,60 @@ async function oldNextLink(p, from) {
   const text = await openNew(p, from.replace(/^\//, ''));
   R.check(`an old ${from} link shows the "no such page" screen`, decodedPath(p.url()) === decodedPath(BASE + from)
     && text.includes(NOT_FOUND_TEXT) && !!(await p.$('[data-testid="top"]')), `${p.url()} | ${short(text, 60)}`);
+}
+
+const ymdIn = d => new Date(Date.now() + d * 864e5).toISOString().slice(0, 10);
+const navLabels = p => p.$$eval('[data-testid="navlink"]', a => a.map(x => x.innerText.trim()));
+const videoFrames = p => p.$$eval('iframe', f => f.map(x => x.src).filter(s => /drive\.google\.com|youtube\.com/.test(s)));
+const courseLinks = p => p.$$eval('a[href]', a => a.map(x => x.getAttribute('href')).filter(h => /\/course(\/|$)/.test(h)));
+
+/* the course is hidden without access (course lock): no tab, tile, routine video link, lesson title or player */
+async function courseChecks(browser) {
+  const withPlan = JSON.stringify({ ...JSON.parse(SNAPSHOT), settings: { ...JSON.parse(SNAPSHOT).settings, examDate: ymdIn(60), planStart: ymdIn(0) } });
+  const open = async (course, path) => {
+    const p = await newPage(browser, { course });
+    await p.evaluateOnNewDocument((k, v) => { try { if (!sessionStorage.getItem('__plan')) { sessionStorage.setItem('__plan', '1'); localStorage.setItem(k, v); } } catch { /* blocked */ } }, LS_KEY, withPlan);
+    const text = await openNew(p, path);
+    return { p, text };
+  };
+
+  let { p, text } = await open(undefined, '');
+  R.check('course lock: no কোর্স tab without access', !(await navLabels(p)).includes('কোর্স'), (await navLabels(p)).join(','));
+  R.check('course lock: home has no course tile or class link', !text.includes('Video course') && !/Class \d/.test(text) && !(await courseLinks(p)).length, short(text, 120));
+  await p.close();
+
+  ({ p, text } = await open(undefined, 'course/3'));
+  const lockText = text;
+  R.check('course lock: /course/3 shows the lock card, stays on the path', !!(await p.$('[data-testid="course-lock"]'))
+    && decodedPath(p.url()) === decodedPath(APP_URL + '/course/3'), p.url());
+  R.check('course lock: no player, sidebar or video frame', !(await p.$('[data-testid="player"]')) && !(await p.$('[data-testid="citem"]'))
+    && !(await videoFrames(p)).length);
+  R.check('course lock: no lesson title on the lock card', !/C Programming-1|Data Structure-1|Introduction/.test(lockText), short(lockText, 120));
+  R.check('course lock: no page errors', !issues(p).length, short(issues(p).join(' | '), 300));
+  await p.close();
+
+  ({ p, text } = await open(undefined, 'routine'));
+  R.check('course lock: routine is there without video links or class titles', !!(await p.$('[data-testid="rrow-today"], [data-testid="rrow"]'))
+    && !(await p.$('[data-testid="vid"]')) && !(await courseLinks(p)).length && !text.includes('Video course'), short(text, 120));
+  await p.close();
+
+  for (const state of ['none', 'requested']) {
+    ({ p, text } = await open(state, 'course'));
+    R.check(`course lock: '${state}' shows its card`, !!(await p.$(`[data-testid="course-lock-${state}"]`)) && !(await p.$('[data-testid="player"]')), short(text, 120));
+    await p.close();
+  }
+
+  ({ p, text } = await open('granted', 'course/3'));
+  const frames = await videoFrames(p);
+  R.check('course access: the কোর্স tab is shown', (await navLabels(p)).includes('কোর্স'));
+  R.check('course access: /course/3 plays the class from the given id', !!(await p.$('[data-testid="player"]')) && !!(await p.$('[data-testid="citem-on"]'))
+    && frames.some(s => s.includes('/file/d/' + COURSE_FAKE.granted.videos.DRIVE[3] + '/')), frames.join(','));
+  R.check('course access: no page errors', !issues(p).length, short(issues(p).join(' | '), 300));
+  await p.close();
+
+  ({ p, text } = await open('granted', 'routine'));
+  R.check('course access: routine links its classes', !!(await p.$('[data-testid="vid"]')) && text.includes('Video course'), short(text, 120));
+  await p.close();
 }
 
 async function coreChecks(browser) {
@@ -68,6 +122,8 @@ async function coreChecks(browser) {
   await oldNextLink(p, '/next/topic/c-programming');
   await oldNextLink(p, '/next');
   await p.close();
+
+  await courseChecks(browser);
 }
 
 async function routeChecks(browser) {
@@ -81,13 +137,13 @@ async function routeChecks(browser) {
     visits.push(['old link', '#/' + r.path]);
     let heading = null;
     if (HAS_LEGACY && r.parity !== false) {
-      const o = await newPage(browser, { seed: r.seed });
+      const o = await newPage(browser, { seed: r.seed, course: r.course });
       await openOld(o, r.path);
       heading = await o.evaluate(() => { const h = document.querySelector('#app h1'); return h ? h.innerText.trim() : null; });
       await o.close();
     }
     for (const [how, path] of visits) {
-      const p = await newPage(browser, { seed: r.seed });
+      const p = await newPage(browser, { seed: r.seed, course: r.course });
       const text = await openNew(p, path);
       const why = [];
       if (text.includes(NOT_FOUND_TEXT)) why.push('not ported (not-found screen)');
