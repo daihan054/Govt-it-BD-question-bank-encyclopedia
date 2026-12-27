@@ -25,7 +25,8 @@ import {
 } from '@/lib/written';
 import { dropWRunning, wRunning } from '@/state/session';
 import { progressStore, useProgress, useSettings } from '@/state/store';
-import type { Grade, RunningWritten } from '@/state/types';
+import type { AiSummary, Grade, RunningWritten } from '@/state/types';
+import { AiEntry } from './ai/AiEntry';
 import { modelAnswer, useAllWritten, useWrittenByIds } from './data';
 import { startWritten } from './start';
 import { alertBox, confirmBox, Expl, QBox, QHead } from './ui';
@@ -163,7 +164,7 @@ export function WrittenPaper() {
         <View className="items-center">
           <Heading className="text-center">{S.title}</Heading>
           <Muted className="text-center">পূর্ণমান {count * S.marks} · সময় {S.minutes} মিনিট · প্রতিটি প্রশ্ন {S.marks} নম্বর</Muted>
-          <View className="lm-noprint"><Muted className="text-center">খাতায় উত্তর লিখুন। সময় শেষে নিজের খাতা দেখে নম্বর দেবেন।</Muted></View>
+          <View className="lm-noprint"><Muted className="text-center">খাতায় উত্তর লিখুন। সময় শেষে নিজে নম্বর দিন, অথবা খাতার ছবি তুলে AI দিয়ে নম্বর নিন।</Muted></View>
         </View>
         {qs ? qs.map((q, i) => (
           <QBox key={q.id} testID="wpaper-q" className="[break-inside:avoid]">
@@ -196,6 +197,7 @@ export function WrittenGrade() {
   const [grades, setGrades] = useState<(Grade | null)[]>([]);
   const [typed, setTyped] = useState<string[]>([]);
   const [btn, setBtn] = useState<(Grade | null)[]>([]);
+  const [ai, setAi] = useState<(AiSummary | null)[]>([]);
   const [saving, setSaving] = useState(false);
 
   useEffect(() => {
@@ -205,6 +207,7 @@ export function WrittenGrade() {
     setGrades(qs.map(() => null));
     setTyped(qs.map(() => ''));
     setBtn(qs.map(() => null));
+    setAi(qs.map(() => null));
     Promise.all(qs.map(modelAnswer)).then(a => live && setAnswers(a));
     return () => { live = false; };
   }, [qs]);
@@ -214,6 +217,7 @@ export function WrittenGrade() {
   const n = qs?.length ?? 0;
   const done = got.filter(x => x !== null).length;
   const total = r2(got.reduce<number>((a, b) => a + (b || 0), 0));
+  const qMinutes = Math.max(1, Math.round(S.minutes / Math.max(1, n)));
 
   const setAt = <T,>(xs: T[], i: number, v: T) => xs.map((x, k) => (k === i ? v : x));
   const press = (i: number, g: Grade, m: number) => {
@@ -232,9 +236,13 @@ export function WrittenGrade() {
   const finish = async () => {
     if (!qs || saving) return;
     if (got.some(x => x === null) && !confirmBox('কিছু প্রশ্নে নম্বর দেওয়া হয়নি। সেগুলো ০ ধরা হবে। শেষ করবেন?')) return;
-    const res = finishWritten(S, qs, got, grades, used);
+    const res = finishWritten(S, qs, got, grades, used, undefined, ai);
     const store = progressStore.getState();
-    qs.forEach((q, i) => store.gradeWritten(q.id, grades[i] || 'no', S.id));
+    qs.forEach((q, i) => {
+      const summary = ai[i];
+      if (summary) store.gradeWritten(q.id, grades[i] || 'no', S.id, summary);
+      else store.gradeWritten(q.id, grades[i] || 'no', S.id);
+    });
     setSaving(true);
     let file: string;
     try {
@@ -265,6 +273,10 @@ export function WrittenGrade() {
           <Details summary="মডেল উত্তর" defaultOpen testID="wmodel">
             <Expl top="mt-0"><WMarkdown text={answers[i]} variant="expl" /></Expl>
           </Details>
+          <AiEntry q={q} draft={(drafts || {})[q.id]} label="📷 খাতা আপলোড করে AI দিয়ে নম্বর নিন" testID={`wai-${i}`}
+            fixedMarks={S.marks} minutes={qMinutes} useLabel="এই নম্বর বসান"
+            onResult={(_, summary) => setAi(x => setAt(x, i, summary))}
+            onUse={r => type(i, String(r.marks))} />
           <Row className="mt-2.5">
             <Txt>নম্বর:</Txt>
             {(Object.entries(GRADES) as [Grade, string][]).map(([k, label], j) => (
@@ -330,11 +342,23 @@ export function WrittenResult({ file }: { file: string }) {
           {res.answers.map(a => (
             <Tr key={a.n}>
               <Td>{`${a.n}. ${(a.q || '').split('\n')[0].slice(0, 70)}`}</Td>
-              <Td>{GRADES[a.grade]}</Td>
+              <Td>{a.ai ? <Row gap="gap-1.5"><Txt>{GRADES[a.grade]}</Txt><Pill testID={`wres-aipill-${a.n}`}>AI</Pill></Row> : GRADES[a.grade]}</Td>
               <Td>{`${a.got}/${a.marks}`}</Td>
             </Tr>
           ))}
         </Table>
+        {res.answers.map(({ n, ai }) => (ai ? (
+          <Details key={n} summary={`${n}. AI-র মন্তব্য (${ai.got}/${ai.of})`} testID={`wres-ai-${n}`}>
+            {ai.note ? <Txt className="whitespace-pre-wrap [overflow-wrap:anywhere]">{ai.note}</Txt> : null}
+            {ai.miss && ai.miss.length ? (
+              <View className="mt-1">
+                <Txt semi>যা বাদ পড়েছিল</Txt>
+                {ai.miss.map((m, k) => <Txt key={k} className="[overflow-wrap:anywhere]">{`• ${m}`}</Txt>)}
+              </View>
+            ) : null}
+            <Muted className="block">AI-র নম্বর আনুমানিক — আসল পরীক্ষকের নম্বর ভিন্ন হতে পারে।</Muted>
+          </Details>
+        ) : null))}
       </Card>
       <View className="mb-3"><Button href="/written">Written হোম</Button></View>
     </Page>

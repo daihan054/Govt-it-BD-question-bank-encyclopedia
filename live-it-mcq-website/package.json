@@ -13,6 +13,7 @@
     "test:compat": "node tests/compat.mjs",
     "test:parity": "node tests/parity.mjs",
     "test:perf": "node tests/perf.mjs",
+    "test:ai": "node tests/ai.mjs",
     "test:e2e": "npm run test:smoke && npm run test:compat && npm run test:perf"
   },
   "dependencies": {
