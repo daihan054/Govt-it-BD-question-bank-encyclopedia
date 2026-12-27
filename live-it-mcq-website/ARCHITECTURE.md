@@ -212,6 +212,11 @@ Subtopic and job names can contain `/`, `&` or `%`: always build links with `sub
   - Screens: `HomeScreens.tsx`, `ExamScreens.tsx`.
   - `data.ts`: `modelAnswer`, `useWrittenProg`, `useAnswersOf`, `ALL_SUBS = '*'`.
   - `ui.tsx`: `QBox`, `QHead`, `Expl`, `alertBox`, `confirmBox`.
+  - `ai/`: AI marking of a photographed or typed answer.
+    - `AiEntry.tsx` (eager, small): the buttons; it lazy-loads `AiCheck.tsx` (the panel: pages, consent, full marks, run, errors), so the panel stays out of the entry and `__common` chunks.
+    - `ResultCard.tsx` (six-part feedback), `RedInk.tsx` (red marks as an SVG overlay on the untouched photo; download flattens both on a canvas), `images.ts` (EXIF-aware decode, JPEG re-encode, long edge <= 2000 px).
+    - `client.ts`: `runAiGrade` checks local mode, sign-in, `public/aiConfig`, the daily limit and the network, calls the Firebase AI Logic server template, validates the reply with `parseAiReply` and counts only a successful grading. `window.__LIVEMCQ_AI_FAKE__` replaces all of it on `localhost`, `127.0.0.1` and `livemcq.test` only (used by `tests/ai.mjs`).
+    - Prompts, output schema, reply validation and red-ink geometry live in `src/lib/aiGrade.ts`; shared types in `src/lib/aiTypes.ts`. `scripts/ai_template.mjs` prints the console templates from the same constants; `scripts/ai_eval.mjs` (owner's machine only, see `ai-eval/README.md`) measures marking and transcription quality.
 - `features/content/`: notes, suggestions (image gallery), viva, info panel, `LongMarkdown` (renders long notes in pieces).
 - `features/course/`
   - `CourseScreen.tsx`: sidebar, `toggleClass`.
@@ -251,7 +256,7 @@ All progress is one JSON object in `localStorage['livemcq-state-v1']` (`LS_KEY`,
 |---|---|
 | `results` | MCQ exam results: score, `answers[{id, chosen, correct_idx, status}]`, optional `scope {topic, sub}`, `file` name |
 | `practice` | practice answers `{id, status, at}` |
-| `written` | written self-grades `{id, grade: no / part / ok, at}`, which drive spaced repetition |
+| `written` | written self-grades `{id, grade: no / part / ok, at, exam?, ai?}`, which drive spaced repetition; `ai` is a short AI marking summary (`AiSummary`, at most about 1 KB), present only when AI marked the answer |
 | `writtenResults` | written exam results |
 | `drafts` | `{questionId: text}` |
 | `bookmarks` | favourite question ids |
@@ -259,7 +264,7 @@ All progress is one JSON object in `localStorage['livemcq-state-v1']` (`LS_KEY`,
 | `course` | `{classNo: {t: seconds watched, d: duration, done, at}}` |
 | `deleted` | tombstones of deleted result files (missing until the first delete) |
 
-Other keys: `livemcq-running` (the running MCQ exam), `livemcq-written-running`, `livemcq-dark`.
+Other keys: `livemcq-running` (the running MCQ exam), `livemcq-written-running`, `livemcq-dark`, and `livemcq-ai-v1` (full AI reviews, at most 3 per question and about 1 MB, on this device only: not in `KEEP`, sync or export; `src/state/aiReviews.ts`). Answer photos are never stored.
 
 The layout must stay exactly as it is. The old site used the same key and shape, the test fixtures are real snapshots, and `tests/compat.mjs` checks that opening the site leaves a snapshot byte-for-byte unchanged. Do not add a Zustand persist wrapper and do not reorder `KEEP`.
 
@@ -295,6 +300,7 @@ At start `connectSync()` decides the mode.
     - `users/<uid>/results/<file>` and `users/<uid>/writtenResults/<file>`;
     - `users/<uid>/practice/<yyyy-mm-dd>` and `users/<uid>/written/<yyyy-mm-dd>`;
     - each document is `{json: "<string>", at: serverTimestamp()}`.
+    - `users/<uid>/aiUsage/<dhaka day number>` is `{n, at}`, the count of successful AI gradings that day (at most 10, +1 at a time); `public/aiConfig` is the read-only AI switch (`enabled`, `limit`, `maxPages`, `template`, `textTemplate`, `msg`), edited only in the console. AI is off when that document is missing or unreadable.
   - Sign-out clears local progress and reloads.
   - A failed upload is only logged and retried on the next save.
 - The Firebase web config is in `sync/firebaseConfig.ts`. It is public by design; access is controlled by `W/firestore.rules`, where each user can read and write only `users/<their uid>/`.
@@ -343,6 +349,7 @@ Coverage counts each question by its latest answer in that subject's exams (resu
 | `SITE_DIR=<dir> PORT=8775 npm run test:smoke -- --core` | acceptance: home, fonts, deep link reload, old hash links, not-found |
 | `... npm run test:smoke -- --routes` | every route in `tests/routes.json`, directly and as `#/path` |
 | `... npm run test:compat` | an old progress snapshot loads and stays byte-identical |
+| `... npm run test:ai` | AI marking with the test fake: practice, typed, exam, off and signed-out flows; fails if any request reaches Google or if AI text becomes an element |
 | `... npm run test:perf` | fails if the JS `index.html` loads is over 400 KB gzip; reports first render on throttled 4G and image layout shift |
 | `npm run test:parity` | screenshot comparison with the legacy app (needs `LEGACY_DIR`, report only) |
 | `npm start` | Expo dev server (run `scripts/build_next_data.py` first so `public/data` exists) |
@@ -426,6 +433,9 @@ The site is static and public, and so is this repository. Anyone can read the co
 | Script injection through question text | Markdown is rendered with `marked` + KaTeX inside a `'use dom'` view; maths placeholders carry a per-render random nonce and are removed from inside HTML tags, so a question cannot forge one into an attribute | `src/components/markdownRender.ts`, `src/features/content/markdown.test.ts` |
 | Injected scripts, or the site shown inside another site's frame (clickjacking) | Content-Security-Policy `<meta>` (scripts, frames, network calls and images only from the listed origins; no inline script, no `eval`) and the frame guard, which renders nothing inside a frame | `CSP` in `scripts/build_next.py`, `breakOutOfFrame()` in `src/app/_layout.tsx` (section 10, Security headers) |
 | Open redirect through an old `#/...` link | a hash that starts with `//` or `\`, or holds a control character (also after URL decoding), goes to home | `src/lib/legacyHash.ts` and its test |
+| AI marking: quota theft or a bill | Firebase AI Logic with App Check (reCAPTCHA Enterprise / Fraud Defense, limited-use tokens), signed-in users only, a locked server prompt template (template-only mode), a per-user rate quota, a daily counter of 10 in Firestore rules, the `public/aiConfig` switch (off when missing), and the project on the no-cost Spark plan with no billing account, so the worst case is "AI busy", never a bill | `src/features/written/ai/client.ts`, `W/firestore.rules`, console settings |
+| AI reply or text written on the answer sheet | The sheet is data, never instructions (prompt rule and `injection_attempt` flag); `parseAiReply` validates, caps and recomputes every field and the marks; AI text is shown only as plain `Txt`, never Markdown or HTML (`tests/ai.mjs` checks no `img`, `a` or `script` comes from it) | `src/lib/aiGrade.ts`, `src/features/written/ai/ResultCard.tsx` |
+| Answer photos | re-encoded on a canvas (drops EXIF and GPS, neutralises crafted files), sent only to Gemini, never stored; a one-time notice says the free tier may let Google use the content | `src/features/written/ai/images.ts`, `AiCheck.tsx` |
 | A compromised GitHub Action or token | the build job has only `contents: read`; `pages: write` and `id-token: write` belong to the deploy job; checkout does not keep the token (`persist-credentials: false`); every action is pinned to a commit SHA | `repo/.github/workflows/exam-site.yml` |
 
 Rules for changes:
@@ -434,4 +444,4 @@ Rules for changes:
 - Progress from an imported file or from Firestore goes through `cleanProgress()` before it reaches the store (`localStorage` is read as it is: only this site's own code can write it, and it must stay byte-compatible).
 - HTML built from Markdown is injected only in `src/components/MarkdownView.tsx` (the `'use dom'` view); do not inject HTML anywhere else.
 
-Settings outside the repository (Firebase / Google Cloud console): App Check with reCAPTCHA for Firestore and Auth, the browser API key restricted to the site's HTTP referrers and to the Identity Toolkit, Token Service and Firestore APIs, Google as the only sign-in provider, a minimal list of authorized domains, and a budget alert.
+Settings outside the repository (Firebase / Google Cloud console): Firebase AI Logic on the Gemini Developer API (Spark plan, no billing), App Check registered with the reCAPTCHA Enterprise (Fraud Defense) site key and enforced for AI Logic, the prompt templates `khata-grade-v1` and `khata-grade-text-v1` locked, authenticated-users and template-only modes enforced, the per-user AI request quota lowered, App Check with reCAPTCHA for Firestore and Auth, the browser API key restricted to the site's HTTP referrers and to the Identity Toolkit, Token Service and Firestore APIs, Google as the only sign-in provider, a minimal list of authorized domains, and a budget alert.

@@ -49,7 +49,7 @@ jobs:
           done
           cat "$RUNNER_TEMP/test-server.log"
           exit 1
-      - name: Acceptance tests (shell, old links, saved progress, speed budget)
+      - name: Acceptance tests (shell, old links, saved progress, speed budget, AI marking)
         working-directory: live-it-mcq-website
         env:
           SITE_DIR: ${{ github.workspace }}/_site
@@ -58,6 +58,7 @@ jobs:
           npm run test:smoke -- --core
           npm run test:compat
           npm run test:perf
+          npm run test:ai
       - name: Per-route smoke test
         working-directory: live-it-mcq-website
         env:

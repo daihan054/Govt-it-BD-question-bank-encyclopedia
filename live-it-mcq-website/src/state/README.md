@@ -68,7 +68,7 @@ Never select a freshly built object (`useProgress(s => ({...}))`); select the pa
 | `answerPractice(id, 'correct' \| 'wrong')` | practice option click | resolves `false` after showing the alert if saving failed |
 | `toggleBookmark(id)` | star click | |
 | `saveSettings(change)` | `saveSettings()` | merges into `settings` |
-| `gradeWritten(id, grade, examId?)` | `gradeWritten()` | |
+| `gradeWritten(id, grade, examId?, ai?)` | `gradeWritten()` | |
 | `saveDraft(id, text)` | `saveDraft()` | saved 600 ms later; blank text removes the draft |
 | `markClass(v, change)` | `markClass()` | stamps `at`; does not save |
 | `saveCourse(now?)` | `saveCourse()` | 4 s later, or at once with `true` |
