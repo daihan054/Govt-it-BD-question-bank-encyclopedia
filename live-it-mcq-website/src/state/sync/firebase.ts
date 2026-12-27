@@ -65,7 +65,7 @@ export function firebaseAiHandles(siteKey: string = RECAPTCHA_SITE_KEY): Promise
     (aiSdk = load(FIREBASE_CONFIG).then(
       ({ mods, app, A, F, auth, db }) => {
         if (siteKey) {
-          mods.appCheck.initializeAppCheck(app, { provider: new mods.appCheck.ReCaptchaEnterpriseProvider(siteKey), isTokenAutoRefreshEnabled: true });
+          mods.appCheck.initializeAppCheck(app, { provider: new mods.appCheck.ReCaptchaEnterpriseProvider(siteKey), isTokenAutoRefreshEnabled: false });
         }
         return { app, A, F, auth, db, ai: mods.ai, appCheck: !!siteKey };
       },
