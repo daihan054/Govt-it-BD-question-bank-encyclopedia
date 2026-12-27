@@ -14,8 +14,9 @@ import { B, Heading, Muted, Txt } from '@/components/Txt';
 import type { WrittenQuestion } from '@/data/types';
 import { tn } from '@/lib/bn';
 import { GRADES } from '@/lib/written';
-import type { Grade } from '@/state/types';
+import type { AiSummary, Grade } from '@/state/types';
 import { progressStore, useProgress } from '@/state/store';
+import { AiEntry } from './ai/AiEntry';
 import { modelAnswer, useWrittenProg } from './data';
 import { AskedPill, Expl, QBox, QHead } from './ui';
 import { WMarkdown } from './WMarkdown';
@@ -31,6 +32,7 @@ export function WrittenList({ title, list }: { title: string; list: WrittenQuest
   const [answers, setAnswers] = useState<Record<string, string>>({});
   const [busy, setBusy] = useState<Set<string>>(() => new Set());
   const [graded, setGraded] = useState<Record<string, Grade>>({});
+  const [ai, setAi] = useState<Record<string, { grade: Grade; summary: AiSummary }>>({});
   const scroll = useRef<ScrollViewInstance>(null);
   const cards = useRef<Record<string, unknown>>({});
   const prog = useWrittenProg();
@@ -86,7 +88,9 @@ export function WrittenList({ title, list }: { title: string; list: WrittenQuest
     } else if (page + 1 < pages) goPage(page + 1, true);
   };
   const grade = (q: WrittenQuestion, k: number, g: Grade) => {
-    progressStore.getState().gradeWritten(q.id, g);
+    const summary = ai[q.id]?.summary;
+    if (summary) progressStore.getState().gradeWritten(q.id, g, undefined, summary);
+    else progressStore.getState().gradeWritten(q.id, g);
     setGraded(s => ({ ...s, [q.id]: g }));
     next(k);
   };
@@ -120,6 +124,13 @@ export function WrittenList({ title, list }: { title: string; list: WrittenQuest
                 <TextArea rows={5} testID={`draft${k}`} defaultValue={(drafts || {})[q.id] || ''}
                   placeholder="আপনার উত্তর বা মূল পয়েন্ট (না লিখলেও চলবে)"
                   onChangeText={t => progressStore.getState().saveDraft(q.id, t)} />
+                <AiEntry q={q} draft={(drafts || {})[q.id]} label="📷 খাতার ছবি দিন — AI নম্বর দেবে" testID={`ai${k}`}
+                  useLabel="এই নম্বর নিন"
+                  onResult={(r, summary) => {
+                    setAi(s => ({ ...s, [q.id]: { grade: r.grade, summary } }));
+                    if (answers[q.id] === undefined) reveal(q);
+                  }}
+                  onUse={r => grade(q, k, r.grade)} />
                 {text === undefined && (
                   <Row className="mt-[19px]">
                     <Button variant="primary" onPress={() => reveal(q)} disabled={busy.has(q.id)} testID={`show${k}`}>
@@ -139,7 +150,10 @@ export function WrittenList({ title, list }: { title: string; list: WrittenQuest
                       <Muted>এটাই ঠিক করে প্রশ্নটা কবে আবার ফিরে আসবে।</Muted>
                       <Row testID={`gbtns${k}`}>
                         {(Object.entries(GRADES) as [Grade, string][]).map(([g, label]) => (
-                          <Button key={g} onPress={() => grade(q, k, g)} testID={`g${k}-${g}`}>{label}</Button>
+                          <Button key={g} onPress={() => grade(q, k, g)} testID={`g${k}-${g}`}
+                            variant={ai[q.id]?.grade === g ? 'expl' : 'default'}>
+                            {ai[q.id]?.grade === g ? `${label} · AI-র প্রস্তাব` : label}
+                          </Button>
                         ))}
                       </Row>
                     </Card>

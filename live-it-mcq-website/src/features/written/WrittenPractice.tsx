@@ -14,8 +14,9 @@ import { Heading, Muted, Txt } from '@/components/Txt';
 import type { WrittenQuestion } from '@/data/types';
 import { tn } from '@/lib/bn';
 import { GRADES } from '@/lib/written';
-import type { Grade } from '@/state/types';
+import type { AiSummary, Grade } from '@/state/types';
 import { progressStore, useProgress } from '@/state/store';
+import { AiEntry } from './ai/AiEntry';
 import { modelAnswer, useWrittenProg } from './data';
 import { AskedPill, Expl, QBox, QHead } from './ui';
 import { WMarkdown } from './WMarkdown';
@@ -26,6 +27,7 @@ export function WrittenPractice({ title, list, top }: { title: string; list: Wri
   const [finished, setFinished] = useState(false);
   const [busy, setBusy] = useState(false);
   const [model, setModel] = useState<{ id: string; text: string } | null>(null);
+  const [ai, setAi] = useState<{ id: string; grade: Grade; summary: AiSummary } | null>(null);
   const scroll = useRef<ScrollViewInstance>(null);
   const prog = useWrittenProg();
   const marked = useProgress(s => s.bookmarks);
@@ -72,6 +74,7 @@ export function WrittenPractice({ title, list, top }: { title: string; list: Wri
   const h = prog.get(q.id);
   const goTo = (k: number) => {
     setModel(null);
+    setAi(null);
     setBusy(false);
     setIndex(Math.max(0, Math.min(k, n - 1)));
   };
@@ -81,8 +84,10 @@ export function WrittenPractice({ title, list, top }: { title: string; list: Wri
     const text = await modelAnswer(q);
     if (current.current === id) setModel({ id, text });
   };
+  const sug = ai && ai.id === q.id ? ai : null;
   const grade = (g: Grade) => {
-    progressStore.getState().gradeWritten(q.id, g);
+    if (sug) progressStore.getState().gradeWritten(q.id, g, undefined, sug.summary);
+    else progressStore.getState().gradeWritten(q.id, g);
     if (i + 1 < n) goTo(i + 1);
     else setFinished(true);
   };
@@ -111,6 +116,12 @@ export function WrittenPractice({ title, list, top }: { title: string; list: Wri
         <TextArea rows={5} testID="draft" defaultValue={(drafts || {})[q.id] || ''}
           placeholder="আপনার উত্তর বা মূল পয়েন্ট (না লিখলেও চলবে)"
           onChangeText={t => progressStore.getState().saveDraft(q.id, t)} />
+        <AiEntry key={q.id} q={q} draft={(drafts || {})[q.id]} label="📷 খাতার ছবি দিন — AI নম্বর দেবে" testID="ai" useLabel="এই নম্বর নিন"
+          onResult={(r, summary) => {
+            setAi({ id: q.id, grade: r.grade, summary });
+            if (shown === null && !busy) show();
+          }}
+          onUse={r => grade(r.grade)} />
         <Row className="mt-[19px]">
           {shown === null && (
             <Button variant="primary" onPress={show} disabled={busy} testID="show">{busy ? 'আসছে…' : 'উত্তর দেখুন'}</Button>
@@ -129,7 +140,9 @@ export function WrittenPractice({ title, list, top }: { title: string; list: Wri
               <Muted>এটাই ঠিক করে প্রশ্নটা কবে আবার ফিরে আসবে।</Muted>
               <Row testID="gbtns">
                 {(Object.entries(GRADES) as [Grade, string][]).map(([k, label]) => (
-                  <Button key={k} onPress={() => grade(k)} testID={`g-${k}`}>{label}</Button>
+                  <Button key={k} onPress={() => grade(k)} testID={`g-${k}`} variant={sug?.grade === k ? 'expl' : 'default'}>
+                    {sug?.grade === k ? `${label} · AI-র প্রস্তাব` : label}
+                  </Button>
                 ))}
               </Row>
             </Card>
