@@ -3,6 +3,9 @@ rules_version = '2';
 // Each signed-in Google user can read and write only their own progress, and only in the shape the app writes
 // (src/state/sync/cloudDocs.ts): users/<uid> plus the four lists below, each document exactly {json: string, at: server time}.
 // users/<uid>/aiUsage/<day> is the owner's daily AI grading counter; public/aiConfig is read-only for everyone.
+// Course lock: courseRequests/<uid> {name, email, at} and courseAccess/<uid> {at}; private/courseVideos {json, at}
+// is readable only by the admin and users with a courseAccess document. Before publishing, replace 'SET-ADMIN-UID'
+// in isAdmin() with the same uid as ADMIN_UID in src/state/sync/firebaseConfig.ts.
 service cloud.firestore {
   match /databases/{database}/documents {
     function isOwner(uid) {
@@ -36,6 +39,36 @@ service cloud.firestore {
         && d.at == request.time;
     }
 
+    // The site owner. Replace 'SET-ADMIN-UID' with the owner's uid (the same value as ADMIN_UID) before publishing.
+    function isAdmin() {
+      return request.auth != null
+        && request.auth.uid == 'SET-ADMIN-UID'
+        && request.auth.token.firebase.sign_in_provider == 'google.com';
+    }
+
+    // A Google user the admin approved for the course
+    function hasCourse() {
+      return request.auth != null
+        && request.auth.token.firebase.sign_in_provider == 'google.com'
+        && exists(/databases/$(database)/documents/courseAccess/$(request.auth.uid));
+    }
+
+    function validRequest() {
+      let d = request.resource.data;
+      return d.keys().hasOnly(['name', 'email', 'at'])
+        && d.keys().hasAll(['name', 'email', 'at'])
+        && d.name is string && d.name.size() <= 100
+        && d.email is string && d.email.size() <= 200
+        && d.at == request.time;
+    }
+
+    function validAccess() {
+      let d = request.resource.data;
+      return d.keys().hasOnly(['at'])
+        && d.keys().hasAll(['at'])
+        && d.at == request.time;
+    }
+
     match /users/{uid} {
       allow get, delete: if isOwner(uid);
       allow create, update: if isOwner(uid) && validDoc();
@@ -58,6 +91,29 @@ service cloud.firestore {
     // Read-only config for the site (public/aiConfig is the AI kill switch); edited only in the console
     match /public/{doc} {
       allow get: if doc in ['aiConfig'];
+    }
+
+    // Course access requests: each user asks for themselves; only the admin lists them
+    match /courseRequests/{uid} {
+      allow get, delete: if isOwner(uid) || isAdmin();
+      allow list: if isAdmin();
+      allow create, update: if isOwner(uid) && validRequest();
+    }
+
+    // Approved users: written only by the admin
+    match /courseAccess/{uid} {
+      allow get: if isOwner(uid) || isAdmin();
+      allow list: if isAdmin();
+      allow create, update: if isAdmin() && uid.size() <= 128 && validAccess();
+      allow delete: if isAdmin();
+    }
+
+    // The course video list: only the admin and approved users can read it; no list
+    match /private/{doc} {
+      allow get: if doc == 'courseVideos' && (isAdmin() || hasCourse());
+      allow create, update: if isAdmin() && doc == 'courseVideos' && validDoc()
+        && request.resource.data.json.size() <= 20000;
+      allow delete: if isAdmin();
     }
   }
 }

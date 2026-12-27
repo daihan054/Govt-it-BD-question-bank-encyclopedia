@@ -13,6 +13,7 @@ legacy/ is served at http://localhost:<port>/ instead; it reads the questions fr
   GET  /api/handnotes        hand-note/ study notes, grouped
   GET  /api/suggestions      Suggestion/ job suggestion packs
   GET  /api/viva             viva-experience/ write-ups
+  GET  /api/course-videos    the course video list from course-videos.local.json (gitignored; 404 when absent)
   POST /api/results          save an exam attempt   -> tracker/results/
   POST /api/practice         log practice answers   -> tracker/practice/<date>.json
   POST /api/written-grade    log written self-grades -> tracker/written/<date>.json
@@ -39,6 +40,7 @@ LEGACY, DIST = ROOT / "legacy", ROOT / "dist"
 APP_BASE = json.loads((ROOT / "app.json").read_text(encoding="utf-8"))["expo"]["experiments"]["baseUrl"].rstrip("/")
 USE_DIST = (DIST / "index.html").is_file() and "--legacy" not in sys.argv
 TRACK = ROOT / "tracker"
+COURSE_VIDEOS = ROOT / "course-videos.local.json"
 RESULTS, PRACTICE = TRACK / "results", TRACK / "practice"
 WRITTEN, WRITTEN_RESULTS = TRACK / "written", TRACK / "written-results"
 PUBLIC = {"index.html", "app.js", "app.css", "info-panel.md"}
@@ -159,6 +161,9 @@ class Handler(SimpleHTTPRequestHandler):
             return self.send_bytes(SUGGESTIONS, "application/json; charset=utf-8")
         if path == "/api/viva":
             return self.send_bytes(VIVA, "application/json; charset=utf-8")
+        if path == "/api/course-videos":
+            videos = read_json(COURSE_VIDEOS, None) if COURSE_VIDEOS.is_file() else None
+            return self.send_obj(videos) if isinstance(videos, dict) else self.send_error(404)
         if USE_DIST and path.startswith(APP_BASE + "/repo/"):
             path = path[len(APP_BASE):]
         if path.startswith("/repo/"):
