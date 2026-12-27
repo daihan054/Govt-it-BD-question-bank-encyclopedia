@@ -94,6 +94,19 @@ test('written exam state, timer and self-marks', () => {
   assert.deepEqual(writtenResultTopics({ answers: [{ topic: 'a', got: 10, marks: 10 }, { topic: 'b', got: 0, marks: 10 }] }), [['b', { got: 0, max: 10 }], ['a', { got: 10, max: 10 }]]);
 });
 
+test('finishWritten adds ai to an answer only when given, as its last key', () => {
+  const S = startWrittenState({ id: 'w-daily', title: 'দৈনিক Written', minutes: 45, marks: 10, questions: WRITTEN.slice(0, 3) }, 5000);
+  const now = new Date('2026-12-27T00:00:00.000Z');
+  const ai = { v: 1 as const, m: 'gemini-3.8-flash', got: 7, of: 10, conf: 0.8, at: now.toISOString() };
+  const plain = finishWritten(S, WRITTEN.slice(0, 3), [7, 5, null], ['part', 'part', null], 60, now);
+  assert.equal(JSON.stringify(finishWritten(S, WRITTEN.slice(0, 3), [7, 5, null], ['part', 'part', null], 60, now, [])), JSON.stringify(plain));
+  const out = finishWritten(S, WRITTEN.slice(0, 3), [7, 5, null], ['part', 'part', null], 60, now, [ai, null, undefined]);
+  assert.deepEqual(Object.keys(out.answers[0]), ['id', 'n', 'topic', 'q', 'marks', 'got', 'grade', 'ai']);
+  assert.deepEqual(out.answers[0].ai, ai);
+  assert.equal(JSON.stringify(out.answers.slice(1)), JSON.stringify(plain.answers.slice(1)));
+  assert.equal(JSON.stringify({ ...out, answers: out.answers.map(({ ai: _, ...a }) => a) }), JSON.stringify(plain));
+});
+
 test('written subtopic rows: biggest first, top three marked, progress counted', () => {
   const t = WRITTEN[0].topic;
   const prog = writtenProgress([{ id: WRITTEN[0].id, grade: 'ok', at: iso(1) }]);

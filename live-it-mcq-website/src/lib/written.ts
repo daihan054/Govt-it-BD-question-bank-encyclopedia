@@ -1,4 +1,4 @@
-import type { Grade, NewWrittenResult, RunningWritten, WrittenGrade } from '../state/types';
+import type { AiSummary, Grade, NewWrittenResult, RunningWritten, WrittenAnswer, WrittenGrade } from '../state/types';
 import { GENERAL } from './bn';
 import { addDays, r2, ymd } from './dates';
 import { shuffle, type Random } from './exam';
@@ -135,12 +135,19 @@ export function gradeFromInput(value: unknown, marks: number): { got: number; gr
   return { got: v, grade: v >= marks * 0.8 ? 'ok' : v > 0 ? 'part' : 'no' };
 }
 
-export function finishWritten<W extends WrittenQuestionLike>(S: RunningWritten, qs: W[], got: (number | null)[], grades: (Grade | null)[], used: number, now: Date = new Date()): NewWrittenResult {
+export function finishWritten<W extends WrittenQuestionLike>(
+  S: RunningWritten, qs: W[], got: (number | null)[], grades: (Grade | null)[], used: number, now: Date = new Date(), ai: (AiSummary | null | undefined)[] = [],
+): NewWrittenResult {
   return {
     exam_id: S.id, exam_title: S.title, submitted_at: now.toISOString(),
     time_used_sec: used, time_limit_sec: S.minutes * 60, per_question: S.marks,
     max_score: qs.length * S.marks, score: r2(got.reduce((a: number, b) => a + (b || 0), 0)),
-    answers: qs.map((q, i) => ({ id: q.id, n: i + 1, topic: q.topic, q: q.q, marks: S.marks, got: got[i] || 0, grade: grades[i] || 'no' })),
+    answers: qs.map((q, i) => {
+      const a: WrittenAnswer = { id: q.id, n: i + 1, topic: q.topic, q: q.q, marks: S.marks, got: got[i] || 0, grade: grades[i] || 'no' };
+      const summary = ai[i];
+      if (summary) a.ai = summary;
+      return a;
+    }),
   };
 }
 

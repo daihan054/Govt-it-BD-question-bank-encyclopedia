@@ -117,6 +117,21 @@ test('practice, bookmarks, settings, written grades: same shapes as app.js', asy
   assert.equal(JSON.stringify(saved.written), '[{"id":"w1","grade":"part","at":"2026-12-26T09:21:35.786Z"},{"id":"w2","grade":"no","at":"2026-12-26T09:21:35.786Z","exam":"w-daily"}]');
 });
 
+test('gradeWritten: without ai the event is byte-identical to before; with ai the field is added last', async () => {
+  const storage = new MemStorage();
+  const store = make(storage);
+  const ai = { v: 1 as const, m: 'gemini-3.8-flash', got: 6.5, of: 10, conf: 0.7, flags: ['illegible'], miss: ['x'], note: 'n', at: NOW.toISOString() };
+  await store.getState().gradeWritten('w1', 'part');
+  await store.getState().gradeWritten('w2', 'no', 'w-daily');
+  await store.getState().gradeWritten('w3', 'part', undefined, ai);
+  await store.getState().gradeWritten('w4', 'ok', 'w-daily', ai);
+  const saved = JSON.parse(storage.getItem(LS_KEY) as string).written;
+  assert.equal(JSON.stringify(saved.slice(0, 2)), '[{"id":"w1","grade":"part","at":"2026-12-26T09:21:35.786Z"},{"id":"w2","grade":"no","at":"2026-12-26T09:21:35.786Z","exam":"w-daily"}]');
+  assert.deepEqual(Object.keys(saved[2]), ['id', 'grade', 'at', 'ai']);
+  assert.deepEqual(Object.keys(saved[3]), ['id', 'grade', 'at', 'exam', 'ai']);
+  assert.deepEqual(saved[3].ai, ai);
+});
+
 test('soft saves report failures and resolve false', async () => {
   const storage = new MemStorage();
   const errors: unknown[] = [];
