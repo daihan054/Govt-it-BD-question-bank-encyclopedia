@@ -63,25 +63,25 @@ export const SYSTEM_PROMPT = `তুমি বাংলাদেশের সর
    জ) language: উত্তরের ভাষা "bn", "en" বা "mixed"; confidence: পড়া ও মূল্যায়নে তুমি কতটা নিশ্চিত, 0 থেকে 1।
 ১০. শুধু একটি JSON object দেবে, schema মেনে: JSON key ইংরেজিতে, JSON-এর সব সংখ্যা ইংরেজি অঙ্কে (0-9), কোনো Markdown বা বাড়তি ব্যাখ্যা নয়।`;
 
-export const USER_PROMPT = `<subject>{{subject}}</subject>
-<question>{{question}}</question>
+export const USER_PROMPT = `<subject>{{{subject}}}</subject>
+<question>{{{question}}}</question>
 <full_marks>{{fullMarks}}</full_marks>
 <minutes>{{minutes}}</minutes>
-<model_answer>{{modelAnswer}}</model_answer>
+<model_answer>{{{modelAnswer}}}</model_answer>
 নিচে পরীক্ষার্থীর হাতে লেখা খাতার ছবি, পাতার ক্রম অনুযায়ী; প্রতিটি ছবির আগে তার page নম্বর।
 {{#each pages}}
 page {{@index}}:
 {{media type="mimeType" data="data"}}
 {{/each}}`;
 
-export const TEXT_USER_PROMPT = `<subject>{{subject}}</subject>
-<question>{{question}}</question>
+export const TEXT_USER_PROMPT = `<subject>{{{subject}}}</subject>
+<question>{{{question}}}</question>
 <full_marks>{{fullMarks}}</full_marks>
 <minutes>{{minutes}}</minutes>
-<model_answer>{{modelAnswer}}</model_answer>
+<model_answer>{{{modelAnswer}}}</model_answer>
 নিচে <answer> ট্যাগের ভেতরে পরীক্ষার্থীর টাইপ করা উত্তর (বা খাতার সংশোধিত transcription)। ছবি নেই: transcription-এ খালি স্ট্রিং "", readable "yes", red_ink ও page_marks খালি তালিকা [] দেবে।
 <answer>
-{{transcript}}
+{{{transcript}}}
 </answer>`;
 
 const str = (description: string) => ({ type: 'string', description });
@@ -143,17 +143,27 @@ const MEDIA = /\{\{media [^}]*\}\}/;
  * Fill a prompt the way the server template does, for the eval runner and a client-side fallback.
  * Image prompts come back as text parts with { page } markers where each page image goes.
  */
+const PROMPT_TAGS = /<(\/?)(answer|subject|question|model_answer|full_marks|minutes)\b/gi;
+
+/**
+ * Text inputs go into the templates raw ({{{x}}}), so code keeps its < > & = and quotes; a prompt tag inside them is
+ * broken with a look-alike bracket so the text cannot close its own <answer> block.
+ */
+export function untag(s: string): string {
+  return String(s ?? '').replace(PROMPT_TAGS, '\u2039$1$2');
+}
+
 export function renderPrompt(req: AiRequest): { system: string; parts: PromptPart[] } {
   const vars: Record<string, string> = {
-    subject: req.subject,
-    question: req.question,
-    modelAnswer: req.modelAnswer,
+    subject: untag(req.subject),
+    question: untag(req.question),
+    modelAnswer: untag(req.modelAnswer),
     fullMarks: String(req.fullMarks),
     minutes: String(req.minutes),
-    transcript: req.transcript ?? '',
+    transcript: untag(req.transcript ?? ''),
   };
   const fill = (t: string, extra: Record<string, string> = {}) =>
-    t.replace(/\{\{(@?\w+)\}\}/g, (all, k: string) => (k in extra ? extra[k] : k in vars ? String(vars[k] ?? '') : all));
+    t.replace(/\{\{\{?(@?\w+)\}?\}\}/g, (all, k: string) => (k in extra ? extra[k] : k in vars ? String(vars[k] ?? '') : all));
   const system = fill(SYSTEM_PROMPT);
   if (!req.pages) return { system, parts: [{ text: fill(TEXT_USER_PROMPT) }] };
   const m = EACH.exec(USER_PROMPT) as RegExpExecArray;

@@ -1,4 +1,4 @@
-import { dhakaDay, parseAiReply } from '../../../lib/aiGrade';
+import { dhakaDay, parseAiReply, untag } from '../../../lib/aiGrade';
 import { AiError, type AiConfig, type AiErrorCode, type AiFake, type AiRequest, type AiReview, type AiUsage } from '../../../lib/aiTypes';
 import { firebaseAiHandles, firebaseHandles } from '../../../state/sync/firebase';
 import { AI_TEMPLATE, AI_TEXT_TEMPLATE, RECAPTCHA_SITE_KEY } from '../../../state/sync/firebaseConfig';
@@ -152,14 +152,14 @@ export function createAiClient(d: AiDeps) {
       if (signal?.aborted) throw new AiError('cancelled');
       const template = req.pages && req.pages.length ? config.template : config.textTemplate;
       const inputs: Record<string, unknown> = {
-        subject: req.subject,
-        question: req.question,
-        modelAnswer: req.modelAnswer,
+        subject: untag(req.subject),
+        question: untag(req.question),
+        modelAnswer: untag(req.modelAnswer),
         fullMarks: req.fullMarks,
         minutes: req.minutes,
       };
       if (req.pages && req.pages.length) inputs.pages = req.pages.map(p => ({ mimeType: p.mimeType, data: p.data }));
-      else inputs.transcript = req.transcript || '';
+      else inputs.transcript = untag(req.transcript || '');
 
       if (f) {
         if (Array.isArray(f.calls)) f.calls.push(req);
