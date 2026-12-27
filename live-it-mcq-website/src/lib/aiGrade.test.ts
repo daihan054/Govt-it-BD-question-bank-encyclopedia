@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url';
 import { test } from 'node:test';
 import {
   AI_MODEL, CAPS, dhakaDay, extractJson, fitSize, inkRect, KNOWN_FLAGS, marginSide, minutesFor, OUTPUT_SCHEMA, parseAiReply, renderPrompt,
-  SUMMARY_MAX, SYSTEM_PROMPT, TEMPLATE_ID, TEXT_TEMPLATE_ID, TEXT_USER_PROMPT, toSummary, USER_PROMPT,
+  INK_ROW, RUBRIC_ROW, SUMMARY_MAX, SYSTEM_PROMPT, TEMPLATE_ID, TEXT_TEMPLATE_ID, TEXT_USER_PROMPT, toSummary, USER_PROMPT,
 } from './aiGrade';
 import { AiError, type AiRequest, type AiReview } from './aiTypes';
 
@@ -239,6 +239,23 @@ test('red ink: boxes clamped to 0-1000, inverted corners swapped, zero-area, bad
   assert.equal(many.redInk.length, 25);
 });
 
+test('pipe-separated row strings, the shape the server template asks for, parse like objects', () => {
+  const r = parse({
+    rubric: ['6 | 4.5 | partial | leap rule | if (y % 4 == 0)', ' 4 | 4 | full | output | a | b ', '৪ | x', 7],
+    red_ink: ['0 | 120 | 80 | 160 | 900 | underline | শর্ত | অসম্পূর্ণ', '1 | 10 | 20 | 30 | 40 | tick | ', '0 | 1 | 2 | 3 | tick | x'],
+    page_marks: ['0 | ৬/১০', 'oops'],
+  });
+  assert.deepEqual(r.rubric.map(x => [x.max, x.awarded, x.status, x.point, x.evidence]), [
+    [6, 4.5, 'partial', 'leap rule', 'if (y % 4 == 0)'],
+    [4, 4, 'full', 'output', 'a | b'],
+  ]);
+  assert.deepEqual(r.redInk, [
+    { page: 0, box: [120, 80, 160, 900], mark: 'underline', text: 'শর্ত | অসম্পূর্ণ' },
+    { page: 1, box: [10, 20, 30, 40], mark: 'tick', text: '' },
+  ]);
+  assert.deepEqual(r.pageMarks, [{ page: 0, text: '৬/১০' }]);
+});
+
 test('a text request drops red ink and page marks and keeps its own transcript', () => {
   const r = parse({ transcription: 'model rewrote it' }, textReq);
   assert.equal(r.pages, 0);
@@ -351,7 +368,8 @@ test('OUTPUT_SCHEMA requires every field and lists the known flags and ink marks
   assert.deepEqual(s.properties.flags.items.enum, [...KNOWN_FLAGS]);
   assert.equal(s.properties.three_changes.minItems, 3);
   assert.equal(s.properties.three_changes.maxItems, 3);
-  assert.deepEqual(s.properties.red_ink.items.required, ['page', 'box', 'mark', 'text']);
+  for (const k of ['rubric', 'red_ink', 'page_marks']) assert.equal(s.properties[k].items.type, 'string', k);
+  assert.ok(!JSON.stringify(s.properties).includes('"object"'));
   assert.ok(!JSON.stringify(s).includes('"$ref"') && !JSON.stringify(s).includes('allOf'));
 });
 
@@ -364,8 +382,9 @@ test('scripts/ai_template.mjs prints both templates from these constants', () =>
   assert.ok(img.includes('    pages(array, answer sheet pages in order):\n      type: object\n'));
   assert.ok(img.includes('{{role "system"}}\n' + SYSTEM_PROMPT + '\n\n{{role "user"}}\n' + USER_PROMPT + '\n'));
   assert.ok(!img.includes('enum'));
-  for (const k of ['rubric', 'red_ink', 'page_marks']) assert.ok(img.includes(`\n    ${k}(array):\n      `), k);
-  assert.ok(!/\(array, [^)]*\):\n/.test(img.split('\noutput:')[1]));
+  assert.ok(img.includes('\n    rubric(array, 3 to 8 key points whose max values add up to full_marks): string, ' + RUBRIC_ROW + '\n'));
+  assert.ok(img.includes('\n    red_ink(array, at most 25 red-ink annotations; empty for typed answers): string, ' + INK_ROW + '\n'));
+  assert.ok(!/\(array[^)]*\):\n/.test(img.split('\noutput:')[1]));
   const txt = run(TEXT_TEMPLATE_ID);
   assert.ok(txt.includes('    transcript: string') && !txt.includes('pages(array'));
   assert.ok(txt.includes(TEXT_USER_PROMPT));
