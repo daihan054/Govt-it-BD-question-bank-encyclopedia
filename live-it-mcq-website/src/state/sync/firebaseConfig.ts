@@ -16,6 +16,6 @@ export const AI_TEXT_TEMPLATE = 'khata-grade-text-v1';
 
 /**
  * Firebase Auth uid of the site owner, who approves course requests on /admin. Empty: nobody is admin.
- * Must match the uid in isAdmin() of firestore.rules ('SET-ADMIN-UID' there until it is replaced).
+ * Must match the uid in isAdmin() of firestore.rules.
  */
-export const ADMIN_UID: string = '';
+export const ADMIN_UID: string = 'UJ6eDbaR3RaUUz5qaFrFYM0w8R32';

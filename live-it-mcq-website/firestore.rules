@@ -4,8 +4,8 @@ rules_version = '2';
 // (src/state/sync/cloudDocs.ts): users/<uid> plus the four lists below, each document exactly {json: string, at: server time}.
 // users/<uid>/aiUsage/<day> is the owner's daily AI grading counter; public/aiConfig is read-only for everyone.
 // Course lock: courseRequests/<uid> {name, email, at} and courseAccess/<uid> {at}; private/courseVideos {json, at}
-// is readable only by the admin and users with a courseAccess document. Before publishing, replace 'SET-ADMIN-UID'
-// in isAdmin() with the same uid as ADMIN_UID in src/state/sync/firebaseConfig.ts.
+// is readable only by the admin and users with a courseAccess document. The uid in isAdmin() must equal
+// ADMIN_UID in src/state/sync/firebaseConfig.ts.
 service cloud.firestore {
   match /databases/{database}/documents {
     function isOwner(uid) {
@@ -39,10 +39,10 @@ service cloud.firestore {
         && d.at == request.time;
     }
 
-    // The site owner. Replace 'SET-ADMIN-UID' with the owner's uid (the same value as ADMIN_UID) before publishing.
+    // The site owner (the same uid as ADMIN_UID)
     function isAdmin() {
       return request.auth != null
-        && request.auth.uid == 'SET-ADMIN-UID'
+        && request.auth.uid == 'UJ6eDbaR3RaUUz5qaFrFYM0w8R32'
         && request.auth.token.firebase.sign_in_provider == 'google.com';
     }
 
