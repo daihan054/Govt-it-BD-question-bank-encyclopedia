@@ -49,6 +49,6 @@
   },
   "devDependencies": {
     "@types/katex": "^0.16.8",
-    "puppeteer-core": "^23.11.1"
+    "puppeteer-core": "^26.3.0"
   }
 }
