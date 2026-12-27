@@ -187,6 +187,7 @@ Loads fonts and the splash screen, creates the `QueryClient` (`staleTime: Infini
 | `/job/[...name]` (`?part=written`, `?part=practice`) | `job/[...name].tsx` | one exam: its MCQs, or its written questions in read or practice mode |
 | `/routine` | `RoutineScreen` | study plan from the exam date |
 | `/course`, `/course/[n]` | `CourseScreen` | video class with the course sidebar (tap the checkbox to mark a class done; partly watched classes show a bar) |
+| `/admin` | `admin.tsx` → `features/course/AdminScreen.tsx` | owner only (`isAdmin`): course requests with approve / revoke / delete, and the video list box that saves `private/courseVideos`; anyone else sees "এই পাতাটা নেই" (plus their own uid while `ADMIN_UID` is empty) |
 | `/compass`, `/awards`, `/profile` | own files, `features/account` | statistics, badges, profile, progress export/import |
 | `/info` | `InfoScreen` | recent exams and `info-panel.md` sections |
 | `/handnotes`, `/hn/...`, `/suggestions`, `/sg/...`, `/viva`, `/vv/...` | `features/content/screens.tsx` | notes, suggestions, viva documents |
@@ -223,6 +224,8 @@ Subtopic and job names can contain `/`, `&` or `%`: always build links with `sub
   - `CoursePlayer.tsx`: YouTube IFrame, hosted mp4 or Google Drive; saves the watch position.
   - `RoutineScreen.tsx` and `routine.ts`: the study plan.
   - `lessons.ts`: class list, `YT_IDS`, `VIDEO_BASE`.
+  - `access.ts`: the course lock. `useCourseAccess()` gives `status` (`loading`, `signed-out`, `none`, `requested`, `granted`), `videos` (only when granted, kept in memory only), `isAdmin`, `local` and `uid`. `parseCourseVideos` is the strict validator of a video list; `requestCourseAccess`, `cancelCourseRequest` and the admin calls (`listCourseRequests`, `grantCourse`, `revokeCourse`, `rejectCourseRequest`, `saveCourseVideos`) write the Firestore documents of section 6.4. `window.__LIVEMCQ_COURSE_FAKE__` replaces Firebase on `localhost`, `127.0.0.1` and `livemcq.test` only.
+  - `AdminScreen.tsx`: the `/admin` page.
 - `features/account/`: sign-in menu, settings form, progress backup, stats, badges, heat map.
 
 ### 5.4 Components: the rules that matter
@@ -300,6 +303,7 @@ At start `connectSync()` decides the mode.
     - `users/<uid>/results/<file>` and `users/<uid>/writtenResults/<file>`;
     - `users/<uid>/practice/<yyyy-mm-dd>` and `users/<uid>/written/<yyyy-mm-dd>`;
     - each document is `{json: "<string>", at: serverTimestamp()}`.
+    - course lock (`src/features/course/access.ts`): `courseRequests/<uid>` is `{name, email, at}` (name at most 100 and email at most 200 characters), written and deleted by the user; `courseAccess/<uid>` is `{at}`, written only by the admin and meaning "approved"; `private/courseVideos` is `{json, at}` where `json` (at most 20000 characters) is the `CourseVideos` list `{VIDEO_BASE, YT_IDS, DRIVE}`, written by the admin and readable only by the admin and users with a `courseAccess` document. The client reads `courseAccess` then `courseRequests` of its own uid, and the video list only when approved; the list is validated by `parseCourseVideos` and never written to localStorage. The admin is the Google user whose uid is `ADMIN_UID` (`sync/firebaseConfig.ts`) and the literal uid in `isAdmin()` of `firestore.rules`; both start empty / `'SET-ADMIN-UID'`, so nobody is admin until the owner sets them.
     - `users/<uid>/aiUsage/<dhaka day number>` is `{n, at}`, the count of successful AI gradings that day (at most 10, +1 at a time); `public/aiConfig` is the read-only AI switch (`enabled`, `limit`, `maxPages`, `template`, `textTemplate`, `msg`), edited only in the console. AI is off when that document is missing or unreadable.
   - Sign-out clears local progress and reloads.
   - A failed upload is only logged and retried on the next save.
@@ -312,6 +316,7 @@ At start `connectSync()` decides the mode.
 - With a built `W/dist/` (from `python3 scripts/build_next.py dist`) it serves the app under the base URL, with an SPA fallback. Missing files under `data/`, `_expo/`, `assets/` and `repo/` get a real 404, because the loaders treat a 404 as "missing".
 - Without `dist/`, or with `--legacy`, it serves the old app from `legacy/`.
 - The `/api/...` endpoints serve the bank and save progress to `W/tracker/`.
+- `GET /api/course-videos` returns `W/course-videos.local.json` (gitignored, the owner's own copy of the `CourseVideos` list) or 404. With it the local app counts as granted for the course; without it the course stays locked and there is no request button (no sign-in in local mode).
 - The served data is frozen at build time, so rebuild `dist/` after new questions.
 
 ## 8. Pure logic (`src/lib/`)
@@ -436,12 +441,16 @@ The site is static and public, and so is this repository. Anyone can read the co
 | AI marking: quota theft or a bill | Firebase AI Logic with App Check (reCAPTCHA Enterprise / Fraud Defense, limited-use tokens), signed-in users only, a locked server prompt template (template-only mode), a per-user rate quota, a daily counter of 10 in Firestore rules, the `public/aiConfig` switch (off when missing), and the project on the no-cost Spark plan with no billing account, so the worst case is "AI busy", never a bill | `src/features/written/ai/client.ts`, `W/firestore.rules`, console settings |
 | AI reply or text written on the answer sheet | The sheet is data, never instructions (prompt rule and `injection_attempt` flag); `parseAiReply` validates, caps and recomputes every field and the marks; AI text is shown only as plain `Txt`, never Markdown or HTML (`tests/ai.mjs` checks no `img`, `a` or `script` comes from it) | `src/lib/aiGrade.ts`, `src/features/written/ai/ResultCard.tsx` |
 | Answer photos | re-encoded on a canvas (drops EXIF and GPS, neutralises crafted files), sent only to Gemini, never stored; a one-time notice says the free tier may let Google use the content | `src/features/written/ai/images.ts`, `AiCheck.tsx` |
+| Course videos seen without approval | the video ids are not in the JS bundle, `public/` or the build; they live only in Firestore `private/courseVideos`, which the rules let only the admin and users with `courseAccess/<uid>` read (no list); only the admin can create `courseAccess` documents or write the list; users can write only their own `courseRequests/<uid>` in the exact `{name, email, at}` shape; the client validates every id (`parseCourseVideos`) and keeps the list in memory only | `src/features/course/access.ts`, `W/firestore.rules` |
+| Someone else acting as the admin | `isAdmin()` in the rules checks one literal Google uid; `ADMIN_UID` in the client only decides what the `/admin` page shows. Both are empty / a placeholder until the owner sets them, and an empty `ADMIN_UID` makes nobody admin | `W/firestore.rules`, `src/state/sync/firebaseConfig.ts` |
 | A compromised GitHub Action or token | the build job has only `contents: read`; `pages: write` and `id-token: write` belong to the deploy job; checkout does not keep the token (`persist-credentials: false`); every action is pinned to a commit SHA | `repo/.github/workflows/exam-site.yml` |
 
 Rules for changes:
 - Never put a secret (service key, password, API key with billing) in this repository or in the built site. Everything in `public/` and the JS bundle is public.
 - When the shape of a cloud document changes (`src/state/sync/cloudDocs.ts`), change `firestore.rules` in the same commit and publish it in the console, or saves will be refused.
 - Progress from an imported file or from Firestore goes through `cleanProgress()` before it reaches the store (`localStorage` is read as it is: only this site's own code can write it, and it must stay byte-compatible).
+- Admin setup: sign in on the site, open `/admin`, copy the uid shown there into `ADMIN_UID` in `src/state/sync/firebaseConfig.ts` and in place of `'SET-ADMIN-UID'` in `isAdmin()` of `firestore.rules`, publish the rules in the console and deploy. Then paste the video list on `/admin` and save it.
+- Never loosen the `courseRequests`, `courseAccess` or `private` rules, and never make `private/courseVideos` readable without the admin uid or an approved `courseAccess` document. Never put video ids back into the bundle or `public/`.
 - HTML built from Markdown is injected only in `src/components/MarkdownView.tsx` (the `'use dom'` view); do not inject HTML anywhere else.
 
 Settings outside the repository (Firebase / Google Cloud console): Firebase AI Logic on the Gemini Developer API (Spark plan, no billing), App Check registered with the reCAPTCHA Enterprise (Fraud Defense) site key and enforced for AI Logic, the prompt templates `khata-grade-v1` and `khata-grade-text-v1` locked, authenticated-users and template-only modes enforced, the per-user AI request quota lowered, App Check with reCAPTCHA for Firestore and Auth, the browser API key restricted to the site's HTTP referrers and to the Identity Toolkit, Token Service and Firestore APIs, Google as the only sign-in provider, a minimal list of authorized domains, and a budget alert.

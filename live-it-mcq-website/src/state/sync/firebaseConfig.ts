@@ -13,3 +13,9 @@ export const RECAPTCHA_SITE_KEY: string = '6Ld6T1EuAAAAAJK4IuxyJapwCle1p3jmqNvfJ
 /** Default Firebase AI Logic server prompt template ids; Firestore public/aiConfig may override them */
 export const AI_TEMPLATE = 'khata-grade-v1';
 export const AI_TEXT_TEMPLATE = 'khata-grade-text-v1';
+
+/**
+ * Firebase Auth uid of the site owner, who approves course requests on /admin. Empty: nobody is admin.
+ * Must match the uid in isAdmin() of firestore.rules ('SET-ADMIN-UID' there until it is replaced).
+ */
+export const ADMIN_UID: string = '';

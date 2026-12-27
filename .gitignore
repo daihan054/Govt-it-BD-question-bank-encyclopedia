@@ -38,3 +38,6 @@ live-it-mcq-website/tests/out/
 
 # live-it-mcq-website AI khata eval: real answer sheets, marks and reports stay on the owner's machine
 live-it-mcq-website/ai-eval/data/
+
+# live-it-mcq-website course lock: the local app's video list stays on the owner's machine
+live-it-mcq-website/course-videos.local.json
