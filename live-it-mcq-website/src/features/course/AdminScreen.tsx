@@ -127,7 +127,7 @@ function VideoList({ initial }: { initial: string }) {
   return (
     <Card testID="admin-videos">
       <Heading level={2}>ভিডিও তালিকা</Heading>
-      <Muted>{'JSON: {"VIDEO_BASE": "", "YT_IDS": {"1": "..."}, "DRIVE": {"21": "..."}}'}</Muted>
+      <Muted>{'JSON: VIDEO_BASE (text), YT_IDS and DRIVE (class number → video id)'}</Muted>
       <TextArea rows={10} value={text} onChangeText={setText} autoCapitalize="none" autoCorrect={false} spellCheck={false}
         className="mt-2 font-mono text-[0.85rem]" testID="admin-videos-input" />
       <Row className="mt-2">
