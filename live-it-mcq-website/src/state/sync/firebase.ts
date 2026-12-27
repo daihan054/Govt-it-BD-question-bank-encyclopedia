@@ -1,22 +1,83 @@
 import type { Progress } from '../types';
 import { assembleDownload, CLOUD_LISTS, CLOUD_PUSH_DELAY_MS, parseDoc, planUpload } from './cloudDocs';
-import { FIREBASE_CONFIG } from './firebaseConfig';
+import { FIREBASE_CONFIG, RECAPTCHA_SITE_KEY } from './firebaseConfig';
 import type { Account, LoadedProgress, SyncProvider } from './types';
 
+type AppMod = typeof import('firebase/app');
 type AuthMod = typeof import('firebase/auth');
 type StoreMod = typeof import('firebase/firestore');
+type AiMod = typeof import('firebase/ai');
 type Auth = ReturnType<AuthMod['getAuth']>;
 type Db = ReturnType<StoreMod['getFirestore']>;
 
-interface Sdk {
+/** The one initialised Firebase app with the Auth and Firestore instances that sync uses */
+export interface FirebaseHandles {
+  app: ReturnType<AppMod['getApp']>;
   A: AuthMod;
   F: StoreMod;
   auth: Auth;
   db: Db;
 }
 
+/** FirebaseHandles plus firebase/ai, with App Check started when the site has a reCAPTCHA key */
+export interface FirebaseAiHandles extends FirebaseHandles {
+  ai: AiMod;
+  appCheck: boolean;
+}
+
+type Sdk = FirebaseHandles;
+type Loaded = FirebaseHandles & { mods: typeof import('./firebaseSdk') };
+
+let core: Promise<Loaded> | null = null;
+let aiSdk: Promise<FirebaseAiHandles> | null = null;
+
+/*
+ * firebase/ai and firebase/app-check sit in the same lazy chunk as app/auth/firestore on purpose: Metro's legacy
+ * chunking moves a module shared by two lazy chunks (here @firebase/app) into __common, which index.html loads.
+ * Their module code is inert; App Check and the AI service start only in firebaseAiHandles().
+ */
+function load(config: Record<string, string>): Promise<Loaded> {
+  return (
+    core ||
+    (core = import('./firebaseSdk').then(
+      mods => {
+        const { app, A, F } = mods;
+        const fb = app.getApps().length ? app.getApp() : app.initializeApp(config);
+        return { app: fb, A, F, auth: A.getAuth(fb), db: F.getFirestore(fb), mods };
+      },
+      e => {
+        core = null;
+        throw e;
+      },
+    ))
+  );
+}
+
+/** Loads the Firebase SDK chunk once per page; sync and AI grading share it */
+export function firebaseHandles(config: Record<string, string> = FIREBASE_CONFIG): Promise<FirebaseHandles> {
+  return load(config).then(({ app, A, F, auth, db }) => ({ app, A, F, auth, db }));
+}
+
+/** Starts App Check (only with a site key) and hands out firebase/ai, on first AI use only */
+export function firebaseAiHandles(siteKey: string = RECAPTCHA_SITE_KEY): Promise<FirebaseAiHandles> {
+  return (
+    aiSdk ||
+    (aiSdk = load(FIREBASE_CONFIG).then(
+      ({ mods, app, A, F, auth, db }) => {
+        if (siteKey) {
+          mods.appCheck.initializeAppCheck(app, { provider: new mods.appCheck.ReCaptchaEnterpriseProvider(siteKey), isTokenAutoRefreshEnabled: true });
+        }
+        return { app, A, F, auth, db, ai: mods.ai, appCheck: !!siteKey };
+      },
+      e => {
+        aiSdk = null;
+        throw e;
+      },
+    ))
+  );
+}
+
 export function createFirebaseProvider(config: Record<string, string> = FIREBASE_CONFIG): SyncProvider {
-  let sdk: Promise<Sdk> | null = null;
   let uid: string | null = null;
   let sent = new Map<string, unknown>();
   let timer: ReturnType<typeof setTimeout> | null = null;
@@ -24,12 +85,7 @@ export function createFirebaseProvider(config: Record<string, string> = FIREBASE
   let watching = false;
   const listeners = new Set<(a: Account) => void>();
 
-  const init = (): Promise<Sdk> =>
-    sdk ||
-    (sdk = import('./firebaseSdk').then(({ app, A, F }) => {
-      const fb = app.getApps().length ? app.getApp() : app.initializeApp(config);
-      return { A, F, auth: A.getAuth(fb), db: F.getFirestore(fb) };
-    }));
+  const init = (): Promise<Sdk> => firebaseHandles(config);
 
   const ref = (s: Sdk, path: string) => (path ? s.F.doc(s.db, 'users', uid as string, ...path.split('/')) : s.F.doc(s.db, 'users', uid as string));
 
