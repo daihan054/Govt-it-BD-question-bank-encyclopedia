@@ -48,7 +48,7 @@ export function CourseLock({ access }: { access: CourseAccess }) {
         <Row>
           <Button variant="primary" disabled={busy} testID="course-request"
             onPress={() => run(requestCourseAccess, 'অনুরোধ পাঠানো যায়নি — ইন্টারনেট দেখে আবার চেষ্টা করুন।')}>
-            কোর্সে access চাই
+            Request পাঠান
           </Button>
         </Row>
       </View>

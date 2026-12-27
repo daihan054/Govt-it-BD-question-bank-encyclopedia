@@ -72,6 +72,7 @@ async function courseChecks(browser) {
   for (const state of ['none', 'requested']) {
     ({ p, text } = await open(state, 'course'));
     R.check(`course lock: '${state}' shows its card`, !!(await p.$(`[data-testid="course-lock-${state}"]`)) && !(await p.$('[data-testid="player"]')), short(text, 120));
+    R.check(`course lock: '${state}' (signed in) still has the কোর্স tab`, (await navLabels(p)).includes('কোর্স'), (await navLabels(p)).join(','));
     await p.close();
   }
 

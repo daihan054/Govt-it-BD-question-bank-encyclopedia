@@ -6,5 +6,13 @@ export const courseVideos = (a: CourseAccess): CourseVideos | null => (a.status 
 
 export const useCourseVideos = (): CourseVideos | null => courseVideos(useCourseAccess());
 
+/* The কোর্স tab is there for every signed-in user (to ask for access) and for the local app; videos still need access */
+export const courseTab = (a: CourseAccess): boolean => a.status === 'none' || a.status === 'requested' || a.status === 'granted';
+
+export const useCourseTab = (): { show: boolean; admin: boolean } => {
+  const a = useCourseAccess();
+  return { show: courseTab(a), admin: a.isAdmin };
+};
+
 /* the local serve.py app (access.ts may set `local`): the video list is a local file there, not Firestore */
 export const isLocalCourse = (a: CourseAccess): boolean => !!(a as CourseAccess & { local?: boolean }).local;

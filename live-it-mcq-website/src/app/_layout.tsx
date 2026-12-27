@@ -13,7 +13,7 @@ import { preloadOverlays } from '@/components/Modal';
 import { SettingsDrawer, SettingsDrawerProvider, useSettingsDrawer } from '@/components/SettingsDrawer';
 import { TopBar } from '@/components/TopBar';
 import { AccountMenu } from '@/features/account/AccountMenu';
-import { useCourseVideos } from '@/features/course/gate';
+import { useCourseTab } from '@/features/course/gate';
 import { SettingsForm } from '@/features/account/SettingsForm';
 import { pathFromLegacyHash } from '@/lib/legacyHash';
 import { useSync } from '@/state/useSync';
@@ -46,7 +46,7 @@ function Shell() {
   const closeDrawer = drawer.close;
   useEffect(() => { closeDrawer(); }, [pathname, closeDrawer]);
   const sync = useSync();
-  const course = useCourseVideos();
+  const course = useCourseTab();
 
   useEffect(() => {
     if (Platform.OS !== 'web') return;
@@ -70,7 +70,7 @@ function Shell() {
   return (
     <View className={`flex-1 bg-bg ${colorScheme === 'dark' ? 'dark' : ''}`}>
       <TopBar onToggleTheme={toggleTheme} onOpenSettings={drawer.open} hideProfile={sync.account.signedIn}
-        showCourse={!!course}
+        showCourse={course.show} showAdmin={course.admin}
         account={sync.mode === 'static' ? <AccountMenu account={sync.account} /> : null} />
       <View className="flex-1">
         <Slot />

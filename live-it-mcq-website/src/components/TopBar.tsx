@@ -15,9 +15,9 @@ const LINKS: [Href, string][] = [
   ['/profile', 'প্রোফাইল'],
 ];
 
-/* showCourse: only for a user with course access (features/course/gate.ts); the কোর্স link is left out otherwise */
-export function TopBar({ onToggleTheme, onOpenSettings, account, hideProfile, showCourse }: {
-  onToggleTheme: () => void; onOpenSettings?: () => void; account?: ReactNode; hideProfile?: boolean; showCourse?: boolean;
+/* showCourse: signed-in users and the local app (features/course/gate.ts); showAdmin: the site owner's /admin link */
+export function TopBar({ onToggleTheme, onOpenSettings, account, hideProfile, showCourse, showAdmin }: {
+  onToggleTheme: () => void; onOpenSettings?: () => void; account?: ReactNode; hideProfile?: boolean; showCourse?: boolean; showAdmin?: boolean;
 }) {
   return (
     <View testID="top" className="z-[5] flex-row flex-wrap items-center justify-between gap-2 border-b border-line bg-card px-5 py-2.5">
@@ -29,6 +29,7 @@ export function TopBar({ onToggleTheme, onOpenSettings, account, hideProfile, sh
           {LINKS.filter(([href]) => !(hideProfile && href === '/profile') && (showCourse || href !== '/course')).map(([href, label]) => (
             <Link key={String(href)} href={href} testID="navlink" className="font-bn text-[1rem] leading-[1.55] text-blue">{label}</Link>
           ))}
+          {showAdmin && <Link href="/admin" testID="navlink" className="font-bn text-[1rem] leading-[1.55] text-blue">Admin</Link>}
           {account}
           <Button onPress={onToggleTheme} accessibilityLabel="Dark mode" testID="theme">◐</Button>
           {onOpenSettings && <Button onPress={onOpenSettings} accessibilityLabel="সেটিংস" testID="gear">⚙</Button>}
