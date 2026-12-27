@@ -81,6 +81,10 @@ async function courseChecks(browser) {
   R.check('course access: the কোর্স tab is shown', (await navLabels(p)).includes('কোর্স'));
   R.check('course access: /course/3 plays the class from the given id', !!(await p.$('[data-testid="player"]')) && !!(await p.$('[data-testid="citem-on"]'))
     && frames.some(s => s.includes('/file/d/' + COURSE_FAKE.granted.videos.DRIVE[3] + '/')), frames.join(','));
+  const ytScripts = await p.$$eval('script[src]', l => l.map(x => x.src).filter(s => /youtube\.com/.test(s)));
+  R.check('course access: Drive only, no YouTube frame or script', frames.length === 1 && frames.every(s => s.startsWith('https://drive.google.com/')) && !ytScripts.length,
+    [...frames, ...ytScripts].join(','));
+  R.check('course access: the mark-it-done note is shown', !!(await p.$('[data-testid="cdone-note"]')) && !!(await p.$('[data-testid="cdone"]')), short(text, 120));
   R.check('course access: no page errors', !issues(p).length, short(issues(p).join(' | '), 300));
   await p.close();
 

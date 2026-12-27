@@ -43,11 +43,8 @@ export const watchChange = (s: CourseEntry, t: number, d: number): CourseEntry =
 
 export const ENDED_CHANGE: CourseEntry = { done: true, t: 0 };
 
-export const youtubeStart = (s: CourseEntry): number => (s.t && !s.done ? Math.max(0, s.t - 5) : 0);
-
 export const videoResumeAt = (s: CourseEntry, duration: number): number | null =>
   s.t && !s.done && s.t < duration - 15 ? s.t : null;
 
 export const VIDEO_SAVE_STEP_SEC = 10;
-export const YT_SAVE_EVERY_MS = 30000;
 export const COURSE_SAVE_DELAY_MS = 4000;

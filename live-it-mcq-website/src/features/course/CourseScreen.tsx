@@ -16,7 +16,7 @@ import { progressStore, useProgress, useSettings } from '@/state/store';
 import { ChipLink, topicHref } from './ChipLink';
 import { useCourseAccess, type CourseVideos } from './access';
 import { CourseLock } from './CourseLock';
-import { CoursePlayer, driveId, youtubeId } from './CoursePlayer';
+import { CoursePlayer, driveId } from './CoursePlayer';
 import { courseVideos } from './gate';
 import type { Lesson } from './lessons';
 import { lessonUnits, mcqCounts, writtenCounts, type UnitItem } from './routine';
@@ -119,7 +119,7 @@ function CourseView({ n, data, videos }: { n?: string; data: LessonsData; videos
 
   const total = LIST.length, i = LIST.indexOf(cur), prev = LIST[i - 1], next = LIST[i + 1], st = cstat(course, cur.v as number);
   const done = courseDone(course, LESSONS), pct = coursePct(done, total);
-  const yt = youtubeId(cur, videos), drive = driveId(cur, videos);
+  const drive = driveId(cur, videos);
   const narrow = width <= 900;
 
   const toggleDone = () => {
@@ -147,7 +147,7 @@ function CourseView({ n, data, videos }: { n?: string; data: LessonsData; videos
           {next && <Button variant="primary" href={href(next.v as number)} testID="cnext">পরের class →</Button>}
         </Row>
       </View>
-      {drive && !yt && <Muted className="mb-[6px]">ভিডিও এখন Google Drive থেকে চলছে, তাই দেখা শেষ হলে নিজে "সম্পন্ন" চাপুন।</Muted>}
+      {drive && <Muted className="mb-[6px]" testID="cdone-note">ভিডিও কতটুকু দেখা হলো তা Google Drive জানায় না, তাই দেখা শেষ হলে নিজে "সম্পন্ন" চাপুন বা তালিকায় টিক দিন।</Muted>}
       {unit && (unit.m.length > 0 || unit.wr.length > 0) && (
         <Card>
           <Heading level={2}>এই class-এর পর practice</Heading>

@@ -19,10 +19,11 @@ import {
 } from './access';
 import { ADMIN_UID } from '../../state/sync/firebaseConfig';
 
+/* dummy ids of the right shape; the real ones are never in the repo */
+const D1 = '1' + 'A'.repeat(32), D2 = '1' + 'B'.repeat(32), D21 = '1' + 'C'.repeat(32);
 const GOOD = {
   VIDEO_BASE: '',
-  YT_IDS: { 1: 'N2sw4fj-ALE', 2: 'a6P5WuT8e80', 20: 'BxU9EXI5-wU' },
-  DRIVE: { 21: '1ytUaW5U98VThMCOEYJgY--A0f8ucbbnw' },
+  DRIVE: { 1: D1, 2: D2, 21: D21 },
 };
 
 const bad = (v: unknown) => {
@@ -35,28 +36,44 @@ test('parseCourseVideos accepts a good list, as an object or JSON text', () => {
     const p = parseCourseVideos(v);
     assert.ok(p.ok);
     if (!p.ok) return;
-    assert.equal(p.count, 4);
-    assert.deepEqual(p.videos, { VIDEO_BASE: '', YT_IDS: { 1: 'N2sw4fj-ALE', 2: 'a6P5WuT8e80', 20: 'BxU9EXI5-wU' }, DRIVE: { 21: '1ytUaW5U98VThMCOEYJgY--A0f8ucbbnw' } });
+    assert.equal(p.count, 3);
+    assert.deepEqual(p.videos, { VIDEO_BASE: '', DRIVE: { 1: D1, 2: D2, 21: D21 } });
   }
-  const p = parseCourseVideos({ YT_IDS: { 500: 'abcdef' } });
-  assert.ok(p.ok && p.videos.VIDEO_BASE === '' && Object.keys(p.videos.DRIVE).length === 0);
+  const p = parseCourseVideos({ DRIVE: { 500: 'abcdefghij' } });
+  assert.ok(p.ok && p.videos.VIDEO_BASE === '' && p.videos.DRIVE[500] === 'abcdefghij');
+  const empty = parseCourseVideos({});
+  assert.ok(empty.ok && empty.count === 0 && Object.keys(empty.videos.DRIVE).length === 0);
+});
+
+test('parseCourseVideos accepts an older list with YT_IDS and drops it', () => {
+  for (const yt of [{ 1: 'AAAAAAAAAAA', 2: 'BBBBBBBBBBB' }, {}, { 1: 'x' }, []]) {
+    const old = { ...GOOD, YT_IDS: yt };
+    for (const v of [old, JSON.stringify(old)]) {
+      const p = parseCourseVideos(v);
+      assert.ok(p.ok, JSON.stringify(v));
+      if (!p.ok) return;
+      assert.equal(p.count, 3);
+      assert.deepEqual(p.videos, { VIDEO_BASE: '', DRIVE: { 1: D1, 2: D2, 21: D21 } });
+      assert.ok(!('YT_IDS' in p.videos));
+    }
+  }
+  bad({ ...GOOD, YT_IDS: {}, DRIVE: { 21: 'short' } });
 });
 
 test('parseCourseVideos refuses bad ids and class numbers', () => {
-  bad({ ...GOOD, YT_IDS: { 1: 'abc' } });
-  bad({ ...GOOD, YT_IDS: { 1: 'a'.repeat(21) } });
-  bad({ ...GOOD, YT_IDS: { 1: 'abc"><script>' } });
-  bad({ ...GOOD, YT_IDS: { 1: 'abc def ghi' } });
-  bad({ ...GOOD, YT_IDS: { 1: 'javascript:x' } });
+  bad({ ...GOOD, DRIVE: { 1: 'abc' } });
+  bad({ ...GOOD, DRIVE: { 1: 'abc"><script>xyz' } });
+  bad({ ...GOOD, DRIVE: { 1: 'abc def ghi jkl' } });
+  bad({ ...GOOD, DRIVE: { 1: 'javascript:alert(1)' } });
   bad({ ...GOOD, DRIVE: { 21: 'short' } });
   bad({ ...GOOD, DRIVE: { 21: 'x'.repeat(81) } });
   bad({ ...GOOD, DRIVE: { 21: '../../etc/passwd' } });
-  bad({ ...GOOD, YT_IDS: { 0: 'abcdefg' } });
-  bad({ ...GOOD, YT_IDS: { 501: 'abcdefg' } });
-  bad({ ...GOOD, YT_IDS: { '-1': 'abcdefg' } });
-  bad({ ...GOOD, YT_IDS: { '01': 'abcdefg' } });
-  bad({ ...GOOD, YT_IDS: { '1.5': 'abcdefg' } });
-  bad({ ...GOOD, YT_IDS: { __proto__x: 'abcdefg' } });
+  bad({ ...GOOD, DRIVE: { 0: 'abcdefghij' } });
+  bad({ ...GOOD, DRIVE: { 501: 'abcdefghij' } });
+  bad({ ...GOOD, DRIVE: { '-1': 'abcdefghij' } });
+  bad({ ...GOOD, DRIVE: { '01': 'abcdefghij' } });
+  bad({ ...GOOD, DRIVE: { '1.5': 'abcdefghij' } });
+  bad({ ...GOOD, DRIVE: { __proto__x: 'abcdefghij' } });
 });
 
 test('parseCourseVideos refuses wrong types and shapes', () => {
@@ -66,23 +83,23 @@ test('parseCourseVideos refuses wrong types and shapes', () => {
   bad('not json');
   bad('[1,2]');
   bad({ ...GOOD, extra: 1 });
-  bad({ ...GOOD, YT_IDS: [] });
-  bad({ ...GOOD, YT_IDS: 'N2sw4fj-ALE' });
-  bad({ ...GOOD, YT_IDS: { 1: 12345678 } });
+  bad({ ...GOOD, YT_ID: {} });
+  bad({ ...GOOD, yt_ids: {} });
+  bad({ ...GOOD, DRIVE: [] });
+  bad({ ...GOOD, DRIVE: D1 });
+  bad({ ...GOOD, DRIVE: { 1: 12345678901 } });
   bad({ ...GOOD, DRIVE: null });
   bad({ ...GOOD, VIDEO_BASE: 5 });
+  bad(JSON.parse('{"__proto__": {"x": 1}, "DRIVE": {}}'));
   bad(JSON.parse('{"__proto__": {"x": 1}, "YT_IDS": {}}'));
 });
 
 test('parseCourseVideos refuses oversized input', () => {
   bad('{' + ' '.repeat(20001) + '}');
-  const yt: Record<number, string> = {};
   const drive: Record<number, string> = {};
-  for (let i = 1; i <= 500; i++) {
-    yt[i] = 'a'.repeat(20);
-    drive[i] = 'b'.repeat(80);
-  }
-  bad({ VIDEO_BASE: '', YT_IDS: yt, DRIVE: drive });
+  for (let i = 1; i <= 500; i++) drive[i] = 'b'.repeat(80);
+  bad({ VIDEO_BASE: '', DRIVE: drive });
+  bad(JSON.stringify({ VIDEO_BASE: '', DRIVE: drive }));
 });
 
 test('parseCourseVideos VIDEO_BASE rules', () => {
@@ -99,10 +116,11 @@ test('parseCourseVideos VIDEO_BASE rules', () => {
 });
 
 test('videosFromDoc reads only a valid {json} document', () => {
-  assert.deepEqual(videosFromDoc({ json: JSON.stringify(GOOD), at: 1 })?.YT_IDS[1], 'N2sw4fj-ALE');
+  assert.deepEqual(videosFromDoc({ json: JSON.stringify(GOOD), at: 1 })?.DRIVE[1], D1);
+  assert.deepEqual(videosFromDoc({ json: JSON.stringify({ ...GOOD, YT_IDS: { 1: 'AAAAAAAAAAA' } }), at: 1 }), GOOD);
   assert.equal(videosFromDoc(null), null);
   assert.equal(videosFromDoc({ json: 5 }), null);
-  assert.equal(videosFromDoc({ json: '{"YT_IDS":{"1":"bad"}}' }), null);
+  assert.equal(videosFromDoc({ json: '{"DRIVE":{"1":"bad"}}' }), null);
 });
 
 test('requestDoc has exactly name and email, capped like the rules', () => {
@@ -155,8 +173,10 @@ test('mergeRequests joins requests and access, newest first', () => {
 
 function backend(docs: Record<string, Record<string, unknown>> = {}, user: { uid: string } | null = { uid: 'u1' }) {
   const calls: string[] = [];
-  const b: CourseBackend & { calls: string[] } = {
+  const written: Record<string, Record<string, unknown>> = {};
+  const b: CourseBackend & { calls: string[]; written: typeof written } = {
     calls,
+    written,
     user: async () => (user ? { uid: user.uid, name: 'User', email: 'u@x' } : null),
     get: async p => {
       calls.push('get:' + p.join('/'));
@@ -164,6 +184,7 @@ function backend(docs: Record<string, Record<string, unknown>> = {}, user: { uid
     },
     set: async (p, data) => {
       calls.push('set:' + p.join('/') + ':' + Object.keys(data).sort().join(','));
+      written[p.join('/')] = data;
     },
     remove: async p => {
       calls.push('remove:' + p.join('/'));
@@ -204,7 +225,7 @@ test('client: signed out, none, requested, granted', async () => {
   t = client(b);
   await t.c.refresh();
   assert.equal(t.state().status, 'granted');
-  assert.equal(t.state().videos?.YT_IDS[2], 'a6P5WuT8e80');
+  assert.equal(t.state().videos?.DRIVE[2], D2);
   assert.ok(b.calls.includes('get:private/courseVideos'));
 });
 
@@ -240,9 +261,11 @@ test('client: admin rights need a matching non-empty ADMIN_UID', async () => {
   await a.c.setGranted('u2', true);
   await a.c.setGranted('u2', false);
   await assert.rejects(a.c.setGranted('bad/uid', true), /bad uid/);
-  assert.equal(await a.c.saveVideos(JSON.stringify(GOOD)), 4);
-  await assert.rejects(a.c.saveVideos({ ...GOOD, YT_IDS: { 1: 'x' } } as never), /YT_IDS/);
-  assert.deepEqual(b.calls.filter(c => !c.startsWith('get:')), ['set:courseAccess/u2:', 'remove:courseAccess/u2', 'set:private/courseVideos:json']);
+  assert.equal(await a.c.saveVideos(JSON.stringify(GOOD)), 3);
+  await assert.rejects(a.c.saveVideos({ ...GOOD, DRIVE: { 1: 'x' } }), /DRIVE/);
+  assert.equal(await a.c.saveVideos(JSON.stringify({ ...GOOD, YT_IDS: { 1: 'AAAAAAAAAAA' } })), 3);
+  assert.deepEqual(JSON.parse(b.written['private/courseVideos'].json as string), GOOD);
+  assert.deepEqual(b.calls.filter(c => !c.startsWith('get:')), ['set:courseAccess/u2:', 'remove:courseAccess/u2', 'set:private/courseVideos:json', 'set:private/courseVideos:json']);
 });
 
 test('client: request and cancel write the own request document', async () => {
@@ -268,7 +291,7 @@ test('client: local mode is granted only with a valid list from serve.py', async
   assert.equal(t.state().status, 'granted');
   assert.equal(t.state().local, true);
 
-  t = client({ ...backend(), localVideos: async () => ({ YT_IDS: { 1: '<script>' } }) }, { mode: () => 'local' });
+  t = client({ ...backend(), localVideos: async () => ({ DRIVE: { 1: '<script>' } }) }, { mode: () => 'local' });
   await t.c.refresh();
   assert.equal(t.state().status, 'none');
 
@@ -283,7 +306,7 @@ test('client: the fake replaces Firebase only on a test host', async () => {
   const t = client(b, { host: () => 'livemcq.test', rawFake: () => fake });
   await t.c.refresh();
   assert.equal(t.state().status, 'granted');
-  assert.equal(t.state().videos?.DRIVE[21], '1ytUaW5U98VThMCOEYJgY--A0f8ucbbnw');
+  assert.equal(t.state().videos?.DRIVE[21], D21);
   await t.c.setGranted('u9', true);
   assert.equal(fake.requests?.[0].granted, true);
   assert.deepEqual(fake.calls, ['grant:u9']);

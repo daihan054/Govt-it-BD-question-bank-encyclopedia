@@ -10,10 +10,9 @@ import { firebaseHandles } from '../../state/sync/firebase';
 import { ADMIN_UID } from '../../state/sync/firebaseConfig';
 import { useSyncStatus } from '../../state/useSync';
 
-/** Ids of the class videos, keyed by lesson.v (class number) */
+/** The class videos: Google Drive file ids keyed by lesson.v (class number), or a VIDEO_BASE folder of mp4 files */
 export interface CourseVideos {
   VIDEO_BASE: string;
-  YT_IDS: Record<number, string>;
   DRIVE: Record<number, string>;
 }
 
@@ -57,11 +56,12 @@ export interface CourseFake {
 
 export const MAX_VIDEOS_JSON = 20000;
 export const MAX_CLASS = 500;
-const YT_ID = /^[A-Za-z0-9_-]{6,20}$/;
 const DRIVE_ID = /^[A-Za-z0-9_-]{10,80}$/;
 const CLASS_KEY = /^[1-9][0-9]{0,2}$/;
 const UID = /^[A-Za-z0-9_-]{1,128}$/;
-const TOP_KEYS = ['VIDEO_BASE', 'YT_IDS', 'DRIVE'];
+const TOP_KEYS = ['VIDEO_BASE', 'DRIVE'];
+/* keys of an older list that are accepted and dropped: YT_IDS held YouTube ids before the videos moved to Drive only */
+const OLD_KEYS = ['YT_IDS'];
 
 export type ParsedVideos = { ok: true; videos: CourseVideos; count: number } | { ok: false; error: string };
 
@@ -91,7 +91,7 @@ function idMap(raw: unknown, name: string, pattern: RegExp): Record<number, stri
   return out;
 }
 
-/** Strict check of a video list (an object or its JSON text); only well-formed ids pass */
+/** Strict check of a video list (an object or its JSON text); only well-formed ids pass, an old YT_IDS key is dropped */
 export function parseCourseVideos(raw: unknown): ParsedVideos {
   let v = raw;
   if (typeof v === 'string') {
@@ -103,17 +103,15 @@ export function parseCourseVideos(raw: unknown): ParsedVideos {
     }
   }
   if (!plain(v)) return { ok: false, error: 'must be a JSON object' };
-  const extra = Object.keys(v).find(k => !TOP_KEYS.includes(k));
+  const extra = Object.keys(v).find(k => !TOP_KEYS.includes(k) && !OLD_KEYS.includes(k));
   if (extra !== undefined) return { ok: false, error: `unknown key "${extra.slice(0, 20)}"` };
   const base = v.VIDEO_BASE === undefined ? '' : v.VIDEO_BASE;
   if (typeof base !== 'string' || !validBase(base)) return { ok: false, error: "VIDEO_BASE must be '' or an https URL ending in '/'" };
-  const yt = idMap(v.YT_IDS, 'YT_IDS', YT_ID);
-  if (typeof yt === 'string') return { ok: false, error: yt };
   const drive = idMap(v.DRIVE, 'DRIVE', DRIVE_ID);
   if (typeof drive === 'string') return { ok: false, error: drive };
-  const videos: CourseVideos = { VIDEO_BASE: base, YT_IDS: yt, DRIVE: drive };
+  const videos: CourseVideos = { VIDEO_BASE: base, DRIVE: drive };
   if (JSON.stringify(videos).length > MAX_VIDEOS_JSON) return { ok: false, error: `too long (over ${MAX_VIDEOS_JSON} characters)` };
-  return { ok: true, videos, count: Object.keys(yt).length + Object.keys(drive).length };
+  return { ok: true, videos, count: Object.keys(drive).length };
 }
 
 /** private/courseVideos {json, at} -> the list, or null when missing or malformed */

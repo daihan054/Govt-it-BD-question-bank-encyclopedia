@@ -2,7 +2,8 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import type { Course } from '../state/types';
-import { classPct, courseDone, courseLessons, coursePct, courseSections, cstat, ENDED_CHANGE, resumeLesson, videoResumeAt, watchChange, youtubeStart } from './course';
+import { classPct, courseDone, courseLessons, coursePct, courseSections, cstat, ENDED_CHANGE, resumeLesson, videoResumeAt, watchChange } from './course';
+import { cleanProgress } from '../state/clean';
 import { legacy } from './legacyApp.testutil';
 
 const course: Course = {
@@ -41,9 +42,16 @@ test('watch progress rules', () => {
   assert.deepEqual(watchChange({ done: true }, 1, 1000), { t: 1, d: 1000, done: true });
   assert.deepEqual(watchChange({}, 10, 0), { t: 10, d: 0, done: false });
   assert.deepEqual(ENDED_CHANGE, { done: true, t: 0 });
-  assert.equal(youtubeStart({ t: 120 }), 115);
-  assert.equal(youtubeStart({ t: 3 }), 0);
-  assert.equal(youtubeStart({ t: 120, done: true }), 0);
   assert.equal(videoResumeAt({ t: 120 }, 3600), 120);
   assert.equal(videoResumeAt({ t: 3590 }, 3600), null);
+});
+
+test('a watch position saved by the old YouTube player still loads and shows', () => {
+  const old = cleanProgress({ course: { 4: { t: 1800, d: 3600, at: '2026-11-01T00:00:00.000Z' }, 6: { t: 50, d: 100, done: true } } });
+  const c = old?.course as Course;
+  assert.deepEqual(c[4], { t: 1800, d: 3600, at: '2026-11-01T00:00:00.000Z' });
+  assert.equal(classPct(cstat(c, 4)), 50);
+  assert.equal(cstat(c, 6).done, true);
+  assert.equal(resumeLesson(LESSONS, c).v, 4);
+  assert.equal(courseDone(c, LESSONS), 1);
 });

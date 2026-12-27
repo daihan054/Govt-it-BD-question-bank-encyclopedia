@@ -126,9 +126,9 @@ All take the question lists and progress as parameters; nothing reads global sta
 - `history.ts`: `GAPS`, `progress` (MCQ spaced revision), `pending`, `dueToday`, `qStat`, `weakTopics`
 - `written.ts`: `WGAPS`, `GRADES`, `writtenProgress`, `writtenDue`, `writtenWeak`, `writtenSeenCount`, `writtenRepeat`, `writtenNew`, `wTopics`, `WPRESETS`, `pickWritten`, `itWrittenTopics`, `presetWritten`, `presetWrittenExam`, `startWrittenState`, `writtenTimeUsed`, `gradeMarks`, `gradeFromInput`, `finishWritten`, `writtenResultTopics`, `writtenSubRows`
 - `stats.ts`: `topicMastery`, `heatCls`, `compassStats`, `activityDays`, `streakDays`, `answeredCount`, `bestScore`, `awards`, `profileStats`, `homeCounts`
-- `course.ts`: `courseLessons`, `cstat`, `courseDone`, `coursePct`, `courseSections`, `resumeLesson`, `classPct`, `watchChange`, `ENDED_CHANGE`, `youtubeStart`, `videoResumeAt`, save timings. The lesson list (`LESSONS`) and `YT_IDS` are data and are passed in.
+- `course.ts`: `courseLessons`, `cstat`, `courseDone`, `coursePct`, `courseSections`, `resumeLesson`, `classPct`, `watchChange`, `ENDED_CHANGE`, `videoResumeAt`, save timings. The lesson list (`LESSONS`) is data and is passed in. `app.js` `youtubeStart` is not ported: the class videos play from Google Drive only, and watch positions saved by the old YouTube player still load and show as a percentage.
 
-Not ported here: the routine planner (`routine`, `lessonUnits`, `generalItems`), `LESSONS` / `YT_IDS`, Markdown rendering, explanation and answer loading.
+Not ported here: the routine planner (`routine`, `lessonUnits`, `generalItems`), `LESSONS` / `YT_IDS`, the YouTube player, Markdown rendering, explanation and answer loading.
 
 ## Quirks kept on purpose
 
