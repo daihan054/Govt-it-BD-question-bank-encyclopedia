@@ -278,7 +278,17 @@
    "path": "course/3",
    "seed": [
     "snapshot"
-   ]
+   ],
+   "course": "granted"
+  },
+  {
+   "name": "course-locked",
+   "group": "C",
+   "path": "course/3",
+   "seed": [
+    "snapshot"
+   ],
+   "parity": false
   },
   {
    "name": "routine",

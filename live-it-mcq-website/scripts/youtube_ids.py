@@ -1,20 +1,22 @@
 #!/usr/bin/env python3
-"""Fill YT_IDS in src/features/course/lessons.ts and legacy/app.js (kept equal for the parity tests) from the course's YouTube playlist.
+"""Print the YT_IDS of the course video list from the course's YouTube playlist, as JSON.
 
-    python3 live-it-mcq-website/scripts/youtube_ids.py <playlist link or id>
+    python3 live-it-mcq-website/scripts/youtube_ids.py <playlist link or id> > /some/folder/outside/the/repo/yt_ids.json
+
+The video ids are not in the code: they are kept in the course video list (Firestore private/courseVideos), which
+only approved users can read; the site owner saves it from the admin page. This script writes no file in the repo;
+it prints {"YT_IDS": {"<class>": "<id>", ...}} on stdout (the progress lines go to stderr) for the admin page.
+Never commit its output.
 
 Each video's title must start with "class <N>" (the upload keeps the file name, e.g. "class 3. C Programming-1").
 The class number picks the course class; a video that cannot be embedded is left out, so that class keeps
-playing from Google Drive. Classes already in YT_IDS stay unless the playlist has a new id for them.
+playing from Google Drive.
 """
 import json, re, sys, urllib.parse, urllib.request
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent.parent
-APP = HERE / "legacy" / "app.js"
-NEXT = HERE / "src" / "features" / "course" / "lessons.ts"
-APP_IDS = r"const YT_IDS = (\{[^}]*\});"
-NEXT_IDS = r"export const YT_IDS: Record<number, string> = (\{[^}]*\});"
+LESSONS = HERE / "src" / "features" / "course" / "lessons.ts"
 UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 Chrome/131 Safari/537.36",
       "Accept-Language": "en"}
 
@@ -73,13 +75,8 @@ def embeddable(video_id):
         return False
 
 
-def write_ids(path, pattern, ids):
-    text = path.read_text(encoding="utf-8")
-    m = re.search(pattern, text)
-    if not m:
-        sys.exit(f"YT_IDS not found in {path}")
-    new = "{ " + ", ".join(f"{k}: '{ids[k]}'" for k in sorted(ids)) + " }" if ids else "{}"
-    path.write_text(text[:m.start(1)] + new + text[m.end(1):], encoding="utf-8")
+def say(line):
+    print(line, file=sys.stderr)
 
 
 def main():
@@ -91,24 +88,21 @@ def main():
     arg = sys.argv[1]
     list_id = urllib.parse.parse_qs(urllib.parse.urlparse(arg).query).get("list", [arg])[0]
     videos, hidden = playlist(list_id)
-    text = APP.read_text(encoding="utf-8")
-    m = re.search(APP_IDS, text)
-    ids = {int(k): v for k, v in re.findall(r"(\d+):\s*'([^']+)'", m.group(1))}
-    lessons = {int(v): t for v, t in re.findall(r'\{ v: (\d+), video: "([^"]*)"', text)}
+    ids = {}
+    lessons = {int(v): t for v, t in re.findall(r'\{ v: (\d+), video: "([^"]*)"', LESSONS.read_text(encoding="utf-8"))}
     for vid, title in videos:
         n = re.match(r"\s*class\s*(\d+)", title, re.I)
         if not n or int(n.group(1)) not in lessons:
-            print(f"skipped (no class number that the course has): {title} [{vid}]")
+            say(f"skipped (no class number that the course has): {title} [{vid}]")
             continue
         n = int(n.group(1))
         if not embeddable(vid):
-            print(f"skipped (cannot be embedded: private, or embedding is off): class {n} {title} [{vid}]")
+            say(f"skipped (cannot be embedded: private, or embedding is off): class {n} {title} [{vid}]")
             continue
         ids[n] = vid
-        print(f"class {n:>2}: {lessons[n]:<35} <- {title} [{vid}]")
-    write_ids(APP, APP_IDS, ids)
-    write_ids(NEXT, NEXT_IDS, ids)
-    print(f"{len(ids)} of {len(lessons)} classes now play from YouTube." + (f" The playlist says: {hidden}." if hidden else ""))
+        say(f"class {n:>2}: {lessons[n]:<35} <- {title} [{vid}]")
+    say(f"{len(ids)} of {len(lessons)} classes have a YouTube id." + (f" The playlist says: {hidden}." if hidden else ""))
+    print(json.dumps({"YT_IDS": {str(k): ids[k] for k in sorted(ids)}}, indent=1))
 
 
 if __name__ == "__main__":

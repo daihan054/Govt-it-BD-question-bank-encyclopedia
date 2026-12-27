@@ -17,6 +17,7 @@ import { ymd } from '@/lib/dates';
 import { progressStore, useProgress, useSettings } from '@/state/store';
 import { H1, P } from '../content/text';
 import { ChipLink, ChipText, topicHref } from './ChipLink';
+import { useCourseVideos } from './gate';
 import { loadLessons, useLessons } from './useLessons';
 import { generalItems, lessonUnits, mcqCounts, routine, writtenCounts, type Day, type UnitItem } from './routine';
 
@@ -49,7 +50,8 @@ const TIGHT = { lineHeight: 20.8 };
 
 const dash = <Txt size="text-[0.9rem]" tone="text-mut">—</Txt>;
 
-function DayRow({ p, today, narrow }: { p: Day; today: string; narrow: boolean }) {
+/* withVideo: the user has course access; without it no class, video title or link to /course is shown */
+function DayRow({ p, today, narrow, withVideo }: { p: Day; today: string; narrow: boolean; withVideo: boolean }) {
   const course = useProgress(s => s.course);
   const isToday = p.date === today, past = p.date < today;
   const onCard = isToday;
@@ -65,7 +67,9 @@ function DayRow({ p, today, narrow }: { p: Day; today: string; narrow: boolean }
     mcq = <Chips>{wrongChips('r')}</Chips>;
     wr = <Chips>{writtenChips('r')}</Chips>;
   } else {
-    const video = p.again
+    const video = !withVideo
+      ? (p.again ? <Pill className="mt-[5px]">আগের দিনের topic চলবে</Pill> : null)
+      : p.again
       ? <Pill className="mt-[5px]">আগের দিনের class চলবে</Pill>
       : p.units.map((u, i) => u.v
         ? (
@@ -130,12 +134,12 @@ function DayRow({ p, today, narrow }: { p: Day; today: string; narrow: boolean }
   );
 }
 
-function HeadRow() {
+function HeadRow({ withVideo }: { withVideo: boolean }) {
   const cell = (t: string, cls: string) => <View className={cls}><Txt b>{t}</Txt></View>;
   return (
     <View className="flex-row items-start gap-3 border-b border-line bg-card px-1.5 py-2" testID="rh">
       {cell('তারিখ', 'w-[92px] flex-none')}
-      {cell('IT topic ও video', 'w-[190px] flex-none')}
+      {cell(withVideo ? 'IT topic ও video' : 'IT topic', 'w-[190px] flex-none')}
       {cell('MCQ subtopic', 'min-w-0 flex-1')}
       {cell('Written subtopic', 'min-w-0 flex-1')}
       {cell('General', 'min-w-0 flex-1')}
@@ -148,6 +152,7 @@ export function RoutineScreen() {
   const course = useProgress(s => s.course);
   const index = useIndex().data;
   const LESSONS = useLessons()?.LESSONS;
+  const withVideo = !!useCourseVideos();
   const narrow = useWindowDimensions().width <= 820;
   const [date, setDate] = useState<string | null>(null);
   const list = useRef<FlashListRef<Item>>(null);
@@ -189,15 +194,21 @@ export function RoutineScreen() {
         </Row>
         <Button variant="primary" onPress={make} testID="make">{plan ? 'আজ থেকে নতুন রুটিন বানান' : 'আজ থেকে রুটিন বানান'}</Button>
         {!!s.examDate && <Button variant="danger" onPress={drop} testID="drop">রুটিন মুছে ফেলুন</Button>}
-        <Button href="/course">{`▶ Video course (${LESSONS ? courseDone(course, LESSONS) : 0}/${LESSONS ? courseLessons(LESSONS).length : 0} সম্পন্ন)`}</Button>
+        {withVideo && <Button href="/course">{`▶ Video course (${LESSONS ? courseDone(course, LESSONS) : 0}/${LESSONS ? courseLessons(LESSONS).length : 0} সম্পন্ন)`}</Button>}
       </Row>
       {(!index || !LESSONS) && <SkeletonText lines={4} />}
       {index && LESSONS && !plan && <P>পরীক্ষার তারিখ দিন (আজকের পরের কোনো দিন)।</P>}
       {plan && (
         <View className="rounded-t-xl border-x border-t border-line bg-card px-4 pt-4">
-          <P>
-            প্রতিদিন: আগে সেদিনের class video দেখুন → তারপর MCQ subtopic practice → written subtopic → একটু general → শেষে আজকের test। Video-র ক্রম (Class 1, 2, 3 …) ধরে চললে {classes} টি class-এর সাথে IT-র সব subtopic শেষ হবে; যে topic-এর video নেই সেগুলো শেষে "নিজে পড়ুন" দিনে আছে। শেষের {plan.days.length - plan.study} দিন revision ও full model test।{plan.packed && <B>{' '}দিন কম, তাই কিছু দিনে একাধিক class রাখা হয়েছে।</B>}
-          </P>
+          {withVideo ? (
+            <P>
+              প্রতিদিন: আগে সেদিনের class video দেখুন → তারপর MCQ subtopic practice → written subtopic → একটু general → শেষে আজকের test। Video-র ক্রম (Class 1, 2, 3 …) ধরে চললে {classes} টি class-এর সাথে IT-র সব subtopic শেষ হবে; যে topic-এর video নেই সেগুলো শেষে "নিজে পড়ুন" দিনে আছে। শেষের {plan.days.length - plan.study} দিন revision ও full model test।{plan.packed && <B>{' '}দিন কম, তাই কিছু দিনে একাধিক class রাখা হয়েছে।</B>}
+            </P>
+          ) : (
+            <P>
+              প্রতিদিন: আগে সেদিনের IT topic পড়ুন → তারপর MCQ subtopic practice → written subtopic → একটু general → শেষে আজকের test। এই ক্রমে চললে IT-র সব subtopic শেষ হবে। শেষের {plan.days.length - plan.study} দিন revision ও full model test।{plan.packed && <B>{' '}দিন কম, তাই কিছু দিনে একাধিক topic রাখা হয়েছে।</B>}
+            </P>
+          )}
           <Row gap="gap-[6px]" className="my-2">
             <ChipText count="প্রশ্ন সংখ্যা">MCQ subtopic</ChipText>
             <ChipText count="প্রশ্ন সংখ্যা" written>Written subtopic</ChipText>
@@ -224,19 +235,19 @@ export function RoutineScreen() {
       getItemType={x => (x === HEAD ? 'head' : 'day')}
       onScroll={onScroll}
       scrollEventThrottle={16}
-      extraData={[course, today, narrow]}
+      extraData={[course, today, narrow, withVideo]}
       header={header}
       footer={plan ? <View className="mb-3 h-4 rounded-b-xl border-x border-b border-line bg-card" /> : null}
       renderItem={({ item }) => (
         <View className="border-x border-line bg-card px-4">
-          {item === HEAD ? <HeadRow /> : <DayRow p={item} today={today} narrow={narrow} />}
+          {item === HEAD ? <HeadRow withVideo={withVideo} /> : <DayRow p={item} today={today} narrow={narrow} withVideo={withVideo} />}
         </View>
       )}
     />
     {stuck && !narrow && plan && (
       <View pointerEvents="box-none" className="absolute left-0 right-0 top-0" testID="rh-stuck">
         <View className="mx-auto w-full max-w-page px-3.5">
-          <View className="border-x border-line bg-card px-4"><HeadRow /></View>
+          <View className="border-x border-line bg-card px-4"><HeadRow withVideo={withVideo} /></View>
         </View>
       </View>
     )}

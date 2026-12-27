@@ -7,17 +7,16 @@ import type { DataIndex, IdIndex, Question, WrittenQuestion } from '../../data/t
 import { GENERAL, IT_TOPIC, tn } from '../../lib/bn';
 import { addDays, days, ymd } from '../../lib/dates';
 import { legacy } from '../../lib/legacyApp.testutil';
-import { LESSONS, YT_IDS } from './lessons';
+import { LESSONS } from './lessons';
 import { generalItems, lessonUnits, mcqCounts, routine, writtenCounts, type QuestionSource } from './routine';
 
 const DATA = fileURLToPath(new URL('../../../public/data/', import.meta.url));
 const read = <T,>(p: string): T => JSON.parse(readFileSync(DATA + p, 'utf8')) as T;
 const built = existsSync(DATA + 'index.json');
 
-test('LESSONS and YT_IDS are the same as app.js', () => {
-  const L = legacy<{ LESSONS: unknown; YT_IDS: unknown }>(['LESSONS', 'YT_IDS']);
-  assert.deepEqual(LESSONS, L.LESSONS);
-  assert.deepEqual(YT_IDS, L.YT_IDS);
+test('LESSONS are the same as app.js apart from the video ids, which the site does not ship', () => {
+  const L = legacy<{ LESSONS: Record<string, unknown>[] }>(['LESSONS']);
+  assert.deepEqual(LESSONS, L.LESSONS.map(({ id: _id, ...l }) => l));
 });
 
 test('routine, lesson units and general items match app.js on the real bank', { skip: !built && 'run scripts/build_next_data.py first' }, () => {

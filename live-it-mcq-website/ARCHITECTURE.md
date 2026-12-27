@@ -152,15 +152,15 @@ It deletes the output folder and writes:
 1. Refuses a target folder that holds sources (anything inside `W/` except `W/dist`, `W/` itself, its parents, or a folder with `.git`).
 2. Runs `build_next_data.py` into `W/public/data`.
 3. Deletes the target and runs `npx expo export -p web --output-dir <site>`; Expo copies `public/` so the data ends up in `<site>/data/`.
-4. `copy_images()`: copies every image the data references (inside the repo, extension in `serve.IMAGES`, file exists) to `<site>/repo/<path>`.
-5. `add_csp()`: puts the Content-Security-Policy into `index.html` as `<meta http-equiv="Content-Security-Policy">` right after `<meta charset>` (GitHub Pages cannot send headers). The policy is the `CSP` constant at the top of the script; `{auth_domain}` is filled from `src/state/sync/firebaseConfig.ts` and `{video}` from the origin of `VIDEO_BASE` in `src/features/course/lessons.ts`.
+4. `copy_images()`: copies every image the data references (inside the repo, extension in `serve.IMAGES`, file exists) to `<site>/repo/<path>`. Then `check_no_video_ids()` fails the build if a class video id is anywhere in the site: a Google Drive file link or a quoted Drive-style id, a YouTube embed or watch link, or any id that `legacy/app.js` still holds.
+5. `add_csp()`: puts the Content-Security-Policy into `index.html` as `<meta http-equiv="Content-Security-Policy">` right after `<meta charset>` (GitHub Pages cannot send headers). The policy is the `CSP` constant at the top of the script; `{auth_domain}` is filled from `src/state/sync/firebaseConfig.ts`. The class videos play from YouTube or Google Drive (`frame-src`); a `VIDEO_BASE` folder on another host needs its origin added to `media-src` by hand.
 6. Copies `index.html` to `404.html` (GitHub Pages has no rewrites, so the 404 page loads the app for every deep link; it gets the CSP too) and writes `.nojekyll`.
 
 ### 4.6 `scripts/check_next_data.py [data] [--strict] [--no-site]`
 
 Rebuilds the expected data from `bank.py`/`notes.py` and compares everything: counts, ids, files, order, jobs rows, pool, documents, images. A referenced image that is missing is a warning (an error with `--strict`). CI runs it without `--strict`. Two images are known to be missing (`os-p564-q74-resource-allocation-graph.jpg`, `os-p569-q85-fifo-page-fault-table.jpg`).
 
-Other scripts: `build_site.py` builds the legacy app (only for `LEGACY_DIR` comparisons), `build_exam.py` builds hand-reviewed exams into `W/exams/`, `youtube_ids.py` updates the class video ids in `src/features/course/lessons.ts` and `legacy/app.js`.
+Other scripts: `build_site.py` builds the legacy app (only for `LEGACY_DIR` comparisons), `build_exam.py` builds hand-reviewed exams into `W/exams/`, `youtube_ids.py` prints the YouTube ids of the course playlist as JSON for the course video list (it writes no file in the repo).
 
 ## 5. The app
 
@@ -168,7 +168,7 @@ Other scripts: `build_site.py` builds the legacy app (only for `LEGACY_DIR` comp
 
 Loads fonts and the splash screen, creates the `QueryClient` (`staleTime: Infinity, retry: 1`), applies dark mode (`livemcq-dark` in localStorage, NativeWind `setColorScheme`), starts sync (`useSync()`), converts an old `#/...` link to a real path (`src/lib/legacyHash.ts`; `#/settings` opens the settings drawer), and renders `TopBar`, the page (`<Slot/>`) and the `SettingsDrawer`.
 
-`TopBar` (`testID top`) has the logo, the nav links (হোম `/`, MCQ `/subjects`, Written `/written`, রুটিন `/routine`, কোর্স `/course`, সার্চ `/search`, Exam History `/results`, প্রোফাইল `/profile`), the Google sign-in button or account menu (only in static mode), the theme button and the settings gear.
+`TopBar` (`testID top`) has the logo, the nav links (হোম `/`, MCQ `/subjects`, Written `/written`, রুটিন `/routine`, কোর্স `/course` (only with course access), সার্চ `/search`, Exam History `/results`, প্রোফাইল `/profile`), the Google sign-in button or account menu (only in static mode), the theme button and the settings gear.
 
 ### 5.2 Routes
 
@@ -186,7 +186,7 @@ Loads fonts and the splash screen, creates the `QueryClient` (`staleTime: Infini
 | `/jobs` (`?sort=added`) | `jobs.tsx` | job solutions list (`ListPage`) with search and the sort buttons |
 | `/job/[...name]` (`?part=written`, `?part=practice`) | `job/[...name].tsx` | one exam: its MCQs, or its written questions in read or practice mode |
 | `/routine` | `RoutineScreen` | study plan from the exam date |
-| `/course`, `/course/[n]` | `CourseScreen` | video class with the course sidebar (tap the checkbox to mark a class done; partly watched classes show a bar) |
+| `/course`, `/course/[n]` | `CourseScreen` | video class with the course sidebar (tap the checkbox to mark a class done; partly watched classes show a bar); without course access only the lock card (`CourseLock`) |
 | `/admin` | `admin.tsx` → `features/course/AdminScreen.tsx` | owner only (`isAdmin`): course requests with approve / revoke / delete, and the video list box that saves `private/courseVideos`; anyone else sees "এই পাতাটা নেই" (plus their own uid while `ADMIN_UID` is empty) |
 | `/compass`, `/awards`, `/profile` | own files, `features/account` | statistics, badges, profile, progress export/import |
 | `/info` | `InfoScreen` | recent exams and `info-panel.md` sections |
@@ -220,10 +220,11 @@ Subtopic and job names can contain `/`, `&` or `%`: always build links with `sub
     - Prompts, output schema, reply validation and red-ink geometry live in `src/lib/aiGrade.ts`; shared types in `src/lib/aiTypes.ts`. `scripts/ai_template.mjs` prints the console templates from the same constants; `scripts/ai_eval.mjs` (owner's machine only, see `ai-eval/README.md`) measures marking and transcription quality.
 - `features/content/`: notes, suggestions (image gallery), viva, info panel, `LongMarkdown` (renders long notes in pieces).
 - `features/course/`
-  - `CourseScreen.tsx`: sidebar, `toggleClass`.
-  - `CoursePlayer.tsx`: YouTube IFrame, hosted mp4 or Google Drive; saves the watch position.
+  - `CourseScreen.tsx`: sidebar, `toggleClass`; shows `CourseLock.tsx` (sign in, ask for access, request pending) until `useCourseAccess()` gives the video list.
+  - `gate.ts`: `courseVideos()` / `useCourseVideos()`, the one check every course spot uses: the video list of an approved user, else `null` (also while loading). Without it the কোর্স tab, the home "Video course" tile, the class numbers on the home "আজ" button and the routine's class links, video titles and "Video course" button are left out; the MCQ, written and general parts of the routine stay.
+  - `CoursePlayer.tsx`: YouTube IFrame, hosted mp4 or Google Drive, with the ids from `useCourseAccess().videos` only (`YT_IDS`, `DRIVE`, `VIDEO_BASE`; an id that is not a plain id is ignored); no id, no player. Saves the watch position.
   - `RoutineScreen.tsx` and `routine.ts`: the study plan.
-  - `lessons.ts`: class list, `YT_IDS`, `VIDEO_BASE`.
+  - `lessons.ts`: class list (number, title, topics). No video id may be in it or anywhere in `src/` or `public/`: `noVideoIds.test.ts` fails if one comes back.
   - `access.ts`: the course lock. `useCourseAccess()` gives `status` (`loading`, `signed-out`, `none`, `requested`, `granted`), `videos` (only when granted, kept in memory only), `isAdmin`, `local` and `uid`. `parseCourseVideos` is the strict validator of a video list; `requestCourseAccess`, `cancelCourseRequest` and the admin calls (`listCourseRequests`, `grantCourse`, `revokeCourse`, `rejectCourseRequest`, `saveCourseVideos`) write the Firestore documents of section 6.4. `window.__LIVEMCQ_COURSE_FAKE__` replaces Firebase on `localhost`, `127.0.0.1` and `livemcq.test` only.
   - `AdminScreen.tsx`: the `/admin` page.
 - `features/account/`: sign-in menu, settings form, progress backup, stats, badges, heat map.

@@ -25,6 +25,18 @@ export const SNAPSHOT_NODELETE = readFileSync(new URL('../src/state/fixtures/leg
 export const ROUTES = JSON.parse(readFileSync(new URL('./routes.json', import.meta.url), 'utf8')).routes;
 const RUNNING = JSON.parse(readFileSync(new URL('./fixtures/running.json', import.meta.url), 'utf8'));
 
+/* window.__LIVEMCQ_COURSE_FAKE__ (honoured by src/features/course/access.ts only on test hosts): course access without
+   Firebase. The ids are dummies of the right shape; the real ones are never in the repo. */
+const DUMMY_DRIVE = '1' + 'x'.repeat(32);
+export const COURSE_FAKE = {
+  granted: {
+    status: 'granted', isAdmin: false,
+    videos: { VIDEO_BASE: '', YT_IDS: {}, DRIVE: Object.fromEntries(Array.from({ length: 80 }, (_, i) => [i + 1, DUMMY_DRIVE])) },
+  },
+  none: { status: 'none', isAdmin: false, videos: null },
+  requested: { status: 'requested', isAdmin: false, videos: null },
+};
+
 export const wait = ms => new Promise(r => setTimeout(r, ms));
 export const args = process.argv.slice(2);
 export const flag = name => args.includes('--' + name);
@@ -93,7 +105,7 @@ export function seedValues(seed = []) {
 
 const ours = url => url.startsWith(BASE + '/');
 
-export async function newPage(browser, { seed = [], width = 1200, height = 900, mobile = false } = {}) {
+export async function newPage(browser, { seed = [], width = 1200, height = 900, mobile = false, course } = {}) {
   const context = await browser.createBrowserContext();
   const page = await context.newPage();
   await page.setViewport({ width, height, isMobile: mobile, hasTouch: mobile, deviceScaleFactor: 1 });
@@ -113,6 +125,10 @@ export async function newPage(browser, { seed = [], width = 1200, height = 900, 
     if (req.isNavigationRequest() && req.resourceType() === 'document') return;
     page.failed.push(`${r.status()} ${r.url()}`);
   });
+  if (course) {
+    if (!COURSE_FAKE[course]) throw new Error('unknown course fake ' + course);
+    await page.evaluateOnNewDocument(f => { window.__LIVEMCQ_COURSE_FAKE__ = f; }, COURSE_FAKE[course]);
+  }
   const values = seedValues(seed);
   if (Object.keys(values).length) {
     await page.evaluateOnNewDocument((values, origin) => {
