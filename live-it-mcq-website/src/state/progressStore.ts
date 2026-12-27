@@ -6,6 +6,7 @@ import { mergeProgress, removeResults, type ProgressLike } from './merge';
 import {
   KEEP,
   LS_KEY,
+  type AiSummary,
   type Change,
   type Grade,
   type KVStorage,
@@ -28,7 +29,7 @@ export interface ProgressActions {
   answerPractice(id: string, status: PracticeEvent['status']): Promise<boolean>;
   toggleBookmark(id: string): Promise<boolean>;
   saveSettings(change: Settings): Promise<boolean>;
-  gradeWritten(id: string, grade: Grade, examId?: string): Promise<boolean>;
+  gradeWritten(id: string, grade: Grade, examId?: string, ai?: AiSummary): Promise<boolean>;
   saveDraft(id: string, text: string): void;
   markClass(v: number | string, change: Progress['course'][string]): void;
   saveCourse(now?: boolean): Promise<boolean> | void;
@@ -177,9 +178,10 @@ export function createProgressStore(opts: ProgressStoreOptions = {}): ProgressSt
         return soft(() => ({ url: '/api/settings', data: get().settings }));
       },
 
-      gradeWritten(id, grade, examId) {
+      gradeWritten(id, grade, examId, ai) {
         const e: WrittenGrade = { id, grade, at: now().toISOString() };
         if (examId) e.exam = examId;
+        if (ai) e.ai = ai;
         set({ written: [...get().written, e] });
         return soft(() => ({ url: '/api/written-grade', data: [e] }));
       },

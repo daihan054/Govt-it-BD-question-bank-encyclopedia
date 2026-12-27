@@ -6,3 +6,10 @@ export const FIREBASE_CONFIG = {
   messagingSenderId: '255318576405',
   appId: '1:255318576405:web:a18ed92118602f63242d1c',
 };
+
+/** reCAPTCHA Enterprise site key for App Check (public by design). Empty: App Check is not started and AI grading stays off. */
+export const RECAPTCHA_SITE_KEY: string = '';
+
+/** Default Firebase AI Logic server prompt template ids; Firestore public/aiConfig may override them */
+export const AI_TEMPLATE = 'khata-grade-v1';
+export const AI_TEXT_TEMPLATE = 'khata-grade-text-v1';

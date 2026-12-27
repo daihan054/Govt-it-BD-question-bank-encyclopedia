@@ -35,3 +35,6 @@ live-it-mcq-website/tests/out/
 
 # agent worktrees
 .claude/worktrees/
+
+# live-it-mcq-website AI khata eval: real answer sheets, marks and reports stay on the owner's machine
+live-it-mcq-website/ai-eval/data/
