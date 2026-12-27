@@ -43,10 +43,10 @@ Put `cases.json` in the eval directory. It holds an array of cases (or `{"cases"
 ]
 ```
 
-- Give either `pages` (1 to 4 image paths, relative to the eval directory, in page order) or `transcript` (a typed answer, graded with the text prompt).
+- Give `pages` (1 to 4 image paths, relative to the eval directory, in page order) or `transcript` (a typed answer, graded with the text prompt). A case with both is graded from its pages only; its `transcript` is the text written on the pages and is used as `truthText` when that is not given (for example a typed answer rendered as a page).
 - `minutes` is optional. The default is 1.2 minutes per mark, rounded.
 - `humanMarks` is optional: one mark per human marker. Their mean is the reference.
-- `truthText` is optional: a typed transcription of the sheet, used for the character error rate.
+- `truthText` is optional: a typed transcription of the sheet, used for the character error rate of page cases.
 
 Pages are re-encoded like the site does (JPEG, long edge at most 2000 px, never upscaled) with macOS `sips`. `sips` does not apply the EXIF rotation, so save every photo upright first.
 
@@ -58,7 +58,7 @@ From `live-it-mcq-website/`:
 node scripts/ai_eval.mjs                         # ~/khata-eval, 1 run per case, default model
 node scripts/ai_eval.mjs ~/khata-eval --runs 3   # 3 runs per case, to measure run-to-run spread
 node scripts/ai_eval.mjs --model gemini-3.5-flash-lite --only db-normalization-01,os-deadlock-typed
-node scripts/ai_eval.mjs --dry-run               # checks cases.json and images, no key and no API call
+node scripts/ai_eval.mjs --dry-run               # checks cases.json, images and scoring with a fake reply, no key and no API call
 ```
 
 Node 25 runs the TypeScript sources directly; add `--disable-warning=MODULE_TYPELESS_PACKAGE_JSON` after `node` to hide its module-type warning.

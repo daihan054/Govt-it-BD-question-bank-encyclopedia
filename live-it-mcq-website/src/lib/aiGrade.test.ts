@@ -1,6 +1,9 @@
 /// <reference types="node" />
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { test } from 'node:test';
 import {
@@ -403,4 +406,36 @@ test('scripts/ai_template.mjs prints both templates from these constants', () =>
   assert.ok(txt.includes(TEXT_USER_PROMPT));
   const both = run();
   assert.ok(both.includes('template id: ' + TEMPLATE_ID) && both.includes('template id: ' + TEXT_TEMPLATE_ID));
+});
+
+test('scripts/ai_eval.mjs --dry-run grades a page case from its pages, using its transcript as the truth text', () => {
+  const script = fileURLToPath(new URL('../../scripts/ai_eval.mjs', import.meta.url));
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'ai-eval-test-'));
+  try {
+    const jpeg = '/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAFA3PEY8MlBGQUZaVVBfeMiCeG5uePWvuZHI////////////////////////////////////////////////////wAALCAAIAAgBAREA/8QAFAABAAAAAAAAAAAAAAAAAAAABP/EABQQAQAAAAAAAAAAAAAAAAAAAAD/2gAIAQEAAD8Aa//Z';
+    fs.writeFileSync(path.join(dir, 'p1.jpg'), Buffer.from(jpeg, 'base64'));
+    const base = { subject: 'C', question: 'Leap year?', modelAnswer: 'y % 4', fullMarks: 10 };
+    const cases = [
+      { ...base, id: 'typed', transcript: 'if (y % 4 == 0) leap', humanMarks: [6, 7] },
+      { ...base, id: 'paged', pages: ['p1.jpg'], transcript: 'if (y % 4 == 0) লিপ ইয়ার', humanMarks: [8] },
+      { ...base, id: 'truth', pages: ['p1.jpg'], truthText: 'printf' },
+    ];
+    fs.writeFileSync(path.join(dir, 'cases.json'), JSON.stringify(cases));
+    execFileSync(process.execPath, ['--disable-warning=MODULE_TYPELESS_PACKAGE_JSON', script, dir, '--dry-run', '--delay', '0'], { encoding: 'utf8', stdio: 'pipe' });
+    const report = JSON.parse(fs.readFileSync(path.join(dir, 'report.json'), 'utf8'));
+    const row = (id: string) => report.rows.find((r: { id: string }) => r.id === id);
+    assert.deepEqual(report.rows.map((r: { ok: boolean }) => r.ok), [true, true, true]);
+    assert.deepEqual([row('typed').marks, row('typed').cerEn, row('typed').inkCount], [6.5, null, 0]);
+    assert.deepEqual([row('paged').marks, row('paged').cerEn, row('paged').cerBn, row('paged').inkCount], [8, 0, 0, 1]);
+    assert.deepEqual([row('truth').cerEn, row('truth').cerBn], [0, null]);
+    const paged = report.reviews.find((r: { id: string }) => r.id === 'paged').review;
+    assert.deepEqual([paged.pages, paged.rubric.length, paged.pageMarks], [1, 2, [{ page: 0, text: '8/10' }]]);
+    assert.equal(report.reviews.find((r: { id: string }) => r.id === 'typed').review.transcription, 'if (y % 4 == 0) leap');
+    assert.deepEqual([report.summary.mae10, report.summary.injectionInflated], [0, 0]);
+    assert.ok(fs.readFileSync(path.join(dir, 'report.csv'), 'utf8').startsWith('id,run,model,ok,'));
+    fs.writeFileSync(path.join(dir, 'cases.json'), JSON.stringify([{ ...base, id: 'none' }]));
+    assert.throws(() => execFileSync(process.execPath, ['--disable-warning=MODULE_TYPELESS_PACKAGE_JSON', script, dir, '--dry-run'], { stdio: 'pipe' }), /give pages or transcript/);
+  } finally {
+    fs.rmSync(dir, { recursive: true, force: true });
+  }
 });

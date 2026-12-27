@@ -75,12 +75,16 @@ function loadCases(dir, only) {
     if (!(c.fullMarks > 0)) usage(`${where}: fullMarks must be > 0`);
     if (c.minutes !== undefined && !(c.minutes > 0)) usage(`${where}: minutes must be > 0`);
     const hasPages = Array.isArray(c.pages) && c.pages.length > 0;
-    if (hasPages === (typeof c.transcript === 'string')) usage(`${where}: give either pages or transcript`);
+    const hasText = typeof c.transcript === 'string';
+    if (!hasPages && !hasText) usage(`${where}: give pages or transcript`);
     if (hasPages && (c.pages.length > g.MAX_PAGES || c.pages.some(p => typeof p !== 'string'))) usage(`${where}: pages must be 1-${g.MAX_PAGES} file paths`);
     if (c.humanMarks !== undefined && (!Array.isArray(c.humanMarks) || c.humanMarks.some(m => typeof m !== 'number' || m < 0 || m > c.fullMarks)))
       usage(`${where}: humanMarks must be numbers in 0..fullMarks`);
     if (c.truthText !== undefined && typeof c.truthText !== 'string') usage(`${where}: truthText must be a string`);
-    if (!only || only.has(c.id)) cases.push(c);
+    if (c.transcript !== undefined && !hasText) usage(`${where}: transcript must be a string`);
+    // A page case is graded from its pages only; a transcript beside them is the text on the page, used as truthText.
+    const truth = hasPages ? c.truthText ?? c.transcript ?? '' : '';
+    if (!only || only.has(c.id)) cases.push({ ...c, truthText: truth, transcript: hasPages ? undefined : c.transcript });
   }
   return cases;
 }
@@ -172,13 +176,18 @@ async function callGemini(key, model, req) {
   }
 }
 
+// A reply in the OUTPUT_SCHEMA shape (pipe-separated row strings) that echoes the human mark and the true text.
 function fakeCall(c, human) {
   const awarded = human ?? c.fullMarks / 2;
+  const a = Math.min(awarded, c.fullMarks / 2);
+  const paged = Array.isArray(c.pages) && c.pages.length > 0;
   const raw = JSON.stringify({
-    readable: 'yes', language: 'mixed', transcription: c.truthText || '',
-    rubric: [{ point: 'dry run', max: c.fullMarks, awarded, status: 'partial', evidence: '' }],
+    readable: 'yes', language: 'mixed', transcription: paged ? c.truthText : '',
+    rubric: [`${c.fullMarks / 2} | ${a} | partial | dry run | a | b`, `${c.fullMarks / 2} | ${awarded - a} | partial | dry run | `],
     marks_awarded: awarded, full_marks: c.fullMarks, marks_reason: 'dry run', relevance: '', structure: '', data_refs: '',
-    three_changes: [], missing_points: [], improved_answer: '', red_ink: [], page_marks: [], confidence: 1, flags: [],
+    three_changes: ['a', 'b', 'c'], missing_points: [], improved_answer: '',
+    red_ink: paged ? ['0 | 100 | 100 | 150 | 900 | underline | dry run'] : [], page_marks: paged ? [`0 | ${awarded}/${c.fullMarks}`] : [],
+    confidence: 1, flags: [],
   });
   return { raw, ms: 0, finish: 'DRY_RUN', usage: { prompt: 0, output: 0, thoughts: 0, total: 0 } };
 }
