@@ -9,10 +9,10 @@ import { alertBox, confirmBox } from './ui';
 export function startWritten<W extends { id: string }>(exam: WrittenExamSpec<W>, router: Router, replace = false): boolean {
   const go = (path: string) => (replace ? router.replace(path as never) : router.push(path as never));
   if (!exam.questions.length) {
-    alertBox('এই বাছাইয়ে কোনো প্রশ্ন নেই।');
+    alertBox('No questions match this selection.');
     return false;
   }
-  if (wRunning() && !confirmBox('আরেকটি written পরীক্ষা চলছে। সেটা বাতিল করে নতুনটা শুরু করবেন?')) {
+  if (wRunning() && !confirmBox('Another written exam is in progress. Cancel it and start a new one?')) {
     go('/wrunning');
     return true;
   }

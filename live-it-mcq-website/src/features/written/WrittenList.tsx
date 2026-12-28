@@ -18,7 +18,7 @@ import type { AiSummary, Grade } from '@/state/types';
 import { progressStore, useProgress } from '@/state/store';
 import { AiEntry } from './ai/AiEntry';
 import { modelAnswer, useWrittenProg } from './data';
-import { AskedPill, Expl, QBox, QHead } from './ui';
+import { AskedPill, Expl, qCount, QBox, QHead } from './ui';
 import { WMarkdown } from './WMarkdown';
 
 const SIZE = 20;
@@ -98,7 +98,7 @@ export function WrittenList({ title, list }: { title: string; list: WrittenQuest
   return (
     <Page scrollRef={scroll}>
       <Heading className="block">{title}</Heading>
-      <Muted className="block">{list.length} টি প্রশ্ন · প্রতিটার নিচের "উত্তর লিখুন ও দেখুন" খুলে আগে নিজে চেষ্টা করুন</Muted>
+      <Muted className="block">{qCount(list.length)} · Open "Write and check answer" under each one and try it yourself first</Muted>
       {part.length ? part.map((q, k) => {
         const n = page * SIZE + k + 1;
         const h = prog.get(q.id);
@@ -109,23 +109,23 @@ export function WrittenList({ title, list }: { title: string; list: WrittenQuest
             <QBox testID={`wq${k}`} className="mt-3">
               <QHead>
                 <Row className="shrink content-center">
-                  <B>প্রশ্ন {n}</B>
+                  <B>Question {n}</B>
                   <Pill>{tn(q.topic)}</Pill>
                   {q.sub ? <Pill>{q.sub}</Pill> : null}
                   <AskedPill asked={q.asked} />
-                  {now ? <Pill tone={now === 'ok' ? 'ok' : 'warn'}>এখন: {GRADES[now]}</Pill>
-                    : h && h.grade ? <Pill tone={h.grade === 'ok' ? 'ok' : 'warn'}>গতবার: {GRADES[h.grade]}</Pill> : null}
+                  {now ? <Pill tone={now === 'ok' ? 'ok' : 'warn'}>Now: {GRADES[now]}</Pill>
+                    : h && h.grade ? <Pill tone={h.grade === 'ok' ? 'ok' : 'warn'}>Last time: {GRADES[h.grade]}</Pill> : null}
                 </Row>
                 <Star on={marked.includes(q.id)} onPress={() => progressStore.getState().toggleBookmark(q.id)} />
               </QHead>
               <WMarkdown text={q.q} />
-              <Details boxed summary="✍️ উত্তর লিখুন ও দেখুন" open={open.has(q.id)} onToggle={on => setOne(q.id, on)} testID={`wans${k}`}>
-                <Muted className="mt-2 block">আগে নিজে উত্তরটা লেখার চেষ্টা করুন — খাতায়, অথবা মূল পয়েন্টগুলো এখানে টুকে রাখুন।</Muted>
+              <Details boxed summary="✍️ Write and check answer" open={open.has(q.id)} onToggle={on => setOne(q.id, on)} testID={`wans${k}`}>
+                <Muted className="mt-2 block">Try writing the answer yourself first — on paper, or jot the key points here.</Muted>
                 <TextArea rows={5} testID={`draft${k}`} defaultValue={(drafts || {})[q.id] || ''}
-                  placeholder="আপনার উত্তর বা মূল পয়েন্ট (না লিখলেও চলবে)"
+                  placeholder="Your answer or key points (optional)"
                   onChangeText={t => progressStore.getState().saveDraft(q.id, t)} />
-                <AiEntry q={q} draft={(drafts || {})[q.id]} label="📷 খাতার ছবি দিন — AI নম্বর দেবে" testID={`ai${k}`}
-                  useLabel="এই নম্বর নিন"
+                <AiEntry q={q} draft={(drafts || {})[q.id]} label="📷 Add a photo of your answer — AI will mark it" testID={`ai${k}`}
+                  useLabel="Use these marks"
                   onResult={(r, summary) => {
                     setAi(s => ({ ...s, [q.id]: { grade: r.grade, summary } }));
                     if (answers[q.id] === undefined) reveal(q);
@@ -134,31 +134,31 @@ export function WrittenList({ title, list }: { title: string; list: WrittenQuest
                 {text === undefined && (
                   <Row className="mt-[19px]">
                     <Button variant="primary" onPress={() => reveal(q)} disabled={busy.has(q.id)} testID={`show${k}`}>
-                      {busy.has(q.id) ? 'আসছে…' : 'উত্তর দেখুন'}
+                      {busy.has(q.id) ? 'Loading…' : 'Show answer'}
                     </Button>
                   </Row>
                 )}
                 {text !== undefined && (
                   <View className="lm-reveal" testID={`model${k}`}>
                     <Expl>
-                      <Txt b>মডেল উত্তর</Txt>
+                      <Txt b>Model answer</Txt>
                       <WMarkdown text={text} variant="expl" />
                       <Row>{(q.exams || []).map((e, j) => <Pill key={j}>{e}</Pill>)}</Row>
                     </Expl>
                     <Card className="mt-2.5">
-                      <Txt b>নিজেকে সৎভাবে নম্বর দিন</Txt>
-                      <Muted>এটাই ঠিক করে প্রশ্নটা কবে আবার ফিরে আসবে।</Muted>
+                      <Txt b>Mark yourself honestly</Txt>
+                      <Muted>This decides when the question comes back for revision.</Muted>
                       <Row testID={`gbtns${k}`}>
                         {(Object.entries(GRADES) as [Grade, string][]).map(([g, label]) => (
                           <Button key={g} onPress={() => grade(q, k, g)} testID={`g${k}-${g}`}
                             variant={ai[q.id]?.grade === g ? 'expl' : 'default'}>
-                            {ai[q.id]?.grade === g ? `${label} · AI-র প্রস্তাব` : label}
+                            {ai[q.id]?.grade === g ? `${label} · AI suggests` : label}
                           </Button>
                         ))}
                       </Row>
                     </Card>
                     <Row className="mt-2.5">
-                      <Button onPress={() => hide(q)} testID={`hide${k}`}>▲ উত্তর লুকান</Button>
+                      <Button onPress={() => hide(q)} testID={`hide${k}`}>▲ Hide answer</Button>
                     </Row>
                   </View>
                 )}
@@ -166,12 +166,12 @@ export function WrittenList({ title, list }: { title: string; list: WrittenQuest
             </QBox>
           </View>
         );
-      }) : <Muted className="mt-3 block">এখানে কোনো প্রশ্ন নেই।</Muted>}
+      }) : <Muted className="mt-3 block">No questions here.</Muted>}
       {pages > 1 && (
         <Row between>
-          <Button testID="prev" disabled={!page} onPress={() => goPage(page - 1)} className={!page ? 'opacity-60' : undefined}>← আগের</Button>
+          <Button testID="prev" disabled={!page} onPress={() => goPage(page - 1)} className={!page ? 'opacity-60' : undefined}>← Previous</Button>
           <Txt testID="pageno">{page + 1} / {pages}</Txt>
-          <Button testID="next" disabled={page + 1 >= pages} onPress={() => goPage(page + 1)} className={page + 1 >= pages ? 'opacity-60' : undefined}>পরের →</Button>
+          <Button testID="next" disabled={page + 1 >= pages} onPress={() => goPage(page + 1)} className={page + 1 >= pages ? 'opacity-60' : undefined}>Next →</Button>
         </Row>
       )}
     </Page>

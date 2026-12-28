@@ -33,7 +33,7 @@ export function InfoScreen() {
   if (info.isPending || !recent) {
     return (
       <Page>
-        <H1>তথ্য প্যানেল</H1>
+        <H1>Info panel</H1>
         <SkeletonText lines={5} className="mt-4" />
       </Page>
     );
@@ -41,26 +41,26 @@ export function InfoScreen() {
   return (
     <Page>
       <H1>
-        তথ্য প্যানেল <Text className="text-[0.78rem] text-mut">(Dynamic Info)</Text>
+        Info panel <Text className="text-[0.78rem] text-mut">(Dynamic Info)</Text>
       </H1>
       <P>
-        LiveMCQ-র Dynamic Info Panel-এর মতো — কারেন্ট অ্যাফেয়ার্স ও দ্রুত বদলানো তথ্য এক জায়গায়। নিচের অংশ তুমি নিজে <Text className="font-mono text-[0.92em]">live-it-mcq-website/info-panel.md</Text> এডিট করে রাখবে (Rule 2 মেনে — নেট থেকে যাচাই করা তথ্য)।
+        Like LiveMCQ's Dynamic Info Panel — current affairs and fast-changing facts in one place. You keep the part below up to date by editing <Text className="font-mono text-[0.92em]">live-it-mcq-website/info-panel.md</Text> yourself (following Rule 2 — facts checked online).
       </P>
-      <Details boxed defaultOpen summary={<Txt b className="py-1">🆕 সম্প্রতি bank-এ আসা পরীক্ষা</Txt>} testID="info-recent">
+      <Details boxed defaultOpen summary={<Txt b className="py-1">🆕 Exams recently added to the bank</Txt>} testID="info-recent">
         <View className="ml-[18px]">
           {recent.length ? recent.map(([n, count]) => (
             <View key={n} className="relative">
               <Txt className="absolute -left-[14px] top-0">•</Txt>
               <Txt>
               <Link href={`/job/${encodeURIComponent(n)}` as Href} className="text-blue">{n}</Link>
-              {' '}<Text className="text-[0.9rem] text-mut">{count} টি</Text>
+              {' '}<Text className="text-[0.9rem] text-mut">{count}</Text>
               </Txt>
             </View>
-          )) : <P>নেই</P>}
+          )) : <P>None</P>}
         </View>
       </Details>
       {sections.length ? sections.map((s, i) => <Section key={i} title={'title' in s ? s.title : undefined} body={s.body} />)
-        : <Card><P>info-panel.md এখনো খালি। ওটা এডিট করে Bangladesh / International / সম্প্রতি পরিবর্তিত তথ্য যোগ করো — এখানে collapsible সেকশন হয়ে দেখাবে।</P></Card>}
+        : <Card><P>info-panel.md is still empty. Edit it to add Bangladesh / International / recently changed facts — they will show here as collapsible sections.</P></Card>}
     </Page>
   );
 }

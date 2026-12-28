@@ -11,9 +11,9 @@ import type { QuestionSource, Settings } from '@/state/types';
 import { ProgressBackup } from './ProgressBackup';
 
 const SOURCES: [QuestionSource, string][] = [
-  ['previous', 'শুধু বিগত বছরের প্রশ্ন'],
-  ['practice', 'শুধু practice প্রশ্ন'],
-  ['both', 'বিগত বছর + practice উভয়ই'],
+  ['previous', 'Previous-year questions only'],
+  ['practice', 'Practice questions only'],
+  ['both', 'Both previous-year and practice'],
 ];
 
 export interface SettingsFields {
@@ -58,12 +58,12 @@ export function SettingsForm() {
   return (
     <View testID="settings-form">
       <Card>
-        <NumberField label="সঠিক উত্তরে" value={f.correct} onChange={set('correct')} testID="set-correct" />
-        <NumberField label="ভুল উত্তরে কাটা" value={f.wrong} onChange={set('wrong')} testID="set-wrong" />
+        <NumberField label="Marks per correct answer" value={f.correct} onChange={set('correct')} testID="set-correct" />
+        <NumberField label="Marks cut per wrong answer" value={f.wrong} onChange={set('wrong')} testID="set-wrong" />
         <NumberField label="Target (%)" value={f.cut} onChange={set('cut')} testID="set-cut" />
-        <NumberField label="প্রতি প্রশ্নে সময় (সেকেন্ড)" value={f.pqs} onChange={set('pqs')} testID="set-pqs" />
-        <Muted className="leading-[1.55rem]">পুরো সাইটে সময় = প্রশ্ন সংখ্যা × এই সেকেন্ড। যেমন ১০০ প্রশ্ন × ৩৬s = ৬০ মিনিট। সেভ করলে পেজ রিফ্রেশ হয়ে সব জায়গায় লাগবে।</Muted>
-        <Txt><B>প্রশ্নের উৎস</B> <Txt size="text-[0.9rem]" tone="text-mut">(পুরো ওয়েবসাইটে যা দেখাবে ও যা দিয়ে পরীক্ষা হবে)</Txt></Txt>
+        <NumberField label="Time per question (seconds)" value={f.pqs} onChange={set('pqs')} testID="set-pqs" />
+        <Muted className="leading-[1.55rem]">Across the site, time = number of questions × these seconds. For example 100 questions × 36s = 60 minutes. Saving reloads the page and applies it everywhere.</Muted>
+        <Txt><B>Question source</B> <Txt size="text-[0.9rem]" tone="text-mut">(what the whole site shows and builds exams from)</Txt></Txt>
         <View>
           {SOURCES.map(([k, label]) => (
             <View key={k} className="h-[27.5px] justify-center">
@@ -72,7 +72,7 @@ export function SettingsForm() {
           ))}
         </View>
         <View className="mt-2.5">
-          <Button variant="primary" onPress={save} testID="set-save">সেভ</Button>
+          <Button variant="primary" onPress={save} testID="set-save">Save</Button>
         </View>
       </Card>
       <ProgressBackup />

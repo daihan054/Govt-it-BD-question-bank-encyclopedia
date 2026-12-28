@@ -34,7 +34,14 @@ test('rng and shuffle give the same sequence as app.js', () => {
 test('scale, IT_QUOTA and PRESETS match app.js', () => {
   const L = old({ settings: {} });
   assert.deepEqual(IT_QUOTA, L.IT_QUOTA);
-  assert.deepEqual(PRESETS, L.PRESETS);
+  assert.deepEqual(Object.keys(PRESETS), Object.keys(L.PRESETS));
+  for (const k of Object.keys(PRESETS) as (keyof typeof PRESETS)[]) {
+    const { title: _a, ...ours } = PRESETS[k];
+    const { title: _b, ...theirs } = (L.PRESETS as unknown as Record<string, { title: string }>)[k];
+    assert.deepEqual(ours, theirs);
+  }
+  assert.equal(PRESETS.daily.title, 'Daily IT Model Test');
+  assert.equal(PRESETS.general.title, 'Daily General Test');
   assert.deepEqual(scale(IT_QUOTA, 37), L.scale(IT_QUOTA, 37));
   assert.equal(Object.values(PRESETS.daily.quota).reduce((a, b) => a + b, 0), 50);
 });
@@ -48,7 +55,7 @@ test('daily presets are the same exam as app.js builds for the day', () => {
       const ours = presetExam(key, pool, null, ymd());
       const theirs = L.presetExam(key);
       assert.equal(ours.id, theirs.id);
-      assert.equal(ours.title, theirs.title);
+      assert.equal(ours.title, theirs.title.replace('আজকের IT Model Test', 'Daily IT Model Test').replace('আজকের General Test', 'Daily General Test'));
       assert.deepEqual(ours.questions.map(q => q.id), theirs.questions.map((q: { id: string }) => q.id));
     }
   }
@@ -159,11 +166,11 @@ test('coverage: wrong plus untouched questions stay until every one is last answ
   assert.equal(c.done, 15);
   assert.equal(c.left.length, c.wrong + c.untouched);
   assert.deepEqual(c.left, all.map(q => q.id).filter((_, i) => i < 5 || i >= 20));
-  assert.equal(coverNote(c), ' · পরীক্ষায় সঠিক 15/40');
+  assert.equal(coverNote(c), ' · 15/40 correct in exams');
   assert.equal(subDone(t, s, answeredByTopic(first), pool40), false);
   assert.equal(c.left.length, 25);
-  assert.equal(leftNote(c), 'গত পরীক্ষায় 20 টি প্রশ্ন ধরা হয়নি, 5 টি ভুল হয়েছে — এগুলো দিয়ে পরীক্ষা দিন আর সবুজ ✓ পান');
-  assert.equal(leftButton(c), 'ভুল ও বাকি 25 টি দিয়ে পরীক্ষা দিন');
+  assert.equal(leftNote(c), 'Last exams: 20 not answered yet, 5 wrong. Take an exam on these to earn the green ✓');
+  assert.equal(leftButton(c), 'Retake the 25 wrong & unanswered');
 
   const leftQs = c.left.map(id => ({ id }));
   const second = [...first, exam(sc, leftQs, i => (i < 2 ? 'wrong' : i < 4 ? 'skipped' : 'correct'))];
@@ -171,9 +178,9 @@ test('coverage: wrong plus untouched questions stay until every one is last answ
   assert.deepEqual(c.left, leftQs.slice(0, 4).map(q => q.id));
   assert.equal(c.wrong, 4);
   assert.equal(c.untouched, 0);
-  assert.equal(leftNote(c), 'গত পরীক্ষায় 4 টি ভুল হয়েছে — এগুলো দিয়ে পরীক্ষা দিন আর সবুজ ✓ পান');
-  assert.equal(leftButton(c), 'ভুল 4 টি দিয়ে পরীক্ষা দিন');
-  assert.equal(coverNote(c), ` · পরীক্ষায় সঠিক ${c.done}/${c.total}`);
+  assert.equal(leftNote(c), 'Last exams: 4 wrong. Take an exam on these to earn the green ✓');
+  assert.equal(leftButton(c), 'Retake the 4 wrong');
+  assert.equal(coverNote(c), ` · ${c.done}/${c.total} correct in exams`);
 
   const third = [...second, exam(sc, c.left.map(id => ({ id })), () => 'correct')];
   c = coverage(t, s, answeredByTopic(third), pool40);
@@ -198,7 +205,7 @@ test('coverage: wrong plus untouched questions stay until every one is last answ
   assert.equal(c.untouched, all.length);
   assert.equal(c.wrong, 0);
   assert.equal(c.done, 0);
-  assert.equal(leftButton(c), `বাকি ${all.length} টি দিয়ে পরীক্ষা দিন`);
+  assert.equal(leftButton(c), `Retake the ${all.length} unanswered`);
 
   const legacyResult = { exam_id: 'custom', exam_title: scopeTitle(t, s), answers: all.map(q => ({ id: q.id, chosen: 2, correct_idx: 2 })) };
   assert.equal(subDone(t, s, answeredByTopic([legacyResult]), pool40), true);
@@ -212,7 +219,7 @@ test('coverage: wrong plus untouched questions stay until every one is last answ
   assert.equal(coverage('computer-networks', '', answeredByTopic(oopDone), pool).done, 0);
   assert.equal(coverage('computer-networks', '', answeredByTopic(oopDone), pool).untouched, coverage('computer-networks', '', new Map(), pool).total);
 
-  for (const title of ['Database — x', 'Database — x (বাকি প্রশ্ন)']) assert.equal(leftTitle(title), L.leftTitle(title));
+  for (const title of ['Database — x', 'Database — x (বাকি প্রশ্ন)', 'Database — x (remaining questions)']) assert.equal(leftTitle(title), 'Database — x (remaining questions)');
 });
 
 test('examList and topic counts match app.js', () => {

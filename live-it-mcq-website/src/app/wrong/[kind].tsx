@@ -10,5 +10,5 @@ export default function WrongList() {
   const maps = useIdMaps();
   const list = useQuestionsByIds(ids ? (kind === 'due' ? ids.due : ids.all) : null, maps?.mcq ?? null);
   if (kind !== 'due' && kind !== 'all') return <Redirect href="/wrong" />;
-  return <PracticeView title={kind === 'due' ? 'আজকের revision' : 'সব ভুল ও বাদ দেওয়া প্রশ্ন'} list={list} />;
+  return <PracticeView title={kind === 'due' ? 'Today\'s revision' : 'All wrong and skipped questions'} list={list} />;
 }

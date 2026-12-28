@@ -34,13 +34,13 @@ export function RetryCard({ res, byId }: { res: Result; byId: Map<string, Questi
     if (!left) {
       return (
         <CoverBox full testID="retrycard">
-          <Txt b tone="text-ok">✓ {name}-এর সব {cover.total} টি প্রশ্নের সঠিক উত্তর দিয়েছেন — subtopic-এ সবুজ ✓ উঠেছে</Txt>
+          <Txt b tone="text-ok">✓ You answered all {cover.total} questions of {name} correctly — the subtopic now has a green ✓</Txt>
         </CoverBox>
       );
     }
     return (
       <CoverBox full={false} testID="retrycard">
-        <CoverMeter label={`${name}: পরীক্ষায় সঠিক উত্তর দিয়েছেন ${cover.done}/${cover.total} টি প্রশ্নে`} cover={{ total: cover.total, done: cover.done, left }} />
+        <CoverMeter label={`${name}: answered ${cover.done}/${cover.total} questions correctly in exams`} cover={{ total: cover.total, done: cover.done, left }} />
         <Row between>
           <Txt testID="leftNote">{leftNote(cover)}</Txt>
           <Button variant="primary" testID="retry" disabled={!leftQs} onPress={() => leftQs && go(leftQs)}>{leftButton(cover)}</Button>
@@ -52,8 +52,8 @@ export function RetryCard({ res, byId }: { res: Result; byId: Map<string, Questi
   return (
     <CoverBox full={false} testID="retrycard">
       <Row between>
-        <Txt b>{skipped.length} টি প্রশ্নের উত্তর দেননি</Txt>
-        <Button variant="primary" testID="retry" onPress={() => go(skipped)}>{`উত্তর না দেওয়া ${skipped.length} টি দিয়ে আবার পরীক্ষা দিন`}</Button>
+        <Txt b>{skipped.length} question{skipped.length === 1 ? '' : 's'} not answered</Txt>
+        <Button variant="primary" testID="retry" onPress={() => go(skipped)}>{`Retake the ${skipped.length} unanswered`}</Button>
       </Row>
     </CoverBox>
   );

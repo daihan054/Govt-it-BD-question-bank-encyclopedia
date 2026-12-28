@@ -13,7 +13,7 @@ export function BadgeCard({ b }: { b: Badge }) {
       <Txt b className="my-1 text-center">{b.name}</Txt>
       <Txt size="text-[0.9rem]" tone="text-mut" className="text-center leading-[1.55rem]" testID="badge-val">{b.val} / {b.need} {b.unit}</Txt>
       <ProgressBar value={b.pct / 100} className="mb-1.5 mt-2 w-full" />
-      {b.done && <View className="min-h-[1.55rem] justify-center"><Pill tone="ok" className="self-center">অর্জিত ✓</Pill></View>}
+      {b.done && <View className="min-h-[1.55rem] justify-center"><Pill tone="ok" className="self-center">Earned ✓</Pill></View>}
     </View>
   );
 }

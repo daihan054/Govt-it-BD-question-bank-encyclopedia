@@ -78,7 +78,7 @@ function PracticeBody({ title, list, scope, top }: { title: string; list: Questi
 
   const onDelete = () => {
     const files = scoped.map(r => r.file);
-    if (!window.confirm(`"${title}"-এর ${files.length} টি পরীক্ষা Exam History থেকে মুছে ফেলবেন? এটা ফেরানো যাবে না।`)) return;
+    if (!window.confirm(`Delete ${files.length} exam${files.length === 1 ? '' : 's'} of "${title}" from Exam History? This cannot be undone.`)) return;
     deleteResults(files).then(() => setShown({}), () => {});
   };
 
@@ -93,11 +93,11 @@ function PracticeBody({ title, list, scope, top }: { title: string; list: Questi
   return (
     <Page scrollRef={scrollRef}>
       <H1>{title}</H1>
-      <P>{list.length} টি প্রশ্ন · option-এ click করলেই উত্তর দেখাবে</P>
+      <P>{list.length} question{list.length === 1 ? '' : 's'} · click an option to see the answer</P>
       {top}
       <Row className="my-2.5">
         {list.some(gradable) && (
-          <Button variant="primary" testID="asExam" onPress={() => startExam(practiceAsExam(title, list, scope), router)}>এগুলো দিয়ে পরীক্ষা দিন</Button>
+          <Button variant="primary" testID="asExam" onPress={() => startExam(practiceAsExam(title, list, scope), router)}>Take an exam with these</Button>
         )}
       </Row>
       {scope && (
@@ -111,15 +111,15 @@ function PracticeBody({ title, list, scope, top }: { title: string; list: Questi
           <McqCard key={q.id} q={q} n={page * SIZE + k + 1} sizes={sizes} testID={`q${k}`}
             reveal={!!s && can} chosen={s?.chosen} locked={!!s} onSelect={can ? i => pick(q, i) : undefined}
             after={s ? <McqAnswer q={q} stat={s.stat} /> : undefined}>
-            {!can && !s && <Button testID="showAns" onPress={() => reveal(q)}>উত্তর দেখুন</Button>}
+            {!can && !s && <Button testID="showAns" onPress={() => reveal(q)}>Show answer</Button>}
           </McqCard>
         );
-      }) : <P>এখানে কোনো প্রশ্ন নেই।</P>}
-      {part.some(q => !gradable(q)) && <P>যেসব প্রশ্নে বাছাই করার option নেই, সেগুলোতে click করে উত্তর দেখুন।</P>}
+      }) : <P>No questions here.</P>}
+      {part.some(q => !gradable(q)) && <P>For questions without options to pick, click the question to see the answer.</P>}
       <Row between>
-        <Button testID="prev" disabled={!page} onPress={() => goPage(page - 1)} className={!page ? 'opacity-60' : undefined}>← আগের</Button>
+        <Button testID="prev" disabled={!page} onPress={() => goPage(page - 1)} className={!page ? 'opacity-60' : undefined}>← Previous</Button>
         <Txt testID="pageno">{page + 1} / {pages}</Txt>
-        <Button testID="next" disabled={page + 1 >= pages} onPress={() => goPage(page + 1)} className={page + 1 >= pages ? 'opacity-60' : undefined}>পরের →</Button>
+        <Button testID="next" disabled={page + 1 >= pages} onPress={() => goPage(page + 1)} className={page + 1 >= pages ? 'opacity-60' : undefined}>Next →</Button>
       </Row>
     </Page>
   );

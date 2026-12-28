@@ -22,8 +22,8 @@ export default function ListDemo() {
       data={DATA}
       extraData={extra}
       keyExtractor={it => it.id}
-      header={<><Heading>Data Structure — সব প্রশ্ন</Heading><Muted>{DATA.length} টি প্রশ্ন · option-এ click করলেই উত্তর দেখাবে</Muted><Row className="my-2.5"><Pill>FlashList demo</Pill></Row></>}
-      footer={<Muted>শেষ</Muted>}
+      header={<><Heading>Data Structure: all questions</Heading><Muted>{DATA.length} questions · click an option to see the answer</Muted><Row className="my-2.5"><Pill>FlashList demo</Pill></Row></>}
+      footer={<Muted>End</Muted>}
       renderItem={({ item, index }) => {
         const chosen = picked[item.id];
         const done = chosen !== undefined;

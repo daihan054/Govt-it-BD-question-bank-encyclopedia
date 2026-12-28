@@ -5,7 +5,7 @@ import { shuffle, type Random } from './exam';
 
 export const WGAPS = [1, 3, 7, 21];
 
-export const GRADES: Record<Grade, string> = { no: 'পারিনি', part: 'আংশিক', ok: 'ভালো পেরেছি' };
+export const GRADES: Record<Grade, string> = { no: "Didn't know", part: 'Partly', ok: 'Got it' };
 
 export interface WrittenQuestionLike {
   id: string;
@@ -67,7 +67,7 @@ export interface WPreset {
 }
 
 export const WPRESETS: Record<string, WPreset> = {
-  daily: { title: 'দৈনিক Written', count: 5, minutes: 45, marks: 10, general: 0 },
+  daily: { title: 'Daily Written', count: 5, minutes: 45, marks: 10, general: 0 },
   half: { title: 'Half Written Test', count: 8, minutes: 90, marks: 10, general: 1 },
   full: { title: 'Full Written Test', count: 10, minutes: 180, marks: 10, general: 2 },
 };

@@ -34,21 +34,19 @@ export interface AiCheckProps {
 }
 
 const MARKS = [5, 10, 15, 20];
-const HINT = 'পুরো পাতা ফ্রেমে রাখুন, ওপর থেকে সোজা ছবি তুলুন, আলো ভালো রাখুন, ছায়া/ভাঁজ এড়িয়ে চলুন, এক ছবিতে এক পাতা। নাম, রোল বা ফোন নম্বর ছবিতে রাখবেন না।';
-const CONSENT = 'ছবি Google Gemini-তে পাঠানো হবে; ফ্রি সার্ভিসে Google এটা মান উন্নয়নে ব্যবহার করতে পারে; আমরা ছবি সংরক্ষণ করি না।';
-const WARN = { small: 'ছবি ছোট — লেখা পড়তে সমস্যা হতে পারে', dark: 'ছবি অন্ধকার — আলোতে আবার তুলুন' };
-const OFF = 'AI চেক এখন বন্ধ আছে';
-const SIGN_IN = 'AI দিয়ে খাতা দেখাতে Google দিয়ে Sign in করুন';
-const NOTHING_SPENT = 'আপনার উত্তর রাখা আছে, আজকের হিসাব থেকে কিছু কাটেনি।';
+const HINT = 'Fit the whole page in the frame, shoot straight from above in good light, avoid shadows and folds, one page per photo. Keep your name, roll or phone number out of the photo.';
+const CONSENT = 'Your photo is sent to Google Gemini. On the free service Google may use it to improve its products. We do not store your photos.';
+const WARN = { small: 'Photo is small — text may be hard to read', dark: 'Photo is dark — retake it in better light' };
+const OFF = 'AI check is turned off right now';
+const SIGN_IN = 'Sign in with Google to get AI marking';
+const NOTHING_SPENT = 'Your answer is kept and nothing was counted for today.';
 /** After the automatic retries gave up: seconds before the run button works again */
 const COOL_S = { busy: 20, quota: 60 } as const;
 
-const bnNum = (n: number): string => String(n).replace(/\d/g, d => '০১২৩৪৫৬৭৮৯'[Number(d)]);
-
 export function retryText(r: AiRetry, secs: number): string {
-  const when = secs > 0 ? `${bnNum(secs)} সেকেন্ড পরে নিজে থেকে আবার চেষ্টা করছি` : 'আবার চেষ্টা করছি';
-  const why = r.code === 'busy' ? 'Google-এর AI-এ এখন ভিড়' : 'এই মিনিটে অনেকে একসাথে AI চালাচ্ছেন';
-  return `${why} — ${when} (${bnNum(r.attempt)}/${bnNum(r.max)})…`;
+  const when = secs > 0 ? `retrying by itself in ${secs} s` : 'retrying';
+  const why = r.code === 'busy' ? 'Google\'s AI is busy right now' : 'Many people are using AI this minute';
+  return `${why} — ${when} (${r.attempt}/${r.max})…`;
 }
 
 /* markdown images and HTML tags in a bank question are noise for the examiner */
@@ -56,21 +54,21 @@ const plain = (md: string) => md.replace(/!\[[^\]]*\]\([^)]*\)/g, '').replace(/<
 
 export function errorText(e: unknown, config: AiConfig | null, usage: AiUsage | null): string {
   if (e instanceof ImageError) return e.message;
-  if (!(e instanceof AiError)) return 'কিছু একটা ভুল হয়েছে — আবার চেষ্টা করুন।';
+  if (!(e instanceof AiError)) return 'Something went wrong — please try again.';
   const limit = usage?.limit ?? config?.limit ?? 10;
   switch (e.code) {
     case 'off': return config?.msg || OFF;
-    case 'local': return 'Local mode-এ AI চেক নেই।';
+    case 'local': return 'AI check is not available in local mode.';
     case 'signed_out': return SIGN_IN;
-    case 'limit': return `আজকের AI সীমা শেষ (${limit}/${limit})। কাল আবার চেষ্টা করুন।`;
-    case 'busy': return `Google-এর AI-এ এখন খুব ভিড় — কয়েকবার চেষ্টা করেও উত্তর আসেনি। একটু পরে আবার চাপুন। ${NOTHING_SPENT}`;
-    case 'quota': return `এই মিনিটে সাইটে অনেকে একসাথে AI চালাচ্ছেন (Google-এর ফ্রি সীমা মিনিটে ১৫টা) — এক মিনিট পরে আবার চাপুন। ${NOTHING_SPENT}`;
-    case 'daily_quota': return 'আজ সবার জন্য AI-এর ফ্রি সীমা শেষ — কাল দুপুর ২টার পর আবার চেষ্টা করুন। আপনার উত্তর সংরক্ষিত আছে।';
-    case 'appcheck': return 'নিরাপত্তা যাচাই হয়নি, পাতাটা রিলোড করুন।';
-    case 'network': return 'ইন্টারনেট সংযোগে সমস্যা — আবার চেষ্টা করুন।';
-    case 'bad_reply': return 'AI-র উত্তর বোঝা যায়নি, আবার চেষ্টা করুন।';
-    case 'unreadable': return 'লেখা পড়া যাচ্ছে না — আরও পরিষ্কার ছবি দিন।';
-    default: return 'কিছু একটা ভুল হয়েছে — আবার চেষ্টা করুন।';
+    case 'limit': return `You have used today's AI limit (${limit}/${limit}). Try again tomorrow.`;
+    case 'busy': return `Google's AI is very busy right now — no reply after several tries. Try again in a moment. ${NOTHING_SPENT}`;
+    case 'quota': return `Too many people on the site are using AI this minute (Google's free limit is 15 per minute). Try again in a minute. ${NOTHING_SPENT}`;
+    case 'daily_quota': return 'The free AI quota for everyone is used up for today — try again tomorrow after 2 PM. Your answer is saved.';
+    case 'appcheck': return 'Security check failed. Please reload the page.';
+    case 'network': return 'Network problem — please try again.';
+    case 'bad_reply': return 'Could not understand the AI reply. Please try again.';
+    case 'unreadable': return 'The writing cannot be read — please send a clearer photo.';
+    default: return 'Something went wrong — please try again.';
   }
 }
 
@@ -151,7 +149,7 @@ export default function AiCheck({ q, kind, draft, fixedMarks, minutes, useLabel,
     const list = Array.from(files || []).filter(f => !f.type || f.type.startsWith('image/') || /\.(heic|heif)$/i.test(f.name));
     if (!list.length) return;
     const room = maxPages - shotsRef.current.length;
-    if (room <= 0) return setErr(`সর্বোচ্চ ${maxPages} পাতা দেওয়া যায়।`);
+    if (room <= 0) return setErr(`You can add at most ${maxPages} pages.`);
     setErr(null);
     setPhase('compressing');
     const got: Shot[] = [];
@@ -166,7 +164,7 @@ export default function AiCheck({ q, kind, draft, fixedMarks, minutes, useLabel,
     setShots(s => [...s, ...got]);
     setPhase('choose');
     if (bad) setErr(bad);
-    else if (list.length > room) setErr(`সর্বোচ্চ ${maxPages} পাতা দেওয়া যায় — প্রথম ${room}টি নেওয়া হয়েছে।`);
+    else if (list.length > room) setErr(`You can add at most ${maxPages} pages — took the first ${room}.`);
   };
 
   const remove = (k: number) => setShots(s => s.filter((_, j) => j !== k));
@@ -264,8 +262,8 @@ export default function AiCheck({ q, kind, draft, fixedMarks, minutes, useLabel,
 
   const head = (
     <Row between>
-      <Txt b>{kind === 'photo' ? '📷 খাতা দেখাবে AI' : '✍️ লেখা উত্তর দেখাবে AI'}</Txt>
-      <Button size="sm" onPress={onClose} testID="ai-close">✕ বন্ধ</Button>
+      <Txt b>{kind === 'photo' ? '📷 AI marks your answer sheet' : '✍️ AI marks your typed answer'}</Txt>
+      <Button size="sm" onPress={onClose} testID="ai-close">✕ Close</Button>
     </Row>
   );
   const box = (children: ReactNode) => (
@@ -276,14 +274,14 @@ export default function AiCheck({ q, kind, draft, fixedMarks, minutes, useLabel,
     return box(
       <View className="mt-2 gap-2" testID="ai-signedout">
         <Txt>{SIGN_IN}</Txt>
-        <Row><Button variant="primary" onPress={() => signIn()} testID="ai-signin">Google দিয়ে Sign in</Button></Row>
+        <Row><Button variant="primary" onPress={() => signIn()} testID="ai-signin">Sign in with Google</Button></Row>
       </View>,
     );
   }
   if (gate === 'loading') return box(<SkeletonText lines={2} className="mt-2" />);
   if (gate === 'off') return box(<Txt className="mt-2" testID="ai-off">{config?.msg || OFF}</Txt>);
   if (gate === 'failed') {
-    return box(<Txt className="mt-2" testID="ai-off">AI চেকের তথ্য আনা যায়নি — ইন্টারনেট দেখে আবার খুলুন।</Txt>);
+    return box(<Txt className="mt-2" testID="ai-off">Could not load AI check settings — check your internet and open it again.</Txt>);
   }
 
   const canRun = consent && isOnline && left !== 0 && cool === 0 && (kind === 'text' ? !!draft?.trim() : shots.length > 0);
@@ -294,21 +292,21 @@ export default function AiCheck({ q, kind, draft, fixedMarks, minutes, useLabel,
       {!consent && (
         <View className="mt-2 gap-1.5 rounded-lg border border-warn bg-card p-2.5" testID="ai-consent-box">
           <Txt>{CONSENT}</Txt>
-          <Row><Button variant="primary" size="sm" onPress={() => progressStore.getState().saveSettings({ aiConsent: true })} testID="ai-consent">বুঝেছি, রাজি</Button></Row>
+          <Row><Button variant="primary" size="sm" onPress={() => progressStore.getState().saveSettings({ aiConsent: true })} testID="ai-consent">Got it, I agree</Button></Row>
         </View>
       )}
       <Row className="mt-2" gap="gap-1.5">
         {fixedMarks === undefined && choosing ? (
           <>
-            <Muted>পূর্ণমান:</Muted>
+            <Muted>Full marks:</Muted>
             {MARKS.map(m => (
               <Button key={m} size="sm" variant={m === fullMarks ? 'primary' : 'default'} testID={`ai-fm-${m}`}
                 onPress={() => progressStore.getState().saveSettings({ aiFullMarks: m })}>{String(m)}</Button>
             ))}
           </>
-        ) : <Pill>{`পূর্ণমান ${fullMarks}`}</Pill>}
-        <Pill testID="ai-minutes">{`সময় ধরা হবে ${mins} মিনিট`}</Pill>
-        {left !== null && usage && <Pill tone={left ? 'default' : 'warn'} testID="ai-left">{`আজ বাকি ${left}/${usage.limit}`}</Pill>}
+        ) : <Pill>{`Full marks ${fullMarks}`}</Pill>}
+        <Pill testID="ai-minutes">{`Time allowed ${mins} min`}</Pill>
+        {left !== null && usage && <Pill tone={left ? 'default' : 'warn'} testID="ai-left">{`Left today ${left}/${usage.limit}`}</Pill>}
       </Row>
 
       {kind === 'photo' && choosing && (
@@ -317,11 +315,11 @@ export default function AiCheck({ q, kind, draft, fixedMarks, minutes, useLabel,
           <Row className="mt-2">
             {shots.length < maxPages && (
               <>
-                <Button onPress={() => cam.current?.click()} disabled={phase !== 'choose'} testID="ai-cam-btn">📷 ছবি তুলুন</Button>
-                <Button onPress={() => gallery.current?.click()} disabled={phase !== 'choose'} testID="ai-file-btn">{shots.length ? '+ আরও পাতা' : '🖼️ গ্যালারি থেকে'}</Button>
+                <Button onPress={() => cam.current?.click()} disabled={phase !== 'choose'} testID="ai-cam-btn">📷 Take photo</Button>
+                <Button onPress={() => gallery.current?.click()} disabled={phase !== 'choose'} testID="ai-file-btn">{shots.length ? '+ More pages' : '🖼️ From gallery'}</Button>
               </>
             )}
-            <Muted>{`${shots.length}/${maxPages} পাতা`}</Muted>
+            <Muted>{`${shots.length}/${maxPages} pages`}</Muted>
           </Row>
           <input ref={cam} type="file" accept="image/*" capture="environment" hidden data-testid="ai-cam"
             onChange={e => { const f = e.target.files; add(f ? Array.from(f) : null); e.target.value = ''; }} />
@@ -331,14 +329,14 @@ export default function AiCheck({ q, kind, draft, fixedMarks, minutes, useLabel,
             <Row className="mt-2 items-start">
               {shots.map((s, k) => (
                 <View key={s.key} className="w-[156px] gap-1 rounded-lg border border-line bg-card p-1.5" testID={`ai-thumb-${k}`}>
-                  <img src={s.url} alt={`পাতা ${k + 1}`} style={{ width: '100%', height: 150, objectFit: 'contain', display: 'block' }} />
-                  <Txt size="text-[0.8rem]" className="text-center">{`পাতা ${k + 1}`}</Txt>
+                  <img src={s.url} alt={`Page ${k + 1}`} style={{ width: '100%', height: 150, objectFit: 'contain', display: 'block' }} />
+                  <Txt size="text-[0.8rem]" className="text-center">{`Page ${k + 1}`}</Txt>
                   {s.warn.map(w => <Pill key={w} tone="warn" testID={`ai-warn-${w}`}>{WARN[w]}</Pill>)}
                   <Row gap="gap-1" className="justify-center">
-                    <Button size="xs" onPress={() => turn(k)} testID={`ai-rot-${k}`} aria-label="ঘোরান">↺</Button>
-                    <Button size="xs" onPress={() => move(k, -1)} disabled={!k} testID={`ai-left-${k}`} aria-label="আগে নিন">◀</Button>
-                    <Button size="xs" onPress={() => move(k, 1)} disabled={k + 1 >= shots.length} testID={`ai-right-${k}`} aria-label="পরে নিন">▶</Button>
-                    <Button size="xs" variant="danger" onPress={() => remove(k)} testID={`ai-del-${k}`} aria-label="বাদ দিন">✕</Button>
+                    <Button size="xs" onPress={() => turn(k)} testID={`ai-rot-${k}`} aria-label="Rotate">↺</Button>
+                    <Button size="xs" onPress={() => move(k, -1)} disabled={!k} testID={`ai-left-${k}`} aria-label="Move earlier">◀</Button>
+                    <Button size="xs" onPress={() => move(k, 1)} disabled={k + 1 >= shots.length} testID={`ai-right-${k}`} aria-label="Move later">▶</Button>
+                    <Button size="xs" variant="danger" onPress={() => remove(k)} testID={`ai-del-${k}`} aria-label="Remove">✕</Button>
                   </Row>
                 </View>
               ))}
@@ -348,35 +346,35 @@ export default function AiCheck({ q, kind, draft, fixedMarks, minutes, useLabel,
       )}
       {kind === 'text' && choosing && (
         <View className="mt-2 rounded-lg bg-card p-2.5">
-          <Muted className="block">এই লেখাটা AI দেখবে (লাল কালি শুধু খাতার ছবিতে):</Muted>
+          <Muted className="block">AI will check this text (red ink only works on photos):</Muted>
           <Txt className="whitespace-pre-wrap [overflow-wrap:anywhere]" numberOfLines={8}>{draft || ''}</Txt>
         </View>
       )}
 
-      {phase === 'compressing' && <Muted className="mt-2 block" testID="ai-compressing">ছবি ছোট করা হচ্ছে…</Muted>}
+      {phase === 'compressing' && <Muted className="mt-2 block" testID="ai-compressing">Compressing photos…</Muted>}
       {phase === 'waiting' && (
         <View className="mt-2 gap-2" testID="ai-waiting">
           {retry
             ? <Txt tone="text-warn" testID="ai-retry">{retryText(retry, secsTo(retry.until))}</Txt>
-            : <Txt>AI খাতা দেখছে… সাধারণত ২০–৪০ সেকেন্ড</Txt>}
+            : <Txt>AI is marking… usually 20–40 seconds</Txt>}
           <SkeletonText lines={3} />
-          <Row><Button onPress={cancel} testID="ai-cancel">বাতিল</Button></Row>
+          <Row><Button onPress={cancel} testID="ai-cancel">Cancel</Button></Row>
         </View>
       )}
       {err && <Txt tone="text-no" className="mt-2 block" testID="ai-error">{err}</Txt>}
-      {!isOnline && <Txt tone="text-warn" className="mt-2 block" testID="ai-offline">AI চেক করতে ইন্টারনেট লাগবে</Txt>}
+      {!isOnline && <Txt tone="text-warn" className="mt-2 block" testID="ai-offline">AI check needs an internet connection</Txt>}
       {left === 0 && phase !== 'result' && (
-        <Txt tone="text-warn" className="mt-2 block" testID="ai-limit">{`আজকের AI সীমা শেষ (${usage?.limit}/${usage?.limit})। কাল আবার চেষ্টা করুন।`}</Txt>
+        <Txt tone="text-warn" className="mt-2 block" testID="ai-limit">{`You have used today's AI limit (${usage?.limit}/${usage?.limit}). Try again tomorrow.`}</Txt>
       )}
 
       {choosing && (
         <Row className="mt-2.5">
           <Button variant="primary" onPress={() => grade(kind === 'text' ? draft || '' : undefined)} disabled={!canRun || phase !== 'choose'}
             className={!canRun ? 'opacity-60' : undefined} testID="ai-run">
-            {kind === 'text' ? '✍️ AI দিয়ে নম্বর নিন' : '📷 AI দিয়ে নম্বর নিন'}
+            {kind === 'text' ? '✍️ Get AI marks' : '📷 Get AI marks'}
           </Button>
-          {cool > 0 && <Muted testID="ai-cool">{`${bnNum(cool)} সেকেন্ড পরে আবার চাপা যাবে`}</Muted>}
-          {!consent && <Muted>আগে ওপরের নোটিশে রাজি হন।</Muted>}
+          {cool > 0 && <Muted testID="ai-cool">{`You can try again in ${cool} s`}</Muted>}
+          {!consent && <Muted>Agree to the notice above first.</Muted>}
         </Row>
       )}
 

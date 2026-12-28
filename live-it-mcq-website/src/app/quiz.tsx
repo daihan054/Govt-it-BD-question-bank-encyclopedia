@@ -10,7 +10,7 @@ import { Row } from '@/components/Row';
 import { SkeletonText } from '@/components/Skeleton';
 import { B, Muted, Txt } from '@/components/Txt';
 import { tn } from '@/lib/bn';
-import { quizBase, quizExam, quizSubKey, quizTree, type QuizType } from '@/lib/exam';
+import { quizBase, quizExam, quizSubKey, quizTree, subLabel, type QuizType } from '@/lib/exam';
 import { examMinutes, examPool, perQSec, visibleBank } from '@/lib/settings';
 import { useProgress, useSettings } from '@/state/store';
 import { Field } from '@/features/mcq/Field';
@@ -20,14 +20,14 @@ import { startExam } from '@/features/mcq/startExam';
 import { H1, P } from '@/features/mcq/Blocks';
 
 const TYPES = [
-  { value: 'all', label: 'সব প্রশ্ন' },
-  { value: 'unseen', label: 'যেগুলো আগে দেখিনি' },
-  { value: 'wrongskip', label: 'ভুল ও বাদ দেওয়া' },
-  { value: 'fav', label: 'পছন্দের' },
+  { value: 'all', label: 'All questions' },
+  { value: 'unseen', label: 'Not seen yet' },
+  { value: 'wrongskip', label: 'Wrong and skipped' },
+  { value: 'fav', label: 'Favourites' },
 ];
 const SOURCES = [
-  { value: 'all', label: 'সব (বিগত + practice)' },
-  { value: 'previous', label: 'শুধু বিগত বছরের' },
+  { value: 'all', label: 'All (previous-year + practice)' },
+  { value: 'previous', label: 'Previous-year only' },
 ];
 
 export default function QuizMaster() {
@@ -62,34 +62,34 @@ export default function QuizMaster() {
   };
 
   const go = () => {
-    if (!sel.size) { window.alert('অন্তত একটি সাবটপিক বাছুন।'); return; }
+    if (!sel.size) { window.alert('Pick at least one subtopic.'); return; }
     if (!base) return;
     const exam = quizExam(base, sel, type, Math.max(1, +n || 25), +neg || 0, s, hist);
-    if (!exam) { window.alert('এই বাছাইয়ে কোনো প্রশ্ন নেই।'); return; }
+    if (!exam) { window.alert('No questions match this selection.'); return; }
     startExam(exam, router);
   };
 
   return (
     <Page>
       <H1>Quiz Master</H1>
-      <P>নিজের মতো সাবজেক্ট ও সাবটপিক বেছে কুইজ বানান — LiveMCQ-র মতো, কিন্তু সাবটপিক ধরে, আর পুরোটা অফলাইন।</P>
+      <P>Build a quiz from the subjects and subtopics you choose. Like LiveMCQ, but by subtopic, and fully offline.</P>
       <Card>
         <Row gap="gap-3.5" className="mb-[6px]">
-          <Field label="প্রশ্নের ধরন"><Select testID="qtype" value={type} options={TYPES} onChange={v => { setType(v as QuizType); setRound(r => r + 1); }} /></Field>
-          <Field label="উৎস"><Select testID="src" value={src} options={SOURCES} onChange={v => { setSrc(v as 'all' | 'previous'); setRound(r => r + 1); }} /></Field>
-          <Field label="প্রশ্ন"><Input number testID="n" value={n} onChangeText={setN} keyboardType="numeric" /></Field>
-          <Field label="ভুলে কাটা"><Input number testID="neg" value={neg} onChangeText={setNeg} keyboardType="decimal-pad" /></Field>
+          <Field label="Question type"><Select testID="qtype" value={type} options={TYPES} onChange={v => { setType(v as QuizType); setRound(r => r + 1); }} /></Field>
+          <Field label="Source"><Select testID="src" value={src} options={SOURCES} onChange={v => { setSrc(v as 'all' | 'previous'); setRound(r => r + 1); }} /></Field>
+          <Field label="Questions"><Input number testID="n" value={n} onChangeText={setN} keyboardType="numeric" /></Field>
+          <Field label="Cut per wrong"><Input number testID="neg" value={neg} onChangeText={setNeg} keyboardType="decimal-pad" /></Field>
         </Row>
         <Row between className="my-2">
-          <Txt size="text-[15px]">বাছাই করা সাবটপিক: <B>{String(sel.size)}</B> · পাওয়া যাবে: <B>{String(avail)}</B> টি</Txt>
-          <P testID="thint">⏱ ~{Math.round(examMinutes(shownN, s))} মিনিট ({perQSec(s)}s × প্রশ্ন)</P>
+          <Txt size="text-[15px]">Subtopics selected: <B>{String(sel.size)}</B> · Questions available: <B>{String(avail)}</B></Txt>
+          <P testID="thint">⏱ ~{Math.round(examMinutes(shownN, s))} min ({perQSec(s)}s × questions)</P>
         </Row>
         <View key={round} testID="tree">
           {!base ? <SkeletonText lines={6} /> : tree.length ? tree.map(([t, subs, sum]) => (
             <Details key={t} boxed testID={`subj-${t}`} summary={
               <>
-                <Txt><B>{tn(t)}</B> <Muted>{sum} টি</Muted></Txt>
-                <Button size="xs" className="ml-auto" testID="selall" onPress={() => setKeys(subs.map(([x]) => t + '|' + x), true)}>সব বাছুন</Button>
+                <Txt><B>{tn(t)}</B> <Muted>{sum}</Muted></Txt>
+                <Button size="xs" className="ml-auto" testID="selall" onPress={() => setKeys(subs.map(([x]) => t + '|' + x), true)}>Select all</Button>
               </>
             }>
               {subs.map(([x, c]) => {
@@ -98,17 +98,17 @@ export default function QuizMaster() {
                   <Pressable key={x} onPress={() => setKeys([key], !sel.has(key))} testID="subrow"
                     className="mt-[6px] flex-row items-center gap-2 border-t border-line px-0.5 py-[5px] web:cursor-pointer">
                     <Check checked={sel.has(key)} onChange={v => setKeys([key], v)} />
-                    <Txt className="flex-1">{x}</Txt>
+                    <Txt className="flex-1">{subLabel(x)}</Txt>
                     <P>{c}</P>
                   </Pressable>
                 );
               })}
             </Details>
-          )) : <P>এই বাছাইয়ে কোনো প্রশ্ন নেই।</P>}
+          )) : <P>No questions match this selection.</P>}
         </View>
         <Row className="mt-3">
-          <Button variant="primary" testID="go" onPress={go}>কুইজ শুরু</Button>
-          <Button testID="reset" onPress={reset}>রিসেট</Button>
+          <Button variant="primary" testID="go" onPress={go}>Start quiz</Button>
+          <Button testID="reset" onPress={reset}>Reset</Button>
         </Row>
       </Card>
     </Page>

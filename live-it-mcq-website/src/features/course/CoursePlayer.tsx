@@ -50,7 +50,7 @@ export function CoursePlayer({ lesson, src, onEnded }: { lesson: Lesson; src: Vi
   if (!hasVideo(lesson, src)) {
     return (
       <View testID="noplayer" className="w-full items-center justify-center rounded-xl border border-line bg-soft p-6" style={{ aspectRatio: 16 / 9 }}>
-        <Txt tone="text-mut">এই class-এর ভিডিও এখনো যোগ করা হয়নি।</Txt>
+        <Txt tone="text-mut">The video for this class has not been added yet.</Txt>
       </View>
     );
   }

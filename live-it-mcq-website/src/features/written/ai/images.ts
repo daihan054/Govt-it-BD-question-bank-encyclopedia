@@ -23,7 +23,7 @@ export interface Shot {
 }
 
 export class ImageError extends Error {
-  constructor(message = 'এই ছবিটা খোলা যায়নি, JPG/PNG দিন') {
+  constructor(message = 'Could not open this image. Please use JPG or PNG.') {
     super(message);
     this.name = 'ImageError';
   }

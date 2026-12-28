@@ -9,7 +9,7 @@ import { Row } from './Row';
 import { Star } from './Star';
 import { Txt } from './Txt';
 
-export const LETTERS = ['ক', 'খ', 'গ', 'ঘ', 'ঙ'];
+export const LETTERS = ['A', 'B', 'C', 'D', 'E'];
 
 export type OptionState = 'sel' | 'right' | 'wrong' | undefined;
 
@@ -62,11 +62,11 @@ export function AnswerBlock({ letter, text, answerText, onExplain, explainBusy, 
 }) {
   return (
     <View className="mt-2.5 rounded-r-lg border-l-[3px] border-blue bg-soft px-3 py-2.5" testID="expl">
-      <Txt><Txt b>সঠিক উত্তর:</Txt>{letter ? ` ${letter})` : ''}</Txt>
+      <Txt><Txt b>Correct answer:</Txt>{letter ? ` ${letter})` : ''}</Txt>
       <Markdown text={letter ? text : answerText || '—'} variant="expl" />
       {(onExplain || children) && (
         <Row className="mt-2">
-          {onExplain && <Button variant="expl" onPress={onExplain} disabled={explainBusy} testID="expl-btn">📖 ব্যাখ্যা দেখুন</Button>}
+          {onExplain && <Button variant="expl" onPress={onExplain} disabled={explainBusy} testID="expl-btn">📖 See explanation</Button>}
           {children}
         </Row>
       )}
@@ -103,9 +103,9 @@ export function QuestionCard({
     <View className="mb-3 rounded-xl border border-line bg-card p-4" testID={testID}>
       <View className="mb-2 flex-row flex-wrap justify-between gap-2">
         <Row>
-          <Txt b>প্রশ্ন {n}</Txt>
+          <Txt b>Question {n}</Txt>
           {topicLabel ? <Pill>{topicLabel}</Pill> : null}
-          {conflict ? <Pill tone="warn">⚠ দুই জায়গায় দুই রকম উত্তর, যাচাই করুন</Pill> : null}
+          {conflict ? <Pill tone="warn">⚠ Two sources give different answers, please verify</Pill> : null}
         </Row>
         <Row>
           {onToggleStar && <Star on={starred} onPress={onToggleStar} />}

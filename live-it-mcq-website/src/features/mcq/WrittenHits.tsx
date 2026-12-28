@@ -55,14 +55,14 @@ export function WrittenHits({ title, ids }: { title: string; ids: string[] }) {
   };
 
   if (!list) return <Page><H1>{title}</H1><SkeletonCard options={0} /></Page>;
-  if (!list.length) return <Page><H1>{title}</H1><P>এখানে কোনো প্রশ্ন নেই।</P></Page>;
+  if (!list.length) return <Page><H1>{title}</H1><P>No questions here.</P></Page>;
   if (finished) {
     return (
       <Page>
         <Card>
-          <H1>এই তালিকা শেষ 🎉</H1>
-          <Txt>যেগুলো পারেননি সেগুলো নির্দিষ্ট দিনে revision-এ ফিরে আসবে।</Txt>
-          <Button variant="primary" href="/written">Written হোম</Button>
+          <H1>List finished 🎉</H1>
+          <Txt>The ones you missed will come back for revision on their due day.</Txt>
+          <Button variant="primary" href="/written">Written home</Button>
         </Card>
       </Page>
     );
@@ -77,8 +77,8 @@ export function WrittenHits({ title, ids }: { title: string; ids: string[] }) {
       <ProgressBar value={(k + 1) / list.length} className="my-2" />
       <WrittenOne key={list[k].id} q={list[k]} onNext={() => (k + 1 < list.length ? goTo(k + 1) : setFinished(true))} skip={() => goTo(k + 1)} />
       <Row between>
-        <Button testID="prev" disabled={!k} className={!k ? 'opacity-60' : undefined} onPress={() => goTo(k - 1)}>← আগের</Button>
-        <Button testID="next" disabled={k + 1 >= list.length} className={k + 1 >= list.length ? 'opacity-60' : undefined} onPress={() => goTo(k + 1)}>পরের →</Button>
+        <Button testID="prev" disabled={!k} className={!k ? 'opacity-60' : undefined} onPress={() => goTo(k - 1)}>← Previous</Button>
+        <Button testID="next" disabled={k + 1 >= list.length} className={k + 1 >= list.length ? 'opacity-60' : undefined} onPress={() => goTo(k + 1)}>Next →</Button>
       </Row>
     </Page>
   );
@@ -101,7 +101,7 @@ function WrittenOne({ q, onNext, skip }: { q: WrittenQuestion; onNext: () => voi
     setLoading(true);
     client.fetchQuery({ queryKey: dataKeys.answers(q.topic), queryFn: () => loadAnswers(q.topic), staleTime: Infinity, gcTime: Infinity })
       .catch(() => ({} as Record<string, string>))
-      .then(all => setAnswer(all[q.id] ?? '(উত্তরটি পাওয়া যায়নি)'));
+      .then(all => setAnswer(all[q.id] ?? '(Answer not found)'));
   };
   const grade = (g: Grade) => {
     gradeWritten(q.id, g);
@@ -114,29 +114,29 @@ function WrittenOne({ q, onNext, skip }: { q: WrittenQuestion; onNext: () => voi
         <Row>
           <Pill>{tn(q.topic)}</Pill>
           {q.sub ? <Pill>{q.sub}</Pill> : null}
-          {q.asked > 1 ? <Pill tone="ok">{`${q.asked} টি পরীক্ষায় এসেছে`}</Pill> : null}
-          {h && h.grade ? <Pill tone={h.grade === 'ok' ? 'ok' : 'warn'}>{`গতবার: ${GRADES[h.grade as Grade]}`}</Pill> : null}
+          {q.asked > 1 ? <Pill tone="ok">{`Asked in ${q.asked} exams`}</Pill> : null}
+          {h && h.grade ? <Pill tone={h.grade === 'ok' ? 'ok' : 'warn'}>{`Last time: ${GRADES[h.grade as Grade]}`}</Pill> : null}
         </Row>
         <Star on={starred} onPress={() => toggle(q.id)} />
       </View>
       <Markdown text={q.q} imageSizes={sizesFor(sizes, q.q)} />
-      <P className="mt-2.5">আগে নিজে উত্তরটা লেখার চেষ্টা করুন — খাতায়, অথবা মূল পয়েন্টগুলো এখানে টুকে রাখুন।</P>
-      <TextArea rows={5} value={draft} testID="draft" placeholder="আপনার উত্তর বা মূল পয়েন্ট (না লিখলেও চলবে)"
+      <P className="mt-2.5">Try writing the answer yourself first — on paper, or jot the key points here.</P>
+      <TextArea rows={5} value={draft} testID="draft" placeholder="Your answer or key points (optional)"
         onChangeText={t => { setDraft(t); saveDraft(q.id, t); }} />
       <Row className="mt-2.5">
-        {answer === null && <Button variant="primary" testID="show" disabled={loading} onPress={show}>{loading ? 'আসছে…' : 'উত্তর দেখুন'}</Button>}
-        <Button testID="skip" onPress={skip}>এটা বাদ, পরেরটা →</Button>
+        {answer === null && <Button variant="primary" testID="show" disabled={loading} onPress={show}>{loading ? 'Loading…' : 'Show answer'}</Button>}
+        <Button testID="skip" onPress={skip}>Skip, next →</Button>
       </Row>
       {answer !== null && (
         <View className="lm-reveal">
           <View className="mt-2.5 rounded-r-lg border-l-[3px] border-blue bg-soft px-3 py-2.5">
-            <Txt><B>মডেল উত্তর</B></Txt>
+            <Txt><B>Model answer</B></Txt>
             <Markdown text={answer} variant="expl" imageSizes={sizesFor(sizes, answer)} />
             <Row>{(q.exams || []).map((e, n) => <Pill key={n}>{e}</Pill>)}</Row>
           </View>
           <Card className="mt-2.5">
-            <Txt b>নিজেকে সৎভাবে নম্বর দিন</Txt>
-            <P>এটাই ঠিক করে প্রশ্নটা কবে আবার ফিরে আসবে।</P>
+            <Txt b>Grade yourself honestly</Txt>
+            <P>This decides when the question comes back.</P>
             <Row>{(Object.keys(GRADES) as Grade[]).map(g => <Button key={g} testID={`g-${g}`} onPress={() => grade(g)}>{GRADES[g]}</Button>)}</Row>
           </Card>
         </View>

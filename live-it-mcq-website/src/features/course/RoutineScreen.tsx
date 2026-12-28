@@ -57,8 +57,8 @@ function DayRow({ p, today, narrow, withVideo }: { p: Day; today: string; narrow
   const onCard = isToday;
   const chip = (href: Href, text: string, n: number, w: boolean, key: string | number) =>
     <ChipLink key={key} href={href} count={n || undefined} written={w} onCard={onCard}>{text}</ChipLink>;
-  const sub = (x: UnitItem, w: boolean, key: number) => chip(topicHref(x.t, x.s, w), x.s ? x.s : tn(x.t) + ' — সব প্রশ্ন', x.n, w, key);
-  const wrongChips = (k: number | string) => [chip('/wrong', 'ভুলগুলো revision', 0, false, `${k}a`), chip('/preset/bbad', 'Full Model Test', 0, false, `${k}b`)];
+  const sub = (x: UnitItem, w: boolean, key: number) => chip(topicHref(x.t, x.s, w), x.s ? x.s : tn(x.t) + ' — all questions', x.n, w, key);
+  const wrongChips = (k: number | string) => [chip('/wrong', 'Revise mistakes', 0, false, `${k}a`), chip('/preset/bbad', 'Full Model Test', 0, false, `${k}b`)];
   const writtenChips = (k: number | string) => [chip('/wdue', 'Written revision', 0, true, `${k}c`), chip('/wexam/full', 'Full Written', 0, true, `${k}d`)];
 
   let it: ReactNode, mcq: ReactNode, wr: ReactNode;
@@ -68,9 +68,9 @@ function DayRow({ p, today, narrow, withVideo }: { p: Day; today: string; narrow
     wr = <Chips>{writtenChips('r')}</Chips>;
   } else {
     const video = !withVideo
-      ? (p.again ? <Pill className="mt-[5px]">আগের দিনের topic চলবে</Pill> : null)
+      ? (p.again ? <Pill className="mt-[5px]">Continue previous day's topic</Pill> : null)
       : p.again
-      ? <Pill className="mt-[5px]">আগের দিনের class চলবে</Pill>
+      ? <Pill className="mt-[5px]">Continue previous day's class</Pill>
       : p.units.map((u, i) => u.v
         ? (
           <Link key={i} href={`/course/${u.v}` as Href} asChild>
@@ -80,7 +80,7 @@ function DayRow({ p, today, narrow, withVideo }: { p: Day; today: string; narrow
             </Pressable>
           </Link>
         )
-        : <Pill key={i} tone="warn" className="mt-[5px]">ভিডিও নেই — নিজে পড়ুন</Pill>);
+        : <Pill key={i} tone="warn" className="mt-[5px]">No video — self-study</Pill>);
     it = (
       <>
         {p.units.map((u, i) => <Txt key={i} b style={TIGHT} className={i > 0 ? 'mt-[6px]' : undefined}>{u.it}</Txt>)}
@@ -102,9 +102,9 @@ function DayRow({ p, today, narrow, withVideo }: { p: Day; today: string; narrow
   const rowStyle = isToday ? ({ boxShadow: 'inset 3px 0 0 rgb(var(--blue))' } as object) : undefined;
   const date = (
     <View className={narrow ? 'flex-row flex-wrap items-baseline gap-2' : undefined} testID="rdate">
-      <Txt b>দিন {p.day}</Txt>
+      <Txt b>Day {p.day}</Txt>
       <Txt size="text-[0.82rem]" tone="text-mut">{p.date}</Txt>
-      {isToday && <Pill tone="ok" className={narrow ? undefined : 'mt-1'}>আজ</Pill>}
+      {isToday && <Pill tone="ok" className={narrow ? undefined : 'mt-1'}>Today</Pill>}
     </View>
   );
   const cells = [
@@ -138,8 +138,8 @@ function HeadRow({ withVideo }: { withVideo: boolean }) {
   const cell = (t: string, cls: string) => <View className={cls}><Txt b>{t}</Txt></View>;
   return (
     <View className="flex-row items-start gap-3 border-b border-line bg-card px-1.5 py-2" testID="rh">
-      {cell('তারিখ', 'w-[92px] flex-none')}
-      {cell(withVideo ? 'IT topic ও video' : 'IT topic', 'w-[190px] flex-none')}
+      {cell('Date', 'w-[92px] flex-none')}
+      {cell(withVideo ? 'IT topic & video' : 'IT topic', 'w-[190px] flex-none')}
       {cell('MCQ subtopic', 'min-w-0 flex-1')}
       {cell('Written subtopic', 'min-w-0 flex-1')}
       {cell('General', 'min-w-0 flex-1')}
@@ -168,11 +168,11 @@ export function RoutineScreen() {
 
   const make = () => {
     const d = date ?? s.examDate ?? '';
-    if (!d || d <= ymd()) { window.alert('আজকের পরের একটা তারিখ দিন।'); return; }
+    if (!d || d <= ymd()) { window.alert('Pick a date after today.'); return; }
     progressStore.getState().saveSettings({ examDate: d, planStart: ymd() });
   };
   const drop = () => {
-    if (!window.confirm('এই রুটিনটা মুছে ফেলবেন? পরে নতুন পরীক্ষার তারিখ দিয়ে আবার বানাতে পারবেন।')) return;
+    if (!window.confirm('Delete this routine? You can make a new one later with a new exam date.')) return;
     setDate(null);
     progressStore.getState().saveSettings({ examDate: '', planStart: '' });
   };
@@ -186,33 +186,33 @@ export function RoutineScreen() {
 
   const header = (
     <View onLayout={e => { headTop.current = e.nativeEvent.layout.height; }}>
-      <H1>রুটিন</H1>
+      <H1>Routine</H1>
       <Row className="mb-3 rounded-xl border border-line bg-card p-4" testID="routine-controls">
         <Row gap="gap-1.5" className="max-w-full">
-          <Txt>পরীক্ষার তারিখ</Txt>
+          <Txt>Exam date</Txt>
           <DateInput value={date ?? s.examDate ?? ''} onChange={setDate} />
         </Row>
-        <Button variant="primary" onPress={make} testID="make">{plan ? 'আজ থেকে নতুন রুটিন বানান' : 'আজ থেকে রুটিন বানান'}</Button>
-        {!!s.examDate && <Button variant="danger" onPress={drop} testID="drop">রুটিন মুছে ফেলুন</Button>}
-        {withVideo && <Button href="/course">{`▶ Video course (${LESSONS ? courseDone(course, LESSONS) : 0}/${LESSONS ? courseLessons(LESSONS).length : 0} সম্পন্ন)`}</Button>}
+        <Button variant="primary" onPress={make} testID="make">{plan ? 'Make a new routine from today' : 'Make a routine from today'}</Button>
+        {!!s.examDate && <Button variant="danger" onPress={drop} testID="drop">Delete routine</Button>}
+        {withVideo && <Button href="/course">{`▶ Video course (${LESSONS ? courseDone(course, LESSONS) : 0}/${LESSONS ? courseLessons(LESSONS).length : 0} done)`}</Button>}
       </Row>
       {(!index || !LESSONS) && <SkeletonText lines={4} />}
-      {index && LESSONS && !plan && <P>পরীক্ষার তারিখ দিন (আজকের পরের কোনো দিন)।</P>}
+      {index && LESSONS && !plan && <P>Enter your exam date (any day after today).</P>}
       {plan && (
         <View className="rounded-t-xl border-x border-t border-line bg-card px-4 pt-4">
           {withVideo ? (
             <P>
-              প্রতিদিন: আগে সেদিনের class video দেখুন → তারপর MCQ subtopic practice → written subtopic → একটু general → শেষে আজকের test। Video-র ক্রম (Class 1, 2, 3 …) ধরে চললে {classes} টি class-এর সাথে IT-র সব subtopic শেষ হবে; যে topic-এর video নেই সেগুলো শেষে "নিজে পড়ুন" দিনে আছে। শেষের {plan.days.length - plan.study} দিন revision ও full model test।{plan.packed && <B>{' '}দিন কম, তাই কিছু দিনে একাধিক class রাখা হয়েছে।</B>}
+              Each day: first watch that day's class video → then MCQ subtopic practice → written subtopic → a little general → finally today's test. Follow the video order (Class 1, 2, 3 …) and all IT subtopics are covered across {classes} classes; topics without a video come at the end as "self-study" days. The last {plan.days.length - plan.study} days are revision and full model tests.{plan.packed && <B>{' '}Few days left, so some days have more than one class.</B>}
             </P>
           ) : (
             <P>
-              প্রতিদিন: আগে সেদিনের IT topic পড়ুন → তারপর MCQ subtopic practice → written subtopic → একটু general → শেষে আজকের test। এই ক্রমে চললে IT-র সব subtopic শেষ হবে। শেষের {plan.days.length - plan.study} দিন revision ও full model test।{plan.packed && <B>{' '}দিন কম, তাই কিছু দিনে একাধিক topic রাখা হয়েছে।</B>}
+              Each day: first study that day's IT topic → then MCQ subtopic practice → written subtopic → a little general → finally today's test. Follow this order and all IT subtopics are covered. The last {plan.days.length - plan.study} days are revision and full model tests.{plan.packed && <B>{' '}Few days left, so some days have more than one topic.</B>}
             </P>
           )}
           <Row gap="gap-[6px]" className="my-2">
-            <ChipText count="প্রশ্ন সংখ্যা">MCQ subtopic</ChipText>
-            <ChipText count="প্রশ্ন সংখ্যা" written>Written subtopic</ChipText>
-            {plan.days.some(p => p.date === today) && <Button onPress={jump} testID="jump">আজকের দিনে যান ↓</Button>}
+            <ChipText count="questions">MCQ subtopic</ChipText>
+            <ChipText count="questions" written>Written subtopic</ChipText>
+            {plan.days.some(p => p.date === today) && <Button onPress={jump} testID="jump">Go to today ↓</Button>}
           </Row>
           {!narrow && <View className="mt-1.5 border-t border-line" />}
         </View>

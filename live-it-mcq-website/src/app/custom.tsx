@@ -42,7 +42,7 @@ export default function Custom() {
 
   const go = async () => {
     const chosen = list.map(t => t.key).filter(t => picked.has(t));
-    if (!chosen.length) { window.alert('অন্তত একটি topic বাছুন।'); return; }
+    if (!chosen.length) { window.alert('Pick at least one topic.'); return; }
     setBusy(true);
     try {
       const st = getSettings(), p = progressStore.getState();
@@ -58,8 +58,8 @@ export default function Custom() {
       <H1>Custom Exam</H1>
       <Card>
         <Row className="mb-2.5">
-          <Field label="প্রশ্ন"><Input number testID="n" value={n} onChangeText={setN} keyboardType="numeric" /></Field>
-          <P testID="thint">⏱ সময়: ~{Math.round(examMinutes(count, s))} মিনিট ({perQSec(s)}s × প্রশ্ন)</P>
+          <Field label="Questions"><Input number testID="n" value={n} onChangeText={setN} keyboardType="numeric" /></Field>
+          <P testID="thint">⏱ Time: ~{Math.round(examMinutes(count, s))} min ({perQSec(s)}s × questions)</P>
         </Row>
         <Grid>
           {list.map(({ key, n: c }) => (
@@ -67,7 +67,7 @@ export default function Custom() {
               label={<Txt>{tn(key)} <Muted>({c})</Muted></Txt>} />
           ))}
         </Grid>
-        <View className="mt-3"><Button variant="primary" testID="go" disabled={busy} onPress={go}>শুরু করুন</Button></View>
+        <View className="mt-3"><Button variant="primary" testID="go" disabled={busy} onPress={go}>Start</Button></View>
       </Card>
     </Page>
   );

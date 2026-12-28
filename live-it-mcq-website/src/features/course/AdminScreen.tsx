@@ -26,9 +26,9 @@ function NotFound({ uid }: { uid?: string }) {
   return (
     <Page>
       <Card testID="admin-none">
-        <Txt b size="text-lg">এই পাতাটা নেই</Txt>
+        <Txt b size="text-lg">This page doesn't exist</Txt>
         {!ADMIN_UID && uid ? (
-          <Muted testID="admin-own-uid" selectable>আপনার uid: {uid}</Muted>
+          <Muted testID="admin-own-uid" selectable>Your uid: {uid}</Muted>
         ) : null}
       </Card>
     </Page>
@@ -44,7 +44,7 @@ function Requests() {
     setMsg('');
     listCourseRequests().then(setRows, e => {
       setRows([]);
-      setMsg('লোড হয়নি: ' + errText(e));
+      setMsg('Could not load: ' + errText(e));
     });
   }, []);
 
@@ -59,7 +59,7 @@ function Requests() {
       },
       e => {
         setBusy('');
-        setMsg('হয়নি: ' + errText(e));
+        setMsg('Failed: ' + errText(e));
       },
     );
   };
@@ -67,18 +67,18 @@ function Requests() {
   return (
     <Card testID="admin-requests">
       <Row between>
-        <Heading level={2}>কোর্সের অনুরোধ</Heading>
-        <Button size="sm" onPress={load} testID="admin-reload">আবার লোড</Button>
+        <Heading level={2}>Course requests</Heading>
+        <Button size="sm" onPress={load} testID="admin-reload">Reload</Button>
       </Row>
       {msg ? <Txt tone="text-no">{msg}</Txt> : null}
-      {rows === null ? <Muted>লোড হচ্ছে...</Muted> : null}
-      {rows && !rows.length ? <Muted>কোনো অনুরোধ নেই</Muted> : null}
+      {rows === null ? <Muted>Loading...</Muted> : null}
+      {rows && !rows.length ? <Muted>No requests</Muted> : null}
       {rows?.map(r => (
         <View key={r.uid} className="mt-2 gap-1 border-t border-line pt-2" testID="admin-request">
           <Row between>
-            <Txt b>{r.name || '(নাম নেই)'}</Txt>
+            <Txt b>{r.name || '(no name)'}</Txt>
             <Txt size="text-[0.85rem]" tone={r.granted ? 'text-ok' : 'text-mut'} testID="admin-request-badge">
-              {r.granted ? 'অনুমোদিত' : 'অপেক্ষায়'}
+              {r.granted ? 'Approved' : 'Pending'}
             </Txt>
           </Row>
           {r.email ? <Muted selectable>{r.email}</Muted> : null}
@@ -86,15 +86,15 @@ function Requests() {
           <Row>
             {r.granted ? (
               <Button size="sm" variant="danger" disabled={busy === r.uid} onPress={() => run(r.uid, revokeCourse)} testID="admin-revoke">
-                বাতিল (Revoke)
+                Revoke
               </Button>
             ) : (
               <Button size="sm" variant="ok" disabled={busy === r.uid} onPress={() => run(r.uid, grantCourse)} testID="admin-approve">
-                অনুমোদন (Approve)
+                Approve
               </Button>
             )}
             <Button size="sm" disabled={busy === r.uid} onPress={() => run(r.uid, rejectCourseRequest)} testID="admin-reject">
-              মুছুন
+              Delete
             </Button>
           </Row>
         </View>
@@ -110,28 +110,28 @@ function VideoList({ initial }: { initial: string }) {
 
   const save = () => {
     const p = parseCourseVideos(text);
-    if (!p.ok) return setMsg({ ok: false, text: 'ভুল: ' + p.error });
+    if (!p.ok) return setMsg({ ok: false, text: 'Error: ' + p.error });
     setBusy(true);
     saveCourseVideos(p.videos).then(
       () => {
         setBusy(false);
-        setMsg({ ok: true, text: `সেভ হয়েছে: ${p.count} টি ভিডিও id` });
+        setMsg({ ok: true, text: `Saved: ${p.count} video id${p.count === 1 ? '' : 's'}` });
       },
       e => {
         setBusy(false);
-        setMsg({ ok: false, text: 'সেভ হয়নি: ' + errText(e) });
+        setMsg({ ok: false, text: 'Could not save: ' + errText(e) });
       },
     );
   };
 
   return (
     <Card testID="admin-videos">
-      <Heading level={2}>ভিডিও তালিকা</Heading>
+      <Heading level={2}>Video list</Heading>
       <Muted>{'JSON: DRIVE (class number → Google Drive file id), optional VIDEO_BASE (text); an old YT_IDS entry is ignored'}</Muted>
       <TextArea rows={10} value={text} onChangeText={setText} autoCapitalize="none" autoCorrect={false} spellCheck={false}
         className="mt-2 font-mono text-[0.85rem]" testID="admin-videos-input" />
       <Row className="mt-2">
-        <Button variant="primary" disabled={busy} onPress={save} testID="admin-videos-save">সেভ</Button>
+        <Button variant="primary" disabled={busy} onPress={save} testID="admin-videos-save">Save</Button>
       </Row>
       {msg ? <Txt tone={msg.ok ? 'text-ok' : 'text-no'} testID="admin-videos-msg">{msg.text}</Txt> : null}
     </Card>
@@ -141,7 +141,7 @@ function VideoList({ initial }: { initial: string }) {
 /** /admin: the owner approves course requests and saves the video list; anyone else sees "not found" */
 export function AdminScreen() {
   const acc = useCourseAccess();
-  if (acc.status === 'loading') return <Page><Muted>লোড হচ্ছে...</Muted></Page>;
+  if (acc.status === 'loading') return <Page><Muted>Loading...</Muted></Page>;
   if (!acc.isAdmin) return <NotFound uid={acc.uid} />;
   return (
     <Page>

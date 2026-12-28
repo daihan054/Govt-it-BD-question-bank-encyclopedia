@@ -12,5 +12,5 @@ export default function FavoriteKind() {
   if (kind !== 'mcq' && kind !== 'written') return <Redirect href="/favorites" />;
   if (!ids) return <Page><SkeletonCard /></Page>;
   if (kind === 'mcq' || !ids.written.length) return <FavoriteMcq ids={ids.mcq} />;
-  return <WrittenHits title="পছন্দের written প্রশ্ন" ids={ids.written} />;
+  return <WrittenHits title="Favourite written questions" ids={ids.written} />;
 }

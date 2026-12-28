@@ -18,7 +18,7 @@ import { WMarkdown } from './WMarkdown';
 import { WrittenList } from './WrittenList';
 import { WrittenPractice } from './WrittenPractice';
 
-const subLabel = (sub: string | undefined) => (sub && sub !== ALL_SUBS ? sub : 'সব প্রশ্ন');
+const subLabel = (sub: string | undefined) => (sub && sub !== ALL_SUBS ? sub : 'All questions');
 const subFilter = (sub: string | undefined) => (q: WrittenQuestion) => !sub || sub === ALL_SUBS || q.sub === sub;
 
 function useTopicList(topic: string, sub: string | undefined): WrittenQuestion[] | undefined {
@@ -49,13 +49,13 @@ function GradedList({ kind, title }: { kind: 'due' | 'weak'; title: string }) {
   return <WrittenPractice key={kind} title={title} list={list} />;
 }
 
-export const WrittenDue = () => <GradedList kind="due" title="আজকের written revision" />;
-export const WrittenWeak = () => <GradedList kind="weak" title="দুর্বল written প্রশ্ন" />;
+export const WrittenDue = () => <GradedList kind="due" title="Today's written revision" />;
+export const WrittenWeak = () => <GradedList kind="weak" title="Weak written questions" />;
 
 export function WrittenRepeat() {
   const all = useAllWritten().data;
   const list = useFrozen('repeat', !!all, () => writtenRepeat(all!));
-  return <WrittenPractice key="repeat" title="বারবার আসা written প্রশ্ন" list={list} />;
+  return <WrittenPractice key="repeat" title="Repeated written questions" list={list} />;
 }
 
 export function WrittenNew() {
@@ -63,7 +63,7 @@ export function WrittenNew() {
   const prog = useWrittenProg();
   const hydrated = useProgress(s => s.hydrated);
   const list = useFrozen('new', !!all && hydrated, () => writtenNew(all!, prog));
-  return <WrittenPractice key="new" title="এখনো দেখিনি" list={list} />;
+  return <WrittenPractice key="new" title="Not seen yet" list={list} />;
 }
 
 /* app.js writtenRead(): question and answer together, five per page */
@@ -71,7 +71,7 @@ export function WrittenRead({ topic, sub, page }: { topic: string; sub?: string;
   const list = useTopicList(topic, sub);
   const answers = useAnswers(list && list.length ? topic : undefined);
   const ready = !!list && (!list.length || answers.isSuccess || answers.isError);
-  return <WrittenReadView title={`${tn(topic)} — ${subLabel(sub)} (পড়ার মোড)`} list={list} answers={ready ? answers.data ?? {} : undefined} page={page} />;
+  return <WrittenReadView title={`${tn(topic)} — ${subLabel(sub)} (reading mode)`} list={list} answers={ready ? answers.data ?? {} : undefined} page={page} />;
 }
 
 /* The read mode of any list of written questions; answers stays undefined until they have loaded. */
@@ -90,7 +90,7 @@ export function WrittenReadView({ title, list, answers, page: start, top, topicP
   return (
     <Page scrollRef={scroll}>
       <Heading className="block">{title}</Heading>
-      <Muted className="block">পড়ার মোড — প্রশ্ন ও উত্তর একসাথে। অনুশীলনের জন্য "প্র্যাকটিস" ব্যবহার করুন।</Muted>
+      <Muted className="block">Reading mode — questions and answers together. Use "Practice" to test yourself.</Muted>
       {top}
       {ready ? part.map((q, k) => (
         <QBox key={q.id} testID="wread-q">
@@ -107,11 +107,11 @@ export function WrittenReadView({ title, list, answers, page: start, top, topicP
           <Expl top="-mt-0.5"><WMarkdown text={answers[q.id] ?? NO_ANSWER} variant="expl" /></Expl>
         </QBox>
       )) : <><SkeletonCard options={0} /><SkeletonCard options={0} /></>}
-      {ready && !part.length && <Muted className="block">এখানে কোনো প্রশ্ন নেই।</Muted>}
+      {ready && !part.length && <Muted className="block">No questions here.</Muted>}
       <Row between>
-        <Button onPress={() => setPage(page - 1)} disabled={!page} testID="prev">← আগের</Button>
+        <Button onPress={() => setPage(page - 1)} disabled={!page} testID="prev">← Previous</Button>
         <Txt testID="wpage">{page + 1} / {pages}</Txt>
-        <Button onPress={() => setPage(page + 1)} disabled={page + 1 >= pages} testID="next">পরের →</Button>
+        <Button onPress={() => setPage(page + 1)} disabled={page + 1 >= pages} testID="next">Next →</Button>
       </Row>
     </Page>
   );

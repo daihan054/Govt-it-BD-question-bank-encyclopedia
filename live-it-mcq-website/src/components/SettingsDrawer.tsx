@@ -15,7 +15,7 @@ export function SettingsDrawerProvider({ children }: { children: ReactNode }) {
 
 export const useSettingsDrawer = () => useContext(DrawerContext);
 
-export function SettingsDrawer({ children, title = 'সেটিংস', visible, onClose }: {
+export function SettingsDrawer({ children, title = 'Settings', visible, onClose }: {
   children?: ReactNode; title?: ReactNode; visible?: boolean; onClose?: () => void;
 }) {
   const ctx = useSettingsDrawer();

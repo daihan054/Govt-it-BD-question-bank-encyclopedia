@@ -96,13 +96,13 @@ export function awards(p: Progress, mastery: TopicMastery[], today: string = ymd
   const days = activityDays(p);
   const st = streakDays(days, today), activeDays = days.size;
   const list = [
-    { ic: '🔥', name: 'ধারাবাহিকতা', need: 3, val: st, unit: 'দিন streak' },
-    { ic: '🗓️', name: 'নিয়মিত', need: 10, val: activeDays, unit: 'দিন active' },
-    { ic: '📝', name: 'পরীক্ষার্থী', need: 10, val: exams, unit: 'পরীক্ষা' },
-    { ic: '🎯', name: 'হাজারী', need: 1000, val: answered, unit: 'প্রশ্ন' },
-    { ic: '🏆', name: 'তুখোড়', need: 90, val: Math.round(best * 100), unit: '% সেরা স্কোর' },
-    { ic: '📚', name: 'টপিক মাস্টার', need: 5, val: mastered, unit: 'topic ৮০%+' },
-    { ic: '✍️', name: 'লেখক', need: 50, val: wgraded, unit: 'written' },
+    { ic: '🔥', name: 'Streak', need: 3, val: st, unit: 'day streak' },
+    { ic: '🗓️', name: 'Regular', need: 10, val: activeDays, unit: 'active days' },
+    { ic: '📝', name: 'Examinee', need: 10, val: exams, unit: 'exams' },
+    { ic: '🎯', name: 'Thousand Club', need: 1000, val: answered, unit: 'questions' },
+    { ic: '🏆', name: 'Ace', need: 90, val: Math.round(best * 100), unit: '% best score' },
+    { ic: '📚', name: 'Topic Master', need: 5, val: mastered, unit: 'topics at 80%+' },
+    { ic: '✍️', name: 'Writer', need: 50, val: wgraded, unit: 'written' },
   ];
   const badges: Badge[] = list.map(b => ({ ...b, done: b.val >= b.need, pct: Math.min(100, Math.round((b.val / b.need) * 100)) }));
   return { streak: st, activeDays, answered, exams, badges };

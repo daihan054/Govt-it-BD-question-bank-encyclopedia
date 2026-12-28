@@ -28,10 +28,10 @@ export function ProgressBackup() {
   const input = useRef<HTMLInputElement>(null);
   return (
     <Card testID="backup">
-      <Heading level={2}>Progress ব্যাকআপ</Heading>
+      <Heading level={2}>Progress backup</Heading>
       <Muted>
-        রেজাল্ট, practice, written grade, favourite আর সেটিংস একটা ফাইলে নামিয়ে রাখুন, বা অন্য জায়গা (local app / অন্য ব্রাউজার) থেকে আনা ফাইল যোগ করুন।
-        {local ? '' : ' Google দিয়ে sign in করলে এগুলো নিজে থেকেই আপনার account-এ সেভ হয়।'}
+        Download your results, practice, written grades, favourites and settings as one file, or add a file from elsewhere (the local app / another browser).
+        {local ? '' : ' When you sign in with Google, these are saved to your account automatically.'}
       </Muted>
       <Row gap="gap-x-1 gap-y-0">
         <Button onPress={downloadProgress} testID="exp">Progress export</Button>

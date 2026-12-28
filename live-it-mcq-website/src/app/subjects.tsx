@@ -20,7 +20,7 @@ export default function Subjects() {
       <Band>{title}</Band>
       <Grid>
         {rows.map(({ key, n }) => (
-          <Tile key={key} href={`/topic/${key}`} title={tn(key)} note={`${n} টি প্রশ্ন`}
+          <Tile key={key} href={`/topic/${key}`} title={tn(key)} note={`${n} question${n === 1 ? '' : 's'}`}
             done={topicDone(findMcqTopic(index, key), src, cov)} progress={progressOf(cov, key, '')} />
         ))}
       </Grid>
@@ -28,7 +28,7 @@ export default function Subjects() {
   );
   return (
     <Page>
-      {group('IT বিষয়', list.filter(t => !GENERAL.includes(t.key)))}
+      {group('IT Subjects', list.filter(t => !GENERAL.includes(t.key)))}
       {group('General', list.filter(t => GENERAL.includes(t.key)))}
     </Page>
   );

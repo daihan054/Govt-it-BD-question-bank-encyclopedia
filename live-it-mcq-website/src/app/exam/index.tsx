@@ -24,7 +24,7 @@ import { useProgressive } from '@/features/mcq/useProgressive';
 import { H1, P } from '@/features/mcq/Blocks';
 
 type Filter = 'all' | 'answered' | 'blank';
-const FILTERS: [Filter, string][] = [['all', 'সব'], ['answered', 'উত্তর দেওয়া'], ['blank', 'বাকি']];
+const FILTERS: [Filter, string][] = [['all', 'All'], ['answered', 'Answered'], ['blank', 'Unanswered']];
 
 export default function ExamScreen() {
   const router = useRouter();
@@ -112,10 +112,10 @@ function Runner({ S, setS }: { S: RunningExam; setS: (s: RunningExam | null) => 
 
   const submit = () => {
     if (!qs) return;
-    if (window.confirm(`${qs.length - answered} টি প্রশ্ন বাকি আছে। Submit করবেন?`)) finish(false);
+    if (window.confirm(`${qs.length - answered} question${qs.length - answered === 1 ? '' : 's'} still unanswered. Submit anyway?`)) finish(false);
   };
   const cancel = () => {
-    if (!window.confirm('পরীক্ষাটা বাতিল করবেন? কিছুই সেভ হবে না।')) return;
+    if (!window.confirm('Cancel this exam? Nothing will be saved.')) return;
     dropRunning();
     finished.current = true;
     setS(null);
@@ -127,7 +127,7 @@ function Runner({ S, setS }: { S: RunningExam; setS: (s: RunningExam | null) => 
       <Page>
         <H1>{S.title}</H1>
         <P>
-          {n} প্রশ্ন · {Math.round(S.minutes)} মিনিট ({perQSec(settings)}s × প্রশ্ন) · সঠিক +{S.marks.correct} · ভুল {S.marks.wrong} · একই option আবার চাপলে উত্তর মুছে যায়
+          {n} questions · {Math.round(S.minutes)} min ({perQSec(settings)}s × questions) · Correct +{S.marks.correct} · Wrong {S.marks.wrong} · Tap the same option again to clear your answer
         </P>
         <ExamBar>
           <Row testID="exfilter">
@@ -152,7 +152,7 @@ function Runner({ S, setS }: { S: RunningExam; setS: (s: RunningExam | null) => 
         <Timer low={left < 120}>{fmtTime(left)}</Timer>
         <Txt testID="count">{answered} / {n}</Txt>
         <Button variant="primary" testID="submit" style={{ flexShrink: 0 }} onPress={submit}>Submit</Button>
-        <Button testID="cancel" style={{ flexShrink: 0 }} onPress={cancel}>বাতিল</Button>
+        <Button testID="cancel" style={{ flexShrink: 0 }} onPress={cancel}>Cancel</Button>
       </ExamBottomBar>
     </>
   );

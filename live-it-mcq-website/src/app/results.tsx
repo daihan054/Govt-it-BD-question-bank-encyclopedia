@@ -27,7 +27,7 @@ export default function Results() {
 
   const del = (r: Row, written: boolean) => {
     const date = ymd(new Date(r.submitted_at));
-    if (!window.confirm(`"${r.exam_title}" (${date}) পরীক্ষাটা মুছে ফেলবেন? এটা ফেরানো যাবে না।`)) return;
+    if (!window.confirm(`Delete the exam "${r.exam_title}" (${date})? This can't be undone.`)) return;
     deleteResults(written ? [] : [r.file], written ? [r.file] : []).catch(() => {});
   };
 
@@ -38,7 +38,7 @@ export default function Results() {
           <Td><TextLink href={(written ? `/wresult/${encodeURIComponent(r.file)}` : `/result/${encodeURIComponent(r.file)}`) as never}>{r.exam_title}</TextLink></Td>
           <Td>{ymd(new Date(r.submitted_at))}</Td>
           <Td><Txt><B>{String(r.score)}</B>/{r.max_score}</Txt></Td>
-          <Td del><Button variant="danger" size="sm" testID="del" accessibilityHint="এই পরীক্ষাটা মুছুন" onPress={() => del(r, written)}>মুছুন</Button></Td>
+          <Td del><Button variant="danger" size="sm" testID="del" accessibilityHint="Delete this exam" onPress={() => del(r, written)}>Delete</Button></Td>
         </Tr>
       )) : <Tr><Td><Mut>{empty}</Mut></Td></Tr>}
     </Table>
@@ -46,26 +46,26 @@ export default function Results() {
 
   return (
     <Page>
-      <H1>Exam History — রেজাল্ট ও অগ্রগতি</H1>
+      <H1>Exam History: results and progress</H1>
       <Card>
-        <H1 level={2}>MCQ পরীক্ষা</H1>
-        {rows(newestFirst(results), false, 'এখনো কোনো পরীক্ষা দেননি।', 'mcqHist')}
+        <H1 level={2}>MCQ exams</H1>
+        {rows(newestFirst(results), false, 'No exams taken yet.', 'mcqHist')}
       </Card>
       <Card>
-        <H1 level={2}>Written পরীক্ষা</H1>
-        {rows(newestFirst(writtenResults || []), true, 'এখনো কোনো written পরীক্ষা দেননি।', 'wHist')}
+        <H1 level={2}>Written exams</H1>
+        {rows(newestFirst(writtenResults || []), true, 'No written exams taken yet.', 'wHist')}
       </Card>
       <Card>
-        <H1 level={2}>MCQ topic অনুযায়ী সঠিকের হার (দুর্বলটা আগে)</H1>
+        <H1 level={2}>MCQ accuracy by topic (weakest first)</H1>
         <Table>
           {weak.length ? weak.map(([t, p, n]) => (
             <Tr key={t}>
               <Td><TextLink href={`/topic/${t}`}>{tn(t)}</TextLink></Td>
               <Td>{`${p}%`}</Td>
-              <Td><Mut>{`${n} বার`}</Mut></Td>
+              <Td><Mut>{`${n} time${n === 1 ? '' : 's'}`}</Mut></Td>
               <Td><ProgressBar value={p / 100} /></Td>
             </Tr>
-          )) : <Tr><Td><Mut>তথ্য নেই।</Mut></Td></Tr>}
+          )) : <Tr><Td><Mut>No data yet.</Mut></Td></Tr>}
         </Table>
       </Card>
     </Page>

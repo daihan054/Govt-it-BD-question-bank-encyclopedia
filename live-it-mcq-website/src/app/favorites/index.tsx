@@ -10,14 +10,14 @@ import { H1, P } from '@/features/mcq/Blocks';
 
 export default function Favorites() {
   const ids = useSnapshot(useFavoriteIds());
-  if (!ids) return <Page><H1>পছন্দের প্রশ্ন</H1><SkeletonTiles count={2} /></Page>;
+  if (!ids) return <Page><H1>Favourite questions</H1><SkeletonTiles count={2} /></Page>;
   if (!ids.written.length) return <FavoriteMcq ids={ids.mcq} />;
   return (
     <Page>
-      <H1>পছন্দের প্রশ্ন</H1>
+      <H1>Favourite questions</H1>
       <Grid className="mt-3">
-        <Tile href="/favorites/mcq" title="MCQ" note={`${ids.mcq.length} টি`} />
-        <Tile href="/favorites/written" title="Written" note={`${ids.written.length} টি`} />
+        <Tile href="/favorites/mcq" title="MCQ" note={`${ids.mcq.length} question${ids.mcq.length === 1 ? '' : 's'}`} />
+        <Tile href="/favorites/written" title="Written" note={`${ids.written.length} question${ids.written.length === 1 ? '' : 's'}`} />
       </Grid>
     </Page>
   );

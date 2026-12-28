@@ -50,7 +50,7 @@ async function courseChecks(browser) {
   };
 
   let { p, text } = await open(undefined, '');
-  R.check('course lock: no কোর্স tab without access', !(await navLabels(p)).includes('কোর্স'), (await navLabels(p)).join(','));
+  R.check('course lock: no Course tab without access', !(await navLabels(p)).includes('Course'), (await navLabels(p)).join(','));
   R.check('course lock: home has no course tile or class link', !text.includes('Video course') && !/Class \d/.test(text) && !(await courseLinks(p)).length, short(text, 120));
   await p.close();
 
@@ -72,13 +72,13 @@ async function courseChecks(browser) {
   for (const state of ['none', 'requested']) {
     ({ p, text } = await open(state, 'course'));
     R.check(`course lock: '${state}' shows its card`, !!(await p.$(`[data-testid="course-lock-${state}"]`)) && !(await p.$('[data-testid="player"]')), short(text, 120));
-    R.check(`course lock: '${state}' (signed in) still has the কোর্স tab`, (await navLabels(p)).includes('কোর্স'), (await navLabels(p)).join(','));
+    R.check(`course lock: '${state}' (signed in) still has the Course tab`, (await navLabels(p)).includes('Course'), (await navLabels(p)).join(','));
     await p.close();
   }
 
   ({ p, text } = await open('granted', 'course/3'));
   const frames = await videoFrames(p);
-  R.check('course access: the কোর্স tab is shown', (await navLabels(p)).includes('কোর্স'));
+  R.check('course access: the Course tab is shown', (await navLabels(p)).includes('Course'));
   R.check('course access: /course/3 plays the class from the given id', !!(await p.$('[data-testid="player"]')) && !!(await p.$('[data-testid="citem-on"]'))
     && frames.some(s => s.includes('/file/d/' + COURSE_FAKE.granted.videos.DRIVE[3] + '/')), frames.join(','));
   const ytScripts = await p.$$eval('script[src]', l => l.map(x => x.src).filter(s => /youtube\.com/.test(s)));

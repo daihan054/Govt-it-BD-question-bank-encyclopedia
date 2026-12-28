@@ -22,7 +22,7 @@ import { useProgressive } from '@/features/mcq/useProgressive';
 import { H1, P } from '@/features/mcq/Blocks';
 
 type F = AnswerStatus | 'all';
-const FILTERS: [F, string][] = [['wrong', 'ভুল'], ['skipped', 'বাদ'], ['correct', 'সঠিক'], ['all', 'সব']];
+const FILTERS: [F, string][] = [['wrong', 'Wrong'], ['skipped', 'Skipped'], ['correct', 'Correct'], ['all', 'All']];
 
 export default function ResultScreen() {
   const { file } = useLocalSearchParams<{ file: string }>();
@@ -47,7 +47,7 @@ function ResultView({ res }: { res: Result }) {
   const list = res.answers.filter(a => filter === 'all' || a.status === filter).map(a => {
     const n = byId.get(a.id);
     const q: CardQuestion = {
-      id: a.id, topic: a.topic, q: a.q || n?.q || '(প্রশ্নটি আর bank-এ নেই)', options: a.options || n?.options || [],
+      id: a.id, topic: a.topic, q: a.q || n?.q || '(This question is no longer in the bank)', options: a.options || n?.options || [],
       answer: a.correct_idx, hasExpl: n?.hasExpl, exams: n?.exams,
     };
     return { a, q };
@@ -58,19 +58,19 @@ function ResultView({ res }: { res: Result }) {
     <Page>
       <Card>
         <H1>{res.exam_title}</H1>
-        <P>{new Date(res.submitted_at).toLocaleString()}{res.auto_submitted ? ' · সময় শেষে auto submit' : ''}</P>
+        <P>{new Date(res.submitted_at).toLocaleString()}{res.auto_submitted ? ' · auto-submitted when time ran out' : ''}</P>
         <StatTiles items={[
-          { value: `${res.score}/${res.max_score}`, label: 'নম্বর' },
-          { value: res.correct, label: 'সঠিক' },
-          { value: res.wrong, label: 'ভুল' },
-          { value: res.skipped, label: 'বাদ' },
-          { value: fmtTime(res.time_used_sec), label: 'সময়' },
+          { value: `${res.score}/${res.max_score}`, label: 'Score' },
+          { value: res.correct, label: 'Correct' },
+          { value: res.wrong, label: 'Wrong' },
+          { value: res.skipped, label: 'Skipped' },
+          { value: fmtTime(res.time_used_sec), label: 'Time' },
         ]} />
-        <Txt testID="target"><B>{pct >= cut ? '✅ Target পূরণ হয়েছে' : '❌ Target থেকে পিছিয়ে'}</B> — আপনি {pct}%, target {cut}%</Txt>
+        <Txt testID="target"><B>{pct >= cut ? '✅ Target reached' : '❌ Below target'}</B> · You {pct}%, target {cut}%</Txt>
       </Card>
       <RetryCard res={res} byId={byId} />
       <Card>
-        <H1 level={2}>Topic অনুযায়ী (দুর্বলটা আগে)</H1>
+        <H1 level={2}>By topic (weakest first)</H1>
         <Table>
           {resultTopics(res).map(([t, v]) => (
             <Tr key={t}>
@@ -89,7 +89,7 @@ function ResultView({ res }: { res: Result }) {
       {list.length ? list.slice(0, limit).map(({ a, q }, i) => (
         <McqCard key={a.id + '-' + a.n} q={q} n={a.n} sizes={sizes} reveal chosen={a.chosen} locked testID={`q${i}`}
           after={<McqAnswer q={q} stat={statNow(q.id)} />} />
-      )) : <P>কিছু নেই।</P>}
+      )) : <P>Nothing here.</P>}
     </Page>
   );
 }

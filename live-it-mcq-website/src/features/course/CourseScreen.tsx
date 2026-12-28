@@ -48,8 +48,8 @@ function Section({ name, list, cur, initiallyOpen }: { name: string; list: Lesso
           <CourseItem key={l.v} href={href(l.v as number)} on={l === cur} done={!!s.done} testID={l === cur ? 'citem-on' : 'citem'}
             title={<><B>Class {l.v}</B> · {l.video}</>}
             onToggle={() => toggleClass(l.v as number)}
-            toggleLabel={`Class ${l.v} ${s.done ? 'সম্পন্ন' : 'সম্পন্ন হয়নি'}`}
-            note={!s.done && p ? `${p}% দেখা হয়েছে` : undefined} pct={!s.done && p ? p : undefined} />
+            toggleLabel={`Class ${l.v} ${s.done ? 'done' : 'not done'}`}
+            note={!s.done && p ? `${p}% watched` : undefined} pct={!s.done && p ? p : undefined} />
         );
       })}
     </View>
@@ -61,7 +61,7 @@ function Chips({ items, written }: { items: UnitItem[]; written?: boolean }) {
     <View className="flex-row flex-wrap">
       {items.map((x, i) => (
         <ChipLink key={i} href={topicHref(x.t, x.s, written)} written={written} count={x.n}>
-          {x.s || tn(x.t) + ' — সব প্রশ্ন'}
+          {x.s || tn(x.t) + ' — all questions'}
         </ChipLink>
       ))}
     </View>
@@ -140,17 +140,17 @@ function CourseView({ n, data, videos }: { n?: string; data: LessonsData; videos
           <Txt b role="heading" aria-level={1} size="text-[1.35rem]" className="mt-0.5">{cur.video}</Txt>
         </View>
         <Row className="max-w-full shrink">
-          {prev && <Button href={href(prev.v as number)} testID="cprev">← আগের</Button>}
+          {prev && <Button href={href(prev.v as number)} testID="cprev">← Previous</Button>}
           <Button variant={st.done ? 'ok' : 'default'} onPress={toggleDone} testID="cdone">
-            {st.done ? '✓ সম্পন্ন' : 'সম্পন্ন হিসেবে চিহ্নিত করুন'}
+            {st.done ? '✓ Done' : 'Mark as done'}
           </Button>
-          {next && <Button variant="primary" href={href(next.v as number)} testID="cnext">পরের class →</Button>}
+          {next && <Button variant="primary" href={href(next.v as number)} testID="cnext">Next class →</Button>}
         </Row>
       </View>
-      {drive && <Muted className="mb-[6px]" testID="cdone-note">ভিডিও কতটুকু দেখা হলো তা Google Drive জানায় না, তাই দেখা শেষ হলে নিজে "সম্পন্ন" চাপুন বা তালিকায় টিক দিন।</Muted>}
+      {drive && <Muted className="mb-[6px]" testID="cdone-note">Google Drive does not report how much of a video you watched, so when you finish, press "Mark as done" or tick it in the list.</Muted>}
       {unit && (unit.m.length > 0 || unit.wr.length > 0) && (
         <Card>
-          <Heading level={2}>এই class-এর পর practice</Heading>
+          <Heading level={2}>Practice after this class</Heading>
           {unit.m.length > 0 && <><Txt b>MCQ</Txt><Chips items={unit.m} /></>}
           {unit.wr.length > 0 && <><Txt b>Written</Txt><Chips items={unit.wr} written /></>}
         </Card>
@@ -166,7 +166,7 @@ function CourseView({ n, data, videos }: { n?: string; data: LessonsData; videos
       <View className="border-b border-line bg-card p-3.5" style={progStyle} testID="cprog">
         <Txt b>Course progress</Txt>
         <ProgressBar value={pct / 100} className="mb-1 mt-2" />
-        <Muted>{done}/{total} class সম্পন্ন · {pct}%</Muted>
+        <Muted>{done}/{total} classes done · {pct}%</Muted>
       </View>
       <View key={cur.v}>
         {SECTIONS.map(sec => <Section key={sec.name + sec.list[0].v} name={sec.name} list={sec.list} cur={cur} initiallyOpen={sec.list.includes(cur)} />)}

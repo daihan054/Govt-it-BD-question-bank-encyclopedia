@@ -18,8 +18,8 @@ export function HeatCell({ t, name }: { t: TopicMastery; name: string }) {
       <Pressable testID={`hcell-${cls}`}
         className={cn('rounded-[10px] border px-3 py-2.5 transition-transform duration-100 active:scale-[0.985]', HEAT[cls])}>
         <Txt b size="text-[0.95rem]">{name}</Txt>
-        <Txt size="text-[0.78rem]">{t.acc === null ? 'এখনো দেখা হয়নি' : Math.round(t.acc * 100) + '% সঠিক'}</Txt>
-        <Txt size="text-[0.78rem]" tone="text-mut">{t.attempted}/{t.total} প্রশ্ন ছোঁয়া</Txt>
+        <Txt size="text-[0.78rem]">{t.acc === null ? 'Not seen yet' : Math.round(t.acc * 100) + '% correct'}</Txt>
+        <Txt size="text-[0.78rem]" tone="text-mut">{t.attempted}/{t.total} questions tried</Txt>
       </Pressable>
     </Link>
   );

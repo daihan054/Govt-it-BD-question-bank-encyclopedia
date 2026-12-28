@@ -25,8 +25,14 @@ const old = (env: object = {}) => legacy(LEGACY, { STATE: { written: grades }, W
 
 test('grade labels and presets are copied from app.js', () => {
   const L = old();
-  assert.deepEqual(GRADES, L.GRADES);
-  assert.deepEqual(WPRESETS, L.WPRESETS);
+  assert.deepEqual(Object.keys(GRADES), Object.keys(L.GRADES));
+  assert.deepEqual(GRADES, { no: "Didn't know", part: 'Partly', ok: 'Got it' });
+  assert.deepEqual(Object.keys(WPRESETS), Object.keys(L.WPRESETS));
+  for (const k of Object.keys(WPRESETS) as (keyof typeof WPRESETS)[]) {
+    const { title: _a, ...ours } = WPRESETS[k] as { title: string };
+    const { title: _b, ...theirs } = (L.WPRESETS as unknown as Record<string, { title: string }>)[k];
+    assert.deepEqual(ours, theirs);
+  }
   assert.deepEqual(gradeMarks(10), [0, 5, 10]);
 });
 

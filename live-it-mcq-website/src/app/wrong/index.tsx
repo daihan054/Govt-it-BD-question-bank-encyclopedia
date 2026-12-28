@@ -10,12 +10,12 @@ export default function Wrong() {
   const ids = useWrongIds();
   return (
     <Page>
-      <H1>ভুল ও বাদ দেওয়া প্রশ্ন</H1>
-      <P>ভুল বা বাদ দেওয়া প্রশ্ন ১ দিন পর ফিরে আসে। ঠিক উত্তর দিলে ৩, ৭, ২১ দিন পর আবার, তারপর তালিকা থেকে বাদ।</P>
+      <H1>Wrong and skipped questions</H1>
+      <P>A wrong or skipped question comes back after 1 day. Answer it right and it returns after 3, 7 and 21 days, then leaves the list.</P>
       {!ids ? <SkeletonTiles count={2} /> : (
         <Grid className="mt-3">
-          <Tile href="/wrong/due" title="আজকের revision" note={`${ids.due.length} টি`} />
-          <Tile href="/wrong/all" title="সব মিলিয়ে" note={`${ids.all.length} টি`} />
+          <Tile href="/wrong/due" title="Today's revision" note={`${ids.due.length} question${ids.due.length === 1 ? '' : 's'}`} />
+          <Tile href="/wrong/all" title="All together" note={`${ids.all.length} question${ids.all.length === 1 ? '' : 's'}`} />
         </Grid>
       )}
     </Page>

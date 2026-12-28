@@ -7,7 +7,7 @@ import type { RedInk as Ink } from '@/lib/aiTypes';
 import { toJpeg } from './images';
 
 /* The examiner's red ink over the candidate's page. The photo is never changed: it is shown as it was sent, with an
-   SVG overlay for the marks and plain text for the comments. "ছবি ডাউনলোড" draws both onto a new canvas. */
+   SVG overlay for the marks and plain text for the comments. "Download image" draws both onto a new canvas. */
 
 export const INK = '#d0021b';
 const HAND = '"Segoe Print","Bradley Hand","Comic Sans MS",cursive,NotoSansBengali_400Regular,"Noto Sans Bengali",sans-serif';
@@ -188,7 +188,7 @@ export function RedInkPage({ src, w, h, inks, show, score, page, testID }: {
   return (
     <div className="mt-2" data-testid={testID}>
       <div ref={ref} style={{ position: 'relative', width: '100%', maxWidth: 720, overflow: 'hidden', borderRadius: 8, border: '1px solid rgb(var(--line))' }}>
-        <img src={src} alt={`খাতার পাতা ${page + 1}`} data-testid="ink-img" draggable={false}
+        <img src={src} alt={`Answer sheet page ${page + 1}`} data-testid="ink-img" draggable={false}
           style={{ display: 'block', width: '100%', height: 'auto' }} />
         {show && (
           <svg viewBox={`0 0 ${w} ${h}`} preserveAspectRatio="none" aria-hidden="true" data-testid="ink-svg"
@@ -220,7 +220,7 @@ export function RedInkPage({ src, w, h, inks, show, score, page, testID }: {
         ))}
       </div>
       <Row className="mt-1.5">
-        <Button size="sm" onPress={save} disabled={busy} testID={`ink-dl-${page}`}>{busy ? 'তৈরি হচ্ছে…' : 'ছবি ডাউনলোড'}</Button>
+        <Button size="sm" onPress={save} disabled={busy} testID={`ink-dl-${page}`}>{busy ? 'Preparing…' : 'Download image'}</Button>
       </Row>
     </div>
   );

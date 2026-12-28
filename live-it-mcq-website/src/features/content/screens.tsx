@@ -17,7 +17,7 @@ import { LongMarkdown, useTextSizes } from './LongMarkdown';
 import { H1, P } from './text';
 
 
-const NOT_FOUND = 'এই পাতাটা পাওয়া যায়নি।';
+const NOT_FOUND = 'This page was not found.';
 
 function Intro({ text }: { text: string }) {
   const sizes = useTextSizes(text);
@@ -49,8 +49,8 @@ export function HandnotesScreen() {
   const index = useIndex().data;
   return (
     <Page>
-      <H1>হ্যান্ড নোট</H1>
-      <P>টপিক ধরে বিস্তারিত পড়ার জন্য নোট — এখানে practice হয় না, শুধু পড়া যায়।</P>
+      <H1>Hand notes</H1>
+      <P>Detailed notes by topic — for reading only, no practice here.</P>
       {!index ? <View className="mt-[18px]"><SkeletonTiles count={9} /></View> : index.handnotes.map(g => (
         <Fragment key={g.id}>
           <Band>{g.title}</Band>
@@ -81,13 +81,13 @@ export function SuggestionsScreen() {
   const index = useIndex().data;
   return (
     <Page>
-      <H1>সাজেশন</H1>
-      <P>চাকরি/পরীক্ষা ধরে MCQ ও Written সাজেশন — এখানেও শুধু পড়া যায়, practice নয়।</P>
+      <H1>Suggestions</H1>
+      <P>MCQ and Written suggestions by job/exam — also for reading only, no practice.</P>
       {!index ? <SkeletonTiles count={9} /> : (
         <Grid>
           {index.suggestions.map(j => (
             <Tile key={j.id} href={`/sg/${j.id}` as Href} title={j.title}
-              note={`${j.docCount} টি ডকুমেন্ট${j.imageCount ? ' · ' + j.imageCount + ' টি ছবি' : ''}`} />
+              note={`${j.docCount} document${j.docCount === 1 ? '' : 's'}${j.imageCount ? ' · ' + j.imageCount + ' image' + (j.imageCount === 1 ? '' : 's') : ''}`} />
           ))}
         </Grid>
       )}
@@ -145,7 +145,7 @@ export function VivaScreen() {
   const index = useIndex().data;
   return (
     <Page>
-      <H1>ভাইভা অভিজ্ঞতা</H1>
+      <H1>Viva experiences</H1>
       {!index ? <SkeletonTiles count={6} /> : (
         <>
           {!!index.viva.intro && <Intro text={index.viva.intro} />}
@@ -165,6 +165,6 @@ export function VivaDocScreen({ id }: { id?: string }) {
   const title = useMemo(() => doc.data?.title ?? ref?.title, [doc.data, ref]);
   if (index && !ref) return <VivaScreen />;
   if (!ref) return <DocSkeleton />;
-  if (!doc.data) return <DocSkeleton title={title} sub="ভাইভা অভিজ্ঞতা" />;
-  return <DocPage title={doc.data.title} sub="ভাইভা অভিজ্ঞতা" body={doc.data.body} />;
+  if (!doc.data) return <DocSkeleton title={title} sub="Viva experiences" />;
+  return <DocPage title={doc.data.title} sub="Viva experiences" body={doc.data.body} />;
 }

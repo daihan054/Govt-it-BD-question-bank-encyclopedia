@@ -29,7 +29,7 @@ import type { AiSummary, Grade, RunningWritten } from '@/state/types';
 import { AiEntry } from './ai/AiEntry';
 import { modelAnswer, useAllWritten, useWrittenByIds } from './data';
 import { startWritten } from './start';
-import { alertBox, confirmBox, Expl, QBox, QHead } from './ui';
+import { alertBox, confirmBox, Expl, qCount, QBox, QHead } from './ui';
 import { WMarkdown } from './WMarkdown';
 
 /* app.js writtenCustom(topic) */
@@ -44,7 +44,7 @@ export function WrittenCustom({ topic }: { topic?: string }) {
   const [busy, setBusy] = useState(false);
   const go = async () => {
     const chosen = list.map(c => c.key).filter(t => picked.has(t));
-    if (!chosen.length) return alertBox('অন্তত একটি topic বাছুন।');
+    if (!chosen.length) return alertBox('Pick at least one topic.');
     setBusy(true);
     try {
       const written = await fetchWrittenTopics(chosen);
@@ -63,9 +63,9 @@ export function WrittenCustom({ topic }: { topic?: string }) {
       <Heading className="block">Custom Written Exam</Heading>
       <Card>
         <Row className="mb-2.5">
-          <Row gap="gap-1.5"><Txt>প্রশ্ন</Txt><Input number value={n} onChangeText={setN} testID="wc-n" /></Row>
-          <Row gap="gap-1.5"><Txt>মিনিট</Txt><Input number value={min} onChangeText={setMin} testID="wc-min" /></Row>
-          <Row gap="gap-1.5"><Txt>প্রতি প্রশ্নে নম্বর</Txt><Input number value={mk} onChangeText={setMk} testID="wc-mk" /></Row>
+          <Row gap="gap-1.5"><Txt>Questions</Txt><Input number value={n} onChangeText={setN} testID="wc-n" /></Row>
+          <Row gap="gap-1.5"><Txt>Minutes</Txt><Input number value={min} onChangeText={setMin} testID="wc-min" /></Row>
+          <Row gap="gap-1.5"><Txt>Marks per question</Txt><Input number value={mk} onChangeText={setMk} testID="wc-mk" /></Row>
         </Row>
         {index ? (
           <Grid>
@@ -77,7 +77,7 @@ export function WrittenCustom({ topic }: { topic?: string }) {
           </Grid>
         ) : <SkeletonText lines={6} />}
         <View className="mt-3">
-          <Button variant="primary" onPress={go} disabled={busy} testID="wc-go">শুরু করুন</Button>
+          <Button variant="primary" onPress={go} disabled={busy} testID="wc-go">Start</Button>
         </View>
       </Card>
     </Page>
@@ -152,7 +152,7 @@ export function WrittenPaper() {
   }, [S, router]);
   if (!S) return <Page />;
   const cancel = () => {
-    if (confirmBox('পরীক্ষাটা বাতিল করবেন? কিছুই সেভ হবে না।')) {
+    if (confirmBox('Cancel this exam? Nothing will be saved.')) {
       dropWRunning();
       router.replace('/written');
     }
@@ -163,8 +163,8 @@ export function WrittenPaper() {
       <Page>
         <View className="items-center">
           <Heading className="text-center">{S.title}</Heading>
-          <Muted className="text-center">পূর্ণমান {count * S.marks} · সময় {S.minutes} মিনিট · প্রতিটি প্রশ্ন {S.marks} নম্বর</Muted>
-          <View className="lm-noprint"><Muted className="text-center">খাতায় উত্তর লিখুন। সময় শেষে নিজে নম্বর দিন, অথবা খাতার ছবি তুলে AI দিয়ে নম্বর নিন।</Muted></View>
+          <Muted className="text-center">Full marks {count * S.marks} · Time {S.minutes} min · {S.marks} marks each</Muted>
+          <View className="lm-noprint"><Muted className="text-center">Write your answers on paper. When time is up, mark them yourself, or photograph your answer sheet and let AI mark it.</Muted></View>
         </View>
         {qs ? qs.map((q, i) => (
           <QBox key={q.id} testID="wpaper-q" className="[break-inside:avoid]">
@@ -175,10 +175,10 @@ export function WrittenPaper() {
       </Page>
       <BottomBar>
         <Timer low={secs < 300}>{fmtTime(secs)}</Timer>
-        <Muted>{count} প্রশ্ন</Muted>
-        <Button variant="primary" onPress={() => router.push('/wgrade')} testID="wsubmit">খাতা জমা ও নিজে নম্বর দিন</Button>
-        <Button onPress={() => Platform.OS === 'web' && window.print()} testID="wprint">প্রিন্ট</Button>
-        <Button onPress={cancel} testID="wcancel">বাতিল</Button>
+        <Muted>{qCount(count)}</Muted>
+        <Button variant="primary" onPress={() => router.push('/wgrade')} testID="wsubmit">Submit and mark yourself</Button>
+        <Button onPress={() => Platform.OS === 'web' && window.print()} testID="wprint">Print</Button>
+        <Button onPress={cancel} testID="wcancel">Cancel</Button>
       </BottomBar>
     </>
   );
@@ -235,7 +235,7 @@ export function WrittenGrade() {
   };
   const finish = async () => {
     if (!qs || saving) return;
-    if (got.some(x => x === null) && !confirmBox('কিছু প্রশ্নে নম্বর দেওয়া হয়নি। সেগুলো ০ ধরা হবে। শেষ করবেন?')) return;
+    if (got.some(x => x === null) && !confirmBox('Some questions have no marks yet. They will count as 0. Finish anyway?')) return;
     const res = finishWritten(S, qs, got, grades, used, undefined, ai);
     const store = progressStore.getState();
     qs.forEach((q, i) => {
@@ -257,42 +257,42 @@ export function WrittenGrade() {
 
   return (
     <Page>
-      <Heading className="block">নিজের খাতা দেখুন</Heading>
-      <Muted className="block">প্রতিটি প্রশ্নে মডেল উত্তরের সাথে নিজের লেখা মিলিয়ে সৎভাবে নম্বর দিন। সময় লেগেছে {fmtTime(used)}।</Muted>
+      <Heading className="block">Mark your answers</Heading>
+      <Muted className="block">Compare each answer with the model answer and mark yourself honestly. Time taken: {fmtTime(used)}.</Muted>
       {qs && answers ? qs.map((q, i) => (
         <QBox key={q.id} testID="wgrade-q">
           <QHead>
-            <Row className="shrink content-center"><Txt b>{i + 1}.</Txt><Pill>{tn(q.topic)}</Pill><Pill>{S.marks} নম্বর</Pill></Row>
+            <Row className="shrink content-center"><Txt b>{i + 1}.</Txt><Pill>{tn(q.topic)}</Pill><Pill>{S.marks} marks</Pill></Row>
           </QHead>
           <WMarkdown text={q.q} />
           {(drafts || {})[q.id] ? (
-            <Details summary="আপনার লেখা পয়েন্ট" testID="wdraft">
+            <Details summary="Your notes" testID="wdraft">
               <View className="rounded-lg bg-soft p-2.5"><Txt className="whitespace-pre-wrap">{drafts[q.id]}</Txt></View>
             </Details>
           ) : null}
-          <Details summary="মডেল উত্তর" defaultOpen testID="wmodel">
+          <Details summary="Model answer" defaultOpen testID="wmodel">
             <Expl top="mt-0"><WMarkdown text={answers[i]} variant="expl" /></Expl>
           </Details>
-          <AiEntry q={q} draft={(drafts || {})[q.id]} label="📷 খাতা আপলোড করে AI দিয়ে নম্বর নিন" testID={`wai-${i}`}
-            fixedMarks={S.marks} minutes={qMinutes} useLabel="এই নম্বর বসান"
+          <AiEntry q={q} draft={(drafts || {})[q.id]} label="📷 Upload your answer sheet for AI marking" testID={`wai-${i}`}
+            fixedMarks={S.marks} minutes={qMinutes} useLabel="Use these marks"
             onResult={(_, summary) => setAi(x => setAt(x, i, summary))}
             onUse={r => type(i, String(r.marks))} />
           <Row className="mt-2.5">
-            <Txt>নম্বর:</Txt>
+            <Txt>Marks:</Txt>
             {(Object.entries(GRADES) as [Grade, string][]).map(([k, label], j) => (
               <Button key={k} testID={`wg-${i}-${k}`} onPress={() => press(i, k, marks[j])}
                 variant={btn[i] === k ? 'primary' : 'default'}>
                 {`${label} (${marks[j]})`}
               </Button>
             ))}
-            <Input number placeholder="নিজে" value={typed[i] ?? ''} onChangeText={v => type(i, v)} testID={`wn-${i}`} />
+            <Input number placeholder="Own" value={typed[i] ?? ''} onChangeText={v => type(i, v)} testID={`wn-${i}`} />
           </Row>
         </QBox>
-      )) : <Txt tone="text-mut" className="block p-[60px] text-center">মডেল উত্তর আসছে…</Txt>}
+      )) : <Txt tone="text-mut" className="block p-[60px] text-center">Loading model answers…</Txt>}
       <Card>
         <Row between>
-          <Txt b testID="wtot">মোট {total} / {n * S.marks} · নম্বর দেওয়া হয়েছে {done} / {n}</Txt>
-          <Button variant="primary" onPress={finish} disabled={saving} testID="wdone">শেষ করে রেজাল্ট দেখুন</Button>
+          <Txt b testID="wtot">Total {total} / {n * S.marks} · Marked {done} / {n}</Txt>
+          <Button variant="primary" onPress={finish} disabled={saving} testID="wdone">Finish and see result</Button>
         </Row>
       </Card>
     </Page>
@@ -315,17 +315,17 @@ export function WrittenResult({ file }: { file: string }) {
         <Heading>{res.exam_title}</Heading>
         <Muted>{new Date(res.submitted_at).toLocaleString()}</Muted>
         <StatTiles items={[
-          { value: `${res.score}/${res.max_score}`, label: 'নম্বর' },
-          { value: `${pct}%`, label: 'হার' },
-          { value: count('ok'), label: 'ভালো' },
-          { value: count('part'), label: 'আংশিক' },
-          { value: count('no'), label: 'পারিনি' },
-          { value: fmtTime(res.time_used_sec), label: 'সময়' },
+          { value: `${res.score}/${res.max_score}`, label: 'Marks' },
+          { value: `${pct}%`, label: 'Score' },
+          { value: count('ok'), label: 'Good' },
+          { value: count('part'), label: 'Partial' },
+          { value: count('no'), label: 'Missed' },
+          { value: fmtTime(res.time_used_sec), label: 'Time' },
         ]} />
-        <Txt><Txt b>{pct >= cut ? '✅ Target পূরণ হয়েছে' : '❌ Target থেকে পিছিয়ে'}</Txt> — target {cut}%</Txt>
+        <Txt><Txt b>{pct >= cut ? '✅ Target reached' : '❌ Below target'}</Txt> — target {cut}%</Txt>
       </Card>
       <Card>
-        <Heading level={2}>Topic অনুযায়ী</Heading>
+        <Heading level={2}>By topic</Heading>
         <Table testID="wres-topics">
           {writtenResultTopics(res).map(([t, v]) => (
             <Tr key={t}>
@@ -337,7 +337,7 @@ export function WrittenResult({ file }: { file: string }) {
         </Table>
       </Card>
       <Card>
-        <Heading level={2}>প্রশ্নভিত্তিক</Heading>
+        <Heading level={2}>By question</Heading>
         <Table testID="wres-qs">
           {res.answers.map(a => (
             <Tr key={a.n}>
@@ -348,19 +348,19 @@ export function WrittenResult({ file }: { file: string }) {
           ))}
         </Table>
         {res.answers.map(({ n, ai }) => (ai ? (
-          <Details key={n} summary={`${n}. AI-র মন্তব্য (${ai.got}/${ai.of})`} testID={`wres-ai-${n}`}>
+          <Details key={n} summary={`${n}. AI feedback (${ai.got}/${ai.of})`} testID={`wres-ai-${n}`}>
             {ai.note ? <Txt className="whitespace-pre-wrap [overflow-wrap:anywhere]">{ai.note}</Txt> : null}
             {ai.miss && ai.miss.length ? (
               <View className="mt-1">
-                <Txt semi>যা বাদ পড়েছিল</Txt>
+                <Txt semi>What was missing</Txt>
                 {ai.miss.map((m, k) => <Txt key={k} className="[overflow-wrap:anywhere]">{`• ${m}`}</Txt>)}
               </View>
             ) : null}
-            <Muted className="block">AI-র নম্বর আনুমানিক — আসল পরীক্ষকের নম্বর ভিন্ন হতে পারে।</Muted>
+            <Muted className="block">AI marks are an estimate — a real examiner may mark differently.</Muted>
           </Details>
         ) : null))}
       </Card>
-      <View className="mb-3"><Button href="/written">Written হোম</Button></View>
+      <View className="mb-3"><Button href="/written">Written home</Button></View>
     </Page>
   );
 }

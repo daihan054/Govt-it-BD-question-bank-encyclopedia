@@ -2,7 +2,7 @@ import { Pressable } from 'react-native';
 import { cn } from './cn';
 import { Txt } from './Txt';
 
-export function Star({ on, onPress, title = 'পছন্দের তালিকা' }: { on?: boolean; onPress?: () => void; title?: string }) {
+export function Star({ on, onPress, title = 'Favourites' }: { on?: boolean; onPress?: () => void; title?: string }) {
   return (
     <Pressable onPress={onPress} accessibilityLabel={title} role="button" aria-pressed={!!on} testID="star"
       className="px-1 transition-transform duration-150 active:scale-90 web:cursor-pointer">

@@ -55,7 +55,7 @@ export function WrittenPractice({ title, list, top }: { title: string; list: Wri
     return (
       <Page>
         <Heading className="block">{title}</Heading>
-        <Muted className="block">এখানে কোনো প্রশ্ন নেই।</Muted>
+        <Muted className="block">No questions here.</Muted>
       </Page>
     );
   }
@@ -63,9 +63,9 @@ export function WrittenPractice({ title, list, top }: { title: string; list: Wri
     return (
       <Page scrollRef={scroll}>
         <Card testID="wdone">
-          <Heading>এই তালিকা শেষ 🎉</Heading>
-          <Txt>যেগুলো পারেননি সেগুলো নির্দিষ্ট দিনে revision-এ ফিরে আসবে।</Txt>
-          <Button variant="primary" href="/written">Written হোম</Button>
+          <Heading>List finished 🎉</Heading>
+          <Txt>The ones you missed will come back for revision on their due day.</Txt>
+          <Button variant="primary" href="/written">Written home</Button>
         </Card>
       </Page>
     );
@@ -107,16 +107,16 @@ export function WrittenPractice({ title, list, top }: { title: string; list: Wri
             <Pill>{tn(q.topic)}</Pill>
             {q.sub ? <Pill>{q.sub}</Pill> : null}
             <AskedPill asked={q.asked} />
-            {h && h.grade ? <Pill tone={h.grade === 'ok' ? 'ok' : 'warn'}>গতবার: {GRADES[h.grade]}</Pill> : null}
+            {h && h.grade ? <Pill tone={h.grade === 'ok' ? 'ok' : 'warn'}>Last time: {GRADES[h.grade]}</Pill> : null}
           </Row>
           <Star on={marked.includes(q.id)} onPress={() => progressStore.getState().toggleBookmark(q.id)} />
         </QHead>
         <WMarkdown text={q.q} />
-        <Muted className="mt-1">আগে নিজে উত্তরটা লেখার চেষ্টা করুন — খাতায়, অথবা মূল পয়েন্টগুলো এখানে টুকে রাখুন।</Muted>
+        <Muted className="mt-1">Try writing the answer yourself first — on paper, or jot the key points here.</Muted>
         <TextArea rows={5} testID="draft" defaultValue={(drafts || {})[q.id] || ''}
-          placeholder="আপনার উত্তর বা মূল পয়েন্ট (না লিখলেও চলবে)"
+          placeholder="Your answer or key points (optional)"
           onChangeText={t => progressStore.getState().saveDraft(q.id, t)} />
-        <AiEntry key={q.id} q={q} draft={(drafts || {})[q.id]} label="📷 খাতার ছবি দিন — AI নম্বর দেবে" testID="ai" useLabel="এই নম্বর নিন"
+        <AiEntry key={q.id} q={q} draft={(drafts || {})[q.id]} label="📷 Add a photo of your answer — AI will mark it" testID="ai" useLabel="Use these marks"
           onResult={(r, summary) => {
             setAi({ id: q.id, grade: r.grade, summary });
             if (shown === null && !busy) show();
@@ -124,24 +124,24 @@ export function WrittenPractice({ title, list, top }: { title: string; list: Wri
           onUse={r => grade(r.grade)} />
         <Row className="mt-[19px]">
           {shown === null && (
-            <Button variant="primary" onPress={show} disabled={busy} testID="show">{busy ? 'আসছে…' : 'উত্তর দেখুন'}</Button>
+            <Button variant="primary" onPress={show} disabled={busy} testID="show">{busy ? 'Loading…' : 'Show answer'}</Button>
           )}
-          <Button onPress={() => goTo(i + 1)} testID="skip">এটা বাদ, পরেরটা →</Button>
+          <Button onPress={() => goTo(i + 1)} testID="skip">Skip, next →</Button>
         </Row>
         {shown !== null && (
           <View className="lm-reveal" testID="model">
             <Expl>
-              <Txt b>মডেল উত্তর</Txt>
+              <Txt b>Model answer</Txt>
               <WMarkdown text={shown} variant="expl" />
               <Row>{(q.exams || []).map((e, k) => <Pill key={k}>{e}</Pill>)}</Row>
             </Expl>
             <Card className="mt-2.5">
-              <Txt b>নিজেকে সৎভাবে নম্বর দিন</Txt>
-              <Muted>এটাই ঠিক করে প্রশ্নটা কবে আবার ফিরে আসবে।</Muted>
+              <Txt b>Mark yourself honestly</Txt>
+              <Muted>This decides when the question comes back for revision.</Muted>
               <Row testID="gbtns">
                 {(Object.entries(GRADES) as [Grade, string][]).map(([k, label]) => (
                   <Button key={k} onPress={() => grade(k)} testID={`g-${k}`} variant={sug?.grade === k ? 'expl' : 'default'}>
-                    {sug?.grade === k ? `${label} · AI-র প্রস্তাব` : label}
+                    {sug?.grade === k ? `${label} · AI suggests` : label}
                   </Button>
                 ))}
               </Row>
@@ -150,8 +150,8 @@ export function WrittenPractice({ title, list, top }: { title: string; list: Wri
         )}
       </QBox>
       <Row between>
-        <Button onPress={() => goTo(i - 1)} disabled={!i} testID="prev">← আগের</Button>
-        <Button onPress={() => goTo(i + 1)} disabled={i + 1 >= n} testID="next">পরের →</Button>
+        <Button onPress={() => goTo(i - 1)} disabled={!i} testID="prev">← Previous</Button>
+        <Button onPress={() => goTo(i + 1)} disabled={i + 1 >= n} testID="next">Next →</Button>
       </Row>
     </Page>
   );

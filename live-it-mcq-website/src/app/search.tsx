@@ -41,20 +41,20 @@ export default function Search() {
   });
 
   if (hits) return hits.kind === 'written'
-    ? <WrittenHits title={'Written সার্চ: ' + hits.words.join(' ')} ids={hits.written} />
+    ? <WrittenHits title={'Written search: ' + hits.words.join(' ')} ids={hits.written} />
     : <McqHits hits={hits} />;
 
   return (
     <Page>
-      <H1>স্মার্ট সার্চ</H1>
+      <H1>Smart Search</H1>
       <Input testID="find" value={text} onChangeText={setText} autoFocus onSubmitEditing={run} className="my-2.5 w-full"
-        placeholder="যেমন: subnet mask, normalization, মুক্তিযুদ্ধ" />
+        placeholder="e.g. subnet mask, normalization, মুক্তিযুদ্ধ" />
       <View className="flex-row flex-wrap items-center gap-1">
         <Select testID="kind" value={kind} onChange={v => setKind(v as 'mcq' | 'written')}
           options={[{ value: 'mcq', label: 'MCQ' }, { value: 'written', label: 'Written' }]} />
-        <Button variant="primary" testID="go" onPress={run}>খুঁজুন</Button>
+        <Button variant="primary" testID="go" onPress={run}>Search</Button>
       </View>
-      <P className="mt-2">{index ? `${visibleMcqCount(index, src)} টি MCQ ও ${index.written.count} টি written প্রশ্নে খোঁজা হবে।` : ' '}</P>
+      <P className="mt-2">{index ? `Searches ${visibleMcqCount(index, src)} MCQ and ${index.written.count} written questions.` : ' '}</P>
     </Page>
   );
 }
@@ -62,5 +62,5 @@ export default function Search() {
 function McqHits({ hits }: { hits: Hits }) {
   const maps = useIdMaps();
   const list = useQuestionsByIds(hits.mcq, maps?.mcq ?? null);
-  return <PracticeView title={`সার্চ: ${hits.words.join(' ')} — MCQ ${hits.mcq.length} টি, written ${hits.written.length} টি`} list={list} />;
+  return <PracticeView title={`Search: ${hits.words.join(' ')} · MCQ ${hits.mcq.length}, written ${hits.written.length}`} list={list} />;
 }

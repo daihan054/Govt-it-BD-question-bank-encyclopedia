@@ -20,6 +20,7 @@ import { ymd } from '@/lib/dates';
 import { writtenSubRows } from '@/lib/written';
 import { wRunning } from '@/state/session';
 import { ALL_SUBS, useWrittenIds, useWrittenProg } from './data';
+import { qCount } from './ui';
 
 export const wPath = (topic: string, sub?: string) => `/w/${encodeURIComponent(topic)}` + (sub === undefined ? '' : '/' + encodeURIComponent(sub || ALL_SUBS));
 export const wReadPath = (topic: string, sub?: string) => `/wread/${encodeURIComponent(topic)}` + (sub ? '/' + encodeURIComponent(sub) : '');
@@ -35,8 +36,8 @@ export function RunningCard() {
   return (
     <Card testID="wrunning-card">
       <Row between>
-        <Txt b>একটি written পরীক্ষা চলছে</Txt>
-        <Button variant="primary" href="/wrunning">ফিরে যান</Button>
+        <Txt b>A written exam is in progress</Txt>
+        <Button variant="primary" href="/wrunning">Resume</Button>
       </Row>
     </Card>
   );
@@ -67,26 +68,26 @@ export function WrittenHome() {
         <Heading>Written</Heading>
         {counts ? (
           <Muted testID="wsummary">
-            {counts.total} টি বিগত বছরের written প্রশ্ন, প্রতিটিতে মডেল উত্তর।
-            {' '}দেখেছেন {counts.seen} টি · এখনো দুর্বল {counts.weak} টি · আজ revision {counts.due} টি
+            {counts.total} previous-year written questions, each with a model answer.
+            {' '}Seen {counts.seen} · Still weak {counts.weak} · Revision today {counts.due}
           </Muted>
         ) : <SkeletonText lines={1} />}
       </Card>
       <Band>Written Exam</Band>
       <Grid>
-        <Tile href="/wexam/daily" title="দৈনিক Written" note="৫টি IT প্রশ্ন · ৪৫ মিনিট · ৫০ নম্বর" />
-        <Tile href="/wexam/half" title="Half Written Test" note="৮ প্রশ্ন · ৯০ মিনিট · ৮০ নম্বর" />
-        <Tile href="/wexam/full" title="Full Written Test" note="১০ প্রশ্ন · ৩ ঘণ্টা · ১০০ নম্বর · ২টি general" />
-        <Tile href="/wcustom" title="Custom Written Exam" note="নিজের topic, প্রশ্ন সংখ্যা ও সময়" />
+        <Tile href="/wexam/daily" title="Daily Written" note="5 IT questions · 45 min · 50 marks" />
+        <Tile href="/wexam/half" title="Half Written Test" note="8 questions · 90 min · 80 marks" />
+        <Tile href="/wexam/full" title="Full Written Test" note="10 questions · 3 hours · 100 marks · 2 general" />
+        <Tile href="/wcustom" title="Custom Written Exam" note="Your own topics, question count and time" />
       </Grid>
       <Band>Written Study</Band>
       {counts ? (
         <Grid>
-          <Tile href="/wsubjects" title="সাবজেক্ট কেয়ার" note="topic ধরে practice ও পড়া" />
-          <Tile href="/wdue" title="আজকের revision" note={counts.due + ' টি প্রশ্ন'} />
-          <Tile href="/wweak" title="দুর্বল প্রশ্ন" note={counts.weak + ' টি, যেগুলো এখনো পারেননি'} />
-          <Tile href="/wrepeat" title="বারবার আসা প্রশ্ন" note={counts.repeat + ' টি একাধিক পরীক্ষায় এসেছে'} />
-          <Tile href="/wnew" title="এখনো দেখিনি" note={(counts.total - counts.seen) + ' টি'} />
+          <Tile href="/wsubjects" title="Subject Care" note="Practise and read by topic" />
+          <Tile href="/wdue" title="Today's revision" note={qCount(counts.due)} />
+          <Tile href="/wweak" title="Weak questions" note={counts.weak + ' you have not got right yet'} />
+          <Tile href="/wrepeat" title="Repeated questions" note={counts.repeat + ' asked in more than one exam'} />
+          <Tile href="/wnew" title="Not seen yet" note={qCount(counts.total - counts.seen)} />
         </Grid>
       ) : <SkeletonTiles count={5} />}
     </Page>
@@ -101,12 +102,12 @@ export function WrittenSubjects() {
   const block = (title: string, list: typeof all) => (
     <>
       <Band>{title}</Band>
-      <Grid>{list.map(({ key, n }) => <Tile key={key} href={wPath(key)} title={tn(key)} note={n + ' টি প্রশ্ন'} />)}</Grid>
+      <Grid>{list.map(({ key, n }) => <Tile key={key} href={wPath(key)} title={tn(key)} note={qCount(n)} />)}</Grid>
     </>
   );
   return (
     <Page>
-      {block('IT বিষয়', all.filter(c => !GENERAL.includes(c.key)))}
+      {block('IT subjects', all.filter(c => !GENERAL.includes(c.key)))}
       {block('General', all.filter(c => GENERAL.includes(c.key)))}
     </Page>
   );
@@ -124,31 +125,31 @@ export function WrittenTopic({ topic }: { topic: string }) {
     <Page>
       <Heading className="block">{tn(topic)} — Written</Heading>
       {list ? (
-        <Muted className="block">{list.length} টি প্রশ্ন। যে subtopic-এ প্রশ্ন বেশি, পরীক্ষায় সেখান থেকেই বেশি আসে — উপরেরগুলো আগে করুন।</Muted>
+        <Muted className="block">{qCount(list.length)}. Subtopics with more questions come up more often in exams — start from the top.</Muted>
       ) : <Skeleton width="80%" />}
       <Row className="my-2.5">
-        <Button variant="primary" href={wPath(topic, '')}>সব প্রশ্ন practice</Button>
-        <Button href={wReadPath(topic)}>বই-এর মতো পড়ুন</Button>
-        <Button href={`/wcustom/${encodeURIComponent(topic)}`}>এই topic-এ পরীক্ষা</Button>
+        <Button variant="primary" href={wPath(topic, '')}>Practise all questions</Button>
+        <Button href={wReadPath(topic)}>Read like a book</Button>
+        <Button href={`/wcustom/${encodeURIComponent(topic)}`}>Exam on this topic</Button>
       </Row>
       <Card>
         {list ? (
           <Table testID="wsubtable">
             <Tr>
-              <Td head>Subtopic</Td><Td head>প্রশ্ন</Td><Td head>অগ্রগতি</Td><Td head /><Td head />
+              <Td head>Subtopic</Td><Td head>Questions</Td><Td head>Progress</Td><Td head /><Td head />
             </Tr>
             {rows.map(r => (
               <Tr key={r.sub}>
                 <Td>
                   <Txt>
-                    {r.top ? <><Pill tone="ok">বেশি আসে</Pill>{' '}</> : null}
-                    <TextLink href={wPath(topic, r.sub)}>{r.sub || 'অন্যান্য'}</TextLink>
+                    {r.top ? <><Pill tone="ok">Frequent</Pill>{' '}</> : null}
+                    <TextLink href={wPath(topic, r.sub)}>{r.sub || 'Others'}</TextLink>
                   </Txt>
                 </Td>
                 <Td>{r.n}</Td>
                 <Td><ProgressBar value={r.done / r.n} /></Td>
                 <Td muted><Muted>{r.done}/{r.n}</Muted></Td>
-                <Td><TextLink href={wReadPath(topic, r.sub)}>পড়ুন</TextLink></Td>
+                <Td><TextLink href={wReadPath(topic, r.sub)}>Read</TextLink></Td>
               </Tr>
             ))}
           </Table>

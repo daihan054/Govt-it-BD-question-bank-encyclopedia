@@ -16,32 +16,32 @@ export default function Compass() {
   return (
     <Page>
       <View>
-        <Heading>প্রস্তুতি (Compass)</Heading>
-        <Muted>তোমার নিজের উত্তরের হিসাব থেকে — কোন topic শক্ত, কোনটা দুর্বল। রঙ যত সবুজ, তত ভালো।</Muted>
+        <Heading>Compass</Heading>
+        <Muted>Based on your own answers: which topics are strong and which are weak. The greener, the better.</Muted>
         <Card>
           {c ? (
             <StatTiles items={[
-              { value: `${c.acc}%`, label: 'সঠিকের হার' },
-              { value: `${c.cover}%`, label: 'bank কভার' },
-              { value: c.attempted, label: 'প্রশ্ন ছোঁয়া' },
-              { value: c.due, label: 'আজ revision' },
+              { value: `${c.acc}%`, label: 'accuracy' },
+              { value: `${c.cover}%`, label: 'bank covered' },
+              { value: c.attempted, label: 'questions tried' },
+              { value: c.due, label: 'revision today' },
             ]} />
           ) : <SkeletonTiles count={4} min={110} />}
-          <Muted>readiness = কতটা শুদ্ধভাবে পারো (সঠিকের হার) × কতখানি দেখেছ (কভার)। দুটোই বাড়াও।</Muted>
+          <Muted>readiness = how accurately you answer (accuracy) × how much you have seen (coverage). Raise both.</Muted>
         </Card>
         {c && c.weak.length > 0 && (
           <Card testID="weak5">
-            <Heading level={2}>সবচেয়ে দুর্বল ৫টি</Heading>
+            <Heading level={2}>5 weakest topics</Heading>
             <Row>{c.weak.map(t => <WeakPill key={t.topic} t={t} name={name(t.topic)} />)}</Row>
           </Card>
         )}
-        <Heading level={2}>IT বিষয় — heat map</Heading>
+        <Heading level={2}>IT topics: heat map</Heading>
         {c ? <Grid min={150} gap={8} testID="heat-it">{c.it.map(t => <HeatCell key={t.topic} t={t} name={name(t.topic)} />)}</Grid>
           : <SkeletonTiles count={8} min={150} />}
         <Heading level={2} className="mt-3.5">General — heat map</Heading>
         {c ? <Grid min={150} gap={8} testID="heat-gen">{c.general.map(t => <HeatCell key={t.topic} t={t} name={name(t.topic)} />)}</Grid>
           : <SkeletonTiles count={4} min={150} />}
-        <Muted className="mt-2.5">কোনো cell-এ click করলে সেই topic-এ practice শুরু হবে।</Muted>
+        <Muted className="mt-2.5">Click a cell to start practising that topic.</Muted>
       </View>
     </Page>
   );

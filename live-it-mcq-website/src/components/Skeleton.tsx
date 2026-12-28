@@ -6,7 +6,7 @@ export function Skeleton({ width = '100%', height = 14, radius = 6, className }:
   width?: DimensionValue; height?: number; radius?: number; className?: string;
 }) {
   return (
-    <View accessibilityLabel="লোড হচ্ছে" className={cn('lm-pulse bg-line', className)}
+    <View accessibilityLabel="Loading" className={cn('lm-pulse bg-line', className)}
       style={{ width, height, borderRadius: radius }} />
   );
 }

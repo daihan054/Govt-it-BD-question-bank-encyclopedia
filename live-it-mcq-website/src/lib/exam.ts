@@ -53,8 +53,8 @@ export interface Preset {
 }
 
 export const PRESETS: Record<string, Preset> = {
-  daily: { title: 'আজকের IT Model Test', minutes: 40, quota: scale(IT_QUOTA, 50), daily: true },
-  general: { title: 'আজকের General Test', minutes: 25, quota: { gk: 10, bangla: 8, english: 8, math: 4 }, daily: true },
+  daily: { title: 'Daily IT Model Test', minutes: 40, quota: scale(IT_QUOTA, 50), daily: true },
+  general: { title: 'Daily General Test', minutes: 25, quota: { gk: 10, bangla: 8, english: 8, math: 4 }, daily: true },
   bbad: { title: 'Full Model Test — BB AD (ICT) pattern', minutes: 100, quota: Object.assign({}, IT_QUOTA, { gk: 10, math: 20 }) },
   mixed: { title: 'Full Model Test — Govt IT mixed', minutes: 90, quota: Object.assign(scale(IT_QUOTA, 60), { bangla: 10, english: 10, gk: 10, math: 10 }) },
 };
@@ -95,7 +95,7 @@ export function practiceAsExam<Q extends QuestionLike>(title: string, list: Q[],
   return { id: 'custom', title, questions: shuffle(list.filter(gradable), random), scope };
 }
 
-export const quizSubKey = (q: { topic: string; sub?: string }): string => q.topic + '|' + (q.sub || 'অন্যান্য');
+export const quizSubKey = (q: { topic: string; sub?: string }): string => q.topic + '|' + (q.sub || OTHER_SUB);
 
 export type QuizType = 'all' | 'unseen' | 'wrongskip' | 'fav';
 
@@ -111,10 +111,13 @@ export function quizBase<Q extends QuestionLike>(pool: Q[], src: 'all' | 'previo
   return p;
 }
 
+export const OTHER_SUB = 'অন্যান্য';
+export const subLabel = (sub: string): string => (sub === OTHER_SUB ? 'Other' : sub);
+
 export function quizTree<Q extends QuestionLike>(base: Q[]): [string, [string, number][], number][] {
   const byTopic = new Map<string, Map<string, number>>();
   base.forEach(q => {
-    const s = q.sub || 'অন্যান্য';
+    const s = q.sub || OTHER_SUB;
     if (!byTopic.has(q.topic)) byTopic.set(q.topic, new Map());
     const m = byTopic.get(q.topic) as Map<string, number>;
     m.set(s, (m.get(s) || 0) + 1);
@@ -192,7 +195,9 @@ export function resultTopics(res: Result): [string, { n: number; ok: number }][]
 
 export const SEP = '\u0000';
 export const TITLE_SEP = ' — ';
-export const ALL_QUESTIONS = 'সব প্রশ্ন';
+export const ALL_QUESTIONS = 'All questions';
+const OLD_ALL_QUESTIONS = 'সব প্রশ্ন';
+const OLD_NAMES: Record<string, string> = { bangla: 'বাংলা', gk: 'সাধারণ জ্ঞান', math: 'গণিত ও IQ' };
 export const subKey = (topic: string, sub: string): string => topic + SEP + sub;
 
 export const scopeTitle = (topic: string, sub: string | undefined): string => `${tn(topic)}${TITLE_SEP}${sub || ALL_QUESTIONS}`;
@@ -202,10 +207,14 @@ type ScopedResult = Pick<Result, 'exam_id' | 'exam_title'> & { scope?: Scope };
 export function scopeOf(r: ScopedResult): Scope | null {
   if (r.scope) return r.scope;
   if (r.exam_id !== 'custom') return null;
-  const t = Object.keys(NAMES).find(k => (r.exam_title || '').startsWith(tn(k) + TITLE_SEP));
-  if (!t) return null;
-  const s = r.exam_title.slice(tn(t).length + TITLE_SEP.length);
-  return { topic: t, sub: s === ALL_QUESTIONS ? '' : s };
+  const title = r.exam_title || '';
+  for (const t of Object.keys(NAMES)) {
+    const name = [tn(t), OLD_NAMES[t]].find(x => x && title.startsWith(x + TITLE_SEP));
+    if (!name) continue;
+    const s = title.slice(name.length + TITLE_SEP.length);
+    return { topic: t, sub: s === ALL_QUESTIONS || s === OLD_ALL_QUESTIONS ? '' : s };
+  }
+  return null;
 }
 
 export const scopeResults = <R extends ScopedResult>(results: R[], sc: Scope): R[] =>
@@ -288,19 +297,20 @@ export const topicDone = (topic: string, visible: QuestionLike[], seen: Map<stri
   return subs.length > 0 && subs.every(s => subDone(topic, s, seen, pool));
 };
 
-export const coverNote = (c: Coverage | null): string => (c && c.done && c.left.length ? ` · পরীক্ষায় সঠিক ${c.done}/${c.total}` : '');
+export const coverNote = (c: Coverage | null): string => (c && c.done && c.left.length ? ` · ${c.done}/${c.total} correct in exams` : '');
 
 /* the retake message and button for the wrong and untouched questions of a scope */
 export function leftNote(c: { wrong: number; untouched: number }): string {
-  const parts = [c.untouched ? `${c.untouched} টি প্রশ্ন ধরা হয়নি` : '', c.wrong ? `${c.wrong} টি ভুল হয়েছে` : ''].filter(Boolean);
-  return `গত পরীক্ষায় ${parts.join(', ')} — এগুলো দিয়ে পরীক্ষা দিন আর সবুজ ✓ পান`;
+  const parts = [c.untouched ? `${c.untouched} not answered yet` : '', c.wrong ? `${c.wrong} wrong` : ''].filter(Boolean);
+  return `Last exams: ${parts.join(', ')}. Take an exam on these to earn the green ✓`;
 }
 
 export const leftButton = (c: { wrong: number; untouched: number }): string =>
-  `${c.wrong && c.untouched ? 'ভুল ও বাকি' : c.wrong ? 'ভুল' : 'বাকি'} ${c.wrong + c.untouched} টি দিয়ে পরীক্ষা দিন`;
+  `Retake the ${c.wrong + c.untouched} ${c.wrong && c.untouched ? 'wrong & unanswered' : c.wrong ? 'wrong' : 'unanswered'}`;
 
-export const LEFT_TAG = ' (বাকি প্রশ্ন)';
-export const leftTitle = (title: string): string => title.replace(LEFT_TAG, '') + LEFT_TAG;
+export const LEFT_TAG = ' (remaining questions)';
+const OLD_LEFT_TAG = ' (বাকি প্রশ্ন)';
+export const leftTitle = (title: string): string => title.replace(LEFT_TAG, '').replace(OLD_LEFT_TAG, '') + LEFT_TAG;
 
 export function topicCounts(visible: { topic: string }[]): [string, number][] {
   const m = new Map<string, number>();

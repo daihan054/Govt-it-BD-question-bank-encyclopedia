@@ -31,8 +31,8 @@ function Parts({ job, on }: { job: JobRow; on: Part }) {
   return (
     <Row className="my-2.5" testID="job-parts">
       {job.ids.length > 0 && <Button variant={on === 'mcq' ? 'primary' : 'default'} href={href as never} testID="part-mcq">{`MCQ (${job.ids.length})`}</Button>}
-      <Button variant={on === 'written' ? 'primary' : 'default'} href={`${href}?part=written` as never} testID="part-written">{`Written — পড়ার মোড (${job.w.length})`}</Button>
-      <Button variant={on === 'practice' ? 'primary' : 'default'} href={`${href}?part=practice` as never} testID="part-practice">Written প্র্যাকটিস</Button>
+      <Button variant={on === 'written' ? 'primary' : 'default'} href={`${href}?part=written` as never} testID="part-written">{`Written: read mode (${job.w.length})`}</Button>
+      <Button variant={on === 'practice' ? 'primary' : 'default'} href={`${href}?part=practice` as never} testID="part-practice">Written practice</Button>
     </Row>
   );
 }

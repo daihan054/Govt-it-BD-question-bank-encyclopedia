@@ -7,7 +7,7 @@ import { MSG } from '@/state/messages';
 import type { Account } from '@/state/sync/types';
 import { signIn, signOut } from '@/state/useSync';
 
-/* cloud.js's top-bar button: "Google দিয়ে Sign in", or the signed-in name with a menu */
+/* cloud.js's top-bar button: "Sign in with Google", or the signed-in name with a menu */
 export function AccountMenu({ account }: { account: Account }) {
   const [open, setOpen] = useState(false);
   const box = useRef<unknown>(null);

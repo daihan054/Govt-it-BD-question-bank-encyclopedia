@@ -5,14 +5,14 @@ import { Button } from './Button';
 import { RowProvider } from './Txt';
 
 const LINKS: [Href, string][] = [
-  ['/', 'হোম'],
+  ['/', 'Home'],
   ['/subjects', 'MCQ'],
   ['/written', 'Written'],
-  ['/routine', 'রুটিন'],
-  ['/course', 'কোর্স'],
-  ['/search', 'সার্চ'],
+  ['/routine', 'Routine'],
+  ['/course', 'Course'],
+  ['/search', 'Search'],
   ['/results', 'Exam History'],
-  ['/profile', 'প্রোফাইল'],
+  ['/profile', 'Profile'],
 ];
 
 /* showCourse: signed-in users and the local app (features/course/gate.ts); showAdmin: the site owner's /admin link */
@@ -32,7 +32,7 @@ export function TopBar({ onToggleTheme, onOpenSettings, account, hideProfile, sh
           {showAdmin && <Link href="/admin" testID="navlink" className="font-bn text-[1rem] leading-[1.55] text-blue">Admin</Link>}
           {account}
           <Button onPress={onToggleTheme} accessibilityLabel="Dark mode" testID="theme">◐</Button>
-          {onOpenSettings && <Button onPress={onOpenSettings} accessibilityLabel="সেটিংস" testID="gear">⚙</Button>}
+          {onOpenSettings && <Button onPress={onOpenSettings} accessibilityLabel="Settings" testID="gear">⚙</Button>}
         </RowProvider>
       </View>
     </View>

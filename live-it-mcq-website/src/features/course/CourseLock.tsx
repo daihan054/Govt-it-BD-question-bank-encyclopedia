@@ -11,7 +11,7 @@ import { H1 } from '../content/text';
 import { cancelCourseRequest, requestCourseAccess, type CourseAccess } from './access';
 import { isLocalCourse } from './gate';
 
-const BY_APPROVAL = 'ভিডিও কোর্সটি শুধু অনুমোদিত শিক্ষার্থীদের জন্য। সাইটের মালিক অনুমোদন দিলে এই পাতায় ক্লাসগুলো খুলে যাবে।';
+const BY_APPROVAL = 'The video course is only for approved students. Once the site owner approves you, the classes will open on this page.';
 
 /* What /course shows without access: never a lesson title or a player, only how to ask for access */
 export function CourseLock({ access }: { access: CourseAccess }) {
@@ -27,7 +27,7 @@ export function CourseLock({ access }: { access: CourseAccess }) {
   if (isLocalCourse(access)) {
     body = (
       <View testID="course-lock-local">
-        <Txt>লোকাল ভিডিও তালিকার ফাইলটি পাওয়া যায়নি, তাই ক্লাসের ভিডিও দেখানো যাচ্ছে না।</Txt>
+        <Txt>The local video list file was not found, so the class videos cannot be shown.</Txt>
       </View>
     );
   } else if (access.status === 'loading') {
@@ -36,19 +36,19 @@ export function CourseLock({ access }: { access: CourseAccess }) {
     body = (
       <View className="gap-3" testID="course-lock-signedout">
         <Txt>{BY_APPROVAL}</Txt>
-        <Muted>access চাইতে আগে Google দিয়ে sign in করুন।</Muted>
-        <Row><Button variant="primary" onPress={() => signIn()} testID="course-signin">Google দিয়ে sign in করুন</Button></Row>
+        <Muted>Sign in with Google first to request access.</Muted>
+        <Row><Button variant="primary" onPress={() => signIn()} testID="course-signin">Sign in with Google</Button></Row>
       </View>
     );
   } else if (access.status === 'none') {
     body = (
       <View className="gap-3" testID="course-lock-none">
         <Txt>{BY_APPROVAL}</Txt>
-        <Muted>অনুরোধ পাঠালে আপনার Google account-এর নাম ও email সাইটের মালিক দেখতে পাবেন।</Muted>
+        <Muted>When you send a request, the site owner will see your Google account name and email.</Muted>
         <Row>
           <Button variant="primary" disabled={busy} testID="course-request"
-            onPress={() => run(requestCourseAccess, 'অনুরোধ পাঠানো যায়নি — ইন্টারনেট দেখে আবার চেষ্টা করুন।')}>
-            Request পাঠান
+            onPress={() => run(requestCourseAccess, 'Could not send the request. Check your internet and try again.')}>
+            Send request
           </Button>
         </Row>
       </View>
@@ -56,20 +56,20 @@ export function CourseLock({ access }: { access: CourseAccess }) {
   } else if (access.status === 'requested') {
     body = (
       <View className="gap-3" testID="course-lock-requested">
-        <Txt b>অনুরোধ পাঠানো হয়েছে, অনুমোদনের অপেক্ষায়।</Txt>
-        <Muted>অনুমোদন হলে এই পাতা আবার খুললেই ক্লাসগুলো দেখা যাবে।</Muted>
+        <Txt b>Request sent, waiting for approval.</Txt>
+        <Muted>Once approved, open this page again to see the classes.</Muted>
         <Row>
           <Button disabled={busy} testID="course-cancel"
-            onPress={() => run(cancelCourseRequest, 'অনুরোধ বাতিল করা যায়নি — ইন্টারনেট দেখে আবার চেষ্টা করুন।')}>
-            অনুরোধ বাতিল করুন
+            onPress={() => run(cancelCourseRequest, 'Could not cancel the request. Check your internet and try again.')}>
+            Cancel request
           </Button>
         </Row>
       </View>
     );
   } else {
     body = access.isAdmin
-      ? <Txt testID="course-lock-novideos">ভিডিওর তালিকা এখনো save করা হয়নি — Admin পাতায় তালিকাটা paste করে Save করুন।</Txt>
-      : <Txt testID="course-lock-novideos">ভিডিওর তালিকা আনা যায়নি — ইন্টারনেট দেখে পাতাটা আবার খুলুন।</Txt>;
+      ? <Txt testID="course-lock-novideos">The video list has not been saved yet. Paste it on the Admin page and press Save.</Txt>
+      : <Txt testID="course-lock-novideos">Could not load the video list. Check your internet and open this page again.</Txt>;
   }
 
   return (

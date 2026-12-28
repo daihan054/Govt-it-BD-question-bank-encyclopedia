@@ -44,7 +44,7 @@ export function CoverMeter({ label, cover }: { label: ReactNode; cover: CoverCou
 
 /* app.js scopeHistory(sc): how many of this list's questions were last answered correctly in its exams, an exam of the
    wrong and untouched rest, and its exam history. cover is null while pool.json loads. */
-export function ScopeHistory({ cover, count, onLeft, onDelete, label = 'এখানকার exam history মুছুন' }: {
+export function ScopeHistory({ cover, count, onLeft, onDelete, label = 'Delete exam history here' }: {
   cover: CoverCount | null; count: number; onLeft?: () => void; onDelete: () => void; label?: string;
 }) {
   if (!count && !cover?.done && !cover?.wrong) return null;
@@ -54,7 +54,7 @@ export function ScopeHistory({ cover, count, onLeft, onDelete, label = 'এখ�
     <CoverBox full={full}>
       {cover && (
         <CoverMeter cover={cover}
-          label={cover.left ? `পরীক্ষায় সঠিক উত্তর দিয়েছেন ${cover.done}/${cover.total} টি প্রশ্নে` : `✓ সব ${cover.total} টি প্রশ্নের সঠিক উত্তর দিয়েছেন`} />
+          label={cover.left ? `Answered ${cover.done}/${cover.total} questions correctly in exams` : `✓ Answered all ${cover.total} questions correctly`} />
       )}
       {cover && cover.left > 0 && (
         <Row between>
@@ -64,7 +64,7 @@ export function ScopeHistory({ cover, count, onLeft, onDelete, label = 'এখ�
       )}
       {count > 0 && (
         <Row between>
-          <Txt tone={tone}>এখানে {count} বার পরীক্ষা দিয়েছেন</Txt>
+          <Txt tone={tone}>{`Exams taken here: ${count}`}</Txt>
           <Button variant="danger" testID="delScope" onPress={onDelete} className="bg-card">{label}</Button>
         </Row>
       )}

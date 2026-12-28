@@ -35,13 +35,13 @@ export default function Jobs() {
 
   const header = (
     <>
-      <H1>জব সল্যুশন</H1>
-      <P>{all ? all.length : '…'} টি পরীক্ষা, {sort === 'added' ? 'সবশেষে bank-এ যোগ হওয়াটা আগে' : 'পরীক্ষার তারিখে নতুনটা আগে'}। bank-এ যতগুলো MCQ ও written প্রশ্ন আছে ততগুলোই দেখাবে।</P>
+      <H1>Job Solutions</H1>
+      <P>{all ? all.length : '…'} exams, {sort === 'added' ? 'most recently added to the bank first' : 'newest exam date first'}. Shows every MCQ and written question the bank has for each exam.</P>
       <Row className="mt-1" testID="job-sort">
-        <Button size="sm" variant={sort === 'date' ? 'primary' : 'default'} onPress={() => setSort('date')} testID="sort-date" aria-pressed={sort === 'date'}>পরীক্ষার তারিখ</Button>
-        <Button size="sm" variant={sort === 'added' ? 'primary' : 'default'} onPress={() => setSort('added')} testID="sort-added" aria-pressed={sort === 'added'}>সাম্প্রতিক যোগ</Button>
+        <Button size="sm" variant={sort === 'date' ? 'primary' : 'default'} onPress={() => setSort('date')} testID="sort-date" aria-pressed={sort === 'date'}>Exam date</Button>
+        <Button size="sm" variant={sort === 'added' ? 'primary' : 'default'} onPress={() => setSort('added')} testID="sort-added" aria-pressed={sort === 'added'}>Recently added</Button>
       </Row>
-      <Input testID="find" value={find} onChangeText={setFind} placeholder="যেমন: Bangladesh Bank, BPSC, 2025" className="my-2.5 w-full" />
+      <Input testID="find" value={find} onChangeText={setFind} placeholder="e.g. Bangladesh Bank, BPSC, 2025" className="my-2.5 w-full" />
       {!all && <View className="gap-3 rounded-xl border border-line bg-card p-4"><Skeleton /><Skeleton /><Skeleton /></View>}
     </>
   );
@@ -58,7 +58,7 @@ export default function Jobs() {
             <View className={cn('flex-row items-center gap-3 px-1.5 py-[7px]', 'border-b border-line')}>
               <View className="flex-1">
                 <TextLink href={jobHref(item.name) as never}>{item.name}</TextLink>
-                {sort === 'added' && item.added ? <Muted testID="job-added" className="text-[0.8rem]">{`যোগ হয়েছে ${addedOn(item.added)}`}</Muted> : null}
+                {sort === 'added' && item.added ? <Muted testID="job-added" className="text-[0.8rem]">{`Added ${addedOn(item.added)}`}</Muted> : null}
               </View>
               <Txt testID="job-count" className="min-w-[36px] text-right">{counts(item)}</Txt>
             </View>

@@ -23,7 +23,7 @@ export function usePresence(visible: boolean, openMs: number, closeMs: number) {
   return { mounted, progress };
 }
 
-export function CloseX({ onPress, size = 'text-[1.5rem]', className, label = 'বন্ধ', glyph = '×' }: {
+export function CloseX({ onPress, size = 'text-[1.5rem]', className, label = 'Close', glyph = '×' }: {
   onPress: () => void; size?: string; className?: string; label?: string; glyph?: string;
 }) {
   return (
@@ -50,7 +50,7 @@ export function ModalSheet({ visible, onClose, title, children, variant = 'dialo
     <RNModal transparent visible animationType="none" onRequestClose={onClose}>
       <View style={StyleSheet.absoluteFill} className={sheet ? 'justify-end' : 'items-center justify-center p-[18px]'}>
         <Animated.View style={[StyleSheet.absoluteFill, { backgroundColor: 'rgba(10,14,24,0.55)' }, backdrop]}>
-          <Pressable style={StyleSheet.absoluteFill} onPress={onClose} accessibilityLabel="বন্ধ" testID={`${testID}-bg`} />
+          <Pressable style={StyleSheet.absoluteFill} onPress={onClose} accessibilityLabel="Close" testID={`${testID}-bg`} />
         </Animated.View>
         <Animated.View style={[{ width: image ? undefined : '100%', maxWidth: image ? width * 0.94 : sheet ? undefined : 720, maxHeight }, panel]}>
           <View testID={testID} role="dialog" aria-modal style={{ maxHeight }}
@@ -82,14 +82,14 @@ export function SettingsPanel({ visible, onClose, title, children }: {
   return (
     <RNModal transparent visible animationType="none" onRequestClose={onClose}>
       <Animated.View style={[StyleSheet.absoluteFill, { backgroundColor: 'rgba(10,14,24,0.5)' }, backdrop]}>
-        <Pressable style={StyleSheet.absoluteFill} onPress={onClose} accessibilityLabel="বন্ধ করুন" testID="drawer-backdrop" />
+        <Pressable style={StyleSheet.absoluteFill} onPress={onClose} accessibilityLabel="Close" testID="drawer-backdrop" />
       </Animated.View>
       <Animated.View style={[{ position: 'absolute', top: 0, right: 0, bottom: 0, width, boxShadow: '-6px 0 24px rgba(0,0,0,0.18)' }, panel]}>
         <View className="flex-1 border-l border-line bg-card" testID="drawer" role="dialog" aria-modal>
           <ScrollView contentContainerClassName="p-4">
             <View className="mb-2.5 flex-row items-center justify-between">
               <Heading level={2}>{title}</Heading>
-              <CloseX onPress={onClose} size="text-[1.3rem]" glyph="✕" label="বন্ধ করুন" className="rounded-lg px-2 py-1" />
+              <CloseX onPress={onClose} size="text-[1.3rem]" glyph="✕" label="Close" className="rounded-lg px-2 py-1" />
             </View>
             {children}
           </ScrollView>

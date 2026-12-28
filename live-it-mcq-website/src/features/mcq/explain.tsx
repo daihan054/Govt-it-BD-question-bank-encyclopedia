@@ -38,8 +38,8 @@ export function ExplainProvider({ children }: { children: ReactNode }) {
   return (
     <ExplainContext.Provider value={value}>
       {children}
-      <Modal visible={visible} onClose={() => setVisible(false)} title="ব্যাখ্যা" testID="expl-modal">
-        {shown?.text ? <Markdown text={shown.text} imageSizes={sizesFor(sizes, shown.text)} /> : <Muted>ব্যাখ্যা নেই।</Muted>}
+      <Modal visible={visible} onClose={() => setVisible(false)} title="Explanation" testID="expl-modal">
+        {shown?.text ? <Markdown text={shown.text} imageSizes={sizesFor(sizes, shown.text)} /> : <Muted>No explanation.</Muted>}
       </Modal>
     </ExplainContext.Provider>
   );

@@ -7,7 +7,7 @@ import type { TextById, WrittenQuestion } from '@/data/types';
 import { writtenProgress, type WHistory } from '@/lib/written';
 import { useProgress } from '@/state/store';
 
-export const NO_ANSWER = '(উত্তরটি পাওয়া যায়নি)';
+export const NO_ANSWER = '(Answer not found)';
 export const ALL_SUBS = '*';
 
 const STATIC = { staleTime: Infinity, gcTime: Infinity } as const;

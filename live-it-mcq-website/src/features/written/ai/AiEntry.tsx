@@ -26,7 +26,7 @@ export function AiEntry({ label, testID, ...rest }: EntryProps) {
       <Row className="mt-2.5">
         <Button variant="expl" onPress={() => setOpen('photo')} testID={testID}>{label}</Button>
         {rest.draft?.trim() ? (
-          <Button variant="expl" onPress={() => setOpen('text')} testID={`${testID}-typed`}>✍️ লেখা উত্তর AI দিয়ে দেখান</Button>
+          <Button variant="expl" onPress={() => setOpen('text')} testID={`${testID}-typed`}>✍️ Check a typed answer with AI</Button>
         ) : null}
       </Row>
     );

@@ -147,7 +147,7 @@ async function practice(browser) {
   await click(p, 'ai0');
   const panel = 'ai0-panel';
   await upload(p, panel);
-  R.check('practice: the panel shows the remaining daily count', (await text(p, 'ai-left')) === 'আজ বাকি 7/10', await text(p, 'ai-left'));
+  R.check('practice: the panel shows the remaining daily count', (await text(p, 'ai-left')) === 'Left today 7/10', await text(p, 'ai-left'));
   R.check('practice: the run button waits for consent', await p.$eval('[data-testid="ai-run"]', e => e.getAttribute('aria-disabled') === 'true'));
   await runAi(p, panel);
 
@@ -174,12 +174,12 @@ async function practice(browser) {
     JSON.stringify(red));
   R.check('practice: red-ink comments render as text', red.notes === NOTES, JSON.stringify(red));
   await click(p, 'ai-ink-toggle');
-  R.check('practice: "লাল কালি লুকান" hides the overlay', !(await p.$(`[data-testid="${panel}"] [data-testid="ink-svg"]`)));
+  R.check('practice: "Hide red ink" hides the overlay', !(await p.$(`[data-testid="${panel}"] [data-testid="ink-svg"]`)));
   await click(p, 'ai-ink-toggle');
 
   R.check('practice: the model answer is revealed', !!(await p.$('[data-testid="model0"]')));
   const sug = await p.$eval('[data-testid="g0-part"]', e => e.innerText).catch(() => '');
-  R.check('practice: the AI\'s grade is marked "AI-র প্রস্তাব"', sug.includes('AI-র প্রস্তাব'), sug);
+  R.check('practice: the AI\'s grade is marked "AI suggests"', sug.includes('AI suggests'), sug);
   const reviews = JSON.parse((await readKey(p, AI_KEY)) || '{}');
   R.check('practice: the full review is saved on the device', Object.values(reviews).some(list => list.length === 1 && list[0].marks === 7),
     short(JSON.stringify(reviews), 120));
@@ -189,7 +189,7 @@ async function practice(browser) {
   await wait(400);
   const written = JSON.parse(await readKey(p, LS_KEY)).written;
   const last = written[written.length - 1];
-  R.check('practice: "এই নম্বর নিন" writes a written event with ai', written.length === before + 1 && last.grade === 'part' && last.ai && last.ai.got === 7 && last.ai.of === 10,
+  R.check('practice: "Use these marks" writes a written event with ai', written.length === before + 1 && last.grade === 'part' && last.ai && last.ai.got === 7 && last.ai.of === 10,
     short(JSON.stringify(last), 300));
   R.check('practice: no request went to Google', !p.google.length, p.google.join(' '));
   R.check('practice: no page errors', !p.errors.length, short(p.errors.join(' | '), 300));
@@ -222,7 +222,7 @@ async function busy(browser) {
   await p.waitForSelector('[data-testid="ai-retry"]', { visible: true, timeout: 10000 }).catch(() => {});
   const note = await text(p, 'ai-retry');
   await p.screenshot({ path: process.env.AI_SHOTS ? process.env.AI_SHOTS + '/retry.png' : '/dev/null' }).catch(() => {});
-  R.check('busy: the panel says it will retry by itself, with a countdown', /ভিড়/.test(note) && /সেকেন্ড পরে নিজে থেকে/.test(note) && /২\/৩/.test(note), note);
+  R.check('busy: the panel says it will retry by itself, with a countdown', /busy/.test(note) && /retrying by itself in \d+ s/.test(note) && /2\/3/.test(note), note);
   await p.waitForSelector('[data-testid="ai0-panel"] [data-testid="ai-marks"]', { timeout: 15000 }).catch(() => {});
   R.check('busy: the retry gives the result', (await text(p, 'ai-marks')) === '7 / 10', await text(p, 'ai0-panel'));
   const used = await p.evaluate(() => window.__LIVEMCQ_AI_FAKE__.used);
@@ -236,8 +236,8 @@ async function busy(browser) {
   const cool = await text(p, 'ai-cool');
   const disabled = await p.$eval('[data-testid="ai-run"]', e => e.getAttribute('aria-disabled') === 'true' || e.disabled === true).catch(() => null);
   await p.screenshot({ path: process.env.AI_SHOTS ? process.env.AI_SHOTS + '/gaveup.png' : '/dev/null' }).catch(() => {});
-  R.check('busy: after giving up, the message says busy and that nothing was spent', /ভিড়/.test(err) && /কিছু কাটেনি/.test(err) && !/কোটা/.test(err), err);
-  R.check('busy: the run button waits with a countdown', disabled === true && /সেকেন্ড পরে আবার চাপা যাবে/.test(cool), `${disabled} ${cool}`);
+  R.check('busy: after giving up, the message says busy and that nothing was spent', /busy/.test(err) && /nothing was counted/.test(err) && !/quota/i.test(err), err);
+  R.check('busy: the run button waits with a countdown', disabled === true && /try again in \d+ s/.test(cool), `${disabled} ${cool}`);
   const after = await p.evaluate(() => window.__LIVEMCQ_AI_FAKE__.used);
   R.check('busy: a failed run counts nothing', after === 1, String(after));
   R.check('busy: no request went to Google', !p.google.length, p.google.join(' '));
@@ -259,9 +259,9 @@ async function exam(browser) {
   await click(p, 'ai-use');
   await wait(300);
   const typedMark = await p.$eval('[data-testid="wn-0"]', e => e.value);
-  R.check('exam: "এই নম্বর বসান" fills the mark input', typedMark === '7', typedMark);
+  R.check('exam: "Use these marks" fills the mark input', typedMark === '7', typedMark);
   const tot = await text(p, 'wtot');
-  R.check('exam: the total counts the AI mark', tot.startsWith('মোট 7 / 20'), tot);
+  R.check('exam: the total counts the AI mark', tot.startsWith('Total 7 / 20'), tot);
   await click(p, 'wdone');
   await p.waitForFunction(() => location.pathname.includes('/wresult/'), { timeout: 15000 }).catch(() => {});
   await settle(p);
@@ -284,7 +284,7 @@ async function disabled(browser) {
   await click(p, 'wans0-summary');
   await click(p, 'ai0');
   await p.waitForSelector('[data-testid="ai-off"]', { timeout: 15000 }).catch(() => {});
-  R.check('disabled: the panel says AI is off', (await text(p, 'ai-off')) === 'AI চেক এখন বন্ধ আছে', await text(p, 'ai-off'));
+  R.check('disabled: the panel says AI is off', (await text(p, 'ai-off')) === 'AI check is turned off right now', await text(p, 'ai-off'));
   R.check('disabled: no upload or run button', !(await p.$('[data-testid="ai-run"]')) && !(await p.$('[data-testid="ai-file"]')));
   await p.close();
 }

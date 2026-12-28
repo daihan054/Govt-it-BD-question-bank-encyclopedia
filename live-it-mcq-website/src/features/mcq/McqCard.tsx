@@ -33,7 +33,7 @@ export function McqAnswer({ q, stat }: { q: CardQuestion; stat: Stat }) {
   const has = q.answer !== null && q.answer !== undefined;
   const tags = (q.exams || []).map((e, i) => <Pill key={'e' + i}>{e}</Pill>);
   const chip = stat.seen
-    ? <Pill key="chip" tone={stat.last === 'correct' ? 'ok' : 'warn'}>{`আপনি: ${stat.seen}× দেখেছেন · সঠিক ${stat.correct}× · শেষ: ${stat.last === 'correct' ? '✓' : '✗'}`}</Pill>
+    ? <Pill key="chip" tone={stat.last === 'correct' ? 'ok' : 'warn'}>{`You: seen ${stat.seen}× · correct ${stat.correct}× · last: ${stat.last === 'correct' ? '✓' : '✗'}`}</Pill>
     : null;
   const pills = chip || tags.length ? <>{chip}{tags}</> : undefined;
   return (

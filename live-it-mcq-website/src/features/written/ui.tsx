@@ -22,7 +22,9 @@ export function Expl({ children, top = 'mt-2.5', className, testID = 'wexpl' }: 
   return <View className={cn(top, 'rounded-r-lg border-l-[3px] border-blue bg-soft px-3 py-2.5', className)} testID={testID}>{children}</View>;
 }
 
-export const AskedPill = ({ asked }: { asked: number }) => (asked > 1 ? <Pill tone="ok">{asked} টি পরীক্ষায় এসেছে</Pill> : null);
+export const AskedPill = ({ asked }: { asked: number }) => (asked > 1 ? <Pill tone="ok">Asked in {asked} exams</Pill> : null);
+
+export const qCount = (n: number) => `${n} question${n === 1 ? '' : 's'}`;
 
 export const alertBox = (text: string) => {
   if (Platform.OS === 'web') window.alert(text);

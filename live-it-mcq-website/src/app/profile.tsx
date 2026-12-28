@@ -21,33 +21,33 @@ export default function Profile() {
   return (
     <Page>
       <View>
-        <Heading>প্রোফাইল</Heading>
+        <Heading>Profile</Heading>
         {local ? <LocalNameCard name={name} /> : <AccountCard acc={acc} name={name} />}
         <Card testID="profile-stats">
-          <Heading level={2}>পরিসংখ্যান</Heading>
+          <Heading level={2}>Stats</Heading>
           {st ? (
             <StatTiles items={[
-              { value: st.exams, label: 'মোট পরীক্ষা' },
-              { value: st.examsMcq, label: 'MCQ পরীক্ষা' },
-              { value: st.examsWritten, label: 'Written পরীক্ষা' },
-              { value: st.answered, label: 'প্রশ্ন অনুশীলন' },
-              { value: `${st.accPct}%`, label: 'সঠিকের হার' },
-              { value: `${st.cover}%`, label: 'bank কভার' },
-              { value: st.streak, label: 'দিন streak 🔥' },
-              { value: st.activeDays, label: 'দিন active' },
-              { value: st.bookmarks, label: 'পছন্দের প্রশ্ন' },
-              { value: st.mastered, label: 'topic mastered' },
-              { value: `${st.bestPct}%`, label: 'সেরা স্কোর' },
-              { value: st.wgraded, label: 'written গ্রেড করা' },
+              { value: st.exams, label: 'total exams' },
+              { value: st.examsMcq, label: 'MCQ exams' },
+              { value: st.examsWritten, label: 'written exams' },
+              { value: st.answered, label: 'questions practised' },
+              { value: `${st.accPct}%`, label: 'accuracy' },
+              { value: `${st.cover}%`, label: 'bank covered' },
+              { value: st.streak, label: 'day streak 🔥' },
+              { value: st.activeDays, label: 'active days' },
+              { value: st.bookmarks, label: 'favourites' },
+              { value: st.mastered, label: 'topics mastered' },
+              { value: `${st.bestPct}%`, label: 'best score' },
+              { value: st.wgraded, label: 'written graded' },
             ]} />
           ) : <SkeletonTiles count={12} min={110} />}
-          {st?.since ? <Muted>যোগ দিয়েছেন: {st.since}</Muted> : null}
+          {st?.since ? <Muted>Joined: {st.since}</Muted> : null}
         </Card>
         <Grid>
-          <Tile href="/results" title="Exam History" note="সব রেজাল্ট বিস্তারিত" />
-          <Tile href="/compass" title="প্রস্তুতি (Compass)" note="topic heat map ও readiness" />
-          <Tile href="/awards" title="অর্জন (Awards)" note="streak ও badge" />
-          <Tile href="/favorites" title="পছন্দের প্রশ্ন" note={bookmarks + ' টি'} />
+          <Tile href="/results" title="Exam History" note="All results in detail" />
+          <Tile href="/compass" title="Compass" note="Topic heat map and readiness" />
+          <Tile href="/awards" title="Awards" note="Streak and badges" />
+          <Tile href="/favorites" title="Favourite questions" note={bookmarks + (bookmarks === 1 ? ' question' : ' questions')} />
         </Grid>
       </View>
     </Page>

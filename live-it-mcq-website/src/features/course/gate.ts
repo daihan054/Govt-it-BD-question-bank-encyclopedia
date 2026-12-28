@@ -6,7 +6,7 @@ export const courseVideos = (a: CourseAccess): CourseVideos | null => (a.status 
 
 export const useCourseVideos = (): CourseVideos | null => courseVideos(useCourseAccess());
 
-/* The কোর্স tab is there for every signed-in user (to ask for access) and for the local app; videos still need access */
+/* The Course tab is there for every signed-in user (to ask for access) and for the local app; videos still need access */
 export const courseTab = (a: CourseAccess): boolean => a.status === 'none' || a.status === 'requested' || a.status === 'granted';
 
 export const useCourseTab = (): { show: boolean; admin: boolean } => {

@@ -28,7 +28,7 @@ function RunningCard({ text, href }: { text: string; href: string }) {
   return (
     <Card className="flex-row flex-wrap items-center justify-between gap-2.5">
       <Txt b>{text}</Txt>
-      <Button variant="primary" href={href as never}>ফিরে যান</Button>
+      <Button variant="primary" href={href as never}>Go back</Button>
     </Card>
   );
 }
@@ -75,71 +75,71 @@ export default function Home() {
 
   return (
     <Page>
-      {wexam && <RunningCard text="একটি written পরীক্ষা চলছে" href="/wrunning" />}
-      {exam && <RunningCard text="একটি পরীক্ষা চলছে" href="/exam" />}
+      {wexam && <RunningCard text="A written exam is in progress" href="/wrunning" />}
+      {exam && <RunningCard text="An exam is in progress" href="/exam" />}
       <Card>
         <View className="flex-row flex-wrap items-center justify-between gap-2.5">
           <View className="shrink">
-            <Heading>আজকের কাজ</Heading>
+            <Heading>Today's tasks</Heading>
             <Muted testID="today-line">
-              পরীক্ষা দিয়েছেন {counts.examsToday} টি · practice {counts.practised} টি · MCQ revision {due} টি · written revision {wdue} টি
-              {left !== null && left >= 0 ? <> · পরীক্ষার বাকি <B>{left}</B> দিন</> : null}
+              Exams taken {counts.examsToday} · Practised {counts.practised} · MCQ revision {due} · Written revision {wdue}
+              {left !== null && left >= 0 ? <> · <B>{left}</B> day{left === 1 ? '' : 's'} to the exam</> : null}
             </Muted>
           </View>
           {now
-            ? <Button variant="primary" href="/routine">{`আজ (দিন ${now.day}): ${now.units.length ? now.units.map(u => (withVideo && u.v ? 'Class ' + u.v + ' · ' : '') + u.it).join(' + ') : 'Revision + Full Model Test'}`}</Button>
-            : <Button href="/routine">রুটিন বানান</Button>}
+            ? <Button variant="primary" href="/routine">{`Today (day ${now.day}): ${now.units.length ? now.units.map(u => (withVideo && u.v ? 'Class ' + u.v + ' · ' : '') + u.it).join(' + ') : 'Revision + Full Model Test'}`}</Button>
+            : <Button href="/routine">Make a routine</Button>}
         </View>
       </Card>
 
       <Band>Exam Section</Band>
       <Grid>
-        <Tile href="/preset/daily" title={'আজকের IT Model Test' + (done.has('daily-' + today) ? ' ✓' : '')} note="৫০ প্রশ্ন · ৪০ মিনিট" />
-        <Tile href="/preset/general" title={'আজকের General Test' + (done.has('general-' + today) ? ' ✓' : '')} note="GK, বাংলা, English, গণিত · ৩০ প্রশ্ন" />
-        <Tile href="/preset/bbad" title="Full Model Test (BB AD)" note="১০০ প্রশ্ন · ১০০ মিনিট" />
-        <Tile href="/preset/mixed" title="Full Model Test (Govt IT)" note="১০০ প্রশ্ন · ৯০ মিনিট" />
+        <Tile href="/preset/daily" title={'Today\'s IT Model Test' + (done.has('daily-' + today) ? ' ✓' : '')} note="50 questions · 40 min" />
+        <Tile href="/preset/general" title={'Today\'s General Test' + (done.has('general-' + today) ? ' ✓' : '')} note="GK, Bangla, English, Math · 30 questions" />
+        <Tile href="/preset/bbad" title="Full Model Test (BB AD)" note="100 questions · 100 min" />
+        <Tile href="/preset/mixed" title="Full Model Test (Govt IT)" note="100 questions · 90 min" />
         {saved.map(e => (
           <Tile key={e.id} href={`/saved/${encodeURIComponent(e.id)}`} title={e.title + (done.has(e.id) ? ' ✓' : '')}
-            note={`যাচাই করে সেভ করা · ${e.ids.length} প্রশ্ন · ${Math.round(examMinutes(e.ids.length, s))} মিনিট`} />
+            note={`Checked and saved · ${e.ids.length} questions · ${Math.round(examMinutes(e.ids.length, s))} min`} />
         ))}
-        <Tile href="/quiz" title="Quiz Master" note="সাবজেক্ট ও সাবটপিক ধরে নিজের কুইজ" />
-        <Tile href="/custom" title="Custom Exam" note="শুধু topic বেছে দ্রুত" />
+        <Tile href="/quiz" title="Quiz Master" note="Build your own quiz by subject and subtopic" />
+        <Tile href="/custom" title="Custom Exam" note="Quick: just pick topics" />
       </Grid>
 
       <Band>Study Section</Band>
       <Grid>
-        <Tile href="/subjects" title="সাবজেক্ট কেয়ার" note="topic ও subtopic ধরে practice" />
-        <Tile href="/jobs" title="জব সল্যুশন" note="আগের নির্দিষ্ট পরীক্ষার প্রশ্ন" />
-        <Tile href="/wrong" title="ভুল ও বাদ দেওয়া" note={`আজ revision: ${due} টি`} />
-        <Tile href="/favorites" title="পছন্দের প্রশ্ন" note={`${bookmarks.length} টি`} />
-        <Tile href="/routine" title="রুটিন" note="পরীক্ষার তারিখ ধরে পড়ার পরিকল্পনা" />
-        {withVideo && <Tile href="/course" title="Video course" note={`${courseDone(course, LESSONS)}/${classes.length} class সম্পন্ন · যেখানে থেমেছিলেন সেখান থেকে`} />}
-        <Tile href="/search" title="স্মার্ট সার্চ" note={`${visibleMcqCount(index, src)} টি প্রশ্নে খুঁজুন`} />
-        <Tile href="/results" title="Exam History (রেজাল্ট ও অগ্রগতি)" note={`${results.length} টি পরীক্ষা`} />
+        <Tile href="/subjects" title="Subject Care" note="Practice by topic and subtopic" />
+        <Tile href="/jobs" title="Job Solutions" note="Questions from specific past exams" />
+        <Tile href="/wrong" title="Wrong and skipped" note={`Revision today: ${due}`} />
+        <Tile href="/favorites" title="Favourite questions" note={`${bookmarks.length} question${bookmarks.length === 1 ? '' : 's'}`} />
+        <Tile href="/routine" title="Routine" note="A study plan built around your exam date" />
+        {withVideo && <Tile href="/course" title="Video course" note={`${courseDone(course, LESSONS)}/${classes.length} classes done · pick up where you left off`} />}
+        <Tile href="/search" title="Smart Search" note={`Search ${visibleMcqCount(index, src)} questions`} />
+        <Tile href="/results" title="Exam History (results and progress)" note={`${results.length} exam${results.length === 1 ? '' : 's'}`} />
       </Grid>
 
-      <Band>অগ্রগতি ও তথ্য</Band>
+      <Band>Progress & Info</Band>
       <Grid>
-        <Tile href="/compass" title="প্রস্তুতি (Compass)" note="topic heat map ও readiness" />
-        <Tile href="/awards" title="অর্জন (Awards)" note={`streak ${streak} দিন · badges`} />
-        <Tile href="/info" title="তথ্য প্যানেল" note="কারেন্ট অ্যাফেয়ার্স ও দ্রুত তথ্য" />
+        <Tile href="/compass" title="Compass" note="Topic heat map and readiness" />
+        <Tile href="/awards" title="Awards" note={`${streak}-day streak · badges`} />
+        <Tile href="/info" title="Info Panel" note="Current affairs and quick facts" />
       </Grid>
 
       <Band>Written Section</Band>
       <Grid>
-        <Tile href="/wexam/daily" title="দৈনিক Written পরীক্ষা" note="৫টি IT প্রশ্ন · ৪৫ মিনিট · খাতায় লিখে নিজে নম্বর" />
+        <Tile href="/wexam/daily" title="Daily Written Exam" note="5 IT questions · 45 min · write on paper, mark it yourself" />
         {now && now.topic
-          ? <Tile href={`/w/${now.topic}/*` as never} title="আজকের written practice" note={tn(now.topic)} />
-          : <Tile href="/wsubjects" title="Written practice" note="topic ধরে" />}
-        <Tile href="/wdue" title="Written revision" note={wdue + ' টি আজ'} />
-        <Tile href="/written" title="সব Written" note={index.written.count + ' টি প্রশ্ন ও মডেল উত্তর'} />
+          ? <Tile href={`/w/${now.topic}/*` as never} title="Today's written practice" note={tn(now.topic)} />
+          : <Tile href="/wsubjects" title="Written practice" note="By topic" />}
+        <Tile href="/wdue" title="Written revision" note={wdue + ' due today'} />
+        <Tile href="/written" title="All Written" note={index.written.count + ' questions with model answers'} />
       </Grid>
 
-      <Band>নোট, সাজেশন ও ভাইভা</Band>
+      <Band>Notes, Suggestions & Viva</Band>
       <Grid>
-        <Tile href="/handnotes" title="হ্যান্ড নোট" note={`${notes} টি টপিক — বিস্তারিত পড়ে বোঝার জন্য`} />
-        <Tile href="/suggestions" title="সাজেশন" note={`${index.suggestions.length} টি চাকরির MCQ ও Written সাজেশন প্যাক`} />
-        <Tile href="/viva" title="ভাইভা অভিজ্ঞতা" note={`${index.viva.items.length} টি প্রশ্নোত্তর`} />
+        <Tile href="/handnotes" title="Hand Notes" note={`${notes} topics, explained in detail`} />
+        <Tile href="/suggestions" title="Suggestions" note={`${index.suggestions.length} job-wise MCQ and written suggestion packs`} />
+        <Tile href="/viva" title="Viva Experience" note={`${index.viva.items.length} questions and answers`} />
       </Grid>
     </Page>
   );
