@@ -96,6 +96,7 @@ export type AiErrorCode =
   | 'local'
   | 'signed_out'
   | 'limit'
+  | 'busy'
   | 'quota'
   | 'daily_quota'
   | 'appcheck'
@@ -113,6 +114,14 @@ export class AiError extends Error {
   }
 }
 
+/** An automatic retry the client is about to make: the attempt it will be, of max, after waitMs */
+export interface AiRetry {
+  code: 'busy' | 'quota';
+  attempt: number;
+  max: number;
+  waitMs: number;
+}
+
 /**
  * Test-only fake, read from window.__LIVEMCQ_AI_FAKE__ and honoured only when location.hostname is
  * localhost, 127.0.0.1 or livemcq.test. It replaces sign-in state, config, usage and the model call.
@@ -124,6 +133,10 @@ export interface AiFake {
   /** the raw model reply: an object is JSON.stringify'd, a string is passed as is */
   reply?: unknown;
   error?: AiErrorCode;
+  /** fail with error only this many times, then reply; without it every call fails */
+  failTimes?: number;
+  /** the wait before an automatic retry, in place of the real one */
+  retryMs?: number;
   delayMs?: number;
   /** every request the fake received is pushed here, for the test to inspect */
   calls?: AiRequest[];

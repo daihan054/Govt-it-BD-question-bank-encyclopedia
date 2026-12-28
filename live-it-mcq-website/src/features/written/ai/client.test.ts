@@ -2,7 +2,8 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { AiError, type AiFake, type AiRequest, type AiReview } from '../../../lib/aiTypes';
-import { activeFake, aiErrorCode, createAiClient, defaultConfig, mergeConfig, type AiBackend, type AiDeps } from './client';
+import { activeFake, aiErrorCode, createAiClient, defaultConfig, mergeConfig, retryWait, type AiBackend, type AiDeps } from './client';
+import type { AiRetry } from '../../../lib/aiTypes';
 
 const REQ: AiRequest = { subject: 'Networks', question: 'What is TCP?', modelAnswer: 'A protocol.', fullMarks: 10, minutes: 12, pages: [{ mimeType: 'image/jpeg', data: 'AAAA' }] };
 const REVIEW = { v: 1, marks: 7 } as unknown as AiReview;
@@ -39,6 +40,7 @@ function deps(over: Partial<AiDeps> = {}, b: AiBackend = backend()): AiDeps & { 
     parse: () => REVIEW,
     day: () => '20814',
     log: what => logs.push(what),
+    wait: async () => {},
     ...over,
   };
 }
@@ -75,8 +77,11 @@ test('error mapping', () => {
   const fetchErr = (status: number, msg: string) => Object.assign(new Error(msg), { code: 'fetch-error', customErrorData: { status } });
   assert.equal(aiErrorCode(fetchErr(429, 'Resource has been exhausted')), 'quota');
   assert.equal(aiErrorCode(new Error('[429 ] RESOURCE_EXHAUSTED')), 'quota');
-  assert.equal(aiErrorCode(fetchErr(503, 'Gemini Developer API is overloaded. Please try again later.')), 'quota');
-  assert.equal(aiErrorCode(new Error('[503 ] UNAVAILABLE: The model is overloaded.')), 'quota');
+  assert.equal(aiErrorCode(fetchErr(503, 'Gemini Developer API is overloaded. Please try again later.')), 'busy');
+  assert.equal(aiErrorCode(new Error('[503 ] UNAVAILABLE: The model is overloaded.')), 'busy');
+  assert.equal(aiErrorCode(new Error('[14,"The service is currently unavailable."]')), 'busy');
+  assert.equal(aiErrorCode(fetchErr(500, 'An internal error has occurred.')), 'busy');
+  assert.equal(aiErrorCode(new Error('[504 ] DEADLINE_EXCEEDED')), 'busy');
   assert.equal(aiErrorCode(fetchErr(429, 'You exceeded your current quota. Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, description: Generate content requests per day limit exceeded on Free Tier.')), 'daily_quota');
   assert.equal(aiErrorCode(new Error('[429 ] RESOURCE_EXHAUSTED: GenerateRequestsPerDayPerProjectPerModel-FreeTier')), 'daily_quota');
   assert.equal(aiErrorCode(fetchErr(429, 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier')), 'quota');
@@ -227,4 +232,58 @@ test('the fake delay can be cancelled', async () => {
   setTimeout(() => ac.abort(), 10);
   assert.equal(await p, 'cancelled');
   assert.equal(fake.used, undefined);
+});
+
+test('retry waits: a busy model 3 tries, a per-minute limit once when Google asks for a short wait', () => {
+  assert.equal(retryWait('busy', 1, ''), 3000);
+  assert.equal(retryWait('busy', 2, ''), 8000);
+  assert.equal(retryWait('busy', 3, ''), null);
+  assert.equal(retryWait('quota', 1, 'Please retry in 12.34s.'), 13500);
+  assert.equal(retryWait('quota', 1, '"retryDelay": "7s"'), 7500);
+  assert.equal(retryWait('quota', 1, 'RESOURCE_EXHAUSTED'), 20500);
+  assert.equal(retryWait('quota', 1, 'Please retry in 55s.'), null);
+  assert.equal(retryWait('quota', 2, 'Please retry in 5s.'), null);
+  for (const c of ['daily_quota', 'appcheck', 'network', 'bad_reply', 'signed_out', 'limit'] as const) assert.equal(retryWait(c, 1, 'retry in 1s'), null);
+});
+
+test('a busy model is retried and the grading counted once; giving up counts nothing', async () => {
+  const busy = () => Object.assign(new Error('[503 ] UNAVAILABLE: overloaded'), { code: 'fetch-error', customErrorData: { status: 503 } });
+  let fails = 2;
+  const b = backend();
+  const ok = b.generate;
+  b.generate = async (t, i, s) => (fails-- > 0 ? Promise.reject(busy()) : ok(t, i, s));
+  const waits: number[] = [];
+  const seen: AiRetry[] = [];
+  const c = createAiClient(deps({ wait: async ms => { waits.push(ms); } }, b));
+  assert.equal(await c.runAiGrade(REQ, undefined, r => seen.push(r)), REVIEW);
+  assert.deepEqual(waits, [3000, 8000]);
+  assert.deepEqual(seen.map(r => [r.code, r.attempt, r.max]), [['busy', 2, 3], ['busy', 3, 3]]);
+  assert.equal(b.calls.filter(x => x.startsWith('increment')).length, 1);
+
+  const never = backend({ generate: async () => Promise.reject(busy()) });
+  assert.equal(await code(createAiClient(deps({}, never)).runAiGrade(REQ)), 'busy');
+  assert.deepEqual(never.calls, []);
+
+  const daily = backend({ generate: async () => Promise.reject(Object.assign(new Error('per day limit exceeded'), { code: 'fetch-error', customErrorData: { status: 429 } })) });
+  const dw: number[] = [];
+  assert.equal(await code(createAiClient(deps({ wait: async ms => { dw.push(ms); } }, daily)).runAiGrade(REQ)), 'daily_quota');
+  assert.deepEqual(dw, []);
+});
+
+test('cancelling during a retry wait stops at once', async () => {
+  const b = backend({ generate: async () => Promise.reject(Object.assign(new Error('overloaded'), { customErrorData: { status: 503 } })) });
+  const c = createAiClient(deps({ wait: undefined }, b));
+  const ac = new AbortController();
+  const p = code(c.runAiGrade(REQ, ac.signal, () => setTimeout(() => ac.abort(), 5)));
+  assert.equal(await p, 'cancelled');
+});
+
+test('the fake can fail a few times and then reply', async () => {
+  const fake: AiFake = { signedIn: true, reply: { marks: 7 }, error: 'busy', failTimes: 1, retryMs: 0, calls: [] };
+  const seen: AiRetry[] = [];
+  const c = createAiClient(deps({ host: () => 'localhost', rawFake: () => fake, wait: undefined }));
+  assert.equal(await c.runAiGrade(REQ, undefined, r => seen.push(r)), REVIEW);
+  assert.deepEqual(seen.map(r => [r.code, r.attempt, r.waitMs]), [['busy', 2, 0]]);
+  assert.equal(fake.calls?.length, 2);
+  assert.equal(fake.used, 1);
 });

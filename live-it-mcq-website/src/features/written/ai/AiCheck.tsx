@@ -7,7 +7,7 @@ import { SkeletonText } from '@/components/Skeleton';
 import { Muted, Txt } from '@/components/Txt';
 import { tn } from '@/lib/bn';
 import { MAX_PAGES, minutesFor, toSummary } from '@/lib/aiGrade';
-import { AiError, type AiConfig, type AiRequest, type AiReview, type AiUsage } from '@/lib/aiTypes';
+import { AiError, type AiConfig, type AiRequest, type AiRetry, type AiReview, type AiUsage } from '@/lib/aiTypes';
 import { saveReview } from '@/state/aiReviews';
 import { progressStore, useProgress } from '@/state/store';
 import type { AiSummary } from '@/state/types';
@@ -39,6 +39,17 @@ const CONSENT = 'ছবি Google Gemini-তে পাঠানো হবে; �
 const WARN = { small: 'ছবি ছোট — লেখা পড়তে সমস্যা হতে পারে', dark: 'ছবি অন্ধকার — আলোতে আবার তুলুন' };
 const OFF = 'AI চেক এখন বন্ধ আছে';
 const SIGN_IN = 'AI দিয়ে খাতা দেখাতে Google দিয়ে Sign in করুন';
+const NOTHING_SPENT = 'আপনার উত্তর রাখা আছে, আজকের হিসাব থেকে কিছু কাটেনি।';
+/** After the automatic retries gave up: seconds before the run button works again */
+const COOL_S = { busy: 20, quota: 60 } as const;
+
+const bnNum = (n: number): string => String(n).replace(/\d/g, d => '০১২৩৪৫৬৭৮৯'[Number(d)]);
+
+export function retryText(r: AiRetry, secs: number): string {
+  const when = secs > 0 ? `${bnNum(secs)} সেকেন্ড পরে নিজে থেকে আবার চেষ্টা করছি` : 'আবার চেষ্টা করছি';
+  const why = r.code === 'busy' ? 'Google-এর AI-এ এখন ভিড়' : 'এই মিনিটে অনেকে একসাথে AI চালাচ্ছেন';
+  return `${why} — ${when} (${bnNum(r.attempt)}/${bnNum(r.max)})…`;
+}
 
 /* markdown images and HTML tags in a bank question are noise for the examiner */
 const plain = (md: string) => md.replace(/!\[[^\]]*\]\([^)]*\)/g, '').replace(/<[^>]+>/g, '').replace(/\n{3,}/g, '\n\n').trim();
@@ -52,7 +63,8 @@ export function errorText(e: unknown, config: AiConfig | null, usage: AiUsage | 
     case 'local': return 'Local mode-এ AI চেক নেই।';
     case 'signed_out': return SIGN_IN;
     case 'limit': return `আজকের AI সীমা শেষ (${limit}/${limit})। কাল আবার চেষ্টা করুন।`;
-    case 'quota': return 'AI এখন ব্যস্ত বা আজকের ফ্রি কোটা শেষ — কিছুক্ষণ পরে আবার চেষ্টা করুন।';
+    case 'busy': return `Google-এর AI-এ এখন খুব ভিড় — কয়েকবার চেষ্টা করেও উত্তর আসেনি। একটু পরে আবার চাপুন। ${NOTHING_SPENT}`;
+    case 'quota': return `এই মিনিটে সাইটে অনেকে একসাথে AI চালাচ্ছেন (Google-এর ফ্রি সীমা মিনিটে ১৫টা) — এক মিনিট পরে আবার চাপুন। ${NOTHING_SPENT}`;
     case 'daily_quota': return 'আজ সবার জন্য AI-এর ফ্রি সীমা শেষ — কাল দুপুর ২টার পর আবার চেষ্টা করুন। আপনার উত্তর সংরক্ষিত আছে।';
     case 'appcheck': return 'নিরাপত্তা যাচাই হয়নি, পাতাটা রিলোড করুন।';
     case 'network': return 'ইন্টারনেট সংযোগে সমস্যা — আবার চেষ্টা করুন।';
@@ -82,6 +94,9 @@ export default function AiCheck({ q, kind, draft, fixedMarks, minutes, useLabel,
   const [result, setResult] = useState<{ review: AiReview; summary: AiSummary; photo: boolean; n: number } | null>(null);
   const [used, setUsed] = useState(false);
   const [isOnline, setOnline] = useState(online);
+  const [retry, setRetry] = useState<(AiRetry & { until: number }) | null>(null);
+  const [coolUntil, setCoolUntil] = useState(0);
+  const [now, setNow] = useState(() => Date.now());
   const shotsRef = useRef<Shot[]>([]);
   const run = useRef<{ id: number; ctrl: AbortController | null }>({ id: 0, ctrl: null });
   const cam = useRef<HTMLInputElement>(null);
@@ -95,6 +110,15 @@ export default function AiCheck({ q, kind, draft, fixedMarks, minutes, useLabel,
   const mins = minutes ?? minutesFor(fullMarks);
   const maxPages = Math.max(1, Math.min(MAX_PAGES, config?.maxPages || MAX_PAGES));
   const left = usage ? Math.max(0, usage.limit - usage.used) : null;
+
+  const ticking = retry !== null || coolUntil > now;
+  useEffect(() => {
+    if (!ticking) return;
+    const t = setInterval(() => setNow(Date.now()), 1000);
+    return () => clearInterval(t);
+  }, [ticking]);
+  const secsTo = (t: number) => Math.max(0, Math.ceil((t - now) / 1000));
+  const cool = secsTo(coolUntil);
 
   const refreshUsage = useCallback(() => getUsage().then(setUsage, () => {}), []);
 
@@ -171,7 +195,15 @@ export default function AiCheck({ q, kind, draft, fixedMarks, minutes, useLabel,
     const id = ++run.current.id;
     run.current.ctrl = ctrl;
     setErr(null);
+    setRetry(null);
+    setCoolUntil(0);
     setPhase('waiting');
+    const onRetry = (r: AiRetry) => {
+      if (id !== run.current.id) return;
+      const at = Date.now();
+      setNow(at);
+      setRetry({ ...r, until: at + r.waitMs });
+    };
     try {
       const answer = await modelAnswer(q);
       const req: AiRequest = {
@@ -180,8 +212,9 @@ export default function AiCheck({ q, kind, draft, fixedMarks, minutes, useLabel,
       const photo = transcript === undefined;
       if (photo) req.pages = shotsRef.current.map(s => ({ mimeType: 'image/jpeg' as const, data: s.data }));
       else req.transcript = transcript;
-      const review = await runAiGrade(req, ctrl?.signal);
+      const review = await runAiGrade(req, ctrl?.signal, onRetry);
       if (id !== run.current.id) return;
+      setRetry(null);
       try {
         saveReview(q.id, review);
       } catch { /* the local copy is optional */ }
@@ -193,8 +226,14 @@ export default function AiCheck({ q, kind, draft, fixedMarks, minutes, useLabel,
       refreshUsage();
     } catch (e) {
       if (id !== run.current.id) return;
+      setRetry(null);
       setPhase(back);
       if (e instanceof AiError && e.code === 'cancelled') return;
+      if (e instanceof AiError && (e.code === 'busy' || e.code === 'quota')) {
+        const at = Date.now();
+        setNow(at);
+        setCoolUntil(at + COOL_S[e.code] * 1000);
+      }
       if (e instanceof AiError && (e.code === 'limit' || e.code === 'off')) refreshUsage();
       setErr(errorText(e, config, usage));
     }
@@ -202,6 +241,7 @@ export default function AiCheck({ q, kind, draft, fixedMarks, minutes, useLabel,
   const cancel = () => {
     run.current.id++;
     run.current.ctrl?.abort();
+    setRetry(null);
     setPhase(result ? 'result' : 'choose');
   };
   const reset = () => {
@@ -246,7 +286,7 @@ export default function AiCheck({ q, kind, draft, fixedMarks, minutes, useLabel,
     return box(<Txt className="mt-2" testID="ai-off">AI চেকের তথ্য আনা যায়নি — ইন্টারনেট দেখে আবার খুলুন।</Txt>);
   }
 
-  const canRun = consent && isOnline && left !== 0 && (kind === 'text' ? !!draft?.trim() : shots.length > 0);
+  const canRun = consent && isOnline && left !== 0 && cool === 0 && (kind === 'text' ? !!draft?.trim() : shots.length > 0);
   const choosing = phase === 'choose' || phase === 'compressing';
 
   return box(
@@ -316,7 +356,9 @@ export default function AiCheck({ q, kind, draft, fixedMarks, minutes, useLabel,
       {phase === 'compressing' && <Muted className="mt-2 block" testID="ai-compressing">ছবি ছোট করা হচ্ছে…</Muted>}
       {phase === 'waiting' && (
         <View className="mt-2 gap-2" testID="ai-waiting">
-          <Txt>AI খাতা দেখছে… সাধারণত ২০–৪০ সেকেন্ড</Txt>
+          {retry
+            ? <Txt tone="text-warn" testID="ai-retry">{retryText(retry, secsTo(retry.until))}</Txt>
+            : <Txt>AI খাতা দেখছে… সাধারণত ২০–৪০ সেকেন্ড</Txt>}
           <SkeletonText lines={3} />
           <Row><Button onPress={cancel} testID="ai-cancel">বাতিল</Button></Row>
         </View>
@@ -333,6 +375,7 @@ export default function AiCheck({ q, kind, draft, fixedMarks, minutes, useLabel,
             className={!canRun ? 'opacity-60' : undefined} testID="ai-run">
             {kind === 'text' ? '✍️ AI দিয়ে নম্বর নিন' : '📷 AI দিয়ে নম্বর নিন'}
           </Button>
+          {cool > 0 && <Muted testID="ai-cool">{`${bnNum(cool)} সেকেন্ড পরে আবার চাপা যাবে`}</Muted>}
           {!consent && <Muted>আগে ওপরের নোটিশে রাজি হন।</Muted>}
         </Row>
       )}

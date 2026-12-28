@@ -1,5 +1,5 @@
 import { dhakaDay, parseAiReply, untag } from '../../../lib/aiGrade';
-import { AiError, type AiConfig, type AiErrorCode, type AiFake, type AiRequest, type AiReview, type AiUsage } from '../../../lib/aiTypes';
+import { AiError, type AiConfig, type AiErrorCode, type AiFake, type AiRequest, type AiRetry, type AiReview, type AiUsage } from '../../../lib/aiTypes';
 import { firebaseAiHandles, firebaseHandles } from '../../../state/sync/firebase';
 import { AI_TEMPLATE, AI_TEXT_TEMPLATE, RECAPTCHA_SITE_KEY } from '../../../state/sync/firebaseConfig';
 import type { Account } from '../../../state/sync/types';
@@ -26,6 +26,8 @@ export interface AiDeps {
   parse(raw: string, req: AiRequest, model: string): AiReview;
   day(): string;
   log(what: string, e: unknown): void;
+  /** the pause before an automatic retry; tests pass a quick one */
+  wait?(ms: number, signal?: AbortSignal): Promise<void>;
 }
 
 /** Off until public/aiConfig says enabled: true, so the feature fails closed when the document is missing or unreadable */
@@ -75,13 +77,32 @@ export function aiErrorCode(e: unknown, signal?: AbortSignal): AiErrorCode {
   const s = text(e);
   if (o.name === 'AbortError') return 'network';
   if (/per ?day|PerDay/i.test(s) && (status === 429 || /RESOURCE_EXHAUSTED|\b429\b|quota/i.test(s))) return 'daily_quota';
-  if (status === 429 || status === 503 || /RESOURCE_EXHAUSTED|\b429\b|\b503\b|quota|overloaded|UNAVAILABLE/i.test(s)) return 'quota';
+  if (status === 429 || /RESOURCE_EXHAUSTED|\b429\b|quota/i.test(s)) return 'quota';
+  if ((status !== undefined && status >= 500 && status <= 504) || /\b50[0234]\b|overloaded|UNAVAILABLE|currently unavailable|try again later/i.test(s) || /\bINTERNAL\b|DEADLINE_EXCEEDED/.test(s)) return 'busy';
   if (/app.?check/i.test(s)) return 'appcheck';
   if (o.code === 'api-not-enabled') return 'off';
   if (status === 401 || status === 403 || /\[40[13] |UNAUTHENTICATED|PERMISSION_DENIED|permission-denied|unauthenticated/i.test(s)) return 'signed_out';
   if (o.code === 'response-error' || o.code === 'invalid-content' || o.code === 'parse-failed') return 'bad_reply';
   return 'network';
 }
+
+export const BUSY_WAITS = [3000, 8000];
+const QUOTA_DEFAULT_S = 20;
+const QUOTA_MAX_S = 40;
+
+/**
+ * The wait before automatic retry number `failed` (1 after the first failure), or null for no retry.
+ * A busy model (503) is tried 3 times in all; a per-minute 429 once more, after the wait Google names when it is short.
+ */
+export function retryWait(code: AiErrorCode, failed: number, message: string): number | null {
+  if (code === 'busy') return BUSY_WAITS[failed - 1] ?? null;
+  if (code !== 'quota' || failed !== 1) return null;
+  const m = /retry in ([\d.]+)\s*s|retryDelay\W+(\d+(?:\.\d+)?)s/i.exec(message);
+  const secs = m ? Number(m[1] || m[2]) : QUOTA_DEFAULT_S;
+  return Number.isFinite(secs) && secs <= QUOTA_MAX_S ? Math.ceil(secs) * 1000 + 500 : null;
+}
+
+export const retryMax = (code: 'busy' | 'quota'): number => (code === 'busy' ? BUSY_WAITS.length + 1 : 2);
 
 const sleep = (ms: number, signal?: AbortSignal): Promise<void> =>
   new Promise((resolve, reject) => {
@@ -138,7 +159,7 @@ export function createAiClient(d: AiDeps) {
     return { used: uid ? await b.readUsage(uid, d.day()) : 0, limit };
   }
 
-  async function run(req: AiRequest, signal?: AbortSignal): Promise<AiReview> {
+  async function run(req: AiRequest, signal?: AbortSignal, onRetry?: (r: AiRetry) => void): Promise<AiReview> {
     try {
       if (d.isLocal()) throw new AiError('local');
       const f = fake();
@@ -162,18 +183,35 @@ export function createAiClient(d: AiDeps) {
       if (req.pages && req.pages.length) inputs.pages = req.pages.map(p => ({ mimeType: p.mimeType, data: p.data }));
       else inputs.transcript = untag(req.transcript || '');
 
-      if (f) {
+      const call = async (): Promise<{ text: string; model: string }> => {
+        if (!f) return (b as AiBackend).generate(template, inputs, signal);
         if (Array.isArray(f.calls)) f.calls.push(req);
         if (f.delayMs) await sleep(f.delayMs, signal);
-        if (f.error) throw new AiError(f.error);
-        const raw = typeof f.reply === 'string' ? f.reply : JSON.stringify(f.reply ?? null);
-        const review = d.parse(raw, req, 'fake:' + template);
+        if (f.error && (f.failTimes === undefined || f.failTimes-- > 0)) throw new AiError(f.error);
+        return { text: typeof f.reply === 'string' ? f.reply : JSON.stringify(f.reply ?? null), model: 'fake:' + template };
+      };
+
+      let out: { text: string; model: string } | null = null;
+      for (let failed = 1; !out; failed++) {
+        try {
+          out = await call();
+        } catch (e) {
+          const c = aiErrorCode(e, signal);
+          if (c !== 'busy' && c !== 'quota') throw e;
+          const wait = retryWait(c, failed, text(e));
+          if (wait === null) throw e;
+          d.log('ai retry', e);
+          const ms = f && typeof f.retryMs === 'number' ? f.retryMs : wait;
+          onRetry?.({ code: c, attempt: failed + 1, max: retryMax(c), waitMs: ms });
+          await (d.wait || sleep)(ms, signal);
+          if (!d.online()) throw new AiError('network');
+        }
+      }
+      const review = d.parse(out.text, req, out.model || template);
+      if (f) {
         f.used = (f.used || 0) + 1;
         return review;
       }
-
-      const out = await (b as AiBackend).generate(template, inputs, signal);
-      const review = d.parse(out.text, req, out.model || template);
       try {
         await (b as AiBackend).increment(uid, d.day());
       } catch (e) {
@@ -261,8 +299,9 @@ export function getUsage(): Promise<AiUsage> {
 /**
  * Check the config and the daily limit, call the model through Firebase AI Logic (App Check, signed-in user,
  * server template), parse the reply with parseAiReply, and count the grading only when it succeeded.
+ * A busy model or a per-minute limit is retried automatically (see retryWait); onRetry hears of each retry.
  * Throws AiError with a code the UI turns into a Bengali message.
  */
-export function runAiGrade(req: AiRequest, signal?: AbortSignal): Promise<AiReview> {
-  return client.runAiGrade(req, signal);
+export function runAiGrade(req: AiRequest, signal?: AbortSignal, onRetry?: (r: AiRetry) => void): Promise<AiReview> {
+  return client.runAiGrade(req, signal, onRetry);
 }
