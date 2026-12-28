@@ -255,7 +255,31 @@ Report to the user (chat language per their global rules):
 - files skipped and why (no exam name/date, unreadable, not a question);
 - the check/bank counts before → after.
 
-Then **ask before committing**. After the user approves:
+Then **ask before committing**. The user's approval of the port is also approval to publish it. After the
+user approves:
 - delete each fully ported input file from this folder (`git rm` if tracked, otherwise move it to the macOS
   Trash); files that were skipped stay here;
-- commit using the repo's usual style (`git log -5` for the current format) and push only if asked.
+- run the checks of step 9 once more, then `npm test` in `live-it-mcq-website/`;
+- commit using the repo's usual style (`git log -5` for the current format) and push to `main`
+  (`git push origin HEAD:main`; if the current branch is not main, push it to main the same way);
+- the "EXAM site (GitHub Pages)" workflow rebuilds the website from the four question folders on every push to
+  `main`, so the new questions are live a few minutes later. Watch the run, then open one new question on the
+  live site and report that it is there.
+
+## How the website follows the question folders
+
+The website has no database of its own for questions: every deploy reads the Markdown again
+(`live-it-mcq-website/bank.py`, called by `scripts/build_next.py`).
+
+| Folder | What the site takes from it |
+|---|---|
+| `1. All-previous-year-answer/mcq-answers/` | previous-year MCQs with answers and explanations |
+| `1. All-previous-year-answer/written-answers/` | previous-year written questions with model answers |
+| `2. All-previous-year-question/written/` | extra exam tags for written questions that are also in the answer files |
+| `3. Practice-answer-only/mcq-answer/` | practice MCQs |
+| `3. Practice-answer-only/written-answer/` | practice written questions |
+| `2. …/mcq/`, `4. Practice-question-only/` | nothing: they are question-only copies for reading and printing |
+
+So any change in these folders (a port, a hand edit, a fixed answer) reaches the site with the next push to
+`main`. A question that exists only in a question-only folder, without an answer, does not appear on the site;
+that is why a port always writes the answer file too.
