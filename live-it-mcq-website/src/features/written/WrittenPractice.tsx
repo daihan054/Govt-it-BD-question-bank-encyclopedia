@@ -18,7 +18,7 @@ import type { AiSummary, Grade } from '@/state/types';
 import { progressStore, useProgress } from '@/state/store';
 import { AiEntry } from './ai/AiEntry';
 import { modelAnswer, useWrittenProg } from './data';
-import { AskedPill, Expl, QBox, QHead } from './ui';
+import { AskedPill, ExamTags, Expl, QBox, QHead } from './ui';
 import { WMarkdown } from './WMarkdown';
 
 /* app.js writtenPractice(): one question at a time, attempt first, then the model answer and a self-grade. */
@@ -112,6 +112,7 @@ export function WrittenPractice({ title, list, top }: { title: string; list: Wri
           <Star on={marked.includes(q.id)} onPress={() => progressStore.getState().toggleBookmark(q.id)} />
         </QHead>
         <WMarkdown text={q.q} />
+        <ExamTags exams={q.exams} />
         <Muted className="mt-1">Try writing the answer yourself first — on paper, or jot the key points here.</Muted>
         <TextArea rows={5} testID="draft" defaultValue={(drafts || {})[q.id] || ''}
           placeholder="Your answer or key points (optional)"
@@ -133,7 +134,6 @@ export function WrittenPractice({ title, list, top }: { title: string; list: Wri
             <Expl>
               <Txt b>Model answer</Txt>
               <WMarkdown text={shown} variant="expl" />
-              <Row>{(q.exams || []).map((e, k) => <Pill key={k}>{e}</Pill>)}</Row>
             </Expl>
             <Card className="mt-2.5">
               <Txt b>Mark yourself honestly</Txt>

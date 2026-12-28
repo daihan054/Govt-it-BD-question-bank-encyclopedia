@@ -13,7 +13,7 @@ import { tn } from '@/lib/bn';
 import { writtenDue, writtenNew, writtenRepeat, writtenWeak } from '@/lib/written';
 import { progressStore, useProgress } from '@/state/store';
 import { ALL_SUBS, NO_ANSWER, useAllWritten, useFrozen, useWrittenByIds, useWrittenIds, useWrittenProg } from './data';
-import { AskedPill, Expl, QBox, QHead } from './ui';
+import { AskedPill, ExamTags, Expl, QBox, QHead } from './ui';
 import { WMarkdown } from './WMarkdown';
 import { WrittenList } from './WrittenList';
 import { WrittenPractice } from './WrittenPractice';
@@ -104,7 +104,8 @@ export function WrittenReadView({ title, list, answers, page: start, top, topicP
             <Star on={marked.includes(q.id)} onPress={() => progressStore.getState().toggleBookmark(q.id)} />
           </QHead>
           <WMarkdown text={q.q} />
-          <Expl top="-mt-0.5"><WMarkdown text={answers[q.id] ?? NO_ANSWER} variant="expl" /></Expl>
+          <ExamTags exams={q.exams} />
+          <Expl top="mt-1"><WMarkdown text={answers[q.id] ?? NO_ANSWER} variant="expl" /></Expl>
         </QBox>
       )) : <><SkeletonCard options={0} /><SkeletonCard options={0} /></>}
       {ready && !part.length && <Muted className="block">No questions here.</Muted>}

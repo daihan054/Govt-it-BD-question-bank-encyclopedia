@@ -24,6 +24,15 @@ export function Expl({ children, top = 'mt-2.5', className, testID = 'wexpl' }: 
 
 export const AskedPill = ({ asked }: { asked: number }) => (asked > 1 ? <Pill tone="ok">Asked in {asked} exams</Pill> : null);
 
+export function ExamTags({ exams }: { exams?: string[] }) {
+  if (!exams || !exams.length) return null;
+  return (
+    <View className="mb-1 mt-2 flex-row flex-wrap gap-1.5" testID="wexams">
+      <RowProvider value>{exams.map((e, i) => <Pill key={i}>{'📝 ' + e}</Pill>)}</RowProvider>
+    </View>
+  );
+}
+
 export const qCount = (n: number) => `${n} question${n === 1 ? '' : 's'}`;
 
 export const alertBox = (text: string) => {

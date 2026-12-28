@@ -18,7 +18,7 @@ import type { AiSummary, Grade } from '@/state/types';
 import { progressStore, useProgress } from '@/state/store';
 import { AiEntry } from './ai/AiEntry';
 import { modelAnswer, useWrittenProg } from './data';
-import { AskedPill, Expl, qCount, QBox, QHead } from './ui';
+import { AskedPill, ExamTags, Expl, qCount, QBox, QHead } from './ui';
 import { WMarkdown } from './WMarkdown';
 
 const SIZE = 20;
@@ -119,6 +119,7 @@ export function WrittenList({ title, list }: { title: string; list: WrittenQuest
                 <Star on={marked.includes(q.id)} onPress={() => progressStore.getState().toggleBookmark(q.id)} />
               </QHead>
               <WMarkdown text={q.q} />
+              <ExamTags exams={q.exams} />
               <Details boxed summary="✍️ Write and check answer" open={open.has(q.id)} onToggle={on => setOne(q.id, on)} testID={`wans${k}`}>
                 <Muted className="mt-2 block">Try writing the answer yourself first — on paper, or jot the key points here.</Muted>
                 <TextArea rows={5} testID={`draft${k}`} defaultValue={(drafts || {})[q.id] || ''}
@@ -143,7 +144,6 @@ export function WrittenList({ title, list }: { title: string; list: WrittenQuest
                     <Expl>
                       <Txt b>Model answer</Txt>
                       <WMarkdown text={text} variant="expl" />
-                      <Row>{(q.exams || []).map((e, j) => <Pill key={j}>{e}</Pill>)}</Row>
                     </Expl>
                     <Card className="mt-2.5">
                       <Txt b>Mark yourself honestly</Txt>
