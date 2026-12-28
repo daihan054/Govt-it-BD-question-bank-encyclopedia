@@ -1,8 +1,17 @@
 # Porting `to-add-in-the-repo/` into the question bank
 
-Follow this when the user says **"to-add-in-the-repo er data port kor"**, "to-add-in-the-repo port kor",
-"port the to-add-in-the-repo data", or anything similar. Read the repo `CLAUDE.md` first: its MAIN PRINCIPLE and
-Rules 1–4 override anything here.
+Follow this when the user says **"port kor"** while naming this folder (its name or its path), or
+"to-add-in-the-repo er data port kor", "to-add-in-the-repo port kor", "port the to-add-in-the-repo data", or anything
+similar. Read the repo `CLAUDE.md` first: its MAIN PRINCIPLE and Rules 1–4 override anything here.
+
+The folder may hold two kinds of question, and each goes to its own pair of folders:
+
+| Kind of question | Questions only | Answers (with explanation / model answer) |
+|---|---|---|
+| **Previous-year** (asked in a real exam) | `2. All-previous-year-question/` | `1. All-previous-year-answer/` |
+| **Practice** (model test, book or coaching exercise, suggestion, current affairs, made-up set) | `4. Practice-question-only/` | `3. Practice-answer-only/` |
+
+Step 3b decides which kind a question is.
 
 Reserved files in this folder (never ported, never deleted): `README.md`, `PORTING.md`, `check_bank.py`.
 Everything else in the folder (images, screenshots, `.md`, `.txt` notes) is input.
@@ -17,7 +26,7 @@ cd live-it-mcq-website && python3 bank.py > "$SCRATCH/bank_before.txt" \
   && python3 -c "import bank; print('written', len(bank.load_written()))" >> "$SCRATCH/bank_before.txt"; cd ..
 git status --short          # note files other sessions are editing; do not touch them
 ```
-`check_bank.py` already reports ~96 old problems (mostly question lines that differ in small ways between an
+`check_bank.py` already reports ~100 old problems (mostly question lines that differ in small ways between an
 answer file and its question-only twin). They are not yours to fix. The port must not **add** a problem.
 
 ## 1. Read every input file
@@ -28,8 +37,9 @@ answer file and its question-only twin). They are not yours to fix. The port mus
   question text, the options (MCQ), and any printed answer.
 - Book pages (e.g. "OPTIMAL IT JOB SOLUTION", Compact IT, Bitbox) print the exam header once at the top of a
   set; it applies to every question until the next header, across pages. Order the pages by the printed page number.
-- **No exam name or date on the page and no note file → do not guess.** Leave that file in the folder, add
-  nothing from it, and list it in the final report so the user can add a note.
+- A page with no exam name or date is not automatically lost: step 3b decides whether it is a practice question.
+  A page that looks like a real exam paper but does not say which exam → **do not guess**. Leave that file in the
+  folder, add nothing from it, and list it in the final report so the user can add a note.
 - Printed answers/explanations are only a hint, never text to copy. Book answers are often wrong
   (e.g. K-Means listed as supervised); the answer you write comes from research (step 6).
 
@@ -50,14 +60,37 @@ answer file and its question-only twin). They are not yours to fix. The port mus
 - A paper section titled "Written"/"লিখিত" or with marks like `5`, `10` per question is written.
 - If unsure, report it instead of guessing.
 
+## 3b. Previous-year or practice?
+
+- **Previous-year** = the source names a real recruitment exam: organisation and post with a date or year
+  (an exam header, a `*[...]*` tag, a note file, a question-paper photo with the board's header), or the
+  user's note says it is a previous-year question.
+- **Practice** = the source says or shows it is not a real exam: "Model Test", "Practice", "Exercise",
+  "Suggestion", "Mock", "Self test", a coaching/book chapter exercise with no exam header, current-affairs
+  questions written for preparation, or the user's note says practice.
+- A note file can set it for its files, e.g. `notes.txt`: `page1.jpg, page2.jpg: practice — Model Test 3 (Bitbox)`.
+- A book page that prints an exam header above a question ("Combined Bank SO (IT) 2024") is previous-year even
+  inside a practice book; the book's own exercises after it are practice.
+- Still unsure → report it and add nothing from it; never file a practice question as previous-year
+  (that would put a fake exam on the website).
+
 ## 4. Pick the file and the section
 
 Files are the same 20+ subjects in all four places:
 
 | Kind | Answer file (full) | Question-only twin |
 |---|---|---|
-| MCQ | `1. All-previous-year-answer/mcq-answers/<topic>.md` | `2. All-previous-year-question/mcq/<topic>.md` |
-| Written | `1. All-previous-year-answer/written-answers/<topic>.md` | `2. All-previous-year-question/written/<topic>.md` |
+| MCQ, previous-year | `1. All-previous-year-answer/mcq-answers/<topic>.md` | `2. All-previous-year-question/mcq/<topic>.md` |
+| Written, previous-year | `1. All-previous-year-answer/written-answers/<topic>.md` | `2. All-previous-year-question/written/<topic>.md` |
+| MCQ, practice | `3. Practice-answer-only/mcq-answer/<topic>.md` | `4. Practice-question-only/mcq-question/<topic>.md` |
+| Written, practice | `3. Practice-answer-only/written-answer/<topic>.md` | `4. Practice-question-only/written-question/<topic>.md` |
+
+- Practice files use the same headings, question lines, answer shape and TOC as the previous-year files of the
+  same kind, plus a one-line intro under the TOC header that says they are practice questions (copy it from an
+  existing practice file and change the subject name).
+- If the practice topic file does not exist yet (only `computer-network-security.md` exists for written
+  practice), create the pair: TOC block, intro line, `---`, then the section. Copy the layout of an existing
+  practice file of the same kind.
 
 - Choose `<topic>` by subject, not by where the source put it (a C output question goes to `c-programming.md`,
   blockchain to `computer-fundamental.md`, cyber attacks/2FA/cryptography to `computer-network-security.md`,
@@ -89,8 +122,24 @@ grep -rniE 'two.factor|2FA' "1. All-previous-year-answer" "3. Practice-answer-on
 - Also check the batch itself for repeats.
 - An identical question in `3. Practice-answer-only/` is not a duplicate: still add the previous-year
   question (it is a real exam). The website merges the two into one card, so `practice read` drops by one.
+- For a **practice** question, search `1. All-previous-year-answer/` too. If the same question is already
+  there as a previous-year question, do not add a practice copy (the real exam one already covers it); report
+  it as "already a previous-year question". If it is already in `3. Practice-answer-only/`, append the new
+  source to its tag in both practice files (merge), as above.
 
 ## 6. Answer and explanation (CLAUDE.md Rule 2 / 2.1)
+
+Before writing answers, read the matching prompt in `prompts/` and follow its writing rules (for practice
+questions exactly as for previous-year ones):
+
+| Kind | Read first |
+|---|---|
+| Written | `prompts/written-answer-prompt.md` (the full spec for a written answer) |
+| MCQ | `prompts/mcq-answer-verification-prompt.txt` (how to check an answer is right) and `prompts/mcq-answer-explanation-elaboration.txt` (how deep and in what style the explanation goes) |
+
+Take only their rules for checking and writing an answer. Ignore their loops over whole folders, old Windows
+paths, multi-agent and commit/push instructions: this procedure decides those. Where a prompt and this file
+disagree on format, `CLAUDE.md` wins, then this file.
 
 Research every answer on the web first (WebSearch/WebFetch, at least two reliable sources for anything
 non-trivial; official docs/university/well-known tutorial sites for IT). Never write from memory, never copy text.
@@ -144,7 +193,13 @@ Answer: one or two sentences that answer exactly what was asked.
 
 ## 7. Exam tag
 
-Format: `*[<Organisation (Short)> <Post> <DD.MM.YYYY> (ET: <exam taker or N/A>)]*`, e.g.
+**Practice questions** get a source tag instead of an exam tag: where the question came from, in the style
+of the existing practice files, e.g. `*[Model Test: BB AD (ICT) Exam Two]*`, `*[current affairs: Dec 2026
+Bangladesh bank cyberattack alerts]*`, `*[Bitbox practice set 4]*`. Never give a practice question an
+organisation + post + date tag that looks like a real exam. If the practice set is a named model test, a
+section named after it (`Model Test: <name>`) is fine, like the existing ones.
+
+**Previous-year questions**, format: `*[<Organisation (Short)> <Post> <DD.MM.YYYY> (ET: <exam taker or N/A>)]*`, e.g.
 `*[Bangladesh Hi-Tech Park Authority (BHTPA) Assistant Programmer 01.10.2019 (ET: BUET)]*`.
 - Date as `DD.MM.YYYY` (the site reads `dd.mm.yyyy`, `dd-mm-yyyy`, `dd/mm/yy`); only a year if that is all
   the source gives. Copy organisation and post as printed.
@@ -164,7 +219,9 @@ Format: `*[<Organisation (Short)> <Post> <DD.MM.YYYY> (ET: <exam taker or N/A>)]
 - Rule 4: if a section now has a higher count than the section above it, move the whole section (and its TOC
   line) up so sections stay sorted by count, highest first; ties keep their current order. Same for
   sub-sections inside a section.
-- Rule 3: update both count files of that kind — `1. …/mcq-answers/suggestion/mcq-question-count.md` and
+- Practice files have no count files: for a practice question update only the section counts, the TOC and
+  the sort order in its two practice files.
+- Rule 3 (previous-year only): update both count files of that kind — `1. …/mcq-answers/suggestion/mcq-question-count.md` and
   `2. …/mcq/suggestion/mcq-question-count.md`, or the two `written-question-count.md` — the sub-row, the
   category's bold total row, the "IT questions"/"General Questions" total, and the overall total in the intro
   sentences; keep rows sorted by count.
@@ -178,6 +235,9 @@ cd live-it-mcq-website && python3 bank.py; python3 -c "import bank; print('writt
 python3 live-it-mcq-website/scripts/build_site.py "$SCRATCH/_site"    # must finish and print the totals
 git diff -U0 | grep -E '^-' | grep -vE '^---'     # removed lines: only counts/TOC lines and tags of merged questions
 ```
+- Practice MCQ: `practice read` grows by exactly the number of new practice MCQs (merged ones add nothing).
+  Practice written: the `written` total grows by the number of new practice written questions (the site
+  reads `3. Practice-answer-only/written-answer/` together with the previous-year written files).
 - MCQ: `previous read` grows by exactly the number of new MCQs (merged ones add nothing; `practice read`
   drops by one for each new MCQ identical to a practice one). Written: `written` grows by the number of new
   written questions. Any other change = a parser trap from step 6; fix it.
@@ -189,7 +249,7 @@ git diff -U0 | grep -E '^-' | grep -vE '^---'     # removed lines: only counts/T
 ## 10. Report, then ask
 
 Report to the user (chat language per their global rules):
-- every question added: kind (MCQ/written), file, section, number, exam tag;
+- every question added: previous-year or practice, kind (MCQ/written), file, section, number, exam/source tag;
 - merged duplicates (which existing question got which tag);
 - new sections, answer fixes, answers that could not be verified;
 - files skipped and why (no exam name/date, unreadable, not a question);

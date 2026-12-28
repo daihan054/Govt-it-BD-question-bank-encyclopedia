@@ -7,13 +7,16 @@
 Checks, for every topic md file in
   1. All-previous-year-answer/mcq-answers      2. All-previous-year-question/mcq
   1. All-previous-year-answer/written-answers  2. All-previous-year-question/written
+  3. Practice-answer-only/mcq-answer          4. Practice-question-only/mcq-question
+  3. Practice-answer-only/written-answer      4. Practice-question-only/written-question
 - each section heading's "(N)" equals the questions really under it
 - the TOC block lists the same headings, in the same order, with working anchors,
   and its "X subtopics · Y questions" line is right
 - sections (and the sections inside each section) are sorted by count, highest first
 - question numbers inside each section run 1, 2, 3 ... with no gap or repeat
 - the answer file and its question-only twin have the same headings and the same question lines
-- both mcq-question-count.md / written-question-count.md tables match the files
+- both mcq-question-count.md / written-question-count.md tables match the files (previous-year only;
+  practice questions have no count files)
 Exit code 0 = clean, 1 = problems found. Run it before and after a port: the port must not add problems.
 """
 import re, sys, unicodedata
@@ -22,6 +25,8 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parent.parent
 MCQ = (REPO / "1. All-previous-year-answer" / "mcq-answers", REPO / "2. All-previous-year-question" / "mcq")
 WRITTEN = (REPO / "1. All-previous-year-answer" / "written-answers", REPO / "2. All-previous-year-question" / "written")
+PRACTICE_MCQ = (REPO / "3. Practice-answer-only" / "mcq-answer", REPO / "4. Practice-question-only" / "mcq-question")
+PRACTICE_WRITTEN = (REPO / "3. Practice-answer-only" / "written-answer", REPO / "4. Practice-question-only" / "written-question")
 GENERAL = {"gk", "english", "bangla", "math"}
 HEADED_Q = re.compile(r"^#{2,3}\s+\d+\.\s")
 COUNT = re.compile(r"^(.*?)\s*\((\d+)\)\s*$")
@@ -222,18 +227,21 @@ def check_counts(folder, per_file, name, problems):
 
 def main():
     problems, summary = [], []
-    for kind, (ans_dir, que_dir), count_name in (("mcq", MCQ, "mcq-question-count.md"),
-                                                  ("written", WRITTEN, "written-question-count.md")):
+    for label, kind, (ans_dir, que_dir), count_name in (("mcq", "mcq", MCQ, "mcq-question-count.md"),
+                                                         ("written", "written", WRITTEN, "written-question-count.md"),
+                                                         ("mcq-p", "mcq", PRACTICE_MCQ, None),
+                                                         ("written-p", "written", PRACTICE_WRITTEN, None)):
         per_file = {}
         for ans in sorted(ans_dir.glob("*.md")):
             secs = check_pair(ans, que_dir / ans.name, kind, problems)
             per_file[ans.stem] = secs
-            summary.append("%-8s %-45s %5d" % (kind, ans.name, sum(real(s) for s in secs)))
+            summary.append("%-9s %-45s %5d" % (label, ans.name, sum(real(s) for s in secs)))
         for que in sorted(que_dir.glob("*.md")):
             if not (ans_dir / que.name).exists():
                 problems.append("%s has no answer twin" % que.relative_to(REPO).as_posix())
-        check_counts(ans_dir, per_file, count_name, problems)
-        check_counts(que_dir, per_file, count_name, problems)
+        if count_name:
+            check_counts(ans_dir, per_file, count_name, problems)
+            check_counts(que_dir, per_file, count_name, problems)
     if "--summary" in sys.argv:
         print("\n".join(summary))
         return 0
