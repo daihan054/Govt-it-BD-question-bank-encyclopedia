@@ -275,3 +275,16 @@ test('replaceAll and configure', () => {
   store.configure({ mode: 'local' });
   assert.equal(store.getState().mode, 'local');
 });
+
+test('toggleMemo: marks, unmarks with the time, saves the whole map; a snapshot without memo keeps no memo key', async () => {
+  const storage = new MemStorage({ [LS_KEY]: fixture('legacy-snapshot.json') });
+  const store = make(storage);
+  assert.equal(serialize(store.getState()).includes('"memo"'), false);
+  const id = 'abcdef012345';
+  await store.getState().toggleMemo(id);
+  assert.ok((store.getState().memo as Record<string, number>)[id] > 0);
+  await store.getState().toggleMemo(id);
+  assert.ok((store.getState().memo as Record<string, number>)[id] < 0);
+  await store.getState().toggleMemo(id, true);
+  assert.ok(JSON.parse(storage.getItem(LS_KEY) as string).memo[id] > 0);
+});

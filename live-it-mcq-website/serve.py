@@ -20,6 +20,7 @@ legacy/ is served at http://localhost:<port>/ instead; it reads the questions fr
   POST /api/written-results  save a written exam     -> tracker/written-results/
   POST /api/drafts           save written drafts    -> tracker/written-drafts.json
   POST /api/bookmarks        save favourite ids     -> tracker/bookmarks.json
+  POST /api/memo             reading-mode marks     -> tracker/memo.json
   POST /api/settings         save settings          -> tracker/settings.json
   POST /api/course           video course progress  -> tracker/course.json
   POST /api/delete-results   delete saved exams     -> removes them from tracker/results/ and written-results/,
@@ -113,7 +114,8 @@ def state():
             "bookmarks": read_json(TRACK / "bookmarks.json", []),
             "settings": read_json(TRACK / "settings.json", {}),
             "course": read_json(TRACK / "course.json", {}),
-            "deleted": read_json(TRACK / "deleted.json", [])}
+            "deleted": read_json(TRACK / "deleted.json", []),
+            "memo": read_json(TRACK / "memo.json", {})}
 
 
 class Handler(SimpleHTTPRequestHandler):
@@ -233,6 +235,9 @@ class Handler(SimpleHTTPRequestHandler):
                     write_json(TRACK / "settings.json", dict(data))
                 elif self.path == "/api/course":
                     write_json(TRACK / "course.json", dict(data))
+                elif self.path == "/api/memo":
+                    write_json(TRACK / "memo.json", {k: v for k, v in dict(data).items()
+                                                     if re.fullmatch(r"[0-9a-f]{12}", str(k)) and type(v) is int})
                 elif self.path == "/api/delete-results":
                     files = [f for f in data["files"] if re.fullmatch(r"[A-Za-z0-9_.-]+\.json", str(f))]
                     for f in files:

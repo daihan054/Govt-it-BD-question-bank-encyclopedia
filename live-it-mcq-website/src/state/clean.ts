@@ -1,3 +1,4 @@
+import { goodMemo, MAX_MEMO } from '../lib/memo';
 import type { ProgressLike } from './merge';
 import type { AiSummary } from './types';
 
@@ -110,6 +111,11 @@ export function cleanProgress(raw: unknown): ProgressLike | null {
   if ('drafts' in raw) out.drafts = pick(raw.drafts, v => typeof v === 'string') as ProgressLike['drafts'];
   if ('settings' in raw) out.settings = pick(raw.settings, goodSetting) as ProgressLike['settings'];
   if ('course' in raw) out.course = pick(raw.course, goodClass) as ProgressLike['course'];
+  if ('memo' in raw) {
+    const memo = pick(raw.memo, goodMemo) as Record<string, number>;
+    const keys = Object.keys(memo);
+    out.memo = keys.length > MAX_MEMO ? Object.fromEntries(keys.slice(0, MAX_MEMO).map(k => [k, memo[k]])) : memo;
+  }
   if ('deleted' in raw) out.deleted = list(raw.deleted, f => typeof f === 'string' && FILE.test(f)) as string[];
   return out;
 }

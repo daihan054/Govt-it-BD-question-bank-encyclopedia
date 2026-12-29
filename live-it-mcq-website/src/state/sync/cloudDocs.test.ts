@@ -47,3 +47,7 @@ test('download is assembled like cloud.js: lists concatenated, broken documents 
   assert.deepEqual(out, { bookmarks: ['a'], deleted: ['x'], results: [{ file: 'r1' }, { file: 'r2' }], writtenResults: [], practice: [{ id: 'p', at: '1' }, { id: 'q', at: '2' }, { id: 'r', at: '3' }], written: [] });
   assert.deepEqual(assembleDownload(null, { results: [], writtenResults: [], practice: [], written: [] }), { results: [], writtenResults: [], practice: [], written: [] });
 });
+
+test('main document: memo is added only once there are reading-mode marks', () => {
+  assert.deepEqual(cloudDocs({ memo: { aaaaaaaaaaaa: 5 } }).get(''), { bookmarks: [], settings: {}, drafts: {}, course: {}, deleted: [], memo: { aaaaaaaaaaaa: 5 } });
+});

@@ -142,3 +142,10 @@ test('written settings survive cleaning only as numbers in range', () => {
     assert.deepEqual(cleanProgress({ settings: { ...bad, cut: 50 } }), { settings: { cut: 50 } }, JSON.stringify(bad));
   }
 });
+
+test('memo: only well-formed marks are kept', () => {
+  const raw = { memo: { aaaaaaaaaaaa: 5, bbbbbbbbbbbb: -7, cccccccccccc: 0, dddddddddddd: 'x', __proto__: 1, 'bad id': 3 } };
+  assert.deepEqual(cleanProgress(raw)?.memo, { aaaaaaaaaaaa: 5, bbbbbbbbbbbb: -7 });
+  assert.deepEqual(cleanProgress({ memo: [1, 2] })?.memo, {});
+  assert.equal('memo' in (cleanProgress({ bookmarks: [] }) as object), false);
+});

@@ -1,5 +1,6 @@
 import { useMemo } from 'react';
 import { useStore } from 'zustand';
+import { memoSet } from '../lib/memo';
 import { withDefaults, type FullSettings } from '../lib/settings';
 import { createProgressStore, type ProgressState } from './progressStore';
 import { LS_KEY, type KVStorage } from './types';
@@ -21,6 +22,12 @@ export const progressStore = createProgressStore({ storage: browserStorage(), mo
 
 export function useProgress<T>(selector: (s: ProgressState) => T): T {
   return useStore(progressStore, selector);
+}
+
+/* the ids marked "memorized" in reading mode; a new Set only when the marks change */
+export function useMemorized(): Set<string> {
+  const memo = useProgress(s => s.memo);
+  return useMemo(() => memoSet(memo), [memo]);
 }
 
 export function useSettings(): FullSettings {

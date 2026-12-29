@@ -9,7 +9,7 @@ export function cloudDocs(data: ProgressLike): Map<string, unknown> {
   const out = new Map<string, unknown>();
   out.set('', {
     bookmarks: data.bookmarks || [], settings: data.settings || {}, drafts: data.drafts || {}, course: data.course || {},
-    deleted: data.deleted || [],
+    deleted: data.deleted || [], ...(data.memo ? { memo: data.memo } : {}),
   });
   (data.results || []).forEach(r => r.file && out.set('results/' + r.file, r));
   (data.writtenResults || []).forEach(r => r.file && out.set('writtenResults/' + r.file, r));

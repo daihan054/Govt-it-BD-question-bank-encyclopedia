@@ -1,3 +1,4 @@
+import { mergeMemo } from '../lib/memo';
 import type { Course, Progress } from './types';
 
 export type ProgressLike = { [K in keyof Progress]?: Progress[K] | null };
@@ -35,6 +36,7 @@ export function mergeProgress(state: Progress, o: ProgressLike | null | undefine
   const deleted = [...new Set([...(state.deleted || []), ...(o.deleted || [])])];
   const gone = new Set(deleted);
   const alive = <T extends { file?: string }>(list: T[]) => list.filter(r => !gone.has(r.file as string));
+  const memo = mergeMemo(state.memo, o.memo);
   return {
     ...state,
     deleted,
@@ -46,6 +48,7 @@ export function mergeProgress(state: Progress, o: ProgressLike | null | undefine
     drafts: Object.assign({}, o.drafts, state.drafts),
     settings: Object.assign({}, state.settings, o.settings),
     course: mergeCourse(state.course, o.course),
+    ...(memo ? { memo } : {}),
   };
 }
 

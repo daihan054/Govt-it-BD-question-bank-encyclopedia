@@ -1,5 +1,5 @@
 export const LS_KEY = 'livemcq-state-v1';
-export const KEEP = ['results', 'practice', 'written', 'writtenResults', 'drafts', 'bookmarks', 'settings', 'course', 'deleted'] as const;
+export const KEEP = ['results', 'practice', 'written', 'writtenResults', 'drafts', 'bookmarks', 'settings', 'course', 'deleted', 'memo'] as const;
 export type KeepKey = (typeof KEEP)[number];
 
 export type AnswerStatus = 'correct' | 'wrong' | 'skipped';
@@ -124,6 +124,8 @@ export interface CourseEntry {
 }
 export type Course = Record<string, CourseEntry>;
 export type Drafts = Record<string, string>;
+/** Reading-mode "memorized" marks: question id -> unix seconds; a negative value is an unmark at that time */
+export type Memo = Record<string, number>;
 
 export interface Progress {
   results: Result[];
@@ -135,6 +137,7 @@ export interface Progress {
   settings: Settings;
   course: Course;
   deleted?: string[];
+  memo?: Memo;
 }
 
 export interface RunningExam {
@@ -166,6 +169,7 @@ export type Change =
   | { url: '/api/bookmarks'; data: string[] }
   | { url: '/api/settings'; data: Settings }
   | { url: '/api/course'; data: Course }
+  | { url: '/api/memo'; data: Memo }
   | { url: '/api/delete-results'; data: { files: string[] } };
 
 export interface KVStorage {
