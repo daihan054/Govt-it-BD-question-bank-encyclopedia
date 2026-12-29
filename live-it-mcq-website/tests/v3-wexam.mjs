@@ -2,14 +2,15 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
-  clickId, decodedPath, dialogOk, dialogText, launch, LS_KEY, newPage, noNativeDialogs, openNew, readKey, reporter, settle, short, shutdown, wait,
-  WRUNNING_KEY,
+  clickId, decodedPath, dialogCancel, dialogOk, dialogText, launch, LS_KEY, newPage, noNativeDialogs, openNew, readKey, reporter, settle, short,
+  shutdown, wait, WRUNNING_KEY,
 } from './harness.mjs';
-import { siteDir } from './server.mjs';
+import { BASE_PATH, siteDir } from './server.mjs';
 
 /* The v3 written exam runner (/v3/written/exam): paper with timer and photo slots, upload without timer, then AI marking
    one question at a time, with the model replaced by window.__LIVEMCQ_AI_FAKE__ (honoured only on test hosts).
-   No request may reach Google. */
+   While it runs the site bar is gone and the exam header is pinned to the top, with the timer on its right (paper) or
+   "Time used" (upload, mark), on a desktop and on a phone. No request may reach Google. */
 
 const R = reporter();
 const FIXTURE = fileURLToPath(new URL('./fixtures/khata.jpg', import.meta.url));
@@ -46,8 +47,8 @@ const IDS = JSON.parse(readFileSync(join(siteDir(), 'data', 'written', `${TOPIC}
 if (IDS.length !== 2) throw new Error(`need 2 questions in ${TOPIC} / ${SUB}, found ${IDS.length}`);
 const RUNNING = { id: EXAM_ID, title: `Written: Database › ${SUB}`, minutes: 18, marks: 10, ids: IDS, startedAt: 0 };
 
-async function examPage(browser, fake, { seed = true } = {}) {
-  const p = await newPage(browser, { seed: ['snapshot'], width: 420, height: 900, mobile: true });
+async function examPage(browser, fake, { seed = true, width = 420, height = 900, mobile = true } = {}) {
+  const p = await newPage(browser, { seed: ['snapshot'], width, height, mobile });
   p.google = [];
   await p.setRequestInterception(true);
   p.on('request', r => {
@@ -69,7 +70,6 @@ async function examPage(browser, fake, { seed = true } = {}) {
     await p.evaluateOnNewDocument(run => {
       try {
         if (window.top !== window) return;
-        sessionStorage.setItem('livemcq-ui', 'v3');
         if (sessionStorage.getItem('__wseed')) return;
         sessionStorage.setItem('__wseed', '1');
         localStorage.setItem('livemcq-written-running', JSON.stringify({ ...run, startedAt: Date.now() }));
@@ -112,6 +112,46 @@ async function finish(p) {
   if (await has(p, 'v3x-consent')) await clickId(p, 'v3x-consent');
   await clickId(p, 'v3x-finish');
   return until(p, 'v3x-mark');
+}
+
+const secsOf = t => {
+  const m = /^(\d+):(\d{2})$/.exec(t);
+  return m ? Number(m[1]) * 60 + Number(m[2]) : NaN;
+};
+
+/* where the exam header and its timer are, and whether the site bar or a bottom-bar timer is on the page */
+const headBox = p => p.evaluate(() => {
+  const head = document.querySelector('[data-testid="exam-head"]');
+  const timer = document.querySelector('[data-testid="timer"]');
+  const r = head && head.getBoundingClientRect();
+  const t = timer && timer.getBoundingClientRect();
+  return {
+    head: !!head, top: r ? r.top : null, width: r ? r.width : null, vw: window.innerWidth,
+    headText: head ? head.innerText.trim() : '', bar: !!document.querySelector('[data-testid="top"]'),
+    timerInHead: !!(head && timer && head.contains(timer)), timerVisible: !!(t && t.width > 0 && t.height > 0),
+    timerLeft: t ? t.left : null, timerRight: t ? t.right : null,
+    barTimer: !!document.querySelector('[data-testid="bar"] [data-testid="timer"]'),
+  };
+});
+
+/* scroll the page to its end, whether the window or the page's own scroll view scrolls; returns how far it moved */
+async function toBottom(p) {
+  const moved = await p.evaluate(() => {
+    const els = [document.scrollingElement, ...document.querySelectorAll('div')].filter(e => {
+      if (e.scrollHeight <= e.clientHeight + 20) return false;
+      if (e === document.scrollingElement) return true;
+      return /(auto|scroll)/.test(getComputedStyle(e).overflowY);
+    });
+    let most = 0;
+    for (const e of els) {
+      const before = e.scrollTop;
+      e.scrollTop = e.scrollHeight;
+      most = Math.max(most, e.scrollTop - before);
+    }
+    return most;
+  });
+  await wait(400);
+  return moved;
 }
 
 function common(p, name) {
@@ -274,14 +314,101 @@ async function idle(browser) {
   const p = await examPage(browser, {}, { seed: false });
   await openNew(p, 'v3/written/exam');
   await p.waitForFunction(() => !location.pathname.endsWith('/written/exam'), { timeout: 10000 }).catch(() => {});
-  R.check('no exam: the page goes to /v3', decodedPath(p.url()).endsWith('/v3'), p.url());
+  R.check('no exam: the page goes home', decodedPath(p.url()) === BASE_PATH, p.url());
   R.check('no exam: no page errors', !p.errors.length, short(p.errors.join(' | '), 300));
   await p.close();
 }
 
+/* the pinned header in every phase, on a desktop and on a phone, and Cancel in the paper and mark phases */
+async function layout(browser) {
+  for (const [name, width, height, mobile] of [['desktop', 1280, 860, false], ['phone', 390, 800, true]]) {
+    const n = `layout ${name}`;
+    const p = await examPage(browser, {}, { width, height, mobile });
+    await openNew(p, 'v3/written/exam');
+    R.check(`${n}: the paper phase shows`, await until(p, 'v3x-paper'));
+    await clickId(p, 'v3x-photo-0');
+    await clickId(p, 'v3x-photo-1');
+    await wait(300);
+    let b = await headBox(p);
+    R.check(`${n}: the site bar is not on the page`, !b.bar);
+    R.check(`${n}: the exam header is pinned at the top`, b.head && Math.abs(b.top) <= 1 && Math.abs(b.width - b.vw) <= 1, JSON.stringify(b));
+    R.check(`${n}: the header shows the exam title`, (await text(p, 'exam-head-title')).startsWith('Written:'), await text(p, 'exam-head-title'));
+    R.check(`${n}: the timer is in the header, in its right half`,
+      b.timerInHead && b.timerVisible && b.timerLeft >= b.vw / 2 && b.timerRight <= b.vw + 1, JSON.stringify(b));
+    R.check(`${n}: the bottom bar has no timer`, !b.barTimer && (await has(p, 'v3x-submit')) && (await has(p, 'v3x-cancel')));
+    const t0 = await text(p, 'timer');
+    await wait(2300);
+    const t1 = await text(p, 'timer');
+    R.check(`${n}: the timer counts down from 18:00`, secsOf(t0) <= 18 * 60 && secsOf(t0) > 17 * 60 && secsOf(t1) < secsOf(t0), `${t0} -> ${t1}`);
+    R.check(`${n}: photos added to both answers`, (await addPhoto(p, 0)) && (await addPhoto(p, 1)));
+    const y = await toBottom(p);
+    b = await headBox(p);
+    R.check(`${n}: the paper scrolls`, y > 0, String(y));
+    R.check(`${n}: after scrolling to the bottom the header and timer are still at the top`,
+      Math.abs(b.top) <= 1 && b.timerInHead && b.timerVisible, JSON.stringify(b));
+
+    await clickId(p, 'v3x-cancel');
+    await dialogText(p).catch(() => '');
+    await dialogCancel(p);
+    await wait(300);
+    R.check(`${n}: Cancel on the paper, then "Keep going", stays on the paper`,
+      (await has(p, 'v3x-paper')) && !!(await readKey(p, WRUNNING_KEY)) && (await has(p, 'timer')));
+
+    R.check(`${n}: submit goes to the upload phase`, await toUpload(p));
+    b = await headBox(p);
+    R.check(`${n}: upload: the header shows "Time used", no timer, no site bar`,
+      b.head && Math.abs(b.top) <= 1 && /Time used \d+:\d{2}/.test(b.headText) && !(await has(p, 'timer')) && !b.bar, JSON.stringify(b));
+    await toBottom(p);
+    b = await headBox(p);
+    R.check(`${n}: upload: the header stays at the top when scrolled`, b.head && Math.abs(b.top) <= 1, JSON.stringify(b));
+
+    R.check(`${n}: finish goes to the mark phase`, await finish(p));
+    await until(p, 'v3x-marks-1', 30000);
+    b = await headBox(p);
+    R.check(`${n}: mark: the header shows "Time used", no timer, no site bar`,
+      b.head && Math.abs(b.top) <= 1 && /Time used \d+:\d{2}/.test(b.headText) && !(await has(p, 'timer')) && !b.bar, JSON.stringify(b));
+
+    await clickId(p, 'v3x-cancel');
+    const msg = await dialogText(p).catch(() => '');
+    R.check(`${n}: Cancel in the mark phase asks in the app`, /Cancel this exam\?/.test(msg) && /Nothing will be saved/.test(msg), msg);
+    await dialogOk(p);
+    await p.waitForFunction(() => !location.pathname.endsWith('/written/exam'), { timeout: 10000 }).catch(() => {});
+    await settle(p);
+    const path = decodedPath(p.url());
+    R.check(`${n}: cancel from the mark phase goes back to the subtopic page`, path.endsWith(`/v3/written/care/${TOPIC}/${SUB}`), path);
+    R.check(`${n}: the site bar is back`, await until(p, 'top', 10000));
+    R.check(`${n}: nothing is left behind`, !(await readKey(p, WRUNNING_KEY)) && !(await readKey(p, RUN_KEY)) && (await idbCount(p)) === 0);
+    common(p, n);
+    await p.close();
+  }
+}
+
+/* "Take an exam with these" on the written care page: the count dialog, then the runner with the header timer */
+async function fromCare(browser) {
+  for (const [name, width, height, mobile] of [['desktop', 1280, 860, false], ['phone', 390, 800, true]]) {
+    const n = `from care ${name}`;
+    const p = await examPage(browser, {}, { seed: false, width, height, mobile });
+    await openNew(p, `v3/written/care/${encodeURIComponent(TOPIC)}/${encodeURIComponent(SUB)}`);
+    await clickId(p, 'v3w-exam');
+    R.check(`${n}: the count dialog opens`, await until(p, 'v3-count-ok', 10000));
+    await clickId(p, 'v3-count-ok');
+    await p.waitForFunction(() => location.pathname.endsWith('/written/exam'), { timeout: 15000 }).catch(() => {});
+    R.check(`${n}: lands on the runner`, decodedPath(p.url()).endsWith('/v3/written/exam') && (await until(p, 'v3x-paper')), p.url());
+    R.check(`${n}: the header timer is visible`, await until(p, 'timer', 10000));
+    const b = await headBox(p);
+    R.check(`${n}: the timer sits in the pinned header, top right, with no site bar`,
+      b.head && Math.abs(b.top) <= 1 && b.timerInHead && b.timerVisible && b.timerLeft >= b.vw / 2 && !b.bar && !b.barTimer, JSON.stringify(b));
+    const t0 = secsOf(await text(p, 'timer'));
+    await wait(2300);
+    R.check(`${n}: the timer counts down`, secsOf(await text(p, 'timer')) < t0, String(t0));
+    common(p, n);
+    await p.close();
+  }
+}
+
 const browser = await launch();
 try {
-  for (const t of [main, dailyQuota, unreadable, busy, cancel, idle]) {
+  for (const t of [main, layout, fromCare, dailyQuota, unreadable, busy, cancel, idle]) {
     try {
       await t(browser);
     } catch (e) {

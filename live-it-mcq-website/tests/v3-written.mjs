@@ -1,12 +1,12 @@
 import {
-  APP_URL, LS_KEY, ORIGIN, SNAPSHOT, WRUNNING_KEY, clickId, decodedPath, dialogOk, dialogText, launch, newPage, noNativeDialogs, openNew,
+  APP_URL, LS_KEY, ORIGIN, SNAPSHOT, WRUNNING_KEY, clickId, decodedPath, dialogCancel, dialogOk, dialogText, launch, newPage, noNativeDialogs, openNew,
   readKey, reporter, short, shutdown, wait,
 } from './harness.mjs';
 import { BASE_PATH, port } from './server.mjs';
 
-/* /v3 Written: Subject Care (subtopic list as classic + "Take an exam with these"), its ticks, reading mode with exam
-   and practice tags under the question-source setting, written job solutions, and the in-app Cancel dialogs of the
-   classic written exam. Run: SITE_DIR=<site> PORT=<port> node tests/v3-written.mjs */
+/* /v3 Written: Subject Care (subtopic list + "Take an exam with these"), its ticks, reading mode with exam and practice
+   tags under the question-source setting, written job solutions, the classic written paths that now lead into v3, and
+   the in-app Cancel dialog of the written exam reached through them. Run: SITE_DIR=<site> PORT=<port> node tests/v3-written.mjs */
 
 const R = reporter();
 const SUB = 'NoSQL, NewSQL & Modern Databases';
@@ -72,12 +72,14 @@ try {
     await p.waitForSelector('[data-testid="wq1"]', { timeout: 15000 }).catch(() => {});
     R.check('care: lists both questions', await count(p, '[data-testid="wq0"]') === 1 && await count(p, '[data-testid="wq1"]') === 1 && !(await count(p, '[data-testid="wq2"]')));
     const v3q = [await text(p, '[data-testid="wq0"]'), await text(p, '[data-testid="wq1"]')];
+    R.check('care: the questions show their text', nosql.every((q, i) => v3q[i] && v3q[i].length > 10), short(v3q[0], 80));
     const c = await seeded(browser, { [LS_KEY]: stateWith({ wMinPerQ: 2 }) });
     await openNew(c, `w/database/${enc(SUB)}`);
+    R.check('classic /w/<t>/<s>: goes to the v3 subtopic page', await waitPath(c, `/v3/written/care/database/${SUB}`), pathOf(c));
     await c.waitForSelector('[data-testid="wq1"]', { timeout: 15000 }).catch(() => {});
     const classic = [await text(c, '[data-testid="wq0"]'), await text(c, '[data-testid="wq1"]')];
-    R.check('care: the questions read exactly like the classic page', v3q[0] && v3q[0] === classic[0] && v3q[1] === classic[1], short(v3q[0], 80));
-    R.check('classic: the subtopic page has no v3 exam button', !(await count(c, '[data-testid="v3w-exam"]')));
+    R.check('classic /w/<t>/<s>: the same questions as the v3 page', v3q[0] && v3q[0] === classic[0] && v3q[1] === classic[1], short(classic[0], 80));
+    R.check('classic /w/<t>/<s>: has the v3 exam button', !!(await count(c, '[data-testid="v3w-exam"]')));
     clean(c, 'classic subtopic');
     await c.close();
 
@@ -201,31 +203,30 @@ try {
     await p.close();
   }
 
-  /* 5. classic written exam: Cancel on the marking page and on the paper, with the in-app dialog */
+  /* 5. the classic written exam paths (/wgrade self-marking, /wrunning paper) now open the v3 runner; its Cancel asks in
+     the app, keeps the exam on "Keep going", and on "Cancel exam" drops it and leaves (a custom exam has no subtopic: home) */
   {
     const running = JSON.stringify({ id: 'w-custom', title: 'Written — test exam', minutes: 30, marks: 10, ids: nosql.map(q => q.id), startedAt: 0 });
-    const p = await seeded(browser, { [LS_KEY]: stateWith(), [WRUNNING_KEY]: running });
-    await openNew(p, 'wgrade');
-    await p.waitForSelector('[data-testid="wgcancel"]', { timeout: 15000 }).catch(() => {});
-    R.check('classic /wgrade: has Cancel', !!(await count(p, '[data-testid="wgcancel"]')));
-    await clickId(p, 'wgcancel');
-    const msg = await dialogText(p).catch(() => '');
-    R.check('classic /wgrade: Cancel asks in the app', /Cancel this exam/.test(msg), short(msg));
-    await dialogOk(p);
-    R.check('classic /wgrade: cancel leaves to /written', await waitPath(p, '/written'), pathOf(p));
-    R.check('classic /wgrade: running exam dropped', !(await readKey(p, WRUNNING_KEY)));
-    clean(p, 'wgrade');
-    await p.close();
-
-    const q = await seeded(browser, { [LS_KEY]: stateWith(), [WRUNNING_KEY]: running });
-    await openNew(q, 'wrunning');
-    await clickId(q, 'wcancel');
-    const m2 = await dialogText(q).catch(() => '');
-    R.check('classic /wrunning: Cancel asks in the app', /Cancel this exam/.test(m2), short(m2));
-    await dialogOk(q);
-    R.check('classic /wrunning: cancel leaves to /written', await waitPath(q, '/written'), pathOf(q));
-    clean(q, 'wrunning');
-    await q.close();
+    for (const from of ['wgrade', 'wrunning']) {
+      const p = await seeded(browser, { [LS_KEY]: stateWith(), [WRUNNING_KEY]: running });
+      await openNew(p, from);
+      R.check(`classic /${from}: goes to the v3 written exam`, await waitPath(p, '/v3/written/exam'), pathOf(p));
+      await p.waitForSelector('[data-testid="v3x-paper"]', { visible: true, timeout: 15000 }).catch(() => {});
+      R.check(`classic /${from}: the v3 paper shows with its timer`, !!(await count(p, '[data-testid="v3x-paper"]')) && !!(await count(p, '[data-testid="exam-head"] [data-testid="timer"]')));
+      R.check(`classic /${from}: no classic Cancel buttons`, !(await count(p, '[data-testid="wgcancel"], [data-testid="wcancel"]')));
+      await clickId(p, 'v3x-cancel');
+      const keep = await dialogText(p).catch(() => '');
+      R.check(`classic /${from}: Cancel asks in the app`, /Cancel this exam/.test(keep) && /Nothing will be saved/.test(keep), short(keep));
+      await dialogCancel(p);
+      await wait(300);
+      R.check(`classic /${from}: "Keep going" keeps the exam`, pathOf(p) === '/v3/written/exam' && !!(await readKey(p, WRUNNING_KEY)), pathOf(p));
+      await clickId(p, 'v3x-cancel');
+      await dialogOk(p);
+      R.check(`classic /${from}: cancel leaves to home`, await waitPath(p, ''), pathOf(p));
+      R.check(`classic /${from}: running exam dropped`, !(await readKey(p, WRUNNING_KEY)));
+      clean(p, from);
+      await p.close();
+    }
   }
 } finally {
   await shutdown(browser);
