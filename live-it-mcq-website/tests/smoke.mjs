@@ -105,6 +105,28 @@ async function v3Checks(browser) {
   R.check('v3: Profile stays, without the removed tiles', decodedPath(p.url()) === decodedPath(APP_URL + '/profile')
     && !!(await p.$('[data-testid="profile-stats"]')) && !(await p.$('a[href$="/compass"]')), p.url());
   R.check('v3: the Google sign-in button is in the bar', !!(await p.$('[data-testid="login"]')));
+  await openNew(p, 'v3/mcq/care/c-programming/' + encodeURIComponent('Output Tracing'));
+  const crumbs = await p.$$eval('[data-testid="crumb"]', l => l.map(x => x.innerText.trim()));
+  R.check('v3: the path shows above the page', JSON.stringify(crumbs) === JSON.stringify(['Home', 'MCQ Subject Care', 'C Programming', 'Output Tracing']), crumbs.join(' › '));
+  const blue = await p.evaluate(() => {
+    const c = [...document.querySelectorAll('[data-testid="crumb"]')].map(x => getComputedStyle(x).color);
+    const n = getComputedStyle(document.querySelector('[data-testid="navlink"]')).color;
+    return c.length > 0 && c.every(x => x === n);
+  });
+  R.check('v3: every step of the path is a blue link', blue && (await p.$$eval('[data-testid="crumb"]', l => l.every(x => x.tagName === 'A' && !!x.getAttribute('href')))));
+  await clickId(p, 'crumb');
+  await wait(800);
+  R.check('v3: clicking Home in the path goes home', decodedPath(p.url()) === decodedPath(APP_URL + '/') && !(await p.$('[data-testid="crumbs"]')), p.url());
+  await openNew(p, 'v3/mcq/jobs');
+  await p.waitForSelector('[data-testid="job-row"]', { timeout: 20000 }).catch(() => {});
+  const firstRow = () => p.$eval('[data-testid="job-row"]', x => x.innerText.split('\n')[0]).catch(() => '');
+  const newest = await firstRow();
+  await clickId(p, 'sort-old');
+  await wait(800);
+  const oldest = await firstRow();
+  const yr = t => Number((t.match(/(19|20)\d\d/g) || ['0']).pop());
+  R.check('v3: job solutions list newest first by default and oldest first on request', !!newest && !!oldest && newest !== oldest
+    && yr(oldest) <= yr(newest) && p.url().includes('sort=old'), `${newest} | ${oldest}`);
   await openNew(p, 'results');
   R.check('v3: Exam History stays', decodedPath(p.url()) === decodedPath(APP_URL + '/results') && (await navLabels(p)).includes('Exam History'), p.url());
   R.check('v3: no page errors or failed requests', !issues(p).length, short(issues(p).join(' | '), 400));
