@@ -160,8 +160,8 @@ function CourseView({ n, data, videos }: { n?: string; data: LessonsData; videos
 
   const progress = (
     <View className="gap-1 p-3" testID="cprog">
-      <T v="caption" tone="sub">{COURSE.progressText(done, total)}</T>
-      <Meter value={pct / 100} label={COURSE.progress} />
+      <Meter value={pct / 100} label={COURSE.progress} hideValue />
+      <T v="caption" tone="sub">{COURSE.progressText(done, total, pct)}</T>
     </View>
   );
   const sections = (
