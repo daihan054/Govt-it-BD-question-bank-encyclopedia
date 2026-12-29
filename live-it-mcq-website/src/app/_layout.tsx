@@ -17,7 +17,9 @@ import { AccountMenu } from '@/features/account/AccountMenu';
 import { useCourseTab } from '@/features/course/gate';
 import { SettingsForm } from '@/features/account/SettingsForm';
 import { DialogHost } from '@/components/DialogHost';
-import { isFocusPath, setCurrentMode } from '@/lib/uiMode';
+import { setCurrentMode } from '@/lib/uiMode';
+import { Breadcrumbs } from '@/components/Breadcrumbs';
+import { running, wRunning } from '@/state/session';
 import { v3Redirect, V3_HOME, V3_LINKS } from '@/lib/v3paths';
 import { pathFromLegacyHash } from '@/lib/legacyHash';
 import { useSync } from '@/state/useSync';
@@ -77,15 +79,15 @@ function Shell() {
   };
 
   const account = sync.mode === 'static' ? <AccountMenu account={sync.account} /> : null;
-  const focus = isFocusPath(pathname);
+  const onExam = pathname === '/exam' || pathname.startsWith('/v3/written/exam');
+  const crumbCtx = onExam ? { mcqScope: running()?.scope ?? null, wExamId: wRunning()?.id ?? null } : undefined;
 
   return (
     <View className={`flex-1 bg-bg ${colorScheme === 'dark' ? 'dark' : ''}`}>
-      {!focus && (
-        <TopBar onToggleTheme={toggleTheme} onOpenSettings={drawer.open} hideProfile={sync.account.signedIn}
-          showCourse={course.show} showAdmin={course.admin} account={account}
-          links={V3_LINKS(course.show, course.admin, !sync.account.signedIn) as never} logoHref={V3_HOME as never} />
-      )}
+      <TopBar onToggleTheme={toggleTheme} onOpenSettings={drawer.open} hideProfile={sync.account.signedIn}
+        showCourse={course.show} showAdmin={course.admin} account={account}
+        links={V3_LINKS(course.show, course.admin, !sync.account.signedIn) as never} logoHref={V3_HOME as never} />
+      <Breadcrumbs path={pathname} ctx={crumbCtx} />
       <View className="flex-1">
         <Slot />
       </View>
