@@ -13,10 +13,7 @@ const TEST_FILE = /\.(test|testutil)\.[cm]?[jt]sx?$/;
 const ALLOWED = new Set(['src/state/dialog.ts']);
 
 /* files another change is converting right now; emptied when that work lands */
-const PENDING = new Set([
-  'src/features/written/ui.tsx',
-  'src/features/written/start.ts',
-  'src/features/written/ExamScreens.tsx',
+const PENDING = new Set<string>([
 ]);
 
 const PATTERNS: [string, RegExp][] = [

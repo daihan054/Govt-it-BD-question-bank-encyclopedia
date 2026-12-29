@@ -1,5 +1,5 @@
 import { fileURLToPath } from 'node:url';
-import { LS_KEY, launch, newPage, openNew, readKey, reporter, settle, short, shutdown, wait } from './harness.mjs';
+import { LS_KEY, dialogOk, launch, newPage, openNew, readKey, reporter, settle, short, shutdown, wait } from './harness.mjs';
 
 /* AI khata marking, with the model replaced by window.__LIVEMCQ_AI_FAKE__ (honoured only on test hosts).
    No request may reach Google: the test fails on any request to *.googleapis.com or reCAPTCHA. */
@@ -278,6 +278,7 @@ async function exam(browser) {
   const tot = await text(p, 'wtot');
   R.check('exam: the total counts the AI mark', tot.startsWith('Total 7 / 20'), tot);
   await click(p, 'wdone');
+  await dialogOk(p);
   await p.waitForFunction(() => location.pathname.includes('/wresult/'), { timeout: 15000 }).catch(() => {});
   await settle(p);
   const state = JSON.parse(await readKey(p, LS_KEY));

@@ -6,7 +6,7 @@ import { Grid } from '@/components/Grid';
 import { Page } from '@/components/Page';
 import { Tile } from '@/components/Tile';
 import { Txt } from '@/components/Txt';
-import { V3_WEXAM, v3WCare, v3WJobs, v3WRead } from '@/lib/v3paths';
+import { V3_WEAK_W, V3_WEXAM, v3WCare, v3WJobs, v3WRead } from '@/lib/v3paths';
 import { wRunning } from '@/state/session';
 import { H1, P } from '@/features/mcq/Blocks';
 
@@ -27,6 +27,7 @@ export function V3WrittenHub() {
         <Tile href={v3WCare() as Href} title="Subject Care" note="Subject › subtopic › take a written exam" testID="v3w-care-tile" />
         <Tile href={v3WRead() as Href} title="Reading mode" note="Read the questions with their model answers" testID="v3w-read-tile" />
         <Tile href={v3WJobs as Href} title="Job Solutions" note="Written questions of each past exam" testID="v3w-jobs-tile" />
+        <Tile href={V3_WEAK_W as Href} title="Weakness Analyzer" note="Your weakest subtopics from Subject Care exams" testID="v3w-weak-tile" />
       </Grid>
     </Page>
   );
