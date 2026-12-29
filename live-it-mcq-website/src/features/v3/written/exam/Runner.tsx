@@ -4,7 +4,7 @@ import { Platform } from 'react-native';
 import { Page } from '@/components/Page';
 import { SkeletonCard } from '@/components/Skeleton';
 import type { AiConfig } from '@/lib/aiTypes';
-import { cancelExit, V3 } from '@/lib/v3paths';
+import { cancelExit, V3_HOME } from '@/lib/v3paths';
 import { finishWritten } from '@/lib/written';
 import { dropRun, enqueue, finalRows, itemOf, loadRun, runKeyOf, saveRun, unmarked, withPages, type WRun } from '@/lib/wqueue';
 import { ask, tell } from '@/state/dialog';
@@ -33,7 +33,7 @@ export function WExamRunner() {
     if (S) return;
     dropRun();
     sweep(null);
-    router.replace(V3 as Href);
+    router.replace(V3_HOME as Href);
   }, [S, router]);
   if (!S) return <Page />;
   return <Runner S={S} />;

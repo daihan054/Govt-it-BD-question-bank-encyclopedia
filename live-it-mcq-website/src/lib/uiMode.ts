@@ -1,6 +1,5 @@
-/* Whether a tab is in /v3. /v3 pages set it; while it is set, the shared screens (exams, results, history, search,
-   course) render with the v3 top bar, and links into removed or classic hubs are redirected. Kept in sessionStorage,
-   so a new tab opens the classic site. Pure: no React Native, no @/ imports (unit tested in Node). */
+/* The v3 site is the main site now: getMode() is always 'v3' in the app. modeOfPath / readMode / writeMode are kept
+   for old sessionStorage flags and their tests. Pure: no React Native, no @/ imports (unit tested in Node). */
 
 export type UiMode = 'v3' | null;
 
@@ -41,7 +40,7 @@ export function writeMode(m: UiMode, store: SessionLike | null = session()): voi
   } catch { /* private mode */ }
 }
 
-let current: UiMode = null;
+let current: UiMode = 'v3';
 /* the mode the shell is showing now, for code outside React (where to go after cancelling an exam) */
 export const getMode = (): UiMode => current;
 export const setCurrentMode = (m: UiMode): void => { current = m; };

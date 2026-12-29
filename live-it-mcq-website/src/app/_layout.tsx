@@ -5,7 +5,7 @@ import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { Slot, usePathname, useRouter } from 'expo-router';
 import * as SplashScreen from 'expo-splash-screen';
 import { useColorScheme } from 'nativewind';
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Platform, View } from 'react-native';
 import { GestureRoot } from '@/components/GestureRoot';
 import { preloadMarkdown } from '@/components/Markdown';
@@ -17,8 +17,8 @@ import { AccountMenu } from '@/features/account/AccountMenu';
 import { useCourseTab } from '@/features/course/gate';
 import { SettingsForm } from '@/features/account/SettingsForm';
 import { DialogHost } from '@/components/DialogHost';
-import { modeOfPath, readMode, setCurrentMode, writeMode, type UiMode } from '@/lib/uiMode';
-import { v3Redirect, V3_LINKS } from '@/lib/v3paths';
+import { isFocusPath, setCurrentMode } from '@/lib/uiMode';
+import { v3Redirect, V3_HOME, V3_LINKS } from '@/lib/v3paths';
 import { pathFromLegacyHash } from '@/lib/legacyHash';
 import { useSync } from '@/state/useSync';
 
@@ -51,32 +51,11 @@ function Shell() {
   useEffect(() => { closeDrawer(); }, [pathname, closeDrawer]);
   const sync = useSync();
   const course = useCourseTab();
-  const [flag, setFlag] = useState<UiMode>(readMode);
-  const mode = modeOfPath(pathname) ?? flag;
-  setCurrentMode(mode);
-  const leaving = useRef(false);
-
+  setCurrentMode('v3');
   useEffect(() => {
-    if (leaving.current) {
-      if (!modeOfPath(pathname)) leaving.current = false;
-      return;
-    }
-    const m = modeOfPath(pathname);
-    if (m && m !== flag) {
-      writeMode(m);
-      setFlag(m);
-    }
-  }, [pathname, flag]);
-  useEffect(() => {
-    const to = flag === 'v3' && !leaving.current ? v3Redirect(pathname) : null;
+    const to = v3Redirect(pathname);
     if (to) router.replace(to as never);
-  }, [flag, pathname, router]);
-  const leave = useCallback(() => {
-    leaving.current = true;
-    writeMode(null);
-    setFlag(null);
-    router.push('/');
-  }, [router]);
+  }, [pathname, router]);
 
   useEffect(() => {
     if (Platform.OS !== 'web') return;
@@ -98,13 +77,15 @@ function Shell() {
   };
 
   const account = sync.mode === 'static' ? <AccountMenu account={sync.account} /> : null;
-  const v3 = mode === 'v3';
+  const focus = isFocusPath(pathname);
 
   return (
     <View className={`flex-1 bg-bg ${colorScheme === 'dark' ? 'dark' : ''}`}>
-      <TopBar onToggleTheme={toggleTheme} onOpenSettings={drawer.open} hideProfile={sync.account.signedIn}
-        showCourse={course.show} showAdmin={course.admin} account={account}
-        {...(v3 ? { links: V3_LINKS(course.show, course.admin, !sync.account.signedIn) as never, logoHref: '/v3' as never, badge: 'v3', onLeave: leave } : {})} />
+      {!focus && (
+        <TopBar onToggleTheme={toggleTheme} onOpenSettings={drawer.open} hideProfile={sync.account.signedIn}
+          showCourse={course.show} showAdmin={course.admin} account={account}
+          links={V3_LINKS(course.show, course.admin, !sync.account.signedIn) as never} logoHref={V3_HOME as never} />
+      )}
       <View className="flex-1">
         <Slot />
       </View>

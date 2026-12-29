@@ -64,11 +64,6 @@ async function courseChecks(browser) {
   R.check('course lock: no page errors', !issues(p).length, short(issues(p).join(' | '), 300));
   await p.close();
 
-  ({ p, text } = await open(undefined, 'routine'));
-  R.check('course lock: routine is there without video links or class titles', !!(await p.$('[data-testid="rrow-today"], [data-testid="rrow"]'))
-    && !(await p.$('[data-testid="vid"]')) && !(await courseLinks(p)).length && !text.includes('Video course'), short(text, 120));
-  await p.close();
-
   for (const state of ['none', 'requested']) {
     ({ p, text } = await open(state, 'course'));
     R.check(`course lock: '${state}' shows its card`, !!(await p.$(`[data-testid="course-lock-${state}"]`)) && !(await p.$('[data-testid="player"]')), short(text, 120));
@@ -88,34 +83,30 @@ async function courseChecks(browser) {
   R.check('course access: no page errors', !issues(p).length, short(issues(p).join(' | '), 300));
   await p.close();
 
-  ({ p, text } = await open('granted', 'routine'));
-  R.check('course access: routine links its classes', !!(await p.$('[data-testid="vid"]')) && text.includes('Video course'), short(text, 120));
-  await p.close();
 }
 
-/* /v3: the classic bar with only what v3 keeps, removed features go back to /v3, and "Classic site" leaves */
+/* the v3 site is the main site: home is the v3 home, the bar has only its links, removed features go home, and a
+   running exam hides the bar and pins its timer to the top right */
 async function v3Checks(browser) {
   const p = await newPage(browser, { seed: ['snapshot'] });
-  const text = await openNew(p, 'v3');
+  const text = await openNew(p, '');
   const links = await navLabels(p);
-  R.check('v3: /v3 shows the bar with the v3 badge and only its links', !!(await p.$('[data-testid="logo-badge"]'))
+  R.check('v3: home is the v3 home with only the v3 links', !(await p.$('[data-testid="classic"]'))
     && JSON.stringify(links) === JSON.stringify(['Home', 'MCQ', 'Written', 'Search', 'Exam History', 'Profile']), links.join(','));
   R.check('v3: home has the MCQ and written sections', !!(await p.$('[data-testid="v3-mcq-care"]')) && !!(await p.$('[data-testid="v3-w-care"]')), short(text, 100));
+  await openNew(p, 'v3');
+  await wait(400);
+  R.check('v3: /v3 goes to the home page', decodedPath(p.url()) === decodedPath(APP_URL + '/'), p.url());
   await openNew(p, 'routine');
   await wait(400);
-  R.check('v3: a removed feature (/routine) goes back to /v3', decodedPath(p.url()) === decodedPath(APP_URL + '/v3'), p.url());
+  R.check('v3: a removed feature (/routine) goes home', decodedPath(p.url()) === decodedPath(APP_URL + '/'), p.url());
   await openNew(p, 'profile');
   await wait(400);
-  R.check('v3: Profile stays, with the v3 bar, without the removed tiles', decodedPath(p.url()) === decodedPath(APP_URL + '/profile')
-    && !!(await p.$('[data-testid="logo-badge"]')) && !!(await p.$('[data-testid="profile-stats"]')) && !(await p.$('a[href$="/compass"]')), p.url());
+  R.check('v3: Profile stays, without the removed tiles', decodedPath(p.url()) === decodedPath(APP_URL + '/profile')
+    && !!(await p.$('[data-testid="profile-stats"]')) && !(await p.$('a[href$="/compass"]')), p.url());
   R.check('v3: the Google sign-in button is in the bar', !!(await p.$('[data-testid="login"]')));
   await openNew(p, 'results');
-  R.check('v3: Exam History stays, with the v3 bar', decodedPath(p.url()) === decodedPath(APP_URL + '/results') && !!(await p.$('[data-testid="logo-badge"]')), p.url());
-  await clickId(p, 'classic');
-  await p.waitForFunction(() => !document.querySelector('[data-testid="logo-badge"]'), { timeout: 10000 }).catch(() => {});
-  await wait(300);
-  R.check('v3: "Classic site" goes back to the classic home and bar', decodedPath(p.url()) === decodedPath(APP_URL + '/')
-    && !(await p.$('[data-testid="logo-badge"]')) && (await navLabels(p)).includes('Routine'), p.url());
+  R.check('v3: Exam History stays', decodedPath(p.url()) === decodedPath(APP_URL + '/results') && (await navLabels(p)).includes('Exam History'), p.url());
   R.check('v3: no page errors or failed requests', !issues(p).length, short(issues(p).join(' | '), 400));
   await p.close();
   await v3CourseChecks(browser);
@@ -125,8 +116,7 @@ async function v3Checks(browser) {
 async function v3CourseChecks(browser) {
   const inV3 = async (course, path) => {
     const p = await newPage(browser, { course });
-    await openNew(p, 'v3');
-    const home = await openNew(p, 'v3');
+    const home = await openNew(p, '');
     const text = path ? await openNew(p, path) : home;
     return { p, text, labels: await navLabels(p), tile: !!(await p.$('[data-testid="v3-course"]')) };
   };
@@ -144,7 +134,7 @@ async function v3CourseChecks(browser) {
     await p.close();
   }
   ({ p, labels } = await inV3('granted', 'course/3'));
-  R.check('v3 course: approved, the class plays inside the v3 bar', labels.includes('Course') && !!(await p.$('[data-testid="logo-badge"]'))
+  R.check('v3 course: approved, the class plays', labels.includes('Course')
     && !!(await p.$('[data-testid="player"]')) && (await videoFrames(p)).length === 1, labels.join(','));
   await p.close();
   ({ p, labels } = await inV3('admin', ''));
@@ -167,18 +157,18 @@ async function coreChecks(browser) {
   R.check('site: no page errors or failed requests on home', !issues(p).length, short(issues(p).join(' | '), 400));
 
   clearIssues(p);
-  await openNew(p, 'topic/c-programming');
+  await openNew(p, 'v3/mcq/care/c-programming');
   await p.reload({ waitUntil: 'domcontentloaded' });
   await p.waitForSelector('[data-testid="top"]', { timeout: 20000 }).catch(() => {});
   await settle(p);
   await waitForScreen(p);
-  R.check('site: a deep link survives a reload', decodedPath(p.url()) === decodedPath(APP_URL + '/topic/c-programming')
+  R.check('site: a deep link survives a reload', decodedPath(p.url()) === decodedPath(APP_URL + '/v3/mcq/care/c-programming')
     && !!(await p.$('[data-testid="top"]')), p.url());
   R.check('site: no page errors on the deep link', !p.errors.length, short(p.errors.join(' | '), 300));
 
   await openNew(p, '#/topic/database');
   await wait(300);
-  R.check('site: an old #/ link becomes a real path', decodedPath(p.url()) === decodedPath(APP_URL + '/topic/database'), p.url());
+  R.check('site: an old #/ link becomes a real path (its v3 page)', decodedPath(p.url()) === decodedPath(APP_URL + '/v3/mcq/care/database'), p.url());
 
   const missing = await openNew(p, 'no-such-route-xyz');
   R.check('site: a missing path stays in the app and says so', decodedPath(p.url()) === decodedPath(APP_URL + '/no-such-route-xyz')

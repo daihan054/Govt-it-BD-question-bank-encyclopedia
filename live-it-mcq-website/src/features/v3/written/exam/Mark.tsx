@@ -5,6 +5,7 @@ import { BottomBar } from '@/components/BottomBar';
 import { Button } from '@/components/Button';
 import { Card } from '@/components/Card';
 import { Details } from '@/components/Details';
+import { ExamHeader } from '@/components/ExamHeader';
 import { Input } from '@/components/Input';
 import { Page } from '@/components/Page';
 import { Pill } from '@/components/Pill';
@@ -16,7 +17,7 @@ import type { WrittenQuestion } from '@/data/types';
 import { tn } from '@/lib/bn';
 import { fmtTime, r2 } from '@/lib/dates';
 import type { AiConfig, AiReview } from '@/lib/aiTypes';
-import { V3 } from '@/lib/v3paths';
+import { V3_HOME } from '@/lib/v3paths';
 import type { PaperRow } from '@/lib/wanalysis';
 import { answered, backToAi, itemOf, markedCount, withSelf, type WItem, type WRun } from '@/lib/wqueue';
 import { gradeFromInput, gradeMarks } from '@/lib/written';
@@ -79,6 +80,7 @@ export function Mark({ S, qs, run, ai, slot, memOnly, used, gate, config, queue,
 
   return (
     <>
+      <ExamHeader title={S.title}><Muted>{`Time used ${fmtTime(used)}`}</Muted></ExamHeader>
       <Page>
         <Card testID="v3x-mark">
           <Heading>Marking</Heading>
@@ -102,7 +104,7 @@ export function Mark({ S, qs, run, ai, slot, memOnly, used, gate, config, queue,
               <Txt>{halt.msg}</Txt>
               <Txt>Everything is kept on this device. Open this exam again later to let AI mark the rest, or mark it yourself now.</Txt>
               <Row>
-                <Button variant="primary" onPress={() => router.replace(V3 as Href)} testID="v3x-later-btn">Mark later with AI (after ~2 PM)</Button>
+                <Button variant="primary" onPress={() => router.replace(V3_HOME as Href)} testID="v3x-later-btn">Mark later with AI (after ~2 PM)</Button>
                 <Button onPress={queue.markMyself} testID="v3x-self-btn">Mark it myself</Button>
               </Row>
             </View>

@@ -2,6 +2,7 @@ import { View } from 'react-native';
 import { BottomBar } from '@/components/BottomBar';
 import { Button } from '@/components/Button';
 import { Card } from '@/components/Card';
+import { ExamHeader } from '@/components/ExamHeader';
 import { Page } from '@/components/Page';
 import { Pill } from '@/components/Pill';
 import { Heading, Muted, Txt } from '@/components/Txt';
@@ -18,6 +19,7 @@ export function Upload({ S, qs, ai, slot, memOnly, used, gate, onCancel, onFinis
   const withPhotos = qs.filter(q => (slot.shots[q.id] || []).length > 0).length;
   return (
     <>
+      <ExamHeader title={S.title}><Muted testID="v3x-head-used">{`Time used ${fmtTime(used)}`}</Muted></ExamHeader>
       <Page>
         <Card testID="v3x-upload">
           <Heading>Upload your answer sheets</Heading>

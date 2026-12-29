@@ -5,6 +5,8 @@ import { wScopeOf, wSubParam } from './wcover';
    search and the course. Paths are built here only; subtopic and job names may hold '/', '&' or '%'. */
 
 export const V3 = '/v3';
+/* the site's home: the v3 home is the main page now */
+export const V3_HOME = '/';
 const MCQ_ALL = 'all';
 
 const seg = (s: string) => encodeURIComponent(s);
@@ -27,7 +29,7 @@ export const V3_WEAK_W = `${V3}/weak/written`;
 
 /* the v3 top bar: only what v3 keeps */
 export const V3_LINKS = (course: boolean, admin: boolean, profile = false): [string, string][] => [
-  [V3, 'Home'], [`${V3}/mcq`, 'MCQ'], [`${V3}/written`, 'Written'],
+  [V3_HOME, 'Home'], [`${V3}/mcq`, 'MCQ'], [`${V3}/written`, 'Written'],
   ...(course ? [['/course', 'Course'] as [string, string]] : []),
   ['/search', 'Search'], ['/results', 'Exam History'],
   ...(profile ? [['/profile', 'Profile'] as [string, string]] : []),
@@ -46,7 +48,7 @@ const under = (p: string, base: string) => p === base || p.startsWith(base + '/'
 /* while in v3: where a classic path goes instead (null = it stays, e.g. exams, results, search, course) */
 export function v3Redirect(path: string): string | null {
   const p = path.replace(/\/+$/, '') || '/';
-  if (p === '/') return V3;
+  if (p === V3) return V3_HOME;
   if (p === '/subjects') return v3McqCare();
   if (p === '/jobs') return v3McqJobs;
   if (p === '/written' || p === '/wsubjects') return `${V3}/written`;
@@ -59,7 +61,7 @@ export function v3Redirect(path: string): string | null {
     return !sub || sub === '*' ? v3WCare(parts[1]) : v3WCare(parts[1], sub);
   }
   if (parts[0] === 'wread' && parts[1]) return parts[2] && parts[2] !== '*' ? v3WRead(parts[1], parts[2]) : v3WRead(parts[1]);
-  if (REMOVED.some(r => under(p, r))) return V3;
+  if (REMOVED.some(r => under(p, r))) return V3_HOME;
   return null;
 }
 
@@ -69,7 +71,7 @@ export function cancelExit(kind: 'mcq' | 'written', mode: UiMode, scope?: { topi
     if (kind === 'mcq' && scope && scope.topic) return v3McqCare(scope.topic, scope.sub || '');
     const w = kind === 'written' ? wScopeOf(examId) : null;
     if (w) return w.sub === null ? v3WCare(w.topic) : v3WCare(w.topic, w.sub);
-    return V3;
+    return V3_HOME;
   }
   return kind === 'mcq' ? '/' : '/written';
 }

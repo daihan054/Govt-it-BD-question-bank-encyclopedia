@@ -42,16 +42,16 @@ test('v3 paths encode odd names; the empty MCQ subtopic is "all", the empty writ
   assert.equal(v3WJob('x/y'), '/v3/written/job/x%2Fy');
 });
 
-test('in v3, classic hubs go to their v3 page, removed features go home, shared screens stay', () => {
+test('classic hubs go to their v3 page, /v3 and removed features go home, shared screens stay', () => {
   const cases: [string, string | null][] = [
-    ['/', '/v3'], ['/subjects', '/v3/mcq/care'], ['/topic/database', '/v3/mcq/care/database'],
+    ['/', null], ['/v3', '/'], ['/subjects', '/v3/mcq/care'], ['/topic/database', '/v3/mcq/care/database'],
     ['/topic/database/SQL', '/v3/mcq/care/database/SQL'], ['/topic/database/all', '/v3/mcq/care/database/all'],
     ['/topic/oop/a/b', '/v3/mcq/care/oop/a%2Fb'], ['/jobs', '/v3/mcq/jobs'], ['/job/BB 2024', '/v3/mcq/job/BB%202024'],
     ['/written', '/v3/written'], ['/wsubjects', '/v3/written'], ['/w/database', '/v3/written/care/database'],
     ['/w/database/*', '/v3/written/care/database'], ['/w/database/Keys', '/v3/written/care/database/Keys'],
     ['/wread/database', '/v3/written/read/database'], ['/wread/database/Keys/2', '/v3/written/read/database/Keys'],
     ['/wrunning', V3_WEXAM], ['/wgrade', V3_WEXAM],
-    ['/profile', null], ['/routine', '/v3'], ['/hn/x/1', '/v3'], ['/favorites/mcq', '/v3'], ['/preset/daily', '/v3'], ['/wweak', '/v3'],
+    ['/profile', null], ['/routine', '/'], ['/hn/x/1', '/'], ['/favorites/mcq', '/'], ['/preset/daily', '/'], ['/wweak', '/'],
     ['/exam', null], ['/result/a.json', null], ['/wresult/w.json', null], ['/results', null], ['/search', null], ['/course/3', null],
     ['/admin', null], ['/v3/mcq', null], ['/wrongish', null],
   ];
@@ -61,10 +61,10 @@ test('in v3, classic hubs go to their v3 page, removed features go home, shared 
 test('cancel goes back to the v3 page the exam came from', () => {
   assert.equal(cancelExit('mcq', 'v3', { topic: 'database', sub: 'SQL' }), '/v3/mcq/care/database/SQL');
   assert.equal(cancelExit('mcq', 'v3', { topic: 'database', sub: '' }), '/v3/mcq/care/database/all');
-  assert.equal(cancelExit('mcq', 'v3', null), '/v3');
+  assert.equal(cancelExit('mcq', 'v3', null), '/');
   assert.equal(cancelExit('written', 'v3', null, wScopeId({ topic: 'database', sub: 'Keys' })), '/v3/written/care/database/Keys');
   assert.equal(cancelExit('written', 'v3', null, wScopeId({ topic: 'database', sub: null })), '/v3/written/care/database');
-  assert.equal(cancelExit('written', 'v3', null, 'w-daily'), '/v3');
+  assert.equal(cancelExit('written', 'v3', null, 'w-daily'), '/');
   assert.equal(cancelExit('mcq', null), '/');
   assert.equal(cancelExit('written', null), '/written');
 });

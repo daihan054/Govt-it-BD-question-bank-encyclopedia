@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { View } from 'react-native';
 import { BottomBar, Timer } from '@/components/BottomBar';
 import { Button } from '@/components/Button';
+import { ExamHeader } from '@/components/ExamHeader';
 import { Page } from '@/components/Page';
 import { Pill } from '@/components/Pill';
 import { Heading, Muted, Txt } from '@/components/Txt';
@@ -54,6 +55,9 @@ export function Paper({ S, qs, slot, memOnly, onCancel, onSubmit }: PhaseProps &
   }, [S]);
   return (
     <>
+      <ExamHeader title={S.title}>
+        <Timer low={secs < 300}>{fmtTime(Math.max(0, secs))}</Timer>
+      </ExamHeader>
       <Page>
         <View className="items-center" testID="v3x-paper">
           <Heading className="text-center">{S.title}</Heading>
@@ -82,7 +86,6 @@ export function Paper({ S, qs, slot, memOnly, onCancel, onSubmit }: PhaseProps &
         })}
       </Page>
       <BottomBar>
-        <Timer low={secs < 300}>{fmtTime(Math.max(0, secs))}</Timer>
         <Muted>{qCount(qs.length)}</Muted>
         <Button variant="primary" onPress={() => onSubmit(false)} testID="v3x-submit">Submit</Button>
         <Button onPress={onCancel} testID="v3x-cancel">Cancel</Button>
