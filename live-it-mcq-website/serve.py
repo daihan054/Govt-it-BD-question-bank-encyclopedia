@@ -27,7 +27,7 @@ legacy/ is served at http://localhost:<port>/ instead; it reads the questions fr
                                                        and lists them in tracker/deleted.json
   GET  /repo/<path>          question images (the app: <base>/repo/<path>)
 """
-import json, re, sys, threading, webbrowser
+import json, re, sys, threading, traceback, webbrowser
 from datetime import datetime
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -47,6 +47,7 @@ WRITTEN, WRITTEN_RESULTS = TRACK / "written", TRACK / "written-results"
 PUBLIC = {"index.html", "app.js", "app.css", "info-panel.md"}
 IMAGES = {".png", ".jpg", ".jpeg", ".webp", ".gif", ".svg"}
 LOCK = threading.Lock()
+MAX_BODY = 25 * 1024 * 1024   # bytes of one POST body; the biggest real one (all written drafts) is far smaller
 BANK = WRITTEN_LIST = HANDNOTES = SUGGESTIONS = VIVA = b""
 ANSWERS = {}
 
@@ -87,6 +88,32 @@ def saved_exams():
         out.append({"id": exam["id"], "title": exam["title"], "minutes": exam["duration_min"],
                     "ids": [bank.question_id(q["topic"], q["text"], q["options"]) for q in full.get("questions", [])]})
     return out
+
+
+def is_obj(x):
+    return isinstance(x, dict)
+
+
+def list_of(kind):
+    return lambda x: isinstance(x, list) and all(isinstance(v, kind) for v in x)
+
+
+def scalars(x):
+    return is_obj(x) and all(v is None or isinstance(v, (str, int, float, bool)) for v in x.values())
+
+
+BODY_SHAPE = {   # what each POST endpoint accepts; anything else is refused before it touches tracker/
+    "/api/results": is_obj,
+    "/api/written-results": is_obj,
+    "/api/written-grade": list_of(dict),
+    "/api/practice": list_of(dict),
+    "/api/drafts": lambda x: is_obj(x) and all(isinstance(v, str) for v in x.values()),
+    "/api/bookmarks": list_of(str),
+    "/api/settings": scalars,
+    "/api/course": lambda x: is_obj(x) and all(isinstance(v, dict) for v in x.values()),
+    "/api/memo": is_obj,
+    "/api/delete-results": lambda x: is_obj(x) and list_of(str)(x.get("files")),
+}
 
 
 def state():
@@ -206,11 +233,29 @@ class Handler(SimpleHTTPRequestHandler):
     def do_HEAD(self):
         self.send_error(405)
 
+    def refuse(self, code, text):
+        """An error with a fixed text only; the request body is not read, so the connection is closed."""
+        self.close_connection = True
+        return self.send_error(code, text)
+
     def do_POST(self):
         if not self.local() or not self.headers.get("Content-Type", "").startswith("application/json"):
-            return self.send_error(403)
+            return self.refuse(403, "Forbidden")
+        shape = BODY_SHAPE.get(self.path)
+        if shape is None:
+            return self.refuse(404, "Not found")
+        size = self.headers.get("Content-Length", "")
+        if not size.isdigit():
+            return self.refuse(411, "Length required")
+        if int(size) > MAX_BODY:
+            return self.refuse(413, "Request too large")
         try:
-            data = json.loads(self.rfile.read(int(self.headers.get("Content-Length", 0))).decode("utf-8"))
+            data = json.loads(self.rfile.read(int(size)).decode("utf-8"))
+        except (ValueError, UnicodeDecodeError):
+            return self.refuse(400, "Bad request")
+        if not shape(data):
+            return self.refuse(400, "Bad request")
+        try:
             with LOCK:
                 if self.path == "/api/results":
                     exam = re.sub(r"[^A-Za-z0-9_-]", "", str(data["exam_id"]))[:60] or "exam"
@@ -248,8 +293,9 @@ class Handler(SimpleHTTPRequestHandler):
                 else:
                     return self.send_error(404)
             self.send_obj({"ok": True})
-        except Exception as e:
-            self.send_error(400, explain=str(e))
+        except Exception:
+            traceback.print_exc(file=sys.stderr)
+            self.send_error(400, "Bad request")
 
     def log_message(self, fmt, *args):
         pass
