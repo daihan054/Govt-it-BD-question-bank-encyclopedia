@@ -20,20 +20,20 @@ import { writtenTopicCounts } from '@/data/select';
 import { tn } from '@/lib/bn';
 import { fmtTime, r2 } from '@/lib/dates';
 import {
-  finishWritten, GRADES, gradeFromInput, gradeMarks, pickWritten, presetWrittenExam, writtenProgress, writtenResultTopics,
-  writtenTimeUsed, WPRESETS,
+  finishWritten, GRADES, gradeFromInput, gradeMarks, pickWritten, presetWrittenExam, writtenProgress, writtenTimeUsed, WPRESETS,
 } from '@/lib/written';
 import { getMode } from '@/lib/uiMode';
 import { cancelExit } from '@/lib/v3paths';
 import { ask, tell } from '@/state/dialog';
 import { dropWRunning, wRunning } from '@/state/session';
-import { progressStore, useProgress, useSettings } from '@/state/store';
+import { progressStore, useProgress } from '@/state/store';
 import type { AiSummary, Grade, RunningWritten } from '@/state/types';
 import { AiEntry } from './ai/AiEntry';
 import { WrittenRetryCard } from './cover';
 import { ResultAnalysis } from '@/features/v3/written/exam/PaperAnalysis';
 import { modelAnswer, useAllWritten, useWrittenByIds } from './data';
 import { startWritten } from './start';
+import { useWResult } from './useWResult';
 import { Expl, qCount, QBox, QHead } from './ui';
 import { WMarkdown } from './WMarkdown';
 
@@ -316,14 +316,9 @@ export function WrittenGrade() {
 
 /* app.js writtenResult(file) */
 export function WrittenResult({ file }: { file: string }) {
-  const router = useRouter();
-  const res = useProgress(s => s.writtenResults.find(r => r.file === file));
-  const hydrated = useProgress(s => s.hydrated);
-  const cut = +useSettings().cut;
-  useEffect(() => { if (hydrated && !res) router.replace('/written'); }, [hydrated, res, router]);
-  if (!res) return <Page><SkeletonCard options={0} /></Page>;
-  const pct = res.max_score ? Math.round(res.score / res.max_score * 100) : 0;
-  const count = (g: Grade) => res.answers.filter(a => a.grade === g).length;
+  const view = useWResult(file);
+  if (!view) return <Page><SkeletonCard options={0} /></Page>;
+  const { res, cut, pct, count, topics } = view;
   return (
     <Page>
       <Card>
@@ -344,7 +339,7 @@ export function WrittenResult({ file }: { file: string }) {
       <Card>
         <Heading level={2}>By topic</Heading>
         <Table testID="wres-topics">
-          {writtenResultTopics(res).map(([t, v]) => (
+          {topics.map(([t, v]) => (
             <Tr key={t}>
               <Td><TextLink href={`/w/${encodeURIComponent(t)}`}>{tn(t)}</TextLink></Td>
               <Td>{`${v.got}/${v.max}`}</Td>

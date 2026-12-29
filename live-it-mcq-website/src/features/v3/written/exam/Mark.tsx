@@ -1,5 +1,5 @@
 import { useRouter, type Href } from 'expo-router';
-import { useEffect, useMemo, useState } from 'react';
+import { useState } from 'react';
 import { View } from 'react-native';
 import { BottomBar } from '@/components/BottomBar';
 import { Button } from '@/components/Button';
@@ -15,14 +15,12 @@ import { SkeletonText } from '@/components/Skeleton';
 import { Heading, Muted, Txt } from '@/components/Txt';
 import type { WrittenQuestion } from '@/data/types';
 import { tn } from '@/lib/bn';
-import { fmtTime, r2 } from '@/lib/dates';
+import { fmtTime } from '@/lib/dates';
 import type { AiConfig, AiReview } from '@/lib/aiTypes';
 import { V3_HOME } from '@/lib/v3paths';
-import type { PaperRow } from '@/lib/wanalysis';
-import { answered, backToAi, itemOf, markedCount, withSelf, type WItem, type WRun } from '@/lib/wqueue';
+import { backToAi, itemOf, withSelf, type WItem, type WRun } from '@/lib/wqueue';
 import { gradeFromInput, gradeMarks } from '@/lib/written';
 import type { Grade } from '@/state/types';
-import { modelAnswer } from '@/features/written/data';
 import { Expl, QBox, QHead } from '@/features/written/ui';
 import { WMarkdown } from '@/features/written/WMarkdown';
 import type { AiMod } from './aiModule';
@@ -30,53 +28,15 @@ import { Consent, GateNote, type Gate } from './Notes';
 import { PaperAnalysis } from './PaperAnalysis';
 import { SlotFor, type PhaseProps } from './Paper';
 import type { Queue } from './useQueue';
-
-const SELF: [Grade, string, number][] = [['ok', 'Good', 2], ['part', 'Partial', 1], ['no', 'Missed', 0]];
-
-const STATUS_TEXT: Record<WItem['status'], string> = {
-  none: 'Not sent', queued: 'Waiting for AI', done: 'Marked by AI', flagged: 'Check this one', failed: 'Not marked', self: 'Your marks',
-};
-
-function useNow(on: boolean): number {
-  const [now, setNow] = useState(() => Date.now());
-  useEffect(() => {
-    if (!on) return;
-    setNow(Date.now());
-    const t = setInterval(() => setNow(Date.now()), 1000);
-    return () => clearInterval(t);
-  }, [on]);
-  return now;
-}
+import { markCardView, SELF, useMarkCards } from './useMarkCards';
 
 /* phase 3: AI marks the photographed answers one by one; every answer can also be marked by the student */
 export function Mark({ S, qs, run, ai, slot, memOnly, used, gate, config, queue, setRun, saving, onCancel, onSave }: PhaseProps & {
   used: number; gate: Gate; config: AiConfig | null; queue: Queue; setRun: (f: (r: WRun) => WRun) => void; saving: boolean; onSave: () => void;
 }) {
   const router = useRouter();
-  const order = useMemo(() => qs.map(q => q.id), [qs]);
-  const [answers, setAnswers] = useState<string[] | null>(null);
-  useEffect(() => {
-    let live = true;
-    Promise.all(qs.map(modelAnswer)).then(a => live && setAnswers(a));
-    return () => { live = false; };
-  }, [qs]);
-
+  const { order, answers, cooling, secsTo, marked, total, score, aiUsable, queued, rows } = useMarkCards({ S, qs, run, ai, gate, queue });
   const { halt, retry, sending } = queue;
-  const cooling = halt?.kind === 'cool' && (halt.until || 0) > Date.now();
-  const now = useNow(!!retry || cooling);
-  const secsTo = (t: number) => Math.max(0, Math.ceil((t - now) / 1000));
-  const { marked, total } = markedCount(order, run.items);
-  const score = r2(order.reduce((a, id) => { const it = run.items[id]; return a + (it && answered(it) ? it.got || 0 : 0); }, 0));
-  const aiUsable = gate === 'ready' && !!ai && halt?.kind !== 'self' && halt?.kind !== 'later';
-  const queued = order.some(id => run.items[id]?.status === 'queued');
-
-  const rows: PaperRow[] = useMemo(() => qs.map(q => {
-    const it = run.items[q.id];
-    return {
-      topic: q.topic, marks: S.marks, got: it && answered(it) ? it.got || 0 : 0, answered: answered(it),
-      flagged: it?.status === 'flagged', miss: it?.summary?.miss,
-    };
-  }), [qs, run.items, S.marks]);
 
   return (
     <>
@@ -166,10 +126,7 @@ function MarkCard({ i, q, it, marks, ai, slot, answer, review, err, sending, any
   const shots = slot.shots[q.id] || [];
   const s = it.summary;
   const values = gradeMarks(marks);
-  const status = sending ? 'Marking…' : STATUS_TEXT[it.status];
-  const canSend = aiUsable && shots.length > 0 && !sending && it.status !== 'queued' && !cooling;
-  const showSlot = retake || it.status === 'flagged' || it.status === 'failed' || (it.status === 'none' && !s);
-  const self = it.status === 'self';
+  const { status, canSend, showSlot, self, sendLabel } = markCardView({ it, shots: shots.length, sending, aiUsable, cooling, retake });
   return (
     <QBox testID={`v3x-q-${i}`}>
       <QHead>
@@ -214,7 +171,7 @@ function MarkCard({ i, q, it, marks, ai, slot, answer, review, err, sending, any
       {canSend && (showSlot || it.status === 'none') && (
         <Row className="mt-2">
           <Button variant="expl" size="sm" onPress={() => { setRetake(false); onSend(); }} disabled={anySending && !sending} testID={`v3x-send-${i}`}>
-            {s || it.status === 'flagged' || it.status === 'failed' ? '📷 Send again to AI' : '📷 Send to AI'}
+            {sendLabel}
           </Button>
         </Row>
       )}

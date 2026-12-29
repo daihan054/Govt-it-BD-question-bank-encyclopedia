@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useState } from 'react';
 import { View } from 'react-native';
 import { BottomBar, Timer } from '@/components/BottomBar';
 import { Button } from '@/components/Button';
@@ -15,7 +15,8 @@ import { WMarkdown } from '@/features/written/WMarkdown';
 import type { AiMod } from './aiModule';
 import { Privacy } from './Notes';
 import { PhotoSlot } from './PhotoSlot';
-import type { Slot } from './Runner';
+import type { Slot } from './useWExamRun';
+import { usePaperClock } from './usePaperClock';
 
 export interface PhaseProps {
   S: RunningWritten;
@@ -36,23 +37,8 @@ export function SlotFor({ slot, q, i, hint }: { slot: Slot; q: string; i: number
 
 /* phase 1: the question paper and the timer; each answer may be photographed now or after submitting */
 export function Paper({ S, qs, slot, memOnly, onCancel, onSubmit }: PhaseProps & { onSubmit: (auto: boolean) => void }) {
-  const left = () => S.minutes * 60 - (Date.now() - S.startedAt) / 1000;
-  const [secs, setSecs] = useState(left);
+  const secs = usePaperClock(S, () => onSubmit(true));
   const [open, setOpen] = useState<Record<string, boolean>>({});
-  useEffect(() => {
-    const tick = () => {
-      const l = left();
-      setSecs(l);
-      if (l <= 0) {
-        clearInterval(id);
-        onSubmit(true);
-      }
-    };
-    const id = setInterval(tick, 500);
-    tick();
-    return () => clearInterval(id);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [S]);
   return (
     <>
       <ExamHeader title={S.title}>
