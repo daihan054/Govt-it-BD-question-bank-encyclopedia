@@ -1,5 +1,5 @@
-import { dhakaDay, parseAiReply, untag } from '../../../lib/aiGrade';
-import { AiError, type AiConfig, type AiErrorCode, type AiFake, type AiRequest, type AiRetry, type AiReview, type AiUsage } from '../../../lib/aiTypes';
+import { parseAiReply, untag } from '../../../lib/aiGrade';
+import { AiError, type AiConfig, type AiErrorCode, type AiFake, type AiRequest, type AiRetry, type AiReview } from '../../../lib/aiTypes';
 import { firebaseAiHandles, firebaseHandles } from '../../../state/sync/firebase';
 import { AI_TEMPLATE, AI_TEXT_TEMPLATE, RECAPTCHA_SITE_KEY } from '../../../state/sync/firebaseConfig';
 import type { Account } from '../../../state/sync/types';
@@ -11,9 +11,7 @@ export const FAKE_HOSTS: readonly string[] = ['localhost', '127.0.0.1', 'livemcq
 export interface AiBackend {
   uid(): Promise<string | null>;
   readConfig(): Promise<Record<string, unknown> | null>;
-  readUsage(uid: string, day: string): Promise<number>;
   generate(templateId: string, inputs: Record<string, unknown>, signal?: AbortSignal): Promise<{ text: string; model: string }>;
-  increment(uid: string, day: string): Promise<void>;
 }
 
 export interface AiDeps {
@@ -24,7 +22,6 @@ export interface AiDeps {
   siteKey: string;
   backend(): AiBackend;
   parse(raw: string, req: AiRequest, model: string): AiReview;
-  day(): string;
   log(what: string, e: unknown): void;
   /** the pause before an automatic retry; tests pass a quick one */
   wait?(ms: number, signal?: AbortSignal): Promise<void>;
@@ -33,7 +30,6 @@ export interface AiDeps {
 /** Off until public/aiConfig says enabled: true, so the feature fails closed when the document is missing or unreadable */
 export const defaultConfig = (_siteKey: string): AiConfig => ({
   enabled: false,
-  limit: 10,
   maxPages: 4,
   template: AI_TEMPLATE,
   textTemplate: AI_TEXT_TEMPLATE,
@@ -48,7 +44,6 @@ export function mergeConfig(base: AiConfig, raw: unknown): AiConfig {
   if (!raw || typeof raw !== 'object') return out;
   const d = raw as Record<string, unknown>;
   if (typeof d.enabled === 'boolean') out.enabled = d.enabled;
-  if (typeof d.limit === 'number' && Number.isInteger(d.limit) && d.limit >= 0 && d.limit <= 1000) out.limit = d.limit;
   if (typeof d.maxPages === 'number' && Number.isInteger(d.maxPages) && d.maxPages >= 1 && d.maxPages <= 10) out.maxPages = d.maxPages;
   if (typeof d.template === 'string' && TEMPLATE_ID.test(d.template)) out.template = d.template;
   if (typeof d.textTemplate === 'string' && TEMPLATE_ID.test(d.textTemplate)) out.textTemplate = d.textTemplate;
@@ -150,15 +145,6 @@ export function createAiClient(d: AiDeps) {
     );
   }
 
-  async function getUsage(): Promise<AiUsage> {
-    const { limit } = await getConfig();
-    const f = fake();
-    if (f) return { used: f.signedIn ? f.used || 0 : 0, limit };
-    const b = d.backend();
-    const uid = await b.uid();
-    return { used: uid ? await b.readUsage(uid, d.day()) : 0, limit };
-  }
-
   async function run(req: AiRequest, signal?: AbortSignal, onRetry?: (r: AiRetry) => void): Promise<AiReview> {
     try {
       if (d.isLocal()) throw new AiError('local');
@@ -168,8 +154,6 @@ export function createAiClient(d: AiDeps) {
       if (!uid) throw new AiError('signed_out');
       const config = await getConfig();
       if (!config.enabled) throw new AiError('off');
-      const used = f ? f.used || 0 : await (b as AiBackend).readUsage(uid, d.day());
-      if (used >= config.limit) throw new AiError('limit');
       if (!d.online()) throw new AiError('network');
       if (signal?.aborted) throw new AiError('cancelled');
       const template = req.pages && req.pages.length ? config.template : config.textTemplate;
@@ -207,17 +191,7 @@ export function createAiClient(d: AiDeps) {
           if (!d.online()) throw new AiError('network');
         }
       }
-      const review = d.parse(out.text, req, out.model || template);
-      if (f) {
-        f.used = (f.used || 0) + 1;
-        return review;
-      }
-      try {
-        await (b as AiBackend).increment(uid, d.day());
-      } catch (e) {
-        d.log('ai usage count', e);
-      }
-      return review;
+      return d.parse(out.text, req, out.model || template);
     } catch (e) {
       const code = aiErrorCode(e, signal);
       if (!(e instanceof AiError)) d.log('ai grade', e);
@@ -225,7 +199,7 @@ export function createAiClient(d: AiDeps) {
     }
   }
 
-  return { aiSignedIn: signedIn, getAiConfig: getConfig, getUsage, runAiGrade: run };
+  return { aiSignedIn: signedIn, getAiConfig: getConfig, runAiGrade: run };
 }
 
 function firebaseBackend(): AiBackend {
@@ -241,28 +215,12 @@ function firebaseBackend(): AiBackend {
       const snap = await h.F.getDoc(h.F.doc(h.db, 'public', 'aiConfig'));
       return snap.exists() ? (snap.data() as Record<string, unknown>) : null;
     },
-    async readUsage(id, day) {
-      const h = await firebaseHandles();
-      const snap = await h.F.getDoc(h.F.doc(h.db, 'users', id, 'aiUsage', day));
-      const n = snap.exists() ? (snap.data() as { n?: unknown }).n : 0;
-      return typeof n === 'number' && n > 0 ? n : 0;
-    },
     async generate(templateId, inputs, signal) {
       const h = await firebaseAiHandles();
       const ai = h.ai.getAI(h.app, { backend: new h.ai.GoogleAIBackend(), useLimitedUseAppCheckTokens: true });
       const model = h.ai.getTemplateGenerativeModel(ai);
       const result = await model.generateContent({ templateId, templateVariables: inputs }, { signal });
       return { text: result.response.text(), model: templateId };
-    },
-    async increment(id, day) {
-      const h = await firebaseHandles();
-      const ref = h.F.doc(h.db, 'users', id, 'aiUsage', day);
-      await h.F.runTransaction(h.db, async tx => {
-        const snap = await tx.get(ref);
-        const n = snap.exists() ? (snap.data() as { n?: unknown }).n : 0;
-        if (snap.exists() && typeof n === 'number') tx.update(ref, { n: n + 1, at: h.F.serverTimestamp() });
-        else tx.set(ref, { n: 1, at: h.F.serverTimestamp() });
-      });
     },
   };
 }
@@ -277,7 +235,6 @@ const client = createAiClient({
   siteKey: RECAPTCHA_SITE_KEY,
   backend: () => backend || (backend = firebaseBackend()),
   parse: (raw, req, model) => parseAiReply(raw, req, model),
-  day: () => dhakaDay(),
   log: (what, e) => console.error(what, e),
 });
 
@@ -291,16 +248,12 @@ export function getAiConfig(): Promise<AiConfig> {
   return client.getAiConfig();
 }
 
-/** Today's (Dhaka day) successful gradings for the signed-in user */
-export function getUsage(): Promise<AiUsage> {
-  return client.getUsage();
-}
-
 /**
- * Check the config and the daily limit, call the model through Firebase AI Logic (App Check, signed-in user,
- * server template), parse the reply with parseAiReply, and count the grading only when it succeeded.
+ * Check the config, call the model through Firebase AI Logic (App Check, signed-in user, server template) and
+ * parse the reply with parseAiReply. There is no per-user daily limit; Google's own daily quota ends the day
+ * with a daily_quota error.
  * A busy model or a per-minute limit is retried automatically (see retryWait); onRetry hears of each retry.
- * Throws AiError with a code the UI turns into a Bengali message.
+ * Throws AiError with a code the UI turns into a message.
  */
 export function runAiGrade(req: AiRequest, signal?: AbortSignal, onRetry?: (r: AiRetry) => void): Promise<AiReview> {
   return client.runAiGrade(req, signal, onRetry);

@@ -15,7 +15,6 @@ export const KNOWN_FLAGS: readonly AiFlag[] = [
 /** BPSC-style: 200 marks in 4 hours */
 export const MIN_PER_MARK = 1.2;
 export const MAX_PAGES = 4;
-export const DAILY_LIMIT = 10;
 export const IMAGE_LONG_EDGE = 2000;
 
 /** Gemini Developer API model, free tier ("billing not required" in the Firebase AI Logic model list, Dec 2026) */

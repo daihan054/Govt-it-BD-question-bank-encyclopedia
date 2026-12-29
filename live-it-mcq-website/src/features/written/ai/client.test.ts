@@ -14,13 +14,9 @@ function backend(over: Partial<AiBackend> = {}) {
     calls,
     uid: async () => 'u1',
     readConfig: async () => ({ enabled: true }),
-    readUsage: async () => 0,
     generate: async (template, inputs) => {
       calls.push('generate:' + template + ':' + Object.keys(inputs).sort().join(','));
       return { text: '{"ok":1}', model: template };
-    },
-    increment: async (uid, day) => {
-      calls.push('increment:' + uid + ':' + day);
     },
     ...over,
   };
@@ -38,7 +34,6 @@ function deps(over: Partial<AiDeps> = {}, b: AiBackend = backend()): AiDeps & { 
     siteKey: 'site-key',
     backend: () => b,
     parse: () => REVIEW,
-    day: () => '20814',
     log: what => logs.push(what),
     wait: async () => {},
     ...over,
@@ -70,7 +65,7 @@ test('a fake on a production host is ignored and Firebase is used', async () => 
   assert.equal(c.aiSignedIn({ signedIn: false }), false);
   await c.runAiGrade(REQ);
   assert.deepEqual(fake.calls, []);
-  assert.equal(b.calls.length, 2);
+  assert.equal(b.calls.length, 1);
 });
 
 test('error mapping', () => {
@@ -94,22 +89,20 @@ test('error mapping', () => {
   assert.equal(aiErrorCode(new TypeError('Failed to fetch')), 'network');
   assert.equal(aiErrorCode(Object.assign(new Error('Error fetching from https://x: NetworkError'), { code: 'error' })), 'network');
   assert.equal(aiErrorCode(Object.assign(new Error('blocked'), { code: 'response-error' })), 'bad_reply');
-  assert.equal(aiErrorCode(new AiError('limit')), 'limit');
+  assert.equal(aiErrorCode(new AiError('off')), 'off');
   const ac = new AbortController();
   ac.abort();
   assert.equal(aiErrorCode(Object.assign(new Error('aborted'), { name: 'AbortError' }), ac.signal), 'cancelled');
   assert.equal(aiErrorCode(Object.assign(new Error('Timeout has expired.'), { name: 'AbortError' })), 'network');
 });
 
-test('checks run in order: local, signed out, off, limit, offline', async () => {
+test('checks run in order: local, signed out, off, offline', async () => {
   assert.equal(await code(createAiClient(deps({ isLocal: () => true }, backend({ uid: async () => null }))).runAiGrade(REQ)), 'local');
   const offAndOut = backend({ uid: async () => null, readConfig: async () => ({ enabled: false }) });
   assert.equal(await code(createAiClient(deps({}, offAndOut)).runAiGrade(REQ)), 'signed_out');
-  const offAndFull = backend({ readConfig: async () => ({ enabled: false }), readUsage: async () => 99 });
-  assert.equal(await code(createAiClient(deps({}, offAndFull)).runAiGrade(REQ)), 'off');
-  const full = backend({ readUsage: async () => 10 });
-  assert.equal(await code(createAiClient(deps({ online: () => false }, full)).runAiGrade(REQ)), 'limit');
-  const b = backend({ readUsage: async () => 9 });
+  const off = backend({ readConfig: async () => ({ enabled: false }) });
+  assert.equal(await code(createAiClient(deps({ online: () => false }, off)).runAiGrade(REQ)), 'off');
+  const b = backend();
   assert.equal(await code(createAiClient(deps({ online: () => false }, b)).runAiGrade(REQ)), 'network');
   assert.deepEqual(b.calls, []);
 });
@@ -132,10 +125,10 @@ test('no site key means off, whatever Firestore says', async () => {
   assert.deepEqual(b.calls, []);
 });
 
-test('the counter goes up only after a successful, parsed reply', async () => {
+test('a grading is one model call and nothing is counted per user', async () => {
   const ok = backend();
   assert.equal(await createAiClient(deps({}, ok)).runAiGrade(REQ), REVIEW);
-  assert.deepEqual(ok.calls, ['generate:khata-grade-v1:fullMarks,minutes,modelAnswer,pages,question,subject', 'increment:u1:20814']);
+  assert.deepEqual(ok.calls, ['generate:khata-grade-v1:fullMarks,minutes,modelAnswer,pages,question,subject']);
 
   const failed = backend({ generate: async () => Promise.reject(Object.assign(new Error('x'), { code: 'fetch-error', customErrorData: { status: 429 } })) });
   assert.equal(await code(createAiClient(deps({}, failed)).runAiGrade(REQ)), 'quota');
@@ -144,14 +137,7 @@ test('the counter goes up only after a successful, parsed reply', async () => {
   const bad = backend();
   const badDeps = deps({ parse: () => { throw new AiError('bad_reply'); } }, bad);
   assert.equal(await code(createAiClient(badDeps).runAiGrade(REQ)), 'bad_reply');
-  assert.ok(!bad.calls.some(c => c.startsWith('increment')));
-});
-
-test('a failed increment keeps the review and is logged', async () => {
-  const b = backend({ increment: async () => Promise.reject(new Error('permission-denied')) });
-  const d = deps({}, b);
-  assert.equal(await createAiClient(d).runAiGrade(REQ), REVIEW);
-  assert.deepEqual(d.logs, ['ai usage count']);
+  assert.deepEqual(bad.calls, ['generate:khata-grade-v1:fullMarks,minutes,modelAnswer,pages,question,subject']);
 });
 
 test('a typed answer goes to the text template with a transcript', async () => {
@@ -169,15 +155,15 @@ test('abort before the call gives cancelled and no request', async () => {
 });
 
 test('config: defaults, merge, type checks, cache, fallback on failure', async () => {
-  assert.deepEqual(defaultConfig(''), { enabled: false, limit: 10, maxPages: 4, template: 'khata-grade-v1', textTemplate: 'khata-grade-text-v1', msg: '' });
+  assert.deepEqual(defaultConfig(''), { enabled: false, maxPages: 4, template: 'khata-grade-v1', textTemplate: 'khata-grade-text-v1', msg: '' });
   assert.equal(defaultConfig('k').enabled, false);
   const merged = mergeConfig(defaultConfig('k'), { enabled: false, limit: 3, maxPages: 'x', template: 'khata-grade-v2', textTemplate: '../x', msg: 'বন্ধ', extra: 1 });
-  assert.deepEqual(merged, { enabled: false, limit: 3, maxPages: 4, template: 'khata-grade-v2', textTemplate: 'khata-grade-text-v1', msg: 'বন্ধ' });
+  assert.deepEqual(merged, { enabled: false, maxPages: 4, template: 'khata-grade-v2', textTemplate: 'khata-grade-text-v1', msg: 'বন্ধ' });
   assert.deepEqual(mergeConfig(defaultConfig('k'), null), defaultConfig('k'));
 
   let reads = 0;
-  const c = createAiClient(deps({}, backend({ readConfig: async () => (reads++, { limit: 5 }) })));
-  assert.equal((await c.getAiConfig()).limit, 5);
+  const c = createAiClient(deps({}, backend({ readConfig: async () => (reads++, { maxPages: 5 }) })));
+  assert.equal((await c.getAiConfig()).maxPages, 5);
   await c.getAiConfig();
   assert.equal(reads, 1);
 
@@ -190,36 +176,23 @@ test('config: defaults, merge, type checks, cache, fallback on failure', async (
   assert.deepEqual(d.logs, ['ai config', 'ai config']);
 });
 
-test('usage reads the day counter and the config limit', async () => {
-  const c = createAiClient(deps({}, backend({ readUsage: async (uid, day) => (uid === 'u1' && day === '20814' ? 4 : -1), readConfig: async () => ({ limit: 6 }) })));
-  assert.deepEqual(await c.getUsage(), { used: 4, limit: 6 });
-  const out = createAiClient(deps({}, backend({ uid: async () => null })));
-  assert.deepEqual(await out.getUsage(), { used: 0, limit: 10 });
-});
-
-test('the fake replaces sign-in, config, usage and the call, but still parses', async () => {
-  const fake: AiFake = { signedIn: true, used: 3, reply: { marks: 7 }, calls: [] };
+test('the fake replaces sign-in, config and the call, but still parses', async () => {
+  const fake: AiFake = { signedIn: true, reply: { marks: 7 }, calls: [] };
   const b = backend({ uid: async () => { throw new Error('firebase touched'); } });
   const parsed: string[] = [];
   const c = createAiClient(deps({ host: () => 'livemcq.test', rawFake: () => fake, siteKey: '', parse: (raw, _r, model) => (parsed.push(model + ' ' + raw), REVIEW) }, b));
   assert.equal(c.aiSignedIn({ signedIn: false }), true);
   assert.equal((await c.getAiConfig()).enabled, true);
-  assert.deepEqual(await c.getUsage(), { used: 3, limit: 10 });
   assert.equal(await c.runAiGrade(REQ), REVIEW);
   assert.deepEqual(parsed, ['fake:khata-grade-v1 {"marks":7}']);
-  assert.equal(fake.used, 4);
   assert.deepEqual(fake.calls, [REQ]);
   assert.deepEqual(b.calls, []);
 
-  fake.used = 10;
-  assert.equal(await code(c.runAiGrade(REQ)), 'limit');
-  fake.used = 0;
   fake.config = { enabled: false };
   assert.equal(await code(c.runAiGrade(REQ)), 'off');
-  fake.config = { limit: 2 };
+  fake.config = { maxPages: 2 };
   fake.error = 'quota';
   assert.equal(await code(c.runAiGrade(REQ)), 'quota');
-  assert.equal(fake.used, 0);
   fake.signedIn = false;
   assert.equal(await code(c.runAiGrade(REQ)), 'signed_out');
 });
@@ -231,7 +204,6 @@ test('the fake delay can be cancelled', async () => {
   const p = code(c.runAiGrade(REQ, ac.signal));
   setTimeout(() => ac.abort(), 10);
   assert.equal(await p, 'cancelled');
-  assert.equal(fake.used, undefined);
 });
 
 test('retry waits: a busy model 3 tries, a per-minute limit once when Google asks for a short wait', () => {
@@ -243,7 +215,7 @@ test('retry waits: a busy model 3 tries, a per-minute limit once when Google ask
   assert.equal(retryWait('quota', 1, 'RESOURCE_EXHAUSTED'), 20500);
   assert.equal(retryWait('quota', 1, 'Please retry in 55s.'), null);
   assert.equal(retryWait('quota', 2, 'Please retry in 5s.'), null);
-  for (const c of ['daily_quota', 'appcheck', 'network', 'bad_reply', 'signed_out', 'limit'] as const) assert.equal(retryWait(c, 1, 'retry in 1s'), null);
+  for (const c of ['daily_quota', 'appcheck', 'network', 'bad_reply', 'signed_out', 'off'] as const) assert.equal(retryWait(c, 1, 'retry in 1s'), null);
 });
 
 test('a busy model is retried and the grading counted once; giving up counts nothing', async () => {
@@ -258,7 +230,7 @@ test('a busy model is retried and the grading counted once; giving up counts not
   assert.equal(await c.runAiGrade(REQ, undefined, r => seen.push(r)), REVIEW);
   assert.deepEqual(waits, [3000, 8000]);
   assert.deepEqual(seen.map(r => [r.code, r.attempt, r.max]), [['busy', 2, 3], ['busy', 3, 3]]);
-  assert.equal(b.calls.filter(x => x.startsWith('increment')).length, 1);
+  assert.equal(b.calls.length, 1);
 
   const never = backend({ generate: async () => Promise.reject(busy()) });
   assert.equal(await code(createAiClient(deps({}, never)).runAiGrade(REQ)), 'busy');
@@ -285,5 +257,4 @@ test('the fake can fail a few times and then reply', async () => {
   assert.equal(await c.runAiGrade(REQ, undefined, r => seen.push(r)), REVIEW);
   assert.deepEqual(seen.map(r => [r.code, r.attempt, r.waitMs]), [['busy', 2, 0]]);
   assert.equal(fake.calls?.length, 2);
-  assert.equal(fake.used, 1);
 });

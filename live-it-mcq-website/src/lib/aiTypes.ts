@@ -79,23 +79,16 @@ export interface AiRequest {
 /** Firestore public/aiConfig, read-only for clients. The soft kill switch. */
 export interface AiConfig {
   enabled: boolean;
-  limit: number;
   maxPages: number;
   template: string;
   textTemplate: string;
   msg: string;
 }
 
-export interface AiUsage {
-  used: number;
-  limit: number;
-}
-
 export type AiErrorCode =
   | 'off'
   | 'local'
   | 'signed_out'
-  | 'limit'
   | 'busy'
   | 'quota'
   | 'daily_quota'
@@ -124,12 +117,11 @@ export interface AiRetry {
 
 /**
  * Test-only fake, read from window.__LIVEMCQ_AI_FAKE__ and honoured only when location.hostname is
- * localhost, 127.0.0.1 or livemcq.test. It replaces sign-in state, config, usage and the model call.
+ * localhost, 127.0.0.1 or livemcq.test. It replaces sign-in state, config and the model call.
  */
 export interface AiFake {
   signedIn?: boolean;
   config?: Partial<AiConfig>;
-  used?: number;
   /** the raw model reply: an object is JSON.stringify'd, a string is passed as is */
   reply?: unknown;
   error?: AiErrorCode;

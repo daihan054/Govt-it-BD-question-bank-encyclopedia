@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useRef, useState, type DragEvent, type ReactNode } from 'react';
+import { useEffect, useRef, useState, type DragEvent, type ReactNode } from 'react';
 import { View } from 'react-native';
 import { Button } from '@/components/Button';
 import { Pill } from '@/components/Pill';
@@ -7,13 +7,13 @@ import { SkeletonText } from '@/components/Skeleton';
 import { Muted, Txt } from '@/components/Txt';
 import { tn } from '@/lib/bn';
 import { MAX_PAGES, minutesFor, toSummary } from '@/lib/aiGrade';
-import { AiError, type AiConfig, type AiRequest, type AiRetry, type AiReview, type AiUsage } from '@/lib/aiTypes';
+import { AiError, type AiConfig, type AiRequest, type AiRetry, type AiReview } from '@/lib/aiTypes';
 import { saveReview } from '@/state/aiReviews';
 import { progressStore, useProgress } from '@/state/store';
 import type { AiSummary } from '@/state/types';
 import { signIn, useAccount } from '@/state/useSync';
 import { modelAnswer, NO_ANSWER } from '../data';
-import { aiSignedIn, getAiConfig, getUsage, runAiGrade } from './client';
+import { aiSignedIn, getAiConfig, runAiGrade } from './client';
 import { ImageError, prepare, rotate, type Shot } from './images';
 import { ResultCard } from './ResultCard';
 
@@ -52,18 +52,16 @@ export function retryText(r: AiRetry, secs: number): string {
 /* markdown images and HTML tags in a bank question are noise for the examiner */
 const plain = (md: string) => md.replace(/!\[[^\]]*\]\([^)]*\)/g, '').replace(/<[^>]+>/g, '').replace(/\n{3,}/g, '\n\n').trim();
 
-export function errorText(e: unknown, config: AiConfig | null, usage: AiUsage | null): string {
+export function errorText(e: unknown, config: AiConfig | null): string {
   if (e instanceof ImageError) return e.message;
   if (!(e instanceof AiError)) return 'Something went wrong — please try again.';
-  const limit = usage?.limit ?? config?.limit ?? 10;
   switch (e.code) {
     case 'off': return config?.msg || OFF;
     case 'local': return 'AI check is not available in local mode.';
     case 'signed_out': return SIGN_IN;
-    case 'limit': return `You have used today's AI limit (${limit}/${limit}). Try again tomorrow.`;
     case 'busy': return `Google's AI is very busy right now — no reply after several tries. Try again in a moment. ${NOTHING_SPENT}`;
     case 'quota': return `Too many people on the site are using AI this minute (Google's free limit is 15 per minute). Try again in a minute. ${NOTHING_SPENT}`;
-    case 'daily_quota': return 'The free AI quota for everyone is used up for today — try again tomorrow after 2 PM. Your answer is saved.';
+    case 'daily_quota': return "Today's AI quota is used up — try again tomorrow after 2 PM. Your answer is saved.";
     case 'appcheck': return 'Security check failed. Please reload the page.';
     case 'network': return 'Network problem — please try again.';
     case 'bad_reply': return 'Could not understand the AI reply. Please try again.';
@@ -85,7 +83,6 @@ export default function AiCheck({ q, kind, draft, fixedMarks, minutes, useLabel,
   const savedMarks = useProgress(s => s.settings.aiFullMarks);
   const [gate, setGate] = useState<Gate>('loading');
   const [config, setConfig] = useState<AiConfig | null>(null);
-  const [usage, setUsage] = useState<AiUsage | null>(null);
   const [phase, setPhase] = useState<Phase>('choose');
   const [shots, setShots] = useState<Shot[]>([]);
   const [err, setErr] = useState<string | null>(null);
@@ -107,7 +104,6 @@ export default function AiCheck({ q, kind, draft, fixedMarks, minutes, useLabel,
   const fullMarks = fixedMarks ?? pick;
   const mins = minutes ?? minutesFor(fullMarks);
   const maxPages = Math.max(1, Math.min(MAX_PAGES, config?.maxPages || MAX_PAGES));
-  const left = usage ? Math.max(0, usage.limit - usage.used) : null;
 
   const ticking = retry !== null || coolUntil > now;
   useEffect(() => {
@@ -118,8 +114,6 @@ export default function AiCheck({ q, kind, draft, fixedMarks, minutes, useLabel,
   const secsTo = (t: number) => Math.max(0, Math.ceil((t - now) / 1000));
   const cool = secsTo(coolUntil);
 
-  const refreshUsage = useCallback(() => getUsage().then(setUsage, () => {}), []);
-
   useEffect(() => {
     if (!signedIn) return;
     let live = true;
@@ -128,10 +122,9 @@ export default function AiCheck({ q, kind, draft, fixedMarks, minutes, useLabel,
       if (!live) return;
       setConfig(c);
       setGate(c.enabled ? 'ready' : 'off');
-      if (c.enabled) refreshUsage();
     }, () => live && setGate('failed'));
     return () => { live = false; };
-  }, [signedIn, refreshUsage]);
+  }, [signedIn]);
 
   useEffect(() => {
     const on = () => setOnline(online());
@@ -158,7 +151,7 @@ export default function AiCheck({ q, kind, draft, fixedMarks, minutes, useLabel,
       try {
         got.push(await prepare(f));
       } catch (e) {
-        bad = errorText(e, config, usage);
+        bad = errorText(e, config);
       }
     }
     setShots(s => [...s, ...got]);
@@ -182,7 +175,7 @@ export default function AiCheck({ q, kind, draft, fixedMarks, minutes, useLabel,
       const fresh = await rotate(old);
       setShots(s => s.map(x => (x.key === old.key ? fresh : x)));
     } catch (e) {
-      setErr(errorText(e, config, usage));
+      setErr(errorText(e, config));
     }
   };
 
@@ -221,7 +214,6 @@ export default function AiCheck({ q, kind, draft, fixedMarks, minutes, useLabel,
       setUsed(false);
       setPhase('result');
       latest.current.onResult?.(review, summary);
-      refreshUsage();
     } catch (e) {
       if (id !== run.current.id) return;
       setRetry(null);
@@ -232,8 +224,7 @@ export default function AiCheck({ q, kind, draft, fixedMarks, minutes, useLabel,
         setNow(at);
         setCoolUntil(at + COOL_S[e.code] * 1000);
       }
-      if (e instanceof AiError && (e.code === 'limit' || e.code === 'off')) refreshUsage();
-      setErr(errorText(e, config, usage));
+      setErr(errorText(e, config));
     }
   };
   const cancel = () => {
@@ -284,7 +275,7 @@ export default function AiCheck({ q, kind, draft, fixedMarks, minutes, useLabel,
     return box(<Txt className="mt-2" testID="ai-off">Could not load AI check settings — check your internet and open it again.</Txt>);
   }
 
-  const canRun = consent && isOnline && left !== 0 && cool === 0 && (kind === 'text' ? !!draft?.trim() : shots.length > 0);
+  const canRun = consent && isOnline && cool === 0 && (kind === 'text' ? !!draft?.trim() : shots.length > 0);
   const choosing = phase === 'choose' || phase === 'compressing';
 
   return box(
@@ -306,7 +297,6 @@ export default function AiCheck({ q, kind, draft, fixedMarks, minutes, useLabel,
           </>
         ) : <Pill>{`Full marks ${fullMarks}`}</Pill>}
         <Pill testID="ai-minutes">{`Time allowed ${mins} min`}</Pill>
-        {left !== null && usage && <Pill tone={left ? 'default' : 'warn'} testID="ai-left">{`Left today ${left}/${usage.limit}`}</Pill>}
       </Row>
 
       {kind === 'photo' && choosing && (
@@ -363,9 +353,6 @@ export default function AiCheck({ q, kind, draft, fixedMarks, minutes, useLabel,
       )}
       {err && <Txt tone="text-no" className="mt-2 block" testID="ai-error">{err}</Txt>}
       {!isOnline && <Txt tone="text-warn" className="mt-2 block" testID="ai-offline">AI check needs an internet connection</Txt>}
-      {left === 0 && phase !== 'result' && (
-        <Txt tone="text-warn" className="mt-2 block" testID="ai-limit">{`You have used today's AI limit (${usage?.limit}/${usage?.limit}). Try again tomorrow.`}</Txt>
-      )}
 
       {choosing && (
         <Row className="mt-2.5">

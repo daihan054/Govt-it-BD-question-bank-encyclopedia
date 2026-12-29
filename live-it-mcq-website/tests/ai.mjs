@@ -141,13 +141,13 @@ const ink = (p, panel) => p.evaluate(async panel => {
 }, panel);
 
 async function practice(browser) {
-  const p = await aiPage(browser, { signedIn: true, used: 3, config: { enabled: true } });
+  const p = await aiPage(browser, { signedIn: true, config: { enabled: true } });
   await openNew(p, SUB);
   await click(p, 'wans0-summary');
   await click(p, 'ai0');
   const panel = 'ai0-panel';
   await upload(p, panel);
-  R.check('practice: the panel shows the remaining daily count', (await text(p, 'ai-left')) === 'Left today 7/10', await text(p, 'ai-left'));
+  R.check('practice: no per-user daily count is shown', !(await p.$('[data-testid="ai-left"]')) && !/Left today/.test(await text(p, panel)), await text(p, panel));
   R.check('practice: the run button waits for consent', await p.$eval('[data-testid="ai-run"]', e => e.getAttribute('aria-disabled') === 'true'));
   await runAi(p, panel);
 
@@ -196,8 +196,25 @@ async function practice(browser) {
   await p.close();
 }
 
+async function dailyQuota(browser) {
+  const p = await aiPage(browser, { signedIn: true, error: 'daily_quota' });
+  await openNew(p, SUB);
+  await click(p, 'wans0-summary');
+  await p.type('[data-testid="draft0"]', 'A compiler translates the whole program at once.');
+  await click(p, 'ai0-typed');
+  await click(p, 'ai-consent');
+  await click(p, 'ai-run');
+  await p.waitForSelector('[data-testid="ai-error"]', { visible: true, timeout: 10000 }).catch(() => {});
+  const err = await text(p, 'ai-error');
+  const calls = await p.evaluate(() => window.__LIVEMCQ_AI_FAKE__.calls.length);
+  R.check("daily quota: Google's daily quota error says today's quota is used up", /Today's AI quota is used up/.test(err) && /after 2 PM/.test(err), err);
+  R.check('daily quota: not retried', calls === 1, String(calls));
+  R.check('daily quota: no page errors', !p.errors.length, short(p.errors.join(' | '), 300));
+  await p.close();
+}
+
 async function typed(browser) {
-  const p = await aiPage(browser, { signedIn: true, used: 0 });
+  const p = await aiPage(browser, { signedIn: true });
   await openNew(p, SUB);
   await click(p, 'wans0-summary');
   R.check('typed: no typed-answer button without a draft', !(await p.$('[data-testid="ai0-typed"]')));
@@ -212,7 +229,7 @@ async function typed(browser) {
 }
 
 async function busy(browser) {
-  const p = await aiPage(browser, { signedIn: true, used: 0, error: 'busy', failTimes: 1, retryMs: 2500 });
+  const p = await aiPage(browser, { signedIn: true, error: 'busy', failTimes: 1, retryMs: 2500 });
   await openNew(p, SUB);
   await click(p, 'wans0-summary');
   await p.type('[data-testid="draft0"]', 'A compiler translates the whole program at once.');
@@ -225,8 +242,8 @@ async function busy(browser) {
   R.check('busy: the panel says it will retry by itself, with a countdown', /busy/.test(note) && /retrying by itself in \d+ s/.test(note) && /2\/3/.test(note), note);
   await p.waitForSelector('[data-testid="ai0-panel"] [data-testid="ai-marks"]', { timeout: 15000 }).catch(() => {});
   R.check('busy: the retry gives the result', (await text(p, 'ai-marks')) === '7 / 10', await text(p, 'ai0-panel'));
-  const used = await p.evaluate(() => window.__LIVEMCQ_AI_FAKE__.used);
-  R.check('busy: counted once', used === 1, String(used));
+  const used = await p.evaluate(() => window.__LIVEMCQ_AI_FAKE__.calls.length);
+  R.check('busy: one failed call and one retry', used === 2, String(used));
 
   await click(p, 'ai-reset');
   await p.evaluate(() => Object.assign(window.__LIVEMCQ_AI_FAKE__, { error: 'busy', failTimes: undefined, retryMs: 0 }));
@@ -238,15 +255,13 @@ async function busy(browser) {
   await p.screenshot({ path: process.env.AI_SHOTS ? process.env.AI_SHOTS + '/gaveup.png' : '/dev/null' }).catch(() => {});
   R.check('busy: after giving up, the message says busy and that nothing was spent', /busy/.test(err) && /nothing was counted/.test(err) && !/quota/i.test(err), err);
   R.check('busy: the run button waits with a countdown', disabled === true && /try again in \d+ s/.test(cool), `${disabled} ${cool}`);
-  const after = await p.evaluate(() => window.__LIVEMCQ_AI_FAKE__.used);
-  R.check('busy: a failed run counts nothing', after === 1, String(after));
   R.check('busy: no request went to Google', !p.google.length, p.google.join(' '));
   R.check('busy: no page errors', !p.errors.length, short(p.errors.join(' | '), 300));
   await p.close();
 }
 
 async function exam(browser) {
-  const p = await aiPage(browser, { signedIn: true, used: 0 }, ['snapshot', 'wrunning']);
+  const p = await aiPage(browser, { signedIn: true }, ['snapshot', 'wrunning']);
   await openNew(p, 'wgrade');
   await click(p, 'wai-0');
   const panel = 'wai-0-panel';
@@ -303,7 +318,7 @@ async function signedOut(browser) {
 
 const browser = await launch();
 try {
-  for (const t of [practice, typed, busy, exam, disabled, signedOut]) {
+  for (const t of [practice, typed, busy, dailyQuota, exam, disabled, signedOut]) {
     try {
       await t(browser);
     } catch (e) {
