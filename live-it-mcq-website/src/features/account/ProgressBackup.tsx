@@ -4,16 +4,21 @@ import { Button } from '@/components/Button';
 import { Card } from '@/components/Card';
 import { Row } from '@/components/Row';
 import { Heading, Muted } from '@/components/Txt';
-import { cleanProgress, importDeletes } from '@/state/clean';
+import { cleanProgress, importDeletes, MAX_IMPORT_CHARS } from '@/state/clean';
 import { ask, tell } from '@/state/dialog';
 import { MSG } from '@/state/messages';
 import { downloadProgress, progressStore, useProgress } from '@/state/store';
 
 export async function importProgressFile(file: Blob): Promise<void> {
+  /* a character takes at most 4 bytes in UTF-8: a bigger file cannot be under the import limit */
+  if (file.size > MAX_IMPORT_CHARS * 4) {
+    await tell({ title: 'Import failed', message: MSG.importBadFile });
+    return;
+  }
   const text = await file.text();
   let incoming = null;
   try {
-    incoming = cleanProgress(JSON.parse(text));
+    incoming = text.length > MAX_IMPORT_CHARS ? null : cleanProgress(JSON.parse(text));
   } catch (e) {
     incoming = null;
   }

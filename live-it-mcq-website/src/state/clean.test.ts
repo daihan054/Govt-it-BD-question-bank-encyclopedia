@@ -2,7 +2,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
-import { AI_FLAGS, cleanAi, cleanProgress, importDeletes } from './clean';
+import { AI_FLAGS, cleanAi, cleanProgress, importDeletes, LIMITS } from './clean';
 
 const fixture = (name: string) => JSON.parse(readFileSync(new URL(`./fixtures/${name}`, import.meta.url), 'utf8'));
 
@@ -149,3 +149,55 @@ test('memo: only well-formed marks are kept', () => {
   assert.deepEqual(cleanProgress({ memo: [1, 2] })?.memo, {});
   assert.equal('memo' in (cleanProgress({ bookmarks: [] }) as object), false);
 });
+
+test('size limits: an entry over a length limit is dropped, one at the limit is kept', () => {
+  const x = (n: number) => 'x'.repeat(n);
+  const out = cleanProgress({
+    results: [
+      { file: 'a.json', exam_id: x(LIMITS.examId), exam_title: x(LIMITS.examTitle) },
+      { file: 'b.json', exam_id: x(LIMITS.examId + 1) },
+      { file: 'c.json', exam_title: x(LIMITS.examTitle + 1) },
+      { file: 'd.json', answers: Array.from({ length: LIMITS.answers + 1 }, () => ({})) },
+    ],
+    practice: [
+      { id: x(LIMITS.eventId), status: 'wrong', at: x(LIMITS.eventAt) },
+      { id: x(LIMITS.eventId + 1), status: 'wrong', at: 't' },
+      { id: 'q', status: 'wrong', at: x(LIMITS.eventAt + 1) },
+    ],
+    bookmarks: [x(LIMITS.bookmarkChars), x(LIMITS.bookmarkChars + 1)],
+    drafts: { a: x(LIMITS.draftChars), b: x(LIMITS.draftChars + 1), [x(LIMITS.draftKeyChars + 1)]: 'k' },
+    settings: { profileName: x(LIMITS.settingChars), long: x(LIMITS.settingChars + 1), [x(LIMITS.settingKeyChars + 1)]: 1 },
+    course: { 1: { t: 1 }, [x(LIMITS.courseKeyChars + 1)]: { t: 1 } },
+  })!;
+  assert.deepEqual(out.results!.map(r => r.file), ['a.json']);
+  assert.equal(out.practice!.length, 1);
+  assert.deepEqual(out.bookmarks, [x(LIMITS.bookmarkChars)]);
+  assert.deepEqual(Object.keys(out.drafts!), ['a']);
+  assert.deepEqual(Object.keys(out.settings!), ['profileName']);
+  assert.deepEqual(Object.keys(out.course!), ['1']);
+});
+
+test('size limits: a list or map over its count keeps its first items', () => {
+  const n = (k: number) => Array.from({ length: k }, (_, i) => i);
+  const out = cleanProgress({
+    results: n(LIMITS.results + 2).map(i => ({ file: `r${i}.json` })),
+    bookmarks: n(LIMITS.bookmarks + 2).map(String),
+    drafts: Object.fromEntries(n(LIMITS.drafts + 2).map(i => ['d' + i, 'x'])),
+    settings: Object.fromEntries(n(LIMITS.settings + 2).map(i => ['s' + i, i])),
+    course: Object.fromEntries(n(LIMITS.course + 2).map(i => [String(i + 1), { t: 1 }])),
+    deleted: n(LIMITS.deleted + 2).map(i => `r${i}.json`),
+  })!;
+  assert.equal(out.results!.length, LIMITS.results);
+  assert.equal(out.results![0].file, 'r0.json');
+  assert.equal(out.bookmarks!.length, LIMITS.bookmarks);
+  assert.equal(Object.keys(out.drafts!).length, LIMITS.drafts);
+  assert.equal(Object.keys(out.settings!).length, LIMITS.settings);
+  assert.equal(Object.keys(out.course!).length, LIMITS.course);
+  assert.equal(out.deleted!.length, LIMITS.deleted);
+});
+
+test('size limits stay far above what the app itself writes', () => {
+  assert.ok(LIMITS.answers >= 15_000 && LIMITS.bookmarks >= 15_000 && LIMITS.drafts >= 5_000);
+  assert.ok(LIMITS.examId >= 60 + 1 && LIMITS.eventAt >= 24 && LIMITS.course >= 100);
+});
+
