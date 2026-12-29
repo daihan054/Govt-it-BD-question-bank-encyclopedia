@@ -23,6 +23,9 @@ import {
   finishWritten, GRADES, gradeFromInput, gradeMarks, pickWritten, presetWrittenExam, writtenProgress, writtenResultTopics,
   writtenTimeUsed, WPRESETS,
 } from '@/lib/written';
+import { getMode } from '@/lib/uiMode';
+import { cancelExit } from '@/lib/v3paths';
+import { ask, tell } from '@/state/dialog';
 import { dropWRunning, wRunning } from '@/state/session';
 import { progressStore, useProgress, useSettings } from '@/state/store';
 import type { AiSummary, Grade, RunningWritten } from '@/state/types';
@@ -30,7 +33,7 @@ import { AiEntry } from './ai/AiEntry';
 import { WrittenRetryCard } from './cover';
 import { modelAnswer, useAllWritten, useWrittenByIds } from './data';
 import { startWritten } from './start';
-import { alertBox, confirmBox, Expl, qCount, QBox, QHead } from './ui';
+import { Expl, qCount, QBox, QHead } from './ui';
 import { WMarkdown } from './WMarkdown';
 
 /* app.js writtenCustom(topic) */
@@ -45,12 +48,12 @@ export function WrittenCustom({ topic }: { topic?: string }) {
   const [busy, setBusy] = useState(false);
   const go = async () => {
     const chosen = list.map(c => c.key).filter(t => picked.has(t));
-    if (!chosen.length) return alertBox('Pick at least one topic.');
+    if (!chosen.length) return tell('Pick at least one topic.');
     setBusy(true);
     try {
       const written = await fetchWrittenTopics(chosen);
       const prog = writtenProgress(progressStore.getState().written);
-      startWritten({
+      await startWritten({
         id: 'w-custom', title: 'Written: ' + chosen.map(tn).join(', '),
         minutes: Math.max(5, +min || 45), marks: Math.max(1, +mk || 10),
         questions: pickWritten(Math.max(1, +n || 5), chosen, written, prog),
@@ -99,7 +102,7 @@ export function WrittenPreset({ which }: { which: string }) {
     if (!all || !hydrated || started.current) return;
     started.current = true;
     const exam = presetWrittenExam(which, all, writtenProgress(progressStore.getState().written));
-    if (!startWritten(exam, router, true)) router.replace('/written');
+    startWritten(exam, router, true).then(ok => { if (!ok) router.replace('/written'); });
   }, [which, all, hydrated, router]);
   return <Page><SkeletonCard options={0} /></Page>;
 }
@@ -112,6 +115,16 @@ function useRunning(): RunningWritten | null {
 function useGoWrittenIfIdle(S: RunningWritten | null) {
   const router = useRouter();
   useEffect(() => { if (!S) router.replace('/written'); }, [S, router]);
+}
+
+/* cancel the running written exam after asking, and go back where it came from (v3: its subtopic page) */
+async function cancelWritten(router: ReturnType<typeof useRouter>, examId: string) {
+  const yes = await ask({
+    title: 'Cancel this exam?', message: 'Nothing will be saved.', ok: 'Cancel exam', cancel: 'Keep going', danger: true,
+  });
+  if (!yes) return;
+  dropWRunning();
+  router.replace(cancelExit('written', getMode(), null, examId) as never);
 }
 
 const PRINT_CSS = `@media print{[data-testid="top"],[data-testid="bar"],.lm-noprint,[data-testid="star"]{display:none!important}
@@ -152,12 +165,7 @@ export function WrittenPaper() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [S, router]);
   if (!S) return <Page />;
-  const cancel = () => {
-    if (confirmBox('Cancel this exam? Nothing will be saved.')) {
-      dropWRunning();
-      router.replace('/written');
-    }
-  };
+  const cancel = () => cancelWritten(router, S.id);
   const count = qs?.length ?? S.ids.length;
   return (
     <>
@@ -236,7 +244,9 @@ export function WrittenGrade() {
   };
   const finish = async () => {
     if (!qs || saving) return;
-    if (got.some(x => x === null) && !confirmBox('Some questions have no marks yet. They will count as 0. Finish anyway?')) return;
+    if (got.some(x => x === null) && !(await ask({
+      title: 'Some questions have no marks', message: 'They will count as 0. Finish anyway?', ok: 'Finish',
+    }))) return;
     const res = finishWritten(S, qs, got, grades, used, undefined, ai);
     const store = progressStore.getState();
     qs.forEach((q, i) => {
@@ -293,7 +303,10 @@ export function WrittenGrade() {
       <Card>
         <Row between>
           <Txt b testID="wtot">Total {total} / {n * S.marks} · Marked {done} / {n}</Txt>
-          <Button variant="primary" onPress={finish} disabled={saving} testID="wdone">Finish and see result</Button>
+          <Row>
+            <Button onPress={() => cancelWritten(router, S.id)} disabled={saving} testID="wgcancel">Cancel</Button>
+            <Button variant="primary" onPress={finish} disabled={saving} testID="wdone">Finish and see result</Button>
+          </Row>
         </Row>
       </Card>
     </Page>

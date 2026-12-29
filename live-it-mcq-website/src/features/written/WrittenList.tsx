@@ -1,4 +1,4 @@
-import { useRef, useState } from 'react';
+import { useRef, useState, type ReactNode } from 'react';
 import type { ScrollViewInstance } from 'react-native';
 import { View } from 'react-native';
 import { Button } from '@/components/Button';
@@ -25,8 +25,8 @@ const SIZE = 20;
 
 /* A topic's written questions as one list, 20 a page, like the MCQ practice page. Under each question a collapsed
    block holds the attempt (draft), the model answer and the self-grade; grading opens the next one, and the answer
-   can be hidden again with the button under it. */
-export function WrittenList({ title, list }: { title: string; list: WrittenQuestion[] | undefined }) {
+   can be hidden again with the button under it. `top` is shown between the count line and the questions. */
+export function WrittenList({ title, list, top }: { title: string; list: WrittenQuestion[] | undefined; top?: ReactNode }) {
   const [page, setPage] = useState(0);
   const [open, setOpen] = useState<Set<string>>(() => new Set());
   const [answers, setAnswers] = useState<Record<string, string>>({});
@@ -99,6 +99,7 @@ export function WrittenList({ title, list }: { title: string; list: WrittenQuest
     <Page scrollRef={scroll}>
       <Heading className="block">{title}</Heading>
       <Muted className="block">{qCount(list.length)} · Open "Write and check answer" under each one and try it yourself first</Muted>
+      {top}
       {part.length ? part.map((q, k) => {
         const n = page * SIZE + k + 1;
         const h = prog.get(q.id);

@@ -8,11 +8,14 @@ import { Muted, Txt } from '@/components/Txt';
 import { useWrittenTopic } from '@/data/queries';
 import type { WrittenQuestion } from '@/data/types';
 import { leftTitle } from '@/lib/exam';
+import { wMarksPerQ, writtenMinutes } from '@/lib/settings';
+import { getMode } from '@/lib/uiMode';
 import {
-  W_MARKS, W_MIN_PER_Q, W_SIZES, wDone, wLeftNote, wNextLabel, wNextPick, writtenCoverage, wScopeId, wScopeOf, wScopeTitle, wSubName,
+  W_SIZES, wDone, wLeftNote, wNextLabel, wNextPick, writtenCoverage, wScopeId, wScopeOf, wScopeTitle, wSubName,
   type WCoverage, type WScope,
 } from '@/lib/wcover';
-import { v3WCare } from '@/lib/v3paths';
+import { V3_WEXAM, v3WCare } from '@/lib/v3paths';
+import { getSettings } from '@/state/store';
 import type { WrittenResult } from '@/state/types';
 import { useWrittenProg } from './data';
 import { startWritten } from './start';
@@ -27,17 +30,19 @@ export function useScopeCover(scope: WScope | null): { list: WrittenQuestion[] |
   return { list, cover };
 }
 
-/* start a written exam on some questions of a scope; its id carries the scope so the result can offer the next exam */
+/* start a written exam on some questions of a scope; its id carries the scope so the result can offer the next exam.
+   Time and marks come from the Written settings; in v3 the exam opens in the v3 runner. */
 export function useStartScoped() {
   const router = useRouter();
   return (scope: WScope, ids: string[], list: WrittenQuestion[], again: boolean) => {
     const byId = new Map(list.map(q => [q.id, q]));
     const questions = ids.map(id => byId.get(id)).filter((q): q is WrittenQuestion => !!q);
     const title = wScopeTitle(scope);
+    const s = getSettings();
     return startWritten({
       id: wScopeId(scope), title: again ? leftTitle(title) : title,
-      minutes: Math.max(5, questions.length * W_MIN_PER_Q), marks: W_MARKS, questions,
-    }, router);
+      minutes: writtenMinutes(questions.length, s), marks: wMarksPerQ(s), questions,
+    }, router, false, getMode() === 'v3' ? V3_WEXAM : '/wrunning');
   };
 }
 

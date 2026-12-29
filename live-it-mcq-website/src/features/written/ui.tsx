@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react';
-import { Alert, Platform, View } from 'react-native';
+import { View } from 'react-native';
 import { cn } from '@/components/cn';
 import { Pill } from '@/components/Pill';
 import { RowProvider } from '@/components/Txt';
@@ -34,10 +34,3 @@ export function ExamTags({ exams }: { exams?: string[] }) {
 }
 
 export const qCount = (n: number) => `${n} question${n === 1 ? '' : 's'}`;
-
-export const alertBox = (text: string) => {
-  if (Platform.OS === 'web') window.alert(text);
-  else Alert.alert(text);
-};
-
-export const confirmBox = (text: string): boolean => (Platform.OS === 'web' ? window.confirm(text) : true);
