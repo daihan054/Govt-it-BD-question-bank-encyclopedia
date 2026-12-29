@@ -1,0 +1,27 @@
+import { useMemo } from 'react';
+import { ymd } from '@/lib/dates';
+import { weakTopics } from '@/lib/history';
+import { ask } from '@/state/dialog';
+import { useProgress } from '@/state/store';
+import { useHist, useIdMaps } from './data';
+
+export type HistRow = { file: string; exam_title: string; submitted_at: string; score: number; max_score: number };
+export const newestFirst = <R extends HistRow>(list: R[]) => list.slice().sort((a, b) => (a.submitted_at < b.submitted_at ? 1 : -1));
+
+export function useHistory() {
+  const results = useProgress(s => s.results);
+  const writtenResults = useProgress(s => s.writtenResults);
+  const deleteResults = useProgress(s => s.deleteResults);
+  const hist = useHist();
+  const maps = useIdMaps();
+  const weak = useMemo(() => (maps ? weakTopics(hist, maps.mcq) : []), [hist, maps]);
+
+  const del = async (r: HistRow, written: boolean) => {
+    const date = ymd(new Date(r.submitted_at));
+    const yes = await ask({ title: 'Delete this exam?', message: `"${r.exam_title}" (${date}) will be removed from Exam History. This can't be undone.`, ok: 'Delete', danger: true });
+    if (!yes) return;
+    deleteResults(written ? [] : [r.file], written ? [r.file] : []).catch(() => {});
+  };
+
+  return { mcq: newestFirst(results) as HistRow[], written: newestFirst(writtenResults || []) as HistRow[], weak, del };
+}

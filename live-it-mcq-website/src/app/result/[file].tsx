@@ -1,5 +1,4 @@
-import { useLocalSearchParams, useRouter } from 'expo-router';
-import { useEffect, useMemo, useState } from 'react';
+import { useLocalSearchParams } from 'expo-router';
 import { Button } from '@/components/Button';
 import { Card } from '@/components/Card';
 import { Page } from '@/components/Page';
@@ -8,51 +7,24 @@ import { Row } from '@/components/Row';
 import { StatTiles } from '@/components/StatTiles';
 import { Table, Td, Tr } from '@/components/Table';
 import { B, Txt } from '@/components/Txt';
-import { useImageSizes } from '@/data/queries';
 import { tn } from '@/lib/bn';
 import { fmtTime } from '@/lib/dates';
-import { resultPct, resultTopics } from '@/lib/exam';
-import type { AnswerStatus, Result } from '@/state/types';
-import { useProgress, useSettings } from '@/state/store';
-import { useIdMaps, useQuestionsByIds } from '@/features/mcq/data';
+import type { Result } from '@/state/types';
 import { RetryCard } from '@/features/mcq/RetryCard';
 import { ExplainProvider } from '@/features/mcq/explain';
-import { McqAnswer, McqCard, statNow, type CardQuestion } from '@/features/mcq/McqCard';
-import { useProgressive } from '@/features/mcq/useProgressive';
+import { McqAnswer, McqCard, statNow } from '@/features/mcq/McqCard';
+import { RESULT_FILTERS, useResultByFile, useResultView } from '@/features/mcq/useResultView';
 import { H1, P } from '@/features/mcq/Blocks';
-
-type F = AnswerStatus | 'all';
-const FILTERS: [F, string][] = [['wrong', 'Wrong'], ['skipped', 'Skipped'], ['correct', 'Correct'], ['all', 'All']];
 
 export default function ResultScreen() {
   const { file } = useLocalSearchParams<{ file: string }>();
-  const router = useRouter();
-  const hydrated = useProgress(s => s.hydrated);
-  const res = useProgress(s => s.results.find(r => r.file === file));
-  useEffect(() => { if (hydrated && !res) router.replace('/results'); }, [hydrated, res, router]);
+  const res = useResultByFile(file);
   if (!res) return null;
   return <ExplainProvider><ResultView res={res} /></ExplainProvider>;
 }
 
 function ResultView({ res }: { res: Result }) {
-  const cut = +useSettings().cut;
-  const sizes = useImageSizes().data;
-  const maps = useIdMaps();
-  const ids = useMemo(() => res.answers.map(a => a.id), [res]);
-  const now = useQuestionsByIds(ids, maps?.mcq ?? null);
-  const byId = useMemo(() => new Map((now ?? []).map(q => [q.id, q])), [now]);
-  const [filter, setFilter] = useState<F>(res.wrong ? 'wrong' : 'all');
-
-  const pct = resultPct(res);
-  const list = res.answers.filter(a => filter === 'all' || a.status === filter).map(a => {
-    const n = byId.get(a.id);
-    const q: CardQuestion = {
-      id: a.id, topic: a.topic, q: a.q || n?.q || '(This question is no longer in the bank)', options: a.options || n?.options || [],
-      answer: a.correct_idx, hasExpl: n?.hasExpl, exams: n?.exams,
-    };
-    return { a, q };
-  });
-  const { limit } = useProgressive(list.length, filter);
+  const { cut, sizes, byId, filter, setFilter, pct, list, limit, topics } = useResultView(res);
 
   return (
     <Page>
@@ -72,7 +44,7 @@ function ResultView({ res }: { res: Result }) {
       <Card>
         <H1 level={2}>By topic (weakest first)</H1>
         <Table>
-          {resultTopics(res).map(([t, v]) => (
+          {topics.map(([t, v]) => (
             <Tr key={t}>
               <Td>{tn(t)}</Td>
               <Td>{`${v.ok}/${v.n}`}</Td>
@@ -82,7 +54,7 @@ function ResultView({ res }: { res: Result }) {
         </Table>
       </Card>
       <Row className="mb-2.5">
-        {FILTERS.map(([f, label]) => (
+        {RESULT_FILTERS.map(([f, label]) => (
           <Button key={f} testID={`rf-${f}`} variant={filter === f ? 'primary' : 'default'} onPress={() => setFilter(f)}>{label}</Button>
         ))}
       </Row>
