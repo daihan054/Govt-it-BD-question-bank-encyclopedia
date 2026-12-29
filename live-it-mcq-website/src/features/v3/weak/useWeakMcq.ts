@@ -5,11 +5,17 @@ import { loadTopicMcq } from '@/data/loaders';
 import { dataKeys, usePool } from '@/data/queries';
 import type { Question } from '@/data/types';
 import { startExam } from '@/features/mcq/startExam';
-import { scopeOf } from '@/lib/exam';
+import { tn } from '@/lib/bn';
+import { ALL_QUESTIONS, scopeOf, subLabel } from '@/lib/exam';
 import { gradable } from '@/lib/settings';
+import { wSubName } from '@/lib/wcover';
 import { mcqAttempts, poolSubs, weakness, type WeakRow } from '@/lib/weakness';
 import { useProgress } from '@/state/store';
-import { rowTitle } from './WeakParts';
+
+export type WeakKind = 'mcq' | 'written';
+
+const subName = (kind: WeakKind, sub: string) => (kind === 'mcq' ? (sub ? subLabel(sub) : ALL_QUESTIONS) : wSubName(sub));
+export const rowTitle = (kind: WeakKind, r: { topic: string; sub: string }) => `${subName(kind, r.sub)} (${tn(r.topic)})`;
 
 export function useWeakMcq() {
   const results = useProgress(s => s.results);

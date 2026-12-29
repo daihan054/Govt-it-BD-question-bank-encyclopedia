@@ -9,18 +9,13 @@ import { ProgressBar } from '@/components/ProgressBar';
 import { Row } from '@/components/Row';
 import { Skeleton } from '@/components/Skeleton';
 import { Heading, Muted, Txt } from '@/components/Txt';
-import { tn } from '@/lib/bn';
-import { ALL_QUESTIONS, subLabel } from '@/lib/exam';
 import { V3_WEAK_MCQ, V3_WEAK_W, v3McqCare, v3WCare } from '@/lib/v3paths';
-import { wSubName } from '@/lib/wcover';
 import { weakLine, type WeakReport, type WeakRow } from '@/lib/weakness';
+import { rowTitle, type WeakKind } from './useWeakMcq';
 
 /* the Weakness Analyzer pages' shared parts: heading, MCQ/Written switch, one card per weak subtopic, empty state */
 
-export type WeakKind = 'mcq' | 'written';
-
-const subName = (kind: WeakKind, sub: string) => (kind === 'mcq' ? (sub ? subLabel(sub) : ALL_QUESTIONS) : wSubName(sub));
-export const rowTitle = (kind: WeakKind, r: { topic: string; sub: string }) => `${subName(kind, r.sub)} (${tn(r.topic)})`;
+export { rowTitle, type WeakKind };
 
 function Switch({ kind }: { kind: WeakKind }) {
   return (
