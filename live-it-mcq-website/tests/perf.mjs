@@ -6,7 +6,8 @@ import {
   APP_URL, HAS_LEGACY, NOT_FOUND_TEXT, OLD, decodedPath, launch, newPage, option, reporter, settle, short, shutdown, wait,
 } from './harness.mjs';
 
-const JS_BUDGET = 400 * 1024;
+/* 420 KB only while v3 and v4 live side by side (v4 plan D1 b); back to 400 at the cut-over, when the v3 screens go */
+const JS_BUDGET = 420 * 1024;
 const FIRST_RENDER_BUDGET = 2000;
 const CLS_LIMIT = 0.01;
 const NETWORKS = {

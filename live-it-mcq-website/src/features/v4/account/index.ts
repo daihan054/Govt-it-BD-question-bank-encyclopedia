@@ -1,11 +1,6 @@
-import { placeholder } from '../shell/Placeholder';
 import type { ScreenMap } from '../shell/types';
+import { screens as tools } from './tools';
+import { screens as me } from './me';
 
-/* search, profile (the Me tab), weakness, course, admin (agent A) */
-export const screens: ScreenMap = {
-  'account.search': placeholder('Search'),
-  'account.profile': placeholder('Profile', 'grid'),
-  'account.weak': placeholder('Weakness Analyzer'),
-  'account.course': placeholder('Course', 'grid'),
-  'account.admin': placeholder('Admin', 'grid'),
-};
+/* search, profile, weakness, course, admin; each part's folder belongs to one agent, this file to the coordinator */
+export const screens: ScreenMap = { ...tools, ...me };

@@ -1,9 +1,6 @@
-import { placeholder } from '../shell/Placeholder';
 import type { ScreenMap } from '../shell/types';
+import { screens as run } from './run';
+import { screens as results } from './results';
 
-/* MCQ exam, result, exam history (agent X); exam.run is a focus route: draw shell/ExamFrame and set scroll: 'own' */
-export const screens: ScreenMap = {
-  'exam.run': { ...placeholder('Exam'), scroll: 'own' },
-  'exam.result': placeholder('Result'),
-  'exam.history': placeholder('Exam History', 'grid'),
-};
+/* MCQ exam, result, exam history; each part's folder belongs to one agent, this file to the coordinator */
+export const screens: ScreenMap = { ...run, ...results };
