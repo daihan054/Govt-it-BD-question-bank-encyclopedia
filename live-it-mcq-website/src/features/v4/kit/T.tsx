@@ -5,7 +5,7 @@ import { TYPE, useLayout, type TVariant } from './tokens';
 
 export type TTone = 'ink' | 'sub' | 'blue' | 'ok' | 'no' | 'warn' | 'white' | 'inverse' | 'onfill';
 const TONE: Record<TTone, string> = {
-  ink: 'text-ink', sub: 'text-sub', blue: 'text-blue', ok: 'text-ok', no: 'text-no', warn: 'text-warn', white: 'text-white', inverse: 'text-bg', onfill: 'text-onfill',
+  ink: 'text-ink', sub: 'text-sub', blue: 'text-bluetext', ok: 'text-oktext', no: 'text-no', warn: 'text-warntext', white: 'text-white', inverse: 'text-bg', onfill: 'text-onfill',
 };
 
 export type TProps = TextProps & { v?: TVariant; tone?: TTone; b?: boolean; className?: string; children?: ReactNode };

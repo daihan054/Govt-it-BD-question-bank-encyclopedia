@@ -18,7 +18,7 @@ export function Steps({ at }: { at: 0 | 1 | 2 }) {
         <View key={s} role="listitem" className="flex-row items-center gap-1.5" {...(i === at ? { 'aria-current': 'step' } as object : {})}>
           <View className={cn('h-6 w-6 items-center justify-center rounded-full border',
             i < at ? 'border-ok bg-okbg' : i === at ? 'border-blue bg-blue' : 'border-line bg-card')}>
-            <T v="caption" b tone={i < at ? 'ok' : i === at ? 'white' : 'sub'}>{i < at ? '✓' : String(i + 1)}</T>
+            <T v="caption" b tone={i < at ? 'ok' : i === at ? 'onfill' : 'sub'}>{i < at ? '✓' : String(i + 1)}</T>
           </View>
           <T v="label" b={i === at} tone={i === at ? 'ink' : 'sub'}>{s}</T>
           {i < WX.steps.length - 1 ? <T v="label" tone="sub">·</T> : null}
