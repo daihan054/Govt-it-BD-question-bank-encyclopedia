@@ -4,7 +4,8 @@ import {
 } from './harness.mjs';
 
 const R = reporter();
-const SCREENS = ['', 'results', 'profile', 'subjects', 'written'];
+/* the v3 site is the main site: its home, the screens that read progress, and one classic path that redirects */
+const SCREENS = ['', 'results', 'profile', 'v3/mcq/care', 'v3/written/care', 'v3/weak/mcq', 'v3/weak/written', 'subjects'];
 const snap = JSON.parse(SNAPSHOT);
 const fingerprint = raw => {
   try {
@@ -77,7 +78,9 @@ try {
   p = await newPage(browser, { seed: ['snapshot', 'running', 'wrunning'] });
   await openNew(p, '');
   const run = [await readKey(p, RUNNING_KEY), await readKey(p, WRUNNING_KEY)];
-  for (const path of ['', 'subjects', 'written']) await openNew(p, path);
+  const cards = { mcq: !!(await p.$('[data-testid="v3-running"]')), written: !!(await p.$('[data-testid="v3-wrunning"]')) };
+  R.check('home offers to resume the running MCQ and written exams of the old format', cards.mcq && cards.written, JSON.stringify(cards));
+  for (const path of ['', 'v3/mcq/care', 'v3/written/care', 'subjects', 'written']) await openNew(p, path);
   await wait(1500);
   const run2 = [await readKey(p, RUNNING_KEY), await readKey(p, WRUNNING_KEY)];
   R.check('new site keeps the running MCQ and written exams', !!run[0] && !!run[1] && run2[0] === run[0] && run2[1] === run[1]);

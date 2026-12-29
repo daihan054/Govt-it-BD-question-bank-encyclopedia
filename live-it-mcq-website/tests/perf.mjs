@@ -3,7 +3,7 @@ import { join } from 'node:path';
 import { gzipSync } from 'node:zlib';
 import { BASE_PATH, siteDir } from './server.mjs';
 import {
-  APP_URL, HAS_LEGACY, NOT_FOUND_TEXT, OLD, launch, newPage, option, reporter, settle, short, shutdown, wait,
+  APP_URL, HAS_LEGACY, NOT_FOUND_TEXT, OLD, decodedPath, launch, newPage, option, reporter, settle, short, shutdown, wait,
 } from './harness.mjs';
 
 const JS_BUDGET = 400 * 1024;
@@ -13,7 +13,13 @@ const NETWORKS = {
   'slow 4G': { downloadThroughput: (1.6e6 / 8) * 0.9, uploadThroughput: (750e3 / 8) * 0.9, latency: 150 * 3.75 },
   'fast 4G': { downloadThroughput: (9e6 / 8) * 0.9, uploadThroughput: (1.5e6 / 8) * 0.9, latency: 60 * 2.75 },
 };
-const IMAGE_PAGES = (option('cls') || 'dev/components,hn/topic/2357f3d3bf16,sg/f396b7791feb,topic/computer-networks').split(',');
+/* pages of the v3 site with images: a written reading page (circuit diagrams in the answers) and an MCQ reading page */
+const IMAGE_PAGES = (option('cls') || [
+  'dev/components',
+  'v3/written/read/electrical-and-electronics/AC%20Circuits%20%26%20Power%20Analysis',
+  'v3/written/read/electrical-and-electronics/Electrical%20Circuits%20%26%20Protection%20Devices',
+  'v3/mcq/read/dld/Boolean%20Algebra%20%26%20Simplification',
+].join(',')).split(',');
 const R = reporter();
 const kb = n => (n / 1024).toFixed(1) + ' KB';
 
@@ -43,8 +49,8 @@ async function firstRender(browser, url, net, isNew) {
   const shown = await p.waitForFunction(isNew => {
     if (isNew) {
       const top = document.querySelector('[data-testid="top"]');
-      const all = document.body.innerText, t = top ? top.innerText : null;
-      return t !== null && all.replace(t, '').trim().length > 0 ? performance.now() : false;
+      const home = document.querySelector('[data-testid="v3-mcq-care"]');
+      return top && home && home.innerText.trim().length > 0 ? performance.now() : false;
     }
     const app = document.querySelector('#app');
     return app && !app.querySelector('p.loading') && app.innerText.trim().length > 0 ? performance.now() : false;
@@ -86,7 +92,11 @@ async function layoutShift(browser, path) {
   await settle(p, { idle: 800, timeout: 60000 });
   await wait(500);
   const text = await p.evaluate(() => document.body.innerText);
-  if (text.includes(NOT_FOUND_TEXT)) { await p.close(); return null; }
+  const landed = decodedPath(p.url());
+  if (text.includes(NOT_FOUND_TEXT) || landed !== decodedPath(APP_URL + '/' + path)) {
+    await p.close();
+    return { gone: text.includes(NOT_FOUND_TEXT) ? 'no such page' : `redirected to ${landed.slice(decodedPath(APP_URL).length) || '/'}` };
+  }
   for (let i = 0; i < 12; i++) {
     const more = await p.evaluate(() => {
       let moved = false;
@@ -140,7 +150,7 @@ try {
   let measured = 0;
   for (const path of IMAGE_PAGES) {
     const c = await layoutShift(browser, path);
-    if (!c) { R.info(`CLS /${path}: not ported yet, skipped`); continue; }
+    if (c.gone) { R.warn(`CLS /${path}: ${c.gone}, not measured (pick a page that exists with --cls=)`); continue; }
     if (!c.images) { R.info(`CLS /${path}: no images on the page, skipped`); continue; }
     measured++;
     const line = `${c.images} images, CLS from images ${c.imgCls.toFixed(4)}, total CLS ${c.cls.toFixed(4)} (${c.shifts} shifts)`;
