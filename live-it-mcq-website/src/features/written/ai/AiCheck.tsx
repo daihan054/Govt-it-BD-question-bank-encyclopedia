@@ -372,3 +372,12 @@ export default function AiCheck({ q, kind, draft, fixedMarks, minutes, useLabel,
     </>,
   );
 }
+
+/* For the v3 written exam runner, which loads these only through `await import('./AiCheck')` so they stay in this lazy chunk */
+export { aiSignedIn, getAiConfig, runAiGrade } from './client';
+export { ImageError, MAX_BYTES, prepare, rotate, toDataUrl } from './images';
+export { FLAG_TEXT, ResultCard } from './ResultCard';
+export { loadReviews, saveReview } from '@/state/aiReviews';
+export { MAX_PAGES, minutesFor, toSummary } from '@/lib/aiGrade';
+export { AiError } from '@/lib/aiTypes';
+export { CONSENT, plain };
