@@ -273,6 +273,7 @@ All progress is one JSON object in `localStorage['livemcq-state-v1']` (`LS_KEY`,
 | `settings` | only the values the user changed (`correct`, `wrong`, `cut`, `examDate`, `planStart`, `questionSource`, `perQSec`, `profileName`); read through `withDefaults()` |
 | `course` | `{classNo: {t: seconds watched, d: duration, done, at}}` |
 | `deleted` | tombstones of deleted result files (missing until the first delete) |
+| `memo` | reading-mode "memorized" marks `{questionId: unix seconds}`; a negative value is an unmark at that time (missing until the first mark). `toggleMemo(id, on?)`, `useMemorized()`; merged per id (the larger absolute time wins), cleaned by `cleanProgress` (12-hex ids, non-zero whole seconds, at most 50 000), in the cloud main document only once present, local mode `POST /api/memo` -> `tracker/memo.json`. Ticks roll up with `src/lib/tree.ts`: subtopic -> subject -> section |
 
 Other keys: `livemcq-running` (the running MCQ exam), `livemcq-written-running`, `livemcq-dark`, and `livemcq-ai-v1` (full AI reviews, at most 3 per question and about 1 MB, on this device only: not in `KEEP`, sync or export; `src/state/aiReviews.ts`). Answer photos are never stored.
 
@@ -296,6 +297,7 @@ The layout must stay exactly as it is. The old site used the same key and shape,
 - Results are joined by `file` (the local copy wins).
 - Practice and written events are keyed by `id|at`.
 - Bookmarks are a union. Local drafts win, and the other copy's settings win.
+- `memo`: per question the latest mark or unmark wins (`mergeMemo`, `src/lib/memo.ts`).
 - `mergeCourse` keeps the furthest `t` and `d`, keeps `done` once it is true, and takes the latest `at`.
 
 ### 6.4 Sync (`src/state/sync/`, `src/state/useSync.ts`)
