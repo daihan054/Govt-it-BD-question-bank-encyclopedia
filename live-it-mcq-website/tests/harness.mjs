@@ -187,7 +187,7 @@ export async function waitForScreen(page, { timeout = 15000, stable = 600 } = {}
 
 export async function openNew(page, path) {
   await page.goto(APP_URL + '/' + path, { waitUntil: 'domcontentloaded', timeout: 30000 });
-  await page.waitForSelector('[data-testid="top"]', { timeout: 20000 }).catch(() => {});
+  await page.waitForSelector('[data-testid="top"], [data-testid="exam-head"]', { timeout: 20000 }).catch(() => {});
   await settle(page);
   return waitForScreen(page);
 }
