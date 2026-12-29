@@ -5,8 +5,8 @@ import {
 
 /* v4 Written Reading mode (agent W2): /v4/written/read (subjects), /v4/written/read/<topic> (subtopics) and
    /v4/written/read/<topic>/<sub> (questions with model answers, the Memorized switch, the All / Not memorized yet filter,
-   pages of 20). Tree ticks subtopic -> subject -> "X / Y subjects memorized" from seeded memorized marks, the Written
-   source setting, phone 390 and desktop 1280 (no sideways scroll, 44 px targets, one H1, focus ring, dark mode), every
+   pages of 20). Tree ticks subtopic -> subject -> "X / Y subjects memorized" from seeded memorized marks, every subject
+   and question whatever the Written source setting (Reading mode lists what Subject Care lists), phone 390 and desktop 1280 (no sideways scroll, 44 px targets, one H1, focus ring, dark mode), every
    expectation worked out from the built data/*.json. Run: SITE_DIR=<site> PORT=8827 node tests/v4-w2.mjs */
 
 const R = reporter();
@@ -18,7 +18,6 @@ const index = dataJson('index.json');
 const topics = index.written.topics.map(t => t.topic);
 const W = Object.fromEntries(topics.map(t => [t, dataJson(`written/${t}.json`)]));
 const GENERAL = new Set(index.written.topics.filter(t => t.general).map(t => t.topic));
-const shown = (q, src) => src === 'both' || (q.source === 'practice' ? 'practice' : 'previous') === src;
 
 /* the progress state: the snapshot, these ids memorized, extra settings */
 const state = (ids = [], settings = {}) => {
@@ -217,37 +216,41 @@ async function pages(browser) {
   await p.close();
 }
 
-/* the Written source setting decides the questions, the counts and the ticks */
+/* Reading mode is Subject Care's list with the model answers: whatever the Written source setting says, it lists every
+   subject of the written bank, each with all its questions, and a subtopic page shows practice questions with their tag */
 async function source(browser) {
   const prac = await seeded(browser, state([], { wQuestionSource: 'practice' }), DESKTOP);
   await openV4(prac, 'written/read');
   await prac.waitForSelector('[data-testid^="wr-topic-"]', { timeout: 15000 }).catch(() => {});
   const ids = (await rowIds(prac, 'wr-topic-')).map(id => id.slice(9));
-  const want = topics.filter(t => W[t].some(q => shown(q, 'practice')));
-  R.check('source practice: only subjects with practice questions', ids.length === want.length && want.every(t => ids.includes(t)), ids.join(','));
-  const t0 = want[0];
-  const n0 = W[t0].filter(q => shown(q, 'practice')).length;
-  R.check('source practice: a row counts the practice questions only', (await textOf(prac, `wr-topic-${t0}`)).includes(`${n0} question`), await textOf(prac, `wr-topic-${t0}`));
-  R.check('source practice: the chip names the source', ((await textOf(prac, 'v4-src-written')) || '').includes('Practice'));
+  R.check('source practice: every subject is listed, as in Subject Care', ids.length === topics.length && topics.every(t => ids.includes(t)),
+    `${ids.length} of ${topics.length}`);
+  const t0 = topics.find(t => W[t].some(q => q.source === 'practice')) || topics[0];
+  const n0 = W[t0].length;
+  R.check('source practice: a row counts all its questions', (await textOf(prac, `wr-topic-${t0}`)).includes(`${n0} question`), await textOf(prac, `wr-topic-${t0}`));
+  await openV4(prac, 'written/care');
+  await prac.waitForSelector('[data-testid^="subject-tile"], [data-testid^="wc-topic-"], [data-testid^="v3w-topic-"]', { timeout: 15000 }).catch(() => {});
   ok('source practice', prac);
   await prac.close();
 
-  const prev = await seeded(browser, state([], { wQuestionSource: 'previous' }), PHONE);
   const pq = W[t0].find(q => q.source === 'practice');
-  const onlyPractice = !W[t0].some(q => q.sub === pq.sub && shown(q, 'previous'));
-  await openV4(prev, `written/read/${t0}/${pq.sub ? enc(pq.sub) : '-'}`);
-  await prev.waitForSelector('[data-testid="wr-empty"], [data-testid="wr-q0"]', { timeout: 15000 }).catch(() => {});
-  R.check('source previous: practice questions and tags are hidden', !(await has(prev, 'wr-practice'))
-    && (onlyPractice ? await has(prev, 'wr-empty') : await has(prev, 'wr-q0')));
+  const prev = await seeded(browser, state([], { wQuestionSource: 'previous' }), PHONE);
+  const sub = pq ? pq.sub : W[t0][0].sub;
+  await openV4(prev, `written/read/${t0}/${sub ? enc(sub) : '-'}`);
+  await prev.waitForSelector('[data-testid="wr-q0"]', { timeout: 15000 }).catch(() => {});
+  R.check('source previous: the subtopic still shows its questions (none hidden)', await has(prev, 'wr-q0') && !(await has(prev, 'wr-empty'))
+    && (!pq || await has(prev, 'wr-practice')));
   ok('source previous', prev);
   await prev.close();
 
-  const both = await seeded(browser, state([], { wQuestionSource: 'both' }), PHONE);
-  await openV4(both, `written/read/${t0}/${pq.sub ? enc(pq.sub) : '-'}`);
-  await both.waitForSelector('[data-testid="wr-practice"]', { timeout: 15000 }).catch(() => {});
-  R.check('source both: practice questions carry their practice tag', ((await textOf(both, 'wr-practice')) || '').startsWith('Practice · '));
-  ok('source both', both);
-  await both.close();
+  if (pq) {
+    const both = await seeded(browser, state([], { wQuestionSource: 'both' }), PHONE);
+    await openV4(both, `written/read/${t0}/${pq.sub ? enc(pq.sub) : '-'}`);
+    await both.waitForSelector('[data-testid="wr-practice"]', { timeout: 15000 }).catch(() => {});
+    R.check('source both: practice questions carry their practice tag', ((await textOf(both, 'wr-practice')) || '').startsWith('Practice · '));
+    ok('source both', both);
+    await both.close();
+  }
 }
 
 /* every written question memorized: every subject ✓ and the section done */

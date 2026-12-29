@@ -477,6 +477,8 @@ The presentation layer under `/v4`, **the main site since the cut-over** (the ow
 
 **Hubs.** The MCQ hub (`/v4/mcq`) and the Written hub (`/v4/written`) are laid out alike: the H1, the source chip, the path line, an intro and one "Sections" list (Subject Care and Reading mode with their ✓ / % ticks, Job Solutions, Weakness Analyzer). There is no segmented header; Subject Care is its own page.
 
+**Written Reading mode** lists exactly what Written Subject Care lists: every subject and subtopic of the written bank, with all their questions and model answers (`useWSubjectRows`, `useWTopicRows`, `useWReadList`, `useWReadTree` in `src/features/v3/written/`). The Written source setting no longer hides questions there (it once followed the MCQ source and could leave a single subject).
+
 **Hand notes.** A hand note is a chapter, as a subject is in Written Reading mode. `/v4/hn/<set>/<note>` lists the note's subtopics (each `##` heading outside code fences, split by `src/features/v4/library/sections.ts`) as rows: topics with previous year questions first (the heading's "(MCQ, Written)" counts become the row's "Asked:" line), then the topics that may come; a "Table of Contents" part is dropped and the note's own intro (its table of contents removed) is folded above the rows. `/v4/hn/<set>/<note>/<n>` shows subtopic n (its `###` headings moved up one level) with the previous and next subtopic. A note without `##` headings is shown whole.
 
 **Path line.** `Crumbs4` draws each step as a 44 px link whose text is centred on the row, with an 18 px chevron (`Icon chevron`) between steps; the first step's text lines up with the H1.

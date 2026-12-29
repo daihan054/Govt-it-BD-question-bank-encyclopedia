@@ -1,10 +1,9 @@
 import { useMemo } from 'react';
-import { wSource } from '@/lib/settings';
 import type { Tally } from '@/lib/tree';
 import { tallyBy, tickOf, wDone, wProgress, wSubCovers, type Tick, type WCoverage } from '@/lib/wcover';
-import { useMemorized, useSettings } from '@/state/store';
+import { useMemorized } from '@/state/store';
 import { useWrittenProg } from '@/features/written/data';
-import { useWrittenSubject, wShown } from './data';
+import { useWrittenSubject } from './data';
 import type { WKind } from './useWSubjectRows';
 
 const NO_PROG = new Map();
@@ -17,8 +16,8 @@ export type WTopicRow = { sub: string; cover: WCoverage; memo: Tally | undefined
 export function useWTopicRows(topic: string, kind: WKind) {
   const all = useWrittenSubject(topic);
   const prog = useWrittenProg();
-  const src = wSource(useSettings());
-  const list = useMemo(() => (kind === 'read' ? all?.filter(q => wShown(q, src)) : all), [all, kind, src]);
+  /* Reading mode lists the same questions as Subject Care (the written source setting hides none) */
+  const list = all;
   const subs = useMemo(() => (list ? wSubCovers(topic, list, kind === 'care' ? prog : NO_PROG) : null), [topic, list, kind, prog]);
   const memo = useMemorized();
   const read = useMemo(() => (kind === 'read' && list ? tallyBy(list.map(q => [q.id, q.sub] as const), memo) : null), [kind, list, memo]);
