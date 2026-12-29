@@ -78,7 +78,7 @@ Never select a freshly built object (`useProgress(s => ({...}))`); select the pa
 | `mergeIn(other)` | `LIVEMCQ.merge` | used by sync |
 | `replaceAll(raw)`, `flushPending()`, `clearLocal()` | | sync internals; pending saves are flushed on `pagehide` / tab hidden |
 
-Failures of every save call `alert(MSG.saveFailedStatic | MSG.saveFailedLocal)` once, as `failed()` did. Callers do not alert again.
+Failures of every save call `tell(MSG.saveFailedStatic | MSG.saveFailedLocal)` (the in-app dialog) once, as `failed()` did. Callers do not alert again.
 
 ### Running exams
 

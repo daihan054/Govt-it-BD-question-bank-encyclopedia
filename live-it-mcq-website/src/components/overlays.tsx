@@ -120,16 +120,13 @@ export function ConfirmSheet({ dialog, onAnswer }: {
   useEffect(() => {
     if (!dialog || Platform.OS !== 'web') return;
     backTo.current = document.activeElement;
-    const first = dialog.danger && dialog.cancel !== null ? cancelRef.current : okRef.current;
-    const t = setTimeout(() => first?.focus?.(), 30);
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') {
         e.preventDefault();
         onAnswer(dialog.id, false);
       } else if (e.key === 'Enter') {
         e.preventDefault();
-        const active = document.activeElement;
-        onAnswer(dialog.id, active !== cancelRef.current);
+        onAnswer(dialog.id, document.activeElement === okRef.current);
       } else if (e.key === 'Tab') {
         const items = [cancelRef.current, okRef.current].filter((x): x is HTMLElement => !!x);
         if (!items.length) return;
@@ -140,12 +137,17 @@ export function ConfirmSheet({ dialog, onAnswer }: {
     };
     document.addEventListener('keydown', onKey, true);
     return () => {
-      clearTimeout(t);
       document.removeEventListener('keydown', onKey, true);
       const el = backTo.current as HTMLElement | null;
       if (el && typeof el.focus === 'function') setTimeout(() => el.focus(), 0);
     };
   }, [dialog, onAnswer]);
+
+  useEffect(() => {
+    if (!dialog || !mounted || Platform.OS !== 'web') return;
+    const t = setTimeout(() => (dialog.danger && dialog.cancel !== null ? cancelRef.current : okRef.current)?.focus?.(), 30);
+    return () => clearTimeout(t);
+  }, [dialog, mounted]);
 
   const backdrop = useAnimatedStyle(() => ({ opacity: progress.value }));
   const panel = useAnimatedStyle(() => sheet

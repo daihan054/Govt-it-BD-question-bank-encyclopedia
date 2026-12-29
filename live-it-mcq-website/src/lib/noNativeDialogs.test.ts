@@ -14,9 +14,6 @@ const ALLOWED = new Set(['src/state/dialog.ts']);
 
 /* files another change is converting right now; emptied when that work lands */
 const PENDING = new Set([
-  'src/app/exam/index.tsx',
-  'src/features/mcq/PracticeView.tsx',
-  'src/features/mcq/startExam.ts',
   'src/features/written/ui.tsx',
   'src/features/written/start.ts',
   'src/features/written/ExamScreens.tsx',
