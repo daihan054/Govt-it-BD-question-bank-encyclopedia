@@ -15,7 +15,7 @@ const BOX: Record<ButtonVariant, string> = {
   ok: 'border-ok bg-okbg',
 };
 const TONE: Record<ButtonVariant, string> = {
-  default: 'text-ink', primary: 'text-white', danger: 'text-no', expl: 'text-blue', ok: 'text-ok',
+  default: 'text-ink', primary: 'text-onfill', danger: 'text-no', expl: 'text-blue', ok: 'text-ok',
 };
 const PAD: Record<ButtonSize, string> = { md: 'px-3.5 py-1.5', sm: 'px-2.5 py-[3px]', xs: 'px-2.5 py-0.5' };
 const FONT: Record<ButtonSize, string> = { md: 'text-[1rem]', sm: 'text-[0.85rem]', xs: 'text-[0.75rem]' };

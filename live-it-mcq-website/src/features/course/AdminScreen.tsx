@@ -68,7 +68,7 @@ function Requests() {
     <Card testID="admin-requests">
       <Row between>
         <Heading level={2}>Course requests</Heading>
-        <Button size="sm" onPress={load} testID="admin-reload">Reload</Button>
+        <Button className="min-h-[44px] justify-center" size="sm" onPress={load} testID="admin-reload">Reload</Button>
       </Row>
       <Muted>The email is the requester's verified Google email (the Firestore rules check it); the name is not checked.</Muted>
       {msg ? <Txt tone="text-no">{msg}</Txt> : null}
@@ -86,15 +86,15 @@ function Requests() {
           <Muted selectable>{when(r.at)}{when(r.at) ? ' · ' : ''}{r.uid}</Muted>
           <Row>
             {r.granted ? (
-              <Button size="sm" variant="danger" disabled={busy === r.uid} onPress={() => run(r.uid, revokeCourse)} testID="admin-revoke">
+              <Button className="min-h-[44px] justify-center" size="sm" variant="danger" disabled={busy === r.uid} onPress={() => run(r.uid, revokeCourse)} testID="admin-revoke">
                 Revoke
               </Button>
             ) : (
-              <Button size="sm" variant="ok" disabled={busy === r.uid} onPress={() => run(r.uid, grantCourse)} testID="admin-approve">
+              <Button className="min-h-[44px] justify-center" size="sm" variant="ok" disabled={busy === r.uid} onPress={() => run(r.uid, grantCourse)} testID="admin-approve">
                 Approve
               </Button>
             )}
-            <Button size="sm" disabled={busy === r.uid} onPress={() => run(r.uid, rejectCourseRequest)} testID="admin-reject">
+            <Button className="min-h-[44px] justify-center" size="sm" disabled={busy === r.uid} onPress={() => run(r.uid, rejectCourseRequest)} testID="admin-reject">
               Delete
             </Button>
           </Row>
@@ -132,7 +132,7 @@ function VideoList({ initial }: { initial: string }) {
       <TextArea rows={10} value={text} onChangeText={setText} autoCapitalize="none" autoCorrect={false} spellCheck={false}
         className="mt-2 font-mono text-[0.85rem]" testID="admin-videos-input" />
       <Row className="mt-2">
-        <Button variant="primary" disabled={busy} onPress={save} testID="admin-videos-save">Save</Button>
+        <Button className="min-h-[44px] justify-center" variant="primary" disabled={busy} onPress={save} testID="admin-videos-save">Save</Button>
       </Row>
       {msg ? <Txt tone={msg.ok ? 'text-ok' : 'text-no'} testID="admin-videos-msg">{msg.text}</Txt> : null}
     </Card>
