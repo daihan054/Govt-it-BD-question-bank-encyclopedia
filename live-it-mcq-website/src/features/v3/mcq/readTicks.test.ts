@@ -56,3 +56,17 @@ test('badge: a started tally reads at least 1%, never 0%', () => {
   assert.equal(badge({ done: 1000, total: 1000 }), null);
   assert.deepEqual(parentTick([{ done: 1, total: 500 }, { done: 0, total: 500 }]), { done: false, progress: 0.01 });
 });
+
+test('a subject is ticked exactly when every one of its subtopics is ticked (the tree rule), for any marks', () => {
+  const subs = ['A', 'B', 'C'];
+  const list: { id: string; sub: string; source: 'previous' | 'practice' }[] = [];
+  for (let i = 0; i < 12; i++) list.push({ id: i.toString(16).padStart(12, '0'), sub: subs[i % 3], source: i % 4 ? 'previous' : 'practice' });
+  for (let mask = 0; mask < 1 << list.length; mask += 37) {
+    const memo = new Set(list.filter((_, i) => mask & (1 << i)).map(q => q.id));
+    for (const src of ['previous', 'practice', 'both'] as const) {
+      const m = subTallies(list, src, memo);
+      const kids = [...m].filter(([k]) => k !== '').map(([, t]) => t);
+      assert.equal(leafTick(m.get('')).done, parentTick(kids).done, `mask ${mask} ${src}`);
+    }
+  }
+});
