@@ -6,6 +6,7 @@ import { fileURLToPath } from 'node:url';
 import type { DataIndex, Handnote, Suggestion } from '../../data/types';
 import { inAppTarget, matchHeading, repoLinkTarget, rewriteDocLinks, sha1hex, slugify } from './links';
 import { studyTiles } from './study';
+import { setCurrentMode } from '../../lib/uiMode';
 
 const DATA = fileURLToPath(new URL('../../../public/data/', import.meta.url));
 const read = <T,>(p: string): T => JSON.parse(readFileSync(DATA + p, 'utf8')) as T;
@@ -72,7 +73,12 @@ test('rewriting a document: in-site links become absolute, dead ones plain text;
     '[x](#in-code)',
     '```',
   ].join('\n');
+  /* v4 is the main site: a document's links open their /v4 twin; the v3 branch is kept for the classic pages */
+  const v4 = rewriteDocLinks(text, INDEX, HERE).split('\n');
+  assert.equal(v4[0], `- [Algorithm](https://x.test/base/hn/topic/h1#algorithm) and [Viva](https://x.test/base/v4/vv/${INDEX.viva.items[0].id})`);
+  setCurrentMode('v3');
   const out = rewriteDocLinks(text, INDEX, HERE).split('\n');
+  setCurrentMode('v4');
   assert.equal(out[0], `- [Algorithm](https://x.test/base/hn/topic/h1#algorithm) and [Viva](https://x.test/base/vv/${INDEX.viva.items[0].id})`);
   assert.equal(out[1], '![pic](/repo/hand-note/images/a.webp) [scan](/repo/Suggestion/BUET%20AP/s.jpg) [web](https://e.com)');
   assert.equal(out[2], '`2. All-previous-year-question/`');
@@ -112,7 +118,8 @@ test('real documents: every repo link is resolved and most heading links find th
     const out = rewriteDocLinks(body, index, HERE);
     for (const m of out.matchAll(/\]\(https:\/\/x\.test\/base(\/[^)#\s]*)/g)) {
       if (m[1] === HERE.path) continue;
-      assert.match(m[1], /^\/(hn\/[^/]+\/[0-9a-f]{12}|sg\/[0-9a-f]{12}|vv\/[0-9a-f]{12}|v3\/(mcq|written)\/read(\/[\w-]+)?)$/, m[1]);
+      /* v4 is the main site: links open the /v4 twin (/v4/hn/..., /v4/mcq/read/...) */
+      assert.match(m[1], /^(\/v4)?\/(hn\/[^/]+\/[0-9a-f]{12}|sg\/[0-9a-f]{12}|vv\/[0-9a-f]{12}|(v3\/)?(mcq|written)\/read(\/[\w-]+)?)$/, m[1]);
     }
     assert.ok(!/\]\(\/?repo\/[^)]*\.md/.test(out.replace(/```[\s\S]*?```/g, '')), 'a .md link is left');
     const heads = [...body.matchAll(/^#{1,6}\s+(.*?)\s*#*$/gm)].map(m => m[1].replace(/[*`]|\[([^\]]*)\]\([^)]*\)/g, '$1'));

@@ -1,4 +1,4 @@
-import { isV4Path } from './uiMode';
+import { isV4Path, toV4 } from './uiMode';
 import {
   V3_HOME, v3McqCare, v3McqJob, v3McqRead, v3McqSub, v3WCare, v3WJob, v3WRead,
 } from './v3paths';
@@ -17,20 +17,8 @@ const dec = (s: string): string => {
   try { return decodeURIComponent(s); } catch { return s; }
 };
 
-/* the v4 page of a v3 (or classic) path: '/' -> '/v4', '/v3/x' -> '/v4/x', '/x' -> '/v4/x', '/study' -> the Library tab;
-   the query string is kept */
-export function toV4(path: string): string {
-  const q = path.indexOf('?');
-  const raw = q < 0 ? path : path.slice(0, q);
-  const query = q < 0 ? '' : path.slice(q);
-  const p = raw.replace(/\/+$/, '') || '/';
-  let out: string;
-  if (isV4Path(p)) out = p;
-  else if (p === V3_HOME || p === '/v3') out = V4;
-  else if (p === '/study') out = V4 + '/library';
-  else out = V4 + p.replace(/^\/v3(?=\/|$)/, '');
-  return out + query;
-}
+/* the v4 page of a v3 (or classic) path (defined in uiMode.ts, which the root layout loads for the cut-over redirect) */
+export { toV4 };
 
 /* the v3 (or classic) twin of a v4 path, for the breadcrumbs (lib/crumbs.ts reads v3 paths) */
 export function fromV4(path: string): string {
@@ -73,6 +61,8 @@ export const V4_LIBRARY = `${V4}/library`;
 export const V4_HANDNOTES = `${V4}/handnotes`;
 export const v4HnGroup = (group: string): string => `${V4}/hn/${seg(group)}`;
 export const v4Hn = (group: string, id: string): string => `${V4}/hn/${seg(group)}/${seg(id)}`;
+/* one subtopic (## part) of a hand note, numbered from 1 */
+export const v4HnPart = (group: string, id: string, n: number | string): string => `${v4Hn(group, id)}/${seg(String(n))}`;
 export const V4_SUGGESTIONS = `${V4}/suggestions`;
 export const v4Sg = (id: string): string => `${V4}/sg/${seg(id)}`;
 export const V4_VIVA = `${V4}/viva`;
@@ -92,7 +82,7 @@ export type V4Key =
   | 'exam.run' | 'exam.result' | 'exam.history'
   | 'wexam.run' | 'wexam.result'
   | 'account.search' | 'account.profile' | 'account.weak' | 'account.course' | 'account.admin'
-  | 'library.home' | 'library.handnotes' | 'library.hnGroup' | 'library.handnote'
+  | 'library.home' | 'library.handnotes' | 'library.hnGroup' | 'library.handnote' | 'library.handnotePart'
   | 'library.suggestions' | 'library.suggestion' | 'library.viva' | 'library.vivaDoc'
   | 'dev.kit';
 
@@ -107,7 +97,7 @@ export interface V4Params {
   file?: string;
   /* weakness kind */
   kind?: 'mcq' | 'written';
-  /* course class number */
+  /* course class number; a hand note's part number */
   n?: string;
   group?: string;
   id?: string;
@@ -177,6 +167,7 @@ export function matchV4(path: string | string[], search: { sort?: string | null 
       if (!rest.length) m = { key: 'library.handnotes', params: {} };
       else if (rest.length === 1) m = { key: 'library.hnGroup', params: { group: rest[0] } };
       else if (rest.length === 2) m = { key: 'library.handnote', params: { group: rest[0], id: rest[1] } };
+      else if (rest.length === 3 && /^[1-9]\d{0,3}$/.test(rest[2])) m = { key: 'library.handnotePart', params: { group: rest[0], id: rest[1], n: rest[2] } };
       break;
     case 'suggestions':
     case 'sg':
@@ -295,6 +286,10 @@ export function crumbsOf4(path: string, ctx: CrumbCtx = {}): Crumb[] {
     case 'library.handnotes':
     case 'library.hnGroup': rest = [hn]; break;
     case 'library.handnote': rest = doc('hn', hn, p.id, id => v4Hn(p.group ?? '', id)); break;
+    case 'library.handnotePart':
+      rest = [...doc('hn', hn, p.id, id => v4Hn(p.group ?? '', id)),
+        { label: ctx.hnPart?.(p.id ?? '', Number(p.n)) || `Part ${p.n}`, href: v4HnPart(p.group ?? '', p.id ?? '', p.n ?? '1') }];
+      break;
     case 'library.suggestions': rest = [sg]; break;
     case 'library.suggestion': rest = doc('sg', sg, p.id, v4Sg); break;
     case 'library.viva': rest = [vv]; break;

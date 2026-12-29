@@ -1,6 +1,14 @@
 /* the strings of the v4 MCQ hub and Subject Care pages (the v3 words) */
 export const CARE = {
   hub: 'MCQ',
+  hubList: {
+    intro: 'Take exams subtopic by subtopic, read the questions with their answers, or go through past job exams.',
+    sections: 'Sections',
+    care: 'Subject Care', careNote: 'Subject › subtopic › take an exam until it shows a green ✓',
+    read: 'Reading mode', readNote: 'Read the MCQs with answers, mark each one memorized',
+    jobs: 'Job Solutions', jobsNote: 'The MCQs of each past exam',
+    weak: 'Weakness Analyzer', weakNote: 'Your weakest subtopics from Subject Care exams',
+  },
   modes: 'MCQ sections',
   mode: { care: 'Subject Care', read: 'Reading mode', jobs: 'Job Solutions', weak: 'Weakness' },
   subjects: 'MCQ · Subject Care',

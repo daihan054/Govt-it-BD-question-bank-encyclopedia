@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { siteDir } from './server.mjs';
 import {
-  APP_URL, RUNNING_KEY, clickId, decodedPath, dialogOk, dialogText, launch, newPage, noNativeDialogs, openNew, readKey, reporter, settle,
+  RUNNING_KEY, clickId, dialogOk, dialogText, launch, newPage, noNativeDialogs, readKey, reporter, settle,
   short, shutdown, wait,
 } from './harness.mjs';
 import { DESKTOP, PHONE, count, dataJson, focusRing, h1Count, has, isDarkUi, issues, noHScroll, openV4, pathOf, tapTargets, textOf } from './v4-kit.mjs';
@@ -29,7 +29,6 @@ const msNeed = msTopic.subs.filter(s => both(s.e) > 0).length;
 const subPath = `mcq/care/${TOPIC}/${encodeURIComponent(SUB)}`;
 
 const ok = (name, p) => R.check(name, !issues(p).length && noNativeDialogs(p), short([...issues(p), ...p.nativeDialogs].join(' | '), 300));
-const at = path => decodedPath(APP_URL + path);
 async function waitPath(p, test, timeout = 15000) {
   const end = Date.now() + timeout;
   while (Date.now() < end) { if (test(pathOf(p))) return true; await wait(150); }
@@ -46,24 +45,26 @@ async function layout(p, label) {
 
 async function lists(p, label) {
   await openV4(p, 'mcq');
+  await p.waitForSelector('[data-testid="v4-mcq-hub"]', { timeout: 15000 }).catch(() => {});
+  R.check(`${label} hub: H1 "MCQ" and the four sections as rows, like the Written hub`, (await textOf(p, 'v4-h1')) === 'MCQ'
+    && (await count(p, '[data-testid="v4-mcq-hub"] [role="link"][data-testid^="hub-"]')) === 4 && !(await has(p, 'v4-mcq-modes')));
+  await layout(p, `${label} hub`);
+  await p.$eval('[data-testid="hub-read"]', e => e.click());
+  R.check(`${label} hub: the Reading mode row opens /v4/mcq/read`, await waitPath(p, x => x === '/v4/mcq/read'), pathOf(p));
+
+  await openV4(p, 'mcq/care');
   await p.waitForSelector('[data-testid="subject-tile"]', { timeout: 15000 }).catch(() => {});
-  R.check(`${label} hub: H1 "MCQ" and four segments, Subject Care selected`, (await textOf(p, 'v4-h1')) === 'MCQ'
-    && (await count(p, '[data-testid="v4-mcq-modes"] [role="radio"]')) === 4
-    && (await p.$eval('[data-testid="hub-care"]', e => e.getAttribute('aria-checked'))) === 'true');
-  R.check(`${label} hub: one row per subject with questions (index.json)`, (await count(p, '[data-testid="subject-tile"]')) === topics.length,
+  R.check(`${label} care: one row per subject with questions (index.json)`, (await count(p, '[data-testid="subject-tile"]')) === topics.length,
     `${await count(p, '[data-testid="subject-tile"]')} vs ${topics.length}`);
-  R.check(`${label} hub: General group holds the general subjects`, (await count(p, '[data-testid="care-general"] [data-testid="subject-tile"]')) === general);
+  R.check(`${label} care: General group holds the general subjects`, (await count(p, '[data-testid="care-general"] [data-testid="subject-tile"]')) === general);
   const st = await statuses(p, 'subject-tile');
-  R.check(`${label} hub: every subject row has a labelled status badge`, st.length === topics.length && st.every(s => s.label && s.state));
+  R.check(`${label} care: every subject row has a labelled status badge`, st.length === topics.length && st.every(s => s.label && s.state));
   const h = await p.$$eval('[data-testid="subject-tile"]', l => Math.min(...l.map(e => e.getBoundingClientRect().height)));
-  R.check(`${label} hub: rows are at least 56 px and whole-row links`, h >= 56
+  R.check(`${label} care: rows are at least 56 px and whole-row links`, h >= 56
     && (await p.$$eval('[data-testid="subject-tile"]', l => l.every(e => e.closest('a') || e.tagName === 'A'))), String(h));
   const meter = await textOf(p, 'care-progress');
-  R.check(`${label} hub: "x / y subjects complete", y from index.json`, !!meter && meter.includes(`/ ${examable} subjects complete`), String(meter));
-  await layout(p, `${label} hub`);
-
-  await p.$eval('[data-testid="hub-read"]', e => e.click());
-  R.check(`${label} hub: the Reading mode segment opens /v4/mcq/read`, await waitPath(p, x => x === '/v4/mcq/read'), pathOf(p));
+  R.check(`${label} care: "x / y subjects complete", y from index.json`, !!meter && meter.includes(`/ ${examable} subjects complete`), String(meter));
+  await layout(p, `${label} care`);
 
   await openV4(p, 'mcq/care');
   await p.waitForSelector('[data-testid="subject-tile"]', { timeout: 15000 }).catch(() => {});
@@ -124,22 +125,23 @@ async function flow(browser) {
     && S.scope && S.scope.topic === TOPIC && S.scope.sub === SUB, `${pathOf(p)} ${S && S.ids.length}`);
   await p.evaluate(k => localStorage.removeItem(k), RUNNING_KEY);
 
-  /* the full exam to the tick, through the v3 exam (the same store) */
-  await openNew(p, `v3/${subPath}`);
+  /* the full exam to the tick, through the v4 exam (every v3 path now redirects to its /v4 twin) */
+  await openV4(p, subPath);
+  await p.waitForSelector('[data-testid="asExam"]', { visible: true, timeout: 15000 }).catch(() => {});
   await clickId(p, 'asExam');
-  await p.waitForSelector('[data-testid="v3-count"]', { visible: true, timeout: 10000 }).catch(() => {});
-  await clickId(p, 'v3-count-ok');
-  const ex = await (async () => { const end = Date.now() + 15000; while (Date.now() < end) { if (decodedPath(p.url()) === at('/exam')) return true; await wait(150); } return false; })();
-  await p.waitForSelector(`[data-testid="q${gradable.length - 1}"]`, { timeout: 15000 }).catch(() => {});
+  await p.waitForSelector('[data-testid="v4-count"]', { visible: true, timeout: 10000 }).catch(() => {});
+  await clickId(p, 'v4-count-ok');
+  const ex = await waitPath(p, x => x === '/v4/exam');
+  await p.waitForSelector(`[data-testid="q${gradable.length - 1}-opt0"]`, { timeout: 15000 }).catch(() => {});
   const run = JSON.parse((await readKey(p, RUNNING_KEY)) || 'null');
   const byId = new Map(bank.map(q => [q.id, q]));
   for (let i = 0; run && i < run.ids.length; i++) { await clickId(p, `q${i}-opt${byId.get(run.ids[i]).answer}`); await wait(80); }
   await clickId(p, 'submit');
   await dialogText(p).catch(() => '');
   await dialogOk(p).catch(() => {});
-  await (async () => { const end = Date.now() + 15000; while (Date.now() < end) { if (decodedPath(p.url()).startsWith(at('/result/'))) return; await wait(150); } })();
+  await waitPath(p, x => x.startsWith('/v4/result/'));
   await settle(p);
-  R.check('tick loop: the v3 exam of every question ran and was submitted', ex && !!run && decodedPath(p.url()).startsWith(at('/result/')), p.url());
+  R.check('tick loop: the v4 exam of every question ran and was submitted', ex && !!run && pathOf(p).startsWith('/v4/result/'), p.url());
 
   await openV4(p, `mcq/care/${TOPIC}`);
   await p.waitForSelector('[data-testid="sub-tile"]', { timeout: 15000 }).catch(() => {});

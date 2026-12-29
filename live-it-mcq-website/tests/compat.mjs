@@ -4,8 +4,8 @@ import {
 } from './harness.mjs';
 
 const R = reporter();
-/* the v3 site is the main site: its home, the screens that read progress, and one classic path that redirects */
-const SCREENS = ['', 'results', 'profile', 'v3/mcq/care', 'v3/written/care', 'v3/weak/mcq', 'v3/weak/written', 'subjects'];
+/* v4 is the main site: its home, the screens that read progress, and two old paths that redirect to their v4 pages */
+const SCREENS = ['', 'v4/results', 'v4/profile', 'v4/mcq/care', 'v4/written/care', 'v4/weak/mcq', 'v4/weak/written', 'subjects', 'v3/mcq/care'];
 const snap = JSON.parse(SNAPSHOT);
 const fingerprint = raw => {
   try {
@@ -78,9 +78,9 @@ try {
   p = await newPage(browser, { seed: ['snapshot', 'running', 'wrunning'] });
   await openNew(p, '');
   const run = [await readKey(p, RUNNING_KEY), await readKey(p, WRUNNING_KEY)];
-  const cards = { mcq: !!(await p.$('[data-testid="v3-running"]')), written: !!(await p.$('[data-testid="v3-wrunning"]')) };
+  const cards = { mcq: !!(await p.$('[data-testid="v4-home-running"]')), written: !!(await p.$('[data-testid="v4-home-wrunning"]')) };
   R.check('home offers to resume the running MCQ and written exams of the old format', cards.mcq && cards.written, JSON.stringify(cards));
-  for (const path of ['', 'v3/mcq/care', 'v3/written/care', 'subjects', 'written']) await openNew(p, path);
+  for (const path of ['', 'v4/mcq/care', 'v4/written/care', 'subjects', 'written']) await openNew(p, path);
   await wait(1500);
   const run2 = [await readKey(p, RUNNING_KEY), await readKey(p, WRUNNING_KEY)];
   R.check('new site keeps the running MCQ and written exams', !!run[0] && !!run[1] && run2[0] === run[0] && run2[1] === run[1]);

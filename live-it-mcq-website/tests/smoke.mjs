@@ -27,15 +27,17 @@ async function legacyChecks(browser) {
   R.check(`old app: all ${ROUTES.length} routes render without errors`, !bad.length, bad.join(' ; '));
 }
 
-/* the site no longer lives under /next/: such a link shows the app's "no such page" screen */
+/* the site no longer lives under /next/: such a link lands on its /v4 twin, the app's "no such page" screen */
 async function oldNextLink(p, from) {
   const text = await openNew(p, from.replace(/^\//, ''));
-  R.check(`an old ${from} link shows the "no such page" screen`, decodedPath(p.url()) === decodedPath(BASE + from)
-    && text.includes(NOT_FOUND_TEXT) && !!(await p.$('[data-testid="top"]')), `${p.url()} | ${short(text, 60)}`);
+  R.check(`an old ${from} link shows the "no such page" screen`, decodedPath(p.url()) === decodedPath(BASE + '/v4' + from)
+    && text.includes(NOT_FOUND_TEXT) && !!(await p.$('[data-testid="v4-shell"]')), `${p.url()} | ${short(text, 60)}`);
 }
 
 const ymdIn = d => new Date(Date.now() + d * 864e5).toISOString().slice(0, 10);
-const navLabels = p => p.$$eval('[data-testid="navlink"]', a => a.map(x => x.innerText.trim()));
+/* the v4 side navigation (desktop pages are 1200 px wide): the links' labels */
+const navLabels = p => p.$$eval('[data-testid="v4-sidenav"] [role="link"][data-testid^="v4-nav-"], [data-testid="top"] [role="link"][data-testid^="v4-nav-"]',
+  a => [...new Set(a)].map(x => x.innerText.trim()));
 const videoFrames = p => p.$$eval('iframe', f => f.map(x => x.src).filter(s => /drive\.google\.com|youtube\.com/.test(s)));
 const courseLinks = p => p.$$eval('a[href]', a => a.map(x => x.getAttribute('href')).filter(h => /\/course(\/|$)/.test(h)));
 
@@ -72,8 +74,8 @@ async function courseChecks(browser) {
 
   ({ p, text } = await open(undefined, 'course/3'));
   const lockText = text;
-  R.check('course lock: /course/3 shows the lock card, stays on the path', !!(await p.$('[data-testid="course-lock"]'))
-    && decodedPath(p.url()) === decodedPath(APP_URL + '/course/3'), p.url());
+  R.check('course lock: /course/3 shows the lock card on its /v4 page', !!(await p.$('[data-testid="course-lock"]'))
+    && decodedPath(p.url()) === decodedPath(APP_URL + '/v4/course/3'), p.url());
   R.check('course lock: no player, sidebar or video frame', !(await p.$('[data-testid="player"]')) && !(await p.$('[data-testid="citem"]'))
     && !(await videoFrames(p)).length);
   R.check('course lock: no lesson title on the lock card', !/C Programming-1|Data Structure-1|Introduction/.test(lockText), short(lockText, 120));
@@ -99,41 +101,53 @@ async function courseChecks(browser) {
   R.check('course access: no page errors', !issues(p).length, short(issues(p).join(' | '), 300));
   await p.close();
 
+  ({ p } = await open('admin', ''));
+  const labels = await navLabels(p);
+  R.check('course: the admin gets the Admin link', labels.filter(l => l === 'Admin').length === 1 && labels.includes('Course'), labels.join(','));
+  R.check('course: no page errors for the admin', !issues(p).length, short(issues(p).join(' | '), 300));
+  await p.close();
 }
 
-/* the v3 site is the main site: home is the v3 home, the bar has only its links, removed features go home, and a
-   running exam hides the bar and pins its timer to the top right */
-async function v3Checks(browser) {
+/* v4 is the main site (the cut-over): '/' and every old path open their /v4 page, removed features go to the v4 home,
+   the path line shows above each page and every step is a link */
+async function v4Checks(browser) {
   const p = await newPage(browser, { seed: ['snapshot'] });
   const text = await openNew(p, '');
   const links = await navLabels(p);
-  R.check('v3: home is the v3 home with only the v3 links', !(await p.$('[data-testid="classic"]'))
-    && JSON.stringify(links) === JSON.stringify(['Home', 'MCQ', 'Written', 'Study', 'Search', 'Exam History', 'Profile']), links.join(','));
-  R.check('v3: home has the MCQ and written sections', !!(await p.$('[data-testid="v3-mcq-care"]')) && !!(await p.$('[data-testid="v3-w-care"]')), short(text, 100));
-  await openNew(p, 'v3');
-  await wait(400);
-  R.check('v3: /v3 goes to the home page', decodedPath(p.url()) === decodedPath(APP_URL + '/'), p.url());
-  await openNew(p, 'routine');
-  await wait(400);
-  R.check('v3: a removed feature (/routine) goes home', decodedPath(p.url()) === decodedPath(APP_URL + '/'), p.url());
+  R.check('main site: / opens the v4 home', atPath(p, 'v4') && !!(await p.$('[data-testid="v4-home"]')) && !(await p.$('[data-testid="classic"]')), p.url());
+  R.check('main site: the side navigation has the v4 sections', ['Home', 'MCQ', 'Written', 'Library', 'Search', 'Exam History', 'Profile'].every(l => links.includes(l)),
+    links.join(','));
+  R.check('main site: home has the MCQ and written sections', !!(await p.$('[data-testid="v4-home-mcq-care"]')) && !!(await p.$('[data-testid="v4-home-w-care"]')),
+    short(text, 100));
+  for (const [from, to] of [['v3', 'v4'], ['routine', 'v4'], ['v3/mcq', 'v4/mcq'], ['subjects', 'v4/mcq/care'], ['study', 'v4/library']]) {
+    await openNew(p, from);
+    await wait(400);
+    R.check(`main site: /${from} goes to /${to}`, atPath(p, to), p.url());
+  }
   await openNew(p, 'profile');
   await wait(400);
-  R.check('v3: Profile stays, without the removed tiles', decodedPath(p.url()) === decodedPath(APP_URL + '/profile')
+  R.check('main site: /profile opens the v4 profile, without the removed tiles', atPath(p, 'v4/profile')
     && !!(await p.$('[data-testid="profile-stats"]')) && !(await p.$('a[href$="/compass"]')), p.url());
-  R.check('v3: the Google sign-in button is in the bar', !!(await p.$('[data-testid="login"]')));
-  await openNew(p, 'v3/mcq/care/c-programming/' + encodeURIComponent('Output Tracing'));
-  const crumbs = await p.$$eval('[data-testid="crumb"]', l => l.map(x => x.innerText.trim()));
-  R.check('v3: the path shows above the page', JSON.stringify(crumbs) === JSON.stringify(['Home', 'MCQ Subject Care', 'C Programming', 'Output Tracing']), crumbs.join(' › '));
-  const blue = await p.evaluate(() => {
-    const c = [...document.querySelectorAll('[data-testid="crumb"]')].map(x => getComputedStyle(x).color);
-    const n = getComputedStyle(document.querySelector('[data-testid="navlink"]')).color;
-    return c.length > 0 && c.every(x => x === n);
+  R.check('main site: the Google sign-in button is there', !!(await p.$('[data-testid="login"]')));
+  await openNew(p, 'v4/mcq');
+  R.check('main site: the MCQ hub lists its four sections like the Written hub', (await p.$$('[data-testid="v4-mcq-hub"] [data-testid^="hub-"][role="link"]')).length === 4
+    && !(await p.$('[data-testid="v4-mcq-modes"]')));
+  await openNew(p, 'v4/mcq/care/c-programming/' + encodeURIComponent('Output Tracing'));
+  const crumbs = await crumbLabels(p);
+  R.check('main site: the path shows above the page', JSON.stringify(crumbs) === JSON.stringify(['Home', 'MCQ Subject Care', 'C Programming', 'Output Tracing']), crumbs.join(' › '));
+  const line = await p.evaluate(() => {
+    const steps = [...document.querySelectorAll('[data-testid="crumb"]')].map(x => x.getBoundingClientRect());
+    const seps = [...document.querySelectorAll('[data-testid="crumb-sep"] svg')].map(x => x.getBoundingClientRect());
+    const mid = r => r.top + r.height / 2;
+    return { steps: steps.length, seps: seps.length, size: seps.length ? Math.min(...seps.map(r => r.width)) : 0,
+      centred: seps.every((r, i) => Math.abs(mid(r) - mid(steps[i])) <= 2) };
   });
-  R.check('v3: every step of the path is a blue link', blue && (await p.$$eval('[data-testid="crumb"]', l => l.every(x => x.tagName === 'A' && !!x.getAttribute('href')))));
+  R.check('main site: the path arrows are 18 px chevrons centred on the steps', line.seps === line.steps - 1 && line.size >= 18 && line.centred, JSON.stringify(line));
+  R.check('main site: every step of the path is a link', await p.$$eval('[data-testid="crumb"]', l => l.length > 0 && l.every(x => x.tagName === 'A' && !!x.getAttribute('href'))));
   await clickId(p, 'crumb');
   await wait(800);
-  R.check('v3: clicking Home in the path goes home', decodedPath(p.url()) === decodedPath(APP_URL + '/') && !(await p.$('[data-testid="crumbs"]')), p.url());
-  await openNew(p, 'v3/mcq/jobs');
+  R.check('main site: clicking Home in the path goes home', atPath(p, 'v4') && !!(await p.$('[data-testid="v4-home"]')), p.url());
+  await openNew(p, 'v4/mcq/jobs');
   await p.waitForSelector('[data-testid="job-row"]', { timeout: 20000 }).catch(() => {});
   const firstRow = () => p.$eval('[data-testid="job-row"]', x => x.innerText.split('\n')[0]).catch(() => '');
   const newest = await firstRow();
@@ -141,13 +155,12 @@ async function v3Checks(browser) {
   await wait(800);
   const oldest = await firstRow();
   const yr = t => Number((t.match(/(19|20)\d\d/g) || ['0']).pop());
-  R.check('v3: job solutions list newest first by default and oldest first on request', !!newest && !!oldest && newest !== oldest
+  R.check('main site: job solutions list newest first by default and oldest first on request', !!newest && !!oldest && newest !== oldest
     && yr(oldest) <= yr(newest) && p.url().includes('sort=old'), `${newest} | ${oldest}`);
   await openNew(p, 'results');
-  R.check('v3: Exam History stays', decodedPath(p.url()) === decodedPath(APP_URL + '/results') && (await navLabels(p)).includes('Exam History'), p.url());
-  R.check('v3: no page errors or failed requests', !issues(p).length, short(issues(p).join(' | '), 400));
+  R.check('main site: /results opens Exam History', atPath(p, 'v4/results') && (await navLabels(p)).includes('Exam History'), p.url());
+  R.check('main site: no page errors or failed requests', !issues(p).length, short(issues(p).join(' | '), 400));
   await p.close();
-  await v3CourseChecks(browser);
   await studyChecks(browser);
 }
 
@@ -158,51 +171,48 @@ const tileList = (p, id) => p.$$eval(`[data-testid="${id}"]`, l => l.map(x => ({
 const atPath = (p, path) => decodedPath(p.url()) === decodedPath(APP_URL + '/' + path);
 const docText = p => p.$eval('[data-testid="doc"]', x => x.innerText.trim()).catch(() => '');
 
-/* hand notes, suggestion packs and viva write-ups: tiles on home and /study (counts from index.json), the three lists and
-   one document of each stay on their path with the path bar, a heading link scrolls in place, a link to another
-   document opens it in the app */
+/* hand notes, suggestion packs and viva write-ups: the Library section on home and /study (counts from index.json), the
+   three lists and one document of each, with the path line; a hand note is a chapter whose subtopics are rows, each
+   opening its own page; a link to another document opens it in the app */
 async function studyChecks(browser) {
   const p = await newPage(browser, { seed: ['snapshot'] });
   await openNew(p, '');
-  const notes = await p.$$eval('[data-testid^="v3-"][data-testid$="-note"]', l => Object.fromEntries(l.map(x => [x.dataset.testid, x.innerText.trim()])));
-  R.check('study: home has the Study material tiles with counts', ['v3-hn', 'v3-sg', 'v3-vv'].every(id => /^\d+ /.test(notes[id + '-note'] || '')),
-    JSON.stringify(notes));
+  const notes = await p.$$eval('[data-testid="v4-home-library"] [role="link"]', l => l.map(x => x.innerText.trim()));
+  R.check('study: home has the Library rows with counts', notes.length === 3 && notes.every(t => /\d+ /.test(t)), JSON.stringify(notes));
   await openNew(p, 'study');
-  R.check('study: /study lists the three kinds', atPath(p, 'study') && (await p.$$('[data-testid^="study-"][data-testid$="-title"]')).length === 3
+  R.check('study: /study opens the Library with the three kinds', atPath(p, 'v4/library') && (await p.$$('[data-testid^="study-"][role="link"]')).length === 3
     && JSON.stringify(await crumbLabels(p)) === JSON.stringify(['Home', 'Study material']), p.url());
 
   const kinds = [['handnotes', 'hn-doc', 'Hand Notes'], ['suggestions', 'sg-doc', 'Suggestions'], ['viva', 'vv-doc', 'Viva experience']];
   for (const [path, tile, label] of kinds) {
     await openNew(p, path);
     const list = await tileList(p, tile);
-    R.check(`study: /${path} stays and lists its documents`, atPath(p, path) && list.length > 0
+    R.check(`study: /${path} lists its documents`, atPath(p, 'v4/' + path) && list.length > 0
       && JSON.stringify(await crumbLabels(p)) === JSON.stringify(['Home', label]), `${p.url()} | ${list.length}`);
     if (!list.length) continue;
     const doc = list[0].href.replace(/^.*?\/(hn|sg|vv)\//, '$1/');
     await openNew(p, doc);
-    await p.waitForSelector('[data-testid="doc"]', { timeout: 20000 }).catch(() => {});
+    await p.waitForSelector(path === 'handnotes' ? '[data-testid="hn-part"]' : '[data-testid="doc"]', { timeout: 20000 }).catch(() => {});
     const crumbs = await crumbLabels(p);
-    R.check(`study: ${label} document /${doc} stays, has content and its title in the path`, atPath(p, doc)
-      && (await docText(p)).length > 50 && JSON.stringify(crumbs) === JSON.stringify(['Home', label, list[0].title]), `${p.url()} | ${crumbs.join(' › ')}`);
+    const body = path === 'handnotes' ? (await p.$$('[data-testid="hn-part"]')).length : (await docText(p)).length;
+    R.check(`study: ${label} document /${doc} opens, has content and its title in the path`, atPath(p, 'v4/' + doc)
+      && body > (path === 'handnotes' ? 1 : 50) && JSON.stringify(crumbs) === JSON.stringify(['Home', label, list[0].title.split('\n')[0].trim()]), `${p.url()} | ${crumbs.join(' › ')}`);
   }
 
   await openNew(p, 'hn/topic/4615d0605248');
-  await p.waitForSelector('[data-testid="doc-body"] a', { timeout: 20000 }).catch(() => {});
-  const here = p.url();
-  const anchors = await p.$$('[data-testid="doc-body"] a[href*="#"]');
-  const pick = anchors[Math.min(5, anchors.length - 1)];
-  if (pick) {
-    const target = await pick.evaluate(a => a.textContent.replace(/\s*\(.*$/, '').trim());
-    await pick.evaluate(a => a.scrollIntoView({ block: 'center' }));
-    await pick.click();
-    await wait(1200);
-    const top = await p.evaluate(t => {
-      const h = [...document.querySelectorAll('[data-testid="doc-body"] :is(h1,h2,h3,h4,h5,h6)')].find(x => x.textContent.includes(t));
-      return h ? h.getBoundingClientRect().top : null;
-    }, target);
-    R.check('study: a heading link in a hand note scrolls to its heading on the same page', p.url() === here && top !== null && top >= 0 && top < 400,
-      `${target} | ${top} | ${p.url()}`);
-  } else R.check('study: the hand note has heading links', false);
+  await p.waitForSelector('[data-testid="hn-part"]', { timeout: 20000 }).catch(() => {});
+  const parts = await tileList(p, 'hn-part');
+  R.check('study: a hand note lists its subtopics as rows, topics asked in exams first', parts.length > 5 && !!(await p.$('[data-testid="hn-asked"]')), String(parts.length));
+  if (parts.length) {
+    await p.$eval('[data-testid="hn-part"]', a => a.click());
+    await p.waitForSelector('[data-testid="doc"]', { timeout: 20000 }).catch(() => {});
+    await wait(400);
+    const crumbs = await crumbLabels(p);
+    R.check('study: a subtopic row opens that subtopic on its own page', /\/v4\/hn\/topic\/4615d0605248\/1$/.test(decodedPath(p.url()))
+      && (await docText(p)).length > 50 && crumbs.length === 4 && crumbs[3] === (await p.$eval('[data-testid="v4-h1"]', h => h.innerText.trim())),
+      `${p.url()} | ${crumbs.join(' › ')}`);
+    R.check('study: the subtopic page links to the next subtopic', !!(await p.$('[data-testid="hn-next"]')));
+  }
 
   await openNew(p, 'viva');
   R.check('study: the viva list comes first, its README table is folded', !(await p.$('[data-testid="intro"] table'))
@@ -216,41 +226,10 @@ async function studyChecks(browser) {
     const pages = (await browser.pages()).length;
     await link.click();
     await wait(1500);
-    R.check('study: a link to another document opens it in the app, in the same tab', /\/vv\/[0-9a-f]{12}$/.test(decodedPath(p.url()))
+    R.check('study: a link to another document opens it in the app, in the same tab', /\/v4\/vv\/[0-9a-f]{12}$/.test(decodedPath(p.url()))
       && (await browser.pages()).length === pages && (await crumbLabels(p)).length === 3, p.url());
   } else R.info('study: the viva intro has no link to a write-up');
   R.check('study: no page errors or failed requests', !issues(p).length, short(issues(p).join(' | '), 400));
-  await p.close();
-}
-
-/* /v3 keeps the course lock: the tab only for signed-in users, videos only once the admin has approved the request */
-async function v3CourseChecks(browser) {
-  const inV3 = async (course, path) => {
-    const p = await newPage(browser, { course });
-    const home = await openNew(p, '');
-    const text = path ? await openNew(p, path) : home;
-    return { p, text, labels: await navLabels(p), tile: !!(await p.$('[data-testid="v3-course"]')) };
-  };
-  let { p, labels, tile } = await inV3(undefined, '');
-  R.check('v3 course: signed out, no Course tab and no course tile', !labels.includes('Course') && !tile, labels.join(','));
-  await openNew(p, 'course/3');
-  R.check('v3 course: signed out, /course/3 shows the lock card and no player', !!(await p.$('[data-testid="course-lock"]'))
-    && !(await p.$('[data-testid="player"]')) && !(await videoFrames(p)).length);
-  await p.close();
-  for (const state of ['none', 'requested']) {
-    ({ p, labels } = await inV3(state, 'course'));
-    R.check(`v3 course: '${state}' has the Course tab and its lock card, no player`, labels.includes('Course')
-      && !!(await p.$(`[data-testid="course-lock-${state}"]`)) && !(await p.$('[data-testid="player"]')) && !(await videoFrames(p)).length, labels.join(','));
-    if (state === 'none') R.check("v3 course: 'none' can send a request", !!(await p.$('[data-testid="course-request"]')));
-    await p.close();
-  }
-  ({ p, labels } = await inV3('granted', 'course/3'));
-  R.check('v3 course: approved, the class plays', labels.includes('Course')
-    && !!(await p.$('[data-testid="player"]')) && (await videoFrames(p)).length === 1, labels.join(','));
-  await p.close();
-  ({ p, labels } = await inV3('admin', ''));
-  R.check('v3 course: the admin gets the Admin tab', labels.filter(l => l === 'Admin').length === 1 && labels.includes('Course'), labels.join(','));
-  R.check('v3 course: no page errors', !issues(p).length, short(issues(p).join(' | '), 300));
   await p.close();
 }
 
@@ -260,30 +239,29 @@ async function coreChecks(browser) {
 
   const p = await newPage(browser, { seed: ['snapshot'] });
   const home = await openNew(p, '');
-  const top = await p.$('[data-testid="top"]');
-  R.check('site: the root shows the top bar', !!top);
+  R.check('site: the root opens the v4 home in its shell', atPath(p, 'v4') && !!(await p.$('[data-testid="v4-shell"]')), p.url());
   R.check('site: home screen is not empty', home.replace(/\s/g, '').length > 0 && !home.includes(NOT_FOUND_TEXT), short(home, 80));
   R.check('site: Bengali font loaded', await p.evaluate(() =>
     [...document.fonts].some(f => /NotoSansBengali/.test(f.family) && f.status === 'loaded')));
   R.check('site: no page errors or failed requests on home', !issues(p).length, short(issues(p).join(' | '), 400));
 
   clearIssues(p);
-  await openNew(p, 'v3/mcq/care/c-programming');
+  await openNew(p, 'v4/mcq/care/c-programming');
   await p.reload({ waitUntil: 'domcontentloaded' });
-  await p.waitForSelector('[data-testid="top"]', { timeout: 20000 }).catch(() => {});
+  await p.waitForSelector('[data-testid="v4-shell"]', { timeout: 20000 }).catch(() => {});
   await settle(p);
   await waitForScreen(p);
-  R.check('site: a deep link survives a reload', decodedPath(p.url()) === decodedPath(APP_URL + '/v3/mcq/care/c-programming')
-    && !!(await p.$('[data-testid="top"]')), p.url());
+  R.check('site: a deep link survives a reload', decodedPath(p.url()) === decodedPath(APP_URL + '/v4/mcq/care/c-programming')
+    && !!(await p.$('[data-testid="v4-shell"]')), p.url());
   R.check('site: no page errors on the deep link', !p.errors.length, short(p.errors.join(' | '), 300));
 
   await openNew(p, '#/topic/database');
   await wait(300);
-  R.check('site: an old #/ link becomes a real path (its v3 page)', decodedPath(p.url()) === decodedPath(APP_URL + '/v3/mcq/care/database'), p.url());
+  R.check('site: an old #/ link becomes a real path (its v4 page)', decodedPath(p.url()) === decodedPath(APP_URL + '/v4/mcq/care/database'), p.url());
 
   const missing = await openNew(p, 'no-such-route-xyz');
-  R.check('site: a missing path stays in the app and says so', decodedPath(p.url()) === decodedPath(APP_URL + '/no-such-route-xyz')
-    && missing.includes(NOT_FOUND_TEXT) && !!(await p.$('[data-testid="top"]')), p.url());
+  R.check('site: a missing path stays in the app and says so', decodedPath(p.url()) === decodedPath(APP_URL + '/v4/no-such-route-xyz')
+    && missing.includes(NOT_FOUND_TEXT) && !!(await p.$('[data-testid="v4-shell"]')), p.url());
 
   await oldNextLink(p, '/next/topic/c-programming');
   await oldNextLink(p, '/next');
@@ -291,7 +269,7 @@ async function coreChecks(browser) {
 
   await frameChecks(browser);
   await courseChecks(browser);
-  await v3Checks(browser);
+  await v4Checks(browser);
 }
 
 async function routeChecks(browser) {

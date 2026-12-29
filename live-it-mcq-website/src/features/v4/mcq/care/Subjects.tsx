@@ -2,31 +2,52 @@ import { View } from 'react-native';
 import { useIndex } from '@/data/queries';
 import { findMcqTopic, mcqTopicCounts, type Count } from '@/data/select';
 import { GENERAL, tn } from '@/lib/bn';
-import { v4McqCare } from '@/lib/v4paths';
+import { V4_WEAK_MCQ, v4McqCare, v4McqJobs, v4McqRead } from '@/lib/v4paths';
 import { useSource } from '@/features/mcq/data';
 import { progressOf, topicDone, useCovered } from '@/features/mcq/ticks';
-import { useCareSection } from '@/features/v3/mcq/sectionTicks';
+import { useCareSection, useMcqSectionTicks } from '@/features/v3/mcq/sectionTicks';
 import { ErrorState, ListGroup, ListRow, Meter, Section, SkeletonRows, SourceChip, T, useDesktop } from '../../kit';
 import { PageHeader } from '../../shell/PageHeader';
 import type { ScreenProps } from '../../shell/types';
 import { CARE } from './copy';
-import { McqModes } from './Modes';
 
-/* /v4/mcq (hub, lands on Subject Care) and /v4/mcq/care: the subjects grouped IT / General, each with its question
-   count and its Subject Care status (topicDone ✓ or progressOf %), under the section's "x / y subjects complete" meter */
-function CareSubjects({ hub }: { hub: boolean }) {
+/* /v4/mcq: the MCQ tab root, laid out like the Written hub. The four sections as one list; Subject Care gets its ✓ when
+   every subject is fully covered in exams, Reading mode when every question is memorized, each with a % badge while
+   partly done. */
+export function McqHub4(_: ScreenProps) {
+  const ticks = useMcqSectionTicks();
+  const C = CARE.hubList;
+  return (
+    <>
+      <PageHeader title={CARE.hub} chip={<SourceChip kind="mcq" />} />
+      <T v="body" tone="sub" className="mb-4">{C.intro}</T>
+      <Section title={C.sections}>
+        <View testID="v4-mcq-hub">
+          <ListGroup>
+            <ListRow href={v4McqCare()} title={C.care} meta={C.careNote} status={ticks.care} icon="grid" testID="hub-care" />
+            <ListRow href={v4McqRead()} title={C.read} meta={C.readNote} status={ticks.read} icon="library" testID="hub-read" />
+            <ListRow href={v4McqJobs()} title={C.jobs} meta={C.jobsNote} icon="jobs" testID="hub-jobs" />
+            <ListRow href={V4_WEAK_MCQ} title={C.weak} meta={C.weakNote} icon="weak" testID="hub-weak" />
+          </ListGroup>
+        </View>
+      </Section>
+    </>
+  );
+}
+
+/* /v4/mcq/care: the subjects grouped IT / General, each with its question count and its Subject Care status (topicDone ✓
+   or progressOf %), under the section's "x / y subjects complete" meter */
+function CareSubjects() {
   const query = useIndex();
   const index = query.data;
   const src = useSource();
   const cov = useCovered();
   const section = useCareSection();
   const desk = useDesktop();
-  const head = <PageHeader title={hub ? CARE.hub : CARE.subjects} chip={<SourceChip kind="mcq" />} />;
   const top = (
     <>
-      {head}
-      <View className="mb-4"><McqModes value="care" /></View>
-      {hub ? null : <T tone="sub" className="mb-3">{CARE.subjectsNote}</T>}
+      <PageHeader title={CARE.subjects} chip={<SourceChip kind="mcq" />} />
+      <T tone="sub" className="mb-3">{CARE.subjectsNote}</T>
       {section && section.subjects > 0 ? (
         <Meter className="mb-5" testID="care-progress" tone={section.done ? 'ok' : 'blue'} value={section.complete / section.subjects}
           label={CARE.complete(section.complete, section.subjects) + (section.done ? CARE.allDone : '')} />
@@ -58,5 +79,4 @@ function CareSubjects({ hub }: { hub: boolean }) {
   );
 }
 
-export const McqHub4 = (_: ScreenProps) => <CareSubjects hub />;
-export const CareSubjects4 = (_: ScreenProps) => <CareSubjects hub={false} />;
+export const CareSubjects4 = (_: ScreenProps) => <CareSubjects />;

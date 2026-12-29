@@ -166,9 +166,11 @@ Other scripts: `build_site.py` builds the legacy app (only for `LEGACY_DIR` comp
 
 ### 5.1 Shell (`src/app/_layout.tsx`)
 
-Loads fonts and the splash screen, creates the `QueryClient` (`staleTime: Infinity, retry: 1`), applies dark mode (`livemcq-dark` in localStorage, NativeWind `setColorScheme`), starts sync (`useSync()`), converts an old `#/...` link to a real path (`src/lib/legacyHash.ts`; `#/settings` opens the settings drawer), and renders `TopBar`, the page (`<Slot/>`) and the `SettingsDrawer`.
+Loads fonts and the splash screen, creates the `QueryClient` (`staleTime: Infinity, retry: 1`), applies dark mode (`livemcq-dark` in localStorage, NativeWind `setColorScheme`), starts sync (`useSync()`), converts an old `#/...` link to a real path (`src/lib/legacyHash.ts`; `#/settings` opens the settings drawer on the v4 home), and renders the page (`<Slot/>`), the `SettingsDrawer` and the `DialogHost`.
 
-`TopBar` (`testID top`) has the logo, the nav links (হোম `/`, MCQ `/subjects`, Written `/written`, রুটিন `/routine`, কোর্স `/course` (only with course access), সার্চ `/search`, Exam History `/results`, প্রোফাইল `/profile`), the Google sign-in button or account menu (only in static mode), the theme button and the settings gear.
+**v4 is the main site (the cut-over, section 14).** Every path outside `/v4` (the home `/`, the `/v3/...` paths, the classic paths below and old bookmarks) is replaced by its `/v4` page: `toV4(v3Redirect(p) ?? p)` (`src/lib/uiMode.ts`). Until that replace lands the layout draws no page, so no v3 screen flashes. The v3 top bar and path bar are no longer drawn; the routes and screens below are still in the code until the cleanup (section 14, cut-over step 5) and are reached only through that redirect.
+
+Before the cut-over, `TopBar` (`testID top`) had the logo, the nav links (হোম `/`, MCQ `/subjects`, Written `/written`, রুটিন `/routine`, কোর্স `/course` (only with course access), সার্চ `/search`, Exam History `/results`, প্রোফাইল `/profile`), the Google sign-in button or account menu (only in static mode), the theme button and the settings gear.
 
 ### 5.2 Routes
 
@@ -471,7 +473,13 @@ Settings outside the repository (Firebase / Google Cloud console): Firebase AI L
 
 ## 14. v4 app (`/v4`)
 
-A new presentation layer under `/v4`, built while v3 stays the main site. It uses the same data (`src/data`), pure logic (`src/lib`), progress store, sync and security (`src/state`) and the same feature hooks as v3. Only the screens are new: same features, counts, ticks, timers, scoring and AI marking, English labels with the v3 words, and no new features. The owner reviews it at `/v4` before any switch. The finer rules for screen authors are in `src/features/v4/README.md`.
+The presentation layer under `/v4`, **the main site since the cut-over** (the owner approved it on 2026-12-29). It uses the same data (`src/data`), pure logic (`src/lib`), progress store, sync and security (`src/state`) and the same feature hooks as v3. Only the screens are new: same features, counts, ticks, timers, scoring and AI marking, English labels with the v3 words. The finer rules for screen authors are in `src/features/v4/README.md`.
+
+**Hubs.** The MCQ hub (`/v4/mcq`) and the Written hub (`/v4/written`) are laid out alike: the H1, the source chip, the path line, an intro and one "Sections" list (Subject Care and Reading mode with their ✓ / % ticks, Job Solutions, Weakness Analyzer). There is no segmented header; Subject Care is its own page.
+
+**Hand notes.** A hand note is a chapter, as a subject is in Written Reading mode. `/v4/hn/<set>/<note>` lists the note's subtopics (each `##` heading outside code fences, split by `src/features/v4/library/sections.ts`) as rows: topics with previous year questions first (the heading's "(MCQ, Written)" counts become the row's "Asked:" line), then the topics that may come; a "Table of Contents" part is dropped and the note's own intro (its table of contents removed) is folded above the rows. `/v4/hn/<set>/<note>/<n>` shows subtopic n (its `###` headings moved up one level) with the previous and next subtopic. A note without `##` headings is shown whole.
+
+**Path line.** `Crumbs4` draws each step as a 44 px link whose text is centred on the row, with an 18 px chevron (`Icon chevron`) between steps; the first step's text lines up with the H1.
 
 **Routes.** `src/app/v4/index.tsx` and `src/app/v4/[...path].tsx` are the only route files. Each one does `lazy(() => import('@/features/v4/App'))` and passes the path segments to it.
 
@@ -513,7 +521,7 @@ A new presentation layer under `/v4`, built while v3 stays the main site. It use
 - `tests/v4-shell.mjs` checks that v4 marker strings (`V4_MARKS` in `tests/v4-kit.mjs`) are in no `entry-*` or `__common-*` file.
 - A v3 hook that v4 also imports may move into `__common`. Check `npm run test:perf` after adding such an import.
 
-**Bundle budget.** While v3 and v4 live side by side, the first-bundle budget in `tests/perf.mjs` is 420 KB gzip (`JS_BUDGET`, plan decision D1 b). It goes back to 400 KB at the cut-over, when the v3 screens are deleted. Section 9.3 is otherwise unchanged.
+**Bundle budget.** While the v3 screens are still in the code, the first-bundle budget in `tests/perf.mjs` is 420 KB gzip (`JS_BUDGET`, plan decision D1 b). It goes back to 400 KB in the cleanup that deletes them (cut-over step 5). Section 9.3 is otherwise unchanged.
 
 **Tests.**
 - `tests/v4-kit.mjs` holds the shared helpers: `openV4`, `noHScroll`, `tapTargets`, `focusRing`, `contrast`, `h1Count`, `chrome`, `timerInView` and `bundleMarks`.
@@ -530,12 +538,13 @@ A new presentation layer under `/v4`, built while v3 stays the main site. It use
   - no console errors
 - Suites take `SITE_DIR` and `PORT`. The v3 suites must keep passing with no test edits.
 
-**Cut-over plan** (only when the owner says OK after using `/v4`; plan decision D4):
+**Cut-over** (done on 2026-12-29, after the owner's OK; plan decision D4). Steps 1 to 4 are in; step 5 is still to do:
 1. In `src/lib/uiMode.ts`, the main UI becomes v4, and `getMode()` returns `'v4'` everywhere.
 2. The root layout swaps `v3Redirect` for `toV4(v3Redirect(p) ?? p)` for every path outside `/v4`. Old bookmarks, classic paths and `#/...` links (through `legacyHash`, unchanged) land on the matching `/v4` page.
 3. `/` renders the v4 home (the lazy `App`) or redirects to `/v4`.
 4. The same commit:
-   - adds the v4 suites to the CI test step (no change to permissions or triggers)
-   - updates the `final` values in `tests/routes.json`
+   - moves the CI suites (`smoke`, `compat`, `perf`, `ai`, which CI runs) to the v4 pages and adds `tests/v4-shell.mjs` to the CI acceptance step (no change to permissions or triggers)
+   - updates the `final` values in `tests/routes.json` (every route ends on its `/v4` page)
    - updates this section and section 5
+   The v3 suites (`tests/v3-*.mjs`) and the v3 / v4 parity suite open v3 pages, which now redirect; they are retired with the v3 screens in step 5.
 5. A later cleanup deletes the v3 screens and their routes, and returns `JS_BUDGET` to 400 KB. The shared hooks stay, because v4 uses them.

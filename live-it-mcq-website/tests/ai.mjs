@@ -9,9 +9,9 @@ import { siteDir } from './server.mjs';
 
 /* AI marking, with the model replaced by window.__LIVEMCQ_AI_FAKE__ (honoured only on test hosts).
    No request may reach Google: the test fails on any request to *.googleapis.com or reCAPTCHA.
-   Two places mark with AI: the AiCheck panel under each question of a subtopic's practice list (/v3/written/care/...),
-   and the v3 written exam runner (/v3/written/exam), which uses the same AI client, image prep and ResultCard, with the
-   /wresult page it saves to. The classic /wgrade exam panel is gone (it redirects to /v3/written/exam); its checks moved
+   Two places mark with AI: the AiCheck panel under each question of a subtopic's practice list (/v4/written/care/..., v4 is the main site),
+   and the written exam runner (/v4/written/exam), which uses the same AI client, image prep and ResultCard, with the
+   /wresult page it saves to. The classic /wgrade exam panel is gone (it redirects to /v4/written/exam); its checks moved
    to the runner here. tests/v3-wexam.mjs covers the runner's own flow (phases, reload, own marks in the saved result,
    grade events, the daily quota "mark later", unreadable flags, the busy auto-retry with its countdown, cancel); this
    suite does not repeat those. It covers the AI-specific and security parts: consent, the request, the full result card
@@ -26,7 +26,7 @@ const EVIL = ' <img src=https://x onerror="window.__pwned=1"> <script>window.__p
 const FULL = 10;
 const MINUTES = 15;
 const RUN = ['snapshot', 'wrunning'];
-const SUB = 'v3/written/care/compiler-and-toc/Compiler%20vs%20Interpreter';
+const SUB = 'v4/written/care/compiler-and-toc/Compiler%20vs%20Interpreter';
 
 /* line k of the fixture page, as a 0-1000 box */
 const line = (k, x1 = 460) => [Math.round((190 + 220 * k) / 3.2), 150, Math.round((260 + 220 * k) / 3.2), x1];
@@ -96,7 +96,7 @@ const setFake = (p, patch) => p.evaluate(x => {
 }, patch);
 
 async function start(p) {
-  await openNew(p, 'v3/written/exam');
+  await openNew(p, 'v4/written/exam');
   if (!(await until(p, 'v3x-paper'))) throw new Error('no paper phase: ' + short(await p.evaluate(() => document.body.innerText), 200));
 }
 
@@ -116,7 +116,7 @@ async function addPhoto(p, i) {
 }
 
 async function toUpload(p) {
-  await clickId(p, 'v3x-submit');
+  await clickId(p, 'submit');
   await dialogOk(p);
   return until(p, 'v3x-upload');
 }
@@ -213,12 +213,12 @@ async function runAi(p, panel) {
   await settle(p, { idle: 300 });
 }
 
-/* ---- the AI panel (AiCheck) under each question of a subtopic's practice list (/v3/written/care/...) ---- */
+/* ---- the AI panel (AiCheck) under each question of a subtopic's practice list (/v4/written/care/...) ---- */
 
 async function practice(browser) {
   const p = await aiPage(browser, { signedIn: true, config: { enabled: true } });
   await openNew(p, SUB);
-  await click(p, 'wans0-summary');
+  await click(p, 'wans0-head');
   await click(p, 'ai0');
   const panel = 'ai0-panel';
   await upload(p, panel);
@@ -274,7 +274,7 @@ async function practice(browser) {
 async function dailyQuota(browser) {
   const p = await aiPage(browser, { signedIn: true, error: 'daily_quota' });
   await openNew(p, SUB);
-  await click(p, 'wans0-summary');
+  await click(p, 'wans0-head');
   await p.type('[data-testid="draft0"]', 'A compiler translates the whole program at once.');
   await click(p, 'ai0-typed');
   await click(p, 'ai-consent');
@@ -291,7 +291,7 @@ async function dailyQuota(browser) {
 async function typed(browser) {
   const p = await aiPage(browser, { signedIn: true });
   await openNew(p, SUB);
-  await click(p, 'wans0-summary');
+  await click(p, 'wans0-head');
   R.check('typed: no typed-answer button without a draft', !(await p.$('[data-testid="ai0-typed"]')));
   await p.type('[data-testid="draft0"]', 'A compiler translates the whole program at once.');
   await click(p, 'ai0-typed');
@@ -306,7 +306,7 @@ async function typed(browser) {
 async function busy(browser) {
   const p = await aiPage(browser, { signedIn: true, error: 'busy', failTimes: 1, retryMs: 2500 });
   await openNew(p, SUB);
-  await click(p, 'wans0-summary');
+  await click(p, 'wans0-head');
   await p.type('[data-testid="draft0"]', 'A compiler translates the whole program at once.');
   await click(p, 'ai0-typed');
   await click(p, 'ai-consent');
@@ -338,7 +338,7 @@ async function busy(browser) {
 async function disabled(browser) {
   const p = await aiPage(browser, { signedIn: true, config: { enabled: false, msg: '' } });
   await openNew(p, SUB);
-  await click(p, 'wans0-summary');
+  await click(p, 'wans0-head');
   await click(p, 'ai0');
   await p.waitForSelector('[data-testid="ai-off"]', { timeout: 15000 }).catch(() => {});
   R.check('disabled: the panel says AI is off', (await text(p, 'ai-off')) === 'AI check is turned off right now', await text(p, 'ai-off'));
@@ -349,7 +349,7 @@ async function disabled(browser) {
 async function signedOut(browser) {
   const p = await aiPage(browser, { signedIn: false });
   await openNew(p, SUB);
-  await click(p, 'wans0-summary');
+  await click(p, 'wans0-head');
   await click(p, 'ai0');
   await p.waitForSelector('[data-testid="ai-signin"]', { timeout: 15000 }).catch(() => {});
   R.check('signed out: the panel asks to sign in', !!(await p.$('[data-testid="ai-signin"]')) && (await text(p, 'ai-signedout')).includes('Sign in'));
@@ -358,7 +358,7 @@ async function signedOut(browser) {
   await p.close();
 }
 
-/* ---- the v3 written exam runner (/v3/written/exam) and the /wresult page it saves to ---- */
+/* ---- the written exam runner (/v4/written/exam) and the /wresult page it saves to ---- */
 
 /* consent first, then one photo marked: the request, the full result card, red ink, plain text, re-mark, the saved result */
 async function card(browser) {
@@ -388,7 +388,7 @@ async function card(browser) {
   R.check(`card: the request has full marks ${FULL}, ${MINUTES} minutes (30 / 2), subject and question`,
     s.fullMarks === FULL && s.minutes === MINUTES && !!s.subject && s.question > 0, JSON.stringify(s));
 
-  await clickId(p, 'v3x-feedback-0-summary');
+  await clickId(p, 'v3x-feedback-0-head');
   R.check('card: the full AI feedback opens the result card', await until(p, 'ai-result', 10000));
   await clickId(p, 'ai-better-summary').catch(() => {});
   await wait(400);
@@ -449,7 +449,7 @@ async function card(browser) {
   R.check('result: the AI summary on the device keeps the reply as text', !!res && typeof res.answers[0].ai.note === 'string' && res.answers[0].ai.note.includes('<img'),
     short(JSON.stringify(res && res.answers[0].ai), 200));
   R.check('result: the page shows the AI pill', await until(p, 'wres-aipill-1', 10000));
-  await clickId(p, 'wres-ai-1-summary');
+  await clickId(p, 'wres-ai-1-head');
   await wait(400);
   const rs = await safety(p, 'wres-ai-1');
   R.check('result: the AI note makes no img, a or script element', inert(rs), JSON.stringify(rs));

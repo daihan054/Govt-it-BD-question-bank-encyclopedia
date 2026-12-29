@@ -1,11 +1,27 @@
-/* The v3 site is the main site now: getMode() is 'v3' in the app, and 'v4' while a /v4 page (the new presentation layer)
-   is shown. modeOfPath / readMode / writeMode are kept for old sessionStorage flags and their tests. Pure: no React
-   Native, no @/ imports (unit tested in Node). */
+/* The v4 site is the main site (the cut-over, ARCHITECTURE.md 14): getMode() is 'v4' everywhere, and every path outside
+   /v4 (the home '/', v3 and classic paths) is sent to its /v4 page by the root layout (mainRedirect). modeOfPath /
+   readMode / writeMode are kept for old sessionStorage flags and their tests. Pure: no React Native, no @/ imports (unit
+   tested in Node). */
 
 export type UiMode = 'v3' | 'v4' | null;
 
 /* the v4 pages live under /v4 */
 export const isV4Path = (p: string): boolean => p === '/v4' || p.startsWith('/v4/') || p.startsWith('/v4?');
+
+/* the v4 page of a v3 (or classic) path: '/' -> '/v4', '/v3/x' -> '/v4/x', '/x' -> '/v4/x', '/study' -> the Library tab;
+   the query string is kept. v4paths.ts re-exports it as toV4. */
+export function toV4(path: string): string {
+  const q = path.indexOf('?');
+  const raw = q < 0 ? path : path.slice(0, q);
+  const query = q < 0 ? '' : path.slice(q);
+  const p = raw.replace(/\/+$/, '') || '/';
+  let out: string;
+  if (isV4Path(p)) out = p;
+  else if (p === '/' || p === '/v3') out = '/v4';
+  else if (p === '/study') out = '/v4/library';
+  else out = '/v4' + p.replace(/^\/v3(?=\/|$)/, '');
+  return out + query;
+}
 
 /* navigation seams: where shared code (startExam, the written exam start, the runners) sends the user, by the shell's
    mode. The v3 / classic branch returns exactly the strings used before v4 existed (v4paths.test.ts). They live here, not
@@ -59,7 +75,7 @@ let themeSwitch: (() => void) | null = null;
 export const setThemeSwitch = (f: (() => void) | null): void => { themeSwitch = f; };
 export const switchTheme = (): void => { if (themeSwitch) themeSwitch(); };
 
-let current: UiMode = 'v3';
+let current: UiMode = 'v4';
 /* the mode the shell is showing now, for code outside React (where to go after cancelling an exam) */
 export const getMode = (): UiMode => current;
 export const setCurrentMode = (m: UiMode): void => { current = m; };

@@ -4,7 +4,7 @@ import { test } from 'node:test';
 import { getMode, isFocusPath, isV4Path, setCurrentMode } from './uiMode';
 import { cancelExit, v3McqCare, v3McqJob, v3McqRead, v3WCare, v3WJob, v3WRead, V3_WEXAM } from './v3paths';
 import {
-  examPath, fromV4, historyPath, homePath, isV4Focus, matchV4, resultPath, tabOf, toV4, v4Course, v4Hn, v4HnGroup, v4McqCare, v4McqJob,
+  crumbsOf4, examPath, fromV4, historyPath, homePath, isV4Focus, matchV4, resultPath, tabOf, toV4, v4Course, v4Hn, v4HnGroup, v4HnPart, v4McqCare, v4McqJob,
   v4McqJobs, v4McqRead, v4Result, v4Sg, v4Vv, v4WCare, v4WJob, v4WJobs, v4WRead, v4WResult, wexamPath, wresultPath, V4_EXAM, V4_WEXAM,
 } from './v4paths';
 import { wScopeId } from './wcover';
@@ -147,6 +147,14 @@ test('matchV4: every route, from a path string or the catch-all segments', () =>
   assert.equal(m('/v4/study')?.key, 'library.home');
   assert.equal(m('/v4/handnotes')?.key, 'library.handnotes');
   assert.deepEqual(m(v4HnGroup('g x')), { key: 'library.hnGroup', params: { group: 'g x' } });
+  assert.equal(v4HnPart('g x', 'a/b', 3), '/v4/hn/g%20x/a%2Fb/3');
+  assert.deepEqual(m(v4HnPart('g', 'x', 3)), { key: 'library.handnotePart', params: { group: 'g', id: 'x', n: '3' } });
+  assert.equal(m('/v4/hn/g/x/0'), null);
+  assert.equal(m('/v4/hn/g/x/abc'), null);
+  assert.equal(tabOf(v4HnPart('g', 'x', 1)), 'library');
+  assert.deepEqual(crumbsOf4(v4HnPart('g', 'x', 2), { docTitle: () => 'Algo', hnPart: (id, n) => (id === 'x' && n === 2 ? 'Sorting' : undefined) }).map(c => c.label),
+    ['Home', 'Hand Notes', 'Algo', 'Sorting']);
+  assert.equal(crumbsOf4(v4HnPart('g', 'x', 2)).at(-1)?.label, 'Part 2');
   assert.deepEqual(m(v4Hn('g x', 'id1')), { key: 'library.handnote', params: { group: 'g x', id: 'id1' } });
   assert.equal(m('/v4/suggestions')?.key, 'library.suggestions');
   assert.equal(m('/v4/sg')?.key, 'library.suggestions');

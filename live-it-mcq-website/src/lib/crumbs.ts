@@ -21,6 +21,8 @@ export interface CrumbCtx {
   wExamId?: string | null;
   /* a study document's title (hand note, suggestion pack, viva write-up) by its id; undefined while index.json loads */
   docTitle?: (kind: DocKind, id: string) => string | undefined;
+  /* the title of part n (from 1) of a hand note, once the note is loaded (v4 hand note part pages) */
+  hnPart?: (id: string, n: number) => string | undefined;
 }
 
 export type DocKind = 'hn' | 'sg' | 'vv';

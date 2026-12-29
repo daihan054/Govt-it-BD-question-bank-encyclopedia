@@ -1,6 +1,6 @@
 # v4: the new presentation layer (`/v4/...`)
 
-Same data, logic, progress store, sync and security as v3; only the screens are new. Plan: `v4-plan-draft1.md` plus the coordinator addendum. v3 stays the main site until the owner says OK.
+Same data, logic, progress store, sync and security as v3; only the screens are new. Plan: `v4-plan-draft1.md` plus the coordinator addendum. v4 is the main site since the cut-over (2026-12-29): every path outside `/v4` opens its `/v4` page (ARCHITECTURE.md 14).
 
 ## How it loads (bundle budget)
 

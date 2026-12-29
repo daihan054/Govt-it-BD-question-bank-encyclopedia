@@ -5,22 +5,17 @@ import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { Slot, usePathname, useRouter } from 'expo-router';
 import * as SplashScreen from 'expo-splash-screen';
 import { useColorScheme } from 'nativewind';
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Platform, View } from 'react-native';
 import { GestureRoot } from '@/components/GestureRoot';
 import { preloadMarkdown } from '@/components/Markdown';
 import { preloadOverlays } from '@/components/Modal';
 import { installPressFeedback } from '@/components/pressFeedback';
 import { SettingsDrawer, SettingsDrawerProvider, useSettingsDrawer } from '@/components/SettingsDrawer';
-import { TopBar } from '@/components/TopBar';
-import { AccountMenu } from '@/features/account/AccountMenu';
-import { useCourseTab } from '@/features/course/gate';
 import { SettingsForm } from '@/features/account/SettingsForm';
 import { DialogHost } from '@/components/DialogHost';
-import { isV4Path, setCurrentMode, setThemeSwitch } from '@/lib/uiMode';
-import { Breadcrumbs } from '@/components/Breadcrumbs';
-import { running, wRunning } from '@/state/session';
-import { v3Redirect, V3_HOME, V3_LINKS } from '@/lib/v3paths';
+import { isV4Path, setCurrentMode, setThemeSwitch, toV4 } from '@/lib/uiMode';
+import { v3Redirect } from '@/lib/v3paths';
 import { pathFromLegacyHash } from '@/lib/legacyHash';
 import { useSync } from '@/state/useSync';
 
@@ -51,31 +46,39 @@ function Shell() {
   const router = useRouter();
   const pathname = usePathname();
   const closeDrawer = drawer.close;
-  useEffect(() => { closeDrawer(); }, [pathname, closeDrawer]);
-  const sync = useSync();
-  const course = useCourseTab();
-  /* /v4 pages bring their own shell (src/features/v4, lazy): no v3 top bar or path bar there */
+  const openDrawer = drawer.open;
+  /* an old #/settings link opens the settings once it has landed on the v4 home */
+  const settingsAfterNav = useRef(false);
+  useEffect(() => {
+    if (settingsAfterNav.current && isV4Path(pathname)) { settingsAfterNav.current = false; openDrawer(); } else closeDrawer();
+  }, [pathname, closeDrawer, openDrawer]);
+  useSync();
+  /* v4 is the main site (ARCHITECTURE.md 14, cut-over): /v4 pages bring their own shell (src/features/v4, lazy), and
+     every other path (the home '/', v3 and classic paths, old bookmarks) is replaced by its /v4 page. Until that
+     replace lands nothing is drawn, so no v3 page flashes. */
   const v4 = isV4Path(pathname);
-  setCurrentMode(v4 ? 'v4' : 'v3');
+  setCurrentMode('v4');
   useEffect(() => {
     if (Platform.OS === 'web' && !v4) document.title = TITLE;
   }, [pathname, v4]);
   useEffect(() => {
-    const to = v3Redirect(pathname);
-    if (to) router.replace(to as never);
-  }, [pathname, router]);
+    if (v4) return;
+    /* an old #/... link is handled once, below; its target then comes back here */
+    if (Platform.OS === 'web' && pathFromLegacyHash(window.location.hash)) return;
+    router.replace(toV4(v3Redirect(pathname) ?? pathname) as never);
+  }, [pathname, router, v4]);
 
   useEffect(() => {
     if (Platform.OS !== 'web') return;
     document.documentElement.lang = 'bn';
     const legacy = pathFromLegacyHash(window.location.hash);
     if (legacy === '/settings') {
-      router.replace('/');
-      drawer.open();
-    } else if (legacy) router.replace(legacy as never);
+      settingsAfterNav.current = true;
+      router.replace('/v4' as never);
+    } else if (legacy) router.replace(legacy as never); /* still encoded: the redirect above maps its decoded path to v4 */
     const idle = window.requestIdleCallback ?? ((cb: () => void) => setTimeout(cb, 1500));
     idle(() => { preloadMarkdown(); preloadOverlays(); });
-  }, [router, drawer.open]);
+  }, [router]);
 
   const toggleTheme = () => {
     const dark = colorScheme !== 'dark';
@@ -84,20 +87,10 @@ function Shell() {
   };
   setThemeSwitch(toggleTheme);
 
-  const account = sync.mode === 'static' ? <AccountMenu account={sync.account} /> : null;
-  const onExam = pathname === '/exam' || pathname.startsWith('/v3/written/exam');
-  const crumbCtx = onExam ? { mcqScope: running()?.scope ?? null, wExamId: wRunning()?.id ?? null } : undefined;
-
   return (
     <View className={`flex-1 bg-bg ${colorScheme === 'dark' ? 'dark' : ''}`}>
-      {!v4 && (
-        <TopBar onToggleTheme={toggleTheme} onOpenSettings={drawer.open} hideProfile={sync.account.signedIn}
-          showCourse={course.show} showAdmin={course.admin} account={account}
-          links={V3_LINKS(course.show, course.admin, !sync.account.signedIn) as never} logoHref={V3_HOME as never} />
-      )}
-      {!v4 && <Breadcrumbs path={pathname} ctx={crumbCtx} />}
       <View className="flex-1">
-        <Slot />
+        {v4 ? <Slot /> : null}
       </View>
       <SettingsDrawer>
         <SettingsForm />

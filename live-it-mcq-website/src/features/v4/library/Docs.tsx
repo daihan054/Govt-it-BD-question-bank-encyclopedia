@@ -1,17 +1,20 @@
-import { lazy, Suspense, useMemo, useState, type ReactNode } from 'react';
+import { lazy, Suspense, useMemo, useState, type ReactElement, type ReactNode } from 'react';
 import { Platform, Pressable, ScrollView, View } from 'react-native';
+import { Grid } from '@/components/Grid';
 import { Image } from '@/components/Image';
 import { imageSize, useHandnote, useImageSizes, useIndex, useSuggestion, useViva } from '@/data/queries';
 import { repoUrl } from '@/lib/assets';
+import { v4Hn, v4HnPart } from '@/lib/v4paths';
 import { LongMarkdown } from '@/features/content/LongMarkdown';
 import { withoutTitle } from '@/features/content/split';
 import { plural } from '@/features/content/study';
-import { Card, ErrorState, SkeletonText, T } from '../kit';
+import { Btn, Card, ErrorState, ListGroup, ListRow, Section, SkeletonText, T, useDesktop } from '../kit';
 import { PageHeader } from '../shell/PageHeader';
 import type { ScreenProps } from '../shell/types';
 import { COPY } from './copy';
 import { demoteH1 } from './demote';
-import { Handnotes, Suggestions, Viva } from './Lists';
+import { Handnotes, Intro, Suggestions, Viva } from './Lists';
+import { promote, splitNote, type NotePart } from './sections';
 
 const Lightbox = lazy(() => import('@/components/Lightbox'));
 
@@ -19,13 +22,15 @@ function Overline({ text }: { text: string }) {
   return <T v="caption" tone="sub" b className="mb-1 uppercase" testID="doc-overline">{text}</T>;
 }
 
-/* a document page: the group as an overline, the H1, then the Markdown body at the reading measure */
-function Reading({ title, group, meta, children }: { title: string; group: string; meta?: string; children: ReactNode }) {
+/* a document page: the group as an overline, the H1, then the Markdown body at the reading measure (v4-read sizes only
+   the body: on the whole page it made the H1, overline and crumbs body-sized too) */
+function Reading({ title, group, meta, children, footer }: { title: string; group: string; meta?: string; children: ReactNode; footer?: ReactNode }) {
   return (
-    <View testID="v4-doc" className="v4-read">
+    <View testID="v4-doc">
       <PageHeader title={title} overline={<Overline text={group} />} />
       {!!meta && <T tone="sub" className="mb-3">{meta}</T>}
-      {children}
+      <View className="v4-read">{children}</View>
+      {footer}
     </View>
   );
 }
@@ -44,18 +49,86 @@ function DocError({ title, group, retry }: { title: string; group: string; retry
   return <Reading title={title} group={group}><ErrorState title={COPY.notFound} onRetry={retry} /></Reading>;
 }
 
-/* /v4/hn/<group>/<id> */
-export function HandnoteDoc(props: ScreenProps) {
-  const { group, id } = props.params;
+/* rows on a phone, a card grid on desktop (as Written Reading mode lists its subtopics) */
+function Rows({ children, testID }: { children: ReactElement[]; testID?: string }) {
+  const desk = useDesktop();
+  if (!desk) return <ListGroup testID={testID}>{children}</ListGroup>;
+  return <Grid min={300} testID={testID}>{children.map((c, i) => <ListGroup key={i}>{c}</ListGroup>)}</Grid>;
+}
+
+const partMeta = (p: NotePart): string | undefined => (p.counts ? COPY.hn.counts(p.counts.mcq, p.counts.written) : undefined);
+
+/* a hand note and its parts, loaded once for the chapter page and each part page (the same query) */
+function useNote(group: string | undefined, id: string | undefined) {
   const index = useIndex().data;
   const g = index?.handnotes.find(x => x.id === group), ref = g?.docs.find(x => x.id === id);
   const doc = useHandnote(ref ? id : undefined);
   const body = useMemo(() => (doc.data ? withoutTitle(doc.data.body, doc.data.title) : ''), [doc.data]);
+  const split = useMemo(() => splitNote(body), [body]);
+  return { index, g, ref, doc, body, split };
+}
+
+/* /v4/hn/<group>/<id>: a hand note is a chapter. Its subtopics (the note's ## parts) are rows, like the subtopics of a
+   subject in Written Reading mode: topics with previous year questions first, then the ones that may come; a note
+   without parts is shown whole. The note's own intro (its table of contents removed) is folded above the rows. */
+export function HandnoteDoc(props: ScreenProps) {
+  const { group, id } = props.params;
+  const { index, g, ref, doc, body, split } = useNote(group, id);
   if (index && !ref) return <Handnotes {...props} />;
   if (!ref || !g) return <DocLoading group={COPY.hn.title} />;
   if (doc.isError) return <DocError title={ref.title} group={g.title} retry={() => doc.refetch()} />;
   if (!doc.data) return <DocLoading title={ref.title} group={g.title} />;
-  return <Reading title={doc.data.title} group={g.title}><Body text={body} /></Reading>;
+  if (!split.parts.length) return <Reading title={doc.data.title} group={g.title}><Body text={body} /></Reading>;
+  const rows = split.parts.map((p, i) => ({ p, n: i + 1 }));
+  const asked = rows.filter(r => r.p.counts && r.p.counts.mcq + r.p.counts.written > 0);
+  const future = rows.filter(r => r.p.counts && r.p.counts.mcq + r.p.counts.written === 0);
+  const plain = rows.filter(r => !r.p.counts);
+  const block = (title: string, list: typeof rows, tid: string) => (list.length ? (
+    <Section title={title} testID={tid}>
+      <Rows testID={`${tid}-rows`}>
+        {list.map(({ p, n }) => (
+          <ListRow key={n} href={v4HnPart(g.id, ref.id, n)} title={p.title} meta={partMeta(p)} testID="hn-part" />
+        ))}
+      </Rows>
+    </Section>
+  ) : null);
+  return (
+    <View testID="v4-hn-chapter">
+      <PageHeader title={doc.data.title} overline={<Overline text={g.title} />} />
+      <T tone="sub" className="mb-4" testID="hn-parts-count">{COPY.hn.parts(split.parts.length)}</T>
+      {!!split.intro && <Intro text={split.intro} label={COPY.hn.about} />}
+      {block(COPY.hn.asked, asked, 'hn-asked')}
+      {block(COPY.hn.future, future, 'hn-future')}
+      {block(COPY.hn.subtopics, plain, 'hn-subtopics')}
+    </View>
+  );
+}
+
+/* /v4/hn/<group>/<id>/<n>: one subtopic of a hand note, with the previous and next subtopic */
+export function HandnotePart(props: ScreenProps) {
+  const { group, id } = props.params;
+  const n = Number(props.params.n);
+  const { index, g, ref, doc, split } = useNote(group, id);
+  const part = split.parts[n - 1];
+  const text = useMemo(() => (part ? promote(part.body) : ''), [part]);
+  if (index && !ref) return <Handnotes {...props} />;
+  if (!ref || !g) return <DocLoading group={COPY.hn.title} />;
+  if (doc.isError) return <DocError title={ref.title} group={g.title} retry={() => doc.refetch()} />;
+  if (!doc.data) return <DocLoading title={ref.title} group={ref.title} />;
+  if (!part) return <HandnoteDoc {...props} />;
+  const prev = split.parts[n - 2], next = split.parts[n];
+  return (
+    <Reading title={part.title} group={ref.title} meta={partMeta(part)} footer={
+      <View className="mb-6 flex-row flex-wrap justify-between gap-3" testID="hn-part-nav">
+        {prev ? <Btn href={v4HnPart(g.id, ref.id, n - 1)} icon="back" testID="hn-prev">{prev.title}</Btn> : <View />}
+        {next
+          ? <Btn href={v4HnPart(g.id, ref.id, n + 1)} variant="primary" testID="hn-next">{`${next.title} ›`}</Btn>
+          : <Btn href={v4Hn(g.id, ref.id)} testID="hn-back">{COPY.hn.allParts}</Btn>}
+      </View>
+    }>
+      <Body text={text} />
+    </Reading>
+  );
 }
 
 /* /v4/vv/<id> */

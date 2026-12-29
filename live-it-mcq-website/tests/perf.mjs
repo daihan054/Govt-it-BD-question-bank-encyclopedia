@@ -6,7 +6,8 @@ import {
   APP_URL, HAS_LEGACY, NOT_FOUND_TEXT, OLD, decodedPath, launch, newPage, option, reporter, settle, short, shutdown, wait,
 } from './harness.mjs';
 
-/* 420 KB only while v3 and v4 live side by side (v4 plan D1 b); back to 400 at the cut-over, when the v3 screens go */
+/* 420 KB while the v3 screens are still in the code (v4 plan D1 b); v4 is the main site now (the cut-over), and the budget
+   goes back to 400 KB in the cleanup that deletes the v3 screens (ARCHITECTURE.md 14, cut-over step 5) */
 const JS_BUDGET = 420 * 1024;
 const FIRST_RENDER_BUDGET = 2000;
 const CLS_LIMIT = 0.01;
@@ -14,12 +15,11 @@ const NETWORKS = {
   'slow 4G': { downloadThroughput: (1.6e6 / 8) * 0.9, uploadThroughput: (750e3 / 8) * 0.9, latency: 150 * 3.75 },
   'fast 4G': { downloadThroughput: (9e6 / 8) * 0.9, uploadThroughput: (1.5e6 / 8) * 0.9, latency: 60 * 2.75 },
 };
-/* pages of the v3 site with images: a written reading page (circuit diagrams in the answers) and an MCQ reading page */
+/* pages of the site with images: written reading pages (circuit diagrams in the answers) and an MCQ reading page */
 const IMAGE_PAGES = (option('cls') || [
-  'dev/components',
-  'v3/written/read/electrical-and-electronics/AC%20Circuits%20%26%20Power%20Analysis',
-  'v3/written/read/electrical-and-electronics/Electrical%20Circuits%20%26%20Protection%20Devices',
-  'v3/mcq/read/dld/Boolean%20Algebra%20%26%20Simplification',
+  'v4/written/read/electrical-and-electronics/AC%20Circuits%20%26%20Power%20Analysis',
+  'v4/written/read/electrical-and-electronics/Electrical%20Circuits%20%26%20Protection%20Devices',
+  'v4/mcq/read/dld/Boolean%20Algebra%20%26%20Simplification',
 ].join(',')).split(',');
 const R = reporter();
 const kb = n => (n / 1024).toFixed(1) + ' KB';
@@ -49,8 +49,8 @@ async function firstRender(browser, url, net, isNew) {
   await p.goto(url, { waitUntil: 'domcontentloaded', timeout: 60000 });
   const shown = await p.waitForFunction(isNew => {
     if (isNew) {
-      const top = document.querySelector('[data-testid="top"]');
-      const home = document.querySelector('[data-testid="v3-mcq-care"]');
+      const top = document.querySelector('[data-testid="v4-shell"]');
+      const home = document.querySelector('[data-testid="v4-home-mcq-care"]');
       return top && home && home.innerText.trim().length > 0 ? performance.now() : false;
     }
     const app = document.querySelector('#app');

@@ -2,6 +2,7 @@ import { decodedPath, launch, newPage, noNativeDialogs, openNew, reporter, short
 import {
   DESKTOP, PHONE, SITE_TITLE, contrast, count, dataJson, focusRing, h1Count, has, isDarkUi, issues, noHScroll, openV4, pathOf, tapTargets, textOf,
 } from './v4-kit.mjs';
+import { splitNote } from '../src/features/v4/library/sections.ts';
 
 /* The v4 Library (src/features/v4/library): the study material hub (/v4/library, /v4/study), hand notes, suggestions and
    viva lists and their document pages. Counts come from the built data/index.json; document links stay inside /v4.
@@ -15,6 +16,9 @@ const plural = (n, one) => `${n} ${n === 1 ? one : one + 's'}`;
 const ok = (name, page, extra = []) => R.check(name, !issues(page).length && !extra.length && noNativeDialogs(page), short([...issues(page), ...extra].join(' | '), 300));
 const crumbs = p => p.$$eval('[data-testid="crumb"]', l => l.map(e => e.innerText.trim()));
 const h1 = p => textOf(p, 'v4-h1');
+const hnPath = (group, id) => `hn/${encodeURIComponent(group)}/${encodeURIComponent(id)}`;
+/* the note's subtopics, split as the app splits them (src/features/v4/library/sections.ts) */
+const noteParts = id => splitNote(dataJson(`handnotes/${id}.json`).body).parts;
 
 async function common(p, tag, name) {
   R.check(`${tag} ${name}: one H1`, (await h1Count(p)) === 1, String(await h1Count(p)));
@@ -76,54 +80,95 @@ async function lists(browser, view, tag) {
 async function docs(browser, view, tag) {
   const p = await newPage(browser, { seed: ['snapshot'], ...view });
   const g = HN_GROUPS[0], d = g.docs[0];
-  await openV4(p, `hn/${encodeURIComponent(g.id)}/${encodeURIComponent(d.id)}`);
+  const parts = noteParts(d.id);
+  /* the chapter page: the note's subtopics (its ## parts) as rows, like Written Reading mode */
+  await openV4(p, hnPath(g.id, d.id));
+  await p.waitForSelector('[data-testid="v4-hn-chapter"]', { timeout: 20000 }).catch(() => {});
+  await p.waitForSelector('[data-testid="hn-part"]', { timeout: 10000 }).catch(() => {});
+  const rows = await count(p, '[data-testid="hn-part"]');
+  R.check(`${tag} hand note: a chapter page, the set as overline, crumbs, one row per subtopic`, await has(p, 'v4-hn-chapter')
+    && (await textOf(p, 'doc-overline')).toLowerCase() === g.title.toLowerCase() && (await h1(p)) === d.title
+    && JSON.stringify(await crumbs(p)) === JSON.stringify(['Home', 'Hand Notes', d.title]) && rows === parts.length && rows > 0,
+    `${await h1(p)} | ${(await crumbs(p)).join(' › ')} | ${rows} rows vs ${parts.length}`);
+  R.check(`${tag} hand note: rows sit under the asked / may come / subtopics sections`, rows === (await count(p,
+    ':is([data-testid="hn-asked"], [data-testid="hn-future"], [data-testid="hn-subtopics"]) [data-testid="hn-part"]')));
+  R.check(`${tag} hand note: the note intro is folded`, (await count(p, '[data-testid="intro-body"]')) === 0);
+  await common(p, tag, 'hand note chapter');
+
+  /* a subtopic page: the subtopic as a document, the note as overline, prev / next */
+  const firstHref = await p.$eval('[data-testid="hn-part"]', e => e.getAttribute('href') || e.querySelector('a')?.getAttribute('href') || '').catch(() => '');
+  await p.$eval('[data-testid="hn-part"]', e => e.click());
   await p.waitForSelector('[data-testid="doc"]', { timeout: 20000 }).catch(() => {});
+  const n0 = Number(pathOf(p).split('/').pop());
   const text = (await textOf(p, 'doc')) || '';
-  R.check(`${tag} hand note: title, the set as overline, content, crumbs`, text.length > 50 && (await textOf(p, 'doc-overline')).toLowerCase() === g.title.toLowerCase()
-    && JSON.stringify(await crumbs(p)) === JSON.stringify(['Home', 'Hand Notes', await h1(p)]), `${await h1(p)} | ${(await crumbs(p)).join(' › ')}`);
+  R.check(`${tag} hand note subtopic: a row links to /v4/hn/<set>/<note>/<n> and opens it in the app`, pathOf(p) === `/v4/hn/${g.id}/${d.id}/${n0}` && n0 >= 1
+    && firstHref.includes(`/v4/hn/${g.id}/${d.id}/`), `${pathOf(p)} | ${firstHref}`);
+  R.check(`${tag} hand note subtopic: title, the note as overline, content, crumbs`, text.length > 50
+    && (await textOf(p, 'doc-overline')).toLowerCase() === d.title.toLowerCase() && (await h1(p)) === parts[n0 - 1]?.title
+    && JSON.stringify(await crumbs(p)) === JSON.stringify(['Home', 'Hand Notes', d.title, await h1(p)]), `${await h1(p)} | ${(await crumbs(p)).join(' › ')}`);
   const type = await p.$eval('[data-testid="doc"] .md', e => { const s = getComputedStyle(e); return [parseFloat(s.fontSize), parseFloat(s.lineHeight)]; }).catch(() => [0, 0]);
-  R.check(`${tag} hand note: reading type at least 17 px / 1.7`, type[0] >= 17 && type[1] >= type[0] * 1.7, type.join(' / '));
+  R.check(`${tag} hand note subtopic: reading type at least 17 px / 1.7`, type[0] >= 17 && type[1] >= type[0] * 1.7, type.join(' / '));
+  const head = await p.$eval('[data-testid="v4-h1"]', e => parseFloat(getComputedStyle(e).fontSize)).catch(() => 0);
+  R.check(`${tag} hand note subtopic: the H1 stays heading-sized (v4-read only on the body)`, head > type[0], `${head} vs ${type[0]}`);
   if (tag === 'desktop') {
     const w = await p.$eval('[data-testid="doc"]', e => e.getBoundingClientRect().width);
     R.check('desktop hand note: the text column is at most 720 px', w <= 720, String(w));
   }
-  await common(p, tag, 'hand note');
+  await common(p, tag, 'hand note subtopic');
+  const nextId = parts[n0] ? 'hn-next' : 'hn-back';
+  R.check(`${tag} hand note subtopic: ${parts[n0] ? 'a next button' : 'an all-subtopics button'}, a previous button only after the first`,
+    (await has(p, nextId)) && (n0 > 1) === (await has(p, 'hn-prev')));
+  await p.$eval(`[data-testid="${nextId}"]`, e => e.click()).catch(() => {});
+  const want = parts[n0] ? `/v4/hn/${g.id}/${d.id}/${n0 + 1}` : `/v4/hn/${g.id}/${d.id}`;
+  await p.waitForFunction(w => location.pathname.endsWith(w), { timeout: 10000 }, want).catch(() => {});
+  R.check(`${tag} hand note subtopic: ${nextId} opens ${parts[n0] ? 'the next subtopic' : 'the chapter'}`, pathOf(p) === want, pathOf(p));
 
-  /* the longest hand note renders all of its pieces */
+  /* the longest hand note: its last subtopic renders to its last heading */
   let long = null, size = 0;
   for (const grp of HN_GROUPS) for (const x of grp.docs) {
     const body = dataJson(`handnotes/${x.id}.json`).body;
-    if (body.length > size) { size = body.length; long = { g: grp.id, id: x.id, body }; }
+    if (body.length > size) { size = body.length; long = { g: grp.id, id: x.id }; }
   }
-  if (long) {
-    const heads = long.body.split('\n').filter(l => /^#{1,3}\s+[A-Za-z\u0980-\u09ff]/.test(l) && !/[`*_[\]<>$\\|]/.test(l));
+  const longParts = long ? noteParts(long.id) : [];
+  if (longParts.length) {
+    const lastPart = longParts[longParts.length - 1];
+    const heads = lastPart.body.split('\n').filter(l => /^#{1,3}\s+[A-Za-z\u0980-\u09ff]/.test(l) && !/[`*_[\]<>$\\|]/.test(l));
     const last = heads.length ? heads[heads.length - 1].replace(/^#+\s+/, '').trim() : null;
-    await openV4(p, `hn/${encodeURIComponent(long.g)}/${encodeURIComponent(long.id)}`);
+    await openV4(p, `${hnPath(long.g, long.id)}/${longParts.length}`);
     await p.waitForSelector('[data-testid="doc-body"]', { timeout: 20000 }).catch(() => {});
     await wait(2500);
     const all = await p.$eval('[data-testid="doc-body"]', e => e.textContent).catch(() => '');
-    R.check(`${tag} the longest hand note renders to its last heading`, !last || all.includes(last.slice(0, 20)), `${long.id} ${size} | ${last}`);
+    R.check(`${tag} the longest hand note's last subtopic renders to its last heading`, all.length > 0 && (!last || all.includes(last.slice(0, 20))),
+      `${long.id} ${size} part ${longParts.length} | ${last}`);
   }
 
-  /* a heading link scrolls in place */
-  await openV4(p, 'hn/topic/4615d0605248');
-  await p.waitForSelector('[data-testid="doc-body"] a', { timeout: 20000 }).catch(() => {});
-  const here = p.url();
-  const anchors = await p.$$('[data-testid="doc-body"] a[href*="#"]');
-  const pick = anchors[Math.min(5, anchors.length - 1)];
-  if (pick) {
-    const target = await pick.evaluate(a => a.textContent.replace(/\s*\(.*$/, '').trim());
-    const href = await pick.evaluate(a => a.getAttribute('href'));
-    await pick.evaluate(a => a.scrollIntoView({ block: 'center' }));
-    await pick.click();
-    await wait(1200);
+  /* a heading link inside a subtopic scrolls in place */
+  let withLinks = null;
+  for (const grp of HN_GROUPS) for (const x of grp.docs) {
+    if (withLinks) break;
+    const i = noteParts(x.id).findIndex(pt => /\]\(#[^)]+\)/.test(pt.body));
+    if (i >= 0) withLinks = `${hnPath(grp.id, x.id)}/${i + 1}`;
+  }
+  if (withLinks) {
+    await openV4(p, withLinks);
+    await p.waitForSelector('[data-testid="doc-body"] a', { timeout: 20000 }).catch(() => {});
+    const here = p.url();
+    const anchors = await p.$$('[data-testid="doc-body"] a[href*="#"]');
+    const pick = anchors[Math.min(5, anchors.length - 1)];
+    const target = pick ? await pick.evaluate(a => a.textContent.replace(/\s*\(.*$/, '').trim()) : '';
+    const href = pick ? await pick.evaluate(a => a.getAttribute('href')) : '';
+    if (pick) {
+      await pick.evaluate(a => a.scrollIntoView({ block: 'center' }));
+      await pick.click();
+      await wait(1200);
+    }
     const top = await p.evaluate(t => {
       const h = [...document.querySelectorAll('[data-testid="doc-body"] :is(h1,h2,h3,h4,h5,h6)')].find(x => x.textContent.includes(t));
       return h ? h.getBoundingClientRect().top : null;
     }, target);
-    R.check(`${tag} hand note: a heading link points at this /v4 page and scrolls to its heading`, href.includes('/v4/hn/') && p.url() === here
-      && top !== null && top >= 0 && top < 400, `${target} | ${top} | ${href}`);
-  } else R.info(`${tag}: hand note topic/4615d0605248 has no heading links`);
+    R.check(`${tag} hand note: a heading link points at this /v4 page and scrolls to its heading`, !!pick && href.includes('/v4/hn/') && p.url() === here
+      && top !== null && top >= 0 && top < 400, `${withLinks} | ${target} | ${top} | ${href}`);
+  } else R.info(`${tag}: no hand note subtopic has in-page heading links`);
 
   /* links to other documents stay inside /v4 */
   await openV4(p, 'viva');
@@ -191,15 +236,15 @@ async function errorAndDark(browser) {
   const retry = await p.$('[data-testid="v4-error"] [role="button"]');
   if (retry) {
     await retry.click();
-    await p.waitForSelector('[data-testid="doc"]', { timeout: 20000 }).catch(() => {});
-    R.check('error: Retry loads the note', await has(p, 'doc'));
+    await p.waitForSelector('[data-testid="hn-part"]', { timeout: 20000 }).catch(() => {});
+    R.check('error: Retry loads the note (its chapter page with the subtopic rows)', (await has(p, 'v4-hn-chapter')) && (await has(p, 'hn-part')));
   } else R.check('error: the error state has a Retry button', false);
   await p.close();
 
   for (const view of [PHONE, DESKTOP]) {
     const tag = view === PHONE ? 'phone' : 'desktop';
     const q = await newPage(browser, { seed: ['snapshot', 'dark'], ...view });
-    await openV4(q, `hn/${encodeURIComponent(g.id)}/${encodeURIComponent(d.id)}`);
+    await openV4(q, `${hnPath(g.id, d.id)}/1`);
     await q.waitForSelector('[data-testid="doc"]', { timeout: 20000 }).catch(() => {});
     const bad = await contrast(q, ['[data-testid="v4-h1"]', '[data-testid="doc-overline"]', '[data-testid="doc"] .md p']);
     R.check(`dark ${tag}: the note is dark and its text passes AA`, (await isDarkUi(q)) && !bad.length, bad.slice(0, 4).join(' ; '));
@@ -220,20 +265,19 @@ async function focus(browser) {
   await p.close();
 }
 
-/* v3 keeps its own document links */
+/* v4 is the main site: the old (v3 / classic) library paths are replaced by their /v4 twins */
 async function v3Links(browser) {
   const p = await newPage(browser, { seed: ['snapshot'], ...DESKTOP });
-  await openNew(p, 'viva');
-  await p.waitForSelector('[data-testid="vv-doc"]', { timeout: 20000 }).catch(() => {});
-  await wait(800);
-  if (await p.$('[data-testid="intro-toggle-summary"]')) {
-    await p.$eval('[data-testid="intro-toggle-summary"]', e => e.click());
-    await p.waitForSelector('[data-testid="intro"] a[href*="/vv/"]', { timeout: 10000 }).catch(() => {});
+  const g = HN_GROUPS[0], d = g.docs[0];
+  for (const [old, twin] of [['viva', '/v4/viva'], ['v3/viva', '/v4/viva'], [hnPath(g.id, d.id), `/v4/${hnPath(g.id, d.id)}`]]) {
+    await openNew(p, old);
+    await p.waitForFunction(w => decodeURIComponent(location.pathname).endsWith(w), { timeout: 15000 }, decodeURIComponent(twin)).catch(() => {});
+    R.check(`main site: /${old} is replaced by ${twin} in the v4 shell`, decodedPath(p.url()).endsWith(decodeURIComponent(twin)) && (await has(p, 'v4-shell')),
+      decodedPath(p.url()));
   }
-  const hrefs = await p.$$eval('[data-testid="intro"] a[href*="/vv/"]', l => l.map(a => a.getAttribute('href')));
-  if (hrefs.length) R.check('v3: the viva intro links keep their v3 paths', hrefs.every(h => !h.includes('/v4/')), short(hrefs[0]));
-  else R.info('v3: the viva intro has no write-up links');
-  R.check('v3: /viva stays a v3 page', decodedPath(p.url()).endsWith('/viva') && !(await has(p, 'v4-shell')));
+  await p.waitForSelector('[data-testid="v4-hn-chapter"]', { timeout: 20000 }).catch(() => {});
+  R.check('main site: an old hand note link lands on its chapter page', await has(p, 'v4-hn-chapter'));
+  ok('main site redirects: no errors, failed requests or native dialogs', p);
   await p.close();
 }
 

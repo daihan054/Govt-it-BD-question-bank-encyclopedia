@@ -242,18 +242,19 @@ async function kit(browser) {
   await p.close();
 }
 
+/* the cut-over: v4 is the main site, a v3 path opens its /v4 twin in the v4 shell, with the v4 page title */
 async function v3Unchanged(browser) {
   const p = await newPage(browser, { seed: ['snapshot'], ...DESKTOP });
   await openNew(p, 'v3/mcq/care');
-  R.check('v3: the v3 page keeps its top bar and path bar and no v4 shell', await has(p, 'top') && await has(p, 'crumbs') && !(await has(p, 'v4-shell'))
-    && (await count(p, '[data-testid="navlink"]')) > 0);
-  R.check('v3: the site title is unchanged', (await p.title()) === SITE_TITLE, await p.title());
-  await openV4(p, 'mcq');
-  await p.evaluate(() => { history.back(); });
-  await p.waitForFunction(() => location.pathname.endsWith('/v3/mcq/care'), { timeout: 8000 }).catch(() => {});
+  await p.waitForFunction(() => location.pathname.endsWith('/v4/mcq/care'), { timeout: 8000 }).catch(() => {});
   await wait(500);
-  R.check('v3: back from /v4 the v3 bar and title return', await has(p, 'top') && !(await has(p, 'v4-shell')) && (await p.title()) === SITE_TITLE, await p.title());
-  ok('v3: no errors', p);
+  R.check('cut-over: a v3 path opens its /v4 page in the v4 shell, no v3 bar', pathOf(p) === '/v4/mcq/care' && await has(p, 'v4-shell')
+    && (await count(p, '[data-testid="navlink"]')) === 0, pathOf(p));
+  R.check('cut-over: the page title is the v4 one', (await p.title()) === `MCQ Subject Care · ${SITE_TITLE}`, await p.title());
+  await openNew(p, '');
+  await p.waitForFunction(() => location.pathname.endsWith('/v4'), { timeout: 8000 }).catch(() => {});
+  R.check('cut-over: the site root opens the v4 home', pathOf(p) === '/v4' && await has(p, 'v4-shell'), pathOf(p));
+  ok('cut-over: no errors', p);
   await p.close();
 }
 
