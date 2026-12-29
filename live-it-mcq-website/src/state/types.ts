@@ -105,6 +105,7 @@ export interface Settings {
   examDate?: string;
   planStart?: string;
   questionSource?: QuestionSource;
+  wQuestionSource?: QuestionSource;
   perQSec?: number;
   profileName?: string;
   removePractice?: boolean;

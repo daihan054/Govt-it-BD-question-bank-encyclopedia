@@ -2,7 +2,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { legacy } from './legacyApp.testutil';
-import { examMinutes, examPool, gradable, isVisible, perQSec, visibleBank, withDefaults, wMarksPerQ, wMinPerQ, writtenMinutes } from './settings';
+import { examMinutes, examPool, gradable, isVisible, perQSec, visibleBank, withDefaults, wMarksPerQ, wMinPerQ, writtenMinutes, wSource } from './settings';
 
 const q = (id: string, extra: object = {}) => ({ id, topic: 't', sub: 's', options: ['a', 'b'], answer: 0, source: 'previous', ...extra });
 
@@ -45,4 +45,11 @@ test('written settings: minutes and marks per question with defaults and limits;
   assert.equal(wMarksPerQ({ wMarksPerQ: NaN }), 10);
   assert.equal(writtenMinutes(5, {}), 45);
   assert.equal(writtenMinutes(3, { wMinPerQ: 20 }), 60);
+});
+
+test('written question source: its own setting, else the MCQ one until set, else both', () => {
+  assert.equal(wSource(withDefaults({ questionSource: 'previous' })), 'previous');
+  assert.equal(wSource(withDefaults({ questionSource: 'previous', wQuestionSource: 'practice' })), 'practice');
+  assert.equal(wSource(withDefaults({ wQuestionSource: 'nonsense' as never })), 'both');
+  assert.equal(wSource(withDefaults({})), 'both');
 });

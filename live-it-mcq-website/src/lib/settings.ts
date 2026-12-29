@@ -28,6 +28,14 @@ export function withDefaults(raw: Settings | null | undefined): FullSettings {
   return s;
 }
 
+const SOURCES: readonly QuestionSource[] = ['previous', 'practice', 'both'];
+
+/* the written section's question source: its own setting; until the user sets it, the MCQ one (the single setting
+   both sections used before they were split) */
+export const wSource = (s: Pick<FullSettings, 'questionSource' | 'wQuestionSource'>): QuestionSource =>
+  SOURCES.includes(s.wQuestionSource as QuestionSource) ? (s.wQuestionSource as QuestionSource)
+    : SOURCES.includes(s.questionSource) ? s.questionSource : 'both';
+
 export const perQSec = (s: FullSettings): number => Math.max(1, +s.perQSec || 36);
 
 export const examMinutes = (n: number, s: FullSettings): number => (n * perQSec(s)) / 60;
