@@ -40,7 +40,7 @@ async function start() {
 
   let uid = null, sent = new Map(), timer = null;
   const docs = data => {
-    const out = new Map(), day = at => String(at || '').slice(0, 10) || 'unknown';
+    const out = new Map(), day = at => { const d = String(at || '').slice(0, 10); return /^\d{4}-\d{2}-\d{2}$/.test(d) ? d : 'unknown'; };
     out.set('', { bookmarks: data.bookmarks || [], settings: data.settings || {}, drafts: data.drafts || {}, course: data.course || {},
                   deleted: data.deleted || [] });
     (data.results || []).forEach(r => r.file && out.set('results/' + r.file, r));

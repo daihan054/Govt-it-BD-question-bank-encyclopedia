@@ -3,7 +3,12 @@ import type { ProgressLike } from '../merge';
 export const CLOUD_PUSH_DELAY_MS = 1500;
 export const CLOUD_LISTS = ['results', 'writtenResults', 'practice', 'written'] as const;
 
-const day = (at: unknown): string => String(at || '').slice(0, 10) || 'unknown';
+/* the day document of a practice or written event; firestore.rules accepts only yyyy-mm-dd or 'unknown' */
+const DAY = /^\d{4}-\d{2}-\d{2}$/;
+const day = (at: unknown): string => {
+  const d = String(at || '').slice(0, 10);
+  return DAY.test(d) ? d : 'unknown';
+};
 
 export function cloudDocs(data: ProgressLike): Map<string, unknown> {
   const out = new Map<string, unknown>();

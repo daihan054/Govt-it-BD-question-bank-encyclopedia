@@ -70,18 +70,19 @@ function Requests() {
         <Heading level={2}>Course requests</Heading>
         <Button size="sm" onPress={load} testID="admin-reload">Reload</Button>
       </Row>
+      <Muted>The email is the requester's verified Google email (the Firestore rules check it); the name is not checked.</Muted>
       {msg ? <Txt tone="text-no">{msg}</Txt> : null}
       {rows === null ? <Muted>Loading...</Muted> : null}
       {rows && !rows.length ? <Muted>No requests</Muted> : null}
       {rows?.map(r => (
         <View key={r.uid} className="mt-2 gap-1 border-t border-line pt-2" testID="admin-request">
           <Row between>
-            <Txt b>{r.name || '(no name)'}</Txt>
+            <Txt b selectable testID="admin-request-email">{r.email || '(no email)'}</Txt>
             <Txt size="text-[0.85rem]" tone={r.granted ? 'text-ok' : 'text-mut'} testID="admin-request-badge">
               {r.granted ? 'Approved' : 'Pending'}
             </Txt>
           </Row>
-          {r.email ? <Muted selectable>{r.email}</Muted> : null}
+          {r.name ? <Muted selectable testID="admin-request-name">{'Name (as typed): ' + r.name}</Muted> : null}
           <Muted selectable>{when(r.at)}{when(r.at) ? ' · ' : ''}{r.uid}</Muted>
           <Row>
             {r.granted ? (

@@ -281,6 +281,15 @@ test('client: request and cancel write the own request document', async () => {
   await assert.rejects(local.c.request(), /local/);
 });
 
+test('client: a request needs the Google email that the rules compare with the token', async () => {
+  for (const email of ['', 'x'.repeat(190) + '@example.com']) {
+    const b = { ...backend(), user: async () => ({ uid: 'u1', name: 'User', email }) };
+    const t = client(b);
+    await assert.rejects(t.c.request(), /email/);
+    assert.ok(!b.calls.some(c => c.startsWith('set:courseRequests')));
+  }
+});
+
 test('client: local mode is granted only with a valid list from serve.py', async () => {
   let t = client(backend(), { mode: () => 'local' });
   await t.c.refresh();

@@ -271,6 +271,7 @@ export function createCourseClient(d: CourseDeps, set: (s: CourseAccess) => void
       return put(fromFake(f));
     }
     const user = await signedInUser();
+    if (!user.email || Array.from(user.email).length > 200) throw new Error('the Google account has no usable email');
     await d.backend().set(['courseRequests', user.uid], requestDoc(user.name, user.email));
     const s = get();
     put({ ...s, status: s.status === 'granted' ? 'granted' : 'requested' });
