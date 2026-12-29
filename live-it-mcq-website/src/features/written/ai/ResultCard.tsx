@@ -109,7 +109,7 @@ export function ResultCard({ review, photo, shots, useLabel, used, onUse, onRegr
       )}
 
       <Details summary="How AI read your answer" testID="ai-read">
-        <Muted className="block">If it misread something, fix it and get marks again (this also counts toward today's limit).</Muted>
+        <Muted className="block">If it misread something, fix it and get marks again (this sends the answer to the AI once more).</Muted>
         <TextArea rows={8} value={text} onChangeText={setText} testID="ai-transcript" />
         <Row className="mt-2">
           <Button onPress={() => onRegrade(text)} disabled={busy || !text.trim()} testID="ai-regrade">Fix and re-mark</Button>
