@@ -1,4 +1,5 @@
 import type { DataIndex } from '../../data/types';
+import { getMode } from '../../lib/uiMode';
 import { hnPath, sgPath, v3McqRead, v3WRead, vvPath } from '../../lib/v3paths';
 
 /* Links inside hand notes, suggestion packs and viva write-ups. The documents link to other Markdown files of the repo
@@ -45,6 +46,10 @@ function decodeAll(s: string): string {
   }
   return cur;
 }
+
+/* on a /v4 page a document's links open the /v4 twin (the route mirror toV4 of lib/v4paths.ts, for the paths built here:
+   /hn, /sg, /vv and /v3/...; v4paths itself stays out of this module so it stays out of the shared bundle) */
+const inMode = (to: string): string => (getMode() === 'v4' ? '/v4' + to.replace(/^\/v3(?=\/|$)/, '') : to);
 
 const REPO = /^\/?repo\//;
 const MD = /\.md$/i;
@@ -128,7 +133,7 @@ export function rewriteDocLinks(text: string, index: DataIndex | undefined, here
       if (href.startsWith('#')) return here ? `[${label}](${here.site}${here.path}${href})` : label;
       const to = repoLinkTarget(href, index);
       if (to === undefined) return all;
-      return to && here ? `[${label}](${here.site}${to})` : label;
+      return to && here ? `[${label}](${here.site}${inMode(to)})` : label;
     });
   }).join('\n');
 }

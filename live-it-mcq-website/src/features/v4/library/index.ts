@@ -1,14 +1,15 @@
-import { placeholder } from '../shell/Placeholder';
 import type { ScreenMap } from '../shell/types';
+import { HandnoteDoc, SuggestionDoc, VivaDoc } from './Docs';
+import { Handnotes, LibraryHome, Suggestions, Viva } from './Lists';
 
-/* Library: study material hub, hand notes, suggestions, viva (agent L) */
+/* Library: study material hub, hand notes, suggestions, viva (agent LIB) */
 export const screens: ScreenMap = {
-  'library.home': placeholder('Library', 'grid'),
-  'library.handnotes': placeholder('Hand Notes'),
-  'library.hnGroup': placeholder('Hand Notes'),
-  'library.handnote': placeholder('Hand note'),
-  'library.suggestions': placeholder('Suggestions'),
-  'library.suggestion': placeholder('Suggestion pack'),
-  'library.viva': placeholder('Viva experience'),
-  'library.vivaDoc': placeholder('Viva write-up'),
+  'library.home': { Screen: LibraryHome },
+  'library.handnotes': { Screen: Handnotes },
+  'library.hnGroup': { Screen: Handnotes },
+  'library.handnote': { Screen: HandnoteDoc },
+  'library.suggestions': { Screen: Suggestions },
+  'library.suggestion': { Screen: SuggestionDoc },
+  'library.viva': { Screen: Viva },
+  'library.vivaDoc': { Screen: VivaDoc },
 };
