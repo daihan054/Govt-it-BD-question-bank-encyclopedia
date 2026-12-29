@@ -137,7 +137,7 @@ function Gallery({ images }: { images: string[] }) {
         const h = size ? Math.min(160, size[1]) : 160, w = size ? Math.round(size[0] * h / size[1]) : undefined;
         if (Platform.OS === 'web') {
           return (
-            <a key={src} href={repoUrl(src)} target="_blank" rel="noopener">
+            <a key={src} href={repoUrl(src)} target="_blank" rel="noopener noreferrer">
               <img src={repoUrl(src)} alt="" loading="lazy" width={w} height={h}
                 style={{ display: 'block', maxHeight: 160, maxWidth: '100%', height: 'auto', border: '1px solid rgb(var(--line))', borderRadius: 8 }} />
             </a>

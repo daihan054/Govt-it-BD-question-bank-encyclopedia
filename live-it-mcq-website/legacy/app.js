@@ -43,17 +43,20 @@ function scale(quota, total) {
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 marked.use({ gfm: true, renderer: {
   html: h => esc(h),                       // questions about HTML must show their tags
-  link: (href, title, text) => /^(https?:|\/?repo\/)/i.test(href) ? `<a href="${esc(href)}" target="_blank" rel="noopener">${text}</a>` : text,
+  link: (href, title, text) => /^(https?:|\/?repo\/)/i.test(href) ? `<a href="${esc(href)}" target="_blank" rel="noopener noreferrer">${text}</a>` : text,
   image: (href, title, text) => /^(\/?repo\/|https?:)/.test(href) ? `<img src="${esc(href)}" alt="${esc(text)}" loading="lazy">` : esc(text)
 } });
+/* maths placeholders carry a random nonce per render and are removed from inside HTML tags, so text cannot forge one
+   into an attribute (the same as src/components/markdownRender.ts) */
 function md(text) {
-  const math = [];
+  const math = [], nonce = 'M' + Math.random().toString(36).slice(2, 10) + 'x';
   const safe = String(text).replace(/(```[\s\S]*?```|`[^`\n]*`)|\$\$([\s\S]+?)\$\$|\$((?:\\.|[^$\n\\])+?)\$/g, (m, code, block, one) => {
     if (code) return code;
     math.push(katex.renderToString(block || one, { throwOnError: false, displayMode: !!block }));
-    return `@@M${math.length - 1}@@`;
+    return `@@${nonce}${math.length - 1}@@`;
   });
-  return '<div class="md">' + marked.parse(safe).replace(/@@M(\d+)@@/g, (m, i) => math[+i]) + '</div>';
+  const slot = new RegExp(`@@${nonce}(\\d+)@@`, 'g');
+  return '<div class="md">' + marked.parse(safe).replace(/<[^>]*>/g, tag => tag.replace(slot, '')).replace(slot, (m, i) => math[+i]) + '</div>';
 }
 const ymd = (d = new Date()) => new Date(d.getTime() - d.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
 const days = (a, b) => Math.round((Date.parse(b) - Date.parse(a)) / 86400000);
@@ -1109,10 +1112,10 @@ let prevHash = '#/';
 function openSettingsDrawer() {
   if (app.querySelector('.loading')) home();
   const s = settings();
-  $('#settingsBody').innerHTML = `<div class="card"><p><label>সঠিক উত্তরে <input type="number" step="0.25" id="correct" value="${s.correct}"></label></p>
-    <p><label>ভুল উত্তরে কাটা <input type="number" step="0.25" id="wrong" value="${s.wrong}"></label></p>
-    <p><label>Target (%) <input type="number" id="cut" value="${s.cut}"></label></p>
-    <p><label>প্রতি প্রশ্নে সময় (সেকেন্ড) <input type="number" id="pqs" min="1" max="600" value="${s.perQSec}"></label><br>
+  $('#settingsBody').innerHTML = `<div class="card"><p><label>সঠিক উত্তরে <input type="number" step="0.25" id="correct" value="${esc(s.correct)}"></label></p>
+    <p><label>ভুল উত্তরে কাটা <input type="number" step="0.25" id="wrong" value="${esc(s.wrong)}"></label></p>
+    <p><label>Target (%) <input type="number" id="cut" value="${esc(s.cut)}"></label></p>
+    <p><label>প্রতি প্রশ্নে সময় (সেকেন্ড) <input type="number" id="pqs" min="1" max="600" value="${esc(s.perQSec)}"></label><br>
       <span class="mut">পুরো সাইটে সময় = প্রশ্ন সংখ্যা × এই সেকেন্ড। যেমন ১০০ প্রশ্ন × ৩৬s = ৬০ মিনিট। সেভ করলে পেজ রিফ্রেশ হয়ে সব জায়গায় লাগবে।</span></p>
     <p><b>প্রশ্নের উৎস</b> <span class="mut">(পুরো ওয়েবসাইটে যা দেখাবে ও যা দিয়ে পরীক্ষা হবে)</span></p>
     <p>
