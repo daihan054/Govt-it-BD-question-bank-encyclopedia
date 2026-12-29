@@ -10,6 +10,7 @@ import { AccountCard, displayName, LocalNameCard } from '@/features/account/Acco
 import { useProfileStats } from '@/features/account/useStats';
 import { useProgress, useSettings } from '@/state/store';
 import { useAccount } from '@/state/useSync';
+import { getMode } from '@/lib/uiMode';
 
 export default function Profile() {
   const acc = useAccount();
@@ -17,6 +18,7 @@ export default function Profile() {
   const bookmarks = useProgress(s => s.bookmarks.length);
   const name = displayName(useSettings().profileName, acc, local);
   const st = useProfileStats();
+  const v3 = getMode() === 'v3';
 
   return (
     <Page>
@@ -45,9 +47,13 @@ export default function Profile() {
         </Card>
         <Grid>
           <Tile href="/results" title="Exam History" note="All results in detail" />
-          <Tile href="/compass" title="Compass" note="Topic heat map and readiness" />
-          <Tile href="/awards" title="Awards" note="Streak and badges" />
-          <Tile href="/favorites" title="Favourite questions" note={bookmarks + (bookmarks === 1 ? ' question' : ' questions')} />
+          {v3 ? null : (
+            <>
+              <Tile href="/compass" title="Compass" note="Topic heat map and readiness" />
+              <Tile href="/awards" title="Awards" note="Streak and badges" />
+              <Tile href="/favorites" title="Favourite questions" note={bookmarks + (bookmarks === 1 ? ' question' : ' questions')} />
+            </>
+          )}
         </Grid>
       </View>
     </Page>

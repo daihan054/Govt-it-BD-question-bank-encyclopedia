@@ -51,7 +51,7 @@ test('in v3, classic hubs go to their v3 page, removed features go home, shared 
     ['/w/database/*', '/v3/written/care/database'], ['/w/database/Keys', '/v3/written/care/database/Keys'],
     ['/wread/database', '/v3/written/read/database'], ['/wread/database/Keys/2', '/v3/written/read/database/Keys'],
     ['/wrunning', V3_WEXAM], ['/wgrade', V3_WEXAM],
-    ['/profile', '/v3'], ['/routine', '/v3'], ['/hn/x/1', '/v3'], ['/favorites/mcq', '/v3'], ['/preset/daily', '/v3'], ['/wweak', '/v3'],
+    ['/profile', null], ['/routine', '/v3'], ['/hn/x/1', '/v3'], ['/favorites/mcq', '/v3'], ['/preset/daily', '/v3'], ['/wweak', '/v3'],
     ['/exam', null], ['/result/a.json', null], ['/wresult/w.json', null], ['/results', null], ['/search', null], ['/course/3', null],
     ['/admin', null], ['/v3/mcq', null], ['/wrongish', null],
   ];
@@ -71,5 +71,6 @@ test('cancel goes back to the v3 page the exam came from', () => {
 
 test('the v3 bar lists only what v3 keeps', () => {
   assert.deepEqual(V3_LINKS(false, false).map(l => l[1]), ['Home', 'MCQ', 'Written', 'Search', 'Exam History']);
+  assert.deepEqual(V3_LINKS(false, false, true).map(l => l[1]), ['Home', 'MCQ', 'Written', 'Search', 'Exam History', 'Profile']);
   assert.deepEqual(V3_LINKS(true, true).map(l => l[1]), ['Home', 'MCQ', 'Written', 'Course', 'Search', 'Exam History', 'Admin']);
 });

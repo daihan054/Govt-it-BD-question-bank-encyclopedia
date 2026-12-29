@@ -24,10 +24,11 @@ export const v3WJob = (name: string): string => `${V3}/written/job/${seg(name)}`
 export const V3_WEXAM = `${V3}/written/exam`;
 
 /* the v3 top bar: only what v3 keeps */
-export const V3_LINKS = (course: boolean, admin: boolean): [string, string][] => [
+export const V3_LINKS = (course: boolean, admin: boolean, profile = false): [string, string][] => [
   [V3, 'Home'], [`${V3}/mcq`, 'MCQ'], [`${V3}/written`, 'Written'],
   ...(course ? [['/course', 'Course'] as [string, string]] : []),
   ['/search', 'Search'], ['/results', 'Exam History'],
+  ...(profile ? [['/profile', 'Profile'] as [string, string]] : []),
   ...(admin ? [['/admin', 'Admin'] as [string, string]] : []),
 ];
 
@@ -35,7 +36,7 @@ export const V3_LINKS = (course: boolean, admin: boolean): [string, string][] =>
 export const v3McqSub = (p: string): string => (p === MCQ_ALL ? '' : p);
 
 const REMOVED = [
-  '/profile', '/routine', '/compass', '/awards', '/info', '/handnotes', '/hn', '/suggestions', '/sg', '/viva', '/vv', '/wrong',
+  '/routine', '/compass', '/awards', '/info', '/handnotes', '/hn', '/suggestions', '/sg', '/viva', '/vv', '/wrong',
   '/favorites', '/custom', '/quiz', '/preset', '/saved', '/wcustom', '/wexam', '/wdue', '/wweak', '/wnew', '/wrepeat', '/written-hits',
 ];
 const under = (p: string, base: string) => p === base || p.startsWith(base + '/');

@@ -99,11 +99,16 @@ async function v3Checks(browser) {
   const text = await openNew(p, 'v3');
   const links = await navLabels(p);
   R.check('v3: /v3 shows the bar with the v3 badge and only its links', !!(await p.$('[data-testid="logo-badge"]'))
-    && JSON.stringify(links) === JSON.stringify(['Home', 'MCQ', 'Written', 'Search', 'Exam History']), links.join(','));
+    && JSON.stringify(links) === JSON.stringify(['Home', 'MCQ', 'Written', 'Search', 'Exam History', 'Profile']), links.join(','));
   R.check('v3: home has the MCQ and written sections', !!(await p.$('[data-testid="v3-mcq-care"]')) && !!(await p.$('[data-testid="v3-w-care"]')), short(text, 100));
   await openNew(p, 'routine');
   await wait(400);
   R.check('v3: a removed feature (/routine) goes back to /v3', decodedPath(p.url()) === decodedPath(APP_URL + '/v3'), p.url());
+  await openNew(p, 'profile');
+  await wait(400);
+  R.check('v3: Profile stays, with the v3 bar, without the removed tiles', decodedPath(p.url()) === decodedPath(APP_URL + '/profile')
+    && !!(await p.$('[data-testid="logo-badge"]')) && !!(await p.$('[data-testid="profile-stats"]')) && !(await p.$('a[href$="/compass"]')), p.url());
+  R.check('v3: the Google sign-in button is in the bar', !!(await p.$('[data-testid="login"]')));
   await openNew(p, 'results');
   R.check('v3: Exam History stays, with the v3 bar', decodedPath(p.url()) === decodedPath(APP_URL + '/results') && !!(await p.$('[data-testid="logo-badge"]')), p.url());
   await clickId(p, 'classic');

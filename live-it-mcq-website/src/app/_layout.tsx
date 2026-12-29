@@ -104,7 +104,7 @@ function Shell() {
     <View className={`flex-1 bg-bg ${colorScheme === 'dark' ? 'dark' : ''}`}>
       <TopBar onToggleTheme={toggleTheme} onOpenSettings={drawer.open} hideProfile={sync.account.signedIn}
         showCourse={course.show} showAdmin={course.admin} account={account}
-        {...(v3 ? { links: V3_LINKS(course.show, course.admin) as never, logoHref: '/v3' as never, badge: 'v3', onLeave: leave } : {})} />
+        {...(v3 ? { links: V3_LINKS(course.show, course.admin, !sync.account.signedIn) as never, logoHref: '/v3' as never, badge: 'v3', onLeave: leave } : {})} />
       <View className="flex-1">
         <Slot />
       </View>
