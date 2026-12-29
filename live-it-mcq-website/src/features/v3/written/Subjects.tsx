@@ -18,6 +18,7 @@ import { qCount } from '@/features/written/ui';
 import { useAllWrittenWhen, wShown } from './data';
 import { useWCareTree, useWReadTree } from './sectionTicks';
 import { READ_DONE, READ_SOME } from './Topic';
+import { wSource } from '@/lib/settings';
 
 export type WKind = 'care' | 'read';
 
@@ -26,7 +27,7 @@ export type WKind = 'care' | 'read';
    question-source setting shows is memorized. Above them: how many subjects are complete. */
 export function WSubjects({ kind }: { kind: WKind }) {
   const index = useIndex().data;
-  const src = useSettings().questionSource;
+  const src = wSource(useSettings());
   const filtered = kind === 'read' && src !== 'both';
   const all = useAllWrittenWhen(filtered).data;
   const care = useWCareTree();

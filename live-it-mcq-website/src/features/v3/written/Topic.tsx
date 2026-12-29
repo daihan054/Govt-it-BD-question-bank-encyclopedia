@@ -15,6 +15,7 @@ import { useWrittenProg } from '@/features/written/data';
 import { qCount } from '@/features/written/ui';
 import { useWrittenSubject, wShown } from './data';
 import type { WKind } from './Subjects';
+import { wSource } from '@/lib/settings';
 
 const NO_PROG = new Map();
 export const READ_DONE = 'All questions memorized';
@@ -25,7 +26,7 @@ export const READ_SOME = 'Some questions memorized';
 export function WTopicSubs({ topic, kind }: { topic: string; kind: WKind }) {
   const all = useWrittenSubject(topic);
   const prog = useWrittenProg();
-  const src = useSettings().questionSource;
+  const src = wSource(useSettings());
   const list = useMemo(() => (kind === 'read' ? all?.filter(q => wShown(q, src)) : all), [all, kind, src]);
   const subs = useMemo(() => (list ? wSubCovers(topic, list, kind === 'care' ? prog : NO_PROG) : null), [topic, list, kind, prog]);
   const memo = useMemorized();

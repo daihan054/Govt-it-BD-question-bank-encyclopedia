@@ -4,6 +4,7 @@ import { rollUp, tallyBy, wOkSet, type Tick, type TreeTick } from '@/lib/wcover'
 import { useMemorized, useSettings } from '@/state/store';
 import { useWrittenIds, useWrittenProg } from '@/features/written/data';
 import { useAllWrittenWhen, wShown } from './data';
+import { wSource } from '@/lib/settings';
 
 /* The written trees' ticks, worked out from ids.json (id -> subject) and the progress store alone, so the hub (and the
    home page later) can show them without loading any question file:
@@ -37,7 +38,7 @@ export function useWCareTree(): WCareTree | undefined {
 /* load: fetch the question files under a source filter even when nothing is memorized yet (the subject list needs them) */
 export function useWReadTree(load = true): WReadTree | undefined {
   const topicOf = useWrittenIds();
-  const src = useSettings().questionSource;
+  const src = wSource(useSettings());
   const memo = useMemorized();
   const filtered = src !== 'both';
   const all = useAllWrittenWhen(filtered && (load || memo.size > 0)).data;

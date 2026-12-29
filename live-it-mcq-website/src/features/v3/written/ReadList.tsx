@@ -19,6 +19,7 @@ import { NO_ANSWER } from '@/features/written/data';
 import { AskedPill, Expl, qCount, QHead } from '@/features/written/ui';
 import { WMarkdown } from '@/features/written/WMarkdown';
 import { wShown } from './data';
+import { wSource } from '@/lib/settings';
 
 const SIZE = 20;
 const WIDE = 760;
@@ -55,7 +56,7 @@ function MemoBox({ on, children, testID }: { on: boolean; children: ReactNode; t
 export function ReadList({ title, list, answers, top, topicPill }: {
   title: string; list: WrittenQuestion[] | undefined; answers: TextById | undefined; top?: ReactNode; topicPill?: boolean;
 }) {
-  const src = useSettings().questionSource;
+  const src = wSource(useSettings());
   const shown = useMemo(() => list?.filter(q => wShown(q, src)), [list, src]);
   const marked = useProgress(s => s.bookmarks);
   const wide = useWindowDimensions().width >= WIDE;
