@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { modeOfPath, readMode, writeMode } from './uiMode';
 import {
-  cancelExit, V3_LINKS, V3_WEXAM, v3McqCare, v3McqJob, v3McqRead, v3McqSub, v3Redirect, v3WCare, v3WJob, v3WRead,
+  cancelExit, hnPath, sgPath, V3_LINKS, vvPath, V3_WEXAM, v3McqCare, v3McqJob, v3McqRead, v3McqSub, v3Redirect, v3WCare, v3WJob, v3WRead,
 } from './v3paths';
 import { wScopeId } from './wcover';
 
@@ -28,6 +28,12 @@ test('mode: /v3 paths set it, it is kept per tab and cleared; the old v2 key is 
   assert.equal(readMode(null), null);
 });
 
+test('study material paths encode their ids', () => {
+  assert.equal(hnPath('topic', 'abc'), '/hn/topic/abc');
+  assert.equal(sgPath('a b'), '/sg/a%20b');
+  assert.equal(vvPath('x/y'), '/vv/x%2Fy');
+});
+
 test('v3 paths encode odd names; the empty MCQ subtopic is "all", the empty written one "-"', () => {
   assert.equal(v3McqCare(), '/v3/mcq/care');
   assert.equal(v3McqCare('database'), '/v3/mcq/care/database');
@@ -42,7 +48,7 @@ test('v3 paths encode odd names; the empty MCQ subtopic is "all", the empty writ
   assert.equal(v3WJob('x/y'), '/v3/written/job/x%2Fy');
 });
 
-test('classic hubs go to their v3 page, /v3 and removed features go home, shared screens stay', () => {
+test('classic hubs go to their v3 page, /v3 and removed features go home, shared screens and study material stay', () => {
   const cases: [string, string | null][] = [
     ['/', null], ['/v3', '/'], ['/subjects', '/v3/mcq/care'], ['/topic/database', '/v3/mcq/care/database'],
     ['/topic/database/SQL', '/v3/mcq/care/database/SQL'], ['/topic/database/all', '/v3/mcq/care/database/all'],
@@ -51,9 +57,11 @@ test('classic hubs go to their v3 page, /v3 and removed features go home, shared
     ['/w/database/*', '/v3/written/care/database'], ['/w/database/Keys', '/v3/written/care/database/Keys'],
     ['/wread/database', '/v3/written/read/database'], ['/wread/database/Keys/2', '/v3/written/read/database/Keys'],
     ['/wrunning', V3_WEXAM], ['/wgrade', V3_WEXAM],
-    ['/profile', null], ['/routine', '/'], ['/hn/x/1', '/'], ['/favorites/mcq', '/'], ['/preset/daily', '/'], ['/wweak', '/'],
+    ['/profile', null], ['/routine', '/'], ['/favorites/mcq', '/'], ['/preset/daily', '/'], ['/wweak', '/'],
     ['/exam', null], ['/result/a.json', null], ['/wresult/w.json', null], ['/results', null], ['/search', null], ['/course/3', null],
     ['/admin', null], ['/v3/mcq', null], ['/wrongish', null],
+    ['/study', null], ['/handnotes', null], ['/hn/topic/4615d0605248', null], ['/hn/x/1', null], ['/suggestions', null], ['/sg/f396b7791feb', null],
+    ['/viva', null], ['/vv/00ab4140210a', null], ['/info', '/'],
   ];
   for (const [from, to] of cases) assert.equal(v3Redirect(from), to, from);
 });
@@ -70,7 +78,8 @@ test('cancel goes back to the v3 page the exam came from', () => {
 });
 
 test('the v3 bar lists only what v3 keeps', () => {
-  assert.deepEqual(V3_LINKS(false, false).map(l => l[1]), ['Home', 'MCQ', 'Written', 'Search', 'Exam History']);
-  assert.deepEqual(V3_LINKS(false, false, true).map(l => l[1]), ['Home', 'MCQ', 'Written', 'Search', 'Exam History', 'Profile']);
-  assert.deepEqual(V3_LINKS(true, true).map(l => l[1]), ['Home', 'MCQ', 'Written', 'Course', 'Search', 'Exam History', 'Admin']);
+  assert.deepEqual(V3_LINKS(false, false).map(l => l[1]), ['Home', 'MCQ', 'Written', 'Study', 'Search', 'Exam History']);
+  assert.deepEqual(V3_LINKS(false, false, true).map(l => l[1]), ['Home', 'MCQ', 'Written', 'Study', 'Search', 'Exam History', 'Profile']);
+  assert.deepEqual(V3_LINKS(true, true).map(l => l[1]), ['Home', 'MCQ', 'Written', 'Study', 'Course', 'Search', 'Exam History', 'Admin']);
+  assert.equal(V3_LINKS(false, false)[3][0], '/study');
 });

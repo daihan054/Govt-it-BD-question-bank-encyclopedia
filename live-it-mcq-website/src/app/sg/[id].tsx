@@ -1,7 +1,7 @@
 import { useLocalSearchParams } from 'expo-router';
-import { SuggestionScreen } from '@/features/content/screens';
+import { SuggestionRoute } from '@/features/content/routes';
 
 export default function Suggestion() {
   const { id } = useLocalSearchParams<{ id: string }>();
-  return <SuggestionScreen id={id} />;
+  return <SuggestionRoute id={id} />;
 }

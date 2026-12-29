@@ -92,7 +92,7 @@ async function v3Checks(browser) {
   const text = await openNew(p, '');
   const links = await navLabels(p);
   R.check('v3: home is the v3 home with only the v3 links', !(await p.$('[data-testid="classic"]'))
-    && JSON.stringify(links) === JSON.stringify(['Home', 'MCQ', 'Written', 'Search', 'Exam History', 'Profile']), links.join(','));
+    && JSON.stringify(links) === JSON.stringify(['Home', 'MCQ', 'Written', 'Study', 'Search', 'Exam History', 'Profile']), links.join(','));
   R.check('v3: home has the MCQ and written sections', !!(await p.$('[data-testid="v3-mcq-care"]')) && !!(await p.$('[data-testid="v3-w-care"]')), short(text, 100));
   await openNew(p, 'v3');
   await wait(400);
@@ -132,6 +132,79 @@ async function v3Checks(browser) {
   R.check('v3: no page errors or failed requests', !issues(p).length, short(issues(p).join(' | '), 400));
   await p.close();
   await v3CourseChecks(browser);
+  await studyChecks(browser);
+}
+
+const crumbLabels = p => p.$$eval('[data-testid="crumb"]', l => l.map(x => x.innerText.trim()));
+const tileList = (p, id) => p.$$eval(`[data-testid="${id}"]`, l => l.map(x => ({
+  href: (x.closest('a') || x).getAttribute('href'), title: (x.querySelector(`[data-testid="${x.dataset.testid}-title"]`) || x).innerText.trim(),
+})));
+const atPath = (p, path) => decodedPath(p.url()) === decodedPath(APP_URL + '/' + path);
+const docText = p => p.$eval('[data-testid="doc"]', x => x.innerText.trim()).catch(() => '');
+
+/* hand notes, suggestion packs and viva write-ups: tiles on home and /study (counts from index.json), the three lists and
+   one document of each stay on their path with the path bar, a heading link scrolls in place, a link to another
+   document opens it in the app */
+async function studyChecks(browser) {
+  const p = await newPage(browser, { seed: ['snapshot'] });
+  await openNew(p, '');
+  const notes = await p.$$eval('[data-testid^="v3-"][data-testid$="-note"]', l => Object.fromEntries(l.map(x => [x.dataset.testid, x.innerText.trim()])));
+  R.check('study: home has the Study material tiles with counts', ['v3-hn', 'v3-sg', 'v3-vv'].every(id => /^\d+ /.test(notes[id + '-note'] || '')),
+    JSON.stringify(notes));
+  await openNew(p, 'study');
+  R.check('study: /study lists the three kinds', atPath(p, 'study') && (await p.$$('[data-testid^="study-"][data-testid$="-title"]')).length === 3
+    && JSON.stringify(await crumbLabels(p)) === JSON.stringify(['Home', 'Study material']), p.url());
+
+  const kinds = [['handnotes', 'hn-doc', 'Hand Notes'], ['suggestions', 'sg-doc', 'Suggestions'], ['viva', 'vv-doc', 'Viva experience']];
+  for (const [path, tile, label] of kinds) {
+    await openNew(p, path);
+    const list = await tileList(p, tile);
+    R.check(`study: /${path} stays and lists its documents`, atPath(p, path) && list.length > 0
+      && JSON.stringify(await crumbLabels(p)) === JSON.stringify(['Home', label]), `${p.url()} | ${list.length}`);
+    if (!list.length) continue;
+    const doc = list[0].href.replace(/^.*?\/(hn|sg|vv)\//, '$1/');
+    await openNew(p, doc);
+    await p.waitForSelector('[data-testid="doc"]', { timeout: 20000 }).catch(() => {});
+    const crumbs = await crumbLabels(p);
+    R.check(`study: ${label} document /${doc} stays, has content and its title in the path`, atPath(p, doc)
+      && (await docText(p)).length > 50 && JSON.stringify(crumbs) === JSON.stringify(['Home', label, list[0].title]), `${p.url()} | ${crumbs.join(' › ')}`);
+  }
+
+  await openNew(p, 'hn/topic/4615d0605248');
+  await p.waitForSelector('[data-testid="doc-body"] a', { timeout: 20000 }).catch(() => {});
+  const here = p.url();
+  const anchors = await p.$$('[data-testid="doc-body"] a[href*="#"]');
+  const pick = anchors[Math.min(5, anchors.length - 1)];
+  if (pick) {
+    const target = await pick.evaluate(a => a.textContent.replace(/\s*\(.*$/, '').trim());
+    await pick.evaluate(a => a.scrollIntoView({ block: 'center' }));
+    await pick.click();
+    await wait(1200);
+    const top = await p.evaluate(t => {
+      const h = [...document.querySelectorAll('[data-testid="doc-body"] :is(h1,h2,h3,h4,h5,h6)')].find(x => x.textContent.includes(t));
+      return h ? h.getBoundingClientRect().top : null;
+    }, target);
+    R.check('study: a heading link in a hand note scrolls to its heading on the same page', p.url() === here && top !== null && top >= 0 && top < 400,
+      `${target} | ${top} | ${p.url()}`);
+  } else R.check('study: the hand note has heading links', false);
+
+  await openNew(p, 'viva');
+  R.check('study: the viva list comes first, its README table is folded', !(await p.$('[data-testid="intro"] table'))
+    && (await p.$$('[data-testid="vv-doc"]')).length > 0);
+  if (await p.$('[data-testid="intro-toggle-summary"]')) {
+    await clickId(p, 'intro-toggle-summary');
+    await p.waitForSelector('[data-testid="intro"] a[href*="/vv/"]', { timeout: 10000 }).catch(() => {});
+  }
+  const link = await p.$('[data-testid="intro"] a[href*="/vv/"]');
+  if (link) {
+    const pages = (await browser.pages()).length;
+    await link.click();
+    await wait(1500);
+    R.check('study: a link to another document opens it in the app, in the same tab', /\/vv\/[0-9a-f]{12}$/.test(decodedPath(p.url()))
+      && (await browser.pages()).length === pages && (await crumbLabels(p)).length === 3, p.url());
+  } else R.info('study: the viva intro has no link to a write-up');
+  R.check('study: no page errors or failed requests', !issues(p).length, short(issues(p).join(' | '), 400));
+  await p.close();
 }
 
 /* /v3 keeps the course lock: the tab only for signed-in users, videos only once the admin has approved the request */

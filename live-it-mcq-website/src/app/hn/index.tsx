@@ -1,5 +1,5 @@
-import { HandnotesScreen } from '@/features/content/screens';
+import { HandnotesRoute } from '@/features/content/routes';
 
 export default function HandnoteIndex() {
-  return <HandnotesScreen />;
+  return <HandnotesRoute />;
 }

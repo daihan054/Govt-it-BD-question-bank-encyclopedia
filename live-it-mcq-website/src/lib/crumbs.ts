@@ -1,9 +1,13 @@
 import { tn } from './bn';
-import { v3McqCare, v3McqJob, v3McqJobs, v3McqRead, v3McqSub, v3WCare, v3WJob, v3WJobs, v3WRead, V3_HOME, V3_WEAK_MCQ, V3_WEAK_W, V3_WEXAM } from './v3paths';
+import {
+  HANDNOTES, hnPath, STUDY, SUGGESTIONS, sgPath, v3McqCare, v3McqJob, v3McqJobs, v3McqRead, v3McqSub, v3WCare, v3WJob, v3WJobs, v3WRead,
+  VIVA, vvPath, V3_HOME, V3_WEAK_MCQ, V3_WEAK_W, V3_WEXAM,
+} from './v3paths';
 import { wScopeOf, wSubFromParam, wSubName } from './wcover';
 
 /* The path shown above every page: Home › MCQ Subject Care › C Programming › Output Tracing. Every step is a link.
-   Built from the URL only (plus the running exam's scope on the exam pages), so it needs no data. Pure. */
+   Built from the URL only (plus the running exam's scope on the exam pages, and a document's title from index.json), so it
+   needs no data of its own. Pure. */
 
 export interface Crumb {
   label: string;
@@ -15,7 +19,14 @@ export interface CrumbCtx {
   mcqScope?: { topic: string; sub?: string } | null;
   /* the running written exam's id, for the written exam runner (ws:<topic>:<sub> ids carry their subtopic) */
   wExamId?: string | null;
+  /* a study document's title (hand note, suggestion pack, viva write-up) by its id; undefined while index.json loads */
+  docTitle?: (kind: DocKind, id: string) => string | undefined;
 }
+
+export type DocKind = 'hn' | 'sg' | 'vv';
+
+/* the crumb of a study document before its title is known */
+const DOC_FALLBACK: Record<DocKind, string> = { hn: 'Hand note', sg: 'Suggestion pack', vv: 'Viva write-up' };
 
 const dec = (s: string): string => {
   try { return decodeURIComponent(s); } catch { return s; }
@@ -28,6 +39,11 @@ function mcqScopeCrumbs(topic: string, sub: string): Crumb[] {
     { label: tn(topic), href: v3McqCare(topic) },
     { label: mcqSubLabel(sub), href: v3McqCare(topic, sub) },
   ];
+}
+
+function docCrumbs(kind: DocKind, hub: Crumb, id: string | undefined, href: (id: string) => string, ctx: CrumbCtx): Crumb[] {
+  if (!id) return [hub];
+  return [hub, { label: ctx.docTitle?.(kind, id) || DOC_FALLBACK[kind], href: href(id) }];
 }
 
 function v3Crumbs(parts: string[], ctx: CrumbCtx): Crumb[] {
@@ -92,6 +108,17 @@ export function crumbsOf(path: string, ctx: CrumbCtx = {}): Crumb[] {
       rest = [{ label: 'Exam History', href: '/results' }, { label: 'Result', href: p }];
       break;
     case 'results': rest = [{ label: 'Exam History', href: '/results' }]; break;
+    case 'study': rest = [{ label: 'Study material', href: STUDY }]; break;
+    case 'handnotes': rest = [{ label: 'Hand Notes', href: HANDNOTES }]; break;
+    case 'hn': {
+      const group = parts[1], id = parts[2];
+      rest = docCrumbs('hn', { label: 'Hand Notes', href: HANDNOTES }, group ? id : undefined, x => hnPath(group, x), ctx);
+      break;
+    }
+    case 'suggestions': rest = [{ label: 'Suggestions', href: SUGGESTIONS }]; break;
+    case 'sg': rest = docCrumbs('sg', { label: 'Suggestions', href: SUGGESTIONS }, parts[1], sgPath, ctx); break;
+    case 'viva': rest = [{ label: 'Viva experience', href: VIVA }]; break;
+    case 'vv': rest = docCrumbs('vv', { label: 'Viva experience', href: VIVA }, parts[1], vvPath, ctx); break;
     case 'search': rest = [{ label: 'Search', href: '/search' }]; break;
     case 'profile': rest = [{ label: 'Profile', href: '/profile' }]; break;
     case 'admin': rest = [{ label: 'Admin', href: '/admin' }]; break;

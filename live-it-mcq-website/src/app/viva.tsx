@@ -1,5 +1,5 @@
-import { VivaScreen } from '@/features/content/screens';
+import { VivaRoute } from '@/features/content/routes';
 
 export default function Viva() {
-  return <VivaScreen />;
+  return <VivaRoute />;
 }
