@@ -1,9 +1,11 @@
-import { placeholder } from '../../shell/Placeholder';
 import type { ScreenMap } from '../../shell/types';
+import { Admin } from './Admin';
+import { Course } from './Course';
+import { Profile } from './Profile';
 
 /* Profile (Me tab), Course, Admin (agent A2) */
 export const screens: ScreenMap = {
-  'account.profile': placeholder('Profile', 'grid'),
-  'account.course': placeholder('Course', 'grid'),
-  'account.admin': placeholder('Admin', 'grid'),
+  'account.profile': { Screen: Profile, width: 'read' },
+  'account.course': { Screen: Course, width: 'grid', scroll: 'own' },
+  'account.admin': { Screen: Admin, width: 'full', scroll: 'own' },
 };
