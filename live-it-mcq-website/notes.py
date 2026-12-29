@@ -12,6 +12,7 @@ from urllib.parse import quote
 from bank import REPO, fix_images
 
 ASSET = re.compile(r"(?<!!)\[([^\]]*)\]\(\s*<?([^)>]+?)>?\s*\)")   # plain [text](path) link, not an image
+CODE = re.compile(r"(^```.*?^```[^\n]*$|^~~~.*?^~~~[^\n]*$|`+[^`\n]*?`+)", re.M | re.S)   # fenced block or inline code
 ASSET_EXT = {".jpg", ".jpeg", ".png", ".webp", ".gif", ".svg", ".pdf"}
 
 
@@ -31,7 +32,8 @@ def fix_asset_links(text, folder):
         except ValueError:
             return m.group(1)
         return "[%s](/repo/%s)" % (m.group(1), quote(rel))
-    return ASSET.sub(repl, text)
+    parts = CODE.split(text)
+    return "".join(part if i % 2 else ASSET.sub(repl, part) for i, part in enumerate(parts))
 
 
 def title_of(text, fallback):
@@ -65,7 +67,7 @@ def load_handnotes():
         topic_docs.append({"id": doc_id("hn", "topic", path.stem), "topic": path.stem,
                             "title": title_of(text, path.stem), "body": text})
     if topic_docs:
-        groups.append({"id": "topic", "title": "টপিক হ্যান্ড নোট", "docs": topic_docs})
+        groups.append({"id": "topic", "title": "Topic hand notes", "docs": topic_docs})
 
     petro_dir = HAND_NOTE / "Petrobangla-short-suggestion-hand-note"
     if petro_dir.is_dir():
@@ -79,7 +81,7 @@ def load_handnotes():
             petro_docs.append({"id": doc_id("hn", "petro", path.stem), "topic": path.stem,
                                 "title": title_of(text, prettify(path.stem)), "body": text})
         if petro_docs:
-            groups.append({"id": "petrobangla", "title": "Petrobangla সংক্ষিপ্ত হ্যান্ড নোট",
+            groups.append({"id": "petrobangla", "title": "Petrobangla short hand notes",
                             "intro": intro, "docs": petro_docs})
 
     focus_dir = HAND_NOTE / "recent-focus-writing"
@@ -90,7 +92,7 @@ def load_handnotes():
             focus_docs.append({"id": doc_id("hn", "focus", path.stem), "topic": path.stem,
                                 "title": title_of(text, prettify(path.stem)), "body": text})
         if focus_docs:
-            groups.append({"id": "focus", "title": "সাম্প্রতিক ফোকাস রাইটিং", "docs": focus_docs})
+            groups.append({"id": "focus", "title": "Recent focus writing", "docs": focus_docs})
 
     return groups
 

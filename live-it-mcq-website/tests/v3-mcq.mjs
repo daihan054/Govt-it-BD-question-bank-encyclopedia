@@ -180,7 +180,7 @@ async function careFlow(browser) {
   await openNew(p, 'v3/mcq');
   const links = await navLabels(p);
   R.check('v3 mcq: the bar shows the main links, no v3 badge, no classic link', !(await p.$('[data-testid="logo-badge"]')) && !(await p.$('[data-testid="classic"]'))
-    && JSON.stringify(links) === JSON.stringify(['Home', 'MCQ', 'Written', 'Search', 'Exam History', 'Profile']), links.join(','));
+    && JSON.stringify(links) === JSON.stringify(['Home', 'MCQ', 'Written', 'Study', 'Search', 'Exam History', 'Profile']), links.join(','));
   R.check('v3 mcq: the hub has Subject Care, Reading mode and Job Solutions',
     !!(await p.$('[data-testid="hub-care"]')) && !!(await p.$('[data-testid="hub-read"]')) && !!(await p.$('[data-testid="hub-jobs"]')));
 
