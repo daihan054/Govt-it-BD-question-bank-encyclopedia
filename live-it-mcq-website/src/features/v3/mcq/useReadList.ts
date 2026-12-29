@@ -1,13 +1,20 @@
 import { useMemo, useRef, useState } from 'react';
 import type { ScrollViewInstance } from 'react-native';
 import { useImageSizes, useTopicMcq } from '@/data/queries';
-import { isShown } from '@/data/select';
-import type { ImageSizes } from '@/data/types';
+import { isShown, type QuestionSource } from '@/data/select';
+import type { ImageSizes, Question } from '@/data/types';
 import { scopeTitle } from '@/lib/exam';
 import { useMemorized } from '@/state/store';
 import { useSource } from '@/features/mcq/data';
 
 export const READ_SIZE = 20;
+
+/* the tags a reading card shows: a practice question's set tag (one tag can name two sets, "A], [B") when the source
+   setting shows both kinds, then the exams it was asked in */
+export function readTags(q: Question, src: QuestionSource): { practice: string[]; exams: string[] } {
+  const practice = src === 'both' && q.source === 'practice' && !!q.tag;
+  return { practice: practice ? q.tag.split('], [').map(t => t.trim()).filter(Boolean) : [], exams: q.exams || [] };
+}
 
 /* reading mode's logic without its markup: the subtopic's MCQs, 20 a page, the memorized count and the
    "Not memorized yet" filter, which keeps the questions left at the moment it is pressed */
@@ -44,5 +51,8 @@ export function useReadList(topic: string, sub: string) {
   const got = (list ?? []).reduce((a, q) => a + (memo.has(q.id) ? 1 : 0), 0);
   const allDone = !!list && list.length > 0 && got === list.length;
 
-  return { src, sizes, memo, list, shown, number, title, scrollRef, page, pages, part, only, goPage, showAll, showLeft, got, allDone };
+  const failed = query.isError;
+  const retry = () => { void query.refetch(); };
+
+  return { src, sizes, memo, list, shown, number, title, scrollRef, page, pages, part, only, goPage, showAll, showLeft, got, allDone, failed, retry };
 }
