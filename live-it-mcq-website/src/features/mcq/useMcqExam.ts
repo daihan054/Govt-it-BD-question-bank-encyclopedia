@@ -3,7 +3,7 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { useImageSizes } from '@/data/queries';
 import type { Question } from '@/data/types';
 import { finishExam, secondsLeft, toggleAnswer } from '@/lib/exam';
-import { getMode } from '@/lib/uiMode';
+import { getMode, homePath, resultPath } from '@/lib/uiMode';
 import { cancelExit } from '@/lib/v3paths';
 import { ask } from '@/state/dialog';
 import { dropRunning, keepRunning, running } from '@/state/session';
@@ -15,7 +15,7 @@ import { useProgressive } from './useProgressive';
 export function useRunningExam(): [RunningExam | null, (s: RunningExam | null) => void] {
   const router = useRouter();
   const [S, setS] = useState<RunningExam | null>(() => running());
-  useEffect(() => { if (!S) router.replace('/'); }, [S, router]);
+  useEffect(() => { if (!S) router.replace(homePath(getMode()) as never); }, [S, router]);
   return [S, setS];
 }
 
@@ -42,7 +42,7 @@ export function useMcqExam(S: RunningExam, setS: (s: RunningExam | null) => void
     const res = finishExam(cur, qs, auto);
     try {
       const file = await saveResult(res);
-      router.replace(`/result/${encodeURIComponent(file)}`);
+      router.replace(resultPath(getMode(), file) as never);
     } catch (e) {
       keepRunning(cur);
       finished.current = false;
