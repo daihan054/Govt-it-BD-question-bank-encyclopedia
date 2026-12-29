@@ -1,5 +1,5 @@
 {
- "about": "Every route of the old app.js route(). path is the path on the site and the old hash after #/. group: A MCQ, B written, C content, D account, F the /v3 site (not in the old app). final: the path the app ends on when it redirects. direct false: only reachable through an old #/ link. parity false: not screenshot-compared. seed: localStorage fixtures (tests/harness.mjs seedValues).",
+ "about": "Every route of the old app.js route(); with v3 as the main site most of them redirect (final) to their v3 page or home. path is the path on the site and the old hash after #/. group: A MCQ, B written, C content, D account, F the /v3 site (not in the old app). final: the path the app ends on when it redirects. direct false: only reachable through an old #/ link. parity false: not screenshot-compared. seed: localStorage fixtures (tests/harness.mjs seedValues).",
  "routes": [
   {
    "name": "home",
@@ -15,7 +15,8 @@
    "path": "subjects",
    "seed": [
     "snapshot"
-   ]
+   ],
+   "final": "v3/mcq/care"
   },
   {
    "name": "topic",
@@ -23,7 +24,8 @@
    "path": "topic/c-programming",
    "seed": [
     "snapshot"
-   ]
+   ],
+   "final": "v3/mcq/care/c-programming"
   },
   {
    "name": "topic-sub",
@@ -31,7 +33,8 @@
    "path": "topic/c-programming/Pointers%20%26%20Memory%20Allocation",
    "seed": [
     "snapshot"
-   ]
+   ],
+   "final": "v3/mcq/care/c-programming/Pointers%20%26%20Memory%20Allocation"
   },
   {
    "name": "custom",
@@ -39,7 +42,8 @@
    "path": "custom",
    "seed": [
     "snapshot"
-   ]
+   ],
+   "final": ""
   },
   {
    "name": "quiz",
@@ -47,7 +51,8 @@
    "path": "quiz",
    "seed": [
     "snapshot"
-   ]
+   ],
+   "final": ""
   },
   {
    "name": "search",
@@ -79,7 +84,8 @@
    "path": "wrong",
    "seed": [
     "snapshot"
-   ]
+   ],
+   "final": ""
   },
   {
    "name": "wrong-due",
@@ -87,7 +93,8 @@
    "path": "wrong/due",
    "seed": [
     "snapshot"
-   ]
+   ],
+   "final": ""
   },
   {
    "name": "wrong-all",
@@ -95,7 +102,8 @@
    "path": "wrong/all",
    "seed": [
     "snapshot"
-   ]
+   ],
+   "final": ""
   },
   {
    "name": "favorites",
@@ -103,7 +111,8 @@
    "path": "favorites",
    "seed": [
     "snapshot"
-   ]
+   ],
+   "final": ""
   },
   {
    "name": "exam",
@@ -120,7 +129,8 @@
    "path": "compass",
    "seed": [
     "snapshot"
-   ]
+   ],
+   "final": ""
   },
   {
    "name": "awards",
@@ -128,7 +138,8 @@
    "path": "awards",
    "seed": [
     "snapshot"
-   ]
+   ],
+   "final": ""
   },
   {
    "name": "preset",
@@ -137,7 +148,7 @@
    "seed": [
     "snapshot"
    ],
-   "final": "exam",
+   "final": "",
    "parity": false
   },
   {
@@ -146,7 +157,8 @@
    "path": "written",
    "seed": [
     "snapshot"
-   ]
+   ],
+   "final": "v3/written"
   },
   {
    "name": "wsubjects",
@@ -154,7 +166,8 @@
    "path": "wsubjects",
    "seed": [
     "snapshot"
-   ]
+   ],
+   "final": "v3/written"
   },
   {
    "name": "w-topic",
@@ -162,7 +175,8 @@
    "path": "w/compiler-and-toc",
    "seed": [
     "snapshot"
-   ]
+   ],
+   "final": "v3/written/care/compiler-and-toc"
   },
   {
    "name": "w-sub",
@@ -170,7 +184,8 @@
    "path": "w/compiler-and-toc/Compiler%20vs%20Interpreter",
    "seed": [
     "snapshot"
-   ]
+   ],
+   "final": "v3/written/care/compiler-and-toc/Compiler%20vs%20Interpreter"
   },
   {
    "name": "wread",
@@ -178,7 +193,8 @@
    "path": "wread/compiler-and-toc",
    "seed": [
     "snapshot"
-   ]
+   ],
+   "final": "v3/written/read/compiler-and-toc"
   },
   {
    "name": "wread-sub",
@@ -186,7 +202,8 @@
    "path": "wread/compiler-and-toc/Compiler%20vs%20Interpreter",
    "seed": [
     "snapshot"
-   ]
+   ],
+   "final": "v3/written/read/compiler-and-toc/Compiler%20vs%20Interpreter"
   },
   {
    "name": "wrunning",
@@ -195,7 +212,8 @@
    "seed": [
     "snapshot",
     "wrunning"
-   ]
+   ],
+   "final": "v3/written/exam"
   },
   {
    "name": "wgrade",
@@ -204,7 +222,8 @@
    "seed": [
     "snapshot",
     "wrunning"
-   ]
+   ],
+   "final": "v3/written/exam"
   },
   {
    "name": "wresult",
@@ -220,7 +239,8 @@
    "path": "wcustom",
    "seed": [
     "snapshot"
-   ]
+   ],
+   "final": ""
   },
   {
    "name": "wcustom-topic",
@@ -228,7 +248,8 @@
    "path": "wcustom/compiler-and-toc",
    "seed": [
     "snapshot"
-   ]
+   ],
+   "final": ""
   },
   {
    "name": "wdue",
@@ -236,7 +257,8 @@
    "path": "wdue",
    "seed": [
     "snapshot"
-   ]
+   ],
+   "final": ""
   },
   {
    "name": "wweak",
@@ -244,7 +266,8 @@
    "path": "wweak",
    "seed": [
     "snapshot"
-   ]
+   ],
+   "final": ""
   },
   {
    "name": "wrepeat",
@@ -252,7 +275,8 @@
    "path": "wrepeat",
    "seed": [
     "snapshot"
-   ]
+   ],
+   "final": ""
   },
   {
    "name": "wnew",
@@ -260,7 +284,8 @@
    "path": "wnew",
    "seed": [
     "snapshot"
-   ]
+   ],
+   "final": ""
   },
   {
    "name": "wexam",
@@ -269,7 +294,7 @@
    "seed": [
     "snapshot"
    ],
-   "final": "wrunning",
+   "final": "",
    "parity": false
   },
   {
@@ -296,7 +321,8 @@
    "path": "routine",
    "seed": [
     "snapshot"
-   ]
+   ],
+   "final": ""
   },
   {
    "name": "handnotes",
@@ -304,7 +330,8 @@
    "path": "handnotes",
    "seed": [
     "snapshot"
-   ]
+   ],
+   "final": ""
   },
   {
    "name": "hn",
@@ -312,7 +339,8 @@
    "path": "hn/topic/4615d0605248",
    "seed": [
     "snapshot"
-   ]
+   ],
+   "final": ""
   },
   {
    "name": "suggestions",
@@ -320,7 +348,8 @@
    "path": "suggestions",
    "seed": [
     "snapshot"
-   ]
+   ],
+   "final": ""
   },
   {
    "name": "sg",
@@ -328,7 +357,8 @@
    "path": "sg/f396b7791feb",
    "seed": [
     "snapshot"
-   ]
+   ],
+   "final": ""
   },
   {
    "name": "viva",
@@ -336,7 +366,8 @@
    "path": "viva",
    "seed": [
     "snapshot"
-   ]
+   ],
+   "final": ""
   },
   {
    "name": "vv",
@@ -344,7 +375,8 @@
    "path": "vv/00ab4140210a",
    "seed": [
     "snapshot"
-   ]
+   ],
+   "final": ""
   },
   {
    "name": "jobs",
@@ -352,7 +384,8 @@
    "path": "jobs",
    "seed": [
     "snapshot"
-   ]
+   ],
+   "final": "v3/mcq/jobs"
   },
   {
    "name": "job",
@@ -360,7 +393,8 @@
    "path": "job/Assistant%20Maintenance%20Engineer%2028-11-2026",
    "seed": [
     "snapshot"
-   ]
+   ],
+   "final": "v3/mcq/job/Assistant%20Maintenance%20Engineer%2028-11-2026"
   },
   {
    "name": "job-written",
@@ -369,7 +403,8 @@
    "seed": [
     "snapshot"
    ],
-   "parity": false
+   "parity": false,
+   "final": "v3/mcq/job/BPSC%20Assistant%20Programmer%2008-12-2026"
   },
   {
    "name": "info",
@@ -377,7 +412,8 @@
    "path": "info",
    "seed": [
     "snapshot"
-   ]
+   ],
+   "final": ""
   },
   {
    "name": "profile",
@@ -405,7 +441,8 @@
    "seed": [
     "snapshot"
    ],
-   "parity": false
+   "parity": false,
+   "final": ""
   },
   {
    "name": "v3-mcq",
@@ -549,7 +586,7 @@
    "seed": [
     "snapshot"
    ],
-   "final": "v3",
+   "final": "",
    "parity": false
   }
  ]
