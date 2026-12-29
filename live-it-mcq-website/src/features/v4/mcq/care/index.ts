@@ -1,10 +1,12 @@
-import { placeholder } from '../../shell/Placeholder';
 import type { ScreenMap } from '../../shell/types';
+import { CareSubjects4, McqHub4 } from './Subjects';
+import { CareSub4 } from './Sub';
+import { CareTopic4 } from './Topic';
 
 /* MCQ hub and Subject Care (agent M1) */
 export const screens: ScreenMap = {
-  'mcq.hub': placeholder('MCQ', 'grid'),
-  'mcq.care.subjects': placeholder('MCQ Subject Care', 'grid'),
-  'mcq.care.subject': placeholder('Subject'),
-  'mcq.care.sub': placeholder('Subtopic'),
+  'mcq.hub': { Screen: McqHub4, width: 'grid' },
+  'mcq.care.subjects': { Screen: CareSubjects4, width: 'grid' },
+  'mcq.care.subject': { Screen: CareTopic4 },
+  'mcq.care.sub': { Screen: CareSub4, scroll: 'own' },
 };
