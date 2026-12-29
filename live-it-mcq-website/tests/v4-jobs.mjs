@@ -1,12 +1,12 @@
-import { launch, newPage, noNativeDialogs, openNew, reporter, short, shutdown, wait } from './harness.mjs';
+import { launch, newPage, noNativeDialogs, reporter, short, shutdown, wait } from './harness.mjs';
 import {
   DESKTOP, PHONE, SITE_TITLE, contrast, count, dataJson, focusRing, h1Count, has, isDarkUi, issues, noHScroll, openV4, pathOf, tapTargets, textOf,
 } from './v4-kit.mjs';
 
 /* v4 Job Solutions (src/features/v4/jobs): the MCQ and written job lists (Newest / Oldest / Recently added kept in ?sort=,
    the text filter, whole-row links with counts and "Added" dates), the MCQ job page (practice, the count sheet, old
-   names) and the written job page (reading mode with Memorized and its filter), each against its v3 twin and the built
-   data, on a phone (390) and a desktop (1280), light and dark.
+   names) and the written job page (reading mode with Memorized and its filter), each against the built
+   data (the v3 twins now redirect to v4), on a phone (390) and a desktop (1280), light and dark.
    Run: SITE_DIR=<build> PORT=8825 node tests/v4-jobs.mjs */
 
 const R = reporter();
@@ -21,23 +21,26 @@ const rows = async (p, sel) => {
     .filter(([, t]) => t).sort((x, y) => x[0] - y[0]).map(([, t]) => t));
 };
 const v4Rows = p => rows(p, 'a[data-testid="job-row"]');
-const v3Rows = p => rows(p, '[data-testid="job-row"] a[href]');
 const examsOf = t => Number((String(t).match(/^(\d+) exams/) || [])[1]);
 const same = (a, b, n = 12) => a.length > 0 && a.slice(0, n).join('\n') === b.slice(0, n).join('\n');
 const checked = (p, id) => p.$eval(`[data-testid="${id}"]`, e => e.getAttribute('aria-checked')).catch(() => null);
 const press = (p, id) => p.$eval(`[data-testid="${id}"]`, e => e.click());
 
-async function v3Truth(browser, kind) {
-  const p = await newPage(browser, { seed: ['snapshot'], ...DESKTOP });
-  const out = {};
-  for (const sort of ['date', 'old', 'added']) {
-    await openNew(p, `v3/${kind}/jobs${sort === 'date' ? '' : '?sort=' + sort}`);
-    out[sort] = await v3Rows(p);
-  }
-  const intro = await p.evaluate(() => (document.body.innerText.match(/(\d+) exams, /) || [])[1]);
-  out.exams = Number(intro);
-  await p.close();
-  return out;
+/* the cut-over sends /v3/... to its /v4 twin, so the reference orders come straight from the built jobs.json, ordered
+   as useJobList / useJobsView do: exam date (examDateKey in src/lib/exam.ts) newest first then name; Oldest first is
+   the reverse; Recently added is by "added" (newest first), ties kept in date order */
+const dateKey = name => {
+  const x = name.match(/(\d{1,2})[.\-/](\d{1,2})[.\-/](\d{4}|\d{2})\b/);
+  if (x) return `${x[3].length === 2 ? '20' + x[3] : x[3]}-${x[2].padStart(2, '0')}-${x[1].padStart(2, '0')}`;
+  const y = name.match(/\b20\d\d\b/g);
+  return y ? y[y.length - 1] + '-00-00' : '';
+};
+function dataTruth(kind) {
+  const all = JOBS.filter(j => (kind === 'mcq' ? j.ids.length : (j.w || []).length))
+    .sort((a, b) => dateKey(b.name).localeCompare(dateKey(a.name)) || a.name.localeCompare(b.name));
+  const date = all.map(j => j.name);
+  const added = all.map((j, i) => [j, i]).sort((a, b) => (b[0].added || 0) - (a[0].added || 0) || a[1] - b[1]).map(([j]) => j.name);
+  return { date, old: [...date].reverse(), added, exams: all.length };
 }
 
 async function list(browser, kind, size, truth) {
@@ -49,8 +52,8 @@ async function list(browser, kind, size, truth) {
   R.check(`${tag} list: document title`, (await p.title()) === `${K[kind]} Job Solutions · ${SITE_TITLE}`, await p.title());
   const n = examsOf(await textOf(p, 'jobs-intro'));
   const withKind = JOBS.filter(j => (kind === 'mcq' ? j.ids.length : (j.w || []).length)).length;
-  R.check(`${tag} list: exam count matches v3 and the built jobs.json`, n === truth.exams && n > 0 && n <= withKind, `${n} v3 ${truth.exams} data ${withKind}`);
-  R.check(`${tag} list: newest first, same order as v3`, same(first, truth.date), short(first.slice(0, 3).join(' | ')));
+  R.check(`${tag} list: exam count matches the built jobs.json`, n === truth.exams && n > 0 && n <= withKind, `${n} data ${truth.exams}`);
+  R.check(`${tag} list: newest first, in exam-date order`, same(first, truth.date), short(first.slice(0, 3).join(' | ')));
   const counts = await p.$$eval('[data-testid="job-count"]', l => l.map(e => e.innerText.trim()));
   const re = kind === 'mcq' ? /^[1-9]\d* MCQ$/ : /^[1-9]\d* written$/;
   R.check(`${tag} list: every row shows its ${kind} count`, counts.length > 0 && counts.every(c => re.test(c)), short(counts.slice(0, 4).join(',')));
@@ -68,7 +71,7 @@ async function list(browser, kind, size, truth) {
   await p.waitForFunction(() => location.search.includes('sort=old'), { timeout: 8000 }).catch(() => {});
   await wait(400);
   const old = await v4Rows(p);
-  R.check(`${tag} list: Oldest first sets ?sort=old, same order as v3`, new URL(p.url()).searchParams.get('sort') === 'old' && same(old, truth.old), short(old.slice(0, 2).join(' | ')));
+  R.check(`${tag} list: Oldest first sets ?sort=old, the reverse order`, new URL(p.url()).searchParams.get('sort') === 'old' && same(old, truth.old), short(old.slice(0, 2).join(' | ')));
   await p.reload({ waitUntil: 'domcontentloaded' });
   await p.waitForSelector('[data-testid="v4-shell"]', { timeout: 20000 });
   const again = await v4Rows(p);
@@ -80,8 +83,8 @@ async function list(browser, kind, size, truth) {
   const added = await v4Rows(p);
   const newest = Math.max(...JOBS.filter(j => added.includes(j.name) || truth.added.includes(j.name)).map(j => j.added || 0));
   const top = JOBS.find(j => j.name === added[0]);
-  R.check(`${tag} list: Recently added, same order as v3, the newest addition first`, same(added, truth.added) && !!top && (top.added || 0) === newest,
-    short(added.slice(0, 3).join(' | ') + ' ## v3 ' + truth.added.slice(0, 3).join(' | '), 400));
+  R.check(`${tag} list: Recently added, in jobs.json added order, the newest addition first`, same(added, truth.added) && !!top && (top.added || 0) === newest,
+    short(added.slice(0, 3).join(' | ') + ' ## want ' + truth.added.slice(0, 3).join(' | '), 400));
   const dates = await p.$$eval('[data-testid="job-added"]', l => l.map(e => e.innerText.trim()));
   R.check(`${tag} list: rows show "Added dd.mm.yyyy"`, dates.length > 0 && dates.every(d => /^Added \d\d\.\d\d\.\d{4}$/.test(d)), short(dates.slice(0, 2).join(',')));
   await press(p, 'sort-date');
@@ -115,26 +118,16 @@ async function list(browser, kind, size, truth) {
   await p.close();
 }
 
-async function v3JobIntro(browser, kind, name) {
-  const p = await newPage(browser, { seed: ['snapshot'], ...DESKTOP });
-  await openNew(p, `v3/${kind}/job/${encodeURIComponent(name)}`);
-  await p.waitForSelector(kind === 'mcq' ? '[data-testid="q0"]' : '[data-testid="wr-q0"]', { timeout: 20000 }).catch(() => {});
-  await wait(300);
-  const n = await p.evaluate(() => Number((document.body.innerText.match(/(\d+) questions?/) || [])[1]));
-  await p.close();
-  return n;
-}
-
 async function mcqJob(browser, size) {
   const tag = `${size === PHONE ? 'phone' : 'desktop'} mcq job`;
   const job = JOBS.filter(j => j.ids.length > 20).sort((a, b) => b.ids.length - a.ids.length)[0];
-  const want = await v3JobIntro(browser, 'mcq', job.name);
+  const want = job.ids.length;
   const p = await newPage(browser, { seed: ['snapshot'], ...size });
   await openV4(p, `mcq/job/${encodeURIComponent(job.name)}`);
   await p.waitForSelector('[data-testid="q0"]', { timeout: 20000 }).catch(() => {});
   R.check(`${tag}: one H1, the exam name`, (await h1Count(p)) === 1 && (await textOf(p, 'v4-h1')) === job.name, String(await textOf(p, 'v4-h1')));
   const n = Number(((await textOf(p, 'job-intro')) || '').match(/^(\d+) question/)?.[1]);
-  R.check(`${tag}: question count matches v3 and is at most the jobs.json count`, n === want && n > 0 && n <= job.ids.length, `${n} v3 ${want} data ${job.ids.length}`);
+  R.check(`${tag}: question count matches the built jobs.json`, n === want && n > 0, `${n} data ${want}`);
   R.check(`${tag}: 20 questions a page`, (await count(p, '[data-testid^="q"][data-testid$="-opt0"]')) === Math.min(20, n));
   R.check(`${tag}: no sideways scroll`, await noHScroll(p));
   const small = await tapTargets(p);
@@ -184,13 +177,13 @@ async function mcqJob(browser, size) {
 async function wJob(browser, size) {
   const tag = `${size === PHONE ? 'phone' : 'desktop'} written job`;
   const job = JOBS.filter(j => (j.w || []).length > 1).sort((a, b) => b.w.length - a.w.length)[0];
-  const want = await v3JobIntro(browser, 'written', job.name);
+  const want = job.w.length;
   const p = await newPage(browser, { seed: ['snapshot'], ...size });
   await openV4(p, `written/job/${job.name.split('/').map(encodeURIComponent).join('/')}`);
   await p.waitForSelector('[data-testid="wr-q0"]', { timeout: 20000 }).catch(() => {});
   R.check(`${tag}: one H1, the exam name`, (await h1Count(p)) === 1 && (await textOf(p, 'v4-h1')) === job.name, String(await textOf(p, 'v4-h1')));
   const n = Number(((await textOf(p, 'job-intro')) || '').match(/^(\d+) question/)?.[1]);
-  R.check(`${tag}: question count matches v3 and jobs.json`, n === want && n > 0 && n <= job.w.length, `${n} v3 ${want} data ${job.w.length}`);
+  R.check(`${tag}: question count matches the built jobs.json`, n === want && n > 0, `${n} data ${want}`);
   const memo0 = (await textOf(p, 'memo-count')) || '';
   const m = memo0.match(/^(\d+) \/ (\d+) memorized/);
   R.check(`${tag}: the memorized tally counts every question`, !!m && Number(m[2]) === n, memo0);
@@ -257,7 +250,7 @@ const browser = await launch();
 try {
   for (const kind of ['mcq', 'written']) {
     let truth = null;
-    try { truth = await v3Truth(browser, kind); } catch (e) { R.check(`${kind}: v3 reference read`, false, short(e && e.stack || e, 300)); }
+    try { truth = dataTruth(kind); } catch (e) { R.check(`${kind}: jobs.json reference read`, false, short(e && e.stack || e, 300)); }
     if (truth) {
       for (const size of [PHONE, DESKTOP]) {
         try { await list(browser, kind, size, truth); } catch (e) { R.check(`${kind} list: ran to the end`, false, short(e && e.stack || e, 400)); }

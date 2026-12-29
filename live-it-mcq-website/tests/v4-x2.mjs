@@ -20,20 +20,18 @@ const stored = async p => JSON.parse((await readKey(p, LS_KEY)) || '{}');
 const click = (p, id) => p.$eval(`[data-testid="${id}"]`, e => e.click());
 const waitPath = (p, want, timeout = 10000) => p.waitForFunction(w => decodeURIComponent(location.pathname).endsWith(w), { timeout }, want).then(() => true).catch(() => false);
 
-/* the v3 twins: target line, retry card text, the weak-topic names in order */
-async function v3Facts(browser, file) {
-  const p = await newPage(browser, { seed: ['snapshot'], ...DESKTOP });
-  await openNew(p, `result/${encodeURIComponent(file)}`);
-  await p.waitForSelector('[data-testid="target"]', { timeout: 15000 }).catch(() => {});
-  await wait(500);
-  const target = await textOf(p, 'target');
-  const retry = await p.$eval('[data-testid="retry"]', e => e.innerText.trim()).catch(() => null);
-  const leftNote = await textOf(p, 'leftNote');
-  await openNew(p, 'results');
-  await p.waitForSelector('[data-testid="mcqHist"]', { timeout: 15000 }).catch(() => {});
-  await wait(500);
-  const weak = await p.$$eval('a[href*="/topic/"]', l => l.map(e => e.innerText.trim()));
-  await p.close();
+/* the v3 twins: target line, retry card text, the weak-topic names in order. Since the v4 cut-over the v3 pages
+   (/result/<file>, /results) redirect to their /v4 twins, so the values the v3 pages showed are derived here from the
+   seeded snapshot with the same rules (src/lib/exam.ts leftNote/leftButton, src/lib/history.ts weakTopics). */
+function v3Facts() {
+  const r = MCQ[0], cut = (SNAP.settings && SNAP.settings.cut) || 60;
+  const pct = Math.round((r.score / r.max_score) * 100);
+  const c = { wrong: r.wrong, untouched: r.skipped };
+  const target = `${pct >= cut ? '✅ Target reached' : '❌ Below target'} · You ${pct}%, target ${cut}%`;
+  const retry = `Retake the ${c.wrong + c.untouched} ${c.wrong && c.untouched ? 'wrong & unanswered' : c.wrong ? 'wrong' : 'unanswered'}`;
+  const leftNote = `Last exams: ${[c.untouched ? `${c.untouched} not answered yet` : '', c.wrong ? `${c.wrong} wrong` : ''].filter(Boolean).join(', ')}. Take an exam on these to earn the green ✓`;
+  /* weakest first: OOP (0/17 right) and AI & ML (the 2 wrong practice answers) at 0%, ties keep first-seen order, then Cloud Computing */
+  const weak = ['OOP', 'AI & ML', 'Cloud Computing'];
   return { target, retry, leftNote, weak };
 }
 
@@ -187,7 +185,7 @@ async function dark(browser) {
 const browser = await launch();
 try {
   let v3 = { weak: [] };
-  try { v3 = await v3Facts(browser, MCQ[0].file); } catch (e) { R.check('v3 facts: ran', false, short(e && e.stack || e, 300)); }
+  try { v3 = v3Facts(); } catch (e) { R.check('v3 facts: ran', false, short(e && e.stack || e, 300)); }
   R.check('fixture: the snapshot has MCQ and written results, the newest is a subject exam', MCQ.length >= 2 && WR.length >= 1 && !!MCQ[0].scope);
   for (const [vp, nm] of [[PHONE, 'phone'], [DESKTOP, 'desktop']]) {
     for (const t of [result, history]) {

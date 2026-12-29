@@ -34,6 +34,8 @@ function routeList() {
   add('v4/' + byName('wresult').path);
   for (const n of ['hn', 'hn-focus', 'sg', 'vv']) { add('v4/' + byName(n).path); }
   add(parent('v4/' + byName('hn').path));
+  /* one hand-note subtopic page (prev/next buttons), the level below the note's subtopic list */
+  add('v4/' + byName('hn').path + '/1');
   add('v4/exam', { seed: ['running'], key: 'running' });
   add('v4/written/exam', { seed: ['wrunning'], key: 'wrunning' });
   add('v4/admin', { course: 'admin', key: 'admin' });
