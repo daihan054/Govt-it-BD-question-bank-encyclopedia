@@ -2,11 +2,12 @@ import { mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import {
-  LS_KEY, SNAPSHOT, clickId, dialogCancel, dialogOk, dialogText, launch, newPage, noNativeDialogs, openNew, readState, reporter, short, shutdown, wait,
+  RUNNING_KEY, SNAPSHOT, clickId, decodedPath, dialogCancel, dialogOk, dialogText, launch, newPage, noNativeDialogs, openNew, readKey, readState, reporter, short,
+  shutdown, wait,
 } from './harness.mjs';
 
 /* the in-app dialog (src/state/dialog.ts ask/tell, ConfirmSheet) in place of the browser's confirm / alert:
-   delete an exam, delete the routine, a progress import; keyboard, focus, phone bottom sheet, click ripple */
+   delete an exam, cancel a running exam, a progress import; keyboard, focus, phone bottom sheet, click ripple */
 
 const R = reporter();
 const DLG = '[data-testid="dlg"]';
@@ -15,7 +16,6 @@ const results = async page => (JSON.parse((await readState(page)) || '{}').resul
 const hasDlg = page => page.$(DLG).then(Boolean);
 const gone = page => page.waitForFunction(sel => !document.querySelector(sel), { timeout: 5000 }, DLG).then(() => true, () => false);
 const focusedId = page => page.evaluate(() => document.activeElement && document.activeElement.getAttribute('data-testid'));
-const ymdIn = d => new Date(Date.now() + d * 864e5).toISOString().slice(0, 10);
 
 const a11y = page => page.$eval(DLG, el => {
   const ids = (el.getAttribute('aria-labelledby') || '').split(/\s+/).filter(Boolean);
@@ -92,23 +92,26 @@ async function deleteExam(browser) {
   await p.close();
 }
 
-async function routine(browser) {
-  const withPlan = JSON.stringify({ ...JSON.parse(SNAPSHOT), settings: { ...JSON.parse(SNAPSHOT).settings, examDate: ymdIn(60), planStart: ymdIn(0) } });
-  const p = await newPage(browser);
-  await p.evaluateOnNewDocument((k, v) => { try { if (!sessionStorage.getItem('__plan')) { sessionStorage.setItem('__plan', '1'); localStorage.setItem(k, v); } } catch { /* blocked */ } }, LS_KEY, withPlan);
-  await openNew(p, 'routine');
-  await clickId(p, 'drop');
+/* the running exam's Cancel (the routine page was removed): a danger dialog, Cancel keeps the exam, OK drops it */
+async function cancelExam(browser) {
+  const p = await newPage(browser, { seed: ['snapshot', 'running'] });
+  await openNew(p, 'exam');
+  await p.waitForSelector('[data-testid="q0-opt0"]', { timeout: 15000 }).catch(() => {});
+  const before = await readKey(p, RUNNING_KEY);
+  await clickId(p, 'cancel');
   const text = await dialogText(p).catch(() => '');
-  R.check('routine: "Delete routine" asks in the in-app dialog', /Delete this routine\?/.test(text) && /new exam date/.test(text), short(text));
+  R.check('exam: Cancel asks in the in-app dialog', /Cancel this exam\?/.test(text) && /Nothing will be saved/.test(text) && /Keep going/.test(text), short(text));
+  await wait(120);
+  R.check('exam cancel (danger): first focus on "Keep going"', (await focusedId(p)) === 'dlg-cancel', String(await focusedId(p)));
   await dialogCancel(p);
   await wait(200);
-  const kept = JSON.parse(await readState(p)).settings.examDate;
-  R.check('routine: Cancel keeps the routine', kept === ymdIn(60) && !!(await p.$('[data-testid="drop"]')), String(kept));
-  await clickId(p, 'drop');
+  R.check('exam: "Keep going" keeps the running exam', !!before && (await readKey(p, RUNNING_KEY)) === before
+    && decodedPath(p.url()).endsWith('/exam') && !!(await p.$('[data-testid="cancel"]')), p.url());
+  await clickId(p, 'cancel');
   await dialogOk(p);
-  await wait(300);
-  R.check('routine: Delete removes it', !JSON.parse(await readState(p)).settings.examDate && !(await p.$('[data-testid="drop"]')));
-  R.check('routine: no native dialog, no page errors', noNativeDialogs(p) && !issues(p).length, short([...p.nativeDialogs, ...issues(p)].join(' | '), 300));
+  await p.waitForFunction(() => !location.pathname.endsWith('/exam'), { timeout: 10000 }).catch(() => {});
+  R.check('exam: "Cancel exam" drops the exam and leaves /exam', !(await readKey(p, RUNNING_KEY)) && !decodedPath(p.url()).endsWith('/exam'), p.url());
+  R.check('exam cancel: no native dialog, no page errors', noNativeDialogs(p) && !issues(p).length, short([...p.nativeDialogs, ...issues(p)].join(' | '), 300));
   await p.close();
 }
 
@@ -167,7 +170,7 @@ async function phone(browser) {
 
 const browser = await launch();
 try {
-  for (const suite of [deleteExam, routine, progressImport, phone]) {
+  for (const suite of [deleteExam, cancelExam, progressImport, phone]) {
     try { await suite(browser); } catch (e) { R.check(`${suite.name}: ran to the end`, false, short(e && e.stack || e, 400)); }
   }
 } finally {

@@ -64,7 +64,6 @@ async function page(browser, { state = STATE, width = 1200, mobile = false } = {
   const p = await newPage(browser, { width, height: 900, mobile });
   await p.evaluateOnNewDocument((k, v) => {
     try {
-      sessionStorage.setItem('livemcq-ui', 'v3');
       if (v && !sessionStorage.getItem('__weak')) {
         sessionStorage.setItem('__weak', '1');
         localStorage.setItem(k, v);
@@ -148,9 +147,9 @@ async function writtenPage(browser) {
   R.check('written: "Show questions" lists the 4 still-wrong questions with a reading link', links.length === 4 && links.every(h => h.includes('/v3/written/read/')), links.join(' '));
 
   await rowButton(p, 'weak-row', 0, 'weak-retake');
-  await p.waitForFunction(() => /\/(v3\/written\/exam|wrunning)$/.test(location.pathname), { timeout: 15000 }).catch(() => {});
+  await p.waitForFunction(() => /\/v3\/written\/exam$/.test(location.pathname), { timeout: 15000 }).catch(() => {});
   const run = JSON.parse((await readKey(p, WRUNNING_KEY)) || 'null');
-  R.check('written: "Retake still-wrong" starts a written exam on those 4', /\/(v3\/written\/exam|wrunning)$/.test(decodedPath(p.url()))
+  R.check('written: "Retake still-wrong" starts the v3 written exam on those 4', /\/v3\/written\/exam$/.test(decodedPath(p.url()))
     && run && run.ids.length === 4 && run.ids.every(id => WA_IDS.includes(id)) && run.id === wsId(WA), `${p.url()} | ${short(JSON.stringify(run), 200)}`);
   await p.evaluate(k => localStorage.removeItem(k), WRUNNING_KEY);
   R.check('written: no native dialogs', noNativeDialogs(p), p.nativeDialogs.join(' | '));
@@ -170,10 +169,11 @@ async function empty(browser) {
   await p.close();
 }
 
+/* the home page (/) is the v3 home: its weakness tiles open the analyzers */
 async function tiles(browser) {
   const p = await page(browser);
   for (const [tile, path] of [['v3-mcq-weak', '/v3/weak/mcq'], ['v3-w-weak', '/v3/weak/written']]) {
-    await openNew(p, 'v3');
+    await openNew(p, '');
     await clickId(p, tile);
     await p.waitForFunction(x => location.pathname.endsWith(x), { timeout: 10000 }, path).catch(() => {});
     await p.waitForSelector('[data-testid="weak-h1"]', { timeout: 15000 }).catch(() => {});
