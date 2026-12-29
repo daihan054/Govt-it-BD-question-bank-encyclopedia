@@ -12,18 +12,21 @@ export const HOME = {
   care: 'Subject Care',
   read: 'Reading mode',
   jobs: 'Job Solutions',
+  custom: 'Custom Exam',
   weak: 'Weakness Analyzer',
   notes: {
     mcq: {
       care: 'Subject › subtopic › take an exam',
       read: 'Read the MCQs with answers and explanations',
       jobs: 'MCQs of each past exam',
+      custom: 'Random exam from the subjects you choose',
       weak: 'Your weakest MCQ subtopics',
     },
     w: {
       care: 'Subject › subtopic › take a written exam',
       read: 'Read the written answers',
       jobs: 'Written questions of each past exam',
+      custom: 'Random exam from the subjects you choose',
       weak: 'Your weakest written subtopics',
     },
   },

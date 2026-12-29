@@ -19,8 +19,8 @@ const STUDY = {
   vv: { href: '/v4/viva', note: plural(idx.viva.items.length, 'viva write-up'), n: idx.viva.items.length },
 };
 const LINKS = {
-  'v4-home-mcq-care': '/v4/mcq/care', 'v4-home-mcq-read': '/v4/mcq/read', 'v4-home-mcq-jobs': '/v4/mcq/jobs', 'v4-home-mcq-weak': '/v4/weak/mcq',
-  'v4-home-w-care': '/v4/written/care', 'v4-home-w-read': '/v4/written/read', 'v4-home-w-jobs': '/v4/written/jobs', 'v4-home-w-weak': '/v4/weak/written',
+  'v4-home-mcq-care': '/v4/mcq/care', 'v4-home-mcq-read': '/v4/mcq/read', 'v4-home-mcq-jobs': '/v4/mcq/jobs', 'v4-home-mcq-weak': '/v4/weak/mcq', 'v4-home-mcq-custom': '/v4/mcq/custom',
+  'v4-home-w-care': '/v4/written/care', 'v4-home-w-read': '/v4/written/read', 'v4-home-w-jobs': '/v4/written/jobs', 'v4-home-w-weak': '/v4/weak/written', 'v4-home-w-custom': '/v4/written/custom',
   'v4-home-history': '/v4/results', 'v4-home-search': '/v4/search',
 };
 for (const [k, s] of Object.entries(STUDY)) if (s.n) LINKS[`v4-home-${k}`] = s.href;

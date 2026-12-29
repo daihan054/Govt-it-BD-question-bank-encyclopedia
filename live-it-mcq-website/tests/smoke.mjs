@@ -130,7 +130,7 @@ async function v4Checks(browser) {
     && !!(await p.$('[data-testid="profile-stats"]')) && !(await p.$('a[href$="/compass"]')), p.url());
   R.check('main site: the Google sign-in button is there', !!(await p.$('[data-testid="login"]')));
   await openNew(p, 'v4/mcq');
-  R.check('main site: the MCQ hub lists its four sections like the Written hub', (await p.$$('[data-testid="v4-mcq-hub"] [data-testid^="hub-"][role="link"]')).length === 4
+  R.check('main site: the MCQ hub lists its five sections like the Written hub', (await p.$$('[data-testid="v4-mcq-hub"] [data-testid^="hub-"][role="link"]')).length === 5
     && !(await p.$('[data-testid="v4-mcq-modes"]')));
   await openNew(p, 'v4/mcq/care/c-programming/' + encodeURIComponent('Output Tracing'));
   const crumbs = await crumbLabels(p);

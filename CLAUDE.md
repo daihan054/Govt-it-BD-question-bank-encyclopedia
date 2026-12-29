@@ -7,10 +7,10 @@ MCQ question and option text stays exactly as it is. This covers the question li
 - An AI agent that changes MCQ questions or options has failed the task, whatever the reason.
 
 # MASTER RULE: work in parallel with several agents, without collisions
-Every AI agent splits a task of more than one independent part across several sub-agents that run in parallel, so the work finishes faster. A single small change (one file, a few lines) is done directly. Plan the split before spawning:
+Every AI agent does every task with **more than 10 sub-agents** running in parallel, so the work finishes faster. Split the task finely enough for at least 11 agents (one per file or part, plus agents for tests, docs and verification runs); only a single small change (one file, a few lines) is done directly. Plan the split before spawning:
 1. **Work graph first.** Break the task into parts and note which part needs another's result. Parts with no dependency run at the same time; a dependent part starts only after the part it needs is merged.
 2. **One owner per file.** Each agent gets an explicit list of the files or folders it may change, and no two agents share a file. Shared files (for example `src/lib/v4paths.ts`, `ARCHITECTURE.md`, count files, `tests/routes.json`) belong to one agent, or the main agent edits them itself after the others finish. An agent that finds it needs a file outside its list stops and reports it; it never edits it.
-3. **Isolated copies.** Each code-changing agent works in its own git worktree on its own branch (`isolation: "worktree"`), never in the main working folder, so no agent overwrites another's files or build.
+3. **Isolated copies.** Each code-changing agent works in its own git worktree on its own branch (`isolation: "worktree"`), never in the main working folder, so no agent overwrites another's files or build. A new worktree starts from `origin/main`, not from local commits: push (or tell every agent to fast-forward to) any shared contract the agents need before they start, and tell agents to commit only their own files.
 4. **No shared runtime.** Agents that build or test use their own output folder and their own server port.
 5. **Merge one at a time.** The main agent reviews each finished branch, merges it into the working branch, runs the checks, then deletes that worktree and local branch. Agents never merge, push or delete branches themselves.
 6. **Same rules for every agent.** The MAIN PRINCIPLE, the SECURITY RULES and the commit checks below are given to every sub-agent and apply to its work as they do to the main agent's.
@@ -39,6 +39,7 @@ An AI agent does not ask for permission to commit or push. When a change is done
 - Question bank and docs changes go to `main`.
 - Website work on a working branch (for example `course-lock`) is pushed to `main` with `git push origin <branch>:main`, which deploys the site; an agent's worktree branch is merged into the working branch first.
 - Any other branch is pushed to its own upstream.
+- **No small commits on `main`.** This rule is for the `main` branch only. Every push to `main` starts a full site deploy (`.github/workflows/exam-site.yml` runs on any push to `main`), so `main` gets few, large commits: one commit carries a whole task (or several tasks the user gave together), never one small change. Small commits are fine on a working branch or an agent branch; when the work is done and checked, land it on `main` as one commit (`git merge --squash <branch>` then one commit, or squash the unpushed local commits into one) and push once. Do not push a fix, a test tweak or a doc line on its own while more work in the same request is still open; hold it and land it with the rest.
 This does not lift the checks above: the MAIN PRINCIPLE diff check, `npm test` and the secret search before a code commit still run, and a failing check stops the push. Never force-push, rewrite published history or delete a remote branch without asking.
 
 # Rule 1 (formatting)

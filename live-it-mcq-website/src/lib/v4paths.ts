@@ -45,6 +45,9 @@ export const v4WCare = (topic?: string, sub?: string | null): string => toV4(v3W
 export const v4WRead = (topic?: string, sub?: string | null): string => toV4(v3WRead(topic, sub));
 export const v4WJobs = (sort?: JobSort): string => `${V4}/written/jobs${sortQ(sort)}`;
 export const v4WJob = (name: string): string => toV4(v3WJob(name));
+/* Custom Exam: pick subjects and a question count, get a random exam (src/features/v4/custom) */
+export const V4_MCQ_CUSTOM = `${V4}/mcq/custom`;
+export const V4_W_CUSTOM = `${V4}/written/custom`;
 export const V4_EXAM = `${V4}/exam`;
 export const V4_WEXAM = `${V4}/written/exam`;
 export const V4_RESULTS = `${V4}/results`;
@@ -76,9 +79,9 @@ export { examPath, historyPath, homePath, resultPath, wexamPath, wresultPath } f
 export type V4Key =
   | 'home'
   | 'mcq.hub' | 'mcq.care.subjects' | 'mcq.care.subject' | 'mcq.care.sub'
-  | 'mcq.read.subjects' | 'mcq.read.subject' | 'mcq.read.sub' | 'mcq.jobs' | 'mcq.job'
+  | 'mcq.read.subjects' | 'mcq.read.subject' | 'mcq.read.sub' | 'mcq.jobs' | 'mcq.job' | 'mcq.custom'
   | 'written.hub' | 'written.care.subjects' | 'written.care.subject' | 'written.care.sub'
-  | 'written.read.subjects' | 'written.read.subject' | 'written.read.sub' | 'written.jobs' | 'written.job'
+  | 'written.read.subjects' | 'written.read.subject' | 'written.read.sub' | 'written.jobs' | 'written.job' | 'written.custom'
   | 'exam.run' | 'exam.result' | 'exam.history'
   | 'wexam.run' | 'wexam.result'
   | 'account.search' | 'account.profile' | 'account.weak' | 'account.course' | 'account.admin'
@@ -124,6 +127,7 @@ function studyArea(kind: 'mcq' | 'written', rest: string[]): V4Match | null {
     return { key: key(`${sec}.sub`), params: { topic, sub: kind === 'mcq' ? v3McqSub(joined) : wSubFromParam(joined) } };
   }
   if (sec === 'jobs' && !topic) return { key: key('jobs'), params: {} };
+  if (sec === 'custom' && !topic) return { key: key('custom'), params: {} };
   if (sec === 'job' && topic) return { key: key('job'), params: { name: [topic, ...sub].join('/') } };
   if (sec === 'exam' && kind === 'written' && !topic) return { key: 'wexam.run', params: {} };
   return null;
@@ -237,6 +241,7 @@ function study4(kind: 'mcq' | 'written', key: string, p: V4Params): Crumb[] {
     out.push({ label: mcq ? mcqSubLabel(p.sub) : wSubName(p.sub), href: at(p.topic, p.sub) });
     return out;
   }
+  if (sec === 'custom') return [{ label: `${K} Custom Exam`, href: mcq ? V4_MCQ_CUSTOM : V4_W_CUSTOM }];
   const jobs: Crumb = { label: `${K} Job Solutions`, href: mcq ? v4McqJobs() : v4WJobs() };
   if (sec === 'jobs') return [hub, jobs];
   if (sec === 'job') return [hub, jobs, { label: p.name ?? '', href: mcq ? v4McqJob(p.name ?? '') : v4WJob(p.name ?? '') }];

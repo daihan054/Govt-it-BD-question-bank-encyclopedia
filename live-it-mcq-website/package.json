@@ -36,6 +36,7 @@
     "test:v4-w2": "node tests/v4-w2.mjs",
     "test:v4-x1": "node tests/v4-x1.mjs",
     "test:v4-x2": "node tests/v4-x2.mjs",
+    "test:v4-custom": "node tests/v4-custom.mjs",
     "test:v4-a1": "node tests/v4-a1.mjs",
     "test:v4-a2": "node tests/v4-a2.mjs",
     "test:v4-a11y": "node tests/v4-a11y.mjs",

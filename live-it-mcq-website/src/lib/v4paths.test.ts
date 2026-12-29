@@ -5,7 +5,7 @@ import { getMode, isFocusPath, isV4Path, setCurrentMode } from './uiMode';
 import { cancelExit, v3McqCare, v3McqJob, v3McqRead, v3WCare, v3WJob, v3WRead, V3_WEXAM } from './v3paths';
 import {
   crumbsOf4, examPath, fromV4, historyPath, homePath, isV4Focus, matchV4, resultPath, tabOf, toV4, v4Course, v4Hn, v4HnGroup, v4HnPart, v4McqCare, v4McqJob,
-  v4McqJobs, v4McqRead, v4Result, v4Sg, v4Vv, v4WCare, v4WJob, v4WJobs, v4WRead, v4WResult, wexamPath, wresultPath, V4_EXAM, V4_WEXAM,
+  v4McqJobs, v4McqRead, v4Result, v4Sg, v4Vv, v4WCare, v4WJob, v4WJobs, v4WRead, v4WResult, wexamPath, wresultPath, V4_EXAM, V4_MCQ_CUSTOM, V4_W_CUSTOM, V4_WEXAM,
 } from './v4paths';
 import { wScopeId } from './wcover';
 
@@ -204,4 +204,19 @@ test('crumbsOf4 gives the v3 breadcrumbs of the v3 twin, with v4 links', async (
   assert.deepEqual(crumbsOf4('/v4/dev/kit'), []);
   assert.deepEqual(crumbsOf4('/v4/zzz'), []);
   assert.deepEqual(crumbsOf4('/v4/library').map(c => c.href), ['/v4', '/v4/library']);
+});
+
+test('Custom Exam routes: /v4/mcq/custom and /v4/written/custom', () => {
+  assert.equal(V4_MCQ_CUSTOM, '/v4/mcq/custom');
+  assert.equal(V4_W_CUSTOM, '/v4/written/custom');
+  assert.deepEqual(matchV4(V4_MCQ_CUSTOM), { key: 'mcq.custom', params: {} });
+  assert.deepEqual(matchV4(V4_W_CUSTOM), { key: 'written.custom', params: {} });
+  assert.deepEqual(matchV4('/v4/mcq/custom/'), { key: 'mcq.custom', params: {} });
+  for (const bad of ['/v4/mcq/custom/x', '/v4/written/custom/x', '/v4/mcq/custom/x/y', '/v4/custom', '/v4/mcq/customs']) {
+    assert.equal(matchV4(bad), null, bad);
+  }
+  assert.equal(tabOf(V4_MCQ_CUSTOM), 'mcq');
+  assert.equal(tabOf(V4_W_CUSTOM), 'written');
+  assert.deepEqual(crumbsOf4(V4_MCQ_CUSTOM), [{ label: 'Home', href: '/v4' }, { label: 'MCQ Custom Exam', href: '/v4/mcq/custom' }]);
+  assert.deepEqual(crumbsOf4(V4_W_CUSTOM), [{ label: 'Home', href: '/v4' }, { label: 'Written Custom Exam', href: '/v4/written/custom' }]);
 });

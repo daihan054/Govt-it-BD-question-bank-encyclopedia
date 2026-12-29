@@ -12,7 +12,7 @@ import type { Crumb } from '@/lib/crumbs';
 import type { Tick } from '@/lib/wcover';
 import {
   V4_ADMIN, V4_COURSE, V4_HANDNOTES, V4_HOME, V4_MCQ, V4_PROFILE, V4_RESULTS, V4_SEARCH, V4_SUGGESTIONS, V4_VIVA, V4_WEAK_MCQ, V4_WEAK_W,
-  V4_WRITTEN, v4McqCare, v4McqJobs, v4McqRead, v4WCare, v4WJobs, v4WRead, V4_LIBRARY,
+  V4_WRITTEN, v4McqCare, v4McqJobs, v4McqRead, v4WCare, v4WJobs, v4WRead, V4_LIBRARY, V4_MCQ_CUSTOM, V4_W_CUSTOM,
 } from '@/lib/v4paths';
 import { AccountBox } from './AccountBox';
 import { WithTicks, type SectionTicks } from './ticks';
@@ -84,7 +84,7 @@ function Group({ label, children }: { label: string; children: ReactNode }) {
 export function SideNav({ path, crumbs = [] }: { path: string; crumbs?: Crumb[] }) {
   const s = useShell();
   /* the deepest crumb that is a navigation item opens its branch: the crumbs after it become the tree under it */
-  const hrefs = [V4_MCQ, v4McqCare(), v4McqRead(), v4McqJobs(), V4_WEAK_MCQ, V4_WRITTEN, v4WCare(), v4WRead(), v4WJobs(), V4_WEAK_W,
+  const hrefs = [V4_MCQ, v4McqCare(), v4McqRead(), v4McqJobs(), V4_MCQ_CUSTOM, V4_WEAK_MCQ, V4_WRITTEN, v4WCare(), v4WRead(), v4WJobs(), V4_W_CUSTOM, V4_WEAK_W,
     V4_LIBRARY, V4_HANDNOTES, V4_SUGGESTIONS, V4_VIVA, V4_COURSE, V4_SEARCH, V4_RESULTS, V4_PROFILE, V4_ADMIN].map(bare);
   let at = -1;
   crumbs.forEach((c, i) => { if (i > 0 && hrefs.includes(bare(c.href))) at = i; });
@@ -98,6 +98,7 @@ export function SideNav({ path, crumbs = [] }: { path: string; crumbs?: Crumb[] 
         <Item href={v4McqCare()} trail={trail(v4McqCare())} label={COPY.nav.care} path={path} testID="v4-nav-mcq-care" tick={t.mcq.care} />
         <Item href={v4McqRead()} trail={trail(v4McqRead())} label={COPY.nav.read} path={path} testID="v4-nav-mcq-read" tick={t.mcq.read} />
         <Item href={v4McqJobs()} trail={trail(v4McqJobs())} label={COPY.nav.jobs} path={path} testID="v4-nav-mcq-jobs" />
+        <Item href={V4_MCQ_CUSTOM} trail={trail(V4_MCQ_CUSTOM)} label={COPY.nav.custom} path={path} testID="v4-nav-mcq-custom" />
         <Item href={V4_WEAK_MCQ} trail={trail(V4_WEAK_MCQ)} label={COPY.nav.weak} path={path} testID="v4-nav-mcq-weak" />
       </Group>
       <Group label={COPY.nav.written}>
@@ -105,6 +106,7 @@ export function SideNav({ path, crumbs = [] }: { path: string; crumbs?: Crumb[] 
         <Item href={v4WCare()} trail={trail(v4WCare())} label={COPY.nav.care} path={path} testID="v4-nav-w-care" tick={t.written.care} />
         <Item href={v4WRead()} trail={trail(v4WRead())} label={COPY.nav.read} path={path} testID="v4-nav-w-read" tick={t.written.read} />
         <Item href={v4WJobs()} trail={trail(v4WJobs())} label={COPY.nav.jobs} path={path} testID="v4-nav-w-jobs" />
+        <Item href={V4_W_CUSTOM} trail={trail(V4_W_CUSTOM)} label={COPY.nav.custom} path={path} testID="v4-nav-w-custom" />
         <Item href={V4_WEAK_W} trail={trail(V4_WEAK_W)} label={COPY.nav.weak} path={path} testID="v4-nav-w-weak" />
       </Group>
       <Group label={COPY.nav.library}>

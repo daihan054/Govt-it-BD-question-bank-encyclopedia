@@ -55,7 +55,7 @@ async function hub(browser, view, vn) {
   await openV4(p, 'written');
   await p.waitForSelector('[data-testid="v3w-care-tile"]', { timeout: 15000 }).catch(() => {});
   await frame(p, `${vn} hub`, 'Written');
-  R.check(`${vn} hub: four sections`, (await count(p, '[data-testid="v3w-hub"] [role="link"]')) === 4);
+  R.check(`${vn} hub: five sections (with Custom Exam)`, (await count(p, '[data-testid="v3w-hub"] [role="link"]')) === 5);
   R.check(`${vn} hub: the running written exam card links to /v4/written/exam`, await has(p, 'v3w-running')
     && (await p.$eval('[data-testid="v3w-running-go"]', e => e.getAttribute('href'))).endsWith('/v4/written/exam'));
   R.check(`${vn} hub: Subject Care and Reading mode carry a status badge`, !!(await aria(p, 'v3w-care-tile')) && !!(await aria(p, 'v3w-read-tile')));

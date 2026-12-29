@@ -52,6 +52,15 @@ Unknown `/v4/...` paths show the v4 not-found screen ("This page doesn't exist")
 
 4. Build every link with the `v4paths.ts` builders (`v4McqCare(topic, sub)`, `v4WCare`, `v4McqRead`, `v4WRead`, `v4McqJobs(sort)`, `v4McqJob(name)`, `v4Result(file)`, `v4Hn(group, id)`, `v4Sg`, `v4Vv`, `v4Course(n)`, `V4_*` constants) or `toV4(v3Path)`. Never hand-build a path with a name in it.
 
+## Custom Exam (`custom/`)
+
+- Pages: `McqCustom` (`/v4/mcq/custom`, key `mcq.custom`, root `v4-cx-mcq`) and `WCustom` (`/v4/written/custom`, key `written.custom`, root `v4-cx-written`), registered in `custom/index.ts`. Reached from the hub row `hub-custom` and the side-nav items `v4-nav-mcq-custom` / `v4-nav-w-custom`.
+- Parts: `SubjectPicker` (step 1: `cx-search`, `cx-all`, `cx-clear`, `cx-subj-<topic>` checkboxes with `aria-checked` true / false / mixed, `cx-expand-<topic>`, `cx-sub-<topic>-<i>`), `CountPicker` (step 2: `cx-preset-<n>`, `cx-minus`, `cx-count`, `cx-plus`, `cx-split-mixed` / `cx-split-equal`, MCQ `cx-prefer`), `SummaryBar` (step 3: `cx-summary`, `cx-start`). Hooks: `useCustomSubjects(kind)`, `useCustomDraft(kind)`, `useMcqPools` / `useWrittenPools`. Every string is in `custom/copy.ts` (`CX`).
+- Contract: `src/lib/customExam.ts` (pure, tested in `customExam.test.ts`): `CustomPick`, `CustomDraft`, `CUSTOM_PRESETS`, `CUSTOM_MAX`, `CUSTOM_DEFAULT`, `clampCount`, `allocate`, `pickCustom`, `inPicks`, `customTitle`, `cleanDraft`. Change a signature only together with all its users.
+- The draft (picks, count, spread, prefer) lives in `localStorage` under `livemcq-custom-mcq` / `livemcq-custom-written`, this device only, read back through `cleanDraft`.
+- Start: MCQ `startExam({ id: 'custom', ... })` -> `/v4/exam`; written `startWritten({ id: 'w-custom', ... })` -> `/v4/written/exam`. Results and history treat them like any other exam.
+- Suite: `tests/v4-custom.mjs` (`npm run test:v4-custom`).
+
 ## Layout rules
 
 - Every page starts with `PageHeader` (`shell/PageHeader.tsx`): `title` (the only H1), optional `chip` (`<SourceChip kind="mcq" />` on MCQ pages, `kind="written"` on written pages), `actions`, `overline`. It draws the breadcrumb line (`crumbsOf4`) under the H1; it is not a fixed bar.

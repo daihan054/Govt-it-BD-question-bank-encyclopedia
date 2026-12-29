@@ -86,7 +86,7 @@ async function desktop(browser) {
   await openV4(p, '');
   const side = await p.$eval('[data-testid="v4-sidenav"]', e => e.closest('[data-testid="top"]').getBoundingClientRect().width).catch(() => 0);
   R.check('desktop: a 248 px side navigation, no tab bar and no phone top bar', side === 248 && !(await has(p, 'v4-tabbar')) && !(await has(p, 'v4-title')), String(side));
-  for (const id of ['v4-nav-home', 'v4-nav-mcq-care', 'v4-nav-mcq-read', 'v4-nav-mcq-jobs', 'v4-nav-mcq-weak', 'v4-nav-w-care', 'v4-nav-w-read', 'v4-nav-w-jobs',
+  for (const id of ['v4-nav-home', 'v4-nav-mcq-care', 'v4-nav-mcq-read', 'v4-nav-mcq-jobs', 'v4-nav-mcq-custom', 'v4-nav-mcq-weak', 'v4-nav-w-care', 'v4-nav-w-read', 'v4-nav-w-jobs', 'v4-nav-w-custom',
     'v4-nav-w-weak', 'v4-nav-library', 'v4-nav-handnotes', 'v4-nav-suggestions', 'v4-nav-viva', 'v4-nav-search', 'v4-nav-history', 'v4-nav-profile']) {
     if (!(await has(p, id))) R.check(`desktop: side navigation has ${id}`, false);
   }

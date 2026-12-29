@@ -46,8 +46,8 @@ async function layout(p, label) {
 async function lists(p, label) {
   await openV4(p, 'mcq');
   await p.waitForSelector('[data-testid="v4-mcq-hub"]', { timeout: 15000 }).catch(() => {});
-  R.check(`${label} hub: H1 "MCQ" and the four sections as rows, like the Written hub`, (await textOf(p, 'v4-h1')) === 'MCQ'
-    && (await count(p, '[data-testid="v4-mcq-hub"] [role="link"][data-testid^="hub-"]')) === 4 && !(await has(p, 'v4-mcq-modes')));
+  R.check(`${label} hub: H1 "MCQ" and the five sections (with Custom Exam) as rows, like the Written hub`, (await textOf(p, 'v4-h1')) === 'MCQ'
+    && (await count(p, '[data-testid="v4-mcq-hub"] [role="link"][data-testid^="hub-"]')) === 5 && !(await has(p, 'v4-mcq-modes')));
   await layout(p, `${label} hub`);
   await p.$eval('[data-testid="hub-read"]', e => e.click());
   R.check(`${label} hub: the Reading mode row opens /v4/mcq/read`, await waitPath(p, x => x === '/v4/mcq/read'), pathOf(p));

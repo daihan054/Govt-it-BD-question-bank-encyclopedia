@@ -6,7 +6,7 @@ export const COPY = {
   tabs: { home: 'Home', mcq: 'MCQ', written: 'Written', library: 'Library', me: 'Me' },
   nav: {
     main: 'Main', home: 'Home', mcq: 'MCQ', written: 'Written', library: 'Library',
-    care: 'Subject Care', read: 'Reading mode', jobs: 'Job Solutions', weak: 'Weakness',
+    care: 'Subject Care', read: 'Reading mode', jobs: 'Job Solutions', custom: 'Custom Exam', weak: 'Weakness',
     handnotes: 'Hand Notes', suggestions: 'Suggestions', viva: 'Viva experience', course: 'Course',
     search: 'Search', history: 'Exam History', profile: 'Profile', admin: 'Admin',
   },

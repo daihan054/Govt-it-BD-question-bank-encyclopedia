@@ -7,7 +7,7 @@ import { fmtTime } from '@/lib/dates';
 import { secondsLeft } from '@/lib/exam';
 import { examPath, wexamPath } from '@/lib/uiMode';
 import {
-  toV4, V4_COURSE, V4_RESULTS, V4_SEARCH, V4_WEAK_MCQ, V4_WEAK_W, v4McqCare, v4McqJobs, v4McqRead, v4WCare, v4WJobs, v4WRead,
+  toV4, V4_COURSE, V4_MCQ_CUSTOM, V4_RESULTS, V4_SEARCH, V4_W_CUSTOM, V4_WEAK_MCQ, V4_WEAK_W, v4McqCare, v4McqJobs, v4McqRead, v4WCare, v4WJobs, v4WRead,
 } from '@/lib/v4paths';
 import type { Tick } from '@/lib/wcover';
 import { running, wRunning } from '@/state/session';
@@ -18,7 +18,7 @@ import { NO_TICKS, WithTicks, type SectionTicks } from '../shell/ticks';
 import type { ScreenProps } from '../shell/types';
 import { HOME } from './copy';
 
-/* /v4: Continue (running exams) first, then the MCQ and Written sections with their Subject Care and Reading mode ticks,
+/* /v4: Continue (running exams) first, then the MCQ and Written sections with their Subject Care and Reading mode ticks and Custom Exam,
    the Library, and Exam History / Search / Video course. One column on phones, two from 1024 px. */
 
 interface Run { minutes: number; startedAt: number; title: string }
@@ -61,8 +61,8 @@ function ModeSection({ kind, ticks }: { kind: Kind; ticks: SectionTicks }) {
   const t = kind === 'mcq' ? ticks.mcq : ticks.written;
   const n = HOME.notes[kind];
   const links = kind === 'mcq'
-    ? { care: v4McqCare(), read: v4McqRead(), jobs: v4McqJobs(), weak: V4_WEAK_MCQ }
-    : { care: v4WCare(), read: v4WRead(), jobs: v4WJobs(), weak: V4_WEAK_W };
+    ? { care: v4McqCare(), read: v4McqRead(), jobs: v4McqJobs(), custom: V4_MCQ_CUSTOM, weak: V4_WEAK_MCQ }
+    : { care: v4WCare(), read: v4WRead(), jobs: v4WJobs(), custom: V4_W_CUSTOM, weak: V4_WEAK_W };
   const id = `v4-home-${kind}`;
   return (
     <Section title={kind === 'mcq' ? HOME.mcq : HOME.written} testID={id}>
@@ -70,6 +70,7 @@ function ModeSection({ kind, ticks }: { kind: Kind; ticks: SectionTicks }) {
         <ListRow title={HOME.care} meta={n.care} href={links.care} status={tickStatus(t.care, loaded)} icon="grid" testID={`${id}-care`} />
         <ListRow title={HOME.read} meta={n.read} href={links.read} status={tickStatus(t.read, loaded)} icon="library" testID={`${id}-read`} />
         <ListRow title={HOME.jobs} meta={n.jobs} href={links.jobs} icon="jobs" testID={`${id}-jobs`} />
+        <ListRow title={HOME.custom} meta={n.custom} href={links.custom} icon="plus" testID={`${id}-custom`} />
         <ListRow title={HOME.weak} meta={n.weak} href={links.weak} icon="weak" testID={`${id}-weak`} />
       </ListGroup>
     </Section>
