@@ -14,6 +14,7 @@ import { useIndex } from '@/data/queries';
 import { tn } from '@/lib/bn';
 import { courseDone, courseLessons, cstat } from '@/lib/course';
 import { ymd } from '@/lib/dates';
+import { ask, tell } from '@/state/dialog';
 import { progressStore, useProgress, useSettings } from '@/state/store';
 import { H1, P } from '../content/text';
 import { ChipLink, ChipText, topicHref } from './ChipLink';
@@ -168,11 +169,12 @@ export function RoutineScreen() {
 
   const make = () => {
     const d = date ?? s.examDate ?? '';
-    if (!d || d <= ymd()) { window.alert('Pick a date after today.'); return; }
+    if (!d || d <= ymd()) { void tell('Pick a date after today.'); return; }
     progressStore.getState().saveSettings({ examDate: d, planStart: ymd() });
   };
-  const drop = () => {
-    if (!window.confirm('Delete this routine? You can make a new one later with a new exam date.')) return;
+  const drop = async () => {
+    const yes = await ask({ title: 'Delete this routine?', message: 'You can make a new one later with a new exam date.', ok: 'Delete', danger: true });
+    if (!yes) return;
     setDate(null);
     progressStore.getState().saveSettings({ examDate: '', planStart: '' });
   };

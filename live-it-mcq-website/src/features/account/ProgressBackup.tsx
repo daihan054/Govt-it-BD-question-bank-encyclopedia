@@ -5,6 +5,7 @@ import { Card } from '@/components/Card';
 import { Row } from '@/components/Row';
 import { Heading, Muted } from '@/components/Txt';
 import { cleanProgress, importDeletes } from '@/state/clean';
+import { ask, tell } from '@/state/dialog';
 import { MSG } from '@/state/messages';
 import { downloadProgress, progressStore, useProgress } from '@/state/store';
 
@@ -17,10 +18,10 @@ export async function importProgressFile(file: Blob): Promise<void> {
     incoming = null;
   }
   const n = importDeletes(progressStore.getState(), incoming);
-  if (n && !window.confirm(MSG.importDeletes(n))) return;
+  if (n && !(await ask({ title: 'Import this file?', message: MSG.importDeletes(n), ok: 'Import anyway', danger: true }))) return;
   const outcome = await progressStore.getState().importProgress(text);
-  if (outcome === 'ok') window.alert(MSG.importOk);
-  else if (outcome === 'bad-file') window.alert(MSG.importBadFile);
+  if (outcome === 'ok') await tell(MSG.importOk);
+  else if (outcome === 'bad-file') await tell({ title: 'Import failed', message: MSG.importBadFile });
 }
 
 export function ProgressBackup() {

@@ -15,6 +15,7 @@ import { tn } from '@/lib/bn';
 import { customExam } from '@/lib/exam';
 import { progress } from '@/lib/history';
 import { examMinutes, examPool, perQSec, visibleBank } from '@/lib/settings';
+import { tell } from '@/state/dialog';
 import { getSettings, progressStore, useSettings } from '@/state/store';
 import { Field } from '@/features/mcq/Field';
 import { useSource } from '@/features/mcq/data';
@@ -42,7 +43,7 @@ export default function Custom() {
 
   const go = async () => {
     const chosen = list.map(t => t.key).filter(t => picked.has(t));
-    if (!chosen.length) { window.alert('Pick at least one topic.'); return; }
+    if (!chosen.length) { void tell('Pick at least one topic.'); return; }
     setBusy(true);
     try {
       const st = getSettings(), p = progressStore.getState();
