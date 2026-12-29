@@ -40,6 +40,22 @@ const videoFrames = p => p.$$eval('iframe', f => f.map(x => x.src).filter(s => /
 const courseLinks = p => p.$$eval('a[href]', a => a.map(x => x.getAttribute('href')).filter(h => /\/course(\/|$)/.test(h)));
 
 /* the course is hidden without access (course lock): no tab, tile, routine video link, lesson title or player */
+/* the frame guard (breakOutOfFrame in _layout.tsx): inside another site's frame neither v3 nor v4 renders anything */
+async function frameChecks(browser) {
+  for (const path of ['', 'v4', 'v4/mcq/care']) {
+    const p = await newPage(browser, { seed: ['snapshot'] });
+    await p.setContent(`<iframe src="${BASE}/${path}" width="900" height="700"></iframe>`);
+    await wait(4000);
+    const fr = p.frames().find(f => f !== p.mainFrame());
+    const inner = fr && await fr.evaluate(() => ({ root: !!document.getElementById('root'), text: document.body.innerText.trim().length,
+      ids: document.querySelectorAll('[data-testid]').length })).catch(() => null);
+    const brokeOut = p.url().startsWith(BASE);
+    R.check(`frame guard: /${path} renders nothing inside a frame`, brokeOut || (!!fr && fr.url().startsWith(BASE) && !!inner?.root && !inner.text && !inner.ids),
+      JSON.stringify({ top: p.url(), inner }));
+    await p.close();
+  }
+}
+
 async function courseChecks(browser) {
   const withPlan = JSON.stringify({ ...JSON.parse(SNAPSHOT), settings: { ...JSON.parse(SNAPSHOT).settings, examDate: ymdIn(60), planStart: ymdIn(0) } });
   const open = async (course, path) => {
@@ -273,6 +289,7 @@ async function coreChecks(browser) {
   await oldNextLink(p, '/next');
   await p.close();
 
+  await frameChecks(browser);
   await courseChecks(browser);
   await v3Checks(browser);
 }
