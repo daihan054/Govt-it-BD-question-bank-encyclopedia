@@ -8,6 +8,7 @@ import { B, Txt } from '@/components/Txt';
 import { tn } from '@/lib/bn';
 import { ymd } from '@/lib/dates';
 import { weakTopics } from '@/lib/history';
+import { ask } from '@/state/dialog';
 import { useProgress } from '@/state/store';
 import { useHist, useIdMaps } from '@/features/mcq/data';
 import { H1, P } from '@/features/mcq/Blocks';
@@ -25,9 +26,10 @@ export default function Results() {
   const maps = useIdMaps();
   const weak = useMemo(() => (maps ? weakTopics(hist, maps.mcq) : []), [hist, maps]);
 
-  const del = (r: Row, written: boolean) => {
+  const del = async (r: Row, written: boolean) => {
     const date = ymd(new Date(r.submitted_at));
-    if (!window.confirm(`Delete the exam "${r.exam_title}" (${date})? This can't be undone.`)) return;
+    const yes = await ask({ title: 'Delete this exam?', message: `"${r.exam_title}" (${date}) will be removed from Exam History. This can't be undone.`, ok: 'Delete', danger: true });
+    if (!yes) return;
     deleteResults(written ? [] : [r.file], written ? [r.file] : []).catch(() => {});
   };
 

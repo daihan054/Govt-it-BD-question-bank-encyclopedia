@@ -1,5 +1,6 @@
 import { useEffect } from 'react';
 import { create } from 'zustand';
+import { ask, tell } from './dialog';
 import { MSG } from './messages';
 import { mightBeLocalServer, progressStore, type Mode } from './store';
 import { connectSync } from './sync/connect';
@@ -14,8 +15,8 @@ export const useSyncStatus = create<SyncStatus>(() => ({ mode: null, ready: fals
 let provider: SyncProvider | null = null;
 let started: Promise<void> | null = null;
 
-const say = (text: string) => {
-  if (typeof alert === 'function') alert(text);
+const say = (text: string): void => {
+  void tell(text);
 };
 
 export function startSync(): Promise<void> {
@@ -54,7 +55,7 @@ export async function signIn(): Promise<void> {
 
 export async function signOut(): Promise<void> {
   if (!provider || provider.kind !== 'firebase') return;
-  if (typeof confirm === 'function' && !confirm(MSG.signOutConfirm)) return;
+  if (!(await ask({ title: 'Sign out?', message: MSG.signOutConfirm, ok: 'Sign out', danger: true }))) return;
   await provider.signOut();
   progressStore.getState().clearLocal();
   if (typeof location !== 'undefined') location.reload();

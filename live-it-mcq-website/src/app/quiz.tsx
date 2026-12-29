@@ -12,6 +12,7 @@ import { B, Muted, Txt } from '@/components/Txt';
 import { tn } from '@/lib/bn';
 import { quizBase, quizExam, quizSubKey, quizTree, subLabel, type QuizType } from '@/lib/exam';
 import { examMinutes, examPool, perQSec, visibleBank } from '@/lib/settings';
+import { tell } from '@/state/dialog';
 import { useProgress, useSettings } from '@/state/store';
 import { Field } from '@/features/mcq/Field';
 import { Select } from '@/features/mcq/Select';
@@ -62,10 +63,10 @@ export default function QuizMaster() {
   };
 
   const go = () => {
-    if (!sel.size) { window.alert('Pick at least one subtopic.'); return; }
+    if (!sel.size) { void tell('Pick at least one subtopic.'); return; }
     if (!base) return;
     const exam = quizExam(base, sel, type, Math.max(1, +n || 25), +neg || 0, s, hist);
-    if (!exam) { window.alert('No questions match this selection.'); return; }
+    if (!exam) { void tell('No questions match this selection.'); return; }
     startExam(exam, router);
   };
 
