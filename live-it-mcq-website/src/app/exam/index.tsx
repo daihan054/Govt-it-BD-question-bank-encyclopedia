@@ -13,6 +13,9 @@ import type { Question } from '@/data/types';
 import { fmtTime } from '@/lib/dates';
 import { finishExam, secondsLeft, toggleAnswer } from '@/lib/exam';
 import { perQSec } from '@/lib/settings';
+import { getMode } from '@/lib/uiMode';
+import { cancelExit } from '@/lib/v3paths';
+import { ask } from '@/state/dialog';
 import { dropRunning, keepRunning, running } from '@/state/session';
 import type { RunningExam } from '@/state/types';
 import { useProgress, useSettings } from '@/state/store';
@@ -110,15 +113,20 @@ function Runner({ S, setS }: { S: RunningExam; setS: (s: RunningExam | null) => 
     }, 30);
   };
 
-  const submit = () => {
+  const submit = async () => {
     if (!qs) return;
-    if (window.confirm(`${qs.length - answered} question${qs.length - answered === 1 ? '' : 's'} still unanswered. Submit anyway?`)) finish(false);
+    const blank = qs.length - answered;
+    const yes = await ask({
+      title: 'Submit the exam?', message: `${blank} question${blank === 1 ? '' : 's'} still unanswered. Submit anyway?`, ok: 'Submit',
+    });
+    if (yes) finish(false);
   };
-  const cancel = () => {
-    if (!window.confirm('Cancel this exam? Nothing will be saved.')) return;
+  const cancel = async () => {
+    const yes = await ask({ title: 'Cancel this exam?', message: 'Nothing will be saved.', ok: 'Cancel exam', cancel: 'Keep going', danger: true });
+    if (!yes || finished.current) return;
     dropRunning();
     finished.current = true;
-    setS(null);
+    router.replace(cancelExit('mcq', getMode(), latest.current.scope) as never);
   };
 
   const n = qs ? qs.length : S.ids.length;

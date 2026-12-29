@@ -11,6 +11,7 @@ import { useImageSizes } from '@/data/queries';
 import type { Question } from '@/data/types';
 import { leftTitle, practiceAsExam, scopeResults, shuffle } from '@/lib/exam';
 import { gradable } from '@/lib/settings';
+import { ask } from '@/state/dialog';
 import type { Scope } from '@/state/types';
 import { useProgress } from '@/state/store';
 import { ExplainProvider } from './explain';
@@ -23,18 +24,21 @@ const SIZE = 20;
 
 type Shown = { chosen?: number; stat: Stat };
 
-/* app.js practice(title, list, page, scope): 20 questions a page, an option click shows the answer at once */
-export function PracticeView({ title, list, scope = null, top }: {
-  title: string; list: Question[] | undefined; scope?: Scope | null; top?: ReactNode;
+/* app.js practice(title, list, page, scope): 20 questions a page, an option click shows the answer at once.
+   onExam: "Take an exam with these" hands the list to the caller (v3 asks how many first) instead of starting it here. */
+export function PracticeView({ title, list, scope = null, top, onExam }: {
+  title: string; list: Question[] | undefined; scope?: Scope | null; top?: ReactNode; onExam?: (list: Question[]) => void;
 }) {
   return (
     <ExplainProvider>
-      <PracticeBody title={title} list={list} scope={scope} top={top} />
+      <PracticeBody title={title} list={list} scope={scope} top={top} onExam={onExam} />
     </ExplainProvider>
   );
 }
 
-function PracticeBody({ title, list, scope, top }: { title: string; list: Question[] | undefined; scope: Scope | null; top?: ReactNode }) {
+function PracticeBody({ title, list, scope, top, onExam }: {
+  title: string; list: Question[] | undefined; scope: Scope | null; top?: ReactNode; onExam?: (list: Question[]) => void;
+}) {
   const router = useRouter();
   const sizes = useImageSizes().data;
   const results = useProgress(s => s.results);
@@ -76,10 +80,19 @@ function PracticeBody({ title, list, scope, top }: { title: string; list: Questi
     startExam({ id: 'custom', title: leftTitle(title), questions: shuffle(list.filter(q => left.has(q.id))), scope }, router);
   };
 
-  const onDelete = () => {
+  const onDelete = async () => {
     const files = scoped.map(r => r.file);
-    if (!window.confirm(`Delete ${files.length} exam${files.length === 1 ? '' : 's'} of "${title}" from Exam History? This cannot be undone.`)) return;
+    const yes = await ask({
+      title: 'Delete exam history?', message: `Delete ${files.length} exam${files.length === 1 ? '' : 's'} of "${title}" from Exam History? This cannot be undone.`,
+      ok: 'Delete', danger: true,
+    });
+    if (!yes) return;
     deleteResults(files).then(() => setShown({}), () => {});
+  };
+
+  const onAsExam = () => {
+    if (onExam) onExam(list);
+    else startExam(practiceAsExam(title, list, scope), router);
   };
 
   const pick = (q: Question, i: number) => {
@@ -97,7 +110,7 @@ function PracticeBody({ title, list, scope, top }: { title: string; list: Questi
       {top}
       <Row className="my-2.5">
         {list.some(gradable) && (
-          <Button variant="primary" testID="asExam" onPress={() => startExam(practiceAsExam(title, list, scope), router)}>Take an exam with these</Button>
+          <Button variant="primary" testID="asExam" onPress={onAsExam}>Take an exam with these</Button>
         )}
       </Row>
       {scope && (
