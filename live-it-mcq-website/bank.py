@@ -340,6 +340,8 @@ def load_written():
                 first = by_id.get(q["id"])
                 if first is None:
                     if kind == "answer" or q["answer"]:
+                        if kind == "practice":
+                            q["source"] = "practice"
                         by_id[q["id"]] = q
                     continue
                 first["exams"] = first["exams"] + [e for e in q["exams"] if e not in first["exams"]]

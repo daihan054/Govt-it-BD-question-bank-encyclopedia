@@ -36,6 +36,7 @@ export interface WrittenQuestion {
   tag: string;
   exams: string[];
   asked: number;
+  source?: 'practice'; /* from 3. Practice-answer-only (tag = its practice tag); absent = previous-year */
 }
 
 export interface McqSub {
