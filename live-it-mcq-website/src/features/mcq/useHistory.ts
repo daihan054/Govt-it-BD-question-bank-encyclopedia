@@ -1,6 +1,7 @@
 import { useMemo } from 'react';
 import { ymd } from '@/lib/dates';
 import { weakTopics } from '@/lib/history';
+import { getMode, resultPath, wresultPath } from '@/lib/uiMode';
 import { ask } from '@/state/dialog';
 import { useProgress } from '@/state/store';
 import { useHist, useIdMaps } from './data';
@@ -16,12 +17,15 @@ export function useHistory() {
   const maps = useIdMaps();
   const weak = useMemo(() => (maps ? weakTopics(hist, maps.mcq) : []), [hist, maps]);
 
-  const del = async (r: HistRow, written: boolean) => {
+  const href = (r: HistRow, written: boolean) => (written ? wresultPath : resultPath)(getMode(), r.file);
+
+  const del = async (r: HistRow, written: boolean): Promise<boolean> => {
     const date = ymd(new Date(r.submitted_at));
     const yes = await ask({ title: 'Delete this exam?', message: `"${r.exam_title}" (${date}) will be removed from Exam History. This can't be undone.`, ok: 'Delete', danger: true });
-    if (!yes) return;
+    if (!yes) return false;
     deleteResults(written ? [] : [r.file], written ? [r.file] : []).catch(() => {});
+    return true;
   };
 
-  return { mcq: newestFirst(results) as HistRow[], written: newestFirst(writtenResults || []) as HistRow[], weak, del };
+  return { mcq: newestFirst(results) as HistRow[], written: newestFirst(writtenResults || []) as HistRow[], weak, del, href };
 }

@@ -2,6 +2,7 @@ import { useRouter } from 'expo-router';
 import { useEffect, useMemo, useState } from 'react';
 import { useImageSizes } from '@/data/queries';
 import { resultPct, resultTopics } from '@/lib/exam';
+import { getMode, historyPath } from '@/lib/uiMode';
 import type { AnswerStatus, Result } from '@/state/types';
 import { useProgress, useSettings } from '@/state/store';
 import { useIdMaps, useQuestionsByIds } from './data';
@@ -15,7 +16,7 @@ export function useResultByFile(file: string | undefined): Result | undefined {
   const router = useRouter();
   const hydrated = useProgress(s => s.hydrated);
   const res = useProgress(s => s.results.find(r => r.file === file));
-  useEffect(() => { if (hydrated && !res) router.replace('/results'); }, [hydrated, res, router]);
+  useEffect(() => { if (hydrated && !res) router.replace(historyPath(getMode())); }, [hydrated, res, router]);
   return res;
 }
 

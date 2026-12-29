@@ -12,13 +12,13 @@ import { H1, P } from '@/features/mcq/Blocks';
 const Mut = ({ children }: { children: string }) => <Txt size="text-[0.9rem]" tone="text-mut">{children}</Txt>;
 
 export default function Results() {
-  const { mcq, written: wHist, weak, del } = useHistory();
+  const { mcq, written: wHist, weak, del, href } = useHistory();
 
   const rows = (list: HistRow[], written: boolean, empty: string, testID: string) => (
     <Table testID={testID}>
       {list.length ? list.map(r => (
         <Tr key={r.file} testID="hist-row">
-          <Td><TextLink href={(written ? `/wresult/${encodeURIComponent(r.file)}` : `/result/${encodeURIComponent(r.file)}`) as never}>{r.exam_title}</TextLink></Td>
+          <Td><TextLink href={href(r, written) as never}>{r.exam_title}</TextLink></Td>
           <Td>{ymd(new Date(r.submitted_at))}</Td>
           <Td><Txt><B>{String(r.score)}</B>/{r.max_score}</Txt></Td>
           <Td del><Button variant="danger" size="sm" testID="del" accessibilityHint="Delete this exam" onPress={() => del(r, written)}>Delete</Button></Td>
