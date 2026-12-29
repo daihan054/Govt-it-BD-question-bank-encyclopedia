@@ -14,7 +14,7 @@
    Before that copy, the Content-Security-Policy (CSP below) is put into index.html as a <meta> tag, because
    GitHub Pages cannot send headers. A new external source (script, iframe, image host, API) must be added to CSP.
 """
-import html, re, shutil, subprocess, sys
+import hashlib, html, re, shutil, subprocess, sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent.parent
@@ -78,19 +78,24 @@ VIDEO_ID_PATTERNS = [
 ]
 
 
-def known_video_ids():
-    """The class video ids the old app (legacy/app.js, not deployed) still holds: Drive ids of LESSONS and YT_IDS values."""
-    app = HERE / "legacy" / "app.js"
-    if not app.is_file():
-        return []
-    text = app.read_text(encoding="utf-8")
-    yt = re.search(r"const YT_IDS = \{([^}]*)\}", text)
-    return re.findall(r'\bid: "([A-Za-z0-9_-]{20,})"', text) + (re.findall(r"'([A-Za-z0-9_-]{11})'", yt.group(1)) if yt else [])
+OLD_ID_HASHES = HERE / "scripts" / "old-video-ids.sha256"
+ID_TOKEN = re.compile(r"[A-Za-z0-9_-]{11,64}")
+
+
+def old_id_hashes():
+    """SHA-256 hashes of the class video ids the old app (legacy/) used to carry; the ids themselves are not kept."""
+    return {line.strip() for line in OLD_ID_HASHES.read_text(encoding="utf-8").splitlines() if line.strip()}
+
+
+def old_ids_in(text, hashes):
+    """The first characters of every token in text that is one of the old ids (by its hash)."""
+    return sorted({t[:4] + "..." for t in ID_TOKEN.findall(text)
+                   if (len(t) == 11 or len(t) >= 25) and hashlib.sha256(t.encode()).hexdigest() in hashes})
 
 
 def check_no_video_ids(site):
     """Fail the build when a class video id got into the site: they are given only to approved users, at run time."""
-    ids = known_video_ids()
+    hashes = old_id_hashes()
     hits = []
     for p in sorted(site.rglob("*")):
         if not p.is_file() or p.suffix not in (".js", ".html", ".json", ".css", ".map", ".txt"):
@@ -98,7 +103,7 @@ def check_no_video_ids(site):
         text = p.read_text(encoding="utf-8", errors="replace")
         rel = p.relative_to(site)
         hits += ["%s: %s" % (rel, m.group(0)[:12] + "...") for r in VIDEO_ID_PATTERNS for m in [r.search(text)] if m]
-        hits += ["%s: a class video id (%s...)" % (rel, i[:4]) for i in ids if i in text]
+        hits += ["%s: an old class video id (%s)" % (rel, i) for i in old_ids_in(text, hashes)]
     if hits:
         sys.exit("class video ids found in the built site (they must come only from the course access check):\n  " + "\n  ".join(hits))
 

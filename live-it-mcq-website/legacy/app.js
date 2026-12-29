@@ -791,76 +791,76 @@ function favorites() {
 
 /* ---------- routine: the course's class videos in order, each day with its MCQ / written subtopics and a general subtopic ---------- */
 const LESSONS = [   /* one row per class video of the course folder, in its order; then topics no video covers */
-  { v: 1, video: "Introduction", id: "1ytUaW5U98VThMCOEYJgY--A0f8ucbbnw", it: "Introduction + Computer Fundamentals", mcq: {"computer-fundamental": ["Computer Fundamentals & Generations", "Hardware Components & Peripherals"]}, w: {"computer-fundamental": ["Hardware Components & BIOS (CMOS Battery)", "User Interfaces (CLI vs GUI)"]} },
-  { v: 2, video: "BB AD(ICT) - long suggestion", id: "1X_LgegtyB8DZippVOBrCa-18TlCUyPnB", it: "BB AD (ICT) suggestion + Computer Fundamentals", mcq: {"computer-fundamental": ["Software Types & Classification", "Acronyms & Abbreviations", "Keyboard Shortcuts"]}, w: {"computer-fundamental": ["Computer Fundamentals & Acronyms", "Software Types & Classification"]} },
-  { v: 3, video: "C Programming-1", id: "1VmlGHQnjEYxqnvae0W9RFdxovvKye4tG", it: "C Programming", mcq: {"c-programming": ["Programming Concepts", "Data Types & Variables", "Operators & Expressions", "Flowcharts & Algorithms"]}, w: {"c-programming": ["Operators, Data Types & Language Concepts", "Flowcharts & Algorithms", "Formula-Based Series (Practice)"]} },
-  { v: 4, video: "C Programming-2", id: "1shKLm0vRwU865sVttboLaHnPcWfywr70", it: "C Programming", mcq: {"c-programming": ["Control Statements & Loops", "Arrays & Functions", "Recursion"]}, w: {"c-programming": ["Basic Programs & Control Statements", "Recursion & Functions", "String Manipulation & Algorithms"]} },
-  { v: 5, video: "C-programming 3", id: "1GNZa9csF1ggWFCGuMt3z1Ysup8bJMYS2", it: "C Programming", mcq: {"c-programming": ["Pointers & Memory Allocation", "Storage Classes & Scope", "Output Tracing"]}, w: {"c-programming": ["Pointers", "File Handling", "Command Line Arguments & Basic Programs", "Output Tracing & Control Flow"]} },
-  { v: 6, video: "Data Structure-1", id: "1FqS-Pmy-qJtG7PX7fNXdeOuCB9PHhK4N", it: "Data Structure", mcq: {"data-structure": ["Data Structure Basics", "Data Structures & Algorithms"]}, w: {"data-structure": ["Data Structure Fundamentals", "Linear Data Structures (Arrays, Stacks, Queues, Linked Lists)"]} },
-  { v: 7, video: "Data Structure-2", id: "1ZuVLC9Mei5CjL54RMfRCRgoE54Aa_UIW", it: "Data Structure", mcq: {"data-structure": ["Stack & Queue"]}, w: {"data-structure": ["Stack", "Queue"]} },
-  { v: 8, video: "Data Structure 3", id: "1tVssnuPH9Lk0Z6r-Fg_ROoCxThCJR5MU", it: "Data Structure", mcq: {"data-structure": ["Linked List"]}, w: {"data-structure": ["Linked List"]} },
-  { v: 9, video: "Data Structure-4", id: "1mkVDhk3p3S120_5und5CNsaOup6KyfF6", it: "Data Structure", mcq: {"data-structure": ["Tree & Binary Search Tree"]}, w: {"data-structure": ["Tree", "Binary Search Tree (BST)", "Tree Data Structures (BST, AVL, B-Tree, Heaps)"]} },
-  { v: 10, video: "Data structure 5", id: "1PjR0V8QEHl9ymtYQZlgp1vm3S6lQmGLi", it: "Data Structure", mcq: {"data-structure": ["Priority Queue & Heap", "Hashing & Hash Tables"]}, w: {"data-structure": ["Priority Queues & Heaps (Min/Max Heap)", "Hashing & Hash Tables"], "algorithm": ["Heap & Priority Queue"]} },
-  { v: 11, video: "Data Structure-6", id: "1pF08Pge__tabwLqUlZx3iT_cQ_ggcNnb", it: "Data Structure", mcq: {"data-structure": ["Graphs & Graph Theory"]}, w: {"algorithm": ["Graph Representation (Adjacency Matrix vs List)", "Graph Theory & Isomorphism"]} },
-  { v: 12, video: "Linux-1", id: "1QoPOE0oC7CYOwjrJ6YXoYf1h33Z78T_1", it: "Linux", mcq: {"operating-system": ["Linux Commands & Administration"]}, w: {"operating-system": ["Linux / Unix Commands & Administration"]} },
-  { v: 13, video: "Linux-2", id: "1My2HogE1-JFC4IhAfARozeEgrqU0VJZt", it: "Linux", mcq: {"operating-system": ["Linux Commands & Administration"]}, w: {"operating-system": ["Linux / Unix Commands & Administration", "Linux, Shell & System Commands", "Windows & System Administration"]} },
-  { v: 14, video: "Algorithm 1", id: "187mMBwMtpis5oXJbwJwqo6_M85kBD3Wn", it: "Algorithm", mcq: {"algorithm": ["Complexity & Analysis", "Algorithm Design Paradigms", "Searching Algorithms"]}, w: {"algorithm": ["Algorithm Analysis & Asymptotic Complexity", "Searching Algorithms", "NP-Completeness & Complexity Reduction"]} },
-  { v: 15, video: "algorithm 2", id: "1baOes9-2mT49-Fus2WmL7Q3-ojCiqcKW", it: "Algorithm", mcq: {"algorithm": ["Sorting Algorithms"]}, w: {"algorithm": ["Sorting Algorithms & Complexity", "Divide and Conquer & Matrix Multiplication"]} },
-  { v: 16, video: "Algorithm-3", id: "1fKAwrTnpBYkaGGJLcTQFfPd4oT5wY1fK", it: "Algorithm", mcq: {"algorithm": ["Graph Algorithms", "Dynamic Programming & Greedy"]}, w: {"algorithm": ["Graph Traversal Algorithms (BFS & DFS)", "Graph Algorithms (Shortest Path & Minimum Spanning Tree)", "Searching & Graph Algorithms", "Dynamic Programming & Greedy Algorithms", "Dynamic Programming", "Greedy Algorithms (Fractional Knapsack)", "Huffman Coding & Data Compression"]} },
-  { v: 17, video: "SQL-1", id: "1nzultWCMnNKvHoqRHOZnnS4RzSQdMw8o", it: "Database (SQL)", mcq: {"database": ["Database Fundamentals & SQL", "SQL Commands & Queries"]}, w: {"database": ["SQL Commands (DDL, DML, DCL, TCL)", "SQL Queries"]} },
-  { v: 18, video: "SQL-2", id: "1shQ5YeNaTd-9_mIyN4L8DSVlZ9I_PPeM", it: "Database (SQL)", mcq: {"database": ["SQL Joins", "SQL Commands & Queries"]}, w: {"database": ["SQL Joins & Operations", "SQL Queries"]} },
-  { v: 19, video: "Database-3", id: "1n4aJJG57OxgNvw8QIkfHF_M_j4p9fuAJ", it: "Database", mcq: {"database": ["DBMS Concepts & Architecture", "Relational Model & Terminology"]}, w: {"database": ["DBMS Architecture & Features", "Relational Data Model & ER Relationships", "Database Design & Data Types"]} },
-  { v: 20, video: "Database-4", id: "1tAL3wYDpJ3xaCavMz51D7EFOfj73GE5A", it: "Database", mcq: {"database": ["Keys in DBMS", "ER Diagram & Data Modeling"]}, w: {"database": ["Keys in DBMS", "Relational Keys (Candidate, Super, Primary, Foreign Key)", "Keys, Constraints & Database Objects", "ER Diagram & Database Design"]} },
-  { v: 21, video: "Database-5", id: "1Ba6Aow4ublwz93j7OUL8V_2KELbKTGuO", it: "Database", mcq: {"database": ["Normalization"]}, w: {"database": ["Normalization & Database Design"]} },
-  { v: 22, video: "Database-6", id: "1aLotZs1JWco26yU64BXz8tlIlK33dL5v", it: "Database", mcq: {"database": ["Transaction Management & ACID", "Concurrency Control & Locking"]}, w: {"database": ["Transaction Management & ACID Properties", "Database Backup & Disaster Recovery"]} },
-  { v: 23, video: "UML design 1", id: "1_3cQ5O0yECvqFDgwCwBVAhgEHNYEAWkG", it: "Software Engineering (UML)", mcq: {"software-engineering": ["Software Design & Metrics"]}, w: {"software-engineering": ["UML Diagrams (Class, Use Case, Sequence)"], "oop": ["Class Design & Object-Oriented Modeling"]} },
-  { v: 24, video: "UML Design-2", id: "1mI7v_Fpky0b8u-HIKXTMvm53CQzMHhsn", it: "Software Engineering (UML)", w: {"software-engineering": ["UML Diagrams (Class, Use Case, Sequence)", "Data Flow Diagrams (DFD)"]} },
-  { v: 25, video: "Database-7", id: "1Kqjw8IP6iR9PHImI7833jIfxuh93sFmg", it: "Database", mcq: {"database": ["Indexing & Query Optimization", "PL/SQL & Triggers", "Data Warehousing & Data Mining", "Database Connectivity (JDBC/ODBC)"]}, w: {"database": ["Indexing & Query Optimization (B-Tree, B+ Tree)", "Indexing in DBMS", "PL/SQL & Database Triggers", "Data Warehousing, Data Mining & Business Intelligence", "Distributed & Parallel Databases", "NoSQL, NewSQL & Modern Databases", "Database Connectivity (JDBC)"]} },
-  { v: 26, video: "Discrete Math", id: "16XWHRSbSJxqk7_kwxEiXDLE92vmQ7OPv", it: "Discrete Math", mcq: {"math": ["Set Theory", "Mathematical Logic", "Permutation & Combination", "Probability & Statistics"]}, w: {"math": ["Set Theory & Discrete Math", "Propositional Logic & Logical Equivalence", "Discrete Mathematics & Recurrence Relations"]} },
-  { v: 27, video: "Network-1", id: "1dJK-iFckFkiadCPVzlfLoRoHWjDr89kc", it: "Computer Networks", mcq: {"computer-networks": ["Networking Fundamentals & Terminology"]}, w: {"computer-networks": ["Networking Fundamentals & Terminology", "Network Topologies"]} },
-  { v: 28, video: "Network 2", id: "1SIlftZFKB0HT6-Q0VanOaU17H3ppyVyp", it: "Computer Networks", mcq: {"computer-networks": ["OSI & TCP-IP Model"]}, w: {"computer-networks": ["OSI & TCP/IP Reference Model"]} },
-  { v: 29, video: "Networking-3", id: "1uMYzKeT7NxfB-bfdlTcEQwE66sFNMe4x", it: "Computer Networks", mcq: {"computer-networks": ["Network Devices & Configuration"]}, w: {"computer-networks": ["Networking Devices", "VLANs & Subnetting Comparison", "High Availability & Redundancy Protocols (VRRP, HSRP)"]} },
-  { v: 30, video: "Networking 4", id: "1kFCVXS-mcQNf-JZ2QH6mpnAN3dlKjZ_1", it: "Computer Networks", mcq: {"computer-networks": ["Application Layer Protocols"]}, w: {"computer-networks": ["Application Layer Protocols & Troubleshooting (DNS, DHCP, HTTPS)", "Application Layer & Well-Known Port Numbers", "Email Architecture & Protocols (SMTP, POP3, IMAP)", "Network Services (DHCP, NAT)"]} },
-  { v: 31, video: "Networking -5", id: "1B4E8SmKDIkAK72h3-Ukkb-UJCT-6rB9P", it: "Computer Networks", mcq: {"computer-networks": ["Routing Protocols"]}, w: {"computer-networks": ["Transport Layer (TCP & UDP)", "Routing Protocols & Route Configuration", "Address Resolution (ARP & RARP)"]} },
-  { v: 32, video: "Networking-6", id: "12TpS2z3vBzXErvAVkbSTSmumCeXaO-f7", it: "Computer Networks", mcq: {"computer-networks": ["Switching Techniques"]}, w: {"computer-networks": ["Network Address Translation (NAT)", "Network Layer (Packet Fragmentation & Tunneling)", "Switching Techniques (Circuit vs Packet Switching)"]} },
-  { v: 33, video: "Data communication 1", id: "11wPHbDaHZ1_wBl4lhZaSQ44dK8INEl08", it: "Data Communication", mcq: {"computer-networks": ["Data Transmission & Modes"]}, w: {"computer-networks": ["Communication System & Transmission Modes", "Line Coding & Digital Encoding"]} },
-  { v: 34, video: "Data Communication - 2", id: "18xhDDWrUHlIyKHC9WgCqUjeWrmtgxFu7", it: "Data Communication", mcq: {"computer-networks": ["Physical Layer & Transmission Media"]}, w: {"computer-networks": ["Physical Layer & Transmission Media (Cables & Wiring)"]} },
-  { v: 35, video: "Data Communication - 3", id: "1dTFWYzV1L3qpoZo3pxkXAxJ8kEyQ21oK", it: "Data Communication", mcq: {"computer-networks": ["Physical Layer & Transmission Media"]}, w: {"computer-networks": ["Physical Layer & Optical Fiber (Attenuation & Power Budget)"]} },
-  { v: 36, video: "Data Communication - 4", id: "1n9VeFbPBB28SXj7yoGxoPm6xqa85bHEd", it: "Data Communication", mcq: {"computer-networks": ["Multiplexing & Data Rate"]}, w: {"computer-networks": ["Data Rate & Channel Capacity (Nyquist, Shannon)"]} },
-  { v: 37, video: "Data Communication - 5", id: "1qZEJ3H_ZiJLFas7X3fYsZnnVZurWZZAy", it: "Data Communication", mcq: {"computer-networks": ["Multiplexing & Data Rate"]}, w: {"computer-networks": ["Multiplexing & Bandwidth", "WAN Technologies (SONET/SDH, ATM, WDM)"]} },
-  { v: 38, video: "Data Communication - 6", id: "10qA_9GK58-2jGVUKpyLtpELuFZ3vmaPE", it: "Data Communication", mcq: {"electrical-and-electronics": ["Signals & Systems"]}, w: {"computer-networks": ["Analog Modulation & Radio Receivers", "Digital Modulation & Signal Processing (BPSK, QPSK)", "Pulse Code Modulation (PCM) & Signal Processing"]} },
-  { v: 39, video: "Data Communication - 7", id: "1J-huNWesGHMSbaw6gPnJAunDG2eVzprd", it: "Data Communication", mcq: {"computer-networks": ["Error Detection & Correction"]}, w: {"computer-networks": ["Error Detection & Data Communication (CRC, Throughput)", "Flow Control & Data Link Layer (Stop-and-Wait)"]} },
-  { v: 40, video: "Data Communication - 8", id: "1wDumHHbQXezltleD-XoHu0V1b6Icob0k", it: "Data Communication", mcq: {"computer-networks": ["Wireless & Mobile Communication"]}, w: {"computer-networks": ["Wireless Networks & IoT (mmWave)", "Spread Spectrum & Multiple Access (CDMA, FHSS, DSSS)", "Satellite Communication"]} },
-  { v: 41, video: "Questions Solve", id: "11Mqj1PVeiQnUsEG0t9Tsjjw8sWzBjESg", it: "Question solve", kind: "practice" },
-  { v: 42, video: "Security-1", id: "1DCJrmIKV1p45l4bIu-3_FXc0B0xus7Jz", it: "Network Security", mcq: {"computer-network-security": ["Security Principles (CIA Triad)", "Malware & Security Threats", "Cyber Ethics & Cyber Law"]}, w: {"computer-network-security": ["Security Principles (CIA Triad)", "Computer Network Security", "Malware & Security Threats", "Cyber Crime & Security", "Critical Information Infrastructure (CII) & Cyber Governance"]} },
-  { v: 43, video: "Security-2- Cryptography", id: "1hvizkTJe4TBfuhpDdX7UGYNKE7jeQTZR", it: "Network Security (Cryptography)", mcq: {"computer-network-security": ["Cryptography"]}, w: {"computer-network-security": ["Cryptography", "Cryptography & Network Security", "Cryptography & Network Security Scenarios"]} },
-  { v: 44, video: "Security-3", id: "1heRLZunAKZPHKElCD0-qIVHLbphSSPqz", it: "Network Security", mcq: {"computer-network-security": ["Cyber Attacks & Threats", "Security Protocols", "Web Security Vulnerabilities", "Email Security & Spam"]}, w: {"computer-network-security": ["Social Engineering & Cyber Attacks", "Firewalls & Network Defense", "Authentication & Access Control", "Security Protocols (SSL/TLS, HTTPS)", "VPN & Tunneling Protocols (IPsec, SSL VPN)", "Web Security Vulnerabilities", "Email & Messaging Security (Spam, Phishing)", "Buffer Overflow & Software Vulnerabilities"]} },
-  { v: 45, video: "Server, Storage, Data Center-1", id: "1HJiIKB2yUulXF6a0qYA0wGxQ9erxRaqP", it: "Server, Storage, Data Center", mcq: {"microprocessor-and-computer-architecture": ["RAID & Storage Architecture", "Secondary Storage (HDD & Disk Organization)"]}, w: {"microprocessor-and-computer-architecture": ["RAID Architecture & Storage", "Secondary Storage (HDD vs SSD)"], "computer-fundamental": ["Server Hardware & Enterprise Systems"]} },
-  { v: 46, video: "Server- Data center-2", id: "1LbIyVCUHTKzCL3wJh1QnGUohr5zQeeWg", it: "Server, Data Center + Cloud", mcq: {"cloud-computing": ["Cloud Computing Fundamentals"]}, w: {"computer-fundamental": ["Data Center Infrastructure & Power Management"], "cloud-computing": ["Cloud Storage & Fundamentals", "High Availability & System Redundancy"]} },
-  { v: 47, video: "OS-1", id: "14n_PV0UoSP0-zHTqxG62V4zIg5EPO47B", it: "Operating System", mcq: {"operating-system": ["OS Concepts & Multiprogramming"]}, w: {"operating-system": ["OS Concepts & System Software", "OS Concepts & Process Management", "Process Management & Process States"]} },
-  { v: 48, video: "OS-2", id: "1ogMcPIfnz-iD872yIlM3EEJn-e_Npf14", it: "Operating System", mcq: {"operating-system": ["Process Management & Scheduling"]}, w: {"operating-system": ["CPU Scheduling Algorithms", "CPU Scheduling"]} },
-  { v: 49, video: "OS-3", id: "1yREmhuYiInt8biGUXvjsKaP0BljcNnTA", it: "Operating System", mcq: {"operating-system": ["Process Synchronization", "Deadlock"]}, w: {"operating-system": ["Concurrency, Threads & Synchronization", "Process Synchronization & Concurrency", "Deadlock & Resource Allocation", "Deadlock & Concurrency Control"]} },
-  { v: 50, video: "subnetting-1", id: "1Y7CH3NWHK6Aeay76oep8fzmouCMRZcWf", it: "Subnetting", mcq: {"computer-networks": ["Subnetting & IP Addressing"]}, w: {"computer-networks": ["Subnetting & IP Addressing"]} },
-  { v: 51, video: "Subnetting-2", id: "1tgZzX2UzPXNFP6ILBhnAYEc-0tc-6-Wd", it: "Subnetting + IPv6", mcq: {"computer-networks": ["Subnetting & IP Addressing", "IPv6 Addressing"]}, w: {"computer-networks": ["Subnetting & IP Addressing", "IPv6 Addressing"]} },
-  { v: 52, video: "OS-4", id: "1p8iQ86iK-2VrE4Z6H_Bh_vOB5UUJrTzn", it: "Operating System", mcq: {"operating-system": ["Virtual Memory & Paging", "File Systems & Disk Management"]}, w: {"operating-system": ["Memory Management & Paging", "Virtual Memory & Page Replacement (Thrashing)", "File Systems & Disk Management"]} },
-  { v: 53, video: "Computer Architecture-1", id: "1wh0UesoUyP5jhoaHFs6iy15w57oO7Dr1", it: "Computer Architecture", mcq: {"microprocessor-and-computer-architecture": ["CPU & Registers", "Intel 8085 & 8086 Microprocessors"]}, w: {"microprocessor-and-computer-architecture": ["Microprocessor Architecture & Functions", "CPU Performance & Instruction Cycle", "8085 Microprocessor & Edge Computing"]} },
-  { v: 54, video: "Computer Architecture-2", id: "1JJcFy2amVGTDwoiKhfQxwGHL6r-VUUtd", it: "Computer Architecture", mcq: {"microprocessor-and-computer-architecture": ["Memory Hierarchy"]}, w: {"microprocessor-and-computer-architecture": ["Memory Hierarchy & Storage", "Cache Memory"]} },
-  { v: 55, video: "Computer Architecture-3,4", id: "1VLvh2vpUP-dSC5XRh3mS6Zc6Qkcyoa0R", it: "Computer Architecture", mcq: {"microprocessor-and-computer-architecture": ["Addressing Modes & Instruction Formats", "Assembly Language & Machine Code", "Interrupts & I/O", "Parallel Processing & Pipelining"]}, w: {"microprocessor-and-computer-architecture": ["Assembly Language & Addressing Modes", "Instruction Pipelining & Hazards", "RISC vs CISC Architecture", "Multi-Core & Multi-Threading"]} },
-  { v: 56, video: "Software Engineering-1", id: "18mrMm1nc5hO6hlVMa3c1BzqhC1nvXFlm", it: "Software Engineering", mcq: {"software-engineering": ["Software Engineering Fundamentals", "SDLC Models"]}, w: {"software-engineering": ["SDLC Phases & Models", "Software Project Management & Organization", "CI/CD & DevOps Methodologies", "Open Source Software & Licensing"]} },
-  { v: 57, video: "Software Engineering-2", id: "11NpUDe5oi50PImlzcjURS6qElZ98k8gn", it: "Software Engineering", mcq: {"software-engineering": ["Software Requirements Engineering", "Design Patterns", "Cost Estimation & COCOMO"]}, w: {"software-engineering": ["Software Requirements Engineering", "Software Architecture & Design Patterns (MVC)", "Software Design Principles (Coupling & Cohesion)", "Software Design, Architecture & Patterns", "Software Cost Estimation & Build vs Buy Decisions", "UI/UX Design"]} },
-  { v: 58, video: "Software Engineering-3", id: "1RydEL-poByPgSulxRutR43wxXoLGmAl6", it: "Software Engineering", mcq: {"software-engineering": ["Software Testing", "Software Quality & Reliability"]}, w: {"software-engineering": ["Software Testing & Evaluation", "Code Smells & Refactoring", "IT Governance, Audit & Risk Management"]} },
-  { v: 59, video: "Marathon-1", id: "1CurdyiJgynOE4iwIZwxJgIgeF44gz1Xr", it: "Marathon", kind: "practice" },
-  { v: 60, video: "Exam-6 Solve", id: "1ee09VTZaL8ra4FvcDeJSBrpmbg918GH0", it: "Exam solve", kind: "practice" },
-  { v: 61, video: "Marathon-2", id: "1bVI55YXY0ZOUGCsUTYxXW1HyRpHOAmoF", it: "Marathon", kind: "practice" },
-  { v: 62, video: "MCQ AD-1", id: "1uuyFPFsYudS1-3izoEaJXWYVggMpH974", it: "MCQ (AD)", kind: "practice" },
-  { v: 63, video: "AD Preli -Algorithm", id: "1iQkzNZUxtAkUZccpO1l7KIL0IC1Y0Yj4", it: "Algorithm (Preli revision)", mcq: {"algorithm": "*"}, kind: "revise" },
-  { v: 64, video: "AD Preliminary-DBMS", id: "16IDbnxKlfHljVpdFm8nDbcYz5WQ2LChw", it: "Database (Preli revision)", mcq: {"database": "*"}, kind: "revise" },
-  { v: 65, video: "AD Preli -Database -2", id: "16qzG7EK0Q2hBPPGeyEwbB5obWocjmuNv", it: "Database (Preli revision)", mcq: {"database": "*"}, kind: "revise" },
-  { v: 66, video: "AD Preli- Network Security, Security", id: "1gRI0glGvC1cdzwDYdnYV-Uc8Iyfhg5fr", it: "Network Security (Preli revision)", mcq: {"computer-network-security": "*"}, kind: "revise" },
-  { v: 67, video: "AD Preli-Network-1", id: "108DIvrhmWScw8kSF5cDIubFpV1Sfmqtj", it: "Computer Networks (Preli revision)", mcq: {"computer-networks": "*"}, kind: "revise" },
-  { v: 68, video: "AD Preli-AI", id: "1NbW7uAA3jIkC-Zr9a2ZgOtUrUgxBccmC", it: "AI & ML", mcq: {"ai-and-ml": "*"}, w: {"ai-and-ml": "*"} },
-  { v: 69, video: "Preli-Server, Virtualization", id: "1mxDEWWHHncnR-Hs2JFAKrAG1jdMps-vB", it: "Cloud: Server & Virtualization", mcq: {"cloud-computing": ["Cloud Service Models", "Containers & Virtualization"]}, w: {"cloud-computing": ["Cloud Service Models", "Virtualization & Containers (VM vs Container)", "Virtualization & Resource Allocation", "Cluster, Grid & Distributed Computing", "Scalability (Horizontal & Vertical Scaling)", "Edge Computing & Fog Computing", "Cloud Security & Compliance"]} },
-  { v: 70, video: "general - Translation Live Demonstration - Class 1", id: "1g-_zF8aOjVzNmqlygjuRcbGK6Dm-YBUm", it: "Translation (English & Bangla)", w: {"english": ["Translation"], "bangla": ["Translation"]} },
+  { v: 1, video: "Introduction", it: "Introduction + Computer Fundamentals", mcq: {"computer-fundamental": ["Computer Fundamentals & Generations", "Hardware Components & Peripherals"]}, w: {"computer-fundamental": ["Hardware Components & BIOS (CMOS Battery)", "User Interfaces (CLI vs GUI)"]} },
+  { v: 2, video: "BB AD(ICT) - long suggestion", it: "BB AD (ICT) suggestion + Computer Fundamentals", mcq: {"computer-fundamental": ["Software Types & Classification", "Acronyms & Abbreviations", "Keyboard Shortcuts"]}, w: {"computer-fundamental": ["Computer Fundamentals & Acronyms", "Software Types & Classification"]} },
+  { v: 3, video: "C Programming-1", it: "C Programming", mcq: {"c-programming": ["Programming Concepts", "Data Types & Variables", "Operators & Expressions", "Flowcharts & Algorithms"]}, w: {"c-programming": ["Operators, Data Types & Language Concepts", "Flowcharts & Algorithms", "Formula-Based Series (Practice)"]} },
+  { v: 4, video: "C Programming-2", it: "C Programming", mcq: {"c-programming": ["Control Statements & Loops", "Arrays & Functions", "Recursion"]}, w: {"c-programming": ["Basic Programs & Control Statements", "Recursion & Functions", "String Manipulation & Algorithms"]} },
+  { v: 5, video: "C-programming 3", it: "C Programming", mcq: {"c-programming": ["Pointers & Memory Allocation", "Storage Classes & Scope", "Output Tracing"]}, w: {"c-programming": ["Pointers", "File Handling", "Command Line Arguments & Basic Programs", "Output Tracing & Control Flow"]} },
+  { v: 6, video: "Data Structure-1", it: "Data Structure", mcq: {"data-structure": ["Data Structure Basics", "Data Structures & Algorithms"]}, w: {"data-structure": ["Data Structure Fundamentals", "Linear Data Structures (Arrays, Stacks, Queues, Linked Lists)"]} },
+  { v: 7, video: "Data Structure-2", it: "Data Structure", mcq: {"data-structure": ["Stack & Queue"]}, w: {"data-structure": ["Stack", "Queue"]} },
+  { v: 8, video: "Data Structure 3", it: "Data Structure", mcq: {"data-structure": ["Linked List"]}, w: {"data-structure": ["Linked List"]} },
+  { v: 9, video: "Data Structure-4", it: "Data Structure", mcq: {"data-structure": ["Tree & Binary Search Tree"]}, w: {"data-structure": ["Tree", "Binary Search Tree (BST)", "Tree Data Structures (BST, AVL, B-Tree, Heaps)"]} },
+  { v: 10, video: "Data structure 5", it: "Data Structure", mcq: {"data-structure": ["Priority Queue & Heap", "Hashing & Hash Tables"]}, w: {"data-structure": ["Priority Queues & Heaps (Min/Max Heap)", "Hashing & Hash Tables"], "algorithm": ["Heap & Priority Queue"]} },
+  { v: 11, video: "Data Structure-6", it: "Data Structure", mcq: {"data-structure": ["Graphs & Graph Theory"]}, w: {"algorithm": ["Graph Representation (Adjacency Matrix vs List)", "Graph Theory & Isomorphism"]} },
+  { v: 12, video: "Linux-1", it: "Linux", mcq: {"operating-system": ["Linux Commands & Administration"]}, w: {"operating-system": ["Linux / Unix Commands & Administration"]} },
+  { v: 13, video: "Linux-2", it: "Linux", mcq: {"operating-system": ["Linux Commands & Administration"]}, w: {"operating-system": ["Linux / Unix Commands & Administration", "Linux, Shell & System Commands", "Windows & System Administration"]} },
+  { v: 14, video: "Algorithm 1", it: "Algorithm", mcq: {"algorithm": ["Complexity & Analysis", "Algorithm Design Paradigms", "Searching Algorithms"]}, w: {"algorithm": ["Algorithm Analysis & Asymptotic Complexity", "Searching Algorithms", "NP-Completeness & Complexity Reduction"]} },
+  { v: 15, video: "algorithm 2", it: "Algorithm", mcq: {"algorithm": ["Sorting Algorithms"]}, w: {"algorithm": ["Sorting Algorithms & Complexity", "Divide and Conquer & Matrix Multiplication"]} },
+  { v: 16, video: "Algorithm-3", it: "Algorithm", mcq: {"algorithm": ["Graph Algorithms", "Dynamic Programming & Greedy"]}, w: {"algorithm": ["Graph Traversal Algorithms (BFS & DFS)", "Graph Algorithms (Shortest Path & Minimum Spanning Tree)", "Searching & Graph Algorithms", "Dynamic Programming & Greedy Algorithms", "Dynamic Programming", "Greedy Algorithms (Fractional Knapsack)", "Huffman Coding & Data Compression"]} },
+  { v: 17, video: "SQL-1", it: "Database (SQL)", mcq: {"database": ["Database Fundamentals & SQL", "SQL Commands & Queries"]}, w: {"database": ["SQL Commands (DDL, DML, DCL, TCL)", "SQL Queries"]} },
+  { v: 18, video: "SQL-2", it: "Database (SQL)", mcq: {"database": ["SQL Joins", "SQL Commands & Queries"]}, w: {"database": ["SQL Joins & Operations", "SQL Queries"]} },
+  { v: 19, video: "Database-3", it: "Database", mcq: {"database": ["DBMS Concepts & Architecture", "Relational Model & Terminology"]}, w: {"database": ["DBMS Architecture & Features", "Relational Data Model & ER Relationships", "Database Design & Data Types"]} },
+  { v: 20, video: "Database-4", it: "Database", mcq: {"database": ["Keys in DBMS", "ER Diagram & Data Modeling"]}, w: {"database": ["Keys in DBMS", "Relational Keys (Candidate, Super, Primary, Foreign Key)", "Keys, Constraints & Database Objects", "ER Diagram & Database Design"]} },
+  { v: 21, video: "Database-5", it: "Database", mcq: {"database": ["Normalization"]}, w: {"database": ["Normalization & Database Design"]} },
+  { v: 22, video: "Database-6", it: "Database", mcq: {"database": ["Transaction Management & ACID", "Concurrency Control & Locking"]}, w: {"database": ["Transaction Management & ACID Properties", "Database Backup & Disaster Recovery"]} },
+  { v: 23, video: "UML design 1", it: "Software Engineering (UML)", mcq: {"software-engineering": ["Software Design & Metrics"]}, w: {"software-engineering": ["UML Diagrams (Class, Use Case, Sequence)"], "oop": ["Class Design & Object-Oriented Modeling"]} },
+  { v: 24, video: "UML Design-2", it: "Software Engineering (UML)", w: {"software-engineering": ["UML Diagrams (Class, Use Case, Sequence)", "Data Flow Diagrams (DFD)"]} },
+  { v: 25, video: "Database-7", it: "Database", mcq: {"database": ["Indexing & Query Optimization", "PL/SQL & Triggers", "Data Warehousing & Data Mining", "Database Connectivity (JDBC/ODBC)"]}, w: {"database": ["Indexing & Query Optimization (B-Tree, B+ Tree)", "Indexing in DBMS", "PL/SQL & Database Triggers", "Data Warehousing, Data Mining & Business Intelligence", "Distributed & Parallel Databases", "NoSQL, NewSQL & Modern Databases", "Database Connectivity (JDBC)"]} },
+  { v: 26, video: "Discrete Math", it: "Discrete Math", mcq: {"math": ["Set Theory", "Mathematical Logic", "Permutation & Combination", "Probability & Statistics"]}, w: {"math": ["Set Theory & Discrete Math", "Propositional Logic & Logical Equivalence", "Discrete Mathematics & Recurrence Relations"]} },
+  { v: 27, video: "Network-1", it: "Computer Networks", mcq: {"computer-networks": ["Networking Fundamentals & Terminology"]}, w: {"computer-networks": ["Networking Fundamentals & Terminology", "Network Topologies"]} },
+  { v: 28, video: "Network 2", it: "Computer Networks", mcq: {"computer-networks": ["OSI & TCP-IP Model"]}, w: {"computer-networks": ["OSI & TCP/IP Reference Model"]} },
+  { v: 29, video: "Networking-3", it: "Computer Networks", mcq: {"computer-networks": ["Network Devices & Configuration"]}, w: {"computer-networks": ["Networking Devices", "VLANs & Subnetting Comparison", "High Availability & Redundancy Protocols (VRRP, HSRP)"]} },
+  { v: 30, video: "Networking 4", it: "Computer Networks", mcq: {"computer-networks": ["Application Layer Protocols"]}, w: {"computer-networks": ["Application Layer Protocols & Troubleshooting (DNS, DHCP, HTTPS)", "Application Layer & Well-Known Port Numbers", "Email Architecture & Protocols (SMTP, POP3, IMAP)", "Network Services (DHCP, NAT)"]} },
+  { v: 31, video: "Networking -5", it: "Computer Networks", mcq: {"computer-networks": ["Routing Protocols"]}, w: {"computer-networks": ["Transport Layer (TCP & UDP)", "Routing Protocols & Route Configuration", "Address Resolution (ARP & RARP)"]} },
+  { v: 32, video: "Networking-6", it: "Computer Networks", mcq: {"computer-networks": ["Switching Techniques"]}, w: {"computer-networks": ["Network Address Translation (NAT)", "Network Layer (Packet Fragmentation & Tunneling)", "Switching Techniques (Circuit vs Packet Switching)"]} },
+  { v: 33, video: "Data communication 1", it: "Data Communication", mcq: {"computer-networks": ["Data Transmission & Modes"]}, w: {"computer-networks": ["Communication System & Transmission Modes", "Line Coding & Digital Encoding"]} },
+  { v: 34, video: "Data Communication - 2", it: "Data Communication", mcq: {"computer-networks": ["Physical Layer & Transmission Media"]}, w: {"computer-networks": ["Physical Layer & Transmission Media (Cables & Wiring)"]} },
+  { v: 35, video: "Data Communication - 3", it: "Data Communication", mcq: {"computer-networks": ["Physical Layer & Transmission Media"]}, w: {"computer-networks": ["Physical Layer & Optical Fiber (Attenuation & Power Budget)"]} },
+  { v: 36, video: "Data Communication - 4", it: "Data Communication", mcq: {"computer-networks": ["Multiplexing & Data Rate"]}, w: {"computer-networks": ["Data Rate & Channel Capacity (Nyquist, Shannon)"]} },
+  { v: 37, video: "Data Communication - 5", it: "Data Communication", mcq: {"computer-networks": ["Multiplexing & Data Rate"]}, w: {"computer-networks": ["Multiplexing & Bandwidth", "WAN Technologies (SONET/SDH, ATM, WDM)"]} },
+  { v: 38, video: "Data Communication - 6", it: "Data Communication", mcq: {"electrical-and-electronics": ["Signals & Systems"]}, w: {"computer-networks": ["Analog Modulation & Radio Receivers", "Digital Modulation & Signal Processing (BPSK, QPSK)", "Pulse Code Modulation (PCM) & Signal Processing"]} },
+  { v: 39, video: "Data Communication - 7", it: "Data Communication", mcq: {"computer-networks": ["Error Detection & Correction"]}, w: {"computer-networks": ["Error Detection & Data Communication (CRC, Throughput)", "Flow Control & Data Link Layer (Stop-and-Wait)"]} },
+  { v: 40, video: "Data Communication - 8", it: "Data Communication", mcq: {"computer-networks": ["Wireless & Mobile Communication"]}, w: {"computer-networks": ["Wireless Networks & IoT (mmWave)", "Spread Spectrum & Multiple Access (CDMA, FHSS, DSSS)", "Satellite Communication"]} },
+  { v: 41, video: "Questions Solve", it: "Question solve", kind: "practice" },
+  { v: 42, video: "Security-1", it: "Network Security", mcq: {"computer-network-security": ["Security Principles (CIA Triad)", "Malware & Security Threats", "Cyber Ethics & Cyber Law"]}, w: {"computer-network-security": ["Security Principles (CIA Triad)", "Computer Network Security", "Malware & Security Threats", "Cyber Crime & Security", "Critical Information Infrastructure (CII) & Cyber Governance"]} },
+  { v: 43, video: "Security-2- Cryptography", it: "Network Security (Cryptography)", mcq: {"computer-network-security": ["Cryptography"]}, w: {"computer-network-security": ["Cryptography", "Cryptography & Network Security", "Cryptography & Network Security Scenarios"]} },
+  { v: 44, video: "Security-3", it: "Network Security", mcq: {"computer-network-security": ["Cyber Attacks & Threats", "Security Protocols", "Web Security Vulnerabilities", "Email Security & Spam"]}, w: {"computer-network-security": ["Social Engineering & Cyber Attacks", "Firewalls & Network Defense", "Authentication & Access Control", "Security Protocols (SSL/TLS, HTTPS)", "VPN & Tunneling Protocols (IPsec, SSL VPN)", "Web Security Vulnerabilities", "Email & Messaging Security (Spam, Phishing)", "Buffer Overflow & Software Vulnerabilities"]} },
+  { v: 45, video: "Server, Storage, Data Center-1", it: "Server, Storage, Data Center", mcq: {"microprocessor-and-computer-architecture": ["RAID & Storage Architecture", "Secondary Storage (HDD & Disk Organization)"]}, w: {"microprocessor-and-computer-architecture": ["RAID Architecture & Storage", "Secondary Storage (HDD vs SSD)"], "computer-fundamental": ["Server Hardware & Enterprise Systems"]} },
+  { v: 46, video: "Server- Data center-2", it: "Server, Data Center + Cloud", mcq: {"cloud-computing": ["Cloud Computing Fundamentals"]}, w: {"computer-fundamental": ["Data Center Infrastructure & Power Management"], "cloud-computing": ["Cloud Storage & Fundamentals", "High Availability & System Redundancy"]} },
+  { v: 47, video: "OS-1", it: "Operating System", mcq: {"operating-system": ["OS Concepts & Multiprogramming"]}, w: {"operating-system": ["OS Concepts & System Software", "OS Concepts & Process Management", "Process Management & Process States"]} },
+  { v: 48, video: "OS-2", it: "Operating System", mcq: {"operating-system": ["Process Management & Scheduling"]}, w: {"operating-system": ["CPU Scheduling Algorithms", "CPU Scheduling"]} },
+  { v: 49, video: "OS-3", it: "Operating System", mcq: {"operating-system": ["Process Synchronization", "Deadlock"]}, w: {"operating-system": ["Concurrency, Threads & Synchronization", "Process Synchronization & Concurrency", "Deadlock & Resource Allocation", "Deadlock & Concurrency Control"]} },
+  { v: 50, video: "subnetting-1", it: "Subnetting", mcq: {"computer-networks": ["Subnetting & IP Addressing"]}, w: {"computer-networks": ["Subnetting & IP Addressing"]} },
+  { v: 51, video: "Subnetting-2", it: "Subnetting + IPv6", mcq: {"computer-networks": ["Subnetting & IP Addressing", "IPv6 Addressing"]}, w: {"computer-networks": ["Subnetting & IP Addressing", "IPv6 Addressing"]} },
+  { v: 52, video: "OS-4", it: "Operating System", mcq: {"operating-system": ["Virtual Memory & Paging", "File Systems & Disk Management"]}, w: {"operating-system": ["Memory Management & Paging", "Virtual Memory & Page Replacement (Thrashing)", "File Systems & Disk Management"]} },
+  { v: 53, video: "Computer Architecture-1", it: "Computer Architecture", mcq: {"microprocessor-and-computer-architecture": ["CPU & Registers", "Intel 8085 & 8086 Microprocessors"]}, w: {"microprocessor-and-computer-architecture": ["Microprocessor Architecture & Functions", "CPU Performance & Instruction Cycle", "8085 Microprocessor & Edge Computing"]} },
+  { v: 54, video: "Computer Architecture-2", it: "Computer Architecture", mcq: {"microprocessor-and-computer-architecture": ["Memory Hierarchy"]}, w: {"microprocessor-and-computer-architecture": ["Memory Hierarchy & Storage", "Cache Memory"]} },
+  { v: 55, video: "Computer Architecture-3,4", it: "Computer Architecture", mcq: {"microprocessor-and-computer-architecture": ["Addressing Modes & Instruction Formats", "Assembly Language & Machine Code", "Interrupts & I/O", "Parallel Processing & Pipelining"]}, w: {"microprocessor-and-computer-architecture": ["Assembly Language & Addressing Modes", "Instruction Pipelining & Hazards", "RISC vs CISC Architecture", "Multi-Core & Multi-Threading"]} },
+  { v: 56, video: "Software Engineering-1", it: "Software Engineering", mcq: {"software-engineering": ["Software Engineering Fundamentals", "SDLC Models"]}, w: {"software-engineering": ["SDLC Phases & Models", "Software Project Management & Organization", "CI/CD & DevOps Methodologies", "Open Source Software & Licensing"]} },
+  { v: 57, video: "Software Engineering-2", it: "Software Engineering", mcq: {"software-engineering": ["Software Requirements Engineering", "Design Patterns", "Cost Estimation & COCOMO"]}, w: {"software-engineering": ["Software Requirements Engineering", "Software Architecture & Design Patterns (MVC)", "Software Design Principles (Coupling & Cohesion)", "Software Design, Architecture & Patterns", "Software Cost Estimation & Build vs Buy Decisions", "UI/UX Design"]} },
+  { v: 58, video: "Software Engineering-3", it: "Software Engineering", mcq: {"software-engineering": ["Software Testing", "Software Quality & Reliability"]}, w: {"software-engineering": ["Software Testing & Evaluation", "Code Smells & Refactoring", "IT Governance, Audit & Risk Management"]} },
+  { v: 59, video: "Marathon-1", it: "Marathon", kind: "practice" },
+  { v: 60, video: "Exam-6 Solve", it: "Exam solve", kind: "practice" },
+  { v: 61, video: "Marathon-2", it: "Marathon", kind: "practice" },
+  { v: 62, video: "MCQ AD-1", it: "MCQ (AD)", kind: "practice" },
+  { v: 63, video: "AD Preli -Algorithm", it: "Algorithm (Preli revision)", mcq: {"algorithm": "*"}, kind: "revise" },
+  { v: 64, video: "AD Preliminary-DBMS", it: "Database (Preli revision)", mcq: {"database": "*"}, kind: "revise" },
+  { v: 65, video: "AD Preli -Database -2", it: "Database (Preli revision)", mcq: {"database": "*"}, kind: "revise" },
+  { v: 66, video: "AD Preli- Network Security, Security", it: "Network Security (Preli revision)", mcq: {"computer-network-security": "*"}, kind: "revise" },
+  { v: 67, video: "AD Preli-Network-1", it: "Computer Networks (Preli revision)", mcq: {"computer-networks": "*"}, kind: "revise" },
+  { v: 68, video: "AD Preli-AI", it: "AI & ML", mcq: {"ai-and-ml": "*"}, w: {"ai-and-ml": "*"} },
+  { v: 69, video: "Preli-Server, Virtualization", it: "Cloud: Server & Virtualization", mcq: {"cloud-computing": ["Cloud Service Models", "Containers & Virtualization"]}, w: {"cloud-computing": ["Cloud Service Models", "Virtualization & Containers (VM vs Container)", "Virtualization & Resource Allocation", "Cluster, Grid & Distributed Computing", "Scalability (Horizontal & Vertical Scaling)", "Edge Computing & Fog Computing", "Cloud Security & Compliance"]} },
+  { v: 70, video: "general - Translation Live Demonstration - Class 1", it: "Translation (English & Bangla)", w: {"english": ["Translation"], "bangla": ["Translation"]} },
   { it: "Digital Logic Design", mcq: {"dld": ["Number Systems & Binary Arithmetic", "Digital Logic & Number Systems", "Binary Codes (BCD, Gray, Excess-3)"], "computer-fundamental": ["Number Systems & Data Representation"]}, w: {"dld": ["Number Systems & Base Conversions", "2's Complement & Binary Arithmetic", "Number Systems & Codes"]}, kind: "self" },
   { it: "Digital Logic Design", mcq: {"dld": ["Logic Gates & Universal Gates", "Boolean Algebra & Simplification"]}, w: {"dld": ["Logic Gates & Universal Gates", "Boolean Algebra & De Morgan’s Theorem", "Karnaugh Map (K-Map)", "Logic Families (TTL vs CMOS)"]}, kind: "self" },
   { it: "Digital Logic Design", mcq: {"dld": ["Combinational Circuits (MUX, Decoder)", "Adders & Arithmetic Circuits", "Sequential Circuits (Flip-Flops)"]}, w: {"dld": ["Combinational Circuits (Adders, Encoders, MUX)", "Sequential Circuits (Latches & Flip-Flops)", "Finite State Machines (FSM)"]}, kind: "self" },
@@ -1000,17 +1000,31 @@ function routineScreen() {
   if (jump) jump.onclick = () => document.getElementById('day-' + today).scrollIntoView({ behavior: 'smooth', block: 'center' });
 }
 /* ---------- video course: the class videos in order, with per-class progress ---------- */
-const VIDEO_BASE = '';   // public folder of the hosted videos (class-01.mp4 …); empty: YouTube, else Google Drive
-const YT_IDS = { 1: 'N2sw4fj-ALE', 2: 'a6P5WuT8e80', 3: '74S3Z4pgPvY', 4: 'PFFstCTAWuI', 5: 'gSKbc5Gc0to', 6: 'ym4KNIkLVQE', 7: '28lYraq7xYU', 8: 'e_nbOayV2KY', 9: 'NcKNdSk6o9M', 10: 'bjVhsZ-4ji4', 11: '5A5ldpZAUwE', 12: 'hebrSBcjHdM', 13: 'UbQLqK2IGe8', 14: 'buzuaM9UYyc', 15: 'VboVWu3DrVw', 16: 'Jp84qB2PAWc', 17: '_ScegtYEkoQ', 18: 'bsb6ZpKcRcw', 19: 'uTUQEsJ4o9M', 20: 'BxU9EXI5-wU' };       // class number -> id of its unlisted YouTube video; a class without one plays from Google Drive
-let ytApi = null, ytRecord = null;   // ytRecord: saves the playing YouTube class's position right away
-window.addEventListener('pagehide', () => ytRecord && ytRecord(true));
-document.addEventListener('visibilitychange', () => document.visibilityState === 'hidden' && ytRecord && ytRecord(true));
-const loadYtApi = () => ytApi || (ytApi = new Promise(ok => {
-  window.onYouTubeIframeAPIReady = () => ok(window.YT);
-  const s = document.createElement('script');
-  s.src = 'https://www.youtube.com/iframe_api';
-  document.head.appendChild(s);
-}));
+const VIDEO_BASE = '';   // public folder of the hosted videos (class-01.mp4 …); empty: Google Drive
+/* The Drive ids are not in this file: serve.py gives them from course-videos.local.json (gitignored) at /api/course-videos */
+const DRIVE_ID = /^[A-Za-z0-9_-]{20,100}$/;
+let driveIds = null;
+const loadDriveIds = () => driveIds || (driveIds = fetch('/api/course-videos').then(r => (r.ok ? r.json() : {})).then(j => {
+  const out = {};
+  Object.entries((j && typeof j.DRIVE === 'object' && j.DRIVE) || {}).forEach(([v, id]) => {
+    if (/^\d{1,3}$/.test(v) && typeof id === 'string' && DRIVE_ID.test(id)) out[v] = id;
+  });
+  return out;
+}, () => ({})));
+function drivePlayer(cur) {
+  const box = document.getElementById(`cdrive-${cur.v}`);   // this render's box: a later render of the page replaces it
+  loadDriveIds().then(ids => {
+    if (!box || !box.isConnected) return;
+    const id = Object.prototype.hasOwnProperty.call(ids, String(cur.v)) ? ids[cur.v] : '';
+    if (!id) { box.textContent = 'The class videos are not in this copy: put course-videos.local.json next to serve.py.'; return; }
+    const f = document.createElement('iframe');
+    f.src = 'https://drive.google.com/file/d/' + encodeURIComponent(id) + '/preview';
+    f.allow = 'autoplay; fullscreen';
+    f.allowFullscreen = true;
+    f.title = cur.video;
+    box.replaceWith(f);
+  });
+}
 const COURSE = () => LESSONS.filter(l => l.v);
 const videoFile = l => `${VIDEO_BASE}class-${String(l.v).padStart(2, '0')}.mp4`;
 const cstat = v => (STATE.course || {})[v] || {};
@@ -1045,11 +1059,9 @@ function courseScreen(n) {
   const done = courseDone(), pct = Math.round(done / total * 100);
   const unit = lessonUnits().find(u => u.v === cur.v) || { m: [], wr: [] };
   const chips = (xs, w) => xs.map(x => `<a class="chip ${w ? 'w' : ''}" href="#/${w ? 'w' : 'topic'}/${x.t}/${x.s ? encodeURIComponent(x.s) : ''}">${esc(x.s || tn(x.t) + ' — সব প্রশ্ন')} <small>${x.n}</small></a>`).join('');
-  const yt = !VIDEO_BASE && YT_IDS[cur.v];
   const player = VIDEO_BASE
     ? `<video id="cvid" controls preload="metadata" playsinline src="${esc(videoFile(cur))}"></video>`
-    : yt ? `<div id="ytp-${cur.v}"></div>`
-    : `<iframe src="https://drive.google.com/file/d/${cur.id}/preview" allow="autoplay; fullscreen" allowfullscreen title="${esc(cur.video)}"></iframe>`;
+    : `<div id="cdrive-${cur.v}" class="mut">Loading the video…</div>`;
   const side = courseSections().map(sec => {
     const d = sec.list.filter(l => cstat(l.v).done).length;
     return `<details ${sec.list.includes(cur) ? 'open' : ''}><summary><b>${esc(sec.name)}</b><small>${d}/${sec.list.length}</small></summary>${sec.list.map(l => {
@@ -1064,7 +1076,7 @@ function courseScreen(n) {
         <div class="row">${prev ? `<a class="btn" href="#/course/${prev.v}">← আগের</a>` : ''}
           <button id="cdone" class="${st.done ? 'on-ok' : ''}">${st.done ? '✓ সম্পন্ন' : 'সম্পন্ন হিসেবে চিহ্নিত করুন'}</button>
           ${next ? `<a class="btn primary" href="#/course/${next.v}">পরের class →</a>` : ''}</div></div>
-      ${VIDEO_BASE || yt ? '' : '<p class="mut">ভিডিও এখন Google Drive থেকে চলছে, তাই দেখা শেষ হলে নিজে "সম্পন্ন" চাপুন।</p>'}
+      ${VIDEO_BASE ? '' : '<p class="mut">ভিডিও এখন Google Drive থেকে চলছে, তাই দেখা শেষ হলে নিজে "সম্পন্ন" চাপুন।</p>'}
       ${unit.m.length || unit.wr.length ? `<div class="card"><h2>এই class-এর পর practice</h2>
         ${unit.m.length ? `<p><b>MCQ</b></p><p>${chips(unit.m, false)}</p>` : ''}${unit.wr.length ? `<p><b>Written</b></p><p>${chips(unit.wr, true)}</p>` : ''}</div>` : ''}
     </div><aside class="cside"><div class="cprog"><b>Course progress</b><div class="meter"><i style="width:${pct}%"></i></div>
@@ -1075,7 +1087,7 @@ function courseScreen(n) {
     markClass(cur.v, { done: now }); saveCourse(true);
     if (now && next) location.hash = '#/course/' + next.v; else courseScreen(cur.v);
   };
-  if (yt) return youtubeProgress(cur);
+  if (!VIDEO_BASE) return drivePlayer(cur);
   const vid = $('#cvid');
   if (!vid) return;
   vid.addEventListener('loadedmetadata', () => { const s = cstat(cur.v); if (s.t && !s.done && s.t < vid.duration - 15) vid.currentTime = s.t; });
@@ -1088,38 +1100,6 @@ function courseScreen(n) {
     saveCourse();
   });
   vid.addEventListener('ended', () => { markClass(cur.v, { done: true, t: 0 }); saveCourse(true); courseScreen(cur.v); });
-}
-function youtubeProgress(cur) {
-  const el = document.getElementById(`ytp-${cur.v}`);   // this render's box: a later render of the page replaces it
-  loadYtApi().then(YT => {
-    if (!el || !el.isConnected) return;
-    const s = cstat(cur.v);
-    let timer = null, yp = null;   // the player's methods exist only once it is ready
-    const record = now => {
-      if (!yp || !yp.getIframe().isConnected) { if (ytRecord === record) ytRecord = null; return clearInterval(timer); }
-      const t = yp.getCurrentTime() || 0, d = yp.getDuration() || 0;
-      if (!d) return;
-      markClass(cur.v, { t: Math.round(t), d: Math.round(d), done: !!(cstat(cur.v).done || t >= d * 0.9) });
-      saveCourse(now);
-    };
-    ytRecord = record;
-    new YT.Player(el, {
-      videoId: YT_IDS[cur.v],
-      playerVars: { rel: 0, modestbranding: 1, playsinline: 1, start: s.t && !s.done ? Math.max(0, s.t - 5) : 0 },
-      events: {
-        onReady: e => { yp = e.target; },
-        onStateChange: e => {
-          if (!yp) return;
-          if (e.data === YT.PlayerState.PLAYING && !timer) timer = setInterval(record, 30000);
-          if (e.data === YT.PlayerState.PAUSED) record(true);
-          if (e.data === YT.PlayerState.ENDED) {
-            clearInterval(timer); ytRecord = null;
-            markClass(cur.v, { done: true, t: 0 }); saveCourse(true); courseScreen(cur.v);
-          }
-        },
-      },
-    });
-  });
 }
 async function saveSettings(change) {
   STATE.settings = Object.assign({}, STATE.settings, change);
