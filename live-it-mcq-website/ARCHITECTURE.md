@@ -468,3 +468,74 @@ Rules for changes:
 - HTML built from Markdown is injected only in `src/components/MarkdownView.tsx` (the `'use dom'` view); do not inject HTML anywhere else.
 
 Settings outside the repository (Firebase / Google Cloud console): Firebase AI Logic on the Gemini Developer API (Spark plan, no billing), App Check registered with the reCAPTCHA Enterprise (Fraud Defense) site key and enforced for AI Logic, the prompt templates `khata-grade-v1` and `khata-grade-text-v1` locked, authenticated-users and template-only modes enforced, the per-user AI request quota lowered, App Check registered for Firestore and Auth but left unenforced (monitoring only: the client starts App Check only on the first AI check, in `firebaseAiHandles()`, so enforcing it for Firestore or Auth would stop sign-in and sync until the client starts App Check for them too), the browser API key restricted to the site's HTTP referrers and to the Identity Toolkit, Token Service, Cloud Firestore, Firebase AI Logic and Firebase App Check APIs (AI marking calls the last two), Google as the only sign-in provider, a minimal list of authorized domains, and a budget alert.
+
+## 14. v4 app (`/v4`)
+
+A new presentation layer under `/v4`, built while v3 stays the main site. It uses the same data (`src/data`), pure logic (`src/lib`), progress store, sync and security (`src/state`) and the same feature hooks as v3. Only the screens are new: same features, counts, ticks, timers, scoring and AI marking, English labels with the v3 words, and no new features. The owner reviews it at `/v4` before any switch. The finer rules for screen authors are in `src/features/v4/README.md`.
+
+**Routes.** `src/app/v4/index.tsx` and `src/app/v4/[...path].tsx` are the only route files. Each one does `lazy(() => import('@/features/v4/App'))` and passes the path segments to it.
+
+**App and registry.**
+- `src/features/v4/App.tsx` runs the pure `matchV4(segments, {sort})` from `src/lib/v4paths.ts`. It renders `screens[key]` from `src/features/v4/registry.ts` inside the `Shell`. An unknown path renders `NotFound4`.
+- The registry merges the `screens` map of each area's `index.ts`: `home`, `mcq` (`care`, `read`), `written` (`care`, `read`), `jobs`, `exam` (`run`, `results`), `wexam`, `library`, and `account` (`tools`: search and weakness; `me`: profile, course and admin).
+- A screen is a `ScreenDef` (`Screen`, `title`, `width` `read`/`grid`/`full`, `scroll: 'own'` for FlashList pages and focus routes).
+- Each area owns its folder. The registry, kit and shell are foundation-owned.
+
+**Kit** (`src/features/v4/kit/`).
+- Tokens (`tokens.ts`: `useLayout`, breakpoints 600 / 1024, widths, spacing, type).
+- About 25 components: `T`/`Title`, `Btn`/`IconBtn`, `Icon` (inline JSX SVG paths), `ListRow`/`ListGroup`, `Card`, `StatusBadge`, `Meter`, `Segmented`, `SearchField`, `Pager`, `Chip`/`Tag`/`SourceChip`, `Disclosure`, `Sheet`, `CountSheet`, `StickyActionBar`, empty, error and skeleton states, `toast`, `MemoToggle`, `McqQuestion`, `WrittenQuestion`.
+- Every pressable is at least 44×44 px and shows a focus ring.
+- Secondary text uses the `sub` colour, which passes AA.
+- Reading type (17/1.8, 18 on desktop) comes from `v4.css`, scoped to `.v4`.
+
+**Shell** (`src/features/v4/shell/`).
+- Phone and tablet (under 1024 px): a 52 px top bar (Up to the parent crumb, title, Search, ⋯ menu) and 5 bottom tabs: Home, MCQ, Written, Library, Me.
+- Desktop: a 248 px side navigation with the section ticks, account, theme and settings.
+- Focus routes (`/v4/exam`, `/v4/written/exam`) draw `ExamFrame` with no other chrome: 52 px top, 64 px bottom, and a sticky right panel on desktop.
+- `PageHeader` draws the only H1 and the breadcrumb line. `crumbsOf4` gives the same steps and labels as `lib/crumbs.ts` does for the v3 twin.
+- `ToastHost`, the skip link and the page title (`<page> · Live IT Written & MCQ Test`) are drawn by the shell.
+- The settings drawer, dialog host and theme stay the shared ones from the root layout.
+
+**Seams** (the only places shared code knows about v4).
+- `src/lib/uiMode.ts`:
+  - `UiMode` is `'v3' | 'v4' | null`, and `isV4Path`.
+  - The root layout calls `setCurrentMode(isV4Path(p) ? 'v4' : 'v3')` and hides the v3 top bar and path bar on `/v4` pages.
+  - The navigation helpers `homePath`, `examPath`, `wexamPath`, `resultPath`, `wresultPath` and `historyPath` take `(mode, ...)`. The v3 branch returns the old strings byte for byte.
+  - `FOCUS` includes the two v4 exam paths.
+- `src/lib/v4paths.ts` (v4 only, unit-tested in `v4paths.test.ts`): `toV4` / `fromV4`, every path builder, `matchV4`, `tabOf`, `TAB_ROOTS`, `isV4Focus`, `crumbsOf4`.
+- `cancelExit(kind, 'v4', ...)` in `src/lib/v3paths.ts` returns the `/v4` twin of the v3 answer.
+- Shared hooks extracted from v3 screens (for example `usePractice`, `useReadList`, `useMcqExam`, `useWExamRun`, `useSearch`, `useWeakMcq`, `useCourseView`) use these seams with `getMode()`. The v3 screens call the same hooks, so v3 output is unchanged.
+- In-document links (`features/content/links.ts`) open the `/v4` twin of their target while `getMode()` is `'v4'`.
+
+**Rule: never import `features/v4` from outside it** (not from `_layout.tsx`, `src/app` other than the two v4 route files, `src/features/**` or `src/lib/**`).
+- Everything under `src/features/v4/` is one lazy chunk, loaded on the first `/v4` visit.
+- Metro moves a module that two lazy chunks share into `__common`, which every page loads. One import from outside would pull v4 code into the first bundle.
+- `tests/v4-shell.mjs` checks that v4 marker strings (`V4_MARKS` in `tests/v4-kit.mjs`) are in no `entry-*` or `__common-*` file.
+- A v3 hook that v4 also imports may move into `__common`. Check `npm run test:perf` after adding such an import.
+
+**Bundle budget.** While v3 and v4 live side by side, the first-bundle budget in `tests/perf.mjs` is 420 KB gzip (`JS_BUDGET`, plan decision D1 b). It goes back to 400 KB at the cut-over, when the v3 screens are deleted. Section 9.3 is otherwise unchanged.
+
+**Tests.**
+- `tests/v4-kit.mjs` holds the shared helpers: `openV4`, `noHScroll`, `tapTargets`, `focusRing`, `contrast`, `h1Count`, `chrome`, `timerInView` and `bundleMarks`.
+- `tests/v4-shell.mjs` covers the shell, every `V4` route of `routes.json` and the bundle split.
+- Each area has its own suite: `v4-home`, `v4-m1`, `v4-m2`, `v4-jobs`, `v4-w1`, `v4-w2`, `v4-x1`, `v4-x2`, `v4-wexam`, `v4-a1` and `v4-library`, plus `v4-a2` for profile, course and admin once they are built.
+- `tests/v4-parity.mjs` opens each v3 page and its v4 twin in one browser context, with the same seeded store. It compares the key numbers: counts, ticks, memorized tallies, job order, search counts, weak rows, results and documents. Rows follow the plan's parity inventory (P0 to P57). Rows for screens that are still a placeholder report SKIP.
+- `tests/v4-a11y.mjs` walks every v4 route at 390 and 1280 px, in light and dark. On each page it checks:
+  - exactly one H1
+  - no sideways scroll
+  - targets of at least 44 px
+  - a visible focus ring
+  - AA text contrast
+  - names on icon-only controls
+  - no console errors
+- Suites take `SITE_DIR` and `PORT`. The v3 suites must keep passing with no test edits.
+
+**Cut-over plan** (only when the owner says OK after using `/v4`; plan decision D4):
+1. In `src/lib/uiMode.ts`, the main UI becomes v4, and `getMode()` returns `'v4'` everywhere.
+2. The root layout swaps `v3Redirect` for `toV4(v3Redirect(p) ?? p)` for every path outside `/v4`. Old bookmarks, classic paths and `#/...` links (through `legacyHash`, unchanged) land on the matching `/v4` page.
+3. `/` renders the v4 home (the lazy `App`) or redirects to `/v4`.
+4. The same commit:
+   - adds the v4 suites to the CI test step (no change to permissions or triggers)
+   - updates the `final` values in `tests/routes.json`
+   - updates this section and section 5
+5. A later cleanup deletes the v3 screens and their routes, and returns `JS_BUDGET` to 400 KB. The shared hooks stay, because v4 uses them.

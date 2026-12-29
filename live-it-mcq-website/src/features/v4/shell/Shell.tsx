@@ -65,7 +65,7 @@ export function Shell({ path, title, width = 'read', scroll = 'page', children }
     <View className="v4 flex-1 bg-bg" testID="v4-shell" {...{ dataSet: { layout } } as object}>
       {Platform.OS === 'web' ? (
         <a href="#v4-main" className="v4-skip" data-testid="v4-skip" onClick={e => { e.preventDefault(); focusMain(); }}
-          style={{ background: 'rgb(var(--blue))', color: '#fff', borderRadius: 8, padding: '12px 16px', fontWeight: 700, fontFamily: 'NotoSansBengali_400Regular, system-ui, sans-serif', textDecoration: 'none', display: 'inline-block' }}>
+          style={{ background: 'rgb(var(--blue))', color: 'rgb(var(--onfill))', borderRadius: 8, padding: '12px 16px', fontWeight: 700, fontFamily: 'NotoSansBengali_400Regular, system-ui, sans-serif', textDecoration: 'none', display: 'inline-block' }}>
           {COPY.skip}
         </a>
       ) : null}
