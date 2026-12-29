@@ -11,3 +11,13 @@
 @media (prefers-reduced-motion:reduce){.lm-fade,.lm-pop,.lm-reveal,.lm-slide-up,.lm-pulse{animation:none}}
 
 .lm-page > [dir="auto"] { display: block; }
+
+@keyframes lm-press-grow{from{transform:scale(0)}to{transform:scale(1)}}
+.lm-press{position:fixed;z-index:2147483000;overflow:hidden;pointer-events:none;isolation:isolate}
+.lm-press-dot{position:absolute;border-radius:50%;transform:scale(0);animation:lm-press-grow .38s cubic-bezier(.2,.6,.3,1) forwards}
+.lm-press.lm-press-out{opacity:0;transition:opacity .4s ease-out}
+@media (prefers-reduced-motion:reduce){.lm-press-dot{animation:none;transform:none}}
+
+a[href]:focus-visible,[role="button"]:focus-visible,[role="link"]:focus-visible,[role="checkbox"]:focus-visible,
+[role="radio"]:focus-visible,[role="menuitem"]:focus-visible,[role="tab"]:focus-visible,[tabindex="0"]:focus-visible{
+  outline:2px solid rgb(var(--blue));outline-offset:2px}

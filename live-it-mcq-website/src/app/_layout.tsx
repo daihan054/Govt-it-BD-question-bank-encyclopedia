@@ -10,6 +10,7 @@ import { Platform, View } from 'react-native';
 import { GestureRoot } from '@/components/GestureRoot';
 import { preloadMarkdown } from '@/components/Markdown';
 import { preloadOverlays } from '@/components/Modal';
+import { installPressFeedback } from '@/components/pressFeedback';
 import { SettingsDrawer, SettingsDrawerProvider, useSettingsDrawer } from '@/components/SettingsDrawer';
 import { TopBar } from '@/components/TopBar';
 import { AccountMenu } from '@/features/account/AccountMenu';
@@ -88,6 +89,7 @@ export default function RootLayout() {
   const { setColorScheme } = useColorScheme();
 
   useEffect(() => { setColorScheme(savedDark() ? 'dark' : 'light'); }, [setColorScheme]);
+  useEffect(() => installPressFeedback(), []);
 
   useEffect(() => {
     if (fontsLoaded) SplashScreen.hideAsync().catch(() => {});
