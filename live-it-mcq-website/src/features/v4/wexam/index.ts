@@ -1,8 +1,9 @@
-import { placeholder } from '../shell/Placeholder';
 import type { ScreenMap } from '../shell/types';
+import { WResult4 } from './Result';
+import { WExamRun4 } from './Run';
 
-/* written exam and its result (agent WX); wexam.run is a focus route: draw shell/ExamFrame and set scroll: 'own' */
+/* written exam and its result (agent WX); wexam.run is a focus route: ExamFrame and scroll: 'own' */
 export const screens: ScreenMap = {
-  'wexam.run': { ...placeholder('Written exam'), scroll: 'own' },
-  'wexam.result': placeholder('Result'),
+  'wexam.run': { Screen: WExamRun4, title: 'Written exam', scroll: 'own' },
+  'wexam.result': { Screen: WResult4, title: 'Result' },
 };
