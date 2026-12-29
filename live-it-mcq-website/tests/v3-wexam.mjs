@@ -9,8 +9,9 @@ import { BASE_PATH, siteDir } from './server.mjs';
 
 /* The v3 written exam runner (/v3/written/exam): paper with timer and photo slots, upload without timer, then AI marking
    one question at a time, with the model replaced by window.__LIVEMCQ_AI_FAKE__ (honoured only on test hosts).
-   While it runs the site bar is gone and the exam header is pinned to the top, with the timer on its right (paper) or
-   "Time used" (upload, mark), on a desktop and on a phone. No request may reach Google. */
+   While it runs the site bar and the path bar stay, and the exam header sits right under the path bar outside the page's
+   scroll view, with the timer on its right (paper) or "Time used" (upload, mark), on a desktop and on a phone.
+   No request may reach Google. */
 
 const R = reporter();
 const FIXTURE = fileURLToPath(new URL('./fixtures/khata.jpg', import.meta.url));
@@ -45,7 +46,11 @@ const REPLY = {
 
 const IDS = JSON.parse(readFileSync(join(siteDir(), 'data', 'written', `${TOPIC}.json`), 'utf8')).filter(q => q.sub === SUB).slice(0, 2).map(q => q.id);
 if (IDS.length !== 2) throw new Error(`need 2 questions in ${TOPIC} / ${SUB}, found ${IDS.length}`);
+const underCrumbs = b => b.head && b.crumbsBottom !== null && Math.abs(b.top - b.crumbsBottom) <= 2;
+
 const RUNNING = { id: EXAM_ID, title: `Written: Database › ${SUB}`, minutes: 18, marks: 10, ids: IDS, startedAt: 0 };
+const CARE_PATH = ['Home', 'Written Subject Care', 'Database', SUB];
+const EXAM_PATH = [...CARE_PATH, 'Written exam'];
 
 async function examPage(browser, fake, { seed = true, width = 420, height = 900, mobile = true } = {}) {
   const p = await newPage(browser, { seed: ['snapshot'], width, height, mobile });
@@ -119,14 +124,31 @@ const secsOf = t => {
   return m ? Number(m[1]) * 60 + Number(m[2]) : NaN;
 };
 
-/* where the exam header and its timer are, and whether the site bar or a bottom-bar timer is on the page */
+/* the path bar's links: their labels, and which one is marked as the current page */
+const crumbs = p => p.$$eval('[data-testid="crumbs"] [data-testid="crumb"]', els => els.map(e => e.innerText.trim())).catch(() => []);
+const crumbCurrent = p => p.$$eval('[data-testid="crumbs"] [data-testid="crumb"]', els => els.map(e => e.getAttribute('aria-current'))).catch(() => []);
+const same = (a, b) => a.length === b.length && a.every((x, i) => x === b[i]);
+
+/* click the path bar link with this label */
+async function clickCrumb(p, label) {
+  const ok = await p.$$eval('[data-testid="crumbs"] [data-testid="crumb"]', (els, l) => {
+    const e = els.find(x => x.innerText.trim() === l);
+    if (e) e.click();
+    return !!e;
+  }, label);
+  if (!ok) throw new Error(`no crumb "${label}"`);
+}
+
+/* where the exam header and its timer are, where the path bar ends, and whether the site bar or a bottom-bar timer is on the page */
 const headBox = p => p.evaluate(() => {
   const head = document.querySelector('[data-testid="exam-head"]');
+  const crumbs = document.querySelector('[data-testid="crumbs"]');
   const timer = document.querySelector('[data-testid="timer"]');
   const r = head && head.getBoundingClientRect();
   const t = timer && timer.getBoundingClientRect();
   return {
     head: !!head, top: r ? r.top : null, width: r ? r.width : null, vw: window.innerWidth,
+    crumbsBottom: crumbs ? crumbs.getBoundingClientRect().bottom : null,
     headText: head ? head.innerText.trim() : '', bar: !!document.querySelector('[data-testid="top"]'),
     timerInHead: !!(head && timer && head.contains(timer)), timerVisible: !!(t && t.width > 0 && t.height > 0),
     timerLeft: t ? t.left : null, timerRight: t ? t.right : null,
@@ -319,7 +341,8 @@ async function idle(browser) {
   await p.close();
 }
 
-/* the pinned header in every phase, on a desktop and on a phone, and Cancel in the paper and mark phases */
+/* the site bar, the path bar and the exam header right under it in every phase, on a desktop and on a phone, Cancel in
+   the paper and mark phases, and the path bar's subject link on the subtopic page Cancel leads back to */
 async function layout(browser) {
   for (const [name, width, height, mobile] of [['desktop', 1280, 860, false], ['phone', 390, 800, true]]) {
     const n = `layout ${name}`;
@@ -330,8 +353,14 @@ async function layout(browser) {
     await clickId(p, 'v3x-photo-1');
     await wait(300);
     let b = await headBox(p);
-    R.check(`${n}: the site bar is not on the page`, !b.bar);
-    R.check(`${n}: the exam header is pinned at the top`, b.head && Math.abs(b.top) <= 1 && Math.abs(b.width - b.vw) <= 1, JSON.stringify(b));
+    R.check(`${n}: the site bar stays on the page`, b.bar);
+    R.check(`${n}: the exam header sits right under the path bar`, underCrumbs(b), JSON.stringify(b));
+    const path = await crumbs(p);
+    R.check(`${n}: the path bar shows the exam's subtopic and "Written exam"`, same(path, EXAM_PATH), path.join(' › '));
+    const cur = await crumbCurrent(p);
+    R.check(`${n}: only the last step is the current page`, cur.length === EXAM_PATH.length && cur.every((c, i) => (c === 'page') === (i === cur.length - 1)),
+      JSON.stringify(cur));
+    const top0 = b.top;
     R.check(`${n}: the header shows the exam title`, (await text(p, 'exam-head-title')).startsWith('Written:'), await text(p, 'exam-head-title'));
     R.check(`${n}: the timer is in the header, in its right half`,
       b.timerInHead && b.timerVisible && b.timerLeft >= b.vw / 2 && b.timerRight <= b.vw + 1, JSON.stringify(b));
@@ -344,8 +373,8 @@ async function layout(browser) {
     const y = await toBottom(p);
     b = await headBox(p);
     R.check(`${n}: the paper scrolls`, y > 0, String(y));
-    R.check(`${n}: after scrolling to the bottom the header and timer are still at the top`,
-      Math.abs(b.top) <= 1 && b.timerInHead && b.timerVisible, JSON.stringify(b));
+    R.check(`${n}: after scrolling to the bottom the header and timer have not moved`,
+      Math.abs(b.top - top0) <= 1 && underCrumbs(b) && b.timerInHead && b.timerVisible, JSON.stringify(b));
 
     await clickId(p, 'v3x-cancel');
     await dialogText(p).catch(() => '');
@@ -356,17 +385,18 @@ async function layout(browser) {
 
     R.check(`${n}: submit goes to the upload phase`, await toUpload(p));
     b = await headBox(p);
-    R.check(`${n}: upload: the header shows "Time used", no timer, no site bar`,
-      b.head && Math.abs(b.top) <= 1 && /Time used \d+:\d{2}/.test(b.headText) && !(await has(p, 'timer')) && !b.bar, JSON.stringify(b));
+    R.check(`${n}: upload: the header under the path bar shows "Time used", no timer, the site bar stays`,
+      underCrumbs(b) && /Time used \d+:\d{2}/.test(b.headText) && !(await has(p, 'timer')) && b.bar, JSON.stringify(b));
+    const up0 = b.top;
     await toBottom(p);
     b = await headBox(p);
-    R.check(`${n}: upload: the header stays at the top when scrolled`, b.head && Math.abs(b.top) <= 1, JSON.stringify(b));
+    R.check(`${n}: upload: the header does not move when scrolled`, underCrumbs(b) && Math.abs(b.top - up0) <= 1, JSON.stringify(b));
 
     R.check(`${n}: finish goes to the mark phase`, await finish(p));
     await until(p, 'v3x-marks-1', 30000);
     b = await headBox(p);
-    R.check(`${n}: mark: the header shows "Time used", no timer, no site bar`,
-      b.head && Math.abs(b.top) <= 1 && /Time used \d+:\d{2}/.test(b.headText) && !(await has(p, 'timer')) && !b.bar, JSON.stringify(b));
+    R.check(`${n}: mark: the header under the path bar shows "Time used", no timer, the site bar stays`,
+      underCrumbs(b) && /Time used \d+:\d{2}/.test(b.headText) && !(await has(p, 'timer')) && b.bar, JSON.stringify(b));
 
     await clickId(p, 'v3x-cancel');
     const msg = await dialogText(p).catch(() => '');
@@ -374,21 +404,31 @@ async function layout(browser) {
     await dialogOk(p);
     await p.waitForFunction(() => !location.pathname.endsWith('/written/exam'), { timeout: 10000 }).catch(() => {});
     await settle(p);
-    const path = decodedPath(p.url());
-    R.check(`${n}: cancel from the mark phase goes back to the subtopic page`, path.endsWith(`/v3/written/care/${TOPIC}/${SUB}`), path);
-    R.check(`${n}: the site bar is back`, await until(p, 'top', 10000));
+    const back = decodedPath(p.url());
+    R.check(`${n}: cancel from the mark phase goes back to the subtopic page`, back.endsWith(`/v3/written/care/${TOPIC}/${SUB}`), back);
+    R.check(`${n}: the site bar is still there`, await until(p, 'top', 10000));
     R.check(`${n}: nothing is left behind`, !(await readKey(p, WRUNNING_KEY)) && !(await readKey(p, RUN_KEY)) && (await idbCount(p)) === 0);
+    await p.waitForSelector('[data-testid="crumbs"]', { timeout: 10000 }).catch(() => {});
+    const care = await crumbs(p);
+    R.check(`${n}: the subtopic page's path bar shows the subtopic`, same(care, CARE_PATH), care.join(' › '));
+    await clickCrumb(p, 'Database');
+    await p.waitForFunction(() => /\/v3\/written\/care\/database\/?$/.test(location.pathname), { timeout: 10000 }).catch(() => {});
+    R.check(`${n}: the subject link in the path goes to the subject page`, /\/v3\/written\/care\/database\/?$/.test(decodedPath(p.url())) && (await until(p, 'v3w-sub-0', 10000)),
+      p.url());
     common(p, n);
     await p.close();
   }
 }
 
-/* "Take an exam with these" on the written care page: the count dialog, then the runner with the header timer */
+/* "Take an exam with these" on the written care page: the count dialog, then the runner with the header timer under the path bar */
 async function fromCare(browser) {
   for (const [name, width, height, mobile] of [['desktop', 1280, 860, false], ['phone', 390, 800, true]]) {
     const n = `from care ${name}`;
     const p = await examPage(browser, {}, { seed: false, width, height, mobile });
     await openNew(p, `v3/written/care/${encodeURIComponent(TOPIC)}/${encodeURIComponent(SUB)}`);
+    await p.waitForSelector('[data-testid="crumbs"]', { timeout: 10000 }).catch(() => {});
+    const care = await crumbs(p);
+    R.check(`${n}: the care page's path bar shows the subtopic`, same(care, CARE_PATH), care.join(' › '));
     await clickId(p, 'v3w-exam');
     R.check(`${n}: the count dialog opens`, await until(p, 'v3-count-ok', 10000));
     await clickId(p, 'v3-count-ok');
@@ -396,8 +436,10 @@ async function fromCare(browser) {
     R.check(`${n}: lands on the runner`, decodedPath(p.url()).endsWith('/v3/written/exam') && (await until(p, 'v3x-paper')), p.url());
     R.check(`${n}: the header timer is visible`, await until(p, 'timer', 10000));
     const b = await headBox(p);
-    R.check(`${n}: the timer sits in the pinned header, top right, with no site bar`,
-      b.head && Math.abs(b.top) <= 1 && b.timerInHead && b.timerVisible && b.timerLeft >= b.vw / 2 && !b.bar && !b.barTimer, JSON.stringify(b));
+    R.check(`${n}: the timer sits in the header under the path bar, on the right, and the site bar stays`,
+      underCrumbs(b) && b.timerInHead && b.timerVisible && b.timerLeft >= b.vw / 2 && b.bar && !b.barTimer, JSON.stringify(b));
+    const path = await crumbs(p);
+    R.check(`${n}: the runner's path bar ends with "Written exam"`, same(path, EXAM_PATH), path.join(' › '));
     const t0 = secsOf(await text(p, 'timer'));
     await wait(2300);
     R.check(`${n}: the timer counts down`, secsOf(await text(p, 'timer')) < t0, String(t0));
