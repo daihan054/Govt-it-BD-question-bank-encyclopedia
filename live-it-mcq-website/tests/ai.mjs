@@ -1,14 +1,32 @@
+import { mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { LS_KEY, dialogOk, launch, newPage, openNew, readKey, reporter, settle, short, shutdown, wait } from './harness.mjs';
+import {
+  clickId, decodedPath, dialogOk, launch, LS_KEY, newPage, noNativeDialogs, openNew, readKey, reporter, settle, short, shutdown, wait,
+} from './harness.mjs';
+import { siteDir } from './server.mjs';
 
-/* AI khata marking, with the model replaced by window.__LIVEMCQ_AI_FAKE__ (honoured only on test hosts).
-   No request may reach Google: the test fails on any request to *.googleapis.com or reCAPTCHA. */
+/* AI marking, with the model replaced by window.__LIVEMCQ_AI_FAKE__ (honoured only on test hosts).
+   No request may reach Google: the test fails on any request to *.googleapis.com or reCAPTCHA.
+   Two places mark with AI: the AiCheck panel under each question of a subtopic's practice list (/v3/written/care/...),
+   and the v3 written exam runner (/v3/written/exam), which uses the same AI client, image prep and ResultCard, with the
+   /wresult page it saves to. The classic /wgrade exam panel is gone (it redirects to /v3/written/exam); its checks moved
+   to the runner here. tests/v3-wexam.mjs covers the runner's own flow (phases, reload, own marks in the saved result,
+   grade events, the daily quota "mark later", unreadable flags, the busy auto-retry with its countdown, cancel); this
+   suite does not repeat those. It covers the AI-specific and security parts: consent, the request, the full result card
+   and red ink, plain-text AI output, the image checks, the error halts, AI off / signed out, and that the AI code stays
+   out of the JS every page loads. */
 
 const R = reporter();
 const FIXTURE = fileURLToPath(new URL('./fixtures/khata.jpg', import.meta.url));
-const SUB = 'w/compiler-and-toc/Compiler%20vs%20Interpreter';
 const AI_KEY = 'livemcq-ai-v1';
 const EVIL = ' <img src=https://x onerror="window.__pwned=1"> <script>window.__pwned=1</script> <a href="https://evil.example/">click</a>';
+/* the seeded running exam (tests/fixtures/running.json "written"): 2 questions, 10 marks each, 30 minutes */
+const FULL = 10;
+const MINUTES = 15;
+const RUN = ['snapshot', 'wrunning'];
+const SUB = 'v3/written/care/compiler-and-toc/Compiler%20vs%20Interpreter';
 
 /* line k of the fixture page, as a 0-1000 box */
 const line = (k, x1 = 460) => [Math.round((190 + 220 * k) / 3.2), 150, Math.round((260 + 220 * k) / 3.2), x1];
@@ -62,15 +80,121 @@ async function aiPage(browser, fake, seed = ['snapshot']) {
       r.abort().catch(() => {});
     } else r.continue().catch(() => {});
   });
-  await p.evaluateOnNewDocument(f => { window.__LIVEMCQ_AI_FAKE__ = f; }, { calls: [], reply: REPLY, ...fake });
+  await p.evaluateOnNewDocument(f => { window.__LIVEMCQ_AI_FAKE__ = f; }, { calls: [], signedIn: true, config: { enabled: true }, reply: REPLY, ...fake });
   return p;
 }
 
-const click = async (p, id) => {
-  const el = await p.waitForSelector(`[data-testid="${id}"]`, { visible: true, timeout: 15000 });
-  await el.click();
-};
 const text = (p, id) => p.$eval(`[data-testid="${id}"]`, e => e.innerText.trim()).catch(() => '');
+const has = async (p, id) => !!(await p.$(`[data-testid="${id}"]`));
+const until = (p, id, timeout = 20000) => p.waitForSelector(`[data-testid="${id}"]`, { visible: true, timeout }).then(() => true, () => false);
+const calls = p => p.evaluate(() => window.__LIVEMCQ_AI_FAKE__.calls.length);
+const setFake = (p, patch) => p.evaluate(x => {
+  for (const [k, v] of Object.entries(x)) {
+    if (v === null) delete window.__LIVEMCQ_AI_FAKE__[k];
+    else window.__LIVEMCQ_AI_FAKE__[k] = v;
+  }
+}, patch);
+
+async function start(p) {
+  await openNew(p, 'v3/written/exam');
+  if (!(await until(p, 'v3x-paper'))) throw new Error('no paper phase: ' + short(await p.evaluate(() => document.body.innerText), 200));
+}
+
+/* a file into question i's gallery input; resolves when the slot is no longer preparing it */
+async function putFile(p, i, file) {
+  if (!(await has(p, `v3x-file-${i}`))) await clickId(p, `v3x-photo-${i}`);
+  const input = await p.waitForSelector(`[data-testid="v3x-file-${i}"]`, { timeout: 15000 });
+  await input.uploadFile(file);
+  await wait(300);
+  await p.waitForFunction(id => !document.querySelector(`[data-testid="${id}"]`), { timeout: 20000 }, `v3x-busy-${i}`).catch(() => {});
+  await wait(200);
+}
+
+async function addPhoto(p, i) {
+  await putFile(p, i, FIXTURE);
+  return until(p, `v3x-thumb-${i}-0`);
+}
+
+async function toUpload(p) {
+  await clickId(p, 'v3x-submit');
+  await dialogOk(p);
+  return until(p, 'v3x-upload');
+}
+
+/* to the mark phase; consent = also accept the AI notice first */
+async function toMark(p, { consent = true } = {}) {
+  if (consent && (await has(p, 'v3x-consent'))) await clickId(p, 'v3x-consent');
+  await clickId(p, 'v3x-finish');
+  return until(p, 'v3x-mark');
+}
+
+async function photoToMark(p) {
+  await start(p);
+  if (!(await addPhoto(p, 0))) throw new Error('the photo was not added: ' + (await text(p, 'v3x-slot-0')));
+  await toUpload(p);
+  await toMark(p);
+}
+
+function common(p, name) {
+  R.check(`${name}: no request went to Google`, !p.google.length, p.google.join(' '));
+  R.check(`${name}: no native dialogs`, noNativeDialogs(p), p.nativeDialogs.join(' | '));
+  R.check(`${name}: no page errors`, !p.errors.length, short(p.errors.join(' | '), 300));
+}
+
+/* what the fake received in call k: its pages and their size */
+const sent = (p, k = 0) => p.evaluate(async k => {
+  const calls = window.__LIVEMCQ_AI_FAKE__.calls || [];
+  const req = calls[k];
+  if (!req) return { calls: calls.length };
+  const pages = req.pages || [];
+  const dims = await Promise.all(pages.map(pg => new Promise(res => {
+    const img = new Image();
+    img.onload = () => res([img.naturalWidth, img.naturalHeight]);
+    img.onerror = () => res([0, 0]);
+    img.src = `data:${pg.mimeType};base64,${pg.data}`;
+  })));
+  return {
+    calls: calls.length, pages: pages.length, mime: pages.map(pg => pg.mimeType), jpeg: pages.every(pg => pg.data.startsWith('/9j/')),
+    bytes: pages.map(pg => Math.floor(pg.data.length * 3 / 4)), dims, fullMarks: req.fullMarks, minutes: req.minutes, subject: req.subject,
+    question: (req.question || '').length, transcript: req.transcript,
+  };
+}, k);
+
+/* AI text must stay text: no element made from it, and the escaped markup shows as characters */
+const safety = (p, rootId) => p.evaluate(rootId => {
+  const root = document.querySelector(`[data-testid="${rootId}"]`);
+  if (!root) return { found: false };
+  const imgs = [...root.querySelectorAll('img')].map(i => i.getAttribute('src') || '');
+  return {
+    found: true,
+    links: root.querySelectorAll('a').length,
+    scripts: root.querySelectorAll('script').length,
+    foreignImgs: imgs.filter(s => !s.startsWith('data:image/jpeg;base64,')),
+    xImgs: document.querySelectorAll('img[src^="https://x"]').length,
+    evilLinks: document.querySelectorAll('a[href^="https://evil"]').length,
+    pwned: window.__pwned === 1,
+    literal: root.innerText.includes('<img src=https://x') && root.innerText.includes('<script>'),
+  };
+}, rootId);
+const inert = s => s.found && !s.links && !s.scripts && !s.foreignImgs.length && !s.xImgs && !s.evilLinks && !s.pwned;
+
+/* the red ink sits over the photo that was sent, unchanged (the page is shown as a data: URL of the sent JPEG) */
+const ink = (p, rootId) => p.evaluate(rootId => {
+  const box = document.querySelector(`[data-testid="${rootId}"] [data-testid="ai-ink-0"]`);
+  if (!box) return { found: false };
+  const img = box.querySelector('[data-testid="ink-img"]');
+  const svg = box.querySelector('[data-testid="ink-svg"]');
+  const marks = svg ? svg.querySelectorAll('[data-testid="ink-mark"]').length : 0;
+  const notes = box.querySelectorAll('[data-testid="ink-note"]').length;
+  const src = img.getAttribute('src') || '';
+  const same = src === 'data:image/jpeg;base64,' + window.__LIVEMCQ_AI_FAKE__.calls[0].pages[0].data;
+  const loaded = img.complete && img.naturalWidth > 0;
+  const ir = img.getBoundingClientRect(), sr = svg ? svg.getBoundingClientRect() : null;
+  const over = !!sr && Math.abs(ir.left - sr.left) < 2 && Math.abs(ir.top - sr.top) < 2 && Math.abs(ir.width - sr.width) < 2;
+  return { found: true, loaded, same, marks, notes, over, score: !!box.querySelector('[data-testid="ink-score"]') };
+}, rootId);
+
+const click = (p, id) => clickId(p, id, 15000);
 
 async function upload(p, panel) {
   const input = await p.waitForSelector(`[data-testid="${panel}"] [data-testid="ai-file"]`, { timeout: 15000 });
@@ -89,56 +213,7 @@ async function runAi(p, panel) {
   await settle(p, { idle: 300 });
 }
 
-/* what the fake received: one JPEG page and its size */
-const sent = p => p.evaluate(async () => {
-  const calls = window.__LIVEMCQ_AI_FAKE__.calls || [];
-  const req = calls[0];
-  if (!req) return { calls: 0 };
-  const pages = req.pages || [];
-  const dims = await Promise.all(pages.map(pg => new Promise(res => {
-    const img = new Image();
-    img.onload = () => res([img.naturalWidth, img.naturalHeight]);
-    img.onerror = () => res([0, 0]);
-    img.src = `data:${pg.mimeType};base64,${pg.data}`;
-  })));
-  return {
-    calls: calls.length, pages: pages.length, mime: pages.map(pg => pg.mimeType), jpeg: pages.every(pg => pg.data.startsWith('/9j/')),
-    dims, fullMarks: req.fullMarks, minutes: req.minutes, subject: req.subject, question: (req.question || '').length,
-    transcript: req.transcript,
-  };
-});
-
-/* AI text must stay text: no element made from it, and the escaped markup shows as characters */
-const safety = (p, panel) => p.evaluate(panel => {
-  const root = document.querySelector(`[data-testid="${panel}"]`);
-  if (!root) return { found: false };
-  const imgs = [...root.querySelectorAll('img')].map(i => i.getAttribute('src') || '');
-  return {
-    found: true,
-    links: root.querySelectorAll('a').length,
-    scripts: root.querySelectorAll('script').length,
-    foreignImgs: imgs.filter(s => !s.startsWith('data:image/jpeg;base64,')),
-    xImgs: document.querySelectorAll('img[src^="https://x"]').length,
-    pwned: window.__pwned === 1,
-    literal: root.innerText.includes('<img src=https://x') && root.innerText.includes('<script>'),
-  };
-}, panel);
-
-/* the red ink sits over the photo that was sent, unchanged (the page is shown as a data: URL of the sent JPEG) */
-const ink = (p, panel) => p.evaluate(async panel => {
-  const box = document.querySelector(`[data-testid="${panel}"] [data-testid="ai-ink-0"]`);
-  if (!box) return { found: false };
-  const img = box.querySelector('[data-testid="ink-img"]');
-  const svg = box.querySelector('[data-testid="ink-svg"]');
-  const marks = svg ? svg.querySelectorAll('[data-testid="ink-mark"]').length : 0;
-  const notes = box.querySelectorAll('[data-testid="ink-note"]').length;
-  const src = img.getAttribute('src') || '';
-  const same = src === 'data:image/jpeg;base64,' + window.__LIVEMCQ_AI_FAKE__.calls[0].pages[0].data;
-  const loaded = img.complete && img.naturalWidth > 0;
-  const ir = img.getBoundingClientRect(), sr = svg ? svg.getBoundingClientRect() : null;
-  const over = !!sr && Math.abs(ir.left - sr.left) < 2 && Math.abs(ir.top - sr.top) < 2 && Math.abs(ir.width - sr.width) < 2;
-  return { found: true, loaded, same, marks, notes, over, score: !!box.querySelector('[data-testid="ink-score"]') };
-}, panel);
+/* ---- the AI panel (AiCheck) under each question of a subtopic's practice list (/v3/written/care/...) ---- */
 
 async function practice(browser) {
   const p = await aiPage(browser, { signedIn: true, config: { enabled: true } });
@@ -165,7 +240,7 @@ async function practice(browser) {
   R.check('practice: the six parts are in order', order.join() === 'ai-part-marks,ai-part-relevance,ai-part-structure,ai-part-data,ai-part-changes,ai-part-ink', order.join());
 
   const safe = await safety(p, panel);
-  R.check('practice: AI text makes no img, a or script element', safe.found && !safe.links && !safe.scripts && !safe.foreignImgs.length && !safe.xImgs && !safe.pwned,
+  R.check('practice: AI text makes no img, a or script element', inert(safe),
     JSON.stringify(safe));
   R.check('practice: AI markup is shown as plain characters', safe.literal);
 
@@ -260,40 +335,6 @@ async function busy(browser) {
   await p.close();
 }
 
-async function exam(browser) {
-  const p = await aiPage(browser, { signedIn: true }, ['snapshot', 'wrunning']);
-  await openNew(p, 'wgrade');
-  await click(p, 'wai-0');
-  const panel = 'wai-0-panel';
-  await upload(p, panel);
-  R.check('exam: no full-marks picker', !(await p.$(`[data-testid="${panel}"] [data-testid="ai-fm-10"]`)));
-  await runAi(p, panel);
-  const s = await sent(p);
-  R.check('exam: marks fixed to the exam\'s 10 and minutes 30 * 10 / 20 = 15', s.fullMarks === 10 && s.minutes === 15, JSON.stringify(s));
-  R.check('exam: the card shows 7 / 10', (await text(p, 'ai-marks')) === '7 / 10', await text(p, 'ai-marks'));
-  await click(p, 'ai-use');
-  await wait(300);
-  const typedMark = await p.$eval('[data-testid="wn-0"]', e => e.value);
-  R.check('exam: "Use these marks" fills the mark input', typedMark === '7', typedMark);
-  const tot = await text(p, 'wtot');
-  R.check('exam: the total counts the AI mark', tot.startsWith('Total 7 / 20'), tot);
-  await click(p, 'wdone');
-  await dialogOk(p);
-  await p.waitForFunction(() => location.pathname.includes('/wresult/'), { timeout: 15000 }).catch(() => {});
-  await settle(p);
-  const state = JSON.parse(await readKey(p, LS_KEY));
-  const res = state.writtenResults[state.writtenResults.length - 1];
-  R.check('exam: the result\'s first answer carries ai, the second does not',
-    !!res && res.answers[0].ai && res.answers[0].ai.got === 7 && !res.answers[1].ai, short(JSON.stringify(res && res.answers), 300));
-  const graded = state.written.slice(-2);
-  R.check('exam: the written events carry ai only where AI marked', graded[0].ai && !graded[1].ai && graded[0].exam, short(JSON.stringify(graded), 300));
-  await p.waitForSelector('[data-testid="wres-aipill-1"]', { timeout: 10000 }).catch(() => {});
-  R.check('exam: the result page shows the AI pill and note', !!(await p.$('[data-testid="wres-aipill-1"]')) && !!(await p.$('[data-testid="wres-ai-1"]')));
-  R.check('exam: no request went to Google', !p.google.length, p.google.join(' '));
-  R.check('exam: no page errors', !p.errors.length, short(p.errors.join(' | '), 300));
-  await p.close();
-}
-
 async function disabled(browser) {
   const p = await aiPage(browser, { signedIn: true, config: { enabled: false, msg: '' } });
   await openNew(p, SUB);
@@ -317,9 +358,241 @@ async function signedOut(browser) {
   await p.close();
 }
 
+/* ---- the v3 written exam runner (/v3/written/exam) and the /wresult page it saves to ---- */
+
+/* consent first, then one photo marked: the request, the full result card, red ink, plain text, re-mark, the saved result */
+async function card(browser) {
+  const p = await aiPage(browser, {}, RUN);
+  await start(p);
+  R.check('card: a photo is added to Q1', await addPhoto(p, 0), await text(p, 'v3x-slot-0'));
+  R.check('card: nothing is sent while writing', (await calls(p)) === 0);
+  await toUpload(p);
+  const notice = await text(p, 'v3x-consent-box');
+  R.check('card: the upload phase shows the AI notice', /sent to Google Gemini/.test(notice) && /We do not store your photos/.test(notice), notice);
+  await toMark(p, { consent: false });
+  await wait(1500);
+  R.check('consent: nothing is sent before the AI notice is accepted', (await calls(p)) === 0 && !(await has(p, 'v3x-marks-0')), String(await calls(p)));
+  R.check('consent: the mark phase still asks', await has(p, 'v3x-consent'));
+  await clickId(p, 'v3x-consent');
+  R.check('consent: accepting starts the marking', await until(p, 'v3x-marks-0'), await text(p, 'v3x-mark'));
+  const st = JSON.parse(await readKey(p, LS_KEY));
+  R.check('consent: the choice is saved in settings', st.settings && st.settings.aiConsent === true, short(JSON.stringify(st.settings), 200));
+  R.check('consent: the notice is gone', !(await has(p, 'v3x-consent-box')));
+
+  const s = await sent(p);
+  R.check('card: the fake got one call with one JPEG page', s.calls === 1 && s.pages === 1 && s.mime[0] === 'image/jpeg' && s.jpeg && !s.transcript,
+    JSON.stringify(s));
+  R.check('card: the 2400x3200 photo was resized to a long edge <= 2000 px', s.dims && s.dims[0] && Math.max(...s.dims[0]) <= 2000 && Math.max(...s.dims[0]) >= 1000,
+    JSON.stringify(s.dims));
+  R.check('card: the page sent is at most 600 KB', s.bytes && s.bytes[0] > 0 && s.bytes[0] <= 600 * 1024, JSON.stringify(s.bytes));
+  R.check(`card: the request has full marks ${FULL}, ${MINUTES} minutes (30 / 2), subject and question`,
+    s.fullMarks === FULL && s.minutes === MINUTES && !!s.subject && s.question > 0, JSON.stringify(s));
+
+  await clickId(p, 'v3x-feedback-0-summary');
+  R.check('card: the full AI feedback opens the result card', await until(p, 'ai-result', 10000));
+  await clickId(p, 'ai-better-summary').catch(() => {});
+  await wait(400);
+  R.check('card: the card shows 7 / 10', (await text(p, 'ai-marks')) === '7 / 10', await text(p, 'ai-marks'));
+  const root = 'v3x-q-0';
+  for (const part of ['ai-part-marks', 'ai-part-relevance', 'ai-part-structure', 'ai-part-data', 'ai-part-changes', 'ai-part-ink']) {
+    R.check(`card: the card has ${part}`, await has(p, part));
+  }
+  const order = await p.evaluate(() => [...document.querySelectorAll('[data-testid="ai-result"] [data-testid^="ai-part-"]')].map(e => e.dataset.testid));
+  R.check('card: the six parts are in order', order.join() === 'ai-part-marks,ai-part-relevance,ai-part-structure,ai-part-data,ai-part-changes,ai-part-ink', order.join());
+
+  const safe = await safety(p, root);
+  R.check('card: AI text (reason, changes, red-ink notes, better answer) makes no img, a or script element', inert(safe), JSON.stringify(safe));
+  R.check('card: AI markup is shown as plain characters', safe.literal);
+
+  const red = await ink(p, root);
+  R.check('card: red ink renders as SVG over the uploaded image', red.found && red.loaded && red.same && red.over && red.marks === SHAPES && red.score,
+    JSON.stringify(red));
+  R.check('card: red-ink comments render as text', red.notes === NOTES, JSON.stringify(red));
+  await clickId(p, 'ai-ink-toggle');
+  R.check('card: "Hide red ink" hides the overlay', !(await p.$(`[data-testid="${root}"] [data-testid="ink-svg"]`)));
+  await clickId(p, 'ai-ink-toggle');
+
+  const reviews = JSON.parse((await readKey(p, AI_KEY)) || '{}');
+  R.check('card: the full review is saved on the device', Object.values(reviews).some(list => list.length === 1 && list[0].marks === 7),
+    short(JSON.stringify(reviews), 120));
+
+  await clickId(p, 'v3x-g-0-no');
+  await wait(300);
+  R.check('card: own marks replace the AI marks in the total', (await text(p, 'v3x-total')).startsWith('Total 0 / 20'), await text(p, 'v3x-total'));
+  await clickId(p, 'ai-use');
+  await wait(300);
+  R.check('card: "Use AI marks" on the card brings the AI marks back', (await text(p, 'v3x-total')).startsWith('Total 7 / 20'), await text(p, 'v3x-total'));
+
+  /* "Fix and re-mark": the corrected transcription goes instead of the photo (the old typed-answer check) */
+  if (!(await has(p, 'ai-transcript'))) await clickId(p, 'ai-read-summary');
+  await p.waitForSelector('[data-testid="ai-transcript"]', { visible: true, timeout: 10000 });
+  await p.$eval('[data-testid="ai-transcript"]', e => { e.focus(); e.select(); });
+  await p.keyboard.press('Backspace');
+  await p.type('[data-testid="ai-transcript"]', 'A compiler translates the whole program at once.');
+  await clickId(p, 'ai-regrade');
+  await p.waitForFunction(() => window.__LIVEMCQ_AI_FAKE__.calls.length >= 2, { timeout: 20000 }).catch(() => {});
+  await until(p, 'v3x-marks-0', 20000);
+  await wait(500);
+  const s2 = await sent(p, 1);
+  R.check('re-mark: the corrected text is sent as a transcript without pages', s2.calls === 2 && !s2.pages && /compiler translates the whole/.test(s2.transcript || ''),
+    JSON.stringify(s2));
+  R.check('re-mark: the marks show again', (await text(p, 'v3x-marks-0')) === '7 / 10', await text(p, 'v3x-q-0'));
+
+  await clickId(p, 'v3x-save');
+  await p.waitForFunction(() => location.pathname.includes('/wresult/'), { timeout: 15000 }).catch(() => {});
+  await settle(p);
+  R.check('result: save opens the written result', decodedPath(p.url()).includes('/wresult/'), p.url());
+  const state = JSON.parse(await readKey(p, LS_KEY));
+  const res = state.writtenResults[state.writtenResults.length - 1];
+  R.check('result: the first answer carries ai, the second does not',
+    !!res && res.answers[0].ai && res.answers[0].ai.got === 7 && !res.answers[1].ai, short(JSON.stringify(res && res.answers), 300));
+  R.check('result: the AI summary on the device keeps the reply as text', !!res && typeof res.answers[0].ai.note === 'string' && res.answers[0].ai.note.includes('<img'),
+    short(JSON.stringify(res && res.answers[0].ai), 200));
+  R.check('result: the page shows the AI pill', await until(p, 'wres-aipill-1', 10000));
+  await clickId(p, 'wres-ai-1-summary');
+  await wait(400);
+  const rs = await safety(p, 'wres-ai-1');
+  R.check('result: the AI note makes no img, a or script element', inert(rs), JSON.stringify(rs));
+  R.check('result: the AI note shows the markup as plain characters', rs.literal, short(await text(p, 'wres-ai-1'), 200));
+  common(p, 'card');
+  await p.close();
+}
+
+/* a network error stops the queue with "Try again"; after it the answer is marked */
+async function network(browser) {
+  const p = await aiPage(browser, { error: 'network' }, RUN);
+  await photoToMark(p);
+  R.check('network: the runner says so and offers "Try again"', await until(p, 'v3x-error') && /Network problem/.test(await text(p, 'v3x-error')) && await has(p, 'v3x-tryagain'),
+    await text(p, 'v3x-mark'));
+  R.check('network: the answer is "Not marked"', (await text(p, 'v3x-status-0')) === 'Not marked', await text(p, 'v3x-status-0'));
+  await wait(1000);
+  R.check('network: not retried by itself', (await calls(p)) === 1, String(await calls(p)));
+  await setFake(p, { error: null });
+  await clickId(p, 'v3x-tryagain');
+  R.check('network: "Try again" marks it', await until(p, 'v3x-marks-0', 20000), await text(p, 'v3x-mark'));
+  common(p, 'network');
+  await p.close();
+}
+
+/* the client's automatic retries gave up: a cool-down with a countdown, and nothing was counted */
+async function gaveUp(browser, code, max, re) {
+  const name = `${code} gave up`;
+  const p = await aiPage(browser, { error: code, retryMs: 0 }, RUN);
+  await photoToMark(p);
+  const ok = await until(p, 'v3x-cool');
+  const msg = await text(p, 'v3x-cool');
+  R.check(`${name}: the runner pauses with the reason`, ok && re.test(msg), msg);
+  R.check(`${name}: the message says nothing was counted`, /nothing was counted/.test(msg) && !/quota is used up/.test(msg), msg);
+  const off = await p.$eval('[data-testid="v3x-continue"]', e => e.getAttribute('aria-disabled') === 'true' || e.disabled === true).catch(() => null);
+  R.check(`${name}: "Continue" waits with a countdown`, off === true && /You can continue in \d+ s/.test(await text(p, 'v3x-cool-secs')),
+    `${off} ${await text(p, 'v3x-cool-secs')}`);
+  R.check(`${name}: ${max} calls (the client's own retries), then it stops`, (await calls(p)) === max, String(await calls(p)));
+  await clickId(p, 'v3x-self-btn');
+  await wait(800);
+  R.check(`${name}: "Mark it myself" stops the AI`, (await calls(p)) === max && !(await has(p, 'v3x-cool')), String(await calls(p)));
+  common(p, name);
+  await p.close();
+}
+
+const busyGaveUp = browser => gaveUp(browser, 'busy', 3, /very busy/);
+const quotaGaveUp = browser => gaveUp(browser, 'quota', 2, /15 per minute/);
+
+/* the image checks: a broken image and a non-image are refused, an SVG never runs, the page limit holds */
+async function images(browser) {
+  const dir = mkdtempSync(join(tmpdir(), 'livemcq-ai-'));
+  const broken = join(dir, 'broken.png');
+  const plain = join(dir, 'notes.txt');
+  const svg = join(dir, 'evil.svg');
+  writeFileSync(broken, Buffer.from('this is not a png at all, just text bytes'.repeat(20)));
+  writeFileSync(plain, 'plain text answer');
+  writeFileSync(svg, '<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" onload="window.__pwned=1">'
+    + '<script>window.__pwned=1</script><rect width="900" height="1200" fill="#fff"/><text x="50" y="100">answer</text></svg>');
+  const p = await aiPage(browser, { config: { enabled: true, maxPages: 1 } }, RUN);
+  try {
+    await start(p);
+    await putFile(p, 0, broken);
+    const err = await text(p, 'v3x-slot-err-0');
+    R.check('images: a broken image is refused with a message', /Could not open this image/.test(err) && !(await has(p, 'v3x-thumb-0-0')), err);
+    await putFile(p, 0, plain);
+    R.check('images: a non-image file is not added', !(await has(p, 'v3x-thumb-0-0')) && /^0\//.test(await text(p, 'v3x-count-0')), await text(p, 'v3x-count-0'));
+    await putFile(p, 0, svg);
+    const svgShot = await p.$eval('[data-testid="v3x-thumb-0-0"] img', e => e.getAttribute('src')).catch(() => null);
+    const pwned = await p.evaluate(() => window.__pwned === 1);
+    R.check('images: an SVG with a script is refused or redrawn as a JPEG, and its script never runs',
+      !pwned && (svgShot === null || svgShot.startsWith('data:image/jpeg;base64,')), `${pwned} ${String(svgShot).slice(0, 40)} ${await text(p, 'v3x-slot-err-0')}`);
+    if (svgShot) {
+      await clickId(p, 'v3x-del-0-0');
+      await p.waitForFunction(() => !document.querySelector('[data-testid="v3x-thumb-0-0"]'), { timeout: 5000 }).catch(() => {});
+    }
+    R.check('images: a real photo is added', await addPhoto(p, 0), await text(p, 'v3x-slot-0'));
+    R.check('images: the slot is full at the config\'s 1 page', (await text(p, 'v3x-count-0')) === '1/1 pages' && !(await has(p, 'v3x-filebtn-0')),
+      await text(p, 'v3x-count-0'));
+    await putFile(p, 0, FIXTURE);
+    R.check('images: a page over the limit is refused', /at most 1 page/.test(await text(p, 'v3x-slot-err-0')) && !(await has(p, 'v3x-thumb-0-1')),
+      await text(p, 'v3x-slot-err-0'));
+    R.check('images: nothing was sent to the AI', (await calls(p)) === 0, String(await calls(p)));
+    common(p, 'images');
+  } finally {
+    await p.close();
+    rmSync(dir, { recursive: true, force: true });
+  }
+}
+
+async function runnerOff(browser) {
+  const p = await aiPage(browser, { config: { enabled: false, msg: 'AI marking is paused for tonight.' } }, RUN);
+  await start(p);
+  await addPhoto(p, 0);
+  await toUpload(p);
+  R.check('runner off: the upload phase says AI is off', /AI check is turned off right now/.test(await text(p, 'v3x-gate')), await text(p, 'v3x-gate'));
+  R.check('runner off: no AI notice to accept', !(await has(p, 'v3x-consent-box')));
+  await toMark(p, { consent: false });
+  R.check('runner off: the mark phase shows the admin\'s message', (await text(p, 'v3x-gate')) === 'AI marking is paused for tonight.', await text(p, 'v3x-gate'));
+  await wait(1500);
+  R.check('runner off: nothing is sent', (await calls(p)) === 0 && !(await has(p, 'v3x-send-0')), String(await calls(p)));
+  R.check('runner off: the answer can be marked by hand', await has(p, 'v3x-g-0-ok'));
+  common(p, 'runner off');
+  await p.close();
+}
+
+async function runnerSignedOut(browser) {
+  const p = await aiPage(browser, { signedIn: false }, RUN);
+  await start(p);
+  await addPhoto(p, 0);
+  await toUpload(p);
+  R.check('runner signed out: the upload phase asks to sign in', /Sign in with Google/.test(await text(p, 'v3x-gate')) && await has(p, 'v3x-signin'),
+    await text(p, 'v3x-gate'));
+  R.check('runner signed out: no AI notice to accept', !(await has(p, 'v3x-consent-box')));
+  await toMark(p, { consent: false });
+  await wait(1500);
+  R.check('runner signed out: the mark phase still asks to sign in', await has(p, 'v3x-signin'));
+  R.check('runner signed out: nothing is sent', (await calls(p)) === 0 && !(await has(p, 'v3x-send-0')), String(await calls(p)));
+  common(p, 'runner signed out');
+  await p.close();
+}
+
+/* the AI code (image prep, the client, the reply parser) is only in lazy chunks, never in the JS every page loads */
+async function bundle() {
+  const js = join(siteDir(), '_expo', 'static', 'js', 'web');
+  const files = readdirSync(js).filter(f => f.endsWith('.js'));
+  const shared = files.filter(f => /^(entry|__common)-/.test(f));
+  R.check('bundle: the entry and __common chunks are there', shared.some(f => f.startsWith('entry-')) && shared.some(f => f.startsWith('__common-')), shared.join(' '));
+  const MARKS = ['marks_awarded', 'createImageBitmap'];
+  for (const m of MARKS) {
+    const inShared = shared.filter(f => readFileSync(join(js, f), 'utf8').includes(m));
+    const anywhere = files.filter(f => readFileSync(join(js, f), 'utf8').includes(m));
+    R.check(`bundle: "${m}" is not in the entry or __common JS`, !inShared.length, inShared.join(' '));
+    R.check(`bundle: "${m}" is in a lazy chunk (the check above is real)`, anywhere.length > 0, anywhere.join(' '));
+  }
+}
+
 const browser = await launch();
 try {
-  for (const t of [practice, typed, busy, dailyQuota, exam, disabled, signedOut]) {
+  try {
+    await bundle();
+  } catch (e) {
+    R.check('bundle: ran to the end', false, short(e && e.stack || e, 400));
+  }
+  for (const t of [practice, typed, busy, dailyQuota, disabled, signedOut, card, network, busyGaveUp, quotaGaveUp, images, runnerOff, runnerSignedOut]) {
     try {
       await t(browser);
     } catch (e) {
