@@ -24,8 +24,8 @@ import { PageScroll } from '../../shell/PageScroll';
 import type { ScreenProps } from '../../shell/types';
 import { CARE } from './copy';
 
-/* the answer part of a practice card once shown: the answer line when it is not an option, the user's stat, the exam
-   tags and the explanation (the shared modal of ExplainProvider) */
+/* the answer part of a practice card once shown: the answer line when it is not an option, the user's stat and the
+   explanation (the exam tags sit under the question from the start) (the shared modal of ExplainProvider) */
 function PracticeAnswer({ q, stat }: { q: Question; stat: Stat }) {
   const { open, busy } = useExplain();
   const has = q.answer !== null && q.answer !== undefined && q.answer >= 0 && q.answer < q.options.length;
@@ -37,10 +37,11 @@ function PracticeAnswer({ q, stat }: { q: Question; stat: Stat }) {
           <Markdown text={q.answerText} variant="expl" />
         </View>
       ) : null}
-      <View className="flex-row flex-wrap gap-1.5">
-        {stat.seen ? <Tag tone={stat.last === 'correct' ? 'ok' : 'warn'} label={CARE.stat(stat.seen, stat.correct, stat.last === 'correct')} testID="stat" /> : null}
-        {(q.exams || []).map((e, i) => <Tag key={i} label={e} testID="exam-tag" />)}
-      </View>
+      {stat.seen ? (
+        <View className="flex-row flex-wrap gap-1.5">
+          <Tag tone={stat.last === 'correct' ? 'ok' : 'warn'} label={CARE.stat(stat.seen, stat.correct, stat.last === 'correct')} testID="stat" />
+        </View>
+      ) : null}
       {q.hasExpl ? (
         <View className="flex-row">
           <Btn variant="ghost" icon="info" disabled={busy === q.id} onPress={() => open(q.id, q.topic || '')} testID="expl">{CARE.explanation}</Btn>
@@ -49,6 +50,10 @@ function PracticeAnswer({ q, stat }: { q: Question; stat: Stat }) {
     </View>
   );
 }
+
+/* a practice question's source tags ('NPU PreliAna 324'; a tag can hold several, joined by '], [') */
+const practiceTags = (q: Question): string[] | undefined =>
+  q.source === 'practice' && q.tag ? q.tag.split('], [').map(t => t.trim()).filter(Boolean) : undefined;
 
 function Star({ id, children }: { id: string; children: (on: boolean, toggle: () => void) => ReactNode }) {
   const on = useProgress(s => s.bookmarks.includes(id));
@@ -105,7 +110,7 @@ function SubBody({ topic, sub }: { topic: string; sub: string }) {
               {(on, toggle) => (
                 <McqQuestion n={p.page * PRACTICE_SIZE + k + 1} question={q.q} options={q.options} mode="practice" testID={`q${k}`}
                   answer={q.answer} reveal={!!s && can} selected={s?.chosen} chosen={s?.chosen}
-                  onSelect={can && !s ? i => p.pick(q, i) : undefined} topicLabel={q.topic ? tn(q.topic) : undefined} conflict={!!q.conflict}
+                  onSelect={can && !s ? i => p.pick(q, i) : undefined} topicLabel={q.topic ? tn(q.topic) : undefined} exams={q.exams} practice={practiceTags(q)} conflict={!!q.conflict}
                   starred={on} onToggleStar={toggle} imageSizes={sizesFor(sizes, q.q, ...q.options)}
                   after={s ? <PracticeAnswer q={q} stat={s.stat} />
                     : !can ? <View className="flex-row"><Btn onPress={() => p.reveal(q)} testID="showAns">{CARE.showAnswer}</Btn></View> : undefined} />

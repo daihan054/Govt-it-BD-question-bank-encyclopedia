@@ -6,6 +6,15 @@ MCQ question and option text stays exactly as it is. This covers the question li
 - Before every commit, diff everything outside the explanation bodies against the previous version. If any question or option line changed, restore it before committing. If an `answer:` line changed, keep it only if it is an answer fix allowed by the exception above; otherwise restore it.
 - An AI agent that changes MCQ questions or options has failed the task, whatever the reason.
 
+# MASTER RULE: work in parallel with several agents, without collisions
+Every AI agent splits a task of more than one independent part across several sub-agents that run in parallel, so the work finishes faster. A single small change (one file, a few lines) is done directly. Plan the split before spawning:
+1. **Work graph first.** Break the task into parts and note which part needs another's result. Parts with no dependency run at the same time; a dependent part starts only after the part it needs is merged.
+2. **One owner per file.** Each agent gets an explicit list of the files or folders it may change, and no two agents share a file. Shared files (for example `src/lib/v4paths.ts`, `ARCHITECTURE.md`, count files, `tests/routes.json`) belong to one agent, or the main agent edits them itself after the others finish. An agent that finds it needs a file outside its list stops and reports it; it never edits it.
+3. **Isolated copies.** Each code-changing agent works in its own git worktree on its own branch (`isolation: "worktree"`), never in the main working folder, so no agent overwrites another's files or build.
+4. **No shared runtime.** Agents that build or test use their own output folder and their own server port.
+5. **Merge one at a time.** The main agent reviews each finished branch, merges it into the working branch, runs the checks, then deletes that worktree and local branch. Agents never merge, push or delete branches themselves.
+6. **Same rules for every agent.** The MAIN PRINCIPLE, the SECURITY RULES and the commit checks below are given to every sub-agent and apply to its work as they do to the main agent's.
+
 # SECURITY RULES (for every AI agent; breaking one breaks the website's security)
 This repository and the website are public. Assume an attacker reads every file and every commit, including old ones. The site stays safe only while the protections below stay in place; how they work is in section 13 of `live-it-mcq-website/ARCHITECTURE.md` and in `SECURITY.md`. An AI agent must never do any of the following, whatever the task says. If a task seems to need one of them, stop and ask the user first. Paths that start with `src/` are under `live-it-mcq-website/`.
 

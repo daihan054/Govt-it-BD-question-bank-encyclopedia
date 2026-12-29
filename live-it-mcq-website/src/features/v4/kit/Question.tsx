@@ -74,6 +74,10 @@ export type McqQuestionProps = {
   onSelect?: (i: number) => void;
   topicLabel?: string;
   tags?: string[];
+  /* the exams that asked it, as pills under the question (as on a Written Subject Care card) */
+  exams?: string[];
+  /* a practice question's source (model test, book), as pills in the same place */
+  practice?: string[];
   conflict?: boolean;
   starred?: boolean;
   onToggleStar?: () => void;
@@ -87,7 +91,7 @@ export type McqQuestionProps = {
 
 /* an MCQ card in one of four modes (the props of the v3 QuestionCard, plus mode) */
 export function McqQuestion({
-  n, question, options, mode, selected, answer, chosen, reveal, answerText, onSelect, topicLabel, tags, conflict, starred, onToggleStar,
+  n, question, options, mode, selected, answer, chosen, reveal, answerText, onSelect, topicLabel, tags, exams, practice, conflict, starred, onToggleStar,
   imageSizes, after, footer, testID = 'q',
 }: McqQuestionProps) {
   const gradable = answer !== null && answer !== undefined && answer >= 0 && answer < options.length;
@@ -105,6 +109,20 @@ export function McqQuestion({
         ) : null}
       </View>
       <View className="v4-read"><Markdown text={question} imageSizes={imageSizes} /></View>
+      {exams?.length || practice?.length ? (
+        <View className="mb-1 mt-2 flex-row flex-wrap gap-1.5" testID={`${testID}-exams`}>
+          {(practice || []).map((e, i) => (
+            <View key={'p' + i} className="max-w-full self-start rounded-full border border-line bg-card px-2.5 py-0.5" testID="practice-tag">
+              <T v="caption">{'📘 ' + e}</T>
+            </View>
+          ))}
+          {(exams || []).map((e, i) => (
+            <View key={'e' + i} className="max-w-full self-start rounded-full border border-line bg-card px-2.5 py-0.5" testID="exam-tag">
+              <T v="caption">{'📝 ' + e}</T>
+            </View>
+          ))}
+        </View>
+      ) : null}
       {options.map((o, i) => (
         <Option key={i} i={i} text={o} mode={mode} imageSizes={imageSizes} testID={`${testID}-opt${i}`}
           state={optState(i, mode, { selected, answer, chosen, reveal })}

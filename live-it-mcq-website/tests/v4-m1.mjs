@@ -88,6 +88,24 @@ async function practice(p, label) {
   R.check(`${label} sub: question count from the bank`, !!c && c.startsWith(`${subQs.length} question`), String(c));
   R.check(`${label} sub: questions shown, pager for more than 20`, (await count(p, '[data-testid^="q"][data-testid$="-opt0"]')) === Math.min(20, subQs.length)
     && (subQs.length > 20) === (await has(p, 'pageno')));
+  const pills = subQs.slice(0, 20).reduce((a, q) => a + (q.exams || []).length, 0);
+  R.check(`${label} sub: every question shows its exam tags before an answer, as on Written (${pills})`, pills > 0
+    && (await count(p, '[data-testid="exam-tag"]')) === pills && !(await has(p, 'answer')), String(await count(p, '[data-testid="exam-tag"]')));
+  const prac = subQs.slice(0, 20).reduce((a, q) => a + (q.source === 'practice' && q.tag ? q.tag.split('], [').length : 0), 0);
+  R.check(`${label} sub: every practice question shows its source tag (${prac})`, (await count(p, '[data-testid="practice-tag"]')) === prac,
+    String(await count(p, '[data-testid="practice-tag"]')));
+  {
+    /* a subject with practice questions: its first page shows a 📘 source pill on each one, and 📝 exam pills on the rest */
+    const db = JSON.parse(readFileSync(join(siteDir(), 'data/mcq', 'algorithm.json'), 'utf8')).filter(q => q.sub === 'Complexity & Analysis').slice(0, 20);
+    const want = db.reduce((a, q) => a + (q.source === 'practice' && q.tag ? q.tag.split('], [').length : 0), 0);
+    const wantEx = db.reduce((a, q) => a + (q.exams || []).length, 0);
+    await openV4(p, `mcq/care/algorithm/${encodeURIComponent('Complexity & Analysis')}`);
+    await p.waitForSelector('[data-testid="q0"]', { timeout: 15000 }).catch(() => {});
+    const got = [await count(p, '[data-testid="practice-tag"]'), await count(p, '[data-testid="exam-tag"]')];
+    R.check(`${label} mixed subtopic: practice and exam pills from the data (${want}, ${wantEx})`, want > 0 && got[0] === want && got[1] === wantEx, String(got));
+    await openV4(p, subPath);
+    await p.waitForSelector('[data-testid="q0"]', { timeout: 15000 }).catch(() => {});
+  }
   const k = await p.$$eval('[data-testid^="q"][data-testid$="-opt0"]', l => l.findIndex(e => e.getAttribute('role') === 'button'));
   if (k >= 0) {
     await clickId(p, `q${k}-opt0`);

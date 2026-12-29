@@ -71,7 +71,7 @@ export function Shell({ path, title, width = 'read', scroll = 'page', children }
       ) : null}
       {focus ? page : desk ? (
         <View className="flex-1 flex-row">
-          <SideNav path={path} />
+          <SideNav path={path} crumbs={list} />
           <View className="min-w-0 flex-1">{page}</View>
         </View>
       ) : (

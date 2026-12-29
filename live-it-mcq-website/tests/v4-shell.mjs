@@ -102,6 +102,16 @@ async function desktop(browser) {
   const small = await tapTargets(p);
   R.check('desktop: tap targets are at least 44x44', !small.length, small.join(', '));
 
+  /* the side navigation opens the page's branch like a folder tree: Hand Notes > note > subtopic */
+  await openV4(p, 'hn/topic/4615d0605248/1');
+  await p.waitForSelector('[data-testid="v4-tree-node"][aria-current="page"]', { timeout: 10000 }).catch(() => {});
+  const tree = await p.$$eval('[data-testid="v4-tree-node"]', l => l.map(e => ({ cur: e.getAttribute('aria-current'), text: e.innerText.trim(), h: e.getBoundingClientRect().height })));
+  R.check('desktop: a hand note subtopic opens a two-level tree under Hand Notes', tree.length === 2 && /Hand Note/.test(tree[0].text) && tree[1].cur === 'page'
+    && (await p.$eval('[data-testid="v4-nav-handnotes"]', e => e.getAttribute('aria-current'))) === 'location', JSON.stringify(tree));
+  R.check('desktop: tree rows are at least 44 px high', tree.every(t => t.h >= 44), JSON.stringify(tree.map(t => t.h)));
+  await openV4(p, 'mcq/care');
+  R.check('desktop: a section page has no tree', !(await p.$('[data-testid="v4-tree-node"]')));
+
   await openV4(p, '');
   await p.keyboard.press('Tab');
   const first = await p.evaluate(() => document.activeElement && document.activeElement.getAttribute('data-testid'));
