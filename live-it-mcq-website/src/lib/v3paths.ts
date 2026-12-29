@@ -27,9 +27,18 @@ export const V3_WEXAM = `${V3}/written/exam`;
 export const V3_WEAK_MCQ = `${V3}/weak/mcq`;
 export const V3_WEAK_W = `${V3}/weak/written`;
 
+/* study material: hand notes, suggestion packs and viva write-ups (read only), and the hub the top bar links to */
+export const STUDY = '/study';
+export const HANDNOTES = '/handnotes';
+export const SUGGESTIONS = '/suggestions';
+export const VIVA = '/viva';
+export const hnPath = (group: string, id: string): string => `/hn/${seg(group)}/${seg(id)}`;
+export const sgPath = (id: string): string => `/sg/${seg(id)}`;
+export const vvPath = (id: string): string => `/vv/${seg(id)}`;
+
 /* the v3 top bar: only what v3 keeps */
 export const V3_LINKS = (course: boolean, admin: boolean, profile = false): [string, string][] => [
-  [V3_HOME, 'Home'], [`${V3}/mcq`, 'MCQ'], [`${V3}/written`, 'Written'],
+  [V3_HOME, 'Home'], [`${V3}/mcq`, 'MCQ'], [`${V3}/written`, 'Written'], [STUDY, 'Study'],
   ...(course ? [['/course', 'Course'] as [string, string]] : []),
   ['/search', 'Search'], ['/results', 'Exam History'],
   ...(profile ? [['/profile', 'Profile'] as [string, string]] : []),
@@ -40,7 +49,7 @@ export const V3_LINKS = (course: boolean, admin: boolean, profile = false): [str
 export const v3McqSub = (p: string): string => (p === MCQ_ALL ? '' : p);
 
 const REMOVED = [
-  '/routine', '/compass', '/awards', '/info', '/handnotes', '/hn', '/suggestions', '/sg', '/viva', '/vv', '/wrong',
+  '/routine', '/compass', '/awards', '/info', '/wrong',
   '/favorites', '/custom', '/quiz', '/preset', '/saved', '/wcustom', '/wexam', '/wdue', '/wweak', '/wnew', '/wrepeat', '/written-hits',
 ];
 const under = (p: string, base: string) => p === base || p.startsWith(base + '/');

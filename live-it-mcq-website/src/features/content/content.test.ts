@@ -7,7 +7,7 @@ import type { DataIndex, Handnote, IdIndex, Job, Question } from '../../data/typ
 import { examDateKey } from '../../lib/exam';
 import { legacy } from '../../lib/legacyApp.testutil';
 import { parseInfo, recentExams } from './info';
-import { splitMarkdown } from './split';
+import { splitMarkdown, stripComments, withoutTitle } from './split';
 
 const DATA = fileURLToPath(new URL('../../../public/data/', import.meta.url));
 const read = <T,>(p: string): T => JSON.parse(readFileSync(DATA + p, 'utf8')) as T;
@@ -49,4 +49,18 @@ test('recent exams: the newest exam rows with their visible MCQ counts', { skip:
     assert.deepEqual(got.map(([name]) => examDateKey(name)), want.slice(0, 12).map(([name]) => examDateKey(name)), src);
   }
   assert.ok(examDateKey('X 04-12-26') > examDateKey('Y 2025'));
+});
+
+test('a document page drops the document\'s first heading only when it repeats the page title', () => {
+  assert.equal(withoutTitle('# C Programming — Hand Note\n\nSource: x', 'C Programming — Hand Note'), '\nSource: x');
+  assert.equal(withoutTitle('\n#  Title  \nbody', 'Title'), 'body');
+  assert.equal(withoutTitle('# Other\nbody', 'Title'), '# Other\nbody');
+  assert.equal(withoutTitle('## Title\nbody', 'Title'), '## Title\nbody');
+  assert.equal(withoutTitle('# Title', 'Title'), '');
+});
+
+test('HTML comments are dropped outside code fences only', () => {
+  assert.equal(stripComments('<!-- TOC START -->\n# A\nx <!-- a\nb --> y'), '\n# A\nx  y');
+  assert.equal(stripComments('```html\n<!-- kept -->\n```\n<!-- gone -->z'), '```html\n<!-- kept -->\n```\nz');
+  assert.equal(stripComments('no comment'), 'no comment');
 });

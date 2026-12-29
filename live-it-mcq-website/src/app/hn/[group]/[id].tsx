@@ -1,7 +1,7 @@
 import { useLocalSearchParams } from 'expo-router';
-import { HandnoteScreen } from '@/features/content/screens';
+import { HandnoteRoute } from '@/features/content/routes';
 
 export default function Handnote() {
   const { group, id } = useLocalSearchParams<{ group: string; id: string }>();
-  return <HandnoteScreen group={group} id={id} />;
+  return <HandnoteRoute group={group} id={id} />;
 }

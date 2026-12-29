@@ -36,3 +36,22 @@ test('exam pages show where the exam came from', () => {
     ['Home', 'Written Subject Care', 'C Programming', 'Basic Programs & Control Statements', 'Written exam']);
   assert.deepEqual(labels('/v3/written/exam', { wExamId: 'w-daily' }), ['Home', 'Written', 'Written exam']);
 });
+
+test('study material: the list, then the document by its title from index.json (a readable stand-in while it loads)', () => {
+  const titles: Record<string, string> = { 'hn:abc': 'C Programming — Hand Note', 'sg:s1': 'BUET AP', 'vv:v1': 'ভাইভা অভিজ্ঞতা — রূপালী ব্যাংক' };
+  const ctx = { docTitle: (kind: string, id: string) => titles[`${kind}:${id}`] };
+  assert.deepEqual(labels('/study'), ['Home', 'Study material']);
+  assert.deepEqual(labels('/handnotes'), ['Home', 'Hand Notes']);
+  assert.deepEqual(labels('/hn'), ['Home', 'Hand Notes']);
+  assert.deepEqual(labels('/hn/topic'), ['Home', 'Hand Notes']);
+  const hn = crumbsOf('/hn/topic/abc', ctx);
+  assert.deepEqual(hn.map(c => c.label), ['Home', 'Hand Notes', 'C Programming — Hand Note']);
+  assert.deepEqual(hn.map(c => c.href), ['/', '/handnotes', '/hn/topic/abc']);
+  assert.deepEqual(labels('/hn/topic/abc'), ['Home', 'Hand Notes', 'Hand note']);
+  assert.deepEqual(labels('/suggestions'), ['Home', 'Suggestions']);
+  assert.deepEqual(crumbsOf('/sg/s1', ctx).map(c => [c.label, c.href]), [['Home', '/'], ['Suggestions', '/suggestions'], ['BUET AP', '/sg/s1']]);
+  assert.deepEqual(labels('/sg/zz', ctx), ['Home', 'Suggestions', 'Suggestion pack']);
+  assert.deepEqual(labels('/viva'), ['Home', 'Viva experience']);
+  assert.deepEqual(crumbsOf('/vv/v1/', ctx).map(c => [c.label, c.href]), [['Home', '/'], ['Viva experience', '/viva'], ['ভাইভা অভিজ্ঞতা — রূপালী ব্যাংক', '/vv/v1']]);
+  assert.deepEqual(labels('/vv/v2'), ['Home', 'Viva experience', 'Viva write-up']);
+});

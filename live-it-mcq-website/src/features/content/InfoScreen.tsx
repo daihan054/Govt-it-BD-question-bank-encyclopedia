@@ -11,7 +11,7 @@ import { useIds, useInfoPanel, useJobs } from '@/data/queries';
 import { useSettings } from '@/state/store';
 import { H1, P } from './text';
 import { parseInfo, recentExams } from './info';
-import { useTextSizes } from './LongMarkdown';
+import { useTextSizes } from './sizes';
 
 function Section({ title, body }: { title?: string; body: string }) {
   const sizes = useTextSizes(body);

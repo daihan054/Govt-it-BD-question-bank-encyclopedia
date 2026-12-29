@@ -330,8 +330,7 @@
    "path": "handnotes",
    "seed": [
     "snapshot"
-   ],
-   "final": ""
+   ]
   },
   {
    "name": "hn",
@@ -339,8 +338,7 @@
    "path": "hn/topic/4615d0605248",
    "seed": [
     "snapshot"
-   ],
-   "final": ""
+   ]
   },
   {
    "name": "suggestions",
@@ -348,8 +346,7 @@
    "path": "suggestions",
    "seed": [
     "snapshot"
-   ],
-   "final": ""
+   ]
   },
   {
    "name": "sg",
@@ -357,8 +354,7 @@
    "path": "sg/f396b7791feb",
    "seed": [
     "snapshot"
-   ],
-   "final": ""
+   ]
   },
   {
    "name": "viva",
@@ -366,8 +362,7 @@
    "path": "viva",
    "seed": [
     "snapshot"
-   ],
-   "final": ""
+   ]
   },
   {
    "name": "vv",
@@ -375,8 +370,7 @@
    "path": "vv/00ab4140210a",
    "seed": [
     "snapshot"
-   ],
-   "final": ""
+   ]
   },
   {
    "name": "jobs",
@@ -443,6 +437,33 @@
    ],
    "parity": false,
    "final": ""
+  },
+  {
+   "name": "study",
+   "group": "F",
+   "path": "study",
+   "seed": [
+    "snapshot"
+   ],
+   "parity": false
+  },
+  {
+   "name": "hn-petrobangla",
+   "group": "F",
+   "path": "hn/petrobangla/b80e12db401c",
+   "seed": [
+    "snapshot"
+   ],
+   "parity": false
+  },
+  {
+   "name": "hn-focus",
+   "group": "F",
+   "path": "hn/focus/60e3ca20a4d1",
+   "seed": [
+    "snapshot"
+   ],
+   "parity": false
   },
   {
    "name": "v3-mcq",

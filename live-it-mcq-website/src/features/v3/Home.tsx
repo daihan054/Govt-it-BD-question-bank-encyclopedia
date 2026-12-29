@@ -12,6 +12,8 @@ import { V3_WEAK_MCQ, V3_WEAK_W, V3_WEXAM, v3McqCare, v3McqJobs, v3McqRead, v3WC
 import { running, wRunning } from '@/state/session';
 import { useProgress } from '@/state/store';
 import { useCourseTab } from '@/features/course/gate';
+import { studyTiles } from '@/features/content/study';
+import { useIndex } from '@/data/queries';
 
 function RunningCard({ text, href, testID }: { text: string; href: string; testID: string }) {
   return (
@@ -28,6 +30,7 @@ export function V3Home() {
   const [wexam] = useState(() => !!wRunning());
   const results = useProgress(s => s.results.length + s.writtenResults.length);
   const course = useCourseTab();
+  const study = studyTiles(useIndex().data);
   return (
     <Page>
       {wexam && <RunningCard text="A written exam is in progress" href={V3_WEXAM} testID="v3-wrunning" />}
@@ -50,6 +53,14 @@ export function V3Home() {
         <Tile href={v3WJobs as Href} title="Job Solutions" note="Written questions of each past exam" testID="v3-w-jobs" />
         <Tile href={V3_WEAK_W as Href} title="Weakness Analyzer" note="Your weakest written subtopics" testID="v3-w-weak" />
       </Grid>
+      {study.length > 0 && (
+        <>
+          <Band>Study material</Band>
+          <Grid testID="v3-study">
+            {study.map(t => <Tile key={t.key} href={t.href as Href} title={t.title} note={t.note} testID={`v3-${t.key}`} />)}
+          </Grid>
+        </>
+      )}
       <Band>More</Band>
       <Grid>
         <Tile href="/results" title="Exam History" note={`${results} exam${results === 1 ? '' : 's'}`} testID="v3-history" />

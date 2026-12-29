@@ -1,5 +1,5 @@
-import { SuggestionsScreen } from '@/features/content/screens';
+import { SuggestionsRoute } from '@/features/content/routes';
 
 export default function SuggestionIndex() {
-  return <SuggestionsScreen />;
+  return <SuggestionsRoute />;
 }

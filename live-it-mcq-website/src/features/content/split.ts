@@ -17,3 +17,15 @@ export function splitMarkdown(text: string, size = 8000): string[] {
   if (cur.length) out.push(cur.join('\n'));
   return out;
 }
+
+/* the document's own first heading repeats the page title: drop it */
+export function withoutTitle(body: string, title: string): string {
+  const m = /^\s*#[ \t]+(.+?)[ \t#]*(\n|$)/.exec(body);
+  return m && m[1].trim() === title.trim() ? body.slice(m[0].length) : body;
+}
+
+/* HTML comments (<!-- TOC START -->) are notes for the repo's editors; the renderer would show them as text */
+export function stripComments(text: string): string {
+  if (!text.includes('<!--')) return text;
+  return text.split(/(^\s*(?:```|~~~)[\s\S]*?^\s*(?:```|~~~)[^\n]*$)/m).map((chunk, i) => (i % 2 ? chunk : chunk.replace(/<!--[\s\S]*?-->/g, ''))).join('');
+}
