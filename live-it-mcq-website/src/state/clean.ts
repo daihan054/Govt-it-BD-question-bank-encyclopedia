@@ -87,6 +87,8 @@ function withAiAnswers(r: unknown): unknown {
 const SETTINGS_CHECK: Record<string, (v: unknown) => boolean> = {
   aiConsent: v => typeof v === 'boolean',
   aiFullMarks: v => isNum(v) && (v as number) >= 1 && (v as number) <= 100,
+  wMinPerQ: v => isNum(v) && (v as number) >= 1 && (v as number) <= 180,
+  wMarksPerQ: v => isNum(v) && (v as number) >= 1 && (v as number) <= 100,
 };
 
 const goodSetting = (v: unknown, k: string) =>

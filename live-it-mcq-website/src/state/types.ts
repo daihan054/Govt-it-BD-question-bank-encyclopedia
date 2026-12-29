@@ -111,6 +111,8 @@ export interface Settings {
   practiceSet?: boolean;
   aiConsent?: boolean;
   aiFullMarks?: number;
+  wMinPerQ?: number;
+  wMarksPerQ?: number;
   [key: string]: unknown;
 }
 

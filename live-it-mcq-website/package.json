@@ -14,7 +14,11 @@
     "test:parity": "node tests/parity.mjs",
     "test:perf": "node tests/perf.mjs",
     "test:ai": "node tests/ai.mjs",
-    "test:e2e": "npm run test:smoke && npm run test:compat && npm run test:perf"
+    "test:e2e": "npm run test:smoke && npm run test:compat && npm run test:perf",
+    "test:v3-mcq": "node tests/v3-mcq.mjs",
+    "test:v3-written": "node tests/v3-written.mjs",
+    "test:v3-wexam": "node tests/v3-wexam.mjs",
+    "test:dialogs": "node tests/dialogs.mjs"
   },
   "dependencies": {
     "@expo-google-fonts/noto-sans-bengali": "^0.4.4",

@@ -1,5 +1,5 @@
 {
- "about": "Every route of the old app.js route(). path is the path on the site and the old hash after #/. group: A MCQ, B written, C content, D account, E the new design under /v2. final: the path the app ends on when it redirects. direct false: only reachable through an old #/ link. parity false: not screenshot-compared. seed: localStorage fixtures (tests/harness.mjs seedValues).",
+ "about": "Every route of the old app.js route(). path is the path on the site and the old hash after #/. group: A MCQ, B written, C content, D account. final: the path the app ends on when it redirects. direct false: only reachable through an old #/ link. parity false: not screenshot-compared. seed: localStorage fixtures (tests/harness.mjs seedValues).",
  "routes": [
   {
    "name": "home",
@@ -396,69 +396,6 @@
    ],
    "final": "",
    "direct": false,
-   "parity": false
-  },
-  {
-   "name": "v2-today",
-   "group": "E",
-   "path": "v2",
-   "seed": [
-    "snapshot"
-   ],
-   "parity": false
-  },
-  {
-   "name": "v2-practice",
-   "group": "E",
-   "path": "v2/practice",
-   "seed": [
-    "snapshot"
-   ],
-   "parity": false
-  },
-  {
-   "name": "v2-mock",
-   "group": "E",
-   "path": "v2/mock",
-   "seed": [
-    "snapshot"
-   ],
-   "parity": false
-  },
-  {
-   "name": "v2-written",
-   "group": "E",
-   "path": "v2/written",
-   "seed": [
-    "snapshot"
-   ],
-   "parity": false
-  },
-  {
-   "name": "v2-written-topic",
-   "group": "E",
-   "path": "v2/written/database",
-   "seed": [
-    "snapshot"
-   ],
-   "parity": false
-  },
-  {
-   "name": "v2-written-sub",
-   "group": "E",
-   "path": "v2/written/database/Keys%20in%20DBMS",
-   "seed": [
-    "snapshot"
-   ],
-   "parity": false
-  },
-  {
-   "name": "v2-me",
-   "group": "E",
-   "path": "v2/me",
-   "seed": [
-    "snapshot"
-   ],
    "parity": false
   }
  ]

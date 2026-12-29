@@ -1,0 +1,72 @@
+import type { UiMode } from './uiMode';
+import { wScopeOf, wSubParam } from './wcover';
+
+/* /v3: the classic site cut down to Subject Care, reading and job solutions for MCQ and written, plus exam history,
+   search and the course. Paths are built here only; subtopic and job names may hold '/', '&' or '%'. */
+
+export const V3 = '/v3';
+const MCQ_ALL = 'all';
+
+const seg = (s: string) => encodeURIComponent(s);
+const mcqPath = (kind: 'care' | 'read') => (topic?: string, sub?: string): string =>
+  `${V3}/mcq/${kind}` + (topic === undefined ? '' : '/' + seg(topic) + (sub === undefined ? '' : '/' + seg(sub || MCQ_ALL)));
+const wPath = (kind: 'care' | 'read') => (topic?: string, sub?: string | null): string =>
+  `${V3}/written/${kind}` + (topic === undefined ? '' : '/' + seg(topic) + (sub === undefined || sub === null ? '' : '/' + wSubParam(sub)));
+
+export const v3McqCare = mcqPath('care');
+export const v3McqRead = mcqPath('read');
+export const v3McqJobs = `${V3}/mcq/jobs`;
+export const v3McqJob = (name: string): string => `${V3}/mcq/job/${seg(name)}`;
+export const v3WCare = wPath('care');
+export const v3WRead = wPath('read');
+export const v3WJobs = `${V3}/written/jobs`;
+export const v3WJob = (name: string): string => `${V3}/written/job/${seg(name)}`;
+export const V3_WEXAM = `${V3}/written/exam`;
+
+/* the v3 top bar: only what v3 keeps */
+export const V3_LINKS = (course: boolean, admin: boolean): [string, string][] => [
+  [V3, 'Home'], [`${V3}/mcq`, 'MCQ'], [`${V3}/written`, 'Written'],
+  ...(course ? [['/course', 'Course'] as [string, string]] : []),
+  ['/search', 'Search'], ['/results', 'Exam History'],
+  ...(admin ? [['/admin', 'Admin'] as [string, string]] : []),
+];
+
+/* the MCQ sub segment back to a subtopic: 'all' = the whole subject */
+export const v3McqSub = (p: string): string => (p === MCQ_ALL ? '' : p);
+
+const REMOVED = [
+  '/profile', '/routine', '/compass', '/awards', '/info', '/handnotes', '/hn', '/suggestions', '/sg', '/viva', '/vv', '/wrong',
+  '/favorites', '/custom', '/quiz', '/preset', '/saved', '/wcustom', '/wexam', '/wdue', '/wweak', '/wnew', '/wrepeat', '/written-hits',
+];
+const under = (p: string, base: string) => p === base || p.startsWith(base + '/');
+
+/* while in v3: where a classic path goes instead (null = it stays, e.g. exams, results, search, course) */
+export function v3Redirect(path: string): string | null {
+  const p = path.replace(/\/+$/, '') || '/';
+  if (p === '/') return V3;
+  if (p === '/subjects') return v3McqCare();
+  if (p === '/jobs') return v3McqJobs;
+  if (p === '/written' || p === '/wsubjects') return `${V3}/written`;
+  if (p === '/wrunning' || p === '/wgrade') return V3_WEXAM;
+  const parts = p.split('/').slice(1);
+  if (parts[0] === 'topic' && parts[1]) return parts.length > 2 ? v3McqCare(parts[1], v3McqSub(parts.slice(2).join('/'))) : v3McqCare(parts[1]);
+  if (parts[0] === 'job' && parts[1]) return v3McqJob(parts.slice(1).join('/'));
+  if (parts[0] === 'w' && parts[1]) {
+    const sub = parts.slice(2).join('/');
+    return !sub || sub === '*' ? v3WCare(parts[1]) : v3WCare(parts[1], sub);
+  }
+  if (parts[0] === 'wread' && parts[1]) return parts[2] && parts[2] !== '*' ? v3WRead(parts[1], parts[2]) : v3WRead(parts[1]);
+  if (REMOVED.some(r => under(p, r))) return V3;
+  return null;
+}
+
+/* where cancelling a running exam goes: back to the page it came from in v3, today's places otherwise */
+export function cancelExit(kind: 'mcq' | 'written', mode: UiMode, scope?: { topic: string; sub?: string } | null, examId?: string): string {
+  if (mode === 'v3') {
+    if (kind === 'mcq' && scope && scope.topic) return v3McqCare(scope.topic, scope.sub || '');
+    const w = kind === 'written' ? wScopeOf(examId) : null;
+    if (w) return w.sub === null ? v3WCare(w.topic) : v3WCare(w.topic, w.sub);
+    return V3;
+  }
+  return kind === 'mcq' ? '/' : '/written';
+}

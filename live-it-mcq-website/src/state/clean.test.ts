@@ -135,3 +135,10 @@ test('AI settings survive cleaning only with the right type', () => {
     assert.deepEqual(cleanProgress({ settings: { ...bad, cut: 50 } }), { settings: { cut: 50 } }, JSON.stringify(bad));
   }
 });
+
+test('written settings survive cleaning only as numbers in range', () => {
+  assert.deepEqual(cleanProgress({ settings: { wMinPerQ: 9, wMarksPerQ: 10 } }), { settings: { wMinPerQ: 9, wMarksPerQ: 10 } });
+  for (const bad of [{ wMinPerQ: 0 }, { wMinPerQ: 181 }, { wMinPerQ: '9' }, { wMarksPerQ: 0 }, { wMarksPerQ: 101 }, { wMarksPerQ: null }, { wMarksPerQ: [1] }]) {
+    assert.deepEqual(cleanProgress({ settings: { ...bad, cut: 50 } }), { settings: { cut: 50 } }, JSON.stringify(bad));
+  }
+});

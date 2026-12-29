@@ -12,6 +12,7 @@ export type ModalProps = {
 const loadOverlays = () => import('./overlays');
 const ModalSheet = lazy(() => loadOverlays().then(m => ({ default: m.ModalSheet })));
 export const SettingsPanel = lazy(() => loadOverlays().then(m => ({ default: m.SettingsPanel })));
+export const ConfirmSheet = lazy(() => loadOverlays().then(m => ({ default: m.ConfirmSheet })));
 export const preloadOverlays = () => loadOverlays();
 
 export function useEverShown(visible: boolean) {

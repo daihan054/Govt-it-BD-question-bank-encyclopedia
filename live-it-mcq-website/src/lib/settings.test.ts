@@ -2,7 +2,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { legacy } from './legacyApp.testutil';
-import { examMinutes, examPool, gradable, isVisible, perQSec, visibleBank, withDefaults } from './settings';
+import { examMinutes, examPool, gradable, isVisible, perQSec, visibleBank, withDefaults, wMarksPerQ, wMinPerQ, writtenMinutes } from './settings';
 
 const q = (id: string, extra: object = {}) => ({ id, topic: 't', sub: 's', options: ['a', 'b'], answer: 0, source: 'previous', ...extra });
 
@@ -32,4 +32,17 @@ test('gradable, isVisible, visibleBank, examPool match app.js', () => {
     });
     assert.equal(isVisible(undefined, s), false);
   }
+});
+
+test('written settings: minutes and marks per question with defaults and limits; time = questions x minutes', () => {
+  assert.equal(wMinPerQ({}), 9);
+  assert.equal(wMarksPerQ({}), 10);
+  assert.equal(wMinPerQ({ wMinPerQ: 12 }), 12);
+  assert.equal(wMinPerQ({ wMinPerQ: 0 }), 9);
+  assert.equal(wMinPerQ({ wMinPerQ: 999 }), 180);
+  assert.equal(wMinPerQ({ wMinPerQ: '15' as never }), 15);
+  assert.equal(wMarksPerQ({ wMarksPerQ: 500 }), 100);
+  assert.equal(wMarksPerQ({ wMarksPerQ: NaN }), 10);
+  assert.equal(writtenMinutes(5, {}), 45);
+  assert.equal(writtenMinutes(3, { wMinPerQ: 20 }), 60);
 });

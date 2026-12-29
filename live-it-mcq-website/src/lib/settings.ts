@@ -32,6 +32,18 @@ export const perQSec = (s: FullSettings): number => Math.max(1, +s.perQSec || 36
 
 export const examMinutes = (n: number, s: FullSettings): number => (n * perQSec(s)) / 60;
 
+const clampTo = (v: unknown, lo: number, hi: number, d: number): number => {
+  const x = +(v as number);
+  return Number.isFinite(x) && x > 0 ? Math.min(hi, Math.max(lo, x)) : d;
+};
+
+/* written exams: minutes and marks per question (Written settings); defaults here, so withDefaults stays as app.js had it */
+export const W_MIN_LIMITS = [1, 180] as const;
+export const W_MARK_LIMITS = [1, 100] as const;
+export const wMinPerQ = (s: Pick<FullSettings, 'wMinPerQ'>): number => clampTo(s.wMinPerQ, W_MIN_LIMITS[0], W_MIN_LIMITS[1], 9);
+export const wMarksPerQ = (s: Pick<FullSettings, 'wMarksPerQ'>): number => clampTo(s.wMarksPerQ, W_MARK_LIMITS[0], W_MARK_LIMITS[1], 10);
+export const writtenMinutes = (n: number, s: Pick<FullSettings, 'wMinPerQ'>): number => n * wMinPerQ(s);
+
 export const gradable = (q: QuestionLike): boolean => q.answer !== null && q.options.length > 1;
 
 export const isVisible = (q: QuestionLike | null | undefined, s: FullSettings): boolean => {

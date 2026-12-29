@@ -10,14 +10,13 @@ import type { WrittenQuestion } from '@/data/types';
 import { leftTitle } from '@/lib/exam';
 import {
   W_MARKS, W_MIN_PER_Q, W_SIZES, wDone, wLeftNote, wNextLabel, wNextPick, writtenCoverage, wScopeId, wScopeOf, wScopeTitle, wSubName,
-  wSubParam, type WCoverage, type WScope,
+  type WCoverage, type WScope,
 } from '@/lib/wcover';
+import { v3WCare } from '@/lib/v3paths';
 import type { WrittenResult } from '@/state/types';
 import { useWrittenProg } from './data';
 import { startWritten } from './start';
 
-export const v2WrittenPath = (topic: string, sub?: string | null): string =>
-  `/v2/written/${encodeURIComponent(topic)}` + (sub === undefined || sub === null ? '' : '/' + wSubParam(sub));
 
 /* a scope's questions (its subject file) and its coverage; undefined while the file loads */
 export function useScopeCover(scope: WScope | null): { list: WrittenQuestion[] | undefined; cover: WCoverage | undefined } {
@@ -66,7 +65,7 @@ export function WrittenRetryCard({ res }: { res: WrittenResult }) {
   const start = useStartScoped();
   if (!scope || !cover || !list || !cover.total) return null;
   const name = wSubName(scope.sub);
-  const back = <Button href={v2WrittenPath(scope.topic, scope.sub) as Href} testID="wretry-scope">{`Open ${name}`}</Button>;
+  const back = <Button href={(scope.sub === null ? v3WCare(scope.topic) : v3WCare(scope.topic, scope.sub)) as Href} testID="wretry-scope">{`Open ${name}`}</Button>;
   if (wDone(cover)) {
     return (
       <CoverBox full testID="wretrycard">

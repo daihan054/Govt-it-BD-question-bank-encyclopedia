@@ -114,7 +114,8 @@ export async function newPage(browser, { seed = [], width = 1200, height = 900, 
   page.consoleErrors = [];
   page.on('pageerror', e => page.errors.push(String(e && e.message || e)));
   page.on('console', m => { if (m.type() === 'error') page.consoleErrors.push(m.text()); });
-  page.on('dialog', d => d.accept().catch(() => {}));
+  page.nativeDialogs = [];
+  page.on('dialog', d => { page.nativeDialogs.push(d.message()); d.accept().catch(() => {}); });
   page.on('requestfailed', r => {
     const why = r.failure() && r.failure().errorText;
     if (ours(r.url()) && why !== 'net::ERR_ABORTED') page.failed.push(`${why} ${r.url()}`);
@@ -185,7 +186,7 @@ export async function waitForScreen(page, { timeout = 15000, stable = 600 } = {}
 
 export async function openNew(page, path) {
   await page.goto(APP_URL + '/' + path, { waitUntil: 'domcontentloaded', timeout: 30000 });
-  await page.waitForSelector('[data-testid="top"], [data-testid="v2-shell"]', { timeout: 20000 }).catch(() => {});
+  await page.waitForSelector('[data-testid="top"]', { timeout: 20000 }).catch(() => {});
   await settle(page);
   return waitForScreen(page);
 }
@@ -239,3 +240,26 @@ export function reporter() {
 }
 
 export const short = (s, n = 160) => String(s).replace(/\s+/g, ' ').slice(0, n);
+
+/* the in-app dialog (src/state/dialog.ts, ConfirmSheet): wait for it, read it, answer it */
+const DLG = '[data-testid="dlg"]';
+export async function dialogText(page, timeout = 8000) {
+  await page.waitForSelector(DLG, { visible: true, timeout });
+  return page.$eval(DLG, e => e.innerText);
+}
+async function dialogPress(page, id, timeout) {
+  await page.waitForSelector(DLG, { visible: true, timeout });
+  await page.$eval(`[data-testid="${id}"]`, e => e.click());
+  await page.waitForFunction(sel => !document.querySelector(sel), { timeout: 5000 }, DLG).catch(() => {});
+}
+export const dialogOk = (page, timeout = 8000) => dialogPress(page, 'dlg-ok', timeout);
+export const dialogCancel = (page, timeout = 8000) => dialogPress(page, 'dlg-cancel', timeout);
+/* no window.confirm / alert / prompt was shown on this page */
+export const noNativeDialogs = page => !page.nativeDialogs.length;
+
+/* click an element by test id, scrolled into view (falls back to a DOM click when puppeteer finds it covered) */
+export async function clickId(page, id, timeout = 20000) {
+  const el = await page.waitForSelector(`[data-testid="${id}"]`, { visible: true, timeout });
+  await el.evaluate(e => e.scrollIntoView({ block: 'center' }));
+  await el.click().catch(() => el.evaluate(e => e.click()));
+}

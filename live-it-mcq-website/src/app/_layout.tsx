@@ -16,8 +16,9 @@ import { TopBar } from '@/components/TopBar';
 import { AccountMenu } from '@/features/account/AccountMenu';
 import { useCourseTab } from '@/features/course/gate';
 import { SettingsForm } from '@/features/account/SettingsForm';
-import { isV2Path, readV2Flag, V2_HOME, writeV2Flag } from '@/features/v2/mode';
-import { V2Shell } from '@/features/v2/Shell';
+import { DialogHost } from '@/components/DialogHost';
+import { modeOfPath, readMode, setCurrentMode, writeMode, type UiMode } from '@/lib/uiMode';
+import { v3Redirect, V3_LINKS } from '@/lib/v3paths';
 import { pathFromLegacyHash } from '@/lib/legacyHash';
 import { useSync } from '@/state/useSync';
 
@@ -50,28 +51,30 @@ function Shell() {
   useEffect(() => { closeDrawer(); }, [pathname, closeDrawer]);
   const sync = useSync();
   const course = useCourseTab();
-  const [v2Flag, setV2Flag] = useState(readV2Flag);
-  const v2 = v2Flag || isV2Path(pathname);
+  const [flag, setFlag] = useState<UiMode>(readMode);
+  const mode = modeOfPath(pathname) ?? flag;
+  setCurrentMode(mode);
   const leaving = useRef(false);
 
   useEffect(() => {
     if (leaving.current) {
-      if (!isV2Path(pathname)) leaving.current = false;
+      if (!modeOfPath(pathname)) leaving.current = false;
       return;
     }
-    if (isV2Path(pathname) && !v2Flag) {
-      writeV2Flag(true);
-      setV2Flag(true);
+    const m = modeOfPath(pathname);
+    if (m && m !== flag) {
+      writeMode(m);
+      setFlag(m);
     }
-  }, [pathname, v2Flag]);
+  }, [pathname, flag]);
   useEffect(() => {
-    const to = v2Flag ? V2_HOME[pathname] : undefined;
+    const to = flag === 'v3' && !leaving.current ? v3Redirect(pathname) : null;
     if (to) router.replace(to as never);
-  }, [v2Flag, pathname, router]);
-  const leaveV2 = useCallback(() => {
+  }, [flag, pathname, router]);
+  const leave = useCallback(() => {
     leaving.current = true;
-    writeV2Flag(false);
-    setV2Flag(false);
+    writeMode(null);
+    setFlag(null);
     router.push('/');
   }, [router]);
 
@@ -95,30 +98,20 @@ function Shell() {
   };
 
   const account = sync.mode === 'static' ? <AccountMenu account={sync.account} /> : null;
-  if (v2) {
-    return (
-      <View className={`flex-1 bg-bg ${colorScheme === 'dark' ? 'dark' : ''}`}>
-        <V2Shell pathname={pathname} onToggleTheme={toggleTheme} onOpenSettings={drawer.open} onLeave={leaveV2} account={account}>
-          <Slot />
-        </V2Shell>
-        <SettingsDrawer>
-          <SettingsForm />
-        </SettingsDrawer>
-      </View>
-    );
-  }
+  const v3 = mode === 'v3';
 
   return (
     <View className={`flex-1 bg-bg ${colorScheme === 'dark' ? 'dark' : ''}`}>
       <TopBar onToggleTheme={toggleTheme} onOpenSettings={drawer.open} hideProfile={sync.account.signedIn}
-        showCourse={course.show} showAdmin={course.admin}
-        account={account} />
+        showCourse={course.show} showAdmin={course.admin} account={account}
+        {...(v3 ? { links: V3_LINKS(course.show, course.admin) as never, logoHref: '/v3' as never, badge: 'v3', onLeave: leave } : {})} />
       <View className="flex-1">
         <Slot />
       </View>
       <SettingsDrawer>
         <SettingsForm />
       </SettingsDrawer>
+      <DialogHost />
     </View>
   );
 }
