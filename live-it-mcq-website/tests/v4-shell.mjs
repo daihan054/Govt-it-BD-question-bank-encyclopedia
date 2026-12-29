@@ -1,0 +1,269 @@
+import { ROUTES, LS_KEY, NOT_FOUND_TEXT, clearIssues, launch, newPage, noNativeDialogs, openNew, reporter, short, shutdown, wait } from './harness.mjs';
+import {
+  DESKTOP, PHONE, SITE_TITLE, bundleMarks, chrome, contrast, count, focusRing, h1Count, has, isDarkUi, issues, noHScroll, openV4, pathOf,
+  tapTargets, textOf,
+} from './v4-kit.mjs';
+
+/* The v4 shell (src/features/v4/shell): the phone top bar and bottom tabs, the desktop side navigation, every /v4 route
+   resolving (the v4 group of routes.json), page titles, crumbs and Up, the not-found screen, skip link and focus ring,
+   44 px tap targets, no sideways scroll, dark mode, the theme / settings / account controls, the course and admin
+   visibility, the kit gallery, and that the v4 code stays out of the first bundle while the v3 pages are unchanged.
+   Run: SITE_DIR=<build> PORT=8800 node tests/v4-shell.mjs */
+
+const R = reporter();
+const V4_ROUTES = ROUTES.filter(r => r.group === 'V4');
+const ok = (name, page, extra = []) => R.check(name, !issues(page).length && !extra.length && noNativeDialogs(page), short([...issues(page), ...extra].join(' | '), 300));
+
+function bundle() {
+  for (const b of bundleMarks()) {
+    R.check(`bundle: "${b.mark}" is not in the entry or __common JS`, !b.shared.length, b.shared.join(' '));
+    R.check(`bundle: "${b.mark}" is in a lazy chunk`, b.anywhere.length > 0);
+  }
+}
+
+async function phone(browser) {
+  const p = await newPage(browser, { seed: ['snapshot'], ...PHONE });
+  await openV4(p, '');
+  R.check('phone: the v4 shell shows, the v3 top bar and path bar do not', await has(p, 'v4-shell') && !(await has(p, 'navlink')) && !(await has(p, 'logo')),
+    String(await count(p, '[data-testid="navlink"]')));
+  const c = await chrome(p);
+  R.check('phone: top bar 52 px, tab bar at least 56 px', c.top === 52 && c.tabs >= 56, JSON.stringify(c));
+  R.check('phone: five tabs, Home is current', (await count(p, '[data-testid^="v4-tab-"][role="link"]')) === 5
+    && (await p.$eval('[data-testid="v4-tab-home"]', e => e.getAttribute('aria-current'))) === 'page');
+  R.check('phone: the tab root shows the brand, no Up', await has(p, 'v4-brand') && !(await has(p, 'v4-up')));
+  R.check('phone: no side navigation', !(await has(p, 'v4-sidenav')));
+  R.check('phone: document title', (await p.title()) === `Home · ${SITE_TITLE}`, await p.title());
+  R.check('phone: no sideways scroll', await noHScroll(p));
+  const small = await tapTargets(p);
+  R.check('phone: tap targets are at least 44x44', !small.length, small.join(', '));
+
+  for (const [tab, want] of [['mcq', '/v4/mcq'], ['written', '/v4/written'], ['library', '/v4/library'], ['me', '/v4/profile'], ['home', '/v4']]) {
+    await p.$eval(`[data-testid="v4-tab-${tab}"]`, e => e.click());
+    await p.waitForFunction(w => decodeURIComponent(location.pathname).endsWith(w), { timeout: 8000 }, want).catch(() => {});
+    await p.waitForSelector(`[data-testid="v4-tab-${tab}"]`, { timeout: 8000 }).catch(() => {});
+    await wait(250);
+    R.check(`phone: the ${tab} tab opens ${want} and is current`, pathOf(p) === want
+      && (await p.$eval(`[data-testid="v4-tab-${tab}"]`, e => e.getAttribute('aria-current'))) === 'page', pathOf(p));
+  }
+
+  const deep = 'v4/mcq/care/c-programming/Pointers%20%26%20Memory%20Allocation';
+  await openV4(p, deep);
+  const crumbs = await p.$$eval('[data-testid="crumb"]', l => l.map(e => e.innerText.trim()));
+  R.check('phone: crumbs are one line under the heading, Home › MCQ Subject Care › subject › subtopic',
+    crumbs.length === 4 && crumbs[0] === 'Home' && crumbs[1] === 'MCQ Subject Care' && crumbs[3] === 'Pointers & Memory Allocation', crumbs.join(' › '));
+  const crumbBox = await p.$eval('[data-testid="crumbs"]', e => e.getBoundingClientRect().height);
+  R.check('phone: the crumb line is a single line', crumbBox <= 50, String(crumbBox));
+  R.check('phone: one H1, the top bar shows the page title', (await h1Count(p)) === 1 && (await textOf(p, 'v4-title')) === 'Pointers & Memory Allocation',
+    String(await textOf(p, 'v4-title')));
+  R.check('phone: document title follows the page', (await p.title()).startsWith('Pointers & Memory Allocation'), await p.title());
+  await p.$eval('[data-testid="v4-up"]', e => e.click());
+  await p.waitForFunction(() => decodeURIComponent(location.pathname).endsWith('/v4/mcq/care/c-programming'), { timeout: 8000 }).catch(() => {});
+  R.check('phone: Up goes to the parent crumb', pathOf(p) === '/v4/mcq/care/c-programming', pathOf(p));
+  await p.waitForSelector('[data-testid="v4-tab-mcq"]', { timeout: 8000 }).catch(() => {});
+  await wait(300);
+  R.check('phone: the MCQ tab is current on MCQ pages', (await p.$eval('[data-testid="v4-tab-mcq"]', e => e.getAttribute('aria-current'))) === 'page');
+
+  await openV4(p, 'dev/kit');
+  await p.focus('[data-testid="kit-find"]');
+  await wait(200);
+  R.check('phone: the tab bar hides while a text field has focus (keyboard open)', !(await has(p, 'v4-tabbar')));
+  await p.evaluate(() => document.activeElement.blur());
+  await wait(200);
+  R.check('phone: and comes back after', await has(p, 'v4-tabbar'));
+
+  await p.$eval('[data-testid="v4-more"]', e => e.click());
+  await p.waitForSelector('[data-testid="acct-menu"]', { visible: true, timeout: 8000 }).catch(() => {});
+  R.check('phone: ⋯ opens the menu with theme and settings', await has(p, 'theme') && await has(p, 'gear'));
+  await p.$eval('[data-testid="gear"]', e => e.click());
+  await p.waitForSelector('[data-testid="drawer"]', { visible: true, timeout: 8000 }).catch(() => {});
+  R.check('phone: Settings opens the shared settings drawer', await has(p, 'drawer') && await has(p, 'set-src-previous'));
+  ok('phone: no errors, failed requests or native dialogs', p);
+  await p.close();
+}
+
+async function desktop(browser) {
+  const p = await newPage(browser, { seed: ['snapshot'], ...DESKTOP });
+  await openV4(p, '');
+  const side = await p.$eval('[data-testid="v4-sidenav"]', e => e.closest('[data-testid="top"]').getBoundingClientRect().width).catch(() => 0);
+  R.check('desktop: a 248 px side navigation, no tab bar and no phone top bar', side === 248 && !(await has(p, 'v4-tabbar')) && !(await has(p, 'v4-title')), String(side));
+  for (const id of ['v4-nav-home', 'v4-nav-mcq-care', 'v4-nav-mcq-read', 'v4-nav-mcq-jobs', 'v4-nav-mcq-weak', 'v4-nav-w-care', 'v4-nav-w-read', 'v4-nav-w-jobs',
+    'v4-nav-w-weak', 'v4-nav-library', 'v4-nav-handnotes', 'v4-nav-suggestions', 'v4-nav-viva', 'v4-nav-search', 'v4-nav-history', 'v4-nav-profile']) {
+    if (!(await has(p, id))) R.check(`desktop: side navigation has ${id}`, false);
+  }
+  R.check('desktop: signed out there is no Course and no Admin item', !(await has(p, 'v4-nav-course')) && !(await has(p, 'v4-nav-admin')));
+  await p.$eval('[data-testid="v4-nav-mcq-care"]', e => e.click());
+  await p.waitForFunction(() => location.pathname.endsWith('/v4/mcq/care'), { timeout: 8000 }).catch(() => {});
+  await wait(300);
+  R.check('desktop: Subject Care opens /v4/mcq/care and is current', pathOf(p) === '/v4/mcq/care'
+    && (await p.$eval('[data-testid="v4-nav-mcq-care"]', e => e.getAttribute('aria-current'))) === 'page', pathOf(p));
+  const ticks = await p.$$eval('[data-testid$="-status"][role="img"]', l => l.map(e => e.getAttribute('aria-label')));
+  R.check('desktop: section ticks have labels', ticks.every(Boolean), ticks.join(', '));
+  R.check('desktop: no sideways scroll', await noHScroll(p));
+  const small = await tapTargets(p);
+  R.check('desktop: tap targets are at least 44x44', !small.length, small.join(', '));
+
+  await openV4(p, '');
+  await p.keyboard.press('Tab');
+  const first = await p.evaluate(() => document.activeElement && document.activeElement.getAttribute('data-testid'));
+  R.check('desktop: the first Tab reaches the skip link', first === 'v4-skip', String(first));
+  await p.keyboard.press('Enter');
+  await wait(200);
+  R.check('desktop: the skip link moves focus to the page', await p.evaluate(() => document.activeElement && document.activeElement.id === 'v4-main'));
+  const misses = await focusRing(p, 10);
+  R.check('desktop: every focused control shows a 2 px or wider ring', !misses.length, misses.join(', '));
+
+  const light = await contrast(p, ['[data-testid="v4-sidenav"] [dir="auto"]', '[data-testid="v4-placeholder"] [dir="auto"]']);
+  R.check('desktop: text contrast passes AA (light)', !light.length, light.join(' ; '));
+  await p.$eval('[data-testid="theme"]', e => e.click());
+  await wait(300);
+  const darkState = await p.evaluate(k => localStorage.getItem(k), 'livemcq-dark');
+  R.check('desktop: the theme button turns dark mode on and saves it', (await isDarkUi(p)) && darkState === '1', String(darkState));
+  const dark = await contrast(p, ['[data-testid="v4-sidenav"] [dir="auto"]', '[data-testid="v4-placeholder"] [dir="auto"]']);
+  R.check('desktop: text contrast passes AA (dark)', !dark.length, dark.join(' ; '));
+  await p.$eval('[data-testid="theme"]', e => e.click());
+  await wait(300);
+  R.check('desktop: and off again', !(await isDarkUi(p)));
+
+  await p.$eval('[data-testid="gear"]', e => e.click());
+  await p.waitForSelector('[data-testid="drawer"]', { visible: true, timeout: 8000 }).catch(() => {});
+  R.check('desktop: the gear opens the settings drawer', await has(p, 'drawer'));
+  await p.keyboard.press('Escape');
+  await p.$eval('[data-testid="drawer-backdrop"]', e => e.click()).catch(() => {});
+  await wait(400);
+
+  await openV4(p, 'zzz-nothing');
+  const t = await p.evaluate(() => document.body.innerText);
+  R.check('desktop: an unknown /v4 path shows the v4 not-found screen with a link home', t.includes(NOT_FOUND_TEXT) && await has(p, 'v4-notfound'));
+  ok('desktop: no errors, failed requests or native dialogs', p);
+  await p.close();
+
+  const d = await newPage(browser, { seed: ['snapshot', 'dark'], ...PHONE });
+  await openV4(d, '');
+  R.check('dark seed: the v4 shell is dark', await isDarkUi(d));
+  const bad = await contrast(d, ['[data-testid="v4-tabbar"] [dir="auto"]', '[data-testid="v4-placeholder"] [dir="auto"]']);
+  R.check('dark seed: tab and page text pass AA', !bad.length, bad.join(' ; '));
+  await d.close();
+}
+
+async function routes(browser) {
+  for (const view of [['phone', PHONE], ['desktop', DESKTOP]]) {
+    const p = await newPage(browser, { seed: ['snapshot'], ...view[1] });
+    const bad = [];
+    for (const r of V4_ROUTES) {
+      clearIssues(p);
+      await openV4(p, r.path);
+      const text = await p.evaluate(() => document.body.innerText);
+      const why = [];
+      if (text.includes(NOT_FOUND_TEXT)) why.push('not found');
+      if (pathOf(p) !== '/' + r.path.split('?')[0].split('/').map(s => decodeURIComponent(s)).join('/')) why.push('ended on ' + pathOf(p));
+      if ((await h1Count(p)) !== 1) why.push(`${await h1Count(p)} H1`);
+      if (!(await p.title()).endsWith(SITE_TITLE)) why.push('title ' + (await p.title()));
+      if (!(await noHScroll(p))) why.push('sideways scroll');
+      const small = await tapTargets(p);
+      if (small.length) why.push('small targets ' + small.slice(0, 4).join(', '));
+      why.push(...issues(p));
+      if (why.length) bad.push(`${r.path}: ${why.join('; ')}`);
+    }
+    R.check(`${view[0]}: all ${V4_ROUTES.length} v4 routes resolve with one H1, a title, no sideways scroll, 44 px targets`, !bad.length, short(bad.join(' | '), 600));
+    await p.close();
+  }
+}
+
+async function focusRoute(browser) {
+  const p = await newPage(browser, { seed: ['snapshot'], ...PHONE });
+  await openV4(p, 'exam');
+  R.check('focus route /v4/exam: no tabs, no side navigation, no top bar', !(await has(p, 'v4-tabbar')) && !(await has(p, 'v4-sidenav')) && !(await has(p, 'v4-title')));
+  await p.close();
+}
+
+async function access(browser) {
+  for (const [fake, want] of [['granted', ['v4-nav-course']], ['none', ['v4-nav-course']], ['admin', ['v4-nav-admin']]]) {
+    const p = await newPage(browser, { seed: ['snapshot'], ...DESKTOP, course: fake });
+    await openV4(p, '');
+    await p.waitForSelector(`[data-testid="${want[0]}"]`, { timeout: 8000 }).catch(() => {});
+    R.check(`course fake ${fake}: the side navigation shows ${want.join(', ')}`, (await Promise.all(want.map(id => has(p, id)))).every(Boolean));
+    await p.close();
+  }
+}
+
+async function account(browser) {
+  const v3 = await newPage(browser, { seed: ['snapshot'], ...DESKTOP });
+  await openNew(v3, '');
+  const v3Login = await has(v3, 'login');
+  await v3.close();
+  const p = await newPage(browser, { seed: ['snapshot'], ...DESKTOP });
+  await openV4(p, '');
+  R.check('account: the side navigation footer shows sign-in exactly when the v3 bar does', (await has(p, 'login')) === v3Login, `v3 ${v3Login}`);
+  await p.close();
+}
+
+async function kit(browser) {
+  const p = await newPage(browser, { seed: ['snapshot'], ...PHONE });
+  await openV4(p, 'dev/kit');
+  const labels = await p.$$eval('[data-testid^="kit-status-"]', l => l.map(e => e.getAttribute('aria-label')));
+  R.check('kit: status badges say Not started / 45 % done / Done', labels.join('|') === 'Not started|45 % done|Done', labels.join('|'));
+  const memo = '[data-testid="memo"]';
+  const before = await p.$eval(memo, e => e.getAttribute('aria-checked'));
+  await p.$eval(memo, e => e.click());
+  await wait(300);
+  const after = await p.$eval(memo, e => e.getAttribute('aria-checked'));
+  const saved = await p.evaluate(k => JSON.parse(localStorage.getItem(k) || '{}'), LS_KEY);
+  R.check('kit: MemoToggle is a switch that flips and saves the mark', before === 'false' && after === 'true' && !!(saved.memo && saved.memo['kit-demo-memo']), `${before}->${after}`);
+  R.check('kit: a toast confirms it', await has(p, 'v4-toast'));
+  await p.$eval(memo, e => e.click());
+  await p.$eval('[data-testid="kit-count-open"]', e => e.click());
+  await p.waitForSelector('[data-testid="v4-count"]', { visible: true, timeout: 8000 }).catch(() => {});
+  R.check('kit: the count sheet opens with the time label', /Time: 20 questions/.test(String(await textOf(p, 'v4-count-time'))), String(await textOf(p, 'v4-count-time')));
+  await p.$eval('[data-testid="v4-count-all"]', e => e.click());
+  await wait(150);
+  R.check('kit: "All" starts all of them', /Start \(40\)/.test(String(await textOf(p, 'v4-count-ok'))), String(await textOf(p, 'v4-count-ok')));
+  await p.$eval('[data-testid="v4-count-cancel"]', e => e.click());
+  await wait(300);
+  const opt = '[data-testid="kit-practice-opt1"]';
+  await p.$eval(opt, e => e.click());
+  await wait(200);
+  const states = await p.$$eval('[data-testid^="kit-practice-opt"]', l => l.map(e => e.getAttribute('data-state')));
+  R.check('kit: practice card shows right and wrong after a tap', states[0] === 'right' && states[1] === 'wrong', states.join(','));
+  const readRoles = await p.$$eval('[data-testid^="kit-read-opt"]', l => l.map(e => e.getAttribute('role')));
+  R.check('kit: reading-mode options are not buttons', readRoles.every(r => !r), readRoles.join(','));
+  await p.$eval('[data-testid="kit-find"]', e => e.blur());
+  const ripple = await p.evaluate(() => new Promise(res => {
+    const el = document.querySelector('[data-testid="kit-toast"]');
+    const b = el.getBoundingClientRect();
+    const o = { bubbles: true, clientX: b.x + 5, clientY: b.y + 5, pointerType: 'touch', isPrimary: true };
+    el.dispatchEvent(new PointerEvent('pointerdown', o));
+    setTimeout(() => { res(!!document.querySelector('.lm-press')); el.dispatchEvent(new PointerEvent('pointerup', o)); }, 120);
+  }));
+  R.check('kit: the press ripple shows on v4 pressables', ripple);
+  const small = await tapTargets(p);
+  R.check('kit: tap targets are at least 44x44', !small.length, small.join(', '));
+  R.check('kit: no sideways scroll', await noHScroll(p));
+  ok('kit: no errors, failed requests or native dialogs', p);
+  await p.close();
+}
+
+async function v3Unchanged(browser) {
+  const p = await newPage(browser, { seed: ['snapshot'], ...DESKTOP });
+  await openNew(p, 'v3/mcq/care');
+  R.check('v3: the v3 page keeps its top bar and path bar and no v4 shell', await has(p, 'top') && await has(p, 'crumbs') && !(await has(p, 'v4-shell'))
+    && (await count(p, '[data-testid="navlink"]')) > 0);
+  R.check('v3: the site title is unchanged', (await p.title()) === SITE_TITLE, await p.title());
+  await openV4(p, 'mcq');
+  await p.evaluate(() => { history.back(); });
+  await p.waitForFunction(() => location.pathname.endsWith('/v3/mcq/care'), { timeout: 8000 }).catch(() => {});
+  await wait(500);
+  R.check('v3: back from /v4 the v3 bar and title return', await has(p, 'top') && !(await has(p, 'v4-shell')) && (await p.title()) === SITE_TITLE, await p.title());
+  ok('v3: no errors', p);
+  await p.close();
+}
+
+const browser = await launch();
+try {
+  try { bundle(); } catch (e) { R.check('bundle: ran', false, short(e && e.stack || e, 300)); }
+  for (const t of [phone, desktop, routes, focusRoute, access, account, kit, v3Unchanged]) {
+    try { await t(browser); } catch (e) { R.check(`${t.name}: ran to the end`, false, short(e && e.stack || e, 400)); }
+  }
+} finally {
+  await shutdown(browser);
+}
+process.exit(R.done('v4-shell') ? 1 : 0);
