@@ -2,6 +2,7 @@ import { useEffect } from 'react';
 import { create } from 'zustand';
 import { ask, tell } from './dialog';
 import { MSG } from './messages';
+import { dropRunning, dropWRunning } from './session';
 import { mightBeLocalServer, progressStore, type Mode } from './store';
 import { connectSync } from './sync/connect';
 import { createFirebaseProvider } from './sync/firebase';
@@ -58,6 +59,8 @@ export async function signOut(): Promise<void> {
   if (!(await ask({ title: 'Sign out?', message: MSG.signOutConfirm, ok: 'Sign out', danger: true }))) return;
   await provider.signOut();
   progressStore.getState().clearLocal();
+  dropRunning();
+  dropWRunning();
   await forgetPhotos();
   if (typeof location !== 'undefined') location.reload();
 }
