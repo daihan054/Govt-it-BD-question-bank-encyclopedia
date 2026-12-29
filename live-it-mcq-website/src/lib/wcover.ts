@@ -1,4 +1,5 @@
 import { tn } from './bn';
+import { allDone, sumTally, tallyDone, type Tally } from './tree';
 import type { WHistory, WrittenQuestionLike } from './written';
 
 /* Written coverage, the written twin of Subject Care's coverage(): a question is done when its latest grade is "Got it",
@@ -115,4 +116,52 @@ export function wLastOpen(results: { exam_id: string; submitted_at: string }[]):
     out.push(s);
   });
   return out;
+}
+
+/* Ticks of the written tree (subtopic -> subject -> the Subject Care or Reading mode tile). Everything is counted from
+   id -> group pairs (ids.json's id -> subject, a subject's id -> subtopic) against a set of done ids, so a new question,
+   subtopic or subject in the bank gets its place and its tick by itself. */
+
+export interface Tick {
+  done: boolean;
+  progress: number | null;
+}
+
+/* a leaf's tick: done when every question is; the share done for a % badge once touched and while not done */
+export function tickOf(t: Tally, touched = t.done > 0): Tick {
+  const done = tallyDone(t);
+  return { done, progress: !done && t.total > 0 && touched ? Math.min(t.done, t.total) / t.total : null };
+}
+
+/* per group, how many of its ids are in the done set; groups keep the order they first appear in */
+export function tallyBy(pairs: Iterable<readonly [string, string]>, done: ReadonlySet<string>): Map<string, Tally> {
+  const m = new Map<string, Tally>();
+  for (const [id, g] of pairs) {
+    const t = m.get(g) || { done: 0, total: 0 };
+    t.total++;
+    if (done.has(id)) t.done++;
+    m.set(g, t);
+  }
+  return m;
+}
+
+export interface TreeTick extends Tick {
+  complete: number; /* children done */
+  of: number; /* children with any question */
+}
+
+/* a parent from its children: children without questions are skipped, done when every other child is done (never with
+   none), progress = the share of all their questions done, once touched */
+export function rollUp(kids: Iterable<Tally>, touched?: boolean): TreeTick {
+  const work = [...kids].filter(t => t.total > 0);
+  const sum = sumTally(work);
+  const done = allDone(work.map(tallyDone));
+  return { done, progress: done ? null : tickOf(sum, touched ?? sum.done > 0).progress, complete: work.filter(tallyDone).length, of: work.length };
+}
+
+/* Subject Care's done ids (latest grade "Got it") and the ids graded at all */
+export function wOkSet(prog: Map<string, WHistory>): Set<string> {
+  const s = new Set<string>();
+  for (const [id, h] of prog) if (h.grade === 'ok') s.add(id);
+  return s;
 }
