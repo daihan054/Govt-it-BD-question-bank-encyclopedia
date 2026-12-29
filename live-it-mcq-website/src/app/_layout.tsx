@@ -17,7 +17,7 @@ import { AccountMenu } from '@/features/account/AccountMenu';
 import { useCourseTab } from '@/features/course/gate';
 import { SettingsForm } from '@/features/account/SettingsForm';
 import { DialogHost } from '@/components/DialogHost';
-import { setCurrentMode } from '@/lib/uiMode';
+import { isV4Path, setCurrentMode, setThemeSwitch } from '@/lib/uiMode';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { running, wRunning } from '@/state/session';
 import { v3Redirect, V3_HOME, V3_LINKS } from '@/lib/v3paths';
@@ -35,6 +35,7 @@ function breakOutOfFrame(): boolean {
 const FRAMED = breakOutOfFrame();
 
 const DARK_KEY = 'livemcq-dark';
+const TITLE = 'Live IT Written & MCQ Test';
 const FONTS = [{
   fontFamily: 'NotoSansBengali_400Regular',
   fontDefinitions: [{ path: NotoSansBengali_400Regular, weight: 400 }, { path: NotoSansBengali_700Bold, weight: 700 }],
@@ -53,7 +54,12 @@ function Shell() {
   useEffect(() => { closeDrawer(); }, [pathname, closeDrawer]);
   const sync = useSync();
   const course = useCourseTab();
-  setCurrentMode('v3');
+  /* /v4 pages bring their own shell (src/features/v4, lazy): no v3 top bar or path bar there */
+  const v4 = isV4Path(pathname);
+  setCurrentMode(v4 ? 'v4' : 'v3');
+  useEffect(() => {
+    if (Platform.OS === 'web' && !v4) document.title = TITLE;
+  }, [pathname, v4]);
   useEffect(() => {
     const to = v3Redirect(pathname);
     if (to) router.replace(to as never);
@@ -62,7 +68,6 @@ function Shell() {
   useEffect(() => {
     if (Platform.OS !== 'web') return;
     document.documentElement.lang = 'bn';
-    document.title = 'Live IT Written & MCQ Test';
     const legacy = pathFromLegacyHash(window.location.hash);
     if (legacy === '/settings') {
       router.replace('/');
@@ -77,6 +82,7 @@ function Shell() {
     setColorScheme(dark ? 'dark' : 'light');
     try { if (Platform.OS === 'web') window.localStorage.setItem(DARK_KEY, dark ? '1' : ''); } catch { /* private mode */ }
   };
+  setThemeSwitch(toggleTheme);
 
   const account = sync.mode === 'static' ? <AccountMenu account={sync.account} /> : null;
   const onExam = pathname === '/exam' || pathname.startsWith('/v3/written/exam');
@@ -84,10 +90,12 @@ function Shell() {
 
   return (
     <View className={`flex-1 bg-bg ${colorScheme === 'dark' ? 'dark' : ''}`}>
-      <TopBar onToggleTheme={toggleTheme} onOpenSettings={drawer.open} hideProfile={sync.account.signedIn}
-        showCourse={course.show} showAdmin={course.admin} account={account}
-        links={V3_LINKS(course.show, course.admin, !sync.account.signedIn) as never} logoHref={V3_HOME as never} />
-      <Breadcrumbs path={pathname} ctx={crumbCtx} />
+      {!v4 && (
+        <TopBar onToggleTheme={toggleTheme} onOpenSettings={drawer.open} hideProfile={sync.account.signedIn}
+          showCourse={course.show} showAdmin={course.admin} account={account}
+          links={V3_LINKS(course.show, course.admin, !sync.account.signedIn) as never} logoHref={V3_HOME as never} />
+      )}
+      {!v4 && <Breadcrumbs path={pathname} ctx={crumbCtx} />}
       <View className="flex-1">
         <Slot />
       </View>

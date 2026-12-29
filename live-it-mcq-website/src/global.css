@@ -12,3 +12,8 @@
   --blue: 111 131 255; --soft: 35 42 69; --ok: 76 208 138; --okbg: 20 51 36;
   --no: 255 123 123; --nobg: 58 28 31; --warn: 224 168 90;
 }
+
+/* v4 tokens (additive; v3 does not use them): secondary text that passes AA, raised surfaces, the focus ring,
+   the partial / warning chip background and the sheet backdrop */
+:root { --sub: 84 93 112; --raised: 255 255 255; --focus: 35 54 184; --warnbg: 255 244 224; --scrim: 15 20 35; }
+.dark { --sub: 170 178 196; --raised: 33 39 54; --focus: 140 156 255; --warnbg: 58 44 20; --scrim: 0 0 0; }

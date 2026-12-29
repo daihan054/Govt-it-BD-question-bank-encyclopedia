@@ -1,0 +1,110 @@
+# v4: the new presentation layer (`/v4/...`)
+
+Same data, logic, progress store, sync and security as v3; only the screens are new. Plan: `v4-plan-draft1.md` plus the coordinator addendum. v3 stays the main site until the owner says OK.
+
+## How it loads (bundle budget)
+
+- `src/app/v4/index.tsx` and `src/app/v4/[...path].tsx` are the only route files. Each does `lazy(() => import('@/features/v4/App'))`, so **everything under `src/features/v4/` is one lazy chunk**, loaded on the first `/v4` visit.
+- Never import a `features/v4` module from outside `features/v4` (and never from `_layout.tsx`): it would pull v4 code into `__common`.
+- Metro moves any module that two lazy chunks share into `__common`, which every page loads (400 KB gzip budget, `npm run test:perf`). Importing a v3 module that today only one v3 route chunk uses (for example a hook you extract) moves it into `__common`. Check `test:perf` after such an import; if it goes over, load that piece with `lazy()`/`import()` inside v4 or keep the hook inside the v3 component's own module. Headroom at the foundation commit: about 1.6 KB.
+- `src/lib/v4paths.ts` (builders, `matchV4`, `crumbsOf4`, `tabOf`) is v4-only. The navigation seams that shared code uses (`homePath`, `examPath`, `wexamPath`, `resultPath`, `wresultPath`, `historyPath`, all `(mode, ...)`) live in `src/lib/uiMode.ts` and are re-exported by `v4paths.ts`. Use them with `getMode()` in shared code; the v3 branch returns the old strings byte for byte.
+- The root layout sets `getMode()` to `'v4'` on `/v4` paths, hides the v3 top bar and path bar there, and still renders the settings drawer and the dialog host. `cancelExit(kind, 'v4', ...)` returns the `/v4` twin of the v3 answer.
+
+## Adding a screen
+
+1. Your area's `index.ts` (`mcq`, `exam`, `written`, `wexam`, `home`, `library`, `account`) exports `screens: ScreenMap`. Replace the `placeholder(...)` entry for your key with a `ScreenDef`:
+
+```ts
+import type { ScreenMap } from '../shell/types';
+import { CareSubjects } from './CareSubjects';
+
+export const screens: ScreenMap = {
+  'mcq.care.subjects': { Screen: CareSubjects, width: 'grid' },
+};
+```
+
+2. `ScreenDef`: `Screen` (gets `{ params, path }`), `title?` (string or `(params) => string`, only when the breadcrumbs give none), `width?` (`'read'` 720 px default, `'grid'` 1080 px, `'full'`), `scroll?` (`'own'` when the screen scrolls itself: `ListPage`/FlashList, or a focus route with `ExamFrame`).
+3. Keys and params come from `matchV4` (`src/lib/v4paths.ts`, `V4Key`, `V4Params`):
+
+| Key | Path | Params |
+|---|---|---|
+| `home` | `/v4` | |
+| `mcq.hub` / `written.hub` | `/v4/mcq`, `/v4/written` | |
+| `{mcq,written}.{care,read}.subjects` | `/v4/mcq/care` | |
+| `{mcq,written}.{care,read}.subject` | `/v4/mcq/care/<topic>` | `topic` |
+| `{mcq,written}.{care,read}.sub` | `/v4/mcq/care/<topic>/<sub>` | `topic`, `sub` (MCQ: `''` = all; written: `''` = others, `*` = whole subject) |
+| `{mcq,written}.jobs` | `/v4/mcq/jobs?sort=old\|added` | `sort` (`new` default) |
+| `{mcq,written}.job` | `/v4/mcq/job/<name>` | `name` (may hold `/`) |
+| `exam.run` (focus) | `/v4/exam` | |
+| `exam.result` / `wexam.result` | `/v4/result/<file>`, `/v4/wresult/<file>` | `file` |
+| `exam.history` | `/v4/results` | |
+| `wexam.run` (focus) | `/v4/written/exam` | |
+| `account.search` / `profile` / `admin` | `/v4/search`, `/v4/profile`, `/v4/admin` | |
+| `account.weak` | `/v4/weak/mcq\|written` | `kind` |
+| `account.course` | `/v4/course[/<n>]` | `n` |
+| `library.home` | `/v4/library`, `/v4/study` | |
+| `library.handnotes` / `hnGroup` / `handnote` | `/v4/handnotes`, `/v4/hn/<group>[/<id>]` | `group`, `id` |
+| `library.suggestions` / `suggestion` | `/v4/suggestions` (`/v4/sg`), `/v4/sg/<id>` | `id` |
+| `library.viva` / `vivaDoc` | `/v4/viva` (`/v4/vv`), `/v4/vv/<id>` | `id` |
+| `dev.kit` | `/v4/dev/kit` | (foundation's gallery) |
+
+Unknown `/v4/...` paths show the v4 not-found screen ("This page doesn't exist").
+
+4. Build every link with the `v4paths.ts` builders (`v4McqCare(topic, sub)`, `v4WCare`, `v4McqRead`, `v4WRead`, `v4McqJobs(sort)`, `v4McqJob(name)`, `v4Result(file)`, `v4Hn(group, id)`, `v4Sg`, `v4Vv`, `v4Course(n)`, `V4_*` constants) or `toV4(v3Path)`. Never hand-build a path with a name in it.
+
+## Layout rules
+
+- Every page starts with `PageHeader` (`shell/PageHeader.tsx`): `title` (the only H1), optional `chip` (`<SourceChip kind="mcq" />` on MCQ pages, `kind="written"` on written pages), `actions`, `overline`. It draws the breadcrumb line (`crumbsOf4`) under the H1; it is not a fixed bar.
+- The shell gives the page scroll container, gutter (16 px phone / 24 px desktop) and width. Do not wrap your screen in v3 `Page`.
+- Phone and tablet (< 1024 px): 52 px top bar (Up = parent crumb, title, Search, ⋯ with theme / settings / account) and the 56 px bottom tabs (hidden on focus routes and while a text field has focus). Desktop: the 248 px side navigation (groups, section ticks, account, theme, settings).
+- Focus routes (`exam.run`, `wexam.run`) get no shell chrome: draw `ExamFrame` (`shell/ExamFrame.tsx`) and set `scroll: 'own'`. Fixed bars: 52 top + 64 bottom on phones; desktop has a sticky right panel.
+- Every pressable is at least 44×44 px (kit components already are). Inline links in running text are exempt only inside Markdown (`.md`) or an element with `data-inline`.
+- Text only through `T` / `Title`; secondary text uses `tone="sub"` (passes AA); never v3 `mut` for small text.
+- Lists: `ListRow` inside `ListGroup` (whole row tappable, 56 px). State: `StatusBadge` everywhere (none / partial % / done ✓), from the existing tick hooks; no hard-coded counts.
+- Loading: kit skeletons; a failed query: `ErrorState onRetry={query.refetch}` (not an empty state).
+- Feedback after an action: `toast('Deleted')`.
+- Dialogs: keep `ask()` / `tell()` (`src/state/dialog.ts`); never `window.confirm`.
+- Strings: your area's own `copy.ts`; kit and shell strings are in `kit/copy.ts` (English, the v3 words).
+- No `dangerouslySetInnerHTML`, no new npm package, no edits to security files (see repo `CLAUDE.md`). Markdown goes through `components/Markdown` (or `features/content/LongMarkdown`); `v4.css` sets its reading type (17/1.8, 18 on desktop).
+
+## Kit (`src/features/v4/kit`, import from `../kit`)
+
+| Component | Props |
+|---|---|
+| `T` | `v` (`caption label body read titleS title h1 display`), `tone` (`ink sub blue ok no warn white inverse`), `b`, `className`, Text props |
+| `Title` | `level` 1 (page, only via `PageHeader`) / 2 (section) / 3 (card) |
+| `Btn` | `variant` (`primary secondary ghost danger`), `size` (`md` 44 / `lg` 52), `icon`, `href`, `full`, `disabled`, `onPress`, `testID` |
+| `IconBtn` | `icon`, `label` (required), `onPress` or `href`, `tone`, `selected`, `testID` (44×44) |
+| `Icon` | `name` (`ICONS`), `size`, `tone`, `filled`, `strokeWidth` |
+| `Card` | `tone` (`card ok warn no soft`), `pad`, View props |
+| `Section` | `title`, `action`, `testID` |
+| `ListRow` | `title`, `meta`, `href` or `onPress`, `status` (`{done, progress}`), `right`, `icon`, `chevron`, `label`, `testID` |
+| `ListGroup` | children rows, hairlines between |
+| `StatusBadge` | `done`, `progress` (0..1), `size` (`sm md`), `showPct`, `testID`; aria-label "Done" / "45 % done" / "Not started"; `statusLabel`, `statusPct` |
+| `Meter` | `value` (0..1), `label`, `valueText`, `tone` (`blue ok no warn`), `testID` (role progressbar) |
+| `Segmented` | `options` (`{value, label, testID}`), `value`, `onChange`, `label`, `full`, `testID` (radiogroup) |
+| `SearchField` | `value`, `onChangeText`, `label`, `placeholder`, `onSubmit`, `testID` (default `find`), clear button `<testID>-clear` |
+| `Pager` | `page` (1-based), `pages`, `onPage`; ids `prev`, `next`, `pageno` |
+| `Chip` / `Tag` / `SourceChip` | `Chip`: `label`, `tone`, `selected`, `onPress` / `href`; `Tag`: `label`, `tone` (not pressable); `SourceChip`: `kind` (`mcq` / `written`), opens settings |
+| `Disclosure` | `title`, `open`/`onToggle` or `defaultOpen`, `right`, `lazy`, `testID` (`<id>-head`, `<id>-body`) |
+| `Sheet` | `visible`, `onClose`, `title`, `testID` (shared `Modal`: bottom sheet under 600 px) |
+| `CountSheet` | `visible`, `onClose`, `title`, `total`, `initial`, `timeLabel(n)` (use `timeText` from `features/v3/CountDialog`), `note`, `onConfirm(n)`; ids `v4-count-{all,some,n,minus,plus,q<N>,time,cancel,ok}` |
+| `StickyActionBar` | children (sticky at the page bottom on phones) |
+| `EmptyState` / `ErrorState` | `title`, `note`, `action` / `onRetry` |
+| `SkeletonRows`, `SkeletonPage`, `SkeletonCard`, `SkeletonText`, `Skeleton` | loading placeholders |
+| `toast(text, tone?)`, `ToastHost` | the shell already renders `ToastHost` |
+| `MemoToggle` | `id`, `testID` (default `memo`), `full`, `quiet`; role switch, writes `memo` through `toggleMemo` |
+| `McqQuestion` | `n`, `question`, `options`, `mode` (`practice exam read review`), `selected`, `answer`, `chosen`, `reveal`, `answerText`, `onSelect`, `topicLabel`, `tags`, `conflict`, `starred`/`onToggleStar`, `imageSizes`, `after`, `footer`, `testID` (options `<id>-opt<i>` with `data-state` none/sel/right/wrong; read mode options are not pressable) |
+| `WrittenQuestion` | `n`, `question`, `tags`, `answer` (node, in a disclosure), `answerLabel`, `open`/`onToggle`, `starred`/`onToggleStar`, `footer`, children, `testID` |
+| tokens | `useLayout()` (`phone tablet desktop`), `useDesktop()`, `BP`, `BAR`, `WIDTH`, `SPACE`, `ELEV`, `TYPE` |
+
+Shell parts for screens: `PageHeader`, `Crumbs4`, `useCrumbs4`, `ExamFrame` (`title`, `timer {text, low}`, `onCancel`, `answered`, `total`, `onOpenNav`, `onSubmit`, `submitLabel`, `side`; ids `exam-head`, `cancel`, `timer`, `count`, `submit`), `TimerPill`, `NavGrid` (`total`, `answered(i)`, `current`, `onJump`; ids `qnav-<i>`), `NavSheet`, `useShell()` (theme, settings, account, course / admin).
+
+`/v4/dev/kit` shows every component live.
+
+## Tests
+
+- `tests/v4-kit.mjs`: `PHONE`, `DESKTOP`, `openV4(page, path)`, `noHScroll`, `tapTargets(page, root?)`, `chrome` (bar heights), `timerInView`, `focusRing`, `contrast(page, selectors)`, `isDarkUi`, `h1Count`, `bundleMarks`, `dataJson(file)`, `issues`, `has`, `textOf`, `pathOf`. Use with `harness.mjs` (`launch`, `newPage({ seed, course, ...PHONE })`, `reporter`, `noNativeDialogs`, `dialogOk`).
+- Every suite: phone 390 and desktop 1280, no sideways scroll, tap targets, one H1, title, dark pass, no console errors or failed requests; expected counts from the built `data/*.json`.
+- Scripts exist for `test:v4-shell`, `-mcq`, `-exam`, `-written`, `-wexam`, `-home`, `-library`, `-account`, `-a11y`, `-parity` (create your `tests/v4-<area>.mjs`). Your port: see the plan (8801–8807).
+- `tests/v4-shell.mjs` (foundation) and the `V4` group of `tests/routes.json` cover the shell; `smoke --routes` opens every V4 route too. Phase 1 agents do not edit `routes.json`, `package.json`, `harness.mjs` or `_layout.tsx`.
