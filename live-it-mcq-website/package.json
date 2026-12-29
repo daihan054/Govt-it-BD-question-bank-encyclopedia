@@ -18,7 +18,8 @@
     "test:v3-mcq": "node tests/v3-mcq.mjs",
     "test:v3-written": "node tests/v3-written.mjs",
     "test:v3-wexam": "node tests/v3-wexam.mjs",
-    "test:dialogs": "node tests/dialogs.mjs"
+    "test:dialogs": "node tests/dialogs.mjs",
+    "test:v3-weak": "node tests/v3-weak.mjs"
   },
   "dependencies": {
     "@expo-google-fonts/noto-sans-bengali": "^0.4.4",

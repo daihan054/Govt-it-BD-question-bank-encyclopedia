@@ -22,6 +22,8 @@ export const v3WRead = wPath('read');
 export const v3WJobs = `${V3}/written/jobs`;
 export const v3WJob = (name: string): string => `${V3}/written/job/${seg(name)}`;
 export const V3_WEXAM = `${V3}/written/exam`;
+export const V3_WEAK_MCQ = `${V3}/weak/mcq`;
+export const V3_WEAK_W = `${V3}/weak/written`;
 
 /* the v3 top bar: only what v3 keeps */
 export const V3_LINKS = (course: boolean, admin: boolean, profile = false): [string, string][] => [
