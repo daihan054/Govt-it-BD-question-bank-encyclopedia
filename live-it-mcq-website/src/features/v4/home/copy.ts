@@ -1,0 +1,38 @@
+/* every string of the v4 home (English, the v3 home's words) */
+export const HOME = {
+  title: 'Home',
+  intro: 'Study a subject subtopic by subtopic, take an exam on it, and retake the wrong and untouched ones until it shows a green ✓.',
+  cont: 'Continue',
+  mcqRunning: 'An exam is in progress',
+  wRunning: 'A written exam is in progress',
+  left: (t: string) => `${t} left`,
+  resume: 'Resume',
+  mcq: 'MCQ',
+  written: 'Written',
+  care: 'Subject Care',
+  read: 'Reading mode',
+  jobs: 'Job Solutions',
+  weak: 'Weakness Analyzer',
+  notes: {
+    mcq: {
+      care: 'Subject › subtopic › take an exam',
+      read: 'Read the MCQs with answers and explanations',
+      jobs: 'MCQs of each past exam',
+      weak: 'Your weakest MCQ subtopics',
+    },
+    w: {
+      care: 'Subject › subtopic › take a written exam',
+      read: 'Read the written answers',
+      jobs: 'Written questions of each past exam',
+      weak: 'Your weakest written subtopics',
+    },
+  },
+  library: 'Library',
+  more: 'More',
+  history: 'Exam History',
+  exams: (n: number) => `${n} exam${n === 1 ? '' : 's'}`,
+  search: 'Search',
+  searchNote: 'Search every question',
+  course: 'Video course',
+  courseNote: 'Classes, requests and access',
+};

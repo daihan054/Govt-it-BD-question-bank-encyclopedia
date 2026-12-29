@@ -1,7 +1,7 @@
-import { placeholder } from '../shell/Placeholder';
 import type { ScreenMap } from '../shell/types';
+import { Home } from './Home';
 
-/* Home (agent L) */
+/* Home */
 export const screens: ScreenMap = {
-  home: placeholder('Home', 'grid'),
+  home: { Screen: Home, width: 'grid' },
 };
