@@ -6,7 +6,8 @@ import { BASE_PATH, port } from './server.mjs';
 
 /* /v3 Written: Subject Care (subtopic list + "Take an exam with these"), its ticks, reading mode with exam and practice
    tags under the question-source setting, written job solutions, the classic written paths that now lead into v3, and
-   the in-app Cancel dialog of the written exam reached through them. Run: SITE_DIR=<site> PORT=<port> node tests/v3-written.mjs */
+   the in-app Cancel dialog of the written exam reached through them (with the site bar, the path bar and the exam header
+   under it), and the path bar of the care pages with its links. Run: SITE_DIR=<site> PORT=<port> node tests/v3-written.mjs */
 
 const R = reporter();
 const SUB = 'NoSQL, NewSQL & Modern Databases';
@@ -47,6 +48,16 @@ async function waitPath(p, want, timeout = 15000) {
     await wait(150);
   }
   return false;
+}
+const crumbs = p => p.$$eval('[data-testid="crumbs"] [data-testid="crumb"]', els => els.map(e => e.innerText.trim())).catch(() => []);
+const same = (a, b) => a.length === b.length && a.every((x, i) => x === b[i]);
+async function clickCrumb(p, label) {
+  const ok = await p.$$eval('[data-testid="crumbs"] [data-testid="crumb"]', (els, l) => {
+    const e = els.find(x => x.innerText.trim() === l);
+    if (e) e.click();
+    return !!e;
+  }, label);
+  if (!ok) throw new Error(`no crumb "${label}"`);
 }
 function clean(p, name) {
   R.check(`${name}: no page errors`, !p.errors.length, p.errors.slice(0, 2).join(' | '));
@@ -214,6 +225,14 @@ try {
       await p.waitForSelector('[data-testid="v3x-paper"]', { visible: true, timeout: 15000 }).catch(() => {});
       R.check(`classic /${from}: the v3 paper shows with its timer`, !!(await count(p, '[data-testid="v3x-paper"]')) && !!(await count(p, '[data-testid="exam-head"] [data-testid="timer"]')));
       R.check(`classic /${from}: no classic Cancel buttons`, !(await count(p, '[data-testid="wgcancel"], [data-testid="wcancel"]')));
+      const lay = await p.evaluate(() => {
+        const box = id => { const e = document.querySelector(`[data-testid="${id}"]`); return e ? e.getBoundingClientRect() : null; };
+        const c = box('crumbs'), h = box('exam-head');
+        return { top: !!box('top'), under: !!(c && h && Math.abs(h.top - c.bottom) <= 2), crumbsBottom: c && c.bottom, headTop: h && h.top };
+      });
+      R.check(`classic /${from}: the site bar stays and the exam header sits right under the path bar`, lay.top && lay.under, JSON.stringify(lay));
+      const path = await crumbs(p);
+      R.check(`classic /${from}: a custom exam's path is Home › Written › Written exam`, same(path, ['Home', 'Written', 'Written exam']), path.join(' › '));
       await clickId(p, 'v3x-cancel');
       const keep = await dialogText(p).catch(() => '');
       R.check(`classic /${from}: Cancel asks in the app`, /Cancel this exam/.test(keep) && /Nothing will be saved/.test(keep), short(keep));
@@ -227,6 +246,34 @@ try {
       clean(p, from);
       await p.close();
     }
+  }
+
+  /* 6. the path bar of the care pages: every step a link, the subtopic "-" reads "Others", a step leads to its page */
+  {
+    const p = await seeded(browser, { [LS_KEY]: stateWith() });
+    await openNew(p, `v3/written/care/database/${enc(SUB)}`);
+    await p.waitForSelector('[data-testid="crumbs"]', { timeout: 15000 }).catch(() => {});
+    let path = await crumbs(p);
+    R.check('crumbs: the subtopic page shows Home › Written Subject Care › Database › <sub>', same(path, ['Home', 'Written Subject Care', 'Database', SUB]), path.join(' › '));
+    const cur = await p.$$eval('[data-testid="crumbs"] [data-testid="crumb"]', els => els.map(e => e.getAttribute('aria-current')));
+    R.check('crumbs: only the last step is the current page', cur.every((c, i) => (c === 'page') === (i === cur.length - 1)), JSON.stringify(cur));
+    await clickCrumb(p, 'Database');
+    R.check('crumbs: the subject step goes to the subject page', await waitPath(p, '/v3/written/care/database'), pathOf(p));
+    await p.waitForSelector('[data-testid="v3w-sub-0"]', { timeout: 15000 }).catch(() => {});
+    R.check('crumbs: the subject page lists its subtopics', !!(await count(p, '[data-testid="v3w-sub-0"]')));
+    path = await crumbs(p);
+    R.check('crumbs: the subject page shows Home › Written Subject Care › Database', same(path, ['Home', 'Written Subject Care', 'Database']), path.join(' › '));
+    await clickCrumb(p, 'Written Subject Care');
+    R.check('crumbs: the Subject Care step goes to the care page', await waitPath(p, '/v3/written/care'), pathOf(p));
+    await openNew(p, 'v3/written/care/database/-');
+    await p.waitForSelector('[data-testid="crumbs"]', { timeout: 15000 }).catch(() => {});
+    path = await crumbs(p);
+    R.check('crumbs: the subtopic "-" reads Others', same(path, ['Home', 'Written Subject Care', 'Database', 'Others']), path.join(' › '));
+    await clickCrumb(p, 'Home');
+    R.check('crumbs: the Home step goes home', await waitPath(p, ''), pathOf(p));
+    R.check('crumbs: home has no path bar', await p.waitForFunction(() => !document.querySelector('[data-testid="crumbs"]'), { timeout: 5000 }).then(() => true, () => false));
+    clean(p, 'crumbs');
+    await p.close();
   }
 } finally {
   await shutdown(browser);
