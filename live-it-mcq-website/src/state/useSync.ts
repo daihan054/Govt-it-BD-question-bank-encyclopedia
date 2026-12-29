@@ -58,7 +58,17 @@ export async function signOut(): Promise<void> {
   if (!(await ask({ title: 'Sign out?', message: MSG.signOutConfirm, ok: 'Sign out', danger: true }))) return;
   await provider.signOut();
   progressStore.getState().clearLocal();
+  await forgetPhotos();
   if (typeof location !== 'undefined') location.reload();
+}
+
+/* the v3 written exam's answer-sheet photos and runner state stay on the device only: gone with the account */
+async function forgetPhotos(): Promise<void> {
+  try {
+    const [{ wipeAll }, { dropRun }] = await Promise.all([import('../features/v3/written/exam/photoStore'), import('../lib/wqueue')]);
+    dropRun();
+    await wipeAll();
+  } catch { /* nothing stored */ }
 }
 
 export const toggleSignIn = (): Promise<void> => (useSyncStatus.getState().account.signedIn ? signOut() : signIn());

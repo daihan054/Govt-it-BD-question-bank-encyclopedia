@@ -31,6 +31,7 @@ import { progressStore, useProgress, useSettings } from '@/state/store';
 import type { AiSummary, Grade, RunningWritten } from '@/state/types';
 import { AiEntry } from './ai/AiEntry';
 import { WrittenRetryCard } from './cover';
+import { ResultAnalysis } from '@/features/v3/written/exam/PaperAnalysis';
 import { modelAnswer, useAllWritten, useWrittenByIds } from './data';
 import { startWritten } from './start';
 import { Expl, qCount, QBox, QHead } from './ui';
@@ -339,6 +340,7 @@ export function WrittenResult({ file }: { file: string }) {
         <Txt><Txt b>{pct >= cut ? '✅ Target reached' : '❌ Below target'}</Txt> — target {cut}%</Txt>
       </Card>
       <WrittenRetryCard res={res} />
+      <ResultAnalysis answers={res.answers} testID="wres-analysis" />
       <Card>
         <Heading level={2}>By topic</Heading>
         <Table testID="wres-topics">

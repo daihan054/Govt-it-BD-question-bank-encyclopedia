@@ -1,5 +1,5 @@
 {
- "about": "Every route of the old app.js route(). path is the path on the site and the old hash after #/. group: A MCQ, B written, C content, D account. final: the path the app ends on when it redirects. direct false: only reachable through an old #/ link. parity false: not screenshot-compared. seed: localStorage fixtures (tests/harness.mjs seedValues).",
+ "about": "Every route of the old app.js route(). path is the path on the site and the old hash after #/. group: A MCQ, B written, C content, D account, F the /v3 site (not in the old app). final: the path the app ends on when it redirects. direct false: only reachable through an old #/ link. parity false: not screenshot-compared. seed: localStorage fixtures (tests/harness.mjs seedValues).",
  "routes": [
   {
    "name": "home",
@@ -396,6 +396,160 @@
    ],
    "final": "",
    "direct": false,
+   "parity": false
+  },
+  {
+   "name": "v3-home",
+   "group": "F",
+   "path": "v3",
+   "seed": [
+    "snapshot"
+   ],
+   "parity": false
+  },
+  {
+   "name": "v3-mcq",
+   "group": "F",
+   "path": "v3/mcq",
+   "seed": [
+    "snapshot"
+   ],
+   "parity": false
+  },
+  {
+   "name": "v3-mcq-care",
+   "group": "F",
+   "path": "v3/mcq/care",
+   "seed": [
+    "snapshot"
+   ],
+   "parity": false
+  },
+  {
+   "name": "v3-mcq-care-topic",
+   "group": "F",
+   "path": "v3/mcq/care/c-programming",
+   "seed": [
+    "snapshot"
+   ],
+   "parity": false
+  },
+  {
+   "name": "v3-mcq-care-sub",
+   "group": "F",
+   "path": "v3/mcq/care/ms-office/MS%20PowerPoint",
+   "seed": [
+    "snapshot"
+   ],
+   "parity": false
+  },
+  {
+   "name": "v3-mcq-read",
+   "group": "F",
+   "path": "v3/mcq/read",
+   "seed": [
+    "snapshot"
+   ],
+   "parity": false
+  },
+  {
+   "name": "v3-mcq-read-sub",
+   "group": "F",
+   "path": "v3/mcq/read/ms-office/MS%20PowerPoint",
+   "seed": [
+    "snapshot"
+   ],
+   "parity": false
+  },
+  {
+   "name": "v3-mcq-jobs",
+   "group": "F",
+   "path": "v3/mcq/jobs",
+   "seed": [
+    "snapshot"
+   ],
+   "parity": false
+  },
+  {
+   "name": "v3-written",
+   "group": "F",
+   "path": "v3/written",
+   "seed": [
+    "snapshot"
+   ],
+   "parity": false
+  },
+  {
+   "name": "v3-w-care",
+   "group": "F",
+   "path": "v3/written/care",
+   "seed": [
+    "snapshot"
+   ],
+   "parity": false
+  },
+  {
+   "name": "v3-w-care-topic",
+   "group": "F",
+   "path": "v3/written/care/database",
+   "seed": [
+    "snapshot"
+   ],
+   "parity": false
+  },
+  {
+   "name": "v3-w-care-sub",
+   "group": "F",
+   "path": "v3/written/care/database/NoSQL%2C%20NewSQL%20%26%20Modern%20Databases",
+   "seed": [
+    "snapshot"
+   ],
+   "parity": false
+  },
+  {
+   "name": "v3-w-read-sub",
+   "group": "F",
+   "path": "v3/written/read/database/NoSQL%2C%20NewSQL%20%26%20Modern%20Databases",
+   "seed": [
+    "snapshot"
+   ],
+   "parity": false
+  },
+  {
+   "name": "v3-w-jobs",
+   "group": "F",
+   "path": "v3/written/jobs",
+   "seed": [
+    "snapshot"
+   ],
+   "parity": false
+  },
+  {
+   "name": "v3-weak-mcq",
+   "group": "F",
+   "path": "v3/weak/mcq",
+   "seed": [
+    "snapshot"
+   ],
+   "parity": false
+  },
+  {
+   "name": "v3-weak-written",
+   "group": "F",
+   "path": "v3/weak/written",
+   "seed": [
+    "snapshot"
+   ],
+   "parity": false
+  },
+  {
+   "name": "v3-wexam-none",
+   "group": "F",
+   "path": "v3/written/exam",
+   "seed": [
+    "snapshot"
+   ],
+   "final": "v3",
    "parity": false
   }
  ]
