@@ -3,6 +3,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Platform } from 'react-native';
 import type { WrittenQuestion } from '@/data/types';
 import type { AiConfig } from '@/lib/aiTypes';
+import { getMode, homePath, wresultPath } from '@/lib/uiMode';
 import { cancelExit, V3_HOME } from '@/lib/v3paths';
 import { finishWritten } from '@/lib/written';
 import { dropRun, enqueue, finalRows, itemOf, loadRun, runKeyOf, saveRun, unmarked, withPages, type WRun } from '@/lib/wqueue';
@@ -24,7 +25,7 @@ export function useWExamGuard(): RunningWritten | null {
     if (S) return;
     dropRun();
     sweep(null);
-    router.replace(V3_HOME as Href);
+    router.replace((getMode() === 'v4' ? homePath('v4') : V3_HOME) as Href);
   }, [S, router]);
   return S;
 }
@@ -197,7 +198,7 @@ export function useWExamRun(S: RunningWritten): WExamRun {
     const yes = await ask({ title: 'Cancel this exam?', message: 'Nothing will be saved.', ok: 'Cancel exam', cancel: 'Keep going', danger: true });
     if (!yes) return;
     await leave();
-    router.replace(cancelExit('written', 'v3', null, S.id) as Href);
+    router.replace(cancelExit('written', getMode() === 'v4' ? 'v4' : 'v3', null, S.id) as Href);
   };
 
   const save = async () => {
@@ -232,7 +233,7 @@ export function useWExamRun(S: RunningWritten): WExamRun {
       else store.gradeWritten(q.id, grades[i] || 'no', S.id);
     });
     await leave();
-    router.replace(`/wresult/${encodeURIComponent(file)}` as Href);
+    router.replace(wresultPath(getMode(), file) as Href);
   };
 
   return { qs, order, run, setRun, ai, gate, config, consent, slot, memOnly, photosReady, saving, queue, used, submit, finish, cancel, save };

@@ -1,5 +1,6 @@
 import { useRouter } from 'expo-router';
 import { useEffect } from 'react';
+import { getMode } from '@/lib/uiMode';
 import { writtenResultTopics } from '@/lib/written';
 import { useProgress, useSettings } from '@/state/store';
 import type { Grade, WrittenResult } from '@/state/types';
@@ -17,7 +18,7 @@ export function useWResult(file: string): WResultView | null {
   const res = useProgress(s => s.writtenResults.find(r => r.file === file));
   const hydrated = useProgress(s => s.hydrated);
   const cut = +useSettings().cut;
-  useEffect(() => { if (hydrated && !res) router.replace('/written'); }, [hydrated, res, router]);
+  useEffect(() => { if (hydrated && !res) router.replace(getMode() === 'v4' ? '/v4/written' : '/written'); }, [hydrated, res, router]);
   if (!res) return null;
   const pct = res.max_score ? Math.round(res.score / res.max_score * 100) : 0;
   const count = (g: Grade) => res.answers.filter(a => a.grade === g).length;
