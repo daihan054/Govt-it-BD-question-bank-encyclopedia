@@ -118,6 +118,39 @@ async function v3Checks(browser) {
     && !(await p.$('[data-testid="logo-badge"]')) && (await navLabels(p)).includes('Routine'), p.url());
   R.check('v3: no page errors or failed requests', !issues(p).length, short(issues(p).join(' | '), 400));
   await p.close();
+  await v3CourseChecks(browser);
+}
+
+/* /v3 keeps the course lock: the tab only for signed-in users, videos only once the admin has approved the request */
+async function v3CourseChecks(browser) {
+  const inV3 = async (course, path) => {
+    const p = await newPage(browser, { course });
+    await openNew(p, 'v3');
+    const home = await openNew(p, 'v3');
+    const text = path ? await openNew(p, path) : home;
+    return { p, text, labels: await navLabels(p), tile: !!(await p.$('[data-testid="v3-course"]')) };
+  };
+  let { p, labels, tile } = await inV3(undefined, '');
+  R.check('v3 course: signed out, no Course tab and no course tile', !labels.includes('Course') && !tile, labels.join(','));
+  await openNew(p, 'course/3');
+  R.check('v3 course: signed out, /course/3 shows the lock card and no player', !!(await p.$('[data-testid="course-lock"]'))
+    && !(await p.$('[data-testid="player"]')) && !(await videoFrames(p)).length);
+  await p.close();
+  for (const state of ['none', 'requested']) {
+    ({ p, labels } = await inV3(state, 'course'));
+    R.check(`v3 course: '${state}' has the Course tab and its lock card, no player`, labels.includes('Course')
+      && !!(await p.$(`[data-testid="course-lock-${state}"]`)) && !(await p.$('[data-testid="player"]')) && !(await videoFrames(p)).length, labels.join(','));
+    if (state === 'none') R.check("v3 course: 'none' can send a request", !!(await p.$('[data-testid="course-request"]')));
+    await p.close();
+  }
+  ({ p, labels } = await inV3('granted', 'course/3'));
+  R.check('v3 course: approved, the class plays inside the v3 bar', labels.includes('Course') && !!(await p.$('[data-testid="logo-badge"]'))
+    && !!(await p.$('[data-testid="player"]')) && (await videoFrames(p)).length === 1, labels.join(','));
+  await p.close();
+  ({ p, labels } = await inV3('admin', ''));
+  R.check('v3 course: the admin gets the Admin tab', labels.filter(l => l === 'Admin').length === 1 && labels.includes('Course'), labels.join(','));
+  R.check('v3 course: no page errors', !issues(p).length, short(issues(p).join(' | '), 300));
+  await p.close();
 }
 
 async function coreChecks(browser) {

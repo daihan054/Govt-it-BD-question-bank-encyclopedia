@@ -33,7 +33,7 @@ export function TopBar({ onToggleTheme, onOpenSettings, account, hideProfile, sh
           {shown.map(([href, label]) => (
             <Link key={String(href)} href={href} testID="navlink" className="font-bn text-[1rem] leading-[1.55] text-blue">{label}</Link>
           ))}
-          {showAdmin && <Link href="/admin" testID="navlink" className="font-bn text-[1rem] leading-[1.55] text-blue">Admin</Link>}
+          {showAdmin && !links && <Link href="/admin" testID="navlink" className="font-bn text-[1rem] leading-[1.55] text-blue">Admin</Link>}
           {account}
           <Button onPress={onToggleTheme} accessibilityLabel="Dark mode" testID="theme">◐</Button>
           {onOpenSettings && <Button onPress={onOpenSettings} accessibilityLabel="Settings" testID="gear">⚙</Button>}

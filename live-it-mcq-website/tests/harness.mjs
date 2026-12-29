@@ -35,6 +35,7 @@ export const COURSE_FAKE = {
   },
   none: { status: 'none', isAdmin: false, videos: null },
   requested: { status: 'requested', isAdmin: false, videos: null },
+  admin: { status: 'none', isAdmin: true, videos: null },
 };
 
 export const wait = ms => new Promise(r => setTimeout(r, ms));
