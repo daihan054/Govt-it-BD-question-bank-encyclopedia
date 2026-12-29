@@ -25,6 +25,13 @@ This repository and the website are public. Assume an attacker reads every file 
 
 Before every commit that touches code: run `npm test` in `live-it-mcq-website/`, and search the diff for secrets (`secret`, `password`, `token`, `private_key`, `BEGIN PRIVATE KEY`, `AIza` keys other than the Firebase web config).
 
+# Commit and push (no permission needed)
+An AI agent does not ask for permission to commit or push. When a change is done, commit it and push it straight to its corresponding branch:
+- Question bank and docs changes go to `main`.
+- Website work on a working branch (for example `course-lock`) is pushed to `main` with `git push origin <branch>:main`, which deploys the site; an agent's worktree branch is merged into the working branch first.
+- Any other branch is pushed to its own upstream.
+This does not lift the checks above: the MAIN PRINCIPLE diff check, `npm test` and the secret search before a code commit still run, and a failing check stops the push. Never force-push, rewrite published history or delete a remote branch without asking.
+
 # Rule 1 (formatting)
 written-answer er md file e formatting nicher rules follow korbe:
 1) md file er topic hobe heading1 (#) , topic er niche subtopic hobe heading2 (##), subtopic er niche question hobe heading 3 (###). Question er leading and traling e bold korar jonno j asterick (**) ase shegula shorate hobe. Question er style hobe heading style jeta bollam.
@@ -64,4 +71,4 @@ When the user says "port kor" while naming this folder (its name or path), "to-a
 2. In short: read every image/md file in the folder, extract each question verbatim, detect whether it is MCQ or written, and whether it is a previous-year question (from a real exam) or a practice question (model test, book/coaching exercise, suggestion, current affairs). A previous-year question goes into the matching subject md file and subtopic of BOTH `1. All-previous-year-answer` (`mcq-answers/` or `written-answers/`, with researched answer and explanation per Rules 2 and 2.1) and `2. All-previous-year-question` (`mcq/` or `written/`, question only), with its exam tag `*[...]*`. A practice question goes the same way into `3. Practice-answer-only` (`mcq-answer/` or `written-answer/`) and `4. Practice-question-only` (`mcq-question/` or `written-question/`), with a source tag, never a fake exam tag. Answers follow the matching prompt in `prompts/` (`written-answer-prompt.md` for written; `mcq-answer-verification-prompt.txt` and `mcq-answer-explanation-elaboration.txt` for MCQ).
 3. Check for duplicates first (an existing identical question gets the new exam tag appended, not a second copy), then update counts, TOC and sorting (Rules 3 and 4), and verify with `python3 to-add-in-the-repo/check_bank.py` and `live-it-mcq-website/bank.py` before and after.
 4. A question that looks like a real exam paper but whose exam name/date cannot be identified is not added; list it for the user. Practice questions have no count files: only their section counts, TOC and sorting are updated.
-5. Report every question added, then ask before committing. After approval, ported input files are removed from the folder, the change is committed and pushed to `main`, and the website rebuilds itself from the question folders on that push (see "How the website follows the question folders" in `PORTING.md`); check that a new question is live. `README.md`, `PORTING.md` and `check_bank.py` always stay.
+5. Report every question added. Then (no approval needed, see "Commit and push") ported input files are removed from the folder, the change is committed and pushed to `main`, and the website rebuilds itself from the question folders on that push (see "How the website follows the question folders" in `PORTING.md`); check that a new question is live. `README.md`, `PORTING.md` and `check_bank.py` always stay.
