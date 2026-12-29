@@ -1,0 +1,34 @@
+/* v4 styles, scoped to the v4 shell (.v4) so v3 pages do not change. Markdown is the shared renderer
+   (components/MarkdownView, a security file, untouched): only its type and spacing are set here. */
+
+.v4 { -webkit-tap-highlight-color: transparent; }
+
+/* a visible focus ring on everything that can be focused */
+.v4 a:focus-visible, .v4 button:focus-visible, .v4 input:focus-visible, .v4 textarea:focus-visible, .v4 select:focus-visible,
+.v4 summary:focus-visible, .v4 [role="button"]:focus-visible, .v4 [role="link"]:focus-visible, .v4 [role="switch"]:focus-visible,
+.v4 [role="tab"]:focus-visible, .v4 [role="radio"]:focus-visible, .v4 [role="menuitem"]:focus-visible, .v4 [tabindex]:not([tabindex="-1"]):focus-visible {
+  outline: 3px solid rgb(var(--focus)) !important; outline-offset: 2px !important; border-radius: 8px;
+}
+.v4 input:focus, .v4 textarea:focus { border-color: rgb(var(--focus)); }
+
+/* the skip link: off screen until it has focus */
+.v4-skip { position: absolute; left: 8px; top: -100px; z-index: 100; }
+.v4-skip:focus, .v4-skip:focus-within { top: 8px; }
+
+/* reading comfort: questions, answers, notes (17 / 1.8 on phone, 18 on desktop) */
+.v4 .v4-read [dir="auto"], .v4 .v4-read .md { font-size: 1.0625rem; line-height: 1.8; }
+.v4 .md { font-size: 1.0625rem; line-height: 1.8; }
+@media (min-width: 1024px) { .v4 .md, .v4 .v4-read [dir="auto"] { font-size: 1.125rem; } }
+.v4 .md p { margin: 0 0 0.75em; }
+.v4 .md h1, .v4 .md h2, .v4 .md h3 { line-height: 1.4; margin: 1.1em 0 0.5em; }
+.v4 .md table { display: block; max-width: 100%; overflow-x: auto; }
+.v4 .md pre { max-width: 100%; overflow-x: auto; }
+.v4 .md img { max-width: 100%; height: auto; }
+
+/* the page never scrolls sideways */
+.v4 { overflow-x: hidden; }
+
+/* the bottom tab bar keeps clear of the phone's home indicator */
+.v4-tabs { padding-bottom: env(safe-area-inset-bottom); }
+
+@media (prefers-reduced-motion: reduce) { .v4 * { transition-duration: 0s !important; } }

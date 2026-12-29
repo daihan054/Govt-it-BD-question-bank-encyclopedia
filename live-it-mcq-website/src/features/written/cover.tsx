@@ -9,12 +9,12 @@ import { useWrittenTopic } from '@/data/queries';
 import type { WrittenQuestion } from '@/data/types';
 import { leftTitle } from '@/lib/exam';
 import { wMarksPerQ, writtenMinutes } from '@/lib/settings';
-import { getMode } from '@/lib/uiMode';
+import { getMode, wexamPath } from '@/lib/uiMode';
 import {
   W_SIZES, wDone, wLeftNote, wNextLabel, wNextPick, writtenCoverage, wScopeId, wScopeOf, wScopeTitle, wSubName,
   type WCoverage, type WScope,
 } from '@/lib/wcover';
-import { V3_WEXAM, v3WCare } from '@/lib/v3paths';
+import { v3WCare } from '@/lib/v3paths';
 import { getSettings } from '@/state/store';
 import type { WrittenResult } from '@/state/types';
 import { useWrittenProg } from './data';
@@ -42,7 +42,7 @@ export function useStartScoped() {
     return startWritten({
       id: wScopeId(scope), title: again ? leftTitle(title) : title,
       minutes: writtenMinutes(questions.length, s), marks: wMarksPerQ(s), questions,
-    }, router, false, getMode() === 'v3' ? V3_WEXAM : '/wrunning');
+    }, router, false, wexamPath(getMode()));
   };
 }
 
