@@ -6,7 +6,7 @@
 /* a visible focus ring on everything that can be focused */
 .v4 a:focus-visible, .v4 button:focus-visible, .v4 input:focus-visible, .v4 textarea:focus-visible, .v4 select:focus-visible,
 .v4 summary:focus-visible, .v4 [role="button"]:focus-visible, .v4 [role="link"]:focus-visible, .v4 [role="switch"]:focus-visible,
-.v4 [role="tab"]:focus-visible, .v4 [role="radio"]:focus-visible, .v4 [role="menuitem"]:focus-visible, .v4 [tabindex]:not([tabindex="-1"]):focus-visible {
+.v4 [role="tab"]:focus-visible, .v4 iframe:focus, .v4 [role="radio"]:focus-visible, .v4 [role="menuitem"]:focus-visible, .v4 [tabindex]:not([tabindex="-1"]):focus-visible {
   outline: 3px solid rgb(var(--focus)) !important; outline-offset: 2px !important; border-radius: 8px;
 }
 .v4 input:focus, .v4 textarea:focus { border-color: rgb(var(--focus)); }

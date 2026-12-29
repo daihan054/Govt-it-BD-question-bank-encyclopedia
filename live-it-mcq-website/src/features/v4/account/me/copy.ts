@@ -50,7 +50,7 @@ export const COURSE = {
   written: 'Written',
   allOf: (subject: string) => `${subject} — all questions`,
   progress: 'Course progress',
-  progressText: (done: number, total: number, pct: number) => `${done}/${total} classes done · ${pct}%`,
+  progressText: (done: number, total: number) => `${done}/${total} classes done`,
   classes: 'Classes',
   cls: (v: number) => `Class ${v}`,
   toggle: (v: number, done: boolean) => `Class ${v} ${done ? 'done' : 'not done'}`,
