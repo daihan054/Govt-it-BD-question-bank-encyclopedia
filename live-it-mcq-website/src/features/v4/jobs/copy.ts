@@ -1,0 +1,30 @@
+import type { JobKind } from '@/features/v3/useJobsView';
+
+/* the strings of the v4 Job Solutions pages (the v3 words) */
+export const JCOPY = {
+  title: (kind: JobKind) => (kind === 'mcq' ? 'MCQ Job Solutions' : 'Written Job Solutions'),
+  intro: (n: number | null, order: string, kind: JobKind) =>
+    `${n === null ? '…' : n} exams, ${order}. Shows the ${kind === 'mcq' ? 'MCQ' : 'written'} questions the bank has for each exam.`,
+  order: { date: 'newest exam date first', old: 'oldest exam date first', added: 'most recently added to the bank first' },
+  sort: { label: 'Sort', date: 'Newest first', old: 'Oldest first', added: 'Recently added' },
+  find: 'Find an exam',
+  findHint: 'e.g. Bangladesh Bank, BPSC, 2025',
+  none: 'No exams match.',
+  count: (n: number, kind: JobKind) => `${n} ${kind === 'mcq' ? 'MCQ' : 'written'}`,
+  added: (d: string) => `Added ${d}`,
+  mcqIntro: (n: number) => `${n} question${n === 1 ? '' : 's'} · click an option to see the answer`,
+  asExam: 'Take an exam with these',
+  showAnswer: 'Show answer',
+  noQuestions: 'No questions here.',
+  ungradable: 'For questions without options to pick, click the question to see the answer.',
+  wIntro: (q: string) => `${q} · reading mode: open "Answer" under a question to see its model answer`,
+  memoCount: (done: number, total: number, all: boolean) => `${done} / ${total} memorized${all ? ' · all memorized ✓' : ''}`,
+  memoFilter: 'Memorized filter',
+  memoAll: 'All',
+  memoLeft: 'Not memorized yet',
+  answer: 'Answer',
+  loading: 'Loading…',
+  memoNone: 'Nothing left here: every question is memorized.',
+  practice: (tag?: string) => 'Practice · ' + (tag || 'practice set'),
+  asked: (n: number) => `Asked in ${n} exams`,
+} as const;
