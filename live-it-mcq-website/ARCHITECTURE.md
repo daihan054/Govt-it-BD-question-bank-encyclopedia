@@ -170,6 +170,8 @@ Loads fonts and the splash screen, creates the `QueryClient` (`staleTime: Infini
 
 `TopBar` (`testID top`) has the logo, the nav links (হোম `/`, MCQ `/subjects`, Written `/written`, রুটিন `/routine`, কোর্স `/course` (only with course access), সার্চ `/search`, Exam History `/results`, প্রোফাইল `/profile`), the Google sign-in button or account menu (only in static mode), the theme button and the settings gear.
 
+**The new design (`/v2`).** A second shell, `V2Shell` (`src/features/v2/Shell.tsx`, `testID v2-shell`): a sidebar (`v2-side`) at 900 px and wider, a slim header (`v2-head`) and bottom tabs (`v2-tabs`) below that. Tabs: Today `/v2`, Practice `/v2/practice`, Mock `/v2/mock`, Written `/v2/written`, Me `/v2/me`; the gear opens the same `SettingsDrawer`, and "Classic site" (`v2-classic`) goes back to `/`. The shell is chosen in `_layout.tsx` by `src/features/v2/mode.ts`: any `/v2...` path sets `livemcq-v2` in sessionStorage, and while it is set the shared screens (exams, results, reading, lists) also render inside `V2Shell`, and the classic hubs `/`, `/subjects`, `/written`, `/wsubjects`, `/profile` open their `/v2` page instead. "Classic site" clears the flag. During `/exam`, `/wrunning` and `/wgrade` the nav is hidden (the exam's own bottom bar needs the space). Progress, settings and sync are the same store; nothing new is saved.
+
 ### 5.2 Routes
 
 | URL | File → component | What it shows |
@@ -196,10 +198,17 @@ Loads fonts and the splash screen, creates the `QueryClient` (`staleTime: Infini
 | `/wread/...` | `WrittenRead` → `WrittenReadView` | question and answer together, like a book |
 | `/wdue`, `/wweak`, `/wrepeat`, `/wnew` | `ListScreens.tsx` → `WrittenPractice` | one question at a time |
 | `/wcustom`, `/wexam/[key]`, `/wrunning`, `/wgrade`, `/wresult/[file]` | `features/written/ExamScreens.tsx` | written exam: build, paper with timer and print, self-marking, result |
+| `/v2` | `v2/index.tsx` → `features/v2/TodayScreen.tsx` | today's plan: MCQ and written revision due, the latest Subject Care subtopic with questions left, the written subtopic loop (or the next subject to start), the daily tests; MCQ and written coverage meters |
+| `/v2/practice`, `/v2/mock`, `/v2/me` | `features/v2/HubScreens.tsx` | Subject Care tiles with ✓ and % badges plus study tools; every exam; account, stats and the settings form |
+| `/v2/written` | `features/v2/WrittenScreens.tsx` | written subjects with "N/M got right", ✓ and % badges (from `wTopicTally`) |
+| `/v2/written/[topic]` | same | subtopic tiles with ✓ and % badges; an exam on the subject's weak and unread questions |
+| `/v2/written/[topic]/[...sub]` | same | the written coverage loop for one subtopic (`-` = questions with no subtopic): status of each question, "Next exam: N weak + M unread" with a question count picker |
 | `/dev/components`, `/dev/list` | `dev/` | component gallery and a FlashList demo |
 | anything else | `+not-found.tsx` | "এই পাতাটা নেই" (old `/next/...` links land here too) |
 
-Subtopic and job names can contain `/`, `&` or `%`: always build links with `subHref`, `jobHref` (`src/features/mcq/routes.ts`) or `wPath`, and read catch-all params with `joinParam`. `tests/routes.json` lists every route the tests open.
+**Written coverage loop** (`src/lib/wcover.ts`, `src/features/written/cover.tsx`). The written twin of Subject Care: a question is *got right* when its latest written grade is "Got it" (`ok`), *weak* when it is "Partly" or "Didn't know", *unread* when it was never graded. `writtenCoverage(scope, list, prog)` counts them from the grade history, so old grades count without any migration. A subtopic exam's id is `ws:<topic>:<sub>` (`wScopeId`, sub `*` = whole subject), so the result needs no new field: `WrittenResult` shows `WrittenRetryCard` for such results, with "Next exam: N weak + M unread" (unread first, then weak; title gets " (remaining questions)") until the scope is all got right and gets the green ✓.
+
+Subtopic and job names can contain `/`, `&` or `%`: always build links with `subHref`, `jobHref` (`src/features/mcq/routes.ts`), `wPath` or `v2WrittenPath`, and read catch-all params with `joinParam`. `tests/routes.json` lists every route the tests open.
 
 ### 5.3 Features
 

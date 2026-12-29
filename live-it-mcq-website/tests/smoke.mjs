@@ -93,6 +93,73 @@ async function courseChecks(browser) {
   await p.close();
 }
 
+const tid = id => `[data-testid="${id}"]`;
+const click = async (p, id) => {
+  const el = await p.waitForSelector(tid(id), { visible: true, timeout: 20000 });
+  await el.evaluate(e => e.scrollIntoView({ block: 'center' }));
+  await el.click().catch(() => el.evaluate(e => e.click()));
+};
+const here = p => decodedPath(p.url());
+
+/* the new design under /v2: its shell, the written coverage loop (subtopic exam -> weak retake -> green ✓), sticky mode */
+async function v2Checks(browser) {
+  const p = await newPage(browser, { seed: ['snapshot'], width: 1280 });
+  let text = await openNew(p, 'v2');
+  R.check('v2: /v2 shows the new shell with the sidebar, not the classic top bar', !!(await p.$(tid('v2-side'))) && !(await p.$(tid('top'))), short(text, 80));
+  R.check('v2: Today shows the plan', !!(await p.$(tid('v2t-plan'))) && text.includes("Today's plan"), short(text, 120));
+  await click(p, 'v2-nav-written');
+  await p.waitForSelector(tid('v2w-summary'), { timeout: 20000 }).catch(() => {});
+  R.check('v2: the Written tab opens /v2/written with subject tiles', here(p) === decodedPath(APP_URL + '/v2/written') && !!(await p.$(tid('v2w-database'))), here(p));
+
+  const sub = 'NoSQL, NewSQL & Modern Databases';
+  await openNew(p, 'v2/written/database/' + encodeURIComponent(sub));
+  const unread = (await p.$$(tid('v2ws-st-unread'))).length;
+  R.check('v2: a subtopic page lists its questions as not read', unread === 2, String(unread));
+  const label = await p.$eval(tid('v2ws-start'), e => e.innerText).catch(() => '');
+  R.check('v2: the subtopic offers "Next exam: 2 unread"', label.includes('Next exam: 2 unread'), label);
+
+  const exam = async (grades, from) => {
+    await click(p, from);
+    await p.waitForSelector(tid('wsubmit'), { timeout: 20000 });
+    const focus = !(await p.$(tid('v2-side'))) && !(await p.$(tid('v2-tabs'))) && !!(await p.$(tid('v2-shell')));
+    await click(p, 'wsubmit');
+    await p.waitForSelector(tid('wg-0-ok'), { timeout: 20000 });
+    for (const [i, g] of grades.entries()) await click(p, `wg-${i}-${g}`);
+    await click(p, 'wdone');
+    await p.waitForSelector(tid('wretrycard'), { timeout: 20000 }).catch(() => {});
+    await settle(p);
+    return { focus, card: await p.$eval(tid('wretrycard'), e => e.innerText).catch(() => '') };
+  };
+  let r = await exam(['ok', 'part'], 'v2ws-start');
+  R.check('v2: a running written exam keeps the shell but hides the nav', r.focus);
+  R.check('v2: after the exam the result offers the weak retake', /\/wresult\//.test(here(p)) && r.card.includes('Next exam: 1 weak'), short(r.card, 160));
+  r = await exam(['ok'], 'wretry');
+  R.check('v2: getting the last weak one right gives the green ✓ on the result', r.card.includes('✓') && r.card.includes('right'), short(r.card, 160));
+  const retitled = await p.evaluate(() => document.body.innerText.includes('(remaining questions)'));
+  R.check('v2: the retake is titled as the remaining questions', retitled);
+
+  await openNew(p, 'v2/written/database/' + encodeURIComponent(sub));
+  R.check('v2: the subtopic page shows the green ✓', !!(await p.$(tid('v2ws-done'))));
+  await openNew(p, 'v2/written/database');
+  const tick = await p.$$eval(tid('v2wt-sub'), ts => ts.filter(t => t.innerText.includes('NoSQL') && t.querySelector('[data-testid="tile-badge"]')).length);
+  R.check('v2: the subtopic tile has the green ✓ badge', tick === 1, String(tick));
+
+  await openNew(p, 'written');
+  await wait(500);
+  R.check('v2: in the new design, the classic written home opens /v2/written', here(p) === decodedPath(APP_URL + '/v2/written'), here(p));
+  await click(p, 'v2-classic');
+  await p.waitForSelector(tid('top'), { timeout: 20000 }).catch(() => {});
+  R.check('v2: "Classic site" goes back to the classic home with its top bar',
+    here(p) === decodedPath(APP_URL + '/') && !!(await p.$(tid('top'))) && !(await p.$(tid('v2-shell'))), here(p));
+  R.check('v2: no page errors or failed requests', !issues(p).length, short(issues(p).join(' | '), 400));
+  await p.close();
+
+  const m = await newPage(browser, { seed: ['snapshot'], width: 390, height: 820, mobile: true });
+  text = await openNew(m, 'v2/practice');
+  R.check('v2: on a phone the nav is bottom tabs', !!(await m.$(tid('v2-tabs'))) && !(await m.$(tid('v2-side'))) && text.includes('Subject Care'), short(text, 80));
+  await m.close();
+}
+
 async function coreChecks(browser) {
   if (HAS_LEGACY) await legacyChecks(browser);
   else R.info('old app checks skipped (set LEGACY_DIR to a scripts/build_site.py build to run them)');
@@ -129,6 +196,7 @@ async function coreChecks(browser) {
   await p.close();
 
   await courseChecks(browser);
+  await v2Checks(browser);
 }
 
 async function routeChecks(browser) {

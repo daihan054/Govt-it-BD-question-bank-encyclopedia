@@ -5,7 +5,7 @@ import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { Slot, usePathname, useRouter } from 'expo-router';
 import * as SplashScreen from 'expo-splash-screen';
 import { useColorScheme } from 'nativewind';
-import { useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { Platform, View } from 'react-native';
 import { GestureRoot } from '@/components/GestureRoot';
 import { preloadMarkdown } from '@/components/Markdown';
@@ -16,6 +16,8 @@ import { TopBar } from '@/components/TopBar';
 import { AccountMenu } from '@/features/account/AccountMenu';
 import { useCourseTab } from '@/features/course/gate';
 import { SettingsForm } from '@/features/account/SettingsForm';
+import { isV2Path, readV2Flag, V2_HOME, writeV2Flag } from '@/features/v2/mode';
+import { V2Shell } from '@/features/v2/Shell';
 import { pathFromLegacyHash } from '@/lib/legacyHash';
 import { useSync } from '@/state/useSync';
 
@@ -48,6 +50,30 @@ function Shell() {
   useEffect(() => { closeDrawer(); }, [pathname, closeDrawer]);
   const sync = useSync();
   const course = useCourseTab();
+  const [v2Flag, setV2Flag] = useState(readV2Flag);
+  const v2 = v2Flag || isV2Path(pathname);
+  const leaving = useRef(false);
+
+  useEffect(() => {
+    if (leaving.current) {
+      if (!isV2Path(pathname)) leaving.current = false;
+      return;
+    }
+    if (isV2Path(pathname) && !v2Flag) {
+      writeV2Flag(true);
+      setV2Flag(true);
+    }
+  }, [pathname, v2Flag]);
+  useEffect(() => {
+    const to = v2Flag ? V2_HOME[pathname] : undefined;
+    if (to) router.replace(to as never);
+  }, [v2Flag, pathname, router]);
+  const leaveV2 = useCallback(() => {
+    leaving.current = true;
+    writeV2Flag(false);
+    setV2Flag(false);
+    router.push('/');
+  }, [router]);
 
   useEffect(() => {
     if (Platform.OS !== 'web') return;
@@ -68,11 +94,25 @@ function Shell() {
     try { if (Platform.OS === 'web') window.localStorage.setItem(DARK_KEY, dark ? '1' : ''); } catch { /* private mode */ }
   };
 
+  const account = sync.mode === 'static' ? <AccountMenu account={sync.account} /> : null;
+  if (v2) {
+    return (
+      <View className={`flex-1 bg-bg ${colorScheme === 'dark' ? 'dark' : ''}`}>
+        <V2Shell pathname={pathname} onToggleTheme={toggleTheme} onOpenSettings={drawer.open} onLeave={leaveV2} account={account}>
+          <Slot />
+        </V2Shell>
+        <SettingsDrawer>
+          <SettingsForm />
+        </SettingsDrawer>
+      </View>
+    );
+  }
+
   return (
     <View className={`flex-1 bg-bg ${colorScheme === 'dark' ? 'dark' : ''}`}>
       <TopBar onToggleTheme={toggleTheme} onOpenSettings={drawer.open} hideProfile={sync.account.signedIn}
         showCourse={course.show} showAdmin={course.admin}
-        account={sync.mode === 'static' ? <AccountMenu account={sync.account} /> : null} />
+        account={account} />
       <View className="flex-1">
         <Slot />
       </View>
