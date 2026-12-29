@@ -1,5 +1,5 @@
-import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
-import { useWindowDimensions, View, type ScrollViewInstance } from 'react-native';
+import type { ReactNode } from 'react';
+import { useWindowDimensions, View } from 'react-native';
 import { Button } from '@/components/Button';
 import { cn } from '@/components/cn';
 import { Details } from '@/components/Details';
@@ -12,16 +12,12 @@ import { Star } from '@/components/Star';
 import { B, Muted, RowProvider, Txt } from '@/components/Txt';
 import type { TextById, WrittenQuestion } from '@/data/types';
 import { tn } from '@/lib/bn';
-import { tallyDone, tallyOf } from '@/lib/tree';
-import { progressStore, useMemorized, useProgress, useSettings } from '@/state/store';
 import { H1, P } from '@/features/mcq/Blocks';
 import { NO_ANSWER } from '@/features/written/data';
 import { AskedPill, Expl, qCount, QHead } from '@/features/written/ui';
 import { WMarkdown } from '@/features/written/WMarkdown';
-import { wShown } from './data';
-import { wSource } from '@/lib/settings';
+import { useWReadList } from './useWReadList';
 
-const SIZE = 20;
 const WIDE = 760;
 
 /* the exams a question came from; a practice question carries its practice tag as the bank has it */
@@ -56,27 +52,9 @@ function MemoBox({ on, children, testID }: { on: boolean; children: ReactNode; t
 export function ReadList({ title, list, answers, top, topicPill }: {
   title: string; list: WrittenQuestion[] | undefined; answers: TextById | undefined; top?: ReactNode; topicPill?: boolean;
 }) {
-  const src = wSource(useSettings());
-  const shown = useMemo(() => list?.filter(q => wShown(q, src)), [list, src]);
-  const marked = useProgress(s => s.bookmarks);
+  const { shown, view, part, n, num, page, pages, setPage, left, filter, tally, all, memo, marked, scroll, offset,
+    toggleMemo, toggleBookmark } = useWReadList(list);
   const wide = useWindowDimensions().width >= WIDE;
-  const memo = useMemorized();
-  const [page, setPage] = useState(0);
-  const [left, setLeft] = useState<Set<string> | null>(null);
-  const scroll = useRef<ScrollViewInstance>(null);
-  useEffect(() => { scroll.current?.scrollTo({ y: 0, animated: false }); }, [page]);
-  useEffect(() => { setPage(0); setLeft(null); }, [src]);
-  const num = useMemo(() => new Map(shown?.map((q, i) => [q.id, i + 1])), [shown]);
-  const view = useMemo(() => (shown && left ? shown.filter(q => left.has(q.id)) : shown), [shown, left]);
-  const tally = useMemo(() => tallyOf(shown?.map(q => q.id) ?? [], memo), [shown, memo]);
-  const all = tallyDone(tally);
-  const n = shown?.length ?? 0;
-  const pages = Math.max(1, Math.ceil((view?.length ?? 0) / SIZE));
-  const part = view ? view.slice(page * SIZE, page * SIZE + SIZE) : [];
-  const filter = (onlyLeft: boolean) => {
-    setLeft(onlyLeft && shown ? new Set(shown.filter(q => !memo.has(q.id)).map(q => q.id)) : null);
-    setPage(0);
-  };
 
   return (
     <Page scrollRef={scroll}>
@@ -100,12 +78,12 @@ export function ReadList({ title, list, answers, top, topicPill }: {
             <View className={wide ? 'min-w-0 flex-1' : undefined}>
               <QHead>
                 <Row className="shrink content-center">
-                  <B>Question {num.get(q.id) ?? page * SIZE + k + 1}</B>
+                  <B>Question {num.get(q.id) ?? offset + k + 1}</B>
                   {topicPill ? <Pill>{tn(q.topic)}</Pill> : null}
                   {q.sub ? <Pill>{q.sub}</Pill> : null}
                   <AskedPill asked={q.asked} />
                 </Row>
-                <Star on={marked.includes(q.id)} onPress={() => progressStore.getState().toggleBookmark(q.id)} />
+                <Star on={marked.includes(q.id)} onPress={() => toggleBookmark(q.id)} />
               </QHead>
               <WMarkdown text={q.q} />
             </View>
@@ -117,7 +95,7 @@ export function ReadList({ title, list, answers, top, topicPill }: {
               : <Muted className="mt-1 block">Loading…</Muted>}
           </Details>
           <View className="mt-3">
-            <MemoButton on={memo.has(q.id)} onPress={() => progressStore.getState().toggleMemo(q.id)} testID={`wr-memo${k}`} />
+            <MemoButton on={memo.has(q.id)} onPress={() => toggleMemo(q.id)} testID={`wr-memo${k}`} />
           </View>
         </MemoBox>
       )) : <><SkeletonCard options={0} /><SkeletonCard options={0} /></>}
