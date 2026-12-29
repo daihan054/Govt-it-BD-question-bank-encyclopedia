@@ -1,0 +1,225 @@
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { siteDir } from './server.mjs';
+import {
+  APP_URL, RUNNING_KEY, clickId, decodedPath, dialogOk, dialogText, launch, newPage, noNativeDialogs, openNew, readKey, reporter, settle,
+  short, shutdown, wait,
+} from './harness.mjs';
+
+/* /v3 MCQ: Subject Care with the count dialog and the retake loop up to the green tick, cancelling an exam, reading
+   mode, job solutions, and the classic subtopic page left as it was. Run: SITE_DIR=<build> PORT=<port> node tests/v3-mcq.mjs */
+
+const R = reporter();
+const TOPIC = 'ms-office', SUB = 'MS PowerPoint';
+const MIXED = ['c-programming', 'Recursion'];
+const bank = JSON.parse(readFileSync(join(siteDir(), 'data/mcq', TOPIC + '.json'), 'utf8'));
+const byId = new Map(bank.map(q => [q.id, q]));
+const gradable = bank.filter(q => q.sub === SUB && q.answer !== null && q.options.length > 1);
+const PER_Q = 36;
+
+const issues = page => [...page.errors.map(e => 'error: ' + e), ...page.failed.map(f => 'request: ' + f)];
+const navLabels = p => p.$$eval('[data-testid="navlink"]', a => a.map(x => x.innerText.trim()));
+const here = p => decodedPath(p.url());
+const at = path => decodedPath(APP_URL + path);
+const subPath = (kind, t, s) => `/v3/mcq/${kind}/${t}/${encodeURIComponent(s)}`;
+const count = (p, sel) => p.$$eval(sel, l => l.length);
+
+async function waitPath(p, test, timeout = 15000) {
+  const end = Date.now() + timeout;
+  while (Date.now() < end) {
+    if (test(here(p))) return true;
+    await wait(150);
+  }
+  return false;
+}
+
+async function running(p) {
+  const raw = await readKey(p, RUNNING_KEY);
+  return raw ? JSON.parse(raw) : null;
+}
+
+async function examCards(p, n) {
+  await p.waitForSelector(`[data-testid="q${n - 1}"]`, { timeout: 15000 }).catch(() => {});
+  return count(p, '[data-testid^="q"][data-testid$="-opt0"]');
+}
+
+async function pickOpt(p, k, i) {
+  await clickId(p, `q${k}-opt${i}`);
+  await wait(120);
+}
+
+/* answer the running exam: plan(q) = option index, or null to leave it blank */
+async function answerAll(p, plan) {
+  const S = await running(p);
+  for (let k = 0; k < S.ids.length; k++) {
+    const i = plan(byId.get(S.ids[k]), k);
+    if (i !== null) await pickOpt(p, k, i);
+  }
+  return S;
+}
+
+async function submit(p) {
+  await clickId(p, 'submit');
+  const text = await dialogText(p).catch(() => '');
+  await dialogOk(p);
+  const ok = await waitPath(p, x => x.startsWith(at('/result/')));
+  await settle(p);
+  return { ok, text };
+}
+
+async function careFlow(browser) {
+  const p = await newPage(browser, { seed: ['snapshot'] });
+  R.check(`fixture: ${TOPIC} / ${SUB} has 3 to 6 gradable questions`, gradable.length >= 3 && gradable.length <= 6, String(gradable.length));
+
+  await openNew(p, 'v3/mcq');
+  const links = await navLabels(p);
+  R.check('v3 mcq: the bar shows only the v3 links', !!(await p.$('[data-testid="logo-badge"]'))
+    && JSON.stringify(links) === JSON.stringify(['Home', 'MCQ', 'Written', 'Search', 'Exam History']), links.join(','));
+  R.check('v3 mcq: the hub has Subject Care, Reading mode and Job Solutions',
+    !!(await p.$('[data-testid="hub-care"]')) && !!(await p.$('[data-testid="hub-read"]')) && !!(await p.$('[data-testid="hub-jobs"]')));
+
+  const careText = await openNew(p, 'v3/mcq/care');
+  const subjects = await count(p, '[data-testid="subject-tile"]');
+  R.check('care: subject tiles load (IT and General)', subjects > 10 && careText.includes('IT Subjects') && careText.includes('General'), String(subjects));
+  const hrefs = await p.$$eval('a[href]', a => a.map(x => decodeURIComponent(x.getAttribute('href'))));
+  R.check('care: subject tiles link to /v3/mcq/care/<topic>', hrefs.some(h => h.endsWith('/v3/mcq/care/' + TOPIC)), short(hrefs.filter(h => h.includes('care')).join(','), 200));
+
+  await openNew(p, `v3/mcq/care/${TOPIC}`);
+  const subHrefs = await p.$$eval('a[href]', a => a.map(x => decodeURIComponent(x.getAttribute('href'))));
+  R.check('care: subtopic tiles load and link to /v3/mcq/care/<topic>/<sub>', (await count(p, '[data-testid="sub-tile"]')) > 2
+    && subHrefs.some(h => h.endsWith(`/v3/mcq/care/${TOPIC}/${SUB}`)) && subHrefs.some(h => h.endsWith(`/v3/mcq/care/${TOPIC}/all`)), short(subHrefs.join(','), 200));
+
+  await openNew(p, subPath('care', TOPIC, SUB).slice(1));
+  R.check('care sub: the classic practice list shows', (await count(p, '[data-testid^="q"][data-testid$="-opt0"]')) > 0);
+  await clickId(p, 'asExam');
+  await p.waitForSelector('[data-testid="v3-count"]', { visible: true, timeout: 10000 }).catch(() => {});
+  R.check('care sub: "Take an exam with these" opens the count dialog, not the exam', !!(await p.$('[data-testid="v3-count"]')) && here(p) === at(subPath('care', TOPIC, SUB)), p.url());
+  await clickId(p, 'v3-count-some');
+  await p.waitForSelector('[data-testid="v3-count-n"]', { visible: true, timeout: 5000 });
+  await p.click('[data-testid="v3-count-n"]', { clickCount: 3 });
+  await p.keyboard.press('Backspace');
+  await p.keyboard.type('2');
+  await wait(200);
+  const time = await p.$eval('[data-testid="v3-count-time"]', e => e.innerText);
+  R.check('count dialog: the time is n × the per-question time', time.includes(`2 questions × ${PER_Q} s`), time);
+  await clickId(p, 'v3-count-ok');
+  await waitPath(p, x => x === at('/exam'));
+  const shown = await examCards(p, 2);
+  let S = await running(p);
+  R.check('exam: "Some, 2" starts an exam of 2 questions', here(p) === at('/exam') && shown === 2 && S && S.ids.length === 2, `${p.url()} cards=${shown}`);
+  R.check('exam: the time is 2 × the per-question time', !!S && Math.abs(S.minutes - (2 * PER_Q) / 60) < 1e-9, S && String(S.minutes));
+  R.check('exam: it keeps the subtopic scope', !!S && S.scope && S.scope.topic === TOPIC && S.scope.sub === SUB, JSON.stringify(S && S.scope));
+  R.check('exam: Cancel is visible in v3', !!(await p.$('[data-testid="cancel"]')) && !!(await p.$('[data-testid="logo-badge"]')));
+
+  await answerAll(p, (q, k) => (k === 0 ? (q.answer + 1) % q.options.length : null));
+  let sub = await submit(p);
+  R.check('exam: submit asks in the in-app dialog, then shows the result', sub.ok && /unanswered/.test(sub.text), `${p.url()} | ${short(sub.text, 80)}`);
+  await p.waitForSelector('[data-testid="retrycard"]', { timeout: 10000 }).catch(() => {});
+  R.check('result: the retake card is there', !!(await p.$('[data-testid="retrycard"]')) && !!(await p.$('[data-testid="retry"]')));
+
+  await clickId(p, 'retry');
+  await waitPath(p, x => x === at('/exam'));
+  await examCards(p, gradable.length);
+  S = await running(p);
+  R.check('retake: the exam holds every wrong and untouched question', !!S && S.ids.length === gradable.length, S && String(S.ids.length));
+  await answerAll(p, q => q.answer);
+  sub = await submit(p);
+  R.check('retake: submitted', sub.ok, p.url());
+
+  await openNew(p, `v3/mcq/care/${TOPIC}`);
+  const ticked = await p.$$eval('[data-testid="sub-tile"]', (l, name) => l.filter(e => e.innerText.includes(name)).map(e => !!e.querySelector('[data-testid="tile-badge"]')), SUB);
+  R.check('care: the subtopic tile now shows the green ✓', ticked.length === 1 && ticked[0], JSON.stringify(ticked));
+
+  await openNew(p, subPath('care', TOPIC, SUB).slice(1));
+  await clickId(p, 'asExam');
+  await p.waitForSelector('[data-testid="v3-count"]', { visible: true, timeout: 10000 }).catch(() => {});
+  await clickId(p, 'v3-count-ok');
+  await waitPath(p, x => x === at('/exam'));
+  await examCards(p, gradable.length);
+  await clickId(p, 'cancel');
+  const cText = await dialogText(p).catch(() => '');
+  await dialogOk(p);
+  const back = await waitPath(p, x => x === at(subPath('care', TOPIC, SUB)));
+  R.check('cancel: asks "Cancel this exam?" in the in-app dialog', /Cancel this exam\?/.test(cText), short(cText, 80));
+  R.check('cancel: goes back to the subtopic the exam came from', back, p.url());
+  R.check('cancel: the running exam is dropped', !(await readKey(p, RUNNING_KEY)));
+
+  await openNew(p, 'subjects');
+  const moved = await waitPath(p, x => x === at('/v3/mcq/care'));
+  R.check('v3: /subjects redirects to /v3/mcq/care', moved, p.url());
+
+  R.check('care flow: no native dialogs', noNativeDialogs(p), p.nativeDialogs.join(' | '));
+  R.check('care flow: no page errors or failed requests', !issues(p).length, short(issues(p).join(' | '), 400));
+  await p.close();
+}
+
+async function readAndJobs(browser) {
+  const p = await newPage(browser, { seed: ['snapshot'] });
+  await openNew(p, 'v3/mcq/read');
+  R.check('read: subject tiles load, without ticks', (await count(p, '[data-testid="subject-tile"]')) > 10 && !(await p.$('[data-testid="tile-badge"]')));
+  await openNew(p, `v3/mcq/read/${MIXED[0]}`);
+  const rh = await p.$$eval('a[href]', a => a.map(x => decodeURIComponent(x.getAttribute('href'))));
+  R.check('read: subtopic tiles link to /v3/mcq/read/<topic>/<sub>', rh.some(h => h.endsWith(`/v3/mcq/read/${MIXED[0]}/${MIXED[1]}`)), short(rh.join(','), 200));
+
+  await openNew(p, subPath('read', ...MIXED).slice(1));
+  await p.waitForSelector('[data-testid="q0"]', { timeout: 15000 }).catch(() => {});
+  R.check('read: the MCQs show with the answer, no exam button', !!(await p.$('[data-testid="q0"]')) && !!(await p.$('[data-testid="expl"]')) && !(await p.$('[data-testid="asExam"]')));
+  R.check('read: options cannot be picked', await p.$eval('[data-testid="q0-opt0"]', e => e.getAttribute('aria-disabled') === 'true' || e.hasAttribute('disabled')).catch(() => false));
+  const practice = await count(p, '[data-testid="practice-tag"]');
+  R.check('read: a practice question shows its tag when the source is both', practice > 0, String(practice));
+  const before = await p.$eval('[data-testid="expl-details"]', e => e.innerText.length).catch(() => -1);
+  await clickId(p, 'expl-details-summary');
+  await p.waitForFunction(n => { const e = document.querySelector('[data-testid="expl-details"]'); return e && e.innerText.length > n + 40; }, { timeout: 15000 }, before).catch(() => {});
+  const after = await p.$eval('[data-testid="expl-details"]', e => e.innerText).catch(() => '');
+  R.check('read: the explanation opens with its text', before >= 0 && after.length > before + 40 && !after.includes('No explanation'), short(after, 100));
+
+  await openNew(p, 'v3/mcq/jobs');
+  const counts = await p.$$eval('[data-testid="job-count"]', l => l.map(e => e.innerText.trim()));
+  R.check('jobs: rows show MCQ counts only', counts.length > 0 && counts.every(c => /^\d+ MCQ$/.test(c)), short(counts.slice(0, 5).join(',')));
+  const first = await p.$eval('[data-testid="job-row"] a[href]', a => a.getAttribute('href')).catch(() => '');
+  R.check('jobs: a row links to /v3/mcq/job/<name>', decodeURIComponent(first).includes('/v3/mcq/job/'), first);
+  await p.$eval('[data-testid="job-row"] a[href]', a => a.click());
+  await waitPath(p, x => x.startsWith(at('/v3/mcq/job/')));
+  await p.waitForSelector('[data-testid="q0"]', { timeout: 15000 }).catch(() => {});
+  R.check('job: the page lists its MCQs', !!(await p.$('[data-testid="q0"]')), p.url());
+  if (await p.$('[data-testid="asExam"]')) {
+    await clickId(p, 'asExam');
+    await p.waitForSelector('[data-testid="v3-count"]', { visible: true, timeout: 10000 }).catch(() => {});
+    R.check('job: the exam button opens the count dialog', !!(await p.$('[data-testid="v3-count"]')));
+    await clickId(p, 'v3-count-cancel');
+  }
+  R.check('read/jobs: no native dialogs', noNativeDialogs(p), p.nativeDialogs.join(' | '));
+  R.check('read/jobs: no page errors or failed requests', !issues(p).length, short(issues(p).join(' | '), 400));
+  await p.close();
+}
+
+/* outside v3 the classic subtopic page starts the exam at once, and Cancel goes home */
+async function classic(browser) {
+  const p = await newPage(browser, { seed: ['snapshot'] });
+  await openNew(p, `topic/${TOPIC}/${encodeURIComponent(SUB)}`);
+  await clickId(p, 'asExam');
+  await waitPath(p, x => x === at('/exam'));
+  R.check('classic: "Take an exam with these" starts the exam directly', here(p) === at('/exam') && !(await p.$('[data-testid="v3-count"]')), p.url());
+  await examCards(p, gradable.length);
+  await clickId(p, 'cancel');
+  await dialogOk(p);
+  const home = await waitPath(p, x => x === at(''));
+  R.check('classic: Cancel goes to the classic home, the exam dropped', home && !(await readKey(p, RUNNING_KEY)) && !(await p.$('[data-testid="logo-badge"]')), p.url());
+  R.check('classic: no native dialogs, no page errors', noNativeDialogs(p) && !issues(p).length, short([...p.nativeDialogs, ...issues(p)].join(' | '), 300));
+  await p.close();
+}
+
+const browser = await launch();
+let failed = 0;
+try {
+  await careFlow(browser);
+  await readAndJobs(browser);
+  await classic(browser);
+  failed = R.done('v3 mcq');
+} catch (e) {
+  console.error('V3 MCQ CRASHED', e);
+  failed = 1;
+} finally {
+  await shutdown(browser);
+}
+process.exit(failed ? 1 : 0);
