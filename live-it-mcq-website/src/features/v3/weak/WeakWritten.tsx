@@ -1,18 +1,14 @@
 import type { Href } from 'expo-router';
-import { useMemo } from 'react';
 import { View } from 'react-native';
 import { TextLink } from '@/components/Button';
 import { Markdown } from '@/components/Markdown';
 import { Row } from '@/components/Row';
 import { Muted, Txt } from '@/components/Txt';
 import type { WrittenQuestion } from '@/data/types';
-import { useStartScoped } from '@/features/written/cover';
-import { useWrittenIds, useWrittenOfTopics } from '@/features/written/data';
 import { v3WRead } from '@/lib/v3paths';
-import { W_SCOPE } from '@/lib/wcover';
-import { weakness, writtenAttempts, writtenTopicsOf, type WeakRow } from '@/lib/weakness';
-import { useProgress } from '@/state/store';
+import type { WeakRow } from '@/lib/weakness';
 import { Empty, Loading, Report, Shell } from './WeakParts';
+import { useWeakWritten } from './useWeakWritten';
 
 /* /v3/weak/written: the subtopics most often graded Partly or Didn't know in Subject Care written exams */
 
@@ -35,19 +31,7 @@ function WrittenListOf({ row, byId }: { row: WeakRow; byId: Map<string, WrittenQ
 }
 
 export function WeakWritten() {
-  const grades = useProgress(s => s.written);
-  const topicOf = useWrittenIds();
-  const start = useStartScoped();
-  const scoped = useMemo(() => grades.filter(g => !!g.exam && g.exam.startsWith(W_SCOPE)), [grades]);
-  const topics = useMemo(() => (topicOf && scoped.length ? writtenTopicsOf(scoped, topicOf) : undefined), [topicOf, scoped]);
-  const data = useWrittenOfTopics(topics);
-  const list = data.data ?? (data.isError ? [] : undefined);
-  const byId = useMemo(() => new Map((list ?? []).map(q => [q.id, q])), [list]);
-  const report = useMemo(() => {
-    if (!list) return null;
-    return weakness(writtenAttempts(scoped, new Map(list.map(q => [q.id, { topic: q.topic, sub: q.sub }]))));
-  }, [list, scoped]);
-  const retake = (r: WeakRow) => start({ topic: r.topic, sub: r.sub }, r.stillWrong, list ?? [], true);
+  const { scoped, report, byId, retake } = useWeakWritten();
   return (
     <Shell kind="written">
       {!scoped.length ? <Empty kind="written" /> : !report ? <Loading /> : (

@@ -1,5 +1,5 @@
-import { useRouter, type Href } from 'expo-router';
-import { useEffect, useMemo, useRef, useState } from 'react';
+import type { Href } from 'expo-router';
+import { useState } from 'react';
 import { Platform, Pressable, useWindowDimensions, View } from 'react-native';
 import { Button } from '@/components/Button';
 import { Card } from '@/components/Card';
@@ -9,27 +9,20 @@ import { ProgressBar } from '@/components/ProgressBar';
 import { Row } from '@/components/Row';
 import { Skeleton } from '@/components/Skeleton';
 import { B, Heading, Muted, Txt } from '@/components/Txt';
-import { useIndex } from '@/data/queries';
 import { tn } from '@/lib/bn';
-import { classPct, courseDone, courseLessons, coursePct, courseSections, cstat, resumeLesson } from '@/lib/course';
-import { progressStore, useProgress, useSettings } from '@/state/store';
+import { classPct, cstat } from '@/lib/course';
+import { useProgress } from '@/state/store';
 import { ChipLink, topicHref } from './ChipLink';
 import { useCourseAccess, type CourseVideos } from './access';
 import { CourseLock } from './CourseLock';
 import { CoursePlayer, driveId } from './CoursePlayer';
 import { courseVideos } from './gate';
 import type { Lesson } from './lessons';
-import { lessonUnits, mcqCounts, writtenCounts, type UnitItem } from './routine';
+import type { UnitItem } from './routine';
+import { toggleClass, useCourseView, type LessonsData } from './useCourseView';
 import { useLessons } from './useLessons';
 
 const href = (v: number) => `/course/${v}` as Href;
-
-function toggleClass(v: number) {
-  const s = progressStore.getState();
-  const now = !cstat(s.course, v).done;
-  s.markClass(v, now ? { done: true } : { done: false, t: 0 });
-  s.saveCourse(true);
-}
 
 function Section({ name, list, cur, initiallyOpen }: { name: string; list: Lesson[]; cur: Lesson; initiallyOpen: boolean }) {
   const [open, setOpen] = useState(initiallyOpen);
@@ -68,8 +61,6 @@ function Chips({ items, written }: { items: UnitItem[]; written?: boolean }) {
   );
 }
 
-type LessonsData = NonNullable<ReturnType<typeof useLessons>>;
-
 const Loading = () => <Page wide><Skeleton width="100%" height={300} radius={12} /></Page>;
 
 /* without the video list of an approved user only the lock card is shown: no lesson title, no player */
@@ -85,55 +76,17 @@ function CourseLessons({ n, videos }: { n?: string; videos: CourseVideos }) {
 }
 
 function CourseView({ n, data, videos }: { n?: string; data: LessonsData; videos: CourseVideos }) {
-  const { LESSONS } = data;
-  const LIST = useMemo(() => courseLessons(LESSONS), [LESSONS]);
-  const SECTIONS = useMemo(() => courseSections(LESSONS), [LESSONS]);
-  const router = useRouter();
-  const hydrated = useProgress(s => s.hydrated);
-  const course = useProgress(s => s.course);
-  const { questionSource } = useSettings();
-  const index = useIndex().data;
+  const { SECTIONS, cur, total, prev, next, st, done, pct, unit, ends, onEnded, scroll, toggleDone } = useCourseView(n, data, href);
   const { width } = useWindowDimensions();
-  const scroll = useRef<{ scrollTo(o: { y: number; animated: boolean }): void } | null>(null);
-  const [ends, setEnds] = useState(0);
-  const cur = LIST.find(l => l.v === +(n ?? NaN));
 
-  useEffect(() => {
-    if (!cur && hydrated) router.replace(href(resumeLesson(LESSONS, progressStore.getState().course).v as number));
-  }, [cur, hydrated, router, LESSONS]);
+  if (!cur || !st) return <Loading />;
 
-  useEffect(() => {
-    if (!cur || !hydrated) return;
-    progressStore.getState().markClass(cur.v as number, {});
-    progressStore.getState().saveCourse();
-  }, [cur, hydrated, ends]);
-
-  useEffect(() => { scroll.current?.scrollTo({ y: 0, animated: false }); }, [cur]);
-
-  const unit = useMemo(() => {
-    if (!index || !cur) return null;
-    return lessonUnits(LESSONS, mcqCounts(index, questionSource), writtenCounts(index)).find(u => u.v === cur.v) || { m: [], wr: [] };
-  }, [index, questionSource, cur, LESSONS]);
-
-  if (!cur) return <Loading />;
-
-  const total = LIST.length, i = LIST.indexOf(cur), prev = LIST[i - 1], next = LIST[i + 1], st = cstat(course, cur.v as number);
-  const done = courseDone(course, LESSONS), pct = coursePct(done, total);
   const drive = driveId(cur, videos);
   const narrow = width <= 900;
 
-  const toggleDone = () => {
-    const s = progressStore.getState();
-    const now = !cstat(s.course, cur.v as number).done;
-    s.markClass(cur.v as number, { done: now });
-    s.saveCourse(true);
-    if (now && next) router.push(href(next.v as number));
-    else { s.markClass(cur.v as number, {}); s.saveCourse(); }
-  };
-
   const main = (
     <View className="min-w-0 flex-1" testID="cmain">
-      <CoursePlayer key={`${cur.v}-${ends}`} lesson={cur} src={videos} onEnded={() => setEnds(e => e + 1)} />
+      <CoursePlayer key={`${cur.v}-${ends}`} lesson={cur} src={videos} onEnded={onEnded} />
       <View className="mb-2 mt-3.5 flex-row flex-wrap items-end justify-between gap-3">
         <View className="shrink">
           <Muted>Class {cur.v} / {total} · {cur.it}</Muted>
