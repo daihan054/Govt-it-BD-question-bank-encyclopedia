@@ -109,7 +109,7 @@ function ClassRow({ l, on }: { l: Lesson; on: boolean }) {
         <Pressable onPress={toggle} role="checkbox" aria-checked={!!s.done} aria-label={COURSE.toggle(v, !!s.done)} testID="ccheck"
           className="h-11 w-11 flex-none items-center justify-center web:cursor-pointer">
           <View className={cn('h-5 w-5 items-center justify-center rounded border-2', s.done ? 'border-ok bg-ok' : 'border-sub')}>
-            {s.done ? <Icon name="check" size={14} tone="white" strokeWidth={3} /> : null}
+            {s.done ? <Icon name="check" size={14} tone="onfill" strokeWidth={3} /> : null}
           </View>
         </Pressable>
         <View className="min-w-0 flex-1 py-2">
@@ -160,7 +160,7 @@ function CourseView({ n, data, videos }: { n?: string; data: LessonsData; videos
 
   const progress = (
     <View className="gap-1 p-3" testID="cprog">
-      <Meter value={pct / 100} label={COURSE.progress} valueText={`${pct}%`} />
+      <Meter value={pct / 100} label={COURSE.progress} hideValue />
       <T v="caption" tone="sub">{COURSE.progressText(done, total, pct)}</T>
     </View>
   );
@@ -193,7 +193,7 @@ function CourseView({ n, data, videos }: { n?: string; data: LessonsData; videos
         <View className="flex-row gap-2">
           {prev ? <Btn href={v4Course(prev.v as number)} testID="cprev" className={bar}>{label(COURSE.prev, 'ink')}</Btn> : null}
           <Btn variant={st.done ? 'secondary' : 'primary'} onPress={toggleDone} testID="cdone" className={cn(bar, st.done && 'border-ok bg-okbg')}>
-            {st.done ? label(COURSE.done, 'ok') : label(COURSE.markDone, 'white')}
+            {st.done ? label(COURSE.done, 'ok') : label(COURSE.markDone, 'onfill')}
           </Btn>
           {next ? <Btn variant="secondary" href={v4Course(next.v as number)} testID="cnext" className={bar}>{label(COURSE.next, 'ink')}</Btn> : null}
         </View>

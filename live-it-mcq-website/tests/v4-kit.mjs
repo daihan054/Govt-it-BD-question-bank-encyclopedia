@@ -86,7 +86,7 @@ export async function focusRing(page, n = 8) {
     await wait(60);
     const r = await page.evaluate(() => {
       const e = document.activeElement;
-      if (!e || e === document.body) return null;
+      if (!e || e === document.body || e.tagName === 'IFRAME') return null; /* focus has moved into a third-party frame (the Drive player), which draws its own focus */
       const s = getComputedStyle(e);
       const outline = s.outlineStyle !== 'none' && parseFloat(s.outlineWidth) >= 2;
       const shadow = s.boxShadow && s.boxShadow !== 'none' && /\s([2-9]|\d{2,})px/.test(s.boxShadow);
