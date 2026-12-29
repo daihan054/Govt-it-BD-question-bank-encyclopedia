@@ -36,7 +36,7 @@ function Option({ i, text, state, mode, onPress, imageSizes, testID }: {
     <>
       <View className={cn('h-7 w-7 flex-none items-center justify-center rounded-full border-2',
         state === 'sel' ? 'border-blue bg-blue' : state === 'right' ? 'border-ok bg-ok' : state === 'wrong' ? 'border-no bg-no' : 'border-sub')}>
-        <T v="label" b tone={state === 'none' ? 'ink' : 'white'}>{letter}</T>
+        <T v="label" b tone={state === 'none' ? 'ink' : 'onfill'}>{letter}</T>
       </View>
       <View className="min-w-0 flex-1 pt-0.5"><Markdown text={text} variant="opt" imageSizes={imageSizes} /></View>
       {mark ? <T v="caption" b tone={state === 'right' ? 'ok' : 'no'} className="pt-1">{mark}</T> : null}

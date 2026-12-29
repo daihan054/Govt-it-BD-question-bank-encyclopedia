@@ -26,7 +26,7 @@ export function StatusBadge({ done, progress, size = 'md', showPct = true, testI
     return (
       <View role="img" aria-label={label} testID={testID} {...{ dataSet: { state } } as object}
         className="flex-none items-center justify-center rounded-full bg-ok" style={{ width: d, height: d }}>
-        <Icon name="check" size={d - 10} tone="white" strokeWidth={3} />
+        <Icon name="check" size={d - 10} tone="onfill" strokeWidth={3} />
       </View>
     );
   }

@@ -37,7 +37,7 @@ const P: Record<string, ReactElement> = {
 export type IconName = keyof typeof P;
 export const ICONS = Object.keys(P) as IconName[];
 
-export type IconTone = 'ink' | 'mut' | 'sub' | 'blue' | 'ok' | 'no' | 'warn' | 'white' | 'current';
+export type IconTone = 'ink' | 'mut' | 'sub' | 'blue' | 'ok' | 'no' | 'warn' | 'white' | 'onfill' | 'current';
 
 export function Icon({ name, size = 22, tone = 'ink', filled, strokeWidth = 2 }: {
   name: IconName; size?: number; tone?: IconTone; filled?: boolean; strokeWidth?: number;

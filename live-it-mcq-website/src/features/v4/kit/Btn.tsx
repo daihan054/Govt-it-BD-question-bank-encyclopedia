@@ -14,7 +14,7 @@ const BOX: Record<BtnVariant, string> = {
   ghost: 'border-transparent bg-transparent hover:bg-soft',
   danger: 'border-no bg-card hover:bg-nobg',
 };
-const TONE: Record<BtnVariant, TTone & IconTone> = { primary: 'white', secondary: 'ink', ghost: 'blue', danger: 'no' };
+const TONE: Record<BtnVariant, TTone & IconTone> = { primary: 'onfill', secondary: 'ink', ghost: 'blue', danger: 'no' };
 
 export type BtnProps = Omit<PressableProps, 'children'> & {
   children?: ReactNode;

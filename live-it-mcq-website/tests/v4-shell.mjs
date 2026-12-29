@@ -170,7 +170,7 @@ async function routes(browser) {
 }
 
 async function focusRoute(browser) {
-  const p = await newPage(browser, { seed: ['snapshot'], ...PHONE });
+  const p = await newPage(browser, { seed: ['snapshot', 'running'], ...PHONE });
   await openV4(p, 'exam');
   R.check('focus route /v4/exam: no tabs, no side navigation, no top bar', !(await has(p, 'v4-tabbar')) && !(await has(p, 'v4-sidenav')) && !(await has(p, 'v4-title')));
   await p.close();
