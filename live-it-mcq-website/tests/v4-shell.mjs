@@ -1,5 +1,5 @@
 import {
-  ROUTES, LS_KEY, NOT_FOUND_TEXT, clearIssues, launch, liveDoc, liveMcq, liveRoute, newPage, noNativeDialogs, openNew, reporter, short, shutdown, wait,
+  ROUTES, LS_KEY, NOT_FOUND_TEXT, clearIssues, launch, liveDoc, liveMcq, liveRoute, newPage, noNativeDialogs, openNew, reporter, settle, short, shutdown, wait,
 } from './harness.mjs';
 import {
   DESKTOP, PHONE, SITE_TITLE, bundleMarks, chrome, contrast, count, focusRing, h1Count, has, isDarkUi, issues, noHScroll, openV4, pathOf,
@@ -149,6 +149,7 @@ async function desktop(browser) {
   await openV4(p, 'zzz-nothing');
   const t = await p.evaluate(() => document.body.innerText);
   R.check('desktop: an unknown /v4 path shows the v4 not-found screen with a link home', t.includes(NOT_FOUND_TEXT) && await has(p, 'v4-notfound'));
+  R.check('desktop: the not-found page is titled as such, not as Home', (await p.title()) === `${NOT_FOUND_TEXT} · ${SITE_TITLE}`, await p.title());
   ok('desktop: no errors, failed requests or native dialogs', p);
   await p.close();
 
@@ -257,6 +258,37 @@ async function kit(browser) {
   await p.close();
 }
 
+/* after a navigation focus moves to the new page (each navigation mounts a new shell), unless the page put it in itself */
+async function focusAfterNav(browser) {
+  const active = page => page.evaluate(() => { const e = document.activeElement; return e ? e.id || e.getAttribute('data-testid') || e.tagName : null; });
+  const go = async (page, id, want) => {
+    await page.focus(`[data-testid="${id}"]`);
+    await page.keyboard.press('Enter');
+    await page.waitForFunction(w => decodeURIComponent(location.pathname).endsWith(w), { timeout: 8000 }, want).catch(() => {});
+    await settle(page);
+    await wait(400);
+  };
+  const p = await newPage(browser, { seed: ['snapshot'], ...DESKTOP });
+  await openV4(p, '');
+  await go(p, 'v4-nav-mcq-care', '/v4/mcq/care');
+  R.check('desktop: after a side navigation link, focus is on the new page', (await active(p)) === 'v4-main', String(await active(p)));
+  await go(p, 'v4-nav-library', '/v4/library');
+  R.check('desktop: and again on the next page', (await active(p)) === 'v4-main', String(await active(p)));
+  await p.keyboard.press('Tab');
+  R.check('desktop: the next Tab stays in the page, not back at the skip link', (await active(p)) !== 'v4-skip'
+    && await p.evaluate(() => document.getElementById('v4-main').contains(document.activeElement)), String(await active(p)));
+  await go(p, 'v4-nav-search', '/v4/search');
+  R.check('desktop: Search keeps the focus in its own field', await p.evaluate(() => document.activeElement && document.activeElement.tagName === 'INPUT'),
+    String(await active(p)));
+  ok('focus after navigation: no errors', p);
+  await p.close();
+  const m = await newPage(browser, { seed: ['snapshot'], ...PHONE });
+  await openV4(m, '');
+  await go(m, 'v4-tab-mcq', '/v4/mcq');
+  R.check('phone: after a tab, focus is on the new page', (await active(m)) === 'v4-main', String(await active(m)));
+  await m.close();
+}
+
 /* the cut-over: v4 is the main site, a v3 path opens its /v4 twin in the v4 shell, with the v4 page title */
 async function v3Unchanged(browser) {
   const p = await newPage(browser, { seed: ['snapshot'], ...DESKTOP });
@@ -269,6 +301,13 @@ async function v3Unchanged(browser) {
   await openNew(p, '');
   await p.waitForFunction(() => location.pathname.endsWith('/v4'), { timeout: 8000 }).catch(() => {});
   R.check('cut-over: the site root opens the v4 home', pathOf(p) === '/v4' && await has(p, 'v4-shell'), pathOf(p));
+  await openNew(p, 'jobs?sort=old');
+  await p.waitForFunction(() => location.pathname.endsWith('/v4/mcq/jobs'), { timeout: 8000 }).catch(() => {});
+  R.check('cut-over: an old job list link keeps its ?sort=', pathOf(p) === '/v4/mcq/jobs' && new URL(p.url()).search === '?sort=old', p.url());
+  await openNew(p, '#/settings');
+  await p.waitForSelector('[data-testid="drawer"]', { visible: true, timeout: 8000 }).catch(() => {});
+  R.check('cut-over: an old #/settings link lands on the v4 home with the settings open', pathOf(p) === '/v4' && await has(p, 'drawer')
+    && await has(p, 'set-src-previous'), pathOf(p));
   ok('cut-over: no errors', p);
   await p.close();
 }
@@ -276,7 +315,7 @@ async function v3Unchanged(browser) {
 const browser = await launch();
 try {
   try { bundle(); } catch (e) { R.check('bundle: ran', false, short(e && e.stack || e, 300)); }
-  for (const t of [phone, desktop, routes, focusRoute, access, account, kit, v3Unchanged]) {
+  for (const t of [phone, desktop, focusAfterNav, routes, focusRoute, access, account, kit, v3Unchanged]) {
     try { await t(browser); } catch (e) { R.check(`${t.name}: ran to the end`, false, short(e && e.stack || e, 400)); }
   }
 } finally {

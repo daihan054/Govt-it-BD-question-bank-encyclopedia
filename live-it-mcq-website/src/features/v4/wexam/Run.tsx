@@ -107,11 +107,13 @@ function StepFrame({ title, used, onCancel, cancelDisabled, bar, children }: {
 function UploadPhase({ S, w, qs }: PhaseProps) {
   const { slot, memOnly, used, gate, ai, finish, cancel } = w;
   const withPhotos = qs.filter(q => (slot.shots[q.id] || []).length > 0).length;
+  /* "let AI mark" only while the AI can (or may, once its settings load) mark */
+  const aiNext = withPhotos > 0 && (gate === 'ready' || gate === 'loading');
   return (
     <StepFrame title={S.title} used={used} onCancel={cancel} bar={(
       <>
         <T v="label" tone="sub" className="flex-1" testID="v3x-withphotos">{WX.upload.withPhotos(withPhotos, qs.length)}</T>
-        <Btn variant="primary" onPress={finish} disabled={!!slot.busy} testID="v3x-finish">{withPhotos ? WX.upload.finishAi : WX.upload.finishSelf}</Btn>
+        <Btn variant="primary" onPress={finish} disabled={!!slot.busy} testID="v3x-finish">{aiNext ? WX.upload.finishAi : WX.upload.finishSelf}</Btn>
       </>
     )}>
       <PageHeader title={WX.upload.title} />

@@ -2,7 +2,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { rng } from './exam';
-import { allocate, clampCount, cleanDraft, countsOf, CUSTOM_DEFAULT, CUSTOM_MAX, customTitle, fitPicks, inPicks, pickCustom } from './customExam';
+import { allocate, answeredRight, clampCount, cleanDraft, countsOf, CUSTOM_DEFAULT, CUSTOM_MAX, customTitle, fitPicks, inPicks, pickCustom } from './customExam';
 
 const sum = (r: Record<string, number>) => Object.values(r).reduce((a, b) => a + b, 0);
 const at = (r: Record<string, number>, k: string) => r[k] ?? 0;
@@ -220,4 +220,19 @@ test('countsOf: subject and subtopic counts of a source-cut list, most first, ti
     { topic: 'c', n: 1, subs: [{ key: 'q', n: 1 }] },
   ]);
   assert.deepEqual(countsOf(topics, []), []);
+});
+
+test('answeredRight: the latest answer of every exam counts, custom exams included; skips keep the answer before', () => {
+  const ans = (id: string, chosen: number | null, correct = 0) => ({ id, chosen, correct_idx: correct, status: chosen === null ? 'skipped' : chosen === correct ? 'correct' : 'wrong' });
+  const results = [
+    { exam_id: 'custom', exam_title: 'Custom exam · MS Office', submitted_at: '2026-12-02T00:00:00.000Z', answers: [ans('a', 0), ans('b', 1), ans('c', null), ans('d', 0)] },
+    { exam_id: 'model-1', exam_title: 'Model test 1', submitted_at: '2026-12-01T00:00:00.000Z', answers: [ans('b', 0), ans('c', 0), ans('d', 1)] },
+    { exam_id: 'custom', exam_title: 'Custom exam', submitted_at: '2026-12-03T00:00:00.000Z', answers: [ans('d', null), { id: 'e', chosen: 2, correct_idx: 2 }] },
+  ];
+  assert.deepEqual([...answeredRight(results)].sort(), ['a', 'c', 'd', 'e']);
+  assert.deepEqual([...answeredRight([])], []);
+  assert.deepEqual([...answeredRight([{ answers: undefined }, { answers: [null as never, { id: 'x', chosen: 1, correct_idx: 1 }] }])], ['x']);
+  const prefer = new Set(['f', 'g'].filter(id => !answeredRight(results).has(id)));
+  const qs = pickCustom({ t: ['a', 'c', 'd', 'e', 'f', 'g'].map(id => ({ id })) }, 2, 'mixed', prefer, rng('right'));
+  assert.deepEqual(qs.map(q => q.id).sort(), ['f', 'g']);
 });

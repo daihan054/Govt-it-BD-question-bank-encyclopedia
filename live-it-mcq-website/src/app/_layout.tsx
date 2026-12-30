@@ -5,7 +5,7 @@ import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { Slot, usePathname, useRouter } from 'expo-router';
 import * as SplashScreen from 'expo-splash-screen';
 import { useColorScheme } from 'nativewind';
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Platform, View } from 'react-native';
 import { GestureRoot } from '@/components/GestureRoot';
 import { preloadMarkdown } from '@/components/Markdown';
@@ -14,8 +14,8 @@ import { installPressFeedback } from '@/components/pressFeedback';
 import { SettingsDrawer, SettingsDrawerProvider, useSettingsDrawer } from '@/components/SettingsDrawer';
 import { SettingsForm } from '@/features/account/SettingsForm';
 import { DialogHost } from '@/components/DialogHost';
-import { isV4Path, setCurrentMode, setThemeSwitch, toV4 } from '@/lib/uiMode';
-import { v3Redirect } from '@/lib/v3paths';
+import { isV4Path, setCurrentMode, setThemeSwitch } from '@/lib/uiMode';
+import { mainRedirect } from '@/lib/v3paths';
 import { pathFromLegacyHash } from '@/lib/legacyHash';
 import { useSync } from '@/state/useSync';
 
@@ -36,6 +36,10 @@ const FONTS = [{
   fontDefinitions: [{ path: NotoSansBengali_400Regular, weight: 400 }, { path: NotoSansBengali_700Bold, weight: 700 }],
 }];
 
+/* an old #/settings link opens the settings once it has landed on the v4 home. Kept outside the component: the layout
+   mounts again when that first redirect lands, and a ref would forget it. */
+let settingsAfterNav = false;
+
 function savedDark(): boolean {
   try { return Platform.OS === 'web' && !!window.localStorage.getItem(DARK_KEY); } catch { return false; }
 }
@@ -47,10 +51,8 @@ function Shell() {
   const pathname = usePathname();
   const closeDrawer = drawer.close;
   const openDrawer = drawer.open;
-  /* an old #/settings link opens the settings once it has landed on the v4 home */
-  const settingsAfterNav = useRef(false);
   useEffect(() => {
-    if (settingsAfterNav.current && isV4Path(pathname)) { settingsAfterNav.current = false; openDrawer(); } else closeDrawer();
+    if (settingsAfterNav && isV4Path(pathname)) { settingsAfterNav = false; openDrawer(); } else closeDrawer();
   }, [pathname, closeDrawer, openDrawer]);
   useSync();
   /* v4 is the main site (ARCHITECTURE.md 14, cut-over): /v4 pages bring their own shell (src/features/v4, lazy), and
@@ -65,7 +67,7 @@ function Shell() {
     if (v4) return;
     /* an old #/... link is handled once, below; its target then comes back here */
     if (Platform.OS === 'web' && pathFromLegacyHash(window.location.hash)) return;
-    router.replace(toV4(v3Redirect(pathname) ?? pathname) as never);
+    router.replace(mainRedirect(pathname, Platform.OS === 'web' ? window.location.search : '') as never);
   }, [pathname, router, v4]);
 
   useEffect(() => {
@@ -73,7 +75,7 @@ function Shell() {
     document.documentElement.lang = 'bn';
     const legacy = pathFromLegacyHash(window.location.hash);
     if (legacy === '/settings') {
-      settingsAfterNav.current = true;
+      settingsAfterNav = true;
       router.replace('/v4' as never);
     } else if (legacy) router.replace(legacy as never); /* still encoded: the redirect above maps its decoded path to v4 */
     const idle = window.requestIdleCallback ?? ((cb: () => void) => setTimeout(cb, 1500));

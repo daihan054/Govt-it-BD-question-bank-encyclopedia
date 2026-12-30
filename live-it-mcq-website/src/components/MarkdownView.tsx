@@ -8,7 +8,8 @@ import { renderMarkdown, type ImageSizes } from './markdownRender';
 
 injectKatexFonts();
 
-export type MarkdownVariant = 'default' | 'opt' | 'expl';
+/* doc: a study document (hand note, suggestion, viva), whose few plain HTML tags render (markdownRender.ts) */
+export type MarkdownVariant = 'default' | 'opt' | 'expl' | 'doc';
 
 type Props = {
   text: string;
@@ -20,7 +21,7 @@ type Props = {
 };
 
 export default function MarkdownView({ text, variant = 'default', repoBase, imageSizes, onImagePress }: Props) {
-  const html = useMemo(() => renderMarkdown(text, repoBase, imageSizes), [text, repoBase, imageSizes]);
+  const html = useMemo(() => renderMarkdown(text, repoBase, imageSizes, variant === 'doc'), [text, repoBase, imageSizes, variant]);
   const onClick = (e: MouseEvent<HTMLDivElement>) => {
     const img = (e.target as HTMLElement).closest('img');
     if (img && onImagePress) onImagePress(img.getAttribute('src') || '');

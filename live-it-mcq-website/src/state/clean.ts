@@ -30,6 +30,7 @@ const FILE = /^[A-Za-z0-9_.-]{1,200}\.json$/;
 const BAD_KEYS = new Set(['__proto__', 'constructor', 'prototype']);
 const RESULT_NUMBERS = ['score', 'max_score', 'correct', 'wrong', 'skipped', 'time_used_sec', 'time_limit_sec'];
 const GRADES = new Set(['no', 'part', 'ok']);
+const PRACTICE = new Set(['correct', 'wrong']);
 
 type Obj = Record<string, unknown>;
 
@@ -57,15 +58,28 @@ function first(o: Obj, max: number): Obj {
 
 const shortStr = (max: number) => (v: unknown) => typeof v === 'string' && v.length <= max;
 
+/* a time the screens can format: new Date(x) of anything else throws "Invalid time value" and blanks every page */
+const goodTime = (v: unknown) => typeof v === 'string' && v.length <= LIMITS.eventAt && Number.isFinite(Date.parse(v));
+
+const ANSWER_STRINGS = ['id', 'topic', 'q', 'status', 'grade'];
+const ANSWER_NUMBERS = ['n', 'chosen', 'correct_idx', 'marks', 'got'];
+
+/* one answer of a result: each field the screens read has the type the app writes */
+const goodAnswer = (a: unknown): boolean =>
+  isObj(a) && ANSWER_STRINGS.every(k => optional(a[k], v => typeof v === 'string'))
+  && ANSWER_NUMBERS.every(k => optional(a[k], isNum))
+  && optional(a.options, o => Array.isArray(o) && o.every(x => typeof x === 'string'));
+
 function goodResult(r: unknown): boolean {
   if (!isObj(r) || typeof r.file !== 'string' || !FILE.test(r.file)) return false;
-  if (!optional(r.answers, a => Array.isArray(a) && a.length <= LIMITS.answers && a.every(isObj))) return false;
+  if (!goodTime(r.submitted_at)) return false;
+  if (!(Array.isArray(r.answers) && r.answers.length <= LIMITS.answers && r.answers.every(goodAnswer))) return false;
   if (!optional(r.exam_id, shortStr(LIMITS.examId))) return false;
   if (!optional(r.exam_title, shortStr(LIMITS.examTitle))) return false;
   return RESULT_NUMBERS.every(k => optional(r[k], isNum));
 }
 
-const goodEvent = (e: unknown) => isObj(e) && shortStr(LIMITS.eventId)(e.id) && shortStr(LIMITS.eventAt)(e.at);
+const goodEvent = (e: unknown) => isObj(e) && shortStr(LIMITS.eventId)(e.id) && goodTime(e.at);
 
 export const AI_FLAGS = ['illegible', 'blank', 'off_topic', 'not_answer_sheet', 'injection_attempt', 'model_answer_missing', 'multiple_questions'];
 
@@ -115,7 +129,12 @@ function withAiAnswers(r: unknown): unknown {
   return { ...(r as Obj), answers: answers.map(withAi) };
 }
 
+const SOURCES = ['previous', 'practice', 'both'];
+
 const SETTINGS_CHECK: Record<string, (v: unknown) => boolean> = {
+  profileName: shortStr(LIMITS.settingChars),
+  questionSource: v => SOURCES.includes(v as string),
+  wQuestionSource: v => SOURCES.includes(v as string),
   aiConsent: v => typeof v === 'boolean',
   aiFullMarks: v => isNum(v) && (v as number) >= 1 && (v as number) <= 100,
   wMinPerQ: v => isNum(v) && (v as number) >= 1 && (v as number) <= 180,
@@ -136,7 +155,7 @@ export function cleanProgress(raw: unknown): ProgressLike | null {
   const out: ProgressLike = {};
   if ('results' in raw) out.results = list(raw.results, goodResult, LIMITS.results) as ProgressLike['results'];
   if ('writtenResults' in raw) out.writtenResults = list(raw.writtenResults, goodResult, LIMITS.results).map(withAiAnswers) as ProgressLike['writtenResults'];
-  if ('practice' in raw) out.practice = list(raw.practice, goodEvent) as ProgressLike['practice'];
+  if ('practice' in raw) out.practice = list(raw.practice, p => goodEvent(p) && PRACTICE.has((p as Obj).status as string)) as ProgressLike['practice'];
   if ('written' in raw) out.written = list(raw.written, w => goodEvent(w) && GRADES.has((w as Obj).grade as string)).map(withAi) as ProgressLike['written'];
   if ('bookmarks' in raw) out.bookmarks = list(raw.bookmarks, shortStr(LIMITS.bookmarkChars), LIMITS.bookmarks) as string[];
   if ('drafts' in raw) {

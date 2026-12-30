@@ -28,20 +28,33 @@ const checked = (p, id) => p.$eval(`[data-testid="${id}"]`, e => e.getAttribute(
 const press = (p, id) => p.$eval(`[data-testid="${id}"]`, e => e.click());
 
 /* the cut-over sends /v3/... to its /v4 twin, so the reference orders come straight from the built jobs.json, ordered
-   as useJobList / useJobsView do: exam date (examDateKey in src/lib/exam.ts) newest first then name; Oldest first is
-   the reverse; Recently added is by "added" (newest first), ties kept in date order */
+   as useJobList / useJobsView do: exam date (examDate in src/lib/dates.ts: dd.mm.yyyy, dd-mm-yy, "31 Jul 2026",
+   "July 2026" or the last bare year outside brackets) newest first then name; Oldest first is the oldest date first,
+   undated exams still last; Recently added is by "added" (newest first), ties kept in date order */
+const MON = '(jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sep(?:t(?:ember)?)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)\\.?';
+const mon = m => String(['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'].indexOf(m.slice(0, 3).toLowerCase()) + 1).padStart(2, '0');
 const dateKey = name => {
   const x = name.match(/(\d{1,2})[.\-/](\d{1,2})[.\-/](\d{4}|\d{2})\b/);
   if (x) return `${x[3].length === 2 ? '20' + x[3] : x[3]}-${x[2].padStart(2, '0')}-${x[1].padStart(2, '0')}`;
-  const y = name.match(/\b20\d\d\b/g);
+  let m = name.match(new RegExp(`\\b(\\d{1,2})(?:st|nd|rd|th)?[\\s-]+${MON},?[\\s-]+(20\\d\\d)\\b`, 'i'));
+  if (m) return `${m[3]}-${mon(m[2])}-${m[1].padStart(2, '0')}`;
+  m = name.match(new RegExp(`\\b${MON}[\\s-]+(\\d{1,2})(?:st|nd|rd|th)?,?[\\s-]+(20\\d\\d)\\b`, 'i'));
+  if (m) return `${m[3]}-${mon(m[1])}-${m[2].padStart(2, '0')}`;
+  m = name.match(new RegExp(`\\b${MON},?[\\s-]+(20\\d\\d)\\b`, 'i'));
+  if (m) return `${m[2]}-${mon(m[1])}-00`;
+  const y = name.replace(/\([^()]*\)/g, ' ').match(/\b20\d\d\b/g) || name.match(/\b20\d\d\b/g);
   return y ? y[y.length - 1] + '-00-00' : '';
 };
+const byDate = newest => (a, b) => {
+  const x = dateKey(a.name), y = dateKey(b.name);
+  if (x !== y) return !x ? 1 : !y ? -1 : newest ? y.localeCompare(x) : x.localeCompare(y);
+  return a.name.localeCompare(b.name);
+};
 function dataTruth(kind) {
-  const all = JOBS.filter(j => (kind === 'mcq' ? j.ids.length : (j.w || []).length))
-    .sort((a, b) => dateKey(b.name).localeCompare(dateKey(a.name)) || a.name.localeCompare(b.name));
+  const all = JOBS.filter(j => (kind === 'mcq' ? j.ids.length : (j.w || []).length)).sort(byDate(true));
   const date = all.map(j => j.name);
   const added = all.map((j, i) => [j, i]).sort((a, b) => (b[0].added || 0) - (a[0].added || 0) || a[1] - b[1]).map(([j]) => j.name);
-  return { date, old: [...date].reverse(), added, exams: all.length };
+  return { date, old: [...all].sort(byDate(false)).map(j => j.name), added, exams: all.length, undated: all.filter(j => !dateKey(j.name)).length };
 }
 
 async function list(browser, kind, size, truth) {
@@ -72,7 +85,8 @@ async function list(browser, kind, size, truth) {
   await p.waitForFunction(() => location.search.includes('sort=old'), { timeout: 8000 }).catch(() => {});
   await wait(400);
   const old = await v4Rows(p);
-  R.check(`${tag} list: Oldest first sets ?sort=old, the reverse order`, new URL(p.url()).searchParams.get('sort') === 'old' && same(old, truth.old), short(old.slice(0, 2).join(' | ')));
+  R.check(`${tag} list: Oldest first sets ?sort=old, oldest exam date first`, new URL(p.url()).searchParams.get('sort') === 'old' && same(old, truth.old), short(old.slice(0, 2).join(' | ')));
+  if (truth.undated) R.check(`${tag} list: Oldest first does not open with an undated exam`, !!old[0] && !!dateKey(old[0]), old[0]);
   await p.reload({ waitUntil: 'domcontentloaded' });
   await p.waitForSelector('[data-testid="v4-shell"]', { timeout: 20000 });
   const again = await v4Rows(p);
@@ -98,6 +112,15 @@ async function list(browser, kind, size, truth) {
   await wait(500);
   const hits = await v4Rows(p);
   R.check(`${tag} list: the filter keeps only matching exams`, hits.length > 0 && hits.every(h => h.toLowerCase().includes(word.toLowerCase())), word);
+  R.check(`${tag} list: the filter is kept in ?find=`, new URL(p.url()).searchParams.get('find') === word, p.url());
+  await p.$eval('a[data-testid="job-row"]', a => a.click());
+  await p.waitForFunction(k => decodeURIComponent(location.pathname).includes(`/v4/${k}/job/`), { timeout: 10000 }, kind).catch(() => {});
+  await p.goBack();
+  await p.waitForSelector('[data-testid="find"]', { timeout: 15000 }).catch(() => {});
+  await wait(500);
+  const kept = await p.$eval('[data-testid="find"]', e => e.value).catch(() => null);
+  const back = await v4Rows(p);
+  R.check(`${tag} list: Back from an exam page keeps the filter and its rows`, kept === word && same(back, hits), `${kept} ${back.length}/${hits.length}`);
   if (await has(p, 'find-clear')) await press(p, 'find-clear');
   else await p.$eval('[data-testid="find"]', e => { e.value = ''; });
   await wait(300);
@@ -144,6 +167,10 @@ async function mcqJob(browser, size) {
     await wait(400);
     R.check(`${tag}: Next shows page 2`, ((await textOf(p, 'pageno')) || '').startsWith('Page 2 of'), String(await textOf(p, 'pageno')));
   }
+  const where = await p.$eval('[data-testid="asExam"]', e => (e.closest('[data-testid="v4-header"]') ? 'header'
+    : e.closest('[data-testid="v4-sticky"]') ? 'sticky' : 'other')).catch(() => 'missing');
+  R.check(`${tag}: "Take an exam with these" sits ${size === DESKTOP ? 'top right in the header' : 'in the sticky bottom bar'}`,
+    where === (size === DESKTOP ? 'header' : 'sticky'), where);
   await press(p, 'asExam');
   await p.waitForSelector('[data-testid="v4-count"]', { visible: true, timeout: 8000 }).catch(() => {});
   R.check(`${tag}: "Take an exam with these" asks how many first`, await has(p, 'v4-count-ok'));

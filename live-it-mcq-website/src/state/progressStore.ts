@@ -87,6 +87,17 @@ export function readStorage(storage: KVStorage | null | undefined): ProgressLike
   }
 }
 
+/* the events of `incoming` that `have` does not hold yet (the same id|at key the merge uses), each once */
+function newEvents<T extends { id: string; at: string }>(have: T[] | null | undefined, incoming: T[] | null | undefined): T[] {
+  const seen = new Set((have || []).map(e => e.id + '|' + e.at));
+  return (incoming || []).filter(e => {
+    const k = e.id + '|' + e.at;
+    if (seen.has(k)) return false;
+    seen.add(k);
+    return true;
+  });
+}
+
 export const DRAFT_SAVE_DELAY_MS = 600;
 export const COURSE_SAVE_DELAY_MS = 4000;
 
@@ -104,10 +115,18 @@ export function createProgressStore(opts: ProgressStoreOptions = {}): ProgressSt
       if (storage) storage.setItem(LS_KEY, serialize(get()));
     };
 
+    /* the cloud copy is kept even when the browser copy cannot be written (storage full): a signed-in user loses nothing */
+    const writeBoth = () => {
+      try {
+        writeLocal();
+      } finally {
+        if (cloud) cloud(progressOnly(get()));
+      }
+    };
+
     async function post(change: Change): Promise<{ saved?: string }> {
       if (mode === 'static') {
-        writeLocal();
-        if (cloud) cloud(progressOnly(get()));
+        writeBoth();
         return {};
       }
       if (!remote) throw new Error('no local server');
@@ -235,7 +254,12 @@ export function createProgressStore(opts: ProgressStoreOptions = {}): ProgressSt
 
       mergeIn(other) {
         set(mergeProgress(progressOnly(get()), other));
-        if (mode === 'static') writeLocal();
+        if (mode !== 'static') return;
+        try {
+          writeLocal();
+        } catch (e) {
+          onSaveError(e);
+        }
       },
 
       async importProgress(text) {
@@ -246,22 +270,24 @@ export function createProgressStore(opts: ProgressStoreOptions = {}): ProgressSt
           return 'bad-file';
         }
         if (!data) return 'bad-file';
-        set(mergeProgress(progressOnly(get()), data));
-        data = data || {};
+        const had = progressOnly(get());
+        set(mergeProgress(had, data));
         try {
-          if (mode === 'static') {
-            writeLocal();
-            if (cloud) cloud(progressOnly(get()));
-          } else {
+          if (mode === 'static') writeBoth();
+          else {
             const st = get();
             const gone = new Set(st.deleted);
             for (const r of data.results || []) {
               if (r.file && !gone.has(r.file) && !st.results.some(x => x !== r && x.file === r.file)) await post({ url: '/api/results', data: r });
             }
-            for (const r of data.writtenResults || []) if (!gone.has(r.file)) await post({ url: '/api/written-results', data: r });
+            /* the server appends what it is sent: only what it does not have yet */
+            const wHad = new Set((had.writtenResults || []).map(r => r.file));
+            for (const r of data.writtenResults || []) if (!gone.has(r.file) && !wHad.has(r.file)) await post({ url: '/api/written-results', data: r });
             if ((st.deleted || []).length) await post({ url: '/api/delete-results', data: { files: st.deleted as string[] } });
-            if ((data.practice || []).length) await post({ url: '/api/practice', data: data.practice as PracticeEvent[] });
-            if ((data.written || []).length) await post({ url: '/api/written-grade', data: data.written as WrittenGrade[] });
+            const practice = newEvents(had.practice, data.practice as PracticeEvent[]);
+            const written = newEvents(had.written, data.written as WrittenGrade[]);
+            if (practice.length) await post({ url: '/api/practice', data: practice });
+            if (written.length) await post({ url: '/api/written-grade', data: written });
             await post({ url: '/api/bookmarks', data: st.bookmarks });
             await post({ url: '/api/drafts', data: st.drafts });
             await post({ url: '/api/settings', data: st.settings });
@@ -289,8 +315,14 @@ export function createProgressStore(opts: ProgressStoreOptions = {}): ProgressSt
         await Promise.all(runs.map(t => t.run()));
       },
 
+      /* sign-out: the browser copy is removed and nothing writes it again (a pending draft or course save, the
+         pagehide flush) before the page reloads */
       clearLocal() {
+        timers.forEach(t => clearTimeout(t.id));
+        timers.clear();
         if (storage) storage.removeItem(LS_KEY);
+        storage = null;
+        cloud = null;
       },
     };
   });

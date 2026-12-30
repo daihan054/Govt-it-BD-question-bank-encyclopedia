@@ -3,7 +3,7 @@ import { View } from 'react-native';
 import { tn } from '@/lib/bn';
 import { fmtTime } from '@/lib/dates';
 import { v4WCare, V4_WRITTEN } from '@/lib/v4paths';
-import { W_SIZES, wDone, wLeftNote, wNextLabel, wNextPick, wScopeOf, wSubName } from '@/lib/wcover';
+import { wDone, wLeftNote, wNextLabel, wNextPick, wScopeOf, wSubName } from '@/lib/wcover';
 import { GRADES } from '@/lib/written';
 import type { WrittenResult } from '@/state/types';
 import { useScopeCover, useStartScoped } from '@/features/written/cover';
@@ -13,6 +13,7 @@ import { Btn, Card, Disclosure, ListGroup, ListRow, Meter, Section, Segmented, S
 import { PageHeader } from '../shell/PageHeader';
 import type { ScreenProps } from '../shell/types';
 import { WX } from './copy';
+import { nextSize, nextSizes } from './marks';
 
 /* /v4/wresult/<file>: a saved written result (the same numbers as v3), the next exam on the subtopic, the analysis */
 export function WResult4({ params }: ScreenProps) {
@@ -100,14 +101,15 @@ function Retry4({ res }: { res: WrittenResult }) {
       </Card>
     );
   }
-  const pick = wNextPick(cover, size);
-  const sizes = W_SIZES.filter((n, i) => n <= cover.left.length || i === 0);
+  const n = nextSize(size, cover.left.length);
+  const pick = wNextPick(cover, n);
+  const sizes = nextSizes(size, cover.left.length);
   return (
     <Card className="mb-6 gap-3" testID="wretrycard">
       <Meter value={cover.total ? cover.done / cover.total : 0} label={R.meter(name, cover.done, cover.total)} valueText={`${cover.done}/${cover.total}`} tone="ok" />
       <T testID="wleftnote">{wLeftNote(cover)}</T>
-      <Segmented label={R.size} value={String(size)} onChange={v => setSize(Number(v))} testID="v4x-wsize"
-        options={sizes.map(n => ({ value: String(n), label: String(Math.min(n, cover.left.length)), testID: `wsize-${n}` }))} />
+      <Segmented label={R.size} value={String(n)} onChange={v => setSize(Number(v))} testID="v4x-wsize"
+        options={sizes.map(k => ({ value: String(k), label: String(k), testID: `wsize-${k}` }))} />
       <View className="flex-row flex-wrap gap-2">
         <Btn variant="primary" testID="wretry" onPress={() => start(scope, pick.ids, list, true)}>{wNextLabel(pick)}</Btn>
         {back}

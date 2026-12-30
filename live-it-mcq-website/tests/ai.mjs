@@ -12,7 +12,7 @@ import { siteDir } from './server.mjs';
    Two places mark with AI: the AiCheck panel under each question of a subtopic's practice list (/v4/written/care/..., v4 is the main site),
    and the written exam runner (/v4/written/exam), which uses the same AI client, image prep and ResultCard, with the
    /wresult page it saves to. The classic /wgrade exam panel is gone (it redirects to /v4/written/exam); its checks moved
-   to the runner here. tests/v3-wexam.mjs covers the runner's own flow (phases, reload, own marks in the saved result,
+   to the runner here. tests/v4-wexam.mjs covers the runner's own flow (phases, reload, own marks in the saved result,
    grade events, the daily quota "mark later", unreadable flags, the busy auto-retry with its countdown, cancel); this
    suite does not repeat those. It covers the AI-specific and security parts: consent, the request, the full result card
    and red ink, plain-text AI output, the image checks, the error halts, AI off / signed out, and that the AI code stays

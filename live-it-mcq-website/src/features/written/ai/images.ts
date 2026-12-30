@@ -34,12 +34,13 @@ type Source = ImageBitmap | HTMLImageElement;
 let seq = 0;
 const newKey = () => `p${Date.now().toString(36)}${(seq++).toString(36)}`;
 
-function loadImg(blob: Blob): Promise<HTMLImageElement> {
+/* the <img> fallback reads the file through a data: URL: a blob: URL is blocked by the site's CSP (img-src has no blob:) */
+async function loadImg(blob: Blob): Promise<HTMLImageElement> {
+  const url = await toDataUrl(blob);
   return new Promise((resolve, reject) => {
-    const url = URL.createObjectURL(blob);
     const img = new Image();
-    img.onload = () => { URL.revokeObjectURL(url); resolve(img); };
-    img.onerror = () => { URL.revokeObjectURL(url); reject(new ImageError()); };
+    img.onload = () => resolve(img);
+    img.onerror = () => reject(new ImageError());
     img.src = url;
   });
 }

@@ -18,6 +18,8 @@ EXPL = re.compile(r"^\s*\**explanation\**\s*:\s?(.*)$", re.I)
 OPTION = re.compile(r"^\s*(?:[-*]\s+)?(?:\(([A-Ea-eকখগঘঙ])\)|([A-Ea-eকখগঘঙ])[).])(?:\s+(.*))?$")
 # misprinted labels the strict OPTION misses: "c)128", "(d)Machine", "(b)-functional", "গ ৬.৪৫"
 LOOSE_OPTION = re.compile(r"^\s*(?:[-*]\s+)?(?:\(([A-Ea-eকখগঘঙ])\)|([A-Ea-eকখগঘঙ])[).]|([কখগঘঙ])(?=\s))\s*[-–]?\s*(\S.*)$")
+# misprints read only for what is shown, the id keeps the reading above: "a HTTP" (Latin letter, no bracket), "((খ) 92"
+SHOWN_OPTION = re.compile(r"^\s*(?:[-*]\s+)?\(*(?:\(([A-Ea-eকখগঘঙ])\)|([A-Ea-eকখগঘঙ])[).]|([A-Ea-eকখগঘঙ])(?=\s))\s*[-–]?\s*(\S.*)$")
 LEAK = re.compile(r"\n[ \t]*\*\*(?:Ans(?:wer)?|উত্তর)\s*[:ঃ]\s*[^\n*]+\*\*[ \t]*$")
 MULTI = re.compile(r"^\(?[A-Ea-eকখগঘঙ]\)?\s*,\s*\(?[A-Ea-eকখগঘঙ](?![^\s).,:—–\-])")
 LIST_ONE = re.compile(r"^\s*\**\s*List[- ]?I\s*\**\s*$", re.I)
@@ -77,7 +79,7 @@ def fix_images(text, folder):
     return IMAGE.sub(repl, text)
 
 
-def split_options(lines):
+def split_options(lines, loose=None):
     """Return (question_lines, options). The options are the last a), b), c)... run."""
     fence, starts = False, []
     for i, line in enumerate(lines):
@@ -91,16 +93,16 @@ def split_options(lines):
             starts.append((i, position(m.group(1) or m.group(2)), m.group(3) or ""))
     first = next((k for k in range(len(starts) - 1, -1, -1) if starts[k][1] == 0), None)
     if first is None:
-        return loose_options(lines, 0) or (lines, [])
+        return loose_options(lines, 0, loose) or (lines, [])
     run = [starts[first]]
     for item in starts[first + 1:]:
         if item[1] == len(run):
             run.append(item)
     if len(run) < 2:
-        return loose_options(lines, 0) or (lines, [])
-    loose = loose_options(lines, len(run))
-    if loose:
-        return loose
+        return loose_options(lines, 0, loose) or (lines, [])
+    misprinted = loose_options(lines, len(run), loose)
+    if misprinted:
+        return misprinted
     options = []
     for k, (i, _, head) in enumerate(run):
         end = run[k + 1][0] if k + 1 < len(run) else len(lines)
@@ -108,7 +110,7 @@ def split_options(lines):
     return lines[:run[0][0]], options
 
 
-def loose_options(lines, found):
+def loose_options(lines, found, pattern=None):
     """Options whose labels were misprinted ("c)128", "a b b d", "গ ৬.৪৫"), read one line per option.
 
     Used only when it finds more options than the strict reading did: the last block of 4 or 5 option-like lines in a
@@ -119,7 +121,7 @@ def loose_options(lines, found):
         if line.lstrip().startswith("```"):
             fence = not fence
             continue
-        m = None if fence else LOOSE_OPTION.match(line)
+        m = None if fence else (pattern or LOOSE_OPTION).match(line)
         if m:
             marks.append((i, position(m.group(1) or m.group(2) or m.group(3)), m.group(4)))
     blocks, block = [], []
@@ -167,6 +169,17 @@ def exam_date(name):
         return "%04d-%02d-%02d" % (y + 2000 if y < 100 else y, mo, d)
     m = re.findall(r"\b(20\d\d)\b", name)
     return m[-1] + "-00-00" if m else ""
+
+
+def right_option(answer_text, options):
+    """Index of the option the answer: line names, None when it names none, several or none of the printed ones."""
+    am = re.match(r"^\(?([A-Ea-eকখগঘঙ])(?![^\s).,:—–\-])", answer_text)
+    if not am or not options or MULTI.match(answer_text):    # "c, d": more than one right option; not graded
+        return None
+    pos = position(am.group(1))
+    if pos is not None and pos < len(options) and not re.search(r"none of the (printed|given)", answer_text, re.I):
+        return pos
+    return None
 
 
 def outside_fence(lines):
@@ -309,14 +322,8 @@ def parse_file(path, source):
                 explanation = [strip_indent(l) for l in details[start + 1:end]]
         while explanation and explanation[-1].strip() in ("", "---"):
             explanation.pop()
-        answer = None
-        am = re.match(r"^\(?([A-Ea-eকখগঘঙ])(?![^\s).,:—–\-])", answer_text)
-        if MULTI.match(answer_text):          # "c, d": more than one right option; shown with its explanation, not graded
-            am = None
-        if am and options:
-            pos = position(am.group(1))
-            if pos is not None and pos < len(options) and not re.search(r"none of the (printed|given)", answer_text, re.I):
-                answer = pos
+        answer = right_option(answer_text, options)
+        hidden = False
         if not options:                      # answer written inside the question: hide it
             m = re.search(r"\n?\s*\**(?:\bAns(?:wer)?\b|উত্তর)\**\s*[:ঃ]\**", text)
             if m:
@@ -325,6 +332,7 @@ def parse_file(path, source):
                     explanation = [ans]
                 answer_text = answer_text or ans
                 text = text[:m.start()].rstrip(" *\n")
+                hidden = True
         qid = question_id(topic, text, options)
         # what is shown may differ from what the id is hashed from, so saved progress keeps its id
         if options and any(LIST_ONE.match(l) for l in question_lines) and any(
@@ -332,6 +340,11 @@ def parse_file(path, source):
             # "match List-I with List-II": the A.-D. list items are not the options (those are the code rows)
             text = clean([first] + [strip_indent(l) for l in body[:answer_at]])
             options, answer = [], None
+        elif not options and not hidden and answer_text:
+            shown_lines, shown = split_options(body[:answer_at], SHOWN_OPTION)
+            if shown:
+                text, options = clean([first] + [strip_indent(l) for l in shown_lines]), shown
+                answer = right_option(answer_text, options)
         if options:
             options = options[:-1] + [LEAK.sub("", options[-1])]   # "**Ans: c**" printed under the options
         if not tag:                           # the exam tag sits on a later line of the question ("8.1. **Consider…**")
@@ -441,6 +454,22 @@ def end_tags(line, exams_only=False):
             line = line.rstrip(" ,")
 
 
+# an exam named in plain brackets, without the *…* of a tag: "… [SO IT 25-07-2026]", "Scenario: [BSCCPL AME 21-08-2026 (BUET)] …"
+BARE_TAG = re.compile(r"(?<![*\w\]])\[([^\[\]*]*?\b\d{1,2}[.\-/]\d{1,2}[.\-/]\d{4}\b[^\[\]*]*)\](?![(\[*])")
+
+
+def bare_tags(line):
+    """(line without the bracketed exam names at its end, every bracketed exam name in it). Only a dated name that
+    exam_names() keeps counts, so a link, a note or a book reference ("[BTBX 92]") is left alone."""
+    tags = [t.strip() for t in BARE_TAG.findall(line) if exam_names(t)]
+    while tags:
+        m = re.search(BARE_TAG.pattern + r"\s*$", line)
+        if not m or not exam_names(m.group(1)):
+            break
+        line = line[:m.start()].rstrip()
+    return line, tags
+
+
 def answer_split(body, mark):
     inside = False
     for i, line in enumerate(body):
@@ -481,6 +510,8 @@ def parse_written_file(path):
         old_head, _ = heading(OLD_ANSWER_MARK)
         old_question = clean([bold(first[:m.start()] if m else first)] + [strip_indent(l) for l in old_head])
         first, tags = end_tags(first)
+        first, bare = bare_tags(first)
+        tags = bare + [t for t in tags if t not in bare]
         head, tail = heading(ANSWER_MARK)
         fence = False
         for i, line in enumerate(head):
@@ -488,7 +519,8 @@ def parse_written_file(path):
                 fence = not fence
             elif not fence:
                 head[i], more = end_tags(line, exams_only=True)
-                tags += [t for t in more if t not in tags]
+                head[i], bare = bare_tags(head[i])
+                tags += [t for t in bare + more if t not in tags]
         question = clean([bold(first)] + [strip_indent(l) for l in head])
         answer = clean([strip_indent(l) for l in tail])
         tag = "], [".join(tags)

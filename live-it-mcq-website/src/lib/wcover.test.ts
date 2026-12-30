@@ -3,12 +3,12 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import type { WrittenGrade } from '../state/types';
 import {
-  rollUp, tallyBy, tickOf, wDone, wLastOpen, wOkSet, wLeftNote, wNextLabel, wNextPick, wProgress, writtenCoverage, wScopeId, wScopeOf, wScopeTitle, wSubCovers,
+  rollUp, tallyBy, tickOf, wDone, wStarted, wLastOpen, wOkSet, wLeftNote, wNextLabel, wNextPick, wProgress, writtenCoverage, wScopeId, wScopeOf, wScopeTitle, wSubCovers,
   wSubFromParam, wSubName, wSubParam, wTopicTally,
 } from './wcover';
 import { isShown } from '../data/select';
 import { tallyDone } from './tree';
-import { writtenProgress } from './written';
+import { writtenProgress, type WHistory } from './written';
 
 const q = (id: string, topic: string, sub: string, asked = 1) => ({ id, topic, sub, q: id, asked });
 const LIST = [
@@ -106,6 +106,27 @@ test('tree ticks: a leaf is done when all its questions are, a parent when every
   assert.deepEqual(rollUp([]), { done: false, progress: null, complete: 0, of: 0 }, 'a parent without questions is never done');
   assert.deepEqual(rollUp([{ done: 0, total: 0 }]).done, false);
   assert.equal(rollUp([{ done: 0, total: 5 }], true).progress, 0, 'touched shows 0%');
+});
+
+test('a % badge never reads 0% once a question is done: 1 of 570 is at least 1%, touched with none done stays 0', () => {
+  const statusPct = (p: number | null) => Math.round((p ?? 0) * 100); /* the badge's rounding (v4 kit StatusBadge) */
+  assert.equal(statusPct(tickOf({ done: 1, total: 570 }).progress), 1);
+  assert.equal(statusPct(rollUp([{ done: 1, total: 300 }, { done: 0, total: 270 }]).progress), 1);
+  const prog = writtenProgress([ev('x1', 'ok', 1)]);
+  const big = Array.from({ length: 400 }, (_, i) => q('y' + i, 'dld', 'Gates'));
+  assert.equal(statusPct(wProgress(writtenCoverage({ topic: 'dld', sub: 'Gates' }, [...LIST, ...big], prog))), 1);
+  assert.equal(tickOf({ done: 0, total: 570 }, true).progress, 0);
+  assert.equal(tickOf({ done: 2, total: 4 }).progress, 0.5);
+});
+
+test('a scope is started once anything is graded: a "Partly" or "Didn\'t know" alone starts it too', () => {
+  const sql = (prog: Map<string, WHistory>) => writtenCoverage({ topic: 'database', sub: 'SQL' }, LIST, prog);
+  const weakOnly = sql(writtenProgress([ev('a1', 'part', 1), ev('a2', 'no', 1)]));
+  assert.equal(wStarted(weakOnly), true);
+  assert.equal(wLeftNote(weakOnly), '2 weak · 2 not read yet');
+  assert.equal(wStarted(sql(writtenProgress([ev('a1', 'ok', 1)]))), true);
+  assert.equal(wStarted(sql(new Map())), false);
+  assert.equal(wStarted(undefined), false);
 });
 
 test('Subject Care done set: latest grade Got it only', () => {

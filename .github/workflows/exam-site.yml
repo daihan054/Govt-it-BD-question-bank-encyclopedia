@@ -36,6 +36,9 @@ jobs:
       - name: Test the site's logic
         run: npm test
         working-directory: live-it-mcq-website
+      - name: Test the question parser, the data build and the local server
+        run: python -m unittest tests/test_bank.py tests/test_next_data.py tests/test_serve.py
+        working-directory: live-it-mcq-website
       - name: Build the site
         run: python live-it-mcq-website/scripts/build_next.py _site
       - name: Check the site's data against the bank

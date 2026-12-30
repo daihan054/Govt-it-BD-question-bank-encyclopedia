@@ -61,8 +61,8 @@ export function LongMarkdown({ text }: { text: string }) {
   }, [here, jump, router]);
 
   const body = parts.length === 1
-    ? <Markdown text={linked} imageSizes={sizes} />
-    : <>{parts.slice(0, shown).map((p, i) => <Lazy key={i}><Markdown text={p} imageSizes={sizes} /></Lazy>)}</>;
+    ? <Markdown text={linked} imageSizes={sizes} variant="doc" />
+    : <>{parts.slice(0, shown).map((p, i) => <Lazy key={i}><Markdown text={p} imageSizes={sizes} variant="doc" /></Lazy>)}</>;
   if (Platform.OS !== 'web') return body;
   return <div ref={box} onClickCapture={onClick} data-testid="doc-body">{body}</div>;
 }

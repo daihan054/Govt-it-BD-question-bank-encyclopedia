@@ -3,7 +3,7 @@ import { create } from 'zustand';
 import { ask, tell } from './dialog';
 import { MSG } from './messages';
 import { dropRunning, dropWRunning } from './session';
-import { mightBeLocalServer, progressStore, type Mode } from './store';
+import { mightBeLocalServer, progressOnly, progressStore, type Mode } from './store';
 import { connectSync } from './sync/connect';
 import { createFirebaseProvider } from './sync/firebase';
 import { createLocalServerProvider } from './sync/localServer';
@@ -14,6 +14,9 @@ export type { SyncStatus };
 export const useSyncStatus = create<SyncStatus>(() => ({ mode: null, ready: false, account: { signedIn: false }, exams: null }));
 
 let provider: SyncProvider | null = null;
+
+/* sign-out first uploads the changes still waiting (a draft, the course position, the 1.5 s cloud delay), for at most this long */
+const SIGN_OUT_UPLOAD_MS = 5000;
 let started: Promise<void> | null = null;
 
 const say = (text: string): void => {
@@ -57,6 +60,8 @@ export async function signIn(): Promise<void> {
 export async function signOut(): Promise<void> {
   if (!provider || provider.kind !== 'firebase') return;
   if (!(await ask({ title: 'Sign out?', message: MSG.signOutConfirm, ok: 'Sign out', danger: true }))) return;
+  await progressStore.getState().flushPending();
+  await Promise.race([provider.flush(progressOnly(progressStore.getState())).catch(() => {}), new Promise(r => setTimeout(r, SIGN_OUT_UPLOAD_MS))]);
   await provider.signOut();
   progressStore.getState().clearLocal();
   dropRunning();

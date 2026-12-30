@@ -44,7 +44,7 @@ def load(data, rel):
 
 
 def check(data):
-    from build_next_data import NAMES, GENERAL, SOURCES, REPO_REF, repo_image, job_key, exam_names, NOT_EXAM
+    from build_next_data import GENERAL, SOURCES, REPO_REF, repo_image, job_key, exam_names, NOT_EXAM, search_text, topic_name
     questions, written = bank.load(), bank.load_written()
     index, ids = load(data, "index.json"), load(data, "ids.json")
     if index is None or ids is None:
@@ -96,7 +96,7 @@ def check(data):
         firsts.setdefault(k, at)
     seen = set()
     for t in index["mcq"]["topics"]:
-        same("index name of %s" % t["topic"], (t["name"], t["general"]), (NAMES.get(t["topic"], t["topic"]), t["topic"] in GENERAL))
+        same("index name of %s" % t["topic"], (t["name"], t["general"]), (topic_name(t["topic"]), t["topic"] in GENERAL))
         for s in t["subs"]:
             for k in range(len(SOURCES)):
                 key = (t["topic"], s["sub"], k)
@@ -125,13 +125,15 @@ def check(data):
     for w in written:
         wc.setdefault(w["topic"], {}).setdefault(w["sub"], 0)
         wc[w["topic"]][w["sub"]] += 1
-    same("index.written.topics", [(t["topic"], t["n"], [(s["sub"], s["n"]) for s in t["subs"]]) for t in index["written"]["topics"]],
-         [(t, sum(s.values()), list(s.items())) for t, s in wc.items()])
+    same("index.written.topics", [(t["topic"], t["name"], t["general"], t["n"], [(s["sub"], s["n"]) for s in t["subs"]])
+                                  for t in index["written"]["topics"]],
+         [(t, topic_name(t), t in GENERAL, sum(s.values()), list(s.items())) for t, s in wc.items()])
 
     # search, jobs, exams
     search = load(data, "search.json") or {"mcq": [], "written": []}
-    same("search.json mcq", search["mcq"], [[q["id"], q["topic"], q["source"], q["q"] + " " + " ".join(q["options"])] for q in questions])
-    same("search.json written", search["written"], [[w["id"], w["topic"], w["q"]] for w in written])
+    same("search.json mcq", search["mcq"],
+         [[q["id"], q["topic"], q["source"], search_text(q["q"] + " " + " ".join(q["options"]))] for q in questions])
+    same("search.json written", search["written"], [[w["id"], w["topic"], search_text(w["q"])] for w in written])
     got_jobs = load(data, "jobs.json") or []
     want = {}
     for kind, items in (("ids", questions), ("w", written)):

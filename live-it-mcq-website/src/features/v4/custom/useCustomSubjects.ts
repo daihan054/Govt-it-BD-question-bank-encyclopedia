@@ -1,4 +1,4 @@
-import { useMemo } from 'react';
+import { useCallback, useMemo } from 'react';
 import { useIndex } from '@/data/queries';
 import { mcqSubCounts, mcqTopicCounts, writtenSubCounts, writtenTopicCounts, type QuestionSource } from '@/data/select';
 import type { DataIndex, McqSub, WrittenQuestion } from '@/data/types';
@@ -55,16 +55,25 @@ function writtenSubjects(index: DataIndex, src: QuestionSource, all: WrittenQues
 /* The subjects the picker lists for a kind, counting only questions of the current source (MCQ: useSource / isShown
    over index.json, exam-pool MCQs only (McqSub.e); written: useWSource, over the loaded bank unless 'both'). subjects
    is null while loading; error when the written bank fails to load. Subjects with n = 0 are left out; order as Subject
-   Care lists them (IT, then General). */
-export function useCustomSubjects(kind: CustomKind): { subjects: CustomSubject[] | null; error: boolean } {
-  const index = useIndex().data;
+   Care lists them (IT, then General). error also when index.json fails; retry loads what failed again. */
+export function useCustomSubjects(kind: CustomKind): { subjects: CustomSubject[] | null; error: boolean; retry: () => void } {
+  const indexQuery = useIndex();
+  const index = indexQuery.data;
   const src = useSource();
   const wsrc = useWSource();
   const all = useAllWrittenWhen(kind === 'written' && wsrc !== 'both');
   const data = all.data;
+  const indexError = indexQuery.isError && !index;
+  const allError = kind === 'written' && wsrc !== 'both' && all.isError;
+  const { refetch: refetchIndex } = indexQuery;
+  const { refetch: refetchAll } = all;
+  const retry = useCallback(() => {
+    if (indexError) void refetchIndex();
+    if (allError) void refetchAll();
+  }, [indexError, allError, refetchIndex, refetchAll]);
   const subjects = useMemo(() => {
     if (!index) return null;
     return kind === 'mcq' ? mcqSubjects(index, src) : writtenSubjects(index, wsrc, data);
   }, [index, src, wsrc, data, kind]);
-  return { subjects, error: kind === 'written' && wsrc !== 'both' && all.isError };
+  return { subjects, error: subjects === null && (indexError || allError), retry };
 }

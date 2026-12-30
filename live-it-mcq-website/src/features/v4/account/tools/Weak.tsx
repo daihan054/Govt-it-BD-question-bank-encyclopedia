@@ -8,7 +8,7 @@ import { useWeakWritten } from '@/features/v3/weak/useWeakWritten';
 import { rowTitle, useWeakMcq, type WeakKind } from '@/features/v3/weak/useWeakMcq';
 import { v4McqCare, v4WCare, v4WRead, V4_WEAK_MCQ, V4_WEAK_W } from '@/lib/v4paths';
 import { weakLine, type WeakReport, type WeakRow } from '@/lib/weakness';
-import { Btn, Card, Disclosure, LETTERS, Meter, Section, Segmented, SkeletonText, SourceChip, T } from '../../kit';
+import { Btn, Card, Disclosure, ErrorState, LETTERS, Meter, Section, Segmented, SkeletonText, SourceChip, T } from '../../kit';
 import { PageHeader } from '../../shell/PageHeader';
 import type { ScreenProps } from '../../shell/types';
 import { TCOPY } from './copy';
@@ -94,6 +94,7 @@ function McqList4({ row }: { row: WeakRow }) {
     const byId = new Map((data.data ?? []).map(q => [q.id, q]));
     return row.stillWrong.map(id => byId.get(id)).filter((q): q is Question => !!q);
   }, [data.data, row.stillWrong]);
+  if (!data.data && data.isError) return <ErrorState onRetry={() => { void data.refetch(); }} testID="weak-list-error" />;
   if (data.isPending) return <SkeletonText />;
   if (!qs.length) return <T tone="sub">{C.gone}</T>;
   return (
@@ -128,15 +129,17 @@ function WList4({ row, byId }: { row: WeakRow; byId: Map<string, WQ> }) {
 }
 
 function McqBody() {
-  const { scoped, report, retake, src } = useWeakMcq();
+  const { scoped, report, retake, src, failed, retry } = useWeakMcq();
   if (!scoped.length) return <Empty4 kind="mcq" />;
+  if (failed) return <ErrorState onRetry={retry} testID="weak-error" />;
   if (!report) return <Loading4 />;
   return <Report4 kind="mcq" report={report} src={src} onRetake={r => void retake(r)} listOf={r => <McqList4 row={r} />} />;
 }
 
 function WrittenBody() {
-  const { scoped, report, byId, retake, src } = useWeakWritten();
+  const { scoped, report, byId, retake, src, failed, retry } = useWeakWritten();
   if (!scoped.length) return <Empty4 kind="written" />;
+  if (failed) return <ErrorState onRetry={retry} testID="weak-error" />;
   if (!report) return <Loading4 />;
   return <Report4 kind="written" report={report} src={src} onRetake={retake} listOf={r => <WList4 row={r} byId={byId} />} />;
 }

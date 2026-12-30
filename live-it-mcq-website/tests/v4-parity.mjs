@@ -161,10 +161,14 @@ function careModel(results = SNAP.results, src = 'both') {
     const wrong = left.filter(id => got.has(id)).length;
     return { total: all.length, done: all.length - left.length, left, wrong, untouched: left.length - wrong };
   };
+  /* features/v3/mcq/readTicks.ts startedShare: once started (a right or wrong answer, or an exam on the scope) and while not
+     done, the share answered correctly, at least 1% after a right answer and 0% with only wrong ones */
+  const startedShare = (t, started) => (!t.total || t.done >= t.total || !(started || t.done > 0) ? null
+    : t.done ? Math.max(0.01, t.done / t.total) : 0);
   const progress = (topic, sub) => {
     const c = cover(topic, sub);
     if (!c.total || !c.left.length) return null;
-    return c.done > 0 || examined.has(sub ? topic + SEP + sub : topic) ? c.done / c.total : null;
+    return startedShare(c, c.done > 0 || c.wrong > 0 || examined.has(sub ? topic + SEP + sub : topic));
   };
   const subTick = (topic, sub) => { const c = cover(topic, sub); return c.total > 0 && !c.left.length; };
   const topicDone = key => { const s = examSubs(key, src); return s.length > 0 && s.every(x => subTick(key, x)); };
@@ -173,8 +177,8 @@ function careModel(results = SNAP.results, src = 'both') {
     const flags = work.map(topicDone);
     const done = flags.length > 0 && flags.every(Boolean);
     const sum = work.map(k => cover(k, '')).reduce((a, c) => ({ done: a.done + c.done, total: a.total + c.total }), { done: 0, total: 0 });
-    const share = sum.total > 0 && sum.done > 0 && sum.done < sum.total ? sum.done / sum.total : null;
-    return { done, progress: done ? null : share === null ? null : Math.max(0.01, share), complete: flags.filter(Boolean).length, subjects: work.length };
+    const started = work.some(k => progress(k, '') !== null);
+    return { done, progress: done ? null : startedShare(sum, started), complete: flags.filter(Boolean).length, subjects: work.length };
   };
   return { cover, progress, subTick, topicDone, section };
 }
@@ -194,9 +198,11 @@ const tallyBy = (pairs, done) => {
   for (const [id, g] of pairs) { const t = m.get(g) || { done: 0, total: 0 }; t.total++; if (done.has(id)) t.done++; m.set(g, t); }
   return m;
 };
+/* wcover.ts share: a scope with something done never reads 0% (at least 1%) */
+const wShare = (done, total) => (done > 0 ? Math.max(0.01, Math.min(done, total) / total) : 0);
 const tickOf = (t, touched = t.done > 0) => {
   const done = t.total > 0 && t.done >= t.total;
-  return { done, progress: !done && t.total > 0 && touched ? Math.min(t.done, t.total) / t.total : null };
+  return { done, progress: !done && t.total > 0 && touched ? wShare(t.done, t.total) : null };
 };
 const rollUp = (kids, touched) => {
   const work = [...kids].filter(t => t.total > 0);
@@ -222,7 +228,7 @@ function wSubCovers(topic, prog = W_PROG) {
     return { sub, total: qs2.length, done, unread, left, list: qs2 };
   });
 }
-const wSubTick = c => status(c.total > 0 && !c.left, c.total && c.left && c.unread < c.total ? c.done / c.total : null);
+const wSubTick = c => status(c.total > 0 && !c.left, c.total && c.left && c.unread < c.total ? wShare(c.done, c.total) : null);
 const wSubName = sub => (sub === null ? 'All questions' : sub || 'Others');
 
 /* per-question history of the seeded exams and practice (src/lib/history.ts progress) */
@@ -544,21 +550,35 @@ row('P28', 'memorized (MCQ): marks roll up the tree', async (page, ctx) => {
   await p.close();
 });
 
-/* job lists in the order of jobs.json as useJobList / useJobsView put it: exam date newest first then name; Oldest is the
-   reverse; Recently added by "added", newest first, ties in date order */
+/* job lists in the order of jobs.json as useJobList / useJobsView put it: exam date (examDate in src/lib/dates.ts) newest
+   first then name; Oldest is the oldest date first, undated exams still last; Recently added by "added", newest first,
+   ties in date order */
+const MON = '(jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sep(?:t(?:ember)?)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)\\.?';
+const mon = m => String(['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'].indexOf(m.slice(0, 3).toLowerCase()) + 1).padStart(2, '0');
 const dateKey = name => {
   const x = name.match(/(\d{1,2})[.\-/](\d{1,2})[.\-/](\d{4}|\d{2})\b/);
   if (x) return `${x[3].length === 2 ? '20' + x[3] : x[3]}-${x[2].padStart(2, '0')}-${x[1].padStart(2, '0')}`;
-  const y = name.match(/\b20\d\d\b/g);
+  let m = name.match(new RegExp(`\\b(\\d{1,2})(?:st|nd|rd|th)?[\\s-]+${MON},?[\\s-]+(20\\d\\d)\\b`, 'i'));
+  if (m) return `${m[3]}-${mon(m[2])}-${m[1].padStart(2, '0')}`;
+  m = name.match(new RegExp(`\\b${MON}[\\s-]+(\\d{1,2})(?:st|nd|rd|th)?,?[\\s-]+(20\\d\\d)\\b`, 'i'));
+  if (m) return `${m[3]}-${mon(m[1])}-${m[2].padStart(2, '0')}`;
+  m = name.match(new RegExp(`\\b${MON},?[\\s-]+(20\\d\\d)\\b`, 'i'));
+  if (m) return `${m[2]}-${mon(m[1])}-00`;
+  const y = name.replace(/\([^()]*\)/g, ' ').match(/\b20\d\d\b/g) || name.match(/\b20\d\d\b/g);
   return y ? y[y.length - 1] + '-00-00' : '';
+};
+const byDate = newest => (a, b) => {
+  const x = dateKey(a.name), y = dateKey(b.name);
+  if (x !== y) return !x ? 1 : !y ? -1 : newest ? y.localeCompare(x) : x.localeCompare(y);
+  return a.name.localeCompare(b.name);
 };
 const addedOn = t => { const d = new Date(t * 1000); return `${String(d.getDate()).padStart(2, '0')}.${String(d.getMonth() + 1).padStart(2, '0')}.${d.getFullYear()}`; };
 function jobTruth(kind, sort, find = '') {
   const cnt = j => (kind === 'mcq' ? j.ids.filter(id => MCQ_TOPIC.has(id)).length : (j.w || []).filter(id => W_TOPIC.has(id)).length);
   const all = JOBS.map(j => ({ ...j, n: cnt(j) })).filter(j => j.n > 0)
-    .sort((a, b) => dateKey(b.name).localeCompare(dateKey(a.name)) || a.name.localeCompare(b.name))
+    .sort(byDate(true))
     .filter(j => find.toLowerCase().split(/\s+/).every(w => j.name.toLowerCase().includes(w)));
-  const list = sort === 'old' ? [...all].reverse() : sort === 'added' ? all.map((j, i) => [j, i]).sort((a, b) => (b[0].added || 0) - (a[0].added || 0) || a[1] - b[1]).map(([j]) => j) : all;
+  const list = sort === 'old' ? [...all].sort(byDate(false)) : sort === 'added' ? all.map((j, i) => [j, i]).sort((a, b) => (b[0].added || 0) - (a[0].added || 0) || a[1] - b[1]).map(([j]) => j) : all;
   return list.map(j => `${j.name}${sort === 'added' && j.added ? ` Added ${addedOn(j.added)}` : ''} ${j.n} ${kind === 'mcq' ? 'MCQ' : 'written'}`);
 }
 
@@ -595,9 +615,10 @@ row('P30', 'job pages (MCQ and written)', async page => {
   await v4Ok(page, 'P41 written job');
   eq(`P41: written job "${wJob.name}" question count`, nums(await firstText(page, 'job-intro')).slice(0, 1), [wIds.length]);
   const got = await texts(page, '[data-testid^="wr-q"]').then(l => l.filter(Boolean));
-  const want = wIds.map(wById);
+  const want = wIds.slice(0, 20).map(wById);
   const bad = want.map((q, i) => (got[i] && holds(got[i], q.q) ? null : i)).filter(i => i !== null);
-  R.check(`P41: written job "${wJob.name}" questions in jobs.json order`, got.length === want.length && !bad.length, `got ${got.length}, want ${want.length}, wrong at ${bad.slice(0, 5)}`);
+  R.check(`P41: written job "${wJob.name}" page 1 questions in jobs.json order`, got.length === want.length && !bad.length, `got ${got.length}, want ${want.length}, wrong at ${bad.slice(0, 5)}`);
+  eq('P41: written job pager', nums(await firstText(page, 'pageno')).slice(-2), Math.ceil(wIds.length / 20) > 1 ? [1, Math.ceil(wIds.length / 20)] : []);
 });
 
 row('P31', 'MCQ exam: title, count, navigator, timer', async (page, ctx) => {

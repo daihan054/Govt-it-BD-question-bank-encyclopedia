@@ -6,7 +6,7 @@ import type { Result, RunningExam } from '../state/types';
 import { ymd } from './dates';
 import {
   answeredByTopic, coverage, coverNote, customExam, examinedSubs, examList, leftButton, leftNote, leftTitle, ofSource, poolBySub, subDone, examSubs, finishExam, IT_QUOTA, pick, practiceAsExam, PRESETS, presetExam, quizBase, quizExam, quizTree,
-  resultFileName, resultPct, resultTopics, rng, scale, scopeOf, scopeResults, scopeTitle, secondsLeft, shuffle, startExamState, subKey, toggleAnswer, topicCounts, topicDone,
+  answeredCount, examDateKey, resultFileName, resultPct, resultTopics, rng, runningExamOk, sameExam, scale, scopeOf, scopeResults, scopeTitle, secondsLeft, shuffle, startExamState, subKey, toggleAnswer, topicCounts, topicDone,
 } from './exam';
 import { progress } from './history';
 import { legacy } from './legacyApp.testutil';
@@ -270,4 +270,38 @@ test('custom, practice-as-exam and quiz builders', () => {
   assert.equal(quiz!.questions.length, 5);
   assert.equal(quizExam(base, new Set(), 'all', 5, 0, withDefaults({}), hist), null);
   assert.equal(quizBase(pool, 'all', 'fav', hist, [pool[0].id]).length, 1);
+});
+
+test('runningExamOk keeps a good running exam and turns a broken one into null', () => {
+  const good: RunningExam = { id: 'custom', title: 'T', minutes: 1.8, ids: ['a', 'b', 'c'], marks: { correct: 1, wrong: -0.25 }, startedAt: 5, answers: { a: 1 }, scope: null };
+  assert.deepEqual(runningExamOk(good), good);
+  assert.deepEqual(runningExamOk(JSON.parse(JSON.stringify({ ...good, from: 'custom' }))), { ...good, from: 'custom' });
+  for (const bad of [null, 5, 'x', [], {}, { ...good, ids: undefined }, { ...good, ids: [] }, { ...good, ids: [1] }, { ...good, minutes: 'x' },
+    { ...good, minutes: 0 }, { ...good, startedAt: null }, { ...good, marks: undefined }, { ...good, marks: { correct: 1 } }]) {
+    assert.equal(runningExamOk(bad), null, JSON.stringify(bad));
+  }
+  assert.deepEqual(runningExamOk({ ...good, answers: undefined })!.answers, {});
+  assert.deepEqual(runningExamOk({ ...good, answers: { a: 2, b: 'x', c: -1, d: 1.5 } })!.answers, { a: 2 });
+  assert.equal(runningExamOk({ ...good, scope: 'x' })!.scope, null);
+});
+
+test('sameExam tells a running exam from one another tab started', () => {
+  assert.ok(sameExam({ id: 'custom', startedAt: 1 }, { id: 'custom', startedAt: 1 }));
+  assert.ok(!sameExam({ id: 'custom', startedAt: 1 }, { id: 'custom', startedAt: 2 }));
+  assert.ok(!sameExam({ id: 'custom', startedAt: 1 }, { id: 'quiz', startedAt: 1 }));
+});
+
+test('answeredCount counts only answers to the questions on screen', () => {
+  assert.equal(answeredCount({ a: 0, gone: 1 }, [{ id: 'a' }, { id: 'b' }]), 1);
+  assert.equal(answeredCount({ gone: 1 }, [{ id: 'a' }]), 0);
+  assert.equal(answeredCount({ a: 0, b: 3 }, [{ id: 'a' }, { id: 'b' }]), 2);
+});
+
+test('examDateKey reads month names and the last year outside brackets', () => {
+  assert.equal(examDateKey('Officer (IT) 31 Jul 2026'), '2026-07-31');
+  assert.equal(examDateKey('Senior Officer (IT) 2025 (2022 based)'), '2025-00-00');
+  assert.equal(examDateKey('AP (IT) July 31, 2026'), '2026-07-31');
+  assert.equal(examDateKey('AD 28-11-2026'), '2026-11-28');
+  assert.equal(examDateKey('Officer 04-12-26'), '2026-12-04');
+  assert.equal(examDateKey('49th BCS'), '');
 });

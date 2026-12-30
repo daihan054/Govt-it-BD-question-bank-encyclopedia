@@ -33,6 +33,18 @@ function useMastery() {
     [hydrated, p, hist, byId, shownById, mastery, src, index]);
 }
 
+/* index.json or ids.json could not load, so the stats never come: the page shows an error with a retry */
+export function useStatsFailed(): { failed: boolean; retry: () => void } {
+  const index = useIndex();
+  const ids = useIds();
+  const failed = (!index.data && index.isError) || (!ids.data && ids.isError);
+  const retry = () => {
+    if (index.isError) void index.refetch();
+    if (ids.isError) void ids.refetch();
+  };
+  return { failed, retry };
+}
+
 /* the written ids the written source setting shows; null when it shows all. Loads every written file only then. */
 function useWrittenShown(): { ready: boolean; shown: Set<string> | null } {
   const wsrc = useWSource();

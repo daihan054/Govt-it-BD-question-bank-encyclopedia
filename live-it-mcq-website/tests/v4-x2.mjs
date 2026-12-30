@@ -5,6 +5,7 @@ import {
 import {
   DESKTOP, PHONE, SITE_TITLE, contrast, count, dataJson, focusRing, h1Count, has, isDarkUi, issues, noHScroll, openV4, pathOf, tapTargets, textOf,
 } from './v4-kit.mjs';
+import { readFileSync } from 'node:fs';
 
 /* v4 MCQ result (/v4/result/<file>) and Exam History (/v4/results), agent X2: parity with /result/<file> and /results
    (P33, P34), phone 390 and desktop 1280, expectations from the seeded snapshot and the v3 pages.
@@ -241,6 +242,75 @@ async function dark(browser) {
   }
 }
 
+/* the end of a running exam (its saved result is what this page shows): a confirm open when the time runs out closes with
+   the exam; a second tab on the same exam leaves when the first one submits, and saves no second result; a broken
+   livemcq-running record goes home without a crash */
+const RUN = JSON.parse(JSON.parse(readFileSync(new URL('./fixtures/running.json', import.meta.url), 'utf8')).mcq);
+const putRunning = (p, minutes) => p.evaluate((k, v, m) => { const o = JSON.parse(v); o.minutes = m; o.startedAt = Date.now(); localStorage.setItem(k, JSON.stringify(o)); }, RUNNING_KEY, JSON.stringify(RUN), minutes);
+
+async function examEnd(browser) {
+  const p = await newPage(browser, { seed: ['snapshot'], ...PHONE });
+  await openV4(p, '');
+  await putRunning(p, 0.3);
+  await openV4(p, 'exam');
+  await p.waitForSelector('[data-testid="q0-opt0"]', { timeout: 15000 });
+  await click(p, 'submit');
+  const t = await dialogText(p).catch(() => '');
+  R.check('exam end: Submit asks before the time runs out', t.includes('Submit the exam?'), short(t));
+  await p.waitForFunction(() => location.pathname.includes('/v4/result/'), { timeout: 30000 }).catch(() => {});
+  await wait(600);
+  R.check('exam end: the time runs out under the open Submit confirm -> the result opens with no confirm left over',
+    pathOf(p).startsWith('/v4/result/') && !(await has(p, 'dlg')), `${pathOf(p)} dlg=${await has(p, 'dlg')}`);
+  ok('exam end: no errors', p);
+  await p.close();
+}
+
+async function twoTabs(browser) {
+  const p = await newPage(browser, { seed: ['snapshot'], ...DESKTOP });
+  await openV4(p, '');
+  await putRunning(p, 60);
+  const before = (await stored(p)).results.length;
+  await openV4(p, 'exam');
+  await p.waitForSelector('[data-testid="q0-opt0"]', { timeout: 15000 });
+  const p2 = await p.browserContext().newPage();
+  Object.assign(p2, { errors: [], failed: [], nativeDialogs: [] });
+  p2.on('pageerror', e => p2.errors.push(String(e && e.message || e)));
+  p2.on('dialog', d => { p2.nativeDialogs.push(d.message()); d.accept().catch(() => {}); });
+  await p2.setViewport(DESKTOP);
+  await openV4(p2, 'exam');
+  await p2.waitForSelector('[data-testid="q0-opt0"]', { timeout: 15000 });
+  await p2.$eval('[data-testid="q1-opt1"]', e => e.click()); await wait(300);
+  await p.bringToFront();
+  R.check('two tabs: an answer in one tab shows in the other', await p.$eval('[data-testid="q1-opt1"]', e => e.getAttribute('data-state')).catch(() => null) === 'sel');
+  await click(p, 'q0-opt0'); await wait(200);
+  await click(p, 'submit'); await dialogOk(p);
+  await p.waitForFunction(() => location.pathname.includes('/v4/result/'), { timeout: 10000 }).catch(() => {});
+  await p2.bringToFront();
+  await p2.waitForFunction(() => !location.pathname.endsWith('/exam'), { timeout: 10000 }).catch(() => {});
+  await p2.$eval('[data-testid="q2-opt0"]', e => e.click()).catch(() => {});
+  await wait(800);
+  const after = await stored(p);
+  const saved = after.results[after.results.length - 1];
+  R.check('two tabs: submitting in one tab sends the other one away from the exam', pathOf(p2) === '/v4', pathOf(p2));
+  R.check('two tabs: one result, with both tabs\' answers, and no running exam left behind',
+    after.results.length === before + 1 && !!saved && saved.answers.filter(a => a.chosen !== null).length === 2 && !(await readKey(p, RUNNING_KEY)),
+    `${after.results.length - before} ${saved && saved.answers.map(a => a.chosen).join(',')}`);
+  ok('two tabs: no errors', p2);
+  await p2.close();
+  await p.close();
+}
+
+async function broken(browser) {
+  const p = await newPage(browser, { seed: ['snapshot'], ...PHONE });
+  await openV4(p, '');
+  await p.evaluate(k => localStorage.setItem(k, '{"title":"old"}'), RUNNING_KEY);
+  await openV4(p, 'exam').catch(() => {});
+  await p.waitForFunction(() => !location.pathname.endsWith('/exam'), { timeout: 10000 }).catch(() => {});
+  R.check('broken running record: /v4/exam goes home and drops it', pathOf(p) === '/v4' && !(await readKey(p, RUNNING_KEY)), pathOf(p));
+  ok('broken running record: no errors', p);
+  await p.close();
+}
+
 const browser = await launch();
 try {
   let v3 = { weak: [] };
@@ -251,7 +321,7 @@ try {
       try { await t(browser, vp, nm, v3); } catch (e) { R.check(`${nm} ${t.name}: ran to the end`, false, short(e && e.stack || e, 400)); }
     }
   }
-  for (const t of [missing, dark, source]) {
+  for (const t of [missing, dark, source, examEnd, twoTabs, broken]) {
     try { await t(browser); } catch (e) { R.check(`${t.name}: ran to the end`, false, short(e && e.stack || e, 400)); }
   }
 } finally {

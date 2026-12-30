@@ -94,8 +94,8 @@ Account = { signedIn, name?, email?, photo?, syncing?, ok? }   // same as the ol
 ```
 
 - On `localhost` / `127.0.0.1` it first asks `/api/state`. A JSON answer means `serve.py`: mode `local`, the store is replaced by the server state (no `localStorage`), every action POSTs to the same endpoint app.js used, and `status.exams` holds the server's saved exams. In static mode the saved exams come from `data/exams.json` (data loaders).
-- Otherwise mode `static`: `localStorage`, plus Firebase loaded lazily (its SDK is in separate chunks). On sign-in: download `users/<uid>`, `mergeProgress` into the store, upload the merged copy, then every save is uploaded 1.5 s later, only the documents that changed. `account.syncing` / `account.ok` show progress like the old button (`⏳` / `⚠️`).
-- `signIn()` (popup, falls back to redirect when the popup is blocked), `signOut()` (asks `MSG.signOutConfirm`, signs out, removes the browser copy, reloads), `toggleSignIn()`. In local mode `signIn()` shows `MSG.signInOff`.
+- Otherwise mode `static`: `localStorage`, plus Firebase loaded lazily (its SDK is in separate chunks). On sign-in: download `users/<uid>`, `mergeProgress` into the store, upload the merged copy, then every save is uploaded 1.5 s later, only the documents that changed. Nothing is uploaded for an account before its cloud copy was downloaded (a save made during the download, or after a failed download, would overwrite `users/<uid>` and the day logs with this browser's copy alone). A full `localStorage` still sends each change to the cloud and still merges the cloud copy in; the save error is shown. `account.syncing` / `account.ok` show progress like the old button (`⏳` / `⚠️`).
+- `signIn()` (popup, falls back to redirect when the popup is blocked), `signOut()` (asks `MSG.signOutConfirm`, uploads pending changes for at most 5 s, signs out, removes the browser copy and stops writing it, reloads), `toggleSignIn()`. In local mode `signIn()` shows `MSG.signInOff`.
 
 Firestore layout (unchanged, see `firestore.rules`): `users/<uid>` `{json: {bookmarks, settings, drafts, course, deleted}}`, `users/<uid>/results/<file>`, `writtenResults/<file>`, `practice/<yyyy-mm-dd>`, `written/<yyyy-mm-dd>`; each document is `{json: <string>, at: serverTimestamp}`. Every tombstone deletes `results/<file>` and `writtenResults/<file>` once per session.
 
@@ -138,7 +138,7 @@ Not ported here: the routine planner (`routine`, `lessonUnits`, `generalItems`),
 4. Compass accuracy is `NaN` once anything has been answered: app.js sums `t.correct`, which `topicMastery` never returns (`compassStats().acc`). The old page shows `NaN%`. Fix it in one place (`stats.ts`) if wanted.
 5. `gradable` only excludes `answer === null`; `undefined` counts as gradable.
 6. File names use the save time, not `submitted_at`; the local server names files its own way (`custom_2026-12-26T101530123456.json`).
-7. Local-mode import POSTs every written result, practice and written event again (the server appends, so they repeat), and imported results get new server file names while memory keeps the old ones.
+7. Local-mode import POSTs only the written results, practice and written events the server does not have yet (the old site sent them all again and the server appended duplicates); imported results get new server file names while memory keeps the old ones.
 8. `progress()` sorts with a comparator that never returns 0.
 9. Daily presets are seeded with `<key>-<ymd>`, so the day's exam is the same everywhere; other picks put unseen questions first.
 10. Quiz Master with 0 negative marks stores `wrong: -0` (written as `0`).

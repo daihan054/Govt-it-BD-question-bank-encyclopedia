@@ -2,7 +2,9 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { legacy } from './legacyApp.testutil';
-import { examMinutes, examPool, gradable, isVisible, perQSec, visibleBank, withDefaults, wMarksPerQ, wMinPerQ, writtenMinutes, wSource } from './settings';
+import {
+  examMinutes, examPool, gradable, isVisible, perQSec, settingsChange, typedNumber, visibleBank, withDefaults, wMarksPerQ, wMinPerQ, writtenMinutes, wSource,
+} from './settings';
 
 const q = (id: string, extra: object = {}) => ({ id, topic: 't', sub: 's', options: ['a', 'b'], answer: 0, source: 'previous', ...extra });
 
@@ -52,4 +54,28 @@ test('written question source: its own setting, else the MCQ one until set, else
   assert.equal(wSource(withDefaults({ questionSource: 'previous', wQuestionSource: 'practice' })), 'practice');
   assert.equal(wSource(withDefaults({ wQuestionSource: 'nonsense' as never })), 'both');
   assert.equal(wSource(withDefaults({})), 'both');
+});
+
+const fields = (f: object = {}) => ({ correct: '1', wrong: '0.25', cut: '50', pqs: '36', source: 'both' as const, ...f });
+
+test('Settings Save: app.js values, defaults for empty or unreadable fields', () => {
+  assert.deepEqual(settingsChange(fields()), { correct: 1, wrong: 0.25, cut: 50, perQSec: 36, questionSource: 'both' });
+  assert.deepEqual(settingsChange(fields({ correct: '', wrong: 'x', cut: '', pqs: '0', source: '' })),
+    { correct: 1, wrong: 0, cut: 0, perQSec: 36, questionSource: 'both' });
+  assert.deepEqual(settingsChange(fields({ wrong: '-0.5', pqs: ' 45 ', wsource: '', wmin: '0', wmarks: '500' })),
+    { correct: 1, wrong: 0.5, cut: 50, perQSec: 45, questionSource: 'both', wQuestionSource: 'both', wMinPerQ: 9, wMarksPerQ: 100 });
+});
+
+test('Settings Save: Bengali digits are read as numbers, not dropped to a default', () => {
+  assert.equal(typedNumber('\u09ec\u09e6'), 60);
+  assert.equal(typedNumber('\u09e6.\u09e8\u09eb'), 0.25);
+  assert.deepEqual(settingsChange(fields({ correct: '\u09e8', wrong: '\u09e6.\u09eb', cut: '\u09ed\u09e6', pqs: '\u09ec\u09e6', wmin: '\u09e7\u09eb', wmarks: '\u09e8\u09e6' })),
+    { correct: 2, wrong: 0.5, cut: 70, perQSec: 60, questionSource: 'both', wMinPerQ: 15, wMarksPerQ: 20 });
+});
+
+test('Settings Save: marks per correct answer stay positive and the target stays within 0-100 %', () => {
+  assert.equal(settingsChange(fields({ correct: '-2' })).correct, 2);
+  assert.equal(settingsChange(fields({ cut: '150' })).cut, 100);
+  assert.equal(settingsChange(fields({ cut: '-10' })).cut, 0);
+  assert.equal(settingsChange(fields({ cut: '33.5' })).cut, 33.5);
 });

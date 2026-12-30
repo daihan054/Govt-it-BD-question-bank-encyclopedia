@@ -290,6 +290,57 @@ async function source(browser) {
   await p.close();
 }
 
+/* an "All questions" exam (scope sub '') whose answers on one subtopic are all wrong starts that subtopic (0%), the subject,
+   and the Subject Care section on the hub: the tiles agree with the subtopic page's "x wrong" card */
+const [AT, AS] = (() => {
+  for (const t of index.mcq.topics) {
+    const subs = t.subs.filter(s => s.e[0] > 0 && !/[/%#?]/.test(s.sub));
+    if (subs.length >= 2 && pool[t.topic]) return [t.topic, subs[0].sub];
+  }
+  return [null, null];
+})();
+/* a subject with no practice questions, for the empty state under the practice source */
+const NO_PRACTICE = index.mcq.topics.find(t => t.subs.some(s => s.n[0] > 0) && t.subs.every(s => s.n[1] === 0));
+const rowOf = (p, id, name) => p.$$eval(`[data-testid="${id}"]`, (l, name) => l.filter(e => e.innerText.split('\n').some(x => x.trim() === name))
+  .map(e => ({ text: e.innerText, state: e.querySelector('[data-testid$="-status"]')?.dataset.state })), name);
+async function allExamStarts(browser) {
+  if (!AT) { R.check('all-questions exam: a subject with two examable subtopics exists', false); return; }
+  const ids = pool[AT][AS][0];
+  const r = {
+    ...scopedResult(AT, '', ids[0], '2026-12-02T10:00:00.000Z'), exam_title: `${AT} — All questions`, correct: 0, wrong: ids.length, score: -0.25 * ids.length,
+    answers: ids.map((id, n) => ({ id, n: n + 1, topic: AT, chosen: 0, correct_idx: 1, status: 'wrong', q: 'q', options: ['a', 'b'] })), file: 'custom_all_wrong.json',
+  };
+  const p = await srcPage(browser, srcState('previous', [r]));
+  await openV4(p, `mcq/care/${AT}`);
+  await p.waitForSelector('[data-testid="sub-tile"]', { timeout: 15000 }).catch(() => {});
+  await wait(800);
+  const sr = await rowOf(p, 'sub-tile', AS);
+  R.check(`all-questions exam: ${AS}, all answered wrong there, reads started (0%), not Not started`,
+    sr.length === 1 && sr[0].state === 'partial' && /\b0%/.test(sr[0].text), JSON.stringify(sr));
+  await openV4(p, `mcq/care/${AT}/${encodeURIComponent(AS)}`);
+  await p.waitForSelector('[data-testid="leftNote"]', { timeout: 10000 }).catch(() => {});
+  R.check(`all-questions exam: the ${AS} page lists the ${ids.length} wrong`, ((await textOf(p, 'leftNote')) || '').includes(`${ids.length} wrong`), String(await textOf(p, 'leftNote')));
+  await openV4(p, 'mcq');
+  await p.waitForSelector('[data-testid="hub-care-status"]', { timeout: 15000 }).catch(() => {});
+  await wait(800);
+  const hub = await p.$eval('[data-testid="hub-care-status"]', e => e.dataset.state).catch(() => null);
+  R.check('all-questions exam: the hub Subject Care row reads started, as its subject does', hub === 'partial', String(hub));
+  ok('all-questions exam: no errors', p);
+  await p.close();
+
+  if (!NO_PRACTICE) return;
+  const q = await srcPage(browser, srcState('practice', []));
+  await openV4(q, `mcq/care/${NO_PRACTICE.topic}`);
+  await q.waitForSelector('[data-testid="care-empty"]', { timeout: 15000 }).catch(() => {});
+  R.check(`practice source: ${NO_PRACTICE.topic} (no practice questions) shows an empty state, not a 0-question "All questions" row`,
+    (await has(q, 'care-empty')) && !(await has(q, 'tile-all')), String(await textOf(q, 'care-empty')));
+  await openV4(q, 'mcq/care/no-such-subject');
+  await q.waitForSelector('[data-testid="care-empty"]', { timeout: 15000 }).catch(() => {});
+  R.check('an unknown subject shows the empty state', (await has(q, 'care-empty')) && !(await has(q, 'tile-all')));
+  ok('practice source empty subject: no errors', q);
+  await q.close();
+}
+
 async function dark(browser) {
   const p = await newPage(browser, { seed: ['snapshot', 'dark'], ...PHONE });
   for (const path of ['mcq', `mcq/care/${TOPIC}`, subPath]) {
@@ -307,6 +358,7 @@ try {
   await flow(browser);
   await phone(browser);
   await source(browser);
+  await allExamStarts(browser);
   await dark(browser);
   failed = R.done('v4 m1');
 } catch (e) {

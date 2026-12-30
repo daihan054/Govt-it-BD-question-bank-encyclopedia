@@ -57,7 +57,7 @@ export function CoursePlayer({ lesson, src, onEnded }: { lesson: Lesson; src: Vi
   let inner = null;
   if (Platform.OS === 'web') {
     inner = videoBase(src) ? <FileVideo lesson={lesson} src={src} onEnded={onEnded} />
-      : <iframe src={`https://drive.google.com/file/d/${drive}/preview`} allow="autoplay; fullscreen" allowFullScreen
+      : <iframe src={`https://drive.google.com/file/d/${drive}/preview`} allow="autoplay; fullscreen"
           title={lesson.video} style={FILL} />;
   }
   return (

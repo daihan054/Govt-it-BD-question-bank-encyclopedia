@@ -20,6 +20,6 @@
 .md img{display:inline;max-width:100%;height:auto;background:#fff;border-radius:8px;margin:6px 0}
 .md.zoom img{cursor:zoom-in}
 .md table{border-collapse:collapse;margin:6px 0;display:block;overflow-x:auto}
-.md th,.md td{border:1px solid rgb(var(--line));padding:4px 8px;text-align:left}
+.md th,.md td{border:1px solid rgb(var(--line));padding:4px 8px;text-align:left;overflow-wrap:normal}
 .md.opt p{margin:0}
 .md.expl pre{background:rgb(var(--card))}

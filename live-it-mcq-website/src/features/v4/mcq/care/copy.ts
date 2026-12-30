@@ -29,6 +29,7 @@ export const CARE = {
   del: 'Delete exam history here',
   more: 'More actions',
   none: 'No questions here.',
+  noneOfSource: "None of this subject's questions are in your MCQ question source.",
   noOpts: 'For questions without options to pick, tap "Show answer" to see the answer.',
   showAnswer: 'Show answer',
   explanation: 'Explanation',

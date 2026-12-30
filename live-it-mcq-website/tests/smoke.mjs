@@ -167,7 +167,11 @@ async function v4Checks(browser) {
   await clickId(p, 'sort-old');
   await wait(800);
   const oldest = await firstRow();
-  const yr = t => Number((t.match(/(19|20)\d\d/g) || ['0']).pop());
+  /* the year of an exam name: a four-digit year, or the two-digit year of a dd-mm-yy date (CAAB ... 04-12-26) */
+  const yr = t => {
+    const short = t.match(/\b\d{1,2}[-./]\d{1,2}[-./](\d{2})\b(?![-./]?\d)/);
+    return Number((t.match(/(19|20)\d\d/g) || [short ? '20' + short[1] : '0']).pop());
+  };
   R.check('main site: job solutions list newest first by default and oldest first on request', !!newest && !!oldest && newest !== oldest
     && yr(oldest) <= yr(newest) && p.url().includes('sort=old'), `${newest} | ${oldest}`);
   await openNew(p, 'results');

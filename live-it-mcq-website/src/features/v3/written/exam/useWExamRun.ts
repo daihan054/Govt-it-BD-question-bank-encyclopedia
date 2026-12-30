@@ -213,6 +213,7 @@ export function useWExamRun(S: RunningWritten): WExamRun {
       });
       if (!yes) return;
     }
+    const wasRunning = !queue.halt;
     queue.stop();
     setSaving(true);
     const { got, grades, summaries, graded } = finalRows(order, runRef.current.items);
@@ -223,6 +224,7 @@ export function useWExamRun(S: RunningWritten): WExamRun {
       file = await store.saveWrittenResult(res);
     } catch {
       setSaving(false);
+      if (wasRunning) queue.resume();
       await tell({ title: 'Not saved', message: 'Could not save the result. Your photos and marks are kept — please try again.' });
       return;
     }

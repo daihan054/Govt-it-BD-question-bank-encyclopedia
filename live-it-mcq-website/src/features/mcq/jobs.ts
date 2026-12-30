@@ -1,6 +1,6 @@
 import { useMemo } from 'react';
 import { useJobs } from '@/data/queries';
-import { examDateKey } from '@/lib/exam';
+import { byExamDate } from '@/lib/dates';
 import { useAllWrittenWhen, useWSource, wShown } from '@/features/v3/written/data';
 import { useIdMaps, useSource, visibleIn } from './data';
 
@@ -25,6 +25,7 @@ export function useJobList(only?: 'mcq' | 'written'): JobRow[] | null {
   return useMemo(() => {
     if (!jobs || !maps || !wOk) return null;
     const vis = visibleIn(maps.mcq, src);
+    const newest = byExamDate(true);
     return jobs
       .map(j => ({
         name: j.name, aka: j.aka, added: j.added,
@@ -32,6 +33,6 @@ export function useJobList(only?: 'mcq' | 'written'): JobRow[] | null {
         w: wantW ? (j.w ?? []).filter(wOk) : [],
       }))
       .filter(j => j.ids.length || j.w.length)
-      .sort((a, b) => examDateKey(b.name).localeCompare(examDateKey(a.name)) || a.name.localeCompare(b.name));
+      .sort((a, b) => newest(a.name, b.name));
   }, [jobs, maps, src, only, wantW, wOk]);
 }

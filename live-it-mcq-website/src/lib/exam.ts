@@ -152,6 +152,30 @@ export function startExamState<Q extends QuestionLike>(exam: ExamSpec<Q>, s: Ful
   };
 }
 
+const finite = (x: unknown): x is number => typeof x === 'number' && Number.isFinite(x);
+
+/* a stored running exam (livemcq-running) that can run, its answers cleaned; an old or broken record is null */
+export function runningExamOk(raw: unknown): RunningExam | null {
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return null;
+  const r = raw as Partial<RunningExam>;
+  if (!Array.isArray(r.ids) || !r.ids.length || !r.ids.every(id => typeof id === 'string') || !finite(r.minutes) || r.minutes <= 0
+    || !finite(r.startedAt) || !r.marks || !finite(r.marks.correct) || !finite(r.marks.wrong)) return null;
+  const answers: Record<string, number> = {};
+  if (r.answers && typeof r.answers === 'object') {
+    for (const [id, i] of Object.entries(r.answers)) if (Number.isInteger(i) && i >= 0) answers[id] = i;
+  }
+  const scope = r.scope && typeof r.scope === 'object' && typeof r.scope.topic === 'string' ? r.scope : null;
+  return { ...r, id: String(r.id ?? 'custom'), title: String(r.title ?? ''), answers, scope } as RunningExam;
+}
+
+/* the same running exam (another tab may have finished it or started a new one) */
+export const sameExam = (a: Pick<RunningExam, 'id' | 'startedAt'>, b: Pick<RunningExam, 'id' | 'startedAt'>): boolean =>
+  a.id === b.id && a.startedAt === b.startedAt;
+
+/* how many of the exam's questions have an answer (an answer to a question no longer in the bank does not count) */
+export const answeredCount = (answers: Record<string, number>, qs: { id: string }[]): number =>
+  qs.filter(q => answers[q.id] !== undefined).length;
+
 export function toggleAnswer(S: RunningExam, id: string, i: number): RunningExam {
   const answers = { ...S.answers };
   if (answers[id] === i) delete answers[id];
@@ -331,10 +355,28 @@ export function subCounts(list: { topic: string; sub: string }[]): Map<string, n
   return m;
 }
 
+const MONTHS = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'];
+const MONTH = '(jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sep(?:t(?:ember)?)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)\\.?';
+const DAY_MONTH_YEAR = new RegExp(`\\b(\\d{1,2})(?:st|nd|rd|th)?[\\s-]+${MONTH},?[\\s-]+(20\\d\\d)\\b`, 'i');
+const MONTH_DAY_YEAR = new RegExp(`\\b${MONTH}[\\s-]+(\\d{1,2})(?:st|nd|rd|th)?,?[\\s-]+(20\\d\\d)\\b`, 'i');
+const MONTH_YEAR = new RegExp(`\\b${MONTH},?[\\s-]+(20\\d\\d)\\b`, 'i');
+const pad2 = (s: string | number): string => String(s).padStart(2, '0');
+const monthNo = (m: string): string => pad2(MONTHS.indexOf(m.slice(0, 3).toLowerCase()) + 1);
+
+/* the sort key (yyyy-mm-dd) of an exam name's date: "28-11-2026", "31.10.2026", "07/01/2022", "04-12-26", "31 Jul 2026",
+   "July 31, 2026", "July 2026" (yyyy-mm-00) or a bare year (yyyy-00-00, the last one outside brackets, so
+   "2025 (2022 based)" is 2025); '' when the name has no date */
 export function examDateKey(name: string): string {
-  let x = name.match(/(\d{1,2})[.\-/](\d{1,2})[.\-/](\d{4}|\d{2})\b/);
-  if (x) return `${x[3].length === 2 ? '20' + x[3] : x[3]}-${x[2].padStart(2, '0')}-${x[1].padStart(2, '0')}`;
-  const y = name.match(/\b20\d\d\b/g);
+  const x = name.match(/(\d{1,2})[.\-/](\d{1,2})[.\-/](\d{4}|\d{2})\b/);
+  if (x) return `${x[3].length === 2 ? '20' + x[3] : x[3]}-${pad2(x[2])}-${pad2(x[1])}`;
+  let m = name.match(DAY_MONTH_YEAR);
+  if (m) return `${m[3]}-${monthNo(m[2])}-${pad2(m[1])}`;
+  m = name.match(MONTH_DAY_YEAR);
+  if (m) return `${m[3]}-${monthNo(m[1])}-${pad2(m[2])}`;
+  m = name.match(MONTH_YEAR);
+  if (m) return `${m[2]}-${monthNo(m[1])}-00`;
+  const years = (s: string) => s.match(/\b20\d\d\b/g);
+  const y = years(name.replace(/\([^()]*\)/g, ' ')) ?? years(name);
   return y ? y[y.length - 1] + '-00-00' : '';
 }
 

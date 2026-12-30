@@ -16,21 +16,23 @@ export function ExplainProvider({ children }: { children: ReactNode }) {
   const client = useQueryClient();
   const sizes = useImageSizes().data;
   const [busy, setBusy] = useState<string | null>(null);
-  const [shown, setShown] = useState<{ text: string | undefined } | null>(null);
+  const [shown, setShown] = useState<{ text: string | undefined; failed?: boolean } | null>(null);
   const [visible, setVisible] = useState(false);
 
   const open = useCallback((id: string, topic: string) => {
-    const show = (text: string | undefined) => {
-      setShown({ text });
+    const show = (text: string | undefined, failed = false) => {
+      setShown({ text, failed });
       setVisible(true);
     };
     if (!topic) return show(undefined);
     setBusy(id);
     client.fetchQuery({ queryKey: dataKeys.explanations(topic), queryFn: () => loadExplanations(topic), staleTime: Infinity, gcTime: Infinity })
-      .catch(() => ({} as Record<string, string>))
       .then(all => {
         setBusy(null);
         show(all[id]);
+      }, () => {
+        setBusy(null);
+        show(undefined, true);
       });
   }, [client]);
 
@@ -39,7 +41,7 @@ export function ExplainProvider({ children }: { children: ReactNode }) {
     <ExplainContext.Provider value={value}>
       {children}
       <Modal visible={visible} onClose={() => setVisible(false)} title="Explanation" testID="expl-modal">
-        {shown?.text ? <Markdown text={shown.text} imageSizes={sizesFor(sizes, shown.text)} /> : <Muted>No explanation.</Muted>}
+        {shown?.text ? <Markdown text={shown.text} imageSizes={sizesFor(sizes, shown.text)} /> : <Muted testID="expl-modal-msg">{shown?.failed ? 'Could not load the explanation. Check the connection, close this and tap Explanation again.' : 'No explanation.'}</Muted>}
       </Modal>
     </ExplainContext.Provider>
   );

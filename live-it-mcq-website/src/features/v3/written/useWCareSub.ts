@@ -1,11 +1,11 @@
 import { useMemo, useState } from 'react';
 import type { WrittenQuestion } from '@/data/types';
 import { wMinPerQ } from '@/lib/settings';
-import { wDone, writtenCoverage, wSubName, type WCoverage, type WScope } from '@/lib/wcover';
+import { wDone, wStarted, writtenCoverage, wSubName, type WCoverage, type WScope } from '@/lib/wcover';
 import { useSettings } from '@/state/store';
 import { useStartScoped } from '@/features/written/cover';
 import { useFrozen, useWrittenProg } from '@/features/written/data';
-import { shownWritten, useWrittenSub, useWSource } from './data';
+import { shownWritten, useWrittenSubLoad, useWSource } from './data';
 
 /* the questions of an exam of n from a subtopic: all of them in order, or unread first, then weak, then the got-right ones */
 export function pickForExam(list: WrittenQuestion[], cover: WCoverage, n: number): string[] {
@@ -17,10 +17,11 @@ export function pickForExam(list: WrittenQuestion[], cover: WCoverage, n: number
 
 /* a Subject Care subtopic: its frozen list of the questions the written question-source setting shows, how much of it
    is got right, and the "Take an exam with these" count dialog state; confirm(n) starts the scoped exam (unread first,
-   then weak) from that list only */
+   then weak) from that list only. error (with retry) when the questions failed to load. */
 export function useWCareSub(topic: string, sub: string) {
   const src = useWSource();
-  const fresh = shownWritten(useWrittenSub(topic, sub), src);
+  const load = useWrittenSubLoad(topic, sub);
+  const fresh = shownWritten(load.list, src);
   const list = useFrozen(topic + '\u0000' + sub + '\u0000' + src, !!fresh, () => fresh as WrittenQuestion[]);
   const prog = useWrittenProg();
   const scope = useMemo<WScope>(() => ({ topic, sub }), [topic, sub]);
@@ -31,7 +32,7 @@ export function useWCareSub(topic: string, sub: string) {
   const name = wSubName(sub);
 
   const done = wDone(cover);
-  const started = !!cover && cover.left.length < cover.total;
+  const started = wStarted(cover);
 
   const confirm = (n: number) => {
     setOpen(false);
@@ -41,5 +42,5 @@ export function useWCareSub(topic: string, sub: string) {
     start(scope, ids, list, again);
   };
 
-  return { list, cover, name, per, done, started, open, setOpen, confirm };
+  return { list, cover, name, per, done, started, open, setOpen, confirm, error: !list && load.error, retry: load.retry };
 }

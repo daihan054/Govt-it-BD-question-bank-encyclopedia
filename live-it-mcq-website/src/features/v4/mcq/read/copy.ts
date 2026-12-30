@@ -19,6 +19,7 @@ export const RCOPY = {
   noneLeft: 'Nothing left here: every question is memorized ✓',
   none: 'No questions here.',
   noSubject: 'No questions here.',
+  noneOfSource: "None of this subject's questions are in your MCQ question source.",
   explanation: 'Explanation',
   noExpl: 'No explanation.',
 } as const;

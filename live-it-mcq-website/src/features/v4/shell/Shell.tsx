@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, type ReactNode } from 'react';
+import { useEffect, useState, type ReactNode } from 'react';
 import { Platform, View } from 'react-native';
 import { COPY } from '../kit/copy';
 import { ToastHost } from '../kit/Toast';
@@ -34,6 +34,22 @@ function focusMain() {
   if (el) { el.setAttribute('tabindex', '-1'); el.focus({ preventScroll: true }); }
 }
 
+/* the path the shell showed last. Kept outside the component: each navigation mounts a new shell, so a ref would see
+   every page as the first one and focus would stay on the body. */
+let shownPath: string | null = null;
+
+/* after a navigation (not the first page of the visit) focus moves to the new page, unless the page has already put it
+   inside itself (the search field) */
+function focusAfterNav(path: string) {
+  const before = shownPath;
+  shownPath = path;
+  if (before === null || before === path || Platform.OS !== 'web') return;
+  const main = document.getElementById('v4-main');
+  const at = document.activeElement;
+  if (main && at && at !== document.body && main.contains(at)) return;
+  focusMain();
+}
+
 /* the v4 frame: skip link, then phone / tablet (top bar, page, bottom tabs) or desktop (side navigation, page); focus
    routes (running exams) get the page only, the screen draws its ExamFrame. Sets the document title per page and moves
    focus to the page after a navigation. */
@@ -47,15 +63,11 @@ export function Shell({ path, title, width = 'read', scroll = 'page', children }
   const pageTitle = (list.length ? list[list.length - 1].label : title) || COPY.nav.home;
   const up = TAB_ROOTS.includes(path) || list.length < 2 ? null : list[list.length - 2].href;
   const keyboard = useKeyboardOpen(!desk);
-  const first = useRef(true);
 
   useEffect(() => {
     if (Platform.OS === 'web') document.title = `${pageTitle} · ${COPY.site}`;
   }, [pageTitle]);
-  useEffect(() => {
-    if (first.current) { first.current = false; return; }
-    focusMain();
-  }, [path]);
+  useEffect(() => focusAfterNav(path), [path]);
 
   const page = scroll === 'own' || focus
     ? <View className="flex-1" role={focus ? undefined : 'main'} nativeID={focus ? undefined : 'v4-main'}>{children}</View>

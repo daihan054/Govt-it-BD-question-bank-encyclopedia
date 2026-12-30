@@ -137,6 +137,23 @@ export function pickCustom<Q extends { id: string }>(
   return shuffle(out, random);
 }
 
+/* the ids whose latest answer in any exam (subject, custom, model test...) was right, oldest exam first; a skip keeps the
+   answer before it. Every exam counts, not only subject exams: a question answered right in a Custom Exam is no longer
+   "not answered right yet" (the prefer switch) */
+export function answeredRight(results: {
+  submitted_at?: string;
+  answers?: { id: string; chosen?: number | null; correct_idx?: number | null; status?: string }[];
+}[]): Set<string> {
+  const last = new Map<string, boolean>();
+  [...(Array.isArray(results) ? results : [])].sort((a, b) => (a.submitted_at || '').localeCompare(b.submitted_at || '')).forEach(r => {
+    (Array.isArray(r.answers) ? r.answers : []).forEach(a => {
+      if (!a || typeof a.id !== 'string' || a.chosen === null || a.chosen === undefined) return;
+      last.set(a.id, a.status ? a.status === 'correct' : a.chosen === a.correct_idx);
+    });
+  });
+  return new Set([...last].filter(([, right]) => right).map(([id]) => id));
+}
+
 /* a question belongs to the picks: its topic is picked and (subs null or its sub is listed) */
 export function inPicks(q: { topic?: string; sub?: string | null }, picks: CustomPick[]): boolean {
   if (!q || typeof q.topic !== 'string') return false;

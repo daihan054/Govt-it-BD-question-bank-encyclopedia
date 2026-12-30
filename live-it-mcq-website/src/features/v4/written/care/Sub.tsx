@@ -15,7 +15,7 @@ import { qCount } from '@/features/written/ui';
 import { useWrittenList } from '@/features/written/useWrittenList';
 import { WMarkdown } from '@/features/written/WMarkdown';
 import {
-  Btn, Card, CountSheet, Disclosure, EmptyState, IconBtn, Meter, Pager, SkeletonCard, SourceChip, StickyActionBar, T, Tag, COPY, useDesktop,
+  Btn, Card, CountSheet, Disclosure, EmptyState, ErrorState, IconBtn, Meter, Pager, SkeletonCard, SourceChip, StickyActionBar, T, Tag, COPY, useDesktop,
 } from '../../kit';
 import { PageHeader } from '../../shell/PageHeader';
 import type { ScreenProps } from '../../shell/types';
@@ -27,8 +27,9 @@ const GRADE_LIST = Object.entries(GRADES) as [Grade, string][];
 
 type ListState = ReturnType<typeof useWrittenList>;
 
-/* one question: its pills, the question, its exams, and the "Write and check answer" disclosure with the draft, the AI
-   entry, the model answer and the self-grade (grading opens the next one) */
+/* one question: its pills, the question, its exams (a practice question's source as a 📘 pill, as on MCQ cards), and
+   the "Write and check answer" disclosure with the draft, the AI entry, the model answer and the self-grade (grading
+   opens the next one) */
 function QCard({ q, k, n, s }: { q: WrittenQuestion; k: number; n: number; s: ListState }) {
   const h = s.prog.get(q.id);
   const now = s.graded[q.id];
@@ -39,10 +40,10 @@ function QCard({ q, k, n, s }: { q: WrittenQuestion; k: number; n: number; s: Li
     <View ref={r => { s.cards.current[q.id] = r; }}>
       <Card className="mb-3" testID={`wq${k}`}>
         <View className="mb-1 flex-row items-start justify-between gap-2">
-          <View className="flex-1 flex-row flex-wrap items-center gap-1.5">
+          <View className="min-w-0 flex-1 flex-row flex-wrap items-center gap-1.5">
             <T v="label" b tone="sub">{COPY.question(n)}</T>
-            <Tag label={tn(q.topic)} />
-            {q.sub ? <Tag label={q.sub} /> : null}
+            <View className="max-w-full"><Tag label={tn(q.topic)} /></View>
+            {q.sub ? <View className="max-w-full"><Tag label={q.sub} testID="wq-subtag" /></View> : null}
             {q.asked > 1 ? <Tag label={K.asked(q.asked)} tone="ok" /> : null}
             {now ? <Tag label={K.now(GRADES[now])} tone={now === 'ok' ? 'ok' : 'warn'} testID={`wnow${k}`} />
               : h && h.grade ? <Tag label={K.last(GRADES[h.grade])} tone={h.grade === 'ok' ? 'ok' : 'warn'} testID={`wlast${k}`} /> : null}
@@ -53,8 +54,9 @@ function QCard({ q, k, n, s }: { q: WrittenQuestion; k: number; n: number; s: Li
         <View className="v4-read"><WMarkdown text={q.q} /></View>
         {q.exams && q.exams.length ? (
           <View className="mt-2 flex-row flex-wrap gap-1.5" testID="wexams">{q.exams.map((e, i) => (
-            <View key={i} className="max-w-full self-start rounded-full border border-line bg-card px-2.5 py-0.5">
-              <T v="caption">{'📝 ' + e}</T>
+            <View key={i} className="max-w-full self-start rounded-full border border-line bg-card px-2.5 py-0.5"
+              testID={q.source === 'practice' ? 'practice-tag' : 'exam-tag'}>
+              <T v="caption">{(q.source === 'practice' ? '📘 ' : '📝 ') + e}</T>
             </View>
           ))}</View>
         ) : null}
@@ -105,7 +107,7 @@ export function CareSub({ params }: ScreenProps) {
 }
 
 function CareSubPage({ topic, sub }: { topic: string; sub: string }) {
-  const { list, cover, name, per, done, started, open, setOpen, confirm } = useWCareSub(topic, sub);
+  const { list, cover, name, per, done, started, open, setOpen, confirm, error, retry } = useWCareSub(topic, sub);
   const s = useWrittenList(list);
   const top = useRef<unknown>(null);
   const seen = useRef(s.page);
@@ -135,7 +137,7 @@ function CareSubPage({ topic, sub }: { topic: string; sub: string }) {
         </Card>
       ) : null}
       {list ? <T v="label" tone="sub" className="mb-1" testID="wc-count">{C.intro(qCount(list.length))}</T> : null}
-      {!list ? <><SkeletonCard /><SkeletonCard /></> : s.part.length
+      {error ? <ErrorState onRetry={retry} /> : !list ? <><SkeletonCard /><SkeletonCard /></> : s.part.length
         ? s.part.map((q, k) => <QCard key={q.id} q={q} k={k} n={s.offset + k + 1} s={s} />)
         : <EmptyState title={C.empty} testID="wc-empty" />}
       <Pager page={s.page + 1} pages={s.pages} onPage={p => s.goPage(p - 1)} />

@@ -2,12 +2,14 @@ import { mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import {
-  RUNNING_KEY, SNAPSHOT, clickId, decodedPath, dialogCancel, dialogOk, dialogText, launch, newPage, noNativeDialogs, openNew, readKey, readState, reporter, short,
+  RUNNING_KEY, SNAPSHOT, clickId, dialogCancel, dialogOk, dialogText, launch, newPage, noNativeDialogs, readKey, readState, reporter, short,
   shutdown, wait,
 } from './harness.mjs';
+import { DESKTOP, PHONE, openV4, pathOf } from './v4-kit.mjs';
 
-/* the in-app dialog (src/state/dialog.ts ask/tell, ConfirmSheet) in place of the browser's confirm / alert:
-   delete an exam, cancel a running exam, a progress import; keyboard, focus, phone bottom sheet, click ripple */
+/* the in-app dialog (src/state/dialog.ts ask/tell, ConfirmSheet) in place of the browser's confirm / alert, on the v4 pages:
+   delete an exam on /v4/results (desktop: the row's Delete; phone: Delete in the row's ⋯ sheet), cancel a running exam on
+   /v4/exam, a progress import from the settings drawer; keyboard, focus, phone bottom sheet, click ripple */
 
 const R = reporter();
 const DLG = '[data-testid="dlg"]';
@@ -24,15 +26,25 @@ const a11y = page => page.$eval(DLG, el => {
   return { role: el.getAttribute('role'), modal: el.getAttribute('aria-modal'), name, desc: desc.trim() };
 });
 
-const firstDelete = async page => {
-  const el = await page.waitForSelector('[data-testid="mcqHist"] [data-testid="del"]', { visible: true, timeout: 20000 });
-  await el.evaluate(e => e.scrollIntoView({ block: 'center' }));
+const firstDelete = async (page, phone = false) => {
+  if (phone) {
+    const more = await page.waitForSelector('[data-testid="mcqHist"] [data-testid="hist-more"]', { visible: true, timeout: 20000 });
+    await more.evaluate(e => e.scrollIntoView({ block: 'center' }));
+    await more.click();
+  }
+  const sel = phone ? '[data-testid="hist-menu"] [data-testid="del"]' : '[data-testid="mcqHist"] [data-testid="del"]';
+  const el = await page.waitForSelector(sel, { visible: true, timeout: 20000 });
+  if (phone) await page.waitForFunction(sel => new Promise(res => {
+    const y = document.querySelector(sel).getBoundingClientRect().top;
+    setTimeout(() => res(document.querySelector(sel).getBoundingClientRect().top === y), 120);
+  }), { timeout: 5000 }, sel).catch(() => {});
+  else await el.evaluate(e => e.scrollIntoView({ block: 'center' }));
   await el.click();
 };
 
 async function deleteExam(browser) {
-  const p = await newPage(browser, { seed: ['snapshot'] });
-  await openNew(p, 'results');
+  const p = await newPage(browser, { seed: ['snapshot'], ...DESKTOP });
+  await openV4(p, 'results');
   const before = await results(p);
   await firstDelete(p);
   const text = await dialogText(p).catch(() => '');
@@ -94,8 +106,8 @@ async function deleteExam(browser) {
 
 /* the running exam's Cancel (the routine page was removed): a danger dialog, Cancel keeps the exam, OK drops it */
 async function cancelExam(browser) {
-  const p = await newPage(browser, { seed: ['snapshot', 'running'] });
-  await openNew(p, 'exam');
+  const p = await newPage(browser, { seed: ['snapshot', 'running'], ...DESKTOP });
+  await openV4(p, 'exam');
   await p.waitForSelector('[data-testid="q0-opt0"]', { timeout: 15000 }).catch(() => {});
   const before = await readKey(p, RUNNING_KEY);
   await clickId(p, 'cancel');
@@ -106,11 +118,12 @@ async function cancelExam(browser) {
   await dialogCancel(p);
   await wait(200);
   R.check('exam: "Keep going" keeps the running exam', !!before && (await readKey(p, RUNNING_KEY)) === before
-    && decodedPath(p.url()).endsWith('/exam') && !!(await p.$('[data-testid="cancel"]')), p.url());
+    && pathOf(p) === '/v4/exam' && !!(await p.$('[data-testid="cancel"]')), p.url());
   await clickId(p, 'cancel');
   await dialogOk(p);
   await p.waitForFunction(() => !location.pathname.endsWith('/exam'), { timeout: 10000 }).catch(() => {});
-  R.check('exam: "Cancel exam" drops the exam and leaves /exam', !(await readKey(p, RUNNING_KEY)) && !decodedPath(p.url()).endsWith('/exam'), p.url());
+  R.check('exam: "Cancel exam" drops the exam and leaves /v4/exam for a v4 page', !(await readKey(p, RUNNING_KEY)) && pathOf(p) !== '/v4/exam'
+    && pathOf(p).startsWith('/v4'), p.url());
   R.check('exam cancel: no native dialog, no page errors', noNativeDialogs(p) && !issues(p).length, short([...p.nativeDialogs, ...issues(p)].join(' | '), 300));
   await p.close();
 }
@@ -122,8 +135,8 @@ async function progressImport(browser) {
   const first = JSON.parse(SNAPSHOT).results[0].file;
   writeFileSync(deletes, JSON.stringify({ results: [], deleted: [first] }));
 
-  const p = await newPage(browser, { seed: ['snapshot'] });
-  await openNew(p, '');
+  const p = await newPage(browser, { seed: ['snapshot'], ...DESKTOP });
+  await openV4(p, '');
   await clickId(p, 'gear');
   const input = await p.waitForSelector('[data-testid="imp"]', { timeout: 10000 });
   const before = await results(p);
@@ -145,9 +158,9 @@ async function progressImport(browser) {
 }
 
 async function phone(browser) {
-  const p = await newPage(browser, { seed: ['snapshot'], width: 390, height: 844, mobile: true });
-  await openNew(p, 'results');
-  await firstDelete(p);
+  const p = await newPage(browser, { seed: ['snapshot'], ...PHONE });
+  await openV4(p, 'results');
+  await firstDelete(p, true);
   await dialogText(p);
   await p.waitForFunction(sel => Math.abs(document.querySelector(sel).getBoundingClientRect().bottom - innerHeight) <= 2, { timeout: 3000 }, DLG).catch(() => {});
   const box = await p.evaluate(sel => {

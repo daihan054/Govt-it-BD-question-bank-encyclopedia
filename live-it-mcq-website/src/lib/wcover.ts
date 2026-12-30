@@ -41,9 +41,15 @@ export function writtenCoverage<W extends WrittenQuestionLike>(scope: WScope, li
 
 export const wDone = (c: WCoverage | null | undefined): boolean => !!c && c.total > 0 && !c.left.length;
 
+/* a scope is started once any of its questions is graded, "Got it" or not (its left note and the count sheet's "Some") */
+export const wStarted = (c: WCoverage | null | undefined): boolean => !!c && c.total > 0 && c.unread.length < c.total;
+
+/* the % badge's share: a scope with something done never reads 0% (the badge rounds), so the first one always shows */
+const share = (done: number, total: number): number => (done > 0 ? Math.max(0.01, Math.min(done, total) / total) : 0);
+
 /* the share done, once anything in the scope has been graded and while something is left; null otherwise */
 export const wProgress = (c: WCoverage | null | undefined): number | null =>
-  c && c.total && c.left.length && c.unread.length < c.total ? c.done / c.total : null;
+  c && c.total && c.left.length && c.unread.length < c.total ? share(c.done, c.total) : null;
 
 /* the next exam of a scope: the first n questions left, unread (most asked first, as the bank orders them) before weak */
 export function wNextPick(c: WCoverage, n: number): { ids: string[]; weak: number; unread: number } {
@@ -127,10 +133,11 @@ export interface Tick {
   progress: number | null;
 }
 
-/* a leaf's tick: done when every question is; the share done for a % badge once touched and while not done */
+/* a leaf's tick: done when every question is; the share done for a % badge once touched and while not done (at least
+   1% once one is done) */
 export function tickOf(t: Tally, touched = t.done > 0): Tick {
   const done = tallyDone(t);
-  return { done, progress: !done && t.total > 0 && touched ? Math.min(t.done, t.total) / t.total : null };
+  return { done, progress: !done && t.total > 0 && touched ? share(t.done, t.total) : null };
 }
 
 /* per group, how many of its ids are in the done set; groups keep the order they first appear in */

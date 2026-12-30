@@ -1,4 +1,3 @@
-import { useIndex } from '@/data/queries';
 import { tn } from '@/lib/bn';
 import { v4WCare } from '@/lib/v4paths';
 import { useWSubjectRows, type WSubjectRow } from '@/features/v3/written/useWSubjectRows';
@@ -13,8 +12,7 @@ const C = WCOPY.subjects;
 /* /v4/written/care: the subject rows, IT subjects then General. A row gets its ✓ when every question of the subject
    (so every subtopic) is got right and a % badge once started; above them, how many subjects are complete. */
 export function CareSubjects() {
-  const index = useIndex();
-  const { rows, tree } = useWSubjectRows('care');
+  const { rows, tree, error, retry } = useWSubjectRows('care');
   const row = ({ key, n, tally, tick }: WSubjectRow) => (
     <ListRow key={key} href={v4WCare(key)} title={tn(key)} meta={qCount(n) + (tally.done ? WCOPY.got(tally.done) : '')}
       status={tick} testID={`v3w-topic-${key}`} />
@@ -32,7 +30,7 @@ export function CareSubjects() {
         <Meter className="mb-5" value={tree.complete / tree.of} tone={tree.done ? 'ok' : 'blue'} testID="care-progress"
           label={C.progress(tree.complete, tree.of, tree.done)} />
       ) : null}
-      {index.isError ? <ErrorState onRetry={() => index.refetch()} /> : !rows ? <SkeletonRows rows={10} /> : (
+      {error ? <ErrorState onRetry={retry} /> : !rows ? <SkeletonRows rows={10} /> : (
         <>
           {block(C.it, rows.it, 'wc-it')}
           {block(C.general, rows.general, 'wc-general')}

@@ -163,6 +163,14 @@ class Options(Files):
         q = self.one("   ক. ১\n   খ. ৪.৪৬\n   গ ৬.৪৫\n   ঘ ৫.৪৫", "answer: গ — ৬.৪৫")
         self.assertEqual((q["options"], q["answer"]), (["১", "৪.৪৬", "৬.৪৫", "৫.৪৫"], 2))
 
+    def test_labels_without_a_bracket_are_shown_as_options_and_the_id_is_kept(self):
+        for options, answer, shown in [("   a HTTP\n   b) FTP\n   c) SSH\n   d) SMTP", "answer: c — SSH", ["HTTP", "FTP", "SSH", "SMTP"]),
+                                       ("   (ক) 100\n   ((খ) 92\n   (গ) 88\n   (ঘ) 8", "answer: গ — 88", ["100", "92", "88", "8"])]:
+            q = self.one(options, answer)
+            self.assertEqual((q["q"], q["options"], q["answer"]), ("How many bits?", shown, 2), options)
+            self.assertEqual(q["id"], bank.question_id("topic", "How many bits?\n" + "\n".join(
+                l.strip() for l in options.split("\n")), []))
+
     def test_a_missing_option_is_not_guessed(self):
         q = self.one("   (a) Top-down\n   (c) Predictive\n   (d) Recursive", "answer: c — Predictive")
         self.assertEqual(q["options"], [])
@@ -298,6 +306,48 @@ class Written(Files):
         self.assertIn("(i) How many pages?", q["q"])
         self.assertEqual(q["answer"], "Answer: 2^20")
         self.assertEqual(q["id"], self.old_id("(a) Consider a system:\n* Page size: 4 KB"))
+
+    def test_an_exam_in_plain_brackets_is_read(self):
+        q, = self.written(md("""
+            ### 1. Who is the architect of the National Martyrs' Memorial? [SO IT 25-07-2026]
+
+            Answer:
+
+            Syed Mainul Hossain
+            """))
+        self.assertEqual((q["q"], q["exams"], q["tag"], q["asked"]),
+                         ("Who is the architect of the National Martyrs' Memorial?", ["SO IT 25-07-2026"], "SO IT 25-07-2026", 1))
+        self.assertEqual(q["id"], self.old_id("Who is the architect of the National Martyrs' Memorial? [SO IT 25-07-2026]"))
+        q, = self.written(md("""
+            ## 19. Hashing vs Encryption. [SO IT 25-07-2026] *[DESCO Assistant Engineer 10.09.2022 CMPCT 701 (ET: BUET)]*
+
+            Answer:
+
+            text
+            """))
+        self.assertEqual((q["q"], q["exams"]), ("Hashing vs Encryption.", ["SO IT 25-07-2026", "DESCO Assistant Engineer 10.09.2022"]))
+        q, = self.written(md("""
+            ## 2. VM vs Container: [BSCCPL AME 21-08-2026 (BUET)] A cable station runs DNS.
+            Which one and why? [BSCCPL AME 21-08-2026 (BUET)]
+
+            Answer:
+
+            text
+            """))
+        self.assertEqual((q["q"], q["exams"]), ("VM vs Container: [BSCCPL AME 21-08-2026 (BUET)] A cable station runs DNS.\n"
+                                                 "Which one and why?", ["BSCCPL AME 21-08-2026 (BUET)"]))
+
+    def test_links_and_book_references_in_brackets_are_not_exams(self):
+        q, = self.written(md("""
+            ## 3. [http://bscpl.bd.gov](http://bscpl.bd.gov) is down since 21-08-2026. Why? [BTBX 92] [Note 01.02.2020]*
+
+            Answer:
+
+            text
+            """))
+        self.assertEqual(q["exams"], [])
+        self.assertIn("[BTBX 92]", q["q"])
+        self.assertIn("[http://bscpl.bd.gov](http://bscpl.bd.gov)", q["q"])
 
     def test_practice_file_title_is_not_the_subtopic(self):
         q, = self.written(md("""

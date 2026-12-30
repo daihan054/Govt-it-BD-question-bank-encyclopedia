@@ -27,7 +27,8 @@ export interface AiDeps {
   wait?(ms: number, signal?: AbortSignal): Promise<void>;
 }
 
-/** Off until public/aiConfig says enabled: true, so the feature fails closed when the document is missing or unreadable */
+/** Off until public/aiConfig says enabled: true, so the feature fails closed: a missing document means off, and a read
+ *  that fails (offline) rejects getAiConfig, so the UI says the settings could not be loaded rather than "turned off" */
 export const defaultConfig = (_siteKey: string): AiConfig => ({
   enabled: false,
   maxPages: 4,
@@ -139,7 +140,7 @@ export function createAiClient(d: AiDeps) {
           e => {
             d.log('ai config', e);
             cached = null;
-            return base;
+            throw e;
           },
         ))
     );
@@ -152,7 +153,9 @@ export function createAiClient(d: AiDeps) {
       const b = f ? null : d.backend();
       const uid = f ? (f.signedIn ? 'fake' : null) : await (b as AiBackend).uid();
       if (!uid) throw new AiError('signed_out');
-      const config = await getConfig();
+      const config = await getConfig().catch(() => {
+        throw new AiError('network');
+      });
       if (!config.enabled) throw new AiError('off');
       if (!d.online()) throw new AiError('network');
       if (signal?.aborted) throw new AiError('cancelled');
@@ -243,7 +246,8 @@ export function aiSignedIn(account: Account): boolean {
   return client.aiSignedIn(account);
 }
 
-/** Firestore public/aiConfig, with defaults; enabled is false when the site has no App Check key yet */
+/** Firestore public/aiConfig, with defaults; enabled is false when the site has no App Check key yet. Rejects when the
+ *  document cannot be read (the next call tries again). */
 export function getAiConfig(): Promise<AiConfig> {
   return client.getAiConfig();
 }

@@ -13,15 +13,16 @@ import { useCountExamCore } from '@/features/v3/mcq/useCountExamCore';
 import { tn } from '@/lib/bn';
 import { gradable } from '@/lib/settings';
 import { useProgress } from '@/state/store';
-import { Btn, CountSheet, McqQuestion, Pager, SkeletonCard, SourceChip, T } from '../kit';
+import { Btn, CountSheet, McqQuestion, Pager, SkeletonCard, SourceChip, StickyActionBar, T, useDesktop } from '../kit';
 import { PageHeader } from '../shell/PageHeader';
 import { PageScroll } from '../shell/PageScroll';
 import type { ScreenProps } from '../shell/types';
 import { JCOPY } from './copy';
 import { SourceEmpty } from './JobsList';
 
-/* /v4/mcq/job/<name>: one exam's MCQs as a practice page (no subtopic scope); "Take an exam with these" asks how many
-   first. An old name of the exam (aka) opens the same page. */
+/* /v4/mcq/job/<name>: one exam's MCQs as a practice page (no subtopic scope); "Take an exam with these" (top right on
+   desktop, the sticky bottom bar on a phone, as on Subject Care) asks how many first. An old name of the exam (aka) opens
+   the same page. */
 export function McqJob({ params }: ScreenProps) {
   const name = params.name ?? '';
   const all = useJobList('mcq');
@@ -45,18 +46,17 @@ function Practice({ title, list, onExam }: { title: string; list: Question[] | u
   const toggleStar = useProgress(s => s.toggleBookmark);
   const { scrollRef, page, pages, part, shown, goPage, onAsExam, pick, reveal } = usePractice({ title, list, scope: null, onExam });
   const src = useSource();
+  const desk = useDesktop();
+  const canExam = !!list && list.some(gradable);
+  const asExam = <Btn variant="primary" size={desk ? 'md' : 'lg'} full={!desk} testID="asExam" onPress={onAsExam}>{JCOPY.asExam}</Btn>;
 
   return (
     <PageScroll scrollRef={scrollRef}>
-        <PageHeader title={title} chip={<SourceChip kind="mcq" />} />
+        <PageHeader title={title} chip={<SourceChip kind="mcq" />} actions={desk && canExam ? asExam : undefined} />
         {!list ? <><SkeletonCard /><SkeletonCard /></> : (
           <>
             <T tone="sub" testID="job-intro">{JCOPY.mcqIntro(list.length)}</T>
-            {list.some(gradable) ? (
-              <View className="my-3 flex-row">
-                <Btn variant="primary" testID="asExam" onPress={onAsExam}>{JCOPY.asExam}</Btn>
-              </View>
-            ) : <View className="h-3" />}
+            <View className="h-3" />
             {part.length ? part.map((q, k) => {
               const s = shown[q.id];
               const can = gradable(q);
@@ -73,6 +73,7 @@ function Practice({ title, list, onExam }: { title: string; list: Question[] | u
             }) : src !== 'both' ? <SourceEmpty kind="mcq" src={src} /> : <T tone="sub" testID="job-empty">{JCOPY.noQuestions}</T>}
             {part.some(q => !gradable(q)) ? <T tone="sub" className="mt-1">{JCOPY.ungradable}</T> : null}
             <Pager page={page + 1} pages={pages} onPage={p => goPage(p - 1)} />
+            {canExam && !desk ? <StickyActionBar>{asExam}</StickyActionBar> : null}
           </>
         )}
     </PageScroll>

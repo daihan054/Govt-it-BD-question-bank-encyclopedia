@@ -1,7 +1,7 @@
 import { View } from 'react-native';
 import { visibleMcqCount } from '@/data/select';
 import { useSearch, type SearchKind } from '@/features/mcq/useSearch';
-import { Btn, Segmented, SearchField, SourceChip, T } from '../../kit';
+import { Btn, ErrorState, Segmented, SearchField, SkeletonCard, SourceChip, T } from '../../kit';
 import { PageHeader } from '../../shell/PageHeader';
 import type { ScreenProps } from '../../shell/types';
 import { TCOPY } from './copy';
@@ -11,7 +11,7 @@ const C = TCOPY.search;
 
 /* /v4/search: one field, MCQ / Written, the hits in place under the field (same filter as v3 useSearch: each kind follows its source) */
 export function Search4(_: ScreenProps) {
-  const { index, src, wCount, text, setText, kind, setKind, hits, run } = useSearch();
+  const { index, src, wCount, text, setText, kind, setKind, hits, run, pending, failed, retry } = useSearch();
   return (
     <>
       <PageHeader title={C.title} chip={<><SourceChip kind="mcq" /><SourceChip kind="written" /></>} />
@@ -24,6 +24,8 @@ export function Search4(_: ScreenProps) {
         </View>
         <T v="label" tone="sub" testID="search-scope">{index && wCount !== undefined ? C.scope(visibleMcqCount(index, src), wCount) : ' '}</T>
       </View>
+      {failed ? <View className="mt-5"><ErrorState onRetry={retry} testID="search-error" /></View> : null}
+      {pending ? <View className="mt-5" testID="search-pending"><SkeletonCard /></View> : null}
       {hits ? (
         <View className="mt-5" testID="search-hits">
           <T v="label" b tone="sub" testID="search-sum">{C.sum(hits.mcq.length, hits.written.length)}</T>

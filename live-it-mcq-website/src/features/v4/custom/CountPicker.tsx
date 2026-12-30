@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Pressable, TextInput, View } from 'react-native';
 import { cn } from '@/components/cn';
 import { clampCount, CUSTOM_MAX, CUSTOM_PRESETS, type CustomKind, type CustomSplit } from '@/lib/customExam';
@@ -32,13 +32,15 @@ export function CountPicker({ kind, value, max, onChange, split, onSplit, prefer
   const upper = upperOf(kind, max);
   const n = clampCount(value, upper);
   const [text, setText] = useState(String(n));
+  /* while the field has focus its text is the user's: a count typed above the cap stays as typed until blur */
+  const editing = useRef(false);
 
   /* the choice shrank below the count: keep the draft on what can really be drawn */
   useEffect(() => {
     if (max >= 1 && value > max) onChange(clampCount(value, max));
   }, [max, value, onChange]);
   /* the field follows the value whenever it changes from outside (presets, stepper, clamping) */
-  useEffect(() => setText(String(n)), [n]);
+  useEffect(() => { if (!editing.current) setText(String(n)); }, [n]);
 
   const set = (m: number) => {
     const c = clampCount(m, upper);
@@ -46,6 +48,15 @@ export function CountPicker({ kind, value, max, onChange, split, onSplit, prefer
     if (c !== value) onChange(c);
   };
   const commit = () => set(text.trim() === '' ? n : parseInt(text, 10));
+  /* the count follows the digits as they are typed, so the summary, the cap note and Start are already right when the
+     user presses Start straight from the field (a change made only on blur moved Start under the pointer: lost click) */
+  const type = (t: string) => {
+    const digits = t.replace(/[^0-9]/g, '').slice(0, 4);
+    setText(digits);
+    if (digits === '') return;
+    const c = clampCount(parseInt(digits, 10), upper);
+    if (c !== value) onChange(c);
+  };
   /* at the ceiling because the chosen subjects hold no more (not because of the kind's own limit) */
   const capped = max >= 1 && max < CUSTOM_MAX[kind] && n >= max;
   const atMin = n <= 1;
@@ -62,8 +73,8 @@ export function CountPicker({ kind, value, max, onChange, split, onSplit, prefer
         <View className="flex-row items-center gap-2">
           <IconBtn icon="minus" label={CX.minus} onPress={() => set(n - 1)} disabled={atMin} testID="cx-minus"
             className={cn('border border-line', atMin && 'opacity-40 web:cursor-default')} />
-          <TextInput value={text} onChangeText={t => setText(t.replace(/[^0-9]/g, '').slice(0, 4))}
-            onBlur={commit} onSubmitEditing={commit} keyboardType="number-pad" inputMode="numeric" returnKeyType="done"
+          <TextInput value={text} onChangeText={type}
+            onFocus={() => { editing.current = true; }} onBlur={() => { editing.current = false; commit(); }} onSubmitEditing={commit} keyboardType="number-pad" inputMode="numeric" returnKeyType="done"
             selectTextOnFocus accessibilityLabel={CX.count} aria-label={CX.count} testID="cx-count"
             className="h-11 w-[80px] rounded-lg border border-line bg-card text-center font-bn text-[18px] font-bold text-ink outline-none focus:border-blue" />
           <IconBtn icon="plus" label={CX.plus} onPress={() => set(n + 1)} disabled={atMax} testID="cx-plus"

@@ -224,12 +224,28 @@ async function source(browser) {
   await b.close();
 }
 
+/* a broken running-exam record (no ids, no answers, a time that is not a number) gets no Continue card, not "NaN:NaN left" */
+async function brokenRun(browser) {
+  const p = await newPage(browser, PHONE);
+  await openV4(p, '');
+  await p.evaluate((k, w) => {
+    localStorage.setItem(k, JSON.stringify({ id: 'x', title: 'Broken exam', minutes: 'ten', startedAt: Date.now() }));
+    localStorage.setItem(w, JSON.stringify({ id: 'y', title: 'Broken written', minutes: 30 }));
+  }, RUNNING_KEY, WRUNNING_KEY);
+  await openV4(p, '');
+  const text = await p.evaluate(() => document.body.innerText);
+  R.check('broken running records: no Continue card and no NaN', !(await has(p, 'v4-home-continue')) && !text.includes('NaN'), short(text, 200));
+  R.check('broken running records: no errors', !issues(p).length && noNativeDialogs(p), issues(p).join(' | '));
+  await p.close();
+}
+
 let browser, failed = 0;
 try {
   browser = await launch();
   await phone(browser);
   await desktop(browser);
   await source(browser);
+  await brokenRun(browser);
 } catch (e) {
   console.error('V4-HOME CRASHED', e);
   failed = 1;

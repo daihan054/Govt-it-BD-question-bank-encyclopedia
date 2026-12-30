@@ -14,9 +14,16 @@ const DATA = fileURLToPath(new URL('../../../public/data/', import.meta.url));
 const read = <T,>(p: string): T => JSON.parse(readFileSync(DATA + p, 'utf8')) as T;
 const built = existsSync(DATA + 'index.json');
 
-test('LESSONS are the same as app.js apart from the video ids, which the site does not ship', () => {
+/* subtopics renamed in the bank since app.js was frozen: old name -> the name LESSONS uses (lessons.test.ts checks them) */
+const RENAMED: Record<string, string> = {
+  'Computer Network Security': 'Current Affairs: Dec 2026 Bangladesh Bank Cyberattack Alerts',
+};
+const renamed = (spec: unknown) => spec && Object.fromEntries(Object.entries(spec as Record<string, string[] | '*'>)
+  .map(([t, ss]) => [t, ss === '*' ? ss : ss.map(s => RENAMED[s] ?? s)]));
+
+test('LESSONS are the same as app.js apart from the video ids, which the site does not ship, and renamed subtopics', () => {
   const L = legacy<{ LESSONS: Record<string, unknown>[] }>(['LESSONS']);
-  assert.deepEqual(LESSONS, L.LESSONS.map(({ id: _id, ...l }) => l));
+  assert.deepEqual(LESSONS, L.LESSONS.map(({ id: _id, ...l }) => ({ ...l, ...(l.mcq ? { mcq: renamed(l.mcq) } : {}), ...(l.w ? { w: renamed(l.w) } : {}) })));
 });
 
 test('routine, lesson units and general items match app.js on the real bank', { skip: !built && 'run scripts/build_next_data.py first' }, () => {

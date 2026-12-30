@@ -1,9 +1,10 @@
 import { useMemo } from 'react';
-import { useIndex } from '@/data/queries';
+import { useIds, useIndex } from '@/data/queries';
 import { writtenTopicCounts, type Count } from '@/data/select';
 import { GENERAL } from '@/lib/bn';
 import { EMPTY, type Tally } from '@/lib/tree';
 import { tickOf, type Tick, type TreeTick } from '@/lib/wcover';
+import { useAllWrittenWhen, useWSource } from './data';
 import { useWCareTree, useWReadTree, useWShownPairs } from './sectionTicks';
 import { writtenTopicCountsOf } from './wcounts';
 
@@ -14,9 +15,13 @@ export type WSubjectRow = { key: string; n: number; tally: Tally; tick: Tick };
 
 /* the subject rows of /written/care and /written/read: the subjects with questions the written question-source setting
    shows, each counting only those, most first, split into IT subjects and General, each with its tick, and the
-   "X / Y subjects complete" tree tick. rows stays null while loading. */
+   "X / Y subjects complete" tree tick. rows stays null while loading or failed (error: index.json, ids.json or, under a
+   source filter, a question file failed; retry loads them again). */
 export function useWSubjectRows(kind: WKind) {
-  const index = useIndex().data;
+  const indexQ = useIndex();
+  const index = indexQ.data;
+  const idsQ = useIds();
+  const allQ = useAllWrittenWhen(useWSource() !== 'both');
   const pairs = useWShownPairs();
   const care = useWCareTree();
   const read = useWReadTree();
@@ -35,5 +40,8 @@ export function useWSubjectRows(kind: WKind) {
     it: counts.filter(c => !GENERAL.includes(c.key)).map(rowOf),
     general: counts.filter(c => GENERAL.includes(c.key)).map(rowOf),
   } : null;
-  return { rows, tree };
+  const failed = [indexQ, idsQ, allQ].filter(q => q.isError && !q.data);
+  const error = !rows && failed.length > 0;
+  const retry = () => { failed.forEach(q => { q.refetch(); }); };
+  return { rows, tree, error, retry };
 }

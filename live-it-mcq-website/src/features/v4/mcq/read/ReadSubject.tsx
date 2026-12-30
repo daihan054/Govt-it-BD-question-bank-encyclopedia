@@ -31,7 +31,7 @@ export function ReadSubject({ params }: ScreenProps) {
   if (index.isError && !index.data) return <>{head}<ErrorState onRetry={() => { void index.refetch(); }} /></>;
   if (!index.data) return <>{head}<SkeletonRows rows={8} /></>;
   const t = findMcqTopic(index.data, topic);
-  if (!t) return <>{head}<EmptyState title={RCOPY.noSubject} testID="read-empty" /></>;
+  if (!t || !mcqCount(t, src)) return <>{head}<EmptyState title={RCOPY.noSubject} note={t ? RCOPY.noneOfSource : undefined} testID="read-empty" /></>;
   const subs = mcqSubCounts(t, src);
   const tick = (sub: string): Tick => (read ? leafTick(read.get(sub)) : NONE);
   const memoSubs = read ? subs.filter(s => leafTick(read.get(s.key)).done).length : 0;

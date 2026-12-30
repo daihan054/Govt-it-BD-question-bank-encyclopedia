@@ -190,6 +190,13 @@ async function main(browser) {
   await p.type('[data-testid="v3x-own-0"]', '8');
   await wait(300);
   R.check(`${n}: own marks override the AI marks`, (await text(p, 'v3x-total')).startsWith('Total 8 / 20') && await has(p, 'v3x-overridden-0'), await text(p, 'v3x-total'));
+  await p.reload({ waitUntil: 'domcontentloaded' });
+  await settle(p);
+  await until(p, 'v3x-own-0');
+  const own = await p.$eval('[data-testid="v3x-own-0"]', e => e.value);
+  const lit0 = await p.$$eval('[data-testid^="v3x-g-0-"]', l => l.filter(e => e.getAttribute('aria-checked') === 'true').map(e => e.innerText));
+  R.check(`${n}: after a reload own marks 8 still read 8, no preset button lit`, own === '8' && !lit0.length && (await text(p, 'v3x-total')).startsWith('Total 8 / 20'),
+    `${own} [${lit0}] ${await text(p, 'v3x-total')}`);
   await clickId(p, 'v3x-g-1-part');
   await wait(300);
   R.check(`${n}: the self-grade control marks Q2 Partial (5)`, (await text(p, 'v3x-total')).startsWith('Total 13 / 20')
@@ -225,6 +232,9 @@ async function resultChecks(p, n, res) {
   await looks(p, n);
   const sizes = await p.$$eval('[data-testid^="wsize-"]', l => l.map(e => e.getAttribute('data-testid')));
   R.check(`${n}: the size picker`, sizes.length >= 1, sizes.join(','));
+  const lit = await p.$$eval('[data-testid^="wsize-"]', l => l.filter(e => e.getAttribute('aria-checked') === 'true').map(e => e.innerText.trim()));
+  const offered = [...(await text(p, 'wretry')).matchAll(/(\d+) (weak|unread)/g)].reduce((a, m) => a + Number(m[1]), 0);
+  R.check(`${n}: the size picker lights the size of the exam it offers`, lit.length === 1 && Number(lit[0]) === offered, `[${lit}] ${offered}`);
   const pickSize = sizes.length > 1 ? sizes[1] : sizes[0];
   await clickId(p, pickSize);
   await wait(200);
@@ -289,10 +299,15 @@ async function gates(browser) {
   await toUpload(p);
   R.check(`${n}: the sign-in gate shows`, await until(p, 'v3x-gate') && await has(p, 'v3x-signin'), await text(p, 'v3x-gate'));
   R.check(`${n}: no consent box while signed out`, !(await has(p, 'v3x-consent')));
+  R.check(`${n}: finishing does not promise AI marks`, (await text(p, 'v3x-finish')) === 'Finish & mark myself', await text(p, 'v3x-finish'));
   await clickId(p, 'v3x-finish');
   await until(p, 'v3x-mark');
   await wait(800);
   R.check(`${n}: no AI call`, (await calls(p)) === 0);
+  R.check(`${n}: the answer is "Not sent", not "Waiting for AI"`, (await text(p, 'v3x-status-0')) === 'Not sent', await text(p, 'v3x-status-0'));
+  await p.type('[data-testid="v3x-own-0"]', '৭');
+  await wait(300);
+  R.check(`${n}: own marks typed in Bengali digits count`, (await text(p, 'v3x-total')).startsWith('Total 7 / 20'), await text(p, 'v3x-total'));
   common(p, n);
   await p.close();
 }
@@ -329,6 +344,33 @@ async function unreadable(browser) {
   await clickId(p, 'v3x-send-0');
   R.check(`${n}: re-sending Q1 marks it`, await until(p, 'v3x-marks-0', 30000));
   R.check(`${n}: progress 2/2`, (await text(p, 'v3x-progress')) === '2/2 marked', await text(p, 'v3x-progress'));
+  common(p, n);
+  await p.close();
+}
+
+/* a browser whose createImageBitmap cannot decode the photo falls back to an <img> (through a data: URL, as the CSP has
+   no blob: images); sending an answer again refreshes "How AI read your answer" */
+async function resend(browser) {
+  const n = 'resend';
+  const p = await examPage(browser, { reply: { ...REPLY, transcription: 'FIRST READING' } });
+  await p.evaluateOnNewDocument(() => { window.createImageBitmap = () => Promise.reject(new Error('unsupported')); });
+  await open(p, 'v4/written/exam');
+  R.check(`${n}: the photo opens through the <img> fallback`, await addPhoto(p, 0), await text(p, 'v3x-slot-err-0'));
+  await toUpload(p);
+  await finish(p);
+  await until(p, 'v3x-marks-0');
+  await clickId(p, 'v3x-feedback-0-head');
+  await until(p, 'ai-result', 10000);
+  await clickId(p, 'ai-read-summary');
+  const read = () => p.$eval('[data-testid="ai-transcript"]', e => e.value).catch(() => null);
+  R.check(`${n}: the first reading shows`, (await read()) === 'FIRST READING', await read());
+  await p.evaluate(r => { window.__LIVEMCQ_AI_FAKE__.reply = r; }, { ...REPLY, transcription: 'SECOND READING' });
+  await clickId(p, 'ai-reset');
+  await clickId(p, 'v3x-send-0');
+  await p.waitForFunction(() => window.__LIVEMCQ_AI_FAKE__.calls.length === 2 && !document.querySelector('[data-testid="v3x-sending"]'), { timeout: 30000 }).catch(() => {});
+  await wait(500);
+  if (!(await has(p, 'ai-transcript'))) await clickId(p, 'ai-read-summary');
+  R.check(`${n}: after sending again the new reading shows`, (await read()) === 'SECOND READING', await read());
   common(p, n);
   await p.close();
 }
@@ -416,7 +458,7 @@ async function sourceCut(browser) {
 
 const browser = await launch();
 try {
-  for (const t of [main, desktop, autoSubmit, gates, quota, unreadable, cancel, idle, sourceCut]) {
+  for (const t of [main, desktop, autoSubmit, gates, quota, unreadable, resend, cancel, idle, sourceCut]) {
     try {
       await t(browser);
     } catch (e) {

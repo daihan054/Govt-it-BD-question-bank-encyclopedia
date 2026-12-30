@@ -344,6 +344,43 @@ async function dark(browser) {
   }
 }
 
+/* a failed explanations load says so with a retry (never "No explanation."), and the retry shows the text; a subject
+   without questions of the chosen source shows the empty state, not "Pick a subtopic" over a 0-question row */
+async function failures(browser) {
+  const k = SUB_QS.findIndex(q => q.hasExpl);
+  if (k >= 0) {
+    const p = await seeded(browser, state({}), DESKTOP);
+    let block = true;
+    await p.setRequestInterception(true);
+    p.on('request', r => (block && r.url().includes('/data/explanations/') ? r.respond({ status: 503, body: 'down' }) : r.continue()));
+    await openV4(p, subPath(TOPIC, SUB));
+    await p.waitForSelector(`[data-testid="q${k}"]`, { timeout: 15000 }).catch(() => {});
+    await p.$eval(`[data-testid="q${k}"] [data-testid="expl-details-head"]`, e => e.click());
+    const err = await waitFor(() => p.$(`[data-testid="q${k}"] [data-testid="expl-error"]`), Boolean, 15000);
+    const body = await p.$eval(`[data-testid="q${k}"] [data-testid="expl-details-body"]`, e => e.innerText).catch(() => '');
+    R.check('explanation load fails: an error with a retry, not "No explanation."', !!err && !body.includes(RCOPY_NO_EXPL), short(body, 120));
+    block = false;
+    await clickId(p, 'expl-error-retry');
+    const text = await waitFor(() => p.$eval(`[data-testid="q${k}"] [data-testid="expl-details-body"]`, e => e.innerText.trim()).catch(() => ''),
+      t => !!t && t.length > 5 && !/Try again/.test(t), 15000);
+    R.check('explanation retry: the text shows', !!text && !(await p.$(`[data-testid="q${k}"] [data-testid="expl-error"]`)), short(text, 80));
+    p.failed.length = 0;
+    R.check('explanation failure: no page errors', !p.errors.length, p.errors.join(' | '));
+    await p.close();
+  }
+  const none = index.mcq.topics.find(t => t.subs.some(x => x.n[0] > 0) && t.subs.every(x => x.n[1] === 0));
+  if (none) {
+    const p = await seeded(browser, state({ settings: { questionSource: 'practice' } }), PHONE);
+    await openV4(p, `mcq/read/${encodeURIComponent(none.topic)}`);
+    await p.waitForSelector('[data-testid="read-empty"]', { timeout: 15000 }).catch(() => {});
+    R.check(`practice source: ${none.topic} (no practice questions) shows the empty state, no 0-question row`,
+      !!(await p.$('[data-testid="read-empty"]')) && !(await p.$('[data-testid="row-all"]')), String(await textOf(p, 'read-empty')));
+    R.check('practice source empty subject: no errors or failed requests', !issues(p).length, issues(p).join(' | '));
+    await p.close();
+  }
+}
+const RCOPY_NO_EXPL = 'No explanation.';
+
 const browser = await launch();
 let failed = 0;
 try {
@@ -353,6 +390,7 @@ try {
   await pager(browser);
   await ticks(browser);
   await source(browser);
+  await failures(browser);
   await dark(browser);
   failed = R.done('v4 mcq reading (M2)');
 } catch (e) {

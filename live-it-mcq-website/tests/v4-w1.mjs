@@ -289,6 +289,60 @@ async function failing(browser) {
   await p.waitForSelector('[data-testid="v4-error"]', { timeout: 20000 }).catch(() => {});
   R.check('error: a failed index.json shows the error state with retry', await has(p, 'v4-error'));
   await p.close();
+
+  const subj = small.topic;
+  for (const [path, re] of [
+    [`written/care/${subj}`, /\/data\/index\.json/],
+    [`written/care/${subj}`, new RegExp(`/data/written/${subj}\\.json`)], [`written/care/${subj}/${subParam(small.subs[0].sub)}`, /\/data\/index\.json/],
+    [`written/care/${subj}/${subParam(small.subs[0].sub)}`, new RegExp(`/data/written/${subj}\\.json`)],
+  ]) {
+    const f = await newPage(browser, { ...PHONE });
+    await f.setRequestInterception(true);
+    f.on('request', r => (re.test(r.url()) ? r.respond({ status: 500, body: '' }) : r.continue()));
+    await openV4(f, path);
+    await f.waitForSelector('[data-testid="v4-error"], [data-testid="wc-empty"]', { timeout: 20000 }).catch(() => {});
+    R.check(`error: a failed ${String(re).includes('index') ? 'index.json' : 'subject file'} on /${path} shows the error state, not "No questions here."`,
+      await has(f, 'v4-error-retry') && !(await has(f, 'wc-empty')));
+    await f.close();
+  }
+}
+
+/* a subtopic with only "Partly" / "Didn't know" grades is started: its weak / unread note shows; long subtopic tags wrap
+   inside the card on a phone; a practice question's source is a 📘 pill, not a 📝 exam pill */
+async function extras(browser) {
+  const [s0] = small.subs;
+  const inSub = smallQs.filter(q => q.sub === s0.sub);
+  const weak = JSON.stringify({ ...snap, written: [...snap.written, { id: inSub[0].id, grade: 'part', at }] });
+  const p = await seeded(browser, weak, PHONE);
+  await openV4(p, `written/care/${small.topic}/${subParam(s0.sub)}`);
+  await p.waitForSelector('[data-testid="v3w-cover"]', { timeout: 15000 }).catch(() => {});
+  const left = await textOf(p, 'v3w-left');
+  const wantLeft = `1 weak${inSub.length > 1 ? ` · ${inSub.length - 1} not read yet` : ''}`;
+  R.check('started: one "Partly" grade alone shows the weak / unread note', left === wantLeft, `${left} vs ${wantLeft}`);
+  ok('started: no errors', p);
+  await p.close();
+
+  const longest = TOPICS.flatMap(t => t.subs.map(x => [t.topic, x.sub])).sort((a, b) => b[1].length - a[1].length)[0];
+  const l = await newPage(browser, { ...PHONE });
+  await openV4(l, `written/care/${longest[0]}/${subParam(longest[1])}`);
+  await l.waitForSelector('[data-testid="wq-subtag"]', { timeout: 15000 }).catch(() => {});
+  const fits = await l.$eval('[data-testid="wq0"]', c => {
+    const cb = c.getBoundingClientRect(); const t = c.querySelector('[data-testid="wq-subtag"]').getBoundingClientRect();
+    return t.right <= cb.right + 0.5 && t.left >= cb.left - 0.5;
+  }).catch(() => false);
+  R.check(`phone: the longest subtopic tag (${longest[1].length} chars) wraps inside its card`, fits);
+  await l.close();
+
+  const pq = TOPICS.flatMap(t => W[t.topic]).find(q => q.source === 'practice');
+  if (pq) {
+    const x = await newPage(browser, { ...DESKTOP });
+    await openV4(x, `written/care/${pq.topic}/${subParam(pq.sub)}`);
+    await x.waitForSelector('[data-testid="wq0"]', { timeout: 15000 }).catch(() => {});
+    const tags = await x.$$eval('[data-testid="wq0"] [data-testid="wexams"] > *', l => l.map(e => [e.getAttribute('data-testid'), e.innerText]));
+    R.check('practice: a practice question\'s source is a 📘 practice pill, not a 📝 exam pill',
+      tags.length > 0 && tags.every(([id, t]) => id === 'practice-tag' && t.startsWith('📘')), JSON.stringify(tags));
+    await x.close();
+  }
 }
 
 const browser = await launch();
@@ -298,7 +352,7 @@ try {
       try { await t(browser, view, vn); } catch (e) { R.check(`${vn} ${t.name}: ran to the end`, false, short(e && e.stack || e, 400)); }
     }
   }
-  for (const t of [done, source, dark, failing]) {
+  for (const t of [done, source, dark, failing, extras]) {
     try { await t(browser); } catch (e) { R.check(`${t.name}: ran to the end`, false, short(e && e.stack || e, 400)); }
   }
 } finally {

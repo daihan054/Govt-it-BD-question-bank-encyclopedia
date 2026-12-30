@@ -125,6 +125,11 @@ export function HandnoteDoc(props: ScreenProps) {
   );
 }
 
+/* a previous / next button's subtopic title: it wraps inside the button on a phone instead of running off the screen */
+function NavLabel({ text, tone = 'ink' }: { text: string; tone?: 'ink' | 'onfill' }) {
+  return <T b tone={tone} className="shrink text-center">{text}</T>;
+}
+
 /* /v4/hn/<group>/<id>/<n>: one subtopic of a hand note, with the previous and next subtopic */
 export function HandnotePart(props: ScreenProps) {
   const { group, id } = props.params;
@@ -141,9 +146,9 @@ export function HandnotePart(props: ScreenProps) {
   return (
     <Reading title={part.title} group={ref.title} meta={partMeta(asked[n - 1])} footer={
       <View className="mb-6 flex-row flex-wrap justify-between gap-3" testID="hn-part-nav">
-        {prev ? <Btn href={v4HnPart(g.id, ref.id, n - 1)} icon="back" testID="hn-prev">{prev.title}</Btn> : <View />}
+        {prev ? <Btn href={v4HnPart(g.id, ref.id, n - 1)} icon="back" className="max-w-full" testID="hn-prev"><NavLabel text={prev.title} /></Btn> : <View />}
         {next
-          ? <Btn href={v4HnPart(g.id, ref.id, n + 1)} variant="primary" testID="hn-next">{`${next.title} ›`}</Btn>
+          ? <Btn href={v4HnPart(g.id, ref.id, n + 1)} variant="primary" className="max-w-full" testID="hn-next"><NavLabel text={`${next.title} ›`} tone="onfill" /></Btn>
           : <Btn href={v4Hn(g.id, ref.id)} testID="hn-back">{COPY.hn.allParts}</Btn>}
       </View>
     }>

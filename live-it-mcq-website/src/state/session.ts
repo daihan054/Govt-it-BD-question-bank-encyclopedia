@@ -32,7 +32,19 @@ function remove(key: string, storage: KVStorage | null): void {
   } catch (e) {}
 }
 
-export const running = (storage = browserStorage()): RunningExam | null => read<RunningExam>(RUNNING_KEY, storage);
+const isObj = (x: unknown): x is Record<string, unknown> => !!x && typeof x === 'object' && !Array.isArray(x);
+
+/* a record the exam screens can run: anything else (an old or broken key) is no running exam */
+const runnable = (x: unknown): x is RunningExam =>
+  isObj(x) && Array.isArray(x.ids) && isObj(x.answers) && typeof x.minutes === 'number' && Number.isFinite(x.minutes);
+
+export const running = (storage = browserStorage()): RunningExam | null => {
+  const x = read<unknown>(RUNNING_KEY, storage);
+  if (runnable(x)) return x;
+  /* a record no exam can run from is dropped, so it cannot come back on the next visit */
+  try { if (storage && storage.getItem(RUNNING_KEY) !== null) remove(RUNNING_KEY, storage); } catch { /* storage blocked: nothing to drop */ }
+  return null;
+};
 export const keepRunning = (s: RunningExam, storage = browserStorage()): void => write(RUNNING_KEY, s, storage);
 export const dropRunning = (storage = browserStorage()): void => remove(RUNNING_KEY, storage);
 

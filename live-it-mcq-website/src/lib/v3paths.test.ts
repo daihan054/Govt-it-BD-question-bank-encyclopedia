@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { modeOfPath, readMode, writeMode } from './uiMode';
 import {
-  cancelExit, hnPath, pathSeg, sgPath, V3_LINKS, vvPath, V3_WEXAM, v3McqCare, v3McqJob, v3McqRead, v3McqSub, v3Redirect, v3WCare, v3WJob, v3WRead,
+  cancelExit, hnPath, mainRedirect, pathSeg, sgPath, V3_LINKS, vvPath, V3_WEXAM, v3McqCare, v3McqJob, v3McqRead, v3McqSub, v3Redirect, v3WCare, v3WJob, v3WRead,
 } from './v3paths';
 import { wScopeId } from './wcover';
 
@@ -94,4 +94,18 @@ test('the v3 bar lists only what v3 keeps', () => {
   assert.deepEqual(V3_LINKS(false, false, true).map(l => l[1]), ['Home', 'MCQ', 'Written', 'Study', 'Search', 'Exam History', 'Profile']);
   assert.deepEqual(V3_LINKS(true, true).map(l => l[1]), ['Home', 'MCQ', 'Written', 'Study', 'Course', 'Search', 'Exam History', 'Admin']);
   assert.equal(V3_LINKS(false, false)[3][0], '/study');
+});
+
+test('cut-over: a decoded path outside /v4 lands on its /v4 page, names stay whole and the query is kept', () => {
+  assert.equal(mainRedirect('/'), '/v4');
+  assert.equal(mainRedirect('/', '?sort=old'), '/v4?sort=old');
+  assert.equal(mainRedirect('/jobs', '?sort=old'), '/v4/mcq/jobs?sort=old');
+  assert.equal(mainRedirect('/v3/mcq/jobs', '?sort=added'), '/v4/mcq/jobs?sort=added');
+  assert.equal(mainRedirect('/study'), '/v4/library');
+  assert.equal(mainRedirect('/topic/database/PL/SQL & Triggers'), '/v4/mcq/care/database/' + pathSeg('PL/SQL & Triggers'));
+  assert.equal(mainRedirect('/v3/mcq/care/database/100% done'), '/v4/mcq/care/database/100%25%20done');
+  assert.equal(mainRedirect('/v3/mcq/job/Q? #1'), '/v4/mcq/job/Q%3F%20%231');
+  assert.equal(mainRedirect('/v3/written/care/dld/Sequential Circuits (Latches)'), '/v4/written/care/dld/Sequential%20Circuits%20%28Latches%29');
+  assert.equal(mainRedirect('/hn/topic/4615d0605248'), '/v4/hn/topic/4615d0605248');
+  assert.equal(mainRedirect('/routine', ''), '/v4');
 });

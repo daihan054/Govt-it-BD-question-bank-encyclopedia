@@ -1,7 +1,7 @@
 import { useMemo, useState, type ReactNode } from 'react';
 import { View } from 'react-native';
 import { Markdown } from '@/components/Markdown';
-import { useImageSizes, useTopicMcq } from '@/data/queries';
+import { useImageSizes, usePool, useTopicMcq } from '@/data/queries';
 import { isShown } from '@/data/select';
 import type { Question } from '@/data/types';
 import { tn } from '@/lib/bn';
@@ -68,6 +68,10 @@ function SubBody({ topic, sub }: { topic: string; sub: string }) {
   const list = useMemo(() => query.data?.filter(q => isShown(q.source, src) && (!sub || q.sub === sub)), [query.data, src, sub]);
   const scope = useMemo(() => ({ topic, sub }), [topic, sub]);
   const cov = useCovered();
+  /* with exam results the coverage card sits above the questions: wait for pool.json so the list does not jump down */
+  const poolFailed = usePool().isError;
+  const hasResults = useProgress(s => s.results.length > 0);
+  const waitCover = hasResults && !cov.pool && !poolFailed;
   const left = useMemo(() => coverOf(cov, topic, sub)?.left ?? null, [cov, topic, sub]);
   const title = scopeTitle(topic, sub);
   const exam = useCountExamCore({ title, scope, left });
@@ -88,7 +92,7 @@ function SubBody({ topic, sub }: { topic: string; sub: string }) {
 
   let body;
   if (query.isError) body = <ErrorState onRetry={() => { void query.refetch(); }} />;
-  else if (!list) body = <><SkeletonCard /><SkeletonCard /></>;
+  else if (!list || waitCover) body = <><SkeletonCard /><SkeletonCard /></>;
   else {
     const c = p.cover;
     const split = { wrong: c?.wrong ?? 0, untouched: c ? c.left.length - (c.wrong ?? 0) : 0 };

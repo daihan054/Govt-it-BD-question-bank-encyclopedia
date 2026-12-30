@@ -6,10 +6,10 @@ import { tn } from '@/lib/bn';
 import { v4WCare, v4WRead } from '@/lib/v4paths';
 import { wSubName } from '@/lib/wcover';
 import { sumTally, tallyDone } from '@/lib/tree';
-import { shownWritten, useWrittenSub, useWSource } from '@/features/v3/written/data';
+import { shownWritten, useWrittenSubLoad, useWSource } from '@/features/v3/written/data';
 import { useWSubjectRows, type WSubjectRow } from '@/features/v3/written/useWSubjectRows';
 import { useWTopicRows } from '@/features/v3/written/useWTopicRows';
-import { Btn, Card, EmptyState, ListGroup, ListRow, Meter, Section, SkeletonRows, SourceChip, T, useDesktop } from '../../kit';
+import { Btn, Card, EmptyState, ErrorState, ListGroup, ListRow, Meter, Section, SkeletonRows, SourceChip, T, useDesktop } from '../../kit';
 import { PageHeader } from '../../shell/PageHeader';
 import type { ScreenProps } from '../../shell/types';
 import { C } from './copy';
@@ -26,7 +26,7 @@ function Rows({ children, testID }: { children: ReactElement[]; testID?: string 
 
 /* /v4/written/read: the subjects (IT subjects, General) with their memorized ✓ / %, and "X / Y subjects memorized" */
 export function ReadSubjects(_: ScreenProps) {
-  const { rows, tree } = useWSubjectRows('read');
+  const { rows, tree, error, retry } = useWSubjectRows('read');
   const row = ({ key, n, tally, tick }: WSubjectRow) => (
     <ListRow key={key} href={v4WRead(key)} title={tn(key)} testID={`wr-topic-${key}`} status={tick}
       meta={qCount(n) + (tally.done ? C.memorized(tally.done) : '')} />
@@ -44,7 +44,7 @@ export function ReadSubjects(_: ScreenProps) {
           <T v="label" b={tree.done} tone={tree.done ? 'ok' : 'sub'} testID="read-progress">{C.subjectsDone(tree.complete, tree.of, tree.done)}</T>
         </Card>
       ) : null}
-      {rows ? (
+      {error ? <ErrorState onRetry={retry} /> : rows ? (
         <>
           {block(C.it, rows.it, 'wr-it')}
           {block(C.general, rows.general, 'wr-general')}
@@ -58,7 +58,7 @@ export function ReadSubjects(_: ScreenProps) {
 /* /v4/written/read/<topic>: the subtopics, biggest first, each with its memorized ✓ / %, and the subject's memorized meter */
 export function ReadSubject({ params }: ScreenProps) {
   const topic = params.topic ?? '';
-  const { list, rows } = useWTopicRows(topic, 'read');
+  const { list, rows, error, retry } = useWTopicRows(topic, 'read');
   const sum = rows ? sumTally(rows.map(r => r.memo ?? { done: 0, total: 0 })) : null;
   const all = !!sum && tallyDone(sum);
   return (
@@ -72,7 +72,7 @@ export function ReadSubject({ params }: ScreenProps) {
           <T v="label" b={all} tone={all ? 'ok' : 'sub'} testID="topic-progress">{C.memorizedOf(sum.done, sum.total) + (all ? C.allMemo : '')}</T>
         </Card>
       ) : null}
-      {rows ? (
+      {error ? <ErrorState onRetry={retry} /> : rows ? (
         rows.length ? (
           <Section title={C.subtopics}>
             <Rows testID="wr-subs">
@@ -93,12 +93,13 @@ export function ReadSub({ params }: ScreenProps) {
   const topic = params.topic ?? '';
   const sub = params.sub ?? '';
   const src = useWSource();
-  const all = useWrittenSub(topic, sub);
+  const { list: all, error, retry } = useWrittenSubLoad(topic, sub);
   const list = useMemo(() => shownWritten(all, src), [all, src]);
   const answers = useAnswers(list && list.length ? topic : undefined);
-  const ready = !!list && (!list.length || answers.isSuccess || answers.isError);
+  const ready = !!list && (!list.length || answers.isSuccess);
   return (
     <ReadList4 key={topic + '\u0000' + sub} title={`${tn(topic)} — ${wSubName(sub)}`} list={list} answers={ready ? answers.data ?? {} : undefined}
+      error={error ? retry : undefined} answersError={!ready && answers.isError ? () => { answers.refetch(); } : undefined}
       top={list && list.length ? (
         <View className="mb-4"><Btn href={v4WCare(topic, sub)} icon="clock" testID="v3w-care">{C.careExam}</Btn></View>
       ) : undefined} />

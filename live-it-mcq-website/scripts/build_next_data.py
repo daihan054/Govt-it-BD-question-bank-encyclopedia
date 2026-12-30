@@ -11,7 +11,8 @@ site (build_site.py); only the split is different, so each screen loads just wha
   explanations/<topic>.json  {id: explanation}
   written/<topic>.json       that topic's written questions, no answers
   answers/<topic>.json       {id: model answer}
-  search.json                plain text of every MCQ and written question for the search screen
+  search.json                text of every MCQ and written question for the search screen (search_text: Markdown
+                             escapes, \\text{} and image paths taken out)
   jobs.json                  exam names with the ids of their MCQs and of their written questions (job solutions)
   pool.json                  {topic: {sub: [[previous ids], [practice ids]]}}: the gradable MCQs of each subtopic,
                              which must all be answered in exams before the subtopic gets its tick
@@ -59,7 +60,20 @@ EXAM_SPLIT = re.compile(r"(?<=\d{4}),\s+(?=[A-Za-z])")
 TAG_ANY = re.compile(r"\*\[(.+)\]\*")
 COMMIT_MARK = "\x01commit "
 KEY_WORDS = {"limited": "", "ltd": "", "plc": "", "and": "", "banks": "bank", "tech": "technical"}
-KEY_ORGS = [(re.compile(r"\binvestment corporation (?:of )?bangladesh\b"), "icb")]
+SHORT_FORMS = [(re.compile(r"^so it\b", re.I), "combined bank senior officer it"),
+               (re.compile(r"(?<!\()\bame\b(?!\))", re.I), "assistant maintenance engineer")]
+KEY_ORGS = [(re.compile(r"\binvestment corporation (?:of )?bangladesh\b"), "icb")] + SHORT_FORMS
+
+
+SEARCH_IMAGE = re.compile(r"!\[([^\]]*)\]\([^)]*\)")
+SEARCH_TEX = re.compile(r"\\(?:text|mathrm|textbf|mathbf|textit)\{([^{}]*)\}")
+SEARCH_ESCAPE = re.compile(r"\\([\\`*_{}\[\]()#+\-.!|<>~])")
+
+
+def search_text(text):
+    """What the search screen matches a question by: its text as it reads, so 'COUNT(*)', '<body>' or '4000 bytes' find
+    'COUNT(\\*)', '\\<body>' and '4000\\text{ bytes}'; an image counts by its alt text, not its /repo/ path."""
+    return SEARCH_ESCAPE.sub(r"\1", SEARCH_TEX.sub(r"\1", SEARCH_IMAGE.sub(r"\1", text)))
 
 
 def dump(rel, obj):
@@ -189,8 +203,8 @@ def _drop_initials(m):
 
 def job_key(name):
     """Names that differ only in case, spaces, punctuation, date separators, 'Ltd.'/'Limited'/'PLC', '&'/'and',
-    'Bank'/'Banks', 'Tech.'/'Technical', an initials note like 'Assistant Programmer (AP)' or 'ICB' spelled out are
-    one exam."""
+    'Bank'/'Banks', 'Tech.'/'Technical', an initials note like 'Assistant Programmer (AP)', 'ICB' spelled out or the
+    short forms 'SO IT' (Combined Bank Senior Officer (IT)) and 'AME' (Assistant Maintenance Engineer) are one exam."""
     s = re.sub(r"((?:[A-Za-z]+[\s-]+)+)\(\s*([A-Za-z]{2,6})\s*\)", _drop_initials, name).casefold()
     for pat, short in KEY_ORGS:
         s = pat.sub(short, s)
@@ -198,34 +212,46 @@ def job_key(name):
 
 
 def _untidy(name):
-    """How many slips a spelling has: ';' or ':', '-' after ')' or before the year, and dates written with '-' or '/'."""
+    """How many slips a spelling has: ';' or ':', '-' after ')' or before the year, dates written with '-' or '/', and a
+    short form ('SO IT', 'AME') where the post can be spelled out."""
     return (len(re.findall(r"[;:]|\)-|\s-\s*\d{4}\b", name)) + len(re.findall(r"\b\d{1,2}[-/]\d{1,2}[-/]\d{2,4}\b", name))
+            + sum(bool(pat.search(name)) for pat, _ in SHORT_FORMS)
             + (0 if re.search(r"\([^)]*\)", name) or not re.search(r"\b[A-Z]{2,4}\b \d", name) else 1))
 
 
+# the bank's question folders, today's numbered ones and the names they had before (renamed on 2026-12-10)
+BANK_PATHS = [":(glob)%s/**/*.md" % d for d in (
+    "[0-9]*", "mcq", "mcq-answers", "written", "written-answers", "all-questions", "all-previous-year-answer",
+    "all-previous-year-question", "practice mcq questions")]
+
+
 def exams_added():
-    """job_key -> unix time of the first commit that added a question tagged with that exam, read from the bank's git
-    history of the numbered bank folders ({} when there is no history, e.g. a shallow checkout or a copy without .git)."""
+    """job_key -> unix time of the first commit that added a question tagged with that exam, read from the git history
+    of the bank folders, under their old names too ({} when there is no history, e.g. a shallow checkout or a copy
+    without .git)."""
     try:
-        log = subprocess.run(
-            ["git", "log", "--reverse", "--no-renames", "--unified=0", "-p", "--format=" + COMMIT_MARK + "%ct", "--",
-             ":(glob)[0-9]*/**/*.md"],
-            cwd=HERE.parent, capture_output=True, text=True, encoding="utf-8", errors="replace", check=True).stdout
         shallow = subprocess.run(["git", "rev-parse", "--is-shallow-repository"], cwd=HERE.parent,
                                  capture_output=True, text=True, check=True).stdout.strip() == "true"
+        if shallow:
+            return {}
+        git = subprocess.Popen(
+            ["git", "log", "--reverse", "--no-renames", "--unified=0", "-p", "--format=" + COMMIT_MARK + "%ct", "--"]
+            + BANK_PATHS, cwd=HERE.parent, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, text=True, encoding="utf-8",
+            errors="replace")
     except (OSError, subprocess.CalledProcessError):
         return {}
-    if shallow:
-        return {}
     added, when = {}, None
-    for line in log.split("\n"):
-        if line.startswith(COMMIT_MARK):
-            when = int(line[len(COMMIT_MARK):])
-        elif when is not None and line.startswith("+") and not line.startswith("+++"):
-            for tag in TAG_ANY.findall(line):
-                for raw in bank.exam_names(tag):
-                    for name in exam_names(raw):
-                        added.setdefault(job_key(name), when)
+    with git:
+        for line in git.stdout:
+            if line.startswith(COMMIT_MARK):
+                when = int(line[len(COMMIT_MARK):])
+            elif when is not None and line.startswith("+") and "[" in line and not line.startswith("+++"):
+                for tag in TAG_ANY.findall(line) + bank.bare_tags(line.rstrip("\n"))[1]:
+                    for raw in bank.exam_names(tag):
+                        for name in exam_names(raw):
+                            added.setdefault(job_key(name), when)
+    if git.returncode:
+        return {}
     return added
 
 
@@ -326,8 +352,9 @@ def main():
     dump("ids.json", {"topics": names,
                       "mcq": [[q["id"], at[q["topic"]], SOURCES.index(q["source"])] for q in questions],
                       "written": [[w["id"], at[w["topic"]]] for w in written]})
-    dump("search.json", {"mcq": [[q["id"], q["topic"], q["source"], q["q"] + " " + " ".join(q["options"])] for q in questions],
-                         "written": [[w["id"], w["topic"], w["q"]] for w in written]})
+    dump("search.json", {"mcq": [[q["id"], q["topic"], q["source"], search_text(q["q"] + " " + " ".join(q["options"]))]
+                                 for q in questions],
+                         "written": [[w["id"], w["topic"], search_text(w["q"])] for w in written]})
     dump("jobs.json", build_jobs(questions, written, exams_added()))
     pool = {}
     for q in questions:

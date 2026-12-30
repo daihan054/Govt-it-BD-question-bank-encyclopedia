@@ -77,20 +77,24 @@ export function firebaseAiHandles(siteKey: string = RECAPTCHA_SITE_KEY): Promise
   );
 }
 
-export function createFirebaseProvider(config: Record<string, string> = FIREBASE_CONFIG): SyncProvider {
+/* Nothing is uploaded for an account until its cloud copy was read: an upload before that (a save made while the
+   download runs, or after it failed) would overwrite users/<uid> and the day logs with this browser's copy alone, and
+   drop what other devices had saved there. The merged copy goes up in flush() once the download is merged in. */
+export function createFirebaseProvider(config: Record<string, string> = FIREBASE_CONFIG, handles: () => Promise<Sdk> = () => firebaseHandles(config)): SyncProvider {
   let uid: string | null = null;
+  let loaded: string | null = null;
   let sent = new Map<string, unknown>();
   let timer: ReturnType<typeof setTimeout> | null = null;
   let account: Account = { signedIn: false };
   let watching = false;
   const listeners = new Set<(a: Account) => void>();
 
-  const init = (): Promise<Sdk> => firebaseHandles(config);
+  const init = handles;
 
   const ref = (s: Sdk, path: string) => (path ? s.F.doc(s.db, 'users', uid as string, ...path.split('/')) : s.F.doc(s.db, 'users', uid as string));
 
   async function upload(data: Progress): Promise<void> {
-    if (!uid) return;
+    if (!uid || loaded !== uid) return;
     const s = await init();
     const { writes, deletes } = planUpload(data, sent);
     const jobs: Promise<unknown>[] = writes.map(([path, json]) =>
@@ -104,6 +108,7 @@ export function createFirebaseProvider(config: Record<string, string> = FIREBASE
 
   async function download(): Promise<LoadedProgress> {
     const s = await init();
+    const who = uid;
     const parse = (d: { data(): unknown }) => parseDoc((d.data() as { json?: string } | undefined)?.json);
     const main = await s.F.getDoc(ref(s, ''));
     const lists = { results: [], writtenResults: [], practice: [], written: [] } as Record<(typeof CLOUD_LISTS)[number], unknown[]>;
@@ -113,7 +118,9 @@ export function createFirebaseProvider(config: Record<string, string> = FIREBASE
         lists[k].push(parse(d));
       });
     }
-    return assembleDownload(main.exists() ? parse(main) : {}, lists);
+    const out = assembleDownload(main.exists() ? parse(main) : {}, lists);
+    if (who && uid === who) loaded = who;
+    return out;
   }
 
   const notify = () => listeners.forEach(cb => cb(account));
@@ -124,6 +131,7 @@ export function createFirebaseProvider(config: Record<string, string> = FIREBASE
     const s = await init();
     s.A.onAuthStateChanged(s.auth, user => {
       uid = user ? user.uid : null;
+      loaded = null;
       sent = new Map();
       account = user
         ? { signedIn: true, name: user.displayName || '', email: user.email || '', photo: user.photoURL || '' }
@@ -143,7 +151,11 @@ export function createFirebaseProvider(config: Record<string, string> = FIREBASE
       timer = setTimeout(() => upload(full).catch(e => console.error('cloud save', e)), CLOUD_PUSH_DELAY_MS);
       return Promise.resolve();
     },
-    flush: upload,
+    flush(full) {
+      if (timer) clearTimeout(timer);
+      timer = null;
+      return upload(full);
+    },
     deleteResults(_files, _written, full) {
       return this.save(null, full) as Promise<void>;
     },

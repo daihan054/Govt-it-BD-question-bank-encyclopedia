@@ -130,7 +130,7 @@ function VideoList({ initial }: { initial: string }) {
       <Heading level={2}>Video list</Heading>
       <Muted>{'JSON: DRIVE (class number → Google Drive file id), optional VIDEO_BASE (text); an old YT_IDS entry is ignored'}</Muted>
       <TextArea rows={10} value={text} onChangeText={setText} autoCapitalize="none" autoCorrect={false} spellCheck={false}
-        className="mt-2 font-mono text-[0.85rem]" testID="admin-videos-input" />
+        className="mt-2 font-mono text-[0.85rem]" accessibilityLabel="Video list (JSON)" testID="admin-videos-input" />
       <Row className="mt-2">
         <Button className="min-h-[44px] justify-center" variant="primary" disabled={busy} onPress={save} testID="admin-videos-save">Save</Button>
       </Row>

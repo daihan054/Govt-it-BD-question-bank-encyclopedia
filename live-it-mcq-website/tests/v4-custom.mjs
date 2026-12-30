@@ -16,6 +16,8 @@ import {
    presets follow it, a saved draft naming a subject the source empties is cut, and Start draws only that source's
    questions (with 'practice', written lists only computer-network-security, 5 questions). Every expectation comes from
    the built data/*.json.
+   "Unanswered and wrong ones first" counts the answers of every exam, Custom Exams included; a count typed and Start
+   pressed straight from the field starts that count; a subject file that fails to load shows the error with Retry.
    Phone 390 and desktop 1280: one H1, no sideways scroll, 44 px tap targets, focus ring, dark mode, no errors.
    Run: SITE_DIR=<build> PORT=8830 node tests/v4-custom.mjs */
 
@@ -429,8 +431,91 @@ async function sourced(browser, kind, src, view, vn) {
   await q.close();
 }
 
+/* "Unanswered and wrong ones first" counts every exam: a seeded Custom Exam result that answered all but k questions of a
+   subject right makes Start draw exactly those k (the custom exam's own results used to be ignored, scope null) */
+async function preferAll(browser) {
+  const t = index.mcq.topics.map(x => ({ topic: x.topic, pool: dataJson(`mcq/${x.topic}.json`).filter(q => q.answer !== null && q.options.length > 1 && !q.conflict) }))
+    .filter(x => x.pool.length >= 12).sort((a, b) => a.pool.length - b.pool.length || a.topic.localeCompare(b.topic))[0];
+  const k = 4;
+  const right = t.pool.slice(0, t.pool.length - k);
+  const left = new Set(t.pool.slice(t.pool.length - k).map(q => q.id));
+  const snap = JSON.parse(SNAPSHOT);
+  const result = {
+    exam_id: 'custom', exam_title: 'Custom exam · seeded', submitted_at: '2026-12-29T09:00:00.000Z', time_used_sec: 60, time_limit_sec: 600,
+    auto_submitted: false, marks: { correct: 1, wrong: -0.25 }, score: right.length, max_score: right.length, correct: right.length, wrong: 0, skipped: 0,
+    answers: right.map((q, i) => ({ id: q.id, n: i + 1, topic: q.topic, chosen: q.answer, correct_idx: q.answer, status: 'correct', q: q.q, options: q.options })),
+  };
+  const draft = { picks: [{ topic: t.topic, subs: null }], count: k, split: 'mixed', prefer: true };
+  for (let trial = 0; trial < 2; trial++) {
+    const p = await seededPage(browser, DESKTOP, { [LS_KEY]: JSON.stringify({ ...snap, results: [...snap.results, result] }), [DRAFT.mcq]: JSON.stringify(draft) });
+    await open(p, 'mcq');
+    await startReady(p);
+    await clickId(p, 'cx-start');
+    await waitPath(p, x => x === '/v4/exam', 20000);
+    await wait(400);
+    const run = JSON.parse((await readKey(p, RUNNING_KEY)) || 'null');
+    R.check(`prefer (try ${trial + 1}): questions answered right in a Custom Exam are not drawn first; the ${k} left in ${t.topic} are`,
+      !!run && run.ids.length === k && run.ids.every(id => left.has(id)), short(JSON.stringify(run && run.ids.filter(id => !left.has(id))), 160));
+    ok(`prefer (try ${trial + 1}): no errors`, p);
+    await p.close();
+  }
+}
+
+/* a count typed above what the choice holds, then Start pressed straight from the field (no Tab): the exam starts with
+   the cap (the count used to change only on blur, the cap note then pushed Start from under the pointer: a lost click) */
+async function typedThenStart(browser, kind) {
+  const { a } = PICK[kind];
+  const p = await seededPage(browser, DESKTOP, { [DRAFT[kind]]: JSON.stringify({ picks: [{ topic: a.topic, subs: null }], count: 1, split: 'mixed', prefer: false }) });
+  await open(p, kind);
+  await startReady(p);
+  const cap = Math.min(a.n, MAX[kind]);
+  await selectAllIn(p, '[data-testid="cx-count"]');
+  await p.keyboard.type(String(cap + 50));
+  await wait(250);
+  R.check(`desktop ${kind}: the summary follows a count while it is typed`, ((await textOf(p, 'cx-summary')) || '').includes(`${cap} question`),
+    String(await textOf(p, 'cx-summary')));
+  await clickId(p, 'cx-start');
+  const target = kind === 'mcq' ? '/v4/exam' : '/v4/written/exam';
+  const went = await waitPath(p, x => x === target, 10000);
+  await wait(400);
+  const run = JSON.parse((await readKey(p, kind === 'mcq' ? RUNNING_KEY : WRUNNING_KEY)) || 'null');
+  R.check(`desktop ${kind}: Start pressed straight after typing ${cap + 50} starts ${cap} questions`, went && !!run && run.ids.length === cap,
+    `${pathOf(p)} ${run && run.ids.length}`);
+  ok(`desktop ${kind} typed then Start: no errors`, p);
+  await p.close();
+}
+
+/* a subject file that fails to load: the error with Retry, the reason says so (not "Choose at least one subject" or
+   "Loading questions…"), Start stays disabled; Retry loads it and Start works */
+async function loadError(browser, kind, view, vn) {
+  const { a } = PICK[kind];
+  const p = await seededPage(browser, view, { [DRAFT[kind]]: JSON.stringify({ picks: [{ topic: a.topic, subs: null }], count: 1, split: 'mixed', prefer: false }) });
+  let fail = true;
+  await p.setRequestInterception(true);
+  p.on('request', r => { if (fail && r.url().includes(`/data/${kind}/${a.topic}.json`)) r.abort(); else r.continue(); });
+  await open(p, kind);
+  await p.waitForSelector('[data-testid="cx-error"]', { timeout: 15000 }).catch(() => {});
+  const why = ((await textOf(p, 'cx-reason')) || '').trim();
+  R.check(`${vn} ${kind}: a subject that fails to load shows the error with Retry`, (await has(p, 'cx-error')) && (await has(p, 'cx-error-retry')));
+  R.check(`${vn} ${kind}: the reason says the questions could not be loaded`, why === 'The questions could not be loaded. Try again.', why);
+  R.check(`${vn} ${kind}: Start stays disabled while it failed`, (await disabled(p, 'cx-start')) === true);
+  fail = false;
+  await clickId(p, 'cx-error-retry');
+  await startReady(p);
+  R.check(`${vn} ${kind}: Retry loads the subject, the error goes and Start works`, !(await has(p, 'cx-error')) && (await disabled(p, 'cx-start')) === false);
+  R.check(`${vn} ${kind} load error: no page errors`, !p.errors.length, p.errors.join(' | '));
+  await p.close();
+}
+
 const browser = await launch();
 try {
+  try { await preferAll(browser); } catch (e) { R.check('prefer: ran to the end', false, short((e && e.stack) || e, 400)); }
+  for (const kind of ['mcq', 'written']) {
+    try { await typedThenStart(browser, kind); } catch (e) { R.check(`desktop ${kind} typed then Start: ran to the end`, false, short((e && e.stack) || e, 400)); }
+    for (const [view, vn] of [[DESKTOP, 'desktop'], [PHONE, 'phone']]) {
+      try { await loadError(browser, kind, view, vn); } catch (e) { R.check(`${vn} ${kind} load error: ran to the end`, false, short((e && e.stack) || e, 400)); }
+    }
+  }
   R.check('fixture: two MCQ and two written subjects with 3+ questions each', !!(PICK.mcq.b && PICK.written.b),
     `${PICK.mcq.a?.topic}+${PICK.mcq.b?.topic} / ${PICK.written.a?.topic}+${PICK.written.b?.topic}`);
   for (const [view, vn] of [[DESKTOP, 'desktop'], [PHONE, 'phone']]) {

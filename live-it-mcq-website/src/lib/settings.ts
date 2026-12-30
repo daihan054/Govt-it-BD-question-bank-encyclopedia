@@ -52,6 +52,35 @@ export const wMinPerQ = (s: Pick<FullSettings, 'wMinPerQ'>): number => clampTo(s
 export const wMarksPerQ = (s: Pick<FullSettings, 'wMarksPerQ'>): number => clampTo(s.wMarksPerQ, W_MARK_LIMITS[0], W_MARK_LIMITS[1], 10);
 export const writtenMinutes = (n: number, s: Pick<FullSettings, 'wMinPerQ'>): number => n * wMinPerQ(s);
 
+/* the Settings form's fields as typed */
+export interface SettingsFields {
+  correct: string;
+  wrong: string;
+  cut: string;
+  pqs: string;
+  source: QuestionSource | '';
+  wsource?: QuestionSource | '';
+  wmin?: string;
+  wmarks?: string;
+}
+
+/* a typed number: Bengali digits (০-৯, from a Bengali keyboard) are read as 0-9 */
+export const typedNumber = (v: string | undefined): number =>
+  +String(v ?? '').trim().replace(/[\u09e6-\u09ef]/g, d => String(d.charCodeAt(0) - 0x09e6));
+
+/* the change the Settings form's Save writes (app.js's #save): an empty or unreadable field takes the default; marks per
+   correct answer stay positive and the target stays within 0-100 % */
+export const settingsChange = (f: SettingsFields): Settings => ({
+  correct: Math.abs(typedNumber(f.correct)) || 1,
+  wrong: Math.abs(typedNumber(f.wrong) || 0),
+  cut: Math.min(100, Math.max(0, typedNumber(f.cut) || 0)),
+  perQSec: Math.max(1, typedNumber(f.pqs) || 36),
+  questionSource: f.source || 'both',
+  ...(f.wsource === undefined ? {} : { wQuestionSource: f.wsource || 'both' }),
+  ...(f.wmin === undefined ? {} : { wMinPerQ: clampTo(typedNumber(f.wmin), W_MIN_LIMITS[0], W_MIN_LIMITS[1], 9) }),
+  ...(f.wmarks === undefined ? {} : { wMarksPerQ: clampTo(typedNumber(f.wmarks), W_MARK_LIMITS[0], W_MARK_LIMITS[1], 10) }),
+});
+
 export const gradable = (q: QuestionLike): boolean => q.answer !== null && q.options.length > 1;
 
 export const isVisible = (q: QuestionLike | null | undefined, s: FullSettings): boolean => {

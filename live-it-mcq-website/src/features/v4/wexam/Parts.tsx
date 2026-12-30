@@ -127,9 +127,11 @@ export function Photos({ slot, q, i, hint }: { slot: Slot; q: string; i: number;
 }
 
 /* a 44 px number field ("Own" marks) */
-export function NumField({ value, onChangeText, label, testID }: { value: string; onChangeText: (v: string) => void; label: string; testID: string }) {
+export function NumField({ value, onChangeText, onBlur, label, testID }: {
+  value: string; onChangeText: (v: string) => void; onBlur?: () => void; label: string; testID: string;
+}) {
   return (
-    <TextInput value={value} onChangeText={onChangeText} placeholder={label} aria-label={label} inputMode="decimal" testID={testID}
+    <TextInput value={value} onChangeText={onChangeText} onBlur={onBlur} placeholder={label} aria-label={label} inputMode="decimal" testID={testID}
       placeholderTextColor="rgb(90,98,118)"
       className="min-h-[44px] w-[96px] rounded-lg border border-line bg-card px-3 font-bn text-[1rem] text-ink outline-none focus:border-blue" />
   );

@@ -242,7 +242,7 @@ export default function ComponentGallery() {
           <Row className="mb-2"><Txt>Cut per wrong answer</Txt><Input number defaultValue="0.25" /></Row>
           <Row className="mb-2"><Txt>Target (%)</Txt><Input number defaultValue="50" /></Row>
           <Row><Txt>Time per question (seconds)</Txt><Input number defaultValue="36" /></Row>
-          <Muted className="mb-2">Across the site, time = number of questions × these seconds. For example 100 questions × 36s = 60 min. Saving reloads the page so it applies everywhere.</Muted>
+          <Muted className="mb-2">Across the site, time = number of questions × these seconds. For example 100 questions × 36s = 60 min. Saving applies it everywhere.</Muted>
           <Txt><B>Question source</B> <Muted>(what the whole site shows and builds exams from)</Muted></Txt>
           <View className="my-2 gap-1">
             <Check type="radio" checked={radio === 'previous'} onChange={() => setRadio('previous')} label="Previous-year questions only" />

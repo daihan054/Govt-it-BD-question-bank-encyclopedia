@@ -39,4 +39,5 @@ export const CX = {
   loading: 'Loading questions…',
   pickFirst: 'Choose at least one subject',
   empty: 'Your choice has no questions of the source set in Settings',
+  loadError: 'The questions could not be loaded. Try again.',
 };

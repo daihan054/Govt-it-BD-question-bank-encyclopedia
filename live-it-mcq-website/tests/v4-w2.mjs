@@ -329,13 +329,65 @@ async function darkAndMisc(browser) {
   await u.close();
 }
 
+/* a page whose data file (matching re) answers 500 */
+async function broken(browser, re, path, view = PHONE) {
+  const p = await newPage(browser, { ...view });
+  await p.setRequestInterception(true);
+  p.on('request', r => (re.test(r.url()) ? r.respond({ status: 500, body: '' }) : r.continue()));
+  await openV4(p, path);
+  await p.waitForSelector('[data-testid="v4-error"], [data-testid^="wr-ans-error"], [data-testid="wr-empty"]', { timeout: 20000 }).catch(() => {});
+  return p;
+}
+
+/* failed loads show the error state with a retry, never "No questions here." or "(Answer not found)"; a retry that
+   then works shows the page */
+async function failing(browser) {
+  const longest = index.written.topics.flatMap(t => t.subs.map(s => [t.topic, s.sub])).sort((a, b) => b[1].length - a[1].length)[0];
+  for (const path of ['written/read', 'written/read/database', `written/read/database/${enc(SUB)}`]) {
+    const p = await broken(browser, /\/data\/index\.json/, path);
+    R.check(`error: a failed index.json on /${path} shows the error state`, await has(p, 'v4-error') && await has(p, 'v4-error-retry'));
+    await p.close();
+  }
+  for (const path of ['written/read/database', `written/read/database/${enc(SUB)}`]) {
+    const p = await broken(browser, /\/data\/written\/database\.json/, path);
+    R.check(`error: a failed subject file on /${path} shows the error state, not "No questions here."`,
+      await has(p, 'v4-error') && !(await has(p, 'wr-empty')));
+    await p.close();
+  }
+  let fail = true;
+  const p = await newPage(browser, { ...PHONE });
+  await p.setRequestInterception(true);
+  p.on('request', r => (fail && /\/data\/answers\/database\.json/.test(r.url()) ? r.respond({ status: 500, body: '' }) : r.continue()));
+  await openV4(p, `written/read/database/${enc(SUB)}`);
+  await p.waitForSelector('[data-testid="wr-q0"]', { timeout: 15000 }).catch(() => {});
+  await clickId(p, 'wr-ans0-head');
+  await p.waitForSelector('[data-testid="wr-ans-error0"]', { timeout: 15000 }).catch(() => {});
+  R.check('error: failed model answers show the error state, not "(Answer not found)"', await has(p, 'wr-ans-error0')
+    && !(await textOf(p, 'wr-q0')).includes('(Answer not found)'), short(await textOf(p, 'wr-q0')));
+  fail = false;
+  await clickId(p, 'wr-ans-error0-retry');
+  await p.waitForSelector('[data-testid="wr-model0"]', { timeout: 15000 }).catch(() => {});
+  R.check('error: Try again then shows the model answer', await has(p, 'wr-model0'), short(await textOf(p, 'wr-q0')));
+  await p.close();
+
+  const l = await newPage(browser, { ...PHONE });
+  await openV4(l, `written/read/${longest[0]}/${enc(longest[1])}`);
+  await l.waitForSelector('[data-testid="wr-subtag"]', { timeout: 15000 }).catch(() => {});
+  const fits = await l.$eval('[data-testid="wr-q0"]', c => {
+    const cb = c.getBoundingClientRect(); const t = c.querySelector('[data-testid="wr-subtag"]').getBoundingClientRect();
+    return t.right <= cb.right + 0.5 && t.left >= cb.left - 0.5;
+  }).catch(() => false);
+  R.check(`phone: the longest subtopic tag (${longest[1].length} chars) wraps inside its card`, fits);
+  await l.close();
+}
+
 const browser = await launch();
 try {
   for (const [name, t] of [
     ['phone subjects', b => subjects(b, PHONE, 'phone')], ['desktop subjects', b => subjects(b, DESKTOP, 'desktop')],
     ['phone subject', b => subject(b, PHONE, 'phone')], ['desktop subject', b => subject(b, DESKTOP, 'desktop')],
     ['phone sub', b => subtopic(b, PHONE, 'phone')], ['desktop sub', b => subtopic(b, DESKTOP, 'desktop')],
-    ['pages', pages], ['source', source], ['full', full], ['dark', darkAndMisc],
+    ['pages', pages], ['source', source], ['full', full], ['dark', darkAndMisc], ['failing', failing],
   ]) {
     try { await t(browser); } catch (e) { R.check(`${name}: ran to the end`, false, short(e && e.stack || e, 400)); }
   }

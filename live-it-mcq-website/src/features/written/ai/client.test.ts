@@ -107,14 +107,17 @@ test('checks run in order: local, signed out, off, offline', async () => {
   assert.deepEqual(b.calls, []);
 });
 
-test('a missing or unreadable aiConfig document means off', async () => {
+test('a missing aiConfig document means off; an unreadable one is an error, never on', async () => {
   const missing = backend({ readConfig: async () => null });
   const c = createAiClient(deps({}, missing));
   assert.equal((await c.getAiConfig()).enabled, false);
   assert.equal(await code(c.runAiGrade(REQ)), 'off');
   assert.deepEqual(missing.calls, []);
-  const broken = createAiClient(deps({}, backend({ readConfig: async () => Promise.reject(new Error('denied')) })));
-  assert.equal((await broken.getAiConfig()).enabled, false);
+  const down = backend({ readConfig: async () => Promise.reject(new Error('offline')) });
+  const broken = createAiClient(deps({}, down));
+  await assert.rejects(broken.getAiConfig());
+  assert.equal(await code(broken.runAiGrade(REQ)), 'network');
+  assert.deepEqual(down.calls, []);
 });
 
 test('no site key means off, whatever Firestore says', async () => {
@@ -154,7 +157,7 @@ test('abort before the call gives cancelled and no request', async () => {
   assert.deepEqual(b.calls, []);
 });
 
-test('config: defaults, merge, type checks, cache, fallback on failure', async () => {
+test('config: defaults, merge, type checks, cache, a failed read is not cached', async () => {
   assert.deepEqual(defaultConfig(''), { enabled: false, maxPages: 4, template: 'khata-grade-v1', textTemplate: 'khata-grade-text-v1', msg: '' });
   assert.equal(defaultConfig('k').enabled, false);
   const merged = mergeConfig(defaultConfig('k'), { enabled: false, limit: 3, maxPages: 'x', template: 'khata-grade-v2', textTemplate: '../x', msg: 'বন্ধ', extra: 1 });
@@ -170,8 +173,8 @@ test('config: defaults, merge, type checks, cache, fallback on failure', async (
   let fails = 0;
   const d = deps({}, backend({ readConfig: async () => (fails++, Promise.reject(new Error('offline'))) }));
   const c2 = createAiClient(d);
-  assert.deepEqual(await c2.getAiConfig(), defaultConfig('site-key'));
-  await c2.getAiConfig();
+  await assert.rejects(c2.getAiConfig(), /offline/);
+  await assert.rejects(c2.getAiConfig(), /offline/);
   assert.equal(fails, 2);
   assert.deepEqual(d.logs, ['ai config', 'ai config']);
 });

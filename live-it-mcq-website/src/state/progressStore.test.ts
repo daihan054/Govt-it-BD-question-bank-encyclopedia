@@ -253,7 +253,7 @@ test('local mode import: the same POST sequence as app.js', async () => {
   store.getState().replaceAll({ results: [{ ...newResult(), file: 'a.json' }], deleted: [] });
   const data = {
     results: [{ ...newResult(), file: 'a.json' }, { ...newResult(), file: 'b.json' }, { ...newResult(), file: 'gone.json' }],
-    writtenResults: [{ file: 'w.json' }],
+    writtenResults: [{ file: 'w.json', submitted_at: NOW.toISOString(), answers: [] }],
     practice: [{ id: 'p', status: 'wrong', at: '1' }],
     written: [],
     deleted: ['gone.json'],
@@ -287,4 +287,55 @@ test('toggleMemo: marks, unmarks with the time, saves the whole map; a snapshot 
   assert.ok((store.getState().memo as Record<string, number>)[id] < 0);
   await store.getState().toggleMemo(id, true);
   assert.ok(JSON.parse(storage.getItem(LS_KEY) as string).memo[id] > 0);
+});
+
+test('clearLocal (sign-out): a pending draft or course save, the pagehide flush or a later change never writes the progress back', async () => {
+  const storage = new MemStorage({ [LS_KEY]: fixture('legacy-snapshot.json') });
+  const store = make(storage);
+  store.getState().saveDraft('w1', 'my answer');
+  store.getState().markClass(3, { t: 10 });
+  store.getState().saveCourse();
+  store.getState().clearLocal();
+  assert.equal(storage.getItem(LS_KEY), null);
+  await store.getState().flushPending();
+  store.getState().markClass(3, { t: 20 });
+  store.getState().saveCourse();
+  await store.getState().toggleBookmark('x');
+  await new Promise(r => setTimeout(r, 650));
+  await store.getState().flushPending();
+  assert.equal(storage.getItem(LS_KEY), null);
+});
+
+test('a full browser storage still sends every change to the cloud, and a merge from the cloud still happens', async () => {
+  const storage = new MemStorage();
+  const errors: unknown[] = [];
+  const pushed: string[][] = [];
+  const store = make(storage, { onSaveError: e => errors.push(e), cloud: full => pushed.push(full.bookmarks) });
+  storage.fail = true;
+  assert.equal(await store.getState().toggleBookmark('a'), false);
+  assert.deepEqual(pushed, [['a']]);
+  await assert.rejects(store.getState().saveResult(newResult()));
+  assert.equal(pushed.length, 2);
+  assert.equal(errors.length, 2);
+  store.getState().mergeIn({ bookmarks: ['cloud'] });
+  assert.deepEqual(store.getState().bookmarks, ['a', 'cloud']);
+  assert.equal(errors.length, 3);
+  assert.equal(await store.getState().importProgress(JSON.stringify({ bookmarks: ['file'] })), 'failed');
+  assert.deepEqual(pushed.at(-1), ['a', 'cloud', 'file']);
+});
+
+test('local mode import: written results and practice / written events the server already has are not sent again', async () => {
+  const calls: Change[] = [];
+  const store = localStore(calls);
+  const w = { exam_id: 'w', exam_title: 'W', submitted_at: NOW.toISOString(), time_used_sec: 1, time_limit_sec: 2, per_question: 10, max_score: 10, score: 5, answers: [], file: 'w.json' };
+  const p = { id: 'p', status: 'wrong' as const, at: '2026-12-26T09:21:35.786Z' };
+  const g = { id: 'g', grade: 'ok' as const, at: '2026-12-26T09:21:35.786Z' };
+  store.getState().replaceAll({ writtenResults: [w], practice: [p], written: [g] });
+  const text = JSON.stringify({ writtenResults: [w, { ...w, file: 'new.json' }], practice: [p, { ...p, at: '2026-12-27T00:00:00.000Z' }], written: [g] });
+  assert.equal(await store.getState().importProgress(text), 'ok');
+  assert.deepEqual(calls.map(c => c.url), ['/api/written-results', '/api/practice', '/api/bookmarks', '/api/drafts', '/api/settings', '/api/course']);
+  assert.equal((calls[0].data as { file: string }).file, 'new.json');
+  assert.deepEqual(calls[1].data, [{ ...p, at: '2026-12-27T00:00:00.000Z' }]);
+  assert.equal(await store.getState().importProgress(text), 'ok');
+  assert.deepEqual(calls.slice(6).map(c => c.url), ['/api/bookmarks', '/api/drafts', '/api/settings', '/api/course']);
 });

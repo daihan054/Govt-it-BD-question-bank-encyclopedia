@@ -4,7 +4,7 @@ import { v4WCare, v4WRead } from '@/lib/v4paths';
 import { wSubName } from '@/lib/wcover';
 import { useWTopicRows } from '@/features/v3/written/useWTopicRows';
 import { qCount } from '@/features/written/ui';
-import { Btn, EmptyState, ListRow, Meter, SkeletonRows, SourceChip, T } from '../../kit';
+import { Btn, EmptyState, ErrorState, ListRow, Meter, SkeletonRows, SourceChip, T } from '../../kit';
 import { PageHeader } from '../../shell/PageHeader';
 import type { ScreenProps } from '../../shell/types';
 import { WCOPY } from './copy';
@@ -16,7 +16,7 @@ const C = WCOPY.subject;
    while partly done. The header meter counts the subtopics that are complete. */
 export function CareSubject({ params }: ScreenProps) {
   const topic = params.topic ?? '';
-  const { list, rows } = useWTopicRows(topic, 'care');
+  const { list, rows, error, retry } = useWTopicRows(topic, 'care');
   const done = rows ? rows.filter(r => r.tick.done).length : 0;
   return (
     <>
@@ -27,7 +27,7 @@ export function CareSubject({ params }: ScreenProps) {
         <Meter className="mb-5" value={done / rows.length} tone={done === rows.length ? 'ok' : 'blue'} testID="wc-subs-progress"
           label={C.progress(done, rows.length)} />
       ) : null}
-      {rows ? (
+      {error ? <ErrorState onRetry={retry} /> : rows ? (
         rows.length ? (
           <RowGrid testID="v3w-subs">
             {rows.map(({ sub, cover, tick }, i) => (

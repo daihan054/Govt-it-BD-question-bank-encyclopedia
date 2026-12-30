@@ -3,13 +3,14 @@ import { View } from 'react-native';
 import type { WrittenQuestion as WQ } from '@/data/types';
 import { tn } from '@/lib/bn';
 import { backToAi, itemOf, withSelf, type WRun } from '@/lib/wqueue';
-import { gradeFromInput, gradeMarks } from '@/lib/written';
+import { gradeMarks } from '@/lib/written';
 import type { Grade, RunningWritten } from '@/state/types';
 import { Markdown } from '@/components/Markdown';
-import { markCardView, SELF } from '@/features/v3/written/exam/useMarkCards';
+import { markCardView, SELF, STATUS_TEXT } from '@/features/v3/written/exam/useMarkCards';
 import type { WExamRun } from '@/features/v3/written/exam/useWExamRun';
 import { Btn, Card, Disclosure, Segmented, SkeletonText, T, Tag, WrittenQuestion } from '../kit';
 import { WX } from './copy';
+import { ownMarks, selfShown } from './marks';
 import { NumField, Photos } from './Parts';
 
 /* one answer in the marking step: its status, the AI result (plain text), photos to send again, the model answer, the
@@ -21,7 +22,8 @@ export function MarkCard4({ i, q, S, w, answer, aiUsable, cooling, setRun }: {
   const { run, ai, slot, queue } = w;
   const it = itemOf(run, q.id);
   const marks = S.marks;
-  const [typed, setTyped] = useState('');
+  /* the Own field while the student edits it; null = it shows the marks kept in the run */
+  const [typed, setTyped] = useState<string | null>(null);
   const [retake, setRetake] = useState(false);
   const shots = slot.shots[q.id] || [];
   const sending = queue.sending === q.id;
@@ -32,15 +34,18 @@ export function MarkCard4({ i, q, S, w, answer, aiUsable, cooling, setRun }: {
   const values = gradeMarks(marks);
   const v = markCardView({ it, shots: shots.length, sending, aiUsable, cooling, retake });
   const onSelf = (got: number, grade: Grade) => setRun(r => withSelf(r, q.id, got, grade));
-  const onUseAi = () => setRun(r => backToAi(r, q.id));
+  const onUseAi = () => { setTyped(null); setRun(r => backToAi(r, q.id)); };
   const warn = it.status === 'flagged' || it.status === 'failed';
-  const picked: Grade | '' = v.self && it.grade && !typed ? it.grade : '';
+  const shown = selfShown(v.self, it.got, it.grade, marks);
+  const picked: Grade | '' = typed ? '' : shown.picked;
+  /* queued but the AI cannot mark now (signed out, turned off, today's quota): not "Waiting for AI" */
+  const status = it.status === 'queued' && !sending && !aiUsable && w.gate !== 'loading' ? STATUS_TEXT.none : v.status;
   return (
     <WrittenQuestion n={i + 1} question={q.q} testID={`v3x-q-${i}`} tags={(
       <>
         <Tag label={tn(q.topic)} />
         <Tag label={WX.marks(marks)} />
-        <Tag label={v.status} tone={warn ? 'warn' : it.status === 'done' || v.self ? 'ok' : 'neutral'} testID={`v3x-status-${i}`} />
+        <Tag label={status} tone={warn ? 'warn' : it.status === 'done' || v.self ? 'ok' : 'neutral'} testID={`v3x-status-${i}`} />
       </>
     )}>
       {!shots.length && !v.self ? <T tone="sub" className="mt-3" testID={`v3x-nophoto-${i}`}>{WX.mark.noPhoto}</T> : null}
@@ -84,7 +89,7 @@ export function MarkCard4({ i, q, S, w, answer, aiUsable, cooling, setRun }: {
       {s ? (
         <Disclosure title={WX.mark.feedback} className="mt-3" testID={`v3x-feedback-${i}`}>
           {review && ai ? (
-            <ai.ResultCard review={review} photo={review.pages > 0} shots={review.pages > 0 ? shots : []} useLabel={WX.mark.useAi}
+            <ai.ResultCard key={review.at} review={review} photo={review.pages > 0} shots={review.pages > 0 ? shots : []} useLabel={WX.mark.useAi}
               used={!v.self} busy={anySending} onUse={onUseAi} onRegrade={t => queue.regrade(q.id, t)} onReset={() => setRetake(true)} />
           ) : s.note ? (
             <T className="whitespace-pre-wrap [overflow-wrap:anywhere]">{s.note}</T>
@@ -98,10 +103,10 @@ export function MarkCard4({ i, q, S, w, answer, aiUsable, cooling, setRun }: {
         <View className="flex-row flex-wrap items-center gap-2">
           <Segmented<Grade | ''> label={WX.mark.grade} value={picked} testID={`v4x-g-${i}`}
             options={SELF.map(([g, label, j]) => ({ value: g, label: `${label} (${values[j]})`, testID: `v3x-g-${i}-${g}` }))}
-            onChange={g => { if (!g) return; const j = SELF.find(x => x[0] === g)![2]; setTyped(''); onSelf(values[j], g); }} />
-          <NumField label={WX.mark.own} value={typed} testID={`v3x-own-${i}`}
-            onChangeText={t => { setTyped(t); if (t.trim() === '') return; const r = gradeFromInput(t, marks); onSelf(r.got, r.grade); }} />
-          {v.self && s ? <Btn onPress={() => { setTyped(''); onUseAi(); }} testID={`v3x-useai-${i}`}>{WX.mark.useAi}</Btn> : null}
+            onChange={g => { if (!g) return; const j = SELF.find(x => x[0] === g)![2]; setTyped(null); onSelf(values[j], g); }} />
+          <NumField label={WX.mark.own} value={typed ?? shown.own} testID={`v3x-own-${i}`} onBlur={() => { if (!typed?.trim()) setTyped(null); }}
+            onChangeText={t => { setTyped(t); if (t.trim() === '') return; const r = ownMarks(t, marks); onSelf(r.got, r.grade); }} />
+          {v.self && s ? <Btn onPress={onUseAi} testID={`v3x-useai-${i}`}>{WX.mark.useAi}</Btn> : null}
         </View>
       </View>
     </WrittenQuestion>

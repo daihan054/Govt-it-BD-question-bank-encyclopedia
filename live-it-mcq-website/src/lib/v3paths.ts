@@ -1,4 +1,4 @@
-import type { UiMode } from './uiMode';
+import { toV4, type UiMode } from './uiMode';
 import { W_OTHERS, wScopeOf } from './wcover';
 
 /* /v3: the classic site cut down to Subject Care, reading and job solutions for MCQ and written, plus exam history,
@@ -78,6 +78,13 @@ export function v3Redirect(path: string): string | null {
   if (parts[0] === 'wread' && parts[1]) return parts[2] && parts[2] !== '*' ? v3WRead(parts[1], parts[2]) : v3WRead(parts[1]);
   if (REMOVED.some(r => under(p, r))) return V3_HOME;
   return null;
+}
+
+/* the cut-over (root layout): the /v4 page that replaces a path outside /v4. path is the decoded pathname (usePathname), so
+   a path the classic redirects leave as it is gets its segments encoded again (a name may hold '%', '?' or '#'); the
+   query (an old ?sort= of the job lists) is kept */
+export function mainRedirect(path: string, search = ''): string {
+  return toV4(v3Redirect(path) ?? path.split('/').map(seg).join('/')) + (search.startsWith('?') ? search : '');
 }
 
 /* the v4 twin of a v3 path (the same rule as toV4 in v4paths.ts, which imports this file) */

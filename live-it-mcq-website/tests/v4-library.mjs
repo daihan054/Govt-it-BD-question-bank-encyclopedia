@@ -307,6 +307,52 @@ async function errorAndDark(browser) {
   }
 }
 
+/* the longest previous / next subtopic title on a phone: the buttons stay on screen, the title wraps inside them */
+async function navFits(browser) {
+  let best = null;
+  for (const g of HN_GROUPS) for (const d of g.docs) {
+    const parts = noteParts(d.id);
+    parts.forEach((pt, i) => { if (i > 0 && (!best || pt.title.length > best.len)) best = { len: pt.title.length, path: `${hnPath(g.id, d.id)}/${i}` }; });
+  }
+  if (!best) return R.info('no hand note has two subtopics');
+  const p = await newPage(browser, { seed: ['snapshot'], ...PHONE });
+  await openV4(p, best.path);
+  await p.waitForSelector('[data-testid="hn-part-nav"]', { timeout: 20000 }).catch(() => {});
+  const boxes = await p.$$eval('[data-testid="hn-part-nav"] :is([data-testid="hn-prev"], [data-testid="hn-next"])', l => l.map(e => {
+    const b = e.getBoundingClientRect();
+    return [Math.round(b.left), Math.round(b.right), window.innerWidth, e.innerText.trim()];
+  }));
+  R.check('phone hand note subtopic: previous / next buttons with the longest title stay on screen, the whole title shown',
+    boxes.length > 0 && boxes.every(([l, r, w]) => l >= 0 && r <= w) && boxes.some(([, , , t]) => t.endsWith('›')), JSON.stringify(boxes));
+  await p.close();
+}
+
+/* a document's few plain HTML tags (a suggestion's rowspan table, <br> in table cells, <sub>) render as HTML, never as
+   text; a $ amount is money, not maths */
+async function docHtml(browser) {
+  const p = await newPage(browser, { seed: ['snapshot'], ...DESKTOP });
+  const bodies = INDEX.suggestions.map(s => [`sg/${s.id}`, dataJson(`suggestions/${s.id}.json`).docs.map(d => d.body).join('\n')]);
+  for (const g of HN_GROUPS) for (const d of g.docs) noteParts(d.id).forEach((pt, i) => bodies.push([`${hnPath(g.id, d.id)}/${i + 1}`, pt.body]));
+  const table = bodies.find(([, b]) => /^<table>/m.test(b));
+  const money = bodies.find(([, b]) => /\$\d+(\.\d+)?[^$\n]*\s\$\d/.test(b.replace(/```[\s\S]*?```|`[^`\n]*`/g, '')));
+  for (const [path, what] of [[table, 'table'], [money, 'money']]) {
+    if (!path) { R.info(`no document has a ${what} sample`); continue; }
+    await openV4(p, path[0]);
+    await p.waitForSelector('[data-testid="doc-body"] .md', { timeout: 20000 }).catch(() => {});
+    await p.evaluate(async () => { for (let y = 0; y < document.body.scrollHeight; y += 1200) { window.scrollTo(0, y); await new Promise(r => setTimeout(r, 40)); } });
+    await wait(1500);
+    const r = await p.$$eval('[data-testid="doc-body"] .md', l => {
+      const txt = l.map(e => e.innerText).join('\n');
+      return { raw: (txt.match(/<\/?(table|tr|td|th|br|sub|sup|strong)\b[^>]*>/gi) || []).slice(0, 3), rowspan: l.some(e => e.querySelector('td[rowspan]')),
+        moneyMath: l.flatMap(e => [...e.querySelectorAll('.katex')].map(k => k.textContent)).filter(t => /\d\s*\w+\s+\w+/.test(t)).slice(0, 3) };
+    });
+    if (what === 'table') R.check(`a document's HTML table renders as a table, no tag shown as text (${path[0]})`, !r.raw.length && r.rowspan, JSON.stringify(r));
+    else R.check(`a document's $ amounts stay money, not maths (${path[0]})`, !r.moneyMath.length, JSON.stringify(r.moneyMath));
+  }
+  ok('document HTML: no errors, failed requests or native dialogs', p);
+  await p.close();
+}
+
 async function focus(browser) {
   const p = await newPage(browser, { seed: ['snapshot'], ...DESKTOP });
   await openV4(p, 'handnotes');
@@ -334,7 +380,7 @@ async function v3Links(browser) {
 const browser = await launch();
 try {
   for (const [t, ...a] of [[lists, PHONE, 'phone'], [lists, DESKTOP, 'desktop'], [docs, PHONE, 'phone'], [docs, DESKTOP, 'desktop'],
-    [bankCounts], [errorAndDark], [focus], [v3Links]]) {
+    [bankCounts], [errorAndDark], [navFits], [docHtml], [focus], [v3Links]]) {
     try { await t(browser, ...a); } catch (e) { R.check(`${t.name} ${a[1] || ''}: ran to the end`, false, short(e && e.stack || e, 400)); }
   }
 } finally {

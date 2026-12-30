@@ -546,7 +546,7 @@ The presentation layer under `/v4`, **the main site since the cut-over** (the ow
   - AA text contrast
   - names on icon-only controls
   - no console errors
-- Suites take `SITE_DIR` and `PORT`. The v3 suites must keep passing with no test edits.
+- Suites take `SITE_DIR` and `PORT`. The v4 suites (`tests/v4-*.mjs`) cover the site; `tests/README.md` lists them.
 
 **Cut-over** (done on 2026-12-29, after the owner's OK; plan decision D4). Steps 1 to 4 are in; step 5 is still to do:
 1. In `src/lib/uiMode.ts`, the main UI becomes v4, and `getMode()` returns `'v4'` everywhere.
@@ -556,5 +556,5 @@ The presentation layer under `/v4`, **the main site since the cut-over** (the ow
    - moves the CI suites (`smoke`, `compat`, `perf`, `ai`, which CI runs) to the v4 pages and adds `tests/v4-shell.mjs` to the CI acceptance step (no change to permissions or triggers)
    - updates the `final` values in `tests/routes.json` (every route ends on its `/v4` page)
    - updates this section and section 5
-   The v3 suites (`tests/v3-*.mjs`) and the v3 / v4 parity suite open v3 pages, which now redirect; they are retired with the v3 screens in step 5.
+   The v3 suites (`tests/v3-*.mjs`) opened v3 pages, which now redirect; they are retired, and each of their checks is covered by a v4 suite. `tests/v4-parity.mjs` checks v4 against the data instead.
 5. A later cleanup deletes the v3 screens and their routes, and returns `JS_BUDGET` to 400 KB. The shared hooks stay, because v4 uses them.

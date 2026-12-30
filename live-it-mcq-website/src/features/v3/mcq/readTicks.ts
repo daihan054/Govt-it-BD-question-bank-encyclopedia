@@ -60,6 +60,14 @@ export function badge(t: Tally): number | null {
   return s === null ? null : Math.max(0.01, s);
 }
 
+/* a Subject Care % badge: the share answered correctly, once started (a question answered in a subject exam, right or
+   wrong, or an exam taken on the scope) and while not finished; null otherwise (not started: empty ring; done: the tick).
+   A started share never rounds up from nothing, so a scope with only wrong answers reads 0%. */
+export function startedShare(t: Tally, started: boolean): number | null {
+  if (!t.total || t.done >= t.total || !(started || t.done > 0)) return null;
+  return t.done ? Math.max(0.01, t.done / t.total) : 0;
+}
+
 export const leafTick = (t: Tally | undefined): Tick => (t ? { done: tallyDone(t), progress: badge(t) } : { done: false, progress: null });
 
 /* a parent over its children: done when every child with questions is done (children with none are skipped, a parent

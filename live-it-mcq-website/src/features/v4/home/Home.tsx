@@ -38,6 +38,16 @@ function TimeLeft({ run, testID }: { run: Run; testID: string }) {
   );
 }
 
+/* a stored running exam worth a Continue card: a broken record (no ids, no answers, a time that is not a number) would
+   show "NaN:NaN left", so it gets no card */
+const fin = (x: unknown): boolean => typeof x === 'number' && Number.isFinite(x);
+function runOk<R extends object>(r: R | null, answers: boolean): R | null {
+  const o = r as Record<string, unknown> | null;
+  if (!o || typeof o !== 'object' || !Array.isArray(o.ids) || !fin(o.minutes) || !fin(o.startedAt)) return null;
+  if (answers && (!o.answers || typeof o.answers !== 'object')) return null;
+  return r;
+}
+
 function RunningCard({ run, text, href, testID }: { run: Run; text: string; href: string; testID: string }) {
   return (
     <Card testID={testID} className="flex-row flex-wrap items-center justify-between gap-3">
@@ -123,8 +133,8 @@ function Columns({ left, right }: { left: ReactNode; right: ReactNode }) {
 }
 
 export function Home(_: ScreenProps) {
-  const [exam] = useState(() => running());
-  const [wexam] = useState(() => wRunning());
+  const [exam] = useState(() => runOk(running(), true));
+  const [wexam] = useState(() => runOk(wRunning(), false));
   const desk = useDesktop();
   return (
     <View testID="v4-home">

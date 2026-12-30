@@ -6,9 +6,9 @@ import { Check, Input } from '@/components/Input';
 import { Row } from '@/components/Row';
 import { useSettingsDrawer } from '@/components/SettingsDrawer';
 import { Muted, Txt } from '@/components/Txt';
-import { W_MARK_LIMITS, W_MIN_LIMITS, wMarksPerQ, wMinPerQ, wSource } from '@/lib/settings';
+import { settingsChange, wMarksPerQ, wMinPerQ, wSource, type SettingsFields } from '@/lib/settings';
 import { getSettings, progressStore } from '@/state/store';
-import type { QuestionSource, Settings } from '@/state/types';
+import type { QuestionSource } from '@/state/types';
 import { ProgressBackup } from './ProgressBackup';
 
 const SOURCES: [QuestionSource, string][] = [
@@ -16,34 +16,6 @@ const SOURCES: [QuestionSource, string][] = [
   ['practice', 'Practice questions only'],
   ['both', 'Both previous-year and practice'],
 ];
-
-export interface SettingsFields {
-  correct: string;
-  wrong: string;
-  cut: string;
-  pqs: string;
-  source: QuestionSource | '';
-  wsource?: QuestionSource | '';
-  wmin?: string;
-  wmarks?: string;
-}
-
-const inRange = (v: string | undefined, [lo, hi]: readonly [number, number], d: number) => {
-  const x = +(v ?? '');
-  return Number.isFinite(x) && x > 0 ? Math.min(hi, Math.max(lo, x)) : d;
-};
-
-/* the change app.js's #save button wrote */
-export const settingsChange = (f: SettingsFields): Settings => ({
-  correct: +f.correct || 1,
-  wrong: Math.abs(+f.wrong || 0),
-  cut: +f.cut || 0,
-  perQSec: Math.max(1, +f.pqs || 36),
-  questionSource: f.source || 'both',
-  ...(f.wsource === undefined ? {} : { wQuestionSource: f.wsource || 'both' }),
-  ...(f.wmin === undefined ? {} : { wMinPerQ: inRange(f.wmin, W_MIN_LIMITS, 9) }),
-  ...(f.wmarks === undefined ? {} : { wMarksPerQ: inRange(f.wmarks, W_MARK_LIMITS, 10) }),
-});
 
 function NumberField({ label, value, onChange, testID }: { label: string; value: string; onChange: (v: string) => void; testID: string }) {
   return (
@@ -97,7 +69,7 @@ export function SettingsForm() {
         <NumberField label="Marks cut per wrong answer" value={f.wrong} onChange={set('wrong')} testID="set-wrong" />
         <NumberField label="Target (%)" value={f.cut} onChange={set('cut')} testID="set-cut" />
         <NumberField label="Time per question (seconds)" value={f.pqs} onChange={set('pqs')} testID="set-pqs" />
-        <Muted className="leading-[1.55rem]">Across the site, time = number of questions × these seconds. For example 100 questions × 36s = 60 minutes. Saving reloads the page and applies it everywhere.</Muted>
+        <Muted className="leading-[1.55rem]">Across the site, time = number of questions × these seconds. For example 100 questions × 36s = 60 minutes. Saving applies it everywhere.</Muted>
       </Card>
       <SourceCard title="MCQ question source" note="Applies to the whole site: every MCQ list, count, exam, search, stat and course page shows only these."
         value={f.source} onChange={set('source')} testID="set-src" />

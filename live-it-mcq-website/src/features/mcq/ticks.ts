@@ -4,7 +4,7 @@ import { examSubs, visiblePool, type QuestionSource } from '@/data/select';
 import type { DataIndex, McqTopic } from '@/data/types';
 import { answeredByTopic, coverage, subDone, subKey, type Coverage } from '@/lib/exam';
 import { allDone, EMPTY, sumTally } from '@/lib/tree';
-import { badge, examinedScopes } from '@/features/v3/mcq/readTicks';
+import { examinedScopes, startedShare } from '@/features/v3/mcq/readTicks';
 import { useProgress } from '@/state/store';
 import { useSource } from './data';
 
@@ -29,12 +29,12 @@ export const coverOf = (cov: Covered, topic: string, sub: string): Coverage | nu
   cov.pool ? coverage(topic, sub, cov.seen, cov.pool) : null;
 
 /* the share of a subtopic's (sub '' = the subject's) questions last answered correctly in exams, once it has had an
-   exam and while wrong or untouched questions are left; null otherwise (no exam yet, or done: the tile shows the tick) */
+   exam or one of its questions was answered in a subject exam (an "All questions" exam starts its subtopics too), and while
+   wrong or untouched questions are left; null otherwise (not started, or done: the tile shows the tick) */
 export function progressOf(cov: Covered, topic: string, sub: string): number | null {
   const c = coverOf(cov, topic, sub);
-  if (!c || !c.total || !c.left.length) return null;
-  const started = c.done > 0 || cov.examined.has(sub ? subKey(topic, sub) : topic);
-  return started ? c.done / c.total : null;
+  if (!c || !c.left.length) return null;
+  return startedShare(c, c.wrong > 0 || cov.examined.has(sub ? subKey(topic, sub) : topic));
 }
 
 export const subTick = (cov: Covered, topic: string, sub: string): boolean =>
@@ -49,7 +49,7 @@ export function topicDone(topic: McqTopic | undefined, src: QuestionSource, cov:
 
 export interface CareSection {
   done: boolean;            /* every subject with exam-able subtopics is topicDone */
-  progress: number | null;  /* the share of those subjects' exam questions last answered correctly, while started and not done */
+  progress: number | null;  /* the share of those subjects' exam questions last answered correctly, once a subject is started and while not done */
   complete: number;         /* subjects done */
   subjects: number;         /* subjects with exam-able subtopics */
 }
@@ -65,5 +65,6 @@ export function careSection(index: DataIndex | undefined, src: QuestionSource, c
     const c = coverOf(cov, t.topic, '');
     return c ? { done: c.done, total: c.total } : EMPTY;
   }));
-  return { done, progress: done ? null : badge(tally), complete: flags.filter(Boolean).length, subjects: work.length };
+  const started = work.some(t => progressOf(cov, t.topic, '') !== null);
+  return { done, progress: done ? null : startedShare(tally, started), complete: flags.filter(Boolean).length, subjects: work.length };
 }

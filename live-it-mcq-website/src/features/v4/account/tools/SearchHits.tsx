@@ -18,7 +18,7 @@ import { McqAnswer } from '@/features/mcq/McqCard';
 import { PRACTICE_SIZE, usePractice } from '@/features/mcq/usePractice';
 import { useWSource } from '@/features/v3/written/data';
 import { V4_WRITTEN } from '@/lib/v4paths';
-import { Btn, Card, EmptyState, McqQuestion, Meter, Pager, SkeletonCard, T, Tag, Title, WrittenQuestion } from '../../kit';
+import { Btn, Card, EmptyState, ErrorState, McqQuestion, Meter, Pager, SkeletonCard, T, Tag, Title, WrittenQuestion } from '../../kit';
 import { TCOPY } from './copy';
 
 const C = TCOPY.search;
@@ -92,22 +92,26 @@ function useWrittenByIds(ids: string[]) {
     staleTime: Infinity,
     gcTime: Infinity,
   });
-  return useMemo(() => {
+  const list = useMemo(() => {
     if (!q.data) return undefined;
     const m = new Map(q.data.map(x => [x.id, x]));
     return ids.map(id => m.get(id)).filter((x): x is WQ => !!x);
   }, [ids, q.data]);
+  return { list, failed: !q.data && q.isError, retry: () => { void q.refetch(); } };
 }
 
 /* the written hits: one question at a time, write first, show the model answer, grade yourself (v3 WrittenHits) */
 export function WrittenHits4({ title, ids }: { title: string; ids: string[] }) {
-  const list = useWrittenByIds(ids);
+  const { list, failed, retry } = useWrittenByIds(ids);
   const src = useWSource();
   const [i, setI] = useState(0);
   const [finished, setFinished] = useState(false);
   const { ref, toTop } = useTopAnchor();
   const goTo = (k: number) => { setI(k); toTop(); };
+  /* past the last question the list is finished (Skip on the last one too) */
+  const onNext = (k: number) => (list && k + 1 < list.length ? goTo(k + 1) : setFinished(true));
 
+  if (failed) return <View className="mt-3"><ErrorState onRetry={retry} testID="search-werror" /></View>;
   if (!list) return <View className="mt-3"><SkeletonCard /></View>;
   if (!list.length) return <NoHits src={src} />;
   if (finished) {
@@ -124,7 +128,7 @@ export function WrittenHits4({ title, ids }: { title: string; ids: string[] }) {
     <View ref={ref} className="mt-2" testID="search-written">
       <Title level={2} className="mb-2">{title}</Title>
       <Meter value={(k + 1) / list.length} label={C.of(k + 1, list.length)} valueText={C.of(k + 1, list.length)} className="mb-3" testID="search-wprog" />
-      <WrittenOne4 key={list[k].id} n={k + 1} q={list[k]} onNext={() => (k + 1 < list.length ? goTo(k + 1) : setFinished(true))} skip={() => goTo(k + 1)} />
+      <WrittenOne4 key={list[k].id} n={k + 1} q={list[k]} onNext={() => onNext(k)} skip={() => onNext(k)} />
       <View className="flex-row justify-between gap-3">
         <Btn icon="back" testID="prev" disabled={!k} onPress={() => goTo(k - 1)}>{C.prev}</Btn>
         <Btn testID="next" disabled={k + 1 >= list.length} onPress={() => goTo(k + 1)}>{C.next}</Btn>

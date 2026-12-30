@@ -18,6 +18,7 @@ function ExplText({ topic, id }: { topic: string; id: string }) {
   const all = useExplanations(topic);
   const sizes = useImageSizes().data;
   if (all.isPending) return <SkeletonText lines={3} />;
+  if (all.isError && !all.data) return <ErrorState onRetry={() => { void all.refetch(); }} testID="expl-error" />;
   const text = all.data?.[id];
   return text ? <Markdown text={text} imageSizes={sizesFor(sizes, text)} /> : <T tone="sub">{RCOPY.noExpl}</T>;
 }

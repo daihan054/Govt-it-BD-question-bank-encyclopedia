@@ -2,7 +2,7 @@ import { useQueryClient } from '@tanstack/react-query';
 import { useRouter } from 'expo-router';
 import { useMemo } from 'react';
 import { loadTopicMcq } from '@/data/loaders';
-import { dataKeys, usePool } from '@/data/queries';
+import { dataKeys, useIds, usePool } from '@/data/queries';
 import { isShown } from '@/data/select';
 import type { Question } from '@/data/types';
 import { useIdMaps, useSource } from '@/features/mcq/data';
@@ -26,6 +26,7 @@ export function useWeakMcq() {
   const client = useQueryClient();
   const src = useSource();
   const maps = useIdMaps();
+  const ids = useIds();
   const scoped = useMemo(() => results.filter(r => !!scopeOf(r)), [results]);
   const report = useMemo(() => {
     if (!pool.data || (src !== 'both' && !maps)) return null;
@@ -38,5 +39,11 @@ export function useWeakMcq() {
     const questions = r.stillWrong.map(id => byId.get(id)).filter((q): q is Question => !!q && gradable(q) && isShown(q.source, src));
     void startExam({ id: 'custom', title: `Weak: ${rowTitle('mcq', r)}`, questions, scope: { topic: r.topic, sub: r.sub } }, router);
   };
-  return { scoped, report, retake, src };
+  /* pool.json (or ids.json, needed for a source setting) could not load: the report would never come */
+  const failed = !report && ((!pool.data && pool.isError) || (src !== 'both' && !ids.data && ids.isError));
+  const retry = () => {
+    if (pool.isError) void pool.refetch();
+    if (ids.isError) void ids.refetch();
+  };
+  return { scoped, report, retake, src, failed, retry };
 }

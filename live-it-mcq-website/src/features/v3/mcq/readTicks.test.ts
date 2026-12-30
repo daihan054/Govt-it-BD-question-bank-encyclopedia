@@ -2,8 +2,8 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import type { IdIndex } from '../../../data/types';
-import { subKey } from '../../../lib/exam';
-import { badge, examinedScopes, leafTick, parentTick, subjectTallies, subTallies } from './readTicks';
+import { answeredByTopic, coverage, subKey } from '../../../lib/exam';
+import { badge, examinedScopes, leafTick, parentTick, startedShare, subjectTallies, subTallies } from './readTicks';
 
 const ids: IdIndex = {
   topics: ['a', 'b', 'c'],
@@ -83,4 +83,27 @@ test('examinedScopes: only subject exams that asked a question of the shown pool
   ];
   assert.deepEqual([...examinedScopes(res, pool)].sort(), [subKey('a', 'S1'), subKey('b', ''), 'a', 'b'].sort());
   assert.equal(examinedScopes(res, new Map()).size, 0);
+});
+
+test('startedShare: 0% once started with only wrong answers, at least 1% after a right one, null before and when done', () => {
+  assert.equal(startedShare({ done: 0, total: 3 }, false), null);
+  assert.equal(startedShare({ done: 0, total: 3 }, true), 0);
+  assert.equal(startedShare({ done: 1, total: 1000 }, false), 0.01);
+  assert.equal(startedShare({ done: 1, total: 4 }, true), 0.25);
+  assert.equal(startedShare({ done: 3, total: 3 }, true), null);
+  assert.equal(startedShare({ done: 0, total: 0 }, true), null);
+});
+
+test('a subtopic whose questions were all answered wrong in the subject\'s "All questions" exam reads started (0%)', () => {
+  const pool = new Map([[subKey('a', 'S1'), ['p1', 'p2']], [subKey('a', 'S2'), ['p3']]]);
+  const res = [{
+    exam_id: 'custom', exam_title: '', submitted_at: '2026-01-01T00:00:00Z', scope: { topic: 'a', sub: '' },
+    answers: [{ id: 'p1', chosen: 0, correct_idx: 1, status: 'wrong' }, { id: 'p3', chosen: 0, correct_idx: 0, status: 'correct' }],
+  }];
+  const c = coverage('a', 'S1', answeredByTopic(res), pool);
+  const examined = examinedScopes(res, pool);
+  assert.equal(examined.has(subKey('a', 'S1')), false);
+  assert.equal(startedShare(c, c.wrong > 0 || examined.has(subKey('a', 'S1'))), 0);
+  const untouched = coverage('a', 'S1', new Map(), pool);
+  assert.equal(startedShare(untouched, untouched.wrong > 0), null);
 });

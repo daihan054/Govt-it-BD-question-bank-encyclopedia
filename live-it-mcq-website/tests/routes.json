@@ -752,6 +752,24 @@
    "parity": false
   },
   {
+   "name": "v4-mcq-custom",
+   "group": "V4",
+   "path": "v4/mcq/custom",
+   "seed": [
+    "snapshot"
+   ],
+   "parity": false
+  },
+  {
+   "name": "v4-written-custom",
+   "group": "V4",
+   "path": "v4/written/custom",
+   "seed": [
+    "snapshot"
+   ],
+   "parity": false
+  },
+  {
    "name": "v4-weak-mcq",
    "group": "V4",
    "path": "v4/weak/mcq",
