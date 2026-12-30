@@ -49,7 +49,7 @@ export const COPY = {
   conflict: '⚠ Two sources give different answers, please verify',
   star: { on: 'Remove star', off: 'Star this question' },
   exam: {
-    cancel: 'Cancel exam', submit: 'Submit', questions: (a: number, n: number) => `Questions ${a}/${n}`,
+    cancel: 'Cancel exam', cancelShort: 'Cancel', submit: 'Submit', questions: (a: number, n: number) => `Questions ${a}/${n}`,
     navigator: 'Questions', timeLeft: 'Time left', lowTime: 'Less than the warning time left', jump: (i: number) => `Go to question ${i}`,
   },
   close: 'Close',

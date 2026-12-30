@@ -14,7 +14,7 @@ import { qCount } from '@/features/written/ui';
 import { useWrittenList } from '@/features/written/useWrittenList';
 import { WMarkdown } from '@/features/written/WMarkdown';
 import {
-  Btn, Card, CountSheet, Disclosure, EmptyState, IconBtn, Meter, Pager, SkeletonCard, SourceChip, StickyActionBar, T, Tag, COPY,
+  Btn, Card, CountSheet, Disclosure, EmptyState, IconBtn, Meter, Pager, SkeletonCard, SourceChip, StickyActionBar, T, Tag, COPY, useDesktop,
 } from '../../kit';
 import { PageHeader } from '../../shell/PageHeader';
 import type { ScreenProps } from '../../shell/types';
@@ -95,7 +95,7 @@ function QCard({ q, k, n, s }: { q: WrittenQuestion; k: number; n: number; s: Li
 }
 
 /* /v4/written/care/<topic>/<sub>: how much of the subtopic is got right (✓ banner when all), "Take an exam with these"
-   (sticky on a phone; how many, time from the Written settings; unread first, then weak) and the questions, 20 a page */
+   (top right on desktop, sticky at the bottom on a phone; how many, time from the Written settings; unread first, then weak) and the questions, 20 a page */
 export function CareSub({ params }: ScreenProps) {
   const topic = params.topic ?? '';
   const sub = params.sub ?? '';
@@ -107,6 +107,11 @@ function CareSubPage({ topic, sub }: { topic: string; sub: string }) {
   const s = useWrittenList(list);
   const top = useRef<unknown>(null);
   const seen = useRef(s.page);
+  const desk = useDesktop();
+  const canExam = !!(cover && cover.total);
+  const examBtn = (
+    <Btn variant="primary" size={desk ? 'md' : 'lg'} full={!desk} icon="written" testID="v3w-exam" onPress={() => setOpen(true)}>{C.exam}</Btn>
+  );
   useEffect(() => {
     if (s.page === seen.current) return;
     seen.current = s.page;
@@ -117,7 +122,7 @@ function CareSubPage({ topic, sub }: { topic: string; sub: string }) {
   return (
     <>
       <View ref={r => { top.current = r; }} />
-      <PageHeader title={`${tn(topic)} — ${name}`} chip={<SourceChip kind="written" />} />
+      <PageHeader title={`${tn(topic)} — ${name}`} chip={<SourceChip kind="written" />} actions={desk && canExam ? examBtn : undefined} />
       {cover && cover.total ? (
         <Card tone={done ? 'ok' : 'card'} className="mb-4 gap-3" testID="v3w-cover">
           {done
@@ -132,11 +137,7 @@ function CareSubPage({ topic, sub }: { topic: string; sub: string }) {
         ? s.part.map((q, k) => <QCard key={q.id} q={q} k={k} n={s.offset + k + 1} s={s} />)
         : <EmptyState title={C.empty} testID="wc-empty" />}
       <Pager page={s.page + 1} pages={s.pages} onPage={p => s.goPage(p - 1)} />
-      {cover && cover.total ? (
-        <StickyActionBar>
-          <Btn variant="primary" size="lg" full icon="written" testID="v3w-exam" onPress={() => setOpen(true)}>{C.exam}</Btn>
-        </StickyActionBar>
-      ) : null}
+      {canExam && !desk ? <StickyActionBar>{examBtn}</StickyActionBar> : null}
       <CountSheet visible={open} total={cover?.total ?? 0} initial={started && !done ? cover?.left.length : undefined}
         timeLabel={n => timeText(n, per, 'min')} note={started && !done ? C.note : undefined}
         onConfirm={confirm} onClose={() => setOpen(false)} />

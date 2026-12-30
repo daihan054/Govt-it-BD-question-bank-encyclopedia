@@ -1,7 +1,7 @@
 import { useEffect, useState, type ReactNode } from 'react';
 import { Pressable, ScrollView, View } from 'react-native';
 import { cn } from '@/components/cn';
-import { Btn, IconBtn } from '../kit/Btn';
+import { Btn } from '../kit/Btn';
 import { COPY } from '../kit/copy';
 import { Sheet } from '../kit/Sheet';
 import { T } from '../kit/T';
@@ -51,9 +51,17 @@ export function NavSheet({ visible, onClose, ...grid }: Parameters<typeof NavGri
   );
 }
 
+/* the top bar's way out of a running exam: the ✕ with a visible "Cancel" beside it (an icon alone was easy to miss) */
+export function CancelBtn({ onPress, disabled }: { onPress: () => void; disabled?: boolean }) {
+  return (
+    <Btn variant="ghost" icon="close" onPress={onPress} disabled={disabled} testID="cancel" accessibilityLabel={COPY.exam.cancel}
+      className="px-2" style={{ alignSelf: 'center' }}>{COPY.exam.cancelShort}</Btn>
+  );
+}
+
 /* the frame of a running exam (focus route: no tabs, no side navigation).
    Phone: a 52 px top bar (✕ Cancel, title, timer) and a 64 px bottom bar ("Questions 12/40" opens the navigator, Submit).
-   Desktop: questions on the left (720 px) and a sticky panel on the right (timer, the `side` content, Submit, Cancel). */
+   Desktop: questions on the left (720 px) and a sticky panel on the right (timer, the `side` content, Submit, Cancel exam). */
 export function ExamFrame({ title, timer, onCancel, answered, total, onOpenNav, onSubmit, submitLabel = COPY.exam.submit, submitDisabled,
   side, children, scrollRef }: {
   title: string; timer: { text: string; low?: boolean }; onCancel: () => void; answered: number; total: number; onOpenNav?: () => void;
@@ -65,7 +73,7 @@ export function ExamFrame({ title, timer, onCancel, answered, total, onOpenNav, 
   const head = (
     <View testID="exam-head" role="banner" style={{ height: BAR.examTop }}
       className={cn('z-10 flex-row items-center gap-2 border-b border-line bg-raised pl-1 pr-3', ELEV.e2)}>
-      <IconBtn icon="close" label={COPY.exam.cancel} onPress={onCancel} testID="cancel" />
+      <CancelBtn onPress={onCancel} />
       <T v="titleS" b numberOfLines={1} className="flex-1">{title}</T>
       {!desk ? <TimerPill text={timer.text} low={timer.low} /> : null}
     </View>
@@ -83,6 +91,7 @@ export function ExamFrame({ title, timer, onCancel, answered, total, onOpenNav, 
               <T v="label" tone="sub" testID="count">{COPY.exam.questions(answered, total)}</T>
               {side}
               <Btn variant="primary" size="lg" full onPress={onSubmit} disabled={submitDisabled} testID="submit">{submitLabel}</Btn>
+              <Btn variant="danger" full icon="close" onPress={onCancel} testID="cancel-panel">{COPY.exam.cancel}</Btn>
             </View>
           </View>
         </ScrollView>

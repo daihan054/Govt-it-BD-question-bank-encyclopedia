@@ -115,6 +115,10 @@ async function practice(p, label) {
     R.check(`${label} sub: then the options are locked`, (await p.$eval(`[data-testid="q${k}-opt0"]`, e => e.getAttribute('role'))) !== 'button');
   }
   await layout(p, `${label} sub`);
+  const where = await p.$eval('[data-testid="asExam"]', e => (e.closest('[data-testid="v4-header"]') ? 'header'
+    : e.closest('[data-testid="v4-sticky"]') ? 'sticky' : 'other')).catch(() => 'missing');
+  R.check(`${label} sub: "Take an exam with these" sits ${label === 'desktop' ? 'top right in the header' : 'in the sticky bottom bar'}`,
+    where === (label === 'desktop' ? 'header' : 'sticky'), where);
   await clickId(p, 'asExam');
   await p.waitForSelector('[data-testid="v4-count"]', { visible: true, timeout: 8000 }).catch(() => {});
   R.check(`${label} sub: "Take an exam with these" opens the count sheet`, await has(p, 'v4-count-ok'));

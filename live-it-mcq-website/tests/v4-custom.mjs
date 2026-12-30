@@ -10,7 +10,7 @@ import {
    subjects fills the summary line; presets and the - / + stepper change the count, capped at what the picks hold; the
    By size / Equal spread; Select all / Clear; the search; subtopic ticks (unticking every subtopic unticks the subject);
    the draft survives a reload (localStorage livemcq-custom-<kind>); Start lands on /v4/exam (or /v4/written/exam) with
-   exactly N questions, all from the picked subjects. Every expectation comes from the built data/*.json.
+   exactly N questions, all from the picked subjects; its Cancel (labelled, and in the desktop panel) asks, then goes back to the form. Every expectation comes from the built data/*.json.
    Phone 390 and desktop 1280: one H1, no sideways scroll, 44 px tap targets, focus ring, dark mode, no errors.
    Run: SITE_DIR=<build> PORT=8830 node tests/v4-custom.mjs */
 
@@ -279,6 +279,19 @@ async function form(browser, kind, view, vn) {
     await p.waitForSelector(`[data-testid="q${n - 1}-opt0"]`, { timeout: 15000 }).catch(() => {});
     R.check(`${vn} mcq: the exam page shows ${n} questions`, (await has(p, `q${n - 1}-opt0`)) && !(await has(p, `q${n}-opt0`)));
   }
+
+  /* Cancel: a visible "Cancel" in the top bar (and "Cancel exam" in the desktop panel) asks first, then goes back to the form */
+  const label = ((await textOf(p, 'cancel')) || '').trim();
+  R.check(`${vn} ${kind}: the top bar's cancel button shows the word "Cancel"`, label === 'Cancel', label);
+  R.check(`${vn} ${kind}: "Cancel exam" sits in the side panel only on desktop`, (await has(p, 'cancel-panel')) === (vn === 'desktop'));
+  await clickId(p, vn === 'desktop' ? 'cancel-panel' : 'cancel');
+  await p.waitForSelector('[data-testid="dlg"]', { timeout: 8000 }).catch(() => {});
+  R.check(`${vn} ${kind}: cancel asks before leaving`, await has(p, 'dlg'));
+  await clickId(p, 'dlg-ok');
+  const back = await waitPath(p, x => x === `/v4/${PAGE[kind]}`, 15000);
+  await wait(300);
+  R.check(`${vn} ${kind}: cancel goes back to the Custom Exam form and drops the running exam`,
+    back && !(await readKey(p, kind === 'mcq' ? RUNNING_KEY : WRUNNING_KEY)), pathOf(p));
   ok(`${vn} ${kind}: no errors, failed requests or native dialogs`, p);
   await p.close();
 }

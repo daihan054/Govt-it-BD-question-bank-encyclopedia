@@ -99,7 +99,7 @@ export function useMcqExam(S: RunningExam, setS: (s: RunningExam | null) => void
     if (!yes || finished.current) return;
     dropRunning();
     finished.current = true;
-    router.replace(cancelExit('mcq', getMode(), latest.current.scope) as never);
+    router.replace(cancelExit('mcq', getMode(), latest.current.scope, latest.current.id) as never);
   };
 
   const n = qs ? qs.length : S.ids.length;

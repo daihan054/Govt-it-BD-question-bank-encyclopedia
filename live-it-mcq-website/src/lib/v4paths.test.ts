@@ -100,6 +100,9 @@ test('cancelExit: v3 unchanged, v4 is the v4 twin of the v3 answer', () => {
   }
   assert.equal(cancelExit('mcq', 'v4', null), '/v4');
   assert.equal(cancelExit('mcq', 'v4', scope), '/v4/mcq/care/database/SQL%20%26%20joins%2F1%2050%25');
+  assert.equal(cancelExit('mcq', 'v4', null, 'custom'), '/v4/mcq/custom');
+  assert.equal(cancelExit('written', 'v4', null, 'w-custom'), '/v4/written/custom');
+  assert.equal(cancelExit('mcq', 'v3', null, 'custom'), '/');
 });
 
 test('getMode follows setCurrentMode (the root layout sets it per path)', () => {

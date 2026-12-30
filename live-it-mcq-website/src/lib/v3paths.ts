@@ -77,9 +77,15 @@ export function v3Redirect(path: string): string | null {
 /* the v4 twin of a v3 path (the same rule as toV4 in v4paths.ts, which imports this file) */
 const inV4 = (p: string): string => (p === V3_HOME ? '/v4' : '/v4' + p.replace(/^\/v3(?=\/|$)/, ''));
 
+/* the exam ids a v4 Custom Exam starts with (src/features/v4/custom): cancelling one goes back to its form */
+const CUSTOM_IDS = { mcq: 'custom', written: 'w-custom' } as const;
+
 /* where cancelling a running exam goes: back to the page it came from in v3 (or its /v4 twin), today's places otherwise */
 export function cancelExit(kind: 'mcq' | 'written', mode: UiMode, scope?: { topic: string; sub?: string } | null, examId?: string): string {
-  if (mode === 'v4') return inV4(cancelExit(kind, 'v3', scope, examId));
+  if (mode === 'v4') {
+    if (examId === CUSTOM_IDS[kind]) return `/v4/${kind}/custom`;
+    return inV4(cancelExit(kind, 'v3', scope, examId));
+  }
   if (mode === 'v3') {
     if (kind === 'mcq' && scope && scope.topic) return v3McqCare(scope.topic, scope.sub || '');
     const w = kind === 'written' ? wScopeOf(examId) : null;

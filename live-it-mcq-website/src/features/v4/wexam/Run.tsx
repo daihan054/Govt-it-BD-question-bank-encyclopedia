@@ -10,9 +10,9 @@ import { usePaperClock } from '@/features/v3/written/exam/usePaperClock';
 import { useWExamGuard, useWExamRun, type WExamRun } from '@/features/v3/written/exam/useWExamRun';
 import { useMarkCards } from '@/features/v3/written/exam/useMarkCards';
 import { PaperAnalysis } from '@/features/v3/written/exam/PaperAnalysis';
-import { Btn, Card, COPY, IconBtn, Meter, SkeletonCard, T, WrittenQuestion } from '../kit';
+import { Btn, Card, Meter, SkeletonCard, T, WrittenQuestion } from '../kit';
 import { BAR, ELEV, gutter, useLayout } from '../kit/tokens';
-import { ExamFrame, NavGrid, NavSheet } from '../shell/ExamFrame';
+import { CancelBtn, ExamFrame, NavGrid, NavSheet } from '../shell/ExamFrame';
 import { PageHeader } from '../shell/PageHeader';
 import type { ScreenProps } from '../shell/types';
 import { WX } from './copy';
@@ -89,7 +89,7 @@ function StepFrame({ title, used, onCancel, cancelDisabled, bar, children }: {
     <View className="flex-1" testID="v4-exam">
       <View testID="exam-head" role="banner" style={{ height: BAR.examTop }}
         className={cn('z-10 flex-row items-center gap-2 border-b border-line bg-raised pl-1 pr-3', ELEV.e2)}>
-        <IconBtn icon="close" label={COPY.exam.cancel} onPress={onCancel} disabled={cancelDisabled} testID="cancel" />
+        <CancelBtn onPress={onCancel} disabled={cancelDisabled} />
         <T v="titleS" b numberOfLines={1} className="flex-1">{title}</T>
         <T v="label" tone="sub" testID="v3x-head-used">{WX.used(fmtTime(used))}</T>
       </View>

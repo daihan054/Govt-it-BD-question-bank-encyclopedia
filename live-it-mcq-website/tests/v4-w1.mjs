@@ -161,6 +161,10 @@ async function sub(browser, view, vn) {
   await wait(500);
   R.check(`${vn} sub: Next goes to page 2`, (await textOf(p, 'pageno')) === `Page 2 of ${Math.ceil(bigSub.n / 20)}`);
 
+  const where = await p.$eval('[data-testid="v3w-exam"]', e => (e.closest('[data-testid="v4-header"]') ? 'header'
+    : e.closest('[data-testid="v4-sticky"]') ? 'sticky' : 'other')).catch(() => 'missing');
+  R.check(`${vn} sub: "Take an exam" sits ${vn === 'desktop' ? 'top right in the header' : 'in the sticky bottom bar'}`,
+    where === (vn === 'desktop' ? 'header' : 'sticky'), where);
   await clickId(p, 'v3w-exam');
   await p.waitForSelector('[data-testid="v4-count-ok"]', { visible: true, timeout: 8000 }).catch(() => {});
   R.check(`${vn} sub: the count sheet opens with the subtopic's total`, ((await textOf(p, 'v4-count')) || '').includes(String(bigSub.n)));

@@ -17,7 +17,7 @@ import { coverOf, useCovered } from '@/features/mcq/ticks';
 import { timeText } from '@/features/v3/CountDialog';
 import { useCountExamCore } from '@/features/v3/mcq/useCountExamCore';
 import {
-  Btn, Card, CountSheet, ErrorState, IconBtn, McqQuestion, Meter, Pager, Sheet, SkeletonCard, SourceChip, StickyActionBar, T, Tag,
+  Btn, Card, CountSheet, ErrorState, IconBtn, McqQuestion, Meter, Pager, Sheet, SkeletonCard, SourceChip, StickyActionBar, T, Tag, useDesktop,
 } from '../../kit';
 import { PageHeader } from '../../shell/PageHeader';
 import { PageScroll } from '../../shell/PageScroll';
@@ -73,9 +73,17 @@ function SubBody({ topic, sub }: { topic: string; sub: string }) {
   const exam = useCountExamCore({ title, scope, left });
   const p = usePractice({ title, list, scope, onExam: exam.open });
   const [more, setMore] = useState(false);
+  const desk = useDesktop();
+  const canExam = !!list && list.some(gradable);
+  const asExam = <Btn variant="primary" size={desk ? 'md' : 'lg'} full={!desk} onPress={p.onAsExam} testID="asExam">{CARE.asExam}</Btn>;
   const head = (
     <PageHeader title={title} chip={<SourceChip kind="mcq" />}
-      actions={p.scoped.length ? <IconBtn icon="more" label={CARE.more} onPress={() => setMore(true)} testID="care-more" /> : undefined} />
+      actions={(desk && canExam) || p.scoped.length ? (
+        <>
+          {desk && canExam ? asExam : null}
+          {p.scoped.length ? <IconBtn icon="more" label={CARE.more} onPress={() => setMore(true)} testID="care-more" /> : null}
+        </>
+      ) : undefined} />
   );
 
   let body;
@@ -120,11 +128,7 @@ function SubBody({ topic, sub }: { topic: string; sub: string }) {
         }) : <T tone="sub" testID="none">{CARE.none}</T>}
         {p.part.some(q => !gradable(q)) ? <T v="caption" tone="sub" className="mb-2">{CARE.noOpts}</T> : null}
         <Pager page={p.page + 1} pages={p.pages} onPage={n => p.goPage(n - 1)} />
-        {list.some(gradable) ? (
-          <StickyActionBar>
-            <Btn variant="primary" size="lg" full onPress={p.onAsExam} testID="asExam">{CARE.asExam}</Btn>
-          </StickyActionBar>
-        ) : null}
+        {canExam && !desk ? <StickyActionBar>{asExam}</StickyActionBar> : null}
       </>
     );
   }
@@ -145,7 +149,8 @@ function SubBody({ topic, sub }: { topic: string; sub: string }) {
 }
 
 /* /v4/mcq/care/<topic>/<sub> ('' = all): practice (tap an option to see the answer), the coverage card with the retake of
-   the wrong and untouched, "Take an exam with these" (count sheet), and the exam-history delete in the ⋯ menu */
+   the wrong and untouched, "Take an exam with these" (count sheet; top right on desktop, sticky at the bottom on a phone),
+   and the exam-history delete in the ⋯ menu */
 export function CareSub4({ params }: ScreenProps) {
   const topic = params.topic ?? '', sub = params.sub ?? '';
   return (
