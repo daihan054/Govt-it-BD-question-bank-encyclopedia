@@ -1,10 +1,10 @@
 <!-- TOC START -->
-**Table of Contents** — 11 subtopics · 165 questions
+**Table of Contents** — 10 subtopics · 163 questions
 
 - [Output Tracing (47)](#output-tracing-47)
 - [Control Statements & Loops (29)](#control-statements--loops-29)
 - [Data Types & Variables (20)](#data-types--variables-20)
-- [Arrays & Functions (19)](#arrays--functions-19)
+- [Arrays & Functions (18)](#arrays--functions-18)
 - [Operators & Expressions (17)](#operators--expressions-17)
 - [Pointers & Memory Allocation (12)](#pointers--memory-allocation-12)
 - [Programming Concepts (7)](#programming-concepts-7)
@@ -12,7 +12,6 @@
 - [Recursion (7)](#recursion-7)
 - [Storage Classes & Scope (4)](#storage-classes--scope-4)
 - [Flowcharts & Algorithms (2)](#flowcharts--algorithms-2)
-- [Preprocessor Directives (1)](#preprocessor-directives-1)
 
 <!-- TOC END -->
 
@@ -965,7 +964,7 @@ int main ()\{
    c. Enumeration  
    d. Array
 
-## Arrays & Functions (19)
+## Arrays & Functions (18)
 
 1. **c) একটি Array তে সংখ্যক n পুর্নসংখ্যা রয়েছে, সেখান থেকে সর্বোচ্চবার রয়েছে এমন সংখ্যা বের করার জন্য পছন্দমত ভাষায় কোড লিখুন।** *[Titas Gas Sub-Assistant Engineer 24.05.2024 CMPCT 450-451 (ET: BUET)]*
 
@@ -1081,12 +1080,6 @@ int main ()\{
    (b) int arr[5] = {1,2,3,4,5};  
    (c) int arr() = 1,2,3,4,5;  
    (d) Array arr(5) = {1,2,3,4,5};
-
-19. **Consider the following C program: `void () {}`** *[Sonali Bank Limited Assistant Programmer 2016]*  
-   (a) This program will incur some compile errors  
-   (b) No compile error but cannot be run  
-   (c) It is not a valid C program  
-   (d) None of the above
 
 ## Operators & Expressions (17)
 
@@ -1451,11 +1444,3 @@ int main ()\{
    (b) Decision  
    (c) Processing  
    (d) Input / output
-
-## Preprocessor Directives (1)
-
-1. **`# include <stdio.h>` is a** *[Sonali Bank Limited Assistant Programmer 2016]*  
-   (a) preprocessor directive and resolved by compiler at the beginning phrase of compilation  
-   (b) inline  
-   (c) constant declaration  
-   (d) normal c statement

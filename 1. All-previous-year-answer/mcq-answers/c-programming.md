@@ -1,10 +1,10 @@
 <!-- TOC START -->
-**Table of Contents** — 11 subtopics · 165 questions
+**Table of Contents** — 10 subtopics · 163 questions
 
 - [Output Tracing (47)](#output-tracing-47)
 - [Control Statements & Loops (29)](#control-statements--loops-29)
 - [Data Types & Variables (20)](#data-types--variables-20)
-- [Arrays & Functions (19)](#arrays--functions-19)
+- [Arrays & Functions (18)](#arrays--functions-18)
 - [Operators & Expressions (17)](#operators--expressions-17)
 - [Pointers & Memory Allocation (12)](#pointers--memory-allocation-12)
 - [Programming Concepts (7)](#programming-concepts-7)
@@ -12,7 +12,6 @@
 - [Recursion (7)](#recursion-7)
 - [Storage Classes & Scope (4)](#storage-classes--scope-4)
 - [Flowcharts & Algorithms (2)](#flowcharts--algorithms-2)
-- [Preprocessor Directives (1)](#preprocessor-directives-1)
 
 <!-- TOC END -->
 
@@ -4407,7 +4406,7 @@
    </blockquote>
    </details>
 
-## Arrays & Functions (19)
+## Arrays & Functions (18)
 
 1. **c) একটি Array তে সংখ্যক n পুর্নসংখ্যা রয়েছে, সেখান থেকে সর্বোচ্চবার রয়েছে এমন সংখ্যা বের করার জন্য পছন্দমত ভাষায় কোড লিখুন।** *[Titas Gas Sub-Assistant Engineer 24.05.2024 CMPCT 450-451 (ET: BUET)]*
 
@@ -5225,41 +5224,6 @@
    - `int a[5] = {0};` sets all elements to 0.
    - Indexing starts at 0, so the last element of `a[5]` is `a[4]`.
    - Giving more values than the size (e.g. `int a[2] = {1,2,3};`) is a compile error.
-
-   </blockquote>
-   </details>
-
-19. **Consider the following C program: `void () {}`** *[Sonali Bank Limited Assistant Programmer 2016]*  
-   (a) This program will incur some compile errors  
-   (b) No compile error but cannot be run  
-   (c) It is not a valid C program  
-   (d) None of the above
-
-   answer: a — This program will incur some compile errors  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-   <blockquote>
-
-   **Correct answer: (a) This program will incur some compile errors.** `void () {}` tries to define a function that has a return type and a body but no name. C does not allow a function without a name, so the compiler stops with a syntax error and no program is built.
-
-   A *function definition* in C has four parts: a return type, a name, a parameter list in brackets, and a body in braces, as in `void show() {}`. Here the name is missing. When the compiler reads `void (`, it expects a name (an *identifier*) after `void`, finds `(` instead, and reports an error. We compiled this line with clang, and it gave `error: expected identifier or '('`. GCC rejects it in the same way.
-
-   ```c
-   void () {}        /* ERROR: the function has no name */
-   void show() {}    /* OK: a function named show that does nothing */
-   ```
-
-   **Why the other options are wrong:**
-   - **(b) No compile error but cannot be run** – the code does not compile at all. (A file that compiles but has no `main` is a different case: it compiles, and only the *linker* complains.)
-   - **(c) It is not a valid C program** – true as a statement, but it is only the result. What actually happens to this code is a compile error, and option (a) names that exact problem, so (a) is the best answer.
-   - **(d) None of the above** – some online answer keys (for example Satt Academy) mark (d), but a real compiler rejects the code, so (a) holds and (d) cannot be right.
-
-   **Remember for the exam:**
-   - Every function needs a name. Old C (C89) let you leave out the return type (it then meant `int`), but never the name.
-   - A missing name, a missing `;` or unbalanced brackets give a *compile-time* (syntax) error.
-   - No `main()`: the file still compiles, but *linking* fails (`undefined reference to main`).
-   - An empty body `{}` is allowed: `void f() {}` is a valid function that does nothing.
 
    </blockquote>
    </details>
@@ -7270,54 +7234,6 @@
 
    - A decision diamond has one entry and (normally) two exits.
    - Loops (`for`, `while`) in a flowchart are drawn with a decision diamond and an arrow going back.
-
-   </blockquote>
-   </details>
-
-## Preprocessor Directives (1)
-
-1. **`# include <stdio.h>` is a** *[Sonali Bank Limited Assistant Programmer 2016]*  
-   (a) preprocessor directive and resolved by compiler at the beginning phrase of compilation  
-   (b) inline  
-   (c) constant declaration  
-   (d) normal c statement
-
-   answer: a — preprocessor directive and resolved by compiler at the beginning phrase of compilation  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-   <blockquote>
-
-   **Correct answer: (a) preprocessor directive and resolved by compiler at the beginning phrase of compilation.** `#include <stdio.h>` is a *preprocessor directive*. It is handled in the very first step of building the program, before the real compiling starts. ("phrase" in the option is a misprint of "phase".)
-
-   A C program is built in four stages: 1) preprocessing, 2) compiling, 3) assembling, 4) linking. Every line that starts with `#` is an order for the *preprocessor*, which runs in stage 1. For `#include <stdio.h>`, the preprocessor finds the header file `stdio.h` and pastes its whole text in place of that line. This gives the compiler the declarations of `printf`, `scanf` and the other input/output functions. The preprocessor is part of the compiler program (`gcc` and `clang` run it first), which is why the option says "resolved by compiler".
-
-   ```c
-   #include <stdio.h>      /* replaced by the text of stdio.h before compiling */
-   int main(void) {
-       printf("Hello\n");  /* printf is declared in stdio.h */
-       return 0;
-   }
-   ```
-
-   **Why the other options are wrong:**
-   - **(b) inline** – `inline` is a keyword that asks the compiler to put a function's body where the function is called. It has nothing to do with `#include`.
-   - **(c) constant declaration** – a constant is made with `const` (`const float PI = 3.14;`) or with `#define PI 3.14`. `#include` declares no constant; it only copies a file in. Some online answer keys (for example Satt Academy) mark (c), but that is wrong.
-   - **(d) normal c statement** – a C statement ends with `;` and runs when the program runs. `#include` has no `;`, and its work is finished before compiling even starts.
-
-   **Remember for the exam:**
-
-   | Directive | What it does |
-   |---|---|
-   | `#include` | Pastes a header file in |
-   | `#define` | Makes a macro or a symbolic constant |
-   | `#undef` | Removes a macro |
-   | `#ifdef`, `#ifndef`, `#if`, `#else`, `#endif` | Conditional compilation |
-   | `#pragma` | Special instruction to the compiler |
-
-   - `#include <file.h>` searches the system folders; `#include "file.h"` searches the program's own folder first.
-   - Order of stages: preprocessor → compiler → assembler → linker. `gcc -E file.c` shows only the preprocessor's output.
-   - Preprocessor lines do not end with a semicolon.
 
    </blockquote>
    </details>
