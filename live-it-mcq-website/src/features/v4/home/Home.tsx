@@ -3,23 +3,84 @@ import { View } from 'react-native';
 import { useIndex } from '@/data/queries';
 import { useCourseTab } from '@/features/course/gate';
 import { studyTiles } from '@/features/content/study';
-import { fmtTime } from '@/lib/dates';
+import { fmtTime, ymd } from '@/lib/dates';
 import { secondsLeft } from '@/lib/exam';
+import type { RatingEntry } from '@/lib/rating';
 import { examPath, wexamPath } from '@/lib/uiMode';
 import {
-  toV4, V4_COURSE, V4_MCQ_CUSTOM, V4_RESULTS, V4_SEARCH, V4_W_CUSTOM, V4_WEAK_MCQ, V4_WEAK_W, v4McqCare, v4McqJobs, v4McqRead, v4WCare, v4WJobs, v4WRead,
+  toV4, V4_COURSE, V4_MCQ_CUSTOM, V4_RESULTS, V4_SEARCH, V4_W_CUSTOM, V4_WEAK_MCQ, V4_WEAK_W, v4McqCare, v4McqJobs, v4McqRead, v4Result, v4WCare, v4WJobs, v4WRead, v4WResult,
 } from '@/lib/v4paths';
 import type { Tick } from '@/lib/wcover';
 import { running, wRunning } from '@/state/session';
 import { useProgress } from '@/state/store';
-import { Btn, Card, ErrorState, Icon, ListGroup, ListRow, Section, T, useDesktop, type IconName } from '../kit';
-import { PageHeader } from '../shell/PageHeader';
+import { Btn, Card, ErrorState, Icon, ListGroup, ListRow, Section, Skeleton, T, Title, useDesktop, type IconName } from '../kit';
+import { RankIcon, RankText, RatingHero, signed, useMyName, useRating } from '../rating';
 import { NO_TICKS, WithTicks, type SectionTicks } from '../shell/ticks';
 import type { ScreenProps } from '../shell/types';
 import { HOME } from './copy';
 
-/* /v4: Continue (running exams) first, then the MCQ and Written sections with their Subject Care and Reading mode ticks and Custom Exam,
-   the Library, and Exam History / Search / Video course. One column on phones, two from 1024 px. */
+/* /v4: the greeting with the user's rank, Exam History and the rating, then Continue (running exams), the MCQ and Written
+   sections with their Subject Care and Reading mode ticks and Custom Exam, the Library, and Search / Video course.
+   One column on phones, two from 1024 px. */
+
+/* "Hi! Candidate Master Daihan": the page's H1, the rank and the name in the rank's colour */
+function Greeting() {
+  const rank = useRating()?.rank;
+  const name = useMyName();
+  const desk = useDesktop();
+  const size = desk ? 40 : 32;
+  return (
+    <View className="mb-4 flex-row items-center gap-3" testID="rating-greeting">
+      <View style={{ width: size, height: size }}>{rank ? <RankIcon rank={rank.key} size={size} /> : null}</View>
+      <Title level={1} testID="v4-h1" className="min-w-0 flex-1">
+        {HOME.hi}
+        {rank ? <RankText v="h1" b rank={rank.key}>{`${rank.name} ${name}`}</RankText> : name}
+      </Title>
+    </View>
+  );
+}
+
+const RECENT = 3;
+
+/* one of the last exams: title, date and score, and the points it paid */
+function RecentRow({ e, score }: { e: RatingEntry; score: string }) {
+  return (
+    <ListRow href={(e.kind === 'written' ? v4WResult : v4Result)(e.file)} testID="v4-home-recent" chevron={false}
+      title={<T b numberOfLines={1}>{e.title}</T>}
+      meta={(
+        <View className="flex-row flex-wrap gap-x-3">
+          <T v="caption" tone="sub">{ymd(new Date(e.at))}</T>
+          <T v="caption" tone="sub">{score}</T>
+        </View>
+      )}
+      right={e.rated
+        ? <T v="label" b tone={e.delta > 0 ? 'ok' : e.delta < 0 ? 'no' : 'sub'} testID="v4-home-recent-delta" className="shrink-0 tabular-nums">{HOME.pts(signed(e.delta))}</T>
+        : <T v="caption" tone="sub" testID="v4-home-recent-delta" className="shrink-0">{HOME.unrated}</T>} />
+  );
+}
+
+/* Exam History, first on the page: the link with the count, then the last exams */
+function HistoryCard() {
+  const results = useProgress(s => s.results);
+  const written = useProgress(s => s.writtenResults);
+  const rating = useRating();
+  const n = results.length + written.length;
+  const last = rating ? rating.entries.slice(-RECENT).reverse() : [];
+  const scoreOf = (e: RatingEntry) => {
+    const r = (e.kind === 'written' ? written : results).find(x => x.file === e.file);
+    return r ? `${r.score}/${r.max_score}` : '';
+  };
+  return (
+    <ListGroup testID="v4-home-history-card" className="grow">
+      <ListRow title={HOME.history} meta={rating ? HOME.exams(n) : HOME.loading} href={V4_RESULTS} icon="history" testID="v4-home-history" />
+      {rating ? last.map(e => <RecentRow key={`${e.kind} ${e.file}`} e={e} score={scoreOf(e)} />)
+        : Array.from({ length: RECENT }, (_, i) => (
+          <View key={i} className="h-[68px] justify-center gap-2 px-4"><Skeleton width="60%" height={14} /><Skeleton width="35%" height={10} /></View>
+        ))}
+      {rating && !last.length ? <View className="px-4 py-4"><T v="label" tone="sub">{HOME.noExams}</T></View> : null}
+    </ListGroup>
+  );
+}
 
 interface Run { minutes: number; startedAt: number; title: string }
 
@@ -108,12 +169,10 @@ function Library() {
 }
 
 function More() {
-  const results = useProgress(s => s.results.length + s.writtenResults.length);
   const course = useCourseTab();
   return (
     <Section title={HOME.more} testID="v4-home-more">
       <ListGroup>
-        <ListRow title={HOME.history} meta={HOME.exams(results)} href={V4_RESULTS} icon="history" testID="v4-home-history" />
         <ListRow title={HOME.search} meta={HOME.searchNote} href={V4_SEARCH} icon="search" testID="v4-home-search" />
         {course.show ? <ListRow title={HOME.course} meta={HOME.courseNote} href={V4_COURSE} icon="course" testID="v4-home-course" /> : null}
       </ListGroup>
@@ -136,27 +195,35 @@ export function Home(_: ScreenProps) {
   const [exam] = useState(() => runOk(running(), true));
   const [wexam] = useState(() => runOk(wRunning(), false));
   const desk = useDesktop();
+  /* phone: Exam History stays first, then the running exam (its clock is ticking), then the rating; desktop shows it all at once */
+  const cont = exam || wexam ? (
+    <Section title={HOME.cont} testID="v4-home-continue">
+      <View className={desk ? 'flex-row gap-6' : 'gap-3'}>
+        {exam ? (
+          <View className={desk ? 'min-w-0 flex-1' : ''}>
+            <RunningCard run={exam} text={HOME.mcqRunning} href={examPath('v4')} testID="v4-home-running" />
+          </View>
+        ) : null}
+        {wexam ? (
+          <View className={desk ? 'min-w-0 flex-1' : ''}>
+            <RunningCard run={wexam} text={HOME.wRunning} href={wexamPath('v4')} testID="v4-home-wrunning" />
+          </View>
+        ) : null}
+        {/* one running exam keeps to the left column instead of stretching over the page */}
+        {desk && !(exam && wexam) ? <View className="min-w-0 flex-1" /> : null}
+      </View>
+    </Section>
+  ) : null;
   return (
     <View testID="v4-home">
-      <PageHeader title={HOME.title} crumbs={false} />
-      {exam || wexam ? (
-        <Section title={HOME.cont} testID="v4-home-continue">
-          <View className={desk ? 'flex-row gap-6' : 'gap-3'}>
-            {exam ? (
-              <View className={desk ? 'min-w-0 flex-1' : ''}>
-                <RunningCard run={exam} text={HOME.mcqRunning} href={examPath('v4')} testID="v4-home-running" />
-              </View>
-            ) : null}
-            {wexam ? (
-              <View className={desk ? 'min-w-0 flex-1' : ''}>
-                <RunningCard run={wexam} text={HOME.wRunning} href={wexamPath('v4')} testID="v4-home-wrunning" />
-              </View>
-            ) : null}
-            {/* one running exam keeps to the left column instead of stretching over the page */}
-            {desk && !(exam && wexam) ? <View className="min-w-0 flex-1" /> : null}
-          </View>
-        </Section>
-      ) : null}
+      <Greeting />
+      {/* both cards of the row are as high as the higher one */}
+      <View className={desk ? 'mb-6 flex-row items-stretch gap-6' : 'mb-6 gap-3'} testID="v4-home-top">
+        <View className={desk ? 'min-w-0 flex-1' : ''}><HistoryCard /></View>
+        {desk ? null : cont}
+        <View className={desk ? 'min-w-0 flex-1' : ''}><RatingHero /></View>
+      </View>
+      {desk ? cont : null}
       <T v="body" tone="sub" className="mb-5">{HOME.intro}</T>
       <WithTicks render={ticks => (
         <Columns left={<ModeSection kind="mcq" ticks={ticks} />} right={<ModeSection kind="w" ticks={ticks} />} />

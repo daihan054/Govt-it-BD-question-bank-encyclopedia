@@ -11,6 +11,7 @@ import { useScopeCover, useStartScoped } from '@/features/written/cover';
 import { useWResult } from '@/features/written/useWResult';
 import { ResultAnalysis } from '@/features/v3/written/exam/PaperAnalysis';
 import { Btn, Card, Disclosure, ListGroup, ListRow, Meter, Section, Segmented, SkeletonPage, T, Tag, useDesktop } from '../kit';
+import { RatingChange } from '../rating';
 import { PageHeader } from '../shell/PageHeader';
 import type { ScreenProps } from '../shell/types';
 import { WX } from './copy';
@@ -42,6 +43,7 @@ export function WResult4({ params }: ScreenProps) {
   return (
     <>
       <PageHeader title={res.exam_title} />
+      <RatingChange file={res.file} />
       <Card className="mb-6 gap-3" testID="v4x-hero">
         <T tone="sub">{new Date(res.submitted_at).toLocaleString()}</T>
         <View className="flex-row flex-wrap items-baseline gap-3">

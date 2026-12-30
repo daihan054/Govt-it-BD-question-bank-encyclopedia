@@ -12,6 +12,7 @@ import { sizesFor } from '@/features/mcq/imageSizes';
 import { statNow, type CardQuestion } from '@/features/mcq/McqCard';
 import { RESULT_FILTERS, useResultByFile, useResultView, type ResultFilter } from '@/features/mcq/useResultView';
 import { Btn, Card, EmptyState, McqQuestion, Meter, Section, Segmented, SkeletonPage, T, Tag, useDesktop } from '../../kit';
+import { RatingChange } from '../../rating';
 import { PageHeader } from '../../shell/PageHeader';
 import type { ScreenProps } from '../../shell/types';
 import { C } from './copy';
@@ -49,6 +50,8 @@ function ResultView({ res }: { res: Result }) {
       <T tone="sub" className="-mt-2 mb-4" testID="res-date">
         {new Date(res.submitted_at).toLocaleString()}{res.auto_submitted ? C.result.auto : ''}
       </T>
+
+      <RatingChange file={res.file} />
 
       <Card className="mb-6 gap-4" testID="res-hero">
         <View className="flex-row flex-wrap items-end justify-between gap-3">

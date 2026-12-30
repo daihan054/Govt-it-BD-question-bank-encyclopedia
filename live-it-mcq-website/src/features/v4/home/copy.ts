@@ -1,6 +1,6 @@
 /* every string of the v4 home (English, the v3 home's words) */
 export const HOME = {
-  title: 'Home',
+  hi: 'Hi! ',
   intro: 'Study a subject subtopic by subtopic, take an exam on it, and retake the wrong and untouched ones until it shows a green ✓.',
   cont: 'Continue',
   mcqRunning: 'An exam is in progress',
@@ -33,6 +33,10 @@ export const HOME = {
   library: 'Library',
   more: 'More',
   history: 'Exam History',
+  noExams: 'Your last exams, with their scores and points, show up here.',
+  pts: (d: string) => `${d} pts`,
+  unrated: 'Not rated',
+  loading: 'Loading…',
   exams: (n: number) => `${n} exam${n === 1 ? '' : 's'}`,
   search: 'Search',
   searchNote: 'Search every question',

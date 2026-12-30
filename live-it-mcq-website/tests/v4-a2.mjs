@@ -1,13 +1,13 @@
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { siteDir } from './server.mjs';
-import { LS_KEY, launch, newPage, noNativeDialogs, openNew, reporter, short, shutdown, wait } from './harness.mjs';
+import { LS_KEY, SNAPSHOT, launch, newPage, noNativeDialogs, openNew, reporter, short, shutdown, wait } from './harness.mjs';
 import {
   DESKTOP, PHONE, contrast, count, focusRing, h1Count, has, isDarkUi, issues, noHScroll, openV4, pathOf, tapTargets, textOf,
 } from './v4-kit.mjs';
 
 /* v4 agent A2: the Me tab (/v4/profile), the course with its lock (/v4/course[/<n>]) and the admin page (/v4/admin).
-   Parity with the v3 pages on the same seed and course fake: the 12 profile stats, the account card, every lock state, the
+   Parity with the v3 pages on the same seed and course fake: the 12 profile stats, the account card, the rating with its rank ladder, every lock state, the
    lessons (player, Previous / Done / Next, the class list, practice chips) and the admin gate. Under each question-source
    setting the profile's accuracy, bank cover and topics mastered and the course's practice chips count only that source.
    Run: SITE_DIR=<build> PORT=8830 node tests/v4-a2.mjs */
@@ -135,6 +135,100 @@ async function seeded(browser, vp, st, course) {
     } catch { /* storage blocked */ }
   }, LS_KEY, st);
   return p;
+}
+
+/* the Rating section: the numbers agree with each other and with the ladder, which shows all 11 ranks, the highest first */
+const RANK_KEYS = ['tourist', 'lgm', 'igm', 'gm', 'im', 'master', 'cm', 'expert', 'specialist', 'pupil', 'newbie'];
+const ladder = p => p.$$eval('[data-testid^="rank-row-"]', l => l.map(e => ({
+  key: e.getAttribute('data-testid').slice(9), state: e.getAttribute('data-state'), current: e.getAttribute('aria-current'),
+  icon: !!e.querySelector('[data-testid="rank-icon"]'), text: e.innerText.replace(/\s+/g, ' '),
+})));
+const RATING_TEXT = ['[data-testid="acct-rank"] [dir="auto"]', '[data-testid="profile-rating"] [dir="auto"]:not([data-testid="rating-start-btn"] *)'];
+
+/* six full scores on new questions, one a day: a rating well past the first ranks */
+function strongState() {
+  const st = JSON.parse(SNAPSHOT);
+  const base = st.results.find(r => r.answers.length);
+  const results = Array.from({ length: 6 }, (_, k) => ({
+    ...base, file: `rank-${k}.json`, submitted_at: new Date(Date.now() - (6 - k) * 86400000).toISOString(), score: base.max_score,
+    answers: Array.from({ length: 40 }, (_, i) => ({ ...base.answers[0], id: `rank-${k}-${i}`, status: 'correct' })),
+  }));
+  return JSON.stringify({ ...st, results, writtenResults: [] });
+}
+
+async function rating(browser) {
+  for (const [view, vp] of VIEWS) {
+    const p = await newPage(browser, { seed: ['snapshot'], ...vp });
+    await openV4(p, 'profile');
+    await p.waitForSelector('[data-testid="rank-ladder"]', { timeout: 15000 }).catch(() => {});
+    const rows = await ladder(p);
+    R.check(`rating ${view}: 11 ranks, the highest at the top, each with its crest and range`,
+      rows.map(r => r.key).join() === RANK_KEYS.join() && rows.every(r => r.icon && /\d+ (to \d+|and up)/.test(r.text)), short(JSON.stringify(rows), 300));
+    const here = rows.filter(r => r.state === 'here');
+    const value = Number(await textOf(p, 'acct-rating')), peak = Number(await textOf(p, 'acct-peak'));
+    const [, from, to] = (here[0]?.text.match(/(\d+) to (\d+)/) || []).map(Number);
+    R.check(`rating ${view}: one current rank, "You are here", and the rating lies in its range`,
+      here.length === 1 && here[0].current === 'true' && /You are here/.test(here[0].text) && value >= from && value <= to, `${value} in ${here[0]?.text}`);
+    R.check(`rating ${view}: the points to the next rank are right`,
+      !!here[0]?.text.includes(` ${to + 1 - value} point`) && String(await textOf(p, 'acct-next')).startsWith(`${to + 1 - value} point`), `${await textOf(p, 'acct-next')} / ${here[0]?.text}`);
+    R.check(`rating ${view}: the peak is not below the rating`, value > 0 && peak >= value, `${peak} vs ${value}`);
+    R.check(`rating ${view}: the graph and the rank by the name are there`, await has(p, 'rating-graph') && await has(p, 'acct-rank'));
+    const order = await p.evaluate(() => ['account-card', 'profile-rating', 'profile-stats'].map(id => document.querySelector(`[data-testid="${id}"]`)?.getBoundingClientRect().top));
+    R.check(`rating ${view}: the section is between the account card and the stats`, order[0] < order[1] && order[1] < order[2], order.join());
+    R.check(`rating ${view}: "How the rating works" starts closed`, await has(p, 'rating-how') && !(await has(p, 'rating-how-body')));
+    await p.$eval('[data-testid="rating-how-head"]', e => e.click());
+    await p.waitForSelector('[data-testid="rating-how-body"]', { timeout: 5000 }).catch(() => {});
+    R.check(`rating ${view}: it opens and tells of the expected score and the streak`, /expected[\s\S]*30%/.test(String(await textOf(p, 'rating-how-body'))));
+    for (const width of view === 'phone' ? [390] : [1024, 1280, 1920]) {
+      if (view === 'desktop') { await p.setViewport({ width, height: vp.height }); await wait(300); }
+      const box = await p.evaluate(() => {
+        const q = id => document.querySelector(`[data-testid="${id}"]`).getBoundingClientRect();
+        const s = q('profile-rating'), n = q('rating-now'), l = q('rank-ladder');
+        const out = [...document.querySelectorAll('[data-testid="profile-rating"] *')].filter(e => {
+          const b = e.getBoundingClientRect();
+          return !e.closest('svg') && b.width && (b.right > s.right + 1 || b.left < s.left - 1);
+        }).length;
+        return { out, beside: l.left >= n.right && Math.abs(l.top - n.top) < 2, under: l.top >= n.bottom };
+      });
+      R.check(`rating ${view} ${width}: graph and ladder ${width >= 1280 ? 'side by side' : 'stacked'}, nothing outside the section`,
+        !box.out && (width >= 1280 ? box.beside : box.under) && await noHScroll(p), JSON.stringify(box));
+    }
+    const small = await tapTargets(p);
+    R.check(`rating ${view}: tap targets are at least 44x44 with the rules open`, !small.length, small.join(', '));
+    const bad = await contrast(p, RATING_TEXT);
+    R.check(`rating ${view}: text contrast passes AA, future ranks too`, !bad.length, bad.join(' ; '));
+    ok(`rating ${view}: no errors`, p);
+    await p.close();
+  }
+
+  const s = await seeded(browser, PHONE, strongState());
+  await openV4(s, 'profile');
+  await s.waitForSelector('[data-testid="rank-ladder"]', { timeout: 15000 }).catch(() => {});
+  const up = await ladder(s);
+  const at = up.findIndex(r => r.state === 'here');
+  R.check('rating after six full scores: past the first rank, every rank under it reached, every rank above it ahead',
+    at >= 0 && at < up.length - 1 && up.slice(at + 1).every(r => r.state === 'reached') && up.slice(0, at).every(r => r.state === 'ahead'), up.map(r => r.state).join());
+  ok('rating after six full scores: no errors', s);
+  await s.close();
+
+  const d = await newPage(browser, { seed: ['snapshot', 'dark'], ...PHONE });
+  await openV4(d, 'profile');
+  await d.waitForSelector('[data-testid="rank-ladder"]', { timeout: 15000 }).catch(() => {});
+  const bad = await contrast(d, RATING_TEXT);
+  R.check('rating dark: text contrast passes AA', await has(d, 'rank-ladder') && !bad.length, bad.join(' ; '));
+  await d.close();
+
+  const n = await newPage(browser, { ...PHONE });
+  await openV4(n, 'profile');
+  await n.waitForSelector('[data-testid="rating-start"]', { timeout: 15000 }).catch(() => {});
+  const rows = await ladder(n);
+  R.check('rating without an exam: an invitation, no number, graph or rank by the name',
+    /first exam/.test(String(await textOf(n, 'rating-start'))) && !(await has(n, 'acct-rating')) && !(await has(n, 'rating-graph')) && !(await has(n, 'acct-rank')));
+  R.check('rating without an exam: the ladder says where it starts and marks nothing as reached',
+    /You start here/.test(rows.at(-1)?.text || '') && rows.every(r => r.state !== 'reached'), rows.map(r => r.state).join());
+  await common(n, 'rating without an exam', { focus: false });
+  ok('rating without an exam: no errors', n);
+  await n.close();
 }
 
 /* the profile under each source: accuracy, bank cover, topics mastered and favourites count only that source (as
@@ -381,7 +475,7 @@ async function admin(browser) {
 
 const browser = await launch();
 try {
-  for (const t of [profile, sourceStats, lock, lessons, sourceCourse, admin]) {
+  for (const t of [profile, rating, sourceStats, lock, lessons, sourceCourse, admin]) {
     try { await t(browser); } catch (e) { R.check(`${t.name}: ran to the end`, false, short(e && e.stack || e, 400)); }
   }
 } finally {

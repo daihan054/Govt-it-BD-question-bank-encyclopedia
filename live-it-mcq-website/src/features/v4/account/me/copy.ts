@@ -8,6 +8,16 @@ export const ME = {
   signInNote: 'Sign in with Google to save your progress to your account in the cloud and see it on other devices.',
   signIn: 'Sign in with Google',
   signOut: 'Sign out',
+  rating: {
+    title: 'Rating',
+    peak: 'Peak',
+    graph: 'Rating history',
+    toNext: (n: number, rank: string) => `${n} ${n === 1 ? 'point' : 'points'} to ${rank}`,
+    top: 'You hold the highest rank',
+    start: 'Take your first exam to start your rating',
+    startNote: 'Every exam you finish moves your rating. Climb from Newbie to Tourist, one rank at a time.',
+    startBtn: 'Choose an exam',
+  },
   stats: 'Stats',
   joined: (d: string) => `Joined: ${d}`,
   tiles: {

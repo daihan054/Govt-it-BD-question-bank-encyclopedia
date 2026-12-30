@@ -1,5 +1,5 @@
 import { useRouter, type Href } from 'expo-router';
-import { useState, type ReactNode } from 'react';
+import { useMemo, useState, type ReactNode } from 'react';
 import { Platform, ScrollView, View } from 'react-native';
 import { cn } from '@/components/cn';
 import type { WrittenQuestion as WQ } from '@/data/types';
@@ -14,6 +14,7 @@ import { Btn, Card, Meter, SkeletonCard, T, WrittenQuestion } from '../kit';
 import { BAR, ELEV, gutter, useLayout, widthClass } from '../kit/tokens';
 import { CancelBtn, ExamFrame, NavGrid, NavSheet } from '../shell/ExamFrame';
 import { PageHeader } from '../shell/PageHeader';
+import { ExamRatingChip } from '../rating';
 import type { ScreenProps } from '../shell/types';
 import { WX } from './copy';
 import { MarkCard4 } from './MarkCard4';
@@ -49,12 +50,15 @@ function PaperPhase({ S, w, qs }: PhaseProps) {
   const desk = useLayout() === 'desktop';
   const shotsOf = (id: string) => (slot.shots[id] || []).length;
   const answered = qs.filter(q => shotsOf(q.id) > 0).length;
+  /* the shape the rating engine will see in the saved answers; stable, so the chip skips the timer ticks */
+  const rated = useMemo(() => ({ questions: qs.length, topics: new Set(qs.map(q => q.topic)).size, ids: qs.map(q => q.id) }), [qs]);
   const grid = { total: qs.length, answered: (i: number) => shotsOf(qs[i].id) > 0, onJump: jumpTo };
   return (
     <ExamFrame title={S.title} timer={{ text: fmtTime(Math.max(0, secs)), low: secs < 300 }} onCancel={cancel} answered={answered} total={qs.length}
       onOpenNav={() => setNav(true)} onSubmit={() => submit(false)} side={desk ? <NavGrid {...grid} /> : undefined}>
       <View testID="v3x-paper">
         <PageHeader title={S.title} />
+        <ExamRatingChip {...rated} written />
         <Steps at={0} />
         <T tone="sub" className="mb-1">{WX.paperInfo(qs.length * S.marks, S.minutes, S.marks)}</T>
         <T tone="sub" className="mb-3">{WX.paperHelp}</T>

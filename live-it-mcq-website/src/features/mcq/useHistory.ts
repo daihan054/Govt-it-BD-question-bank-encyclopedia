@@ -27,7 +27,7 @@ export function useHistory() {
 
   const del = async (r: HistRow, written: boolean): Promise<boolean> => {
     const date = ymd(new Date(r.submitted_at));
-    const yes = await ask({ title: 'Delete this exam?', message: `"${r.exam_title}" (${date}) will be removed from Exam History. This can't be undone.`, ok: 'Delete', danger: true });
+    const yes = await ask({ title: 'Delete this exam?', message: `"${r.exam_title}" (${date}) will be removed from Exam History, and its points from your rating. This can't be undone.`, ok: 'Delete', danger: true });
     if (!yes) return false;
     deleteResults(written ? [] : [r.file], written ? [r.file] : []).catch(() => {});
     return true;

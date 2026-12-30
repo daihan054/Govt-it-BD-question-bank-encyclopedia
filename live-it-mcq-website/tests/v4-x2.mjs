@@ -6,9 +6,10 @@ import {
   DESKTOP, PHONE, SITE_TITLE, contrast, count, dataJson, focusRing, h1Count, has, isDarkUi, issues, noHScroll, openV4, pathOf, tapTargets, textOf,
 } from './v4-kit.mjs';
 import { readFileSync } from 'node:fs';
+import { computeRating } from '../src/lib/rating.ts';
 
 /* v4 MCQ result (/v4/result/<file>) and Exam History (/v4/results), agent X2: parity with /result/<file> and /results
-   (P33, P34), phone 390 and desktop 1280, expectations from the seeded snapshot and the v3 pages.
+   (P33, P34), the rating card on the MCQ and the written result, phone 390 and desktop 1280, expectations from the seeded snapshot and the v3 pages.
    Run: SITE_DIR=<build> PORT=8822 node tests/v4-x2.mjs */
 
 const R = reporter();
@@ -239,6 +240,73 @@ async function source(browser) {
   }
 }
 
+/* the rating card of a saved result: the numbers are the engine's own (src/lib/rating.ts) on the same seeded results.
+   `perfect`: full-score exams of long ago, so that one of them reached a new rank */
+const CUT = (SNAP.settings && +SNAP.settings.cut) || 60;
+const signed = n => (n > 0 ? `+${n}` : n < 0 ? `\u2212${-n}` : '\u00b10');
+const perfect = Array.from({ length: 4 }, (_, k) => ({
+  ...MCQ[0], scope: undefined, file: `quiz_2025010${k + 1}090000000.json`, exam_id: 'quiz', exam_title: `Old exam ${k + 1}`,
+  submitted_at: `2025-01-0${k + 1}T09:00:00.000Z`, score: 100, max_score: 100, correct: 100, wrong: 0, skipped: 0,
+  answers: Array.from({ length: 100 }, (_x, i) => ({ ...MCQ[0].answers[0], n: i + 1, id: `old-${k}-${i}`, chosen: MCQ[0].answers[0].correct_idx, status: 'correct' })),
+}));
+
+/* records, from the first frame on, every text the delta shows (a count-up shows several) and every animation that runs in
+   the card; a hover or focus transition is no celebration */
+const watchCard = p => p.evaluateOnNewDocument(() => {
+  const seen = { deltas: [], moves: [] };
+  window.__card = seen;
+  const add = (l, x) => { if (!l.includes(x)) l.push(x); };
+  const look = () => {
+    const d = document.querySelector('[data-testid="rating-delta"]');
+    if (d) add(seen.deltas, d.innerText.trim());
+    for (const a of document.getAnimations()) {
+      const el = a.effect && a.effect.target;
+      if (!(a instanceof CSSTransition) && el && el.closest('[data-testid="rating-change"]')) add(seen.moves, a.animationName || 'animate()');
+    }
+    requestAnimationFrame(look);
+  };
+  requestAnimationFrame(look);
+});
+
+async function rating(browser) {
+  const base = computeRating(SNAP.results, SNAP.writtenResults || [], CUT);
+  const more = computeRating([...SNAP.results, ...perfect], SNAP.writtenResults || [], CUT);
+  const rankUp = perfect.map(r => more.byFile.get(r.file)).find(e => e.promoted);
+  R.check('rating fixture: the engine rates the snapshot, and an old exam reached a new rank', !!base.byFile.get(MCQ[0].file)?.delta
+    && !!base.byFile.get(WR[0].file)?.delta && !!rankUp);
+  const cases = [
+    ['MCQ', base.byFile.get(MCQ[0].file), SNAPSHOT, 'res-hero'],
+    ['written', base.byFile.get(WR[0].file), SNAPSHOT, 'v4x-hero'],
+    ['old rank-up', rankUp, sourced('both', perfect), 'res-hero'],
+  ];
+  for (const [vp, nm] of [[PHONE, 'phone'], [DESKTOP, 'desktop']]) {
+    for (const [what, e, state, hero] of cases) {
+      const label = `rating ${nm} ${what}`;
+      const p = await seeded(browser, vp, state);
+      await watchCard(p);
+      await openV4(p, `${e.kind === 'written' ? 'wresult' : 'result'}/${encodeURIComponent(e.file)}`);
+      await p.waitForSelector('[data-testid="rating-delta"]', { timeout: 15000 }).catch(() => {});
+      await wait(1500);
+      R.check(`${label}: one rating card on the page`, (await count(p, '[data-testid="rating-change"]')) === 1);
+      const delta = ((await textOf(p, 'rating-delta')) || '').trim();
+      R.check(`${label}: the delta is the engine's ${signed(e.delta)}`, (delta.match(/[+\u2212\u00b1]\d+/) || [])[0] === signed(e.delta), delta);
+      const b = await p.evaluate(id => {
+        const box = s => { const x = document.querySelector(`[data-testid="${s}"]`)?.getBoundingClientRect(); return x && { l: x.left, r: x.right, t: x.top, b: x.bottom }; };
+        return { h1: box('v4-h1'), card: box('rating-change'), hero: box(id), date: box('res-date') };
+      }, hero);
+      R.check(`${label}: it sits under the header and above the score card, as wide as it, with a gap`, !!b.h1 && !!b.card && !!b.hero && b.card.t >= (b.date || b.h1).b
+        && b.hero.t - b.card.b >= 8 && Math.abs(b.card.l - b.hero.l) <= 1 && Math.abs(b.card.r - b.hero.r) <= 1, JSON.stringify(b));
+      R.check(`${label}: no sideways scroll`, await noHScroll(p));
+      const small = await tapTargets(p, '[data-testid="rating-change"]');
+      R.check(`${label}: tap targets are at least 44x44`, !small.length, small.join(', '));
+      const seen = await p.evaluate(() => window.__card);
+      R.check(`${label}: an old result shows no celebration (no count-up, nothing animates)`, seen.deltas.length === 1 && !seen.moves.length, JSON.stringify(seen));
+      ok(`${label}: no errors`, p);
+      await p.close();
+    }
+  }
+}
+
 async function missing(browser) {
   const p = await newPage(browser, { seed: ['snapshot'], ...PHONE });
   await openV4(p, 'result/nope.json');
@@ -253,7 +321,8 @@ async function dark(browser) {
     for (const [path, id] of [[`result/${encodeURIComponent(MCQ[0].file)}`, 'res-hero'], ['results', 'mcqHist']]) {
       await openV4(p, path);
       await p.waitForSelector(`[data-testid="${id}"]`, { timeout: 15000 }).catch(() => {});
-      const bad = await contrast(p, ['.v4 [data-testid="v4-h1"]', '.v4 [data-testid="res-hero"] [dir="auto"]', '.v4 [data-testid="mcqHist"] [dir="auto"]',
+      const bad = await contrast(p, ['.v4 [data-testid="v4-h1"]', '.v4 [data-testid="res-hero"] [dir="auto"]', '.v4 [data-testid="rating-change"] [dir="auto"]',
+        '.v4 [data-testid="mcqHist"] [dir="auto"]',
         '.v4 [data-testid="weakHist"] [dir="auto"]', '.v4 [data-testid="leftNote"]', '.v4 [data-testid="retry-meter"] [dir="auto"]', '.v4 [data-testid="res-topics"] [dir="auto"]']);
       R.check(`dark ${nm} ${path.split('/')[0]}: dark theme, text passes AA`, (await isDarkUi(p)) && !bad.length, bad.slice(0, 6).join(' ; '));
     }
@@ -341,7 +410,7 @@ try {
       try { await t(browser, vp, nm, v3); } catch (e) { R.check(`${nm} ${t.name}: ran to the end`, false, short(e && e.stack || e, 400)); }
     }
   }
-  for (const t of [missing, dark, source, examEnd, twoTabs, broken]) {
+  for (const t of [rating, missing, dark, source, examEnd, twoTabs, broken]) {
     try { await t(browser); } catch (e) { R.check(`${t.name}: ran to the end`, false, short(e && e.stack || e, 400)); }
   }
 } finally {

@@ -61,11 +61,37 @@ Unknown `/v4/...` paths show the v4 not-found screen ("This page doesn't exist")
 - Start: MCQ `startExam({ id: 'custom', ... })` -> `/v4/exam`; written `startWritten({ id: 'w-custom', ... })` -> `/v4/written/exam`. Results and history treat them like any other exam.
 - Suite: `tests/v4-custom.mjs` (`npm run test:v4-custom`).
 
+## Rating (`rating/`)
+
+The user's rating, rank and points. The rules, formulas and rank thresholds are in `src/lib/rating.ts` and ARCHITECTURE.md 8.1. The rating is worked out from the saved results and stored nowhere: never save, sync or copy a rating number, read it from `useRating()`.
+
+Import from `../rating`:
+
+| Export | Props / result | Shown in | testIDs |
+|---|---|---|---|
+| `useRating()` | `Rating` or `null` until the progress has loaded: `rating`, `max`, `rank`, `maxRank`, `next`, `progress`, `exams`, `streak`, `today`, `entries` (oldest first), `byFile` (by result file), `known` | | |
+| `useMyName()` | the Profile name, else the Google name | | |
+| `RatingHero` | none | Home, beside Exam History under the greeting (`rating-greeting`, drawn by `Home`): rating, next rank, streak | `rating-hero`, `rating-value`, `rating-next`, `rating-streak` |
+| `ExamRatingChip` | `questions`, `topics` (number of subjects), `written?`, `ids` (question ids, for the fresh share) | the running MCQ and written exam | `exam-rating` |
+| `RatingChange` | `file` (the result's file name) | the MCQ and written result; a new rank is celebrated once, right after the exam (kept in memory, not stored) | `rating-change`, `rating-delta`, `rating-promoted`, `rating-why` |
+| `RatingGraph` | `entries`, `height?`, `testID?` | Exam History | `rating-graph` |
+| `RankLadder` | none | Profile: every rank with its threshold | `rank-ladder`, `rank-row-<key>` |
+| `RankIcon` | `rank` (key), `size?` (20), `testID?` | beside a rank or name, such as the left pane's rank line (`acct-rank`) | `rank-icon` |
+| `RankText` | `rank` (key), the `T` props except `tone` | any name, rank title or rating number | |
+| `rankColor(key, alpha?)` | the CSS colour from `--rank-<key>` (`src/global.css`) | strokes, fills, tints | |
+| `signed(n)` | `+12`, `−5`, `±0` | points, such as those in an Exam History row (`hist-delta`) | |
+
+- Put a rank colour on text only over `bg`, `card`, `soft` or `raised`, where it passes AA; never show a rank by colour alone.
+- With no rated exam (`exams === 0`) show an invitation, not zeros. An entry with `rated: false` did not count.
+- Motion is short and off under `prefers-reduced-motion`; decorative SVG is `aria-hidden`.
+- Exam History is the first item of the left pane (`v4-nav-history`) and the top left card on Home (`v4-home-history-card`).
+- Suite: `tests/v4-rating.mjs` (`npm run test:v4-rating`).
+
 ## Layout rules
 
-- Every page starts with `PageHeader` (`shell/PageHeader.tsx`): `title` (the only H1), optional `chip` (`<SourceChip kind="mcq" />` on MCQ pages, `kind="written"` on written pages), `actions`, `overline`. It draws the breadcrumb line (`crumbsOf4`) under the H1; it is not a fixed bar.
+- Every page except Home (its H1 is the greeting) starts with `PageHeader` (`shell/PageHeader.tsx`): `title` (the only H1), optional `chip` (`<SourceChip kind="mcq" />` on MCQ pages, `kind="written"` on written pages), `actions`, `overline`. It draws the breadcrumb line (`crumbsOf4`) under the H1; it is not a fixed bar.
 - The shell gives the page scroll container, gutter (16 px phone / 24 px desktop) and width. Do not wrap your screen in v3 `Page`. `v4.css` caps running text in a `.md` (paragraphs, lists, quotes) at 860 px; tables, code and images use the full card.
-- Phone and tablet (< 1024 px): 52 px top bar (Up = parent crumb, title, Search, ⋯ with theme / settings / account) and the 56 px bottom tabs (hidden on focus routes and while a text field has focus). Desktop: the 248 px side navigation (groups, section ticks, account, theme, settings).
+- Phone and tablet (< 1024 px): 52 px top bar (Up = parent crumb, title, Search, ⋯ with theme / settings / account) and the 56 px bottom tabs (hidden on focus routes and while a text field has focus). Desktop: the 248 px side navigation (Exam History first, then Home and the groups; section ticks, account and rank, theme, settings).
 - Focus routes (`exam.run`, `wexam.run`) get no shell chrome: draw `ExamFrame` (`shell/ExamFrame.tsx`) and set `scroll: 'own'`. Fixed bars: 52 top + 64 bottom on phones; desktop has a sticky 300 px right panel in a frame of up to 1280 px, and the question column fills the space beside it.
 - Every pressable is at least 44×44 px (kit components already are). Inline links in running text are exempt only inside Markdown (`.md`) or an element with `data-inline`.
 - Text only through `T` / `Title`; secondary text uses `tone="sub"` (passes AA); never v3 `mut` for small text.
@@ -116,5 +142,6 @@ Shell parts for screens: `PageHeader`, `Crumbs4`, `useCrumbs4`, `ExamFrame` (`ti
 - `tests/v4-kit.mjs`: `PHONE`, `DESKTOP`, `openV4(page, path)`, `noHScroll`, `tapTargets(page, root?)`, `chrome` (bar heights), `timerInView`, `focusRing`, `contrast(page, selectors)`, `isDarkUi`, `h1Count`, `bundleMarks`, `dataJson(file)`, `issues`, `has`, `textOf`, `pathOf`. Use with `harness.mjs` (`launch`, `newPage({ seed, course, ...PHONE })`, `reporter`, `noNativeDialogs`, `dialogOk`).
 - Every suite: phone 390 and desktop 1280, no sideways scroll, tap targets, one H1, title, dark pass, no console errors or failed requests; expected counts from the built `data/*.json`.
 - `tests/v4-width.mjs` (`npm run test:v4-width`): at several desktop widths the content fills the area and nothing overflows its card.
+- `tests/v4-rating.mjs` (`npm run test:v4-rating`): the rating on every screen that shows it.
 - Scripts exist for `test:v4-shell`, `-mcq`, `-exam`, `-written`, `-wexam`, `-home`, `-library`, `-account`, `-a11y`, `-parity` (create your `tests/v4-<area>.mjs`). Your port: see the plan (8801–8807).
 - `tests/v4-shell.mjs` (foundation) and the `V4` group of `tests/routes.json` cover the shell; `smoke --routes` opens every V4 route too. Phase 1 agents do not edit `routes.json`, `package.json`, `harness.mjs` or `_layout.tsx`.

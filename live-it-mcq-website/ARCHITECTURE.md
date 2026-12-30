@@ -35,7 +35,7 @@ There is no application server. Everything the site shows is built from the Mark
 | `W/src/components/` | shared UI components; rules and props in `src/components/README.md` |
 | `W/src/data/` | JSON types, loaders and TanStack Query hooks; every JSON file is documented in `src/data/README.md` |
 | `W/src/state/` | the progress store (Zustand), merge rules, sync with Firebase or `serve.py`; detail in `src/state/README.md` |
-| `W/src/lib/` | pure logic with no React: exams, scoring, ticks, spaced repetition, course progress, dates (section 8) |
+| `W/src/lib/` | pure logic with no React: exams, scoring, the rating, ticks, spaced repetition, course progress, dates (section 8) |
 | `W/src/global.css` | colour variables for light and dark mode |
 | `W/scripts/` | Python build scripts (section 4) |
 | `W/bank.py`, `W/notes.py` | Markdown parsers for questions and for notes/suggestions/viva |
@@ -280,7 +280,7 @@ All progress is one JSON object in `localStorage['livemcq-state-v1']` (`LS_KEY`,
 | `deleted` | tombstones of deleted result files (missing until the first delete) |
 | `memo` | reading-mode "memorized" marks `{questionId: unix seconds}`; a negative value is an unmark at that time (missing until the first mark). `toggleMemo(id, on?)`, `useMemorized()`; merged per id (the larger absolute time wins), cleaned by `cleanProgress` (12-hex ids, non-zero whole seconds, at most 50 000), in the cloud main document only once present, local mode `POST /api/memo` -> `tracker/memo.json`. Ticks roll up with `src/lib/tree.ts`: subtopic -> subject -> section |
 
-Other keys: `livemcq-running` (the running MCQ exam), `livemcq-written-running`, `livemcq-dark`, and `livemcq-ai-v1` (full AI reviews, at most 3 per question and about 1 MB, on this device only: not in `KEEP`, sync or export; `src/state/aiReviews.ts`). Answer photos are never stored.
+Other keys: `livemcq-running` (the running MCQ exam), `livemcq-written-running`, `livemcq-dark`, and `livemcq-ai-v1` (full AI reviews, at most 3 per question and about 1 MB, on this device only: not in `KEEP`, sync or export; `src/state/aiReviews.ts`). Answer photos are never stored. The rating and rank are not stored either: they are worked out from `results` and `writtenResults` (section 8.1).
 
 The layout must stay exactly as it is. The old site used the same key and shape, the test fixtures are real snapshots, and `tests/compat.mjs` checks that opening the site leaves a snapshot byte-for-byte unchanged. Do not add a Zustand persist wrapper and do not reorder `KEEP`.
 
@@ -344,6 +344,7 @@ Nothing here reads global state or imports React Native, so it is unit-tested di
 | `history.ts` | MCQ spaced repetition and weak topics |
 | `course.ts` | `cstat`, `classPct` (capped at 99 until done), `watchChange` (done at 90 %), `resumeLesson`, `coursePct` |
 | `stats.ts` | compass, mastery, streaks, awards, profile and home counts |
+| `rating.ts` | the rating system: exam ratings, points, ranks, streak bonus (section 8.1) |
 | `settings.ts` | defaults (+1, −0.25, cut 50, 36 s per question, source both), `gradable`, visibility by source |
 | `dates.ts`, `bn.ts` | dates and file stamps; topic names and Bengali option letters (numbers stay in Latin digits on purpose) |
 | `legacyHash.ts` | old `#/...` links → paths |
@@ -353,6 +354,48 @@ Coverage counts each question by its latest answer in that subject's exams (resu
 - The subtopic page (`ScopeHistory`) and the result page (`RetryCard`) say how many are untouched and wrong ("গত পরীক্ষায় 20 টি প্রশ্ন ধরা হয়নি, 5 টি ভুল হয়েছে — এগুলো দিয়ে পরীক্ষা দিন আর সবুজ ✓ পান", `leftNote`) and start an exam of exactly those (`leftButton`: "ভুল ও বাকি 25 টি দিয়ে পরীক্ষা দিন"). This repeats until nothing is left.
 - A subtopic gets its ✓ only when every gradable question of it was last answered correctly, so a later wrong answer takes the ✓ away again. A subject gets its ✓ when all its subtopics have one. The orange "● N%" badge is done / total while it is started but not complete.
 - This differs from the old app, which counted a question once it was answered at all.
+
+### 8.1 The rating system (`rating.ts`)
+
+Every exam has its own rating (its difficulty) and pays points into the user's rating, as on Codeforces. MCQ and written exams feed one rating, which starts at 0 and never goes below 0. The screens are in section 14.
+
+**Derived, never stored.** `computeRating(results, writtenResults, cut, now)` replays the saved results, oldest first, each time they change. So:
+- there is no new field, cloud document or `firestore.rules` change, and nothing extra to merge or sync;
+- exams taken before the feature existed count, and every device with the same results gets the same rating;
+- deleting a result takes its points back. The later exams are replayed without it, so their points can change a little too, and the peak (`max`) is the peak of what is left.
+
+A change to a constant below therefore re-rates everybody's whole history the next time they open the site.
+
+**The formulas.** `size` is the number of questions; a written question counts as 4 (`WRITTEN_SIZE`). `fresh` (0 to 1) is the share of the questions not yet answered correctly ("Got it" for written) in an earlier exam. `score` is marks / full marks, kept between 0 and 1.
+
+| Step | Formula |
+|---|---|
+| Exam rating (`examRating`) | `700 + 195 × log2(size / 5)`, `+ min(260, 80 × log2(subjects))`, `+ 150` for a written exam, `− 400 × (1 − fresh)`; kept between 100 and 2200. 20 fresh questions of one subject: 1090 |
+| Expected score (`expectedScore`) | `1 / (1 + 10 ^ ((exam rating − your rating) / 800))`, the Elo curve |
+| Weight K (`weight`) | `160 × size / (size + 20)` (20 questions: 80, 100: 133), `×` placement: 2, 1.8, 1.6, 1.4, 1.2 for the first five rated exams, then 1, `× fresh` (retaking a solved exam pays nothing) |
+| Points (`pointsFor`) | `K × (score − expected)`, rounded. A gain is multiplied by the streak bonus; a loss is halved |
+| Streak bonus (`streakBonus`) | `1 + 0.05` per day after the first, at most 1.30 (day 7 on). The streak is the consecutive days, in the user's time zone, with a rated exam |
+| Floor | a score that reaches the target (`cut` in the settings, 50 % at the lowest) pays at least 1 point, unless no question was fresh |
+
+An exam in which nothing was answered (MCQ: every question skipped; written: no marks) is kept in `entries` with `rated: false` and changes nothing: no points, no streak day, no placement exam used.
+
+**Ranks** (`RANKS`; `rankOf`, `nextRank`, `rankIndex`):
+
+| Rank | Key | From |
+|---|---|---|
+| Newbie | `newbie` | 0 |
+| Pupil | `pupil` | 400 |
+| Specialist | `specialist` | 800 |
+| Expert | `expert` | 1200 |
+| Candidate Master | `cm` | 1600 |
+| Master | `master` | 1900 |
+| International Master | `im` | 2200 |
+| Grandmaster | `gm` | 2400 |
+| International Grandmaster | `igm` | 2600 |
+| Legendary Grandmaster | `lgm` | 3000 |
+| Tourist | `tourist` | 3400 |
+
+The rank follows the current rating, so it can go down. `promoted` on an entry is set only when that exam reaches a rank for the first time. Each rank has a colour, the CSS variable `--rank-<key>` in `src/global.css` (light and dark, AA on `bg`, `card`, `soft` and `raised`).
 
 ## 9. Build, test, deploy
 
@@ -421,6 +464,7 @@ Entry JS at most 400 KB gzip (enforced). First screen under 2 s on throttled mob
 | Deep link shows a blank page or the wrong page | `404.html` copy in `build_next.py`, `experiments.baseUrl`, the route file, `joinParam` / `subHref` encoding |
 | Old bookmark `#/...` goes to the wrong screen | `src/lib/legacyHash.ts` and its test |
 | Ticks or % badges wrong | `src/lib/exam.ts` coverage functions, `pool.json`, `src/features/mcq/ticks.ts`, the result's `scope` |
+| Rating, rank or points wrong | `src/lib/rating.ts` (section 8.1): it is replayed from the saved results, so look at the results first (dates, a deleted or not yet synced exam), then the target in the settings |
 | Progress lost or not syncing | `src/state/progressStore.ts` (save paths), `merge.ts`, `sync/connect.ts`, `sync/cloudDocs.ts`, browser console "cloud save" errors, `firestore.rules` |
 | Course progress not saved | Drive videos report nothing, so only the "সম্পন্ন" button and the sidebar tick mark a class (`toggleDone` / `toggleClass` in `CourseScreen.tsx`); the mp4 player (`VIDEO_BASE`) saves every 10 s; `markClass` + `saveCourse`, `src/lib/course.ts` |
 | "index out of bounds" from FlashList | the `CellRendererComponent` guard in `src/components/ListPage.tsx` |
@@ -487,6 +531,10 @@ The presentation layer under `/v4`, **the main site since the cut-over** (the ow
 
 **Custom Exam** (`/v4/mcq/custom`, `/v4/written/custom`; `src/features/v4/custom`, logic in `src/lib/customExam.ts`): a "Custom Exam" row (`hub-custom`) on each hub and a side-navigation item (`v4-nav-mcq-custom`, `v4-nav-w-custom`) open a three-step form: 1. subjects (search, Select all / Clear, Technical then General, each subject a checkbox with its question count and a chevron that opens its subtopics as checkboxes; unticking every subtopic unticks the subject), 2. the number of questions (presets, a - / + stepper and a number field, capped at what the picks hold and at 200 MCQs / 20 written questions; the spread "By size" (in proportion to each subject's pool, largest remainder) or "Equal"; MCQ only: questions not yet answered right are drawn first), 3. a summary line and Start (disabled with its reason until a subject is picked; sticky at the bottom on phone). `pickCustom()` draws at random inside each subject's share and shuffles the result; a subject that runs out passes its remainder to the others. MCQ pools are the gradable questions of the current question source; Start runs the usual exam (`startExam`, id `custom`, title `Custom exam · <subjects>`, time per question from Settings) on `/v4/exam`. Written pools are every question of the picked subjects; Start runs the written exam (`startWritten`, id `w-custom`, minutes and marks from Settings) on `/v4/written/exam`. The form is kept per kind in `localStorage` (`livemcq-custom-mcq`, `livemcq-custom-written`; this device only, never synced) and read back through `cleanDraft()`, since stored data is untrusted. Tested by `tests/v4-custom.mjs` (`npm run test:v4-custom`) and `src/lib/customExam.test.ts`.
 
+**Rating** (`src/features/v4/rating/`, rules in section 8.1). `useRating()` works the rating out once per change of the results, the target or the day and shares it with every component. Home opens with the greeting ("Hi! Candidate Master Daihan", its H1, the rank and name in the rank's colour), then Exam History beside the hero (`RatingHero`: rating, way to the next rank, streak; before the first exam an invitation to take one). The left pane shows the rank line with its icon over the profile name (`acct-rank`, from the first rated exam on); phones have it in the ⋯ menu. A running exam shows its rating and what a full score pays (`ExamRatingChip`). Both result pages show the change card (`RatingChange`: points, why, and a celebration of a new rank, played once, only right after the exam; nothing is stored for it). Exam History shows each exam's points (`hist-delta`) and the graph (`RatingGraph`). Profile shows all ranks (`RankLadder`). Motion is off under `prefers-reduced-motion`. Props and testIDs are in `src/features/v4/README.md`; tested by `tests/v4-rating.mjs` (`npm run test:v4-rating`).
+
+**Exam History comes first**: it is the first item of the left pane (`v4-nav-history`) and the card at the top left of Home (`v4-home-history-card`), not a row at the end.
+
 **Hand notes.** A hand note is a chapter, as a subject is in Written Reading mode. `/v4/hn/<set>/<note>` lists the note's subtopics (each `##` heading outside code fences, split by `src/features/v4/library/sections.ts`) as rows: topics with previous year questions first (the heading's "(MCQ, Written)" counts become the row's "Asked:" line), then the topics that may come; a "Table of Contents" part is dropped and the note's own intro (its table of contents removed) is folded above the rows. `/v4/hn/<set>/<note>/<n>` shows subtopic n (its `###` headings moved up one level) with the previous and next subtopic. A note without `##` headings is shown whole.
 
 **Path line.** `Crumbs4` draws each step as a 44 px link whose text is centred on the row, with an 18 px chevron (`Icon chevron`) between steps; the first step's text lines up with the H1.
@@ -508,10 +556,10 @@ The presentation layer under `/v4`, **the main site since the cut-over** (the ow
 
 **Shell** (`src/features/v4/shell/`).
 - Phone and tablet (under 1024 px): a 52 px top bar (Up to the parent crumb, title, Search, ⋯ menu) and 5 bottom tabs: Home, MCQ, Written, Library, Me.
-- Desktop: a 248 px side navigation with the section ticks, account, theme and settings.
+- Desktop: a 248 px side navigation, Exam History first, with the section ticks, account and rank, theme and settings.
 - Focus routes (`/v4/exam`, `/v4/written/exam`) draw `ExamFrame` with no other chrome: 52 px top, 64 px bottom, and a sticky right panel on desktop. The desktop frame is up to 1280 px wide: the question column fills the space beside the 300 px panel.
 - On desktop the options of an MCQ stand in two columns when they are short.
-- `PageHeader` draws the only H1 and the breadcrumb line. `crumbsOf4` gives the same steps and labels as `lib/crumbs.ts` does for the v3 twin.
+- `PageHeader` draws the only H1 and the breadcrumb line (on Home the greeting is the H1). `crumbsOf4` gives the same steps and labels as `lib/crumbs.ts` does for the v3 twin.
 - `ToastHost`, the skip link and the page title (`<page> · Live IT Written & MCQ Test`) are drawn by the shell.
 - The settings drawer, dialog host and theme stay the shared ones from the root layout.
 
@@ -538,6 +586,7 @@ The presentation layer under `/v4`, **the main site since the cut-over** (the ow
 - `tests/v4-kit.mjs` holds the shared helpers: `openV4`, `noHScroll`, `tapTargets`, `focusRing`, `contrast`, `h1Count`, `chrome`, `timerInView` and `bundleMarks`.
 - `tests/v4-shell.mjs` covers the shell, every `V4` route of `routes.json` and the bundle split.
 - Each area has its own suite: `v4-home`, `v4-m1`, `v4-m2`, `v4-jobs`, `v4-w1`, `v4-w2`, `v4-x1`, `v4-x2`, `v4-wexam`, `v4-a1` and `v4-library`, plus `v4-a2` for profile, course and admin once they are built.
+- `tests/v4-rating.mjs` (`npm run test:v4-rating`) checks the rating on every screen that shows it.
 - `tests/v4-width.mjs` (`npm run test:v4-width`) checks at several desktop widths that the content fills the area and that nothing overflows its card.
 - `tests/v4-parity.mjs` checks the v4 pages against the data and the seeded state, since v3 is gone (every v3 and classic path redirects to its v4 page). Each row opens a v4 page and compares its key numbers (counts, ticks, memorized tallies, job order, search counts, weak rows, results, course progress and documents) with values the suite works out on its own from the built data (`<SITE_DIR>/data/*.json`) and from the store it seeds (`src/state/fixtures/legacy-snapshot.json`, `tests/fixtures/running.json`) or marks itself. P0 opens every v4 page a route of `routes.json` lands on and checks that it renders. Rows keep the plan's parity numbers (P0 to P57); `--row=` runs some rows, `--phone` uses the phone viewport.
 - `tests/v4-a11y.mjs` walks every v4 route at 390 and 1280 px, in light and dark. On each page it checks:

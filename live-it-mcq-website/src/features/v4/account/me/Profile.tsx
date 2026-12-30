@@ -4,11 +4,12 @@ import { cn } from '@/components/cn';
 import { Grid } from '@/components/Grid';
 import { accountStatus, Avatar, displayName } from '@/features/account/AccountCard';
 import { useProfileStats, useStatsFailed } from '@/features/account/useStats';
-import { V4_ADMIN, V4_RESULTS } from '@/lib/v4paths';
+import { V4_ADMIN, V4_MCQ, V4_RESULTS } from '@/lib/v4paths';
 import { progressStore, useProgress, useSettings } from '@/state/store';
 import type { Account } from '@/state/sync/types';
 import { toggleSignIn, useAccount } from '@/state/useSync';
-import { Btn, Card, ErrorState, ListGroup, ListRow, Section, Skeleton, T, toast, useDesktop } from '../../kit';
+import { Btn, Card, ErrorState, ListGroup, ListRow, Section, Skeleton, T, Title, toast, useDesktop } from '../../kit';
+import { rankColor, RankIcon, RankLadder, RankText, RatingGraph, useRating } from '../../rating';
 import { PageHeader } from '../../shell/PageHeader';
 import { useShell } from '../../shell/useShell';
 import { ME } from './copy';
@@ -35,6 +36,22 @@ function NameField({ name, fallback }: { name: string; fallback: string }) {
   );
 }
 
+/* the name in its rank's colour with the crest and title; nothing before the first rated exam */
+function RankedName({ name }: { name: string }) {
+  const rating = useRating();
+  if (!rating?.exams) return null;
+  const { key, name: title } = rating.rank;
+  return (
+    <View className="flex-row items-center gap-3" testID="acct-rank">
+      <RankIcon rank={key} size={36} />
+      <View className="min-w-0 flex-1">
+        <RankText rank={key} v="titleS" b numberOfLines={2}>{name}</RankText>
+        <T v="label" tone="sub">{title}</T>
+      </View>
+    </View>
+  );
+}
+
 /* desktop: the name on the left, the sign-in state on the right */
 function AccountBlock({ acc, name, fallback }: { acc: Account; name: string; fallback: string }) {
   const desk = useDesktop();
@@ -43,7 +60,10 @@ function AccountBlock({ acc, name, fallback }: { acc: Account; name: string; fal
     <Card testID="account-card" className="mb-6 flex-row flex-wrap items-start gap-4">
       <Avatar acc={acc} name={name} />
       <View className={cn('min-w-[200px] flex-1', desk ? 'flex-row gap-8' : 'gap-3')}>
-        <View className={cn(col)}><NameField name={name} fallback={fallback} /></View>
+        <View className={cn('gap-3', col)}>
+          <RankedName name={name} />
+          <NameField name={name} fallback={fallback} />
+        </View>
         <View className={cn('gap-3', col)}>
           {acc.signedIn ? (
             <>
@@ -65,9 +85,73 @@ function AccountBlock({ acc, name, fallback }: { acc: Account; name: string; fal
 function LocalBlock({ name, fallback }: { name: string; fallback: string }) {
   return (
     <Card testID="local-name" className="mb-6 gap-3">
+      <RankedName name={name} />
       <NameField name={name} fallback={fallback} />
       <T tone="sub">{ME.localNote}</T>
     </Card>
+  );
+}
+
+/* the crest, the rating now and at its best, and the way to the next rank */
+function RatingNow() {
+  const rating = useRating();
+  if (!rating) return <Skeleton width="100%" height={180} radius={12} />;
+  if (!rating.exams) {
+    return (
+      <Card className="gap-3" testID="rating-start">
+        <Title level={3}>{ME.rating.start}</Title>
+        <T tone="sub">{ME.rating.startNote}</T>
+        <Btn variant="primary" icon="mcq" href={V4_MCQ} testID="rating-start-btn">{ME.rating.startBtn}</Btn>
+      </Card>
+    );
+  }
+  const { rank, next, maxRank } = rating;
+  const way = next ? ME.rating.toNext(next.from - rating.rating, next.name) : ME.rating.top;
+  const pct = Math.floor(Math.max(0, Math.min(1, rating.progress)) * 100);
+  return (
+    <Card className="gap-4" testID="rating-now">
+      <View className="flex-row flex-wrap items-center gap-4">
+        <RankIcon rank={rank.key} size={64} />
+        <View className="min-w-[150px] flex-1">
+          <RankText rank={rank.key} v="display" b testID="acct-rating">{String(rating.rating)}</RankText>
+          <RankText rank={rank.key} b>{rank.name}</RankText>
+        </View>
+        <View>
+          <T v="caption" tone="sub">{ME.rating.peak}</T>
+          <RankText rank={maxRank.key} v="titleS" b testID="acct-peak">{String(rating.max)}</RankText>
+          <T v="caption" tone="sub">{maxRank.name}</T>
+        </View>
+      </View>
+      <View className="gap-1.5">
+        <View role="progressbar" aria-label={way} aria-valuemin={0} aria-valuemax={100} aria-valuenow={pct} className="h-2 overflow-hidden rounded-full bg-line">
+          <View className="h-full rounded-full" style={{ width: `${pct}%`, backgroundColor: rankColor(rank.key) }} />
+        </View>
+        <T v="label" tone="sub" testID="acct-next">{way}</T>
+      </View>
+    </Card>
+  );
+}
+
+/* the rating and its graph beside the rank ladder; stacked when the page has no room for two 440 px columns */
+function RatingBlock() {
+  const rating = useRating();
+  const desk = useDesktop();
+  const now = (
+    <View className="min-w-0 gap-3">
+      <RatingNow />
+      {rating?.exams ? (
+        <Card className="gap-3">
+          <Title level={3}>{ME.rating.graph}</Title>
+          <RatingGraph entries={rating.entries} />
+        </Card>
+      ) : null}
+    </View>
+  );
+  const ladder = <View className="min-w-0"><RankLadder /></View>;
+  return (
+    <Section title={ME.rating.title} testID="profile-rating">
+      {desk ? <Grid min={440} fit>{now}{ladder}</Grid> : <View className="gap-3">{now}{ladder}</View>}
+    </Section>
   );
 }
 
@@ -104,7 +188,7 @@ function Stats() {
   );
 }
 
-/* the Me tab: the account (or the local name), the stats, then Exam History, Settings and (for the admin) Admin */
+/* the Me tab: the account (or the local name), the rating, the stats, then Exam History, Settings and (for the admin) Admin */
 export function Profile() {
   const acc = useAccount();
   const local = useProgress(s => s.mode) === 'local';
@@ -121,6 +205,7 @@ export function Profile() {
     <>
       <PageHeader title={ME.profile} />
       {local ? <LocalBlock name={name} fallback={fallback} /> : <AccountBlock acc={acc} name={name} fallback={fallback} />}
+      <RatingBlock />
       <Stats />
       <Section title={ME.more}>
         {desk

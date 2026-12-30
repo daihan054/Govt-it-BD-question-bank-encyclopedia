@@ -1,5 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { LS_KEY, ROUTES, SNAPSHOT, clearIssues, flag, launch, newPage, option, reporter, settle, short, shutdown, wait } from './harness.mjs';
+import { computeRating } from '../src/lib/rating.ts';
 import { DESKTOP, PHONE, dataJson, h1Count, has, issues, openV4 } from './v4-kit.mjs';
 
 /* v4 pages against the data and the seeded state. v3 is gone since the cut-over (every /v3/... and classic path redirects
@@ -672,8 +673,14 @@ row('P34', 'exam history: rows, weakest topics', async page => {
   await open4(page, 'v4/results');
   await v4Ok(page, 'P34');
   const byNew = l => [...l].sort((a, b) => (a.submitted_at < b.submitted_at ? 1 : -1));
-  const want = [...byNew(SNAP.results), ...byNew(SNAP.writtenResults)].map(r => `${norm(r.exam_title)} ${ymdLocal(r.submitted_at)} ${r.score}/${r.max_score}`);
-  eq('P34: history rows (title, date, score; MCQ then written, newest first)', (await textsOf(page, 'hist-row')).map(s => norm(s.replace(/\s*Delete$/, ''))), want);
+  const paid = computeRating(SNAP.results, SNAP.writtenResults, SNAP.settings?.cut ?? 50).byFile;
+  const pts = r => {
+    const e = paid.get(r.file), d = e.delta;
+    const s = !e.rated ? '' : d > 0 ? `+${d}` : d < 0 ? `−${-d}` : '±0';
+    return PHONE_RUN ? (s ? `${s} points` : 'Not rated') : s || '–';
+  };
+  const want = [...byNew(SNAP.results), ...byNew(SNAP.writtenResults)].map(r => `${norm(r.exam_title)} ${ymdLocal(r.submitted_at)} ${r.score}/${r.max_score} ${pts(r)}`);
+  eq('P34: history rows (title, date, score, points; MCQ then written, newest first)', (await textsOf(page, 'hist-row')).map(s => norm(s.replace(/\s*Delete$/, ''))), want);
   const by = new Map();
   for (const [id, v] of HIST) {
     const q = MCQ_TOPIC.get(id);

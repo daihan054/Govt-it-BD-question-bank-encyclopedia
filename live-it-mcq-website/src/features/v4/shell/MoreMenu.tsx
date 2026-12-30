@@ -7,9 +7,11 @@ import { ListGroup, ListRow } from '../kit/ListRow';
 import { Sheet } from '../kit/Sheet';
 import { T } from '../kit/T';
 import { V4_PROFILE } from '@/lib/v4paths';
+import { RankText } from '../rating/RankText';
+import { RankLine, useAccountName, useRank } from './AccountBox';
 import { useShell } from './useShell';
 
-/* the phone top bar's ⋯: theme, settings and the account (sign in, or the name with View profile and Logout) */
+/* the phone top bar's ⋯: theme, settings and the account (sign in, or the rank and name with View profile and Logout) */
 export function MoreMenu() {
   const s = useShell();
   const router = useRouter();
@@ -17,6 +19,8 @@ export function MoreMenu() {
   const close = () => setOpen(false);
   const then = (f: () => void) => () => { close(); setTimeout(f, 200); };
   const a = s.account;
+  const rank = useRank();
+  const name = useAccountName();
   return (
     <>
       <IconBtn icon="more" label={COPY.more} onPress={() => setOpen(true)} testID="v4-more" aria-haspopup="menu" />
@@ -30,8 +34,15 @@ export function MoreMenu() {
               <ListRow icon="me" title={COPY.signIn} chevron={false} onPress={then(() => { void s.signIn(); })} testID="login" />
             ) : null}
             {s.accountMode && a.signedIn ? (
-              <ListRow icon="me" testID="acct" title={a.name || a.email || COPY.account} meta={a.email && a.name ? a.email : undefined}
-                onPress={then(() => router.push(V4_PROFILE as Href))} label={COPY.viewProfile} />
+              <ListRow icon={rank ? undefined : 'me'} testID="acct" meta={a.email && a.email !== name ? a.email : undefined}
+                title={rank ? (
+                  <View className="min-w-0">
+                    <RankLine r={rank} />
+                    <RankText rank={rank.rank.key} b numberOfLines={2} testID="acct-name">{name}</RankText>
+                  </View>
+                ) : name}
+                onPress={then(() => router.push(V4_PROFILE as Href))}
+                label={rank ? `${COPY.viewProfile}: ${rank.rank.name} ${name}, ${rank.rating}` : COPY.viewProfile} />
             ) : null}
             {s.accountMode && a.signedIn ? (
               <ListRow icon="logout" title={COPY.signOut} chevron={false} onPress={then(() => { void s.signOut(); })} testID="acct-out" />

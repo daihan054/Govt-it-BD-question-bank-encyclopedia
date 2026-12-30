@@ -957,18 +957,20 @@ int fun(int x, int y) {
 Every C variable belongs to one of these three families.
 
 **Size, range and format specifier (typical 32/64-bit compiler, GfG table):**
-| Type | Size | Range | Format |
-|---|---|---|---|
-| `char` | 1 byte | −128 to 127 | `%c` |
-| `unsigned char` | 1 byte | 0 to 255 | `%c` |
-| `short` | 2 bytes | −32,768 to 32,767 | `%hd` |
-| `int` | 4 bytes | −2,147,483,648 to 2,147,483,647 | `%d` / `%i` |
-| `unsigned int` | 4 bytes | 0 to 4,294,967,295 | `%u` |
-| `long long` | 8 bytes | about ±9.2 × 10¹⁸ | `%lld` |
-| `float` | 4 bytes | 3.4e−38 to 3.4e+38 (≈ 6–7 digits precision) | `%f` |
-| `double` | 8 bytes | 1.7e−308 to 1.7e+308 (≈ 15 digits) | `%lf` (scanf) / `%f` or `%lf` (printf) |
-| `long double` | 10–16 bytes | larger | `%Lf` |
-| `void` | — | no value | — |
+| Type | Size | Range | Range in powers of 2 | Format |
+|---|---|---|---|---|
+| `char` | 1 byte | −128 to 127 | −2⁷ to 2⁷ − 1 | `%c` |
+| `unsigned char` | 1 byte | 0 to 255 | 0 to 2⁸ − 1 | `%c` |
+| `short` | 2 bytes | −32,768 to 32,767 | −2¹⁵ to 2¹⁵ − 1 | `%hd` |
+| `int` | 4 bytes | −2,147,483,648 to 2,147,483,647 | −2³¹ to 2³¹ − 1 | `%d` / `%i` |
+| `unsigned int` | 4 bytes | 0 to 4,294,967,295 | 0 to 2³² − 1 | `%u` |
+| `long long` | 8 bytes | about ±9.2 × 10¹⁸ | −2⁶³ to 2⁶³ − 1 | `%lld` |
+| `float` | 4 bytes | 3.4e−38 to 3.4e+38 (≈ 6–7 digits precision) | 2⁻¹²⁶ to about 2¹²⁸ | `%f` |
+| `double` | 8 bytes | 1.7e−308 to 1.7e+308 (≈ 15 digits) | 2⁻¹⁰²² to about 2¹⁰²⁴ | `%lf` (scanf) / `%f` or `%lf` (printf) |
+| `long double` | 10–16 bytes | larger | 2⁻¹⁶³⁸² to about 2¹⁶³⁸⁴ (80-bit x86) | `%Lf` |
+| `void` | — | no value | — | — |
+
+For `float`, `double` and `long double`, the powers of 2 give the smallest and largest normal positive values, so the exact lower limits are 2⁻¹²⁶ ≈ 1.2e−38 and 2⁻¹⁰²² ≈ 2.2e−308; the 3.4e−38 and 1.7e−308 in the table are the rounded textbook figures.
 
 **Range formula** for an n-bit signed integer (two's complement):
 - Minimum = −2ⁿ⁻¹, Maximum = 2ⁿ⁻¹ − 1. Unsigned: 0 to 2ⁿ − 1.

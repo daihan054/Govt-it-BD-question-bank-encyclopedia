@@ -80,7 +80,7 @@ function Group({ label, children }: { label: string; children: ReactNode }) {
   );
 }
 
-/* desktop: the 248 px left navigation with groups, section ticks, and the account / theme / settings footer */
+/* desktop: the 248 px left navigation: Exam History first, then Home, the groups, section ticks, and the account / theme / settings footer */
 export function SideNav({ path, crumbs = [] }: { path: string; crumbs?: Crumb[] }) {
   const s = useShell();
   /* the deepest crumb that is a navigation item opens its branch: the crumbs after it become the tree under it */
@@ -92,7 +92,10 @@ export function SideNav({ path, crumbs = [] }: { path: string; crumbs?: Crumb[] 
   const trail = (href: string) => (bare(href) === anchor ? crumbs.slice(at + 1) : undefined);
   const groups = (t: SectionTicks) => (
     <>
-      <Item href={V4_HOME} label={COPY.nav.home} path={path} icon="home" testID="v4-nav-home" exact />
+      <View className="gap-0.5">
+        <Item href={V4_RESULTS} trail={trail(V4_RESULTS)} label={COPY.nav.history} path={path} icon="history" testID="v4-nav-history" />
+        <Item href={V4_HOME} label={COPY.nav.home} path={path} icon="home" testID="v4-nav-home" exact />
+      </View>
       <Group label={COPY.nav.mcq}>
         <Item href={V4_MCQ} trail={trail(V4_MCQ)} label={COPY.nav.mcq} path={path} icon="mcq" testID="v4-nav-mcq" exact />
         <Item href={v4McqCare()} trail={trail(v4McqCare())} label={COPY.nav.care} path={path} testID="v4-nav-mcq-care" tick={t.mcq.care} />
@@ -118,7 +121,6 @@ export function SideNav({ path, crumbs = [] }: { path: string; crumbs?: Crumb[] 
       </Group>
       <View className="mt-4 gap-0.5">
         <Item href={V4_SEARCH} trail={trail(V4_SEARCH)} label={COPY.nav.search} path={path} icon="search" testID="v4-nav-search" />
-        <Item href={V4_RESULTS} trail={trail(V4_RESULTS)} label={COPY.nav.history} path={path} icon="history" testID="v4-nav-history" />
         <Item href={V4_PROFILE} trail={trail(V4_PROFILE)} label={COPY.nav.profile} path={path} icon="me" testID="v4-nav-profile" />
         {s.admin ? <Item href={V4_ADMIN} trail={trail(V4_ADMIN)} label={COPY.nav.admin} path={path} icon="admin" testID="v4-nav-admin" /> : null}
       </View>

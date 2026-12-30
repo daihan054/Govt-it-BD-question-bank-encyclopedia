@@ -8,8 +8,8 @@ import {
 
 /* The v4 shell (src/features/v4/shell): the phone top bar and bottom tabs, the desktop side navigation, every /v4 route
    resolving (the v4 group of routes.json), page titles, crumbs and Up, the not-found screen, skip link and focus ring,
-   44 px tap targets, no sideways scroll, dark mode, the theme / settings / account controls, the course and admin
-   visibility, the kit gallery, and that the v4 code stays out of the first bundle while the v3 pages are unchanged.
+   44 px tap targets, no sideways scroll, dark mode, the theme / settings / account controls, the rank line, the
+   course and admin visibility, the kit gallery, and that the v4 code stays out of the first bundle while the v3 pages are unchanged.
    Run: SITE_DIR=<build> PORT=8800 node tests/v4-shell.mjs */
 
 const R = reporter();
@@ -96,6 +96,8 @@ async function desktop(browser) {
     if (!(await has(p, id))) R.check(`desktop: side navigation has ${id}`, false);
   }
   R.check('desktop: signed out there is no Course and no Admin item', !(await has(p, 'v4-nav-course')) && !(await has(p, 'v4-nav-admin')));
+  const order = await p.$$eval('[data-testid="v4-sidenav"] [data-testid^="v4-nav-"][role="link"]', l => l.map(e => e.getAttribute('data-testid')));
+  R.check('desktop: Exam History is the first item of the side navigation, then Home', order[0] === 'v4-nav-history' && order[1] === 'v4-nav-home', order.slice(0, 3).join(', '));
   await p.$eval('[data-testid="v4-nav-mcq-care"]', e => e.click());
   await p.waitForFunction(() => location.pathname.endsWith('/v4/mcq/care'), { timeout: 8000 }).catch(() => {});
   await wait(300);
@@ -213,6 +215,48 @@ async function account(browser) {
   await p.close();
 }
 
+/* the rank line of the side navigation footer (AccountBox): signed out, the rank from the saved results over the sign-in button */
+async function rank(browser) {
+  const p = await newPage(browser, { seed: ['snapshot'], ...DESKTOP });
+  await openV4(p, '');
+  await p.waitForSelector('[data-testid="acct-rank"]', { timeout: 8000 }).catch(() => {});
+  const got = await p.$eval('[data-testid="acct-rank"]', e => ({
+    text: e.innerText.replace(/\s+/g, ' ').trim(), icon: !!e.querySelector('svg'), bottom: e.getBoundingClientRect().bottom,
+    login: document.querySelector('[data-testid="login"]')?.getBoundingClientRect().top ?? -1,
+  })).catch(() => null);
+  R.check('rank: signed out with exams, the footer shows icon, rank and rating above the sign-in button',
+    !!got && got.icon && /^[A-Z][A-Za-z ]+ \d+$/.test(got.text) && got.bottom <= got.login, JSON.stringify(got));
+  for (const theme of ['light', 'dark']) {
+    if (theme === 'dark') { await p.$eval('[data-testid="theme"]', e => e.click()); await wait(300); }
+    const bad = await contrast(p, ['[data-testid="acct-rank"] [dir="auto"]']);
+    R.check(`rank: the rank line passes AA (${theme})`, !bad.length, bad.join(' ; '));
+  }
+  /* the longest title in the same row: wraps inside the pane, nothing cut or pushed out */
+  const fit = await p.evaluate(() => {
+    const row = document.querySelector('[data-testid="acct-rank"]');
+    const texts = row ? [...row.querySelectorAll('[dir="auto"]')] : [];
+    if (texts.length < 2) return null;
+    const old = texts.map(e => e.textContent);
+    texts[0].textContent = 'International Grandmaster';
+    texts[1].textContent = '2999';
+    const box = row.getBoundingClientRect();
+    const out = texts.map(e => { const b = e.getBoundingClientRect(); return b.left >= box.left - 1 && b.right <= box.right + 1 && e.scrollWidth <= e.clientWidth + 1 && e.scrollHeight <= e.clientHeight + 2; });
+    texts.forEach((e, i) => { e.textContent = old[i]; });
+    return { out, width: box.width };
+  });
+  R.check('rank: "International Grandmaster 2999" fits the side navigation uncut', !!fit && fit.width <= 248 && fit.out.every(Boolean), JSON.stringify(fit));
+  await p.$eval('[data-testid="acct-rank-link"]', e => e.click()).catch(() => {});
+  await p.waitForFunction(() => location.pathname.endsWith('/v4/profile'), { timeout: 8000 }).catch(() => {});
+  R.check('rank: the rank line opens Profile', pathOf(p) === '/v4/profile', pathOf(p));
+  ok('rank: no errors, failed requests or native dialogs', p);
+  await p.close();
+  const n = await newPage(browser, { ...DESKTOP });
+  await openV4(n, '');
+  await n.waitForSelector('[data-testid="login"]', { timeout: 8000 }).catch(() => {});
+  R.check('rank: no exam yet, the footer has only the sign-in button', await has(n, 'login') && !(await has(n, 'acct-rank')));
+  await n.close();
+}
+
 async function kit(browser) {
   const p = await newPage(browser, { seed: ['snapshot'], ...PHONE });
   await openV4(p, 'dev/kit');
@@ -315,7 +359,7 @@ async function v3Unchanged(browser) {
 const browser = await launch();
 try {
   try { bundle(); } catch (e) { R.check('bundle: ran', false, short(e && e.stack || e, 300)); }
-  for (const t of [phone, desktop, focusAfterNav, routes, focusRoute, access, account, kit, v3Unchanged]) {
+  for (const t of [phone, desktop, focusAfterNav, routes, focusRoute, access, account, rank, kit, v3Unchanged]) {
     try { await t(browser); } catch (e) { R.check(`${t.name}: ran to the end`, false, short(e && e.stack || e, 400)); }
   }
 } finally {

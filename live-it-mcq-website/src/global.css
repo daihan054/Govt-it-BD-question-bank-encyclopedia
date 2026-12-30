@@ -17,3 +17,7 @@
    the partial / warning chip background, the sheet backdrop text on a filled blue/ok/no surface, and ok/warn/blue text that passes AA on its tinted background */
 :root { --sub: 84 93 112; --raised: 255 255 255; --focus: 35 54 184; --warnbg: 255 244 224; --scrim: 15 20 35; --onfill: 255 255 255; --oktext: 16 110 62; --warntext: 138 80 0; --bluetext: 35 54 184; }
 .dark { --sub: 170 178 196; --raised: 33 39 54; --focus: 140 156 255; --warnbg: 58 44 20; --scrim: 0 0 0; --onfill: 17 20 28; --oktext: 76 208 138; --warntext: 224 168 90; --bluetext: 140 156 255; }
+
+/* rank colours of the rating (src/lib/rating.ts RANKS); every one passes AA on bg, card, soft and raised */
+:root { --rank-newbie: 91 97 110; --rank-pupil: 10 118 40; --rank-specialist: 0 112 118; --rank-expert: 32 64 214; --rank-cm: 150 20 160; --rank-master: 150 84 0; --rank-im: 178 66 0; --rank-gm: 204 20 20; --rank-igm: 196 12 84; --rank-lgm: 160 0 32; --rank-tourist: 104 50 200; }
+.dark { --rank-newbie: 176 184 200; --rank-pupil: 96 212 120; --rank-specialist: 64 208 204; --rank-expert: 134 160 255; --rank-cm: 226 134 240; --rank-master: 250 184 84; --rank-im: 255 154 92; --rank-gm: 255 122 122; --rank-igm: 255 124 176; --rank-lgm: 255 104 120; --rank-tourist: 190 156 255; }

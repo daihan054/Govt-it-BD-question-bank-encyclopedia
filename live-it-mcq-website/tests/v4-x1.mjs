@@ -6,6 +6,7 @@ import {
   tapTargets, textOf, timerInView,
 } from './v4-kit.mjs';
 import { readFileSync } from 'node:fs';
+import { computeRating, rankOf } from '../src/lib/rating.ts';
 
 /* v4 MCQ exam runner (/v4/exam, registry key exam.run): ExamFrame on phone (52 + 64 px bars, navigator sheet) and desktop
    (sticky panel with timer and navigator), the questions of the running exam from the built data, select and clear,
@@ -29,6 +30,25 @@ async function waitFor(p, test, timeout = 12000) {
   return false;
 }
 
+/* the chip must promise what the engine pays: hand in this exam with every answer right, on top of the page's own results */
+async function ratingChip(label, p) {
+  const st = JSON.parse(await readKey(p, LS_KEY));
+  const full = {
+    file: 'full-score', exam_title: RUN.title, submitted_at: new Date().toISOString(), score: N * RUN.marks.correct, max_score: N * RUN.marks.correct,
+    answers: QS.map(q => ({ id: q.id, topic: q.topic, status: 'correct' })),
+  };
+  const paid = computeRating([...(st.results || []), full], st.writtenResults || [], st.settings?.cut ?? 50).byFile.get('full-score');
+  const chip = ((await textOf(p, 'exam-rating')) || '').replace(/\s+/g, ' ').trim();
+  const want = `Exam rating ${paid.exam} up to +${paid.delta} point${paid.delta === 1 ? '' : 's'}`;
+  R.check(`${label}: the rating chip shows the exam rating and the points a full score pays`, chip === want, `${chip} vs ${want}`);
+  const color = await p.evaluate(key => {
+    const t = [...document.querySelectorAll('[data-testid="exam-rating"] *')].find(e => !e.children.length && e.textContent.startsWith('Exam rating'));
+    const rank = getComputedStyle(document.documentElement).getPropertyValue(`--rank-${key}`).trim().split(/\s+/).join(',');
+    return { got: t ? (getComputedStyle(t).color.match(/\d+/g) || []).slice(0, 3).join(',') : null, want: rank };
+  }, rankOf(paid.exam).key);
+  R.check(`${label}: the exam rating has the colour of its rank`, !!color.want && color.got === color.want, JSON.stringify(color));
+}
+
 async function common(label, p) {
   R.check(`${label}: one H1 (the exam title)`, (await h1Count(p)) === 1 && (await textOf(p, 'v4-h1')) === RUN.title, await textOf(p, 'v4-h1'));
   R.check(`${label}: the document title ends with the site title`, (await p.title()).endsWith(SITE_TITLE), await p.title());
@@ -45,6 +65,7 @@ async function common(label, p) {
   const info = await textOf(p, 'exam-info');
   R.check(`${label}: info line (${N} questions, ${RUN.minutes} min, marks)`,
     !!info && info.includes(`${N} questions`) && info.includes(`${RUN.minutes} min`) && info.includes(`Correct +${RUN.marks.correct}`) && info.includes(`Wrong ${RUN.marks.wrong}`), info);
+  await ratingChip(label, p);
 }
 
 async function phone(browser) {
@@ -163,8 +184,8 @@ async function dark(browser) {
   await openV4(p, 'exam');
   await p.waitForSelector('[data-testid="q0-opt0"]', { timeout: 15000 }).catch(() => {});
   R.check('dark: the exam is dark', await isDarkUi(p));
-  const bad = await contrast(p, ['[data-testid="exam-head"] [dir="auto"]', '[data-testid="exam-info"]', '[data-testid="exam-hint"]', '[data-testid="count"] [dir="auto"]']);
-  R.check('dark: header, info, hint and count text pass AA', !bad.length, bad.join(' ; '));
+  const bad = await contrast(p, ['[data-testid="exam-head"] [dir="auto"]', '[data-testid="exam-info"]', '[data-testid="exam-hint"]', '[data-testid="exam-rating"] [dir="auto"]', '[data-testid="count"] [dir="auto"]']);
+  R.check('dark: header, rating, info, hint and count text pass AA', !bad.length, bad.join(' ; '));
   const kit = await contrast(p, ['[data-testid="v4-exam-bottom"] [data-testid="submit"] [dir="auto"]']);
   if (kit.length) R.warn('dark: the kit primary Btn (Submit) is below AA (kit/Btn.tsx, foundation)', kit.join(' ; '));
   R.check('dark: no sideways scroll', await noHScroll(p));
