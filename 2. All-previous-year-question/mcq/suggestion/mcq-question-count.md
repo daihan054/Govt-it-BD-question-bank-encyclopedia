@@ -1,15 +1,15 @@
 # MCQ Question Count (Last 16 Years)
 
 Category and subcategory wise count of **previous-year questions only** from the [`mcq/`](../) folder. Practice questions are excluded.
-Sorted by count, highest first. Total **4308** previous-year questions.
+Sorted by count, highest first. Total **4309** previous-year questions.
 
-> Counted per CLAUDE.md RULE 1c: a question is previous-year unless every part of its `*[source]*` tag starts with `NPU PreliAna` or `Coaching Exam`. All **4308** question lines in the folder are previous-year questions — the practice questions live in [`4. Practice-question-only/mcq-question/`](../../../4.%20Practice-question-only/mcq-question/) and [`3. Practice-answer-only/mcq-answer/`](../../../3.%20Practice-answer-only/mcq-answer/) and are never counted here.
+> Counted per CLAUDE.md RULE 1c: a question is previous-year unless every part of its `*[source]*` tag starts with `NPU PreliAna` or `Coaching Exam`. All **4309** question lines in the folder are previous-year questions — the practice questions live in [`4. Practice-question-only/mcq-question/`](../../../4.%20Practice-question-only/mcq-question/) and [`3. Practice-answer-only/mcq-answer/`](../../../3.%20Practice-answer-only/mcq-answer/) and are never counted here.
 >
 > **4** questions carry no source tag yet and are counted as previous-year, because nothing marks them as practice. Tag them when you touch them.
 
 ## IT questions
 
-Total: **2634** questions.
+Total: **2635** questions.
 
 | Category | Subcategory | Questions |
 |---|---|---|
@@ -50,7 +50,7 @@ Total: **2634** questions.
 | | Acronyms & Abbreviations | 21 |
 | | Keyboard Shortcuts | 7 |
 | | Number Systems & Data Representation | 2 |
-| **C Programming** | **— all subcategories —** | **164** |
+| **C Programming** | **— all subcategories —** | **165** |
 | | Output Tracing | 47 |
 | | Control Statements & Loops | 29 |
 | | Data Types & Variables | 20 |
@@ -61,6 +61,7 @@ Total: **2634** questions.
 | | Recursion | 7 |
 | | Storage Classes & Scope | 4 |
 | | Flowcharts & Algorithms | 2 |
+| | Preprocessor Directives | 1 |
 | **Microprocessor & Computer Architecture** | **— all subcategories —** | **157** |
 | | CPU & Registers | 59 |
 | | Memory Hierarchy | 51 |

@@ -1,5 +1,5 @@
 <!-- TOC START -->
-**Table of Contents** — 10 subtopics · 164 questions
+**Table of Contents** — 11 subtopics · 165 questions
 
 - [Output Tracing (47)](#output-tracing-47)
 - [Control Statements & Loops (29)](#control-statements--loops-29)
@@ -12,6 +12,7 @@
 - [Recursion (7)](#recursion-7)
 - [Storage Classes & Scope (4)](#storage-classes--scope-4)
 - [Flowcharts & Algorithms (2)](#flowcharts--algorithms-2)
+- [Preprocessor Directives (1)](#preprocessor-directives-1)
 
 <!-- TOC END -->
 
@@ -1450,3 +1451,11 @@ int main ()\{
    (b) Decision  
    (c) Processing  
    (d) Input / output
+
+## Preprocessor Directives (1)
+
+1. **`# include <stdio.h>` is a** *[Sonali Bank Limited Assistant Programmer 2016]*  
+   (a) preprocessor directive and resolved by compiler at the beginning phrase of compilation  
+   (b) inline  
+   (c) constant declaration  
+   (d) normal c statement

@@ -1,5 +1,5 @@
 <!-- TOC START -->
-**Table of Contents** — 10 subtopics · 164 questions
+**Table of Contents** — 11 subtopics · 165 questions
 
 - [Output Tracing (47)](#output-tracing-47)
 - [Control Statements & Loops (29)](#control-statements--loops-29)
@@ -12,6 +12,7 @@
 - [Recursion (7)](#recursion-7)
 - [Storage Classes & Scope (4)](#storage-classes--scope-4)
 - [Flowcharts & Algorithms (2)](#flowcharts--algorithms-2)
+- [Preprocessor Directives (1)](#preprocessor-directives-1)
 
 <!-- TOC END -->
 
@@ -7269,6 +7270,54 @@
 
    - A decision diamond has one entry and (normally) two exits.
    - Loops (`for`, `while`) in a flowchart are drawn with a decision diamond and an arrow going back.
+
+   </blockquote>
+   </details>
+
+## Preprocessor Directives (1)
+
+1. **`# include <stdio.h>` is a** *[Sonali Bank Limited Assistant Programmer 2016]*  
+   (a) preprocessor directive and resolved by compiler at the beginning phrase of compilation  
+   (b) inline  
+   (c) constant declaration  
+   (d) normal c statement
+
+   answer: a — preprocessor directive and resolved by compiler at the beginning phrase of compilation  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: (a) preprocessor directive and resolved by compiler at the beginning phrase of compilation.** `#include <stdio.h>` is a *preprocessor directive*. It is handled in the very first step of building the program, before the real compiling starts. ("phrase" in the option is a misprint of "phase".)
+
+   A C program is built in four stages: 1) preprocessing, 2) compiling, 3) assembling, 4) linking. Every line that starts with `#` is an order for the *preprocessor*, which runs in stage 1. For `#include <stdio.h>`, the preprocessor finds the header file `stdio.h` and pastes its whole text in place of that line. This gives the compiler the declarations of `printf`, `scanf` and the other input/output functions. The preprocessor is part of the compiler program (`gcc` and `clang` run it first), which is why the option says "resolved by compiler".
+
+   ```c
+   #include <stdio.h>      /* replaced by the text of stdio.h before compiling */
+   int main(void) {
+       printf("Hello\n");  /* printf is declared in stdio.h */
+       return 0;
+   }
+   ```
+
+   **Why the other options are wrong:**
+   - **(b) inline** – `inline` is a keyword that asks the compiler to put a function's body where the function is called. It has nothing to do with `#include`.
+   - **(c) constant declaration** – a constant is made with `const` (`const float PI = 3.14;`) or with `#define PI 3.14`. `#include` declares no constant; it only copies a file in. Some online answer keys (for example Satt Academy) mark (c), but that is wrong.
+   - **(d) normal c statement** – a C statement ends with `;` and runs when the program runs. `#include` has no `;`, and its work is finished before compiling even starts.
+
+   **Remember for the exam:**
+
+   | Directive | What it does |
+   |---|---|
+   | `#include` | Pastes a header file in |
+   | `#define` | Makes a macro or a symbolic constant |
+   | `#undef` | Removes a macro |
+   | `#ifdef`, `#ifndef`, `#if`, `#else`, `#endif` | Conditional compilation |
+   | `#pragma` | Special instruction to the compiler |
+
+   - `#include <file.h>` searches the system folders; `#include "file.h"` searches the program's own folder first.
+   - Order of stages: preprocessor → compiler → assembler → linker. `gcc -E file.c` shows only the preprocessor's output.
+   - Preprocessor lines do not end with a semicolon.
 
    </blockquote>
    </details>
