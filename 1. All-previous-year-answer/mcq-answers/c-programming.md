@@ -1,10 +1,10 @@
 <!-- TOC START -->
-**Table of Contents** — 10 subtopics · 163 questions
+**Table of Contents** — 10 subtopics · 164 questions
 
 - [Output Tracing (47)](#output-tracing-47)
 - [Control Statements & Loops (29)](#control-statements--loops-29)
 - [Data Types & Variables (20)](#data-types--variables-20)
-- [Arrays & Functions (18)](#arrays--functions-18)
+- [Arrays & Functions (19)](#arrays--functions-19)
 - [Operators & Expressions (17)](#operators--expressions-17)
 - [Pointers & Memory Allocation (12)](#pointers--memory-allocation-12)
 - [Programming Concepts (7)](#programming-concepts-7)
@@ -4406,7 +4406,7 @@
    </blockquote>
    </details>
 
-## Arrays & Functions (18)
+## Arrays & Functions (19)
 
 1. **c) একটি Array তে সংখ্যক n পুর্নসংখ্যা রয়েছে, সেখান থেকে সর্বোচ্চবার রয়েছে এমন সংখ্যা বের করার জন্য পছন্দমত ভাষায় কোড লিখুন।** *[Titas Gas Sub-Assistant Engineer 24.05.2024 CMPCT 450-451 (ET: BUET)]*
 
@@ -5224,6 +5224,41 @@
    - `int a[5] = {0};` sets all elements to 0.
    - Indexing starts at 0, so the last element of `a[5]` is `a[4]`.
    - Giving more values than the size (e.g. `int a[2] = {1,2,3};`) is a compile error.
+
+   </blockquote>
+   </details>
+
+19. **Consider the following C program: `void () {}`** *[Sonali Bank Limited Assistant Programmer 2016]*  
+   (a) This program will incur some compile errors  
+   (b) No compile error but cannot be run  
+   (c) It is not a valid C program  
+   (d) None of the above
+
+   answer: a — This program will incur some compile errors  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: (a) This program will incur some compile errors.** `void () {}` tries to define a function that has a return type and a body but no name. C does not allow a function without a name, so the compiler stops with a syntax error and no program is built.
+
+   A *function definition* in C has four parts: a return type, a name, a parameter list in brackets, and a body in braces, as in `void show() {}`. Here the name is missing. When the compiler reads `void (`, it expects a name (an *identifier*) after `void`, finds `(` instead, and reports an error. We compiled this line with clang, and it gave `error: expected identifier or '('`. GCC rejects it in the same way.
+
+   ```c
+   void () {}        /* ERROR: the function has no name */
+   void show() {}    /* OK: a function named show that does nothing */
+   ```
+
+   **Why the other options are wrong:**
+   - **(b) No compile error but cannot be run** – the code does not compile at all. (A file that compiles but has no `main` is a different case: it compiles, and only the *linker* complains.)
+   - **(c) It is not a valid C program** – true as a statement, but it is only the result. What actually happens to this code is a compile error, and option (a) names that exact problem, so (a) is the best answer.
+   - **(d) None of the above** – some online answer keys (for example Satt Academy) mark (d), but a real compiler rejects the code, so (a) holds and (d) cannot be right.
+
+   **Remember for the exam:**
+   - Every function needs a name. Old C (C89) let you leave out the return type (it then meant `int`), but never the name.
+   - A missing name, a missing `;` or unbalanced brackets give a *compile-time* (syntax) error.
+   - No `main()`: the file still compiles, but *linking* fails (`undefined reference to main`).
+   - An empty body `{}` is allowed: `void f() {}` is a valid function that does nothing.
 
    </blockquote>
    </details>
