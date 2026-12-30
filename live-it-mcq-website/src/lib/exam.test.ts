@@ -89,6 +89,7 @@ test('startExamState, toggleAnswer, secondsLeft follow the exam screen', () => {
   const qs = BANK.slice(0, 3);
   const S = startExamState({ id: 'custom', title: 't', questions: qs }, s, 1000);
   assert.deepEqual(S, { id: 'custom', title: 't', minutes: 3, ids: ['q0', 'q1', 'q2'], marks: { correct: 1, wrong: -0.5 }, startedAt: 1000, answers: {}, scope: null });
+  assert.equal(startExamState({ id: 'custom', title: 't', questions: qs, from: 'custom' }, s, 1000).from, 'custom');
   const quiz = startExamState({ id: 'quiz', title: 'Quiz Master', questions: qs, marks: { correct: 1, wrong: -0 } }, s, 0);
   assert.deepEqual(quiz.marks, { correct: 1, wrong: -0 });
   const a = toggleAnswer(S, 'q0', 2);

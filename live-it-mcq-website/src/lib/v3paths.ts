@@ -77,7 +77,8 @@ export function v3Redirect(path: string): string | null {
 /* the v4 twin of a v3 path (the same rule as toV4 in v4paths.ts, which imports this file) */
 const inV4 = (p: string): string => (p === V3_HOME ? '/v4' : '/v4' + p.replace(/^\/v3(?=\/|$)/, ''));
 
-/* the exam ids a v4 Custom Exam starts with (src/features/v4/custom): cancelling one goes back to its form */
+/* a v4 Custom Exam (src/features/v4/custom): cancelling goes back to its form. MCQ passes 'custom' only for an exam started from
+   the form (RunningExam.from), because subtopic, retry and weak exams share the id 'custom'; 'w-custom' is the custom form's alone */
 const CUSTOM_IDS = { mcq: 'custom', written: 'w-custom' } as const;
 
 /* where cancelling a running exam goes: back to the page it came from in v3 (or its /v4 twin), today's places otherwise */

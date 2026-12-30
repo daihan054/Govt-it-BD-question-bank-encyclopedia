@@ -74,8 +74,9 @@ const pageText = p => p.evaluate(() => document.body.innerText);
 
 async function selectAllIn(p, sel) {
   await p.focus(sel);
-  await p.keyboard.down('Control'); await p.keyboard.press('KeyA'); await p.keyboard.up('Control');
-  await p.keyboard.press('Backspace');
+  const len = await p.$eval(sel, e => (e.value || '').length).catch(() => 0);
+  await p.keyboard.press('End');
+  for (let i = 0; i < len; i++) await p.keyboard.press('Backspace');
 }
 async function typeCount(p, n) {
   await selectAllIn(p, '[data-testid="cx-count"]');

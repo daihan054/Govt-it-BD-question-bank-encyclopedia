@@ -150,6 +150,8 @@ export interface RunningExam {
   startedAt: number;
   answers: Record<string, number>;
   scope: Scope | null;
+  /* 'custom': started from the v4 Custom Exam form, so cancelling goes back to it (other exams share the id 'custom') */
+  from?: 'custom';
 }
 
 export interface RunningWritten {

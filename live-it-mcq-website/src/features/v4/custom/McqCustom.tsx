@@ -72,7 +72,7 @@ export function McqCustom(_: ScreenProps) {
   const onStart = () => {
     if (!pools || !picks.length || !total) return;
     const questions = pickCustom(pools, count, draft.split, prefer);
-    void startExam({ id: 'custom', title: customTitle(names), questions, scope: null }, router);
+    void startExam({ id: 'custom', title: customTitle(names), questions, scope: null, from: 'custom' }, router);
   };
 
   const bar = (

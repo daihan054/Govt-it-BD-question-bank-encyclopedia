@@ -66,6 +66,7 @@ export interface ExamSpec<Q> {
   questions: Q[];
   marks?: Marks;
   scope?: Scope | null;
+  from?: 'custom';
 }
 
 const unseenFirst = (hist: Map<string, QHistory>) => (a: { id: string }, b: { id: string }) =>
@@ -141,7 +142,7 @@ export function startExamState<Q extends QuestionLike>(exam: ExamSpec<Q>, s: Ful
   const marks = exam.marks || { correct: +s.correct, wrong: -Math.abs(+s.wrong) };
   return {
     id: exam.id, title: exam.title, minutes: examMinutes(exam.questions.length, s), ids: exam.questions.map(q => q.id),
-    marks, startedAt: nowMs, answers: {}, scope: exam.scope || null,
+    marks, startedAt: nowMs, answers: {}, scope: exam.scope || null, ...(exam.from ? { from: exam.from } : {}),
   };
 }
 
