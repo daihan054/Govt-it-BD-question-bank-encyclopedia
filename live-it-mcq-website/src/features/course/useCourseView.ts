@@ -1,9 +1,9 @@
 import { useRouter, type Href } from 'expo-router';
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { useIndex } from '@/data/queries';
 import { courseDone, courseLessons, coursePct, courseSections, cstat, resumeLesson } from '@/lib/course';
-import { progressStore, useProgress, useSettings } from '@/state/store';
-import { lessonUnits, mcqCounts, writtenCounts } from './routine';
+import { progressStore, useProgress } from '@/state/store';
+import { lessonUnits } from './routine';
+import { useCounts } from './useCounts';
 import type { useLessons } from './useLessons';
 
 export type LessonsData = NonNullable<ReturnType<typeof useLessons>>;
@@ -22,8 +22,7 @@ export function useCourseView(n: string | undefined, data: LessonsData, hrefOf: 
   const router = useRouter();
   const hydrated = useProgress(s => s.hydrated);
   const course = useProgress(s => s.course);
-  const { questionSource } = useSettings();
-  const index = useIndex().data;
+  const counts = useCounts();
   const scroll = useRef<{ scrollTo(o: { y: number; animated: boolean }): void } | null>(null);
   const [ends, setEnds] = useState(0);
   const cur = LIST.find(l => l.v === +(n ?? NaN));
@@ -41,9 +40,9 @@ export function useCourseView(n: string | undefined, data: LessonsData, hrefOf: 
   useEffect(() => { scroll.current?.scrollTo({ y: 0, animated: false }); }, [cur]);
 
   const unit = useMemo(() => {
-    if (!index || !cur) return null;
-    return lessonUnits(LESSONS, mcqCounts(index, questionSource), writtenCounts(index)).find(u => u.v === cur.v) || { m: [], wr: [] };
-  }, [index, questionSource, cur, LESSONS]);
+    if (!counts || !cur) return null;
+    return lessonUnits(LESSONS, counts.mc, counts.wc).find(u => u.v === cur.v) || { m: [], wr: [] };
+  }, [counts, cur, LESSONS]);
 
   const total = LIST.length;
   const i = cur ? LIST.indexOf(cur) : -1;

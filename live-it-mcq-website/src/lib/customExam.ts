@@ -143,6 +143,44 @@ export function inPicks(q: { topic?: string; sub?: string | null }, picks: Custo
   return picks.some((p) => p.topic === q.topic && (p.subs === null || (q.sub != null && p.subs.includes(q.sub))));
 }
 
+/* the picks cut to what the listed subjects still hold (a saved draft may name a subject or subtopic the current
+   source empties): an unknown subject is dropped, unknown subtopics are dropped, a pick left with none is dropped */
+export function fitPicks(picks: CustomPick[], subjects: { topic: string; subs: { key: string }[] }[]): CustomPick[] {
+  const byTopic = new Map(subjects.map((s) => [s.topic, new Set(s.subs.map((x) => x.key))]));
+  const out: CustomPick[] = [];
+  for (const p of picks) {
+    const keys = byTopic.get(p.topic);
+    if (!keys) continue;
+    if (p.subs === null) { out.push(p); continue; }
+    const subs = p.subs.filter((k) => keys.has(k));
+    if (subs.length === 0) continue;
+    out.push(subs.length === p.subs.length ? p : { topic: p.topic, subs });
+  }
+  return out;
+}
+
+/* subject and subtopic counts of a loaded question list (already cut to the source), in the bank's topic and sub order
+   (topics: index.json's), most first with ties in that order; empty subjects and subtopics are left out */
+export function countsOf(
+  topics: { topic: string; subs: { sub: string }[] }[], list: { topic?: string; sub?: string | null }[],
+): { topic: string; n: number; subs: { key: string; n: number }[] }[] {
+  const by = new Map<string, Map<string, number>>();
+  for (const q of list) {
+    if (!q || typeof q.topic !== 'string') continue;
+    const m = by.get(q.topic) ?? new Map<string, number>();
+    const k = q.sub ?? '';
+    m.set(k, (m.get(k) ?? 0) + 1);
+    by.set(q.topic, m);
+  }
+  const most = <T extends { n: number }>(rows: T[]): T[] =>
+    rows.map((r, i) => ({ r, i })).filter((x) => x.r.n > 0).sort((a, b) => b.r.n - a.r.n || a.i - b.i).map((x) => x.r);
+  return most(topics.map((t) => {
+    const m = by.get(t.topic);
+    const subs = most(t.subs.map((s) => ({ key: s.sub, n: m?.get(s.sub) ?? 0 })));
+    return { topic: t.topic, n: subs.reduce((a, s) => a + s.n, 0), subs };
+  }));
+}
+
 /* the exam title: 'Custom exam · Database, Operating System +2' (names are display names, at most two shown) */
 export function customTitle(names: string[]): string {
   const shown = names.filter((x) => typeof x === 'string' && x.trim() !== '').map((x) => x.trim());

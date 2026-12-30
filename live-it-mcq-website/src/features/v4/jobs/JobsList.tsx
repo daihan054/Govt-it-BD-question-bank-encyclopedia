@@ -3,8 +3,8 @@ import { cn } from '@/components/cn';
 import { ListPage } from '@/components/ListPage';
 import type { JobRow } from '@/features/mcq/jobs';
 import { addedOn, jobCount, useJobsView, type JobKind, type JobSort } from '@/features/v3/useJobsView';
-import { v4McqJob, v4WJob } from '@/lib/v4paths';
-import { EmptyState, ListRow, SearchField, Segmented, SkeletonRows, SourceChip, T } from '../kit';
+import { V4_PROFILE, v4McqJob, v4WJob } from '@/lib/v4paths';
+import { Btn, COPY, EmptyState, ListRow, SearchField, Segmented, SkeletonRows, SourceChip, T } from '../kit';
 import { PageHeader } from '../shell/PageHeader';
 import { JCOPY } from './copy';
 
@@ -13,7 +13,7 @@ const SORTS: JobSort[] = ['date', 'old', 'added'];
 /* /v4/mcq/jobs and /v4/written/jobs: the exams that have questions of one kind, a text filter, the sort kept in ?sort=,
    one whole-row link per exam with its count (and the date it was added under "Recently added") */
 export function JobsList({ kind }: { kind: JobKind }) {
-  const { all, list, sort, setSort, find, setFind } = useJobsView(kind);
+  const { all, list, sort, setSort, find, setFind, src } = useJobsView(kind);
   const hrefOf = kind === 'mcq' ? v4McqJob : v4WJob;
 
   const header = (
@@ -46,7 +46,15 @@ export function JobsList({ kind }: { kind: JobKind }) {
           </View>
         );
       }}
-      empty={all ? <EmptyState title={JCOPY.none} /> : null}
+      empty={!all ? null : !all.length && src !== 'both' ? <SourceEmpty kind={kind} src={src} /> : <EmptyState title={JCOPY.none} />}
     />
+  );
+}
+
+/* nothing from the chosen question source (Job Solutions come from exam tags, so 'practice' is usually empty) */
+export function SourceEmpty({ kind, src }: { kind: JobKind; src: string }) {
+  return (
+    <EmptyState testID="jobs-src-empty" title={JCOPY.srcNone} note={JCOPY.srcNote(kind, COPY.source.names[src] ?? src)}
+      action={<Btn href={V4_PROFILE} icon="gear" testID="jobs-src-settings">{JCOPY.srcGo}</Btn>} />
   );
 }

@@ -1,6 +1,7 @@
 import { useMemo } from 'react';
 import { useIds, useIndex } from '@/data/queries';
 import { isShown, mcqIdMap } from '@/data/select';
+import { useAllWrittenWhen, useWSource, wShown } from '@/features/v3/written/data';
 import { dueToday, progress } from '@/lib/history';
 import { awards, compassStats, profileStats } from '@/lib/stats';
 import { useProgress, useSettings } from '@/state/store';
@@ -25,15 +26,35 @@ function useMastery() {
   const p = useStoredProgress();
   const src = useSettings().questionSource;
   const byId = useMemo(() => (ids ? mcqIdMap(ids) : null), [ids]);
+  const shownById = useMemo(() => (byId && src !== 'both' ? new Map([...byId].filter(([, q]) => isShown(q.source, src))) : byId), [byId, src]);
   const hist = useMemo(() => progress(p.results, p.practice), [p.results, p.practice]);
   const mastery = useMemo(() => (index && byId ? masteryFromIndex(index, byId, hist, src) : null), [index, byId, hist, src]);
-  return useMemo(() => ({ ready: hydrated && !!mastery && !!byId, p, hist, byId, mastery, src, index }),
-    [hydrated, p, hist, byId, mastery, src, index]);
+  return useMemo(() => ({ ready: hydrated && !!mastery && !!byId, p, hist, byId, shownById, mastery, src, index }),
+    [hydrated, p, hist, byId, shownById, mastery, src, index]);
 }
 
+/* the written ids the written source setting shows; null when it shows all. Loads every written file only then. */
+function useWrittenShown(): { ready: boolean; shown: Set<string> | null } {
+  const wsrc = useWSource();
+  const all = useAllWrittenWhen(wsrc !== 'both');
+  return useMemo(() => {
+    if (wsrc === 'both') return { ready: true, shown: null };
+    if (!all.data) return { ready: all.isError, shown: new Set<string>() };
+    return { ready: true, shown: new Set(all.data.filter(q => wShown(q, wsrc)).map(q => q.id)) };
+  }, [wsrc, all.data, all.isError]);
+}
+
+/* accuracy, bank cover, topics mastered and favourites count only the shown sources; exams, answered, streaks, best score and written graded are records */
 export function useProfileStats() {
   const m = useMastery();
-  return useMemo(() => (m.ready ? profileStats(m.p, m.mastery!, m.hist, m.byId!) : null), [m]);
+  const w = useWrittenShown();
+  return useMemo(() => {
+    if (!m.ready || !w.ready) return null;
+    const st = profileStats(m.p, m.mastery!, m.hist, m.shownById!);
+    if (m.src === 'both' && !w.shown) return st;
+    const shown = (id: string) => (m.byId!.has(id) ? m.shownById!.has(id) : !w.shown || w.shown.has(id));
+    return { ...st, bookmarks: m.p.bookmarks.filter(shown).length };
+  }, [m, w]);
 }
 
 export function useAwards() {

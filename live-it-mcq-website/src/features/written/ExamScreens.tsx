@@ -17,10 +17,11 @@ import { Table, Td, Tr } from '@/components/Table';
 import { Heading, Muted, Txt } from '@/components/Txt';
 import { fetchWrittenTopics, useIndex } from '@/data/queries';
 import { writtenTopicCounts } from '@/data/select';
+import { shownWritten, useWSource } from '@/features/v3/written/data';
 import { tn } from '@/lib/bn';
 import { fmtTime, r2 } from '@/lib/dates';
 import {
-  finishWritten, GRADES, gradeFromInput, gradeMarks, pickWritten, presetWrittenExam, writtenProgress, writtenTimeUsed, WPRESETS,
+  finishWritten, GRADES, gradeFromInput, gradeMarks, pickWritten, presetWrittenExam, writtenProgress, writtenTimeUsed, WPRESETS, wTopics,
 } from '@/lib/written';
 import { getMode } from '@/lib/uiMode';
 import { cancelExit } from '@/lib/v3paths';
@@ -37,11 +38,17 @@ import { useWResult } from './useWResult';
 import { Expl, qCount, QBox, QHead } from './ui';
 import { WMarkdown } from './WMarkdown';
 
-/* app.js writtenCustom(topic) */
+/* app.js writtenCustom(topic); with a source setting the topics and counts are those of its questions */
 export function WrittenCustom({ topic }: { topic?: string }) {
   const router = useRouter();
+  const src = useWSource();
   const index = useIndex().data;
-  const list = useMemo(() => (index ? writtenTopicCounts(index) : []), [index]);
+  const all = useAllWritten(src !== 'both').data;
+  const list = useMemo(() => {
+    if (src === 'both') return index ? writtenTopicCounts(index) : [];
+    return all ? wTopics(shownWritten(all, src) ?? []).map(([key, n]) => ({ key, n })) : [];
+  }, [index, all, src]);
+  const ready = src === 'both' ? !!index : !!all;
   const [n, setN] = useState('5');
   const [min, setMin] = useState('45');
   const [mk, setMk] = useState('10');
@@ -52,7 +59,7 @@ export function WrittenCustom({ topic }: { topic?: string }) {
     if (!chosen.length) return tell('Pick at least one topic.');
     setBusy(true);
     try {
-      const written = await fetchWrittenTopics(chosen);
+      const written = shownWritten(await fetchWrittenTopics(chosen), src) ?? [];
       const prog = writtenProgress(progressStore.getState().written);
       await startWritten({
         id: 'w-custom', title: 'Written: ' + chosen.map(tn).join(', '),
@@ -72,7 +79,7 @@ export function WrittenCustom({ topic }: { topic?: string }) {
           <Row gap="gap-1.5"><Txt>Minutes</Txt><Input number value={min} onChangeText={setMin} testID="wc-min" /></Row>
           <Row gap="gap-1.5"><Txt>Marks per question</Txt><Input number value={mk} onChangeText={setMk} testID="wc-mk" /></Row>
         </Row>
-        {index ? (
+        {ready ? (
           <Grid>
             {list.map(({ key, n: c }) => (
               <Check key={key} testID={`wc-${key}`} checked={picked.has(key)}
@@ -89,9 +96,10 @@ export function WrittenCustom({ topic }: { topic?: string }) {
   );
 }
 
-/* #/wexam/<key>: a preset written exam (app.js route()) */
+/* #/wexam/<key>: a preset written exam (app.js route()), drawn from the questions of the written source setting */
 export function WrittenPreset({ which }: { which: string }) {
   const router = useRouter();
+  const src = useWSource();
   const all = useAllWritten().data;
   const hydrated = useProgress(s => s.hydrated);
   const started = useRef(false);
@@ -102,9 +110,9 @@ export function WrittenPreset({ which }: { which: string }) {
     }
     if (!all || !hydrated || started.current) return;
     started.current = true;
-    const exam = presetWrittenExam(which, all, writtenProgress(progressStore.getState().written));
+    const exam = presetWrittenExam(which, shownWritten(all, src) ?? [], writtenProgress(progressStore.getState().written));
     startWritten(exam, router, true).then(ok => { if (!ok) router.replace('/written'); });
-  }, [which, all, hydrated, router]);
+  }, [which, all, hydrated, router, src]);
   return <Page><SkeletonCard options={0} /></Page>;
 }
 

@@ -5,7 +5,8 @@
 
 1. scripts/build_next_data.py writes the data into public/data, which the export copies to <site>/data/.
 2. `expo export` writes the app into <site>.
-3. Every question image the data references is copied from the repo to <site>/repo/<path>.
+3. Every question image the data references is copied from the repo to <site>/repo/<path>, and the KaTeX
+   stylesheet's font URLs are pointed at the exported font files (fix_katex_fonts).
    Then the build fails if a class video id (Google Drive, or YouTube from before) is anywhere in the site: the ids are
    given at run time only to users with course access (src/features/course/access.ts).
 4. GitHub Pages has no rewrites and serves one 404.html for the whole site, and the app uses real paths
@@ -14,7 +15,7 @@
    Before that copy, the Content-Security-Policy (CSP below) is put into index.html as a <meta> tag, because
    GitHub Pages cannot send headers. A new external source (script, iframe, image host, API) must be added to CSP.
 """
-import hashlib, html, re, shutil, subprocess, sys
+import hashlib, html, os, re, shutil, subprocess, sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent.parent
@@ -108,6 +109,50 @@ def check_no_video_ids(site):
         sys.exit("class video ids found in the built site (they must come only from the course access check):\n  " + "\n  ".join(hits))
 
 
+KATEX_FONT_SRC = re.compile(r"src:\s*(url\(\s*[\"']?fonts/(KaTeX_[A-Za-z0-9-]+)\.(?:woff2|woff|ttf)[\"']?\s*\)[^;}]*)")
+CSS_URL = re.compile(r"url\(\s*[\"']?([^\"')]+)[\"']?\s*\)")
+
+
+def fix_katex_fonts(site):
+    """Point the @font-face rules of the exported KaTeX CSS (_expo/static/css/katex.min-*.css) at the font files.
+    KaTeX's CSS refers to fonts/<name>.woff2|woff|ttf next to itself, but the export puts the fonts the app requires
+    (src/components/katexFonts.ts) under assets/node_modules/katex/dist/fonts/<name>.<hash>.woff2, so every page with
+    maths asked for _expo/static/css/fonts/... and got a 404. Each src becomes that one woff2 (every browser the site
+    supports reads woff2), the same URL katexFonts.ts loads, so a font is fetched once. A font the export did not
+    write is copied from node_modules/katex next to the CSS. Same origin, so the CSP font-src 'self' covers it.
+    The build fails if any url() in the KaTeX CSS still points at a file that is not in the site."""
+    css_dir = site / "_expo" / "static" / "css"
+    sheets = sorted(css_dir.glob("katex*.css"))
+    if not sheets:
+        sys.exit("no KaTeX stylesheet in %s: the maths would have no fonts" % css_dir)
+    built = {}
+    for p in (site / "assets").rglob("KaTeX_*.woff2"):
+        built.setdefault(p.name.split(".")[0], p)
+    katex_fonts = HERE / "node_modules" / "katex" / "dist" / "fonts"
+    for sheet in sheets:
+        def one(m, sheet=sheet):
+            name = m.group(2)
+            font = built.get(name)
+            if font is None:
+                src = katex_fonts / (name + ".woff2")
+                if not src.is_file():
+                    sys.exit("KaTeX font %s is neither in the export nor in %s" % (name, katex_fonts))
+                font = css_dir / "fonts" / src.name
+                font.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copy2(src, font)
+            rel = Path(os.path.relpath(font, sheet.parent)).as_posix()
+            return 'src:url("%s")format("woff2")' % rel
+        text = sheet.read_text(encoding="utf-8")
+        text, n = KATEX_FONT_SRC.subn(one, text)
+        if not n:
+            sys.exit("no KaTeX @font-face src in %s: cannot point it at the built fonts" % sheet.name)
+        missing = sorted({u for u in CSS_URL.findall(text) if not u.startswith("data:")
+                          and not (sheet.parent / u.split("#")[0].split("?")[0]).resolve().is_file()})
+        if missing:
+            sys.exit("%s refers to files that are not in the site:\n  %s" % (sheet.name, "\n  ".join(missing)))
+        sheet.write_text(text, encoding="utf-8")
+
+
 def add_csp(index):
     """Put the CSP <meta> right after <meta charset> in the exported index.html, before anything it governs."""
     page = index.read_text(encoding="utf-8")
@@ -128,6 +173,7 @@ def main():
         shutil.rmtree(SITE)
     subprocess.run(["npx", "expo", "export", "-p", "web", "--output-dir", str(SITE)], cwd=HERE, check=True)
     images = copy_images(data, SITE)
+    fix_katex_fonts(SITE)
     check_no_video_ids(SITE)
     add_csp(SITE / "index.html")
     shutil.copy2(SITE / "index.html", SITE / "404.html")

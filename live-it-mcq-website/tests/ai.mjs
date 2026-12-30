@@ -3,7 +3,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
-  clickId, decodedPath, dialogOk, launch, LS_KEY, newPage, noNativeDialogs, openNew, readKey, reporter, settle, short, shutdown, wait,
+  clickId, decodedPath, dialogOk, launch, liveWritten, LS_KEY, newPage, noNativeDialogs, openNew, readKey, reporter, settle, short, shutdown, wait,
 } from './harness.mjs';
 import { siteDir } from './server.mjs';
 
@@ -26,7 +26,10 @@ const EVIL = ' <img src=https://x onerror="window.__pwned=1"> <script>window.__p
 const FULL = 10;
 const MINUTES = 15;
 const RUN = ['snapshot', 'wrunning'];
-const SUB = 'v4/written/care/compiler-and-toc/Compiler%20vs%20Interpreter';
+/* the practice list the AI panel is tested on: Compiler vs Interpreter while the bank has it, else a live written subtopic
+   (harness liveWritten reads the built data), so a content edit cannot fail the deploy */
+const PRACTICE = liveWritten('compiler-and-toc', 'Compiler vs Interpreter');
+const SUB = `v4/written/care/${PRACTICE.topic}/${encodeURIComponent(PRACTICE.sub)}`;
 
 /* line k of the fixture page, as a 0-1000 box */
 const line = (k, x1 = 460) => [Math.round((190 + 220 * k) / 3.2), 150, Math.round((260 + 220 * k) / 3.2), x1];

@@ -1,7 +1,7 @@
 <!-- TOC START -->
-**Table of Contents** — 8 subtopics · 138 questions
+**Table of Contents** — 8 subtopics · 139 questions
 
-- [Number Systems & Binary Arithmetic (71)](#number-systems--binary-arithmetic-71)
+- [Number Systems & Binary Arithmetic (72)](#number-systems--binary-arithmetic-72)
 - [Logic Gates & Universal Gates (24)](#logic-gates--universal-gates-24)
 - [Boolean Algebra & Simplification (15)](#boolean-algebra--simplification-15)
 - [Sequential Circuits (Flip-Flops) (13)](#sequential-circuits-flip-flops-13)
@@ -14,7 +14,7 @@
 
 ---
 
-## Number Systems & Binary Arithmetic (71)
+## Number Systems & Binary Arithmetic (72)
 
 1. **Convert binary 110101 to decimal.** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) 43  

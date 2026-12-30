@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import type { AnswerStatus, Grade, Result, Scope, WrittenGrade } from '../state/types';
 import {
-  fmtWrong, mcqAttempts, poolSubs, weakLine, weakness, weakScore, writtenAttempts, writtenTopicsOf, type Attempt,
+  fmtWrong, mcqAttempts, poolSubs, shownAttempts, weakLine, weakness, weakScore, writtenAttempts, writtenTopicsOf, type Attempt,
 } from './weakness';
 
 const C = 'c-programming', OPS = 'Operators & Expressions';
@@ -112,4 +112,18 @@ test('written: weights ok 0, part 0.5, no 1; only ws: exams; latest grade decide
   assert.equal(fmtWrong(2.5), '2.5');
   assert.equal(fmtWrong(3), '3');
   assert.equal(writtenTopicsOf(grades, new Map([['w1', 'database'], ['w3', 'dld']])).join(), 'database,dld');
+});
+
+test('the question-source setting: only the shown source counts; an id with no known source counts only under both', () => {
+  const at = (id: string, wrong: number): Attempt => ({ id, topic: C, sub: OPS, wrong, at: day(1) });
+  const all = [at('a', 1), at('b', 0), at('p', 1), at('gone', 1)];
+  const src = (id: string) => (id === 'p' ? 'practice' as const : id === 'gone' ? undefined : 'previous' as const);
+  assert.deepEqual(shownAttempts(all, src, 'both'), all);
+  assert.deepEqual(shownAttempts(all, src, 'previous').map(a => a.id), ['a', 'b']);
+  assert.deepEqual(shownAttempts(all, src, 'practice').map(a => a.id), ['p']);
+  const prev = weakness(shownAttempts(all, src, 'previous')).few[0];
+  assert.equal(prev.answered, 2);
+  assert.equal(prev.wrong, 1);
+  assert.equal(prev.pct, 50);
+  assert.deepEqual(prev.stillWrong, ['a']);
 });

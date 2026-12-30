@@ -5,7 +5,7 @@ import { test } from 'node:test';
 import type { Result, RunningExam } from '../state/types';
 import { ymd } from './dates';
 import {
-  answeredByTopic, coverage, coverNote, customExam, examinedSubs, examList, leftButton, leftNote, leftTitle, poolBySub, subDone, examSubs, finishExam, IT_QUOTA, pick, practiceAsExam, PRESETS, presetExam, quizBase, quizExam, quizTree,
+  answeredByTopic, coverage, coverNote, customExam, examinedSubs, examList, leftButton, leftNote, leftTitle, ofSource, poolBySub, subDone, examSubs, finishExam, IT_QUOTA, pick, practiceAsExam, PRESETS, presetExam, quizBase, quizExam, quizTree,
   resultFileName, resultPct, resultTopics, rng, scale, scopeOf, scopeResults, scopeTitle, secondsLeft, shuffle, startExamState, subKey, toggleAnswer, topicCounts, topicDone,
 } from './exam';
 import { progress } from './history';
@@ -82,6 +82,23 @@ test('finishExam rebuilds the old result objects byte for byte', () => {
     assert.equal(JSON.stringify(finishExam(S, qs, r.auto_submitted, submitted)), JSON.stringify(rest));
     assert.ok(file.startsWith(r.exam_id + '_'));
   }
+});
+
+test('ofSource and startExamState keep only the questions of the question-source setting', () => {
+  const mk = (id: string, source?: 'previous' | 'practice') => ({ id, topic: 'oop', sub: '', options: ['a', 'b'], answer: 0, ...(source ? { source } : {}) });
+  const qs = [mk('p1', 'previous'), mk('x1', 'practice'), mk('p2'), mk('x2', 'practice')];
+  assert.deepEqual(ofSource(qs, 'both').map(q => q.id), ['p1', 'x1', 'p2', 'x2']);
+  assert.deepEqual(ofSource(qs, undefined).map(q => q.id), ['p1', 'x1', 'p2', 'x2']);
+  assert.deepEqual(ofSource(qs, 'previous').map(q => q.id), ['p1', 'p2']);
+  assert.deepEqual(ofSource(qs, 'practice').map(q => q.id), ['x1', 'x2']);
+  assert.equal(ofSource(qs, 'both'), qs);
+  const s = withDefaults({ perQSec: 60, questionSource: 'practice' });
+  const S = startExamState({ id: 'custom', title: 't', questions: qs }, s, 0);
+  assert.deepEqual(S.ids, ['x1', 'x2']);
+  assert.equal(S.minutes, 2);
+  assert.deepEqual(startExamState({ id: 'custom', title: 't', questions: qs }, withDefaults({ questionSource: 'previous' }), 0).ids, ['p1', 'p2']);
+  assert.deepEqual(startExamState({ id: 'custom', title: 't', questions: qs }, withDefaults({}), 0).ids, ['p1', 'x1', 'p2', 'x2']);
+  assert.deepEqual(startExamState({ id: 'custom', title: 't', questions: [mk('p1', 'previous')] }, s, 0).ids, []);
 });
 
 test('startExamState, toggleAnswer, secondsLeft follow the exam screen', () => {

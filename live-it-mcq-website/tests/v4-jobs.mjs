@@ -1,4 +1,4 @@
-import { launch, newPage, noNativeDialogs, reporter, short, shutdown, wait } from './harness.mjs';
+import { LS_KEY, launch, newPage, noNativeDialogs, reporter, short, shutdown, wait } from './harness.mjs';
 import {
   DESKTOP, PHONE, SITE_TITLE, contrast, count, dataJson, focusRing, h1Count, has, isDarkUi, issues, noHScroll, openV4, pathOf, tapTargets, textOf,
 } from './v4-kit.mjs';
@@ -6,7 +6,8 @@ import {
 /* v4 Job Solutions (src/features/v4/jobs): the MCQ and written job lists (Newest / Oldest / Recently added kept in ?sort=,
    the text filter, whole-row links with counts and "Added" dates), the MCQ job page (practice, the count sheet, old
    names) and the written job page (reading mode with Memorized and its filter), each against the built
-   data (the v3 twins now redirect to v4), on a phone (390) and a desktop (1280), light and dark.
+   data (the v3 twins now redirect to v4), on a phone (390) and a desktop (1280), light and dark; and the question-source
+   settings: lists, counts, job pages and the exam pool hold only questions of the chosen source, or a clear empty state.
    Run: SITE_DIR=<build> PORT=8825 node tests/v4-jobs.mjs */
 
 const R = reporter();
@@ -228,6 +229,81 @@ async function wJob(browser, size) {
   await p.close();
 }
 
+/* the source settings (Profile > Settings): the expectations come from the built data, each question's source from
+   ids.json (MCQ) and written/<topic>.json (written; the written source falls back to the MCQ one until it is set) */
+const IDS = dataJson('ids.json');
+const MSRC = new Map(IDS.mcq.map(([id, , s]) => [id, s ? 'practice' : 'previous']));
+const WSRC = new Map(dataJson('index.json').written.topics.flatMap(t => dataJson(`written/${t.topic}.json`).map(q => [q.id, q.source === 'practice' ? 'practice' : 'previous'])));
+const keep = (ids, map, src) => (ids || []).filter(id => map.has(id) && (src === 'both' || map.get(id) === src));
+const shownJobs = (kind, src) => JOBS.map(j => ({ name: j.name, n: kind === 'mcq' ? keep(j.ids, MSRC, src).length : keep(j.w, WSRC, src).length })).filter(j => j.n > 0);
+
+async function setSettings(p, patch) {
+  await p.evaluate((k, patch) => {
+    const s = JSON.parse(localStorage.getItem(k) || '{}');
+    s.settings = { ...(s.settings || {}), ...patch };
+    localStorage.setItem(k, JSON.stringify(s));
+  }, LS_KEY, patch);
+}
+
+async function sources(browser) {
+  const p = await newPage(browser, { seed: ['snapshot'], ...DESKTOP });
+  await openV4(p, 'mcq/jobs');
+  for (const [kind, key] of [['mcq', 'questionSource'], ['written', 'wQuestionSource']]) {
+    for (const src of ['previous', 'practice']) {
+      const tag = `source ${kind} "${src}"`;
+      await setSettings(p, { questionSource: 'both', wQuestionSource: 'both', [key]: src });
+      const want = shownJobs(kind, src);
+      await openV4(p, `${kind}/jobs`);
+      if (want.length) {
+        const got = await v4Rows(p);
+        const n = examsOf(await textOf(p, 'jobs-intro'));
+        R.check(`${tag} list: exam count is the exams with questions of this source`, n === want.length, `${n} want ${want.length}`);
+        const counts = await p.$$eval('a[data-testid="job-row"]', l => l.map(a => [a.innerText.split('\n')[0].trim(), Number.parseInt(a.querySelector('[data-testid="job-count"]').innerText, 10)]));
+        const by = new Map(want.map(j => [j.name, j.n]));
+        const bad = counts.filter(([name, c]) => by.get(name) !== c);
+        R.check(`${tag} list: every row counts only questions of this source`, got.length > 0 && !bad.length, short(bad.slice(0, 3).join(' | ')));
+        R.check(`${tag} list: no source empty state`, !(await has(p, 'jobs-src-empty')));
+      } else {
+        await p.waitForSelector('[data-testid="jobs-src-empty"]', { timeout: 20000 }).catch(() => {});
+        R.check(`${tag} list: no rows, a source empty state that names the setting`, (await count(p, 'a[data-testid="job-row"]')) === 0
+          && /source/i.test((await textOf(p, 'jobs-src-empty')) || '') && new RegExp(src, 'i').test((await textOf(p, 'jobs-src-empty')) || ''), String(await textOf(p, 'jobs-src-empty')));
+        R.check(`${tag} list: the intro says 0 exams`, examsOf(await textOf(p, 'jobs-intro')) === 0, String(await textOf(p, 'jobs-intro')));
+        R.check(`${tag} list: the empty state links to Profile settings`, /\/v4\/profile$/.test(await p.$eval('[data-testid="jobs-src-settings"]', a => a.getAttribute('href')).catch(() => '')));
+      }
+      const job = JOBS.filter(j => (kind === 'mcq' ? j.ids : j.w || []).length > 1).sort((a, b) => (kind === 'mcq' ? b.ids.length - a.ids.length : b.w.length - a.w.length))[0];
+      const n = keep(kind === 'mcq' ? job.ids : job.w, kind === 'mcq' ? MSRC : WSRC, src).length;
+      await openV4(p, `${kind}/job/${job.name.split('/').map(encodeURIComponent).join('/')}`);
+      const first = kind === 'mcq' ? 'q0' : 'wr-q0';
+      await p.waitForSelector(`[data-testid="${n ? first : 'jobs-src-empty'}"]`, { timeout: 20000 }).catch(() => {});
+      if (n) {
+        const shown = Number(((await textOf(p, 'job-intro')) || '').match(/^(\d+) question/)?.[1]);
+        R.check(`${tag} job page: the count is the questions of this source`, shown === n, `${shown} want ${n}`);
+      } else {
+        R.check(`${tag} job page: no questions, no exam button, a source empty state`, !(await has(p, first)) && !(await has(p, 'asExam')) && await has(p, 'jobs-src-empty'));
+      }
+      ok(`${tag}: no errors`, p);
+    }
+  }
+  await setSettings(p, { questionSource: 'previous', wQuestionSource: undefined });
+  const mJob = JOBS.filter(j => j.ids.length > 20).sort((a, b) => b.ids.length - a.ids.length)[0];
+  const pool = keep(mJob.ids, MSRC, 'previous');
+  await openV4(p, `mcq/job/${encodeURIComponent(mJob.name)}`);
+  await p.waitForSelector('[data-testid="q0"]', { timeout: 20000 }).catch(() => {});
+  await press(p, 'asExam');
+  await p.waitForSelector('[data-testid="v4-count"]', { visible: true, timeout: 8000 }).catch(() => {});
+  const sheet = (await textOf(p, 'v4-count')) || '';
+  const total = Number((sheet.match(/(\d+) questions? here/) || [])[1]);
+  R.check('source "previous": the exam pool of a job draws only from its previous-year questions', total > 0 && total <= pool.length, `${total} / ${pool.length}`);
+  await press(p, 'v4-count-cancel');
+  await setSettings(p, { questionSource: 'practice', wQuestionSource: undefined });
+  await openV4(p, 'written/jobs');
+  const wPrac = shownJobs('written', 'practice').length;
+  await p.waitForSelector(`[data-testid="${wPrac ? 'job-row' : 'jobs-src-empty'}"]`, { timeout: 20000 }).catch(() => {});
+  R.check('source: an unset written source follows the MCQ one ("practice")', examsOf(await textOf(p, 'jobs-intro')) === wPrac, String(await textOf(p, 'jobs-intro')));
+  ok('source: no errors', p);
+  await p.close();
+}
+
 async function dark(browser) {
   const p = await newPage(browser, { seed: ['snapshot', 'dark'], ...PHONE });
   for (const path of ['mcq/jobs?sort=added', 'written/jobs']) {
@@ -263,6 +339,7 @@ try {
     }
   }
   try { await dark(browser); } catch (e) { R.check('dark: ran to the end', false, short(e && e.stack || e, 400)); }
+  try { await sources(browser); } catch (e) { R.check('sources: ran to the end', false, short(e && e.stack || e, 400)); }
 } finally {
   await shutdown(browser);
 }

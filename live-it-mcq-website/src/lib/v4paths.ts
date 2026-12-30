@@ -1,6 +1,6 @@
 import { isV4Path, toV4 } from './uiMode';
 import {
-  V3_HOME, v3McqCare, v3McqJob, v3McqRead, v3McqSub, v3WCare, v3WJob, v3WRead,
+  pathSeg, V3_HOME, v3McqCare, v3McqJob, v3McqRead, v3McqSub, v3WCare, v3WJob, v3WRead,
 } from './v3paths';
 import { tn } from './bn';
 import type { Crumb, CrumbCtx, DocKind } from './crumbs';
@@ -12,7 +12,7 @@ import { wScopeOf, wSubFromParam, wSubName } from './wcover';
 export { isV4Path };
 export const V4 = '/v4';
 
-const seg = (s: string): string => encodeURIComponent(s);
+const seg = pathSeg;
 const dec = (s: string): string => {
   try { return decodeURIComponent(s); } catch { return s; }
 };

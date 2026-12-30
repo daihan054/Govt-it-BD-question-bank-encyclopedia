@@ -1,4 +1,6 @@
-import { ROUTES, LS_KEY, NOT_FOUND_TEXT, clearIssues, launch, newPage, noNativeDialogs, openNew, reporter, short, shutdown, wait } from './harness.mjs';
+import {
+  ROUTES, LS_KEY, NOT_FOUND_TEXT, clearIssues, launch, liveDoc, liveMcq, liveRoute, newPage, noNativeDialogs, openNew, reporter, short, shutdown, wait,
+} from './harness.mjs';
 import {
   DESKTOP, PHONE, SITE_TITLE, bundleMarks, chrome, contrast, count, focusRing, h1Count, has, isDarkUi, issues, noHScroll, openV4, pathOf,
   tapTargets, textOf,
@@ -11,7 +13,10 @@ import {
    Run: SITE_DIR=<build> PORT=8800 node tests/v4-shell.mjs */
 
 const R = reporter();
-const V4_ROUTES = ROUTES.filter(r => r.group === 'V4');
+/* content pages come from the built data (harness liveRoute / liveMcq / liveDoc): the named one while it exists, else a live one */
+const V4_ROUTES = ROUTES.filter(r => r.group === 'V4').map(liveRoute);
+const DEEP = liveMcq('c-programming', 'Pointers & Memory Allocation');
+const HAND_NOTE = liveDoc('hn', '4615d0605248', 'topic');
 const ok = (name, page, extra = []) => R.check(name, !issues(page).length && !extra.length && noNativeDialogs(page), short([...issues(page), ...extra].join(' | '), 300));
 
 function bundle() {
@@ -46,19 +51,19 @@ async function phone(browser) {
       && (await p.$eval(`[data-testid="v4-tab-${tab}"]`, e => e.getAttribute('aria-current'))) === 'page', pathOf(p));
   }
 
-  const deep = 'v4/mcq/care/c-programming/Pointers%20%26%20Memory%20Allocation';
+  const deep = `v4/mcq/care/${DEEP.topic}/${encodeURIComponent(DEEP.sub)}`;
   await openV4(p, deep);
   const crumbs = await p.$$eval('[data-testid="crumb"]', l => l.map(e => e.innerText.trim()));
   R.check('phone: crumbs are one line under the heading, Home › MCQ Subject Care › subject › subtopic',
-    crumbs.length === 4 && crumbs[0] === 'Home' && crumbs[1] === 'MCQ Subject Care' && crumbs[3] === 'Pointers & Memory Allocation', crumbs.join(' › '));
+    crumbs.length === 4 && crumbs[0] === 'Home' && crumbs[1] === 'MCQ Subject Care' && crumbs[3] === DEEP.sub, crumbs.join(' › '));
   const crumbBox = await p.$eval('[data-testid="crumbs"]', e => e.getBoundingClientRect().height);
   R.check('phone: the crumb line is a single line', crumbBox <= 50, String(crumbBox));
-  R.check('phone: one H1, the top bar shows the page title', (await h1Count(p)) === 1 && (await textOf(p, 'v4-title')) === 'Pointers & Memory Allocation',
+  R.check('phone: one H1, the top bar shows the page title', (await h1Count(p)) === 1 && (await textOf(p, 'v4-title')) === DEEP.sub,
     String(await textOf(p, 'v4-title')));
-  R.check('phone: document title follows the page', (await p.title()).startsWith('Pointers & Memory Allocation'), await p.title());
+  R.check('phone: document title follows the page', (await p.title()).startsWith(DEEP.sub), await p.title());
   await p.$eval('[data-testid="v4-up"]', e => e.click());
-  await p.waitForFunction(() => decodeURIComponent(location.pathname).endsWith('/v4/mcq/care/c-programming'), { timeout: 8000 }).catch(() => {});
-  R.check('phone: Up goes to the parent crumb', pathOf(p) === '/v4/mcq/care/c-programming', pathOf(p));
+  await p.waitForFunction(t => decodeURIComponent(location.pathname).endsWith('/v4/mcq/care/' + t), { timeout: 8000 }, DEEP.topic).catch(() => {});
+  R.check('phone: Up goes to the parent crumb', pathOf(p) === '/v4/mcq/care/' + DEEP.topic, pathOf(p));
   await p.waitForSelector('[data-testid="v4-tab-mcq"]', { timeout: 8000 }).catch(() => {});
   await wait(300);
   R.check('phone: the MCQ tab is current on MCQ pages', (await p.$eval('[data-testid="v4-tab-mcq"]', e => e.getAttribute('aria-current'))) === 'page');
@@ -103,7 +108,7 @@ async function desktop(browser) {
   R.check('desktop: tap targets are at least 44x44', !small.length, small.join(', '));
 
   /* the side navigation opens the page's branch like a folder tree: Hand Notes > note > subtopic */
-  await openV4(p, 'hn/topic/4615d0605248/1');
+  await openV4(p, `hn/topic/${HAND_NOTE}/1`);
   await p.waitForSelector('[data-testid="v4-tree-node"][aria-current="page"]', { timeout: 10000 }).catch(() => {});
   const tree = await p.$$eval('[data-testid="v4-tree-node"]', l => l.map(e => ({ cur: e.getAttribute('aria-current'), text: e.innerText.trim(), h: e.getBoundingClientRect().height })));
   R.check('desktop: a hand note subtopic opens a two-level tree under Hand Notes', tree.length === 2 && /Hand Note/.test(tree[0].text) && tree[1].cur === 'page'

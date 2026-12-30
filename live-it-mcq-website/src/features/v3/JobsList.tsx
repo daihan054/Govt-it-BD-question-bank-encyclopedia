@@ -14,7 +14,7 @@ export type { JobKind };
 
 /* /v3 job solutions: one kind only (MCQ or written), a row per exam that has questions of that kind */
 export function JobsList({ kind, hrefOf }: { kind: JobKind; hrefOf: (name: string) => string }) {
-  const { all, list, sort, setSort, find, setFind } = useJobsView(kind);
+  const { all, list, sort, setSort, find, setFind, src } = useJobsView(kind);
 
   const header = (
     <>
@@ -49,7 +49,11 @@ export function JobsList({ kind, hrefOf }: { kind: JobKind; hrefOf: (name: strin
           </View>
         );
       }}
-      empty={all ? <View className="mb-3 rounded-xl border border-line bg-card p-4" /> : null}
+      empty={all ? (
+        <View className="mb-3 rounded-xl border border-line bg-card p-4">
+          {!all.length && src !== 'both' ? <Muted testID="jobs-src-empty">No questions from this source here. Change the question source in Settings to see them.</Muted> : null}
+        </View>
+      ) : null}
     />
   );
 }

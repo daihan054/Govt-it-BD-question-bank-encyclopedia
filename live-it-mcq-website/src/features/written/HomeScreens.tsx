@@ -19,6 +19,7 @@ import { GENERAL, tn } from '@/lib/bn';
 import { ymd } from '@/lib/dates';
 import { writtenSubRows } from '@/lib/written';
 import { wRunning } from '@/state/session';
+import { shownWritten, useWSource } from '@/features/v3/written/data';
 import { ALL_SUBS, useWrittenIds, useWrittenProg } from './data';
 import { qCount } from './ui';
 
@@ -119,7 +120,8 @@ export function WrittenTopic({ topic }: { topic: string }) {
   const known = !!index?.written.topics.some(t => t.topic === topic);
   const query = useWrittenTopic(known ? topic : undefined);
   const prog = useWrittenProg();
-  const list = known ? query.data : index ? [] : undefined;
+  const src = useWSource();
+  const list = useMemo(() => (known ? shownWritten(query.data, src) : index ? [] : undefined), [known, query.data, index, src]);
   const rows = useMemo(() => (list ? writtenSubRows(topic, list, prog) : []), [topic, list, prog]);
   return (
     <Page>

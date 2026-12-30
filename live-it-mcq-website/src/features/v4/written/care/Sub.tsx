@@ -8,6 +8,7 @@ import { wLeftNote } from '@/lib/wcover';
 import { GRADES } from '@/lib/written';
 import type { Grade } from '@/state/types';
 import { timeText } from '@/features/v3/CountDialog';
+import { useWSource } from '@/features/v3/written/data';
 import { useWCareSub } from '@/features/v3/written/useWCareSub';
 import { AiEntry } from '@/features/written/ai/AiEntry';
 import { qCount } from '@/features/written/ui';
@@ -99,7 +100,8 @@ function QCard({ q, k, n, s }: { q: WrittenQuestion; k: number; n: number; s: Li
 export function CareSub({ params }: ScreenProps) {
   const topic = params.topic ?? '';
   const sub = params.sub ?? '';
-  return <CareSubPage key={topic + '\u0000' + sub} topic={topic} sub={sub} />;
+  const src = useWSource();
+  return <CareSubPage key={topic + '\u0000' + sub + '\u0000' + src} topic={topic} sub={sub} />;
 }
 
 function CareSubPage({ topic, sub }: { topic: string; sub: string }) {

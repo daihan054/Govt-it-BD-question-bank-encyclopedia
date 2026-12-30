@@ -17,6 +17,7 @@ export const WCOPY = {
     progress: (done: number, of: number, all: boolean) => `${done} / ${of} subjects complete${all ? ' ✓' : ''}`,
     it: 'IT subjects',
     general: 'General',
+    empty: 'No written questions for this question source.',
   },
   subject: {
     intro: (count: string) => `${count}. Subtopics with more questions come up more often in exams — start from the top.`,

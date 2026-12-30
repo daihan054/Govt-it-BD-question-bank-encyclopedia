@@ -1,9 +1,9 @@
 <!-- TOC START -->
-**Table of Contents** — 10 subtopics · 163 questions
+**Table of Contents** — 10 subtopics · 165 questions
 
 - [Output Tracing (47)](#output-tracing-47)
 - [Control Statements & Loops (29)](#control-statements--loops-29)
-- [Data Types & Variables (20)](#data-types--variables-20)
+- [Data Types & Variables (22)](#data-types--variables-22)
 - [Arrays & Functions (18)](#arrays--functions-18)
 - [Operators & Expressions (17)](#operators--expressions-17)
 - [Pointers & Memory Allocation (12)](#pointers--memory-allocation-12)
@@ -3510,7 +3510,7 @@
    </blockquote>
    </details>
 
-## Data Types & Variables (20)
+## Data Types & Variables (22)
 
 1. **Which of the following is a valid C variable name?** *[Combined Bank Assistant Programmer 31.10.2026 NPU PreliAna 775]*  
    (a) 2 value  

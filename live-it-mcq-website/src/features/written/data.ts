@@ -6,6 +6,7 @@ import { writtenIdMap } from '@/data/select';
 import type { TextById, WrittenQuestion } from '@/data/types';
 import { writtenProgress, type WHistory } from '@/lib/written';
 import { useProgress } from '@/state/store';
+import { shownWritten, useWSource } from '@/features/v3/written/data';
 
 export const NO_ANSWER = '(Answer not found)';
 export const ALL_SUBS = '*';
@@ -23,8 +24,21 @@ export function useWrittenIds(): Map<string, string> | undefined {
   return useMemo(() => (ids.data ? writtenIdMap(ids.data) : undefined), [ids.data]);
 }
 
-export function useAllWritten() {
-  return useQuery({ queryKey: ['data', 'written-all'], queryFn: fetchAllWritten, ...STATIC });
+export function useAllWritten(enabled = true) {
+  return useQuery({ queryKey: ['data', 'written-all'], queryFn: fetchAllWritten, enabled, ...STATIC });
+}
+
+/* useWrittenIds cut to the written source setting (id -> topic of the questions it shows); with a source set it loads
+   every written file, as ids.json has no written source. Results and running exams keep useWrittenIds. */
+export function useShownWrittenIds(): Map<string, string> | undefined {
+  const src = useWSource();
+  const ids = useWrittenIds();
+  const all = useAllWritten(src !== 'both').data;
+  return useMemo(() => {
+    if (src === 'both') return ids;
+    const shown = shownWritten(all, src);
+    return shown && new Map(shown.map(q => [q.id, q.topic]));
+  }, [src, ids, all]);
 }
 
 export function useWrittenOfTopics(topics: string[] | undefined) {

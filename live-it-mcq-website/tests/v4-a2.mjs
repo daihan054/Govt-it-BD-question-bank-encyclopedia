@@ -1,3 +1,6 @@
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { siteDir } from './server.mjs';
 import { LS_KEY, launch, newPage, noNativeDialogs, openNew, reporter, short, shutdown, wait } from './harness.mjs';
 import {
   DESKTOP, PHONE, contrast, count, focusRing, h1Count, has, isDarkUi, issues, noHScroll, openV4, pathOf, tapTargets, textOf,
@@ -5,7 +8,8 @@ import {
 
 /* v4 agent A2: the Me tab (/v4/profile), the course with its lock (/v4/course[/<n>]) and the admin page (/v4/admin).
    Parity with the v3 pages on the same seed and course fake: the 12 profile stats, the account card, every lock state, the
-   lessons (player, Previous / Done / Next, the class list, practice chips) and the admin gate.
+   lessons (player, Previous / Done / Next, the class list, practice chips) and the admin gate. Under each question-source
+   setting the profile's accuracy, bank cover and topics mastered and the course's practice chips count only that source.
    Run: SITE_DIR=<build> PORT=8830 node tests/v4-a2.mjs */
 
 const R = reporter();
@@ -94,6 +98,135 @@ async function profile(browser) {
   R.check('profile dark: text contrast passes AA', !bad.length, bad.join(' ; '));
   ok('profile dark: no errors', d);
   await d.close();
+}
+
+const DATA = join(siteDir(), 'data');
+const json = f => JSON.parse(readFileSync(join(DATA, f), 'utf8'));
+const SOURCES = ['both', 'previous', 'practice'];
+const visOf = src => (src === 'previous' ? [0] : src === 'practice' ? [1] : [0, 1]);
+const stateWith = (settings, practice = [], bookmarks = []) => JSON.stringify({
+  results: [], practice, written: [], writtenResults: [], drafts: {}, bookmarks, settings, course: {},
+});
+
+async function seeded(browser, vp, st, course) {
+  const p = await newPage(browser, { ...vp, course });
+  await p.evaluateOnNewDocument((k, v) => {
+    try {
+      if (!sessionStorage.getItem('__a2src')) {
+        sessionStorage.setItem('__a2src', '1');
+        localStorage.setItem(k, v);
+      }
+    } catch { /* storage blocked */ }
+  }, LS_KEY, st);
+  return p;
+}
+
+/* the profile under each source: accuracy, bank cover, topics mastered and favourites count only that source (as
+   masteryFromIndex and profileStats compute them); questions practised is a record and counts every answer */
+async function sourceStats(browser) {
+  const index = json('index.json'), ids = json('ids.json');
+  const info = new Map(ids.mcq.map(([id, t, k]) => [id, { topic: ids.topics[t], source: ['previous', 'practice'][k] }]));
+  const prev = ids.mcq.filter(x => x[2] === 0).slice(0, 3).map(x => x[0]);
+  const prac = ids.mcq.filter(x => x[2] === 1).slice(0, 2).map(x => x[0]);
+  const at = new Date().toISOString();
+  const events = [
+    ...Array.from({ length: 24 }, (_, i) => ({ id: prev[i % prev.length], status: 'correct', at })),
+    ...prac.flatMap(id => [{ id, status: 'wrong', at }, { id, status: 'wrong', at }]),
+  ];
+  R.check('sources: the bank has previous-year and practice MCQs to answer', prev.length === 3 && prac.length === 2);
+  const wAll = index.written.topics.flatMap(t => json(`written/${t.topic}.json`));
+  const wPrev = wAll.find(q => q.source !== 'practice'), wPrac = wAll.find(q => q.source === 'practice');
+  const marks = [prev[0], prev[1], prac[0], wPrev && wPrev.id, wPrac && wPrac.id].filter(Boolean);
+  const favs = { both: marks.length, previous: 2 + (wPrev ? 1 : 0), practice: 1 + (wPrac ? 1 : 0) };
+  const expect = src => {
+    const vis = visOf(src);
+    const shown = id => info.has(id) && (src === 'both' || info.get(id).source === src);
+    const totals = new Map(index.mcq.topics.map(t => [t.topic, t.subs.reduce((a, s) => a + vis.reduce((b, k) => b + Math.max(0, s.g[k]), 0), 0)]));
+    const hist = new Map();
+    for (const e of events) {
+      const h = hist.get(e.id) || { seen: 0, wrong: 0 };
+      h.seen++;
+      if (e.status !== 'correct') h.wrong++;
+      hist.set(e.id, h);
+    }
+    let seen = 0, wrong = 0;
+    const agg = new Map();
+    for (const [id, h] of hist) {
+      if (!shown(id)) continue;
+      seen += h.seen;
+      wrong += h.wrong;
+      const t = info.get(id).topic;
+      if (!(totals.get(t) > 0)) continue;
+      const a = agg.get(t) || { attempted: 0, seen: 0, correct: 0 };
+      a.attempted++;
+      a.seen += h.seen;
+      a.correct += h.seen - h.wrong;
+      agg.set(t, a);
+    }
+    const total = [...totals.values()].reduce((a, b) => a + b, 0), attempted = [...agg.values()].reduce((a, x) => a + x.attempted, 0);
+    return {
+      acc: `${seen ? Math.round(((seen - wrong) / seen) * 100) : 0}%`,
+      cover: `${total ? Math.round((attempted / total) * 100) : 0}%`,
+      mastered: String([...agg.values()].filter(a => a.seen >= 20 && a.correct / a.seen >= 0.8).length),
+    };
+  };
+  const seenAcc = {};
+  for (const src of SOURCES) {
+    const p = await seeded(browser, DESKTOP, stateWith({ questionSource: src }, events, marks));
+    await openV4(p, 'profile');
+    await p.waitForFunction(() => document.querySelectorAll('[data-testid="profile-stats"] [data-testid="stat-value"]').length === 12, { timeout: 15000 }).catch(() => {});
+    const got = await stats(p, 'profile-stats');
+    const want = expect(src);
+    seenAcc[src] = got[4];
+    R.check(`sources '${src}': accuracy, bank covered and topics mastered count only the shown source`,
+      got[4] === want.acc && got[5] === want.cover && got[9] === want.mastered,
+      `${got[4]} ${got[5]} ${got[9]} vs ${want.acc} ${want.cover} ${want.mastered}`);
+    R.check(`sources '${src}': favourites count only the shown MCQ and written bookmarks`, got[8] === String(favs[src]), `${got[8]} vs ${favs[src]}`);
+    R.check(`sources '${src}': bank covered is at most 100%`, parseInt(got[5], 10) <= 100, got[5]);
+    R.check(`sources '${src}': questions practised is a record of every answer`, got[3] === String(events.length), `${got[3]} vs ${events.length}`);
+    ok(`sources '${src}': no errors`, p);
+    await p.close();
+  }
+  R.check('sources: previous-year only and practice only give different accuracy (100% and 0% here)',
+    seenAcc.previous === '100%' && seenAcc.practice === '0%', JSON.stringify(seenAcc));
+}
+
+/* class 3's practice chips under each source: MCQ counts from index.json, written counts from the written files; a
+   subtopic with no question of the source has no chip, and a class with none has no practice card */
+async function sourceCourse(browser) {
+  const index = json('index.json');
+  const line = readFileSync(new URL('../src/features/course/lessons.ts', import.meta.url), 'utf8').split('\n').find(l => l.includes('{ v: 3,'));
+  const spec = k => JSON.parse(line.match(new RegExp(`${k}: (\\{[^}]*\\})`))[1]);
+  const mcq = spec('mcq'), w = spec('w');
+  const wFiles = Object.fromEntries(Object.keys(w).map(t => [t, json(`written/${t}.json`)]));
+  for (const src of SOURCES) {
+    const want = [];
+    for (const [t, subs] of Object.entries(mcq)) {
+      const topic = index.mcq.topics.find(x => x.topic === t);
+      for (const s of subs) {
+        const sub = topic && topic.subs.find(x => x.sub === s);
+        const n = sub ? visOf(src).reduce((a, k) => a + sub.n[k], 0) : 0;
+        if (n > 0) want.push(`${s} ${n}`);
+      }
+    }
+    for (const [t, subs] of Object.entries(w)) {
+      for (const s of subs) {
+        const n = wFiles[t].filter(q => q.sub === s && (src === 'both' || (q.source === 'practice' ? 'practice' : 'previous') === src)).length;
+        if (n > 0) want.push(`${s} ${n}`);
+      }
+    }
+    const p = await seeded(browser, DESKTOP, stateWith({ questionSource: src, wQuestionSource: src }), 'granted');
+    await openV4(p, 'course/3');
+    await p.waitForSelector('[data-testid="player"]', { timeout: 15000 }).catch(() => {});
+    if (want.length) await p.waitForSelector('[data-testid="cpractice"] [data-testid="chip"]', { timeout: 10000 }).catch(() => {});
+    else await wait(1500);
+    const got = await p.$$eval('[data-testid="cpractice"] [data-testid="chip"]', l => l.map(e => e.innerText.replace(/\s+/g, ' ').trim()));
+    R.check(`sources course '${src}': class 3's practice chips count only that source (${want.length} chips)`,
+      [...got].sort().join('|') === [...want].sort().join('|'), short(`${got.join(', ')} vs ${want.join(', ')}`, 400));
+    R.check(`sources course '${src}': the class still plays`, await has(p, 'player') && await has(p, 'cdone'));
+    ok(`sources course '${src}': no errors`, p);
+    await p.close();
+  }
 }
 
 async function lock(browser) {
@@ -218,7 +351,7 @@ async function admin(browser) {
 
 const browser = await launch();
 try {
-  for (const t of [profile, lock, lessons, admin]) {
+  for (const t of [profile, sourceStats, lock, lessons, sourceCourse, admin]) {
     try { await t(browser); } catch (e) { R.check(`${t.name}: ran to the end`, false, short(e && e.stack || e, 400)); }
   }
 } finally {

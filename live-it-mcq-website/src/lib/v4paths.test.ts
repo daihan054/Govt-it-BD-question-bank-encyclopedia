@@ -106,6 +106,35 @@ test('cancelExit: v3 unchanged, v4 is the v4 twin of the v3 answer', () => {
   assert.equal(cancelExit('mcq', 'v4', scope, undefined), '/v4/mcq/care/database/SQL%20%26%20joins%2F1%2050%25');
 });
 
+test('names with ( ) ! \' * round-trip through every v4 builder and matchV4, never as a raw "(...)" segment', () => {
+  const names = [
+    'Security Principles (CIA Triad)', 'Database Connectivity (JDBC/ODBC)', 'Sequential Circuits (Flip-Flops)',
+    'Combinational Circuits (MUX, Decoder)', 'Binary Codes (BCD, Gray, Excess-3)', 'Power Sector & Energy (Bangladesh)',
+    'Secondary Storage (HDD & Disk Organization)', 'Model Test: BB AD (ICT) Exam Two \u2014 Database Management', "odd!'*[x](y)%",
+  ];
+  const segsOf = (p: string) => p.slice(4).split('/').map(decodeURIComponent);
+  for (const n of names) {
+    const cases: [string, string, Record<string, string>][] = [
+      [v4McqCare('dld', n), 'mcq.care.sub', { topic: 'dld', sub: n }],
+      [v4McqRead('dld', n), 'mcq.read.sub', { topic: 'dld', sub: n }],
+      [v4WCare('dld', n), 'written.care.sub', { topic: 'dld', sub: n }],
+      [v4WRead('dld', n), 'written.read.sub', { topic: 'dld', sub: n }],
+      [v4McqJob(n), 'mcq.job', { name: n }],
+      [v4WJob(n), 'written.job', { name: n }],
+      [v4Hn('g (1)', n), 'library.handnote', { group: 'g (1)', id: n }],
+      [v4Sg(n), 'library.suggestion', { id: n }],
+      [v4Vv(n), 'library.vivaDoc', { id: n }],
+      [v4Result(n), 'exam.result', { file: n }],
+    ];
+    for (const [path, key, params] of cases) {
+      assert.doesNotMatch(path, /[()!'*[\]:\u2014 ]/, path);
+      assert.deepEqual(matchV4(path), { key, params }, path);
+      assert.deepEqual(matchV4(segsOf(path)), { key, params }, path);
+    }
+    assert.equal(cancelExit('mcq', 'v4', { topic: 'dld', sub: n }), v4McqCare('dld', n));
+  }
+});
+
 test('getMode follows setCurrentMode (the root layout sets it per path)', () => {
   const was = getMode();
   setCurrentMode('v4');

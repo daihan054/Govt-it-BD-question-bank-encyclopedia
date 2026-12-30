@@ -1,7 +1,7 @@
 import { useRouter } from 'expo-router';
 import { useMemo } from 'react';
 import { View } from 'react-native';
-import { CUSTOM_MAX, clampCount, customTitle, pickCustom, type CustomPick } from '@/lib/customExam';
+import { CUSTOM_MAX, clampCount, customTitle, fitPicks, pickCustom, type CustomPick } from '@/lib/customExam';
 import { answeredByTopic } from '@/lib/exam';
 import { perQSec } from '@/lib/settings';
 import { useProgress, useSettings } from '@/state/store';
@@ -25,16 +25,12 @@ export function McqCustom(_: ScreenProps) {
   const router = useRouter();
   const settings = useSettings();
   const results = useProgress(s => s.results);
-  const subjects = useCustomSubjects('mcq');
+  const { subjects } = useCustomSubjects('mcq');
   const [draft, update] = useCustomDraft('mcq');
   const phone = useLayout() === 'phone';
 
-  /* a saved pick whose subject is gone (source changed, subject emptied) is dropped; kept as is while subjects load */
-  const picks = useMemo<CustomPick[]>(() => {
-    if (!subjects) return draft.picks;
-    const known = new Set(subjects.map(s => s.topic));
-    return draft.picks.filter(p => known.has(p.topic));
-  }, [subjects, draft.picks]);
+  /* a saved pick whose subject or subtopics the source empties is cut (fitPicks); none loads before the list is known */
+  const picks = useMemo<CustomPick[]>(() => (subjects ? fitPicks(draft.picks, subjects) : []), [subjects, draft.picks]);
 
   const { pools, error } = useMcqPools(picks);
   const avail = useMemo(() => {
@@ -66,7 +62,7 @@ export function McqCustom(_: ScreenProps) {
     return picks.map(p => byTopic.get(p.topic) ?? p.topic);
   }, [subjects, picks]);
 
-  const reason = !picks.length ? CX.pickFirst : !pools ? CX.loading : undefined;
+  const reason = !picks.length ? CX.pickFirst : !pools ? CX.loading : total === 0 ? CX.empty : undefined;
   const disabled = !!reason || total === 0;
 
   const onStart = () => {

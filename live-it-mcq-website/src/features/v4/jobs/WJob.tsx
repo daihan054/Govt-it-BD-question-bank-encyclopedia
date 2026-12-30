@@ -5,6 +5,7 @@ import { useJobList } from '@/features/mcq/jobs';
 import { NO_ANSWER, useAnswersOf, useWrittenByIds } from '@/features/written/data';
 import { qCount } from '@/features/written/ui';
 import { WMarkdown } from '@/features/written/WMarkdown';
+import { useWSource } from '@/features/v3/written/data';
 import { useWReadList } from '@/features/v3/written/useWReadList';
 import { tn } from '@/lib/bn';
 import { Card, COPY, Disclosure, IconBtn, MemoToggle, Pager, Segmented, SkeletonCard, SourceChip, T, Tag } from '../kit';
@@ -12,6 +13,7 @@ import { PageHeader } from '../shell/PageHeader';
 import { PageScroll } from '../shell/PageScroll';
 import type { ScreenProps } from '../shell/types';
 import { JCOPY } from './copy';
+import { SourceEmpty } from './JobsList';
 
 const NONE: string[] = [];
 
@@ -19,7 +21,7 @@ const NONE: string[] = [];
    the memorized tally, the "Not memorized yet" filter and a Memorized switch on every question */
 export function WJob({ params }: ScreenProps) {
   const name = params.name ?? '';
-  const all = useJobList();
+  const all = useJobList('written');
   const job = useMemo(() => (all ? all.find(j => j.name === name || !!j.aka?.includes(name)) ?? null : undefined), [all, name]);
   const list = useWrittenByIds(job === undefined ? undefined : job ? job.w : NONE);
   const answers = useAnswersOf(list && list.length ? list.map(q => q.topic) : undefined);
@@ -29,6 +31,7 @@ export function WJob({ params }: ScreenProps) {
 
 function ReadList({ title, list, answers }: { title: string; list: WrittenQuestion[] | undefined; answers: TextById | undefined }) {
   const { shown, view, part, n, num, page, pages, setPage, left, filter, tally, all, memo, marked, scroll, offset, toggleBookmark } = useWReadList(list);
+  const src = useWSource();
 
   return (
     <PageScroll scrollRef={scroll}>
@@ -75,7 +78,7 @@ function ReadList({ title, list, answers }: { title: string; list: WrittenQuesti
           </Card>
         );
       }) : <><SkeletonCard /><SkeletonCard /></>}
-      {shown && !n ? <T tone="sub" className="mt-3" testID="wr-empty">{JCOPY.noQuestions}</T> : null}
+      {shown && !n ? src !== 'both' ? <SourceEmpty kind="written" src={src} /> : <T tone="sub" className="mt-3" testID="wr-empty">{JCOPY.noQuestions}</T> : null}
       {n && view && !view.length ? <T tone="sub" className="mt-3" testID="memo-none">{JCOPY.memoNone}</T> : null}
       <Pager page={page + 1} pages={pages} onPage={p => setPage(p - 1)} />
     </PageScroll>

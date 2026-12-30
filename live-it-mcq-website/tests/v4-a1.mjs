@@ -50,6 +50,26 @@ const written = [
 const state = (settings = {}) => JSON.stringify({
   results: [e2, job, e1, whole], practice: [], written, writtenResults: [], drafts: {}, bookmarks: [], settings, course: {},
 });
+/* the source seed: the same history plus a practice-only MCQ exam (Operators and Recursion) and written grades of a
+   subject that has practice questions, so each source setting gives its own rows */
+const PRAC_OPS = POOL[C][OPS][1].slice(0, 6), PRAC_REC = POOL[C][REC][1].slice(0, 5);
+const prac = result([...PRAC_OPS.map((id, i) => [id, i < 4 ? 'wrong' : 'correct']), ...PRAC_REC.map(id => [id, 'wrong'])], 5, { topic: C, sub: '' });
+const PT = 'computer-network-security', PTITLE = 'Network Security';
+const PLIST = dataJson(`written/${PT}.json`);
+const PQ = PLIST.filter(q => q.source === 'practice');
+const PSUB = PQ[0]?.sub;
+const P_IDS = PQ.filter(q => q.sub === PSUB).slice(0, 5).map(q => q.id);
+const QSUB = [...new Set(PLIST.filter(q => q.source !== 'practice').map(q => q.sub))].find(sub => sub && sub !== PSUB);
+const Q_IDS = PLIST.filter(q => q.source !== 'practice' && q.sub === QSUB).slice(0, 6).map(q => q.id);
+const pAll = `ws:${encodeURIComponent(PT)}:*`;
+const wmix = [
+  ...written,
+  ...['no', 'no', 'no', 'part', 'ok'].map((gr, i) => g(P_IDS[i], gr, 4, pAll)),
+  ...Q_IDS.map((id, i) => g(id, i < 2 ? 'no' : 'ok', 4, pAll)),
+];
+const mixed = (settings = {}) => JSON.stringify({
+  results: [e2, job, prac, e1, whole], practice: [], written: wmix, writtenResults: [], drafts: {}, bookmarks: [], settings, course: {},
+});
 const EMPTY = JSON.stringify({ results: [], practice: [], written: [], writtenResults: [], drafts: {}, bookmarks: [], settings: {}, course: {} });
 
 async function page(browser, vp, { st = state(), dark = false } = {}) {
@@ -158,9 +178,92 @@ async function weakEmpty(browser, vp, tag) {
   await p.close();
 }
 
+/* the Weakness Analyzer follows the question-source setting: rows, numbers, Show and Retake use only shown questions */
+async function weakSource(browser, vp, tag) {
+  R.check(`${tag} weak source: the seed has practice MCQ and written questions`, PRAC_OPS.length === 6 && PRAC_REC.length === 5
+    && P_IDS.length === 5 && Q_IDS.length === 6, `${PRAC_OPS.length} ${PRAC_REC.length} ${P_IDS.length} ${Q_IDS.length}`);
+  const mcqRows = async p => {
+    await p.waitForSelector('[data-testid="weak-row"], [data-testid="weak-none"]', { timeout: 20000 }).catch(() => {});
+    return { rows: await rowsOf(p), few: await rowsOf(p, 'weak-few'), clean: (await texts(p, 'weak-clean'))[0] || '' };
+  };
+  let p = await page(browser, vp, { st: mixed({ questionSource: 'previous' }) });
+  await openV4(p, 'weak/mcq');
+  let r = await mcqRows(p);
+  R.check(`${tag} weak source previous: the practice exam changes nothing (same rows and numbers)`, r.rows.length === 2
+    && r.rows[0].nums === '4 wrong of 6 answered (67%) · still wrong 4 · fixed 0'
+    && r.rows[1].nums === '8 wrong of 19 answered (42%) · still wrong 3 · fixed 5'
+    && r.few.length === 1 && r.few[0].title === `${REC} (C Programming)` && r.clean === '1 subtopic with no mistakes', JSON.stringify(r));
+  R.check(`${tag} weak source previous: the chip names the source`, ((await textOf(p, 'v4-src-mcq')) || '').includes('Previous-year'), await textOf(p, 'v4-src-mcq'));
+  await p.close();
+
+  p = await page(browser, vp, { st: mixed({ questionSource: 'practice' }) });
+  await openV4(p, 'weak/mcq');
+  r = await mcqRows(p);
+  R.check(`${tag} weak source practice: only the practice answers make rows`, r.rows.length === 2
+    && r.rows[0].title === `${REC} (C Programming)` && r.rows[0].nums === '5 wrong of 5 answered (100%) · still wrong 5 · fixed 0'
+    && r.rows[1].title === `${OPS} (C Programming)` && r.rows[1].nums === '4 wrong of 6 answered (67%) · still wrong 4 · fixed 0'
+    && !r.few.length && !r.clean, JSON.stringify(r));
+  R.check(`${tag} weak source practice: the chip names the source`, ((await textOf(p, 'v4-src-mcq')) || '').includes('Practice'), await textOf(p, 'v4-src-mcq'));
+  await rowButton(p, 'weak-row', 1, 'weak-show');
+  await p.waitForSelector('[data-testid="weak-q"]', { timeout: 15000 }).catch(() => {});
+  await settle(p);
+  R.check(`${tag} weak source practice: Show lists the 4 practice still-wrong`, (await p.$$('[data-testid="weak-q"]')).length === 4);
+  await rowButton(p, 'weak-row', 1, 'weak-retake');
+  await waitPath(p, '/v4/exam');
+  let run = JSON.parse((await readKey(p, RUNNING_KEY)) || 'null');
+  R.check(`${tag} weak source practice: Retake draws only the practice still-wrong`, pathOf(p) === '/v4/exam' && run && run.ids.length === 4
+    && run.ids.every(id => PRAC_OPS.slice(0, 4).includes(id)), `${pathOf(p)} | ${short(JSON.stringify(run), 160)}`);
+  await p.evaluate(k => localStorage.removeItem(k), RUNNING_KEY);
+  await p.close();
+
+  p = await page(browser, vp, { st: mixed() });
+  await openV4(p, 'weak/mcq');
+  r = await mcqRows(p);
+  R.check(`${tag} weak source both: every answer counts`, r.rows.length === 3
+    && r.rows[0].nums === '6 wrong of 7 answered (86%) · still wrong 6 · fixed 0'
+    && r.rows[2].title === `${OPS} (C Programming)` && r.rows[2].nums === '12 wrong of 25 answered (48%) · still wrong 7 · fixed 5', JSON.stringify(r));
+  await p.close();
+
+  p = await page(browser, vp, { st: state({ questionSource: 'practice' }) });
+  await openV4(p, 'weak/mcq');
+  r = await mcqRows(p);
+  R.check(`${tag} weak source practice, previous-only history: no rows and a clear note`, !r.rows.length && !r.few.length
+    && ((await textOf(p, 'weak-none')) || '').includes('No answers yet to practice questions'), await textOf(p, 'weak-none'));
+  R.check(`${tag} weak source: no errors`, !issues(p).length && noNativeDialogs(p), short(issues(p).join(' | '), 300));
+  await p.close();
+
+  const pTitle = `${PSUB} (`;
+  p = await page(browser, vp, { st: mixed({ questionSource: 'previous', wQuestionSource: 'practice' }) });
+  await openV4(p, 'weak/written');
+  await p.waitForSelector('[data-testid="weak-row"]', { timeout: 20000 }).catch(() => {});
+  let w = await rowsOf(p);
+  R.check(`${tag} weak written source practice: only the practice row`, w.length === 1 && w[0].title.startsWith(pTitle)
+    && w[0].nums === '3.5 wrong of 5 answered (70%) · still wrong 4 · fixed 0' && !(await has(p, 'weak-few')), JSON.stringify(w));
+  R.check(`${tag} weak written source practice: the written chip`, ((await textOf(p, 'v4-src-written')) || '').includes('Practice'), await textOf(p, 'v4-src-written'));
+  await rowButton(p, 'weak-row', 0, 'weak-retake');
+  await waitPath(p, '/v4/written/exam');
+  run = JSON.parse((await readKey(p, WRUNNING_KEY)) || 'null');
+  R.check(`${tag} weak written source practice: Retake draws only the practice still-wrong`, pathOf(p) === '/v4/written/exam' && run
+    && run.ids.length === 4 && run.ids.every(id => P_IDS.slice(0, 4).includes(id)), `${pathOf(p)} | ${short(JSON.stringify(run), 160)}`);
+  await p.evaluate(k => localStorage.removeItem(k), WRUNNING_KEY);
+  await p.close();
+
+  p = await page(browser, vp, { st: mixed({ questionSource: 'previous' }) });
+  await openV4(p, 'weak/written');
+  await p.waitForSelector('[data-testid="weak-row"]', { timeout: 20000 }).catch(() => {});
+  w = [...await rowsOf(p), ...await rowsOf(p, 'weak-few')];
+  R.check(`${tag} weak written source previous (from the MCQ setting): no practice row, the previous ones stay`,
+    !w.some(x => x.title.startsWith(pTitle)) && w.some(x => x.title === `${QSUB} (${PTITLE})` && x.nums === '2 wrong of 6 answered (33%) · still wrong 2 · fixed 0')
+    && w.some(x => x.title === `${WA} (Database)`), JSON.stringify(w));
+  R.check(`${tag} weak written source: no errors`, !issues(p).length && noNativeDialogs(p), short(issues(p).join(' | '), 300));
+  await p.close();
+}
+
 const words = s => s.toLowerCase().split(/\s+/).filter(Boolean);
 const mcqHits = (q, src) => SEARCH.mcq.filter(([, , source, t]) => (src === 'both' || src === source) && words(q).every(w => t.toLowerCase().includes(w))).length;
-const wHits = q => SEARCH.written.filter(([, , t]) => words(q).every(w => t.toLowerCase().includes(w))).length;
+const WSRC = new Map(dataJson('index.json').written.topics.flatMap(t => dataJson(`written/${t.topic}.json`)).map(q => [q.id, q.source === 'practice' ? 'practice' : 'previous']));
+const wShownIn = src => SEARCH.written.filter(([id]) => src === 'both' || WSRC.get(id) === src);
+const wHits = (q, src) => wShownIn(src).filter(([, , t]) => words(q).every(w => t.toLowerCase().includes(w))).length;
 
 async function search(browser, vp, tag, { src = 'both', dark = false } = {}) {
   const p = await page(browser, vp, { st: state(src === 'both' ? {} : { questionSource: src }), dark });
@@ -171,14 +274,14 @@ async function search(browser, vp, tag, { src = 'both', dark = false } = {}) {
   const scope = (await textOf(p, 'search-scope')) || '';
   const sm = +((scope.match(/Searches (\d+) MCQ and (\d+) written/) || [])[1] || -1);
   const want = SEARCH.mcq.filter(r => src === 'both' || r[2] === src).length;
-  R.check(`${tag} search: the counts line follows the ${src} source`, sm === want && scope.includes(`and ${SEARCH.written.length} written`), `${scope} | want ${want}`);
+  R.check(`${tag} search: the counts line follows the ${src} source`, sm === want && scope.includes(`and ${wShownIn(src).length} written`), `${scope} | want ${want}`);
   if (dark) R.check(`${tag} search: dark mode`, await isDarkUi(p));
   await layout(p, `${tag} search`);
   const Q = 'subnet mask';
   await p.type('[data-testid="find"]', Q);
   await click(p, '[data-testid="go"]');
   await p.waitForSelector('[data-testid="search-sum"]', { timeout: 15000 }).catch(() => {});
-  const m = mcqHits(Q, src), w = wHits(Q);
+  const m = mcqHits(Q, src), w = wHits(Q, src);
   R.check(`${tag} search: summary equals the search.json filter (${src})`, (await textOf(p, 'search-sum')) === `${m} MCQ · ${w} written`, `${await textOf(p, 'search-sum')} | ${m}/${w}`);
   await p.waitForSelector('[data-testid="q0"]', { timeout: 15000 }).catch(() => {});
   const cards = await p.$$eval('[data-testid]', l => l.filter(e => /^q\d+$/.test(e.getAttribute('data-testid'))).length);
@@ -226,6 +329,7 @@ try {
     await weakMcq(browser, vp, tag);
     await weakWritten(browser, vp, tag);
     await weakEmpty(browser, vp, tag);
+    await weakSource(browser, vp, tag);
     await search(browser, vp, tag, { dark: tag === 'phone' });
   }
   await search(browser, DESKTOP, 'desktop previous', { src: 'previous' });

@@ -3,7 +3,7 @@ import { tn } from '@/lib/bn';
 import { v4WCare } from '@/lib/v4paths';
 import { useWSubjectRows, type WSubjectRow } from '@/features/v3/written/useWSubjectRows';
 import { qCount } from '@/features/written/ui';
-import { ErrorState, ListRow, Meter, Section, SkeletonRows, SourceChip, T } from '../../kit';
+import { EmptyState, ErrorState, ListRow, Meter, Section, SkeletonRows, SourceChip, T } from '../../kit';
 import { PageHeader } from '../../shell/PageHeader';
 import { WCOPY } from './copy';
 import { RowGrid } from './Rows';
@@ -36,6 +36,7 @@ export function CareSubjects() {
         <>
           {block(C.it, rows.it, 'wc-it')}
           {block(C.general, rows.general, 'wc-general')}
+          {!rows.it.length && !rows.general.length ? <EmptyState title={C.empty} testID="wc-empty" /> : null}
         </>
       )}
     </>

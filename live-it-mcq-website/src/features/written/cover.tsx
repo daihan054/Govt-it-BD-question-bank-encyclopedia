@@ -8,7 +8,7 @@ import { Muted, Txt } from '@/components/Txt';
 import { useWrittenTopic } from '@/data/queries';
 import type { WrittenQuestion } from '@/data/types';
 import { leftTitle } from '@/lib/exam';
-import { wMarksPerQ, writtenMinutes } from '@/lib/settings';
+import { wMarksPerQ, writtenMinutes, wSource } from '@/lib/settings';
 import { getMode, wexamPath } from '@/lib/uiMode';
 import {
   W_SIZES, wDone, wLeftNote, wNextLabel, wNextPick, writtenCoverage, wScopeId, wScopeOf, wScopeTitle, wSubName,
@@ -17,28 +17,31 @@ import {
 import { v3WCare } from '@/lib/v3paths';
 import { getSettings } from '@/state/store';
 import type { WrittenResult } from '@/state/types';
+import { shownWritten, useWSource } from '@/features/v3/written/data';
 import { useWrittenProg } from './data';
+import { scopedPick } from './pool';
 import { startWritten } from './start';
 
 
-/* a scope's questions (its subject file) and its coverage; undefined while the file loads */
+/* a scope's questions (its subject file, cut to the written source setting) and its coverage; undefined while the file loads */
 export function useScopeCover(scope: WScope | null): { list: WrittenQuestion[] | undefined; cover: WCoverage | undefined } {
   const query = useWrittenTopic(scope?.topic);
   const prog = useWrittenProg();
-  const list = query.data ?? (query.isError ? [] : undefined);
+  const src = useWSource();
+  const data = query.data ?? (query.isError ? [] : undefined);
+  const list = useMemo(() => shownWritten(data, src), [data, src]);
   const cover = useMemo(() => (scope && list ? writtenCoverage(scope, list, prog) : undefined), [scope, list, prog]);
   return { list, cover };
 }
 
 /* start a written exam on some questions of a scope; its id carries the scope so the result can offer the next exam.
-   Time and marks come from the Written settings; in v3 the exam opens in the v3 runner. */
+   Time and marks come from the Written settings, and only questions of its source go in; in v3 the exam opens in the v3 runner. */
 export function useStartScoped() {
   const router = useRouter();
   return (scope: WScope, ids: string[], list: WrittenQuestion[], again: boolean) => {
-    const byId = new Map(list.map(q => [q.id, q]));
-    const questions = ids.map(id => byId.get(id)).filter((q): q is WrittenQuestion => !!q);
-    const title = wScopeTitle(scope);
     const s = getSettings();
+    const questions = scopedPick(ids, list, wSource(s));
+    const title = wScopeTitle(scope);
     return startWritten({
       id: wScopeId(scope), title: again ? leftTitle(title) : title,
       minutes: writtenMinutes(questions.length, s), marks: wMarksPerQ(s), questions,

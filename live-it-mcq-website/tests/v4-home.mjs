@@ -4,7 +4,8 @@ import { DESKTOP, PHONE, SITE_TITLE, contrast, dataJson, focusRing, h1Count, has
 /* The v4 home (/v4, src/features/v4/home): Continue cards for the running MCQ and written exams with the time left and
    Resume (P18); the MCQ and Written sections with their Subject Care and Reading mode ticks, Job Solutions and Weakness;
    the Library tiles counted from index.json; Exam History with the store's count, Search, and Video course only with
-   course access (P19). Phone 390 and desktop 1280: one H1, no sideways scroll, 44 px targets, focus ring, dark mode.
+   course access (P19). The MCQ ticks follow the question-source setting: marks and exams on the hidden source tick nothing.
+   Phone 390 and desktop 1280: one H1, no sideways scroll, 44 px targets, focus ring, dark mode.
    Run: SITE_DIR=<build> PORT=8831 node tests/v4-home.mjs */
 
 const R = reporter();
@@ -24,6 +25,33 @@ const LINKS = {
   'v4-home-history': '/v4/results', 'v4-home-search': '/v4/search',
 };
 for (const [k, s] of Object.entries(STUDY)) if (s.n) LINKS[`v4-home-${k}`] = s.href;
+
+const ids = dataJson('ids.json');
+const pool = dataJson('pool.json');
+const SRC = ['previous', 'practice'];
+const srcIds = k => ids.mcq.filter(([, , s]) => s === k).map(([id]) => id);
+/* one correct subject-exam answer on every subtopic, each on a question of source k */
+const srcResults = k => Object.entries(pool).flatMap(([topic, subs]) => Object.entries(subs).filter(([, pair]) => pair[k].length).map(([sub, pair], i) => ({
+  exam_id: 'custom', exam_title: `${topic} — ${sub}`, submitted_at: `2026-12-01T10:00:${String(i % 60).padStart(2, '0')}.000Z`, time_used_sec: 10, time_limit_sec: 60,
+  auto_submitted: false, marks: { correct: 1, wrong: -0.25 }, score: 1, max_score: 1, correct: 1, wrong: 0, skipped: 0,
+  answers: pair[k].map((id, n) => ({ id, n: n + 1, topic, chosen: 0, correct_idx: 0, status: 'correct', q: 'q', options: ['a', 'b'] })),
+  scope: { topic, sub }, file: `custom_src${k}_${topic.replace(/[^A-Za-z0-9_.-]/g, '')}_${i}.json`,
+})));
+const srcState = (src, k) => JSON.stringify({
+  results: srcResults(k), practice: [], written: [], writtenResults: [], drafts: {}, bookmarks: [], course: {},
+  settings: src === 'both' ? {} : { questionSource: src }, memo: Object.fromEntries(srcIds(k).map((id, i) => [id, 1_800_000_000 + i])),
+});
+async function srcPage(browser, value) {
+  const p = await newPage(browser, DESKTOP);
+  await p.evaluateOnNewDocument((k, v) => {
+    try {
+      if (sessionStorage.getItem('__home_src')) return;
+      sessionStorage.setItem('__home_src', '1');
+      localStorage.setItem(k, v);
+    } catch { /* storage blocked */ }
+  }, LS_KEY, value);
+  return p;
+}
 
 const hrefOf = (p, id) => p.$eval(`[data-testid="${id}"]`, e => decodeURIComponent(new URL(e.closest('a').href).pathname).replace(/^\/[^/]+/, '')).catch(() => null);
 const statusOf = (p, id) => p.$eval(`[data-testid="${id}-status"]`, e => e.getAttribute('aria-label')).catch(() => null);
@@ -158,11 +186,50 @@ async function desktop(browser) {
   }
 }
 
+/* every question of one source answered correctly and memorized: with that source chosen the MCQ rows are Done, with the
+   other source they stay Not started, and with both they show a % (each source alone is only part of the bank) */
+async function source(browser) {
+  const st = async p => {
+    const out = [];
+    for (const id of ['v4-home-mcq-care', 'v4-home-mcq-read']) out.push(await statusOf(p, id));
+    return out;
+  };
+  const settle = async (p, test) => {
+    const end = Date.now() + 15000;
+    let s;
+    while (Date.now() < end) { s = await st(p); if (test(s)) return s; await wait(250); }
+    return s;
+  };
+  for (const [k, src] of SRC.entries()) {
+    const p = await srcPage(browser, srcState(src, k));
+    await openV4(p, '');
+    await waitTicks(p);
+    const s = await settle(p, x => x.every(v => v === 'Done'));
+    R.check(`source ${src}: every ${src} MCQ covered and memorized -> MCQ Subject Care and Reading mode are Done`, s.every(v => v === 'Done'), s.join(', '));
+    ok(`source ${src}: no errors`, p);
+    await p.close();
+    const q = await srcPage(browser, srcState(SRC[1 - k], k));
+    await openV4(q, '');
+    await waitTicks(q);
+    await wait(1500);
+    const o = await st(q);
+    R.check(`source ${SRC[1 - k]}: the ${src} exams and marks tick nothing (both rows Not started)`, o.every(v => v === 'Not started'), o.join(', '));
+    await q.close();
+  }
+  const b = await srcPage(browser, srcState('both', 1));
+  await openV4(b, '');
+  await waitTicks(b);
+  const s = await settle(b, x => x.every(v => /% done$/.test(v || '')));
+  R.check('source both: the practice-only work shows a % on both MCQ rows', s.every(v => /% done$/.test(v || '')), s.join(', '));
+  await b.close();
+}
+
 let browser, failed = 0;
 try {
   browser = await launch();
   await phone(browser);
   await desktop(browser);
+  await source(browser);
 } catch (e) {
   console.error('V4-HOME CRASHED', e);
   failed = 1;

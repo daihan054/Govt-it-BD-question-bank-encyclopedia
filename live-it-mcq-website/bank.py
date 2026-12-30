@@ -11,10 +11,17 @@ SOURCES = [("previous", REPO / "1. All-previous-year-answer" / "mcq-answers"),
            ("practice", REPO / "3. Practice-answer-only" / "mcq-answer")]
 
 START = re.compile(r"^\d+\.\s+(.*)$")
+MCQ_START = re.compile(r"^\d+(?:\.\d+)*\.\s+(.*)$")         # "8." and the sub-numbered "8.1."
 TAG = re.compile(r"\s*\*\[(.+)\]\*\s*$")
 ANSWER = re.compile(r"^\s*\**answer\**\s*:\s*\**\s*(.*)$", re.I)
 EXPL = re.compile(r"^\s*\**explanation\**\s*:\s?(.*)$", re.I)
 OPTION = re.compile(r"^\s*(?:[-*]\s+)?(?:\(([A-Ea-eকখগঘঙ])\)|([A-Ea-eকখগঘঙ])[).])(?:\s+(.*))?$")
+# misprinted labels the strict OPTION misses: "c)128", "(d)Machine", "(b)-functional", "গ ৬.৪৫"
+LOOSE_OPTION = re.compile(r"^\s*(?:[-*]\s+)?(?:\(([A-Ea-eকখগঘঙ])\)|([A-Ea-eকখগঘঙ])[).]|([কখগঘঙ])(?=\s))\s*[-–]?\s*(\S.*)$")
+LEAK = re.compile(r"\n[ \t]*\*\*(?:Ans(?:wer)?|উত্তর)\s*[:ঃ]\s*[^\n*]+\*\*[ \t]*$")
+MULTI = re.compile(r"^\(?[A-Ea-eকখগঘঙ]\)?\s*,\s*\(?[A-Ea-eকখগঘঙ](?![^\s).,:—–\-])")
+LIST_ONE = re.compile(r"^\s*\**\s*List[- ]?I\s*\**\s*$", re.I)
+LIST_TWO = re.compile(r"^\s*\**\s*List[- ]?II\s*\**\s*$", re.I)
 GROUPS = ["abcde", "কখগঘঙ"]
 IMAGE = re.compile(r"!\[([^\]]*)\]\(\s*<?([^)>]+?)>?\s*\)")
 
@@ -84,18 +91,59 @@ def split_options(lines):
             starts.append((i, position(m.group(1) or m.group(2)), m.group(3) or ""))
     first = next((k for k in range(len(starts) - 1, -1, -1) if starts[k][1] == 0), None)
     if first is None:
-        return lines, []
+        return loose_options(lines, 0) or (lines, [])
     run = [starts[first]]
     for item in starts[first + 1:]:
         if item[1] == len(run):
             run.append(item)
     if len(run) < 2:
-        return lines, []
+        return loose_options(lines, 0) or (lines, [])
+    loose = loose_options(lines, len(run))
+    if loose:
+        return loose
     options = []
     for k, (i, _, head) in enumerate(run):
         end = run[k + 1][0] if k + 1 < len(run) else len(lines)
         options.append(clean([head] + [strip_indent(l) for l in lines[i + 1:end]]))
     return lines[:run[0][0]], options
+
+
+def loose_options(lines, found):
+    """Options whose labels were misprinted ("c)128", "a b b d", "গ ৬.৪৫"), read one line per option.
+
+    Used only when it finds more options than the strict reading did: the last block of 4 or 5 option-like lines in a
+    row (blank lines between them allowed), labelled a, b, then each label at most one off its place, so a letter in
+    the answer: line still names the option at that place."""
+    fence, marks = False, []
+    for i, line in enumerate(lines):
+        if line.lstrip().startswith("```"):
+            fence = not fence
+            continue
+        m = None if fence else LOOSE_OPTION.match(line)
+        if m:
+            marks.append((i, position(m.group(1) or m.group(2) or m.group(3)), m.group(4)))
+    blocks, block = [], []
+    for item in marks:
+        if block and not all(not l.strip() for l in lines[block[-1][0] + 1:item[0]]):
+            blocks.append(block)
+            block = []
+        block.append(item)
+    if block:
+        blocks.append(block)
+    if not blocks:
+        return None
+    block = blocks[-1]
+    if not 4 <= len(block) <= 5 or len(block) <= found or [p for _, p, _ in block[:2]] != [0, 1]:
+        return None
+    if any(abs(p - k) > 1 or (k and p < block[k - 1][1]) for k, (_, p, _) in enumerate(block)):
+        return None
+    tail = [l for l in lines[block[-1][0] + 1:] if l.strip()]
+    if any(not LEAK.match("\n" + l.strip()) for l in tail):
+        return None
+    options = [clean([head]) for _, _, head in block]
+    if tail:
+        options[-1] = clean([block[-1][2]] + [strip_indent(l) for l in lines[block[-1][0] + 1:]])
+    return lines[:block[0][0]], options
 
 
 def exam_names(tag):
@@ -121,6 +169,89 @@ def exam_date(name):
     return m[-1] + "-00-00" if m else ""
 
 
+def outside_fence(lines):
+    """(index, line) of every line outside a ``` fence; the fence lines themselves are left out."""
+    fence = False
+    for i, line in enumerate(lines):
+        if line.lstrip().startswith("```"):
+            fence = not fence
+            continue
+        if not fence:
+            yield i, line
+
+
+def closing(lines):
+    """(index of the answer: line, index of the </details> that closes the first Explanation), None when missing."""
+    answer = opened = None
+    for i, line in outside_fence(lines):
+        if opened is None:
+            if line.strip() == "<details>":
+                opened = i
+            elif answer is None and ANSWER.match(line):
+                answer = i
+        elif line.strip() == "</details>":
+            return answer, i
+    return answer, None
+
+
+def stray_starts(body):
+    """Where another question was pasted into a numbered question's block without a number of its own: a bold line at
+    column 0, or a tagged line right after a full a)-d) option run that has no answer: line yet."""
+    starts, seen, answered = [], set(), False
+    for i, line in outside_fence(body):
+        if line.startswith("**") and line.strip("* \t"):
+            starts.append(i)
+            seen, answered = set(), False
+            continue
+        if ANSWER.match(line) or line.strip() == "<details>":
+            answered = True
+        m = OPTION.match(line)
+        if m:
+            seen.add(position(m.group(1) or m.group(2)))
+        elif not answered and {0, 1, 2, 3} <= seen and TAG.search(line):
+            starts.append(i)
+            seen, answered = set(), False
+    return starts
+
+
+UNANSWERED = []                       # pasted-in questions left out because the md gives them no answer: line
+
+
+def split_strays(path, first, body):
+    """The (first line, body) blocks a numbered question's block holds: the question itself, then each pasted-in
+    question that has its own answer: line. When the numbered question's own answer: line and Explanation come after
+    the pasted-in ones, they are given back to it; a pasted-in question with no answer: line is left out."""
+    starts = stray_starts(body)
+    if not starts:
+        return [(first, body)]
+    bounds = starts + [len(body)]
+    host = list(body[:starts[0]])
+    strays = [[body[a], list(body[a + 1:b])] for a, b in zip(bounds, bounds[1:])]
+    closed = any(ANSWER.match(l) or EXPL.match(l) or l.strip() == "<details>" for _, l in outside_fence(host))
+    if not closed:
+        ends = [closing(s[1]) for s in strays]
+        tails = [s[1][end + 1:] for s, (ans, end) in zip(strays, ends) if ans is not None and end is not None]
+        if any(ANSWER.match(l) for t in tails for _, l in outside_fence(t)):
+            for s, (ans, end) in zip(strays, ends):
+                if ans is not None and end is not None:
+                    host.extend(s[1][end + 1:])
+                    del s[1][end + 1:]
+        else:
+            ans = ends[0][0]
+            if ans is None:
+                return [(first, body)]
+            UNANSWERED.append((path.name, strays[0][0].strip()))
+            host.extend(strays[0][1][ans:])
+            strays = strays[1:]
+    out = [[first, host]]
+    for s in strays:
+        if closing(s[1])[0] is not None:
+            out.append(s)
+        else:
+            out[-1][1].extend([s[0]] + s[1])
+    return [tuple(b) for b in out]
+
+
 def parse_file(path, source):
     topic, folder = path.stem, path.parent
     questions, current, fence, sub, theory = [], None, False, "", ""
@@ -128,7 +259,12 @@ def parse_file(path, source):
     def flush():
         if not current:
             return
-        first, body = current["first"], current["body"]
+        for first, body in split_strays(path, current["first"], current["body"]):
+            q = read_block(first, body)
+            if q:
+                questions.append(q)
+
+    def read_block(first, body):
         tag = ""
         m = TAG.search(first)
         if m:
@@ -175,6 +311,8 @@ def parse_file(path, source):
             explanation.pop()
         answer = None
         am = re.match(r"^\(?([A-Ea-eকখগঘঙ])(?![^\s).,:—–\-])", answer_text)
+        if MULTI.match(answer_text):          # "c, d": more than one right option; shown with its explanation, not graded
+            am = None
         if am and options:
             pos = position(am.group(1))
             if pos is not None and pos < len(options) and not re.search(r"none of the (printed|given)", answer_text, re.I):
@@ -187,15 +325,32 @@ def parse_file(path, source):
                     explanation = [ans]
                 answer_text = answer_text or ans
                 text = text[:m.start()].rstrip(" *\n")
+        qid = question_id(topic, text, options)
+        # what is shown may differ from what the id is hashed from, so saved progress keeps its id
+        if options and any(LIST_ONE.match(l) for l in question_lines) and any(
+                LIST_TWO.match(l) for l in options[-1].split("\n")):
+            # "match List-I with List-II": the A.-D. list items are not the options (those are the code rows)
+            text = clean([first] + [strip_indent(l) for l in body[:answer_at]])
+            options, answer = [], None
+        if options:
+            options = options[:-1] + [LEAK.sub("", options[-1])]   # "**Ans: c**" printed under the options
+        if not tag:                           # the exam tag sits on a later line of the question ("8.1. **Consider…**")
+            lines = text.split("\n")
+            for k, line in outside_fence(lines):
+                m = TAG.search(line)
+                if m:
+                    tag, lines[k] = m.group(1), line[:m.start()]
+                    text = clean(lines)
+                    break
         names = exam_names(tag)
-        questions.append({
-            "id": question_id(topic, text, options), "topic": topic, "source": source,
+        return {
+            "id": qid, "topic": topic, "source": source,
             "sub": current["sub"], "theory": current["theory"],
             "q": fix_images(text, folder), "options": [fix_images(o, folder) for o in options],
             "answer": answer, "answerText": answer_text,
             "explanation": fix_images(clean(explanation), folder),
             "tag": tag, "exams": names,
-        })
+        }
 
     for line in path.read_text(encoding="utf-8-sig").split("\n"):
         if line.startswith("```"):
@@ -209,7 +364,7 @@ def parse_file(path, source):
                 flush(); current = None
                 theory = re.sub(r"\s*\(\d+\)$", "", line[4:].strip())
                 continue
-            m = START.match(line)
+            m = MCQ_START.match(line)
             if m:
                 flush()
                 current = {"first": m.group(1), "body": [], "sub": sub, "theory": theory}
@@ -221,16 +376,31 @@ def parse_file(path, source):
     return questions
 
 
+OPERATORS = re.compile(r"[=!<>]=|&&|\|\||<<|>>")
+
+
+def tag_parts(tag):
+    return [t.strip() for t in re.split(r"\]\*?\s*,\s*\*?\[", tag) if t.strip()]
+
+
 def load():
     """All questions; the same question asked in several exams is listed once."""
     by_id = {}
     for source, folder in SOURCES:
         for path in sorted(folder.glob("*.md")):
             for q in parse_file(path, source):
+                first = by_id.get(q["id"])
+                if first is not None and OPERATORS.findall(first["q"]) != OPERATORS.findall(q["q"]):
+                    # norm() drops symbols, so "a == b" and "a != b" hash alike: the later one gets its own id
+                    q["id"] = hashlib.sha1(("%s|%s|%s" % (q["id"], q["q"], "|".join(q["options"]))).encode("utf-8")).hexdigest()[:12]
                 first = by_id.setdefault(q["id"], q)
                 if first is q:
                     continue
                 first["exams"] = first["exams"] + [e for e in q["exams"] if e not in first["exams"]]
+                known = tag_parts(first["tag"])
+                extra = [t for i, t in enumerate(tag_parts(q["tag"])) if t not in known and t not in tag_parts(q["tag"])[:i]]
+                if extra:
+                    first["tag"] = "], [".join(([first["tag"]] if first["tag"] else []) + extra)
                 right = lambda x: None if x["answer"] is None else norm(x["options"][x["answer"]])
                 if right(first) and right(q) and right(first) != right(q):
                     first["conflict"] = True
@@ -249,7 +419,36 @@ if __name__ == "__main__":
 WRITTEN = [("answer", REPO / "1. All-previous-year-answer" / "written-answers"),
            ("question", REPO / "2. All-previous-year-question" / "written"),
            ("practice", REPO / "3. Practice-answer-only" / "written-answer")]
-ANSWER_MARK = re.compile(r"^\s*\**\s*(?:উত্তর|Answer|Ans)\b[^:]{0,40}:", re.I)
+OLD_ANSWER_MARK = re.compile(r"^\s*\**\s*(?:উত্তর|Answer|Ans)\b[^:]{0,40}:", re.I)   # ids are hashed with it
+ANSWER_MARK = re.compile(r"^\s*\**\s*(?:উত্তর|Answer|Ans)\b(?!\s+the\s+following\b)[^:]{0,40}:", re.I)
+END_TAG = re.compile(r"\s*(?<!\*)\*\[((?:(?!\]\*).)+)\]\*(?!\*)\s*$")   # *[…]* at a line's end, not **[…]**
+
+
+EXAM_LIKE = re.compile(r"\(ET:|CMPCT|BTBX|NPU PreliAna|\b(?:19|20)\d\d\b")
+
+
+def end_tags(line, exams_only=False):
+    """(line without the tags at its end, the tags): '… *[A]* *[B]*' and '… *[A]*, *[B]*' give ['A', 'B'].
+    With exams_only, a *[…]* that names no exam (a hint list under an essay question) is left in the line."""
+    tags = []
+    while True:
+        m = END_TAG.search(line)
+        if not m or exams_only and not EXAM_LIKE.search(m.group(1)):
+            return line, tags
+        tags.insert(0, m.group(1))
+        line = line[:m.start()]
+        if line.rstrip(" ,").endswith("]*"):
+            line = line.rstrip(" ,")
+
+
+def answer_split(body, mark):
+    inside = False
+    for i, line in enumerate(body):
+        if line.lstrip().startswith("```"):
+            inside = not inside
+        elif not inside and mark.match(line):
+            return i
+    return None
 HEADING_Q = re.compile(r"^(#{2,3})\s+\d+\.\s+(.*)$")
 
 
@@ -262,29 +461,42 @@ def parse_written_file(path):
         if not current:
             return
         first, body = current["first"], current["body"]
-        tag = ""
+
+        def bold(first):
+            first = first.strip()
+            if first.startswith("**"):
+                first = first[2:].replace("**", "", 1) if first.count("**") % 2 == 0 else first[2:]
+            return first
+
+        def heading(mark):
+            split_at = answer_split(body, mark)
+            head = list(body if split_at is None else body[:split_at])
+            while head and not head[-1].strip():
+                head.pop()
+            return head, [] if split_at is None else body[split_at:]
+
+        # the id is hashed from the question as it was first read (tag cut from the first line only, the old answer
+        # marker), so saved progress keeps matching; what is shown is read with the fixes below
         m = TAG.search(first)
-        if m:
-            tag, first = m.group(1), first[:m.start()]
-        first = first.strip()
-        if first.startswith("**"):
-            first = first[2:].replace("**", "", 1) if first.count("**") % 2 == 0 else first[2:]
-        inside, split_at = False, None
-        for i, line in enumerate(body):
+        old_head, _ = heading(OLD_ANSWER_MARK)
+        old_question = clean([bold(first[:m.start()] if m else first)] + [strip_indent(l) for l in old_head])
+        first, tags = end_tags(first)
+        head, tail = heading(ANSWER_MARK)
+        fence = False
+        for i, line in enumerate(head):
             if line.lstrip().startswith("```"):
-                inside = not inside
-            elif not inside and ANSWER_MARK.match(line):
-                split_at = i
-                break
-        head = body if split_at is None else body[:split_at]
-        tail = [] if split_at is None else body[split_at:]
-        while head and not head[-1].strip():
-            head.pop()
-        question = clean([first] + [strip_indent(l) for l in head])
+                fence = not fence
+            elif not fence:
+                head[i], more = end_tags(line, exams_only=True)
+                tags += [t for t in more if t not in tags]
+        question = clean([bold(first)] + [strip_indent(l) for l in head])
         answer = clean([strip_indent(l) for l in tail])
+        tag = "], [".join(tags)
+        if m and exam_names(m.group(1)) == exam_names(tag):
+            tag = m.group(1)                  # same exams: the tag is kept as it was written
         names = exam_names(tag)
         out.append({
-            "id": hashlib.sha1(("w|" + topic + "|" + id_text(question)).encode("utf-8")).hexdigest()[:12],
+            "id": hashlib.sha1(("w|" + topic + "|" + id_text(old_question)).encode("utf-8")).hexdigest()[:12],
             "topic": topic, "sub": current["sub"], "theory": current["theory"],
             "q": fix_images(question, folder), "answer": fix_images(answer, folder),
             "tag": tag, "exams": names, "asked": len(names),
@@ -304,8 +516,8 @@ def parse_written_file(path):
                 continue
             if line.startswith("# "):
                 flush(); current = None
-                headed = True
                 sub, theory = re.sub(r"\s*\(\d+\)$", "", line[2:].strip()), ""
+                headed = norm(sub) != norm(topic)     # "# Topic name" is the file's title: its "##" are the subtopics
                 continue
             if line.startswith("## ") and headed:
                 flush(); current = None

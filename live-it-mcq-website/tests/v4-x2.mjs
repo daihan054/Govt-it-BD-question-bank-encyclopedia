@@ -3,7 +3,7 @@ import {
   shutdown, wait,
 } from './harness.mjs';
 import {
-  DESKTOP, PHONE, SITE_TITLE, contrast, count, focusRing, h1Count, has, isDarkUi, issues, noHScroll, openV4, pathOf, tapTargets, textOf,
+  DESKTOP, PHONE, SITE_TITLE, contrast, count, dataJson, focusRing, h1Count, has, isDarkUi, issues, noHScroll, openV4, pathOf, tapTargets, textOf,
 } from './v4-kit.mjs';
 
 /* v4 MCQ result (/v4/result/<file>) and Exam History (/v4/results), agent X2: parity with /result/<file> and /results
@@ -159,6 +159,65 @@ async function result(browser, vp, name, v3) {
   await p.close();
 }
 
+/* the question-source setting: a non-subject exam's "retake the unanswered" and Exam History's weak topics count only the
+   questions of the setting (the history rows stay: they are records) */
+const SOURCE_OF = (() => {
+  const ids = dataJson('ids.json');
+  return new Map(ids.mcq.map(([id, , s]) => [id, s ? 'practice' : 'previous']));
+})();
+function sourced(src, extra = []) {
+  const snap = JSON.parse(SNAPSHOT);
+  snap.settings = { ...(snap.settings || {}), questionSource: src };
+  snap.results = [...snap.results, ...extra];
+  return JSON.stringify(snap);
+}
+async function seeded(browser, vp, state) {
+  const p = await newPage(browser, vp);
+  await p.evaluateOnNewDocument((k, v) => {
+    if (sessionStorage.getItem('__seeded')) return;
+    sessionStorage.setItem('__seeded', '1');
+    localStorage.setItem(k, v);
+  }, LS_KEY, state);
+  return p;
+}
+
+async function source(browser) {
+  const mixed = MCQ.find(r => new Set(r.answers.map(a => SOURCE_OF.get(a.id))).size === 2);
+  R.check('source: the snapshot has an exam with questions of both sources', !!mixed);
+  if (!mixed) return;
+  const answers = mixed.answers.map(a => ({ ...a, chosen: null, status: 'skipped' }));
+  const res = {
+    ...mixed, file: 'quiz_20261227090000000.json', exam_id: 'quiz', exam_title: 'Quiz Master', submitted_at: '2026-12-27T09:00:00.000Z',
+    answers, correct: 0, wrong: 0, skipped: answers.length, score: 0,
+  };
+  delete res.scope;
+  for (const src of ['previous', 'practice']) {
+    const want = answers.filter(a => SOURCE_OF.get(a.id) === src && a.options && a.options.length > 1 && a.correct_idx !== null).length;
+    const p = await seeded(browser, PHONE, sourced(src, [res]));
+    await openV4(p, `result/${encodeURIComponent(res.file)}`);
+    await p.waitForSelector('[data-testid="retry"]', { timeout: 15000 }).catch(() => {});
+    const retry = await p.$eval('[data-testid="retry"]', e => e.innerText.trim()).catch(() => '');
+    R.check(`source ${src}: the unanswered retry counts only ${src} questions (${want} of ${answers.length})`, retry === `Retake the ${want} unanswered`, retry);
+    await click(p, 'retry');
+    const went = await waitPath(p, '/v4/exam');
+    await wait(400);
+    const S = JSON.parse((await readKey(p, RUNNING_KEY)) || 'null');
+    R.check(`source ${src}: the retry exam holds only ${src} questions`, went && !!S && S.ids.length === want && S.ids.every(id => SOURCE_OF.get(id) === src),
+      `${pathOf(p)} ${S && S.ids.length}`);
+    await openV4(p, 'results');
+    await p.waitForSelector('[data-testid="mcqHist"]', { timeout: 15000 }).catch(() => {});
+    await wait(300);
+    const rows = await count(p, '[data-testid="mcqHist"] [data-testid="hist-row"]');
+    const weak = await p.$$eval('[data-testid="weak-row"]', l => l.map(e => e.innerText.split('\n')[0].trim()));
+    R.check(`source ${src}: Exam History still lists every MCQ exam (${MCQ.length + 1})`, rows === MCQ.length + 1, String(rows));
+    const cloud = weak.includes('Cloud Computing');
+    R.check(`source ${src}: weak topics ${src === 'practice' ? 'leave out Cloud Computing (previous-year answers only)' : 'keep Cloud Computing'}`,
+      weak.includes('OOP') && (src === 'practice' ? !cloud : cloud), weak.join(','));
+    ok(`source ${src}: no errors`, p);
+    await p.close();
+  }
+}
+
 async function missing(browser) {
   const p = await newPage(browser, { seed: ['snapshot'], ...PHONE });
   await openV4(p, 'result/nope.json');
@@ -192,7 +251,7 @@ try {
       try { await t(browser, vp, nm, v3); } catch (e) { R.check(`${nm} ${t.name}: ran to the end`, false, short(e && e.stack || e, 400)); }
     }
   }
-  for (const t of [missing, dark]) {
+  for (const t of [missing, dark, source]) {
     try { await t(browser); } catch (e) { R.check(`${t.name}: ran to the end`, false, short(e && e.stack || e, 400)); }
   }
 } finally {

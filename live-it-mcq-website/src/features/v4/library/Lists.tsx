@@ -1,6 +1,6 @@
 import { View } from 'react-native';
 import { useIndex } from '@/data/queries';
-import { tn } from '@/lib/bn';
+import { NAMES } from '@/lib/bn';
 import { toV4, v4Hn, v4Sg, v4Vv } from '@/lib/v4paths';
 import { plural, studyTiles } from '@/features/content/study';
 import { LongMarkdown } from '@/features/content/LongMarkdown';
@@ -61,8 +61,8 @@ export function Handnotes(_: ScreenProps) {
           {!!g.intro && <Intro text={g.intro} label={COPY.hn.intro} />}
           <ListGroup testID={`hn-group-${g.id}`}>
             {g.docs.map(d => {
-              const subject = tn(d.topic);
-              return <ListRow key={d.id} title={d.title} meta={subject !== d.topic ? subject : undefined} href={v4Hn(g.id, d.id)} testID="hn-doc" />;
+              const subject = NAMES[d.topic];
+              return <ListRow key={d.id} title={d.title} meta={subject} href={v4Hn(g.id, d.id)} testID="hn-doc" />;
             })}
           </ListGroup>
         </Section>

@@ -1,8 +1,8 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 569 questions
+**Table of Contents** — 7 subtopics · 581 questions
 
 - [Bangladesh Affairs (222)](#bangladesh-affairs-222)
-- [International Affairs (156)](#international-affairs-156)
+- [International Affairs (168)](#international-affairs-168)
 - [Everyday Science (99)](#everyday-science-99)
 - [Geography & Environment (35)](#geography--environment-35)
 - [Power Sector & Energy (Bangladesh) (28)](#power-sector--energy-bangladesh-28)
@@ -1296,7 +1296,7 @@
    C. Estonia  
    D. Japan
 
-## International Affairs (156)
+## International Affairs (168)
 
 1. **** *[BREB Assistant Programmer 21.12.2025 BTBX 316]*  
    (ক) হাওয়াই দ্বীপপুঞ্জ কোন রাষ্ট্রের অংশ?  

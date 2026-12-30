@@ -1,6 +1,7 @@
 import { createRequire } from 'node:module';
 import { execFileSync } from 'node:child_process';
 import { existsSync, readFileSync } from 'node:fs';
+import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { BASE_PATH, LEGACY_PREFIX, legacyDir, port, siteDir, startServer } from './server.mjs';
 
@@ -24,6 +25,123 @@ export const SNAPSHOT = readFileSync(new URL('../src/state/fixtures/legacy-snaps
 export const SNAPSHOT_NODELETE = readFileSync(new URL('../src/state/fixtures/legacy-snapshot-nodelete.json', import.meta.url), 'utf8').trim();
 export const ROUTES = JSON.parse(readFileSync(new URL('./routes.json', import.meta.url), 'utf8')).routes;
 const RUNNING = JSON.parse(readFileSync(new URL('./fixtures/running.json', import.meta.url), 'utf8'));
+
+/* ---- the bank as the built site serves it (SITE_DIR/data): the CI suites pick their content pages, job names, documents and
+   seeded question ids from it at run time, so a pure content change in the md folders (a renamed subtopic, a reworded
+   question, a new job) cannot fail them. A wanted item that still exists is used as it is (the path stays byte for byte);
+   a missing one is swapped for a live item of the same kind, from the default 'previous' source where the data says so. ---- */
+const dataCache = new Map();
+export function siteData(name) {
+  if (!dataCache.has(name)) dataCache.set(name, JSON.parse(readFileSync(join(siteDir(), 'data', name + '.json'), 'utf8')));
+  return dataCache.get(name);
+}
+
+/* questions in a subtopic, of the 'previous' source when the index splits the count by source */
+const subCount = n => Array.isArray(n) ? Number(n[0]) || 0 : Number(n) || 0;
+const liveTopics = kind => siteData('index')[kind].topics.filter(t => t.subs && t.subs.some(s => subCount(s.n) > 0));
+
+/* a subject (and subtopic) of the MCQ or written bank that exists: the wanted one when it does, else the first live one
+   (subtopics are listed largest first) */
+function liveSubject(kind, topic, sub) {
+  const all = liveTopics(kind);
+  const t = all.find(x => x.topic === topic) || all.find(x => !x.general) || all[0];
+  if (!t) throw new Error(`no ${kind} subject in ${join(siteDir(), 'data', 'index.json')}`);
+  const out = { topic: t.topic, name: t.name };
+  if (sub !== undefined) {
+    const s = (t.topic === topic && t.subs.find(x => x.sub === sub && subCount(x.n) > 0)) || t.subs.find(x => subCount(x.n) > 0);
+    out.sub = s.sub;
+  }
+  out.swapped = out.topic !== topic || (sub !== undefined && out.sub !== sub);
+  return out;
+}
+export const liveMcq = (topic, sub) => liveSubject('mcq', topic, sub);
+export const liveWritten = (topic, sub) => liveSubject('written', topic, sub);
+
+/* a job of jobs.json that exists, else the newest one of the same kind: 'written' wants a written-only job (no MCQ),
+   'mcq' one with MCQ */
+export function liveJob(name, kind = 'mcq') {
+  const jobs = siteData('jobs');
+  const hit = jobs.find(j => j.name === name);
+  if (hit) return hit.name;
+  const same = jobs.filter(j => kind === 'written' ? !(j.ids || []).length && (j.w || []).length : (j.ids || []).length)
+    .sort((x, y) => (Number(y.added) || 0) - (Number(x.added) || 0));
+  if (!same.length) throw new Error(`no ${kind} job in jobs.json`);
+  return same[0].name;
+}
+
+/* a hand note (group 'topic', 'petrobangla', ...), suggestion pack or viva write-up id that exists */
+export function liveDoc(kind, id, group) {
+  const ix = siteData('index');
+  const list = kind === 'hn' ? ((ix.handnotes.find(h => h.id === group) || ix.handnotes[0]).docs)
+    : kind === 'sg' ? ix.suggestions : (ix.viva.items || []);
+  if (list.some(d => d.id === id)) return id;
+  if (!list.length || !list[0].id) throw new Error(`no ${kind} document in index.json`);
+  return list[0].id;
+}
+
+/* a site path with its content segments (subject, subtopic, job, document) checked against the data and swapped when gone;
+   other paths come back unchanged. kind: 'written' for a path that wants a written-only job */
+export function livePath(path, { job = 'mcq' } = {}) {
+  const [bare, query] = path.split(/(?=\?)/);
+  const raw = bare.split('/');
+  const seg = raw.map(s => { try { return decodeURIComponent(s); } catch { return s; } });
+  const out = raw.slice();
+  const set = (i, v) => { if (v !== seg[i]) out[i] = encodeURIComponent(v); };
+  const at = seg[0] === 'v3' || seg[0] === 'v4' ? 1 : 0;
+  const head = seg[at], area = seg[at + 1];
+  const subject = (kind, i) => {
+    if (!seg[i]) return;
+    const s = kind === 'mcq' ? liveMcq(seg[i], seg[i + 1]) : liveWritten(seg[i], seg[i + 1]);
+    set(i, s.topic);
+    if (seg[i + 1] !== undefined) set(i + 1, s.sub);
+  };
+  if (head === 'topic' && !at) subject('mcq', 1);
+  else if ((head === 'w' || head === 'wread') && !at) subject('written', 1);
+  else if (head === 'wcustom' && !at && seg[1]) set(1, liveWritten(seg[1]).topic);
+  else if (head === 'mcq' && (area === 'care' || area === 'read')) subject('mcq', at + 2);
+  else if (head === 'written' && (area === 'care' || area === 'read')) subject('written', at + 2);
+  else if (head === 'job' && seg[at + 1]) set(at + 1, liveJob(seg[at + 1], job));
+  else if ((head === 'mcq' || head === 'written') && area === 'job' && seg[at + 2]) set(at + 2, liveJob(seg[at + 2], job));
+  else if (head === 'hn' && seg[at + 2]) set(at + 2, liveDoc('hn', seg[at + 2], seg[at + 1]));
+  else if ((head === 'sg' || head === 'vv') && seg[at + 1]) set(at + 1, liveDoc(head, seg[at + 1]));
+  return out.join('/') + (query || '');
+}
+
+/* a routes.json entry with its path and final page resolved by livePath; swapped tells what changed */
+export function liveRoute(r) {
+  const opts = { job: /written/.test(r.name) ? 'written' : 'mcq' };
+  const path = livePath(r.path, opts);
+  const final = r.final === undefined ? undefined : livePath(r.final, opts);
+  if (path === r.path && final === r.final) return r;
+  return { ...r, path, ...(final === undefined ? {} : { final }), swapped: `${r.path} -> ${path} (not in the data)` };
+}
+
+/* a question id that exists (MCQ or written): the wanted one, else the first live one of the 'previous' source */
+export function liveId(kind, id) {
+  const ids = siteData('ids')[kind];
+  if (ids.some(x => x[0] === id)) return id;
+  const hit = ids.find(x => !x[2]) || ids[0];
+  if (!hit) throw new Error(`no ${kind} id in ids.json`);
+  return hit[0];
+}
+
+/* the seeded running exam (fixtures/running.json) with question ids that exist: unchanged while all of them do; a missing
+   id is swapped for a live one of the same subject (the exam's scope, else a kept question's), not already in the exam */
+function liveRunning(kind) {
+  const raw = RUNNING[kind === 'mcq' ? 'mcq' : 'written'];
+  const data = siteData('ids');
+  const pool = data[kind];
+  const byId = new Map(pool.map(x => [x[0], x]));
+  const o = JSON.parse(raw);
+  if (o.ids.every(id => byId.has(id)) && (!o.scope || !o.scope.topic || data.topics.includes(o.scope.topic))) return raw;
+  const topicOf = id => data.topics[byId.get(id)[1]];
+  const kept = o.ids.filter(id => byId.has(id));
+  const want = o.scope && data.topics.includes(o.scope.topic) ? o.scope.topic : kept.length ? topicOf(kept[0]) : data.topics[(pool.find(x => !x[2]) || pool[0])[1]];
+  const spare = pool.filter(x => !x[2] && !o.ids.includes(x[0])).sort((a, b) => (data.topics[b[1]] === want) - (data.topics[a[1]] === want));
+  o.ids = o.ids.map(id => byId.has(id) ? id : spare.shift()[0]);
+  if (o.scope && o.scope.topic && o.scope.topic !== want) o.scope = { ...o.scope, topic: want, sub: null };
+  return JSON.stringify(o);
+}
 
 /* window.__LIVEMCQ_COURSE_FAKE__ (honoured by src/features/course/access.ts only on test hosts): course access without
    Firebase. The ids are dummies of the right shape; the real ones are never in the repo. */
@@ -96,8 +214,8 @@ export function seedValues(seed = []) {
   for (const s of seed) {
     if (s === 'snapshot') out[LS_KEY] = SNAPSHOT;
     else if (s === 'snapshot-nodelete') out[LS_KEY] = SNAPSHOT_NODELETE;
-    else if (s === 'running') out[RUNNING_KEY] = RUNNING.mcq;
-    else if (s === 'wrunning') out[WRUNNING_KEY] = RUNNING.written;
+    else if (s === 'running') out[RUNNING_KEY] = liveRunning('mcq');
+    else if (s === 'wrunning') out[WRUNNING_KEY] = liveRunning('written');
     else if (s === 'dark') out[DARK_KEY] = '1';
     else throw new Error('unknown seed ' + s);
   }

@@ -2,9 +2,9 @@ import { useMemo } from 'react';
 import { usePool } from '@/data/queries';
 import { examSubs, visiblePool, type QuestionSource } from '@/data/select';
 import type { DataIndex, McqTopic } from '@/data/types';
-import { answeredByTopic, coverage, scopeOf, subDone, subKey, type Coverage } from '@/lib/exam';
+import { answeredByTopic, coverage, subDone, subKey, type Coverage } from '@/lib/exam';
 import { allDone, EMPTY, sumTally } from '@/lib/tree';
-import { badge } from '@/features/v3/mcq/readTicks';
+import { badge, examinedScopes } from '@/features/v3/mcq/readTicks';
 import { useProgress } from '@/state/store';
 import { useSource } from './data';
 
@@ -12,7 +12,7 @@ import { useSource } from './data';
 export interface Covered {
   seen: Map<string, Map<string, boolean>>;
   pool: Map<string, string[]> | null;
-  examined: Set<string>; /* subKey(topic, sub) of every subject exam, and its topic */
+  examined: Set<string>; /* subKey(topic, sub) of every subject exam on the shown pool, and its topic */
 }
 
 export function useCovered(): Covered {
@@ -21,14 +21,7 @@ export function useCovered(): Covered {
   const data = usePool().data;
   const seen = useMemo(() => answeredByTopic(results), [results]);
   const pool = useMemo(() => (data ? visiblePool(data, src) : null), [data, src]);
-  const examined = useMemo(() => {
-    const s = new Set<string>();
-    results.forEach(r => {
-      const x = scopeOf(r);
-      if (x) s.add(subKey(x.topic, x.sub)).add(x.topic);
-    });
-    return s;
-  }, [results]);
+  const examined = useMemo(() => (pool ? examinedScopes(results, pool) : new Set<string>()), [results, pool]);
   return useMemo(() => ({ seen, pool, examined }), [seen, pool, examined]);
 }
 

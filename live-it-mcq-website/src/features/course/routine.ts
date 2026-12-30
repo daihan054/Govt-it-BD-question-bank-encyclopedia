@@ -35,10 +35,21 @@ export function mcqCounts(index: DataIndex, src: QuestionSource): Counts {
   return new Map(rows.sort((a, b) => a.at - b.at).map(r => [r.key, r.n]));
 }
 
-/* subCounts(WRITTEN) from index.json: topics in the order they first come, subtopics in their topic's order */
-export function writtenCounts(index: DataIndex): Counts {
+/* subCounts(WRITTEN) from index.json: topics in the order they first come, subtopics in their topic's order.
+   `shown` (writtenTally of the questions the written source setting shows) replaces index.json's counts. */
+export function writtenCounts(index: DataIndex, shown?: Counts): Counts {
   const m: Counts = new Map();
-  index.written.topics.forEach(t => t.subs.forEach(s => { if (s.n > 0) m.set(t.topic + SEP + s.sub, s.n); }));
+  index.written.topics.forEach(t => t.subs.forEach(s => {
+    const k = t.topic + SEP + s.sub, n = shown ? shown.get(k) ?? 0 : s.n;
+    if (n > 0) m.set(k, n);
+  }));
+  return m;
+}
+
+/* topic + SEP + sub -> how many of these written questions it has */
+export function writtenTally(list: { topic: string; sub: string }[]): Counts {
+  const m: Counts = new Map();
+  list.forEach(q => m.set(q.topic + SEP + q.sub, (m.get(q.topic + SEP + q.sub) ?? 0) + 1));
   return m;
 }
 

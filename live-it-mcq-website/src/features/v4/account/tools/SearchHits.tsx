@@ -11,11 +11,12 @@ import { gradable } from '@/lib/settings';
 import { GRADES, writtenProgress } from '@/lib/written';
 import type { Grade } from '@/state/types';
 import { progressStore, useProgress } from '@/state/store';
-import { useIdMaps, useQuestionsByIds } from '@/features/mcq/data';
+import { useIdMaps, useQuestionsByIds, useSource } from '@/features/mcq/data';
 import { ExplainProvider } from '@/features/mcq/explain';
 import { sizesFor } from '@/features/mcq/imageSizes';
 import { McqAnswer } from '@/features/mcq/McqCard';
 import { PRACTICE_SIZE, usePractice } from '@/features/mcq/usePractice';
+import { useWSource } from '@/features/v3/written/data';
 import { V4_WRITTEN } from '@/lib/v4paths';
 import { Btn, Card, EmptyState, McqQuestion, Meter, Pager, SkeletonCard, T, Tag, Title, WrittenQuestion } from '../../kit';
 import { TCOPY } from './copy';
@@ -40,14 +41,20 @@ export function McqHits4({ title, ids }: { title: string; ids: string[] }) {
   return <ExplainProvider><McqList title={title} list={list} /></ExplainProvider>;
 }
 
+/* no hits: says which source was searched when the setting narrows it */
+function NoHits({ src }: { src: string }) {
+  return <EmptyState title={C.none} note={src === 'both' ? undefined : C.noneSrc(src)} testID="search-none" />;
+}
+
 function McqList({ title, list }: { title: string; list: ReturnType<typeof useQuestionsByIds> }) {
+  const src = useSource();
   const sizes = useImageSizes().data;
   const bookmarks = useProgress(s => s.bookmarks);
   const toggle = useProgress(s => s.toggleBookmark);
   const { page, pages, part, shown, goPage, onAsExam, pick, reveal } = usePractice({ title, list, scope: null });
   const { ref, toTop } = useTopAnchor();
   if (!list) return <View className="mt-3"><SkeletonCard /><SkeletonCard /></View>;
-  if (!list.length) return <EmptyState title={C.none} testID="search-none" />;
+  if (!list.length) return <NoHits src={src} />;
   return (
     <View ref={ref} className="mt-2" testID="search-mcq">
       <Title level={2} className="mb-1">{title}</Title>
@@ -95,13 +102,14 @@ function useWrittenByIds(ids: string[]) {
 /* the written hits: one question at a time, write first, show the model answer, grade yourself (v3 WrittenHits) */
 export function WrittenHits4({ title, ids }: { title: string; ids: string[] }) {
   const list = useWrittenByIds(ids);
+  const src = useWSource();
   const [i, setI] = useState(0);
   const [finished, setFinished] = useState(false);
   const { ref, toTop } = useTopAnchor();
   const goTo = (k: number) => { setI(k); toTop(); };
 
   if (!list) return <View className="mt-3"><SkeletonCard /></View>;
-  if (!list.length) return <EmptyState title={C.none} testID="search-none" />;
+  if (!list.length) return <NoHits src={src} />;
   if (finished) {
     return (
       <Card className="mt-3" testID="search-finished">

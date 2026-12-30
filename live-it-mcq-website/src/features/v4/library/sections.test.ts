@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { promote, splitNote } from './sections';
+import { askedOf, normName, promote, splitNote, subCounts } from './sections';
 
 const NOTE = [
   'Source: `x.md`. Counts are written as **(MCQ count, Written count)**.',
@@ -57,4 +57,32 @@ test('splitNote: a note with no ## has no parts', () => {
 
 test('promote: ### and deeper go up one level, not inside code', () => {
   assert.equal(promote('### a\n#### b\n```\n### c\n```\n## d'), '## a\n### b\n```\n### c\n```\n## d');
+});
+
+test('normName: case, Markdown marks, "&" vs "and", punctuation and spacing do not count', () => {
+  assert.equal(normName('Percentage, Profit & Loss'), normName('percentage profit and loss'));
+  assert.equal(normName('**Binary Search Tree (BST)**'), normName('Binary  Search Tree BST'));
+  assert.equal(normName('বাগধারা ও প্রবাদ'), 'বাগধারা ও প্রবাদ');
+  assert.notEqual(normName('Sorting'), normName('Searching'));
+});
+
+test('subCounts: names that normalise alike add up', () => {
+  const c = subCounts([{ sub: 'A & B', n: 2 }, { sub: 'a and b', n: 3 }, { sub: 'C', n: 0 }]);
+  assert.equal(c.get(normName('A & B')), 5);
+  assert.equal(c.get('c'), 0);
+});
+
+test('askedOf: a part named like a bank subtopic shows the live counts, typed counts only as a fallback', () => {
+  const s = splitNote('## Percentage, Profit & Loss (18, 9)\nx\n## Graphs (3, 4)\ny\n## Trees (2, 2)\nz\n## Heaps\nh\n## Misc (1, 0)\nm');
+  const mcq = subCounts([{ sub: 'Percentage, Profit and Loss', n: 45 }, { sub: 'Trees', n: 0 }, { sub: 'Heaps', n: 6 }]);
+  const written = subCounts([{ sub: 'Graphs', n: 7 }, { sub: 'Trees', n: 1 }]);
+  assert.deepEqual(s.parts.map(p => askedOf(p, mcq, written)), [
+    { mcq: 45, written: 9, live: true },   /* MCQ from the bank, written has no same-named subtopic: the typed 9 */
+    { mcq: 3, written: 7, live: true },
+    { mcq: 0, written: 1, live: true },    /* a match with 0 is 0, not the typed number */
+    { mcq: 6, written: 0, live: true },    /* no typed counts: the bank gives them */
+    { mcq: 1, written: 0, live: false },   /* no match: the typed counts */
+  ]);
+  assert.equal(askedOf({ title: 'X', counts: null, body: '' }, mcq, written), null);
+  assert.deepEqual(askedOf(s.parts[0], undefined, undefined), { mcq: 18, written: 9, live: false });
 });

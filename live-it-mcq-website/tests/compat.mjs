@@ -1,5 +1,5 @@
 import {
-  HAS_LEGACY, LS_KEY, RUNNING_KEY, SNAPSHOT, WRUNNING_KEY, launch, newPage, openNew, openOld, readKey, readState, reporter, seedValues,
+  HAS_LEGACY, LS_KEY, RUNNING_KEY, SNAPSHOT, WRUNNING_KEY, launch, liveId, newPage, openNew, openOld, readKey, readState, reporter, seedValues,
   short, shutdown, wait,
 } from './harness.mjs';
 
@@ -7,6 +7,8 @@ const R = reporter();
 /* v4 is the main site: its home, the screens that read progress, and two old paths that redirect to their v4 pages */
 const SCREENS = ['', 'v4/results', 'v4/profile', 'v4/mcq/care', 'v4/written/care', 'v4/weak/mcq', 'v4/weak/written', 'subjects', 'v3/mcq/care'];
 const snap = JSON.parse(SNAPSHOT);
+/* a bookmark the old site saves: a question that exists in the built data (harness liveId) */
+const BOOKMARK = liveId('mcq', 'eb83b9b6691f');
 const fingerprint = raw => {
   try {
     const o = JSON.parse(raw);
@@ -65,12 +67,12 @@ try {
 
     p = await newPage(browser, { seed: ['snapshot'] });
     await openOld(p, '');
-    await p.evaluate(() => window.LIVEMCQ.merge({ bookmarks: ['eb83b9b6691f'], course: { 7: { done: true, at: '2026-12-01T00:00:00.000Z' } } }));
+    await p.evaluate(() => window.LIVEMCQ.merge({ bookmarks: [BOOKMARK], course: { 7: { done: true, at: '2026-12-01T00:00:00.000Z' } } }));
     const written = await readState(p);
     for (const path of SCREENS) await openNew(p, path);
     await wait(2000);
     const kept = await readState(p);
-    R.check('a save by the old site survives the new site loading', kept === written && JSON.parse(kept).bookmarks.includes('eb83b9b6691f'),
+    R.check('a save by the old site survives the new site loading', kept === written && JSON.parse(kept).bookmarks.includes(BOOKMARK),
       kept === written ? '' : short(JSON.stringify(fingerprint(kept)), 300));
     await p.close();
   } else R.info('old app checks skipped (set LEGACY_DIR to a scripts/build_site.py build to run them)');

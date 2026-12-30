@@ -1,5 +1,5 @@
-import type { Pool } from '../data/types';
-import type { Grade, Result, Scope, WrittenGrade } from '../state/types';
+import type { Pool, Source } from '../data/types';
+import type { Grade, QuestionSource, Result, Scope, WrittenGrade } from '../state/types';
 import { scopeOf, subKey } from './exam';
 import { W_SCOPE, wScopeOf } from './wcover';
 
@@ -77,6 +77,11 @@ export function poolSubs(pool: Pool): Map<string, Scope> {
     for (const [sub, pair] of Object.entries(subs)) pair.forEach(ids => ids.forEach(id => m.set(id, { topic, sub })));
   return m;
 }
+
+/* the question-source setting: only attempts at questions of the shown source count; an id the bank no longer has
+   (no known source) counts only under both */
+export const shownAttempts = (attempts: Attempt[], sourceOf: (id: string) => Source | undefined, src: QuestionSource): Attempt[] =>
+  src === 'both' ? attempts : attempts.filter(a => sourceOf(a.id) === src);
 
 type McqResult = Pick<Result, 'exam_id' | 'exam_title' | 'submitted_at' | 'answers' | 'scope'>;
 

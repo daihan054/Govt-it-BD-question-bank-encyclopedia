@@ -12,6 +12,7 @@ import type { TextById, WrittenQuestion } from '@/data/types';
 import { tn } from '@/lib/bn';
 import { writtenDue, writtenNew, writtenRepeat, writtenWeak } from '@/lib/written';
 import { progressStore, useProgress } from '@/state/store';
+import { shownWritten, useWSource } from '@/features/v3/written/data';
 import { ALL_SUBS, NO_ANSWER, useAllWritten, useFrozen, useWrittenByIds, useWrittenIds, useWrittenProg } from './data';
 import { AskedPill, ExamTags, Expl, QBox, QHead } from './ui';
 import { WMarkdown } from './WMarkdown';
@@ -23,21 +24,24 @@ const subFilter = (sub: string | undefined) => (q: WrittenQuestion) => !sub || s
 
 function useTopicList(topic: string, sub: string | undefined): WrittenQuestion[] | undefined {
   const index = useIndex().data;
+  const src = useWSource();
   const known = !!index?.written.topics.some(t => t.topic === topic);
   const data = useWrittenTopic(known ? topic : undefined).data;
-  return useMemo(() => (known ? data?.filter(subFilter(sub)) : index ? [] : undefined), [known, data, index, sub]);
+  return useMemo(() => (known ? shownWritten(data?.filter(subFilter(sub)), src) : index ? [] : undefined), [known, data, index, sub, src]);
 }
 
 /* app.js writtenTopic(topic, sub): '' (here '*') means every question of the topic; shown as one list (WrittenList) */
 export function WrittenTopicPractice({ topic, sub }: { topic: string; sub: string }) {
   const list = useTopicList(topic, sub);
-  const frozen = useFrozen(topic + '\u0000' + sub, !!list, () => list as WrittenQuestion[]);
+  const src = useWSource();
+  const frozen = useFrozen(topic + '\u0000' + sub + '\u0000' + src, !!list, () => list as WrittenQuestion[]);
   const title = `${tn(topic)} — ${subLabel(sub)}`;
   return <WrittenList key={topic + '\u0000' + sub} title={title} list={frozen} />;
 }
 
-/* /wdue and /wweak: questions picked from the grades, loading only their topics */
+/* /wdue and /wweak: questions picked from the grades, loading only their topics, then cut to the source setting */
 function GradedList({ kind, title }: { kind: 'due' | 'weak'; title: string }) {
+  const src = useWSource();
   const prog = useWrittenProg();
   const topicOf = useWrittenIds();
   const hydrated = useProgress(s => s.hydrated);
@@ -45,7 +49,8 @@ function GradedList({ kind, title }: { kind: 'due' | 'weak'; title: string }) {
     const byId = new Map([...prog.keys()].filter(id => topicOf!.has(id)).map(id => [id, id]));
     return kind === 'due' ? writtenDue(prog, byId) : writtenWeak(prog, byId);
   });
-  const list = useWrittenByIds(ids);
+  const loaded = useWrittenByIds(ids);
+  const list = useMemo(() => shownWritten(loaded, src), [loaded, src]);
   return <WrittenPractice key={kind} title={title} list={list} />;
 }
 
@@ -53,16 +58,18 @@ export const WrittenDue = () => <GradedList kind="due" title="Today's written re
 export const WrittenWeak = () => <GradedList kind="weak" title="Weak written questions" />;
 
 export function WrittenRepeat() {
+  const src = useWSource();
   const all = useAllWritten().data;
-  const list = useFrozen('repeat', !!all, () => writtenRepeat(all!));
+  const list = useFrozen('repeat' + src, !!all, () => writtenRepeat(shownWritten(all, src)!));
   return <WrittenPractice key="repeat" title="Repeated written questions" list={list} />;
 }
 
 export function WrittenNew() {
+  const src = useWSource();
   const all = useAllWritten().data;
   const prog = useWrittenProg();
   const hydrated = useProgress(s => s.hydrated);
-  const list = useFrozen('new', !!all && hydrated, () => writtenNew(all!, prog));
+  const list = useFrozen('new' + src, !!all && hydrated, () => writtenNew(shownWritten(all, src)!, prog));
   return <WrittenPractice key="new" title="Not seen yet" list={list} />;
 }
 

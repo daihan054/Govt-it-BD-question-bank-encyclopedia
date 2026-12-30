@@ -9,12 +9,12 @@ import { McqHits4, WrittenHits4 } from './SearchHits';
 
 const C = TCOPY.search;
 
-/* /v4/search: one field, MCQ / Written, the hits in place under the field (same filter as v3 useSearch) */
+/* /v4/search: one field, MCQ / Written, the hits in place under the field (same filter as v3 useSearch: each kind follows its source) */
 export function Search4(_: ScreenProps) {
-  const { index, src, text, setText, kind, setKind, hits, run } = useSearch();
+  const { index, src, wCount, text, setText, kind, setKind, hits, run } = useSearch();
   return (
     <>
-      <PageHeader title={C.title} chip={<SourceChip kind="mcq" />} />
+      <PageHeader title={C.title} chip={<><SourceChip kind="mcq" /><SourceChip kind="written" /></>} />
       <View className="gap-3" testID="search-form">
         <SearchField value={text} onChangeText={setText} label={C.field} placeholder={C.placeholder} onSubmit={run} autoFocus />
         <View className="flex-row flex-wrap items-center gap-3">
@@ -22,7 +22,7 @@ export function Search4(_: ScreenProps) {
             options={[{ value: 'mcq', label: C.mcq }, { value: 'written', label: C.written }]} />
           <Btn variant="primary" icon="search" testID="go" onPress={run}>{C.go}</Btn>
         </View>
-        <T v="label" tone="sub" testID="search-scope">{index ? C.scope(visibleMcqCount(index, src), index.written.count) : ' '}</T>
+        <T v="label" tone="sub" testID="search-scope">{index && wCount !== undefined ? C.scope(visibleMcqCount(index, src), wCount) : ' '}</T>
       </View>
       {hits ? (
         <View className="mt-5" testID="search-hits">

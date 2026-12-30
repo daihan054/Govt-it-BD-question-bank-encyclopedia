@@ -1,5 +1,5 @@
 import {
-  RUNNING_KEY, WRUNNING_KEY, clickId, launch, newPage, noNativeDialogs, readKey, reporter, short, shutdown, wait,
+  LS_KEY, ORIGIN, RUNNING_KEY, SNAPSHOT, WRUNNING_KEY, clickId, launch, newPage, noNativeDialogs, readKey, reporter, short, shutdown, wait,
 } from './harness.mjs';
 import {
   DESKTOP, PHONE, contrast, dataJson, focusRing, h1Count, has, isDarkUi, issues, noHScroll, openV4, pathOf, tapTargets, textOf,
@@ -10,7 +10,12 @@ import {
    subjects fills the summary line; presets and the - / + stepper change the count, capped at what the picks hold; the
    By size / Equal spread; Select all / Clear; the search; subtopic ticks (unticking every subtopic unticks the subject);
    the draft survives a reload (localStorage livemcq-custom-<kind>); Start lands on /v4/exam (or /v4/written/exam) with
-   exactly N questions, all from the picked subjects; its Cancel (labelled, and in the desktop panel) asks, then goes back to the form. Every expectation comes from the built data/*.json.
+   exactly N questions, all from the picked subjects; its Cancel (labelled, and in the desktop panel) asks, then goes back to the form.
+   The question source (Settings: questionSource for MCQ, wQuestionSource for written) set to 'previous' or 'practice': only
+   subjects with questions of that source are listed, with that source's subject and subtopic counts, the cap and the
+   presets follow it, a saved draft naming a subject the source empties is cut, and Start draws only that source's
+   questions (with 'practice', written lists only computer-network-security, 5 questions). Every expectation comes from
+   the built data/*.json.
    Phone 390 and desktop 1280: one H1, no sideways scroll, 44 px tap targets, focus ring, dark mode, no errors.
    Run: SITE_DIR=<build> PORT=8830 node tests/v4-custom.mjs */
 
@@ -311,6 +316,119 @@ async function dark(browser, kind) {
   await p.close();
 }
 
+/* the subjects one source lists: MCQ from index.json's exam-pool counts (McqSub.e), written from the subject files */
+const SRC_AT = { previous: 0, practice: 1 };
+const W_ALL = Object.fromEntries(index.written.topics.map(t => [t.topic, dataJson(`written/${t.topic}.json`)]));
+const wOf = q => (q.source === 'practice' ? 'practice' : 'previous');
+function bySource(kind, src) {
+  if (kind === 'mcq') {
+    const k = SRC_AT[src];
+    return index.mcq.topics.map(t => ({
+      topic: t.topic, n: t.subs.reduce((a, s) => a + s.e[k], 0),
+      subs: t.subs.filter(s => s.e[k] > 0).map(s => ({ key: s.sub, n: s.e[k] })),
+    })).filter(t => t.n > 0);
+  }
+  return index.written.topics.map(t => {
+    const list = W_ALL[t.topic].filter(q => wOf(q) === src);
+    const subs = t.subs.map(s => ({ key: s.sub, n: list.filter(q => q.sub === s.sub).length })).filter(s => s.n > 0);
+    return { topic: t.topic, n: list.length, subs };
+  }).filter(t => t.n > 0);
+}
+/* the ids of one source in a subject */
+const srcIds = (kind, topic, src) => new Set(dataJson(`${kind}/${topic}.json`)
+  .filter(q => (kind === 'mcq' ? q.source === src : wOf(q) === src)).map(q => q.id));
+
+async function seededPage(browser, view, values) {
+  const p = await newPage(browser, view);
+  await p.evaluateOnNewDocument((v, origin) => {
+    try {
+      if (location.origin !== origin || window.top !== window || sessionStorage.getItem('__seeded-cx')) return;
+      sessionStorage.setItem('__seeded-cx', '1');
+      for (const [k, x] of Object.entries(v)) localStorage.setItem(k, x);
+    } catch { /* storage blocked */ }
+  }, values, ORIGIN);
+  return p;
+}
+
+/* one source: the listed subjects and their counts, a saved draft with an emptied subject, the cap, then Start */
+async function sourced(browser, kind, src, view, vn) {
+  const tag = `${vn} ${kind} ${src}`;
+  const list = bySource(kind, src);
+  const snap = JSON.parse(SNAPSHOT);
+  const settings = kind === 'mcq' ? { questionSource: src } : { questionSource: 'both', wQuestionSource: src };
+  const state = JSON.stringify({ ...snap, settings: { ...snap.settings, ...settings } });
+  const bank = kind === 'mcq' ? index.mcq.topics.map(t => t.topic) : index.written.topics.map(t => t.topic);
+  const gone = bank.find(t => !list.some(x => x.topic === t)) || 'no-such-subject';
+  const small = [...list].sort((a, b) => a.n - b.n || a.topic.localeCompare(b.topic))[0];
+  const draft = { picks: [{ topic: gone, subs: null }, { topic: small.topic, subs: null }], count: DEFAULT_COUNT[kind], split: 'mixed', prefer: true };
+  const p = await seededPage(browser, view, { [LS_KEY]: state, [DRAFT[kind]]: JSON.stringify(draft) });
+  await open(p, kind);
+  await wait(500);
+
+  const rows = await subjectRows(p);
+  R.check(`${tag}: lists only the ${list.length} subjects with ${src} questions`, rows.length === list.length
+    && list.every(t => rows.some(r => r.topic === t.topic)), short(`${rows.map(r => r.topic).join()} vs ${list.map(t => t.topic).join()}`, 300));
+  if (kind === 'written' && src === 'practice') {
+    R.check(`${tag}: only computer-network-security, 5 questions`, list.length === 1 && list[0].topic === 'computer-network-security'
+      && list[0].n === 5 && rows.length === 1 && rows[0].topic === 'computer-network-security', JSON.stringify(list.map(t => [t.topic, t.n])));
+  }
+  const wrongN = [];
+  for (const t of list) {
+    const txt = (await textOf(p, `cx-subj-${t.topic}`)) || '';
+    if (!txt.includes(`${t.n} question`)) wrongN.push(`${t.topic}: ${short(txt, 60)} (want ${t.n})`);
+  }
+  R.check(`${tag}: every subject shows its ${src} count`, !wrongN.length, wrongN.slice(0, 4).join(' ; '));
+  const multi = list.find(t => t.subs.length >= 2) || list[0];
+  if (multi && multi.subs.length) {
+    await clickId(p, `cx-expand-${multi.topic}`);
+    await p.waitForSelector(`[data-testid="cx-sub-${multi.topic}-0"]`, { visible: true, timeout: 8000 }).catch(() => {});
+    const subs = await subRows(p, multi.topic);
+    const texts = await Promise.all(subs.map(s => textOf(p, s.id)));
+    const want = [...multi.subs].map(s => s.n).sort((a, b) => b - a);
+    const got = texts.map(t => Number((/(\d+) question/.exec(t || '') || [])[1]));
+    R.check(`${tag}: ${multi.topic}'s subtopics show their ${src} counts`, got.join() === want.join(), `${got.join()} vs ${want.join()}`);
+    await clickId(p, `cx-expand-${multi.topic}`);
+  }
+
+  await startReady(p);
+  R.check(`${tag}: a saved draft naming "${gone}" (empty in ${src}) keeps only ${small.topic}`,
+    (await checked(p, `cx-subj-${small.topic}`)) === 'true' && !(await has(p, `cx-subj-${gone}`))
+    && ((await textOf(p, 'cx-summary')) || '').includes('1 subject') && (await disabled(p, 'cx-start')) === false,
+    short(String(await textOf(p, 'cx-summary')), 100));
+  const total = small.n;
+  R.check(`${tag}: the picker shows "${total} questions available"`, ((await textOf(p, 'cx-chosen')) || '').includes(`${total} question`),
+    String(await textOf(p, 'cx-chosen')));
+  const over = PRESETS[kind].filter(n => n > total);
+  if (over.length) R.check(`${tag}: preset ${over[0]} is above the ${total} available and disabled`, (await disabled(p, `cx-preset-${over[0]}`)) === true);
+  await typeCount(p, total + 50);
+  R.check(`${tag}: a typed count is capped at the ${Math.min(total, MAX[kind])} ${src} questions`, (await countValue(p)) === Math.min(total, MAX[kind]),
+    String(await countValue(p)));
+
+  const n = Math.min(kind === 'mcq' ? 10 : 3, total);
+  await typeCount(p, n);
+  await startReady(p);
+  R.check(`${tag}: the summary shows ${n} questions`, ((await textOf(p, 'cx-summary')) || '').includes(`${n} question`), String(await textOf(p, 'cx-summary')));
+  await clickId(p, 'cx-start');
+  const target = kind === 'mcq' ? '/v4/exam' : '/v4/written/exam';
+  const went = await waitPath(p, x => x === target, 20000);
+  await wait(400);
+  const run = JSON.parse((await readKey(p, kind === 'mcq' ? RUNNING_KEY : WRUNNING_KEY)) || 'null');
+  const pool = srcIds(kind, small.topic, src);
+  R.check(`${tag}: Start draws ${n} questions, every one ${src}`, went && !!run && run.ids.length === n && run.ids.every(id => pool.has(id)),
+    short(`${pathOf(p)} ${JSON.stringify(run && run.ids.filter(id => !pool.has(id)))}`, 160));
+  ok(`${tag}: no errors`, p);
+  await p.close();
+
+  /* a draft naming only the emptied subject: nothing picked, Start disabled with its reason, no crash */
+  const q = await seededPage(browser, view, { [LS_KEY]: state, [DRAFT[kind]]: JSON.stringify({ ...draft, picks: [{ topic: gone, subs: null }] }) });
+  await open(q, kind);
+  await wait(800);
+  R.check(`${tag}: a draft with only "${gone}" leaves Start disabled with "Choose at least one subject"`,
+    (await disabled(q, 'cx-start')) === true && (await pageText(q)).includes('Choose at least one subject'));
+  ok(`${tag} emptied draft: no errors`, q);
+  await q.close();
+}
+
 const browser = await launch();
 try {
   R.check('fixture: two MCQ and two written subjects with 3+ questions each', !!(PICK.mcq.b && PICK.written.b),
@@ -319,6 +437,13 @@ try {
     for (const kind of ['mcq', 'written']) {
       for (const t of [entry, form]) {
         try { await t(browser, kind, view, vn); } catch (e) { R.check(`${vn} ${kind} ${t.name}: ran to the end`, false, short((e && e.stack) || e, 400)); }
+      }
+    }
+  }
+  for (const [view, vn] of [[DESKTOP, 'desktop'], [PHONE, 'phone']]) {
+    for (const kind of ['mcq', 'written']) {
+      for (const src of ['previous', 'practice']) {
+        try { await sourced(browser, kind, src, view, vn); } catch (e) { R.check(`${vn} ${kind} ${src}: ran to the end`, false, short((e && e.stack) || e, 400)); }
       }
     }
   }

@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { modeOfPath, readMode, writeMode } from './uiMode';
 import {
-  cancelExit, hnPath, sgPath, V3_LINKS, vvPath, V3_WEXAM, v3McqCare, v3McqJob, v3McqRead, v3McqSub, v3Redirect, v3WCare, v3WJob, v3WRead,
+  cancelExit, hnPath, pathSeg, sgPath, V3_LINKS, vvPath, V3_WEXAM, v3McqCare, v3McqJob, v3McqRead, v3McqSub, v3Redirect, v3WCare, v3WJob, v3WRead,
 } from './v3paths';
 import { wScopeId } from './wcover';
 
@@ -41,11 +41,23 @@ test('v3 paths encode odd names; the empty MCQ subtopic is "all", the empty writ
   assert.equal(v3McqCare('database', ''), '/v3/mcq/care/database/all');
   assert.equal(v3McqSub('all'), '');
   assert.equal(v3McqRead('oop', 'Class'), '/v3/mcq/read/oop/Class');
-  assert.equal(v3McqJob('BB AD 2024 (IT)'), '/v3/mcq/job/BB%20AD%202024%20(IT)');
+  assert.equal(v3McqJob('BB AD 2024 (IT)'), '/v3/mcq/job/BB%20AD%202024%20%28IT%29');
   assert.equal(v3WCare('database', ''), '/v3/written/care/database/-');
   assert.equal(v3WCare('database', null), '/v3/written/care/database');
   assert.equal(v3WRead('database', 'Keys in DBMS'), '/v3/written/read/database/Keys%20in%20DBMS');
   assert.equal(v3WJob('x/y'), '/v3/written/job/x%2Fy');
+});
+
+test('path segments encode ( ) ! \' * too, so Expo Router never reads a name as a route group', () => {
+  assert.equal(pathSeg("a(b)!'*[c]"), 'a%28b%29%21%27%2A%5Bc%5D');
+  assert.equal(v3McqCare('dld', 'Sequential Circuits (Flip-Flops)'), '/v3/mcq/care/dld/Sequential%20Circuits%20%28Flip-Flops%29');
+  assert.equal(v3WRead('gk', 'Power Sector & Energy (Bangladesh)'), '/v3/written/read/gk/Power%20Sector%20%26%20Energy%20%28Bangladesh%29');
+  assert.equal(v3WCare('gk', ''), '/v3/written/care/gk/-');
+  for (const name of ['Security Principles (CIA Triad)', 'Database Connectivity (JDBC/ODBC)', "x!'*()[]%-"]) {
+    const s = pathSeg(name);
+    assert.doesNotMatch(s, /[()!'*[\]/]/);
+    assert.equal(decodeURIComponent(s), name);
+  }
 });
 
 test('classic hubs go to their v3 page, /v3 and removed features go home, shared screens and study material stay', () => {

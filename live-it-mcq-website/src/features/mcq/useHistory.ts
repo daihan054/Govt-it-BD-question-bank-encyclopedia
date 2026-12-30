@@ -4,7 +4,7 @@ import { weakTopics } from '@/lib/history';
 import { getMode, resultPath, wresultPath } from '@/lib/uiMode';
 import { ask } from '@/state/dialog';
 import { useProgress } from '@/state/store';
-import { useHist, useIdMaps } from './data';
+import { useHist, useIdMaps, useSource, visibleIn } from './data';
 
 export type HistRow = { file: string; exam_title: string; submitted_at: string; score: number; max_score: number };
 export const newestFirst = <R extends HistRow>(list: R[]) => list.slice().sort((a, b) => (a.submitted_at < b.submitted_at ? 1 : -1));
@@ -15,7 +15,13 @@ export function useHistory() {
   const deleteResults = useProgress(s => s.deleteResults);
   const hist = useHist();
   const maps = useIdMaps();
-  const weak = useMemo(() => (maps ? weakTopics(hist, maps.mcq) : []), [hist, maps]);
+  const src = useSource();
+  /* the weak topics from the answers to questions of the question-source setting; the lists stay records */
+  const weak = useMemo(() => {
+    if (!maps) return [];
+    const vis = visibleIn(maps.mcq, src);
+    return weakTopics(new Map([...hist].filter(([id]) => vis(maps.mcq.get(id)))), maps.mcq);
+  }, [hist, maps, src]);
 
   const href = (r: HistRow, written: boolean) => (written ? wresultPath : resultPath)(getMode(), r.file);
 

@@ -3,13 +3,15 @@ import { useRouter } from 'expo-router';
 import { useMemo } from 'react';
 import { loadTopicMcq } from '@/data/loaders';
 import { dataKeys, usePool } from '@/data/queries';
+import { isShown } from '@/data/select';
 import type { Question } from '@/data/types';
+import { useIdMaps, useSource } from '@/features/mcq/data';
 import { startExam } from '@/features/mcq/startExam';
 import { tn } from '@/lib/bn';
 import { ALL_QUESTIONS, scopeOf, subLabel } from '@/lib/exam';
 import { gradable } from '@/lib/settings';
 import { wSubName } from '@/lib/wcover';
-import { mcqAttempts, poolSubs, weakness, type WeakRow } from '@/lib/weakness';
+import { mcqAttempts, poolSubs, shownAttempts, weakness, type WeakRow } from '@/lib/weakness';
 import { useProgress } from '@/state/store';
 
 export type WeakKind = 'mcq' | 'written';
@@ -22,13 +24,19 @@ export function useWeakMcq() {
   const pool = usePool();
   const router = useRouter();
   const client = useQueryClient();
+  const src = useSource();
+  const maps = useIdMaps();
   const scoped = useMemo(() => results.filter(r => !!scopeOf(r)), [results]);
-  const report = useMemo(() => (pool.data ? weakness(mcqAttempts(scoped, poolSubs(pool.data))) : null), [pool.data, scoped]);
+  const report = useMemo(() => {
+    if (!pool.data || (src !== 'both' && !maps)) return null;
+    const all = mcqAttempts(scoped, poolSubs(pool.data));
+    return weakness(shownAttempts(all, id => maps?.mcq.get(id)?.source, src));
+  }, [pool.data, maps, src, scoped]);
   const retake = async (r: WeakRow) => {
     const all = await client.fetchQuery({ queryKey: dataKeys.mcq(r.topic), queryFn: () => loadTopicMcq(r.topic), staleTime: Infinity });
     const byId = new Map(all.map(q => [q.id, q]));
-    const questions = r.stillWrong.map(id => byId.get(id)).filter((q): q is Question => !!q && gradable(q));
+    const questions = r.stillWrong.map(id => byId.get(id)).filter((q): q is Question => !!q && gradable(q) && isShown(q.source, src));
     void startExam({ id: 'custom', title: `Weak: ${rowTitle('mcq', r)}`, questions, scope: { topic: r.topic, sub: r.sub } }, router);
   };
-  return { scoped, report, retake };
+  return { scoped, report, retake, src };
 }

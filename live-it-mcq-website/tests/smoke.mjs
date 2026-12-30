@@ -1,12 +1,25 @@
 import {
-  clickId, APP_URL, BASE, COURSE_FAKE, HAS_LEGACY, LS_KEY, SNAPSHOT, NOT_FOUND_TEXT, ROUTES, clearIssues, decodedPath, flag, launch, newPage, openNew, openOld, reporter,
-  selectRoutes, settle, short, shutdown, wait, waitForScreen,
+  clickId, APP_URL, BASE, COURSE_FAKE, HAS_LEGACY, LS_KEY, SNAPSHOT, NOT_FOUND_TEXT, ROUTES, clearIssues, decodedPath, flag, launch, liveDoc, liveMcq,
+  liveRoute, newPage, openNew, openOld, reporter, selectRoutes, settle, short, shutdown, wait, waitForScreen,
 } from './harness.mjs';
 
 const core = !flag('routes');
 const routes = !flag('core');
 const R = reporter();
 const issues = page => [...page.errors.map(e => 'error: ' + e), ...page.failed.map(f => 'request: ' + f)];
+
+/* the bank pages these checks open, taken from the built data (harness liveMcq / liveDoc / liveRoute): the named one while
+   it exists, else a live one of the same kind, so a content edit in the md folders cannot fail the deploy */
+const CARE = liveMcq('c-programming');
+const CARE_SUB = liveMcq('c-programming', 'Output Tracing');
+const OLD_TOPIC = liveMcq('database');
+const HAND_NOTE = liveDoc('hn', '4615d0605248', 'topic');
+const swapped = new Set();
+const live = r => {
+  const l = liveRoute(r);
+  if (l.swapped && !swapped.has(l.name)) { swapped.add(l.name); R.info(`route ${l.name}: ${l.swapped}`); }
+  return l;
+};
 
 async function legacyChecks(browser) {
   let p = await newPage(browser, { seed: ['snapshot'] });
@@ -17,7 +30,7 @@ async function legacyChecks(browser) {
   await p.close();
 
   const bad = [];
-  for (const r of ROUTES) {
+  for (const r of ROUTES.map(live)) {
     p = await newPage(browser, { seed: r.seed });
     const text = await openOld(p, r.path);
     const problems = issues(p);
@@ -132,9 +145,9 @@ async function v4Checks(browser) {
   await openNew(p, 'v4/mcq');
   R.check('main site: the MCQ hub lists its five sections like the Written hub', (await p.$$('[data-testid="v4-mcq-hub"] [data-testid^="hub-"][role="link"]')).length === 5
     && !(await p.$('[data-testid="v4-mcq-modes"]')));
-  await openNew(p, 'v4/mcq/care/c-programming/' + encodeURIComponent('Output Tracing'));
+  await openNew(p, `v4/mcq/care/${CARE_SUB.topic}/${encodeURIComponent(CARE_SUB.sub)}`);
   const crumbs = await crumbLabels(p);
-  R.check('main site: the path shows above the page', JSON.stringify(crumbs) === JSON.stringify(['Home', 'MCQ Subject Care', 'C Programming', 'Output Tracing']), crumbs.join(' › '));
+  R.check('main site: the path shows above the page', JSON.stringify(crumbs) === JSON.stringify(['Home', 'MCQ Subject Care', CARE_SUB.name, CARE_SUB.sub]), crumbs.join(' › '));
   const line = await p.evaluate(() => {
     const steps = [...document.querySelectorAll('[data-testid="crumb"]')].map(x => x.getBoundingClientRect());
     const seps = [...document.querySelectorAll('[data-testid="crumb-sep"] svg')].map(x => x.getBoundingClientRect());
@@ -199,7 +212,7 @@ async function studyChecks(browser) {
       && body > (path === 'handnotes' ? 1 : 50) && JSON.stringify(crumbs) === JSON.stringify(['Home', label, list[0].title.split('\n')[0].trim()]), `${p.url()} | ${crumbs.join(' › ')}`);
   }
 
-  await openNew(p, 'hn/topic/4615d0605248');
+  await openNew(p, `hn/topic/${HAND_NOTE}`);
   await p.waitForSelector('[data-testid="hn-part"]', { timeout: 20000 }).catch(() => {});
   const parts = await tileList(p, 'hn-part');
   R.check('study: a hand note lists its subtopics as rows, topics asked in exams first', parts.length > 5 && !!(await p.$('[data-testid="hn-asked"]')), String(parts.length));
@@ -208,7 +221,7 @@ async function studyChecks(browser) {
     await p.waitForSelector('[data-testid="doc"]', { timeout: 20000 }).catch(() => {});
     await wait(400);
     const crumbs = await crumbLabels(p);
-    R.check('study: a subtopic row opens that subtopic on its own page', /\/v4\/hn\/topic\/4615d0605248\/1$/.test(decodedPath(p.url()))
+    R.check('study: a subtopic row opens that subtopic on its own page', decodedPath(p.url()).endsWith(`/v4/hn/topic/${HAND_NOTE}/1`)
       && (await docText(p)).length > 50 && crumbs.length === 4 && crumbs[3] === (await p.$eval('[data-testid="v4-h1"]', h => h.innerText.trim())),
       `${p.url()} | ${crumbs.join(' › ')}`);
     R.check('study: the subtopic page links to the next subtopic', !!(await p.$('[data-testid="hn-next"]')));
@@ -246,18 +259,18 @@ async function coreChecks(browser) {
   R.check('site: no page errors or failed requests on home', !issues(p).length, short(issues(p).join(' | '), 400));
 
   clearIssues(p);
-  await openNew(p, 'v4/mcq/care/c-programming');
+  await openNew(p, 'v4/mcq/care/' + CARE.topic);
   await p.reload({ waitUntil: 'domcontentloaded' });
   await p.waitForSelector('[data-testid="v4-shell"]', { timeout: 20000 }).catch(() => {});
   await settle(p);
   await waitForScreen(p);
-  R.check('site: a deep link survives a reload', decodedPath(p.url()) === decodedPath(APP_URL + '/v4/mcq/care/c-programming')
+  R.check('site: a deep link survives a reload', decodedPath(p.url()) === decodedPath(APP_URL + '/v4/mcq/care/' + CARE.topic)
     && !!(await p.$('[data-testid="v4-shell"]')), p.url());
   R.check('site: no page errors on the deep link', !p.errors.length, short(p.errors.join(' | '), 300));
 
-  await openNew(p, '#/topic/database');
+  await openNew(p, '#/topic/' + OLD_TOPIC.topic);
   await wait(300);
-  R.check('site: an old #/ link becomes a real path (its v4 page)', decodedPath(p.url()) === decodedPath(APP_URL + '/v4/mcq/care/database'), p.url());
+  R.check('site: an old #/ link becomes a real path (its v4 page)', decodedPath(p.url()) === decodedPath(APP_URL + '/v4/mcq/care/' + OLD_TOPIC.topic), p.url());
 
   const missing = await openNew(p, 'no-such-route-xyz');
   R.check('site: a missing path stays in the app and says so', decodedPath(p.url()) === decodedPath(APP_URL + '/v4/no-such-route-xyz')
@@ -273,7 +286,7 @@ async function coreChecks(browser) {
 }
 
 async function routeChecks(browser) {
-  const list = selectRoutes();
+  const list = selectRoutes().map(live);
   const failing = {};
   for (const r of list) {
     const label = `[${r.group}] ${r.name} /${r.path}`;

@@ -20,6 +20,7 @@ export const CX = {
   chosen: (subjects: number, questions: number) => `${subjects} subject${subjects === 1 ? '' : 's'} · ${questions} question${questions === 1 ? '' : 's'} available`,
   none: 'No subject chosen yet',
   noMatch: 'No subject matches',
+  noSubjects: 'No subject has questions of the source set in Settings',
   count: 'Number of questions',
   minus: 'Fewer questions',
   plus: 'More questions',
@@ -37,4 +38,5 @@ export const CX = {
   start: 'Start exam',
   loading: 'Loading questions…',
   pickFirst: 'Choose at least one subject',
+  empty: 'Your choice has no questions of the source set in Settings',
 };

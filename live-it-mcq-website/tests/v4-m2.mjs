@@ -5,8 +5,10 @@ import {
 
 /* v4 MCQ Reading mode (src/features/v4/mcq/read): the subjects list, a subject page and a subtopic page on phone 390 and
    desktop 1280; the Memorized switch (P28) with its count and the "Not memorized yet" filter; the answers, tags,
-   explanation and pager (P27); and the tree ticks subtopic -> subject -> Reading mode section (P23 for reading). Every
-   expected count is computed from the built data/*.json, nothing by name.
+   explanation and pager (P27); the tree ticks subtopic -> subject -> Reading mode section (P23 for reading); and the
+   question-source setting: with "previous" or "practice" every list, count, "x / y memorized" and tick counts only that
+   source, and memorized questions of the hidden source tick nothing. Every expected count is computed from the built
+   data/*.json, nothing by name.
    Run: SITE_DIR=<build> PORT=8824 node tests/v4-m2.mjs */
 
 const R = reporter();
@@ -255,6 +257,74 @@ async function ticks(browser) {
   await p.close();
 }
 
+/* a subject and a subtopic with questions of both sources, for the source-setting checks */
+const SRC = ['previous', 'practice'];
+const [MIX, MIX_SUB] = (() => {
+  for (const t of index.mcq.topics) {
+    const s = t.subs.find(x => x.n[0] > 0 && x.n[1] > 0 && !/[/%#?]/.test(x.sub));
+    if (s) return [t.topic, s.sub];
+  }
+  return [null, null];
+})();
+const idsOf = (t, k) => ids.mcq.filter(([, ti, s]) => ids.topics[ti] === t && s === k).map(([id]) => id);
+
+async function source(browser) {
+  if (!MIX) { R.warn('source: no subtopic with both previous and practice MCQs'); return; }
+  const mixIdx = index.mcq.topics.find(t => t.topic === MIX);
+  const mixQs = topicQs(MIX).filter(q => q.sub === MIX_SUB);
+  for (const [k, src] of SRC.entries()) {
+    const subjects = index.mcq.topics.filter(t => sum(t.subs.map(x => x.n[k])) > 0);
+    const subs = mixIdx.subs.filter(x => x.n[k] > 0).length;
+    const topicN = sum(mixIdx.subs.map(x => x.n[k]));
+    const subQs = mixQs.filter(q => q.source === src);
+    let p = await seeded(browser, state({ settings: { questionSource: src }, memo: memoOf(idsOf(MIX, 1 - k)) }), DESKTOP);
+    await openV4(p, 'mcq/read');
+    await p.waitForSelector('[data-testid="subject-row"]', { timeout: 15000 }).catch(() => {});
+    await wait(800);
+    const subj = await rows(p, 'subject-row');
+    const mine = subj.find(x => x.href.endsWith('/v4/mcq/read/' + MIX));
+    R.check(`source ${src} subjects: one row per subject with ${src} MCQs (${subjects.length})`, subj.length === subjects.length, String(subj.length));
+    R.check(`source ${src} subjects: ${MIX} counts only its ${topicN} ${src} questions`, !!mine && mine.text.includes(`${topicN} question`), short(mine?.text));
+    R.check(`source ${src} subjects: memorized ${SRC[1 - k]} questions tick nothing (row and section Not started)`,
+      mine?.state === 'none' && (await statusOf(p, 'read-section')) === 'none', `${mine?.state} ${await statusOf(p, 'read-section')}`);
+    await openV4(p, `mcq/read/${encodeURIComponent(MIX)}`);
+    await p.waitForSelector('[data-testid="sub-row"]', { timeout: 15000 }).catch(() => {});
+    R.check(`source ${src} subject: one row per subtopic with ${src} MCQs (${subs}) and All questions says ${topicN}`,
+      (await count(p, '[data-testid="sub-row"]')) === subs && ((await textOf(p, 'row-all')) || '').includes(`${topicN} question`),
+      `${await count(p, '[data-testid="sub-row"]')} ${await textOf(p, 'row-all')}`);
+    const tp = await waitFor(() => textOf(p, 'topic-progress'), t => /subtopics memorized/.test(t || ''));
+    R.check(`source ${src} subject: the meter says 0/${subs} subtopics, 0/${topicN} questions`,
+      (tp || '').includes(`0/${subs} subtopics memorized`) && (tp || '').includes(`0/${topicN} questions`), short(tp));
+    R.check(`source ${src} subject: the subject badge is Not started`, (await statusOf(p, 'subject-status')) === 'none');
+    await openV4(p, subPath(MIX, MIX_SUB));
+    await p.waitForSelector('[data-testid="memo-count"]', { timeout: 15000 }).catch(() => {});
+    R.check(`source ${src} subtopic: read-count and "0 / ${subQs.length} memorized" count only ${src} questions`,
+      ((await textOf(p, 'read-count')) || '').startsWith(`${subQs.length} question`) && ((await textOf(p, 'memo-count')) || '').startsWith(`0 / ${subQs.length} memorized`),
+      `${short(await textOf(p, 'read-count'), 40)} | ${await textOf(p, 'memo-count')}`);
+    const pills = subQs.slice(0, 20).reduce((a, q) => a + (q.source === 'practice' && q.tag ? q.tag.split('], [').length : 0), 0);
+    R.check(`source ${src} subtopic: ${Math.min(20, subQs.length)} cards, ${pills} practice set pills as on Subject Care`,
+      (await cards(p)) === Math.min(20, subQs.length) && (await count(p, '[data-testid="practice-tag"]')) === pills,
+      `${await cards(p)} | ${await count(p, '[data-testid="practice-tag"]')}`);
+    R.check(`source ${src}: no page errors or failed requests`, !issues(p).length, short(issues(p).join(' | '), 300));
+    await p.close();
+
+    p = await seeded(browser, state({ settings: { questionSource: src }, memo: memoOf(idsOf(MIX, k)) }), DESKTOP);
+    await openV4(p, 'mcq/read');
+    const s2 = await waitFor(() => rows(p, 'subject-row'), l => (l || []).some(x => x.state === 'done'));
+    R.check(`source ${src}: every ${src} question of ${MIX} memorized ticks its row ✓ (the ${SRC[1 - k]} ones do not count)`,
+      (s2 || []).filter(x => x.state === 'done').map(x => x.href.split('/').pop()).join() === MIX, JSON.stringify((s2 || []).filter(x => x.state !== 'none').map(x => x.href.split('/').pop())));
+    await openV4(p, subPath(MIX, MIX_SUB));
+    const mc = await waitFor(() => textOf(p, 'memo-count'), t => /memorized/.test(t || ''));
+    R.check(`source ${src} subtopic: "${subQs.length} / ${subQs.length} memorized · all memorized ✓"`, (mc || '').startsWith(`${subQs.length} / ${subQs.length} memorized`) && /all memorized ✓/.test(mc || ''), short(mc));
+    await p.close();
+  }
+  const p = await seeded(browser, state({ memo: memoOf(idsOf(MIX, 1)) }), DESKTOP);
+  await openV4(p, 'mcq/read');
+  const s3 = await waitFor(() => rows(p, 'subject-row'), l => (l || []).some(x => x.state === 'partial'));
+  R.check(`source both: the same practice marks show ${MIX} as started (%)`, (s3 || []).find(x => x.href.endsWith('/v4/mcq/read/' + MIX))?.state === 'partial');
+  await p.close();
+}
+
 async function dark(browser) {
   for (const [vn, view] of [['phone', PHONE], ['desktop', DESKTOP]]) {
     const p = await seeded(browser, state({ memo: memoOf(SUB_IDS.slice(0, 1)) }), view, true);
@@ -282,6 +352,7 @@ try {
   await memo(browser);
   await pager(browser);
   await ticks(browser);
+  await source(browser);
   await dark(browser);
   failed = R.done('v4 mcq reading (M2)');
 } catch (e) {

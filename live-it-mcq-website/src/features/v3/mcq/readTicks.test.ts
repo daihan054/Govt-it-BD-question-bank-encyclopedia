@@ -2,7 +2,8 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import type { IdIndex } from '../../../data/types';
-import { badge, leafTick, parentTick, subjectTallies, subTallies } from './readTicks';
+import { subKey } from '../../../lib/exam';
+import { badge, examinedScopes, leafTick, parentTick, subjectTallies, subTallies } from './readTicks';
 
 const ids: IdIndex = {
   topics: ['a', 'b', 'c'],
@@ -69,4 +70,17 @@ test('a subject is ticked exactly when every one of its subtopics is ticked (the
       assert.equal(leafTick(m.get('')).done, parentTick(kids).done, `mask ${mask} ${src}`);
     }
   }
+});
+
+test('examinedScopes: only subject exams that asked a question of the shown pool mark their scope started', () => {
+  const pool = new Map([[subKey('a', 'S1'), ['p1', 'p2']], [subKey('b', 'S2'), ['p3']]]);
+  const res = [
+    { exam_id: 'custom', exam_title: '', scope: { topic: 'a', sub: 'S1' }, answers: [{ id: 'p1' }, { id: 'x9' }] },
+    { exam_id: 'custom', exam_title: '', scope: { topic: 'c', sub: 'S3' }, answers: [{ id: 'x8' }] },
+    { exam_id: 'custom', exam_title: '', scope: { topic: 'b', sub: '' }, answers: [{ id: 'p3' }] },
+    { exam_id: 'custom', exam_title: '', scope: { topic: 'd', sub: '' }, answers: [] },
+    { exam_id: 'x', exam_title: '', answers: [{ id: 'p2' }] },
+  ];
+  assert.deepEqual([...examinedScopes(res, pool)].sort(), [subKey('a', 'S1'), subKey('b', ''), 'a', 'b'].sort());
+  assert.equal(examinedScopes(res, new Map()).size, 0);
 });

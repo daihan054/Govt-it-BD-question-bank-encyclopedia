@@ -2,7 +2,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { rng } from './exam';
-import { allocate, clampCount, cleanDraft, CUSTOM_DEFAULT, CUSTOM_MAX, customTitle, inPicks, pickCustom } from './customExam';
+import { allocate, clampCount, cleanDraft, countsOf, CUSTOM_DEFAULT, CUSTOM_MAX, customTitle, fitPicks, inPicks, pickCustom } from './customExam';
 
 const sum = (r: Record<string, number>) => Object.values(r).reduce((a, b) => a + b, 0);
 const at = (r: Record<string, number>, k: string) => r[k] ?? 0;
@@ -189,4 +189,35 @@ test('cleanDraft: count clamped to CUSTOM_MAX', () => {
   assert.ok(low >= 1 && low <= CUSTOM_MAX.mcq);
   const frac = cleanDraft('written', { count: 4.5 }).count;
   assert.ok(Number.isInteger(frac) && frac >= 1 && frac <= CUSTOM_MAX.written);
+});
+
+test('fitPicks: a saved pick the current source empties is cut, never left to break Start', () => {
+  const subjects = [{ topic: 'db', subs: [{ key: 'SQL' }, { key: '' }] }, { topic: 'os', subs: [{ key: 'Memory' }] }];
+  const whole = { topic: 'db', subs: null };
+  assert.deepEqual(fitPicks([whole], subjects), [whole]);
+  assert.equal(fitPicks([whole], subjects)[0], whole);
+  assert.deepEqual(fitPicks([{ topic: 'net', subs: null }, whole], subjects), [whole]);
+  assert.deepEqual(fitPicks([{ topic: 'db', subs: ['SQL', 'NoSQL', ''] }], subjects), [{ topic: 'db', subs: ['SQL', ''] }]);
+  assert.deepEqual(fitPicks([{ topic: 'os', subs: ['Paging'] }, whole], subjects), [whole]);
+  assert.deepEqual(fitPicks([{ topic: 'db', subs: null }], []), []);
+});
+
+test('countsOf: subject and subtopic counts of a source-cut list, most first, ties in bank order, empties left out', () => {
+  const topics = [
+    { topic: 'a', subs: [{ sub: 'x' }, { sub: 'y' }, { sub: '' }] },
+    { topic: 'b', subs: [{ sub: 'p' }] },
+    { topic: 'c', subs: [{ sub: 'q' }] },
+    { topic: 'd', subs: [{ sub: 'r' }] },
+  ];
+  const list = [
+    { topic: 'a', sub: 'y' }, { topic: 'a', sub: 'y' }, { topic: 'a', sub: '' },
+    { topic: 'b', sub: 'p' }, { topic: 'b', sub: 'p' }, { topic: 'b', sub: 'p' },
+    { topic: 'c', sub: 'q' }, { topic: 'zz', sub: 'q' },
+  ];
+  assert.deepEqual(countsOf(topics, list), [
+    { topic: 'a', n: 3, subs: [{ key: 'y', n: 2 }, { key: '', n: 1 }] },
+    { topic: 'b', n: 3, subs: [{ key: 'p', n: 3 }] },
+    { topic: 'c', n: 1, subs: [{ key: 'q', n: 1 }] },
+  ]);
+  assert.deepEqual(countsOf(topics, []), []);
 });

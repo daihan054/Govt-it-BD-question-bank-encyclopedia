@@ -10,7 +10,6 @@ import { Pill } from '@/components/Pill';
 import { Row } from '@/components/Row';
 import { SkeletonText } from '@/components/Skeleton';
 import { B, Txt } from '@/components/Txt';
-import { useIndex } from '@/data/queries';
 import { tn } from '@/lib/bn';
 import { courseDone, courseLessons, cstat } from '@/lib/course';
 import { ymd } from '@/lib/dates';
@@ -20,7 +19,8 @@ import { H1, P } from '../content/text';
 import { ChipLink, ChipText, topicHref } from './ChipLink';
 import { useCourseVideos } from './gate';
 import { loadLessons, useLessons } from './useLessons';
-import { generalItems, lessonUnits, mcqCounts, routine, writtenCounts, type Day, type UnitItem } from './routine';
+import { generalItems, lessonUnits, routine, type Day, type UnitItem } from './routine';
+import { useCounts } from './useCounts';
 
 if (typeof window !== 'undefined') loadLessons();
 
@@ -151,7 +151,6 @@ function HeadRow({ withVideo }: { withVideo: boolean }) {
 export function RoutineScreen() {
   const s = useSettings();
   const course = useProgress(s => s.course);
-  const index = useIndex().data;
   const LESSONS = useLessons()?.LESSONS;
   const withVideo = !!useCourseVideos();
   const narrow = useWindowDimensions().width <= 820;
@@ -161,11 +160,12 @@ export function RoutineScreen() {
   const [stuck, setStuck] = useState(false);
   const today = ymd();
 
+  const counts = useCounts();
   const plan = useMemo(() => {
-    if (!index || !LESSONS) return null;
-    const mc = mcqCounts(index, s.questionSource), wc = writtenCounts(index);
+    if (!counts || !LESSONS) return null;
+    const { mc, wc } = counts;
     return routine(s.examDate, s.planStart, lessonUnits(LESSONS, mc, wc), generalItems(LESSONS, mc, wc), today);
-  }, [index, LESSONS, s.questionSource, s.examDate, s.planStart, today]);
+  }, [counts, LESSONS, s.examDate, s.planStart, today]);
 
   const make = () => {
     const d = date ?? s.examDate ?? '';
@@ -198,8 +198,8 @@ export function RoutineScreen() {
         {!!s.examDate && <Button variant="danger" onPress={drop} testID="drop">Delete routine</Button>}
         {withVideo && <Button href="/course">{`▶ Video course (${LESSONS ? courseDone(course, LESSONS) : 0}/${LESSONS ? courseLessons(LESSONS).length : 0} done)`}</Button>}
       </Row>
-      {(!index || !LESSONS) && <SkeletonText lines={4} />}
-      {index && LESSONS && !plan && <P>Enter your exam date (any day after today).</P>}
+      {(!counts || !LESSONS) && <SkeletonText lines={4} />}
+      {counts && LESSONS && !plan && <P>Enter your exam date (any day after today).</P>}
       {plan && (
         <View className="rounded-t-xl border-x border-t border-line bg-card px-4 pt-4">
           {withVideo ? (

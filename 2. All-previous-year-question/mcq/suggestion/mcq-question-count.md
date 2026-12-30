@@ -1,22 +1,22 @@
 # MCQ Question Count (Last 16 Years)
 
 Category and subcategory wise count of **previous-year questions only** from the [`mcq/`](../) folder. Practice questions are excluded.
-Sorted by count, highest first. Total **4307** previous-year questions.
+Sorted by count, highest first. Total **4340** previous-year questions.
 
-> Counted per CLAUDE.md RULE 1c: a question is previous-year unless every part of its `*[source]*` tag starts with `NPU PreliAna` or `Coaching Exam`. All **4307** question lines in the folder are previous-year questions — the practice questions live in [`4. Practice-question-only/mcq-question/`](../../../4.%20Practice-question-only/mcq-question/) and [`3. Practice-answer-only/mcq-answer/`](../../../3.%20Practice-answer-only/mcq-answer/) and are never counted here.
+> Counted per CLAUDE.md RULE 1c: a question is previous-year unless every part of its `*[source]*` tag starts with `NPU PreliAna` or `Coaching Exam`. All **4340** question lines in the folder are previous-year questions — the practice questions live in [`4. Practice-question-only/mcq-question/`](../../../4.%20Practice-question-only/mcq-question/) and [`3. Practice-answer-only/mcq-answer/`](../../../3.%20Practice-answer-only/mcq-answer/) and are never counted here.
 >
 > **4** questions carry no source tag yet and are counted as previous-year, because nothing marks them as practice. Tag them when you touch them.
 
 ## IT questions
 
-Total: **2633** questions.
+Total: **2644** questions.
 
 | Category | Subcategory | Questions |
 |---|---|---|
-| **Computer Networks** | **— all subcategories —** | **463** |
+| **Computer Networks** | **— all subcategories —** | **467** |
 | | Application Layer Protocols | 95 |
-| | Networking Fundamentals & Terminology | 79 |
-| | Network Devices & Configuration | 60 |
+| | Networking Fundamentals & Terminology | 82 |
+| | Network Devices & Configuration | 61 |
 | | Subnetting & IP Addressing | 51 |
 | | OSI & TCP-IP Model | 32 |
 | | Wireless & Mobile Communication | 29 |
@@ -27,7 +27,7 @@ Total: **2633** questions.
 | | Routing Protocols | 17 |
 | | Error Detection & Correction | 5 |
 | | Switching Techniques | 4 |
-| **Database** | **— all subcategories —** | **265** |
+| **Database** | **— all subcategories —** | **266** |
 | | SQL Commands & Queries | 73 |
 | | DBMS Concepts & Architecture | 39 |
 | | Normalization | 28 |
@@ -38,22 +38,22 @@ Total: **2633** questions.
 | | Data Warehousing & Data Mining | 10 |
 | | Concurrency Control & Locking | 10 |
 | | PL/SQL & Triggers | 9 |
-| | Indexing & Query Optimization | 8 |
+| | Indexing & Query Optimization | 9 |
 | | Database Fundamentals & SQL | 6 |
 | | SQL Joins | 5 |
 | | Database Connectivity (JDBC/ODBC) | 5 |
-| **Computer Fundamentals** | **— all subcategories —** | **212** |
-| | Hardware Components & Peripherals | 72 |
+| **Computer Fundamentals** | **— all subcategories —** | **213** |
+| | Hardware Components & Peripherals | 73 |
 | | Software Types & Classification | 48 |
 | | Computer Fundamentals & Generations | 33 |
 | | ICT & Emerging Technology | 29 |
 | | Acronyms & Abbreviations | 21 |
 | | Keyboard Shortcuts | 7 |
 | | Number Systems & Data Representation | 2 |
-| **C Programming** | **— all subcategories —** | **163** |
+| **C Programming** | **— all subcategories —** | **165** |
 | | Output Tracing | 47 |
 | | Control Statements & Loops | 29 |
-| | Data Types & Variables | 20 |
+| | Data Types & Variables | 22 |
 | | Arrays & Functions | 18 |
 | | Operators & Expressions | 17 |
 | | Pointers & Memory Allocation | 12 |
@@ -61,12 +61,12 @@ Total: **2633** questions.
 | | Recursion | 7 |
 | | Storage Classes & Scope | 4 |
 | | Flowcharts & Algorithms | 2 |
-| **Microprocessor & Computer Architecture** | **— all subcategories —** | **157** |
+| **Microprocessor & Computer Architecture** | **— all subcategories —** | **158** |
 | | CPU & Registers | 59 |
 | | Memory Hierarchy | 51 |
 | | RAID & Storage Architecture | 15 |
 | | Secondary Storage (HDD & Disk Organization) | 14 |
-| | Assembly Language & Machine Code | 6 |
+| | Assembly Language & Machine Code | 7 |
 | | Interrupts & I/O | 6 |
 | | Intel 8085 & 8086 Microprocessors | 3 |
 | | Addressing Modes & Instruction Formats | 2 |
@@ -96,8 +96,8 @@ Total: **2633** questions.
 | | Encapsulation & Access Modifiers | 13 |
 | | Constructors & Destructors | 8 |
 | | Exception Handling | 7 |
-| **Digital Logic Design (DLD)** | **— all subcategories —** | **138** |
-| | Number Systems & Binary Arithmetic | 71 |
+| **Digital Logic Design (DLD)** | **— all subcategories —** | **139** |
+| | Number Systems & Binary Arithmetic | 72 |
 | | Logic Gates & Universal Gates | 24 |
 | | Boolean Algebra & Simplification | 15 |
 | | Sequential Circuits (Flip-Flops) | 13 |
@@ -135,9 +135,9 @@ Total: **2633** questions.
 | | Cost Estimation & COCOMO | 4 |
 | | Software Quality & Reliability | 4 |
 | | Software Requirements Engineering | 3 |
-| **Web Technology** | **— all subcategories —** | **82** |
+| **Web Technology** | **— all subcategories —** | **83** |
 | | HTML, XML & Web Fundamentals | 28 |
-| | PHP & Server-Side | 11 |
+| | PHP & Server-Side | 12 |
 | | Scripting & JavaScript | 11 |
 | | Web Services & APIs | 11 |
 | | HTTP & Status Codes | 11 |
@@ -174,13 +174,13 @@ Total: **2633** questions.
 
 ## General Questions
 
-Total: **1674** questions.
+Total: **1696** questions.
 
 | Category | Subcategory | Questions |
 |---|---|---|
-| **General Knowledge** | **— all subcategories —** | **569** |
+| **General Knowledge** | **— all subcategories —** | **581** |
 | | Bangladesh Affairs | 222 |
-| | International Affairs | 156 |
+| | International Affairs | 168 |
 | | Everyday Science | 99 |
 | | Geography & Environment | 35 |
 | | Power Sector & Energy (Bangladesh) | 28 |
@@ -202,21 +202,21 @@ Total: **1674** questions.
 | | কারক ও বিভক্তি | 3 |
 | | সমাস | 2 |
 | | বানান ও শুদ্ধিকরণ | 2 |
-| **Math** | **— all subcategories —** | **336** |
-| | Algebra | 75 |
-| | Percentage, Profit & Loss | 45 |
+| **Math** | **— all subcategories —** | **346** |
+| | Algebra | 76 |
+| | Percentage, Profit & Loss | 46 |
 | | Geometry | 39 |
 | | Basic Arithmetic | 25 |
+| | Analytical Reasoning | 23 |
 | | Arithmetic & Number Series | 21 |
 | | Set Theory | 17 |
-| | Analytical Reasoning | 17 |
 | | Ratio & Proportion | 13 |
 | | Average & Age Problems | 13 |
 | | Permutation & Combination | 12 |
 | | Probability & Statistics | 12 |
 | | Time, Work & Distance | 11 |
-| | Speed, Time & Distance | 10 |
-| | Time & Work | 9 |
+| | Speed, Time & Distance | 11 |
+| | Time & Work | 10 |
 | | Trigonometry | 6 |
 | | Numerical Methods | 6 |
 | | Mathematical Logic | 3 |

@@ -75,3 +75,40 @@ export function promote(text: string): string {
     return !fence && /^#{3,6}[ \t]/.test(line) ? line.slice(1) : line;
   }).join('\n');
 }
+
+/* A subtopic name for matching a note's part to a bank subtopic: Markdown marks, case, "&" vs "and", punctuation and
+   spacing do not count. */
+export function normName(s: string): string {
+  return s.normalize('NFKC').toLowerCase().replace(/[*_`]/g, '').replace(/&/g, ' and ')
+    .replace(/[^\p{L}\p{M}\p{N}]+/gu, ' ').trim();
+}
+
+/* previous-year questions per normalised subtopic name of one subject */
+export type SubCounts = Map<string, number>;
+
+export function subCounts(subs: { sub: string; n: number }[]): SubCounts {
+  const out: SubCounts = new Map();
+  for (const s of subs) {
+    const k = normName(s.sub);
+    out.set(k, (out.get(k) ?? 0) + s.n);
+  }
+  return out;
+}
+
+export interface Asked {
+  mcq: number;
+  written: number;
+  /* true when at least one number comes from the bank */
+  live: boolean;
+}
+
+/* The questions asked in exams for a part: a part named like a bank subtopic of the note's subject gets that
+   subtopic's live previous-year count for each kind (MCQ, written) the bank has under that name. A kind with no
+   same-named subtopic keeps the number typed in the heading ("(MCQ, Written)"), or 0. A part with no match at all
+   keeps its typed counts, or none. */
+export function askedOf(part: NotePart, mcq: SubCounts | undefined, written: SubCounts | undefined): Asked | null {
+  const k = normName(part.title);
+  const m = mcq?.get(k), w = written?.get(k);
+  if (m === undefined && w === undefined) return part.counts ? { ...part.counts, live: false } : null;
+  return { mcq: m ?? part.counts?.mcq ?? 0, written: w ?? part.counts?.written ?? 0, live: true };
+}

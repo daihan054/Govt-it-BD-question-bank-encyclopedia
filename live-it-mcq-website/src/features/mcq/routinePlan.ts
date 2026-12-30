@@ -68,12 +68,13 @@ function lessonUnits(mc: Map<string, number>, wc: Map<string, number>): Unit[] {
   return units;
 }
 
-/* app.js routine(), without the general subtopics (the home page only shows the day's classes and topic) */
-export function routineDays(s: FullSettings, index: DataIndex): RoutineDay[] | null {
+/* app.js routine(), without the general subtopics (the home page only shows the day's classes and topic);
+   `wc` is the written subtopic counts under the written source setting, index.json's counts when left out */
+export function routineDays(s: FullSettings, index: DataIndex, wc?: Map<string, number>): RoutineDay[] | null {
   if (!s.examDate) return null;
   const start = s.planStart || ymd(), total = days(start, s.examDate);
   if (total < 1) return null;
-  const units = lessonUnits(mcqSubCountMap(index, s.questionSource), writtenSubCountMap(index)), U = units.length;
+  const units = lessonUnits(mcqSubCountMap(index, s.questionSource), wc ?? writtenSubCountMap(index)), U = units.length;
   let rev = Math.floor(total * 0.15);
   if (total - rev < U) rev = Math.max(Math.floor(total * 0.07), total - U);
   if (total - rev > U && total - rev - U < U / 4) rev = total - U;

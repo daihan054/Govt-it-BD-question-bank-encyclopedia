@@ -4,11 +4,12 @@ import {
   WRUNNING_KEY,
 } from './harness.mjs';
 import { DESKTOP, PHONE, dataJson, focusRing, h1Count, has, isDarkUi, noHScroll, pathOf, tapTargets, textOf, timerInView } from './v4-kit.mjs';
-import { APP_URL } from './harness.mjs';
+import { APP_URL, ORIGIN, SNAPSHOT } from './harness.mjs';
 
 /* The v4 written exam (/v4/written/exam: paper with the timer, photos, AI marking one at a time) and the v4 written
    result (/v4/wresult/<file>), on the same hooks as v3. The AI model is replaced by window.__LIVEMCQ_AI_FAKE__ (honoured
-   on test hosts only); no request may reach Google. Phone 390 and desktop 1280, dark mode, tap targets, one H1.
+   on test hosts only); no request may reach Google. The next exam a result offers follows the Written source setting.
+   Phone 390 and desktop 1280, dark mode, tap targets, one H1.
    Run: SITE_DIR=<build> PORT=8828 node tests/v4-wexam.mjs */
 
 const R = reporter();
@@ -367,9 +368,55 @@ async function idle(browser) {
   await p.close();
 }
 
+/* the Written source setting (Profile > Settings) cuts the result page's next-exam card and the exam it starts: a
+   whole-subject result of a subject with both sources counts and draws only the setting's questions */
+const MIX = 'computer-network-security';
+const MIXQS = dataJson(`written/${MIX}.json`);
+const isPractice = q => q.source === 'practice';
+
+async function sourceCut(browser) {
+  const prac = MIXQS.filter(isPractice);
+  if (!prac.length || prac.length === MIXQS.length) throw new Error(`${MIX} needs both previous and practice written questions`);
+  for (const src of ['practice', 'previous']) {
+    const n = `source ${src}`;
+    const pool = MIXQS.filter(q => isPractice(q) === (src === 'practice'));
+    const other = new Set(MIXQS.filter(q => isPractice(q) !== (src === 'practice')).map(q => q.id));
+    const q0 = MIXQS.find(q => !isPractice(q));
+    const file = 'written_20261230000000000.json';
+    const res = {
+      exam_id: 'ws:' + encodeURIComponent(MIX) + ':*', exam_title: 'Written: source cut', submitted_at: new Date().toISOString(),
+      time_used_sec: 60, time_limit_sec: 540, per_question: 10, max_score: 10, score: 5, file,
+      answers: [{ id: q0.id, n: 1, topic: MIX, q: q0.q, marks: 10, got: 5, grade: 'part' }],
+    };
+    const snap = JSON.parse(SNAPSHOT);
+    const value = JSON.stringify({ ...snap, settings: { ...snap.settings, wQuestionSource: src }, writtenResults: [...snap.writtenResults, res] });
+    const p = await newPage(browser, { ...PHONE });
+    p.google = [];
+    await p.evaluateOnNewDocument((v, origin, k) => {
+      try {
+        if (location.origin !== origin || window.top !== window || sessionStorage.getItem('__wsrc')) return;
+        sessionStorage.setItem('__wsrc', '1');
+        localStorage.setItem(k, v);
+      } catch { /* storage blocked */ }
+    }, value, ORIGIN, LS_KEY);
+    await open(p, `v4/wresult/${file}`);
+    R.check(`${n}: the next-exam card shows`, await until(p, 'wretry', 15000));
+    const card = await text(p, 'wretrycard');
+    R.check(`${n}: it counts only the ${pool.length} ${src} questions of the subject (of ${MIXQS.length})`, card.includes(`/${pool.length}`), card);
+    await clickId(p, 'wretry');
+    await p.waitForFunction(() => location.pathname.endsWith('/v4/written/exam'), { timeout: 15000 }).catch(() => {});
+    R.check(`${n}: the next exam opens in the v4 runner`, pathOf(p) === '/v4/written/exam' && await until(p, 'v3x-paper'), pathOf(p));
+    const run = JSON.parse((await readKey(p, WRUNNING_KEY)) || '{}');
+    R.check(`${n}: it holds only ${src} questions`, Array.isArray(run.ids) && run.ids.length > 0 && run.ids.every(id => pool.some(q => q.id === id)) && !run.ids.some(id => other.has(id)),
+      JSON.stringify(run.ids));
+    common(p, n);
+    await p.close();
+  }
+}
+
 const browser = await launch();
 try {
-  for (const t of [main, desktop, autoSubmit, gates, quota, unreadable, cancel, idle]) {
+  for (const t of [main, desktop, autoSubmit, gates, quota, unreadable, cancel, idle, sourceCut]) {
     try {
       await t(browser);
     } catch (e) {

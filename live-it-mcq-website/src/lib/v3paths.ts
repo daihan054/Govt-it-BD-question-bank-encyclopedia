@@ -1,5 +1,5 @@
 import type { UiMode } from './uiMode';
-import { wScopeOf, wSubParam } from './wcover';
+import { W_OTHERS, wScopeOf } from './wcover';
 
 /* /v3: the classic site cut down to Subject Care, reading and job solutions for MCQ and written, plus exam history,
    search and the course. Paths are built here only; subtopic and job names may hold '/', '&' or '%'. */
@@ -9,11 +9,17 @@ export const V3 = '/v3';
 export const V3_HOME = '/';
 const MCQ_ALL = 'all';
 
-const seg = (s: string) => encodeURIComponent(s);
+/* one path segment: encodeURIComponent leaves ! ' ( ) * as they are, and Expo Router drops a segment holding '(...)' as a
+   route group, so a link to "Sequential Circuits (Flip-Flops)" landed on its subject page; those are percent-encoded too */
+export const pathSeg = (s: string): string =>
+  encodeURIComponent(s).replace(/[!'()*]/g, c => '%' + c.charCodeAt(0).toString(16).toUpperCase());
+const seg = pathSeg;
+/* the written sub segment: '-' = the questions with no subtopic (wSubParam in wcover.ts, with the safe encoding) */
+const wSeg = (sub: string): string => (sub ? seg(sub) : W_OTHERS);
 const mcqPath = (kind: 'care' | 'read') => (topic?: string, sub?: string): string =>
   `${V3}/mcq/${kind}` + (topic === undefined ? '' : '/' + seg(topic) + (sub === undefined ? '' : '/' + seg(sub || MCQ_ALL)));
 const wPath = (kind: 'care' | 'read') => (topic?: string, sub?: string | null): string =>
-  `${V3}/written/${kind}` + (topic === undefined ? '' : '/' + seg(topic) + (sub === undefined || sub === null ? '' : '/' + wSubParam(sub)));
+  `${V3}/written/${kind}` + (topic === undefined ? '' : '/' + seg(topic) + (sub === undefined || sub === null ? '' : '/' + wSeg(sub)));
 
 export const v3McqCare = mcqPath('care');
 export const v3McqRead = mcqPath('read');

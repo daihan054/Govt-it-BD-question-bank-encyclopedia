@@ -7,7 +7,7 @@ const NONE: string[] = [];
 
 /* /v3/written/job/<name>: one exam's written questions in reading mode (answers from every subject they belong to) */
 export function V3WJob({ name }: { name: string }) {
-  const all = useJobList();
+  const all = useJobList('written');
   const job = useMemo(() => (all ? all.find(j => j.name === name || !!j.aka?.includes(name)) ?? null : undefined), [all, name]);
   const list = useWrittenByIds(job === undefined ? undefined : job ? job.w : NONE);
   const answers = useAnswersOf(list && list.length ? list.map(q => q.topic) : undefined);

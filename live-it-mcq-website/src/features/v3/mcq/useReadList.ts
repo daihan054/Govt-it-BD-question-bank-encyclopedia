@@ -1,7 +1,7 @@
 import { useMemo, useRef, useState } from 'react';
 import type { ScrollViewInstance } from 'react-native';
 import { useImageSizes, useTopicMcq } from '@/data/queries';
-import { isShown, type QuestionSource } from '@/data/select';
+import { isShown } from '@/data/select';
 import type { ImageSizes, Question } from '@/data/types';
 import { scopeTitle } from '@/lib/exam';
 import { useMemorized } from '@/state/store';
@@ -9,10 +9,10 @@ import { useSource } from '@/features/mcq/data';
 
 export const READ_SIZE = 20;
 
-/* the tags a reading card shows: a practice question's set tag (one tag can name two sets, "A], [B") when the source
-   setting shows both kinds, then the exams it was asked in */
-export function readTags(q: Question, src: QuestionSource): { practice: string[]; exams: string[] } {
-  const practice = src === 'both' && q.source === 'practice' && !!q.tag;
+/* the tags a reading card shows, as on Subject Care: a practice question's set tag (one tag can name two sets, "A], [B"),
+   then the exams it was asked in */
+export function readTags(q: Question): { practice: string[]; exams: string[] } {
+  const practice = q.source === 'practice' && !!q.tag;
   return { practice: practice ? q.tag.split('], [').map(t => t.trim()).filter(Boolean) : [], exams: q.exams || [] };
 }
 

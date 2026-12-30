@@ -12,7 +12,7 @@ import { H1, P } from '@/features/mcq/Blocks';
 import { useSearch, type SearchHits } from '@/features/mcq/useSearch';
 
 export default function Search() {
-  const { index, src, text, setText, kind, setKind, hits, run } = useSearch();
+  const { index, src, wCount, text, setText, kind, setKind, hits, run } = useSearch();
 
   if (hits) return hits.kind === 'written'
     ? <WrittenHits title={'Written search: ' + hits.words.join(' ')} ids={hits.written} />
@@ -28,7 +28,7 @@ export default function Search() {
           options={[{ value: 'mcq', label: 'MCQ' }, { value: 'written', label: 'Written' }]} />
         <Button variant="primary" testID="go" onPress={run}>Search</Button>
       </View>
-      <P className="mt-2">{index ? `Searches ${visibleMcqCount(index, src)} MCQ and ${index.written.count} written questions.` : ' '}</P>
+      <P className="mt-2">{index && wCount !== undefined ? `Searches ${visibleMcqCount(index, src)} MCQ and ${wCount} written questions.` : ' '}</P>
     </Page>
   );
 }

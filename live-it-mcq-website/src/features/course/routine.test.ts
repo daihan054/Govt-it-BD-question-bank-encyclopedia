@@ -8,7 +8,7 @@ import { GENERAL, IT_TOPIC, tn } from '../../lib/bn';
 import { addDays, days, ymd } from '../../lib/dates';
 import { legacy } from '../../lib/legacyApp.testutil';
 import { LESSONS } from './lessons';
-import { generalItems, lessonUnits, mcqCounts, routine, writtenCounts, type QuestionSource } from './routine';
+import { generalItems, lessonUnits, mcqCounts, routine, writtenCounts, writtenTally, type QuestionSource } from './routine';
 
 const DATA = fileURLToPath(new URL('../../../public/data/', import.meta.url));
 const read = <T,>(p: string): T => JSON.parse(readFileSync(DATA + p, 'utf8')) as T;
@@ -62,4 +62,18 @@ test('routine, lesson units and general items match app.js on the real bank', { 
 test('no routine without a date after the start', () => {
   assert.equal(routine('', '', [], []), null);
   assert.equal(routine('2026-12-26', '2026-12-26', [], []), null);
+});
+
+test('written counts follow the written source: only the shown questions count, in index order, and a subtopic with none of the source gets no lesson chip', () => {
+  const index = { written: { topics: [
+    { topic: 'b', subs: [{ sub: 'x', n: 2 }, { sub: 'y', n: 1 }] },
+    { topic: 'a', subs: [{ sub: 'z', n: 3 }] },
+  ] } } as unknown as DataIndex;
+  const SEP = '\u0000';
+  assert.deepEqual([...writtenCounts(index)], [['b' + SEP + 'x', 2], ['b' + SEP + 'y', 1], ['a' + SEP + 'z', 3]]);
+  const shown = writtenTally([{ topic: 'a', sub: 'z' }, { topic: 'b', sub: 'y' }, { topic: 'a', sub: 'z' }]);
+  assert.deepEqual([...writtenCounts(index, shown)], [['b' + SEP + 'y', 1], ['a' + SEP + 'z', 2]]);
+  assert.deepEqual([...writtenCounts(index, new Map())], []);
+  const units = lessonUnits([{ v: 1, it: 'A', w: { b: ['x'] } }], new Map(), writtenCounts(index, shown));
+  assert.ok(!units[0].wr.some(x => x.s === 'x'));
 });

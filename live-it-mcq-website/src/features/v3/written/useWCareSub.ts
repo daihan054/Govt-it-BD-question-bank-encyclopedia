@@ -5,7 +5,7 @@ import { wDone, writtenCoverage, wSubName, type WCoverage, type WScope } from '@
 import { useSettings } from '@/state/store';
 import { useStartScoped } from '@/features/written/cover';
 import { useFrozen, useWrittenProg } from '@/features/written/data';
-import { useWrittenSub } from './data';
+import { shownWritten, useWrittenSub, useWSource } from './data';
 
 /* the questions of an exam of n from a subtopic: all of them in order, or unread first, then weak, then the got-right ones */
 export function pickForExam(list: WrittenQuestion[], cover: WCoverage, n: number): string[] {
@@ -15,11 +15,13 @@ export function pickForExam(list: WrittenQuestion[], cover: WCoverage, n: number
   return [...cover.left, ...ids.filter(id => !left.has(id))].slice(0, Math.max(1, n));
 }
 
-/* a Subject Care subtopic: its frozen question list, how much of it is got right, and the "Take an exam with these"
-   count dialog state; confirm(n) starts the scoped exam (unread first, then weak) */
+/* a Subject Care subtopic: its frozen list of the questions the written question-source setting shows, how much of it
+   is got right, and the "Take an exam with these" count dialog state; confirm(n) starts the scoped exam (unread first,
+   then weak) from that list only */
 export function useWCareSub(topic: string, sub: string) {
-  const fresh = useWrittenSub(topic, sub);
-  const list = useFrozen(topic + '\u0000' + sub, !!fresh, () => fresh as WrittenQuestion[]);
+  const src = useWSource();
+  const fresh = shownWritten(useWrittenSub(topic, sub), src);
+  const list = useFrozen(topic + '\u0000' + sub + '\u0000' + src, !!fresh, () => fresh as WrittenQuestion[]);
   const prog = useWrittenProg();
   const scope = useMemo<WScope>(() => ({ topic, sub }), [topic, sub]);
   const cover = useMemo(() => (list ? writtenCoverage(scope, list, prog) : undefined), [scope, list, prog]);

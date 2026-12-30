@@ -1,20 +1,20 @@
 <!-- TOC START -->
-**Table of Contents** — 18 subtopics · 336 questions
+**Table of Contents** — 18 subtopics · 346 questions
 
-- [Algebra (75)](#algebra-75)
-- [Percentage, Profit & Loss (45)](#percentage-profit--loss-45)
+- [Algebra (76)](#algebra-76)
+- [Percentage, Profit & Loss (46)](#percentage-profit--loss-46)
 - [Geometry (39)](#geometry-39)
 - [Basic Arithmetic (25)](#basic-arithmetic-25)
+- [Analytical Reasoning (23)](#analytical-reasoning-23)
 - [Arithmetic & Number Series (21)](#arithmetic--number-series-21)
 - [Set Theory (17)](#set-theory-17)
-- [Analytical Reasoning (17)](#analytical-reasoning-17)
 - [Ratio & Proportion (13)](#ratio--proportion-13)
 - [Average & Age Problems (13)](#average--age-problems-13)
 - [Permutation & Combination (12)](#permutation--combination-12)
 - [Probability & Statistics (12)](#probability--statistics-12)
 - [Time, Work & Distance (11)](#time-work--distance-11)
-- [Speed, Time & Distance (10)](#speed-time--distance-10)
-- [Time & Work (9)](#time--work-9)
+- [Speed, Time & Distance (11)](#speed-time--distance-11)
+- [Time & Work (10)](#time--work-10)
 - [Trigonometry (6)](#trigonometry-6)
 - [Numerical Methods (6)](#numerical-methods-6)
 - [Mathematical Logic (3)](#mathematical-logic-3)
@@ -24,7 +24,7 @@
 
 ---
 
-## Algebra (75)
+## Algebra (76)
 
 1. **If x = 2 and y = 3, what is the value of 2x^2 + 3y^2? [ যদি x = 2 এবং y = 3, তাহলে 2x^2 + 3y^2 কত হবে?]** *[Combined Bank Senior Officer (IT) 17.10.2025 BTBX 219]*  
    (a) 25  
@@ -484,7 +484,7 @@
    C. 18  
    D. 19
 
-## Percentage, Profit & Loss (45)
+## Percentage, Profit & Loss (46)
 
 1. **A man bought some eggs of which 10% are rotten. He gives 80% of the remainder to his neighbors. Now he is left with 36 eggs. How many eggs he bought?[ একজন ব্যক্তি কিছু ডিম কিনেছে, যার মধ্যে ১০% নষ্ট। অবশিষ্ট ডিমের ৮০% তিনি প্রতিবেশীদের দেয়। শেষপর্যন্ত তার কাছে ৩৬ ডিম রয়ে যায়। মোট কত ডিম তিনি কিনেছিলেন? ]** *[Combined Bank Senior Officer (IT) 04.10.2024 BTBX 496 (ET: ANZA)], [Combined Bank Officer (IT) 04.10.2024 CMPCT 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 NPU PreliAna 891]*  
    (a) 40  
@@ -1187,6 +1187,142 @@
    C. 10:30 AM  
    D. 11:00 AM
 
+## Analytical Reasoning (23)
+
+1. **X is 40 meters to the southwest of Z. Y is 40 meters to the southeast of Z. In which direction is Y from X?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
+   ক. North  
+   খ. South  
+   গ. East  
+   ঘ. West
+
+2. **A's father's wife's mother has only one child, C. What is C's relationship to A?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
+   ক. Father  
+   খ. Mother  
+   গ. Grandmother  
+   ঘ. Aunt
+
+3. **A's father's wife's father has only one child, B. What is A's relationship to B?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
+   ক. Son  
+   খ. Daughter  
+   গ. Nephew/Niece  
+   ঘ. Cousin
+
+4. **নিচের কোন শব্দটি অন্যদের সঙ্গে সঙ্গতিপূর্ণ নয়?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 BTBX 47 (ET: BUET)]*
+   ক. ত্রিভুজ
+   খ. বৃত্ত
+   গ. ডিম্বাকার
+   ঘ. গোলক
+
+5. **সঙ্গতিপূর্ণ শব্দ দিয়ে শূন্যস্থান পূরণ করুন- কাপ : ঠোঁট :: পাখি : ...?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 BTBX 47 (ET: BUET)]*
+   ক. ঘাস
+   খ. বন
+   গ. ঠোঁট
+   ঘ. ঝোপঝাড়
+
+6. **সঙ্গতিপূর্ণ শব্দ দিয়ে শূন্যস্থান পূরণ কর- দ্বিপদ : চতুষ্পদ :: উটপাখি : ........?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 BTBX 47 (ET: BUET)]*
+   ক. বিড়াল
+   খ. ক্যাঙ্গারু
+   গ. পেঙ্গুইন
+   ঘ. হাঁস
+
+7. **A went 5 meters to the north, then 3 meters to the east, and then 2 meters to the south. What is the distance from A's starting point to his final position?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CMPCT xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 NPU PreliAna 888]*  
+   (a) 4.24 meters  
+   (b) 5.24 meters  
+   (c) 3.24 meters  
+   (d) 4 meters
+
+8. **There are 8 balls, and one of them is heavier than the other 7, which are of the same weight. How many weighings are required to guarantee finding the heavier ball?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CMPCT xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 NPU PreliAna 888]*  
+   (a) 1  
+   (b) 2  
+   (c) 3  
+   (d) 4
+
+9. **All birds have beaks, and all sparrows are birds, so all sparrows must have beaks. **Ans: Syllogism**** *[EGCB Assistant Engineer (ICT) 2022 CMPCT 72 (ET: BUET)]*
+
+**বিদ্যুৎ আবিষ্কার কততম শিল্প বিপ্লবের সূচনা সম্পর্কিত?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 BTBX 45 (ET: BUET)]*
+   ক. ২য়
+   খ. ৩য়
+   গ. ৬ষ্ঠ
+   ঘ. ৪র্থ
+
+**ম্যারাথন যেমন একটি দৌড়, ঠিক তেমনি শীতঘুমদাতা (hibernation) হলো-** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 BTBX 47 (ET: BUET)]*
+   ক. শীত
+   খ. গ্রীষ্ম
+   গ. ঘুম
+   ঘ. জেগে থাকা
+
+**রামন বলছে 'অনূজের মা হলো আমার মায়ের একমাত্র মেয়ে' তাহলে রামনের সাথে অনূজের সম্পর্ক কি?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 BTBX 47 (ET: BUET)]*
+   ক ভাই
+   খ ভাগিনা
+   গ বাবা
+   ঘ কোনটি নয়
+
+**এই চিত্রটিতে মোট কতটি ত্রিভুজ আছে?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 BTBX 47 (ET: BUET)]*
+   ক. ২০
+   খ. ২০ এর অধিক
+   গ. ১৬
+   ঘ. ১৮
+
+**নিচের সংখ্যার ধারাটিতে ভুল সংখ্যা খুঁজে বের করুন: ৮,১৩, ২১, ৩২, ৪৭, ৬৩, ৮৩** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 BTBX 47 (ET: BUET)]*
+   ক. ৪৭
+   খ. ৬৩
+   গ. ৩২
+   ঘ. ৮৩
+
+**একটি সারিতে ব্যক্তিদের মধ্যে, সাবিকের অবস্থান বাম দিক থেকে ২৬তম এবং ডান দিক থেকে ৩৫তম। তাহলে সারিতে মোট ছাত্রছাত্রীর সংখ্যা হবে:** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 BTBX 48 (ET: BUET)]*
+   ক. ৩২
+   খ. ৪৬
+   গ. ৬০
+   ঘ. ৭২
+
+10. **'RAPIS' শব্দটি সাজালে হয়;** *[BREB Assistant Enforcement Coordinator 2021 CMPCT 141 (ET: N/A)]*  
+   ক. মহাসাগর  
+   খ. শহর  
+   গ. দেশ  
+   ঘ. কোনটি নয়
+
+11. **A girl is 13th from the front and 17th from the back of a queue. How many people are in the queue?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. 30  
+   B. 28  
+   C. 31  
+   D. 29
+
+12. **Statement I: All servers are machines. Statement II: Some machines are faulty. Which conclusion logically follows?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Some servers are faulty  
+   B. No server is faulty  
+   C. All servers are faulty  
+   D. Some faulty things are machines
+
+13. **A cube is coloured on all faces and cut into 64 equal small cubes. How many small cubes have three coloured faces?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. 24  
+   B. 4  
+   C. 8  
+   D. 12
+
+14. **x is a positive integer. Statement I: x² = 16. Statement II: x is even. Which statement is sufficient to determine x?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Both together, but neither alone  
+   B. Either statement alone  
+   C. Statement I alone  
+   D. Statement II alone
+
+15. **At 8:00 AM, a person's shadow falls to their right. Which direction is the person facing?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. North  
+   B. South  
+   C. East  
+   D. West
+
+16. **If 1st January of a non-leap year is a Monday, what day of the week is 1st March?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Thursday  
+   B. Friday  
+   C. Monday  
+   D. Wednesday
+
+17. **Complete the analogy: Island : Water :: Oasis : ?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
+   A. Desert  
+   B. Spring  
+   C. Camel  
+   D. Mirage
+
 ## Arithmetic & Number Series (21)
 
 1. **On a2 km road, a total of 201 trees are planted on the side of the road at equal distances. How many such trees will be planted on a 50 km road such that the distance between two consecutive trees is the same as that of the consecutive trees on the 2 km road?** *[Combined Bank Officer (IT) 04.10.2024 CMPCT 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 NPU PreliAna 891], [Combined Bank Senior Officer (IT) 04.10.2024 BTBX 495 (ET: ANZA)]*  
@@ -1415,142 +1551,6 @@
    (b) Reflexive and transitive  
    (c) Symmetric and transitive  
    (d) Reflexive, symmetric and transitive
-
-## Analytical Reasoning (17)
-
-1. **X is 40 meters to the southwest of Z. Y is 40 meters to the southeast of Z. In which direction is Y from X?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
-   ক. North  
-   খ. South  
-   গ. East  
-   ঘ. West
-
-2. **A's father's wife's mother has only one child, C. What is C's relationship to A?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
-   ক. Father  
-   খ. Mother  
-   গ. Grandmother  
-   ঘ. Aunt
-
-3. **A's father's wife's father has only one child, B. What is A's relationship to B?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
-   ক. Son  
-   খ. Daughter  
-   গ. Nephew/Niece  
-   ঘ. Cousin
-
-4. **নিচের কোন শব্দটি অন্যদের সঙ্গে সঙ্গতিপূর্ণ নয়?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 BTBX 47 (ET: BUET)]*
-   ক. ত্রিভুজ
-   খ. বৃত্ত
-   গ. ডিম্বাকার
-   ঘ. গোলক
-
-5. **সঙ্গতিপূর্ণ শব্দ দিয়ে শূন্যস্থান পূরণ করুন- কাপ : ঠোঁট :: পাখি : ...?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 BTBX 47 (ET: BUET)]*
-   ক. ঘাস
-   খ. বন
-   গ. ঠোঁট
-   ঘ. ঝোপঝাড়
-
-6. **সঙ্গতিপূর্ণ শব্দ দিয়ে শূন্যস্থান পূরণ কর- দ্বিপদ : চতুষ্পদ :: উটপাখি : ........?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 BTBX 47 (ET: BUET)]*
-   ক. বিড়াল
-   খ. ক্যাঙ্গারু
-   গ. পেঙ্গুইন
-   ঘ. হাঁস
-
-7. **A went 5 meters to the north, then 3 meters to the east, and then 2 meters to the south. What is the distance from A's starting point to his final position?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CMPCT xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 NPU PreliAna 888]*  
-   (a) 4.24 meters  
-   (b) 5.24 meters  
-   (c) 3.24 meters  
-   (d) 4 meters
-
-8. **There are 8 balls, and one of them is heavier than the other 7, which are of the same weight. How many weighings are required to guarantee finding the heavier ball?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CMPCT xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 NPU PreliAna 888]*  
-   (a) 1  
-   (b) 2  
-   (c) 3  
-   (d) 4
-
-9. **All birds have beaks, and all sparrows are birds, so all sparrows must have beaks. **Ans: Syllogism**** *[EGCB Assistant Engineer (ICT) 2022 CMPCT 72 (ET: BUET)]*
-
-**বিদ্যুৎ আবিষ্কার কততম শিল্প বিপ্লবের সূচনা সম্পর্কিত?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 BTBX 45 (ET: BUET)]*
-   ক. ২য়
-   খ. ৩য়
-   গ. ৬ষ্ঠ
-   ঘ. ৪র্থ
-
-**ম্যারাথন যেমন একটি দৌড়, ঠিক তেমনি শীতঘুমদাতা (hibernation) হলো-** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 BTBX 47 (ET: BUET)]*
-   ক. শীত
-   খ. গ্রীষ্ম
-   গ. ঘুম
-   ঘ. জেগে থাকা
-
-**রামন বলছে 'অনূজের মা হলো আমার মায়ের একমাত্র মেয়ে' তাহলে রামনের সাথে অনূজের সম্পর্ক কি?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 BTBX 47 (ET: BUET)]*
-   ক ভাই
-   খ ভাগিনা
-   গ বাবা
-   ঘ কোনটি নয়
-
-**এই চিত্রটিতে মোট কতটি ত্রিভুজ আছে?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 BTBX 47 (ET: BUET)]*
-   ক. ২০
-   খ. ২০ এর অধিক
-   গ. ১৬
-   ঘ. ১৮
-
-**নিচের সংখ্যার ধারাটিতে ভুল সংখ্যা খুঁজে বের করুন: ৮,১৩, ২১, ৩২, ৪৭, ৬৩, ৮৩** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 BTBX 47 (ET: BUET)]*
-   ক. ৪৭
-   খ. ৬৩
-   গ. ৩২
-   ঘ. ৮৩
-
-**একটি সারিতে ব্যক্তিদের মধ্যে, সাবিকের অবস্থান বাম দিক থেকে ২৬তম এবং ডান দিক থেকে ৩৫তম। তাহলে সারিতে মোট ছাত্রছাত্রীর সংখ্যা হবে:** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 BTBX 48 (ET: BUET)]*
-   ক. ৩২
-   খ. ৪৬
-   গ. ৬০
-   ঘ. ৭২
-
-10. **'RAPIS' শব্দটি সাজালে হয়;** *[BREB Assistant Enforcement Coordinator 2021 CMPCT 141 (ET: N/A)]*  
-   ক. মহাসাগর  
-   খ. শহর  
-   গ. দেশ  
-   ঘ. কোনটি নয়
-
-11. **A girl is 13th from the front and 17th from the back of a queue. How many people are in the queue?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
-   A. 30  
-   B. 28  
-   C. 31  
-   D. 29
-
-12. **Statement I: All servers are machines. Statement II: Some machines are faulty. Which conclusion logically follows?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
-   A. Some servers are faulty  
-   B. No server is faulty  
-   C. All servers are faulty  
-   D. Some faulty things are machines
-
-13. **A cube is coloured on all faces and cut into 64 equal small cubes. How many small cubes have three coloured faces?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
-   A. 24  
-   B. 4  
-   C. 8  
-   D. 12
-
-14. **x is a positive integer. Statement I: x² = 16. Statement II: x is even. Which statement is sufficient to determine x?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
-   A. Both together, but neither alone  
-   B. Either statement alone  
-   C. Statement I alone  
-   D. Statement II alone
-
-15. **At 8:00 AM, a person's shadow falls to their right. Which direction is the person facing?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
-   A. North  
-   B. South  
-   C. East  
-   D. West
-
-16. **If 1st January of a non-leap year is a Monday, what day of the week is 1st March?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
-   A. Thursday  
-   B. Friday  
-   C. Monday  
-   D. Wednesday
-
-17. **Complete the analogy: Island : Water :: Oasis : ?** *[Bangladesh Bank Assistant Director (ICT) 2026]*  
-   A. Desert  
-   B. Spring  
-   C. Camel  
-   D. Mirage
 
 ## Ratio & Proportion (13)
 
@@ -1932,7 +1932,7 @@
    (c) 365 m  
    (d) 312 m
 
-## Speed, Time & Distance (10)
+## Speed, Time & Distance (11)
 
 1. **ঘণ্টায় ৬০ কিলোমিটার বেগে ১০০ মিটার দীর্ঘ একটি ট্রেন ৩০০ মিটার দীর্ঘ একটি প্ল্যাটফর্ম অতিক্রম করতে কত সময় লাগবে?** *[CAAB Assistant programmer 04-12-26]*  
    ক) ২৪ সেকেন্ড  
@@ -2000,7 +2000,7 @@
    (c) 45  
    (d) 75
 
-## Time & Work (9)
+## Time & Work (10)
 
 1. **দুটি নল একটি চৌবাচ্চা যথাক্রমে ১০ ও ১৫ ঘণ্টায় পূর্ণ করে। নল দুটি একত্রে খোলা রাখলে কত সময়ে পূর্ণ হবে?** *[CAAB Assistant programmer 04-12-26]*  
    ক) ৪ ঘণ্টায়  

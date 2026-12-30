@@ -1,10 +1,10 @@
 import { useMemo } from 'react';
 import { useIndex } from '@/data/queries';
-import { gradableCount } from '@/data/select';
+import { gradableCount, isShown } from '@/data/select';
 import type { TopicMastery } from '@/lib/stats';
 import { useHist, useIdMaps, useSource } from './data';
 
-/* app.js topicMastery(), with the per-topic totals taken from index.json instead of the whole bank */
+/* app.js topicMastery(), with the per-topic totals taken from index.json instead of the whole bank; both follow the question source */
 export function useMastery(): TopicMastery[] | null {
   const index = useIndex().data;
   const maps = useIdMaps();
@@ -16,7 +16,7 @@ export function useMastery(): TopicMastery[] | null {
     const agg = new Map<string, { attempted: number; seen: number; correct: number }>();
     for (const [id, v] of hist) {
       const q = maps.mcq.get(id);
-      if (!q) continue;
+      if (!q || !isShown(q.source, src)) continue;
       const a = agg.get(q.topic) || { attempted: 0, seen: 0, correct: 0 };
       a.attempted++;
       a.seen += v.seen;

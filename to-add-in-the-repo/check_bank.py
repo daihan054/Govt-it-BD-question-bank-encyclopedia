@@ -9,7 +9,10 @@ Checks, for every topic md file in
   1. All-previous-year-answer/written-answers  2. All-previous-year-question/written
   3. Practice-answer-only/mcq-answer          4. Practice-question-only/mcq-question
   3. Practice-answer-only/written-answer      4. Practice-question-only/written-question
-- each section heading's "(N)" equals the questions really under it
+- each section heading's "(N)" equals the questions really under it. In an MCQ answer file that is what
+  live-it-mcq-website/bank.py reads, so a question pasted after another one's options (an unnumbered bold line
+  or an "8.1." line) counts too; in its question-only twin such a question (often an indented, nested item)
+  counts when the answer twin's section holds it, and a nested repeat the answer file lacks is left out
 - the TOC block lists the same headings, in the same order, with working anchors,
   and its "X subtopics · Y questions" line is right
 - sections (and the sections inside each section) are sorted by count, highest first
@@ -19,7 +22,7 @@ Checks, for every topic md file in
   practice questions have no count files)
 Exit code 0 = clean, 1 = problems found. Run it before and after a port: the port must not add problems.
 """
-import re, sys, unicodedata
+import collections, re, sys, unicodedata
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
@@ -29,6 +32,11 @@ PRACTICE_MCQ = (REPO / "3. Practice-answer-only" / "mcq-answer", REPO / "4. Prac
 PRACTICE_WRITTEN = (REPO / "3. Practice-answer-only" / "written-answer", REPO / "4. Practice-question-only" / "written-question")
 GENERAL = {"gk", "english", "bangla", "math"}
 HEADED_Q = re.compile(r"^#{2,3}\s+\d+\.\s")
+# a line that may start a question pasted in without a plain "N." number: "8.1.", a bold line, a nested "  17."
+EXTRA_Q = re.compile(r"^\d+(?:\.\d+)+\.\s|^\*\*[^*\s]|^\s+\d+(?:\.\d+)*\.\s+\S")
+# ... or a tagged line right after a full a)-d) option run, as bank.py's stray_starts() reads it
+OPTION = re.compile(r"^\s*(?:[-*]\s+)?(?:\(([A-Ea-eকখগঘঙ])\)|([A-Ea-eকখগঘঙ])[).])(?:\s+(.*))?$")
+TAGGED = re.compile(r"\*\[.+\]\*\s*$")
 COUNT = re.compile(r"^(.*?)\s*\((\d+)\)\s*$")
 
 
@@ -42,7 +50,8 @@ def slug(text):
 
 
 def parse(path, kind):
-    """Return (sections, questions, toc). A section is [level, name, count, line, children, numbers]."""
+    """Return (sections, questions, toc). A section is
+    [level, name, count, line, children, numbers, heading text, questions counted, pasted-question candidates]."""
     lines = path.read_text(encoding="utf-8-sig").split("\n")
     if kind == "written" and not any(HEADED_Q.match(l) for l in lines):
         kind = "mcq"
@@ -50,6 +59,7 @@ def parse(path, kind):
     top_level = "## " if kind == "mcq" else "# "
     sub_level = "### " if kind == "mcq" else "## "
     sections, questions, toc, fence, in_toc, top, cur = [], [], [], False, False, None, None
+    seen = set()
     for n, line in enumerate(lines, 1):
         if line.startswith("<!-- TOC START"):
             in_toc = True
@@ -78,12 +88,21 @@ def parse(path, kind):
                 continue
             target[5].append(num)
             questions.append((n, num, line, target))
+            seen = set()
             continue
+        if kind == "mcq" and (cur or top) is not None:
+            m = OPTION.match(line)
+            if EXTRA_Q.match(line) or not m and len(seen) >= 4 and TAGGED.search(line):
+                (cur or top)[8].append(n)
+                seen = set()
+            elif m:
+                label = (m.group(1) or m.group(2)).lower()
+                seen.add("abcde".find(label) if label in "abcde" else "কখগঘঙ".find(label))
         for prefix, level in ((top_level, 1), (sub_level, 2)):
             if line.startswith(prefix):
                 text = line[len(prefix):].strip()
                 m = COUNT.match(text)
-                sec = [level, m.group(1) if m else text, int(m.group(2)) if m else None, n, [], [], text]
+                sec = [level, m.group(1) if m else text, int(m.group(2)) if m else None, n, [], [], text, None, []]
                 if level == 1:
                     top, cur = sec, None
                     sections.append(sec)
@@ -95,13 +114,61 @@ def parse(path, kind):
 
 
 def real(sec):
-    return len(sec[5]) + sum(real(c) for c in sec[4])
+    own = len(sec[5]) if sec[7] is None else sec[7]
+    return own + sum(real(c) for c in sec[4])
 
 
-def check_file(path, kind, problems):
+def walk(sections):
+    """(key, section) for every section; the key is (top name, sub name or "") as bank.py names them."""
+    for sec in sections:
+        yield (sec[1], ""), sec
+        for c in sec[4]:
+            yield (sec[1], c[1]), c
+
+
+def load_bank():
+    try:
+        sys.path.insert(0, str(REPO / "live-it-mcq-website"))
+        import bank
+        return bank
+    except ImportError:
+        return None
+    finally:
+        sys.path.pop(0)
+
+
+BANK = load_bank()
+
+
+def count_answer_file(path, sections, say):
+    """Count each section of an MCQ answer file the way bank.py reads it."""
+    if BANK is None:
+        return
+    read = collections.Counter((q["sub"], q["theory"]) for q in BANK.parse_file(path, ""))
+    for key, sec in walk(sections):
+        n = read.get(key, 0)
+        if n < len(sec[5]):
+            say("bank.py reads only %d of the %d numbered questions in '%s'" % (n, len(sec[5]), sec[1]))
+        sec[7] = max(n, len(sec[5]))
+
+
+def count_twin_file(sections, twin):
+    """In a question-only file, a pasted-in question counts when its answer twin's section reads one there too."""
+    want = {key: sec for key, sec in walk(twin)}
+    for key, sec in walk(sections):
+        other = want.get(key)
+        if other is not None and other[7] is not None:
+            sec[7] = len(sec[5]) + min(len(sec[8]), max(0, other[7] - len(other[5])))
+
+
+def check_file(path, kind, problems, twin=None):
     sections, questions, toc = parse(path, kind)
     rel = path.relative_to(REPO).as_posix()
     say = lambda msg: problems.append("%s: %s" % (rel, msg))
+    if path.parent in (MCQ[0], PRACTICE_MCQ[0]):
+        count_answer_file(path, sections, say)
+    elif twin is not None:
+        count_twin_file(sections, twin)
     for _, num, line, owner in questions:
         if owner is None:
             say("question %d sits above the first section heading" % num)
@@ -159,7 +226,7 @@ def same(line):
 
 def check_pair(ans, que, kind, problems):
     a_secs, a_qs = check_file(ans, kind, problems)
-    q_secs, q_qs = check_file(que, kind, problems) if que.exists() else ([], [])
+    q_secs, q_qs = check_file(que, kind, problems, a_secs) if que.exists() else ([], [])
     rel = ans.relative_to(REPO).as_posix()
     if not que.exists():
         problems.append("%s: question-only twin %s is missing" % (rel, que.relative_to(REPO).as_posix()))

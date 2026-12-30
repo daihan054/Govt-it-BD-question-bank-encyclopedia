@@ -1,8 +1,8 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 82 questions
+**Table of Contents** — 7 subtopics · 83 questions
 
 - [HTML, XML & Web Fundamentals (28)](#html-xml--web-fundamentals-28)
-- [PHP & Server-Side (11)](#php--server-side-11)
+- [PHP & Server-Side (12)](#php--server-side-12)
 - [Scripting & JavaScript (11)](#scripting--javascript-11)
 - [Web Services & APIs (11)](#web-services--apis-11)
   - [REST APIs & Message Formats (10)](#rest-apis--message-formats-10)
@@ -1084,7 +1084,7 @@
    </blockquote>
    </details>
 
-## PHP & Server-Side (11)
+## PHP & Server-Side (12)
 
 1. **Which is not a valid variable name in PHP?** *[Combined Bank Senior Officer (IT) 17.05.2024 CMPCT 6 (ET: BIBM)]*  
    a) age  

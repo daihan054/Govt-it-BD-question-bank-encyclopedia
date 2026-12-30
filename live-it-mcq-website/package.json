@@ -40,7 +40,12 @@
     "test:v4-a1": "node tests/v4-a1.mjs",
     "test:v4-a2": "node tests/v4-a2.mjs",
     "test:v4-a11y": "node tests/v4-a11y.mjs",
-    "test:v4-parity": "node tests/v4-parity.mjs"
+    "test:v4-parity": "node tests/v4-parity.mjs",
+    "test:v4-source": "node tests/v4-source.mjs",
+    "test:v4-src-search": "node tests/v4-src-search.mjs",
+    "test:v4-src-paths": "node tests/v4-src-paths.mjs",
+    "test:v4-src-katex": "node tests/v4-src-katex.mjs",
+    "test:bank": "python3 -m unittest tests/test_bank.py"
   },
   "dependencies": {
     "@expo-google-fonts/noto-sans-bengali": "^0.4.4",

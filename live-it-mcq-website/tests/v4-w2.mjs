@@ -5,9 +5,9 @@ import {
 
 /* v4 Written Reading mode (agent W2): /v4/written/read (subjects), /v4/written/read/<topic> (subtopics) and
    /v4/written/read/<topic>/<sub> (questions with model answers, the Memorized switch, the All / Not memorized yet filter,
-   pages of 20). Tree ticks subtopic -> subject -> "X / Y subjects memorized" from seeded memorized marks, every subject
-   and question whatever the Written source setting (Reading mode lists what Subject Care lists), phone 390 and desktop 1280 (no sideways scroll, 44 px targets, one H1, focus ring, dark mode), every
-   expectation worked out from the built data/*.json. Run: SITE_DIR=<site> PORT=8827 node tests/v4-w2.mjs */
+   pages of 20). Tree ticks subtopic -> subject -> "X / Y subjects memorized" from seeded memorized marks, the Written
+   source setting cutting every list, count and tick to its questions, phone 390 and desktop 1280 (no sideways scroll,
+   44 px targets, one H1, focus ring, dark mode), every expectation worked out from the built data/*.json. Run: SITE_DIR=<site> PORT=8827 node tests/v4-w2.mjs */
 
 const R = reporter();
 const snap = JSON.parse(SNAPSHOT);
@@ -18,6 +18,7 @@ const index = dataJson('index.json');
 const topics = index.written.topics.map(t => t.topic);
 const W = Object.fromEntries(topics.map(t => [t, dataJson(`written/${t}.json`)]));
 const GENERAL = new Set(index.written.topics.filter(t => t.general).map(t => t.topic));
+const shown = (q, src) => src === 'both' || (q.source === 'practice' ? 'practice' : 'previous') === src;
 
 /* the progress state: the snapshot, these ids memorized, extra settings */
 const state = (ids = [], settings = {}) => {
@@ -216,40 +217,73 @@ async function pages(browser) {
   await p.close();
 }
 
-/* Reading mode is Subject Care's list with the model answers: whatever the Written source setting says, it lists every
-   subject of the written bank, each with all its questions, and a subtopic page shows practice questions with their tag */
+/* the Written source setting ('previous', 'practice', 'both') cuts Reading mode to its questions: the subjects and their
+   counts, "X / Y subjects memorized", the subtopics, the subtopic list and memorized tally, the practice tags and the
+   hub tick */
 async function source(browser) {
-  const prac = await seeded(browser, state([], { wQuestionSource: 'practice' }), DESKTOP);
-  await openV4(prac, 'written/read');
-  await prac.waitForSelector('[data-testid^="wr-topic-"]', { timeout: 15000 }).catch(() => {});
-  const ids = (await rowIds(prac, 'wr-topic-')).map(id => id.slice(9));
-  R.check('source practice: every subject is listed, as in Subject Care', ids.length === topics.length && topics.every(t => ids.includes(t)),
-    `${ids.length} of ${topics.length}`);
-  const t0 = topics.find(t => W[t].some(q => q.source === 'practice')) || topics[0];
-  const n0 = W[t0].length;
-  R.check('source practice: a row counts all its questions', (await textOf(prac, `wr-topic-${t0}`)).includes(`${n0} question`), await textOf(prac, `wr-topic-${t0}`));
-  await openV4(prac, 'written/care');
-  await prac.waitForSelector('[data-testid^="subject-tile"], [data-testid^="wc-topic-"], [data-testid^="v3w-topic-"]', { timeout: 15000 }).catch(() => {});
-  ok('source practice', prac);
-  await prac.close();
+  const prac = Object.values(W).flat().filter(q => shown(q, 'practice'));
+  R.check('data: the written bank has practice questions', prac.length > 0, String(prac.length));
+  if (!prac.length) return;
+  const pt = prac[0].topic;
+  const pn = new Map();
+  prac.filter(q => q.topic === pt).forEach(q => pn.set(q.sub, (pn.get(q.sub) || 0) + 1));
+  const ps = [...pn].sort((a, b) => b[1] - a[1])[0][0];
+  const none = topics.find(t => !W[t].some(q => shown(q, 'practice')));
+  for (const src of ['previous', 'practice', 'both']) {
+    const keep = q => shown(q, src);
+    const want = topics.map(t => [t, W[t].filter(keep).length]).filter(([, n]) => n > 0);
+    const p = await seeded(browser, state([], { wQuestionSource: src }), src === 'practice' ? DESKTOP : PHONE);
+    await openV4(p, 'written/read');
+    await p.waitForSelector('[data-testid="read-progress"]', { timeout: 15000 }).catch(() => {});
+    const ids = (await rowIds(p, 'wr-topic-')).map(id => id.slice(9));
+    R.check(`source ${src}: only the subjects with ${src} questions`, ids.length === want.length && want.every(([t]) => ids.includes(t)),
+      `${ids.length} vs ${want.length}: ${ids.join(',')}`);
+    const metas = await Promise.all(want.map(([t]) => textOf(p, `wr-topic-${t}`)));
+    const bad = want.filter(([, n], i) => !new RegExp(`(^|\\D)${n} question`).test(metas[i] || '')).map(([t]) => t);
+    R.check(`source ${src}: every subject row counts only those`, !bad.length, bad.join(','));
+    const rp = await textOf(p, 'read-progress');
+    R.check(`source ${src}: "0 / ${want.length} subjects memorized"`, rp === `0 / ${want.length} subjects memorized`, rp);
+    R.check(`source ${src}: the chip names the source`, ((await textOf(p, 'v4-src-written')) || '').toLowerCase()
+      .includes(src === 'both' ? '' : src === 'practice' ? 'practice' : 'previous'), await textOf(p, 'v4-src-written'));
 
-  const pq = W[t0].find(q => q.source === 'practice');
-  const prev = await seeded(browser, state([], { wQuestionSource: 'previous' }), PHONE);
-  const sub = pq ? pq.sub : W[t0][0].sub;
-  await openV4(prev, `written/read/${t0}/${sub ? enc(sub) : '-'}`);
-  await prev.waitForSelector('[data-testid="wr-q0"]', { timeout: 15000 }).catch(() => {});
-  R.check('source previous: the subtopic still shows its questions (none hidden)', await has(prev, 'wr-q0') && !(await has(prev, 'wr-empty'))
-    && (!pq || await has(prev, 'wr-practice')));
-  ok('source previous', prev);
-  await prev.close();
+    const subs = new Set(W[pt].filter(keep).map(q => q.sub));
+    await openV4(p, `written/read/${pt}`);
+    await p.waitForSelector('[data-testid="wr-sub-0"], [data-testid="wr-empty"]', { timeout: 15000 }).catch(() => {});
+    const n = (await rowIds(p, 'wr-sub-')).filter(id => /^wr-sub-\d+$/.test(id)).length;
+    R.check(`source ${src}: the subject page lists only its subtopics with ${src} questions`, n === subs.size, `${n} vs ${subs.size}`);
 
-  if (pq) {
-    const both = await seeded(browser, state([], { wQuestionSource: 'both' }), PHONE);
-    await openV4(both, `written/read/${t0}/${pq.sub ? enc(pq.sub) : '-'}`);
-    await both.waitForSelector('[data-testid="wr-practice"]', { timeout: 15000 }).catch(() => {});
-    R.check('source both: practice questions carry their practice tag', ((await textOf(both, 'wr-practice')) || '').startsWith('Practice · '));
-    ok('source both', both);
-    await both.close();
+    const inSub = W[pt].filter(q => q.sub === ps && keep(q));
+    await openV4(p, `written/read/${pt}/${ps ? enc(ps) : '-'}`);
+    await p.waitForSelector('[data-testid="wr-q0"], [data-testid="wr-empty"]', { timeout: 15000 }).catch(() => {});
+    if (!inSub.length) {
+      R.check(`source ${src}: a subtopic with no ${src} questions is empty`, await has(p, 'wr-empty') && !(await has(p, 'wr-q0')));
+    } else {
+      const mc = await textOf(p, 'memo-count');
+      R.check(`source ${src}: the subtopic tally counts only those`, (mc || '').startsWith(`0 / ${inSub.length} memorized`), mc);
+      R.check(`source ${src}: the subtopic lists only those`, (await count(p, '[data-testid^="wr-q"][data-memo]')) === Math.min(20, inSub.length)
+        || (await rowIds(p, 'wr-q')).filter(id => /^wr-q\d+$/.test(id)).length === Math.min(20, inSub.length));
+      const tag = await has(p, 'wr-practice');
+      R.check(`source ${src}: practice tags ${src === 'previous' ? 'are gone' : 'are shown'}`, tag === (src !== 'previous'));
+    }
+    if (src === 'practice') {
+      await openV4(p, `written/read/${none}`);
+      await p.waitForSelector('[data-testid="wr-empty"]', { timeout: 15000 }).catch(() => {});
+      R.check('source practice: a subject with no practice questions is empty', await has(p, 'wr-empty'));
+    }
+    ok(`source ${src}`, p);
+    await p.close();
+  }
+
+  const all = prac.map(q => q.id);
+  for (const [src, done] of [['practice', true], ['previous', false]]) {
+    const p = await seeded(browser, state(all, { wQuestionSource: src }), PHONE);
+    await openV4(p, 'written');
+    await p.waitForSelector('[data-testid="v3w-read-tile-status"]', { timeout: 15000 }).catch(() => {});
+    if (done) await until(p, () => document.querySelector('[data-testid="v3w-read-tile-status"]')?.getAttribute('data-state') === 'done');
+    const st = await stateOf(p, 'v3w-read-tile');
+    R.check(`source ${src}: every practice question memorized makes the Reading mode tile ${done ? 'done' : 'not done'}`, (st === 'done') === done, st);
+    ok(`source ${src} hub`, p);
+    await p.close();
   }
 }
 

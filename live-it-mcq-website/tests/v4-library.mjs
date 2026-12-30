@@ -223,6 +223,56 @@ async function docs(browser, view, tag) {
   await p.close();
 }
 
+/* Hand note "Asked" counts follow the bank: a part named exactly like a bank subtopic of its subject shows that
+   subtopic's previous-year MCQ count (mcq/<topic>.json) and written count (written/<topic>.json, practice left out),
+   counted here straight from the data; a kind with no same-named subtopic keeps the count typed in the heading. */
+function bankParts() {
+  const grp = INDEX.handnotes.find(x => x.id === 'topic');
+  const out = [];
+  for (const d of grp?.docs || []) {
+    const mt = INDEX.mcq.topics.some(t => t.topic === d.topic) ? dataJson(`mcq/${d.topic}.json`) : [];
+    const wt = INDEX.written.topics.some(t => t.topic === d.topic) ? dataJson(`written/${d.topic}.json`) : [];
+    noteParts(d.id).forEach((part, i) => {
+      const inM = mt.some(q => q.sub === part.title), inW = wt.some(q => q.sub === part.title);
+      if (!inM && !inW) return;
+      const mcq = inM ? mt.filter(q => q.sub === part.title && q.source === 'previous').length : part.counts?.mcq ?? 0;
+      const written = inW ? wt.filter(q => q.sub === part.title && q.source !== 'practice').length : part.counts?.written ?? 0;
+      const typed = part.counts ? part.counts.mcq === mcq && part.counts.written === written : false;
+      out.push({ g: grp.id, d, n: i + 1, title: part.title, mcq, written, typed });
+    });
+  }
+  /* the parts whose typed counts are stale first: they prove the page reads the bank */
+  return [...out.filter(x => !x.typed), ...out.filter(x => x.typed)];
+}
+
+async function bankCounts(browser) {
+  const p = await newPage(browser, { seed: ['snapshot'], ...DESKTOP });
+  const all = bankParts();
+  R.info(`hand note parts named like a bank subtopic: ${all.length}, typed counts stale on ${all.filter(x => !x.typed).length}`);
+  const pick = all.slice(0, 3);
+  const math = all.find(x => x.d.topic === 'math' && x.title === 'Percentage, Profit & Loss');
+  if (math && !pick.includes(math)) pick.push(math);
+  if (!pick.length) R.info('no hand note part is named like a bank subtopic');
+  for (const x of pick) {
+    const want = `Asked: ${x.mcq} MCQ · ${x.written} written`;
+    await openV4(p, hnPath(x.g, x.d.id));
+    await p.waitForSelector('[data-testid="hn-part"]', { timeout: 20000 }).catch(() => {});
+    const rows = await p.$$eval('[data-testid="hn-part"]', l => l.map(e => [e.getAttribute('href') || e.querySelector('a')?.getAttribute('href') || '', e.innerText]));
+    const row = rows.find(([h]) => h.endsWith(`/${x.n}`));
+    const section = x.mcq + x.written > 0 ? 'hn-asked' : 'hn-future';
+    const inSection = await p.$$eval(`[data-testid="${section}"] [data-testid="hn-part"]`, (l, n) => l.some(e =>
+      (e.getAttribute('href') || e.querySelector('a')?.getAttribute('href') || '').endsWith(`/${n}`)), x.n);
+    R.check(`hand note counts: ${x.d.topic} "${x.title}" row shows the bank's ${want}`, !!row && row[1].includes(x.title) && row[1].includes(want) && inSection,
+      `${row ? row[1].replace(/\s+/g, ' ') : 'no row'} | in ${section}: ${inSection}`);
+    await openV4(p, `${hnPath(x.g, x.d.id)}/${x.n}`);
+    await p.waitForSelector('[data-testid="doc-meta"]', { timeout: 20000 }).catch(() => {});
+    const meta = await textOf(p, 'doc-meta');
+    R.check(`hand note counts: ${x.d.topic} "${x.title}" page shows ${want}`, meta === want, String(meta));
+  }
+  ok('hand note counts: no errors, failed requests or native dialogs', p);
+  await p.close();
+}
+
 async function errorAndDark(browser) {
   const p = await newPage(browser, { seed: ['snapshot'], ...PHONE });
   const g = HN_GROUPS[0], d = g.docs[0];
@@ -284,7 +334,7 @@ async function v3Links(browser) {
 const browser = await launch();
 try {
   for (const [t, ...a] of [[lists, PHONE, 'phone'], [lists, DESKTOP, 'desktop'], [docs, PHONE, 'phone'], [docs, DESKTOP, 'desktop'],
-    [errorAndDark], [focus], [v3Links]]) {
+    [bankCounts], [errorAndDark], [focus], [v3Links]]) {
     try { await t(browser, ...a); } catch (e) { R.check(`${t.name} ${a[1] || ''}: ran to the end`, false, short(e && e.stack || e, 400)); }
   }
 } finally {

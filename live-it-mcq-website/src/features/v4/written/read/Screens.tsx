@@ -1,4 +1,4 @@
-import type { ReactElement } from 'react';
+import { useMemo, type ReactElement } from 'react';
 import { View } from 'react-native';
 import { Grid } from '@/components/Grid';
 import { useAnswers } from '@/data/queries';
@@ -6,7 +6,7 @@ import { tn } from '@/lib/bn';
 import { v4WCare, v4WRead } from '@/lib/v4paths';
 import { wSubName } from '@/lib/wcover';
 import { sumTally, tallyDone } from '@/lib/tree';
-import { useWrittenSub } from '@/features/v3/written/data';
+import { shownWritten, useWrittenSub, useWSource } from '@/features/v3/written/data';
 import { useWSubjectRows, type WSubjectRow } from '@/features/v3/written/useWSubjectRows';
 import { useWTopicRows } from '@/features/v3/written/useWTopicRows';
 import { Btn, Card, EmptyState, ListGroup, ListRow, Meter, Section, SkeletonRows, SourceChip, T, useDesktop } from '../../kit';
@@ -88,11 +88,13 @@ export function ReadSubject({ params }: ScreenProps) {
   );
 }
 
-/* /v4/written/read/<topic>/<sub>: a subtopic in reading mode */
+/* /v4/written/read/<topic>/<sub>: a subtopic in reading mode, the questions the Written source shows */
 export function ReadSub({ params }: ScreenProps) {
   const topic = params.topic ?? '';
   const sub = params.sub ?? '';
-  const list = useWrittenSub(topic, sub);
+  const src = useWSource();
+  const all = useWrittenSub(topic, sub);
+  const list = useMemo(() => shownWritten(all, src), [all, src]);
   const answers = useAnswers(list && list.length ? topic : undefined);
   const ready = !!list && (!list.length || answers.isSuccess || answers.isError);
   return (

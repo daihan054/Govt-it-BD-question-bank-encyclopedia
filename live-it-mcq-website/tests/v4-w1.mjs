@@ -5,7 +5,9 @@ import { DESKTOP, PHONE, SITE_TITLE, count, dataJson, focusRing, h1Count, has, i
    running-exam card, the subject list (IT / General, counts, ✓ / %, "X / Y subjects complete"), the subject page
    (subtopic rows biggest first, ✓ / %), and the subtopic page (cover meter / ✓ banner, left note, Reading mode link,
    sticky "Take an exam with these" with the count sheet, and the question list: draft, Show / Hide answer, self-grade
-   that opens the next one, star, pager). Every expectation comes from the built data/*.json. Phone 390 and desktop
+   that opens the next one, star, pager), and the Written source setting ('previous', 'practice', 'both') cutting the
+   subjects, subtopics, counts, count sheet, drawn questions and hub tick to its questions. Every expectation comes from
+   the built data/*.json. Phone 390 and desktop
    1280: one H1, page title, no sideways scroll, 44 px tap targets, focus ring, dark mode, no errors.
    Run: SITE_DIR=<build> PORT=8826 node tests/v4-w1.mjs */
 
@@ -24,6 +26,11 @@ const small = [...TOPICS].filter(t => t.n > 1 && t.subs.length > 1).sort((a, b) 
 const smallQs = dataJson(`written/${small.topic}.json`);
 const bigTopic = TOPICS.find(t => t.subs.some(s => s.n > 20));
 const bigSub = bigTopic.subs.find(s => s.n > 20);
+const W = Object.fromEntries(TOPICS.map(t => [t.topic, dataJson(`written/${t.topic}.json`)]));
+const shown = (q, src) => src === 'both' || (q.source === 'practice' ? 'practice' : 'previous') === src;
+const withSrc = (src, ids = []) => JSON.stringify({
+  ...snap, settings: { ...snap.settings, wQuestionSource: src }, written: [...snap.written, ...ids.map(id => ({ id, grade: 'ok', at }))],
+});
 
 const ok = (name, page, extra = []) => R.check(name, !issues(page).length && !extra.length && noNativeDialogs(page), short([...issues(page), ...extra].join(' | '), 300));
 const statusOf = (page, id) => page.$eval(`[data-testid="${id}-status"]`, e => e.getAttribute('data-state')).catch(() => null);
@@ -199,6 +206,81 @@ async function dark(browser) {
   await p.close();
 }
 
+/* the Written source setting: Subject Care lists, counts and draws only the questions of that source */
+async function source(browser) {
+  const prac = Object.values(W).flat().filter(q => shown(q, 'practice'));
+  R.check('data: the written bank has practice questions', prac.length > 0, String(prac.length));
+  if (!prac.length) return;
+  const pt = prac[0].topic;
+  const pn = new Map();
+  prac.filter(q => q.topic === pt).forEach(q => pn.set(q.sub, (pn.get(q.sub) || 0) + 1));
+  const ps = [...pn].sort((a, b) => b[1] - a[1])[0][0];
+  const none = TOPICS.find(t => !W[t.topic].some(q => shown(q, 'practice'))).topic;
+  for (const src of ['previous', 'practice', 'both']) {
+    const keep = q => shown(q, src);
+    const want = TOPICS.map(t => [t.topic, W[t.topic].filter(keep).length]).filter(([, n]) => n > 0);
+    const p = await seeded(browser, withSrc(src), DESKTOP);
+    await openV4(p, 'written/care');
+    await p.waitForSelector('[data-testid="care-progress"]', { timeout: 15000 }).catch(() => {});
+    const rows = await p.$$eval('[data-testid^="v3w-topic-"][role="link"]', l => l.map(e => e.getAttribute('data-testid').slice(10)));
+    R.check(`source ${src}: Subject Care lists only the subjects with ${src} questions`, rows.length === want.length
+      && want.every(([t]) => rows.includes(t)), `${rows.length} vs ${want.length}: ${rows.join(',')}`);
+    const metas = await Promise.all(want.map(([t]) => textOf(p, `v3w-topic-${t}`)));
+    const bad = want.filter(([, n], i) => !new RegExp(`(^|\\D)${qCount(n)}`).test(metas[i] || '')).map(([t]) => t);
+    R.check(`source ${src}: every subject row counts only those`, !bad.length, bad.join(','));
+    const cp = (await textOf(p, 'care-progress')) || '';
+    R.check(`source ${src}: "X / ${want.length} subjects complete"`, cp.includes(`/ ${want.length} subjects complete`), cp);
+
+    const subQs = W[pt].filter(keep);
+    const subs = new Set(subQs.map(q => q.sub));
+    await openV4(p, `written/care/${pt}`);
+    await p.waitForSelector('[data-testid="v3w-subs"], [data-testid="wc-empty"]', { timeout: 15000 }).catch(() => {});
+    const n = await count(p, '[data-testid^="v3w-sub-"][role="link"]');
+    R.check(`source ${src}: the subject page lists only its subtopics with ${src} questions`, n === subs.size, `${n} vs ${subs.size}`);
+
+    const inSub = W[pt].filter(q => q.sub === ps && keep(q));
+    await openV4(p, `written/care/${pt}/${subParam(ps)}`);
+    await p.waitForSelector('[data-testid="wq0"], [data-testid="wc-empty"]', { timeout: 15000 }).catch(() => {});
+    if (!inSub.length) {
+      R.check(`source ${src}: a subtopic with no ${src} questions is empty, with no exam button`, await has(p, 'wc-empty') && !(await has(p, 'v3w-exam')));
+    } else {
+      R.check(`source ${src}: the subtopic count line counts only those`, ((await textOf(p, 'wc-count')) || '').startsWith(qCount(inSub.length)),
+        await textOf(p, 'wc-count'));
+      R.check(`source ${src}: the subtopic lists only those`, (await count(p, '[data-testid^="wq"][data-testid$="-star"]')) === Math.min(20, inSub.length));
+      await clickId(p, 'v3w-exam');
+      await p.waitForSelector('[data-testid="v4-count-ok"]', { visible: true, timeout: 8000 }).catch(() => {});
+      R.check(`source ${src}: the count sheet total is the ${src} count`, ((await textOf(p, 'v4-count')) || '').includes(String(inSub.length)));
+      await clickId(p, 'v4-count-ok');
+      await p.waitForFunction(() => location.pathname.endsWith('/v4/written/exam'), { timeout: 10000 }).catch(() => {});
+      const run = JSON.parse(await p.evaluate(() => localStorage.getItem('livemcq-written-running')) || 'null');
+      const ok2 = new Set(inSub.map(q => q.id));
+      R.check(`source ${src}: the exam draws only ${src} questions`, !!run && run.ids.length > 0 && run.ids.every(id => ok2.has(id)),
+        short(run ? run.ids.join(',') : 'none', 120));
+      await p.evaluate(() => localStorage.removeItem('livemcq-written-running'));
+    }
+    if (src === 'practice') {
+      await openV4(p, `written/care/${none}`);
+      await p.waitForSelector('[data-testid="wc-empty"]', { timeout: 15000 }).catch(() => {});
+      R.check('source practice: a subject with no practice questions is empty', await has(p, 'wc-empty'));
+    }
+    ok(`source ${src}: no errors`, p);
+    await p.close();
+  }
+
+  const ids = prac.map(q => q.id);
+  for (const [src, want] of [['practice', 'done'], ['previous', 'not done']]) {
+    const p = await seeded(browser, withSrc(src, ids), PHONE);
+    await openV4(p, 'written');
+    await p.waitForSelector('[data-testid="v3w-care-tile-status"]', { timeout: 15000 }).catch(() => {});
+    if (src === 'practice') await p.waitForFunction(() => document.querySelector('[data-testid="v3w-care-tile-status"]')?.getAttribute('data-state') === 'done',
+      { timeout: 10000 }).catch(() => {});
+    const st = await statusOf(p, 'v3w-care-tile');
+    R.check(`source ${src}: every practice question got right makes the Subject Care tile ${want}`, (st === 'done') === (want === 'done'), String(st));
+    ok(`source ${src} hub: no errors`, p);
+    await p.close();
+  }
+}
+
 async function failing(browser) {
   const p = await newPage(browser, { seed: ['snapshot'], ...PHONE });
   await p.setRequestInterception(true);
@@ -216,7 +298,7 @@ try {
       try { await t(browser, view, vn); } catch (e) { R.check(`${vn} ${t.name}: ran to the end`, false, short(e && e.stack || e, 400)); }
     }
   }
-  for (const t of [done, dark, failing]) {
+  for (const t of [done, source, dark, failing]) {
     try { await t(browser); } catch (e) { R.check(`${t.name}: ran to the end`, false, short(e && e.stack || e, 400)); }
   }
 } finally {

@@ -15,6 +15,7 @@ export const TCOPY = {
     pickNote: (n: number) => `${n} question${n === 1 ? '' : 's'} · click an option to see the answer`,
     asExam: 'Take an exam with these',
     none: 'No questions here.',
+    noneSrc: (src: string) => `Only ${src === 'practice' ? 'practice' : 'previous-year'} questions are searched. Change it with the source chip above.`,
     noPick: 'For questions without options to pick, click the question to see the answer.',
     showAnswer: 'Show answer',
     loading: 'Loading…',

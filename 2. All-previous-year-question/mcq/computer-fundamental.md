@@ -1,8 +1,8 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 212 questions
+**Table of Contents** — 7 subtopics · 213 questions
 
-- [Hardware Components & Peripherals (72)](#hardware-components--peripherals-72)
-  - [Hardware Components & Peripherals (71)](#hardware-components--peripherals-71)
+- [Hardware Components & Peripherals (73)](#hardware-components--peripherals-73)
+  - [Hardware Components & Peripherals (72)](#hardware-components--peripherals-72)
   - [Off-topic / Misplaced Questions (1)](#off-topic--misplaced-questions-1)
 - [Software Types & Classification (48)](#software-types--classification-48)
 - [Computer Fundamentals & Generations (33)](#computer-fundamentals--generations-33)
@@ -15,9 +15,9 @@
 
 ---
 
-## Hardware Components & Peripherals (72)
+## Hardware Components & Peripherals (73)
 
-### Hardware Components & Peripherals (71)
+### Hardware Components & Peripherals (72)
 
 1. **Which component regulates the voltage supplied to computer components?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) RAM  

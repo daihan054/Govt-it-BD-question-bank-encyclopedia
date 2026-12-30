@@ -5,13 +5,14 @@ import type {
 } from './types';
 
 /* One request per file: the hooks in queries.ts and fetchTopics() share these promises. A failed request is
-   forgotten, so the next call tries again. */
+   forgotten, so the next call tries again. The data URLs carry no version and Pages sends max-age=600, so every
+   request revalidates (a cheap 304 when unchanged): a page loaded after a deploy never mixes old and new files. */
 const cache = new Map<string, Promise<unknown>>();
 
 function load<T>(path: string, parse: (r: Response) => Promise<T>, missing?: T): Promise<T> {
   let p = cache.get(path) as Promise<T> | undefined;
   if (!p) {
-    p = fetch(dataUrl(path)).then(r => {
+    p = fetch(dataUrl(path), { cache: 'no-cache' }).then(r => {
       if (r.ok) return parse(r);
       if (r.status === 404 && missing !== undefined) return missing;
       throw new Error(`${path}: HTTP ${r.status}`);

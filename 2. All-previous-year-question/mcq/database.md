@@ -1,5 +1,5 @@
 <!-- TOC START -->
-**Table of Contents** — 14 subtopics · 265 questions
+**Table of Contents** — 14 subtopics · 266 questions
 
 - [SQL Commands & Queries (73)](#sql-commands--queries-73)
   - [SQL Commands & Query Writing (63)](#sql-commands--query-writing-63)
@@ -15,7 +15,7 @@
 - [Data Warehousing & Data Mining (10)](#data-warehousing--data-mining-10)
 - [Concurrency Control & Locking (10)](#concurrency-control--locking-10)
 - [PL/SQL & Triggers (9)](#plsql--triggers-9)
-- [Indexing & Query Optimization (8)](#indexing--query-optimization-8)
+- [Indexing & Query Optimization (9)](#indexing--query-optimization-9)
 - [Database Fundamentals & SQL (6)](#database-fundamentals--sql-6)
 - [SQL Joins (5)](#sql-joins-5)
 - [Database Connectivity (JDBC/ODBC) (5)](#database-connectivity-jdbcodbc-5)
@@ -1596,7 +1596,7 @@
    C) After  
    D) All of the above
 
-## Indexing & Query Optimization (8)
+## Indexing & Query Optimization (9)
 
 1. **Bitmap indexes are particularly well-suited for:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 NPU PreliAna 855]*  
    (a) High-cardinality columns  
@@ -1609,6 +1609,20 @@
     (b) Normalization  
     (c) Denormalization  
     (d) All of the above  
+
+1.1. **Priority Scheduling (Non-Preemptive) with No Arrival Time Consider the following set of processes with their burst times and priorities:**
+    | Process | Burst Time (BT) | Priority |  
+    |---|---|---|  
+    | P1 | 10 | 3 |  
+    | P2 | 1 | 1 |  
+    | P3 | 2 | 4 |  
+    | P4 | 1 | 5 |  
+    | P5 | 5 | 2 |  
+    **Using Non-Preemptive Priority Scheduling (lower number = higher priority), what is the Average Turnaround Time (TAT)?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 CMPCT xx (ET: DU)]*  
+    (a) 10  
+    (b) 8.6  
+    (c) 12  
+    (d) 9.2
 
 3. **Related records of the different relations can be stored on the same block using which file organization technique?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 CMPCT 130 (ET: N/A)]*  
    a) Heap file organization  

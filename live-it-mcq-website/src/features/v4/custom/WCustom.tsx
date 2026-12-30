@@ -1,7 +1,7 @@
 import { useRouter } from 'expo-router';
 import { useMemo, useState } from 'react';
 import { View } from 'react-native';
-import { CUSTOM_MAX, customTitle, pickCustom, type CustomPick } from '@/lib/customExam';
+import { CUSTOM_MAX, customTitle, fitPicks, pickCustom, type CustomPick } from '@/lib/customExam';
 import { wMarksPerQ, writtenMinutes } from '@/lib/settings';
 import { getMode, wexamPath } from '@/lib/uiMode';
 import { useSettings } from '@/state/store';
@@ -35,14 +35,14 @@ function estimate(picks: CustomPick[], byTopic: Map<string, CustomSubject>): num
 export function WCustom(_: ScreenProps) {
   const router = useRouter();
   const settings = useSettings();
-  const subjects = useCustomSubjects('written');
+  const { subjects, error: listError } = useCustomSubjects('written');
   const [draft, update] = useCustomDraft('written');
   const phone = useLayout() === 'phone';
   const [busy, setBusy] = useState(false);
 
   const byTopic = useMemo(() => new Map((subjects || []).map(s => [s.topic, s])), [subjects]);
-  /* a pick whose subject is no longer listed (renamed or emptied bank) is dropped */
-  const picks = useMemo(() => (subjects ? draft.picks.filter(p => byTopic.has(p.topic)) : []), [subjects, draft.picks, byTopic]);
+  /* a saved pick whose subject or subtopics the source empties (or the bank renamed) is cut (fitPicks) */
+  const picks = useMemo(() => (subjects ? fitPicks(draft.picks, subjects) : []), [subjects, draft.picks]);
   const { pools, error } = useWrittenPools(picks);
 
   const total = useMemo(
@@ -56,7 +56,7 @@ export function WCustom(_: ScreenProps) {
   const names = picks.map(p => byTopic.get(p.topic)?.name || p.topic);
 
   const loading = picks.length > 0 && !pools && !error;
-  const reason = !picks.length ? CX.pickFirst : loading ? CX.loading : undefined;
+  const reason = !picks.length ? CX.pickFirst : loading ? CX.loading : pools && total === 0 ? CX.empty : undefined;
   const disabled = busy || !!reason || !pools || total === 0;
 
   const start = async () => {
@@ -82,7 +82,7 @@ export function WCustom(_: ScreenProps) {
       <PageHeader title={CX.title.written} chip={<SourceChip kind="written" />} />
       <T v="body" tone="sub" className="mb-4">{CX.intro.written}</T>
       <Section title={CX.step.subjects} testID="cx-step-subjects">
-        {subjects === null ? <SkeletonRows rows={8} /> : (
+        {subjects === null ? (listError ? <ErrorState testID="cx-error" /> : <SkeletonRows rows={8} />) : (
           <SubjectPicker subjects={subjects} picks={picks} onChange={next => update({ picks: next })} />
         )}
       </Section>

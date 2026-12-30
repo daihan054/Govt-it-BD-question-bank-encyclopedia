@@ -10,6 +10,10 @@ export const JCOPY = {
   find: 'Find an exam',
   findHint: 'e.g. Bangladesh Bank, BPSC, 2025',
   none: 'No exams match.',
+  srcNone: 'No questions from this source here',
+  srcNote: (kind: JobKind, name: string) =>
+    `Your ${kind === 'mcq' ? 'MCQ' : 'written'} question source is "${name}", and Job Solutions only has questions tagged with a real exam. Change the question source in Settings to see them.`,
+  srcGo: 'Open Settings',
   count: (n: number, kind: JobKind) => `${n} ${kind === 'mcq' ? 'MCQ' : 'written'}`,
   added: (d: string) => `Added ${d}`,
   mcqIntro: (n: number) => `${n} question${n === 1 ? '' : 's'} · click an option to see the answer`,

@@ -1,5 +1,5 @@
 <!-- TOC START -->
-**Table of Contents** — 9 subtopics · 157 questions
+**Table of Contents** — 9 subtopics · 158 questions
 
 - [CPU & Registers (59)](#cpu--registers-59)
   - [CPU Architecture, ALU & Registers (35)](#cpu-architecture-alu--registers-35)
@@ -8,7 +8,7 @@
 - [Memory Hierarchy (51)](#memory-hierarchy-51)
 - [RAID & Storage Architecture (15)](#raid--storage-architecture-15)
 - [Secondary Storage (HDD & Disk Organization) (14)](#secondary-storage-hdd--disk-organization-14)
-- [Assembly Language & Machine Code (6)](#assembly-language--machine-code-6)
+- [Assembly Language & Machine Code (7)](#assembly-language--machine-code-7)
 - [Interrupts & I/O (6)](#interrupts--io-6)
 - [Intel 8085 & 8086 Microprocessors (3)](#intel-8085--8086-microprocessors-3)
 - [Addressing Modes & Instruction Formats (2)](#addressing-modes--instruction-formats-2)
@@ -870,7 +870,7 @@
    (c) SSDs do not support random access  
    (d) it reduces read latency
 
-## Assembly Language & Machine Code (6)
+## Assembly Language & Machine Code (7)
 
 1. **MOV AX, BX:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 NPU PreliAna 859]*  
    (a) copies content of AX to BX  

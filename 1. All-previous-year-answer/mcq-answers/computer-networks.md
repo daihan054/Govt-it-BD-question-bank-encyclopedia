@@ -1,11 +1,11 @@
 <!-- TOC START -->
-**Table of Contents** — 13 subtopics · 463 questions
+**Table of Contents** — 13 subtopics · 467 questions
 
 - [Application Layer Protocols (95)](#application-layer-protocols-95)
-- [Networking Fundamentals & Terminology (79)](#networking-fundamentals--terminology-79)
-  - [Core Networking Concepts & Protocols (67)](#core-networking-concepts--protocols-67)
+- [Networking Fundamentals & Terminology (82)](#networking-fundamentals--terminology-82)
+  - [Core Networking Concepts & Protocols (70)](#core-networking-concepts--protocols-70)
   - [Network Types & Topology (12)](#network-types--topology-12)
-- [Network Devices & Configuration (60)](#network-devices--configuration-60)
+- [Network Devices & Configuration (61)](#network-devices--configuration-61)
 - [Subnetting & IP Addressing (51)](#subnetting--ip-addressing-51)
 - [OSI & TCP-IP Model (32)](#osi--tcp-ip-model-32)
 - [Wireless & Mobile Communication (29)](#wireless--mobile-communication-29)
@@ -3191,9 +3191,9 @@
    </blockquote>
    </details>
 
-## Networking Fundamentals & Terminology (79)
+## Networking Fundamentals & Terminology (82)
 
-### Core Networking Concepts & Protocols (67)
+### Core Networking Concepts & Protocols (70)
 
 1. **Which command is commonly used to test network connectivity between two hosts?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) format  
@@ -4023,6 +4023,43 @@
    (b) When a requested page is not in memory  
    (c) When a page is corrupted  
    (d) When an exception is thrown
+
+   answer: b — When a requested page is not in memory  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **Correct answer: (b) When a requested page is not in memory.** A page fault happens when a program tries to use a page of its virtual memory that is not loaded in main memory (RAM) at that moment, so the operating system has to step in and bring it in.
+
+   In *virtual memory*, each program's memory is cut into fixed-size blocks called **pages**, and RAM is cut into blocks of the same size called **frames**. Only the pages a program is actually using are kept in RAM; the rest wait on the disk (the swap area or page file). The **page table** has a *valid/present bit* for each page. When the CPU asks for an address, the **MMU** (Memory Management Unit) checks this bit. If the page is not in RAM, the MMU raises a trap called a **page fault**. The operating system then:
+   - checks that the address is legal (if it is not, the program gets a segmentation fault and is stopped);
+   - finds a free frame, or picks a victim page with a *page replacement algorithm* (FIFO, LRU, Optimal) and writes it out if it was changed;
+   - reads the needed page from disk into the frame and updates the page table;
+   - restarts the instruction that caused the fault.
+
+   A page fault is therefore a normal event, not a crash. Loading pages only when they are first needed is called **demand paging**.
+
+   **Why the other options are wrong**
+   - **(a) When a requested page is in memory** – that is a *page hit*; the MMU simply translates the address and no fault occurs.
+   - **(c) When a page is corrupted** – damaged data causes memory or disk errors, not a page fault.
+   - **(d) When an exception is thrown** – a page fault is itself a kind of exception (trap), but it is raised for one specific reason: the page is missing from RAM. A general software exception is not a page fault.
+
+   **Remember for the exam**
+
+   | Term | Meaning |
+   |---|---|
+   | Page hit | Requested page is already in RAM |
+   | Page fault (major/hard) | Page is not in RAM and must be read from disk |
+   | Minor/soft page fault | Page is in RAM but not yet mapped for this process |
+   | Thrashing | So many page faults that the CPU spends most time swapping pages |
+   | Belady's anomaly | With FIFO, more frames can give more page faults |
+
+   - Effective access time = (1 − p) × memory access time + p × page fault service time, where p is the page fault rate.
+   - Page faults are handled by the **operating system**; they are detected by the **MMU** (hardware).
+
+   </blockquote>
+   </details>
 
    answer: b — IP  
 
@@ -5522,6 +5559,40 @@
    গ. স্যাটেলাইট
    ঘ. ইন্টারনেট সেবাদানকারী প্রতিষ্ঠান
 
+   answer: ঘ — ইন্টারনেট সেবাদানকারী প্রতিষ্ঠান  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **সঠিক উত্তর: (ঘ) ইন্টারনেট সেবাদানকারী প্রতিষ্ঠান।** Starlink হলো মার্কিন মহাকাশ কোম্পানি **SpaceX**-এর একটি সহপ্রতিষ্ঠান (Starlink Services, LLC), যা স্যাটেলাইটের মাধ্যমে মানুষের বাসা, অফিস ও যানবাহনে ব্রডব্যান্ড ইন্টারনেট সেবা দেয়। অর্থাৎ এটি একটি **স্যাটেলাইট-ভিত্তিক ইন্টারনেট সেবাদানকারী প্রতিষ্ঠান (Internet Service Provider বা ISP)**।
+
+   সাধারণ ISP তার ও ফাইবার অপটিক ক্যাবল দিয়ে ইন্টারনেট পৌঁছে দেয়। Starlink এর বদলে পৃথিবীর খুব কাছের কক্ষপথে (**LEO বা Low Earth Orbit**, প্রায় ৫০০–৫৫০ কিলোমিটার উঁচুতে) হাজার হাজার ছোট স্যাটেলাইট ঘোরায়। গ্রাহক বাসার ছাদে একটি ছোট ডিশ (user terminal) ও রাউটার বসান; ডিশটি মাথার উপর দিয়ে যাওয়া স্যাটেলাইটের সাথে যোগাযোগ করে, আর স্যাটেলাইট মাটিতে থাকা **গেটওয়ে স্টেশন** দিয়ে মূল ইন্টারনেটের সাথে যুক্ত হয়। স্যাটেলাইটগুলো কাছে থাকায় দেরি (latency) কম, প্রায় ২৫–৫০ মিলিসেকেন্ড; তাই দুর্গম পাহাড়, চর, দ্বীপ বা দুর্যোগের সময় যেখানে ক্যাবল নেই, সেখানেও দ্রুত ইন্টারনেট পাওয়া যায়।
+
+   **বাংলাদেশে Starlink:** বাংলাদেশ টেলিযোগাযোগ নিয়ন্ত্রণ কমিশন (**BTRC**) ২৯ এপ্রিল ২০২৫ তারিখে Starlink Services Bangladesh Limited-কে NGSO (Non-Geostationary Satellite Orbit) স্যাটেলাইট সার্ভিস অপারেটর লাইসেন্স দেয় (মেয়াদ ১০ বছর)। এরপর **২০ মে ২০২৫** তারিখে বাংলাদেশে Starlink-এর বাণিজ্যিক সেবা শুরু হয়। শুরুতে দুটি প্যাকেজ ছিল: Starlink Residence (মাসে ৬,০০০ টাকা) ও Residence Lite (মাসে ৪,২০০ টাকা), সাথে এককালীন যন্ত্রপাতির দাম ৪৭,০০০ টাকা। সংবাদমাধ্যমেও Starlink-কে "স্যাটেলাইট ইন্টারনেট সেবাদাতা প্রতিষ্ঠান" বলা হয়েছে।
+
+   **বাকি অপশনগুলো কেন ভুল:**
+   - **(ক) কম্পিউটার** – Starlink কোনো কম্পিউটার নয়; গ্রাহক নিজের কম্পিউটার বা মোবাইল দিয়ে Starlink-এর ইন্টারনেট ব্যবহার করেন।
+   - **(খ) সফটওয়্যার** – Starlink-এর একটি মোবাইল অ্যাপ আছে, কিন্তু Starlink নিজে কোনো সফটওয়্যার নয়; এটি একটি সেবা ও প্রতিষ্ঠান।
+   - **(গ) স্যাটেলাইট** – এটি আংশিক সত্য, তাই ফাঁদ। Starlink একটিমাত্র স্যাটেলাইট নয়; এটি হাজার হাজার স্যাটেলাইটের একটি **নেটওয়ার্ক বা কনস্টেলেশন** (constellation), আর সেই নেটওয়ার্ক দিয়ে যে প্রতিষ্ঠান ইন্টারনেট বিক্রি করে সেটিই Starlink। প্রশ্নে "Starlink একটি-" বলতে এর পরিচয় জানতে চাওয়া হয়েছে, আর সেই পরিচয় হলো ইন্টারনেট সেবাদানকারী প্রতিষ্ঠান।
+
+   **পরীক্ষার জন্য মনে রাখুন**
+
+   | বিষয় | তথ্য |
+   |---|---|
+   | মালিক প্রতিষ্ঠান | SpaceX (প্রতিষ্ঠাতা ইলন মাস্ক) |
+   | ধরন | স্যাটেলাইট-ভিত্তিক ইন্টারনেট সেবাদানকারী (ISP) |
+   | কক্ষপথ | LEO (Low Earth Orbit), প্রায় ৫৫০ কিমি |
+   | প্রথম স্যাটেলাইট উৎক্ষেপণ | মে ২০১৯ (প্রথম ৬০টি) |
+   | বাংলাদেশে লাইসেন্স (BTRC) | ২৯ এপ্রিল ২০২৫ |
+   | বাংলাদেশে সেবা শুরু | ২০ মে ২০২৫ |
+
+   - তুলনা: **বঙ্গবন্ধু স্যাটেলাইট-১** (বর্তমান নাম **বাংলাদেশ স্যাটেলাইট-১**) একটি **GEO** (ভূস্থির, প্রায় ৩৫,৭৮৬ কিমি উঁচু) যোগাযোগ স্যাটেলাইট; তাই এর latency অনেক বেশি (প্রায় ৫০০ মিলিসেকেন্ডের বেশি)।
+   - Starlink-এর মতো অন্যান্য LEO স্যাটেলাইট ইন্টারনেট প্রকল্প: Amazon-এর **Project Kuiper**, **OneWeb** (Eutelsat OneWeb)।
+
+   </blockquote>
+   </details>
+
    answer: b — Fax  
 
    <details>
@@ -6049,7 +6120,7 @@
    </blockquote>
    </details>
 
-## Network Devices & Configuration (60)
+## Network Devices & Configuration (61)
 
 1. **Which device regenerates network signals to extend a transmission distance?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Router  

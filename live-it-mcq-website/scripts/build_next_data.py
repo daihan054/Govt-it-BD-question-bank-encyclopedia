@@ -31,17 +31,27 @@ import bank, notes, serve  # noqa: E402
 
 OUT = Path(sys.argv[1] if len(sys.argv) > 1 else HERE / "public" / "data").resolve()
 SOURCES = ["previous", "practice"]
-GENERAL = ["gk", "bangla", "english", "math"]
-NAMES = {
-    "ai-and-ml": "AI & ML", "algorithm": "Algorithm", "bangla": "বাংলা", "c-programming": "C Programming",
-    "cloud-computing": "Cloud Computing", "compiler-and-toc": "Compiler & TOC", "computer-fundamental": "Computer Fundamentals",
-    "computer-network-security": "Network Security", "computer-networks": "Computer Networks", "data-structure": "Data Structure",
-    "database": "Database", "dld": "Digital Logic Design", "electrical-and-electronics": "Electrical & Electronics", "english": "English",
-    "gk": "সাধারণ জ্ঞান", "math": "গণিত ও IQ", "mechanical-engineering": "Mechanical",
-    "microprocessor-and-computer-architecture": "Microprocessor & Architecture",
-    "ms-office": "MS Office", "oop": "OOP", "operating-system": "Operating System", "programming-languages": "Programming Languages",
-    "software-engineering": "Software Engineering", "web-technology": "Web Technology",
-}
+BN_TS = HERE / "src" / "lib" / "bn.ts"
+
+
+def _bn_tables(text):
+    """GENERAL and NAMES of src/lib/bn.ts, the one table of subject names that the app and the data share."""
+    general = re.search(r"export const GENERAL = \[([^\]]*)\]", text)
+    names = re.search(r"export const NAMES\b[^{]*\{(.*?)\n\};", text, re.S)
+    if not general or not names:
+        sys.exit("build_next_data: cannot read GENERAL / NAMES from %s" % BN_TS)
+    pairs = re.findall(r"(?:'([^']+)'|([a-z][\w-]*))\s*:\s*'([^']*)'", names.group(1))
+    return re.findall(r"'([^']+)'", general.group(1)), {a or b: v for a, b, v in pairs}
+
+
+GENERAL, NAMES = _bn_tables(BN_TS.read_text(encoding="utf-8"))
+
+
+def topic_name(topic):
+    """The name the app shows for a topic, as tn() in src/lib/bn.ts: its NAMES entry, else the title-cased slug."""
+    return NAMES.get(topic) or " ".join(w[:1].upper() + w[1:] for w in topic.split("-") if w)
+
+
 REPO_REF = re.compile(r"/repo/([^\"'()\s]+)")
 JOB_NOISE = re.compile(r"\s+(?:habib collection\b.*|debug it|bscs\s*\d+)\s*$", re.I)
 NOT_EXAM = re.compile(r"practice set|current affairs", re.I)
@@ -250,7 +260,7 @@ def mcq_topics(questions):
     """Topics and subtopics in bank order with per-source counts and first positions (see src/data/README.md)."""
     topics = {}
     for at, q in enumerate(questions):
-        t = topics.setdefault(q["topic"], {"topic": q["topic"], "name": NAMES.get(q["topic"], q["topic"]),
+        t = topics.setdefault(q["topic"], {"topic": q["topic"], "name": topic_name(q["topic"]),
                                            "general": q["topic"] in GENERAL, "subs": {}})
         s = t["subs"].setdefault(q["sub"], {"sub": q["sub"], "n": [0, 0], "g": [0, 0], "e": [0, 0], "at": [-1, -1]})
         k = SOURCES.index(q["source"])
@@ -267,7 +277,7 @@ def mcq_topics(questions):
 def written_topics(written):
     topics = {}
     for q in written:
-        t = topics.setdefault(q["topic"], {"topic": q["topic"], "name": NAMES.get(q["topic"], q["topic"]),
+        t = topics.setdefault(q["topic"], {"topic": q["topic"], "name": topic_name(q["topic"]),
                                            "general": q["topic"] in GENERAL, "n": 0, "subs": {}})
         t["n"] += 1
         t["subs"][q["sub"]] = t["subs"].get(q["sub"], 0) + 1

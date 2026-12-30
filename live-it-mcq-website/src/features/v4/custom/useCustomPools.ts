@@ -7,6 +7,7 @@ import type { Question, WrittenQuestion } from '@/data/types';
 import { inPicks, type CustomKind, type CustomPick } from '@/lib/customExam';
 import { gradable } from '@/lib/settings';
 import { useSource } from '@/features/mcq/data';
+import { useWSource, wShown } from '@/features/v3/written/data';
 
 export interface CustomPools<Q> {
   /* topic -> its questions inside the picks (source-filtered, MCQ gradable only); null while any picked topic loads */
@@ -61,14 +62,15 @@ export function useMcqPools(picks: CustomPick[]): CustomPools<Question> {
 }
 
 export function useWrittenPools(picks: CustomPick[]): CustomPools<WrittenQuestion> {
+  const src = useWSource();
   const topics = useMemo(() => topicsOf(picks), [picks]);
   const loaded = useQueries({
     queries: topics.map(t => ({ queryKey: dataKeys.written(t), queryFn: () => loadWrittenTopic(t), ...STATIC })),
     combine: combine<WrittenQuestion>,
   });
-  /* written: every question counts (no source filter, as the written pages); q.sub '' = 'Others', the same key
+  /* written: every question of the written source setting (useWSource); q.sub '' = 'Others', the same key
      WrittenTopic.subs[].sub and the Subject Care sub pages use */
-  return useMemo(() => build(topics, loaded, q => inPicks(q, picks)), [topics, loaded, picks]);
+  return useMemo(() => build(topics, loaded, q => wShown(q, src) && inPicks(q, picks)), [topics, loaded, src, picks]);
 }
 
 export type { CustomKind };

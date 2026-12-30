@@ -1,30 +1,38 @@
-import { LS_KEY, ROUTES, clearIssues, flag, launch, newPage, openNew, option, reporter, settle, short, shutdown, wait } from './harness.mjs';
+import { readFileSync } from 'node:fs';
+import { LS_KEY, ROUTES, SNAPSHOT, clearIssues, flag, launch, newPage, option, reporter, settle, short, shutdown, wait } from './harness.mjs';
 import { DESKTOP, PHONE, dataJson, h1Count, has, issues, openV4 } from './v4-kit.mjs';
 
-/* v3 -> v4 parity: every user-facing v3 page (src/lib/v3paths.ts, the v3 and classic routes of routes.json) has a /v4 page
-   that renders (not the v4 not-found screen) and shows the same key numbers for the same seeded state: counts, ticks,
-   memorized tallies, job list order, search counts, weak rows, results. Both apps read the same store, so each row opens
-   the v3 page, reads its values, opens the /v4 twin in the same browser context and compares.
-   The Profile / Course / Admin screens (src/features/v4/account/me/**) may still be placeholders: their rows report SKIP
-   (a warning), not a failure, while the v4 page shows the placeholder.
-   Rows are numbered as the plan's parity inventory (P18..P57).
+/* v4 pages against the data and the seeded state. v3 is gone since the cut-over (every /v3/... and classic path redirects
+   to its /v4 page, src/lib/uiMode.ts), so nothing here reads a v3 page any more: each row opens a v4 page and checks the
+   key numbers it shows (counts, ticks, memorized tallies, job order, search counts, weak rows, results, course progress)
+   against values worked out here, independently, from the built data (<SITE_DIR>/data/*.json: index, pool, ids, jobs,
+   search, the topic files) and from the state the row seeds (src/state/fixtures/legacy-snapshot.json, tests/fixtures/
+   running.json) or marks itself. The rules used to work them out (counts, coverage, ticks, weakness, stats) are the
+   documented ones of src/lib and src/features/*; the subject names come from the NAMES table of src/lib/bn.ts.
+   P0 opens every v4 page that a route of routes.json lands on and checks it renders.
+   Rows keep the numbers of the plan's parity inventory (P0..P57; this suite has P0, P7, P9, P12 and P18..P53).
    Run: SITE_DIR=<build> PORT=8850 node tests/v4-parity.mjs [--row=P21,P27] [--phone] */
 
 const R = reporter();
 const ONLY = (option('row') || '').split(',').filter(Boolean);
-const VIEW = flag('phone') ? PHONE : DESKTOP;
-const SKIP = (name, why) => R.warn(`SKIP ${name}`, why);
+const PHONE_RUN = flag('phone');
+const VIEW = PHONE_RUN ? PHONE : DESKTOP;
 
 const norm = s => String(s ?? '').replace(/[\u{1F300}-\u{1FAFF}\u2600-\u27BF]\uFE0F?/gu, '').replace(/\s+/g, ' ').trim();
 const nums = s => (String(s ?? '').match(/-?\d+(?:\.\d+)?/g) || []).map(Number);
 const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
-const show = v => short(JSON.stringify(v), 220);
-const eq = (name, a, b) => R.check(name, same(a, b), same(a, b) ? '' : `v3 ${show(a)} | v4 ${show(b)}`);
-/* a virtualised list renders a window of rows: compare the rows both apps rendered */
-const prefixEq = (name, a, b, min = 5) => {
-  const n = Math.min(a.length, b.length);
-  return R.check(name, n >= Math.min(min, a.length) && same(a.slice(0, n), b.slice(0, n)), `v3 ${a.length} rows, v4 ${b.length} rows; v3 ${show(a.slice(0, 4))} | v4 ${show(b.slice(0, 4))}`);
+const show = v => short(JSON.stringify(v), 260);
+const eq = (name, got, want) => R.check(name, same(got, want), same(got, want) ? '' : `got ${show(got)} | want ${show(want)}`);
+/* a virtualised list renders a window of rows: the rendered rows must be the first rows of the expected list */
+const prefixEq = (name, got, want, min = 5) => {
+  const n = got.length;
+  return R.check(name, n >= Math.min(min, want.length) && n <= want.length && same(got, want.slice(0, n)),
+    `got ${n} rows, want ${want.length}; got ${show(got.slice(0, 4))} | want ${show(want.slice(0, 4))}`);
 };
+/* question text as it reads on the page: markdown marks, code fences and images left out */
+const plain = s => String(s ?? '').replace(/```[a-z]*\n?/gi, ' ').replace(/!\[[^\]]*\]\([^)]*\)/g, ' ').replace(/\[([^\]]*)\]\([^)]*\)/g, '$1')
+  .replace(/<[^>]+>/g, ' ').replace(/[*_`#>$\\~|]/g, '').replace(/[\u{1F300}-\u{1FAFF}\u2600-\u27BF]\uFE0F?/gu, '').replace(/\s+/g, ' ').trim();
+const holds = (text, md, n = 40) => plain(text).includes(plain(md).slice(0, n).trim());
 
 /* --- reading the page --- */
 /* a [data-testid^=prefix] selector matches a tile's parts too (-title, -note, -status, ...): keep the tiles */
@@ -38,46 +46,24 @@ const rowsOnScreen = (page, id) => page.$$eval(tid(id), l => l.map(e => [e.getBo
   .sort((a, b) => a[0] - b[0]).map(x => x[1]));
 const firstText = async (page, id) => (await textsOf(page, id))[0] ?? null;
 const bodyText = page => page.evaluate(() => (document.querySelector('.v4 main, [data-testid="v4-page"]') || document.body).innerText);
+/* a row's text without its trailing % badge */
+const noPct = s => norm(s).replace(/\s*\d+%$/, '');
 
-/* a v3 Tile's state: done (✓ badge), its progress pill ('45%'), or none */
-const v3Status = (page, sel) => page.$$eval(sel, (l, part) => l.filter(e => !new RegExp(part).test(e.getAttribute('data-testid') || '')).map(e => {
-  if (e.querySelector('[data-testid="tile-badge"]')) return 'done';
-  const p = e.querySelector('[data-testid="tile-progress"]');
-  return p ? p.innerText.trim().replace(/\s/g, '') : 'none';
-}), PART.source);
-/* a v4 StatusBadge's state from its aria-label: 'Done', 'N % done', 'Not started' */
+/* a v4 StatusBadge's state from its aria-label: 'Done' -> done, 'N % done' -> 'N%', 'Not started' -> none */
 const v4Label = l => (l === 'Done' ? 'done' : /^(\d+) % done$/.test(l || '') ? l.replace(/^(\d+) % done$/, '$1%') : 'none');
 const v4Status = (page, sel) => page.$$eval(sel, (l, part) => l.filter(e => !new RegExp(part).test(e.getAttribute('data-testid') || '')).map(e => {
   const b = e.querySelector('[role="img"][aria-label]');
   return b ? b.getAttribute('aria-label') : null;
 }), PART.source).then(l => l.map(v4Label));
-/* v3 shows a '0%' pill for a started tile with nothing right yet; the v4 badge shows 'Not started' there. Same number;
-   the "started" hint is lost: warn, do not fail. */
-function statusEq(name, a, b) {
-  const soft = a.map(x => (x === '0%' ? 'none' : x));
-  if (same(a, b)) return R.check(name, true);
-  if (same(soft, b)) {
-    R.check(name, true);
-    const at = a.map((x, i) => (x === '0%' ? i : -1)).filter(i => i >= 0);
-    return R.warn(`${name}: v3 marks ${at.length} started tile(s) "0%", v4 shows "Not started"`, `rows ${at.join(',')}`);
-  }
-  return eq(name, a, b);
-}
 
-/* the v4 page rendered its screen: the shell, no not-found, one H1, no errors */
+/* the v4 page rendered its screen: the shell, no not-found, one H1 */
 async function v4Ok(page, label) {
   const nf = await has(page, 'v4-notfound');
-  const ph = await has(page, 'v4-placeholder');
   const h1 = await h1Count(page);
   R.check(`${label}: the v4 page renders (shell, not the not-found screen, one H1)`, (await has(page, 'v4-shell')) && !nf && h1 === 1,
     `notfound ${nf}, h1 ${h1}`);
-  return { placeholder: ph };
 }
 
-async function open3(page, path) {
-  await openNew(page, path);
-  await wait(500);
-}
 async function open4(page, path) {
   await openV4(page, path);
   await page.waitForSelector('[data-testid="v4-skeleton"]', { hidden: true, timeout: 15000 }).catch(() => {});
@@ -85,21 +71,6 @@ async function open4(page, path) {
   await wait(400);
 }
 const crumbs = page => texts(page, '[data-testid="crumbs"] [data-testid="crumb"]');
-
-/* the v4 twin of a v3 path (src/lib/v4paths.ts toV4; the same rule, written out for Node) */
-const toV4 = p => {
-  const [raw, q = ''] = p.split('?');
-  const path = '/' + raw.replace(/^\/+|\/+$/g, '');
-  const out = path === '/' || path === '/v3' ? '/v4' : path === '/study' ? '/v4/library' : '/v4' + path.replace(/^\/v3(?=\/|$)/, '');
-  return out.slice(1) + (q ? '?' + q : '');
-};
-
-/* --- data, so the routes come from the built files and routes.json, nothing hard-coded per subject --- */
-const ROUTE = name => ROUTES.find(r => r.name === name);
-const JOBS = dataJson('jobs.json');
-const jobList = Array.isArray(JOBS) ? JOBS : (JOBS.jobs || Object.values(JOBS));
-const wJob = jobList.find(j => j && (Array.isArray(j.w) ? j.w.length : j.w));
-const wJobName = wJob ? (wJob.name || wJob.n || wJob.title) : null;
 
 async function setSettings(page, patch) {
   await page.evaluate((k, patch) => {
@@ -109,546 +80,798 @@ async function setSettings(page, patch) {
   }, LS_KEY, patch);
 }
 
+/* ============ the expectations: built data + seeded state, nothing read from the app ============ */
+
+const IDX = dataJson('index.json');
+const POOL = dataJson('pool.json');
+const IDS = dataJson('ids.json');
+const JOBS = dataJson('jobs.json');
+const SEARCH = dataJson('search.json');
+const SNAP = JSON.parse(SNAPSHOT);
+const RUNNING = JSON.parse(readFileSync(new URL('./fixtures/running.json', import.meta.url), 'utf8'));
+const RUN_MCQ = JSON.parse(RUNNING.mcq);
+const RUN_W = JSON.parse(RUNNING.written);
+const ROUTE = name => ROUTES.find(r => r.name === name);
+
+/* the subject names the app shows: the NAMES table of src/lib/bn.ts (a slug without a name shows as itself) */
+const NAMES = (() => {
+  const src = readFileSync(new URL('../src/lib/bn.ts', import.meta.url), 'utf8');
+  const block = src.slice(src.indexOf('export const NAMES'), src.indexOf('};', src.indexOf('export const NAMES')));
+  return Object.fromEntries([...block.matchAll(/(?:'([^']+)'|([a-z][\w-]*))\s*:\s*'([^']*)'/g)].map(m => [m[1] || m[2], m[3]]));
+})();
+const tn = t => NAMES[t] || t;
+const GENERAL = ['gk', 'bangla', 'english', 'math'];
+const itFirst = l => [...l.filter(r => !GENERAL.includes(r.key)), ...l.filter(r => GENERAL.includes(r.key))];
+const qs = n => `${n} question${n === 1 ? '' : 's'}`;
+const plural = (n, one, many = one + 's') => `${n} ${n === 1 ? one : many}`;
+const pct = p => Math.max(0, Math.min(99, Math.round(p * 100)));
+const status = (done, progress) => (done ? 'done' : progress != null ? `${pct(progress)}%` : 'none');
+const ymdLocal = iso => { const d = new Date(iso); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
+
+const fileCache = new Map();
+const mcqFile = t => { if (!fileCache.has('m' + t)) fileCache.set('m' + t, dataJson(`mcq/${t}.json`)); return fileCache.get('m' + t); };
+const wFile = t => { if (!fileCache.has('w' + t)) fileCache.set('w' + t, dataJson(`written/${t}.json`)); return fileCache.get('w' + t); };
+const MCQ_TOPIC = new Map(IDS.mcq.map(([id, t, s]) => [id, { topic: IDS.topics[t], source: s ? 'practice' : 'previous' }]));
+const W_TOPIC = new Map(IDS.written.map(([id, t]) => [id, IDS.topics[t]]));
+const mcqById = id => mcqFile(MCQ_TOPIC.get(id).topic).find(q => q.id === id);
+const wById = id => wFile(W_TOPIC.get(id)).find(q => q.id === id);
+
+/* question counts per source setting (index.json: each subtopic's [previous, practice] pair), most first, ties in bank order */
+const VIS = src => (src === 'previous' ? [0] : src === 'practice' ? [1] : [0, 1]);
+const tot = (pair, vis) => vis.reduce((a, k) => a + pair[k], 0);
+const firstAt = (pair, vis) => Math.min(...vis.map(k => (pair[k] < 0 ? Infinity : pair[k])));
+const ranked = rows => rows.filter(r => r.n > 0).sort((a, b) => b.n - a.n || a.at - b.at);
+const mcqTopic = key => IDX.mcq.topics.find(t => t.topic === key);
+const mcqSubjects = (src = 'both') => itFirst(ranked(IDX.mcq.topics.map(t => ({
+  key: t.topic, n: t.subs.reduce((a, s) => a + tot(s.n, VIS(src)), 0), at: Math.min(...t.subs.map(s => firstAt(s.at, VIS(src)))),
+}))));
+const mcqSubs = (key, src = 'both') => ranked(mcqTopic(key).subs.map(s => ({ key: s.sub, n: tot(s.n, VIS(src)), at: firstAt(s.at, VIS(src)) })));
+const examSubs = (key, src = 'both') => mcqTopic(key).subs.filter(s => tot(s.e, VIS(src)) > 0).map(s => s.sub);
+const WSRC = new Map(IDX.written.topics.map(t => [t.topic, dataJson(`written/${t.topic}.json`)]));
+const wCount = (topic, src) => (WSRC.get(topic) || []).filter(q => src === 'both' || (q.source === 'practice' ? 'practice' : 'previous') === src).length;
+const wSubjects = (src = 'both') => itFirst(ranked(IDX.written.topics.map((t, at) => ({ key: t.topic, n: src === 'both' ? t.n : wCount(t.topic, src), at }))));
+
+/* Subject Care coverage from the seeded exam results: a question is done when its latest exam answer was correct */
+const SEP = '\u0000';
+const POOL_KEYS = (src = 'both') => {
+  const m = new Map();
+  for (const [topic, subs] of Object.entries(POOL)) for (const [sub, pair] of Object.entries(subs)) {
+    const ids = VIS(src).flatMap(k => pair[k]);
+    if (ids.length) m.set(topic + SEP + sub, ids);
+  }
+  return m;
+};
+function seenOf(results) {
+  const m = new Map();
+  [...results].sort((a, b) => (a.submitted_at || '').localeCompare(b.submitted_at || '')).forEach(r => {
+    if (!r.scope) return;
+    if (!m.has(r.scope.topic)) m.set(r.scope.topic, new Map());
+    (r.answers || []).forEach(a => { if (a.chosen !== null && a.chosen !== undefined) m.get(r.scope.topic).set(a.id, a.status === 'correct'); });
+  });
+  return m;
+}
+function careModel(results = SNAP.results, src = 'both') {
+  const pool = POOL_KEYS(src);
+  const seen = seenOf(results);
+  const examined = new Set(results.filter(r => r.scope).flatMap(r => [r.scope.topic + SEP + r.scope.sub, r.scope.topic]));
+  const cover = (topic, sub) => {
+    const got = seen.get(topic) || new Map();
+    const all = sub ? pool.get(topic + SEP + sub) || [] : [...pool].filter(([k]) => k.startsWith(topic + SEP)).flatMap(([, v]) => v);
+    const left = all.filter(id => got.get(id) !== true);
+    const wrong = left.filter(id => got.has(id)).length;
+    return { total: all.length, done: all.length - left.length, left, wrong, untouched: left.length - wrong };
+  };
+  const progress = (topic, sub) => {
+    const c = cover(topic, sub);
+    if (!c.total || !c.left.length) return null;
+    return c.done > 0 || examined.has(sub ? topic + SEP + sub : topic) ? c.done / c.total : null;
+  };
+  const subTick = (topic, sub) => { const c = cover(topic, sub); return c.total > 0 && !c.left.length; };
+  const topicDone = key => { const s = examSubs(key, src); return s.length > 0 && s.every(x => subTick(key, x)); };
+  const section = () => {
+    const work = IDX.mcq.topics.filter(t => examSubs(t.topic, src).length > 0).map(t => t.topic);
+    const flags = work.map(topicDone);
+    const done = flags.length > 0 && flags.every(Boolean);
+    const sum = work.map(k => cover(k, '')).reduce((a, c) => ({ done: a.done + c.done, total: a.total + c.total }), { done: 0, total: 0 });
+    const share = sum.total > 0 && sum.done > 0 && sum.done < sum.total ? sum.done / sum.total : null;
+    return { done, progress: done ? null : share === null ? null : Math.max(0.01, share), complete: flags.filter(Boolean).length, subjects: work.length };
+  };
+  return { cover, progress, subTick, topicDone, section };
+}
+const CARE = careModel();
+const coverNote = c => (c.done && c.left.length ? ` · ${c.done}/${c.total} correct in exams` : '');
+const leftNote = c => `Last exams: ${[c.untouched ? `${c.untouched} not answered yet` : '', c.wrong ? `${c.wrong} wrong` : ''].filter(Boolean).join(', ')}. Take an exam on these to earn the green ✓`;
+const leftButton = c => `Retake the ${c.wrong + c.untouched} ${c.wrong && c.untouched ? 'wrong & unanswered' : c.wrong ? 'wrong' : 'unanswered'}`;
+
+/* the written grades: latest grade per question; a subject's tally per done set; the tick rules of src/lib/wcover.ts */
+const W_PROG = (() => {
+  const m = new Map();
+  [...SNAP.written].sort((a, b) => (a.at < b.at ? -1 : 1)).forEach(g => m.set(g.id, g));
+  return m;
+})();
+const tallyBy = (pairs, done) => {
+  const m = new Map();
+  for (const [id, g] of pairs) { const t = m.get(g) || { done: 0, total: 0 }; t.total++; if (done.has(id)) t.done++; m.set(g, t); }
+  return m;
+};
+const tickOf = (t, touched = t.done > 0) => {
+  const done = t.total > 0 && t.done >= t.total;
+  return { done, progress: !done && t.total > 0 && touched ? Math.min(t.done, t.total) / t.total : null };
+};
+const rollUp = (kids, touched) => {
+  const work = [...kids].filter(t => t.total > 0);
+  const sum = work.reduce((a, t) => ({ done: a.done + Math.min(t.done, t.total), total: a.total + t.total }), { done: 0, total: 0 });
+  const done = work.length > 0 && work.every(t => t.done >= t.total);
+  return { done, progress: done ? null : tickOf(sum, touched ?? sum.done > 0).progress, complete: work.filter(t => t.done >= t.total).length, of: work.length };
+};
+const W_OK = new Set([...W_PROG].filter(([, g]) => g.grade === 'ok').map(([id]) => id));
+const W_OK_BY = tallyBy(W_TOPIC, W_OK);
+const W_GRADED_BY = tallyBy(W_TOPIC, new Set(W_PROG.keys()));
+const W_CARE_TREE = rollUp(W_OK_BY.values(), [...W_GRADED_BY.values()].some(t => t.done > 0));
+const wReadTree = memo => rollUp(tallyBy(W_TOPIC, memo).values());
+/* a written subject's subtopics, biggest first (ties in file order), with their coverage from the grades */
+function wSubCovers(topic, prog = W_PROG) {
+  const list = wFile(topic).filter(q => q.topic === topic);
+  const n = new Map();
+  list.forEach(q => n.set(q.sub, (n.get(q.sub) || 0) + 1));
+  return [...n].sort((a, b) => b[1] - a[1]).map(([sub]) => {
+    const qs2 = list.filter(q => q.sub === sub);
+    const unread = qs2.filter(q => !prog.has(q.id)).length;
+    const done = qs2.filter(q => prog.get(q.id)?.grade === 'ok').length;
+    const left = qs2.length - done;
+    return { sub, total: qs2.length, done, unread, left, list: qs2 };
+  });
+}
+const wSubTick = c => status(c.total > 0 && !c.left, c.total && c.left && c.unread < c.total ? c.done / c.total : null);
+const wSubName = sub => (sub === null ? 'All questions' : sub || 'Others');
+
+/* per-question history of the seeded exams and practice (src/lib/history.ts progress) */
+const HIST = (() => {
+  const ev = [];
+  SNAP.results.forEach(r => r.answers.forEach(a => ev.push({ id: a.id, status: a.status, at: r.submitted_at })));
+  (SNAP.practice || []).forEach(p => ev.push(p));
+  ev.sort((a, b) => (a.at < b.at ? -1 : 1));
+  const m = new Map();
+  for (const e of ev) { const h = m.get(e.id) || { seen: 0, wrong: 0 }; h.seen++; if (e.status !== 'correct') h.wrong++; m.set(e.id, h); }
+  return m;
+})();
+
+/* the Weakness Analyzer rule (src/lib/weakness.ts): answered questions of Subject Care exams grouped by subtopic */
+function weakRows(attempts) {
+  const groups = new Map();
+  [...attempts].sort((a, b) => (a.at < b.at ? -1 : a.at > b.at ? 1 : 0)).forEach(a => {
+    const k = a.topic + SEP + a.sub;
+    let g = groups.get(k);
+    if (!g) groups.set(k, (g = { topic: a.topic, sub: a.sub, answered: 0, wrong: 0, last: new Map(), bad: new Set() }));
+    g.answered++; g.wrong += a.wrong; g.last.set(a.id, a.wrong); if (a.wrong > 0) g.bad.add(a.id);
+  });
+  const rows = [], few = [];
+  for (const g of groups.values()) {
+    if (g.wrong <= 0) continue;
+    const ids = [...g.last];
+    const row = { ...g, pct: Math.round((100 * g.wrong) / g.answered), score: (g.wrong + 1) / (g.answered + 3),
+      still: ids.filter(([, w]) => w > 0).length, fixed: ids.filter(([id, w]) => w === 0 && g.bad.has(id)).length };
+    (g.answered < 5 ? few : rows).push(row);
+  }
+  const by = (a, b) => b.score - a.score || b.still - a.still || a.sub.localeCompare(b.sub) || a.topic.localeCompare(b.topic);
+  return [...rows.sort(by), ...few.sort(by)];
+}
+const POOL_SUB = new Map(Object.entries(POOL).flatMap(([topic, subs]) => Object.entries(subs).flatMap(([sub, pair]) => pair.flat().map(id => [id, { topic, sub }]))));
+const MCQ_ATTEMPTS = SNAP.results.flatMap(r => (r.scope ? r.answers : []).filter(a => a.status === 'correct' || a.status === 'wrong').map(a => {
+  const at = POOL_SUB.get(a.id) || (r.scope.sub ? r.scope : null);
+  return at ? { id: a.id, topic: at.topic, sub: at.sub, wrong: a.status === 'wrong' ? 1 : 0, at: r.submitted_at } : null;
+}).filter(Boolean));
+const W_ATTEMPTS = SNAP.written.filter(g => g.exam && g.exam.startsWith('ws:'));
+
+/* the course table (src/features/course/lessons.ts LESSONS): classes with a video, in order, and their sections */
+const LESSONS = [...readFileSync(new URL('../src/features/course/lessons.ts', import.meta.url), 'utf8')
+  .matchAll(/\{\s*v:\s*(\d+),\s*video:\s*"[^"]*",\s*it:\s*"([^"]*)"/g)].map(m => ({ v: Number(m[1]), it: m[2] }));
+
+/* MCQ text as the page shows it: the question and its options with letters */
+const LETTERS = ['A', 'B', 'C', 'D', 'E'];
+async function questionsOf(page) {
+  return page.$$eval('[data-testid^="q"]', l => l.filter(e => /^q\d+$/.test(e.getAttribute('data-testid'))).map(e => {
+    const id = e.getAttribute('data-testid');
+    const opts = [...e.querySelectorAll(`[data-testid^="${id}-opt"]`)].filter(o => /-opt\d+$/.test(o.getAttribute('data-testid')))
+      .map(o => o.innerText.replace(/✓\s*Correct/g, '').replace(/Your answer/g, '').replace(/\s+/g, ' ').trim());
+    return { head: (e.innerText || '').replace(/\s+/g, ' ').trim(), opts };
+  }));
+}
+/* each shown card is the expected question: its text and its options in order (letter + text) */
+function sameQuestions(name, got, want) {
+  const bad = [];
+  if (got.length !== want.length) bad.push(`count ${got.length} want ${want.length}`);
+  want.forEach((q, i) => {
+    const g = got[i];
+    if (!g) return;
+    if (!holds(g.head, q.q)) bad.push(`q${i} text`);
+    const opts = q.options || [];
+    if (g.opts.length !== opts.length || !opts.every((o, k) => g.opts[k].startsWith(LETTERS[k]) && holds(g.opts[k].slice(1), o, 30))) bad.push(`q${i} options`);
+  });
+  return R.check(name, !bad.length, bad.slice(0, 5).join(', ') + (got[0] ? ` | first ${short(got[0].head, 100)}` : ''));
+}
+
 /* --- the rows --- */
 const ROWS = [];
-const row = (id, title, fn, opts = {}) => ROWS.push({ id, title, fn, ...opts });
+const row = (id, title, fn) => ROWS.push({ id, title, fn });
 
-/* P0: every v3 page of routes.json (v3 group F, and every classic page that stays or redirects to a v3 page) has a /v4 twin
-   that renders */
-row('P0', 'every v3 route has a rendering v4 twin', async (page, ctx) => {
+/* P0: every page a route of routes.json lands on (final, or the path itself for the v4 routes) is a v4 page that
+   renders, opened once each, with the route's seed and course state */
+row('P0', 'every route lands on a rendering v4 page', async (page, ctx) => {
   const seen = new Set();
   for (const r of ROUTES) {
-    if (r.group === 'V4' || r.direct === false) continue;
-    const v3 = r.final !== undefined ? r.final : r.path;
-    if (r.final === '' && r.path !== '') continue;
-    if (seen.has(v3)) continue;
-    seen.add(v3);
-    const v4 = toV4(v3);
-    const p2 = await ctx.fresh(r.seed);
-    await open4(p2, v4);
+    if (r.direct === false) continue;
+    const dest = (r.final !== undefined ? r.final : r.path).replace(/^\/+/, '');
+    if (dest !== 'v4' && !dest.startsWith('v4/')) {
+      R.check(`P0: /${r.path} lands on a v4 page`, false, `final ${dest}`);
+      continue;
+    }
+    if (seen.has(dest)) continue;
+    seen.add(dest);
+    const p2 = await ctx.fresh(r.seed, r.course);
+    await open4(p2, dest);
     const nf = await has(p2, 'v4-notfound');
-    const ph = await has(p2, 'v4-placeholder');
-    if (ph) SKIP(`P0: /${v3} -> /${v4}`, 'placeholder (being built)');
-    else R.check(`P0: /${v3} -> /${v4} renders`, (await has(p2, 'v4-shell')) && !nf && (await h1Count(p2)) === 1, `notfound ${nf}`);
+    const h1 = await h1Count(p2);
+    R.check(`P0: /${dest} renders`, (await has(p2, 'v4-shell')) && !nf && h1 === 1, `notfound ${nf}, h1 ${h1}`);
     await p2.close();
   }
+  R.check('P0: routes.json gives v4 pages to open', seen.size >= 30, String(seen.size));
 });
 
-row('P12', 'breadcrumbs: same steps and labels', async page => {
-  const paths = ['v3/mcq/care/c-programming/Pointers%20%26%20Memory%20Allocation', 'v3/mcq/read/ms-office/MS%20PowerPoint', 'v3/mcq/jobs',
-    'v3/written/care/database/NoSQL%2C%20NewSQL%20%26%20Modern%20Databases', 'v3/written/read/database', 'v3/weak/written', 'results',
-    ROUTE('result').path, ROUTE('wresult').path, 'search', 'handnotes', ROUTE('hn-petrobangla').path, ROUTE('sg').path, ROUTE('vv').path, 'study'];
-  for (const p of paths) {
-    await open3(page, p);
-    const a = await crumbs(page);
-    await open4(page, toV4(p));
-    const b = await crumbs(page);
-    eq(`P12: crumbs of /${p}`, a, b);
+/* P12: the breadcrumbs, from the fixed section words and the names in the data */
+row('P12', 'breadcrumbs: steps and labels', async page => {
+  const hnDoc = id => IDX.handnotes.flatMap(g => g.docs).find(d => d.id === id).title;
+  const sg = IDX.suggestions.find(s => s.id === ROUTE('sg').path.split('/')[1]).title;
+  const vv = IDX.viva.items.find(s => s.id === ROUTE('vv').path.split('/')[1]).title;
+  const cases = [
+    ['v4/mcq/care/c-programming/Pointers%20%26%20Memory%20Allocation', ['Home', 'MCQ Subject Care', tn('c-programming'), 'Pointers & Memory Allocation']],
+    ['v4/mcq/read/ms-office/MS%20PowerPoint', ['Home', 'MCQ Reading mode', tn('ms-office'), 'MS PowerPoint']],
+    ['v4/mcq/jobs', ['Home', 'MCQ', 'MCQ Job Solutions']],
+    ['v4/written/care/database/NoSQL%2C%20NewSQL%20%26%20Modern%20Databases', ['Home', 'Written Subject Care', tn('database'), 'NoSQL, NewSQL & Modern Databases']],
+    ['v4/written/read/database', ['Home', 'Written Reading mode', tn('database')]],
+    ['v4/weak/written', ['Home', 'Written', 'Written Weakness Analyzer']],
+    ['v4/results', ['Home', 'Exam History']],
+    [ROUTE('result').final, ['Home', 'Exam History', 'Result']],
+    [ROUTE('wresult').final, ['Home', 'Exam History', 'Result']],
+    ['v4/search', ['Home', 'Search']],
+    ['v4/handnotes', ['Home', 'Hand Notes']],
+    [ROUTE('hn-petrobangla').final, ['Home', 'Hand Notes', hnDoc(ROUTE('hn-petrobangla').path.split('/').pop())]],
+    [ROUTE('sg').final, ['Home', 'Suggestions', sg]],
+    [ROUTE('vv').final, ['Home', 'Viva experience', vv]],
+    ['v4/library', ['Home', 'Study material']],
+  ];
+  for (const [p, want] of cases) {
+    await open4(page, p);
+    eq(`P12: crumbs of /${p}`, await crumbs(page), want);
   }
 });
 
+/* P18: the seeded running exams (tests/fixtures/running.json) show on Home with Resume; without them no card */
 row('P18', 'home: running exam cards', async (page, ctx) => {
   const p = await ctx.fresh(['snapshot', 'running', 'wrunning']);
-  await open3(p, '');
-  const a = [await has(p, 'v3-running'), await has(p, 'v3-wrunning')];
   await open4(p, 'v4');
   await v4Ok(p, 'P18 home');
-  const b = [await has(p, 'v4-home-running'), await has(p, 'v4-home-wrunning')];
-  eq('P18: running MCQ / written exam cards', a, b);
+  eq('P18: running MCQ / written exam cards (both seeded)', [await has(p, 'v4-home-running'), await has(p, 'v4-home-wrunning')], [true, true]);
+  eq('P18: the cards name the seeded exams', [await has(p, 'v4-home-running') && norm(await firstText(p, 'v4-home-running')).includes(RUN_MCQ.title),
+    await has(p, 'v4-home-wrunning') && norm(await firstText(p, 'v4-home-wrunning')).includes(RUN_W.title)], [true, true]);
   const res = await p.$eval(tid('v4-home-running-resume'), e => e.getAttribute('href') || '').catch(() => '');
   R.check('P18: Resume opens /v4/exam', /\/v4\/exam$/.test(decodeURIComponent(res)), res);
   await p.close();
+  await open4(page, 'v4');
+  eq('P18: no running exam seeded, no card', [await has(page, 'v4-home-running'), await has(page, 'v4-home-wrunning')], [false, false]);
 });
 
 row('P19', 'home: tiles, counts and section ticks', async page => {
-  await open3(page, '');
-  const a = {
-    history: nums(await firstText(page, 'v3-history-note')), hn: nums(await firstText(page, 'v3-hn-note')),
-    sg: nums(await firstText(page, 'v3-sg-note')), vv: nums(await firstText(page, 'v3-vv-note')),
-  };
-  const ticks3 = {};
-  for (const k of ['mcq-care', 'mcq-read', 'w-care', 'w-read']) ticks3[k] = (await v3Status(page, tid(`v3-${k}`)))[0];
   await open4(page, 'v4');
   await v4Ok(page, 'P19 home');
-  const b = {
+  const hn = IDX.handnotes.reduce((n, g) => n + g.docs.length, 0);
+  const sets = IDX.handnotes.filter(g => g.docs.length).length;
+  const want = {
+    history: [SNAP.results.length + SNAP.writtenResults.length], hn: sets > 1 ? [hn, sets] : [hn],
+    sg: [IDX.suggestions.length], vv: [IDX.viva.items.length],
+  };
+  const got = {
     history: nums(await firstText(page, 'v4-home-history')), hn: nums(await firstText(page, 'v4-home-hn')),
     sg: nums(await firstText(page, 'v4-home-sg')), vv: nums(await firstText(page, 'v4-home-vv')),
   };
-  eq('P19: home counts (exam history, hand notes, suggestions, viva)', a, b);
-  const ticks4 = {};
-  for (const k of ['mcq-care', 'mcq-read', 'w-care', 'w-read']) ticks4[k] = (await v4Status(page, tid(`v4-home-${k}`)))[0];
-  statusEq('P19: home section ticks (MCQ / written Subject Care and Reading mode)', Object.values(ticks3), Object.values(ticks4));
-  for (const k of ['mcq-jobs', 'mcq-weak', 'w-jobs', 'w-weak', 'search']) {
-    R.check(`P19: home has the ${k} tile`, await has(page, `v4-home-${k}`));
-  }
+  eq('P19: home counts (exam history, hand notes and sets, suggestions, viva)', got, want);
+  const ticks = [];
+  for (const k of ['mcq-care', 'mcq-read', 'w-care', 'w-read']) ticks.push((await v4Status(page, tid(`v4-home-${k}`)))[0]);
+  const c = CARE.section();
+  eq('P19: home section ticks (MCQ / written Subject Care and Reading mode)', ticks,
+    [status(c.done, c.progress), 'none', status(W_CARE_TREE.done, W_CARE_TREE.progress), 'none']);
+  for (const k of ['mcq-jobs', 'mcq-weak', 'w-jobs', 'w-weak', 'search']) R.check(`P19: home has the ${k} tile`, await has(page, `v4-home-${k}`));
 });
 
 row('P20', 'MCQ and written hubs', async page => {
-  await open3(page, 'v3/mcq');
-  const a = [];
-  for (const k of ['care', 'read', 'jobs', 'weak']) a.push(await has(page, `hub-${k}`));
   await open4(page, 'v4/mcq');
   await v4Ok(page, 'P20 MCQ hub');
-  const b = [];
-  for (const k of ['care', 'read', 'jobs', 'weak']) b.push(await has(page, `hub-${k}`));
-  eq('P20: MCQ hub sections (care, read, jobs, weak)', a, b);
-  await open3(page, 'v3/written');
-  const ids = ['v3w-care-tile', 'v3w-read-tile', 'v3w-jobs-tile', 'v3w-weak-tile'];
-  const c = await Promise.all(ids.map(i => firstText(page, i).then(norm)));
-  const t3 = [...await v3Status(page, tid('v3w-care-tile')), ...await v3Status(page, tid('v3w-read-tile'))];
+  const a = [];
+  for (const k of ['care', 'read', 'jobs', 'weak']) a.push(await has(page, `hub-${k}`));
+  eq('P20: MCQ hub sections (care, read, jobs, weak)', a, [true, true, true, true]);
+  const c = CARE.section();
+  eq('P20: MCQ hub section ticks', [...await v4Status(page, tid('hub-care')), ...await v4Status(page, tid('hub-read'))], [status(c.done, c.progress), 'none']);
   await open4(page, 'v4/written');
   await v4Ok(page, 'P20 written hub');
-  const d = await Promise.all(ids.map(i => firstText(page, i).then(s => norm(s).replace(/\s*\d+%$/, ''))));
-  eq('P20: written hub tiles', c.map(s => s.replace(/\s*\d+%$/, '')), d);
-  const t4 = [...await v4Status(page, tid('v3w-care-tile')), ...await v4Status(page, tid('v3w-read-tile'))];
-  statusEq('P20: written hub section ticks', t3, t4);
+  const ids = ['v3w-care-tile', 'v3w-read-tile', 'v3w-jobs-tile', 'v3w-weak-tile'];
+  const titles = await Promise.all(ids.map(i => firstText(page, i).then(norm)));
+  R.check('P20: written hub tiles (Subject Care, Reading mode, Job Solutions, Weakness Analyzer)',
+    ['Subject Care', 'Reading mode', 'Job Solutions', 'Weakness Analyzer'].every((t, i) => titles[i].startsWith(t)), show(titles));
+  eq('P20: written hub section ticks', [...await v4Status(page, tid('v3w-care-tile')), ...await v4Status(page, tid('v3w-read-tile'))],
+    [status(W_CARE_TREE.done, W_CARE_TREE.progress), 'none']);
 });
 
 row('P21', 'MCQ Subject Care subjects: names, counts, ticks, progress', async page => {
-  await open3(page, 'v3/mcq/care');
-  const a = await textsOf(page, 'subject-tile');
-  const s3 = await v3Status(page, tid('subject-tile'));
-  const p3 = nums(await firstText(page, 'care-progress')).slice(0, 2);
   await open4(page, 'v4/mcq/care');
   await v4Ok(page, 'P21');
-  const b = (await textsOf(page, 'subject-tile')).map(s => s.replace(/\s*\d+%$/, ''));
-  eq('P21: subject tiles (names and question counts, in order)', a.map(s => s.replace(/\s*\d+%$/, '')), b);
-  statusEq('P21: subject ticks', s3, await v4Status(page, tid('subject-tile')));
-  eq('P21: "X / Y subjects complete"', p3, nums(await firstText(page, 'care-progress')).slice(0, 2));
+  const list = mcqSubjects();
+  eq('P21: subject tiles (names and question counts, in order)', (await textsOf(page, 'subject-tile')).map(noPct), list.map(t => `${tn(t.key)} ${qs(t.n)}`));
+  eq('P21: subject ticks', await v4Status(page, tid('subject-tile')), list.map(t => status(CARE.topicDone(t.key), CARE.progress(t.key, ''))));
+  const s = CARE.section();
+  eq('P21: "X / Y subjects complete"', nums(await firstText(page, 'care-progress')).slice(0, 2), [s.complete, s.subjects]);
 });
 
-row('P7', 'MCQ question source changes MCQ counts only, the same in both apps', async (page, ctx) => {
+row('P7', 'MCQ question source changes MCQ counts only (the written source set on its own)', async (page, ctx) => {
   const p = await ctx.fresh(['snapshot']);
-  await open3(p, 'v3/mcq/care');
-  const both = await textsOf(p, 'subject-tile');
+  const both = mcqSubjects('both').map(t => `${tn(t.key)} ${qs(t.n)}`);
+  const db = IDX.written.topics.find(t => t.topic === 'database');
+  const dbWant = `${tn('database')} ${qs(db.n)}${W_OK_BY.get('database')?.done ? ` · got ${W_OK_BY.get('database').done} right` : ''}`;
+  await open4(p, 'v4/mcq/care');
   for (const src of ['previous', 'practice']) {
-    await setSettings(p, { questionSource: src });
-    await open3(p, 'v3/mcq/care');
-    const a = await textsOf(p, 'subject-tile');
-    await open3(p, 'v3/written/care');
-    const wa = await textsOf(p, 'v3w-topic-database');
+    await setSettings(p, { questionSource: src, wQuestionSource: 'both' });
+    const want = mcqSubjects(src).map(t => `${tn(t.key)} ${qs(t.n)}`);
+    R.check(`P7: the MCQ source "${src}" changes the MCQ counts (data)`, !same(want, both), show(want.slice(0, 3)));
     await open4(p, 'v4/mcq/care');
-    const b = await textsOf(p, 'subject-tile');
-    R.check(`P7: the MCQ source "${src}" changes the MCQ counts`, !same(a, both), show(a.slice(0, 3)));
-    eq(`P7: MCQ subject counts with the MCQ source "${src}"`, a.map(s => s.replace(/\s*\d+%$/, '')), b.map(s => s.replace(/\s*\d+%$/, '')));
+    eq(`P7: MCQ subject counts with the MCQ source "${src}"`, (await textsOf(p, 'subject-tile')).map(noPct), want);
     R.check(`P7: the MCQ source chip shows "${src}"`, new RegExp(src, 'i').test(await firstText(p, 'v4-src-mcq') || ''), await firstText(p, 'v4-src-mcq'));
     await open4(p, 'v4/written/care');
-    eq(`P7: written counts ignore the MCQ source "${src}"`, wa.map(norm).map(s => s.replace(/\s*\d+%$/, '')), (await textsOf(p, 'v3w-topic-database')).map(norm).map(s => s.replace(/\s*\d+%$/, '')));
+    eq(`P7: written counts ignore the MCQ source "${src}"`, (await textsOf(p, 'v3w-topic-database')).map(noPct), [dbWant]);
   }
   await p.close();
 });
 
-row('P9', 'written question source changes written reading counts only, the same in both apps', async (page, ctx) => {
-  /* the written source filters reading mode (useWSubjectRows: Subject Care always counts every question) */
+/* the written source setting filters written questions site-wide (ARCHITECTURE.md, Written Reading mode; useWSubjectRows):
+   it shows on the chip, Reading mode lists only that source's subjects and counts, and MCQ counts do not move */
+row('P9', 'written question source: shown on the chip, written reading follows it, MCQ counts unchanged', async (page, ctx) => {
   const p = await ctx.fresh(['snapshot']);
-  const strip = l => l.map(norm).map(s => s.replace(/\s*\d+%$/, '')).sort();
-  await open3(p, 'v3/written/read');
-  const both = await texts(p, '[data-testid^="v3w-topic-"]');
+  const mWant = mcqSubjects('both').map(t => `${tn(t.key)} ${qs(t.n)}`);
+  await open4(p, 'v4/written/read');
   for (const src of ['previous', 'practice']) {
     await setSettings(p, { wQuestionSource: src });
-    await open3(p, 'v3/written/read');
-    const a = await texts(p, '[data-testid^="v3w-topic-"]');
-    await open3(p, 'v3/mcq/care');
-    const ma = await textsOf(p, 'subject-tile');
     await open4(p, 'v4/written/read');
-    const b = await texts(p, '[data-testid^="wr-topic-"]');
-    R.check(`P9: the written source "${src}" changes the written reading counts`, !same(strip(a), strip(both)), show(a.slice(0, 3)));
-    eq(`P9: written reading subject counts with the written source "${src}"`, strip(a), strip(b));
+    eq(`P9: written reading subjects with the written source "${src}": only that source's subjects and counts`,
+      (await texts(p, '[data-testid^="wr-topic-"]')).map(noPct), wSubjects(src).map(t => `${tn(t.key)} ${qs(t.n)}`));
     R.check(`P9: the written source chip shows "${src}"`, new RegExp(src, 'i').test(await firstText(p, 'v4-src-written') || ''), await firstText(p, 'v4-src-written'));
     await open4(p, 'v4/mcq/care');
-    eq(`P9: MCQ counts ignore the written source "${src}"`, strip(ma), strip(await textsOf(p, 'subject-tile')));
+    eq(`P9: MCQ counts ignore the written source "${src}"`, (await textsOf(p, 'subject-tile')).map(noPct), mWant);
   }
   await p.close();
 });
 
 row('P22', 'MCQ subject page: subtopics, counts, ticks, coverage', async page => {
   for (const topic of ['c-programming', 'cloud-computing']) {
-    await open3(page, `v3/mcq/care/${topic}`);
-    const a = await textsOf(page, 'sub-tile');
-    const all = norm(await firstText(page, 'tile-all'));
-    const s3 = await v3Status(page, tid('sub-tile'));
-    const p3 = nums(await firstText(page, 'topic-progress')).slice(0, 2);
     await open4(page, `v4/mcq/care/${topic}`);
     await v4Ok(page, `P22 ${topic}`);
-    const strip = l => l.map(s => s.replace(/\s*\d+%$/, ''));
-    eq(`P22: ${topic} subtopic tiles (names, counts, order)`, strip(a), strip(await textsOf(page, 'sub-tile')));
-    eq(`P22: ${topic} "All questions" tile`, all.replace(/\s*\d+%$/, ''), norm(await firstText(page, 'tile-all')).replace(/\s*\d+%$/, ''));
-    statusEq(`P22: ${topic} subtopic ticks`, s3, await v4Status(page, tid('sub-tile')));
-    eq(`P22: ${topic} "x/y subtopics fully covered"`, p3, nums(await firstText(page, 'topic-progress')).slice(0, 2));
+    const subs = mcqSubs(topic);
+    eq(`P22: ${topic} subtopic tiles (names, counts with "x/y correct in exams", order)`, (await textsOf(page, 'sub-tile')).map(noPct),
+      subs.map(s => `${s.key} ${qs(s.n)}${coverNote(CARE.cover(topic, s.key))}`));
+    const n = mcqTopic(topic).subs.reduce((a, s) => a + tot(s.n, VIS('both')), 0);
+    eq(`P22: ${topic} "All questions" tile`, noPct(await firstText(page, 'tile-all')), `All questions ${qs(n)}${coverNote(CARE.cover(topic, ''))}`);
+    eq(`P22: ${topic} "All questions" tick`, (await v4Status(page, tid('tile-all')))[0], status(CARE.topicDone(topic), CARE.progress(topic, '')));
+    eq(`P22: ${topic} subtopic ticks`, await v4Status(page, tid('sub-tile')), subs.map(s => status(CARE.subTick(topic, s.key), CARE.progress(topic, s.key))));
+    const need = examSubs(topic);
+    eq(`P22: ${topic} "x/y subtopics fully covered"`, nums(await firstText(page, 'topic-progress')).slice(0, 2), [need.filter(s => CARE.subTick(topic, s)).length, need.length]);
   }
 });
 
-async function questionsOf(page) {
-  return page.$$eval('[data-testid^="q"]', l => l.filter(e => /^q\d+$/.test(e.getAttribute('data-testid'))).map(e => {
-    const id = e.getAttribute('data-testid');
-    const opts = [...e.querySelectorAll(`[data-testid^="${id}-opt"]`)].filter(o => /-opt\d+$/.test(o.getAttribute('data-testid')))
-      .map(o => o.innerText.replace(/✓\s*Correct/g, '').replace(/\s+/g, ' ').trim());
-    const head = (e.innerText || '').replace(/★/g, '').replace(/✓\s*Correct/g, '').replace(/\s+/g, ' ').trim().slice(0, 80);
-    return { head, opts };
-  }));
-}
-
 row('P24', 'practice page: questions, options, pager, coverage and history', async page => {
-  const subs = ['v3/mcq/care/ms-office/MS%20PowerPoint', 'v3/mcq/care/cloud-computing/Cloud%20Service%20Models',
-    'v3/mcq/care/c-programming/Pointers%20%26%20Memory%20Allocation'];
-  for (const p of subs) {
-    await open3(page, p);
-    const a = await questionsOf(page);
-    const pg3 = nums(await firstText(page, 'pageno'));
-    const left3 = norm(await firstText(page, 'leftNote'));
-    const cover3 = nums(await firstText(page, 'cover-label'));
-    const del3 = await has(page, 'delScope');
-    const ex3 = await has(page, 'asExam');
-    await open4(page, toV4(p));
-    await v4Ok(page, `P24 ${p}`);
-    eq(`P24: ${p} questions and options, page 1`, a, await questionsOf(page));
-    const pg4 = nums(await firstText(page, 'pageno')).slice(-2);
-    R.check(`P24: ${p} pager "page / pages"`, same(pg3, pg4) || (pg3[1] === 1 && !pg4.length), `v3 ${show(pg3)} | v4 ${show(pg4)} (v4 hides a one-page pager)`);
-    eq(`P26: ${p} left note`, left3, norm(await firstText(page, 'leftNote')));
-    const cover4 = nums(await firstText(page, 'cover-meter') || await firstText(page, 'scopehist'));
-    R.check(`P26: ${p} coverage numbers`, !cover3.length || same(cover3.slice(0, 2), cover4.slice(0, 2)) || cover3.every(n => cover4.includes(n)), `v3 ${show(cover3)} | v4 ${show(cover4)}`);
-    eq(`P25/P26: ${p} "Take an exam" and "Delete exam history" present`, [ex3, del3], [await has(page, 'asExam'), await has(page, 'delScope') || await has(page, 'care-more')]);
+  for (const [topic, sub] of [['ms-office', 'MS PowerPoint'], ['cloud-computing', 'Cloud Service Models'], ['c-programming', 'Pointers & Memory Allocation']]) {
+    const p = `v4/mcq/care/${topic}/${encodeURIComponent(sub)}`;
+    const list = mcqFile(topic).filter(q => q.sub === sub);
+    const scoped = SNAP.results.filter(r => r.scope && r.scope.topic === topic && r.scope.sub === sub);
+    const c = CARE.cover(topic, sub);
+    await open4(page, p);
+    await v4Ok(page, `P24 ${sub}`);
+    sameQuestions(`P24: ${sub} questions and options, page 1`, await questionsOf(page), list.slice(0, 20));
+    eq(`P24: ${sub} question count line`, nums(await firstText(page, 'practice-count')).slice(0, 1), [list.length]);
+    const pages = Math.ceil(list.length / 20);
+    eq(`P24: ${sub} pager "page / pages" (hidden for one page)`, nums(await firstText(page, 'pageno')).slice(-2), pages > 1 ? [1, pages] : []);
+    const shown = scoped.length > 0 || c.done > 0 || c.wrong > 0;
+    eq(`P26: ${sub} coverage numbers (shown once examined)`, nums(await firstText(page, 'cover-meter')),
+      shown ? (c.left.length ? [c.done, c.total, Math.round((100 * c.done) / c.total)] : [c.total]) : []);
+    eq(`P26: ${sub} left note`, norm(await firstText(page, 'leftNote')), shown && c.left.length ? norm(leftNote(c)) : '');
+    eq(`P26: ${sub} retake button`, norm(await firstText(page, 'leftExam')), shown && c.left.length ? leftButton(c) : '');
+    eq(`P26: ${sub} exams taken here`, nums(await firstText(page, 'taken')), scoped.length ? [scoped.length] : []);
+    eq(`P25/P26: ${sub} "Take an exam" present, the exam-history menu only with exams here`,
+      [await has(page, 'asExam'), await has(page, 'care-more')], [list.some(q => q.answer !== null && q.answer !== undefined && (q.options || []).length > 1), scoped.length > 0]);
   }
 });
 
 row('P27', 'MCQ reading mode: subjects, subject, subtopic, memorized tallies', async page => {
-  await open3(page, 'v3/mcq/read');
-  const a = await textsOf(page, 'subject-tile');
-  const s3 = await v3Status(page, tid('subject-tile'));
   await open4(page, 'v4/mcq/read');
   await v4Ok(page, 'P27 read subjects');
-  const strip = l => l.map(s => s.replace(/\s*\d+%$/, ''));
-  eq('P27: reading subject rows (names, counts, order)', strip(a), strip(await textsOf(page, 'subject-row')));
-  statusEq('P27: reading subject ticks (memorized)', s3, await v4Status(page, tid('subject-row')));
-  await open3(page, 'v3/mcq/read/ms-office');
-  const subs = await textsOf(page, 'sub-tile');
-  const all = norm(await firstText(page, 'tile-all'));
-  const ss3 = await v3Status(page, tid('sub-tile'));
-  const tp3 = nums(await firstText(page, 'topic-progress'));
+  const list = mcqSubjects();
+  eq('P27: reading subject rows (names, counts, order)', (await textsOf(page, 'subject-row')).map(noPct), list.map(t => `${tn(t.key)} ${qs(t.n)}`));
+  eq('P27: reading subject ticks (nothing memorized in the seed)', await v4Status(page, tid('subject-row')), list.map(() => 'none'));
   await open4(page, 'v4/mcq/read/ms-office');
   await v4Ok(page, 'P27 read subject');
-  eq('P27: reading subtopic rows', strip(subs), strip(await textsOf(page, 'sub-row')));
-  eq('P27: reading "All questions" row', all, norm(await firstText(page, 'row-all')));
-  statusEq('P27: reading subtopic ticks', ss3, await v4Status(page, tid('sub-row')));
-  eq('P27: "x/y subtopics memorized · a/b questions"', tp3, nums(await firstText(page, 'topic-progress')));
-  const sub = 'v3/mcq/read/ms-office/MS%20PowerPoint';
-  await open3(page, sub);
-  const q3 = await questionsOf(page);
-  const rc3 = norm(await firstText(page, 'read-count'));
-  const tags3 = (await textsOf(page, 'exam-tag')).map(norm);
-  const mc3 = nums(await firstText(page, 'memo-count'));
-  const ex3 = (await textsOf(page, 'expl-details')).length;
-  await open4(page, toV4(sub));
+  const subs = mcqSubs('ms-office');
+  const n = subs.reduce((a, s) => a + s.n, 0);
+  eq('P27: reading subtopic rows', (await textsOf(page, 'sub-row')).map(noPct), subs.map(s => `${s.key} ${qs(s.n)}`));
+  eq('P27: reading "All questions" row', norm(await firstText(page, 'row-all')), `All questions ${qs(n)}`);
+  eq('P27: reading subtopic ticks', await v4Status(page, tid('sub-row')), subs.map(() => 'none'));
+  eq('P27: "x/y subtopics memorized · a/b questions"', nums(await firstText(page, 'topic-progress')), [0, subs.length, 0, n]);
+  const qlist = mcqFile('ms-office').filter(q => q.sub === 'MS PowerPoint');
+  await open4(page, 'v4/mcq/read/ms-office/MS%20PowerPoint');
   await v4Ok(page, 'P27 read subtopic');
-  eq('P27: reading questions and options', q3, await questionsOf(page));
-  eq('P27: read-count line', rc3, norm(await firstText(page, 'read-count')));
-  eq('P27: exam tags', tags3, (await textsOf(page, 'exam-tag')).map(norm));
-  eq('P27: explanation folds', ex3, (await textsOf(page, 'expl-details')).length);
-  eq('P28: "x / y memorized"', mc3, nums(await firstText(page, 'memo-count')).slice(0, 2));
+  sameQuestions('P27: reading questions and options', await questionsOf(page), qlist.slice(0, 20));
+  eq('P27: read-count line', nums(await firstText(page, 'read-count')).slice(0, 1), [qlist.length]);
+  eq('P27: exam tags', (await textsOf(page, 'exam-tag')).map(norm), qlist.slice(0, 20).flatMap(q => q.exams || []));
+  eq('P27: explanation folds', (await textsOf(page, 'expl-details')).length, qlist.slice(0, 20).filter(q => q.hasExpl).length);
+  eq('P28: "x / y memorized"', nums(await firstText(page, 'memo-count')).slice(0, 2), [0, qlist.length]);
 });
 
-/* the memorized mark is one store: marking in v3 shows in v4 and back, with the same tallies at every tree level */
-row('P28', 'memorized (MCQ): one store, same tallies in both apps', async (page, ctx) => {
+/* the memorized mark is one store: marked on the subtopic page, it rolls up to the subject, the subject list and Home */
+row('P28', 'memorized (MCQ): marks roll up the tree', async (page, ctx) => {
   const p = await ctx.fresh(['snapshot']);
-  const sub = 'v3/mcq/read/ms-office/MS%20PowerPoint';
-  await open3(p, sub);
+  const sub = 'MS PowerPoint';
+  const qlist = mcqFile('ms-office').filter(q => q.sub === sub);
+  await open4(p, `v4/mcq/read/ms-office/${encodeURIComponent(sub)}`);
   await p.$eval(tid('memo-0'), e => e.click());
   await wait(400);
-  const mc3 = nums(await firstText(p, 'memo-count'));
-  await open4(p, toV4(sub));
-  const mc4 = nums(await firstText(p, 'memo-count')).slice(0, 2);
-  eq('P28: marked in v3, v4 shows the same "x / y memorized"', mc3, mc4);
-  R.check('P28: the v4 toggle is on for that question', (await p.$eval(tid('memo-0'), e => e.getAttribute('aria-checked')).catch(() => null)) === 'true');
+  eq('P28: one marked, "x / y memorized"', nums(await firstText(p, 'memo-count')).slice(0, 2), [1, qlist.length]);
+  R.check('P28: the toggle is on for that question', (await p.$eval(tid('memo-0'), e => e.getAttribute('aria-checked')).catch(() => null)) === 'true');
+  await open4(p, `v4/mcq/read/ms-office/${encodeURIComponent(sub)}`);
+  eq('P28: the mark is kept after a reload', nums(await firstText(p, 'memo-count')).slice(0, 2), [1, qlist.length]);
   for (let i = 1; await has(p, `memo-${i}`); i++) {
     await p.$eval(tid(`memo-${i}`), e => e.click());
     await wait(250);
   }
-  const all4 = nums(await firstText(p, 'memo-count')).slice(0, 2);
-  R.check('P28: every question marked in v4', all4.length === 2 && all4[0] === all4[1], show(all4));
-  await open3(p, 'v3/mcq/read/ms-office');
-  const tp3 = nums(await firstText(p, 'topic-progress'));
-  const ss3 = await v3Status(p, tid('sub-tile'));
+  eq('P28: every question marked', nums(await firstText(p, 'memo-count')).slice(0, 2), [qlist.length, qlist.length]);
+  const subs = mcqSubs('ms-office');
+  const n = subs.reduce((a, s) => a + s.n, 0);
   await open4(p, 'v4/mcq/read/ms-office');
-  eq('P28: subject roll-up after marking a whole subtopic', tp3, nums(await firstText(p, 'topic-progress')));
-  statusEq('P28: subtopic ticks after marking', ss3, await v4Status(p, tid('sub-row')));
-  R.check('P28: the marked subtopic is ✓ in both', ss3.includes('done') && (await v4Status(p, tid('sub-row'))).includes('done'), show(ss3));
+  eq('P28: subject roll-up after marking a whole subtopic', nums(await firstText(p, 'topic-progress')), [1, subs.length, qlist.length, n]);
+  eq('P28: subtopic ticks after marking (the marked one ✓)', await v4Status(p, tid('sub-row')), subs.map(s => (s.key === sub ? 'done' : 'none')));
+  eq('P28: "All questions" tick after marking', (await v4Status(p, tid('row-all')))[0], status(false, Math.max(0.01, qlist.length / n)));
+  await open4(p, 'v4/mcq/read');
+  const list = mcqSubjects();
+  eq('P28: subject list ticks after marking', await v4Status(p, tid('subject-row')),
+    list.map(t => (t.key === 'ms-office' ? status(false, Math.max(0.01, qlist.length / t.n)) : 'none')));
+  await open4(p, 'v4');
+  const all = IDS.mcq.length;
+  eq('P28: Home MCQ Reading mode tick after marking', (await v4Status(p, tid('v4-home-mcq-read')))[0], status(false, Math.max(0.01, qlist.length / all)));
   await p.close();
 });
 
+/* job lists in the order of jobs.json as useJobList / useJobsView put it: exam date newest first then name; Oldest is the
+   reverse; Recently added by "added", newest first, ties in date order */
+const dateKey = name => {
+  const x = name.match(/(\d{1,2})[.\-/](\d{1,2})[.\-/](\d{4}|\d{2})\b/);
+  if (x) return `${x[3].length === 2 ? '20' + x[3] : x[3]}-${x[2].padStart(2, '0')}-${x[1].padStart(2, '0')}`;
+  const y = name.match(/\b20\d\d\b/g);
+  return y ? y[y.length - 1] + '-00-00' : '';
+};
+const addedOn = t => { const d = new Date(t * 1000); return `${String(d.getDate()).padStart(2, '0')}.${String(d.getMonth() + 1).padStart(2, '0')}.${d.getFullYear()}`; };
+function jobTruth(kind, sort, find = '') {
+  const cnt = j => (kind === 'mcq' ? j.ids.filter(id => MCQ_TOPIC.has(id)).length : (j.w || []).filter(id => W_TOPIC.has(id)).length);
+  const all = JOBS.map(j => ({ ...j, n: cnt(j) })).filter(j => j.n > 0)
+    .sort((a, b) => dateKey(b.name).localeCompare(dateKey(a.name)) || a.name.localeCompare(b.name))
+    .filter(j => find.toLowerCase().split(/\s+/).every(w => j.name.toLowerCase().includes(w)));
+  const list = sort === 'old' ? [...all].reverse() : sort === 'added' ? all.map((j, i) => [j, i]).sort((a, b) => (b[0].added || 0) - (a[0].added || 0) || a[1] - b[1]).map(([j]) => j) : all;
+  return list.map(j => `${j.name}${sort === 'added' && j.added ? ` Added ${addedOn(j.added)}` : ''} ${j.n} ${kind === 'mcq' ? 'MCQ' : 'written'}`);
+}
+
 row('P29', 'job solutions: order per sort, search filter', async page => {
   for (const kind of ['mcq', 'written']) {
-    for (const sort of ['', '?sort=old', '?sort=added']) {
-      const p = `v3/${kind}/jobs${sort}`;
-      await open3(page, p);
-      const a = await rowsOnScreen(page, 'job-row');
-      await open4(page, toV4(p));
+    for (const sort of ['', 'old', 'added']) {
+      const p = `v4/${kind}/jobs${sort ? '?sort=' + sort : ''}`;
+      await open4(page, p);
       await v4Ok(page, `P29 ${p}`);
-      prefixEq(`P29: /${p} rows (names and counts) in the same order`, a, await rowsOnScreen(page, 'job-row'));
+      prefixEq(`P29: /${p} rows (names, added dates and counts) in the expected order`, await rowsOnScreen(page, 'job-row'), jobTruth(kind, sort));
     }
     const q = 'BPSC';
-    await open3(page, `v3/${kind}/jobs`);
-    await page.type(tid('find'), q);
-    await wait(600);
-    const a = await rowsOnScreen(page, 'job-row');
     await open4(page, `v4/${kind}/jobs`);
     await page.type(tid('find'), q);
     await wait(600);
-    prefixEq(`P29: ${kind} jobs filtered by "${q}"`, a, await rowsOnScreen(page, 'job-row'), 1);
+    prefixEq(`P29: ${kind} jobs filtered by "${q}"`, await rowsOnScreen(page, 'job-row'), jobTruth(kind, '', q), 1);
   }
 });
 
 row('P30', 'job pages (MCQ and written)', async page => {
   const mcq = ROUTE('job').final;
-  await open3(page, mcq);
-  const a = await questionsOf(page);
-  const pg3 = nums(await firstText(page, 'pageno'));
-  await open4(page, toV4(mcq));
+  const name = decodeURIComponent(mcq.split('/').pop());
+  const job = JOBS.find(j => j.name === name);
+  const ids = job.ids.filter(id => MCQ_TOPIC.has(id));
+  await open4(page, mcq);
   await v4Ok(page, 'P30 MCQ job');
-  eq('P30: MCQ job page questions, page 1', a, await questionsOf(page));
-  eq('P30: MCQ job pager', pg3, nums(await firstText(page, 'pageno')).slice(-2));
-  if (!wJobName) return R.warn('P41: no written job in jobs.json');
-  const wp = `v3/written/job/${encodeURIComponent(wJobName)}`;
-  await open3(page, wp);
-  const w3 = (await texts(page, '[data-testid^="wr-q"]')).map(norm).map(q => q.slice(0, 120));
-  await open4(page, toV4(wp));
+  eq('P30: MCQ job question count', nums(await firstText(page, 'job-intro')).slice(0, 1), [ids.length]);
+  sameQuestions('P30: MCQ job page questions, page 1 (jobs.json order)', await questionsOf(page), ids.slice(0, 20).map(mcqById));
+  eq('P30: MCQ job pager', nums(await firstText(page, 'pageno')).slice(-2), Math.ceil(ids.length / 20) > 1 ? [1, Math.ceil(ids.length / 20)] : []);
+  const wJob = JOBS.find(j => (j.w || []).length);
+  if (!wJob) return R.warn('P41: no written job in jobs.json');
+  const wIds = wJob.w.filter(id => W_TOPIC.has(id));
+  await open4(page, `v4/written/job/${encodeURIComponent(wJob.name)}`);
   await v4Ok(page, 'P41 written job');
-  eq(`P41: written job "${wJobName}" questions`, w3, (await texts(page, '[data-testid^="wr-q"]')).map(norm).map(q => q.slice(0, 120)));
+  eq(`P41: written job "${wJob.name}" question count`, nums(await firstText(page, 'job-intro')).slice(0, 1), [wIds.length]);
+  const got = await texts(page, '[data-testid^="wr-q"]').then(l => l.filter(Boolean));
+  const want = wIds.map(wById);
+  const bad = want.map((q, i) => (got[i] && holds(got[i], q.q) ? null : i)).filter(i => i !== null);
+  R.check(`P41: written job "${wJob.name}" questions in jobs.json order`, got.length === want.length && !bad.length, `got ${got.length}, want ${want.length}, wrong at ${bad.slice(0, 5)}`);
 });
 
 row('P31', 'MCQ exam: title, count, navigator, timer', async (page, ctx) => {
   const p = await ctx.fresh(['snapshot', 'running']);
-  await open3(p, 'exam');
-  const title3 = norm((await firstText(p, 'exam-head')) || '').replace(/\s*\d+:\d+(:\d+)?$/, '');
-  const n3 = nums(await firstText(p, 'count'));
-  const nav3 = (await textsOf(p, 'qnav'))[0];
-  const qs3 = await questionsOf(p);
   await open4(p, 'v4/exam');
   await v4Ok(p, 'P31');
-  eq('P31: exam title', title3, norm(await firstText(p, 'exam-head')).replace(/\s*\d+:\d+(:\d+)?$/, ''));
-  eq('P31: "answered / total"', n3, nums(await firstText(p, 'count')));
-  eq('P31: question navigator', norm(nav3), norm((await textsOf(p, 'qnav'))[0]));
-  eq('P31: questions and options', qs3.map(q => q.opts), (await questionsOf(p)).map(q => q.opts));
+  eq('P31: exam title', norm(await firstText(p, 'v4-h1')), RUN_MCQ.title);
+  eq('P31: "answered / total"', nums(await firstText(p, 'count')), [0, RUN_MCQ.ids.length]);
+  /* a phone keeps the navigator in a sheet behind the "Questions x/y" button */
+  if (!(await has(p, 'qnav')) && PHONE_RUN) {
+    await p.$eval(tid('count'), e => e.click());
+    await p.waitForSelector(tid('qnav'), { timeout: 5000 }).catch(() => {});
+  }
+  eq('P31: question navigator', norm((await textsOf(p, 'qnav'))[0]), RUN_MCQ.ids.map((_, i) => i + 1).join(' '));
+  if (PHONE_RUN) {
+    await p.keyboard.press('Escape');
+    await wait(300);
+  }
+  sameQuestions('P31: questions and options', await questionsOf(p), RUN_MCQ.ids.map(mcqById));
   R.check('P31: timer, submit and cancel present', await has(p, 'timer') && await has(p, 'submit') && await has(p, 'cancel'));
   await p.close();
 });
 
 row('P33', 'MCQ result: score, stats, target, retry, topics, review', async page => {
-  const r = ROUTE('result').path;
-  await open3(page, r);
-  const stats3 = (await textsOf(page, 'stat-value')).map(norm);
-  const target3 = norm(await firstText(page, 'target'));
-  const retry3 = norm(await firstText(page, 'retry'));
-  const left3 = norm(await firstText(page, 'leftNote'));
-  const topics3 = nums((await texts(page, '[data-testid="table"]')).join(' '));
-  const expl3 = (await textsOf(page, 'expl-btn')).length;
-  await open4(page, toV4(r));
+  const file = ROUTE('result').final.split('/').pop();
+  const r = SNAP.results.find(x => x.file === file);
+  const cut = SNAP.settings.cut ?? 60;
+  const p100 = Math.round((r.score / r.max_score) * 100);
+  const mmss = s => `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}`;
+  await open4(page, ROUTE('result').final);
   await v4Ok(page, 'P33');
-  const stats4 = [await firstText(page, 'res-score'), ...await Promise.all(['correct', 'wrong', 'skipped', 'time'].map(k => firstText(page, `stat-${k}`)))]
+  const stats = [await firstText(page, 'res-score'), ...await Promise.all(['correct', 'wrong', 'skipped', 'time'].map(k => firstText(page, `stat-${k}`)))]
     .map(s => norm(s).replace(/\s*(Correct|Wrong|Skipped|Time)$/, ''));
-  eq('P33: score, correct, wrong, skipped, time', stats3, stats4);
-  eq('P33: target line', target3, norm(await firstText(page, 'target')));
-  eq('P33: retry button', retry3, norm(await firstText(page, 'retry')));
-  eq('P33: left note', left3, norm(await firstText(page, 'leftNote')));
-  eq('P33: topic table numbers', topics3, nums(await firstText(page, 'res-topics')));
-  eq('P33: review cards (all filter)', expl3, (await textsOf(page, 'expl-btn')).length);
+  eq('P33: score, correct, wrong, skipped, time', stats, [`${r.score}/${r.max_score}`, String(r.correct), String(r.wrong), String(r.skipped), mmss(r.time_used_sec)]);
+  eq('P33: target line', norm(await firstText(page, 'target')), norm(`${p100 >= cut ? '✅ Target reached' : '❌ Below target'} · You ${p100}%, target ${cut}%`));
+  const c = CARE.cover(r.scope.topic, r.scope.sub);
+  eq('P33: retry button', norm(await firstText(page, 'retry')), c.left.length ? leftButton(c) : '');
+  eq('P33: left note', norm(await firstText(page, 'leftNote')), c.left.length ? norm(leftNote(c)) : '');
+  const topics = {};
+  r.answers.forEach(a => { const t = topics[a.topic] || (topics[a.topic] = { n: 0, ok: 0 }); t.n++; if (a.status === 'correct') t.ok++; });
+  eq('P33: topic table', (await textsOf(page, 'res-topic')).map(norm),
+    Object.entries(topics).sort((a, b) => a[1].ok / a[1].n - b[1].ok / b[1].n).map(([t, v]) => `${tn(t)} ${v.ok}/${v.n}`));
+  const cards = async () => (await questionsOf(page)).length;
+  eq('P33: review cards, default filter (wrong)', await cards(), r.answers.filter(a => a.status === 'wrong').length);
+  await page.$eval(tid('rf-all'), e => e.click()).catch(() => {});
+  await wait(400);
+  eq('P33: review cards, all filter', await cards(), r.answers.length);
 });
 
 row('P34', 'exam history: rows, weakest topics', async page => {
-  await open3(page, 'results');
-  const rows3 = (await textsOf(page, 'hist-row')).map(s => norm(s.replace(/\s*Delete$/, '')));
-  const weak3 = (await page.$$eval('[data-testid="table"] tr, [data-testid="table"] [role="row"]', l => l.map(e => e.innerText))).map(nums).filter(n => n.length);
-  const weakAll3 = nums((await textsOf(page, 'table')).join(' '));
   await open4(page, 'v4/results');
   await v4Ok(page, 'P34');
-  const rows4 = (await textsOf(page, 'hist-row')).map(s => norm(s.replace(/\s*Delete$/, '')));
-  eq('P34: history rows (title, date, score)', rows3, rows4);
-  const w4 = nums((await textsOf(page, 'weak-row')).join(' '));
-  R.check('P34: weakest topics, same numbers', weakAll3.length > 0 && same([...weakAll3].sort(), [...w4].sort()), `v3 ${show(weakAll3)} | v4 ${show(w4)} (${weak3.length} rows)`);
-  eq('P34: a Delete per row', (await textsOf(page, 'del')).length >= rows4.length, true);
+  const byNew = l => [...l].sort((a, b) => (a.submitted_at < b.submitted_at ? 1 : -1));
+  const want = [...byNew(SNAP.results), ...byNew(SNAP.writtenResults)].map(r => `${norm(r.exam_title)} ${ymdLocal(r.submitted_at)} ${r.score}/${r.max_score}`);
+  eq('P34: history rows (title, date, score; MCQ then written, newest first)', (await textsOf(page, 'hist-row')).map(s => norm(s.replace(/\s*Delete$/, ''))), want);
+  const by = new Map();
+  for (const [id, v] of HIST) {
+    const q = MCQ_TOPIC.get(id);
+    if (!q) continue;
+    const t = by.get(q.topic) || { seen: 0, wrong: 0 };
+    t.seen += v.seen; t.wrong += v.wrong; by.set(q.topic, t);
+  }
+  const weak = [...by].map(([t, v]) => [t, Math.round((1 - v.wrong / v.seen) * 100), v.seen]).sort((a, b) => a[1] - b[1]);
+  eq('P34: weakest topics (name, times seen, accuracy; weakest first)', (await textsOf(page, 'weak-row')).map(norm), weak.map(([t, p, n]) => `${tn(t)} ${n} times ${p}%`));
+  if (!PHONE_RUN) eq('P34: a Delete per row', (await textsOf(page, 'del')).length, want.length);
+  else {
+    /* a phone gives each row a ⋯ menu that holds Delete */
+    eq('P34: a ⋯ menu per row', (await textsOf(page, 'hist-more')).length, want.length);
+    await page.$eval(tid('hist-more'), e => e.click());
+    await page.waitForSelector(tid('del'), { timeout: 5000 }).catch(() => {});
+    R.check('P34: the row menu holds Delete', await has(page, 'del'));
+  }
 });
 
 row('P35', 'written Subject Care: subjects, subject, subtopic', async page => {
-  const strip = l => l.map(norm).map(s => s.replace(/\s*\d+%$/, ''));
-  await open3(page, 'v3/written/care');
-  const sel = '[data-testid^="v3w-topic-"]';
-  const a = await texts(page, sel);
-  const s3 = await v3Status(page, sel);
-  const p3 = nums(await firstText(page, 'care-progress')).slice(0, 2);
   await open4(page, 'v4/written/care');
   await v4Ok(page, 'P35 subjects');
-  eq('P35: written subject tiles (names, counts, "got N right")', strip(a).sort(), strip(await texts(page, sel)).sort());
-  const ids = await page.$$eval(sel, (l, part) => l.map(e => e.getAttribute('data-testid')).filter(i => !new RegExp(part).test(i)), PART.source);
-  const s4 = await v4Status(page, sel);
-  const by4 = Object.fromEntries(ids.map((k, i) => [k, s4[i]]));
-  await open3(page, 'v3/written/care');
-  const ids3 = await page.$$eval(sel, (l, part) => l.map(e => e.getAttribute('data-testid')).filter(i => !new RegExp(part).test(i)), PART.source);
-  statusEq('P38: written subject ticks', s3, ids3.map(k => by4[k]));
-  eq('P35: "X / Y subjects complete"', p3, (await (async () => { await open4(page, 'v4/written/care'); return nums(await firstText(page, 'care-progress')).slice(0, 2); })()));
-  await open3(page, 'v3/written/care/database');
-  const subs3 = await texts(page, '[data-testid^="v3w-sub-"]');
-  const ss3 = await v3Status(page, '[data-testid^="v3w-sub-"]');
+  const list = wSubjects();
+  const sel = '[data-testid^="v3w-topic-"]';
+  eq('P35: written subject tiles (names, counts, "got N right", in order)', (await texts(page, sel)).map(noPct),
+    list.map(t => `${tn(t.key)} ${qs(t.n)}${W_OK_BY.get(t.key)?.done ? ` · got ${W_OK_BY.get(t.key).done} right` : ''}`));
+  eq('P38: written subject ticks', await v4Status(page, sel), list.map(t => {
+    const k = tickOf(W_OK_BY.get(t.key) || { done: 0, total: t.n }, !!W_GRADED_BY.get(t.key)?.done);
+    return status(k.done, k.progress);
+  }));
+  eq('P35: "X / Y subjects complete"', nums(await firstText(page, 'care-progress')).slice(0, 2), [W_CARE_TREE.complete, W_CARE_TREE.of]);
+  const covers = wSubCovers('database');
   await open4(page, 'v4/written/care/database');
   await v4Ok(page, 'P35 subject');
-  eq('P35: written subtopic tiles', strip(subs3), strip(await texts(page, '[data-testid^="v3w-sub-"]')));
-  statusEq('P38: written subtopic ticks', ss3, await v4Status(page, '[data-testid^="v3w-sub-"]'));
-  const sub = ROUTE('v3-w-care-sub').path;
-  await open3(page, sub);
-  const cov3 = nums(await firstText(page, 'cover-label') || await firstText(page, 'v3w-cover'));
-  const ex3 = (await textsOf(page, 'wexams')).map(norm);
-  const q3 = (await texts(page, '[data-testid^="wq"]')).filter(Boolean).length;
-  const has3 = [await has(page, 'v3w-exam'), await has(page, 'v3w-read')];
-  await open4(page, toV4(sub));
+  eq('P35: written subtopic tiles', (await texts(page, '[data-testid^="v3w-sub-"]')).map(noPct),
+    covers.map(c => `${wSubName(c.sub)} ${qs(c.total)}${c.done ? ` · got ${c.done} right` : ''}`));
+  eq('P38: written subtopic ticks', await v4Status(page, '[data-testid^="v3w-sub-"]'), covers.map(wSubTick));
+  eq('P38: "x / y subtopics complete"', nums(await firstText(page, 'wc-subs-progress')).slice(0, 2), [covers.filter(c => c.total && !c.left).length, covers.length]);
+  const sub = ROUTE('v3-w-care-sub').final;
+  const c = covers.find(x => x.sub === decodeURIComponent(sub.split('/').pop()));
+  await open4(page, sub);
   await v4Ok(page, 'P36 subtopic');
-  eq('P36: "got x/y right"', cov3.slice(-2), nums(await firstText(page, 'v3w-meter') || await firstText(page, 'v3w-cover')).slice(-2));
-  eq('P36: exam tags', ex3, (await textsOf(page, 'wexams')).map(norm));
-  eq('P36: take-exam and reading links', has3, [await has(page, 'v3w-exam'), await has(page, 'v3w-read')]);
-  R.check('P37: one "Write and check" per question', (await texts(page, '[data-testid^="wans"]')).filter(s => /Write and check/.test(s)).length >= 1
-    && q3 > 0, `v3 ${q3} question nodes`);
+  eq('P36: "got x/y right"', nums(await firstText(page, 'v3w-meter')).slice(-2), [c.done, c.total]);
+  eq('P36: exam tags', (await textsOf(page, 'wexams')).map(norm), c.list.map(q => norm((q.exams || []).join(' '))));
+  eq('P36: take-exam and reading links', [await has(page, 'v3w-exam'), await has(page, 'v3w-read')], [true, true]);
+  const got = (await texts(page, '[data-testid^="wq"]')).filter((s, i, l) => s && /^Question \d+/.test(s));
+  R.check('P36: the subtopic questions in file order', got.length === c.list.length && c.list.every((q, i) => holds(got[i], q.q)), `got ${got.length}, want ${c.list.length}`);
+  eq('P37: one "Write and check" per question', (await texts(page, '[data-testid^="wans"]')).filter(s => /Write and check/.test(s)).length, c.list.length);
 });
 
 row('P39', 'written reading mode: subjects, subject, subtopic, memorized', async page => {
-  const strip = l => l.map(norm).map(s => s.replace(/\s*\d+%$/, ''));
-  await open3(page, 'v3/written/read');
-  const a = await texts(page, '[data-testid^="v3w-topic-"]');
-  const s3 = await v3Status(page, '[data-testid^="v3w-topic-"]');
-  const rp3 = nums(await firstText(page, 'read-progress'));
   await open4(page, 'v4/written/read');
   await v4Ok(page, 'P39 subjects');
+  const list = wSubjects();
   const sel4 = '[data-testid^="wr-topic-"]';
-  eq('P39: written reading subject rows', strip(a).sort(), strip(await texts(page, sel4)).sort());
-  const t4 = await v4Status(page, sel4);
-  R.check('P40: written reading subject ticks (same multiset)', same([...s3.map(x => (x === '0%' ? 'none' : x))].sort(), [...t4].sort()), `v3 ${show(s3)} | v4 ${show(t4)}`);
-  eq('P39: "x / y subjects memorized"', rp3, nums(await firstText(page, 'read-progress')));
-  await open3(page, 'v3/written/read/database');
-  const subs3 = await texts(page, '[data-testid^="v3w-sub-"]');
+  eq('P39: written reading subject rows', (await texts(page, sel4)).map(noPct), list.map(t => `${tn(t.key)} ${qs(t.n)}`));
+  eq('P40: written reading subject ticks (nothing memorized in the seed)', await v4Status(page, sel4), list.map(() => 'none'));
+  const tree = wReadTree(new Set());
+  eq('P39: "x / y subjects memorized"', nums(await firstText(page, 'read-progress')), [tree.complete, tree.of]);
+  const covers = wSubCovers('database', new Map());
   await open4(page, 'v4/written/read/database');
   await v4Ok(page, 'P39 subject');
-  eq('P39: written reading subtopic rows', strip(subs3), strip(await texts(page, '[data-testid^="wr-sub-"]')));
-  const sub = ROUTE('v3-w-read-sub').path;
-  await open3(page, sub);
-  const mc3 = nums(await firstText(page, 'memo-count'));
-  const tags3 = (await textsOf(page, 'wr-exam')).map(norm);
-  const q3 = (await texts(page, '[data-testid^="wr-q"]')).map(norm).map(q => q.slice(0, 120));
-  await open4(page, toV4(sub));
+  eq('P39: written reading subtopic rows', (await texts(page, '[data-testid^="wr-sub-"]')).map(noPct), covers.map(c => `${wSubName(c.sub)} ${qs(c.total)}`));
+  eq('P39: subject "x / y memorized"', nums(await firstText(page, 'topic-progress')), [0, covers.reduce((a, c) => a + c.total, 0)]);
+  const sub = ROUTE('v3-w-read-sub').final;
+  const c = covers.find(x => x.sub === decodeURIComponent(sub.split('/').pop()));
+  await open4(page, sub);
   await v4Ok(page, 'P39 subtopic');
-  eq('P40: "x / y memorized"', mc3, nums(await firstText(page, 'memo-count')).slice(0, 2));
-  eq('P39: exam tags', tags3, (await textsOf(page, 'wr-exam')).map(norm));
-  eq('P39: questions', q3, (await texts(page, '[data-testid^="wr-q"]')).map(norm).map(q => q.slice(0, 120)));
+  eq('P40: "x / y memorized"', nums(await firstText(page, 'memo-count')).slice(0, 2), [0, c.total]);
+  eq('P39: exam tags', (await textsOf(page, 'wr-exam')).map(norm), c.list.map(q => norm((q.exams || []).join(' '))));
+  const got = await texts(page, '[data-testid^="wr-q"]').then(l => l.filter(Boolean));
+  R.check('P39: questions in file order', got.length === c.list.length && c.list.every((q, i) => holds(got[i], q.q)), `got ${got.length}, want ${c.list.length}`);
 });
 
-row('P40', 'memorized (written): one store, same tallies', async (page, ctx) => {
+row('P40', 'memorized (written): marks roll up', async (page, ctx) => {
   const p = await ctx.fresh(['snapshot']);
-  const sub = ROUTE('v3-w-read-sub').path;
-  await open4(p, toV4(sub));
+  const sub = ROUTE('v3-w-read-sub').final;
+  const topic = 'database';
+  const c = wSubCovers(topic, new Map()).find(x => x.sub === decodeURIComponent(sub.split('/').pop()));
+  const n = IDX.written.topics.find(t => t.topic === topic).n;
+  await open4(p, sub);
   await p.$eval(tid('wr-memo0'), e => e.click());
   await wait(400);
-  const mc4 = nums(await firstText(p, 'memo-count')).slice(0, 2);
-  await open3(p, sub);
-  eq('P40: marked in v4, v3 shows the same "x / y memorized"', nums(await firstText(p, 'memo-count')), mc4);
+  eq('P40: one marked, "x / y memorized"', nums(await firstText(p, 'memo-count')).slice(0, 2), [1, c.total]);
+  await open4(p, sub);
+  eq('P40: the mark is kept after a reload', nums(await firstText(p, 'memo-count')).slice(0, 2), [1, c.total]);
+  await open4(p, `v4/written/read/${topic}`);
+  eq('P40: subject "x / y memorized" after marking', nums(await firstText(p, 'topic-progress')), [1, n]);
+  await open4(p, 'v4/written/read');
+  eq('P40: the subject row counts the mark', noPct(await firstText(p, `wr-topic-${topic}`)), `${tn(topic)} ${qs(n)} · 1 memorized`);
+  const k = tickOf({ done: 1, total: n });
+  eq('P40: the subject row tick', (await v4Status(p, tid(`wr-topic-${topic}`)))[0], status(k.done, k.progress));
   await p.close();
 });
 
 row('P42', 'written exam paper: title, questions, marks, timer', async (page, ctx) => {
   const p = await ctx.fresh(['snapshot', 'wrunning']);
-  await open3(p, 'v3/written/exam');
-  const title3 = norm(await firstText(p, 'exam-head')).replace(/\s*\d+:\d+(:\d+)?$/, '');
-  const paper3 = norm(await firstText(p, 'v3x-paper'));
-  const n3 = nums((await firstText(p, 'bar')) || '')[0];
-  const marks3 = (paper3.match(/Full marks \d+[^.]*?\d+ marks each/) || [''])[0];
   await open4(p, 'v4/written/exam');
   await v4Ok(p, 'P42');
-  eq('P42: exam title', title3, norm(await firstText(p, 'exam-head')).replace(/\s*\d+:\d+(:\d+)?$/, ''));
-  eq('P42: number of questions', n3, nums(await firstText(p, 'count')).slice(-1)[0]);
-  const body4 = norm(await bodyText(p));
-  R.check('P42: full marks, time and marks per question shown', !marks3 || body4.includes(marks3) || nums(marks3).every(n => nums(body4).includes(n)), marks3);
+  eq('P42: exam title', norm(await firstText(p, 'v4-h1')), RUN_W.title);
+  eq('P42: number of questions', nums(await firstText(p, 'count')).slice(-1)[0], RUN_W.ids.length);
+  const marks = `Full marks ${RUN_W.marks * RUN_W.ids.length} · Time ${RUN_W.minutes} min · ${RUN_W.marks} marks each`;
+  R.check('P42: full marks, time and marks per question shown', norm(await bodyText(p)).includes(marks), marks);
+  const got = await texts(p, '[data-testid^="v3x-q-"]');
+  R.check('P42: the paper lists the seeded questions in order', got.length === RUN_W.ids.length && RUN_W.ids.every((id, i) => holds(got[i], wById(id).q)), `got ${got.length}`);
   R.check('P42: privacy note, timer, submit, cancel', await has(p, 'v3x-privacy') && await has(p, 'timer') && await has(p, 'submit') && await has(p, 'cancel'));
   await p.close();
 });
 
 row('P45', 'written result: marks, analysis, topics, questions', async page => {
-  const r = ROUTE('wresult').path;
-  await open3(page, r);
-  const an3 = norm(await firstText(page, 'wres-analysis'));
-  const top3 = nums(await firstText(page, 'wres-topics'));
-  const qs3 = nums(await firstText(page, 'wres-qs'));
-  const tiles3 = (await textsOf(page, 'stattiles')).map(norm);
-  await open4(page, toV4(r));
+  const file = ROUTE('wresult').final.split('/').pop();
+  const r = SNAP.writtenResults.find(x => x.file === file);
+  const total = r.answers.reduce((a, x) => a + (x.got || 0), 0);
+  const max = r.answers.reduce((a, x) => a + (x.marks || 0), 0);
+  const p100 = Math.round((total / max) * 100);
+  const answered = r.answers.filter(a => a.ai || (a.got || 0) > 0).length;
+  await open4(page, ROUTE('wresult').final);
   await v4Ok(page, 'P45');
-  eq('P45: paper analysis', an3, norm(await firstText(page, 'wres-analysis')));
-  const top4 = nums(await firstText(page, 'wres-topics'));
-  R.check('P45: by-topic marks', top3.length > 0 && top3.every(n => top4.includes(n)), `v3 ${show(top3)} | v4 ${show(top4)}`);
-  const qs4 = nums(await firstText(page, 'wres-qs'));
-  R.check('P45: by-question marks', qs3.length > 0 && qs3.every(n => qs4.includes(n)), `v3 ${show(qs3)} | v4 ${show(qs4)}`);
-  eq('P45: total marks', nums(tiles3[0]).slice(0, 2), nums(await firstText(page, 'wtot')));
-  const t4 = norm(await firstText(page, 'v4x-tiles'));
-  eq('P45: score / good / partial / missed / time tiles', nums(tiles3[0]).slice(2), nums(t4));
+  eq('P45: total marks', nums(await firstText(page, 'wtot')), [total, max]);
+  eq('P45: paper analysis stats (marks, score, answered, not answered, flagged)', (await textsOf(page, 'stat-value')).map(norm),
+    [`${total}/${max}`, `${p100}%`, String(answered), String(r.answers.length - answered), '0']);
+  const topics = new Map();
+  r.answers.forEach(a => { const t = topics.get(a.topic) || { got: 0, max: 0 }; t.got += a.got || 0; t.max += a.marks || 0; topics.set(a.topic, t); });
+  const rows = [...topics].map(([t, v]) => ({ t, ...v, pct: Math.round((v.got / v.max) * 100) }));
+  const weakest = rows.filter(x => x.got < x.max).sort((a, b) => a.pct - b.pct || b.max - a.max || a.t.localeCompare(b.t)).slice(0, 3);
+  eq('P45: weakest topics in the analysis', norm(await firstText(page, 'table')), weakest.map(x => `${tn(x.t)} ${x.got}/${x.max}`).join(' '));
+  const top4 = (await textsOf(page, 'v4-row')).map(noPct);
+  R.check('P45: by-topic marks (every topic, got/max)', top4.length === rows.length && rows.every(x => top4.includes(`${tn(x.t)} ${x.got}/${x.max}`)), show(top4));
+  const G = { ok: 'Got it', part: 'Partly', no: "Didn't know" };
+  const qs4 = await Promise.all(r.answers.map(a => firstText(page, `v4x-q-${a.n}`).then(norm)));
+  R.check('P45: by-question marks and grades', r.answers.every((a, i) => qs4[i].startsWith(`${a.n}. `) && qs4[i].endsWith(`${a.got}/${a.marks} ${G[a.grade]}`)), show(qs4));
+  const count = g => r.answers.filter(a => a.grade === g).length;
+  eq('P45: score / good / partial / missed / time tiles', nums(await firstText(page, 'v4x-tiles')),
+    [p100, count('ok'), count('part'), count('no'), Math.floor(r.time_used_sec / 60), r.time_used_sec % 60]);
 });
 
 row('P46', 'search: scope line and hit counts', async page => {
-  await open3(page, 'search');
-  const scope3 = nums(await page.evaluate(() => (document.body.innerText.match(/Searches \d+ MCQ and \d+ written questions\./) || [''])[0]));
   await open4(page, 'v4/search');
   await v4Ok(page, 'P46');
-  eq('P46: "Searches N MCQ and M written questions"', scope3, nums(await firstText(page, 'search-scope')));
+  eq('P46: "Searches N MCQ and M written questions"', nums(await firstText(page, 'search-scope')), [IDX.mcq.count, IDX.written.count]);
   for (const q of ['TCP', 'normalization']) {
-    await open3(page, 'search');
-    await page.type(tid('find'), q);
-    await page.$eval(tid('go'), e => e.click());
-    await wait(1200);
-    const a = (await page.evaluate(() => (document.body.innerText.match(/MCQ (\d+), written (\d+)/) || []).slice(1).map(Number)));
+    const w = q.toLowerCase();
+    const want = [SEARCH.mcq.filter(r => r[3].toLowerCase().includes(w)).length, SEARCH.written.filter(r => r[2].toLowerCase().includes(w)).length];
     await open4(page, 'v4/search');
     await page.type(tid('find'), q);
     await page.$eval(tid('go'), e => e.click());
     await page.waitForSelector(tid('search-sum'), { timeout: 10000 }).catch(() => {});
     await wait(600);
-    eq(`P46: hit counts for "${q}" (MCQ, written)`, a, nums(await firstText(page, 'search-sum')));
+    eq(`P46: hit counts for "${q}" (MCQ, written), from search.json`, nums(await firstText(page, 'search-sum')), want);
   }
 });
 
 row('P47', 'profile: stats', async page => {
-  await open3(page, 'profile');
-  const s3 = (await textsOf(page, 'stat')).map(norm);
   await open4(page, 'v4/profile');
-  const { placeholder } = await v4Ok(page, 'P47');
-  if (placeholder) return SKIP('P47: profile stats', 'v4 Profile is a placeholder (agent A2)');
-  eq('P47: profile stats (12 tiles)', s3.map(nums), (await textsOf(page, 'stat')).map(norm).map(nums));
+  await v4Ok(page, 'P47');
+  let seen = 0, wrong = 0;
+  const att = new Map();
+  for (const [id, v] of HIST) {
+    const q = MCQ_TOPIC.get(id);
+    if (!q) continue;
+    seen += v.seen; wrong += v.wrong;
+    const a = att.get(q.topic) || { attempted: 0, seen: 0, correct: 0 };
+    a.attempted++; a.seen += v.seen; a.correct += Math.max(0, v.seen - v.wrong); att.set(q.topic, a);
+  }
+  const gradable = IDX.mcq.topics.map(t => [t.topic, t.subs.reduce((a, s) => a + s.g[0] + s.g[1], 0)]).filter(([, n]) => n > 0);
+  const totalQ = gradable.reduce((a, [, n]) => a + n, 0);
+  const attempted = gradable.reduce((a, [t]) => a + (att.get(t)?.attempted || 0), 0);
+  const mastered = gradable.filter(([t]) => { const a = att.get(t); return a && a.seen >= 20 && a.correct / a.seen >= 0.8; }).length;
+  const days = new Set([...SNAP.results.map(r => r.submitted_at), ...(SNAP.practice || []).map(x => x.at), ...(SNAP.written || []).map(x => x.at),
+    ...(SNAP.writtenResults || []).map(r => r.submitted_at)].map(ymdLocal));
+  const prev = d => { const x = new Date(d + 'T12:00:00'); x.setDate(x.getDate() - 1); return ymdLocal(x.toISOString()); };
+  let day = ymdLocal(new Date().toISOString()), streak = 0;
+  if (!days.has(day)) day = prev(day);
+  while (days.has(day)) { streak++; day = prev(day); }
+  const best = SNAP.results.reduce((a, r) => Math.max(a, r.max_score ? r.score / r.max_score : 0), 0);
+  const want = [SNAP.results.length + SNAP.writtenResults.length, SNAP.results.length, SNAP.writtenResults.length,
+    SNAP.results.reduce((a, r) => a + r.answers.length, 0) + (SNAP.practice || []).length, seen ? Math.round(((seen - wrong) / seen) * 100) : 0,
+    totalQ ? Math.round((attempted / totalQ) * 100) : 0, streak, days.size, SNAP.bookmarks.length, mastered, Math.round(best * 100), (SNAP.written || []).length];
+  eq('P47: profile stats (12 tiles)', (await textsOf(page, 'stat-value')).map(s => nums(s)[0]), want);
   R.check('P47: name field and sign-in', await has(page, 'pname') && (await has(page, 'ptoggle') || await has(page, 'login')));
 });
 
 row('P48', 'weakness analyzer: rows, numbers, order, retake', async page => {
   for (const kind of ['mcq', 'written']) {
-    const p = `v3/weak/${kind}`;
-    await open3(page, p);
-    const a = {
-      titles: (await textsOf(page, 'weak-title')).map(norm), nums: (await textsOf(page, 'weak-nums')).map(norm),
-      pct: await textsOf(page, 'weak-pct'), retake: await textsOf(page, 'weak-retake'), empty: await has(page, 'weak-empty'),
-    };
-    await open4(page, toV4(p));
+    const rows = weakRows(kind === 'mcq' ? MCQ_ATTEMPTS : W_ATTEMPTS.map(g => {
+      const at = { topic: W_TOPIC.get(g.id), sub: wById(g.id).sub };
+      return { id: g.id, ...at, wrong: { ok: 0, part: 0.5, no: 1 }[g.grade], at: g.at };
+    }));
+    await open4(page, `v4/weak/${kind}`);
     await v4Ok(page, `P48 ${kind}`);
-    const b = {
+    const got = {
       titles: (await textsOf(page, 'weak-title')).map(norm), nums: (await textsOf(page, 'weak-nums')).map(norm),
       pct: await textsOf(page, 'weak-pct'), retake: await textsOf(page, 'weak-retake'), empty: await has(page, 'weak-empty'),
     };
-    eq(`P48: ${kind} weak list (titles, numbers, %, retake, empty state)`, a, b);
+    const want = {
+      titles: rows.map(r => `${r.sub} (${tn(r.topic)})`),
+      nums: rows.map(r => `${r.wrong} wrong of ${r.answered} answered (${r.pct}%) · still wrong ${r.still} · fixed ${r.fixed}`),
+      pct: rows.map(r => `${r.pct}%`), retake: rows.map(r => `Retake still-wrong (${r.still})`), empty: rows.length === 0,
+    };
+    eq(`P48: ${kind} weak list (titles, numbers, %, retake, empty state)`, got, want);
   }
 });
 
 row('P49', 'course: lock states and lessons', async (page, ctx) => {
   for (const [fake, ids] of [['none', ['course-request', 'course-lock-none']], ['requested', ['course-lock-requested', 'course-cancel']], ['granted', ['cside', 'cprog']]]) {
     const p = await ctx.fresh(['snapshot'], fake);
-    await open3(p, 'course/3');
-    const a = await Promise.all(ids.map(i => has(p, i)));
-    const prog3 = nums(await firstText(p, 'cprog'));
-    const sec3 = (await textsOf(p, 'csection')).length;
     await open4(p, 'v4/course/3');
-    const { placeholder } = await v4Ok(p, `P49 ${fake}`);
-    if (placeholder) SKIP(`P49/P50: course (${fake})`, 'v4 Course is a placeholder (agent A2)');
-    else {
-      eq(`P49: course ${fake}: ${ids.join(', ')}`, a, await Promise.all(ids.map(i => has(p, i))));
-      if (fake === 'granted') {
-        eq('P50: course progress numbers', prog3, nums(await firstText(p, 'cprog')));
-        eq('P50: course sections', sec3, (await textsOf(p, 'csection')).length);
+    await v4Ok(p, `P49 ${fake}`);
+    eq(`P49: course ${fake}: ${ids.join(', ')}`, await Promise.all(ids.map(i => has(p, i))), ids.map(() => true));
+    if (fake === 'granted') {
+      const done = LESSONS.filter(l => SNAP.course[l.v]?.done).length;
+      eq('P50: course progress numbers (done / classes · %)', nums(await firstText(p, 'cprog')), [done, LESSONS.length, Math.round((done / LESSONS.length) * 100)]);
+      const sections = LESSONS.reduce((a, l, i) => a + (i && LESSONS[i - 1].it === l.it ? 0 : 1), 0);
+      /* a phone folds the class list into a "Classes" disclosure */
+      if (PHONE_RUN && !(await has(p, 'csection'))) {
+        await p.$eval(tid('cclasses-head'), e => e.click()).catch(() => {});
+        await wait(400);
       }
+      eq('P50: course sections', (await textsOf(p, 'csection')).length, sections);
     }
     await p.close();
   }
@@ -656,45 +879,62 @@ row('P49', 'course: lock states and lessons', async (page, ctx) => {
 
 row('P51', 'admin', async (page, ctx) => {
   const p = await ctx.fresh(['snapshot'], 'admin');
-  await open3(p, 'admin');
-  const a = await has(p, 'admin-requests');
   await open4(p, 'v4/admin');
-  const { placeholder } = await v4Ok(p, 'P51');
-  if (placeholder) SKIP('P51: admin screen', 'v4 Admin is a placeholder (agent A2)');
-  else eq('P51: admin request list', a, await has(p, 'admin-requests'));
+  await v4Ok(p, 'P51');
+  R.check('P51: the admin gets the request list', await has(p, 'admin-requests'));
   await p.close();
   const q = await ctx.fresh(['snapshot']);
   await open4(q, 'v4/admin');
-  const ph = await has(q, 'v4-placeholder');
-  if (ph) SKIP('P51: non-admin sees no admin screen', 'v4 Admin is a placeholder (agent A2)');
-  else R.check('P51: a non-admin does not get the admin list', !(await has(q, 'admin-requests')));
+  R.check('P51: a non-admin does not get the admin list', !(await has(q, 'admin-requests')));
   await q.close();
 });
 
 row('P52', 'library: study hub, hand notes, suggestions, viva, documents', async page => {
-  await open3(page, 'study');
-  const st3 = (await texts(page, '[data-testid^="study-"]')).map(norm);
+  const hn = IDX.handnotes.reduce((n, g) => n + g.docs.length, 0);
+  const sets = IDX.handnotes.filter(g => g.docs.length).length;
   await open4(page, 'v4/library');
   await v4Ok(page, 'P52 library');
-  eq('P52: study hub tiles and counts', st3, (await texts(page, '[data-testid^="study-"]')).map(norm));
-  for (const [p, ids] of [['handnotes', ['hn-doc']], ['suggestions', ['sg-doc']], ['viva', ['vv-doc']]]) {
-    await open3(page, p);
-    const a = await Promise.all(ids.map(i => textsOf(page, i).then(l => l.map(norm))));
-    const groups3 = p === 'handnotes' ? (await texts(page, '[data-testid^="hn-group-"]')).length : 0;
-    await open4(page, toV4(p));
-    await v4Ok(page, `P52 ${p}`);
-    eq(`P52: /${p} documents (titles and counts, in order)`, a, await Promise.all(ids.map(i => textsOf(page, i).then(l => l.map(norm)))));
-    if (p === 'handnotes') eq('P52: hand-note groups', groups3, (await texts(page, '[data-testid^="hn-group-"]')).length);
-  }
-  for (const name of ['hn-petrobangla', 'hn-focus', 'sg', 'vv']) {
-    const p = ROUTE(name).path;
-    await open3(page, p);
-    const body3 = norm((await textsOf(page, 'doc-body')).join(' ')).slice(0, 400);
-    const imgs3 = await page.$$eval('[data-testid="gallery"] img', l => l.length);
-    await open4(page, toV4(p));
+  eq('P52: study hub tiles and counts', (await texts(page, '[data-testid^="study-"]')).map(norm), [
+    `Hand Notes ${plural(hn, 'note')}${sets > 1 ? ` in ${sets} sets` : ''}`, `Suggestions ${plural(IDX.suggestions.length, 'exam pack')}`,
+    `Viva experience ${plural(IDX.viva.items.length, 'viva write-up')}`]);
+  await open4(page, 'v4/handnotes');
+  await v4Ok(page, 'P52 handnotes');
+  eq('P52: /handnotes documents (titles and subjects, in order)', (await textsOf(page, 'hn-doc')).map(norm),
+    IDX.handnotes.flatMap(g => g.docs.map(d => `${d.title}${NAMES[d.topic] ? ' ' + NAMES[d.topic] : ''}`)));
+  eq('P52: hand-note groups', (await texts(page, '[data-testid^="hn-group-"]')).length, sets);
+  await open4(page, 'v4/suggestions');
+  await v4Ok(page, 'P52 suggestions');
+  eq('P52: /suggestions documents (titles and counts, in order)', (await textsOf(page, 'sg-doc')).map(norm),
+    IDX.suggestions.map(s => `${s.title} ${plural(s.docCount, 'document')}${s.imageCount ? ` · ${plural(s.imageCount, 'image')}` : ''}`));
+  await open4(page, 'v4/viva');
+  await v4Ok(page, 'P52 viva');
+  eq('P52: /viva documents (titles, in order)', (await textsOf(page, 'vv-doc')).map(norm), IDX.viva.items.map(v => norm(v.title)));
+  /* a hand note is a chapter page: one row per "## " part of its text (a table of contents part left out) */
+  for (const name of ['hn-petrobangla', 'hn-focus']) {
+    const p = ROUTE(name).final;
+    const doc = dataJson(`handnotes/${p.split('/').pop()}.json`);
+    let fence = false;
+    const parts = doc.body.split('\n').filter(l => { if (/^\s*(```|~~~)/.test(l)) fence = !fence; return !fence && /^##[ \t]+/.test(l); })
+      .map(l => l.replace(/^##[ \t]+/, '').replace(/[ \t#]*$/, '').trim()).filter(h => !/^(table of contents|contents|toc)$/i.test(h.replace(/[*_`]/g, '').trim()))
+      .map(h => h.replace(/\s*\(\d+,\s*\d+\)\s*$/, ''));
+    await open4(page, p);
     await v4Ok(page, `P52 ${name}`);
-    eq(`P52: /${p} document text`, body3, norm((await textsOf(page, 'doc-body')).join(' ')).slice(0, 400));
-    eq(`P53: /${p} gallery images`, imgs3, await page.$$eval('[data-testid="gallery"] img', l => l.length));
+    eq(`P52: /${p} title`, norm(await firstText(page, 'v4-h1')), norm(doc.title));
+    eq(`P52: /${p} parts (one per "## " heading)`, (await textsOf(page, 'hn-part')).map(norm), parts.map(h => norm(plain(h))));
+    eq(`P53: /${p} gallery images`, await page.$$eval('[data-testid="gallery"] img', l => l.length), (doc.images || []).length);
+  }
+  for (const [name, kind] of [['sg', 'suggestions'], ['vv', 'viva']]) {
+    const p = ROUTE(name).final;
+    const doc = dataJson(`${kind}/${p.split('/').pop()}.json`);
+    const docs = doc.docs || [doc];
+    await open4(page, p);
+    await v4Ok(page, `P52 ${name}`);
+    eq(`P52: /${p} title`, norm(await firstText(page, 'v4-h1')), norm(doc.title));
+    const bodies = await textsOf(page, 'doc-body');
+    eq(`P52: /${p} one document body per document`, bodies.length, docs.length);
+    const line = docs[0].body.split('\n').filter(l => !/^\s*(#|\||<!--|-{3,})/.test(l)).map(plain).find(l => l.length > 20) || '';
+    R.check(`P52: /${p} document text`, !!line && plain(bodies[0]).includes(line.slice(0, 30)), short(line, 80));
+    eq(`P53: /${p} gallery images`, await page.$$eval('[data-testid="gallery"] img', l => l.length), (doc.images || []).length);
   }
 });
 

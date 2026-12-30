@@ -8,12 +8,14 @@ import { useWeakWritten } from '@/features/v3/weak/useWeakWritten';
 import { rowTitle, useWeakMcq, type WeakKind } from '@/features/v3/weak/useWeakMcq';
 import { v4McqCare, v4WCare, v4WRead, V4_WEAK_MCQ, V4_WEAK_W } from '@/lib/v4paths';
 import { weakLine, type WeakReport, type WeakRow } from '@/lib/weakness';
-import { Btn, Card, Disclosure, LETTERS, Meter, Section, Segmented, SkeletonText, T } from '../../kit';
+import { Btn, Card, Disclosure, LETTERS, Meter, Section, Segmented, SkeletonText, SourceChip, T } from '../../kit';
 import { PageHeader } from '../../shell/PageHeader';
 import type { ScreenProps } from '../../shell/types';
 import { TCOPY } from './copy';
 
 const C = TCOPY.weak;
+const NONE_SRC = (src: string) =>
+  `No answers yet to ${src === 'practice' ? 'practice' : 'previous-year'} questions in your Subject Care exams. The question source is set in Profile > Settings.`;
 
 function WeakCard4({ kind, row, testID, onRetake, list }: {
   kind: WeakKind; row: WeakRow; testID: string; onRetake: (r: WeakRow) => void; list: ReactNode;
@@ -39,15 +41,18 @@ function WeakCard4({ kind, row, testID, onRetake, list }: {
   );
 }
 
-function Report4({ kind, report, onRetake, listOf }: {
-  kind: WeakKind; report: WeakReport; onRetake: (r: WeakRow) => void; listOf: (r: WeakRow) => ReactNode;
+function Report4({ kind, report, src, onRetake, listOf }: {
+  kind: WeakKind; report: WeakReport; src: string; onRetake: (r: WeakRow) => void; listOf: (r: WeakRow) => ReactNode;
 }) {
+  const nothing = !report.rows.length && !report.few.length && !report.clean;
   const card = (r: WeakRow, testID: string) => (
     <WeakCard4 key={r.topic + '\u0000' + r.sub} kind={kind} row={r} testID={testID} onRetake={onRetake} list={listOf(r)} />
   );
   return (
     <>
-      {!report.rows.length ? <Card testID="weak-none" className="mb-3"><T>{report.few.length ? C.noneFew : C.none}</T></Card> : null}
+      {!report.rows.length ? (
+        <Card testID="weak-none" className="mb-3"><T>{report.few.length ? C.noneFew : nothing && src !== 'both' ? NONE_SRC(src) : C.none}</T></Card>
+      ) : null}
       {report.rows.map(r => card(r, 'weak-row'))}
       {report.few.length > 0 ? (
         <Section title={C.fewTitle} testID="weak-few-sec">
@@ -123,17 +128,17 @@ function WList4({ row, byId }: { row: WeakRow; byId: Map<string, WQ> }) {
 }
 
 function McqBody() {
-  const { scoped, report, retake } = useWeakMcq();
+  const { scoped, report, retake, src } = useWeakMcq();
   if (!scoped.length) return <Empty4 kind="mcq" />;
   if (!report) return <Loading4 />;
-  return <Report4 kind="mcq" report={report} onRetake={r => void retake(r)} listOf={r => <McqList4 row={r} />} />;
+  return <Report4 kind="mcq" report={report} src={src} onRetake={r => void retake(r)} listOf={r => <McqList4 row={r} />} />;
 }
 
 function WrittenBody() {
-  const { scoped, report, byId, retake } = useWeakWritten();
+  const { scoped, report, byId, retake, src } = useWeakWritten();
   if (!scoped.length) return <Empty4 kind="written" />;
   if (!report) return <Loading4 />;
-  return <Report4 kind="written" report={report} onRetake={retake} listOf={r => <WList4 row={r} byId={byId} />} />;
+  return <Report4 kind="written" report={report} src={src} onRetake={retake} listOf={r => <WList4 row={r} byId={byId} />} />;
 }
 
 /* /v4/weak/mcq|written: the Weakness Analyzer (v3 useWeakMcq / useWeakWritten, same order and retake) */
@@ -143,7 +148,7 @@ export function Weak4({ params }: ScreenProps) {
   const router = useRouter();
   return (
     <>
-      <PageHeader title={C.title(mcq)} testID="weak-h1-head" />
+      <PageHeader title={C.title(mcq)} chip={<SourceChip kind={kind} />} testID="weak-h1-head" />
       <View className="mb-3" testID="weak-switch">
         <Segmented<WeakKind> label={C.switch} value={kind} testID="weak-tab"
           onChange={v => router.replace((v === 'mcq' ? V4_WEAK_MCQ : V4_WEAK_W) as never)}

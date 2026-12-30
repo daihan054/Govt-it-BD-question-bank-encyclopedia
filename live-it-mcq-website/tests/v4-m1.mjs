@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { siteDir } from './server.mjs';
 import {
-  RUNNING_KEY, clickId, dialogOk, dialogText, launch, newPage, noNativeDialogs, readKey, reporter, settle,
+  LS_KEY, RUNNING_KEY, clickId, dialogOk, dialogText, launch, newPage, noNativeDialogs, readKey, reporter, settle,
   short, shutdown, wait,
 } from './harness.mjs';
 import { DESKTOP, PHONE, count, dataJson, focusRing, h1Count, has, isDarkUi, issues, noHScroll, openV4, pathOf, tapTargets, textOf } from './v4-kit.mjs';
@@ -10,7 +10,8 @@ import { DESKTOP, PHONE, count, dataJson, focusRing, h1Count, has, isDarkUi, iss
 /* v4 MCQ hub and Subject Care (agent M1): the hub's four segments, the subject list (IT / General, counts and statuses
    from index.json), the subject page (All questions + subtopics, the x/y meter), the subtopic practice page (tap an option
    to see the answer, pager, count sheet, the retake of the wrong and unanswered, the exam-history delete in the ⋯ sheet),
-   and the tree tick after a full exam: subtopic ✓. Phone 390 and desktop 1280, dark mode.
+   and the tree tick after a full exam: subtopic ✓; the question-source setting (lists, counts, meters and ticks count only
+   the chosen source, and an exam on the hidden source ticks nothing). Phone 390 and desktop 1280, dark mode.
    Run: SITE_DIR=<build> PORT=8823 node tests/v4-m1.mjs */
 
 const R = reporter();
@@ -27,6 +28,33 @@ const msTopic = index.mcq.topics.find(t => t.topic === TOPIC);
 const msSubs = msTopic.subs.filter(s => both(s.n) > 0).length;
 const msNeed = msTopic.subs.filter(s => both(s.e) > 0).length;
 const subPath = `mcq/care/${TOPIC}/${encodeURIComponent(SUB)}`;
+
+const pool = dataJson('pool.json');
+const SRC = ['previous', 'practice'];
+/* a subtopic with gradable questions of both sources, for the source-setting checks */
+const [CT, CS] = (() => {
+  for (const [t, subs] of Object.entries(pool)) for (const [s, pair] of Object.entries(subs)) if (pair[0].length && pair[1].length && !/[/%#?]/.test(s)) return [t, s];
+  return [null, null];
+})();
+const ctIdx = CT && index.mcq.topics.find(t => t.topic === CT);
+const scopedResult = (topic, sub, id, at) => ({
+  exam_id: 'custom', exam_title: `${topic} — ${sub}`, submitted_at: at, time_used_sec: 10, time_limit_sec: 60, auto_submitted: false,
+  marks: { correct: 1, wrong: -0.25 }, score: 1, max_score: 1, correct: 1, wrong: 0, skipped: 0,
+  answers: [{ id, n: 1, topic, chosen: 0, correct_idx: 0, status: 'correct', q: 'q', options: ['a', 'b'] }],
+  scope: { topic, sub }, file: `custom_src_${id}.json`,
+});
+const srcState = (src, results) => JSON.stringify({ results, practice: [], written: [], writtenResults: [], drafts: {}, bookmarks: [], settings: { questionSource: src }, course: {} });
+async function srcPage(browser, value) {
+  const p = await newPage(browser, DESKTOP);
+  await p.evaluateOnNewDocument((k, v) => {
+    try {
+      if (sessionStorage.getItem('__m1_src')) return;
+      sessionStorage.setItem('__m1_src', '1');
+      localStorage.setItem(k, v);
+    } catch { /* storage blocked */ }
+  }, LS_KEY, value);
+  return p;
+}
 
 const ok = (name, p) => R.check(name, !issues(p).length && noNativeDialogs(p), short([...issues(p), ...p.nativeDialogs].join(' | '), 300));
 async function waitPath(p, test, timeout = 15000) {
@@ -200,6 +228,68 @@ async function phone(browser) {
   await p.close();
 }
 
+/* with "previous" or "practice": the subject and subtopic rows, their counts and meters hold only that source, and a
+   correct exam answer on the other source marks nothing started; with "both" the same exam shows the % */
+async function source(browser) {
+  if (!CT) { R.warn('source: no subtopic with gradable questions of both sources'); return; }
+  const row = (p, id, name) => p.$$eval(`[data-testid="${id}"]`, (l, name) => l.filter(e => e.innerText.split('\n').some(x => x.trim() === name))
+    .map(e => ({ text: e.innerText, state: e.querySelector('[data-testid$="-status"]')?.dataset.state })), name);
+  for (const [k, src] of SRC.entries()) {
+    const subjects = index.mcq.topics.filter(t => t.subs.some(x => x.n[k] > 0));
+    const examable = index.mcq.topics.filter(t => t.subs.some(x => x.e[k] > 0)).length;
+    const subs = ctIdx.subs.filter(x => x.n[k] > 0).length;
+    const need = ctIdx.subs.filter(x => x.e[k] > 0).length;
+    const topicN = ctIdx.subs.reduce((a, x) => a + x.n[k], 0);
+    const subN = ctIdx.subs.find(x => x.sub === CS).n[k];
+    const other = pool[CT][CS][1 - k][0];
+    const p = await srcPage(browser, srcState(src, [scopedResult(CT, CS, other, '2026-12-01T10:00:00.000Z')]));
+    await openV4(p, 'mcq/care');
+    await p.waitForSelector('[data-testid="subject-tile"]', { timeout: 15000 }).catch(() => {});
+    await p.waitForSelector('[data-testid="care-progress"]', { timeout: 15000 }).catch(() => {});
+    R.check(`source ${src} care: one row per subject with ${src} questions (${subjects.length})`, (await count(p, '[data-testid="subject-tile"]')) === subjects.length,
+      String(await count(p, '[data-testid="subject-tile"]')));
+    const meter = await textOf(p, 'care-progress');
+    R.check(`source ${src} care: "0 / ${examable} subjects complete"`, !!meter && meter.includes(`0 / ${examable} subjects complete`), String(meter));
+    const mine = await p.$$eval('[data-testid="subject-tile"]', (l, t) => l.filter(e => (e.closest('a')?.getAttribute('href') || '').endsWith('/v4/mcq/care/' + t))
+      .map(e => ({ text: e.innerText, state: e.querySelector('[data-testid="subject-tile-status"]')?.dataset.state })), CT);
+    R.check(`source ${src} care: ${CT} says ${topicN} questions and the ${SRC[1 - k]} exam leaves it Not started`,
+      mine.length === 1 && mine[0].text.includes(`${topicN} question`) && mine[0].state === 'none', JSON.stringify(mine));
+    await openV4(p, `mcq/care/${CT}`);
+    await p.waitForSelector('[data-testid="sub-tile"]', { timeout: 15000 }).catch(() => {});
+    await p.waitForSelector('[data-testid="topic-progress"]', { timeout: 15000 }).catch(() => {});
+    R.check(`source ${src} subject: one row per subtopic with ${src} questions (${subs}), All questions says ${topicN}`,
+      (await count(p, '[data-testid="sub-tile"]')) === subs && ((await textOf(p, 'tile-all')) || '').includes(`${topicN} question`),
+      `${await count(p, '[data-testid="sub-tile"]')} ${await textOf(p, 'tile-all')}`);
+    R.check(`source ${src} subject: the meter counts ${need} examable subtopics`, ((await textOf(p, 'topic-progress')) || '').includes(`0/${need} subtopics`),
+      String(await textOf(p, 'topic-progress')));
+    const sr = await row(p, 'sub-tile', CS);
+    R.check(`source ${src} subject: ${CS} says ${subN} questions, Not started, no "correct in exams" note`,
+      sr.length === 1 && sr[0].text.includes(`${subN} question`) && sr[0].state === 'none' && !/correct in exams/.test(sr[0].text), JSON.stringify(sr));
+    R.check(`source ${src} subject: All questions is Not started`, (await p.$eval('[data-testid="tile-all-status"]', e => e.dataset.state).catch(() => null)) === 'none');
+    await openV4(p, `mcq/care/${CT}/${encodeURIComponent(CS)}`);
+    await p.waitForSelector('[data-testid="practice-count"]', { timeout: 15000 }).catch(() => {});
+    await p.waitForSelector('[data-testid="cover-meter"]', { timeout: 10000 }).catch(() => {});
+    const g = pool[CT][CS][k].length;
+    const pills = JSON.parse(readFileSync(join(siteDir(), 'data/mcq', CT + '.json'), 'utf8')).filter(q => q.sub === CS && q.source === src).slice(0, 20)
+      .reduce((a, q) => a + (q.source === 'practice' && q.tag ? q.tag.split('], [').length : 0), 0);
+    R.check(`source ${src} sub: ${subN} questions listed, ${pills} practice set pills`, ((await textOf(p, 'practice-count')) || '').startsWith(`${subN} question`)
+      && (await count(p, '[data-testid="q0"]')) === 1 && (await count(p, '[data-testid="practice-tag"]')) === pills,
+      `${await textOf(p, 'practice-count')} | ${await count(p, '[data-testid="practice-tag"]')}`);
+    R.check(`source ${src} sub: coverage "Answered 0/${g}" and the retake holds the ${g} ${src} questions, not the ${SRC[1 - k]} one`,
+      ((await textOf(p, 'cover-meter')) || '').includes(`Answered 0/${g} questions`) && ((await textOf(p, 'leftNote')) || '').includes(`${g} not answered yet`)
+      && !/wrong/.test((await textOf(p, 'leftNote')) || ''), `${await textOf(p, 'cover-meter')} | ${await textOf(p, 'leftNote')}`);
+    ok(`source ${src}: no errors, failed requests or native dialogs`, p);
+    await p.close();
+  }
+  const p = await srcPage(browser, srcState('both', [scopedResult(CT, CS, pool[CT][CS][1][0], '2026-12-01T10:00:00.000Z')]));
+  await openV4(p, `mcq/care/${CT}`);
+  await p.waitForSelector('[data-testid="sub-tile"]', { timeout: 15000 }).catch(() => {});
+  await wait(800);
+  const sr = await row(p, 'sub-tile', CS);
+  R.check(`source both: the same practice exam shows ${CS} started (%)`, sr.length === 1 && sr[0].state === 'partial', JSON.stringify(sr));
+  await p.close();
+}
+
 async function dark(browser) {
   const p = await newPage(browser, { seed: ['snapshot', 'dark'], ...PHONE });
   for (const path of ['mcq', `mcq/care/${TOPIC}`, subPath]) {
@@ -216,6 +306,7 @@ let failed = 0;
 try {
   await flow(browser);
   await phone(browser);
+  await source(browser);
   await dark(browser);
   failed = R.done('v4 m1');
 } catch (e) {

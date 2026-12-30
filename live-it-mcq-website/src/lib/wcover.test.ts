@@ -58,7 +58,7 @@ test('scope id round trip, including odd subtopic names; other exam ids have no 
     assert.deepEqual(wScopeOf(wScopeId(s)), s);
   }
   for (const id of ['w-daily', 'w-custom', 'ws:', 'ws:database', 'ws:a:b:c', 'ws:%E0%A4:x', '', null, undefined]) assert.equal(wScopeOf(id), null, String(id));
-  assert.equal(wScopeTitle({ topic: 'zzz', sub: null }), 'Written: zzz › All questions');
+  assert.equal(wScopeTitle({ topic: 'zzz', sub: null }), 'Written: Zzz › All questions');
   assert.equal(wSubName(''), 'Others');
 });
 

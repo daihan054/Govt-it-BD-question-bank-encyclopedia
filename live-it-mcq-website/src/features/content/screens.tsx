@@ -12,7 +12,7 @@ import { SkeletonText, SkeletonTiles } from '@/components/Skeleton';
 import { Tile } from '@/components/Tile';
 import { imageSize, useHandnote, useImageSizes, useIndex, useSuggestion, useViva } from '@/data/queries';
 import { repoUrl } from '@/lib/assets';
-import { tn } from '@/lib/bn';
+import { NAMES } from '@/lib/bn';
 import { hnPath, sgPath, vvPath } from '@/lib/v3paths';
 import { LongMarkdown } from './LongMarkdown';
 import { withoutTitle } from './split';
@@ -83,10 +83,10 @@ export function HandnotesScreen() {
           {!!g.intro && <Intro text={g.intro} label="About this set" />}
           <Grid testID={`hn-group-${g.id}`}>
             {g.docs.map(d => {
-              const subject = tn(d.topic);
+              const subject = NAMES[d.topic];
               return (
                 <Tile key={d.id} href={hnPath(g.id, d.id) as Href} title={d.title} testID="hn-doc"
-                  note={subject !== d.topic ? subject : undefined} />
+                  note={subject} />
               );
             })}
           </Grid>

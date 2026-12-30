@@ -1,4 +1,4 @@
-import type { Marks, NewResult, Result, ResultAnswer, RunningExam, Scope } from '../state/types';
+import type { Marks, NewResult, QuestionSource, Result, ResultAnswer, RunningExam, Scope } from '../state/types';
 import { NAMES, tn } from './bn';
 import { fileStamp, r2, ymd } from './dates';
 import type { QHistory } from './history';
@@ -138,10 +138,16 @@ export function quizExam<Q extends QuestionLike>(base: Q[], selected: Set<string
   return { id: 'quiz', title: 'Quiz Master', questions: shuffle(qs, random), marks: { correct: +s.correct, wrong: -Math.abs(+neg || 0) } };
 }
 
+/* the questions of the question-source setting (unset = both); a question with no source is a previous-year one */
+export const ofSource = <Q extends QuestionLike>(list: Q[], src: QuestionSource | undefined): Q[] =>
+  !src || src === 'both' ? list : list.filter(q => (q.source || 'previous') === src);
+
+/* a new running exam: only the questions of the question-source setting go in */
 export function startExamState<Q extends QuestionLike>(exam: ExamSpec<Q>, s: FullSettings, nowMs: number = Date.now()): RunningExam {
   const marks = exam.marks || { correct: +s.correct, wrong: -Math.abs(+s.wrong) };
+  const qs = ofSource(exam.questions, s.questionSource);
   return {
-    id: exam.id, title: exam.title, minutes: examMinutes(exam.questions.length, s), ids: exam.questions.map(q => q.id),
+    id: exam.id, title: exam.title, minutes: examMinutes(qs.length, s), ids: qs.map(q => q.id),
     marks, startedAt: nowMs, answers: {}, scope: exam.scope || null, ...(exam.from ? { from: exam.from } : {}),
   };
 }

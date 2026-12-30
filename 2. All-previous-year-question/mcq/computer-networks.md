@@ -1,11 +1,11 @@
 <!-- TOC START -->
-**Table of Contents** — 13 subtopics · 463 questions
+**Table of Contents** — 13 subtopics · 467 questions
 
 - [Application Layer Protocols (95)](#application-layer-protocols-95)
-- [Networking Fundamentals & Terminology (79)](#networking-fundamentals--terminology-79)
-  - [Core Networking Concepts & Protocols (67)](#core-networking-concepts--protocols-67)
+- [Networking Fundamentals & Terminology (82)](#networking-fundamentals--terminology-82)
+  - [Core Networking Concepts & Protocols (70)](#core-networking-concepts--protocols-70)
   - [Network Types & Topology (12)](#network-types--topology-12)
-- [Network Devices & Configuration (60)](#network-devices--configuration-60)
+- [Network Devices & Configuration (61)](#network-devices--configuration-61)
 - [Subnetting & IP Addressing (51)](#subnetting--ip-addressing-51)
 - [OSI & TCP-IP Model (32)](#osi--tcp-ip-model-32)
 - [Wireless & Mobile Communication (29)](#wireless--mobile-communication-29)
@@ -589,9 +589,9 @@
    C. NAT  
    D. ARP
 
-## Networking Fundamentals & Terminology (79)
+## Networking Fundamentals & Terminology (82)
 
-### Core Networking Concepts & Protocols (67)
+### Core Networking Concepts & Protocols (70)
 
 1. **Which command is commonly used to test network connectivity between two hosts?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) format  
@@ -1082,7 +1082,7 @@
    (c) VLAN tag can distinguish traffic  
    (d) Increases network management complexity
 
-## Network Devices & Configuration (60)
+## Network Devices & Configuration (61)
 
 1. **Which device regenerates network signals to extend a transmission distance?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Router  

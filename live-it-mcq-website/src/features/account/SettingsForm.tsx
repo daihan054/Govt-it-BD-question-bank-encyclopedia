@@ -99,7 +99,7 @@ export function SettingsForm() {
         <NumberField label="Time per question (seconds)" value={f.pqs} onChange={set('pqs')} testID="set-pqs" />
         <Muted className="leading-[1.55rem]">Across the site, time = number of questions × these seconds. For example 100 questions × 36s = 60 minutes. Saving reloads the page and applies it everywhere.</Muted>
       </Card>
-      <SourceCard title="MCQ question source" note="Only the MCQ section (Subject Care, reading mode, job solutions, exams) shows and builds exams from these."
+      <SourceCard title="MCQ question source" note="Applies to the whole site: every MCQ list, count, exam, search, stat and course page shows only these."
         value={f.source} onChange={set('source')} testID="set-src" />
       <Card testID="set-written">
         <Txt b size="text-[1.05rem]">Written settings</Txt>
@@ -107,7 +107,7 @@ export function SettingsForm() {
         <NumberField label="Marks per written question" value={f.wmarks ?? ''} onChange={set('wmarks')} testID="set-wmarks" />
         <Muted className="leading-[1.55rem]">A written exam's time = number of questions × these minutes. For example 5 questions × 9 min = 45 minutes. The target (%) above is used for written results too.</Muted>
       </Card>
-      <SourceCard title="Written question source" note="Only the written section shows these."
+      <SourceCard title="Written question source" note="Applies to the whole site: every written list, count, exam, search, stat and course page shows only these."
         value={f.wsource ?? ''} onChange={set('wsource')} testID="set-wsrc" />
       <View className="mb-3">
         <Button variant="primary" onPress={save} testID="set-save">Save</Button>

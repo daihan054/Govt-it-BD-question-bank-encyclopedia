@@ -2,7 +2,7 @@ import { useMemo } from 'react';
 import { View } from 'react-native';
 import { useImageSizes } from '@/data/queries';
 import type { Question } from '@/data/types';
-import { useIdMaps, useQuestionsByIds } from '@/features/mcq/data';
+import { useIdMaps, useQuestionsByIds, useSource } from '@/features/mcq/data';
 import { ExplainProvider } from '@/features/mcq/explain';
 import { sizesFor } from '@/features/mcq/imageSizes';
 import { useJobList } from '@/features/mcq/jobs';
@@ -18,12 +18,13 @@ import { PageHeader } from '../shell/PageHeader';
 import { PageScroll } from '../shell/PageScroll';
 import type { ScreenProps } from '../shell/types';
 import { JCOPY } from './copy';
+import { SourceEmpty } from './JobsList';
 
 /* /v4/mcq/job/<name>: one exam's MCQs as a practice page (no subtopic scope); "Take an exam with these" asks how many
    first. An old name of the exam (aka) opens the same page. */
 export function McqJob({ params }: ScreenProps) {
   const name = params.name ?? '';
-  const all = useJobList();
+  const all = useJobList('mcq');
   const job = useMemo(() => (all ? all.find(j => j.name === name || !!j.aka?.includes(name)) ?? { name, ids: [], w: [] } : null), [all, name]);
   const maps = useIdMaps();
   const list = useQuestionsByIds(job ? job.ids : null, maps?.mcq ?? null);
@@ -43,6 +44,7 @@ function Practice({ title, list, onExam }: { title: string; list: Question[] | u
   const marks = useProgress(s => s.bookmarks);
   const toggleStar = useProgress(s => s.toggleBookmark);
   const { scrollRef, page, pages, part, shown, goPage, onAsExam, pick, reveal } = usePractice({ title, list, scope: null, onExam });
+  const src = useSource();
 
   return (
     <PageScroll scrollRef={scrollRef}>
@@ -68,7 +70,7 @@ function Practice({ title, list, onExam }: { title: string; list: Question[] | u
                   after={s ? <McqAnswer q={q} stat={s.stat} />
                     : !can ? <View className="flex-row"><Btn testID="showAns" onPress={() => reveal(q)}>{JCOPY.showAnswer}</Btn></View> : undefined} />
               );
-            }) : <T tone="sub" testID="job-empty">{JCOPY.noQuestions}</T>}
+            }) : src !== 'both' ? <SourceEmpty kind="mcq" src={src} /> : <T tone="sub" testID="job-empty">{JCOPY.noQuestions}</T>}
             {part.some(q => !gradable(q)) ? <T tone="sub" className="mt-1">{JCOPY.ungradable}</T> : null}
             <Pager page={page + 1} pages={pages} onPage={p => goPage(p - 1)} />
           </>

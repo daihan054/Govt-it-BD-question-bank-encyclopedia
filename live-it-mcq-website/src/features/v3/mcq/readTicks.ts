@@ -1,5 +1,6 @@
 import { isShown, type QuestionSource } from '../../../data/select';
 import type { IdIndex, Source } from '../../../data/types';
+import { scopeOf, subKey } from '../../../lib/exam';
 import { allDone, share, sumTally, tallyDone, type Tally } from '../../../lib/tree';
 
 /* Reading-mode ticks for the MCQs: a question is done when it is marked memorized. Only the questions the
@@ -32,6 +33,20 @@ export function subTallies(list: readonly { id: string; sub: string; source: Sou
     bump(m, '', on);
   }
   return m;
+}
+
+/* subKey(topic, sub) and the topic of every subject exam that asked a question of the pool the source setting shows, so an
+   exam on the hidden source never marks a scope started */
+export function examinedScopes(results: readonly (Parameters<typeof scopeOf>[0] & { answers?: { id: string }[] })[],
+  pool: ReadonlyMap<string, readonly string[]>): Set<string> {
+  const vis = new Set<string>();
+  pool.forEach(l => l.forEach(id => vis.add(id)));
+  const s = new Set<string>();
+  for (const r of results) {
+    const x = scopeOf(r);
+    if (x && (r.answers || []).some(a => vis.has(a.id))) s.add(subKey(x.topic, x.sub)).add(x.topic);
+  }
+  return s;
 }
 
 export interface Tick {

@@ -2,7 +2,8 @@ import { lazy, Suspense, useMemo, useState, type ReactElement, type ReactNode } 
 import { Platform, Pressable, ScrollView, View } from 'react-native';
 import { Grid } from '@/components/Grid';
 import { Image } from '@/components/Image';
-import { imageSize, useHandnote, useImageSizes, useIndex, useSuggestion, useViva } from '@/data/queries';
+import { imageSize, useHandnote, useImageSizes, useIndex, useSuggestion, useViva, useWrittenTopic } from '@/data/queries';
+import type { DataIndex } from '@/data/types';
 import { repoUrl } from '@/lib/assets';
 import { v4Hn, v4HnPart } from '@/lib/v4paths';
 import { LongMarkdown } from '@/features/content/LongMarkdown';
@@ -14,7 +15,7 @@ import type { ScreenProps } from '../shell/types';
 import { COPY } from './copy';
 import { demoteH1 } from './demote';
 import { Handnotes, Intro, Suggestions, Viva } from './Lists';
-import { promote, splitNote, type NotePart } from './sections';
+import { askedOf, promote, splitNote, subCounts, type Asked } from './sections';
 
 const Lightbox = lazy(() => import('@/components/Lightbox'));
 
@@ -28,7 +29,7 @@ function Reading({ title, group, meta, children, footer }: { title: string; grou
   return (
     <View testID="v4-doc">
       <PageHeader title={title} overline={<Overline text={group} />} />
-      {!!meta && <T tone="sub" className="mb-3">{meta}</T>}
+      {!!meta && <T tone="sub" className="mb-3" testID="doc-meta">{meta}</T>}
       <View className="v4-read">{children}</View>
       {footer}
     </View>
@@ -56,16 +57,36 @@ function Rows({ children, testID }: { children: ReactElement[]; testID?: string 
   return <Grid min={300} testID={testID}>{children.map((c, i) => <ListGroup key={i}>{c}</ListGroup>)}</Grid>;
 }
 
-const partMeta = (p: NotePart): string | undefined => (p.counts ? COPY.hn.counts(p.counts.mcq, p.counts.written) : undefined);
+const partMeta = (a: Asked | null | undefined): string | undefined => (a ? COPY.hn.counts(a.mcq, a.written) : undefined);
 
-/* a hand note and its parts, loaded once for the chapter page and each part page (the same query) */
+/* The live previous-year counts per subtopic of a topic hand note's subject: MCQ from index.json, written from the
+   subject's written file (index.json counts practice questions too; on a failed load its counts are used). ready is
+   false while the written file loads. */
+function useBankCounts(index: DataIndex | undefined, topic: string | undefined) {
+  const mt = topic ? index?.mcq.topics.find(t => t.topic === topic) : undefined;
+  const wt = topic ? index?.written.topics.find(t => t.topic === topic) : undefined;
+  const wq = useWrittenTopic(wt?.topic);
+  const mcq = useMemo(() => (mt ? subCounts(mt.subs.map(s => ({ sub: s.sub, n: s.n[0] }))) : undefined), [mt]);
+  const written = useMemo(() => {
+    if (!wt) return undefined;
+    if (wq.data) return subCounts(wq.data.map(q => ({ sub: q.sub, n: q.source === 'practice' ? 0 : 1 })));
+    return wq.isError ? subCounts(wt.subs) : undefined;
+  }, [wt, wq.data, wq.isError]);
+  return { mcq, written, ready: !wt || !!wq.data || wq.isError };
+}
+
+/* a hand note and its parts, loaded once for the chapter page and each part page (the same query). asked[i] is part
+   i's "asked in exams" counts: live from the bank when its name matches a subtopic of the note's subject (topic
+   notes only), else the counts typed in its heading. */
 function useNote(group: string | undefined, id: string | undefined) {
   const index = useIndex().data;
   const g = index?.handnotes.find(x => x.id === group), ref = g?.docs.find(x => x.id === id);
   const doc = useHandnote(ref ? id : undefined);
+  const bank = useBankCounts(index, g?.id === 'topic' ? ref?.topic : undefined);
   const body = useMemo(() => (doc.data ? withoutTitle(doc.data.body, doc.data.title) : ''), [doc.data]);
   const split = useMemo(() => splitNote(body), [body]);
-  return { index, g, ref, doc, body, split };
+  const asked = useMemo(() => split.parts.map(p => askedOf(p, bank.mcq, bank.written)), [split, bank.mcq, bank.written]);
+  return { index, g, ref, doc, body, split, asked, ready: bank.ready };
 }
 
 /* /v4/hn/<group>/<id>: a hand note is a chapter. Its subtopics (the note's ## parts) are rows, like the subtopics of a
@@ -73,21 +94,21 @@ function useNote(group: string | undefined, id: string | undefined) {
    without parts is shown whole. The note's own intro (its table of contents removed) is folded above the rows. */
 export function HandnoteDoc(props: ScreenProps) {
   const { group, id } = props.params;
-  const { index, g, ref, doc, body, split } = useNote(group, id);
+  const { index, g, ref, doc, body, split, asked: counts, ready } = useNote(group, id);
   if (index && !ref) return <Handnotes {...props} />;
   if (!ref || !g) return <DocLoading group={COPY.hn.title} />;
   if (doc.isError) return <DocError title={ref.title} group={g.title} retry={() => doc.refetch()} />;
-  if (!doc.data) return <DocLoading title={ref.title} group={g.title} />;
+  if (!doc.data || !ready) return <DocLoading title={ref.title} group={g.title} />;
   if (!split.parts.length) return <Reading title={doc.data.title} group={g.title}><Body text={body} /></Reading>;
-  const rows = split.parts.map((p, i) => ({ p, n: i + 1 }));
-  const asked = rows.filter(r => r.p.counts && r.p.counts.mcq + r.p.counts.written > 0);
-  const future = rows.filter(r => r.p.counts && r.p.counts.mcq + r.p.counts.written === 0);
-  const plain = rows.filter(r => !r.p.counts);
+  const rows = split.parts.map((p, i) => ({ p, n: i + 1, a: counts[i] }));
+  const asked = rows.filter(r => r.a && r.a.mcq + r.a.written > 0);
+  const future = rows.filter(r => r.a && r.a.mcq + r.a.written === 0);
+  const plain = rows.filter(r => !r.a);
   const block = (title: string, list: typeof rows, tid: string) => (list.length ? (
     <Section title={title} testID={tid}>
       <Rows testID={`${tid}-rows`}>
-        {list.map(({ p, n }) => (
-          <ListRow key={n} href={v4HnPart(g.id, ref.id, n)} title={p.title} meta={partMeta(p)} testID="hn-part" />
+        {list.map(({ p, n, a }) => (
+          <ListRow key={n} href={v4HnPart(g.id, ref.id, n)} title={p.title} meta={partMeta(a)} testID="hn-part" />
         ))}
       </Rows>
     </Section>
@@ -108,17 +129,17 @@ export function HandnoteDoc(props: ScreenProps) {
 export function HandnotePart(props: ScreenProps) {
   const { group, id } = props.params;
   const n = Number(props.params.n);
-  const { index, g, ref, doc, split } = useNote(group, id);
+  const { index, g, ref, doc, split, asked, ready } = useNote(group, id);
   const part = split.parts[n - 1];
   const text = useMemo(() => (part ? promote(part.body) : ''), [part]);
   if (index && !ref) return <Handnotes {...props} />;
   if (!ref || !g) return <DocLoading group={COPY.hn.title} />;
   if (doc.isError) return <DocError title={ref.title} group={g.title} retry={() => doc.refetch()} />;
-  if (!doc.data) return <DocLoading title={ref.title} group={ref.title} />;
+  if (!doc.data || !ready) return <DocLoading title={ref.title} group={ref.title} />;
   if (!part) return <HandnoteDoc {...props} />;
   const prev = split.parts[n - 2], next = split.parts[n];
   return (
-    <Reading title={part.title} group={ref.title} meta={partMeta(part)} footer={
+    <Reading title={part.title} group={ref.title} meta={partMeta(asked[n - 1])} footer={
       <View className="mb-6 flex-row flex-wrap justify-between gap-3" testID="hn-part-nav">
         {prev ? <Btn href={v4HnPart(g.id, ref.id, n - 1)} icon="back" testID="hn-prev">{prev.title}</Btn> : <View />}
         {next
