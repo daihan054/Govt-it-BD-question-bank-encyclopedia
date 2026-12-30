@@ -11,7 +11,7 @@ import { useWExamGuard, useWExamRun, type WExamRun } from '@/features/v3/written
 import { useMarkCards } from '@/features/v3/written/exam/useMarkCards';
 import { PaperAnalysis } from '@/features/v3/written/exam/PaperAnalysis';
 import { Btn, Card, Meter, SkeletonCard, T, WrittenQuestion } from '../kit';
-import { BAR, ELEV, gutter, useLayout } from '../kit/tokens';
+import { BAR, ELEV, gutter, useLayout, widthClass } from '../kit/tokens';
 import { CancelBtn, ExamFrame, NavGrid, NavSheet } from '../shell/ExamFrame';
 import { PageHeader } from '../shell/PageHeader';
 import type { ScreenProps } from '../shell/types';
@@ -94,7 +94,7 @@ function StepFrame({ title, used, onCancel, cancelDisabled, bar, children }: {
         <T v="label" tone="sub" testID="v3x-head-used">{WX.used(fmtTime(used))}</T>
       </View>
       <ScrollView className="flex-1" keyboardShouldPersistTaps="handled">
-        <View className={cn('mx-auto w-full max-w-read pb-6 pt-4', gutter(layout))} role="main" nativeID="v4-main">{children}</View>
+        <View className={cn('mx-auto w-full pb-6 pt-4', widthClass('read'), gutter(layout))} role="main" nativeID="v4-main">{children}</View>
       </ScrollView>
       <View testID="v4-exam-bottom" style={{ minHeight: BAR.examBottom }}
         className="flex-row flex-wrap items-center justify-end gap-3 border-t border-line bg-raised px-4 py-2 shadow-[0_-2px_10px_rgba(20,30,60,0.08)] dark:shadow-none">

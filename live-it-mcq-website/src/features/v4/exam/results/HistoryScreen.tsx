@@ -11,7 +11,8 @@ import { C } from './copy';
 type Menu = { r: HistRow; written: boolean } | null;
 
 /* /v4/results: Exam History (useHistory, as /results). Phone: rows with a ⋯ menu holding Delete; desktop: a table with
-   Date, Score and Delete columns. Weakest topics open their MCQ Subject Care page. */
+   Date, Score and Delete columns, the weakest topics beside it, or under it when both do not fit.
+   Weakest topics open their MCQ Subject Care page. */
 export function HistoryScreen() {
   const { mcq, written, weak, del, href } = useHistory();
   const desk = useDesktop();
@@ -62,12 +63,12 @@ export function HistoryScreen() {
   return (
     <>
       <PageHeader title={C.history.title} />
-      <View className={desk ? 'flex-row items-start gap-6' : ''}>
-        <View className={desk ? 'min-w-0 flex-1' : ''}>
+      <View className={desk ? 'flex-row flex-wrap items-start gap-x-6' : ''}>
+        <View className={desk ? 'min-w-0 shrink grow-[3] basis-[560px]' : ''}>
           <Section title={C.history.mcq}>{rows(mcq, false, C.history.noMcq, 'mcqHist')}</Section>
           <Section title={C.history.written}>{rows(written, true, C.history.noWritten, 'wHist')}</Section>
         </View>
-        <View className={desk ? 'w-[360px]' : ''}>
+        <View className={desk ? 'min-w-0 shrink grow basis-[300px]' : ''}>
           <Section title={C.history.weak}>
             <ListGroup testID="weakHist">
               {weak.length ? weak.map(([t, p, n]) => (

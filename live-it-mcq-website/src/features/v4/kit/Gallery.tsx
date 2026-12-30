@@ -95,6 +95,9 @@ export function Gallery(_: ScreenProps) {
         <McqQuestion n={3} mode="read" question="Reading mode: the options are static" options={OPTS} answer={0}
           footer={<MemoToggle id="kit-demo-memo" />} testID="kit-read" />
         <McqQuestion n={4} mode="review" question="Review: right and chosen-wrong" options={OPTS} answer={0} chosen={2} testID="kit-review" />
+        <McqQuestion n={6} mode="review" question="Five short options: pairs on desktop" options={[...OPTS, 'All of these']} answer={4} chosen={1} testID="kit-five" />
+        <McqQuestion n={7} mode="read" question="One long option: a single column" answer={0} testID="kit-long"
+          options={['A memory that keeps its content after the power is switched off, such as ROM or flash', ...OPTS.slice(0, 3)]} />
         <WrittenQuestion n={5} question="Explain the OSI model." tags={<><Tag label="BCS 44" /><Tag label="Asked 3×" /></>}
           answer={<T v="read">The OSI model has seven layers ...</T>} footer={<MemoToggle id="kit-demo-wmemo" quiet />} />
         <Card><T>A plain card</T></Card>

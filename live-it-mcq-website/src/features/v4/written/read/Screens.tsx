@@ -17,11 +17,11 @@ import { ReadList4 } from './ReadList';
 
 const qCount = (n: number) => `${n} question${n === 1 ? '' : 's'}`;
 
-/* rows on a phone, a card grid on desktop */
-function Rows({ children, testID }: { children: ReactElement[]; testID?: string }) {
+/* rows on a phone, a card grid on desktop (min: the narrowest column) */
+function Rows({ children, testID, min = 300 }: { children: ReactElement[]; testID?: string; min?: number }) {
   const desk = useDesktop();
   if (!desk) return <ListGroup testID={testID}>{children}</ListGroup>;
-  return <Grid min={300} testID={testID}>{children.map((c, i) => <ListGroup key={i}>{c}</ListGroup>)}</Grid>;
+  return <Grid min={min} testID={testID}>{children.map((c, i) => <ListGroup key={i}>{c}</ListGroup>)}</Grid>;
 }
 
 /* /v4/written/read: the subjects (IT subjects, General) with their memorized ✓ / %, and "X / Y subjects memorized" */
@@ -75,7 +75,8 @@ export function ReadSubject({ params }: ScreenProps) {
       {error ? <ErrorState onRetry={retry} /> : rows ? (
         rows.length ? (
           <Section title={C.subtopics}>
-            <Rows testID="wr-subs">
+            {/* 350: two columns at every desktop width, so the long subtopic names are not cut */}
+            <Rows testID="wr-subs" min={350}>
               {rows.map(({ sub, cover, memo, tick }, i) => (
                 <ListRow key={sub} href={v4WRead(topic, sub)} title={wSubName(sub)} testID={`wr-sub-${i}`} status={tick}
                   meta={qCount(cover.total) + (memo && memo.done ? C.memorized(memo.done) : '')} />

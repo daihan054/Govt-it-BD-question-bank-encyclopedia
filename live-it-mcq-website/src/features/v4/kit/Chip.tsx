@@ -16,7 +16,7 @@ const TXT: Record<ChipTone, 'ink' | 'blue' | 'ok' | 'no' | 'warn'> = { neutral: 
 /* a small label that is not pressable (exam tags, meta) */
 export function Tag({ label, tone = 'neutral', testID }: { label: string; tone?: ChipTone; testID?: string }) {
   return (
-    <View testID={testID} className={cn('self-start rounded-full border px-2.5 py-0.5', BOX[tone])}>
+    <View testID={testID} className={cn('max-w-full self-start rounded-full border px-2.5 py-0.5', BOX[tone])}>
       <T v="caption" tone={TXT[tone]}>{label}</T>
     </View>
   );

@@ -2,13 +2,13 @@ import { useEffect, useRef, useState } from 'react';
 import { Pressable, TextInput, View } from 'react-native';
 import { cn } from '@/components/cn';
 import { clampCount, CUSTOM_MAX, CUSTOM_PRESETS, type CustomKind, type CustomSplit } from '@/lib/customExam';
-import { IconBtn, Segmented, T } from '../kit';
+import { IconBtn, Segmented, T, useDesktop } from '../kit';
 import { CX } from './copy';
 
 /* OWNER: agent "count-picker". Step 2: preset chips (cx-preset-<n>, CUSTOM_PRESETS[kind], a chip above max disabled),
    a stepper - (cx-minus), a number field (cx-count), + (cx-plus) clamped to 1..max with clampCount, a note when capped
    (CX.capped); the spread as a Segmented (cx-split-mixed / cx-split-equal) with its note; MCQ only a switch "prefer"
-   (cx-prefer, role="switch"). */
+   (cx-prefer, role="switch"). On desktop the count and the spread sit side by side and the switch row is capped. */
 
 /* max < 1 means nothing is chosen yet: the count is then kept inside the kind's own ceiling (CUSTOM_MAX) */
 const upperOf = (kind: CustomKind, max: number) => (max >= 1 ? Math.min(max, CUSTOM_MAX[kind]) : CUSTOM_MAX[kind]);
@@ -29,6 +29,7 @@ export function CountPicker({ kind, value, max, onChange, split, onSplit, prefer
   kind: CustomKind; value: number; max: number; onChange: (n: number) => void;
   split: CustomSplit; onSplit: (s: CustomSplit) => void; prefer?: boolean; onPrefer?: (on: boolean) => void;
 }) {
+  const desk = useDesktop();
   const upper = upperOf(kind, max);
   const n = clampCount(value, upper);
   const [text, setText] = useState(String(n));
@@ -64,35 +65,38 @@ export function CountPicker({ kind, value, max, onChange, split, onSplit, prefer
 
   return (
     <View className="gap-4" testID="cx-countpicker">
-      <View className="gap-2">
-        <View className="flex-row flex-wrap gap-x-1.5" role="group" aria-label={CX.count}>
-          {CUSTOM_PRESETS[kind].map(p => (
-            <Preset key={p} n={p} on={n === p} disabled={max >= 1 && p > upper} onPress={() => set(p)} />
-          ))}
+      <View className={desk ? 'flex-row flex-wrap gap-x-8 gap-y-4' : 'gap-4'}>
+        <View className={cn('gap-2', desk && 'min-w-[300px] flex-1')}>
+          <View className="flex-row flex-wrap gap-x-1.5" role="group" aria-label={CX.count}>
+            {CUSTOM_PRESETS[kind].map(p => (
+              <Preset key={p} n={p} on={n === p} disabled={max >= 1 && p > upper} onPress={() => set(p)} />
+            ))}
+          </View>
+          <View className="flex-row items-center gap-2">
+            <IconBtn icon="minus" label={CX.minus} onPress={() => set(n - 1)} disabled={atMin} testID="cx-minus"
+              className={cn('border border-line', atMin && 'opacity-40 web:cursor-default')} />
+            <TextInput value={text} onChangeText={type}
+              onFocus={() => { editing.current = true; }} onBlur={() => { editing.current = false; commit(); }} onSubmitEditing={commit} keyboardType="number-pad" inputMode="numeric" returnKeyType="done"
+              selectTextOnFocus accessibilityLabel={CX.count} aria-label={CX.count} testID="cx-count"
+              className="h-11 w-[80px] rounded-lg border border-line bg-card text-center font-bn text-[18px] font-bold text-ink outline-none focus:border-blue" />
+            <IconBtn icon="plus" label={CX.plus} onPress={() => set(n + 1)} disabled={atMax} testID="cx-plus"
+              className={cn('border border-line', atMax && 'opacity-40 web:cursor-default')} />
+          </View>
+          {capped ? <T v="caption" tone="warn" testID="cx-capped" aria-live="polite">{CX.capped(max)}</T> : null}
         </View>
-        <View className="flex-row items-center gap-2">
-          <IconBtn icon="minus" label={CX.minus} onPress={() => set(n - 1)} disabled={atMin} testID="cx-minus"
-            className={cn('border border-line', atMin && 'opacity-40 web:cursor-default')} />
-          <TextInput value={text} onChangeText={type}
-            onFocus={() => { editing.current = true; }} onBlur={() => { editing.current = false; commit(); }} onSubmitEditing={commit} keyboardType="number-pad" inputMode="numeric" returnKeyType="done"
-            selectTextOnFocus accessibilityLabel={CX.count} aria-label={CX.count} testID="cx-count"
-            className="h-11 w-[80px] rounded-lg border border-line bg-card text-center font-bn text-[18px] font-bold text-ink outline-none focus:border-blue" />
-          <IconBtn icon="plus" label={CX.plus} onPress={() => set(n + 1)} disabled={atMax} testID="cx-plus"
-            className={cn('border border-line', atMax && 'opacity-40 web:cursor-default')} />
-        </View>
-        {capped ? <T v="caption" tone="warn" testID="cx-capped" aria-live="polite">{CX.capped(max)}</T> : null}
-      </View>
 
-      <View className="gap-1.5">
-        <T v="label" b>{CX.split}</T>
-        <Segmented label={CX.split} value={split} onChange={onSplit} testID="cx-split"
-          options={[{ value: 'mixed', label: CX.mixed }, { value: 'equal', label: CX.equal }]} />
-        <T v="caption" tone="sub" testID="cx-split-note">{split === 'mixed' ? CX.mixedNote : CX.equalNote}</T>
+        <View className={cn('gap-1.5', desk && 'min-w-[300px] flex-1')}>
+          <T v="label" b>{CX.split}</T>
+          <Segmented label={CX.split} value={split} onChange={onSplit} testID="cx-split"
+            options={[{ value: 'mixed', label: CX.mixed }, { value: 'equal', label: CX.equal }]} />
+          <T v="caption" tone="sub" testID="cx-split-note">{split === 'mixed' ? CX.mixedNote : CX.equalNote}</T>
+        </View>
       </View>
 
       {kind === 'mcq' && onPrefer ? (
         <Pressable onPress={() => onPrefer(!prefer)} role="switch" aria-checked={!!prefer} accessibilityLabel={CX.prefer} testID="cx-prefer"
-          className="min-h-[44px] flex-row items-center gap-3 rounded-lg border border-line bg-card px-3 py-2 hover:bg-soft web:cursor-pointer">
+          className={cn('min-h-[44px] flex-row items-center gap-3 rounded-lg border border-line bg-card px-3 py-2 hover:bg-soft web:cursor-pointer',
+            desk && 'w-full max-w-[560px]')}>
           <View className="flex-1 gap-0.5">
             <T v="label" b>{CX.prefer}</T>
             <T v="caption" tone="sub">{CX.preferNote}</T>

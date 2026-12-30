@@ -74,6 +74,7 @@ const rows = (p, id) => p.$$eval(`[data-testid="${id}"]`, (l, id) => l.map(e => 
   const b = e.querySelector(`[data-testid="${id}-status"]`);
   return { href: decodeURIComponent(a.getAttribute('href') || ''), text: e.innerText.trim(), state: b ? b.getAttribute('data-state') : null, label: b ? b.getAttribute('aria-label') : null };
 }), id);
+const columns = (p, id) => p.$$eval(`[data-testid="${id}"]`, l => new Set(l.map(e => Math.round(e.getBoundingClientRect().left))).size);
 const statusOf = (p, id) => p.$eval(`[data-testid="${id}"]`, e => e.getAttribute('data-state')).catch(() => null);
 const waitFor = async (fn, test, timeout = 15000) => {
   const end = Date.now() + timeout;
@@ -107,6 +108,8 @@ async function pages(browser) {
       subj.length === SUBJECTS && subj.every(r => r.href.includes('/v4/mcq/read/') && r.state === 'none'), `${subj.length} rows`);
     R.check(`${vn} subjects: the section badge says Not started`, (await p.$eval('[data-testid="read-section"]', e => e.getAttribute('aria-label')).catch(() => null)) === 'Not started');
     R.check(`${vn} subjects: rows are at least 56 px`, (await p.$$eval('[data-testid="subject-row"]', l => l.every(e => e.getBoundingClientRect().height >= 55.5))));
+    const cols = vn === 'desktop' ? 2 : 1;
+    R.check(`${vn} subjects: rows in ${cols} column(s)`, (await columns(p, 'subject-row')) === cols, String(await columns(p, 'subject-row')));
     const ring = await focusRing(p, 6);
     R.check(`${vn} subjects: focus ring is visible`, !ring.length, ring.join(', '));
 
@@ -115,6 +118,7 @@ async function pages(browser) {
     await layout(p, `${vn} subject`);
     const subs = await rows(p, 'sub-row');
     R.check(`${vn} subject: All questions plus one row per subtopic (${SUBS})`, subs.length === SUBS && (await count(p, '[data-testid="row-all"]')) === 1, String(subs.length));
+    R.check(`${vn} subject: subtopic rows in ${cols} column(s)`, (await columns(p, 'sub-row')) === cols, String(await columns(p, 'sub-row')));
     R.check(`${vn} subject: All questions says ${TOPIC_N} questions`, ((await textOf(p, 'row-all')) || '').includes(`${TOPIC_N} question`), await textOf(p, 'row-all'));
     const tp = await waitFor(() => textOf(p, 'topic-progress'), t => /subtopics memorized/.test(t || ''));
     R.check(`${vn} subject: the meter says 0/${SUBS} subtopics memorized, 0/${TOPIC_N} questions`,
@@ -147,8 +151,9 @@ async function pages(browser) {
     const type = await p.$eval('[data-testid="q0"] .v4-read [dir="auto"]', e => { const s = getComputedStyle(e); return { f: parseFloat(s.fontSize), l: parseFloat(s.lineHeight) / parseFloat(s.fontSize) }; }).catch(() => null);
     R.check(`${vn} subtopic: question text is at least 17 px with line-height 1.7`, !!type && type.f >= 17 && type.l >= 1.7, JSON.stringify(type));
     if (vn === 'desktop') {
-      const w = await p.$eval('[data-testid="q0"]', e => e.getBoundingClientRect().width);
-      R.check('desktop subtopic: the text column is at most 720 px', w <= 720.5, String(w));
+      /* the page area is the scroller without its two 24 px gutters; the read width caps the card at 1120 - 48 */
+      const c = await p.$eval('[data-testid="q0"]', e => ({ w: e.getBoundingClientRect().width, area: e.closest('[data-testid="v4-page"]').clientWidth - 48 }));
+      R.check('desktop subtopic: the card is at most 1072 px and fills the page area', c.w <= 1072.5 && c.w >= 900 && c.w >= Math.min(1072, c.area) - 1, JSON.stringify(c));
     }
     if (expl) {
       const k = SUB_QS.findIndex(q => q.hasExpl);

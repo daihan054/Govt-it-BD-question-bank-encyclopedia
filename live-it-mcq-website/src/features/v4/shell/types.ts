@@ -13,7 +13,7 @@ export interface ScreenDef {
   Screen: ComponentType<ScreenProps>;
   /* the top bar / document title when the breadcrumbs give none */
   title?: string | ((p: V4Params) => string);
-  /* content width: read 720 px (default), grid 1080 px, full */
+  /* content width: read 1120 px (default), grid 1280 px, doc 900 px (long running text), full */
   width?: PageWidth;
   /* 'own': the screen scrolls itself (ListPage / FlashList, ExamFrame); default: the shell's PageScroll */
   scroll?: 'page' | 'own';

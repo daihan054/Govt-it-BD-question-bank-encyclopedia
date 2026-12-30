@@ -20,6 +20,8 @@
 .v4 .md { font-size: 1.0625rem; line-height: 1.8; }
 @media (min-width: 1024px) { .v4 .md, .v4 .v4-read [dir="auto"] { font-size: 1.125rem; } }
 .v4 .md p { margin: 0 0 0.75em; }
+/* the cards are wide on desktop, running text is not: tables, code and images keep the full card width */
+.v4 .md > p, .v4 .md > ul, .v4 .md > ol, .v4 .md > blockquote { max-width: 860px; }
 .v4 .md h1, .v4 .md h2, .v4 .md h3 { line-height: 1.4; margin: 1.1em 0 0.5em; }
 .v4 .md table { display: block; max-width: 100%; overflow-x: auto; }
 .v4 .md pre { max-width: 100%; overflow-x: auto; }

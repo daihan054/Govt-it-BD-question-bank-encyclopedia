@@ -1,6 +1,7 @@
 import { useState, type ReactNode } from 'react';
 import { View } from 'react-native';
 import { cn } from '@/components/cn';
+import { isPlainText } from '@/components/Markdown';
 import type { TextById, WrittenQuestion } from '@/data/types';
 import { tn } from '@/lib/bn';
 import { NO_ANSWER } from '@/features/written/data';
@@ -14,6 +15,9 @@ import { PageScroll } from '../../shell/PageScroll';
 import { C } from './copy';
 
 const TAGS = 3;
+
+/* a text without markdown has no .md around it: keep its lines as readable as the .md paragraphs (v4.css, 860 px) */
+const readClass = (text: string) => cn('v4-read', isPlainText(text) && 'max-w-[860px]');
 
 /* the exams a question came from (the first few, "+N more" opens the rest); a practice question carries its practice tag */
 function Tags({ q }: { q: WrittenQuestion }) {
@@ -39,6 +43,7 @@ function ReadCard({ q, n, k, answers, answersError, on, starred, onStar, topicTa
   q: WrittenQuestion; n: number; k: number; answers: TextById | undefined; answersError?: () => void; on: boolean; starred: boolean;
   onStar: () => void; topicTag?: boolean;
 }) {
+  const model = answers?.[q.id] ?? NO_ANSWER;
   return (
     <Card testID={`wr-q${k}`} className={cn('mb-3', on && 'border-l-4 border-l-ok')} {...{ dataSet: { memo: on ? 'on' : 'off' } } as object}>
       <View className="mb-1 flex-row items-start justify-between gap-2">
@@ -51,11 +56,11 @@ function ReadCard({ q, n, k, answers, answersError, on, starred, onStar, topicTa
         <IconBtn icon="star" label={starred ? COPY.star.on : COPY.star.off} onPress={onStar} selected={starred}
           tone={starred ? 'warn' : 'sub'} testID={`wr-star${k}`} />
       </View>
-      <View className="v4-read"><WMarkdown text={q.q} /></View>
+      <View className={readClass(q.q)}><WMarkdown text={q.q} /></View>
       <Tags q={q} />
       <Disclosure title={C.answer} className="mt-3" testID={`wr-ans${k}`}>
         {answers ? (
-          <View className="v4-read" testID={`wr-model${k}`}><WMarkdown text={answers[q.id] ?? NO_ANSWER} variant="expl" /></View>
+          <View className={readClass(model)} testID={`wr-model${k}`}><WMarkdown text={model} variant="expl" /></View>
         ) : answersError ? <ErrorState onRetry={answersError} testID={`wr-ans-error${k}`} /> : <T v="body" tone="sub">{C.loading}</T>}
       </Disclosure>
       <View className="mt-3 flex-row items-center justify-end border-t border-line pt-3">

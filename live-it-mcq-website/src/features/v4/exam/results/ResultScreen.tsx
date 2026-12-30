@@ -1,5 +1,7 @@
 import { memo } from 'react';
 import { View } from 'react-native';
+import { cn } from '@/components/cn';
+import { Grid } from '@/components/Grid';
 import type { ImageSizes } from '@/components/markdownRender';
 import { tn } from '@/lib/bn';
 import { fmtTime } from '@/lib/dates';
@@ -22,9 +24,11 @@ export function ResultScreen({ params }: ScreenProps) {
   return <ExplainProvider><ResultView res={res} /></ExplainProvider>;
 }
 
+/* a score tile: the four share one row equally on desktop, 2 x 2 on a phone */
 function Stat({ value, label, testID }: { value: string | number; label: string; testID: string }) {
+  const desk = useDesktop();
   return (
-    <View className="min-w-[44%] flex-1 rounded-lg border border-line bg-soft px-3 py-2" testID={testID}>
+    <View className={cn('flex-1 rounded-lg border border-line bg-soft px-3 py-2', desk ? 'min-w-0' : 'min-w-[44%]')} testID={testID}>
       <T v="title" b>{String(value)}</T>
       <T v="caption" tone="sub">{label}</T>
     </View>
@@ -35,6 +39,9 @@ function ResultView({ res }: { res: Result }) {
   const { cut, sizes, byId, filter, setFilter, pct, list, limit, topics } = useResultView(res);
   const desk = useDesktop();
   const reached = pct >= cut;
+  const meters = topics.map(([t, v]) => (
+    <Meter key={t} label={tn(t)} value={v.ok / v.n} valueText={`${v.ok}/${v.n}`} testID="res-topic" />
+  ));
 
   return (
     <>
@@ -66,11 +73,7 @@ function ResultView({ res }: { res: Result }) {
       <RetryCard4 res={res} byId={byId} />
 
       <Section title={C.result.topics} testID="res-topics">
-        <Card className="gap-4">
-          {topics.map(([t, v]) => (
-            <Meter key={t} label={tn(t)} value={v.ok / v.n} valueText={`${v.ok}/${v.n}`} testID="res-topic" />
-          ))}
-        </Card>
+        {desk ? <Card><Grid min={400} gap={24} fit>{meters}</Grid></Card> : <Card className="gap-4">{meters}</Card>}
       </Section>
 
       <Section testID="res-review">

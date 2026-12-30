@@ -21,10 +21,11 @@ export const TAP = 44;
 /* fixed bars */
 export const BAR = { top: 52, tabs: 56, examTop: 52, examBottom: 64, side: 248 } as const;
 
-/* content widths */
-export const WIDTH = { read: 720, grid: 1080 } as const;
-export type PageWidth = 'read' | 'grid' | 'full';
-export const widthClass = (w: PageWidth): string => (w === 'read' ? 'max-w-read' : w === 'grid' ? 'max-w-grid' : '');
+/* content widths (gutter included): `read` question cards and lists, `grid` dashboards, `doc` one long running text
+   (a line over about 100 characters is hard to follow); tablets keep a 720 px column (lg is the desktop breakpoint, 1024) */
+export const WIDTH = { read: 1120, grid: 1280, doc: 900 } as const;
+export type PageWidth = 'read' | 'grid' | 'doc' | 'full';
+export const widthClass = (w: PageWidth): string => (w === 'read' ? 'max-w-[720px] lg:max-w-read' : w === 'grid' ? 'max-w-grid' : w === 'doc' ? 'max-w-[720px] lg:max-w-doc' : '');
 
 /* page gutter: 16 px on phone, 24 px on desktop */
 export const gutter = (l: Layout): string => (l === 'desktop' ? 'px-6' : 'px-4');

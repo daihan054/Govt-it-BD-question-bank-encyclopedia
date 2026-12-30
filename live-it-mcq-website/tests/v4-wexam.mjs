@@ -251,6 +251,38 @@ async function resultChecks(p, n, res) {
   await wait(800);
 }
 
+/* the result page at every desktop width: it fills the content area, the five stat tiles share one row inside the card,
+   the paper analysis tiles stay inside theirs, and the answers go two by two once there is room */
+async function desktopWidths(p, n) {
+  for (const width of [1024, 1100, 1280, 1525, 1920]) {
+    await p.setViewport({ width, height: DESKTOP.height });
+    await wait(400);
+    const m = await p.evaluate(() => {
+      const box = e => { const b = e.getBoundingClientRect(); return { l: b.left, r: b.right, t: b.top, w: b.width }; };
+      const at = id => document.querySelector(`[data-testid="${id}"]`);
+      const nav = at('top'); /* the side navigation column */
+      return {
+        hero: box(at('v4x-hero')), tiles: [...at('v4x-tiles').children].map(box),
+        paper: box(at('wres-analysis')), stats: [...at('wres-analysis').querySelectorAll('[data-testid="stat"]')].map(box),
+        cards: [...document.querySelectorAll('[data-testid^="v4x-q-"]')].map(box), nav: nav ? nav.getBoundingClientRect().width : 0,
+      };
+    });
+    const inside = (list, card) => list.length === 5 && list.every(b => b.w > 0 && b.l >= card.l && b.r <= card.r);
+    R.check(`${n} ${width}: the five stat tiles are inside the card, in one row`, inside(m.tiles, m.hero)
+      && m.tiles.every(b => Math.abs(b.t - m.tiles[0].t) <= 1), JSON.stringify([m.hero, m.tiles]));
+    R.check(`${n} ${width}: the paper analysis tiles are inside their card`, inside(m.stats, m.paper), JSON.stringify([m.paper, m.stats]));
+    const area = Math.min(1120, width - m.nav) - 48;
+    R.check(`${n} ${width}: the page fills the content area, at most 1120 px`, m.nav > 0 && m.hero.w <= 1120 && m.hero.w >= area - 24, `${m.hero.w} of ${area}`);
+    if (width >= 1280) {
+      R.check(`${n} ${width}: two answers side by side`, m.cards.length === 2 && Math.abs(m.cards[0].t - m.cards[1].t) <= 1
+        && m.cards[1].l >= m.cards[0].r, JSON.stringify(m.cards));
+    }
+    R.check(`${n} ${width}: no sideways scroll`, await noHScroll(p));
+  }
+  await p.setViewport(DESKTOP);
+  await wait(300);
+}
+
 async function desktop(browser) {
   const n = 'desktop dark';
   const p = await examPage(browser, {}, { view: DESKTOP, dark: true });
@@ -266,6 +298,8 @@ async function desktop(browser) {
   R.check(`${n}: the timer stays in view`, await timerInView(p));
   await addPhoto(p, 0);
   await toUpload(p);
+  const qw = await p.$eval('[data-testid="v3x-q-0"]', e => e.getBoundingClientRect().width).catch(() => 0);
+  R.check(`${n}: the photo step fills the page, at most 1120 px`, qw >= 1040 && qw <= 1120, String(qw));
   await finish(p);
   await until(p, 'v3x-marks-0');
   await looks(p, `${n} mark`);
@@ -277,6 +311,7 @@ async function desktop(browser) {
   await settle(p);
   R.check(`${n}: the result opens`, await until(p, 'wtot'));
   await looks(p, `${n} result`);
+  await desktopWidths(p, `${n} result`);
   common(p, n);
   await p.close();
 }

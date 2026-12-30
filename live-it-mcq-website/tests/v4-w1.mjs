@@ -57,6 +57,30 @@ async function frame(p, tag, title) {
   R.check(`${tag}: tap targets are at least 44x44`, !t.length, t.join(', '));
 }
 
+/* at each desktop width the element fills the content area (at most max px) and nothing sticks out of its card; ends
+   back at DESKTOP */
+async function wide(p, tag, id, max, cols) {
+  for (const width of [1024, 1280, 1525, 1920]) {
+    await p.setViewport({ ...DESKTOP, width });
+    await wait(300);
+    const m = await p.evaluate(id => {
+      const el = document.querySelector(`[data-testid="${id}"]`), main = el?.closest('[data-testid="v4-page"]')?.querySelector('.lm-fade');
+      if (!main) return null;
+      const st = getComputedStyle(main), box = el.getBoundingClientRect();
+      const inner = main.clientWidth - parseFloat(st.paddingLeft) - parseFloat(st.paddingRight);
+      const grid = getComputedStyle(el).display === 'grid' ? getComputedStyle(el).gridTemplateColumns.split(' ').length : 0;
+      const out = [...el.querySelectorAll('[role="link"], [role="button"], [role="progressbar"], textarea')]
+        .filter(e => { const r = e.getBoundingClientRect(); return r.width && (r.right > box.right + 1 || r.left < box.left - 1); }).length;
+      return { w: Math.round(box.width), inner: Math.round(inner), grid, out };
+    }, id);
+    R.check(`${tag} at ${width}: ${id} fills the content area, nothing overflows${cols ? `, ${cols[width]} column(s)` : ''}`,
+      !!m && Math.abs(m.w - m.inner) <= 2 && m.inner <= max && m.inner >= Math.min(max - 2, width - 330) && !m.out
+      && (!cols || m.grid === cols[width]) && await noHScroll(p), JSON.stringify(m));
+  }
+  await p.setViewport(DESKTOP);
+  await wait(300);
+}
+
 async function hub(browser, view, vn) {
   const p = await seeded(browser, null, view, ['snapshot', 'wrunning']);
   await openV4(p, 'written');
@@ -72,6 +96,7 @@ async function hub(browser, view, vn) {
   if (vn === 'desktop') {
     const f = await focusRing(p, 6);
     R.check('desktop hub: focus ring on every Tab stop', !f.length, f.join(', '));
+    await wide(p, 'desktop hub', 'v3w-hub', 1232, { 1024: 1, 1280: 2, 1525: 2, 1920: 2 });
   }
   ok(`${vn} hub: no errors`, p);
   await p.close();
@@ -117,6 +142,7 @@ async function subject(browser, view, vn) {
     && (await statusOf(p, `v3w-sub-${firstRow === 0 ? 1 : 0}`)) !== 'done');
   R.check(`${vn} subject: header meter counts the complete subtopics`, ((await textOf(p, 'wc-subs-progress')) || '').includes(`1 / ${want.length} subtopics complete`));
   R.check(`${vn} subject: Reading mode link`, decodeURIComponent(await p.$eval('[data-testid="v3w-other"]', e => e.getAttribute('href'))).endsWith(`/v4/written/read/${small.topic}`));
+  if (vn === 'desktop') await wide(p, 'desktop subject', 'v3w-subs', 1232, { 1024: 2, 1280: 3, 1525: 3, 1920: 3 });
   ok(`${vn} subject: no errors`, p);
   await p.close();
 }
@@ -136,6 +162,11 @@ async function sub(browser, view, vn) {
   if (vn === 'phone') {
     const sticky = await p.$eval('[data-testid="v4-sticky"]', e => getComputedStyle(e).position).catch(() => null);
     R.check('phone sub: "Take an exam with these" is sticky', sticky === 'sticky', String(sticky));
+  }
+
+  if (vn === 'desktop') {
+    await wide(p, 'desktop sub', 'v3w-cover', 1072);
+    await wide(p, 'desktop sub', 'wq0', 1072);
   }
 
   await clickId(p, 'wans0-head');

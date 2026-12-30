@@ -1,5 +1,6 @@
-import { useMemo, useState } from 'react';
+import { useMemo, useState, type ReactElement } from 'react';
 import { View } from 'react-native';
+import { Grid } from '@/components/Grid';
 import { tn } from '@/lib/bn';
 import { fmtTime } from '@/lib/dates';
 import { v4WCare, V4_WRITTEN } from '@/lib/v4paths';
@@ -9,11 +10,25 @@ import type { WrittenResult } from '@/state/types';
 import { useScopeCover, useStartScoped } from '@/features/written/cover';
 import { useWResult } from '@/features/written/useWResult';
 import { ResultAnalysis } from '@/features/v3/written/exam/PaperAnalysis';
-import { Btn, Card, Disclosure, ListGroup, ListRow, Meter, Section, Segmented, SkeletonPage, T, Tag } from '../kit';
+import { Btn, Card, Disclosure, ListGroup, ListRow, Meter, Section, Segmented, SkeletonPage, T, Tag, useDesktop } from '../kit';
 import { PageHeader } from '../shell/PageHeader';
 import type { ScreenProps } from '../shell/types';
 import { WX } from './copy';
 import { nextSize, nextSizes } from './marks';
+
+/* topics: rows in one card on phones, two columns on desktop when there is room (one topic alone keeps the full width) */
+function TopicRows({ children }: { children: ReactElement[] }) {
+  const desk = useDesktop();
+  if (!desk) return <ListGroup>{children}</ListGroup>;
+  return <Grid min={400} fit>{children.map((c, i) => <ListGroup key={i}>{c}</ListGroup>)}</Grid>;
+}
+
+/* the answers: stacked on phones, two columns on desktop when there is room */
+function AnswerCards({ children }: { children: ReactElement[] }) {
+  const desk = useDesktop();
+  if (!desk) return <>{children}</>;
+  return <Grid min={400} fit>{children.map((c, i) => <View key={i}>{c}</View>)}</Grid>;
+}
 
 /* /v4/wresult/<file>: a saved written result (the same numbers as v3), the next exam on the subtopic, the analysis */
 export function WResult4({ params }: ScreenProps) {
@@ -47,36 +62,38 @@ export function WResult4({ params }: ScreenProps) {
       <Retry4 res={res} />
       <View className="mb-6"><ResultAnalysis answers={res.answers} testID="wres-analysis" /></View>
       <Section title={R.byTopic} testID="wres-topics">
-        <ListGroup>
+        <TopicRows>
           {topics.map(([t, v]) => (
             <ListRow key={t} title={tn(t)} href={v4WCare(t)} meta={`${v.got}/${v.max}`}
               status={{ done: v.max > 0 && v.got >= v.max, progress: v.max ? v.got / v.max : 0 }} />
           ))}
-        </ListGroup>
+        </TopicRows>
       </Section>
       <Section title={R.byQuestion} testID="wres-qs">
-        {res.answers.map(a => (
-          <Card key={a.n} className="gap-2" testID={`v4x-q-${a.n}`}>
-            <T className="[overflow-wrap:anywhere]">{`${a.n}. ${(a.q || '').split('\n')[0].slice(0, 70)}`}</T>
-            <View className="flex-row flex-wrap items-center gap-2">
-              <T b>{`${a.got}/${a.marks}`}</T>
-              <Tag label={GRADES[a.grade]} tone={a.grade === 'ok' ? 'ok' : a.grade === 'part' ? 'warn' : 'no'} />
-              {a.ai ? <Tag label="AI" tone="blue" testID={`wres-aipill-${a.n}`} /> : null}
-            </View>
-            {a.ai ? (
-              <Disclosure title={R.aiFeedback(a.n, a.ai.got, a.ai.of)} testID={`wres-ai-${a.n}`}>
-                {a.ai.note ? <T className="whitespace-pre-wrap [overflow-wrap:anywhere]">{a.ai.note}</T> : null}
-                {a.ai.miss && a.ai.miss.length ? (
-                  <View className="mt-1">
-                    <T b>{WX.mark.missing}</T>
-                    {a.ai.miss.map((m, k) => <T key={k} className="[overflow-wrap:anywhere]">{`• ${m}`}</T>)}
-                  </View>
-                ) : null}
-                <T v="label" tone="sub" className="mt-1">{WX.mark.estimate}</T>
-              </Disclosure>
-            ) : null}
-          </Card>
-        ))}
+        <AnswerCards>
+          {res.answers.map(a => (
+            <Card key={a.n} className="gap-2" testID={`v4x-q-${a.n}`}>
+              <T className="[overflow-wrap:anywhere]">{`${a.n}. ${(a.q || '').split('\n')[0].slice(0, 70)}`}</T>
+              <View className="flex-row flex-wrap items-center gap-2">
+                <T b>{`${a.got}/${a.marks}`}</T>
+                <Tag label={GRADES[a.grade]} tone={a.grade === 'ok' ? 'ok' : a.grade === 'part' ? 'warn' : 'no'} />
+                {a.ai ? <Tag label="AI" tone="blue" testID={`wres-aipill-${a.n}`} /> : null}
+              </View>
+              {a.ai ? (
+                <Disclosure title={R.aiFeedback(a.n, a.ai.got, a.ai.of)} testID={`wres-ai-${a.n}`}>
+                  {a.ai.note ? <T className="whitespace-pre-wrap [overflow-wrap:anywhere]">{a.ai.note}</T> : null}
+                  {a.ai.miss && a.ai.miss.length ? (
+                    <View className="mt-1">
+                      <T b>{WX.mark.missing}</T>
+                      {a.ai.miss.map((m, k) => <T key={k} className="[overflow-wrap:anywhere]">{`• ${m}`}</T>)}
+                    </View>
+                  ) : null}
+                  <T v="label" tone="sub" className="mt-1">{WX.mark.estimate}</T>
+                </Disclosure>
+              ) : null}
+            </Card>
+          ))}
+        </AnswerCards>
       </Section>
       <View className="mb-3"><Btn href={V4_WRITTEN} testID="v4x-home">{R.home}</Btn></View>
     </>

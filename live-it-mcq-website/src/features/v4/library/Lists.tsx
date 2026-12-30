@@ -1,10 +1,12 @@
+import type { ReactElement } from 'react';
 import { View } from 'react-native';
+import { Grid } from '@/components/Grid';
 import { useIndex } from '@/data/queries';
 import { NAMES } from '@/lib/bn';
 import { toV4, v4Hn, v4Sg, v4Vv } from '@/lib/v4paths';
 import { plural, studyTiles } from '@/features/content/study';
 import { LongMarkdown } from '@/features/content/LongMarkdown';
-import { Disclosure, ErrorState, ListGroup, ListRow, Section, SkeletonRows, T } from '../kit';
+import { Disclosure, ErrorState, ListGroup, ListRow, Section, SkeletonRows, T, useDesktop } from '../kit';
 import { PageHeader } from '../shell/PageHeader';
 import type { ScreenProps } from '../shell/types';
 import { COPY } from './copy';
@@ -25,6 +27,13 @@ export function Intro({ text, label }: { text: string; label: string }) {
   );
 }
 
+/* rows on a phone, a card grid on desktop (as Written Reading mode lists its subtopics); min: the narrowest card */
+export function Rows({ children, min = 300, testID }: { children: ReactElement[]; min?: number; testID?: string }) {
+  const desk = useDesktop();
+  if (!desk) return <ListGroup testID={testID}>{children}</ListGroup>;
+  return <Grid min={min} testID={testID}>{children.map((c, i) => <ListGroup key={i}>{c}</ListGroup>)}</Grid>;
+}
+
 function Loading({ error, retry }: { error: boolean; retry: () => void }) {
   return error ? <ErrorState onRetry={retry} /> : <SkeletonRows rows={6} />;
 }
@@ -38,11 +47,11 @@ export function LibraryHome(_: ScreenProps) {
       <PageHeader title={COPY.study.title} />
       <Lead text={COPY.study.note} />
       {q.isError ? <ErrorState onRetry={() => q.refetch()} /> : (
-        <ListGroup testID="study">
+        <Rows testID="study">
           {tiles.map(t => (
             <ListRow key={t.key} title={t.title} meta={t.note} href={toV4(t.href)} icon={ICON[t.key]} testID={`study-${t.key}`} />
           ))}
-        </ListGroup>
+        </Rows>
       )}
     </View>
   );
@@ -59,12 +68,12 @@ export function Handnotes(_: ScreenProps) {
       {!index ? <Loading error={q.isError} retry={() => q.refetch()} /> : index.handnotes.filter(g => g.docs.length).map(g => (
         <Section key={g.id} title={g.title} testID={`hn-set-${g.id}`}>
           {!!g.intro && <Intro text={g.intro} label={COPY.hn.intro} />}
-          <ListGroup testID={`hn-group-${g.id}`}>
+          <Rows min={400} testID={`hn-group-${g.id}`}>
             {g.docs.map(d => {
               const subject = NAMES[d.topic];
               return <ListRow key={d.id} title={d.title} meta={subject} href={v4Hn(g.id, d.id)} testID="hn-doc" />;
             })}
-          </ListGroup>
+          </Rows>
         </Section>
       ))}
     </View>
@@ -80,12 +89,12 @@ export function Suggestions(_: ScreenProps) {
       <PageHeader title={COPY.sg.title} />
       <Lead text={COPY.sg.note} />
       {!index ? <Loading error={q.isError} retry={() => q.refetch()} /> : (
-        <ListGroup testID="sg-list">
+        <Rows min={400} testID="sg-list">
           {index.suggestions.map(j => (
             <ListRow key={j.id} title={j.title} href={v4Sg(j.id)} testID="sg-doc"
               meta={plural(j.docCount, 'document') + (j.imageCount ? ' · ' + plural(j.imageCount, 'image') : '')} />
           ))}
-        </ListGroup>
+        </Rows>
       )}
     </View>
   );
@@ -102,9 +111,9 @@ export function Viva(_: ScreenProps) {
       {!index ? <Loading error={q.isError} retry={() => q.refetch()} /> : (
         <>
           {!!index.viva.intro && <Intro text={index.viva.intro} label={COPY.vv.intro} />}
-          <ListGroup testID="vv-list">
+          <Rows min={400} testID="vv-list">
             {index.viva.items.map(v => <ListRow key={v.id} title={v.title} href={v4Vv(v.id)} testID="vv-doc" />)}
-          </ListGroup>
+          </Rows>
         </>
       )}
     </View>

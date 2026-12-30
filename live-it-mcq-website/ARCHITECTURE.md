@@ -496,11 +496,11 @@ The presentation layer under `/v4`, **the main site since the cut-over** (the ow
 **App and registry.**
 - `src/features/v4/App.tsx` runs the pure `matchV4(segments, {sort})` from `src/lib/v4paths.ts`. It renders `screens[key]` from `src/features/v4/registry.ts` inside the `Shell`. An unknown path renders `NotFound4`.
 - The registry merges the `screens` map of each area's `index.ts`: `home`, `mcq` (`care`, `read`), `written` (`care`, `read`), `jobs`, `exam` (`run`, `results`), `wexam`, `library`, and `account` (`tools`: search and weakness; `me`: profile, course and admin).
-- A screen is a `ScreenDef` (`Screen`, `title`, `width` `read`/`grid`/`full`, `scroll: 'own'` for FlashList pages and focus routes).
+- A screen is a `ScreenDef` (`Screen`, `title`, `width` `read`/`grid`/`doc`/`full`, `scroll: 'own'` for FlashList pages and focus routes).
 - Each area owns its folder. The registry, kit and shell are foundation-owned.
 
 **Kit** (`src/features/v4/kit/`).
-- Tokens (`tokens.ts`: `useLayout`, breakpoints 600 / 1024, widths, spacing, type).
+- Tokens (`tokens.ts`: `useLayout`, breakpoints 600 / 1024, widths, spacing, type). Content widths: `read` 1120 px (the default: question cards and lists), `grid` 1280 px (dashboards), `doc` 900 px (one long running text). `v4.css` caps the paragraphs, lists and quotes of a `.md` at 860 px, so text lines stay readable in a wide card; tables, code and images use the full card.
 - About 25 components: `T`/`Title`, `Btn`/`IconBtn`, `Icon` (inline JSX SVG paths), `ListRow`/`ListGroup`, `Card`, `StatusBadge`, `Meter`, `Segmented`, `SearchField`, `Pager`, `Chip`/`Tag`/`SourceChip`, `Disclosure`, `Sheet`, `CountSheet`, `StickyActionBar`, empty, error and skeleton states, `toast`, `MemoToggle`, `McqQuestion`, `WrittenQuestion`.
 - Every pressable is at least 44×44 px and shows a focus ring.
 - Secondary text uses the `sub` colour, which passes AA.
@@ -509,7 +509,8 @@ The presentation layer under `/v4`, **the main site since the cut-over** (the ow
 **Shell** (`src/features/v4/shell/`).
 - Phone and tablet (under 1024 px): a 52 px top bar (Up to the parent crumb, title, Search, ⋯ menu) and 5 bottom tabs: Home, MCQ, Written, Library, Me.
 - Desktop: a 248 px side navigation with the section ticks, account, theme and settings.
-- Focus routes (`/v4/exam`, `/v4/written/exam`) draw `ExamFrame` with no other chrome: 52 px top, 64 px bottom, and a sticky right panel on desktop.
+- Focus routes (`/v4/exam`, `/v4/written/exam`) draw `ExamFrame` with no other chrome: 52 px top, 64 px bottom, and a sticky right panel on desktop. The desktop frame is up to 1280 px wide: the question column fills the space beside the 300 px panel.
+- On desktop the options of an MCQ stand in two columns when they are short.
 - `PageHeader` draws the only H1 and the breadcrumb line. `crumbsOf4` gives the same steps and labels as `lib/crumbs.ts` does for the v3 twin.
 - `ToastHost`, the skip link and the page title (`<page> · Live IT Written & MCQ Test`) are drawn by the shell.
 - The settings drawer, dialog host and theme stay the shared ones from the root layout.
@@ -537,6 +538,7 @@ The presentation layer under `/v4`, **the main site since the cut-over** (the ow
 - `tests/v4-kit.mjs` holds the shared helpers: `openV4`, `noHScroll`, `tapTargets`, `focusRing`, `contrast`, `h1Count`, `chrome`, `timerInView` and `bundleMarks`.
 - `tests/v4-shell.mjs` covers the shell, every `V4` route of `routes.json` and the bundle split.
 - Each area has its own suite: `v4-home`, `v4-m1`, `v4-m2`, `v4-jobs`, `v4-w1`, `v4-w2`, `v4-x1`, `v4-x2`, `v4-wexam`, `v4-a1` and `v4-library`, plus `v4-a2` for profile, course and admin once they are built.
+- `tests/v4-width.mjs` (`npm run test:v4-width`) checks at several desktop widths that the content fills the area and that nothing overflows its card.
 - `tests/v4-parity.mjs` checks the v4 pages against the data and the seeded state, since v3 is gone (every v3 and classic path redirects to its v4 page). Each row opens a v4 page and compares its key numbers (counts, ticks, memorized tallies, job order, search counts, weak rows, results, course progress and documents) with values the suite works out on its own from the built data (`<SITE_DIR>/data/*.json`) and from the store it seeds (`src/state/fixtures/legacy-snapshot.json`, `tests/fixtures/running.json`) or marks itself. P0 opens every v4 page a route of `routes.json` lands on and checks that it renders. Rows keep the plan's parity numbers (P0 to P57); `--row=` runs some rows, `--phone` uses the phone viewport.
 - `tests/v4-a11y.mjs` walks every v4 route at 390 and 1280 px, in light and dark. On each page it checks:
   - exactly one H1

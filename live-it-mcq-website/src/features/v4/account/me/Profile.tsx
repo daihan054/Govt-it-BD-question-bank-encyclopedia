@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { TextInput, View } from 'react-native';
 import { cn } from '@/components/cn';
+import { Grid } from '@/components/Grid';
 import { accountStatus, Avatar, displayName } from '@/features/account/AccountCard';
 import { useProfileStats, useStatsFailed } from '@/features/account/useStats';
 import { V4_ADMIN, V4_RESULTS } from '@/lib/v4paths';
@@ -34,23 +35,28 @@ function NameField({ name, fallback }: { name: string; fallback: string }) {
   );
 }
 
+/* desktop: the name on the left, the sign-in state on the right */
 function AccountBlock({ acc, name, fallback }: { acc: Account; name: string; fallback: string }) {
+  const desk = useDesktop();
+  const col = desk && 'min-w-0 flex-1';
   return (
     <Card testID="account-card" className="mb-6 flex-row flex-wrap items-start gap-4">
       <Avatar acc={acc} name={name} />
-      <View className="min-w-[200px] flex-1 gap-3">
-        <NameField name={name} fallback={fallback} />
-        {acc.signedIn ? (
-          <>
-            <T tone="sub" testID="account-status">{accountStatus(acc)}</T>
-            <Btn variant="danger" icon="logout" onPress={toggleSignIn} testID="ptoggle">{ME.signOut}</Btn>
-          </>
-        ) : (
-          <>
-            <T tone="sub">{ME.signInNote}</T>
-            <Btn variant="primary" icon="me" onPress={toggleSignIn} testID="ptoggle">{ME.signIn}</Btn>
-          </>
-        )}
+      <View className={cn('min-w-[200px] flex-1', desk ? 'flex-row gap-8' : 'gap-3')}>
+        <View className={cn(col)}><NameField name={name} fallback={fallback} /></View>
+        <View className={cn('gap-3', col)}>
+          {acc.signedIn ? (
+            <>
+              <T tone="sub" testID="account-status">{accountStatus(acc)}</T>
+              <Btn variant="danger" icon="logout" onPress={toggleSignIn} testID="ptoggle">{ME.signOut}</Btn>
+            </>
+          ) : (
+            <>
+              <T tone="sub">{ME.signInNote}</T>
+              <Btn variant="primary" icon="me" onPress={toggleSignIn} testID="ptoggle">{ME.signIn}</Btn>
+            </>
+          )}
+        </View>
       </View>
     </Card>
   );
@@ -105,17 +111,21 @@ export function Profile() {
   const name = displayName(useSettings().profileName, acc, local);
   const fallback = displayName('', acc, local);
   const shell = useShell();
+  const desk = useDesktop();
+  const links = [
+    <ListRow key="history" icon="history" title={ME.history} meta={ME.historyNote} href={V4_RESULTS} testID="me-history" />,
+    <ListRow key="settings" icon="gear" title={ME.settings} meta={ME.settingsNote} onPress={shell.openSettings} testID="me-settings" />,
+    ...(shell.admin ? [<ListRow key="admin" icon="admin" title={ME.admin} meta={ME.adminNote} href={V4_ADMIN} testID="me-admin" />] : []),
+  ];
   return (
     <>
       <PageHeader title={ME.profile} />
       {local ? <LocalBlock name={name} fallback={fallback} /> : <AccountBlock acc={acc} name={name} fallback={fallback} />}
       <Stats />
       <Section title={ME.more}>
-        <ListGroup testID="me-links">
-          <ListRow icon="history" title={ME.history} meta={ME.historyNote} href={V4_RESULTS} testID="me-history" />
-          <ListRow icon="gear" title={ME.settings} meta={ME.settingsNote} onPress={shell.openSettings} testID="me-settings" />
-          {shell.admin ? <ListRow icon="admin" title={ME.admin} meta={ME.adminNote} href={V4_ADMIN} testID="me-admin" /> : null}
-        </ListGroup>
+        {desk
+          ? <Grid min={300} fit testID="me-links">{links.map(l => <ListGroup key={l.key}>{l}</ListGroup>)}</Grid>
+          : <ListGroup testID="me-links">{links}</ListGroup>}
       </Section>
     </>
   );

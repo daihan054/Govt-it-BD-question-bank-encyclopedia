@@ -98,7 +98,21 @@ async function desktop(browser) {
   R.check('desktop: the side panel holds the timer, the navigator and Submit',
     await has(p, 'v4-exam-panel') && (await p.$$eval('[data-testid="v4-exam-panel"] [data-testid^="qnav-"]', l => l.length)) === N
     && !!(await p.$('[data-testid="v4-exam-panel"] [data-testid="submit"]')));
+  for (const width of [1024, DESKTOP.width, 1600]) {
+    await p.setViewport({ width, height: DESKTOP.height }); await wait(300);
+    const b = await p.evaluate(() => {
+      const r = s => { const e = document.querySelector(s); return e && e.getBoundingClientRect(); };
+      const m = r('#v4-main'), s = r('[data-testid="v4-exam-panel"]');
+      return m && s && { main: Math.round(m.width), panel: Math.round(s.width), total: Math.round(s.right - m.left), right: Math.round(s.right) };
+    });
+    const room = Math.min(width, 1280) - 48;   // the grid width without its two 24 px gutters; 20 px spare for a scrollbar
+    R.check(`desktop ${width}: questions and the 300 px panel fill the grid width`, !!b && b.panel === 300 && b.total <= room && b.total >= room - 20
+      && b.main === b.total - 324 && b.right <= width, JSON.stringify(b));
+  }
+  await p.setViewport({ ...DESKTOP }); await wait(300);
   R.check('desktop: the timer is in view after scrolling to the end', await timerInView(p));
+  const submitVisible = await p.$eval('[data-testid="submit"]', e => { const b = e.getBoundingClientRect(); return b.top >= 0 && b.bottom <= window.innerHeight; }).catch(() => false);
+  R.check('desktop: Submit stays in view after scrolling (sticky panel)', submitVisible);
   const navVisible = await p.$eval('[data-testid="qnav-0"]', e => { const b = e.getBoundingClientRect(); return b.top >= 0 && b.bottom <= window.innerHeight; }).catch(() => false);
   R.check('desktop: the navigator stays visible after scrolling (sticky panel)', navVisible);
   const misses = await focusRing(p, 6);

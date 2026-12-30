@@ -58,6 +58,11 @@ async function lists(browser, view, tag) {
     R.check(`${tag} /v4/${path}: every set with its notes from index.json`, (await h1(p)) === 'Hand Notes'
       && HN_GROUPS.every(g => per[g.id] === g.docs.length) && (await count(p, '[data-testid="hn-doc"]')) === HN_TOTAL, JSON.stringify(per));
   }
+  const many = HN_GROUPS.find(g => g.docs.length > 1);
+  if (many) {
+    const tops = await p.$$eval(`[data-testid="hn-group-${many.id}"] [data-testid="hn-doc"]`, l => l.slice(0, 2).map(e => Math.round(e.getBoundingClientRect().top)));
+    R.check(`${tag} hand notes: the notes are listed in ${tag === 'desktop' ? 'two or more columns' : 'one column'}`, (tops[0] === tops[1]) === (tag === 'desktop'), tops.join(', '));
+  }
   const withIntro = HN_GROUPS.find(g => g.intro);
   if (withIntro) R.check(`${tag} hand notes: set intros are folded`, (await count(p, '[data-testid="intro-body"]')) === 0);
   await common(p, tag, 'hand notes');
@@ -112,7 +117,7 @@ async function docs(browser, view, tag) {
   R.check(`${tag} hand note subtopic: the H1 stays heading-sized (v4-read only on the body)`, head > type[0], `${head} vs ${type[0]}`);
   if (tag === 'desktop') {
     const w = await p.$eval('[data-testid="doc"]', e => e.getBoundingClientRect().width);
-    R.check('desktop hand note: the text column is at most 720 px', w <= 720, String(w));
+    R.check('desktop hand note: the text column is 800 to 852 px', w >= 800 && w <= 852, String(w));
   }
   await common(p, tag, 'hand note subtopic');
   const nextId = parts[n0] ? 'hn-next' : 'hn-back';

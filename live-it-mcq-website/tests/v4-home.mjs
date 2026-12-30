@@ -155,6 +155,20 @@ async function desktop(browser) {
     const a = r('v4-home-mcq'), b = r('v4-home-w'), c = r('v4-home-more');
     return Math.abs(a.top - b.top) < 2 && b.left > a.right - 1 && c.left > a.right - 1;
   }));
+  for (const [width, min, max] of [[1280, 950, 984], [1525, 1200, 1232]]) {
+    await p.setViewport({ ...DESKTOP, width });
+    await wait(400);
+    const g = await p.evaluate(() => {
+      const r = id => document.querySelector(`[data-testid="${id}"]`).getBoundingClientRect();
+      const a = r('v4-home-mcq'), b = r('v4-home-w'), c = r('v4-home-running');
+      return { all: Math.round(b.right - a.left), left: Math.round(a.width), right: Math.round(b.width), card: Math.round(c.width), cardOff: Math.round(c.left - a.left) };
+    });
+    R.check(`desktop ${width}: two equal columns fill the page, a single Continue card keeps to the left one`,
+      g.all >= min && g.all <= max && Math.abs(g.left - g.right) < 2 && Math.abs(g.card - g.left) < 2 && Math.abs(g.cardOff) < 2, JSON.stringify(g));
+    R.check(`desktop ${width}: no sideways scroll`, await noHScroll(p));
+  }
+  await p.setViewport(DESKTOP);
+  await wait(400);
   for (const [home, nav] of [['v4-home-mcq-care', 'v4-nav-mcq-care'], ['v4-home-mcq-read', 'v4-nav-mcq-read'], ['v4-home-w-care', 'v4-nav-w-care'], ['v4-home-w-read', 'v4-nav-w-read']]) {
     const h = await statusOf(p, home), n = await statusOf(p, nav);
     R.check(`desktop: ${home} tick matches the side navigation`, h === (n || 'Not started'), `${h} / ${n}`);

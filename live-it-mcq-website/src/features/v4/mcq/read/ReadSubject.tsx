@@ -6,10 +6,11 @@ import { v4McqRead } from '@/lib/v4paths';
 import { useMemorized } from '@/state/store';
 import { useSource } from '@/features/mcq/data';
 import { leafTick, subTallies, type Tick } from '@/features/v3/mcq/readTicks';
-import { Card, EmptyState, ErrorState, ListGroup, ListRow, Meter, SkeletonRows, SourceChip, StatusBadge, T } from '../../kit';
+import { Card, EmptyState, ErrorState, ListRow, Meter, SkeletonRows, SourceChip, StatusBadge, T } from '../../kit';
 import { PageHeader } from '../../shell/PageHeader';
 import type { ScreenProps } from '../../shell/types';
 import { RCOPY } from './copy';
+import { Rows } from './Rows';
 
 const NONE: Tick = { done: false, progress: null };
 
@@ -49,13 +50,14 @@ export function ReadSubject({ params }: ScreenProps) {
           ) : <T tone="sub" testID="topic-progress">{RCOPY.pick}</T>}
         </Card>
       )}
-      <ListGroup>
+      <Rows first={
         <ListRow href={v4McqRead(topic, '')} title={RCOPY.all} meta={RCOPY.questions(mcqCount(t, src))} status={tick('')}
           icon="grid" testID="row-all" />
+      }>
         {subs.map(({ key, n }) => (
           <ListRow key={key} href={v4McqRead(topic, key)} title={key} meta={RCOPY.questions(n)} status={tick(key)} testID="sub-row" />
         ))}
-      </ListGroup>
+      </Rows>
     </>
   );
 }

@@ -63,7 +63,8 @@ export function CancelBtn({ onPress, disabled }: { onPress: () => void; disabled
 
 /* the frame of a running exam (focus route: no tabs, no side navigation).
    Phone: a 52 px top bar (✕ Cancel, title, timer) and a 64 px bottom bar ("Questions 12/40" opens the navigator, Submit).
-   Desktop: questions on the left (720 px) and a sticky panel on the right (timer, the `side` content, Submit, Cancel exam).
+   Desktop: the grid width (1280 px) centred in the window: a sticky 300 px panel on the right (timer, the `side` content,
+   Submit, Cancel exam), the questions fill the rest. Phone and tablet: one column, at most 720 px.
    The panel never grows past the window: the `side` content (the navigator) scrolls inside it, so Submit stays in view. */
 export function ExamFrame({ title, timer, onCancel, answered, total, onOpenNav, onSubmit, submitLabel = COPY.exam.submit, submitDisabled,
   side, children, scrollRef }: {
@@ -86,8 +87,8 @@ export function ExamFrame({ title, timer, onCancel, answered, total, onOpenNav, 
       <View className="flex-1" testID="v4-exam">
         {head}
         <ScrollView ref={scrollRef} className="flex-1">
-          <View className="mx-auto w-full max-w-[1080px] flex-row items-start gap-6 px-6 py-6">
-            <View className="min-w-0 flex-1" style={{ maxWidth: 720 }} role="main" nativeID="v4-main">{children}</View>
+          <View className="mx-auto w-full max-w-grid flex-row items-start gap-6 px-6 py-6">
+            <View className="min-w-0 flex-1" role="main" nativeID="v4-main">{children}</View>
             <View style={{ position: 'sticky' as never, top: 24, width: 300, maxHeight: `calc(100vh - ${BAR.examTop + 48}px)` as never }}
               testID="v4-exam-panel" className={cn('gap-4 rounded-xl border border-line bg-raised p-4', ELEV.e1)}>
               <TimerPill text={timer.text} low={timer.low} big />
@@ -105,7 +106,7 @@ export function ExamFrame({ title, timer, onCancel, answered, total, onOpenNav, 
     <View className="flex-1" testID="v4-exam">
       {head}
       <ScrollView ref={scrollRef} className="flex-1" keyboardShouldPersistTaps="handled">
-        <View className={cn('mx-auto w-full max-w-read pb-6 pt-4', gutter(layout))} role="main" nativeID="v4-main">{children}</View>
+        <View className={cn('mx-auto w-full max-w-[720px] pb-6 pt-4', gutter(layout))} role="main" nativeID="v4-main">{children}</View>
       </ScrollView>
       <View testID="v4-exam-bottom" style={{ height: BAR.examBottom }}
         className="flex-row items-center gap-3 border-t border-line bg-raised px-4 shadow-[0_-2px_10px_rgba(20,30,60,0.08)] dark:shadow-none">

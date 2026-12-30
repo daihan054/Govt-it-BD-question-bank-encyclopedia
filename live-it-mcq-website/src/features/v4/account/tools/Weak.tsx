@@ -1,6 +1,8 @@
 import { useMemo, useState, type ReactNode } from 'react';
 import { useRouter } from 'expo-router';
 import { View } from 'react-native';
+import { cn } from '@/components/cn';
+import { Grid } from '@/components/Grid';
 import { Markdown } from '@/components/Markdown';
 import { useTopicMcq } from '@/data/queries';
 import type { Question, WrittenQuestion as WQ } from '@/data/types';
@@ -8,7 +10,7 @@ import { useWeakWritten } from '@/features/v3/weak/useWeakWritten';
 import { rowTitle, useWeakMcq, type WeakKind } from '@/features/v3/weak/useWeakMcq';
 import { v4McqCare, v4WCare, v4WRead, V4_WEAK_MCQ, V4_WEAK_W } from '@/lib/v4paths';
 import { weakLine, type WeakReport, type WeakRow } from '@/lib/weakness';
-import { Btn, Card, Disclosure, ErrorState, LETTERS, Meter, Section, Segmented, SkeletonText, SourceChip, T } from '../../kit';
+import { Btn, Card, Disclosure, ErrorState, LETTERS, Meter, Section, Segmented, SkeletonText, SourceChip, T, useDesktop } from '../../kit';
 import { PageHeader } from '../../shell/PageHeader';
 import type { ScreenProps } from '../../shell/types';
 import { TCOPY } from './copy';
@@ -21,9 +23,10 @@ function WeakCard4({ kind, row, testID, onRetake, list }: {
   kind: WeakKind; row: WeakRow; testID: string; onRetake: (r: WeakRow) => void; list: ReactNode;
 }) {
   const [open, setOpen] = useState(false);
+  const desk = useDesktop();
   const n = row.stillWrong.length;
   return (
-    <Card testID={testID} className="mb-3 gap-2">
+    <Card testID={testID} className={cn('gap-2', desk ? 'self-start' : 'mb-3')}>
       <T b testID="weak-title">{rowTitle(kind, row)}</T>
       <View className="flex-row flex-wrap items-baseline justify-between gap-2">
         <T v="label" tone="sub" testID="weak-nums" className="flex-1">{weakLine(row)}</T>
@@ -41,6 +44,11 @@ function WeakCard4({ kind, row, testID, onRetake, list }: {
   );
 }
 
+/* desktop: two columns when there is room; a card keeps its own height, so opening one does not stretch its neighbour */
+function Cards4({ children }: { children: ReactNode }) {
+  return useDesktop() ? <Grid min={400} fit className="mb-3">{children}</Grid> : <>{children}</>;
+}
+
 function Report4({ kind, report, src, onRetake, listOf }: {
   kind: WeakKind; report: WeakReport; src: string; onRetake: (r: WeakRow) => void; listOf: (r: WeakRow) => ReactNode;
 }) {
@@ -53,11 +61,11 @@ function Report4({ kind, report, src, onRetake, listOf }: {
       {!report.rows.length ? (
         <Card testID="weak-none" className="mb-3"><T>{report.few.length ? C.noneFew : nothing && src !== 'both' ? NONE_SRC(src) : C.none}</T></Card>
       ) : null}
-      {report.rows.map(r => card(r, 'weak-row'))}
+      {report.rows.length ? <Cards4>{report.rows.map(r => card(r, 'weak-row'))}</Cards4> : null}
       {report.few.length > 0 ? (
         <Section title={C.fewTitle} testID="weak-few-sec">
           <T v="label" tone="sub" className="mb-2">{C.fewNote}</T>
-          {report.few.map(r => card(r, 'weak-few'))}
+          <Cards4>{report.few.map(r => card(r, 'weak-few'))}</Cards4>
         </Section>
       ) : null}
       {report.clean > 0 ? <T v="label" tone="sub" testID="weak-clean" className="mt-1">{C.clean(report.clean)}</T> : null}
@@ -158,7 +166,7 @@ export function Weak4({ params }: ScreenProps) {
           options={[{ value: 'mcq', label: 'MCQ', testID: 'weak-tab-mcq' }, { value: 'written', label: 'Written', testID: 'weak-tab-written' }]} />
       </View>
       <Disclosure title={C.how} className="mb-3" testID="weak-how-box">
-        <T v="label" tone="sub" testID="weak-how">{mcq ? C.howMcq : C.howW}</T>
+        <T v="label" tone="sub" className="max-w-[860px]" testID="weak-how">{mcq ? C.howMcq : C.howW}</T>
       </Disclosure>
       {mcq ? <McqBody key="m" /> : <WrittenBody key="w" />}
     </>

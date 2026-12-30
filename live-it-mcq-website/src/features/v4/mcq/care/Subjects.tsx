@@ -1,4 +1,5 @@
 import { View } from 'react-native';
+import { Grid } from '@/components/Grid';
 import { useIndex } from '@/data/queries';
 import { findMcqTopic, mcqTopicCounts, type Count } from '@/data/select';
 import { GENERAL, tn } from '@/lib/bn';
@@ -18,19 +19,21 @@ import { CX } from '../../custom/copy';
 export function McqHub4(_: ScreenProps) {
   const ticks = useMcqSectionTicks();
   const C = CARE.hubList;
+  const desk = useDesktop();
+  const rows = [
+    <ListRow key="care" href={v4McqCare()} title={C.care} meta={C.careNote} status={ticks.care} icon="grid" testID="hub-care" />,
+    <ListRow key="read" href={v4McqRead()} title={C.read} meta={C.readNote} status={ticks.read} icon="library" testID="hub-read" />,
+    <ListRow key="jobs" href={v4McqJobs()} title={C.jobs} meta={C.jobsNote} icon="jobs" testID="hub-jobs" />,
+    <ListRow key="custom" href={V4_MCQ_CUSTOM} title={CX.nav} meta={CX.hubNote.mcq} icon="plus" testID="hub-custom" />,
+    <ListRow key="weak" href={V4_WEAK_MCQ} title={C.weak} meta={C.weakNote} icon="weak" testID="hub-weak" />,
+  ];
   return (
     <>
       <PageHeader title={CARE.hub} chip={<SourceChip kind="mcq" />} />
       <T v="body" tone="sub" className="mb-4">{C.intro}</T>
       <Section title={C.sections}>
         <View testID="v4-mcq-hub">
-          <ListGroup>
-            <ListRow href={v4McqCare()} title={C.care} meta={C.careNote} status={ticks.care} icon="grid" testID="hub-care" />
-            <ListRow href={v4McqRead()} title={C.read} meta={C.readNote} status={ticks.read} icon="library" testID="hub-read" />
-            <ListRow href={v4McqJobs()} title={C.jobs} meta={C.jobsNote} icon="jobs" testID="hub-jobs" />
-            <ListRow href={V4_MCQ_CUSTOM} title={CX.nav} meta={CX.hubNote.mcq} icon="plus" testID="hub-custom" />
-            <ListRow href={V4_WEAK_MCQ} title={C.weak} meta={C.weakNote} icon="weak" testID="hub-weak" />
-          </ListGroup>
+          {desk ? <Grid min={400}>{rows.map(r => <ListGroup key={r.key}>{r}</ListGroup>)}</Grid> : <ListGroup>{rows}</ListGroup>}
         </View>
       </Section>
     </>
@@ -38,7 +41,8 @@ export function McqHub4(_: ScreenProps) {
 }
 
 /* /v4/mcq/care: the subjects grouped IT / General, each with its question count and its Subject Care status (topicDone ✓
-   or progressOf %), under the section's "x / y subjects complete" meter */
+   or progressOf %), under the section's "x / y subjects complete" meter. Desktop: two or three
+   columns, as the window allows */
 function CareSubjects() {
   const query = useIndex();
   const index = query.data;
@@ -66,9 +70,7 @@ function CareSubjects() {
   const group = (title: string, rows: Count[], id: string) => (rows.length ? (
     <Section title={title} testID={id}>
       {desk ? (
-        <View className="flex-row flex-wrap gap-3">
-          {rows.map(r => <View key={r.key} className="w-[calc(33.333%-8px)]"><ListGroup>{row(r)}</ListGroup></View>)}
-        </View>
+        <Grid min={330}>{rows.map(r => <ListGroup key={r.key}>{row(r)}</ListGroup>)}</Grid>
       ) : <ListGroup>{rows.map(row)}</ListGroup>}
     </Section>
   ) : null);

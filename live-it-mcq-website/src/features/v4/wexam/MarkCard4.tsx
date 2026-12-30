@@ -68,7 +68,7 @@ export function MarkCard4({ i, q, S, w, answer, aiUsable, cooling, setRun }: {
           {s.miss && s.miss.length > 0 ? (
             <View testID={`v3x-miss-${i}`}>
               <T b>{WX.mark.missing}</T>
-              {s.miss.map((m, k) => <T key={k} className="[overflow-wrap:anywhere]">{`• ${m}`}</T>)}
+              {s.miss.map((m, k) => <T key={k} className="max-w-[860px] [overflow-wrap:anywhere]">{`• ${m}`}</T>)}
             </View>
           ) : null}
         </Card>
@@ -92,7 +92,7 @@ export function MarkCard4({ i, q, S, w, answer, aiUsable, cooling, setRun }: {
             <ai.ResultCard key={review.at} review={review} photo={review.pages > 0} shots={review.pages > 0 ? shots : []} useLabel={WX.mark.useAi}
               used={!v.self} busy={anySending} onUse={onUseAi} onRegrade={t => queue.regrade(q.id, t)} onReset={() => setRetake(true)} />
           ) : s.note ? (
-            <T className="whitespace-pre-wrap [overflow-wrap:anywhere]">{s.note}</T>
+            <T className="max-w-[860px] whitespace-pre-wrap [overflow-wrap:anywhere]">{s.note}</T>
           ) : <T tone="sub">—</T>}
           <T v="label" tone="sub" className="mt-1">{WX.mark.estimate}</T>
         </Disclosure>

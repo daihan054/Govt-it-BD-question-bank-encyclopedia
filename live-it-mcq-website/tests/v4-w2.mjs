@@ -137,8 +137,15 @@ async function subtopic(browser, view, tag) {
   }).catch(() => null);
   R.check(`${tag} sub: answer text is 17 px or more, line height 1.7 or more`, !!type && type.size >= 17 && type.lh >= 1.7, JSON.stringify(type));
   if (desk) {
-    const w = await p.$eval('[data-testid="wr-q0"]', e => e.getBoundingClientRect().width);
-    R.check('desktop sub: the text column is at most 720 px', w <= 720, String(w));
+    const { w, room } = await p.$eval('[data-testid="wr-q0"]', e => ({
+      w: e.getBoundingClientRect().width, room: document.querySelector('[data-testid="wr-page"]').clientWidth - 48,
+    }));
+    R.check('desktop sub: the card is at most 1072 px and fills the area beside the side navigation', w <= 1072 && w >= 950 && Math.abs(w - room) <= 1,
+      `${w} of ${room}`);
+    /* the Markdown view loads on demand: until then its text stands in as plain text */
+    await p.waitForSelector('[data-testid="wr-model0"] .md', { timeout: 10000 }).catch(() => {});
+    const paras = await p.$$eval('[data-testid="wr-model0"] .md > :is(p, ul, ol, blockquote), [data-testid="wr-model0"] > [dir="auto"]', l => l.map(e => e.getBoundingClientRect().width));
+    R.check('desktop sub: answer paragraphs (or plain text) are at most 860 px wide', paras.length > 0 && paras.every(x => x <= 860.5), paras.join(', '));
   }
   const memoOf = async () => JSON.parse((await readKey(p, LS_KEY)) || '{}').memo || {};
   const on = k => p.$eval(`[data-testid="wr-memo${k}"]`, e => e.getAttribute('aria-checked')).catch(() => null);

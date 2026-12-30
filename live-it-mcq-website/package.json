@@ -40,6 +40,7 @@
     "test:v4-src-search": "node tests/v4-src-search.mjs",
     "test:v4-src-paths": "node tests/v4-src-paths.mjs",
     "test:v4-src-katex": "node tests/v4-src-katex.mjs",
+    "test:v4-width": "node tests/v4-width.mjs",
     "test:bank": "python3 -m unittest tests/test_bank.py tests/test_next_data.py",
     "test:serve": "python3 -m unittest tests/test_serve.py"
   },

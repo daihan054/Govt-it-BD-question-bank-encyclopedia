@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react';
-import { Pressable, View } from 'react-native';
+import { Platform, Pressable, View } from 'react-native';
 import { cn } from '@/components/cn';
 import { Markdown } from '@/components/Markdown';
 import type { ImageSizes } from '@/components/markdownRender';
@@ -9,6 +9,7 @@ import { Tag } from './Chip';
 import { COPY } from './copy';
 import { Disclosure } from './Disclosure';
 import { T } from './T';
+import { useDesktop } from './tokens';
 
 export const LETTERS = ['A', 'B', 'C', 'D', 'E'];
 
@@ -27,19 +28,44 @@ function optState(i: number, mode: McqMode, p: { selected?: number | null; answe
   return p.selected === i ? 'sel' : 'none';
 }
 
-function Option({ i, text, state, mode, onPress, imageSizes, testID }: {
-  i: number; text: string; state: OptState; mode: McqMode; onPress?: () => void; imageSizes?: ImageSizes; testID: string;
+/* options short enough for half a card: one line of at most 60 characters (Bangla vowel signs and LaTeX source count,
+   so the limit errs to one column), with no image, HTML block, code block or display maths */
+const PAIR_MAX = 60;
+const BLOCK = /\n|```|!\[|\$\$|\\\[|\\begin|<(?:img|table|pre|br|div|p|ul|ol)\b|^(?: {4}|\t)/i;
+const canPair = (options: string[]) => options.length > 1 && options.every(o => {
+  const t = String(o ?? '').trimEnd();
+  return t.length <= PAIR_MAX && !BLOCK.test(t);
+});
+
+/* two equal columns, or one when a column would be under 300 px (an exam card beside its side panel); a minimum of about
+   half the width never lets a third column in. The rows' space is the options' own top margin */
+const PAIR_GRID = { display: 'grid', columnGap: 8, gridTemplateColumns: 'repeat(auto-fill,minmax(min(100%,max(300px,50% - 8px)),1fr))' };
+
+function Option({ i, text, state, mode, onPress, imageSizes, pair, testID }: {
+  pair?: boolean; i: number; text: string; state: OptState; mode: McqMode; onPress?: () => void; imageSizes?: ImageSizes; testID: string;
 }) {
   const letter = LETTERS[i] ?? String(i + 1);
   const mark = state === 'right' ? COPY.correct : state === 'wrong' ? COPY.yourAnswer : null;
+  const body = <Markdown text={text} variant="opt" imageSizes={imageSizes} />;
+  const markText = mark ? <T v="caption" b tone={state === 'right' ? 'ok' : 'no'} className="pt-1">{mark}</T> : null;
   const inner = (
     <>
       <View className={cn('h-7 w-7 flex-none items-center justify-center rounded-full border-2',
         state === 'sel' ? 'border-blue bg-blue' : state === 'right' ? 'border-ok bg-ok' : state === 'wrong' ? 'border-no bg-no' : 'border-sub')}>
         <T v="label" b tone={state === 'none' ? 'ink' : 'onfill'}>{letter}</T>
       </View>
-      <View className="min-w-0 flex-1 pt-0.5"><Markdown text={text} variant="opt" imageSizes={imageSizes} /></View>
-      {mark ? <T v="caption" b tone={state === 'right' ? 'ok' : 'no'} className="pt-1">{mark}</T> : null}
+      {pair ? (
+        /* the mark goes under the text when the text would get less than 180 px beside it */
+        <View className="min-w-0 flex-1 flex-row flex-wrap items-start gap-x-3">
+          <View className="min-w-[180px] flex-1 pt-0.5">{body}</View>
+          {markText}
+        </View>
+      ) : (
+        <>
+          <View className="min-w-0 flex-1 pt-0.5">{body}</View>
+          {markText}
+        </>
+      )}
     </>
   );
   const box = cn('mt-2 w-full flex-row items-start gap-3 rounded-[10px] border px-3 py-2.5', BOX[state]);
@@ -95,6 +121,13 @@ export function McqQuestion({
   imageSizes, after, footer, testID = 'q',
 }: McqQuestionProps) {
   const gradable = answer !== null && answer !== undefined && answer >= 0 && answer < options.length;
+  const desk = useDesktop();
+  const pair = desk && Platform.OS === 'web' && canPair(options);
+  const opts = options.map((o, i) => (
+    <Option key={i} i={i} text={o} mode={mode} imageSizes={imageSizes} pair={pair} testID={`${testID}-opt${i}`}
+      state={optState(i, mode, { selected, answer, chosen, reveal })}
+      onPress={onSelect && (mode === 'practice' || mode === 'exam') ? () => onSelect(i) : undefined} />
+  ));
   return (
     <Card className="mb-3" testID={testID}>
       <View className="mb-1 flex-row items-start justify-between gap-2">
@@ -123,11 +156,7 @@ export function McqQuestion({
           ))}
         </View>
       ) : null}
-      {options.map((o, i) => (
-        <Option key={i} i={i} text={o} mode={mode} imageSizes={imageSizes} testID={`${testID}-opt${i}`}
-          state={optState(i, mode, { selected, answer, chosen, reveal })}
-          onPress={onSelect && (mode === 'practice' || mode === 'exam') ? () => onSelect(i) : undefined} />
-      ))}
+      {pair ? <div style={PAIR_GRID}>{opts}</div> : opts}
       {(mode === 'read' || mode === 'review') && !gradable && answerText ? (
         <View className="mt-3 rounded-lg border-l-[3px] border-ok bg-okbg px-3 py-2" testID={`${testID}-answer`}>
           <T v="label" b tone="ok">{COPY.answer}</T>

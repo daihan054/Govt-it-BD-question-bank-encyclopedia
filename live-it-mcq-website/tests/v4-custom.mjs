@@ -304,6 +304,36 @@ async function form(browser, kind, view, vn) {
   await p.close();
 }
 
+/* the form on desktop widths: subjects in two columns that fill the page, the search field and the switch not stretched,
+   the count beside the spread, Start at the right of the summary, nothing outside its card */
+async function widths(browser, kind) {
+  const p = await newPage(browser, DESKTOP);
+  for (const width of [1024, 1280, 1525, 1920]) {
+    await p.setViewport({ width, height: 860 });
+    await open(p, kind);
+    const m = await p.evaluate(() => {
+      const box = id => { const e = document.querySelector(`[data-testid="${id}"]`); return e ? e.getBoundingClientRect() : null; };
+      const group = box('cx-group-technical') || box('cx-group-general');
+      const lefts = new Set([...document.querySelectorAll('[data-testid^="cx-subj-"][role="checkbox"]')].map(e => Math.round(e.getBoundingClientRect().left)));
+      const out = ['cx-subjects', 'cx-countpicker', 'cx-bar'].filter(id => {
+        const root = document.querySelector(`[data-testid="${id}"]`), b = root && root.getBoundingClientRect();
+        return !b || [...root.querySelectorAll('*')].some(e => e.getBoundingClientRect().right > b.right + 1);
+      });
+      const pick = box('cx-countpicker'), plus = box('cx-plus'), split = box('cx-split'), start = box('cx-start'), sum = box('cx-summary'), prefer = box('cx-prefer');
+      return { group: group && group.width, cols: lefts.size, out, search: document.querySelector('[data-testid="cx-search"]').parentElement.getBoundingClientRect().width,
+        prefer: prefer && prefer.width, beside: split.left > plus.right && split.top < plus.bottom && split.left > pick.left, right: start.left >= sum.right - 1 };
+    });
+    const area = Math.min(1120, width - 248);
+    const tag = `desktop ${width} ${kind}`;
+    R.check(`${tag}: the subjects fill the page in two columns`, m.cols === 2 && m.group >= area - 80 && m.group <= area, `${m.cols} columns, ${m.group} of ${area}`);
+    R.check(`${tag}: the search field and the switch are not stretched`, m.search <= 400 && (m.prefer === null || m.prefer <= 600), `${m.search} ${m.prefer}`);
+    R.check(`${tag}: the count sits beside the spread, Start at the right of the summary`, m.beside && m.right, JSON.stringify(m));
+    R.check(`${tag}: nothing runs out of its card, no sideways scroll`, !m.out.length && await noHScroll(p), m.out.join(', '));
+  }
+  ok(`desktop widths ${kind}: no errors`, p);
+  await p.close();
+}
+
 async function dark(browser, kind) {
   const { a, b } = PICK[kind];
   const p = await newPage(browser, { seed: ['dark'], ...PHONE });
@@ -533,6 +563,7 @@ try {
     }
   }
   for (const kind of ['mcq', 'written']) {
+    try { await widths(browser, kind); } catch (e) { R.check(`desktop widths ${kind}: ran to the end`, false, short((e && e.stack) || e, 400)); }
     try { await dark(browser, kind); } catch (e) { R.check(`dark ${kind}: ran to the end`, false, short((e && e.stack) || e, 400)); }
   }
 } finally {

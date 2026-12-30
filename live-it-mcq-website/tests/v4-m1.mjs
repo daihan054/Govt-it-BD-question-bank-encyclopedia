@@ -218,6 +218,46 @@ async function flow(browser) {
   await p.close();
 }
 
+/* desktop widths: the header is two rows (title + actions, breadcrumbs + source chip) even with the longest subtopic name,
+   the lists use columns, and nothing leaves its card from 1024 to 1920 */
+async function wide(browser) {
+  const p = await newPage(browser, { seed: ['snapshot'], ...DESKTOP });
+  const long = index.mcq.topics.flatMap(t => t.subs.filter(s => both(s.e) > 0 && !/[/%#?]/.test(s.sub)).map(s => ({ t: t.topic, s: s.sub })))
+    .sort((a, b) => b.s.length - a.s.length)[0];
+  const columns = id => p.$$eval(`[data-testid="${id}"]`, l => new Set(l.map(e => Math.round(e.getBoundingClientRect().left))).size);
+  for (const width of [1024, 1280, 1525, 1920]) {
+    await p.setViewport({ ...DESKTOP, width, height: 900 });
+    for (const [name, path] of [['short', subPath], ['long', `mcq/care/${long.t}/${encodeURIComponent(long.s)}`]]) {
+      await openV4(p, path);
+      await p.waitForSelector('[data-testid="asExam"]', { visible: true, timeout: 15000 }).catch(() => {});
+      await p.waitForSelector('[data-testid="q0"]', { timeout: 15000 }).catch(() => {});
+      const g = await p.evaluate(() => {
+        const r = id => {
+          const b = document.querySelector(`[data-testid="${id}"]`)?.getBoundingClientRect();
+          return b && { l: b.left, r: b.right, t: b.top, b: b.bottom, w: b.width };
+        };
+        return { head: r('v4-header'), h1: r('v4-h1'), exam: r('asExam'), crumbs: r('crumbs'), chip: r('v4-src-mcq'), card: r('q0'), more: r('care-more') || r('asExam') };
+      });
+      const all = Object.values(g).every(Boolean);
+      const mid = r => (r.t + r.b) / 2;
+      R.check(`${width} ${name} title: the exam button (then ⋯) is on the title's row, at the right edge, not over the title`, all && Math.abs(mid(g.exam) - mid(g.h1)) <= 2
+        && g.exam.l >= g.h1.r && Math.abs(g.more.r - g.head.r) <= 2, JSON.stringify(g));
+      if (name === 'short') R.check(`${width}: the source chip shares the breadcrumb row`, all && Math.abs(mid(g.chip) - mid(g.crumbs)) <= 2 && g.chip.l >= g.crumbs.r, JSON.stringify(g));
+      R.check(`${width} ${name} title: the question card fills the content width, up to 1120 px`, all && g.card.w <= 1120
+        && g.card.w >= Math.min(1060, width - 340), String(g.card && g.card.w));
+      R.check(`${width} ${name} title: no sideways scroll`, await noHScroll(p));
+    }
+    for (const [path, id, min, max] of [['mcq/care', 'subject-tile', 2, 3], [`mcq/care/${TOPIC}`, 'sub-tile', width >= 1280 ? 2 : 1, 2]]) {
+      await openV4(p, path);
+      await p.waitForSelector(`[data-testid="${id}"]`, { timeout: 15000 }).catch(() => {});
+      const n = await columns(id);
+      R.check(`${width} ${path}: ${min} to ${max} columns, no sideways scroll`, n >= min && n <= max && (await noHScroll(p)), String(n));
+    }
+  }
+  ok('desktop widths: no errors', p);
+  await p.close();
+}
+
 async function phone(browser) {
   const p = await newPage(browser, { seed: ['snapshot'], ...PHONE });
   await lists(p, 'phone');
@@ -356,6 +396,7 @@ const browser = await launch();
 let failed = 0;
 try {
   await flow(browser);
+  await wide(browser);
   await phone(browser);
   await source(browser);
   await allExamStarts(browser);

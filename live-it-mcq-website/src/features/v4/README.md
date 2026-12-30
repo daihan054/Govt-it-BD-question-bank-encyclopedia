@@ -23,7 +23,7 @@ export const screens: ScreenMap = {
 };
 ```
 
-2. `ScreenDef`: `Screen` (gets `{ params, path }`), `title?` (string or `(params) => string`, only when the breadcrumbs give none), `width?` (`'read'` 720 px default, `'grid'` 1080 px, `'full'`), `scroll?` (`'own'` when the screen scrolls itself: `ListPage`/FlashList, or a focus route with `ExamFrame`).
+2. `ScreenDef`: `Screen` (gets `{ params, path }`), `title?` (string or `(params) => string`, only when the breadcrumbs give none), `width?` (`'read'` 1120 px default, `'grid'` 1280 px, `'doc'` 900 px for one long running text, `'full'`), `scroll?` (`'own'` when the screen scrolls itself: `ListPage`/FlashList, or a focus route with `ExamFrame`).
 3. Keys and params come from `matchV4` (`src/lib/v4paths.ts`, `V4Key`, `V4Params`):
 
 | Key | Path | Params |
@@ -64,9 +64,9 @@ Unknown `/v4/...` paths show the v4 not-found screen ("This page doesn't exist")
 ## Layout rules
 
 - Every page starts with `PageHeader` (`shell/PageHeader.tsx`): `title` (the only H1), optional `chip` (`<SourceChip kind="mcq" />` on MCQ pages, `kind="written"` on written pages), `actions`, `overline`. It draws the breadcrumb line (`crumbsOf4`) under the H1; it is not a fixed bar.
-- The shell gives the page scroll container, gutter (16 px phone / 24 px desktop) and width. Do not wrap your screen in v3 `Page`.
+- The shell gives the page scroll container, gutter (16 px phone / 24 px desktop) and width. Do not wrap your screen in v3 `Page`. `v4.css` caps running text in a `.md` (paragraphs, lists, quotes) at 860 px; tables, code and images use the full card.
 - Phone and tablet (< 1024 px): 52 px top bar (Up = parent crumb, title, Search, ⋯ with theme / settings / account) and the 56 px bottom tabs (hidden on focus routes and while a text field has focus). Desktop: the 248 px side navigation (groups, section ticks, account, theme, settings).
-- Focus routes (`exam.run`, `wexam.run`) get no shell chrome: draw `ExamFrame` (`shell/ExamFrame.tsx`) and set `scroll: 'own'`. Fixed bars: 52 top + 64 bottom on phones; desktop has a sticky right panel.
+- Focus routes (`exam.run`, `wexam.run`) get no shell chrome: draw `ExamFrame` (`shell/ExamFrame.tsx`) and set `scroll: 'own'`. Fixed bars: 52 top + 64 bottom on phones; desktop has a sticky 300 px right panel in a frame of up to 1280 px, and the question column fills the space beside it.
 - Every pressable is at least 44×44 px (kit components already are). Inline links in running text are exempt only inside Markdown (`.md`) or an element with `data-inline`.
 - Text only through `T` / `Title`; secondary text uses `tone="sub"` (passes AA); never v3 `mut` for small text.
 - Lists: `ListRow` inside `ListGroup` (whole row tappable, 56 px). State: `StatusBadge` everywhere (none / partial % / done ✓), from the existing tick hooks; no hard-coded counts.
@@ -103,7 +103,7 @@ Unknown `/v4/...` paths show the v4 not-found screen ("This page doesn't exist")
 | `SkeletonRows`, `SkeletonPage`, `SkeletonCard`, `SkeletonText`, `Skeleton` | loading placeholders |
 | `toast(text, tone?)`, `ToastHost` | the shell already renders `ToastHost` |
 | `MemoToggle` | `id`, `testID` (default `memo`), `full`, `quiet`; role switch, writes `memo` through `toggleMemo` |
-| `McqQuestion` | `n`, `question`, `options`, `mode` (`practice exam read review`), `selected`, `answer`, `chosen`, `reveal`, `answerText`, `onSelect`, `topicLabel`, `tags`, `conflict`, `starred`/`onToggleStar`, `imageSizes`, `after`, `footer`, `testID` (options `<id>-opt<i>` with `data-state` none/sel/right/wrong; read mode options are not pressable) |
+| `McqQuestion` | `n`, `question`, `options`, `mode` (`practice exam read review`), `selected`, `answer`, `chosen`, `reveal`, `answerText`, `onSelect`, `topicLabel`, `tags`, `conflict`, `starred`/`onToggleStar`, `imageSizes`, `after`, `footer`, `testID` (options `<id>-opt<i>` with `data-state` none/sel/right/wrong; read mode options are not pressable); on desktop short options stand in two columns |
 | `WrittenQuestion` | `n`, `question`, `tags`, `answer` (node, in a disclosure), `answerLabel`, `open`/`onToggle`, `starred`/`onToggleStar`, `footer`, children, `testID` |
 | tokens | `useLayout()` (`phone tablet desktop`), `useDesktop()`, `BP`, `BAR`, `WIDTH`, `SPACE`, `ELEV`, `TYPE` |
 
@@ -115,5 +115,6 @@ Shell parts for screens: `PageHeader`, `Crumbs4`, `useCrumbs4`, `ExamFrame` (`ti
 
 - `tests/v4-kit.mjs`: `PHONE`, `DESKTOP`, `openV4(page, path)`, `noHScroll`, `tapTargets(page, root?)`, `chrome` (bar heights), `timerInView`, `focusRing`, `contrast(page, selectors)`, `isDarkUi`, `h1Count`, `bundleMarks`, `dataJson(file)`, `issues`, `has`, `textOf`, `pathOf`. Use with `harness.mjs` (`launch`, `newPage({ seed, course, ...PHONE })`, `reporter`, `noNativeDialogs`, `dialogOk`).
 - Every suite: phone 390 and desktop 1280, no sideways scroll, tap targets, one H1, title, dark pass, no console errors or failed requests; expected counts from the built `data/*.json`.
+- `tests/v4-width.mjs` (`npm run test:v4-width`): at several desktop widths the content fills the area and nothing overflows its card.
 - Scripts exist for `test:v4-shell`, `-mcq`, `-exam`, `-written`, `-wexam`, `-home`, `-library`, `-account`, `-a11y`, `-parity` (create your `tests/v4-<area>.mjs`). Your port: see the plan (8801–8807).
 - `tests/v4-shell.mjs` (foundation) and the `V4` group of `tests/routes.json` cover the shell; `smoke --routes` opens every V4 route too. Phase 1 agents do not edit `routes.json`, `package.json`, `harness.mjs` or `_layout.tsx`.

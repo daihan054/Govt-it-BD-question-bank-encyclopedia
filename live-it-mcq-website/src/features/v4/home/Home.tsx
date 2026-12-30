@@ -152,6 +152,8 @@ export function Home(_: ScreenProps) {
                 <RunningCard run={wexam} text={HOME.wRunning} href={wexamPath('v4')} testID="v4-home-wrunning" />
               </View>
             ) : null}
+            {/* one running exam keeps to the left column instead of stretching over the page */}
+            {desk && !(exam && wexam) ? <View className="min-w-0 flex-1" /> : null}
           </View>
         </Section>
       ) : null}

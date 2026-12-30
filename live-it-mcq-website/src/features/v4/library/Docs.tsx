@@ -1,6 +1,5 @@
-import { lazy, Suspense, useMemo, useState, type ReactElement, type ReactNode } from 'react';
+import { lazy, Suspense, useMemo, useState, type ReactNode } from 'react';
 import { Platform, Pressable, ScrollView, View } from 'react-native';
-import { Grid } from '@/components/Grid';
 import { Image } from '@/components/Image';
 import { imageSize, useHandnote, useImageSizes, useIndex, useSuggestion, useViva, useWrittenTopic } from '@/data/queries';
 import type { DataIndex } from '@/data/types';
@@ -9,12 +8,12 @@ import { v4Hn, v4HnPart } from '@/lib/v4paths';
 import { LongMarkdown } from '@/features/content/LongMarkdown';
 import { withoutTitle } from '@/features/content/split';
 import { plural } from '@/features/content/study';
-import { Btn, Card, ErrorState, ListGroup, ListRow, Section, SkeletonText, T, useDesktop } from '../kit';
+import { Btn, Card, ErrorState, ListRow, Section, SkeletonText, T } from '../kit';
 import { PageHeader } from '../shell/PageHeader';
 import type { ScreenProps } from '../shell/types';
 import { COPY } from './copy';
 import { demoteH1 } from './demote';
-import { Handnotes, Intro, Suggestions, Viva } from './Lists';
+import { Handnotes, Intro, Rows, Suggestions, Viva } from './Lists';
 import { askedOf, promote, splitNote, subCounts, type Asked } from './sections';
 
 const Lightbox = lazy(() => import('@/components/Lightbox'));
@@ -48,13 +47,6 @@ function DocLoading({ title, group }: { title?: string; group: string }) {
 
 function DocError({ title, group, retry }: { title: string; group: string; retry: () => void }) {
   return <Reading title={title} group={group}><ErrorState title={COPY.notFound} onRetry={retry} /></Reading>;
-}
-
-/* rows on a phone, a card grid on desktop (as Written Reading mode lists its subtopics) */
-function Rows({ children, testID }: { children: ReactElement[]; testID?: string }) {
-  const desk = useDesktop();
-  if (!desk) return <ListGroup testID={testID}>{children}</ListGroup>;
-  return <Grid min={300} testID={testID}>{children.map((c, i) => <ListGroup key={i}>{c}</ListGroup>)}</Grid>;
 }
 
 const partMeta = (a: Asked | null | undefined): string | undefined => (a ? COPY.hn.counts(a.mcq, a.written) : undefined);
@@ -99,7 +91,8 @@ export function HandnoteDoc(props: ScreenProps) {
   if (!ref || !g) return <DocLoading group={COPY.hn.title} />;
   if (doc.isError) return <DocError title={ref.title} group={g.title} retry={() => doc.refetch()} />;
   if (!doc.data || !ready) return <DocLoading title={ref.title} group={g.title} />;
-  if (!split.parts.length) return <Reading title={doc.data.title} group={g.title}><Body text={body} /></Reading>;
+  /* the chapter page is a wide list: a note shown whole keeps the document width */
+  if (!split.parts.length) return <View className="mx-auto w-full max-w-[852px]"><Reading title={doc.data.title} group={g.title}><Body text={body} /></Reading></View>;
   const rows = split.parts.map((p, i) => ({ p, n: i + 1, a: counts[i] }));
   const asked = rows.filter(r => r.a && r.a.mcq + r.a.written > 0);
   const future = rows.filter(r => r.a && r.a.mcq + r.a.written === 0);

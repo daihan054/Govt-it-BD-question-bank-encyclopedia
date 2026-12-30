@@ -55,6 +55,22 @@ async function profile(browser) {
     R.check(`profile ${view}: joined date as in v3`, joined === v3Joined, `${joined} vs ${v3Joined}`);
     const cols = await p.$$eval('[data-testid="profile-stats"] [data-testid="stat"]', l => new Set(l.slice(0, 4).map(e => Math.round(e.getBoundingClientRect().top))).size);
     R.check(`profile ${view}: stats grid has ${view === 'phone' ? 2 : 4} columns`, view === 'phone' ? cols === 2 : cols === 1, String(cols));
+    if (view === 'desktop') {
+      for (const width of [1024, 1280, 1525, 1920]) {
+        await p.setViewport({ width, height: vp.height });
+        await wait(300);
+        const box = await p.evaluate(() => {
+          const area = document.querySelector('[data-testid="v4-page"]').getBoundingClientRect().width;
+          const s = document.querySelector('[data-testid="profile-stats"]').getBoundingClientRect();
+          const l = [...document.querySelectorAll('[data-testid="stat"], [data-testid="me-links"] > *, [data-testid="account-card"], [data-testid="local-name"]')].map(e => e.getBoundingClientRect());
+          return { area, width: s.width, out: l.filter(r => r.right > s.right + 1 || r.left < s.left - 1).length };
+        });
+        R.check(`profile desktop ${width}: the content fills the page up to 1072 px and nothing runs out of it`,
+          !box.out && box.width <= 1073 && box.width >= Math.min(box.area, 1120) - 48 - 20, JSON.stringify(box));
+      }
+      await p.setViewport(vp);
+      await wait(300);
+    }
     R.check(`profile ${view}: Exam History links to /v4/results`, (await p.$eval('[data-testid="me-history"]', e => e.closest('a')?.getAttribute('href') || e.getAttribute('href')).catch(() => '')).endsWith('/v4/results'));
     R.check(`profile ${view}: no Admin link without admin rights`, !(await has(p, 'me-admin')));
     await common(p, `profile ${view}`);
@@ -306,6 +322,20 @@ async function lessons(browser) {
         return s.left >= m.right - 1 && Math.abs(s.top - m.top) < 4;
       });
       R.check('course desktop: two columns, the class list beside the lesson', side);
+      for (const width of [1024, 1525, 1920]) {
+        await p.setViewport({ width, height: vp.height });
+        await wait(300);
+        const box = await p.evaluate(() => {
+          const e = id => document.querySelector(`[data-testid="${id}"]`);
+          const c = e('course').getBoundingClientRect(), s = e('cside').getBoundingClientRect(), m = e('cmain').getBoundingClientRect();
+          return { course: c.width, area: e('v4-page').getBoundingClientRect().width, inside: s.right <= c.right + 1 && s.left >= m.right - 1,
+            cut: ['cprev', 'cdone', 'cnext'].filter(id => e(id).scrollWidth > e(id).clientWidth + 1) };
+        });
+        R.check(`course desktop ${width}: lesson and class list fill the page up to 1232 px, the buttons hold their labels`,
+          box.inside && !box.cut.length && box.course <= 1233 && box.course >= Math.min(box.area, 1280) - 48 - 20, JSON.stringify(box));
+      }
+      await p.setViewport(vp);
+      await wait(300);
       const links = await hrefs(p, '[data-testid="citem"], [data-testid="citem-on"]');
       R.check('course desktop: class links stay under /v4/course', links.length > 0 && links.every(h => /\/v4\/course\/\d+$/.test(h)), links.slice(0, 3).join(' '));
     }

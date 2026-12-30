@@ -62,7 +62,7 @@ function QCard({ q, k, n, s }: { q: WrittenQuestion; k: number; n: number; s: Li
         ) : null}
         <Disclosure title={K.write} open={s.open.has(q.id)} onToggle={on => s.setOne(q.id, on)} className="mt-3" testID={`wans${k}`}>
           <T v="label" tone="sub" className="mb-2 mt-1">{K.tryFirst}</T>
-          <TextArea rows={5} testID={`draft${k}`} defaultValue={s.drafts[q.id] || ''} placeholder={K.placeholder}
+          <TextArea rows={5} className="max-w-[860px]" testID={`draft${k}`} defaultValue={s.drafts[q.id] || ''} placeholder={K.placeholder}
             onChangeText={t => s.saveDraft(q.id, t)} />
           <AiEntry q={q} draft={s.drafts[q.id]} label={K.ai} testID={`ai${k}`} useLabel={K.useAi}
             onResult={(r, summary) => s.aiResult(q, { grade: r.grade, summary })}
@@ -128,12 +128,14 @@ function CareSubPage({ topic, sub }: { topic: string; sub: string }) {
       <View ref={r => { top.current = r; }} />
       <PageHeader title={`${tn(topic)} — ${name}`} chip={<SourceChip kind="written" />} actions={desk && canExam ? examBtn : undefined} />
       {cover && cover.total ? (
-        <Card tone={done ? 'ok' : 'card'} className="mb-4 gap-3" testID="v3w-cover">
-          {done
-            ? <T v="body" b tone="ok" testID="v3w-done">{C.done(cover.total, name)}</T>
-            : <Meter value={cover.done / cover.total} label={C.meter(name)} valueText={`${cover.done}/${cover.total}`} testID="v3w-meter" />}
-          {!done && started ? <T v="label" tone="sub" testID="v3w-left">{wLeftNote(cover)}</T> : null}
-          <Btn href={v4WRead(topic, sub)} icon="library" testID="v3w-read">{C.read}</Btn>
+        <Card tone={done ? 'ok' : 'card'} className={desk ? 'mb-4 flex-row items-center gap-6' : 'mb-4 gap-3'} testID="v3w-cover">
+          <View className={desk ? 'min-w-0 flex-1 gap-3' : 'gap-3'}>
+            {done
+              ? <T v="body" b tone="ok" testID="v3w-done">{C.done(cover.total, name)}</T>
+              : <Meter value={cover.done / cover.total} label={C.meter(name)} valueText={`${cover.done}/${cover.total}`} testID="v3w-meter" />}
+            {!done && started ? <T v="label" tone="sub" testID="v3w-left">{wLeftNote(cover)}</T> : null}
+          </View>
+          <Btn href={v4WRead(topic, sub)} icon="library" className={desk ? 'self-center' : undefined} testID="v3w-read">{C.read}</Btn>
         </Card>
       ) : null}
       {list ? <T v="label" tone="sub" className="mb-1" testID="wc-count">{C.intro(qCount(list.length))}</T> : null}

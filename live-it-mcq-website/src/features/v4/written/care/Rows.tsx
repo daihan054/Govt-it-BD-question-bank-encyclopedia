@@ -1,16 +1,11 @@
 import { Children, type ReactNode } from 'react';
 import { View } from 'react-native';
+import { Grid } from '@/components/Grid';
 import { ListGroup, useDesktop } from '../../kit';
 
-/* rows as one grouped list on a phone, a 3-column card grid on desktop */
-export function RowGrid({ children, testID }: { children: ReactNode; testID?: string }) {
+/* rows as one grouped list on a phone, a card grid on desktop: as many columns of at least `min` px as fit */
+export function RowGrid({ children, testID, min = 300 }: { children: ReactNode; testID?: string; min?: number }) {
   const desk = useDesktop();
   if (!desk) return <View testID={testID}><ListGroup>{children}</ListGroup></View>;
-  return (
-    <View testID={testID} className="flex-row flex-wrap gap-3">
-      {Children.toArray(children).map((c, i) => (
-        <View key={i} className="w-[calc(33.333%-8px)] overflow-hidden rounded-xl border border-line bg-card">{c}</View>
-      ))}
-    </View>
-  );
+  return <Grid min={min} testID={testID}>{Children.toArray(children).map((c, i) => <ListGroup key={i}>{c}</ListGroup>)}</Grid>;
 }

@@ -142,6 +142,28 @@ async function list(browser, kind, size, truth) {
   await p.close();
 }
 
+/* the job list on desktop widths: it fills the content area, two exams on a line where there is room (left to right in
+   list order), and nothing runs out of its row */
+async function widths(browser, truth) {
+  const p = await newPage(browser, { seed: ['snapshot'], ...DESKTOP });
+  for (const width of [1024, 1280, 1525, 1920]) {
+    await p.setViewport({ width, height: 860 });
+    await openV4(p, 'mcq/jobs');
+    await v4Rows(p);
+    const m = await p.$$eval('a[data-testid="job-row"]', l => {
+      const r = l.map(e => { const b = e.getBoundingClientRect(); return { t: Math.round(b.top), x: b.left, r: b.right, name: e.innerText.split('\n')[0].trim(),
+        out: [...e.querySelectorAll('*')].some(c => c.getBoundingClientRect().right > b.right + 1) }; }).sort((a, b) => a.t - b.t || a.x - b.x);
+      return { names: r.map(x => x.name), cols: r.filter(x => x.t === r[0].t).length, width: Math.max(...r.map(x => x.r)) - Math.min(...r.map(x => x.x)), out: r.filter(x => x.out).map(x => x.name) };
+    }).catch(() => ({ names: [], cols: 0, width: 0, out: ['no rows'] }));
+    const area = Math.min(1280, width - 248);
+    R.check(`desktop ${width} list: the rows fill the content area`, m.width >= area - 60 && m.width <= area, `${Math.round(m.width)} of ${area}`);
+    R.check(`desktop ${width} list: ${width < 1088 ? 'one exam' : 'two exams'} on a line, in list order`, m.cols === (width < 1088 ? 1 : 2) && same(m.names, truth.date), `${m.cols} ${short(m.names.slice(0, 3).join(' | '))}`);
+    R.check(`desktop ${width} list: nothing runs out of a row, no sideways scroll`, !m.out.length && await noHScroll(p), short(m.out.slice(0, 3).join(' | ')));
+  }
+  ok('desktop widths: no errors', p);
+  await p.close();
+}
+
 async function mcqJob(browser, size) {
   const tag = `${size === PHONE ? 'phone' : 'desktop'} mcq job`;
   const job = JOBS.filter(j => j.ids.length > 20).sort((a, b) => b.ids.length - a.ids.length)[0];
@@ -360,6 +382,7 @@ try {
       }
     }
   }
+  try { await widths(browser, dataTruth('mcq')); } catch (e) { R.check('list widths: ran to the end', false, short(e && e.stack || e, 400)); }
   for (const size of [PHONE, DESKTOP]) {
     for (const t of [mcqJob, wJob]) {
       try { await t(browser, size); } catch (e) { R.check(`${t.name}: ran to the end`, false, short(e && e.stack || e, 400)); }

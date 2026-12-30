@@ -172,7 +172,7 @@ function CourseView({ n, data, videos }: { n?: string; data: LessonsData; videos
   const sticky = desk && Platform.OS === 'web'
     ? ({ position: 'sticky', top: 16, maxHeight: 'calc(100vh - 32px)', overflow: 'auto' } as unknown as object) : undefined;
   const side = desk ? (
-    <View testID="cside" className="w-[320px] flex-none overflow-hidden rounded-xl border border-line bg-card" style={sticky}>
+    <View testID="cside" className="w-[30%] min-w-[260px] max-w-[320px] flex-none overflow-hidden rounded-xl border border-line bg-card" style={sticky}>
       {progress}
       {sections}
     </View>

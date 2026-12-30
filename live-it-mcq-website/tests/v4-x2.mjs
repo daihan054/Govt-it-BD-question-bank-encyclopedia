@@ -101,6 +101,19 @@ async function history(browser, vp, name, v3) {
   await p.close();
 }
 
+/* the four stat tiles lie inside the score card, in one row of equal widths on desktop and 2 x 2 on a phone */
+async function tiles(p, label, rows) {
+  const { hero, t } = await p.evaluate(() => {
+    const box = id => { const r = document.querySelector(`[data-testid="${id}"]`).getBoundingClientRect(); return { l: r.left, r: r.right, t: r.top, b: r.bottom, w: r.width }; };
+    return { hero: box('res-hero'), t: ['stat-correct', 'stat-wrong', 'stat-skipped', 'stat-time'].map(box) };
+  });
+  const seen = JSON.stringify({ hero, t });
+  R.check(`${label}: every stat tile is inside the score card`, t.every(x => x.w > 0 && x.l >= hero.l && x.r <= hero.r && x.t >= hero.t && x.b <= hero.b), seen);
+  const tops = t.map(x => Math.round(x.t)), perRow = 4 / rows;
+  R.check(`${label}: the tiles are in ${rows} row(s) of ${perRow}, equally wide`, new Set(tops).size === rows && tops.every((y, i) => y === tops[i - (i % perRow)])
+    && t.every(x => Math.abs(x.w - t[0].w) <= 1), seen);
+}
+
 async function result(browser, vp, name, v3) {
   const res = MCQ[0];
   const p = await newPage(browser, { seed: ['snapshot'], ...vp });
@@ -114,6 +127,13 @@ async function result(browser, vp, name, v3) {
   for (const [id, v] of [['stat-correct', res.correct], ['stat-wrong', res.wrong], ['stat-skipped', res.skipped]]) {
     R.check(`${name} result: ${id} = ${v}`, ((await textOf(p, id)) || '').startsWith(String(v)), String(await textOf(p, id)));
   }
+  if (vp === DESKTOP) {
+    for (const width of [1024, 1525, 1920, DESKTOP.width]) {
+      await p.setViewport({ ...DESKTOP, width });
+      await wait(400);
+      await tiles(p, `${name} result at ${width} px`, 1);
+    }
+  } else await tiles(p, `${name} result`, 2);
   R.check(`${name} result: the target line equals v3`, (await textOf(p, 'target')) === v3.target, `${await textOf(p, 'target')} vs ${v3.target}`);
   const topics = await p.$$eval('[data-testid="res-topic"]', l => l.map(e => e.innerText.split('\n').pop().trim()).sort());
   const by = new Map();

@@ -6,9 +6,10 @@ import { v4McqRead } from '@/lib/v4paths';
 import { useSource } from '@/features/mcq/data';
 import { leafTick } from '@/features/v3/mcq/readTicks';
 import { useReadSection, useReadTallies } from '@/features/v3/mcq/sectionTicks';
-import { ErrorState, ListGroup, ListRow, Section, SkeletonRows, SourceChip, StatusBadge, T } from '../../kit';
+import { ErrorState, ListRow, Section, SkeletonRows, SourceChip, StatusBadge, T } from '../../kit';
 import { PageHeader } from '../../shell/PageHeader';
 import { RCOPY } from './copy';
+import { Rows } from './Rows';
 
 /* /v4/mcq/read: every subject with its memorized badge (✓ / %), and the Reading mode section badge in the header */
 export function ReadSubjects() {
@@ -25,12 +26,12 @@ export function ReadSubjects() {
   const list = mcqTopicCounts(index.data, src);
   const group = (title: string, rows: Count[]) => (rows.length ? (
     <Section title={title}>
-      <ListGroup>
+      <Rows>
         {rows.map(({ key, n }) => (
           <ListRow key={key} href={v4McqRead(key)} title={tn(key)} meta={RCOPY.questions(n)} testID="subject-row"
             status={read ? leafTick(read.get(key)) : { done: false, progress: null }} />
         ))}
-      </ListGroup>
+      </Rows>
     </Section>
   ) : null);
   return (

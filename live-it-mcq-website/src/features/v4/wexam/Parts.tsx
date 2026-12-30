@@ -7,7 +7,7 @@ import type { AiMod } from '@/features/v3/written/exam/aiModule';
 import type { Gate } from '@/features/v3/written/exam/Notes';
 import type { PageShot } from '@/features/v3/written/exam/photoStore';
 import type { Slot } from '@/features/v3/written/exam/useWExamRun';
-import { Btn, Card, IconBtn, T, Tag } from '../kit';
+import { Btn, Card, IconBtn, T, Tag, useDesktop } from '../kit';
 import { WX } from './copy';
 
 /* "1 Paper · 2 Photos · 3 Marking" */
@@ -78,6 +78,8 @@ const pickFiles = (list: FileList | null): File[] =>
 export function Photos({ slot, q, i, hint }: { slot: Slot; q: string; i: number; hint?: boolean }) {
   const cam = useRef<HTMLInputElement>(null);
   const gallery = useRef<HTMLInputElement>(null);
+  /* larger previews on desktop, so a blurred or cut page shows before it is sent */
+  const desk = useDesktop();
   const shots: PageShot[] = slot.shots[q] || [];
   const busy = slot.busy === q;
   const off = busy || !(slot.ready && !slot.busy);
@@ -109,8 +111,9 @@ export function Photos({ slot, q, i, hint }: { slot: Slot; q: string; i: number;
       {shots.length > 0 ? (
         <View className="flex-row flex-wrap items-start gap-2">
           {shots.map((s, k) => (
-            <View key={s.key} className="w-[140px] gap-1 rounded-lg border border-line bg-card p-1.5" testID={`v3x-thumb-${i}-${k}`}>
-              <img src={s.url} alt={WX.shot.page(k + 1)} style={{ width: '100%', height: 120, objectFit: 'contain', display: 'block' }} />
+            <View key={s.key} className={cn('gap-1 rounded-lg border border-line bg-card p-1.5', desk ? 'w-[200px]' : 'w-[140px]')}
+              testID={`v3x-thumb-${i}-${k}`}>
+              <img src={s.url} alt={WX.shot.page(k + 1)} style={{ width: '100%', height: desk ? 220 : 120, objectFit: 'contain', display: 'block' }} />
               <T v="caption" className="text-center">{WX.shot.page(k + 1)}</T>
               {s.warn.map(w => <Tag key={w} tone="warn" label={WX.shot[w]} />)}
               <View className="flex-row justify-center gap-1">

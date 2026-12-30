@@ -134,10 +134,12 @@ export function SubjectPicker({ subjects, picks, onChange }: { subjects: CustomS
         <Icon name={nSubj ? 'check' : 'info'} size={18} tone={nSubj ? 'ok' : 'sub'} />
         <T v="label" b={nSubj > 0} tone={nSubj ? 'ink' : 'sub'} testID="cx-chosen">{nSubj ? CX.chosen(nSubj, nQ) : CX.none}</T>
       </View>
-      <SearchField value={q} onChangeText={setQ} label={CX.search} testID="cx-search" />
-      <View className="flex-row flex-wrap gap-2">
-        <Btn icon="check" variant="secondary" onPress={selectAll} disabled={allOn || visible.length === 0} testID="cx-all">{CX.all}</Btn>
-        <Btn icon="close" variant="ghost" onPress={() => onChange([])} disabled={picks.length === 0} testID="cx-clear">{CX.clear}</Btn>
+      <View className={cn('gap-3', desk && 'flex-row flex-wrap items-center')}>
+        <SearchField value={q} onChangeText={setQ} label={CX.search} testID="cx-search" className={desk ? 'w-[360px] max-w-full' : undefined} />
+        <View className="flex-row flex-wrap gap-2">
+          <Btn icon="check" variant="secondary" onPress={selectAll} disabled={allOn || visible.length === 0} testID="cx-all">{CX.all}</Btn>
+          <Btn icon="close" variant="ghost" onPress={() => onChange([])} disabled={picks.length === 0} testID="cx-clear">{CX.clear}</Btn>
+        </View>
       </View>
       {subjects.length === 0 ? (
         <T v="body" tone="sub" className="py-4 text-center" testID="cx-nosubjects">{CX.noSubjects}</T>

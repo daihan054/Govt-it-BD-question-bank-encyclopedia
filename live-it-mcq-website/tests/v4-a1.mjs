@@ -123,6 +123,22 @@ async function weakMcq(browser, vp, tag) {
     && (await p.$$('[data-testid="weak-bar"] [role="progressbar"]')).length >= 2);
   const few = await rowsOf(p, 'weak-few');
   R.check(`${tag} weak mcq: Recursion under "Not enough data yet"`, few.length === 1 && few[0].title === `${REC} (C Programming)`);
+  if (!vp.mobile) {
+    /* the wide page: two columns of cards when there is room, one when the window is narrow, nothing past the page edge */
+    for (const [width, cols] of [[1024, 1], [1525, 2], [1920, 2]]) {
+      await p.setViewport({ width, height: vp.height });
+      await wait(300);
+      const box = await p.evaluate(() => {
+        const page = document.querySelector('[data-testid="v4-page"]').getBoundingClientRect();
+        const l = [...document.querySelectorAll('[data-testid="weak-row"], [data-testid="weak-few"]')].map(e => e.getBoundingClientRect());
+        return { cols: l[1].left >= l[0].right ? 2 : 1, out: l.filter(r => r.right > page.right + 1 || r.left < page.left - 1).length, used: Math.max(...l.map(r => r.right)) - l[0].left, area: page.width };
+      });
+      R.check(`${tag} weak mcq ${width}: ${cols} column(s), the cards fill at most 1072 px and stay on the page`,
+        box.cols === cols && !box.out && box.used <= 1073 && box.used >= Math.min(box.area, 1120) - 48 - 20, JSON.stringify(box));
+    }
+    await p.setViewport(vp);
+    await wait(300);
+  }
   R.check(`${tag} weak mcq: clean footer`, (await texts(p, 'weak-clean'))[0] === '1 subtopic with no mistakes', (await texts(p, 'weak-clean')).join());
   R.check(`${tag} weak mcq: retake labels`, (await texts(p, 'weak-retake')).slice(0, 2).join('|') === 'Retake still-wrong (4)|Retake still-wrong (3)');
   await rowButton(p, 'weak-row', 1, 'weak-show');
@@ -277,6 +293,21 @@ async function search(browser, vp, tag, { src = 'both', dark = false } = {}) {
   R.check(`${tag} search: the counts line follows the ${src} source`, sm === want && scope.includes(`and ${wShownIn(src).length} written`), `${scope} | want ${want}`);
   if (dark) R.check(`${tag} search: dark mode`, await isDarkUi(p));
   await layout(p, `${tag} search`);
+  if (!vp.mobile) {
+    for (const width of [1024, 1525, 1920]) {
+      await p.setViewport({ width, height: vp.height });
+      await wait(300);
+      const box = await p.evaluate(() => {
+        const r = id => document.querySelector(`[data-testid="${id}"]`).getBoundingClientRect();
+        const form = r('search-form'), find = r('find'), go = r('go');
+        return { row: Math.abs((find.top + find.bottom) - (go.top + go.bottom)) <= 6 && go.left >= find.right, inside: go.right <= form.right + 1, find: find.width, form: form.width };
+      });
+      R.check(`${tag} search ${width}: the field and Search share one row inside the form`,
+        box.row && box.inside && box.find >= 200 && box.form <= 1073, JSON.stringify(box));
+    }
+    await p.setViewport(vp);
+    await wait(300);
+  }
   const Q = 'subnet mask';
   await p.type('[data-testid="find"]', Q);
   await click(p, '[data-testid="go"]');
