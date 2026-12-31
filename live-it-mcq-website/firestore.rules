@@ -1,7 +1,7 @@
 rules_version = '2';
 // Paste into Firebase console → Firestore Database → Rules, then Publish.
 // Each signed-in Google user can read and write only their own progress, and only in the shape the app writes
-// (src/state/sync/cloudDocs.ts): users/<uid> plus the four lists below, each document exactly {json: string, at: server time}.
+// (src/state/sync/cloudDocs.ts): users/<uid> plus the five lists below, each document exactly {json: string, at: server time}.
 // users/<uid>/aiUsage/<day> is the owner's daily AI grading counter; public/aiConfig is read-only for everyone.
 // Course lock: courseRequests/<uid> {name, email, at} (email = the signed-in user's verified Google email) and
 // courseAccess/<uid> {at}; private/courseVideos {json, at}
@@ -27,14 +27,16 @@ service cloud.firestore {
     }
 
     function isList(list) {
-      return list in ['results', 'writtenResults', 'practice', 'written'];
+      return list in ['results', 'writtenResults', 'practice', 'written', 'drafts'];
     }
 
-    // Document ids the app writes (cloudDocs.ts): a result file name, or the day (yyyy-mm-dd, else 'unknown') of a log
+    // Document ids the app writes (cloudDocs.ts): a result file name, the day (yyyy-mm-dd, else 'unknown') of a log,
+    // or the question id of a written draft
     function validId(list, id) {
       return id.size() <= 200
         && ((list in ['results', 'writtenResults'] && id.matches('^[A-Za-z0-9_.-]+[.]json$'))
-          || (list in ['practice', 'written'] && (id.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}$') || id == 'unknown')));
+          || (list in ['practice', 'written'] && (id.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}$') || id == 'unknown'))
+          || (list == 'drafts' && id.matches('^[A-Za-z0-9_-]{1,64}$')));
     }
 
     // Asia/Dhaka day number (UTC+6), the same formula as the client's dhakaDay()

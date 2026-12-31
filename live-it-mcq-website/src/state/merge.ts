@@ -1,4 +1,5 @@
 import { mergeMemo } from '../lib/memo';
+import { mergeBookmarks, mergeDrafts, mergeSettings, mergeStamps } from './stamps';
 import type { Course, Progress } from './types';
 
 export type ProgressLike = { [K in keyof Progress]?: Progress[K] | null };
@@ -37,6 +38,7 @@ export function mergeProgress(state: Progress, o: ProgressLike | null | undefine
   const gone = new Set(deleted);
   const alive = <T extends { file?: string }>(list: T[]) => list.filter(r => !gone.has(r.file as string));
   const memo = mergeMemo(state.memo, o.memo);
+  const stamps = mergeStamps(state.stamps, o.stamps);
   return {
     ...state,
     deleted,
@@ -44,11 +46,12 @@ export function mergeProgress(state: Progress, o: ProgressLike | null | undefine
     writtenResults: alive(byFile(state.writtenResults, o.writtenResults)),
     practice: byEvent(state.practice, o.practice),
     written: byEvent(state.written, o.written),
-    bookmarks: [...new Set([...(state.bookmarks || []), ...(o.bookmarks || [])])],
-    drafts: Object.assign({}, o.drafts, state.drafts),
-    settings: Object.assign({}, state.settings, o.settings),
+    bookmarks: mergeBookmarks(state.bookmarks, o.bookmarks, stamps),
+    drafts: mergeDrafts(state.drafts, o.drafts, state.stamps, o.stamps),
+    settings: mergeSettings(state.settings, o.settings, state.stamps, o.stamps),
     course: mergeCourse(state.course, o.course),
     ...(memo ? { memo } : {}),
+    ...(stamps ? { stamps } : {}),
   };
 }
 

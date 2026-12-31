@@ -2,7 +2,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
-import { assembleDownload, cloudDocs, parseDoc, planUpload } from './cloudDocs';
+import { assembleDownload, cloudDocs, DRAFT_ID, parseDoc, planUpload } from './cloudDocs';
 
 const snap = JSON.parse(readFileSync(new URL('../fixtures/legacy-snapshot.json', import.meta.url), 'utf8'));
 
@@ -15,9 +15,21 @@ function legacyDocs(): (data: unknown) => Map<string, unknown> {
 
 test('documents are split exactly like cloud.js does', () => {
   const docs = legacyDocs();
+  /* one change since cloud.js: a draft with a question-id key has its own document drafts/<id> (after users/<uid>) */
+  const moved = (data: Record<string, unknown>) => {
+    const out = [...docs(data)].map(([k, v]) => [k, JSON.stringify(v)] as [string, string]);
+    const drafts = (data.drafts || {}) as Record<string, string>;
+    const own = Object.keys(drafts).filter(id => DRAFT_ID.test(id));
+    const main = JSON.parse(out[0][1]);
+    own.forEach(id => delete main.drafts[id]);
+    out[0][1] = JSON.stringify(main);
+    out.splice(1, 0, ...own.map(id => ['drafts/' + id, JSON.stringify(drafts[id])] as [string, string]));
+    return out;
+  };
   for (const data of [snap, {}, { ...snap, practice: [{ id: 'x', status: 'wrong' }], results: [{ exam_id: 'nofile' }] }]) {
-    assert.deepEqual([...cloudDocs(data)].map(([k, v]) => [k, JSON.stringify(v)]), [...docs(data)].map(([k, v]) => [k, JSON.stringify(v)]));
+    assert.deepEqual([...cloudDocs(data)].map(([k, v]) => [k, JSON.stringify(v)]), moved(data));
   }
+  assert.ok(Object.keys(snap.drafts || {}).length > 0 && cloudDocs(snap).has('drafts/' + Object.keys(snap.drafts)[0]));
   const keys = [...cloudDocs(snap).keys()];
   assert.equal(keys[0], '');
   assert.ok(keys.includes('results/' + snap.results[0].file));
@@ -32,7 +44,7 @@ test('upload plan: only changed documents, each tombstone deleted once per sessi
   assert.deepEqual(first.deletes, snap.deleted);
   first.writes.forEach(([p, json]) => sent.set(p, json));
   first.deletes.forEach(f => sent.set('deleted/' + f, true));
-  assert.deepEqual(planUpload(snap, sent), { writes: [], deletes: [] });
+  assert.deepEqual(planUpload(snap, sent), { writes: [], deletes: [], drop: [] });
   const changed = { ...snap, bookmarks: [...snap.bookmarks, 'new'] };
   assert.deepEqual(planUpload(changed, sent).writes.map(([p]) => p), ['']);
 });

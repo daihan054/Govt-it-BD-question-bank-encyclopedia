@@ -4,6 +4,7 @@ import { resultFileName, writtenFileName } from '../lib/exam';
 import { isMemorized, markMemo } from '../lib/memo';
 import { cleanProgress, MAX_IMPORT_CHARS } from './clean';
 import { mergeProgress, removeResults, type ProgressLike } from './merge';
+import { pruneStamps, stamp } from './stamps';
 import {
   KEEP,
   LS_KEY,
@@ -188,9 +189,10 @@ export function createProgressStore(opts: ProgressStoreOptions = {}): ProgressSt
 
       toggleBookmark(id) {
         const s = new Set(get().bookmarks);
-        if (s.has(id)) s.delete(id);
-        else s.add(id);
-        set({ bookmarks: [...s] });
+        const on = !s.has(id);
+        if (on) s.add(id);
+        else s.delete(id);
+        set({ bookmarks: [...s], stamps: stamp(get().stamps, 'b:' + id, on, now().getTime()) });
         return soft(() => ({ url: '/api/bookmarks', data: get().bookmarks }));
       },
 
@@ -201,7 +203,10 @@ export function createProgressStore(opts: ProgressStoreOptions = {}): ProgressSt
       },
 
       saveSettings(change) {
-        set({ settings: Object.assign({}, get().settings, change) });
+        const t = now().getTime();
+        let stamps = get().stamps;
+        for (const k of Object.keys(change)) stamps = stamp(stamps, 's:' + k, true, t);
+        set({ settings: Object.assign({}, get().settings, change), stamps });
         return soft(() => ({ url: '/api/settings', data: get().settings }));
       },
 
@@ -215,9 +220,10 @@ export function createProgressStore(opts: ProgressStoreOptions = {}): ProgressSt
 
       saveDraft(id, text) {
         const drafts = { ...(get().drafts || {}) };
-        if (text.trim()) drafts[id] = text;
+        const keep = !!text.trim();
+        if (keep) drafts[id] = text;
         else delete drafts[id];
-        set({ drafts });
+        set({ drafts, stamps: stamp(get().stamps, 'd:' + id, keep, now().getTime()) });
         later('drafts', DRAFT_SAVE_DELAY_MS, () => ({ url: '/api/drafts', data: get().drafts }));
       },
 
@@ -253,7 +259,8 @@ export function createProgressStore(opts: ProgressStoreOptions = {}): ProgressSt
       },
 
       mergeIn(other) {
-        set(mergeProgress(progressOnly(get()), other));
+        const merged = mergeProgress(progressOnly(get()), other);
+        set({ ...merged, stamps: pruneStamps(merged.stamps, now().getTime()) });
         if (mode !== 'static') return;
         try {
           writeLocal();

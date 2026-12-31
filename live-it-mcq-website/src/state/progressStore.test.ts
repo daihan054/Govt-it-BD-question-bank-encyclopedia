@@ -55,7 +55,10 @@ test('an empty or broken key starts with the old defaults and no deleted key', a
     const storage = new MemStorage(init);
     const store = make(storage);
     await store.getState().toggleBookmark('q1');
-    assert.equal(storage.getItem(LS_KEY), '{"results":[],"practice":[],"written":[],"writtenResults":[],"drafts":{},"bookmarks":["q1"],"settings":{},"course":{}}');
+    const saved = JSON.parse(storage.getItem(LS_KEY) as string);
+    assert.ok(saved.stamps['b:q1'] > 0, 'the bookmark is stamped');
+    delete saved.stamps;
+    assert.equal(JSON.stringify(saved), '{"results":[],"practice":[],"written":[],"writtenResults":[],"drafts":{},"bookmarks":["q1"],"settings":{},"course":{}}');
   }
 });
 

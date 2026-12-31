@@ -67,6 +67,33 @@ test('static: a failed cloud load is reported on the account', async () => {
   assert.deepEqual(status.at(-1), { account: { signedIn: true, name: '', email: '', photo: '', syncing: false, ok: false } });
 });
 
+test('static: a failed cloud load is tried again when the browser is back online', async () => {
+  const g = globalThis as unknown as { window?: EventTarget };
+  const had = g.window;
+  g.window = new EventTarget();
+  try {
+    const store = createProgressStore({ storage: mem() });
+    const status: Partial<SyncStatus>[] = [];
+    let fail = true;
+    const cloud = fakeCloud(JSON.parse(snapText));
+    const load = cloud.p.load;
+    cloud.p.load = async () => { if (fail) throw new Error('offline'); return load(); };
+    await connectSync({ store, setStatus: s => status.push(s), tryLocal: false, local: noLocal, firebase: () => cloud.p, saveError: () => () => {}, logError: () => {} });
+    cloud.login({ signedIn: true, name: '', email: '', photo: '' });
+    await new Promise(r => setTimeout(r, 10));
+    assert.equal(status.at(-1)?.account?.ok, false);
+    fail = false;
+    g.window.dispatchEvent(new Event('online'));
+    await new Promise(r => setTimeout(r, 10));
+    assert.equal(status.at(-1)?.account?.ok, true);
+    assert.equal(store.getState().results.length, JSON.parse(snapText).results.length);
+    assert.equal(cloud.flushed.length, 1);
+  } finally {
+    if (had === undefined) delete g.window;
+    else g.window = had;
+  }
+});
+
 test('local: the server state replaces the store and every change goes to the server', async () => {
   const storage = mem({ [LS_KEY]: snapText });
   const store = createProgressStore({ storage, hydrated: false });

@@ -97,7 +97,7 @@ Account = { signedIn, name?, email?, photo?, syncing?, ok? }   // same as the ol
 - Otherwise mode `static`: `localStorage`, plus Firebase loaded lazily (its SDK is in separate chunks). On sign-in: download `users/<uid>`, `mergeProgress` into the store, upload the merged copy, then every save is uploaded 1.5 s later, only the documents that changed. Nothing is uploaded for an account before its cloud copy was downloaded (a save made during the download, or after a failed download, would overwrite `users/<uid>` and the day logs with this browser's copy alone). A full `localStorage` still sends each change to the cloud and still merges the cloud copy in; the save error is shown. `account.syncing` / `account.ok` show progress like the old button (`⏳` / `⚠️`).
 - `signIn()` (popup, falls back to redirect when the popup is blocked), `signOut()` (asks `MSG.signOutConfirm`, uploads pending changes for at most 5 s, signs out, removes the browser copy and stops writing it, reloads), `toggleSignIn()`. In local mode `signIn()` shows `MSG.signInOff`.
 
-Firestore layout (unchanged, see `firestore.rules`): `users/<uid>` `{json: {bookmarks, settings, drafts, course, deleted}}`, `users/<uid>/results/<file>`, `writtenResults/<file>`, `practice/<yyyy-mm-dd>`, `written/<yyyy-mm-dd>`; each document is `{json: <string>, at: serverTimestamp}`. Every tombstone deletes `results/<file>` and `writtenResults/<file>` once per session.
+Firestore layout (see `firestore.rules`): `users/<uid>` `{json: {bookmarks, settings, drafts, course, deleted, memo, stamps}}` (drafts here only for a key that is not a question id), `users/<uid>/drafts/<question id>`, `users/<uid>/results/<file>`, `writtenResults/<file>`, `practice/<yyyy-mm-dd>`, `written/<yyyy-mm-dd>`; each document is `{json: <string>, at: serverTimestamp}`. Every tombstone deletes `results/<file>` and `writtenResults/<file>` once per session.
 
 ```ts
 interface SyncProvider {
@@ -133,7 +133,7 @@ Not ported here: the routine planner (`routine`, `lessonUnits`, `generalItems`),
 ## Quirks kept on purpose
 
 1. `deleted` is missing from a snapshot until the first delete or merge; after any merge it is always present (maybe `[]`).
-2. Merge: the other copy's `settings` win, the local `drafts` win; a result from the other copy without `file` is dropped; for the same file the local result wins; practice/written events are keyed by `id|at`.
+2. Merge: for items without `stamps` (`stamps.ts`) the other copy's `settings` win, the local `drafts` win and bookmarks are a union; with stamps the newer change wins per item; a result from the other copy without `file` is dropped; for the same file the local result wins; practice/written events are keyed by `id|at`.
 3. `mergeCourse` adds `d: 0` / `t: 0` / `done: false` when both copies have the class; `at` stays missing if neither had one.
 4. Compass accuracy is `NaN` once anything has been answered: app.js sums `t.correct`, which `topicMastery` never returns (`compassStats().acc`). The old page shows `NaN%`. Fix it in one place (`stats.ts`) if wanted.
 5. `gradable` only excludes `answer === null`; `undefined` counts as gradable.

@@ -20,7 +20,9 @@ const DOC_CAP = Number((fn('validDoc').match(/d\.json\.size\(\) <= (\d+)/) || []
 const ID_RULES = [...fn('validId').matchAll(/id\.matches\('([^']+)'\)/g)].map(m => new RegExp(m[1]));
 
 const fits = (list: string, id: string) =>
-  id.length <= 200 && (['results', 'writtenResults'].includes(list) ? ID_RULES[0].test(id) : ID_RULES[1].test(id) || id === 'unknown');
+  id.length <= 200 && (['results', 'writtenResults'].includes(list) ? ID_RULES[0].test(id)
+    : list === 'drafts' ? ID_RULES[2].test(id)
+    : ['practice', 'written'].includes(list) && (ID_RULES[1].test(id) || id === 'unknown'));
 
 test('the rules keep their guards', () => {
   assert.ok(!/\bif\s+true\b/.test(RULES), 'no rule may be open to everyone');
@@ -31,11 +33,15 @@ test('the rules keep their guards', () => {
   assert.match(fn('validRequest'), /request\.auth\.token\.email_verified == true/);
   assert.match(fn('validRequest'), /d\.email == request\.auth\.token\.email/);
   assert.match(RULES, /isList\(list\) && validId\(list, id\) && validDoc\(\)/);
-  assert.equal(ID_RULES.length, 2);
+  assert.equal(ID_RULES.length, 3);
+  assert.match(RULES, /list in \['results', 'writtenResults', 'practice', 'written', 'drafts'\]/);
 });
 
 test('every document the client writes fits the rules', () => {
-  const odd = { ...snap, practice: [...snap.practice, { id: 'x', status: 'wrong', at: 'Mon Dec 29' }, { id: 'y', status: 'ok' }] };
+  const odd = {
+    ...snap, practice: [...snap.practice, { id: 'x', status: 'wrong', at: 'Mon Dec 29' }, { id: 'y', status: 'ok' }],
+    drafts: { ...(snap.drafts || {}), c048d41b613e: 'a draft', 'odd key/with slash': 'kept in users/<uid>' },
+  };
   for (const [path, value] of cloudDocs(odd)) {
     assert.ok(JSON.stringify(value).length <= DOC_CAP, path);
     if (!path) continue;
@@ -43,6 +49,8 @@ test('every document the client writes fits the rules', () => {
     assert.ok(fits(list, id), path);
   }
   assert.ok(cloudDocs(odd).has('practice/unknown'));
+  assert.ok(cloudDocs(odd).has('drafts/c048d41b613e'));
+  assert.equal((cloudDocs(odd).get('') as { drafts: Record<string, string> }).drafts['odd key/with slash'], 'kept in users/<uid>');
 });
 
 test('the size cap leaves room for the reading-mode marks of a bank twice as large as today', () => {
@@ -60,4 +68,8 @@ test('the id rules refuse names the app never writes', () => {
   assert.ok(!fits('practice', 'anything'));
   assert.ok(fits('results', 'exam-1_20261229T101010123.json'));
   assert.ok(fits('written', '2026-12-29'));
+  assert.ok(fits('drafts', 'c048d41b613e'));
+  assert.ok(!fits('drafts', '../x'));
+  assert.ok(!fits('drafts', 'a'.repeat(65)));
+  assert.ok(!fits('drafts', 'a b'));
 });

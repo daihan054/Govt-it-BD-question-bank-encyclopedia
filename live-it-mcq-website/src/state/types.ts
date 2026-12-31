@@ -1,5 +1,5 @@
 export const LS_KEY = 'livemcq-state-v1';
-export const KEEP = ['results', 'practice', 'written', 'writtenResults', 'drafts', 'bookmarks', 'settings', 'course', 'deleted', 'memo'] as const;
+export const KEEP = ['results', 'practice', 'written', 'writtenResults', 'drafts', 'bookmarks', 'settings', 'course', 'deleted', 'memo', 'stamps'] as const;
 export type KeepKey = (typeof KEEP)[number];
 
 export type AnswerStatus = 'correct' | 'wrong' | 'skipped';
@@ -127,6 +127,8 @@ export type Course = Record<string, CourseEntry>;
 export type Drafts = Record<string, string>;
 /** Reading-mode "memorized" marks: question id -> unix seconds; a negative value is an unmark at that time */
 export type Memo = Record<string, number>;
+/** When each bookmark ('b:<id>'), draft ('d:<id>') and setting ('s:<key>') last changed, unix ms; negative = removed (stamps.ts) */
+export type Stamps = Record<string, number>;
 
 export interface Progress {
   results: Result[];
@@ -139,6 +141,7 @@ export interface Progress {
   course: Course;
   deleted?: string[];
   memo?: Memo;
+  stamps?: Stamps;
 }
 
 export interface RunningExam {

@@ -1,5 +1,5 @@
 import type { Progress } from '../types';
-import { assembleDownload, CLOUD_LISTS, CLOUD_PUSH_DELAY_MS, parseDoc, planUpload } from './cloudDocs';
+import { assembleDownload, CLOUD_LISTS, CLOUD_PUSH_DELAY_MS, GONE, parseDoc, planUpload } from './cloudDocs';
 import { FIREBASE_CONFIG, RECAPTCHA_SITE_KEY } from './firebaseConfig';
 import type { Account, LoadedProgress, SyncProvider } from './types';
 
@@ -96,10 +96,11 @@ export function createFirebaseProvider(config: Record<string, string> = FIREBASE
   async function upload(data: Progress): Promise<void> {
     if (!uid || loaded !== uid) return;
     const s = await init();
-    const { writes, deletes } = planUpload(data, sent);
+    const { writes, deletes, drop } = planUpload(data, sent);
     const jobs: Promise<unknown>[] = writes.map(([path, json]) =>
       s.F.setDoc(ref(s, path), { json, at: s.F.serverTimestamp() }).then(() => sent.set(path, json)),
     );
+    for (const path of drop) jobs.push(s.F.deleteDoc(ref(s, path)).then(() => sent.set(path, GONE)));
     for (const file of deletes) {
       jobs.push(Promise.all(['results/', 'writtenResults/'].map(k => s.F.deleteDoc(ref(s, k + file)))).then(() => sent.set('deleted/' + file, true)));
     }
@@ -118,7 +119,11 @@ export function createFirebaseProvider(config: Record<string, string> = FIREBASE
         lists[k].push(parse(d));
       });
     }
-    const out = assembleDownload(main.exists() ? parse(main) : {}, lists);
+    const drafts: [string, unknown][] = [];
+    (await s.F.getDocs(s.F.collection(s.db, 'users', uid as string, 'drafts'))).forEach(d => {
+      drafts.push([(d as unknown as { id: string }).id, parse(d)]);
+    });
+    const out = assembleDownload(main.exists() ? parse(main) : {}, lists, drafts);
     if (who && uid === who) loaded = who;
     return out;
   }
