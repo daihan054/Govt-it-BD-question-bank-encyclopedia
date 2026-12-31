@@ -35,6 +35,27 @@ class Jobs(unittest.TestCase):
 
 
 class Added(unittest.TestCase):
+    def test_exam_taker(self):
+        for name, noted, want in [
+                ("Combined Bank Officer (IT) 27.07.2026", "BIBM", "BIBM"),
+                ("Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024", "FBS, DU", "DU"),
+                ("ICB Securities Trading Company Limited Assistant Programmer 27.06.2026", "DU CSE", "DU"),
+                ("BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025", "", "BPSC"),
+                ("49th Special BCS (Computer Science)", "", "BPSC"),
+                ("16th NTRCA Lecturer (ICT) (CSE): 2019", "", "NTRCA"),
+                ("DESCO Sub-Assistant Engineer 20.05.2023", "DESCO", "self"),
+                ("DESCO Sub-Assistant Engineer 20.06.2025", "BUET", "BUET"),
+                ("Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024", "JOCL", "self"),
+                ("BUET Assistant Programmer 21.06.2025", "BUET", "BUET"),
+                ("BSCCPL Assistant Maintenance Engineer 21-08-2026 (BUET)", "", "BUET"),
+                ("Bangladesh Bank Assistant Programmer 2011", "", "")]:
+            self.assertEqual(nd.exam_taker(name, noted), want, name)
+
+    def test_jobs_carry_the_taker(self):
+        rows = nd.build_jobs([mcq("m1", "Titas Gas Assistant Engineer (CSE) 24.05.2024"), mcq("m2", "Bangladesh Bank Assistant Programmer 2011")], [],
+                             None, {nd.job_key("Titas Gas Assistant Engineer (CSE) 24.05.2024"): "BUET"})
+        self.assertEqual([r.get("et") for r in rows], ["BUET", None])
+
     def git(self, *args, when=None):
         env = dict(os.environ, GIT_AUTHOR_NAME="t", GIT_AUTHOR_EMAIL="t@t", GIT_COMMITTER_NAME="t", GIT_COMMITTER_EMAIL="t@t")
         if when:

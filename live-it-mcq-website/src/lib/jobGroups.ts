@@ -20,33 +20,46 @@ export const jobCat = (name: string): JobCat => RULES.find(([, re]) => re.test(n
 export const NO_YEAR = 'none';
 export const jobYear = (name: string): string => examDate(name).slice(0, 4) || NO_YEAR;
 
-export interface JobFacets {
-  cats: { value: JobCat; n: number }[];
-  years: { value: string; n: number }[]; /* newest first, 'none' last */
+/* who took an exam (jobs.json `et`): a short name, 'self' for the employer itself, 'none' when it is not known */
+export const OWN_EXAM = 'self';
+export const NO_TAKER = 'none';
+export const jobTaker = (j: { et?: string }): string => j.et || NO_TAKER;
+
+export interface JobPick { cat: JobCat | ''; year: string; taker: string } /* '' = all */
+export interface Facet<V extends string = string> { value: V; n: number }
+export interface JobView<J> {
+  list: J[];
+  cats: Facet<JobCat>[];
+  years: Facet[];  /* newest first, 'none' last */
+  takers: Facet[]; /* most exams first, then 'self', 'none' last */
+  all: Record<keyof JobPick, number>; /* the count of each filter's "all" */
 }
 
-/* the rows of one category and year ('' = all), and what each filter would show: the count of a category is within the
-   chosen year and the other way round, so a count always tells what a click gives */
-export function filterJobs<J extends { name: string }>(rows: J[], cat: JobCat | '', year: string): { list: J[]; facets: JobFacets; total: { cats: number; years: number } } {
-  const cats = new Map<JobCat, number>(), years = new Map<string, number>();
+/* the rows that pass every filter, and what each filter would show: a count holds within the other filters' choices, so it
+   always tells what a click gives. The takers keep one order (by all rows), so the pills do not jump when a filter changes */
+export function filterJobs<J extends { name: string; et?: string }>(rows: J[], pick: JobPick): JobView<J> {
+  const cats = new Map<string, number>(), years = new Map<string, number>(), takers = new Map<string, number>(), rank = new Map<string, number>();
+  const add = (m: Map<string, number>, k: string) => m.set(k, (m.get(k) ?? 0) + 1);
+  const all = { cat: 0, year: 0, taker: 0 };
   const list: J[] = [];
-  let inYear = 0, inCat = 0;
   for (const r of rows) {
-    const c = jobCat(r.name), y = jobYear(r.name);
-    const okC = !cat || c === cat, okY = !year || y === year;
-    if (okY) { inYear++; cats.set(c, (cats.get(c) ?? 0) + 1); }
-    if (okC) { inCat++; years.set(y, (years.get(y) ?? 0) + 1); }
-    if (okC && okY) list.push(r);
+    const c = jobCat(r.name), y = jobYear(r.name), t = jobTaker(r);
+    add(rank, t);
+    const okC = !pick.cat || c === pick.cat, okY = !pick.year || y === pick.year, okT = !pick.taker || t === pick.taker;
+    if (okY && okT) { all.cat++; add(cats, c); }
+    if (okC && okT) { all.year++; add(years, y); }
+    if (okC && okY) { all.taker++; add(takers, t); }
+    if (okC && okY && okT) list.push(r);
   }
-  if (year && !years.has(year)) years.set(year, 0);
+  if (pick.year && !years.has(pick.year)) years.set(pick.year, 0);
+  if (pick.taker && !takers.has(pick.taker)) takers.set(pick.taker, 0);
+  const last = (v: string) => (v === NO_TAKER ? 2 : v === OWN_EXAM ? 1 : 0);
+  const facets = (m: Map<string, number>) => [...m].map(([value, n]) => ({ value, n }));
   return {
-    list,
-    facets: {
-      cats: JOB_CATS.filter(c => cats.has(c) || c === cat).map(c => ({ value: c, n: cats.get(c) ?? 0 })),
-      years: [...years].map(([value, n]) => ({ value, n }))
-        .sort((a, b) => (a.value === NO_YEAR ? 1 : b.value === NO_YEAR ? -1 : b.value.localeCompare(a.value))),
-    },
-    total: { cats: inYear, years: inCat },
+    list, all,
+    cats: JOB_CATS.filter(c => cats.has(c) || c === pick.cat).map(c => ({ value: c, n: cats.get(c) ?? 0 })),
+    years: facets(years).sort((a, b) => (a.value === NO_YEAR ? 1 : b.value === NO_YEAR ? -1 : b.value.localeCompare(a.value))),
+    takers: facets(takers).sort((a, b) => last(a.value) - last(b.value) || (rank.get(b.value) ?? 0) - (rank.get(a.value) ?? 0) || a.value.localeCompare(b.value)),
   };
 }
 

@@ -255,7 +255,51 @@ def exams_added():
     return added
 
 
-def build_jobs(questions, written, added=None):
+ET = re.compile(r"\(ET\s*:\s*([^)]*)\)", re.I)
+TAG_SPLIT = re.compile(r"\]\*?\s*,\s*\*?\[")
+ET_SHORT = [(re.compile(r"\bDU\b"), "DU")]                       # "FBS, DU", "DU CSE"
+EXAM_BODIES = ("BUET", "DU", "BIBM", "MIST", "AUST", "IBA", "KUET", "RUET", "BUTEX")    # stay themselves, also for their own jobs
+ET_AT_END = re.compile(r"\((%s)\)\s*$" % "|".join(EXAM_BODIES))    # "... 21-08-2026 (BUET)"
+OWN_EXAM = {"JOCL": "jamuna oil", "FRCB": "financial reporting council"}    # employers whose name is not spelled that way
+
+
+def exam_takers():
+    """job_key -> who took the exam, read from the "(ET: BUET)" notes of the question tags in every bank folder. The
+    note "N/A" says nothing. When a tag of the exam names two takers, the one named most often wins."""
+    seen = {}
+    for path in sorted(bank.REPO.glob("[1-4]. *-*/*/*.md")):
+        for line in path.read_text(encoding="utf-8-sig").split("\n"):
+            for group in TAG_ANY.findall(line):
+                for tag in TAG_SPLIT.split(group):
+                    m = ET.search(tag)
+                    et = m.group(1).strip() if m else ""
+                    if et and et.upper() != "N/A":
+                        for raw in bank.exam_names(tag):
+                            for name in exam_names(raw):
+                                n = seen.setdefault(job_key(name), {})
+                                n[et] = n.get(et, 0) + 1
+    return {k: max(n, key=lambda e: (n[e], e)) for k, n in seen.items()}
+
+
+def exam_taker(name, noted=""):
+    """The taker shown for an exam: a short name, 'self' when the employer takes it itself, '' when it is not known.
+    BPSC, BCS and NTRCA exams are taken by the body their name says, whatever the note is."""
+    if re.search(r"\bNTRCA\b", name):
+        return "NTRCA"
+    if re.search(r"\bBPSC\b|\bBCS\b", name):
+        return "BPSC"
+    m = ET_AT_END.search(name)
+    et = noted or (m.group(1) if m else "")
+    if not et:
+        return ""
+    if et in EXAM_BODIES:
+        return et
+    if re.search(r"(?<!\w)%s(?!\w)" % re.escape(et), re.sub(r"\([^)]*\)\s*$", "", name), re.I) or OWN_EXAM.get(et, "\0") in name.lower():
+        return "self"
+    return next((short for rx, short in ET_SHORT if rx.search(et)), et)
+
+
+def build_jobs(questions, written, added=None, takers=None):
     """jobs.json: one row per exam, rows in first-seen order (MCQ bank order, then written order). Tags whose job_key
     match share a row, named by its tidiest spelling (then the most used one); the other spellings are kept in 'aka'
     so an old /job/<name> link still opens the row."""
@@ -276,7 +320,8 @@ def build_jobs(questions, written, added=None):
         name = min(names, key=lambda n: (_untidy(n), -used[n], names.index(n)))
         aka = [n for n in names if n != name]
         when = (added or {}).get(job_key(name))
-        out.append({"name": name, **row, **({"aka": aka} if aka else {}), **({"added": when} if when else {})})
+        et = exam_taker(name, (takers or {}).get(job_key(name), ""))
+        out.append({"name": name, **row, **({"aka": aka} if aka else {}), **({"added": when} if when else {}), **({"et": et} if et else {})})
     return out
 
 
@@ -355,7 +400,7 @@ def main():
     dump("search.json", {"mcq": [[q["id"], q["topic"], q["source"], search_text(q["q"] + " " + " ".join(q["options"]))]
                                  for q in questions],
                          "written": [[w["id"], w["topic"], search_text(w["q"])] for w in written]})
-    dump("jobs.json", build_jobs(questions, written, exams_added()))
+    dump("jobs.json", build_jobs(questions, written, exams_added(), exam_takers()))
     pool = {}
     for q in questions:
         if q["answer"] is not None and len(q["options"]) > 1:

@@ -14,7 +14,7 @@ export function FilterRow({ label, options, value, onChange, testID }: {
   ));
   return (
     <View role="group" aria-label={label} testID={testID} className={cn(desk && 'flex-row items-start gap-3')}>
-      <T v="label" b tone="sub" className={desk ? 'w-[72px] flex-none pt-3' : undefined}>{label}</T>
+      <T v="label" b tone="sub" className={desk ? 'w-[88px] flex-none pt-3' : undefined}>{label}</T>
       {desk
         ? <View className="min-w-0 flex-1 flex-row flex-wrap gap-x-2">{pills}</View>
         : <ScrollView horizontal showsHorizontalScrollIndicator={false} className="max-w-full flex-none" contentContainerClassName="gap-x-2">{pills}</ScrollView>}

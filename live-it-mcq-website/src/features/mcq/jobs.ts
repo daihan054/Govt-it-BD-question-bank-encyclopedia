@@ -4,7 +4,7 @@ import { byExamDate } from '@/lib/dates';
 import { useAllWrittenWhen, useWSource, wShown } from '@/features/v3/written/data';
 import { useIdMaps, useSource, visibleIn } from './data';
 
-export type JobRow = { name: string; ids: string[]; w: string[]; aka?: string[]; added?: number };
+export type JobRow = { name: string; ids: string[]; w: string[]; aka?: string[]; added?: number; et?: string };
 
 /* app.js examList(): every exam name with the MCQs and written questions its source settings show, newest first;
    `only` skips the other kind (a written source other than 'both' loads every written question to read its source) */
@@ -28,7 +28,7 @@ export function useJobList(only?: 'mcq' | 'written'): JobRow[] | null {
     const newest = byExamDate(true);
     return jobs
       .map(j => ({
-        name: j.name, aka: j.aka, added: j.added,
+        name: j.name, aka: j.aka, added: j.added, et: j.et,
         ids: only === 'written' ? [] : j.ids.filter(id => vis(maps.mcq.get(id))),
         w: wantW ? (j.w ?? []).filter(wOk) : [],
       }))

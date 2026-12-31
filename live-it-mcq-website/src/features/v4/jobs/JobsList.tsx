@@ -3,7 +3,7 @@ import { useWindowDimensions, View } from 'react-native';
 import { cn } from '@/components/cn';
 import { ListPage } from '@/components/ListPage';
 import type { JobRow } from '@/features/mcq/jobs';
-import { jobCat, jobLines, type JobCat, type JobLine } from '@/lib/jobGroups';
+import { jobCat, jobLines, jobTaker, type JobCat, type JobLine } from '@/lib/jobGroups';
 import { addedOn, jobCount, useJobsView, type JobKind, type JobSort } from '@/features/v3/useJobsView';
 import { V4_PROFILE, v4McqJob, v4WJob } from '@/lib/v4paths';
 import { BAR, Btn, COPY, EmptyState, ListRow, SearchField, Segmented, SkeletonRows, SourceChip, T, Title, useDesktop } from '../kit';
@@ -14,20 +14,25 @@ import { useJobFilters } from './useJobFilters';
 
 const SORTS: JobSort[] = ['date', 'old', 'added'];
 
-/* /v4/mcq/jobs and /v4/written/jobs: the exams that have questions of one kind. Filters: category and exam year (kept in
-   ?cat= and ?year=, each with the number of exams it gives), a text search and the sort (?find=, ?sort=). In date order the
+/* a filter changes the whole list, so the page stays where it is: by default FlashList keeps the row that was on top in view
+   and would scroll far down when a filter is cleared */
+const STAY = { disabled: true } as const;
+
+/* /v4/mcq/jobs and /v4/written/jobs: the exams that have questions of one kind. Filters: category, exam year and exam taker (kept in
+   ?cat=, ?year= and ?by=, each with the number of exams it gives), a text search and the sort (?find=, ?sort=). In date order the
    exams stand under a heading per year (one chosen year needs no heading, one chosen category no name on its rows). One whole-row link per exam with its count (and the date it was added under
    "Recently added"). On desktop two exams share a line when each gets about 400 px, read left to right. */
 export function JobsList({ kind }: { kind: JobKind }) {
   const { all, list: found, sort, setSort, find, setFind, src } = useJobsView(kind);
-  const { list, facets, total, cat, year, setCat, setYear, clear } = useJobFilters(found);
+  const known = useMemo(() => new Set((all ?? []).map(jobTaker)), [all]);
+  const { list, cats, years, takers, all: every, cat, year, taker, set, clear } = useJobFilters(found, known);
   const hrefOf = kind === 'mcq' ? v4McqJob : v4WJob;
 
   const desk = useDesktop();
   const wide = useWindowDimensions().width - BAR.side >= 840;
   const cols = desk && wide ? 2 : 1;
   const lines = useMemo(() => jobLines(list, cols, sort !== 'added' && !year), [list, cols, sort, year]);
-  const active = [cat && JCOPY.cat[cat], year && JCOPY.year(year)].filter(Boolean) as string[];
+  const active = [cat && JCOPY.cat[cat], year && JCOPY.year(year), taker && JCOPY.taker(taker)].filter(Boolean) as string[];
   const narrowed = !!all && (active.length > 0 || !!find.trim());
 
   const header = (
@@ -42,10 +47,12 @@ export function JobsList({ kind }: { kind: JobKind }) {
       </View>
       {all && all.length ? (
         <View className="mt-3 gap-1">
-          <FilterRow label={JCOPY.catLabel} value={cat} onChange={v => setCat(v as JobCat | '')} testID="job-cat"
-            options={[{ value: '', label: JCOPY.chip(JCOPY.allCats, total.cats) }, ...facets.cats.map(c => ({ value: c.value, label: JCOPY.chip(JCOPY.cat[c.value], c.n) }))]} />
-          <FilterRow label={JCOPY.yearLabel} value={year} onChange={setYear} testID="job-year"
-            options={[{ value: '', label: JCOPY.chip(JCOPY.allYears, total.years) }, ...facets.years.map(y => ({ value: y.value, label: JCOPY.chip(JCOPY.year(y.value), y.n) }))]} />
+          <FilterRow label={JCOPY.catLabel} value={cat} onChange={v => set({ cat: v as JobCat | '' })} testID="job-cat"
+            options={[{ value: '', label: JCOPY.chip(JCOPY.allCats, every.cat) }, ...cats.map(c => ({ value: c.value, label: JCOPY.chip(JCOPY.cat[c.value], c.n) }))]} />
+          <FilterRow label={JCOPY.yearLabel} value={year} onChange={v => set({ year: v })} testID="job-year"
+            options={[{ value: '', label: JCOPY.chip(JCOPY.allYears, every.year) }, ...years.map(y => ({ value: y.value, label: JCOPY.chip(JCOPY.year(y.value), y.n) }))]} />
+          <FilterRow label={JCOPY.takerLabel} value={taker} onChange={v => set({ taker: v })} testID="job-by"
+            options={[{ value: '', label: JCOPY.chip(JCOPY.allTakers, every.taker) }, ...takers.map(t => ({ value: t.value, label: JCOPY.chip(JCOPY.taker(t.value), t.n) }))]} />
         </View>
       ) : null}
       {narrowed ? (
@@ -66,7 +73,8 @@ export function JobsList({ kind }: { kind: JobKind }) {
       keyExtractor={l => l.key}
       getItemType={l => ('head' in l ? 'head' : 'row')}
       header={header}
-      extraData={sort + cat}
+      maintainVisibleContentPosition={STAY}
+      extraData={sort + cat + taker}
       renderItem={({ item: line, index }) => {
         if ('head' in line) {
           return (
@@ -81,9 +89,10 @@ export function JobsList({ kind }: { kind: JobKind }) {
             {line.jobs.map((job, i) => (
               <View key={job.name} className={cols > 1 ? cn('min-w-0 flex-1', i > 0 && 'border-l border-line') : undefined}>
                 <ListRow testID="job-row" href={hrefOf(job.name)} title={cols > 1 ? <T b>{job.name}</T> : job.name} className={cols > 1 ? 'flex-grow' : undefined}
-                  meta={cat && sort !== 'added' ? undefined : (
+                  meta={cat && (taker || !job.et) && sort !== 'added' ? undefined : (
                     <View className="flex-row flex-wrap gap-x-3">
                       {cat ? null : <T v="caption" tone="sub" testID="job-cat-name">{JCOPY.cat[jobCat(job.name)]}</T>}
+                      {!taker && job.et ? <T v="caption" tone="sub" testID="job-taker">{JCOPY.takenBy(job.et)}</T> : null}
                       {sort === 'added' && job.added ? <T v="caption" tone="sub" testID="job-added">{JCOPY.added(addedOn(job.added))}</T> : null}
                     </View>
                   )}

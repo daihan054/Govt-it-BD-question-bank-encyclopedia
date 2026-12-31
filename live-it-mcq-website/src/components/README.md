@@ -1,6 +1,6 @@
 # Shared UI components
 
-Every repeated piece of markup in the old `app.js` / `app.css` has one component here. Build screens only from these, so the new site keeps the old look. A live gallery of every component and state is at `/dev/components` (source: `src/app/dev/components.tsx`); a FlashList demo with 600 question cards is at `/dev/list`.
+Every repeated piece of markup in the old `app.js` / `app.css` has one component here. Build screens only from these, so the new site keeps the old look. The v4 screens build from their own kit (`src/features/v4/kit/`, gallery at `/v4/dev/kit`); what is here is shared by them: pages, lists, Markdown, dialogs and the settings drawer.
 
 ## Rules for screen authors
 
@@ -25,9 +25,7 @@ Every repeated piece of markup in the old `app.js` / `app.css` has one component
 | `Page` (`Page.tsx`) | `children`, `wide?` (1280 px like `body.wide main`), `scrollRef?`, `ScrollView` props | `<main>` (980 px, padding 18px 14px, +90 px bottom room for the bar); fades in on mount |
 | `Block` | `className?`, `children` | a block `div` on web (margin collapsing) |
 | `ListPage` (`ListPage.tsx`) | FlashList props + `renderItem`, `header?`, `footer?`, `empty?`, `wide?`, `listRef?` | `<main>` for long lists; each item is centred at the page width |
-| `Band` (`Band.tsx`) | `children` | `.band` |
 | `Grid` (`Grid.tsx`) | `min?` (px, default 220), `gap?` (px, default 12), `fit?` (auto-fit instead of auto-fill), `className?`, `testID?` | `.grid` (220/12), `.tiles` (110/10 fit), `.heat` (150/8); real CSS grid on web |
-| `Tile` (`Tile.tsx`) | `title`, `note?`, `href?` or `onPress?`, `done?` (green border + ✓ badge that pops in when it turns on), `doneLabel?`, `progress?` (0..1: an orange "● N%" badge while not done), `progressLabel?`, `children?`, `testID?` | `.tile`, `.tile.done`, `withTick()` |
 | `DoneBadge` | `animate?` | `.tile.done::after` |
 | `Card` (`Card.tsx`) | `className?`, `View` props | `.card` |
 | `ScopeHistory` | `cover` (`{total, done, left, wrong?}` or null while loading; `done` = last answered correctly, `left` = wrong + untouched), `count`, `onLeft?`, `onDelete`, `label?` | `.card.scopehist` from `scopeHistory()`: correct/total meter, how many are untouched and wrong (`leftNote`), "ভুল ও বাকি N টি দিয়ে পরীক্ষা দিন" (`leftExam`), exam count and delete (`delScope`); nothing when no exam and nothing answered |
@@ -45,9 +43,7 @@ Every repeated piece of markup in the old `app.js` / `app.css` has one component
 | `optionState(i, {selected, answer, chosen, reveal})` | | the class logic in `card()` |
 | `AnswerBlock` | `letter?`, `text?` (option markdown), `answerText?` (when there is no option), `onExplain?`, `explainBusy?`, `children?` (pills) | `answerBlock()`: `.expl` and its explanation button |
 | `LETTERS` | | the five Bengali option letters from `app.js` |
-| `QuestionNav` (`QuestionNav.tsx`) | `count`, `done(i)`, `onJump(i)` | `.nav` with numbered buttons, `.done` |
 | `ExamBar` | `children` | `.exbar` (sticky on web) |
-| `BottomBar`, `Timer` (`BottomBar.tsx`) | `BottomBar`: `children`; `Timer`: `children`, `low?` | `#bar`, `#timer`, `#timer.low`; slides up |
 | `Modal` (`Modal.tsx`) | `visible`, `onClose`, `title?`, `children?`, `variant?: 'dialog' \| 'image'` | `modal()`, `.modal-bg`, `.modal`, `.modal.img`, `.modal-x`; centred dialog ≥ 600 px, bottom sheet below; closes on backdrop, ×, Escape |
 | `preloadOverlays()` | | loads the Reanimated chunk ahead of time (the layout calls it when idle) |
 | `SettingsDrawerProvider`, `useSettingsDrawer()` (`SettingsDrawer.tsx`) | `{ isOpen, open, close, toggle }` | `openSettingsDrawer()` / `closeSettingsDrawer()` |
@@ -61,8 +57,6 @@ Every repeated piece of markup in the old `app.js` / `app.css` has one component
 | `Details` (`Details.tsx`) | `summary`, `children?`, `defaultOpen?`, `open?` + `onToggle?`, `boxed?` | `details`/`summary`; `boxed` = `.subj` |
 | `Input`, `TextArea` (`Input.tsx`) | `TextInput` props + `number?` (90 px wide) / `rows?` | `input`, `input[type=number]`, `textarea` |
 | `Check` | `type?: 'checkbox' \| 'radio'`, `checked`, `onChange(v)`, `label?` | `label` + checkbox / radio |
-| `CourseItem` (`CourseItem.tsx`) | `title`, `note?`, `href?` or `onPress?`, `on?`, `done?` | `.citem`, `.citem.on`, `.citem.done .ctick` |
-| `TopBar` (`TopBar.tsx`) | `onToggleTheme`, `onOpenSettings?` | `.top`, `.logo`, `nav`, `#theme`, `#gear` |
 | `GestureRoot` | `style?`, `children` | `GestureHandlerRootView` on native, a plain `View` on web |
 
 ## Markdown details

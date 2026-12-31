@@ -4,7 +4,7 @@ import {
 } from './v4-kit.mjs';
 
 /* v4 Job Solutions (src/features/v4/jobs): the MCQ and written job lists (Newest / Oldest / Recently added kept in ?sort=,
-   the text filter, the category and year filters kept in ?cat= and ?year=, whole-row links with counts and "Added" dates), the MCQ job page (practice, the count sheet, old
+   the text filter, the category and year filters (and exam taker) kept in ?cat=, ?year= and ?by=, whole-row links with counts and "Added" dates), the MCQ job page (practice, the count sheet, old
    names) and the written job page (reading mode with Memorized and its filter), each against the built
    data (the v3 twins now redirect to v4), on a phone (390) and a desktop (1280), light and dark; and the question-source
    settings: lists, counts, job pages and the exam pool hold only questions of the chosen source, or a clear empty state.
@@ -142,7 +142,7 @@ async function list(browser, kind, size, truth) {
   await p.close();
 }
 
-/* the category and year filters: every pill's count is what a click gives, both together, the year headings, ?cat= and
+/* the category, year and exam-taker filters: every pill's count is what a click gives, both together, the year headings, ?cat= and
    ?year= through a reload, Back and Clear filters, the empty state and an unknown value */
 async function filters(browser, kind, size, truth) {
   const tag = `${size === PHONE ? 'phone' : 'desktop'} ${kind} filters`;
@@ -165,6 +165,21 @@ async function filters(browser, kind, size, truth) {
   const head = await textOf(p, 'job-year-head');
   R.check(`${tag}: the list opens under its newest year's heading`, !!head && head.includes(top) && head.includes(`${wantYears[top]} exam`), String(head));
   R.check(`${tag}: rows name their category`, await has(p, 'job-cat-name'));
+
+  const takers = await pills('job-by');
+  const wantBy = {};
+  for (const j of JOBS.filter(j => truth.date.includes(j.name))) wantBy[j.et || 'none'] = (wantBy[j.et || 'none'] || 0) + 1;
+  R.check(`${tag}: a pill per exam taker with its count from jobs.json, "Not known" last`, takers[0].n === truth.exams && takers.at(-1).id === 'job-by-none'
+    && takers.slice(1).every(t => wantBy[t.id.replace('job-by-', '')] === t.n) && takers.length - 1 === Object.keys(wantBy).length, short(takers.map(t => `${t.id}:${t.n}`).join()));
+  await go('job-by-BUET', 'by', 'BUET');
+  const byBuet = await v4Rows(p);
+  R.check(`${tag}: an exam taker shows its exams`, await found() === wantBy.BUET && byBuet.length > 0 && byBuet.every(n => JOBS.find(j => j.name === n)?.et === 'BUET'), `${await found()} / ${wantBy.BUET}`);
+  R.check(`${tag}: the other counts follow the exam taker`, (await pills('job-cat'))[0].n === wantBy.BUET && sum(await pills('job-year')) === wantBy.BUET);
+  await go('job-by-all', 'by', null);
+  const headTop = () => p.$eval('[data-testid="job-cat"]', e => Math.round(e.getBoundingClientRect().top)).catch(() => null);
+  const seen = await headTop();
+  R.check(`${tag}: clearing a filter does not scroll the page away from the filters`, seen !== null && seen >= 0 && seen < size.height, String(seen));
+  R.check(`${tag}: "All exam takers" shows every exam again`, !q('by') && same(await v4Rows(p), truth.date));
 
   await go('job-cat-bank', 'cat', 'bank');
   const bank = cats.find(c => c.id === 'job-cat-bank');
@@ -197,7 +212,7 @@ async function filters(browser, kind, size, truth) {
   await p.waitForSelector('[data-testid="v4-empty"]', { timeout: 15000 }).catch(() => {});
   R.check(`${tag}: nothing in both filters shows the empty state, with both still on`, await has(p, 'v4-empty') && await found() === 0
     && (await pills('job-cat')).find(c => c.id === 'job-cat-ntrca')?.on === true && (await pills('job-year')).find(c => c.id === 'job-year-2007')?.on === true);
-  await openV4(p, `${kind}/jobs?cat=nope&year=20x6`);
+  await openV4(p, `${kind}/jobs?cat=nope&year=20x6&by=nobody`);
   R.check(`${tag}: an unknown filter value shows every exam`, same(await v4Rows(p), truth.date) && !(await has(p, 'jobs-found')));
   ok(`${tag}: no errors, failed requests or native dialogs`, p);
   await p.close();
@@ -420,7 +435,7 @@ async function dark(browser) {
     await openV4(p, path);
     await v4Rows(p);
     R.check(`dark ${path}: the page is dark`, await isDarkUi(p));
-    const bad = await contrast(p, ['[data-testid="job-count"]', '[data-testid="job-added"]', '[data-testid="jobs-intro"]', '[data-testid="job-cat"] [dir="auto"]', '[data-testid="job-year"] [dir="auto"]', '[data-testid="job-year-head"] [dir="auto"]', 'a[data-testid="job-row"] [dir="auto"]']);
+    const bad = await contrast(p, ['[data-testid="job-count"]', '[data-testid="job-added"]', '[data-testid="jobs-intro"]', '[data-testid="job-cat"] [dir="auto"]', '[data-testid="job-year"] [dir="auto"]', '[data-testid="job-by"] [dir="auto"]', '[data-testid="job-year-head"] [dir="auto"]', 'a[data-testid="job-row"] [dir="auto"]']);
     R.check(`dark ${path}: text passes AA`, !bad.length, bad.join(' ; '));
   }
   const job = JOBS.find(j => (j.w || []).length > 1);

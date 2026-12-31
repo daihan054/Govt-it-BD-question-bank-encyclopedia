@@ -1,7 +1,7 @@
 /// <reference types="node" />
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { filterJobs, jobCat, jobLines, jobYear, NO_YEAR, type JobCat } from './jobGroups';
+import { filterJobs, jobCat, jobLines, jobYear, NO_TAKER, NO_YEAR, OWN_EXAM, type JobCat, type JobPick } from './jobGroups';
 
 test('jobCat puts each kind of employer in its category', () => {
   const cases: [string, JobCat][] = [
@@ -36,25 +36,36 @@ test('jobYear is the exam year, or "none"', () => {
   assert.equal(jobYear('46th BCS Computer Science (971)'), NO_YEAR);
 });
 
-const rows = ['PGCB 01.01.2026', 'Sonali Bank 05.05.2026', 'Janata Bank 2025', 'DESCO 2024', 'Rupali Bank 2024', '49th BCS'].map(name => ({ name }));
+const rows = [
+  { name: 'PGCB 01.01.2026', et: 'BUET' }, { name: 'Sonali Bank 05.05.2026', et: 'BIBM' }, { name: 'Janata Bank 2025', et: 'BUET' },
+  { name: 'DESCO 2024', et: 'self' }, { name: 'Rupali Bank 2024' }, { name: '49th BCS', et: 'BPSC' },
+];
+const ALL: JobPick = { cat: '', year: '', taker: '' };
 
-test('filterJobs: a count tells what a click gives', () => {
-  const none = filterJobs(rows, '', '');
+test('filterJobs: a count tells what a click gives, whatever else is chosen', () => {
+  const none = filterJobs(rows, ALL);
   assert.equal(none.list.length, 6);
-  assert.deepEqual(none.facets.years.map(y => [y.value, y.n]), [['2026', 2], ['2025', 1], ['2024', 2], [NO_YEAR, 1]]);
-  for (const c of none.facets.cats) assert.equal(filterJobs(rows, c.value, '').list.length, c.n);
-  const bank = filterJobs(rows, 'bank', '');
-  assert.deepEqual(bank.list.map(r => r.name), ['Sonali Bank 05.05.2026', 'Janata Bank 2025', 'Rupali Bank 2024']);
-  assert.equal(bank.total.years, 3);
-  assert.equal(bank.total.cats, 6);
-  for (const y of bank.facets.years) assert.equal(filterJobs(rows, 'bank', y.value).list.length, y.n);
+  assert.deepEqual(none.all, { cat: 6, year: 6, taker: 6 });
+  assert.deepEqual(none.years.map(y => [y.value, y.n]), [['2026', 2], ['2025', 1], ['2024', 2], [NO_YEAR, 1]]);
+  assert.deepEqual(none.takers.map(t => [t.value, t.n]), [['BUET', 2], ['BIBM', 1], ['BPSC', 1], [OWN_EXAM, 1], [NO_TAKER, 1]]);
+  for (const base of [ALL, { ...ALL, cat: 'bank' as const }, { ...ALL, year: '2026' }, { ...ALL, taker: 'BUET' }, { cat: 'bank' as const, year: '2025', taker: 'BUET' }]) {
+    const v = filterJobs(rows, base);
+    for (const c of v.cats) assert.equal(filterJobs(rows, { ...base, cat: c.value }).list.length, c.n);
+    for (const y of v.years) assert.equal(filterJobs(rows, { ...base, year: y.value }).list.length, y.n);
+    for (const t of v.takers) assert.equal(filterJobs(rows, { ...base, taker: t.value }).list.length, t.n);
+    assert.equal(filterJobs(rows, { ...base, cat: '' }).list.length, v.all.cat);
+    assert.equal(filterJobs(rows, { ...base, year: '' }).list.length, v.all.year);
+    assert.equal(filterJobs(rows, { ...base, taker: '' }).list.length, v.all.taker);
+  }
+  assert.deepEqual(filterJobs(rows, { ...ALL, cat: 'bank', taker: 'BUET' }).list.map(r => r.name), ['Janata Bank 2025']);
 });
 
 test('filterJobs keeps the chosen values as options when nothing matches', () => {
-  const v = filterJobs(rows, 'gas', '2019');
+  const v = filterJobs(rows, { cat: 'gas', year: '2019', taker: 'BIBM' });
   assert.equal(v.list.length, 0);
-  assert.ok(v.facets.cats.some(c => c.value === 'gas' && c.n === 0));
-  assert.ok(v.facets.years.some(y => y.value === '2019' && y.n === 0));
+  assert.ok(v.cats.some(c => c.value === 'gas' && c.n === 0));
+  assert.ok(v.years.some(y => y.value === '2019' && y.n === 0));
+  assert.ok(v.takers.some(t => t.value === 'BIBM' && t.n === 0));
 });
 
 test('jobLines starts the pairs again under each year heading', () => {

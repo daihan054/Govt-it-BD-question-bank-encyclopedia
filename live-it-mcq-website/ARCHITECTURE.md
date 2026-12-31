@@ -30,7 +30,7 @@ There is no application server. Everything the site shows is built from the Mark
 
 | Path | What it is |
 |---|---|
-| `W/src/app/` | expo-router routes, one file per screen (section 5) |
+| `W/src/app/` | expo-router routes: the root layout, the two `/v4` files, and `index.tsx` / `+not-found.tsx`, which only let the layout redirect old paths (section 5) |
 | `W/src/features/` | screen logic grouped by area: `mcq/`, `written/`, `content/`, `course/`, `account/` |
 | `W/src/components/` | shared UI components; rules and props in `src/components/README.md` |
 | `W/src/data/` | JSON types, loaders and TanStack Query hooks; every JSON file is documented in `src/data/README.md` |
@@ -131,7 +131,7 @@ It deletes the output folder and writes:
 | `explanations/<topic>.json` | `{id: explanation}` | when an explanation is opened |
 | `written/<topic>.json`, `answers/<topic>.json` | written questions; their model answers | per topic |
 | `search.json` | plain text of every question | search screen only |
-| `jobs.json` | one row per real exam: `{name, ids, w, aka?, added?}` (4.4) | job solutions |
+| `jobs.json` | one row per real exam: `{name, ids, w, aka?, added?, et?}` (4.4) | job solutions |
 | `pool.json` | gradable MCQ ids per topic and subtopic, per source | subtopic ticks and progress badges |
 | `exams.json` | saved hand-reviewed exams | home |
 | `handnotes/<id>.json`, `suggestions/<id>.json`, `viva/<id>.json` | one document each | per document |
@@ -145,7 +145,7 @@ It deletes the output folder and writes:
 - Exam names come from `bank.exam_names(tag)` and then `exam_names()`: a source note (`habib collection N`, `debug it`, `bscs N`) is cut, a tag naming two exams (`A 2017, B 2018`) counts for both, and a tag that is not an exam (`NOT_EXAM`: practice set, current affairs) gives no row.
 - Names that are one exam spelled differently share a row: `job_key()` ignores case, punctuation, date separators, Ltd./Limited/PLC, &/and, Bank/Banks, Tech./Technical, an initials note like `(AP)`, and `Investment Corporation Bangladesh` = `ICB`. The row is named by its tidiest spelling; the others are in `aka`, so an old `/job/<name>` link still opens it.
 - `added` is the unix time of the first commit that added a question with that exam, from `git log -p` over the numbered bank folders (`exams_added()`). Without full history (a shallow clone) it is left out. CI therefore checks out with `fetch-depth: 0`.
-- The screen (`src/app/jobs.tsx`, `src/features/mcq/jobs.ts`) shows a row only if it has an MCQ visible under the question-source setting or a written question. It sorts by `examDateKey(name)` (exam date, newest first) or, with `?sort=added` ("সাম্প্রতিক যোগ"), by `added`.
+- The screen (`src/features/v4/jobs/`, `src/features/mcq/jobs.ts`) shows a row only if it has an MCQ visible under the question-source setting or a written question. It sorts by `examDateKey(name)` (exam date, newest first) or, with `?sort=added` ("সাম্প্রতিক যোগ"), by `added`.
 
 ### 4.5 `scripts/build_next.py [site]` (default `_site`)
 
@@ -168,60 +168,42 @@ Other scripts: `build_site.py` builds the legacy app (only for `LEGACY_DIR` comp
 
 Loads fonts and the splash screen, creates the `QueryClient` (`staleTime: Infinity, retry: 1`), applies dark mode (`livemcq-dark` in localStorage, NativeWind `setColorScheme`), starts sync (`useSync()`), converts an old `#/...` link to a real path (`src/lib/legacyHash.ts`; `#/settings` opens the settings drawer on the v4 home), and renders the page (`<Slot/>`), the `SettingsDrawer` and the `DialogHost`.
 
-**v4 is the main site (the cut-over, section 14).** Every path outside `/v4` (the home `/`, the `/v3/...` paths, the classic paths below and old bookmarks) is replaced by its `/v4` page: `toV4(v3Redirect(p) ?? p)` (`src/lib/uiMode.ts`). Until that replace lands the layout draws no page, so no v3 screen flashes. The v3 top bar and path bar are no longer drawn; the routes and screens below are still in the code until the cleanup (section 14, cut-over step 5) and are reached only through that redirect.
-
-Before the cut-over, `TopBar` (`testID top`) had the logo, the nav links (হোম `/`, MCQ `/subjects`, Written `/written`, রুটিন `/routine`, কোর্স `/course` (only with course access), সার্চ `/search`, Exam History `/results`, প্রোফাইল `/profile`), the Google sign-in button or account menu (only in static mode), the theme button and the settings gear.
+**v4 is the only site (the cut-over, section 14).** Every path outside `/v4` (the home `/`, the `/v3/...` paths, the classic paths and old bookmarks) is replaced by its `/v4` page: `mainRedirect(pathname, search)` in `src/lib/v3paths.ts`. Until that replace lands the layout draws nothing. The classic and v3 screens are deleted; `src/app/index.tsx` and `src/app/+not-found.tsx` render nothing and exist only so that those paths reach the layout.
 
 ### 5.2 Routes
 
-| URL | File → component | What it shows |
-|---|---|---|
-| `/` | `index.tsx` | today's task, running exams, tile bands (Exam, Study Section, progress, Written, notes) |
-| `/subjects` | `subjects.tsx` | MCQ topic tiles with a ✓ when complete or an orange % badge when started |
-| `/topic/[topic]` | `topic/[topic]/index.tsx` | "সব প্রশ্ন" tile and subtopic tiles with ticks and badges |
-| `/topic/[topic]/[...sub]` | `topic/[topic]/[...sub].tsx` → `PracticeView` | practice list, 20 a page; `all` = every question of the topic; the coverage card offers an exam of the wrong and untouched questions |
-| `/custom`, `/quiz`, `/preset/[key]`, `/saved/[id]` | own files | build an exam and start it |
-| `/exam` | `exam/index.tsx` | the running MCQ exam (from `livemcq-running`); back to `/` if none |
-| `/result/[file]` | `result/[file].tsx` | score, coverage card ("ভুল ও বাকি N টি দিয়ে পরীক্ষা দিন"), topic table, answers |
-| `/results` | `results.tsx` | exam history with deletes |
-| `/wrong[/kind]`, `/favorites[/kind]`, `/search` | own files | wrong answers, favourites, search |
-| `/jobs` (`?sort=added`) | `jobs.tsx` | job solutions list (`ListPage`) with search and the sort buttons (v4 adds category and year filters, section 14) |
-| `/job/[...name]` (`?part=written`, `?part=practice`) | `job/[...name].tsx` | one exam: its MCQs, or its written questions in read or practice mode |
-| `/routine` | `RoutineScreen` | study plan from the exam date |
-| `/course`, `/course/[n]` | `CourseScreen` | video class with the course sidebar (tap the checkbox to mark a class done; partly watched classes show a bar); without course access only the lock card (`CourseLock`) |
-| `/admin` | `admin.tsx` → `features/course/AdminScreen.tsx` | owner only (`isAdmin`): course requests with approve / revoke / delete, and the video list box that saves `private/courseVideos`; anyone else sees "এই পাতাটা নেই" (plus their own uid while `ADMIN_UID` is empty) |
-| `/compass`, `/awards`, `/profile` | own files, `features/account` | statistics, badges, profile, progress export/import |
-| `/info` | `InfoScreen` | recent exams and `info-panel.md` sections |
-| `/study` | `study.tsx` → `StudyScreen` | the top bar's "Study" hub: Hand Notes, Suggestions and Viva experience tiles, counted from `index.json` |
-| `/handnotes`, `/hn/[group]/[id]`, `/suggestions`, `/sg/[id]`, `/viva`, `/vv/[id]` | `features/content/routes.tsx` (lazy) → `screens.tsx` | hand notes by set, suggestion packs (scans gallery, tables), viva write-ups; a set's README folded above its list; documents rendered by `LongMarkdown` |
-| `/written`, `/wsubjects`, `/w/[topic]` | `features/written/HomeScreens.tsx` | written home, topics, subtopic table |
-| `/w/[topic]/[sub]` | `WrittenTopicPractice` → `WrittenList` | all questions of a subtopic (`*` = whole topic), 20 a page; under each a collapsible "✍️ উত্তর লিখুন ও দেখুন" block with a draft box, "উত্তর দেখুন", the model answer, self-grade buttons and "▲ উত্তর লুকান" |
-| `/wread/...` | `WrittenRead` → `WrittenReadView` | question and answer together, like a book |
-| `/wdue`, `/wweak`, `/wrepeat`, `/wnew` | `ListScreens.tsx` → `WrittenPractice` | one question at a time |
-| `/wcustom`, `/wexam/[key]`, `/wrunning`, `/wgrade`, `/wresult/[file]` | `features/written/ExamScreens.tsx` | written exam: build, paper with timer and print, self-marking, result |
-| `/dev/components`, `/dev/list` | `dev/` | component gallery and a FlashList demo |
-| anything else | `+not-found.tsx` | "এই পাতাটা নেই" (old `/next/...` links land here too) |
+The pages are the `/v4/...` paths (section 14 and `src/features/v4/README.md`). Old links keep working; `tests/routes.json` lists them with the page each must end on.
+
+| Old path | Opens |
+|---|---|
+| `/`, `/v3` | `/v4` |
+| `/subjects`, `/topic/<topic>[/<sub>]` | `/v4/mcq/care[/<topic>[/<sub>]]` |
+| `/jobs` (its `?sort=` is kept), `/job/<name>` | `/v4/mcq/jobs`, `/v4/mcq/job/<name>` |
+| `/written`, `/wsubjects`, `/w/<topic>[/<sub>]` | `/v4/written`, `/v4/written/care/<topic>[/<sub>]` |
+| `/wread/<topic>[/<sub>]` | `/v4/written/read/<topic>[/<sub>]` |
+| `/wrunning`, `/wgrade` | `/v4/written/exam` |
+| `/study` | `/v4/library` |
+| `/custom`, `/quiz`, `/preset/...`, `/saved/...`, `/wrong/...`, `/favorites/...`, `/routine`, `/compass`, `/awards`, `/info`, `/wdue`, `/wweak`, `/wrepeat`, `/wnew`, `/wcustom`, `/wexam/...` | `/v4` (their pages have no twin) |
+| `/v3/<path>`, and any other `/<path>` (`/exam`, `/result/<file>`, `/results`, `/search`, `/course`, `/admin`, `/profile`, `/hn/...`, `/sg/...`, `/vv/...`) | `/v4/<path>`; an unknown one shows the v4 not-found page |
 
 **Written coverage loop** (`src/lib/wcover.ts`, `src/features/written/cover.tsx`). The written twin of Subject Care: a question is *got right* when its latest written grade is "Got it" (`ok`), *weak* when it is "Partly" or "Didn't know", *unread* when it was never graded. `writtenCoverage(scope, list, prog)` counts them from the grade history, so old grades count without any migration. A subtopic exam's id is `ws:<topic>:<sub>` (`wScopeId`, sub `*` = whole subject), so the result needs no new field: `WrittenResult` shows `WrittenRetryCard` for such results, with "Next exam: N weak + M unread" (unread first, then weak; title gets " (remaining questions)") until the scope is all got right and gets the green ✓.
 
-**The /v3 site** (`src/app/v3/`, `src/features/v3/`, `src/lib/v3paths.ts`, `src/lib/uiMode.ts`). A cut-down version of the classic site on the same shell, data and progress: for MCQ and written each, Subject Care (subject › subtopic, "Take an exam with these" asks how many questions with `CountDialog`; time = the MCQ or written per-question time from the ⚙ settings × the count; the retake loop until the green ✓), Reading mode, Job Solutions and the Weakness Analyzer (`/v3/weak/<mcq|written>`, `src/lib/weakness.ts`: only Subject Care exams, untouched questions not counted, sorted by the smoothed error rate (wrong + 1) / (answered + 3), "still wrong" = latest attempt wrong; written counts Partly as half). Plus Exam History, Search, Profile, sign-in and the course with its lock. Opening any `/v3` path sets the sessionStorage flag `livemcq-ui=v3`; while it is set, `v3Redirect` sends classic paths to their v3 page and removed features to `/v3`, and the top bar shows `V3_LINKS` with a "Classic site" link that clears the flag. Cancelling an exam goes back to the page it came from (`cancelExit`). In v3 a written Subject Care exam runs at `/v3/written/exam` (`src/features/v3/written/exam/`): the paper with the timer, then answer-sheet photos per question, then the AI marks the questions with photos one at a time (`src/lib/wqueue.ts`, never two calls at once), with self-marking always possible, and a whole-paper analysis computed on the device (`src/lib/wanalysis.ts`). The AI modules are reached only through `import('@/features/written/ai/AiCheck')`, so they stay out of the first bundle.
+**Folders named v3** (`src/features/v3/`, `src/lib/v3paths.ts`, `src/lib/uiMode.ts`). The v3 screens are gone; what is left there is the logic v4 uses: hooks (`useJobsView`, `useReadList`, `useWCareSub`, `useWReadList`, `useWeakMcq`, `useWeakWritten`, ...), the section ticks, `CountDialog` and the written exam (`written/exam/`: run, photos, marks). `v3paths.ts` holds the path builders, the redirects of old paths and `cancelExit`.
 
-**Study material on the v3 site** (`src/features/content/`). Hand notes, suggestion packs and viva write-ups stay on their classic paths (`/handnotes`, `/hn/<group>/<id>`, `/suggestions`, `/sg/<id>`, `/viva`, `/vv/<id>`; `v3Redirect` leaves them alone) and are reached from the home band "Study material" and the top bar's "Study" link (`/study`). The tiles (`study.ts`) and the path bar's document titles (`Breadcrumbs.tsx` fills `CrumbCtx.docTitle` from `index.json`) come from `index.json`, so a new document in `hand-note/`, `Suggestion/` or `viva-experience/` shows up by itself. The ten route files load the screens through `routes.tsx` (`lazy(() => import('./screens'))`), which keeps them out of `__common`. Links inside the documents (`links.ts`, applied in `LongMarkdown`): a link to another repo Markdown file the site shows (a hand note by its file stem, a suggestion pack by its folder, a viva write-up by `sha1("vv|<stem>")[:12]` as in `notes.py`, a written or MCQ answer file by its topic's reading page) becomes an absolute link to that page; a `#heading` link becomes this page plus the anchor; a link to a file the site does not serve becomes plain text. `LongMarkdown` catches clicks on such links, opens other pages in the app and scrolls to a heading by its GitHub slug (`matchHeading`); HTML comments are dropped.
+**Study material** (`src/features/content/`). Hand notes, suggestion packs and viva write-ups are the v4 Library pages (section 14). Their lists and titles come from `index.json`, so a new document in `hand-note/`, `Suggestion/` or `viva-experience/` shows up by itself. Long documents are rendered in pieces by `LongMarkdown`.
 
 **In-app dialogs** (`src/state/dialog.ts`, `ConfirmSheet` in `src/components/overlays.tsx`, `DialogHost`). `ask()` / `tell()` return promises and show the site's own dialog (role `alertdialog`, focus on Cancel for a destructive action, Esc cancels, a bottom sheet on phones); the browser's `confirm` / `alert` / `prompt` are not used anywhere else, and `src/lib/noNativeDialogs.test.ts` fails when one comes back.
 
-Subtopic and job names can contain `/`, `&` or `%`: always build links with `subHref`, `jobHref` (`src/features/mcq/routes.ts`), `wPath` or the `src/lib/v3paths.ts` builders, and read catch-all params with `joinParam`. `tests/routes.json` lists every route the tests open.
+Subtopic and job names can contain `/`, `&` or `%`: always build links with the `src/lib/v4paths.ts` builders. `tests/routes.json` lists every route the tests open.
 
 ### 5.3 Features
 
 - `features/mcq/`
-  - Practice and exams: `PracticeView.tsx`, `McqCard.tsx`, `explain.tsx` (loads `explanations/<topic>.json` once, shows a modal), `startExam.ts`, `RetryCard.tsx`, `ExamBottomBar.tsx`.
+  - Practice and exams: `usePractice.ts`, `useMcqExam.ts`, `McqCard.tsx`, `explain.tsx` (loads `explanations/<topic>.json` once, shows a modal), `startExam.ts`, `useRetry.ts`, `useResultView.ts`.
   - `ticks.ts`: `useCovered`, `coverOf`, `subTick`, `topicDone`, `progressOf` (the orange % badge).
-  - Lists: `jobs.ts` (`useJobList`), `favorites.ts`, `wrongLists.ts`, `WrittenHits.tsx`.
+  - Lists: `jobs.ts` (`useJobList`), `useHistory.ts`, `useSearch.ts`.
   - `data.ts`: `useQuestionsByIds` loads only the topics it needs.
 - `features/written/`
-  - Lists: `WrittenList.tsx` (subtopic list), `WrittenPractice.tsx` (one at a time), `ListScreens.tsx`.
-  - Screens: `HomeScreens.tsx`, `ExamScreens.tsx`.
   - `data.ts`: `modelAnswer`, `useWrittenProg`, `useAnswersOf`, `ALL_SUBS = '*'`.
   - `ui.tsx`: `QBox`, `QHead`, `Expl`, `alertBox`, `confirmBox`.
   - `ai/`: AI marking of a photographed or typed answer.
@@ -229,21 +211,21 @@ Subtopic and job names can contain `/`, `&` or `%`: always build links with `sub
     - `ResultCard.tsx` (six-part feedback), `RedInk.tsx` (red marks as an SVG overlay on the untouched photo; download flattens both on a canvas), `images.ts` (EXIF-aware decode, JPEG re-encode, long edge <= 2000 px).
     - `client.ts`: `runAiGrade` checks local mode, sign-in, `public/aiConfig` and the network, calls the Firebase AI Logic server template and validates the reply with `parseAiReply`. There is no per-user daily limit (the site has few users); when Google's daily quota for the project runs out, the `daily_quota` error tells the user today's quota is used up. `window.__LIVEMCQ_AI_FAKE__` replaces all of it on `localhost`, `127.0.0.1` and `livemcq.test` only (used by `tests/ai.mjs`).
     - Prompts, output schema, reply validation and red-ink geometry live in `src/lib/aiGrade.ts`; shared types in `src/lib/aiTypes.ts`. `scripts/ai_template.mjs` prints the console templates from the same constants; `scripts/ai_eval.mjs` (owner's machine only, see `ai-eval/README.md`) measures marking and transcription quality.
-- `features/content/`: notes, suggestions (image gallery), viva, info panel, `LongMarkdown` (renders long notes in pieces).
+- `features/content/`: document links, splitting and image sizes, and `LongMarkdown` (renders long notes in pieces).
 - `features/course/`
-  - `CourseScreen.tsx`: sidebar, `toggleClass`; shows `CourseLock.tsx` (sign in, ask for access, request pending) until `useCourseAccess()` gives the video list.
+  - `useCourseView.ts`, `CoursePlayer.tsx`: the class list, `toggleClass` and the player of `/v4/course` (`src/features/v4/account/me/Course.tsx`), which shows its lock card (sign in, ask for access, request pending) until `useCourseAccess()` gives the video list.
   - `gate.ts`: `courseVideos()` / `useCourseVideos()`, the one check every course spot uses: the video list of an approved user, else `null` (also while loading). Without it the কোর্স tab, the home "Video course" tile, the class numbers on the home "আজ" button and the routine's class links, video titles and "Video course" button are left out; the MCQ, written and general parts of the routine stay.
   - `CoursePlayer.tsx`: the Google Drive preview iframe, or a hosted mp4 when `VIDEO_BASE` is set, with the ids from `useCourseAccess().videos` only (`DRIVE`, `VIDEO_BASE`; an id that is not a plain id is ignored); no id, no player. Drive cannot report how much was watched, so the user marks a class done with the "সম্পন্ন" button or the sidebar tick (the page says so under the player); only the mp4 player saves the watch position. There is no YouTube player: an older stored list may still hold a `YT_IDS` key, which `parseCourseVideos` accepts and drops, and watch positions saved by the old YouTube player still show as a percentage.
-  - `RoutineScreen.tsx` and `routine.ts`: the study plan.
+  - `routine.ts`: the study plan.
   - `lessons.ts`: class list (number, title, topics). No video id may be in it or anywhere in `src/` or `public/`: `noVideoIds.test.ts` fails if one comes back.
   - `access.ts`: the course lock. `useCourseAccess()` gives `status` (`loading`, `signed-out`, `none`, `requested`, `granted`), `videos` (only when granted, kept in memory only), `isAdmin`, `local` and `uid`. `parseCourseVideos` is the strict validator of a video list; `requestCourseAccess`, `cancelCourseRequest` and the admin calls (`listCourseRequests`, `grantCourse`, `revokeCourse`, `rejectCourseRequest`, `saveCourseVideos`) write the Firestore documents of section 6.4. `window.__LIVEMCQ_COURSE_FAKE__` replaces Firebase on `localhost`, `127.0.0.1` and `livemcq.test` only.
-  - `AdminScreen.tsx`: the `/admin` page. Both admin routes load it through `LazyAdmin.tsx` (`React.lazy`), so the owner-only screen stays out of the first bundle.
-- `features/account/`: sign-in menu, settings form, progress backup, stats, badges, heat map.
+  - `AdminScreen.tsx`: the `/v4/admin` page, loaded through `LazyAdmin.tsx` (`React.lazy`), so the owner-only screen stays out of the first bundle.
+- `features/account/`: settings form, progress backup, statistics.
 - `features/flash/useDeck.ts`: `useDeck()`, the Flashcards deck of this browser's progress (section 14, Flashcards), shared by the Flashcards pages, the home card, the side navigation badge, the MCQ hub row and the result banner.
 
 ### 5.4 Components: the rules that matter
 
-The full list and props are in `src/components/README.md`; `/dev/components` shows them live.
+The full list and props are in `src/components/README.md`; `/v4/dev/kit` shows the v4 kit live.
 
 - Every screen returns `Page` (short pages) or `ListPage` (long lists, FlashList). The root layout does not scroll.
 - Text always goes through `Txt`, `Heading`, `Muted` or `B`, never a bare `Text`. Buttons go inside `Row`.
@@ -358,7 +340,7 @@ Nothing here reads global state or imports React Native, so it is unit-tested di
 | `assets.ts` | `APP_BASE`, `dataUrl`, `repoUrl`, `rewriteRepoLinks` (imports expo-constants, so it is not used from tests) |
 
 Coverage counts each question by its latest answer in that subject's exams (results in `submitted_at` order; a skip keeps the answer before it; exams of the subtopic and of the whole subject both count). Last answered correctly = done; last answered wrong = wrong; never answered (or only skipped) = untouched. `coverage()` (against `pool.json`) gives `done`, `wrong`, `untouched` and `left` (wrong + untouched, in bank order).
-- The subtopic page (`ScopeHistory`) and the result page (`RetryCard`) say how many are untouched and wrong ("গত পরীক্ষায় 20 টি প্রশ্ন ধরা হয়নি, 5 টি ভুল হয়েছে — এগুলো দিয়ে পরীক্ষা দিন আর সবুজ ✓ পান", `leftNote`) and start an exam of exactly those (`leftButton`: "ভুল ও বাকি 25 টি দিয়ে পরীক্ষা দিন"). This repeats until nothing is left.
+- The subtopic page and the result page (`RetryCard4`) say how many are untouched and wrong ("গত পরীক্ষায় 20 টি প্রশ্ন ধরা হয়নি, 5 টি ভুল হয়েছে — এগুলো দিয়ে পরীক্ষা দিন আর সবুজ ✓ পান", `leftNote`) and start an exam of exactly those (`leftButton`: "ভুল ও বাকি 25 টি দিয়ে পরীক্ষা দিন"). This repeats until nothing is left.
 - A subtopic gets its ✓ only when every gradable question of it was last answered correctly, so a later wrong answer takes the ✓ away again. A subject gets its ✓ when all its subtopics have one. The orange "● N%" badge is done / total while it is started but not complete.
 - This differs from the old app, which counted a question once it was answered at all.
 
@@ -474,7 +456,7 @@ Entry JS at most 400 KB gzip (enforced). First screen under 2 s on throttled mob
 | Flashcards deck, due count or badge wrong | `src/lib/flashcards.ts` (`buildDeck`: an exam mistake after the last review resets a card), `src/features/flash/useDeck.ts` (question source setting, ids missing from `ids.json`), the saved `cards` and their cloud shards `users/<uid>/cards/<hex>` |
 | Rating, rank or points wrong | `src/lib/rating.ts` (section 8.1): it is replayed from the saved results, so look at the results first (dates, a deleted or not yet synced exam), then the target in the settings |
 | Progress lost or not syncing | `src/state/progressStore.ts` (save paths), `merge.ts`, `sync/connect.ts`, `sync/cloudDocs.ts`, browser console "cloud save" errors, `firestore.rules` |
-| Course progress not saved | Drive videos report nothing, so only the "সম্পন্ন" button and the sidebar tick mark a class (`toggleDone` / `toggleClass` in `CourseScreen.tsx`); the mp4 player (`VIDEO_BASE`) saves every 10 s; `markClass` + `saveCourse`, `src/lib/course.ts` |
+| Course progress not saved | Drive videos report nothing, so only the "সম্পন্ন" button and the sidebar tick mark a class (`toggleDone` / `toggleClass` in `useCourseView.ts`); the mp4 player (`VIDEO_BASE`) saves every 10 s; `markClass` + `saveCourse`, `src/lib/course.ts` |
 | "index out of bounds" from FlashList | the `CellRendererComponent` guard in `src/components/ListPage.tsx` |
 | CI fails on perf | a heavy import moved into the entry or `__common` chunk; make it lazy |
 | CI fails on routes | a route in `tests/routes.json` points at data that changed (for example a result file or job name), or a `testID` was renamed |
@@ -531,7 +513,7 @@ The presentation layer under `/v4`, **the main site since the cut-over** (the ow
 
 **Written Reading mode** lists exactly what Written Subject Care lists: every subject and subtopic of the written bank, with all their questions and model answers (`useWSubjectRows`, `useWTopicRows`, `useWReadList`, `useWReadTree` in `src/features/v3/written/`). Both list only the questions of the Written source setting (`wSource()`: `wQuestionSource`, else the MCQ `questionSource`); a subject or subtopic with none of that source is left out.
 
-**Job Solutions lists** (`/v4/mcq/jobs`, `/v4/written/jobs`; `src/features/v4/jobs/`). The exams can be narrowed by category (Bank & Finance, BPSC & Ministry, Power, Gas & Oil, Telecom & ICT, NTRCA, Others) and by exam year, together with the text search and the sort. Both filters are in the URL (`?cat=bank&year=2026`), so Back, a reload and a shared link keep them; the count on a pill is the number of exams a click gives with the other filter as it is. In date order the list has a heading per year. The logic is in `src/lib/jobGroups.ts` (`jobCat`, `jobYear`, `filterJobs`, `jobLines`): a category comes from the exam name by the first matching rule in `RULES`, so a new employer that lands in Others needs its short name added there (and a line in `jobGroups.test.ts`). Only v4 imports that file: importing it from shared code would put it in the first bundle.
+**Job Solutions lists** (`/v4/mcq/jobs`, `/v4/written/jobs`; `src/features/v4/jobs/`). The exams can be narrowed by category (Bank & Finance, BPSC & Ministry, Power, Gas & Oil, Telecom & ICT, NTRCA, Others), by exam year and by exam taker (BUET, BIBM, BPSC, DU, ...), together with the text search and the sort. The filters are in the URL (`?cat=bank&year=2026&by=BUET`), so Back, a reload and a shared link keep them; the count on a pill is the number of exams a click gives with the other filters as they are. The exam taker is `et` in `jobs.json`: `exam_takers()` in `scripts/build_next_data.py` reads it from the `(ET: BUET)` note of the question tags, and `exam_taker()` shortens it (`self` = the employer itself; BPSC, BCS and NTRCA exams by their name). A tag with `(ET: N/A)` or no note gives "Not known": add the note to the tag to fix one. In date order the list has a heading per year. The logic is in `src/lib/jobGroups.ts` (`jobCat`, `jobYear`, `filterJobs`, `jobLines`): a category comes from the exam name by the first matching rule in `RULES`, so a new employer that lands in Others needs its short name added there (and a line in `jobGroups.test.ts`). Only v4 imports that file: importing it from shared code would put it in the first bundle.
 
 **The question source is site-wide.** With "Previous year" only questions from `1. All-previous-year-answer` show anywhere; with "Practice" only those from `3. Practice-answer-only`. MCQ follows `questionSource` (`useSource()`, `isShown`), written follows `wSource()` (`useWSource()`, `shownWritten`, `wShown` in `src/features/v3/written/data.ts`). This covers Subject Care and Reading mode (lists, counts, ticks), every exam start (`startExamState` cuts MCQ pools with `ofSource`; `startWritten` cuts written ones with `examInSource`), Custom Exam, Job Solutions, Search, the Weakness Analyzer, favourites, Profile stats (accuracy, bank covered, mastery, favourites count) and the course practice chips. Records of the past (saved exams, streak, questions practised) are not cut. `index.json`, `ids.json` and `search.json` carry no written source, so a written filter loads the written files (`useAllWrittenWhen`, query key `['data','written-all']`) only when the setting is not "both". `tests/v4-source.mjs` checks all of it under each setting.
 
@@ -558,7 +540,7 @@ The presentation layer under `/v4`, **the main site since the cut-over** (the ow
 
 **Path line.** `Crumbs4` draws each step as a 44 px link whose text is centred on the row, with an 18 px chevron (`Icon chevron`) between steps; the first step's text lines up with the H1.
 
-**Routes.** `src/app/v4/index.tsx` and `src/app/v4/[...path].tsx` are the only route files. Each one does `lazy(() => import('@/features/v4/App'))` and passes the path segments to it.
+**Routes.** `src/app/v4/index.tsx` and `src/app/v4/[...path].tsx` are the only route files that draw a page. Each one does `lazy(() => import('@/features/v4/App'))` and passes the path segments to it.
 
 **App and registry.**
 - `src/features/v4/App.tsx` runs the pure `matchV4(segments, {sort})` from `src/lib/v4paths.ts`. It renders `screens[key]` from `src/features/v4/registry.ts` inside the `Shell`. An unknown path renders `NotFound4`.
@@ -590,7 +572,7 @@ The presentation layer under `/v4`, **the main site since the cut-over** (the ow
   - `FOCUS` includes the two v4 exam paths.
 - `src/lib/v4paths.ts` (v4 only, unit-tested in `v4paths.test.ts`): `toV4` / `fromV4`, every path builder, `matchV4`, `tabOf`, `TAB_ROOTS`, `isV4Focus`, `crumbsOf4`.
 - `cancelExit(kind, 'v4', ...)` in `src/lib/v3paths.ts` returns the `/v4` twin of the v3 answer.
-- Shared hooks extracted from v3 screens (for example `usePractice`, `useReadList`, `useMcqExam`, `useWExamRun`, `useSearch`, `useWeakMcq`, `useCourseView`) use these seams with `getMode()`. The v3 screens call the same hooks, so v3 output is unchanged.
+- Shared hooks extracted from v3 screens (for example `usePractice`, `useReadList`, `useMcqExam`, `useWExamRun`, `useSearch`, `useWeakMcq`, `useCourseView`) use these seams with `getMode()`.
 - In-document links (`features/content/links.ts`) open the `/v4` twin of their target while `getMode()` is `'v4'`.
 
 **Rule: never import `features/v4` from outside it** (not from `_layout.tsx`, `src/app` other than the two v4 route files, `src/features/**` or `src/lib/**`).
@@ -599,7 +581,7 @@ The presentation layer under `/v4`, **the main site since the cut-over** (the ow
 - `tests/v4-shell.mjs` checks that v4 marker strings (`V4_MARKS` in `tests/v4-kit.mjs`) are in no `entry-*` or `__common-*` file.
 - A v3 hook that v4 also imports may move into `__common`. Check `npm run test:perf` after adding such an import.
 
-**Bundle budget.** While the v3 screens are still in the code, the first-bundle budget in `tests/perf.mjs` is 420 KB gzip (`JS_BUDGET`, plan decision D1 b). It goes back to 400 KB in the cleanup that deletes them (cut-over step 5). Section 9.3 is otherwise unchanged.
+**Bundle budget.** The first-bundle budget in `tests/perf.mjs` is 400 KB gzip (`JS_BUDGET`). Deleting the classic and v3 screens took the first bundle from 419 KB to 363 KB (Node 24, the CI version; a newer local Node measures up to 1 KB less). Section 9.3 is otherwise unchanged.
 
 **Tests.**
 - `tests/v4-kit.mjs` holds the shared helpers: `openV4`, `noHScroll`, `tapTargets`, `focusRing`, `contrast`, `h1Count`, `chrome`, `timerInView` and `bundleMarks`.
@@ -619,7 +601,7 @@ The presentation layer under `/v4`, **the main site since the cut-over** (the ow
   - no console errors
 - Suites take `SITE_DIR` and `PORT`. The v4 suites (`tests/v4-*.mjs`) cover the site; `tests/README.md` lists them.
 
-**Cut-over** (done on 2026-12-29, after the owner's OK; plan decision D4). Steps 1 to 4 are in; step 5 is still to do:
+**Cut-over** (done on 2026-12-29, after the owner's OK; plan decision D4). All five steps are done:
 1. In `src/lib/uiMode.ts`, the main UI becomes v4, and `getMode()` returns `'v4'` everywhere.
 2. The root layout swaps `v3Redirect` for `toV4(v3Redirect(p) ?? p)` for every path outside `/v4`. Old bookmarks, classic paths and `#/...` links (through `legacyHash`, unchanged) land on the matching `/v4` page.
 3. `/` renders the v4 home (the lazy `App`) or redirects to `/v4`.
@@ -628,4 +610,4 @@ The presentation layer under `/v4`, **the main site since the cut-over** (the ow
    - updates the `final` values in `tests/routes.json` (every route ends on its `/v4` page)
    - updates this section and section 5
    The v3 suites (`tests/v3-*.mjs`) opened v3 pages, which now redirect; they are retired, and each of their checks is covered by a v4 suite. `tests/v4-parity.mjs` checks v4 against the data instead.
-5. A later cleanup deletes the v3 screens and their routes, and returns `JS_BUDGET` to 400 KB. The shared hooks stay, because v4 uses them.
+5. The cleanup (2026-12-31) deleted the classic and v3 screens and their routes, and returned `JS_BUDGET` to 400 KB. The shared hooks stay, because v4 uses them.

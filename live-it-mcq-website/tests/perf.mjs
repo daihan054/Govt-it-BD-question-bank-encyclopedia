@@ -6,9 +6,8 @@ import {
   APP_URL, HAS_LEGACY, NOT_FOUND_TEXT, OLD, decodedPath, launch, livePath, newPage, option, reporter, settle, short, shutdown, siteData, wait,
 } from './harness.mjs';
 
-/* 420 KB while the v3 screens are still in the code (v4 plan D1 b); v4 is the main site now (the cut-over), and the budget
-   goes back to 400 KB in the cleanup that deletes the v3 screens (ARCHITECTURE.md 14, cut-over step 5) */
-const JS_BUDGET = 420 * 1024;
+/* 400 KB: the classic and v3 screens are deleted (ARCHITECTURE.md 14, cut-over step 5) */
+const JS_BUDGET = 400 * 1024;
 const FIRST_RENDER_BUDGET = 2000;
 const CLS_LIMIT = 0.01;
 const NETWORKS = {

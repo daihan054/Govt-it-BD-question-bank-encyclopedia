@@ -585,7 +585,7 @@ function jobTruth(kind, sort, find = '') {
 
 /* the rows without their category name, which must be one of the filter's names (which exam goes where: jobGroups.test.ts) */
 const CATS = 'Bank & Finance|BPSC & Ministry|Power|Gas & Oil|Telecom & ICT|NTRCA|Others';
-const CAT_AT = new RegExp(` (?:${CATS})(?= (?:Added \\d\\d\\.\\d\\d\\.\\d{4} )?\\d+ (?:MCQ|written)$)`);
+const CAT_AT = new RegExp(` (?:${CATS})(?: Exam by (?:the employer|[A-Z][\\w-]*))?(?= (?:Added \\d\\d\\.\\d\\d\\.\\d{4} )?\\d+ (?:MCQ|written)$)`);
 async function jobRows(page, name) {
   const got = await rowsOnScreen(page, 'job-row');
   const bad = got.filter(t => !CAT_AT.test(t));

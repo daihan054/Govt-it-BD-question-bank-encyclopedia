@@ -1,9 +1,10 @@
 import type { JobKind } from '@/features/v3/useJobsView';
-import { NO_YEAR, type JobCat } from '@/lib/jobGroups';
+import { NO_TAKER, NO_YEAR, OWN_EXAM, type JobCat } from '@/lib/jobGroups';
 
 const CAT: Record<JobCat, string> = {
   bank: 'Bank & Finance', bpsc: 'BPSC & Ministry', power: 'Power', gas: 'Gas & Oil', telecom: 'Telecom & ICT', ntrca: 'NTRCA', other: 'Others',
 };
+const takerName = (t: string) => (t === NO_TAKER ? 'Not known' : t === OWN_EXAM ? 'Employer itself' : t);
 const yearName = (y: string) => (y === NO_YEAR ? 'No year' : y);
 
 /* the strings of the v4 Job Solutions pages (the v3 words) */
@@ -16,6 +17,10 @@ export const JCOPY = {
   year: yearName,
   catLabel: 'Category',
   yearLabel: 'Year',
+  taker: takerName,
+  takerLabel: 'Exam taker',
+  allTakers: 'All exam takers',
+  takenBy: (t: string) => (t === OWN_EXAM ? 'Exam by the employer' : `Exam by ${t}`),
   allCats: 'All categories',
   allYears: 'All years',
   chip: (name: string, n: number) => `${name} (${n})`,
@@ -26,7 +31,7 @@ export const JCOPY = {
   find: 'Find an exam',
   findHint: 'e.g. Bangladesh Bank, BPSC, 2025',
   none: 'No exams match.',
-  noneNote: 'Try another category or year, or clear the filters.',
+  noneNote: 'Try another category, year or exam taker, or clear the filters.',
   srcNone: 'No questions from this source here',
   srcNote: (kind: JobKind, name: string) =>
     `Your ${kind === 'mcq' ? 'MCQ' : 'written'} question source is "${name}", and Job Solutions only has questions tagged with a real exam. Change the question source in Settings to see them.`,
