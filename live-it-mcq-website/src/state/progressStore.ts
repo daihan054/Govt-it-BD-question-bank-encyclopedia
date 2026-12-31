@@ -1,6 +1,7 @@
 import { createStore, type StoreApi } from 'zustand/vanilla';
 import { ymd } from '../lib/dates';
 import { resultFileName, writtenFileName } from '../lib/exam';
+import type { CardState } from '../lib/cardState';
 import { isMemorized, markMemo } from '../lib/memo';
 import { cleanProgress, MAX_IMPORT_CHARS } from './clean';
 import { mergeProgress, removeResults, type ProgressLike } from './merge';
@@ -31,6 +32,7 @@ export interface ProgressActions {
   answerPractice(id: string, status: PracticeEvent['status']): Promise<boolean>;
   toggleBookmark(id: string): Promise<boolean>;
   toggleMemo(id: string, on?: boolean): Promise<boolean>;
+  saveCard(id: string, state: CardState): Promise<boolean>;
   saveSettings(change: Settings): Promise<boolean>;
   gradeWritten(id: string, grade: Grade, examId?: string, ai?: AiSummary): Promise<boolean>;
   saveDraft(id: string, text: string): void;
@@ -202,6 +204,11 @@ export function createProgressStore(opts: ProgressStoreOptions = {}): ProgressSt
         return soft(() => ({ url: '/api/memo', data: get().memo || {} }));
       },
 
+      saveCard(id, state) {
+        set({ cards: { ...(get().cards || {}), [id]: state } });
+        return soft(() => ({ url: '/api/cards', data: get().cards || {} }));
+      },
+
       saveSettings(change) {
         const t = now().getTime();
         let stamps = get().stamps;
@@ -300,6 +307,7 @@ export function createProgressStore(opts: ProgressStoreOptions = {}): ProgressSt
             await post({ url: '/api/settings', data: st.settings });
             await post({ url: '/api/course', data: st.course });
             if (st.memo) await post({ url: '/api/memo', data: st.memo });
+            if (st.cards) await post({ url: '/api/cards', data: st.cards });
           }
         } catch (e) {
           onSaveError(e);

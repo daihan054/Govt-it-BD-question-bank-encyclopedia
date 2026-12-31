@@ -9,6 +9,7 @@ export const COPY = {
     care: 'Subject Care', read: 'Reading mode', jobs: 'Job Solutions', custom: 'Custom Exam', weak: 'Weakness',
     handnotes: 'Hand Notes', suggestions: 'Suggestions', viva: 'Viva experience', course: 'Course',
     search: 'Search', history: 'Exam History', profile: 'Profile', admin: 'Admin',
+    flash: 'Flashcards', due: (n: number) => `${n} due`, flashDue: (n: number) => `${n} flashcard${n === 1 ? '' : 's'} due`,
   },
   up: 'Back',
   more: 'More',

@@ -18,8 +18,10 @@ import { RankIcon, RankText, RatingHero, signed, useMyName, useRating } from '..
 import { NO_TICKS, WithTicks, type SectionTicks } from '../shell/ticks';
 import type { ScreenProps } from '../shell/types';
 import { HOME } from './copy';
+import { FlashHomeCard } from './FlashHomeCard';
 
-/* /v4: the greeting with the user's rank, Exam History and the rating, then Continue (running exams), the MCQ and Written
+/* /v4: the greeting with the user's rank, Exam History and the rating, then Continue (running exams), the Flashcards
+   reminder, the MCQ and Written
    sections with their Subject Care and Reading mode ticks and Custom Exam, the Library, and Search / Video course.
    One column on phones, two from 1024 px. */
 
@@ -195,7 +197,8 @@ export function Home(_: ScreenProps) {
   const [exam] = useState(() => runOk(running(), true));
   const [wexam] = useState(() => runOk(wRunning(), false));
   const desk = useDesktop();
-  /* phone: Exam History stays first, then the running exam (its clock is ticking), then the rating; desktop shows it all at once */
+  /* phone: Exam History stays first, then the running exam (its clock is ticking), the Flashcards reminder, then the
+     rating; desktop shows it all at once */
   const cont = exam || wexam ? (
     <Section title={HOME.cont} testID="v4-home-continue">
       <View className={desk ? 'flex-row gap-6' : 'gap-3'}>
@@ -221,9 +224,11 @@ export function Home(_: ScreenProps) {
       <View className={desk ? 'mb-6 flex-row items-stretch gap-6' : 'mb-6 gap-3'} testID="v4-home-top">
         <View className={desk ? 'min-w-0 flex-1' : ''}><HistoryCard /></View>
         {desk ? null : cont}
+        {desk ? null : <FlashHomeCard />}
         <View className={desk ? 'min-w-0 flex-1' : ''}><RatingHero /></View>
       </View>
       {desk ? cont : null}
+      {desk ? <FlashHomeCard className="mb-6" /> : null}
       <T v="body" tone="sub" className="mb-5">{HOME.intro}</T>
       <WithTicks render={ticks => (
         <Columns left={<ModeSection kind="mcq" ticks={ticks} />} right={<ModeSection kind="w" ticks={ticks} />} />

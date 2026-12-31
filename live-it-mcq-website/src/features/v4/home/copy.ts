@@ -42,4 +42,15 @@ export const HOME = {
   searchNote: 'Search every question',
   course: 'Video course',
   courseNote: 'Classes, requests and access',
+  flash: 'Flashcards',
+  flashDue: (n: number) => `${n} MCQ${n === 1 ? '' : 's'} to revise today`,
+  flashSplit: (fresh: number, reviews: number) => [
+    fresh ? `${fresh} new mistake${fresh === 1 ? '' : 's'}` : '',
+    reviews ? `${reviews} review${reviews === 1 ? '' : 's'} due` : '',
+  ].filter(Boolean).join(' · '),
+  flashCaught: 'All caught up',
+  flashNext: (days: number) => `Next review ${days <= 1 ? 'tomorrow' : `in ${days} days`}`,
+  flashNoneLeft: 'Every card is mastered or hidden',
+  flashStart: 'Review now',
+  flashOpen: 'Open Flashcards',
 };

@@ -16,6 +16,7 @@ import { RatingChange } from '../../rating';
 import { PageHeader } from '../../shell/PageHeader';
 import type { ScreenProps } from '../../shell/types';
 import { C } from './copy';
+import { FlashBanner } from './FlashBanner';
 import { RetryCard4 } from './RetryCard4';
 
 /* /v4/result/<file>: the MCQ result (useResultView, as /result/<file>); a missing result goes to Exam History */
@@ -72,6 +73,8 @@ function ResultView({ res }: { res: Result }) {
           <Stat value={fmtTime(res.time_used_sec)} label={C.result.time} testID="stat-time" />
         </View>
       </Card>
+
+      <FlashBanner res={res} />
 
       <RetryCard4 res={res} byId={byId} />
 

@@ -1,3 +1,4 @@
+import { mergeCards } from '../lib/cardState';
 import { mergeMemo } from '../lib/memo';
 import { mergeBookmarks, mergeDrafts, mergeSettings, mergeStamps } from './stamps';
 import type { Course, Progress } from './types';
@@ -39,6 +40,7 @@ export function mergeProgress(state: Progress, o: ProgressLike | null | undefine
   const alive = <T extends { file?: string }>(list: T[]) => list.filter(r => !gone.has(r.file as string));
   const memo = mergeMemo(state.memo, o.memo);
   const stamps = mergeStamps(state.stamps, o.stamps);
+  const cards = mergeCards(state.cards, o.cards);
   return {
     ...state,
     deleted,
@@ -52,6 +54,7 @@ export function mergeProgress(state: Progress, o: ProgressLike | null | undefine
     course: mergeCourse(state.course, o.course),
     ...(memo ? { memo } : {}),
     ...(stamps ? { stamps } : {}),
+    ...(cards ? { cards } : {}),
   };
 }
 

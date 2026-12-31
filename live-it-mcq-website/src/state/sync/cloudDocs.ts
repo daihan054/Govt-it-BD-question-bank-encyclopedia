@@ -10,6 +10,10 @@ const day = (at: unknown): string => {
   return DAY.test(d) ? d : 'unknown';
 };
 
+/* Flashcards (src/lib/flashcards.ts) are kept in 16 documents cards/<first hex digit of the id>, apart from users/<uid>:
+   a full deck would push that past the size limit with the reading-mode marks, and a review uploads only its shard */
+export const CARD_SHARD = /^[0-9a-f]$/;
+
 /* a draft whose question id fits firestore.rules' drafts id gets its own document drafts/<id>, so long drafts cannot
    push users/<uid> (bookmarks, settings) past the size limit; any other key stays in users/<uid> */
 export const DRAFT_ID = /^[A-Za-z0-9_-]{1,64}$/;
@@ -24,6 +28,9 @@ export function cloudDocs(data: ProgressLike): Map<string, unknown> {
     deleted: data.deleted || [], ...(data.memo ? { memo: data.memo } : {}), ...(data.stamps ? { stamps: data.stamps } : {}),
   });
   own.forEach(([id, text]) => out.set('drafts/' + id, text));
+  const shards: Record<string, Record<string, unknown>> = {};
+  Object.entries(data.cards || {}).forEach(([id, s]) => ((shards[id[0]] = shards[id[0]] || {})[id] = s));
+  Object.keys(shards).sort().forEach(h => CARD_SHARD.test(h) && out.set('cards/' + h, shards[h]));
   (data.results || []).forEach(r => r.file && out.set('results/' + r.file, r));
   (data.writtenResults || []).forEach(r => r.file && out.set('writtenResults/' + r.file, r));
   for (const k of ['practice', 'written'] as const) {
@@ -69,8 +76,12 @@ export function parseDoc(json: unknown): unknown {
   }
 }
 
-export function assembleDownload(main: unknown, lists: Record<(typeof CLOUD_LISTS)[number], unknown[]>, drafts: [string, unknown][] = []): ProgressLike {
+export function assembleDownload(
+  main: unknown, lists: Record<(typeof CLOUD_LISTS)[number], unknown[]>, drafts: [string, unknown][] = [], cards: unknown[] = [],
+): ProgressLike {
   const out: Record<string, unknown> = Object.assign({}, main || {});
+  const shards = cards.filter(c => c && typeof c === 'object' && !Array.isArray(c));
+  if (shards.length) out.cards = Object.assign({}, out.cards && typeof out.cards === 'object' ? out.cards : {}, ...shards);
   const own = drafts.filter(([, text]) => typeof text === 'string');
   if (own.length) out.drafts = Object.assign({}, out.drafts && typeof out.drafts === 'object' ? out.drafts : {}, Object.fromEntries(own));
   for (const k of CLOUD_LISTS) {

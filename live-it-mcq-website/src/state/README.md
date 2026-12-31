@@ -44,6 +44,8 @@ Node 22.18+ runs the TypeScript directly. `node-test-hooks.mjs` lets Node resolv
 }
 ```
 
+After those come `memo`, `stamps` and `cards`, which the old site never wrote. `cards` is missing until the first Flashcards review (`Record<questionId, [box, due, at]>`, `Record<questionId, [box, due, at]>`, only cards reviewed at least once; `box` -1 hidden, 0 to 5, 6 mastered; `due` an Asia/Dhaka day number; `at` unix minutes of the last review; see `src/lib/flashcards.ts`).
+
 Both sites share the key while both are live. The new store loads an old snapshot unchanged and writes it back byte for byte (tested with real snapshots from the old site in `fixtures/`). When another tab (old or new site) writes the key, the store reloads it (`storage` event).
 
 The state also has `hydrated` (false only on `localhost` until the local-server check is done) and `mode` (`'static'` or `'local'`).
@@ -67,6 +69,7 @@ Never select a freshly built object (`useProgress(s => ({...}))`); select the pa
 | `saveWrittenResult(res): Promise<file>` | `writtenGrade()` done | same |
 | `answerPractice(id, 'correct' \| 'wrong')` | practice option click | resolves `false` after showing the alert if saving failed |
 | `toggleBookmark(id)` | star click | |
+| `saveCard(id, state)` | | Flashcards: stores one card's `[box, due, at]` in `cards` and saves (local mode `POST /api/cards`). Call it through `useDeck()` (`answer`, `hide`, `restore`), which builds the state with `reviewed` / `hidden` / `restored` |
 | `saveSettings(change)` | `saveSettings()` | merges into `settings` |
 | `gradeWritten(id, grade, examId?, ai?)` | `gradeWritten()` | |
 | `saveDraft(id, text)` | `saveDraft()` | saved 600 ms later; blank text removes the draft |
@@ -97,7 +100,7 @@ Account = { signedIn, name?, email?, photo?, syncing?, ok? }   // same as the ol
 - Otherwise mode `static`: `localStorage`, plus Firebase loaded lazily (its SDK is in separate chunks). On sign-in: download `users/<uid>`, `mergeProgress` into the store, upload the merged copy, then every save is uploaded 1.5 s later, only the documents that changed. Nothing is uploaded for an account before its cloud copy was downloaded (a save made during the download, or after a failed download, would overwrite `users/<uid>` and the day logs with this browser's copy alone). A full `localStorage` still sends each change to the cloud and still merges the cloud copy in; the save error is shown. `account.syncing` / `account.ok` show progress like the old button (`⏳` / `⚠️`).
 - `signIn()` (popup, falls back to redirect when the popup is blocked), `signOut()` (asks `MSG.signOutConfirm`, uploads pending changes for at most 5 s, signs out, removes the browser copy and stops writing it, reloads), `toggleSignIn()`. In local mode `signIn()` shows `MSG.signInOff`.
 
-Firestore layout (see `firestore.rules`): `users/<uid>` `{json: {bookmarks, settings, drafts, course, deleted, memo, stamps}}` (drafts here only for a key that is not a question id), `users/<uid>/drafts/<question id>`, `users/<uid>/results/<file>`, `writtenResults/<file>`, `practice/<yyyy-mm-dd>`, `written/<yyyy-mm-dd>`; each document is `{json: <string>, at: serverTimestamp}`. Every tombstone deletes `results/<file>` and `writtenResults/<file>` once per session.
+Firestore layout (see `firestore.rules`): `users/<uid>` `{json: {bookmarks, settings, drafts, course, deleted, memo, stamps}}` (drafts here only for a key that is not a question id), `users/<uid>/drafts/<question id>`, `users/<uid>/cards/<hex digit>` (the `cards` in 16 shards by the first hex digit of the question id, so a full deck never pushes `users/<uid>` past the size limit and a review uploads one shard), `users/<uid>/results/<file>`, `writtenResults/<file>`, `practice/<yyyy-mm-dd>`, `written/<yyyy-mm-dd>`; each document is `{json: <string>, at: serverTimestamp}`. Every tombstone deletes `results/<file>` and `writtenResults/<file>` once per session.
 
 ```ts
 interface SyncProvider {
@@ -123,6 +126,7 @@ All take the question lists and progress as parameters; nothing reads global sta
 - `bn.ts`: `NAMES`, `tn`, `LETTERS`, `GENERAL`, `isGeneral`, `IT_TOPIC`. The old site shows Latin digits in numbers it computes (Bengali digits only inside fixed strings), so there is no digit converter.
 - `settings.ts`: `withDefaults`, `perQSec`, `examMinutes`, `gradable`, `isVisible`, `visibleBank`, `examPool`
 - `exam.ts`: `rng`, `shuffle`, `scale`, `IT_QUOTA`, `PRESETS`, `pick`, `presetExam`, `customExam`, `practiceAsExam`, `quizBase` / `quizTree` / `quizExam` / `quizSubKey`, `startExamState`, `toggleAnswer`, `secondsLeft`, `finishExam`, `resultFileName`, `writtenFileName`, `resultPct`, `resultTopics`, `SEP`, `TITLE_SEP`, `ALL_QUESTIONS`, `subKey`, `scopeTitle`, `scopeOf`, `scopeResults`, `examinedSubs`, `examSubs`, `topicDone`, `topicCounts`, `subCounts`, `examDateKey`, `examList`
+- `flashcards.ts`: `BOX_DAYS`, `MASTERED`, `HIDDEN`, `SESSION_SIZE`, `AGAIN_GAP`, `MAX_CARDS`, `dayOf`, `goodCard`, `mergeCards`, `buildDeck`, `dueQueue`, `reviewed`, `hidden`, `restored`, `deckCounts`, `forecast`, `addedBy`, `requeue`
 - `history.ts`: `GAPS`, `progress` (MCQ spaced revision), `pending`, `dueToday`, `qStat`, `weakTopics`
 - `written.ts`: `WGAPS`, `GRADES`, `writtenProgress`, `writtenDue`, `writtenWeak`, `writtenSeenCount`, `writtenRepeat`, `writtenNew`, `wTopics`, `WPRESETS`, `pickWritten`, `itWrittenTopics`, `presetWritten`, `presetWrittenExam`, `startWrittenState`, `writtenTimeUsed`, `gradeMarks`, `gradeFromInput`, `finishWritten`, `writtenResultTopics`, `writtenSubRows`
 - `stats.ts`: `topicMastery`, `heatCls`, `compassStats`, `activityDays`, `streakDays`, `answeredCount`, `bestScore`, `awards`, `profileStats`, `homeCounts`

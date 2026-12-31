@@ -8,6 +8,8 @@ export const CARE = {
     read: 'Reading mode', readNote: 'Read the MCQs with answers, mark each one memorized',
     jobs: 'Job Solutions', jobsNote: 'The MCQs of each past exam',
     weak: 'Weakness Analyzer', weakNote: 'Your weakest subtopics from Subject Care exams',
+    flash: 'Flashcards', flashEmpty: 'Your wrong answers become cards', flashDone: 'All caught up',
+    flashDue: (n: number) => `${n} due today`,
   },
   modes: 'MCQ sections',
   mode: { care: 'Subject Care', read: 'Reading mode', jobs: 'Job Solutions', weak: 'Weakness' },

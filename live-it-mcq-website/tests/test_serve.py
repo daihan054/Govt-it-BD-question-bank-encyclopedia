@@ -45,6 +45,41 @@ class ServeTest(unittest.TestCase):
         c.close()
         return out
 
+    def get(self, path, headers=None):
+        c = http.client.HTTPConnection("127.0.0.1", self.port, timeout=10)
+        c.putrequest("GET", path, skip_host=True, skip_accept_encoding=True)
+        h = {"Host": "localhost:%d" % self.port}
+        h.update(headers or {})
+        for k, v in h.items():
+            c.putheader(k, v)
+        c.endheaders()
+        r = c.getresponse()
+        out = r.status, r.read().decode("utf-8", "replace")
+        c.close()
+        return out
+
+    def test_flashcards_round_trip_through_the_state(self):
+        deck = {"0123456789ab": [0, 20000, 29000000], "abcdef012345": [6, 0, 0], "ffffffffffff": [-1, 9999999, 9999999999]}
+        self.assertEqual(self.post("/api/cards", deck)[0], 200)
+        status, body = self.get("/api/state")
+        self.assertEqual(status, 200)
+        self.assertEqual(json.loads(body)["cards"], deck)
+        self.assertEqual(self.post("/api/cards", {})[0], 200)
+        self.assertEqual(json.loads(self.get("/api/state")[1])["cards"], {})
+
+    def test_refuses_flashcards_of_the_wrong_shape(self):
+        good = [1, 20000, 29000000]
+        too_many = {"%012x" % i: good for i in range(serve.MAX_CARDS + 1)}
+        for body in [[], "x", None, {"0123456789aB": good}, {"0123456789a": good}, {"0123456789abc": good},
+                     {"../etc/passw": good}, {"0123456789ab": [1, 2]}, {"0123456789ab": [1, 2, 3, 4]},
+                     {"0123456789ab": "1,2,3"}, {"0123456789ab": [True, 2, 3]}, {"0123456789ab": [1, False, 3]},
+                     {"0123456789ab": [1, 2, 3.0]}, {"0123456789ab": [1, "2", 3]}, {"0123456789ab": [7, 2, 3]},
+                     {"0123456789ab": [-2, 2, 3]}, {"0123456789ab": [1, -1, 3]}, {"0123456789ab": [1, 10 ** 7, 3]},
+                     {"0123456789ab": [1, 2, -1]}, {"0123456789ab": [1, 2, 10 ** 10]}, too_many]:
+            with self.subTest(body=str(body)[:60]):
+                self.assertEqual(self.post("/api/cards", body)[0], 400)
+        self.assertEqual(self.post("/api/cards", {"%012x" % i: good for i in range(serve.MAX_CARDS)})[0], 200)
+
     def test_saves_well_formed_bodies(self):
         self.assertEqual(self.post("/api/bookmarks", ["a", "b"])[0], 200)
         self.assertEqual(json.loads((serve.TRACK / "bookmarks.json").read_text()), ["a", "b"])
@@ -80,6 +115,10 @@ class ServeTest(unittest.TestCase):
         self.assertEqual(self.post("/api/bookmarks", ["a"], {"Host": "evil.example"})[0], 403)
         self.assertEqual(self.post("/api/bookmarks", ["a"], {"Origin": "https://evil.example"})[0], 403)
         self.assertEqual(self.post("/api/bookmarks", ["a"], {"Content-Type": "text/plain"})[0], 403)
+        deck = {"0123456789ab": [0, 1, 2]}
+        self.assertEqual(self.post("/api/cards", deck, {"Origin": "https://evil.example"})[0], 403)
+        self.assertEqual(self.post("/api/cards", deck, {"Host": "evil.example"})[0], 403)
+        self.assertEqual(self.get("/api/state", {"Origin": "https://evil.example"})[0], 403)
 
 
 if __name__ == "__main__":

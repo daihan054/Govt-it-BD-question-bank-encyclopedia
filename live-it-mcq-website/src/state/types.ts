@@ -1,5 +1,5 @@
 export const LS_KEY = 'livemcq-state-v1';
-export const KEEP = ['results', 'practice', 'written', 'writtenResults', 'drafts', 'bookmarks', 'settings', 'course', 'deleted', 'memo', 'stamps'] as const;
+export const KEEP = ['results', 'practice', 'written', 'writtenResults', 'drafts', 'bookmarks', 'settings', 'course', 'deleted', 'memo', 'stamps', 'cards'] as const;
 export type KeepKey = (typeof KEEP)[number];
 
 export type AnswerStatus = 'correct' | 'wrong' | 'skipped';
@@ -129,6 +129,7 @@ export type Drafts = Record<string, string>;
 export type Memo = Record<string, number>;
 /** When each bookmark ('b:<id>'), draft ('d:<id>') and setting ('s:<key>') last changed, unix ms; negative = removed (stamps.ts) */
 export type Stamps = Record<string, number>;
+export type Cards = Record<string, [number, number, number]>;
 
 export interface Progress {
   results: Result[];
@@ -142,6 +143,8 @@ export interface Progress {
   deleted?: string[];
   memo?: Memo;
   stamps?: Stamps;
+  /** Flashcards: question id -> [box, due day, unix minutes of the last review] (src/lib/flashcards.ts) */
+  cards?: Cards;
 }
 
 export interface RunningExam {
@@ -176,6 +179,7 @@ export type Change =
   | { url: '/api/settings'; data: Settings }
   | { url: '/api/course'; data: Course }
   | { url: '/api/memo'; data: Memo }
+  | { url: '/api/cards'; data: Cards }
   | { url: '/api/delete-results'; data: { files: string[] } };
 
 export interface KVStorage {

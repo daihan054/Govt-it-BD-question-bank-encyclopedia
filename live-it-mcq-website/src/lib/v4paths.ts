@@ -71,6 +71,9 @@ export const v4Sg = (id: string): string => `${V4}/sg/${seg(id)}`;
 export const V4_VIVA = `${V4}/viva`;
 export const v4Vv = (id: string): string => `${V4}/vv/${seg(id)}`;
 export const V4_KIT = `${V4}/dev/kit`;
+/* Flashcards: every MCQ answered wrong in an exam, reviewed on a spaced schedule (src/lib/flashcards.ts) */
+export const V4_FLASH = `${V4}/flashcards`;
+export const v4FlashReview = (topic?: string | null): string => `${V4_FLASH}/review${topic ? '/' + seg(topic) : ''}`;
 
 /* navigation seams (defined in uiMode.ts, which every page loads; see there) */
 export { examPath, historyPath, homePath, resultPath, wexamPath, wresultPath } from './uiMode';
@@ -87,6 +90,7 @@ export type V4Key =
   | 'account.search' | 'account.profile' | 'account.weak' | 'account.course' | 'account.admin'
   | 'library.home' | 'library.handnotes' | 'library.hnGroup' | 'library.handnote' | 'library.handnotePart'
   | 'library.suggestions' | 'library.suggestion' | 'library.viva' | 'library.vivaDoc'
+  | 'flash.home' | 'flash.review'
   | 'dev.kit';
 
 export interface V4Params {
@@ -182,6 +186,10 @@ export function matchV4(path: string | string[], search: { sort?: string | null 
       m = !rest.length ? { key: 'library.viva', params: {} } : one && head === 'vv' ? { key: 'library.vivaDoc', params: { id: one } } : null;
       break;
     case 'dev': m = one === 'kit' ? { key: 'dev.kit', params: {} } : null; break;
+    case 'flashcards':
+      if (!rest.length) m = { key: 'flash.home', params: {} };
+      else if (rest[0] === 'review' && rest.length <= 2) m = { key: 'flash.review', params: rest[1] ? { topic: rest[1] } : {} };
+      break;
     default: m = null;
   }
   if (m && (m.key === 'mcq.jobs' || m.key === 'written.jobs')) m.params.sort = sortOf(sort);
@@ -195,7 +203,7 @@ export function tabOf(path: string): V4Tab {
   const m = matchV4(path);
   if (!m) return 'home';
   const area = m.key.split('.')[0];
-  if (area === 'mcq' || m.key === 'exam.run') return 'mcq';
+  if (area === 'mcq' || area === 'flash' || m.key === 'exam.run') return 'mcq';
   if (area === 'written' || area === 'wexam') return 'written';
   if (area === 'library') return 'library';
   if (m.key === 'account.weak') return m.params.kind === 'written' ? 'written' : 'mcq';
@@ -282,6 +290,10 @@ export function crumbsOf4(path: string, ctx: CrumbCtx = {}): Crumb[] {
       rest = p.kind === 'written'
         ? [W_HUB, { label: 'Written Weakness Analyzer', href: V4_WEAK_W }]
         : [MCQ_HUB, { label: 'MCQ Weakness Analyzer', href: V4_WEAK_MCQ }];
+      break;
+    case 'flash.home': rest = [MCQ_HUB, { label: 'Flashcards', href: V4_FLASH }]; break;
+    case 'flash.review':
+      rest = [MCQ_HUB, { label: 'Flashcards', href: V4_FLASH }, { label: p.topic ? `Review: ${tn(p.topic)}` : 'Review', href: v4FlashReview(p.topic) }];
       break;
     case 'account.search': rest = [{ label: 'Search', href: V4_SEARCH }]; break;
     case 'account.profile': rest = [{ label: 'Profile', href: V4_PROFILE }]; break;

@@ -22,6 +22,7 @@ const ID_RULES = [...fn('validId').matchAll(/id\.matches\('([^']+)'\)/g)].map(m 
 const fits = (list: string, id: string) =>
   id.length <= 200 && (['results', 'writtenResults'].includes(list) ? ID_RULES[0].test(id)
     : list === 'drafts' ? ID_RULES[2].test(id)
+    : list === 'cards' ? ID_RULES[3].test(id)
     : ['practice', 'written'].includes(list) && (ID_RULES[1].test(id) || id === 'unknown'));
 
 test('the rules keep their guards', () => {
@@ -33,8 +34,8 @@ test('the rules keep their guards', () => {
   assert.match(fn('validRequest'), /request\.auth\.token\.email_verified == true/);
   assert.match(fn('validRequest'), /d\.email == request\.auth\.token\.email/);
   assert.match(RULES, /isList\(list\) && validId\(list, id\) && validDoc\(\)/);
-  assert.equal(ID_RULES.length, 3);
-  assert.match(RULES, /list in \['results', 'writtenResults', 'practice', 'written', 'drafts'\]/);
+  assert.equal(ID_RULES.length, 4);
+  assert.match(RULES, /list in \['results', 'writtenResults', 'practice', 'written', 'drafts', 'cards'\]/);
 });
 
 test('every document the client writes fits the rules', () => {
@@ -72,4 +73,19 @@ test('the id rules refuse names the app never writes', () => {
   assert.ok(!fits('drafts', '../x'));
   assert.ok(!fits('drafts', 'a'.repeat(65)));
   assert.ok(!fits('drafts', 'a b'));
+  for (const h of '0123456789abcdef') assert.ok(fits('cards', h));
+  for (const id of ['g', 'A', '00', '', '../0']) assert.ok(!fits('cards', id));
+});
+
+test('a full Flashcards deck stays out of users/<uid> and each shard fits the size cap', () => {
+  const cards: Record<string, [number, number, number]> = {};
+  for (let i = 0; i < 50_000; i++) cards[(i % 16).toString(16) + i.toString(16).padStart(11, '0')] = [5, 20_818, 29_480_000 + i];
+  const docs = cloudDocs({ ...snap, cards });
+  assert.ok(!('cards' in (docs.get('') as object)));
+  const shards = [...docs.keys()].filter(p => p.startsWith('cards/'));
+  assert.equal(shards.length, 16);
+  for (const p of shards) {
+    assert.ok(fits('cards', p.slice(6)), p);
+    assert.ok(JSON.stringify(docs.get(p)).length < DOC_CAP * 0.5, p);
+  }
 });

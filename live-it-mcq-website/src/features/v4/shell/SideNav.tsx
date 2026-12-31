@@ -8,10 +8,11 @@ import { StatusBadge } from '../kit/StatusBadge';
 import { T } from '../kit/T';
 import { BAR } from '../kit/tokens';
 import { cn } from '@/components/cn';
+import { useDeck } from '@/features/flash/useDeck';
 import type { Crumb } from '@/lib/crumbs';
 import type { Tick } from '@/lib/wcover';
 import {
-  V4_ADMIN, V4_COURSE, V4_HANDNOTES, V4_HOME, V4_MCQ, V4_PROFILE, V4_RESULTS, V4_SEARCH, V4_SUGGESTIONS, V4_VIVA, V4_WEAK_MCQ, V4_WEAK_W,
+  V4_ADMIN, V4_COURSE, V4_FLASH, V4_HANDNOTES, V4_HOME, V4_MCQ, V4_PROFILE, V4_RESULTS, V4_SEARCH, V4_SUGGESTIONS, V4_VIVA, V4_WEAK_MCQ, V4_WEAK_W,
   V4_WRITTEN, v4McqCare, v4McqJobs, v4McqRead, v4WCare, v4WJobs, v4WRead, V4_LIBRARY, V4_MCQ_CUSTOM, V4_W_CUSTOM,
 } from '@/lib/v4paths';
 import { AccountBox } from './AccountBox';
@@ -53,8 +54,8 @@ function Tree({ trail }: { trail: Crumb[] }) {
   );
 }
 
-function Item({ href, label, path, icon, tick, testID, exact, trail }: {
-  href: string; label: string; path: string; icon?: IconName; tick?: Tick; testID: string; exact?: boolean; trail?: Crumb[];
+function Item({ href, label, path, icon, tick, testID, exact, trail, badge }: {
+  href: string; label: string; path: string; icon?: IconName; tick?: Tick; testID: string; exact?: boolean; trail?: Crumb[]; badge?: ReactNode;
 }) {
   const open = !!trail?.length;
   const on = open || (exact ? path === href : startsAt(path, bare(href)));
@@ -65,10 +66,23 @@ function Item({ href, label, path, icon, tick, testID, exact, trail }: {
         {icon ? <Icon name={icon} size={20} tone={on ? 'blue' : 'sub'} /> : <View style={{ width: 20 }} />}
         <T v="label" b={on} tone="ink" numberOfLines={1} className="flex-1">{label}</T>
         {tick && (tick.done || tick.progress) ? <StatusBadge size="sm" done={tick.done} progress={tick.progress} showPct={false} testID={`${testID}-status`} /> : null}
+        {badge}
       </Pressable>
     </Link>
   );
   return open ? <View>{row}<Tree trail={trail!} /></View> : row;
+}
+
+/* the Flashcards item's count of cards due today; nothing while the deck loads or when none is due */
+function DueBadge() {
+  const due = useDeck().counts.due;
+  if (!due) return null;
+  return (
+    <View role="img" aria-label={COPY.nav.due(due)} testID="v4-nav-flash-badge"
+      className="min-w-[22px] flex-none items-center justify-center rounded-full bg-blue px-1.5 py-0.5">
+      <T v="caption" b tone="onfill" aria-hidden>{due > 99 ? '99+' : due}</T>
+    </View>
+  );
 }
 
 function Group({ label, children }: { label: string; children: ReactNode }) {
@@ -84,7 +98,7 @@ function Group({ label, children }: { label: string; children: ReactNode }) {
 export function SideNav({ path, crumbs = [] }: { path: string; crumbs?: Crumb[] }) {
   const s = useShell();
   /* the deepest crumb that is a navigation item opens its branch: the crumbs after it become the tree under it */
-  const hrefs = [V4_MCQ, v4McqCare(), v4McqRead(), v4McqJobs(), V4_MCQ_CUSTOM, V4_WEAK_MCQ, V4_WRITTEN, v4WCare(), v4WRead(), v4WJobs(), V4_W_CUSTOM, V4_WEAK_W,
+  const hrefs = [V4_MCQ, v4McqCare(), v4McqRead(), v4McqJobs(), V4_MCQ_CUSTOM, V4_WEAK_MCQ, V4_FLASH, V4_WRITTEN, v4WCare(), v4WRead(), v4WJobs(), V4_W_CUSTOM, V4_WEAK_W,
     V4_LIBRARY, V4_HANDNOTES, V4_SUGGESTIONS, V4_VIVA, V4_COURSE, V4_SEARCH, V4_RESULTS, V4_PROFILE, V4_ADMIN].map(bare);
   let at = -1;
   crumbs.forEach((c, i) => { if (i > 0 && hrefs.includes(bare(c.href))) at = i; });
@@ -103,6 +117,7 @@ export function SideNav({ path, crumbs = [] }: { path: string; crumbs?: Crumb[] 
         <Item href={v4McqJobs()} trail={trail(v4McqJobs())} label={COPY.nav.jobs} path={path} testID="v4-nav-mcq-jobs" />
         <Item href={V4_MCQ_CUSTOM} trail={trail(V4_MCQ_CUSTOM)} label={COPY.nav.custom} path={path} testID="v4-nav-mcq-custom" />
         <Item href={V4_WEAK_MCQ} trail={trail(V4_WEAK_MCQ)} label={COPY.nav.weak} path={path} testID="v4-nav-mcq-weak" />
+        <Item href={V4_FLASH} trail={trail(V4_FLASH)} label={COPY.nav.flash} path={path} testID="v4-nav-flash" badge={<DueBadge />} />
       </Group>
       <Group label={COPY.nav.written}>
         <Item href={V4_WRITTEN} trail={trail(V4_WRITTEN)} label={COPY.nav.written} path={path} icon="written" testID="v4-nav-written" exact />

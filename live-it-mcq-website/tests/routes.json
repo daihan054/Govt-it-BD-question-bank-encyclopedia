@@ -878,6 +878,24 @@
    "parity": false
   },
   {
+   "name": "v4-flashcards",
+   "group": "V4",
+   "path": "v4/flashcards",
+   "seed": [
+    "snapshot"
+   ],
+   "parity": false
+  },
+  {
+   "name": "v4-flashcards-review",
+   "group": "V4",
+   "path": "v4/flashcards/review",
+   "seed": [
+    "snapshot"
+   ],
+   "parity": false
+  },
+  {
    "name": "v4-dev-kit",
    "group": "V4",
    "path": "v4/dev/kit",

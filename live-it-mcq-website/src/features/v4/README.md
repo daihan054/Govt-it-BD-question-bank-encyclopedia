@@ -46,11 +46,12 @@ export const screens: ScreenMap = {
 | `library.handnotes` / `hnGroup` / `handnote` | `/v4/handnotes`, `/v4/hn/<group>[/<id>]` | `group`, `id` |
 | `library.suggestions` / `suggestion` | `/v4/suggestions` (`/v4/sg`), `/v4/sg/<id>` | `id` |
 | `library.viva` / `vivaDoc` | `/v4/viva` (`/v4/vv`), `/v4/vv/<id>` | `id` |
+| `flash.home` / `flash.review` | `/v4/flashcards`, `/v4/flashcards/review[/<topic>]` | `topic` (review of one subject) |
 | `dev.kit` | `/v4/dev/kit` | (foundation's gallery) |
 
 Unknown `/v4/...` paths show the v4 not-found screen ("This page doesn't exist").
 
-4. Build every link with the `v4paths.ts` builders (`v4McqCare(topic, sub)`, `v4WCare`, `v4McqRead`, `v4WRead`, `v4McqJobs(sort)`, `v4McqJob(name)`, `v4Result(file)`, `v4Hn(group, id)`, `v4Sg`, `v4Vv`, `v4Course(n)`, `V4_*` constants) or `toV4(v3Path)`. Never hand-build a path with a name in it.
+4. Build every link with the `v4paths.ts` builders (`v4McqCare(topic, sub)`, `v4WCare`, `v4McqRead`, `v4WRead`, `v4McqJobs(sort)`, `v4McqJob(name)`, `v4Result(file)`, `v4Hn(group, id)`, `v4Sg`, `v4Vv`, `v4Course(n)`, `v4FlashReview(topic)`, `V4_*` constants) or `toV4(v3Path)`. Never hand-build a path with a name in it.
 
 ## Custom Exam (`custom/`)
 
@@ -86,6 +87,14 @@ Import from `../rating`:
 - Motion is short and off under `prefers-reduced-motion`; decorative SVG is `aria-hidden`.
 - Exam History is the first item of the left pane (`v4-nav-history`) and the top left card on Home (`v4-home-history-card`).
 - Suite: `tests/v4-rating.mjs` (`npm run test:v4-rating`).
+
+## Flashcards (`flash/`)
+
+- Pages: `FlashHome` (`/v4/flashcards`, key `flash.home`, root `flash-home`) and `FlashReview` (`/v4/flashcards/review[/<topic>]`, key `flash.review`, root `flash-review`), registered in `flash/index.ts`. Crumbs: MCQ hub > Flashcards > Review; tab MCQ. A subject's name comes from `tn(topic)` (`src/lib/bn.ts`).
+- Data: `useDeck()` (`src/features/flash/useDeck.ts`) gives `cards` (`null` while `ids.json` loads), `counts`, `week` (7 days, 0 = today), `topics`, `today`, `failed` / `retry`, `queue(topic?)`, `answer(card, right)`, `hide(card)`, `restore(card)`. It follows the question source setting and drops ids the bank no longer has. The schedule is `src/lib/flashcards.ts` (ARCHITECTURE.md 14, Flashcards); the only write is `saveCard` through those actions.
+- Review session: snapshot `queue(topic)` at the start and show the first `SESSION_SIZE` (20); never re-derive the queue from the live deck after an answer. Call `answer()` once per showing; a wrong card comes back `AGAIN_GAP` (3) cards later through `requeue`. Continue takes a fresh snapshot. Keyboard on desktop: 1-9 or a-i pick an option, Enter or Space = Next, H = hide.
+- testIDs start with `flash-` (overview: `flash-due`, `flash-start`, `flash-stat-*`, `flash-forecast[-<i>]`, `flash-topic-<topic>`, `flash-empty`, `flash-caught-up`, `flash-hidden`, `flash-restore-<id>`, `flash-how`; review: `flash-progress`, the question `flash-q` with options `flash-q-opt<i>`, `flash-verdict`, `flash-next-due`, `flash-next`, `flash-hide`, `flash-explain`, `flash-done`, `flash-done-right`, `flash-done-wrong`, `flash-continue`, `flash-back`, `flash-none`). Outside the area: `home-flash` / `home-flash-start` on Home, `v4-nav-flash` and `v4-nav-flash-badge` (due count, not drawn at 0) in the side navigation, `mcq-hub-flash` on the MCQ hub, `result-flash` / `result-flash-review` on an MCQ result with wrong answers.
+- Suite: `tests/v4-flash.mjs`.
 
 ## Layout rules
 
@@ -143,5 +152,6 @@ Shell parts for screens: `PageHeader`, `Crumbs4`, `useCrumbs4`, `ExamFrame` (`ti
 - Every suite: phone 390 and desktop 1280, no sideways scroll, tap targets, one H1, title, dark pass, no console errors or failed requests; expected counts from the built `data/*.json`.
 - `tests/v4-width.mjs` (`npm run test:v4-width`): at several desktop widths the content fills the area and nothing overflows its card.
 - `tests/v4-rating.mjs` (`npm run test:v4-rating`): the rating on every screen that shows it.
+- `tests/v4-flash.mjs`: Flashcards, its overview and review session, and the Home card, side navigation badge, MCQ hub row and result banner.
 - Scripts exist for `test:v4-shell`, `-mcq`, `-exam`, `-written`, `-wexam`, `-home`, `-library`, `-account`, `-a11y`, `-parity` (create your `tests/v4-<area>.mjs`). Your port: see the plan (8801–8807).
 - `tests/v4-shell.mjs` (foundation) and the `V4` group of `tests/routes.json` cover the shell; `smoke --routes` opens every V4 route too. Phase 1 agents do not edit `routes.json`, `package.json`, `harness.mjs` or `_layout.tsx`.

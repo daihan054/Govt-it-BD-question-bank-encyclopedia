@@ -239,3 +239,23 @@ test('entries the screens cannot show are dropped: no answers, a bad time, odd a
     assert.deepEqual(cleanProgress({ settings: { ...bad, cut: 50 } }), { settings: { cut: 50 } }, JSON.stringify(bad));
   }
 });
+
+test('cards: good flashcard states are kept, broken entries dropped, the map capped at MAX_CARDS', async () => {
+  const { MAX_CARDS } = await import('../lib/cardState');
+  const raw = JSON.parse(JSON.stringify({
+    cards: {
+      aaaaaaaaaaaa: [1, 20000, 29000000], bbbbbbbbbbbb: [-1, 0, 0], cccccccccccc: [6, 9999999, 9999999999],
+      dddddddddddd: [7, 1, 1], eeeeeeeeeeee: [1.5, 1, 1], ffffffffffff: [1, 1], '000000000000': [1, 1, 1, 1], '111111111111': ['1', 1, 1],
+      '222222222222': { 0: 1, 1: 1, 2: 1 }, '333333333333': null, AAAAAAAAAAAA: [1, 1, 1], 'bad id': [1, 1, 1], '444444444444': [true, 1, 1],
+    },
+  }).replace('"bad id"', '"__proto__":[1,1,1],"bad id"'));
+  assert.deepEqual(cleanProgress(raw)?.cards, { aaaaaaaaaaaa: [1, 20000, 29000000], bbbbbbbbbbbb: [-1, 0, 0], cccccccccccc: [6, 9999999, 9999999999] });
+  assert.deepEqual(cleanProgress({ cards: [[1, 1, 1]] })?.cards, {});
+  assert.deepEqual(cleanProgress({ cards: 'x' })?.cards, {});
+  assert.equal('cards' in (cleanProgress({ bookmarks: [] }) as object), false);
+  const many: Record<string, number[]> = {};
+  for (let i = 0; i < MAX_CARDS + 5; i++) many[i.toString(16).padStart(12, '0')] = [0, 1, 1];
+  const capped = cleanProgress({ cards: many })!.cards!;
+  assert.equal(Object.keys(capped).length, MAX_CARDS);
+  assert.deepEqual(Object.keys(capped).slice(0, 2), ['000000000000', '000000000001']);
+});

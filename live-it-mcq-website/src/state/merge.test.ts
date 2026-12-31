@@ -122,3 +122,15 @@ test('same output as app.js mergeProgress / mergeCourse on real and synthetic co
     assert.equal(pick(ours as unknown as Record<string, unknown>), pick(STATE));
   }
 });
+
+test('cards: two devices merged per card by the newest review', () => {
+  const A = 'aaaaaaaaaaaa', B = 'bbbbbbbbbbbb', C = 'cccccccccccc';
+  const mine: Progress = { ...empty(), cards: { [A]: [1, 100, 5000], [B]: [3, 107, 5000] } };
+  const out = mergeProgress(mine, { cards: { [A]: [2, 103, 6000], [B]: [0, 100, 4000], [C]: [-1, 100, 1] } });
+  assert.deepEqual(out.cards, { [A]: [2, 103, 6000], [B]: [3, 107, 5000], [C]: [-1, 100, 1] });
+  assert.deepEqual(mergeProgress(empty(), { cards: { [A]: [1, 1, 1] } }).cards, { [A]: [1, 1, 1] });
+  assert.deepEqual(mergeProgress(mine, {}).cards, mine.cards);
+  assert.deepEqual(mergeProgress(mine, { cards: null }).cards, mine.cards);
+  assert.equal('cards' in mergeProgress(empty(), {}), false);
+  assert.equal('cards' in mergeProgress(empty(), { cards: null }), false);
+});

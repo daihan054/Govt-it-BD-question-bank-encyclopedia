@@ -87,6 +87,8 @@ export function createFirebaseProvider(config: Record<string, string> = FIREBASE
   let timer: ReturnType<typeof setTimeout> | null = null;
   let account: Account = { signedIn: false };
   let watching = false;
+  /* the cards list could not be read because firestore.rules predates it: no cards/* is read or written this session */
+  let noCards = false;
   const listeners = new Set<(a: Account) => void>();
 
   const init = handles;
@@ -96,7 +98,9 @@ export function createFirebaseProvider(config: Record<string, string> = FIREBASE
   async function upload(data: Progress): Promise<void> {
     if (!uid || loaded !== uid) return;
     const s = await init();
-    const { writes, deletes, drop } = planUpload(data, sent);
+    const plan = planUpload(data, sent);
+    const writes = noCards ? plan.writes.filter(([path]) => !path.startsWith('cards/')) : plan.writes;
+    const { deletes, drop } = plan;
     const jobs: Promise<unknown>[] = writes.map(([path, json]) =>
       s.F.setDoc(ref(s, path), { json, at: s.F.serverTimestamp() }).then(() => sent.set(path, json)),
     );
@@ -123,7 +127,18 @@ export function createFirebaseProvider(config: Record<string, string> = FIREBASE
     (await s.F.getDocs(s.F.collection(s.db, 'users', uid as string, 'drafts'))).forEach(d => {
       drafts.push([(d as unknown as { id: string }).id, parse(d)]);
     });
-    const out = assembleDownload(main.exists() ? parse(main) : {}, lists, drafts);
+    const cards: unknown[] = [];
+    try {
+      (await s.F.getDocs(s.F.collection(s.db, 'users', uid as string, 'cards'))).forEach(d => {
+        cards.push(parse(d));
+      });
+      noCards = false;
+    } catch (e) {
+      /* only a refused read is skipped: after any other failure the cloud shards would be overwritten unread */
+      if ((e as { code?: string }).code !== 'permission-denied') throw e;
+      noCards = true;
+    }
+    const out = assembleDownload(main.exists() ? parse(main) : {}, lists, drafts, cards);
     if (who && uid === who) loaded = who;
     return out;
   }

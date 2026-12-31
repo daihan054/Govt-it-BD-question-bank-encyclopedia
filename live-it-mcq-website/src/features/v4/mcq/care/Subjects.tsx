@@ -12,8 +12,9 @@ import { PageHeader } from '../../shell/PageHeader';
 import type { ScreenProps } from '../../shell/types';
 import { CARE } from './copy';
 import { CX } from '../../custom/copy';
+import { FlashEntry } from './FlashEntry';
 
-/* /v4/mcq: the MCQ tab root, laid out like the Written hub. The four sections as one list; Subject Care gets its ✓ when
+/* /v4/mcq: the MCQ tab root, laid out like the Written hub. Flashcards first, then the sections as one list; Subject Care gets its ✓ when
    every subject is fully covered in exams, Reading mode when every question is memorized, each with a % badge while
    partly done. */
 export function McqHub4(_: ScreenProps) {
@@ -21,6 +22,7 @@ export function McqHub4(_: ScreenProps) {
   const C = CARE.hubList;
   const desk = useDesktop();
   const rows = [
+    <FlashEntry key="flash" />,
     <ListRow key="care" href={v4McqCare()} title={C.care} meta={C.careNote} status={ticks.care} icon="grid" testID="hub-care" />,
     <ListRow key="read" href={v4McqRead()} title={C.read} meta={C.readNote} status={ticks.read} icon="library" testID="hub-read" />,
     <ListRow key="jobs" href={v4McqJobs()} title={C.jobs} meta={C.jobsNote} icon="jobs" testID="hub-jobs" />,

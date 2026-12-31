@@ -9,7 +9,7 @@ legacy/ is served at http://localhost:<port>/ instead; it reads the questions fr
   GET  /api/bank             MCQ questions, read from the repo's Markdown at start-up
   GET  /api/written          written questions without their answers
   GET  /api/written/<id>     one written model answer
-  GET  /api/state            results, practice log, bookmarks, settings
+  GET  /api/state            results, practice log, bookmarks, settings, flashcards
   GET  /api/handnotes        hand-note/ study notes, grouped
   GET  /api/suggestions      Suggestion/ job suggestion packs
   GET  /api/viva             viva-experience/ write-ups
@@ -21,6 +21,7 @@ legacy/ is served at http://localhost:<port>/ instead; it reads the questions fr
   POST /api/drafts           save written drafts    -> tracker/written-drafts.json
   POST /api/bookmarks        save favourite ids     -> tracker/bookmarks.json
   POST /api/memo             reading-mode marks     -> tracker/memo.json
+  POST /api/cards            flashcard schedule     -> tracker/cards.json
   POST /api/settings         save settings          -> tracker/settings.json
   POST /api/course           video course progress  -> tracker/course.json
   POST /api/delete-results   delete saved exams     -> removes them from tracker/results/ and written-results/,
@@ -47,6 +48,7 @@ WRITTEN, WRITTEN_RESULTS = TRACK / "written", TRACK / "written-results"
 PUBLIC = {"index.html", "app.js", "app.css", "info-panel.md"}
 IMAGES = {".png", ".jpg", ".jpeg", ".webp", ".gif", ".svg"}
 LOCK = threading.Lock()
+MAX_CARDS = 20000             # flashcards kept, the same limit as MAX_CARDS in src/lib/flashcards.ts
 MAX_BODY = 25 * 1024 * 1024   # bytes of one POST body; the biggest real one (all written drafts) is far smaller
 BANK = WRITTEN_LIST = HANDNOTES = SUGGESTIONS = VIVA = b""
 ANSWERS = {}
@@ -102,6 +104,17 @@ def scalars(x):
     return is_obj(x) and all(v is None or isinstance(v, (str, int, float, bool)) for v in x.values())
 
 
+def card_state(v):
+    """A flashcard schedule: [box, due day, reviewed at (unix minutes)], whole numbers in range."""
+    return (isinstance(v, list) and len(v) == 3 and all(type(n) is int for n in v)
+            and -1 <= v[0] <= 6 and 0 <= v[1] < 10 ** 7 and 0 <= v[2] < 10 ** 10)
+
+
+def cards(x):
+    return (is_obj(x) and len(x) <= MAX_CARDS
+            and all(re.fullmatch(r"[0-9a-f]{12}", k) and card_state(v) for k, v in x.items()))
+
+
 BODY_SHAPE = {   # what each POST endpoint accepts; anything else is refused before it touches tracker/
     "/api/results": is_obj,
     "/api/written-results": is_obj,
@@ -112,6 +125,7 @@ BODY_SHAPE = {   # what each POST endpoint accepts; anything else is refused bef
     "/api/settings": scalars,
     "/api/course": lambda x: is_obj(x) and all(isinstance(v, dict) for v in x.values()),
     "/api/memo": is_obj,
+    "/api/cards": cards,
     "/api/delete-results": lambda x: is_obj(x) and list_of(str)(x.get("files")),
 }
 
@@ -142,7 +156,8 @@ def state():
             "settings": read_json(TRACK / "settings.json", {}),
             "course": read_json(TRACK / "course.json", {}),
             "deleted": read_json(TRACK / "deleted.json", []),
-            "memo": read_json(TRACK / "memo.json", {})}
+            "memo": read_json(TRACK / "memo.json", {}),
+            "cards": read_json(TRACK / "cards.json", {})}
 
 
 class Handler(SimpleHTTPRequestHandler):
@@ -283,6 +298,8 @@ class Handler(SimpleHTTPRequestHandler):
                 elif self.path == "/api/memo":
                     write_json(TRACK / "memo.json", {k: v for k, v in dict(data).items()
                                                      if re.fullmatch(r"[0-9a-f]{12}", str(k)) and type(v) is int})
+                elif self.path == "/api/cards":
+                    write_json(TRACK / "cards.json", dict(data))
                 elif self.path == "/api/delete-results":
                     files = [f for f in data["files"] if re.fullmatch(r"[A-Za-z0-9_.-]+\.json", str(f))]
                     for f in files:

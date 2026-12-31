@@ -1,5 +1,6 @@
 import { goodMemo, MAX_MEMO } from '../lib/memo';
 import { goodStamp, MAX_STAMPS } from './stamps';
+import { goodCard, MAX_CARDS } from '../lib/cardState';
 import type { ProgressLike } from './merge';
 import type { AiSummary } from './types';
 
@@ -170,6 +171,7 @@ export function cleanProgress(raw: unknown): ProgressLike | null {
     const keys = Object.keys(memo);
     out.memo = keys.length > MAX_MEMO ? Object.fromEntries(keys.slice(0, MAX_MEMO).map(k => [k, memo[k]])) : memo;
   }
+  if ('cards' in raw) out.cards = first(pick(raw.cards, goodCard), MAX_CARDS) as ProgressLike['cards'];
   if ('stamps' in raw) out.stamps = first(pick(raw.stamps, goodStamp), MAX_STAMPS) as ProgressLike['stamps'];
   if ('deleted' in raw) out.deleted = list(raw.deleted, f => typeof f === 'string' && FILE.test(f), LIMITS.deleted) as string[];
   return out;

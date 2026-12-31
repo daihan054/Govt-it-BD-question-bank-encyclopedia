@@ -253,3 +253,21 @@ test('Custom Exam routes: /v4/mcq/custom and /v4/written/custom', () => {
   assert.deepEqual(crumbsOf4(V4_MCQ_CUSTOM), [{ label: 'Home', href: '/v4' }, { label: 'MCQ Custom Exam', href: '/v4/mcq/custom' }]);
   assert.deepEqual(crumbsOf4(V4_W_CUSTOM), [{ label: 'Home', href: '/v4' }, { label: 'Written Custom Exam', href: '/v4/written/custom' }]);
 });
+
+test('flashcards routes, tab and breadcrumbs', async () => {
+  const { V4_FLASH, v4FlashReview } = await import('./v4paths');
+  assert.equal(V4_FLASH, '/v4/flashcards');
+  assert.equal(v4FlashReview(), '/v4/flashcards/review');
+  assert.equal(v4FlashReview(null), '/v4/flashcards/review');
+  assert.equal(v4FlashReview('database'), '/v4/flashcards/review/database');
+  assert.deepEqual(matchV4('/v4/flashcards'), { key: 'flash.home', params: {} });
+  assert.deepEqual(matchV4('/v4/flashcards/review'), { key: 'flash.review', params: {} });
+  assert.deepEqual(matchV4('/v4/flashcards/review/database'), { key: 'flash.review', params: { topic: 'database' } });
+  assert.deepEqual(matchV4(v4FlashReview(ODD))?.params, { topic: ODD });
+  for (const p of ['/v4/flashcards/x', '/v4/flashcards/review/a/b', '/v4/flashcards/database']) assert.equal(matchV4(p), null, p);
+  for (const p of [V4_FLASH, v4FlashReview(), v4FlashReview('os')]) assert.equal(tabOf(p), 'mcq', p);
+  assert.deepEqual(crumbsOf4(V4_FLASH).map(c => [c.label, c.href]), [['Home', '/v4'], ['MCQ', '/v4/mcq'], ['Flashcards', V4_FLASH]]);
+  assert.deepEqual(crumbsOf4(v4FlashReview()).map(c => [c.label, c.href]),
+    [['Home', '/v4'], ['MCQ', '/v4/mcq'], ['Flashcards', V4_FLASH], ['Review', '/v4/flashcards/review']]);
+  assert.deepEqual(crumbsOf4(v4FlashReview('database')).at(-1), { label: 'Review: Database', href: '/v4/flashcards/review/database' });
+});
